@@ -94,27 +94,25 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12016235","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40010988","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag beträgt für
-1. die Mitglieder des Nationalrates und des Bundesrates
-a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 13%,
-b) für Zeiten ab dem 1. Jänner 1996 .................. 18,49%.
-2. die übrigen im § 1 Abs. 1 genannten Organe
-a) für Zeiten bis zum Ablauf des 31. Dezember 1995 ...... 16%,
-b) für Zeiten ab dem 1. Jänner 1996 .................. 21,49%.
+- 1. die Mitglieder des Nationalrates und des Bundesrates ...
+19,29%,
+2. für die übrigen im § 1 Abs. 1 genannten Organe ......... 22,29%
 des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu
 leisten. Dieser beträgt
-1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 ..... 5%,
-2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ... 5,5%,
-3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 ..... 6%,
-4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ... 6,5%,
-5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7%,
-6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 ... 13%,
-7. für Zeiten ab dem 1. Jänner 1995 ..................... 18,49%
+1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 .... 5%,
+2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 .... 5,5%,
+3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 .... 6%,
+4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 .... 6,5%,
+5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 .... 7%,
+6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 .. 13%,
+7. für Zeiten ab dem 1. Jänner 1995 .................... 18,49%,
+8. für Zeiten ab dem 1. Oktober 2000 ................... 19,29%.
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 64/1997)
 
@@ -299,14 +297,10 @@ angetreten, so gilt je nachdem, von wo die Reise tatsächlich angetreten wurde, 
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR12016236","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR40010999","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
-(2) Der monatliche Pensionsbeitrag für die Mitglieder des
-Europäischen Parlaments beträgt
-1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ........ 13 %,
-2. für Zeiten ab dem 1. Jänner 1996 ....................... 18,49%.
-des Bezuges und der Sonderzahlungen.
+(2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Europäischen Parlaments 19,29% des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu
 leisten. Dieser beträgt
@@ -316,7 +310,8 @@ leisten. Dieser beträgt
 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ..... 6,5%,
 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7 %,
 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13 %,
-7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%
+7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%,
+8. für Zeiten ab dem 1. Oktober 2000 ....................... 19,29%
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 (4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
 
@@ -347,7 +342,7 @@ wieder auf.
 (2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## Art. 4 § 25
-<!-- {"label":"Art. 4 § 25","id":"NOR12015414","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 4 § 25","id":"NOR40011000","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 25. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage (§§ 3, 4 und 8 Abs. 1) ergibt. Eine Amtszulage ist bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie bei Mitgliedern des Bundesrates mindestens ein Jahr, bei Mitgliedern des Nationalrates mindestens drei Jahre während der ruhebezugsfähigen Gesamtdienstzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen. Hat ein Mitglied des Bundesrates früher auch dem Nationalrat angehört, dann bildet der Bezug eines Mitgliedes des Nationalrates die Ermittlungsgrundlage, jedoch ohne Hinzurechnung einer allfälligen Amtszulage.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
@@ -360,15 +355,15 @@ Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Nationalrates oder des Bundesrates im Jahre 1934
 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Wahlen im Jahre 1945 neuerlich als Mitglied des Nationalrates oder Landtages gewählt beziehungsweise von einem neugewählten Landtag in den Bundesrat entsendet wurde.
 (4) Zeiten, die ein Mitglied des Nationalrates oder des Bundesrates vor der Funktionsausübung als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft, als Präsident des Rechnungshofes zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
-(5) Die Bestimmungen des § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(5) Die Bestimmungen des § 9 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 (6) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 4 § 26
-<!-- {"label":"Art. 4 § 26","id":"NOR12015859","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 4 § 26","id":"NOR40011001","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 26. (1) 80 v. H. des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
-- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Nationalrates oder des Bundesrates nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,1667 Prozentpunkte zu kürzen ist.
+- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Nationalrates oder des Bundesrates nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,25 Prozentpunkte zu kürzen ist.
 (2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
 - 1. für jedes weitere ruhebezugsfähige Jahr um 2% und
 - 2. für jedes restliche ruhebezugsfähige Monat um 0,167% der Bemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
@@ -377,17 +372,17 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 - 2. 48% des Bezuges nach § 25 Abs. 1 nicht unterschreiten.
 
 ## Art. 4 § 27
-<!-- {"label":"Art. 4 § 27","id":"NOR12015324","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 4 § 27","id":"NOR40011002","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 60. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+§ 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 738. Lebensmonats oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 60. Lebensjahres tritt für Mitglieder des Nationalrates oder des Bundesrates, die
-- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 55. Lebensjahres,
+(3) An die Stelle der im Abs. 1 angeführten Vollendung des 738. Lebensmonats tritt für Mitglieder des Nationalrates oder des Bundesrates, die
+- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 678. Lebensmonats,
 - 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 56. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 57. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 58. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 59. Lebensjahres.
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 690. Lebensmonats,
+  - b) im Jahre 1997 die Vollendung des 702. Lebensmonats,
+  - c) im Jahre 1998 die Vollendung des 714. Lebensmonats,
+  - d) im Jahre 1999 die Vollendung des 726. Lebensmonats.
 
 ## Art. 4 § 28
 <!-- {"label":"Art. 4 § 28","id":"NOR12015082","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -403,19 +398,32 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 25 Abs. 1.
 
 ## Art. 4 § 29a
-<!-- {"label":"Art. 4 § 29a","id":"NOR12015869","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"Art. 4 § 29a","id":"NOR40011005","since":"2000-10-01"} -->
 
 § 29a. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Eine allfällige Kürzung des Ruhebezuges nach § 26 Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
-(3) Zur Ermittlung des Hundertsatzes ist vorerst die Berechnungsgrundlage des überlebenden Ehegatten durch die Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates zu teilen. Diese Zahl ist mit dem Faktor 24 zu vervielfachen und das Ergebnis auf drei Dezimalstellen zu runden.
-(4) Der Hundertsatz des Witwen(Witwer)versorgungsbezuges ergibt sich sodann aus der Verminderung der Zahl 76 um die gemäß Abs. 3 ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
+(3) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten in Prozent an der Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin und mit 60 und nach unten hin mit Null begrenzt.
+(4) § 15b des Pensionsgesetzes 1965 ist anzuwenden.
 (5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
 (6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
 
 ## Art. 4 § 29b
-<!-- {"label":"Art. 4 § 29b","id":"NOR12015870","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"Art. 4 § 29b","id":"NOR40011008","since":"2000-10-01"} -->
 
-§ 29b. Der Waisenversorgungsbezug beträgt
+§ 29b. (1) Überschreitet in einem Kalendermonat die Summe aus
+- 1. dem eigenen Erwerbseinkommen,
+- 2. einer wiederkehrenden Geldleistung aus der gesetzlichen Pensionsversicherung,
+- 3. einer wiederkehrenden Geldleistung auf Grund der im § 15 Abs. 2 des Pensionsgesetzes 1965 genannten Vorschriften und
+- 4. dem Witwen-(Witwer)Versorgungsbezug
+des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage nach § 45 ASVG, so ist - solange diese Voraussetzung zutrifft - der Hundertsatz des Witwen-(Witwer)Versorgungsgenusses so weit zu vermindern, dass die Summe der in Z 1 bis 4 genannten Einkünfte das 60fache der jeweiligen Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
+(2) Die Verminderung des Witwen-(Witwer)Versorgungsgenusses nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe der in Abs. 1 Z 1 bis 3 genannten Einkünfte, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
+(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Witwen-(Witwer)Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Witwen-(Witwer)Versorgungsbezug zu beginnen.
+(4) Als Erwerbseinkommen im Sinne des Abs. 1 Z 1 gelten die in § 1 Z 4 lit. a bis c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten Einkünfte.
+
+## Art. 4 § 29c
+<!-- {"label":"Art. 4 § 29c","id":"NOR40011006","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+
+§ 29c. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
 - 2. für jede Vollwaise 36%
 des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht. Eine allfällige Kürzung des Ruhebezuges nach § 26 Abs. 1 letzter Satz ist bei der Bemessung des Waisenversorgungsbezuges zu berücksichtigen.
@@ -431,9 +439,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12015574","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR40011009","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 31. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -447,12 +455,12 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12015575","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR40011010","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
-(3) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29b mit folgenden Maßgaben anzuwenden:
+(3) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29c mit folgenden Maßgaben anzuwenden:
 1. Als Berechnungsgrundlage des verstorbenen Bundespräsidenten gilt der Bezug nach § 5. 2. Als Ruhebezug gilt der Ruhebezug nach Abs. 1.
 (4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
@@ -477,21 +485,21 @@ Artikel VI
 (6) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 
 ## Art. 6 § 36
-<!-- {"label":"Art. 6 § 36","id":"NOR12015576","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 6 § 36","id":"NOR40011011","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 36. (1) Wird ein oberstes Organ im Sinne des § 35 Abs. 1 während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 noch nicht vier Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von vier Jahren aufzuweisen hätte.
-(2) Die Bestimmungen des § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(2) Die Bestimmungen des § 9 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 (3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
-<!-- {"label":"Art. 6 § 37","id":"NOR12015860","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 6 § 37","id":"NOR40011012","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 37. (1) Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50% des Bezuges nach § 35 Abs. 2 und erhöht sich
 - 1. für jedes weitere Jahr der Funktionsdauer um 6% und
 - 2. für jedes restliche Monat der Funktionsdauer um 0,5% dieses Bezuges.
 (2) § 4 Abs. 3 und 4 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
-- 2. der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das oberste Organ nicht zur weiteren Funktionsausübung unfähig geworden wäre, um ein Vierhundertachtzigstel, höchstens jedoch um 108 Vierhundertachtzigstel, zu kürzen ist.
+- 2. der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das oberste Organ nicht zur weiteren Funktionsausübung unfähig geworden wäre, um ein Dreihundertzwanzigstel, höchstens jedoch um 72 Dreihundertzwanzigstel, zu kürzen ist.
 (3) Der Ruhebezug darf
 - 1. 80% des Bezuges nach § 35 Abs. 2 nicht übersteigen und
 - 2. 50% dieses Bezuges nicht unterschreiten.
@@ -515,17 +523,17 @@ Artikel VI
 so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis l genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## Art. 6 § 39
-<!-- {"label":"Art. 6 § 39","id":"NOR12015329","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 39","id":"NOR40011013","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 60. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+§ 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 738. Lebensmonats oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 60. Lebensjahres tritt für die im § 35 Abs. 1 genannten obersten Organe, die
-- 1. am 1. Jänner 1996 eine Funktionsdauer von mindestens vier Jahren aufweisen, die Vollendung des 55. Lebensjahres,
+(3) An die Stelle der im Abs. 1 angeführten Vollendung des 738. Lebensmonats tritt für die im § 35 Abs. 1 genannten obersten Organe, die
+- 1. am 1. Jänner 1996 eine Funktionsdauer von mindestens vier Jahren aufweisen, die Vollendung des 678. Lebensmonats,
 - 2. am 1. Jänner 1996 eine Funktionsdauer von weniger als vier Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 56. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 57. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 58. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 59. Lebensjahres.
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 690. Lebensmonats,
+  - b) im Jahre 1997 die Vollendung des 702. Lebensmonats,
+  - c) im Jahre 1998 die Vollendung des 714. Lebensmonats,
+  - d) im Jahre 1999 die Vollendung des 726. Lebensmonats.
 
 ## Art. 6 § 40
 <!-- {"label":"Art. 6 § 40","id":"NOR12007588","since":"1972-07-01"} -->
@@ -547,17 +555,17 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Die Bestimmungen des § 28 Abs. 2 und 3 gelten entsprechend.
 
 ## Art. 6 § 43
-<!-- {"label":"Art. 6 § 43","id":"NOR12014549","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"Art. 6 § 43","id":"NOR40011014","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 43. (1) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29b mit folgenden Maßgaben anzuwenden:
+§ 43. (1) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29c mit folgenden Maßgaben anzuwenden:
 1. Als Berechnungsgrundlage des verstorbenen obersten Organs gilt der Bezug nach § 35 Abs. 2. 2. Als Ruhebezug gilt der Ruhebezug des obersten Organs.
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12015577","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR40011019","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
-(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
+§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 anzuwenden.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, dass das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
 
 ## Art. 6 § 44a
 <!-- {"label":"Art. 6 § 44a","id":"NOR12015331","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -567,7 +575,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) § 8 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## Art. 6 § 44b
-<!-- {"label":"Art. 6 § 44b","id":"NOR12015420","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44b","id":"NOR40011020","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 44b. (1) Der Ruhebezug wird auf der Grundlage des nachstehend festgelegten Bezuges und der ruhebezugsfähigen Gesamtdienstzeit ermittelt. Bei der Ermittlung ist von dem Bezug auszugehen, der sich unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen ergibt.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
@@ -578,15 +586,15 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 - 5. den nach Abs. 4 zugerechneten Zeiträumen.
 Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (3) Zeiten, die ein Mitglied des Europäischen Parlaments vor der Funktionsausübung als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied der Volksanwaltschaft oder als Präsident des Rechnungshofes zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach Art. VI begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
-(4) § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion treten.
+(4) § 9 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß an die Stelle der obersten Dienstbehörde der Präsident des Nationalrates, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion treten.
 (5) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 6 § 44c
-<!-- {"label":"Art. 6 § 44c","id":"NOR12015861","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 6 § 44c","id":"NOR40011021","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 § 44c. (1) 80% des Bezuges nach § 44b Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
-- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Europäischen Parlaments nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,1667 Prozentpunkte zu kürzen ist.
+- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Europäischen Parlaments nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,25 Prozentpunkte zu kürzen ist.
 (2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
 - 1. für jedes weitere Jahr der ruhebezugsfähigen Gesamtdienstzeit um 2% und
 - 2. für jedes restliche Monat der ruhebezugsfähigen Gesamtdienstzeit um 0,167%
@@ -596,17 +604,17 @@ der Bemessungsgrundlage.
 - 2. 48% des Bezuges nach § 44b Abs. 1 nicht unterschreiten.
 
 ## Art. 6 § 44d
-<!-- {"label":"Art. 6 § 44d","id":"NOR12015335","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44d","id":"NOR40011022","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 44d. (1) Der Ruhebezug gebührt dem Mitglied des Europäischen Parlaments ab dem dem Ausscheiden aus der Funktion, frühestens jedoch ab dem der Vollendung des 60. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten.
+§ 44d. (1) Der Ruhebezug gebührt dem Mitglied des Europäischen Parlaments ab dem dem Ausscheiden aus der Funktion, frühestens jedoch ab dem der Vollendung des 738. Lebensmonats oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug ab dem der Einbringung des Antrages folgenden Monatsersten.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 60. Lebensjahres tritt für Mitglieder des Europäischen Parlaments, die
-- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 55. Lebensjahres,
+(3) An die Stelle der im Abs. 1 angeführten Vollendung des 738. Lebensmonats tritt für Mitglieder des Europäischen Parlaments, die
+- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 678. Lebensmonats,
 - 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 56. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 57. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 58. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 59. Lebensjahres.
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 690. Lebensmonats,
+  - b) im Jahre 1997 die Vollendung des 702. Lebensmonats,
+  - c) im Jahre 1998 die Vollendung des 714. Lebensmonats,
+  - d) im Jahre 1999 die Vollendung des 726. Lebensmonats.
 
 ## Art. 6 § 44e
 <!-- {"label":"Art. 6 § 44e","id":"NOR12015336","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -622,51 +630,64 @@ der Bemessungsgrundlage.
 (2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 44b Abs. 1.
 
 ## Art. 6 § 44g
-<!-- {"label":"Art. 6 § 44g","id":"NOR12015872","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"Art. 6 § 44g","id":"NOR40011023","since":"2000-10-01"} -->
 
 § 44g. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Europäischen Parlaments am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Eine allfällige Kürzung des Ruhebezuges nach § 44c Abs. 1 letzter Satz ist bei der Bemessung des Witwen(Witwer)versorgungsbezuges zu berücksichtigen.
-(3) Zur Ermittlung des Hundertsatzes ist vorerst die Berechnungsgrundlage des überlebenden Ehegatten durch die Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments zu teilen. Diese Zahl ist mit dem Faktor 24 zu vervielfachen und das Ergebnis auf drei Dezimalstellen zu runden.
-(4) Der Hundertsatz des Witwen- und Witwerversorgungsbezuges ergibt sich sodann aus der Verminderung der Zahl 76 um die gemäß Abs. 3 ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
+(3) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten in Prozent an der Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
+(4) § 15b des Pensionsgesetzes 1965 ist anzuwenden.
 (5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
 (6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
 
 ## Art. 6 § 44h
-<!-- {"label":"Art. 6 § 44h","id":"NOR12015873","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"Art. 6 § 44h","id":"NOR40011031","since":"2000-10-01"} -->
 
-§ 44h. Der Waisenversorgungsbezug beträgt
+§ 44h. (1) Überschreitet in einem Kalendermonat die Summe aus
+- 1. dem eigenen Erwerbseinkommen,
+- 2. einer wiederkehrenden Geldleistung aus der gesetzlichen Pensionsversicherung,
+- 3. einer wiederkehrenden Geldleistung auf Grund der im § 15 Abs. 2 des Pensionsgesetzes 1965 genannten Vorschriften und
+- 4. dem Witwen-(Witwer)Versorgungsbezug
+des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage nach § 45 ASVG, so ist - solange diese Voraussetzung zutrifft - der Hundertsatz des Witwen-(Witwer)Versorgungsgenusses so weit zu vermindern, dass die Summe der in Z 1 bis 4 genannten Einkünfte das 60fache der jeweiligen Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
+(2) Die Verminderung des Witwen-(Witwer)Versorgungsgenusses nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe der in Abs. 1 Z 1 bis 3 genannten Einkünfte, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
+(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Witwen-(Witwer)Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Witwen-(Witwer)Versorgungsbezug zu beginnen.
+(4) Als Erwerbseinkommen im Sinne des Abs. 1 Z 1 gelten die in § 1 Z 4 lit. a bis c des Teilpensionsgesetzes genannten Einkünfte.
+
+## Art. 6 § 44i
+<!-- {"label":"Art. 6 § 44i","id":"NOR40011025","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+
+§ 44i. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
 - 2. für jede Vollwaise 36%
 des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europäischen Parlaments und dem Bezug nach § 44b Abs. 1 entspricht. Eine allfällige Kürzung des Ruhebezuges nach § 44c Abs. 1 letzter Satz ist bei der Bemessung des Waisenversorgungsbezuges zu berücksichtigen.
 
-## Art. 6 § 44i
-<!-- {"label":"Art. 6 § 44i","id":"NOR12015340","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
-
-§ 44i. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
-
 ## Art. 6 § 44j
-<!-- {"label":"Art. 6 § 44j","id":"NOR12015578","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 6 § 44j","id":"NOR40011026","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 44j. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 44j. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 6 § 44k
-<!-- {"label":"Art. 6 § 44k","id":"NOR12015422","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44k","id":"NOR40011027","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 44k. Sind in der nach § 44b Abs. 2 zu berücksichtigenden ruhebezugsfähigen Gesamtzeit Zeiträume enthalten, die auch der Ermittlung pensionsrechtlicher Ansprüche nach landesgesetzlichen Vorschriften auf Grund einer Funktionsausübung als Mitglied eines Landtages, eines Gemeinderates, eines Gemeindevorstandes oder als Bürgermeister zugrunde zu legen sind, so gebührt der nach diesem Artikel in Betracht kommende Ruhebezug nur in dem Ausmaß, um das die Summe der Ruhebezüge hinter dem Höchstbezug eines Mitgliedes des Europäischen Parlaments zurückbleibt. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+§ 44k. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 6 § 44l
-<!-- {"label":"Art. 6 § 44l","id":"NOR12015343","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44l","id":"NOR40011028","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
-§ 44l. (1) Wird ein ehemaliges Mitglied des Europäischen Parlaments, das keinen Anspruch auf einen Ruhebezug erlangt hat, in einen Landtag gewählt, so hat der Bund auf Antrag des Mitgliedes die nach § 14d geleisteten Beiträge dem Land zu überweisen. Diese Überweisung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden landesgesetzlichen Bestimmungen Mitglieder des Landtages von ihren Entschädigungen Beiträge mindestens in der im § 14d Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
-(2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
+§ 44l. Sind in der nach § 44b Abs. 2 zu berücksichtigenden ruhebezugsfähigen Gesamtzeit Zeiträume enthalten, die auch der Ermittlung pensionsrechtlicher Ansprüche nach landesgesetzlichen Vorschriften auf Grund einer Funktionsausübung als Mitglied eines Landtages, eines Gemeinderates, eines Gemeindevorstandes oder als Bürgermeister zugrunde zu legen sind, so gebührt der nach diesem Artikel in Betracht kommende Ruhebezug nur in dem Ausmaß, um das die Summe der Ruhebezüge hinter dem Höchstbezug eines Mitgliedes des Europäischen Parlaments zurückbleibt. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## Art. 6 § 44m
-<!-- {"label":"Art. 6 § 44m","id":"NOR12016272","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"Art. 6 § 44m","id":"NOR40011029","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+
+§ 44m. (1) Wird ein ehemaliges Mitglied des Europäischen Parlaments, das keinen Anspruch auf einen Ruhebezug erlangt hat, in einen Landtag gewählt, so hat der Bund auf Antrag des Mitgliedes die nach § 14d geleisteten Beiträge dem Land zu überweisen. Diese Überweisung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden landesgesetzlichen Bestimmungen Mitglieder des Landtages von ihren Entschädigungen Beiträge mindestens in der im § 14d Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
+(2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
+
+## Art. 6 § 44n
+<!-- {"label":"Art. 6 § 44n","id":"NOR40011030","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
 
 Artikel VIb
-§ 44m. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz'' tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes''.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes um 3,99% der Bemessungsgrundlage.
+§ 44n. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes”.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 1,2 Prozentpunkte.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR40011032","since":"2000-08-12","amended_by":"BGBl. I Nr. 97/2000"} -->
@@ -883,6 +904,78 @@ sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und soweit er sich auf Absch
 bestanden hat.
 (5) Für Landeshauptmänner, bei denen zum Zeitpunkt des Abs. 6 kein Anspruch auf Ruhebezug bestanden hat, hat der Bund innerhalb von drei Monaten den einzelnen Ländern einen Überweisungsbetrag zu leisten. Die Höhe des Überweisungsbetrages bestimmt sich nach den gemäß den §§ 12, 19a oder 23g geleisteten Pensionsbeiträgen.
 (6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
+
+## Art. 8a § 49l
+<!-- {"label":"Art. 8a § 49l","id":"NOR40011033","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+
+Artikel VIIIa
+Übergangsbestimmungen zur Novelle BGBl. I Nr. 97/2000
+§ 49l. (1) An die Stelle des in § 27 Abs. 1 und 3, in § 39 Abs. 1 und 3 und in § 44d Abs. 1 und 3 jeweils angeführten 738. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 720.
+November 2000 bis Jänner 2001 722.
+Februar 2001 bis April 2001 724.
+Mai 2001 bis Juli 2001 726.
+August 2001 bis Oktober 2001 728.
+November 2001 bis Jänner 2002 730.
+Februar 2002 bis April 2002 732.
+Mai 2002 bis Juli 2002 734.
+August 2002 bis Oktober 2002 736.
+(2) An die Stelle des in § 27 Abs. 3 Z 1, in § 39 Abs. 3 Z 1 und in § 44d Abs. 3 Z 1 jeweils angeführten 678. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 660.
+November 2000 bis Jänner 2001 662.
+Februar 2001 bis April 2001 664.
+Mai 2001 bis Juli 2001 666.
+August 2001 bis Oktober 2001 668.
+November 2001 bis Jänner 2002 670.
+Februar 2002 bis April 2002 672.
+Mai 2002 bis Juli 2002 674.
+August 2002 bis Oktober 2002 676.
+(3) An die Stelle des in § 27 Abs. 3 Z 2 lit. a, in § 39 Abs. 3 Z 2 lit. a und in § 44d Abs. 3 Z 2 lit. a jeweils angeführten 690. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 672.
+November 2000 bis Jänner 2001 674.
+Februar 2001 bis April 2001 676.
+Mai 2001 bis Juli 2001 678.
+August 2001 bis Oktober 2001 680.
+November 2001 bis Jänner 2002 682.
+Februar 2002 bis April 2002 684.
+Mai 2002 bis Juli 2002 686.
+August 2002 bis Oktober 2002 688.
+(4) An die Stelle des in § 27 Abs. 3 Z 2 lit. b, in § 39 Abs. 3 Z 2 lit. b und in § 44d Abs. 3 Z 2 lit. b jeweils angeführten 702. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 684.
+November 2000 bis Jänner 2001 686.
+Februar 2001 bis April 2001 688.
+Mai 2001 bis Juli 2001 690.
+August 2001 bis Oktober 2001 692.
+November 2001 bis Jänner 2002 694.
+Februar 2002 bis April 2002 696.
+Mai 2002 bis Juli 2002 698.
+August 2002 bis Oktober 2002 700.
+(5) An die Stelle des in § 27 Abs. 3 Z 2 lit. c, in § 39 Abs. 3 Z 2 lit. c und in § 44d Abs. 3 Z 2 lit. c jeweils angeführten 714. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 696.
+November 2000 bis Jänner 2001 698.
+Februar 2001 bis April 2001 700.
+Mai 2001 bis Juli 2001 702.
+August 2001 bis Oktober 2001 704.
+November 2001 bis Jänner 2002 706.
+Februar 2002 bis April 2002 708.
+Mai 2002 bis Juli 2002 710.
+August 2002 bis Oktober 2002 712.
+(6) An die Stelle des in § 27 Abs. 3 Z 2 lit. d, in § 39 Abs. 3 Z 2 lit. d und in § 44d Abs. 3 Z 2 lit. d jeweils angeführten 726. Lebensmonats tritt bei Anfall eines Ruhebezuges in den in der folgenden Tabelle angeführten Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich Oktober 2000 708.
+November 2000 bis Jänner 2001 710.
+Februar 2001 bis April 2001 712.
+Mai 2001 bis Juli 2001 714.
+August 2001 bis Oktober 2001 716.
+November 2001 bis Jänner 2002 718.
+Februar 2002 bis April 2002 720.
+Mai 2002 bis Juli 2002 722.
+August 2002 bis Oktober 2002 724.
+(7) Der Kürzungsprozentsatz beträgt abweichend von § 26 Abs. 1 Z 2 und von § 44 Abs. 1 Z 2 für vor dem 1. Jänner 2005 anfallende Ruhebezüge,
+- 1. die erstmals im Jahr 2000 gebühren, 0,1667 Prozentpunkte,
+- 2. die erstmals im Jahr 2001 gebühren, 0,1834 Prozentpunkte,
+- 3. die erstmals im Jahr 2002 gebühren, 0,2 Prozentpunkte,
+- 4. die erstmals im Jahr 2003 gebühren, 0,2167 Prozentpunkte,
+- 5. die erstmals im Jahr 2004 gebühren, 0,2333 Prozentpunkte.
 
 ## Art. 9 § 50
 <!-- {"label":"Art. 9 § 50","id":"NOR12016246","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
