@@ -50,7 +50,7 @@ Mund- und Kieferheilkunde sowie der Turnusärzte in Ausbildung zum Facharzt für
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40023149","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40022819","since":"2002-06-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 5, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen Erfordernisse, der für den Arzt für Allgemeinmedizin oder für den Facharzt vorgeschriebenen besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -273,7 +273,7 @@ Diese Tätigkeiten sind, sofern sie für eigene Patienten vorgenommen werden, vo
 (4) Anderen als den in den Abs. 1 und 3 genannten Personen ist jede Ausübung des zahnärztlichen Berufes verboten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40023152","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40022839","since":"2002-06-01","amended_by":"BGBl. I Nr. 110/2001"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 18. (1) Zur selbständigen Ausübung des zahnärztlichen Berufes bedarf es, unbeschadet der §§ 19, 32 bis 34, 36 und 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -2342,13 +2342,9 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 (12) §§ 9, 10, 11, 12, 12a, 13, 13a, 15 Abs. 4, 22 Abs. 3, 24, 25, 28, 32, 33, 35, 35a, 39 Abs. 2 und 3, 118 Abs. 3 Z 8 und § 210 Abs. 6 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen. § 49 Abs. 1 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12142853","since":"1998-11-11"} -->
+<!-- {"label":"§ 215","id":"NOR40022978","since":"2002-06-01"} -->
 
-§ 215. (1) Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 49 Abs. 4 bis 6 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales,
-- 2. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales, hinsichtlich der Anerkennung von Universitätskliniken bzw. Universitätsinstituten als Ausbildungsstätten, der Rücknahme oder Einschränkung solcher Anerkennungen sowie, sofern es sich um Universitätskliniken oder Universitätsinstitute handelt, der Festsetzung von Ausbildungsstellen für ausländische Ärzte, deren Ausbildungskosten aus Mitteln des Herkunftstaates, der Weltgesundheitsorganisation, von Einrichtungen der Entwicklungshilfe oder anderen vergleichbaren internationalen oder supranationalen Organisationen getragen wird (§ 9 Abs. 1 und 9, § 10 Abs. 1, 10 und 12, § 11 Abs. 1, 8 und 9) im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr.
-(2) Mit der Vollziehung aller Angelegenheiten, die gemäß Art. 11 Abs. 1 Z 2 B-VG und Art. 12 Abs. 1 Z 1 B-VG in die Kompetenz der Länder fallen, ist die zuständige Landesregierung betraut.
-(3) Hinsichtlich der §§ 196 und 198 ist der Bundesminister für Arbeit, Gesundheit und Soziales mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG betraut.
+§ 215. So weit in einer Bestimmung dieses Bundesgesetzes auf die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum Bezug genommen wird, ist diese Bestimmung auch auf Staatsangehörige der Schweizer Eidgenossenschaft anzuwenden.
 
 ## § 216
 <!-- {"label":"§ 216","id":"NOR40022979","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
