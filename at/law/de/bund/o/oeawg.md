@@ -13,10 +13,10 @@ language_status: "official"
 # ÖAW-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255549","since":"1921-10-26"} -->
+<!-- {"label":"§ 1","id":"NOR12117848","since":"1947-07-01","amended_by":"BGBl. Nr. 115/1947"} -->
 
 **§ 1.**
-Die von Kaiser Ferdinand I. durch das Patent vom 14. Mai 1847 begründete „Kaiserliche Akademie der Wissenschaften in Wien“ führt fortan den Namen „Akademie der Wissenschaften in Wien“.
+Die von Kaiser Ferdinand I. durch das Patent vom 14. Mai 1847 begründete „Kaiserliche Akademie der Wissenschaften in Wien“ führt fortan den Namen „Österreichische Akademie der Wissenschaften“.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12117849","since":"1921-10-26"} -->
@@ -25,13 +25,13 @@ Die von Kaiser Ferdinand I. durch das Patent vom 14. Mai 1847 begründete „Kai
 Ihre Aufgabe ist es, die Wissenschaft in jeder Hinsicht zu fördern; sie hat bei Erfüllung ihrer Aufgabe den Anspruch auf Schutz und Förderung durch den Bund.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255550","since":"1921-10-26"} -->
+<!-- {"label":"§ 3","id":"NOR12117850","since":"1947-07-01","amended_by":"BGBl. Nr. 115/1947"} -->
 
 **§ 3.**
-Die Akademie der Wissenschaften in Wien übt ihre Tätigkeit auf Grund einer Satzung aus, zu deren Gültigkeit die Bestätigung durch den Bundespräsidenten erforderlich ist; ebenso bedürfen die Wahlen der Mitglieder des Präsidiums (des Präsidenten, des Vizepräsidenten und der beiden Sekretäre) der Bestätigung durch den Bundespräsidenten.
+Die Österreichische Akademie der Wissenschaften übt ihre Tätigkeit auf Grund einer Satzung aus, zu deren Gültigkeit die Bestätigung durch den Bundespräsidenten erforderlich ist; ebenso bedürfen die Wahlen der Mitglieder des Präsidiums (des Präsidenten, des Vizepräsidenten und der beiden Sekretäre) der Bestätigung durch den Bundespräsidenten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255551","since":"1921-10-26"} -->
+<!-- {"label":"§ 4","id":"NOR12117851","since":"1947-07-01","amended_by":"BGBl. Nr. 115/1947"} -->
 
 § 4.
-Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Inneres und Unterricht betraut.
+Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Unterricht betraut.
