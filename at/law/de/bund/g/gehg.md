@@ -157,6 +157,15 @@ Beförderung (§ 33),
 Vorrückung
 § 49. Ein Universitäts(Hochschul)assistent, der die Lehrbefugnis als Universitätsdozent oder eine gleichzuhaltende künstlerische oder praktische Eignung nicht besitzt, kann nur innerhalb der ersten 12 Jahre seiner Dienstzeit vorrücken. Die Zeit einer nach dieser Bestimmung eingetretenen Hemmung der Vorrückung ist mit Wirkung von dem Tag anzurechnen, an dem der Universitäts(Hochschul)assistent die Lehrbefugnis erwirbt.
 
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR12098319","since":"1978-01-01","amended_by":"BGBl. Nr. 345/1978"} -->
+
+Besondere Dienstalterszulage für ordentliche
+Universitäts(Hochschul)professoren
+§ 50a. (1) Einem ordentlichen Universitäts(Hochschul)professor, der eine fünfzehnjährige Dienstzeit als ordentlicher Universitäts(Hochschul)professor an österreichischen Universitäten (Hochschulen) aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 stand, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 3.
+(2) § 52 ist auf die besondere Dienstalterszulage nicht anzuwenden.
+(3) Mit Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12098082","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
 
