@@ -258,7 +258,7 @@ Mitverwendung an einer Schule im Ausland
 § 14. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12108343","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12109582","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
@@ -276,6 +276,16 @@ Mitverwendung an einer Schule im Ausland
   - b) hinsichtlich der zweiten und sechsten Schulstufe mit 1. September 1995,
   - c) hinsichtlich der dritten und siebenten Schulstufe mit 1. September 1996,
   - d) hinsichtlich der vierten und achten Schulstufe mit 1. September 1997.
+(9) Es treten in Kraft:
+- 1. § 3 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. September 1994,
+- 2. Anlage 1 Z 44, 178a, 182a, 224a, 232a, 235a und Anlage 2 Z 1 bis 1d, 5a, 5b, 15a bis 15e, 25a bis 25c, 29a, 29b, 30a bis 30c, 32a und Anlage 3 Z 23, 52, 74, 110, 131a, 166, 238a in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. September 1994,
+- 3. Anlage 4a Z 1 und 4 und Anlage 5 Z 70 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994
+  - a) hinsichtlich der 1. und 2. Klassen der Fachschulen für wirtschaftliche Berufe mit 1. September 1994,
+  - b) hinsichtlich der 3. Klassen der Fachschulen für wirtschaftliche Berufe mit 1. September 1995,
+- 4. die Aufhebung der Anlage 3 Z 26, 83, 84, 173, 177, 214 und 253 mit Ablauf des 31. August 1994,
+- 5. die Aufhebung der Anlage 5 Z 5
+  - a) hinsichtlich der 1. und 2. Klassen der Fachschulen für wirtschaftliche Berufe mit Ablauf des 31. August 1994,
+  - b) hinsichtlich der 3. Klassen der Fachschulen für wirtschaftliche Berufe mit Ablauf des 31. August 1995.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
