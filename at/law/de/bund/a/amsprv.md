@@ -134,23 +134,24 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12109658","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12114177","since":"1998-11-01","amended_by":"BGBl. II Nr. 183/1997"} -->
 
-§ 4. Im Bereich der LGS Wien sind die nach fachlichen Gesichtspunkten eingerichteten regionalen Geschäftsstellen (§ 19 Abs. 1 letzter Satz AMSG)
-- 1. nach Berufsgruppen und Wirtschaftsklassen:
-  - a) Arbeitsmarktservice Angestellte (ANG) Wien
-  - b) Arbeitsmarktservice Bau - Holz (BAU) Wien
-  - c) Arbeitsmarktservice Bekleidung - Druck - Papier (DRP) Wien
-  - d) Arbeitsmarktservice Handel - Transport - Verkehr - Landwirtschaft
-(HTVL) Wien
-  - e) Arbeitsmarktservice Lebensmittel (LEB) Wien
-  - f) Arbeitsmarktservice Metall - Chemie (MET) Wien
-  - g) Arbeitsmarktservice Persönliche Dienste-Gastgewerbe (PD/Ga) Wien
-- 2. nach Personengruppen:
-  - a) Arbeitsmarktservice Berufliche Rehabilitation (BR) Wien
-  - b) Arbeitsmarktservice Jugendliche (JU) Wien
-- 3. für die Behandlung von Leistungsangelegenheiten:
-Arbeitsmarktservice Versicherungsdienste (VD) Wien örtlich für ganz Wien zuständig.
+§ 4. (1) Im Bereich der LGS Wien sind die regionalen Organisationen nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
+(2) Nach Berufsgruppen und Wirtschaftsklassen sind eingerichtet:
+- 1. Arbeitsmarktservice Bau - Holz (BAU) Wien,
+- 2. Arbeitsmarktservice Bekleidung - Druck - Papier (DRP) Wien,
+- 3. Arbeitsmarktservice Handel - Transport - Verkehr - Landwirtschaft (HTVL) Wien,
+- 4. Arbeitsmarktservice Lebensmittel (LEB) Wien,
+- 5. Arbeitsmarktservice Metall - Chemie (MET) Wien,
+- 6. Arbeitsmarktservice Persönliche Dienste - Gastgewerbe (PD/Ga) Wien.
+(3) Nach Personengruppen sind eingerichtet:
+- 1. Arbeitsmarktservice Berufliche Rehabilitation (BR) Wien,
+- 2. Arbeitsmarktservice Jugendliche (JU) Wien.
+(4) Für die Behandlung von Leistungsangelegenheiten ist das Arbeitsmarktservice Versicherungsdienste (VD) Wien eingerichtet.
+(5) Nach Berufsgruppen und Bezirken sind eingerichtet:
+- 1. Arbeitsmarktservice Angestellte Ost Wien (ANG-O) für die Bezirke 1 bis 4, 10, 11 und 20 bis 22,
+- 2. Arbeitsmarktservice Angestellte West Wien (ANG-W) für die Bezirke 5 bis 9, 12 bis 19 und 23.
+(6) Die regionalen Geschäftsstellen gemäß Abs. 2 bis 4 sind örtlich für ganz Wien zuständig. Die regionalen Geschäftsstellen gemäß Abs. 5 sind für die jeweiligen Bezirke zuständig.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12109659","since":"1995-01-01"} -->
