@@ -20,6 +20,13 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 1. Handlungen unlauteren Wettbewerbes Handlungen gegen die guten Sitten
 § 1. Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes Handlungen vornimmt, die gegen die guten Sitten verstoßen, kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12033574","since":"1988-07-30","amended_by":"BGBl. Nr. 422/1988"} -->
+
+**Irreführung**
+§ 2. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes über geschäftliche Verhältnisse, insbesondere über die Beschaffenheit, den Ursprung, die Herstellungsart oder die Preisbemessung einzelner Waren oder Leistungen oder des gesamten Angebotes, über Preislisten, über die Art des Bezuges oder die Bezugsquelle von Waren, über den Besitz von Auszeichnungen, über den Anlaß oder den Zweck des Verkaufes oder über die Menge der Vorräte zur Irreführung geeignete Angaben macht, kann auf Unterlassung der Angaben und, wenn er deren Eignung zur Irreführung kannte oder kennen mußte, auf Schadenersatz in Anspruch genommen werden. Vergleichende Preiswerbung, die nicht gegen diese Bestimmung oder § 1 verstößt, ist jedenfalls zulässig.
+(2) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen bloß preßrechtlich verantwortliche Personen nur, wenn sie verpflichtet waren, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12033575","since":"1984-11-23"} -->
 
