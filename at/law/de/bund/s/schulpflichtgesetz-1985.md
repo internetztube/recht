@@ -42,7 +42,7 @@ language_status: "official"
 § 4. Unter den in den §§ 5 bis 10 genannten Schulen sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen zu verstehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12124057","since":"1992-09-01","amended_by":"BGBl. Nr. 456/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12126168","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
 Schulbesuch in den einzelnen Schuljahren
 § 5. (1) Die allgemeine Schulpflicht wird durch den Besuch von
@@ -53,7 +53,7 @@ Schularten erfüllt:
   - a) durch den Besuch einer Volksschule oder
   - b) durch den Besuch einer Hauptschule;
 - 3. im 9. Schuljahr der allgemeinen Schulpflicht
-  - a) durch den Besuch eines Polytechnischen Lehrganges oder
+  - a) durch den Besuch einer Polytechnischen Schule oder
   - b) durch den Weiterbesuch einer Volks- oder Hauptschule;
 - 4. in allen Schuljahren erforderlichenfalls durch den Besuch einer Sonderschule.
 (2) Schüler, die dem Pflichtsprengel einer Hauptschule angehören und den schulrechtlichen Aufnahmsbedingungen für diese Hauptschule genügen, können die allgemeine Schulpflicht im 5. bis 8. Schuljahr nicht durch den Besuch einer Volksschule erfüllen.
@@ -85,25 +85,26 @@ Vorzeitiger Besuch der Volksschule
 (11) Im Falle des Widerrufes der vorzeitigen Aufnahme (Abs. 8 erster Satz) können die Eltern oder sonstigen Erziehungsberechtigten das Kind zum Besuch der Vorschulstufe anmelden. Die Anmeldung ist beim Leiter der Volksschule, an der das Kind die Vorschulstufe besuchen soll, vorzunehmen. Die Dauer des Besuches der Vorschulstufe ist in die Dauer der allgemeinen Schulpflicht (§ 3) nicht einzurechnen. (BGBl. Nr. 366/1982, Art. I Z 2)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12124398","since":"1993-08-01","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12126169","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-Schulbesuch bei sonderpädagogischem Förderbedarf
-§ 8. (1) Der Bezirksschulrat hat den sonderpädagogischen Förderbedarf für ein Kind auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes, auf Antrag des Leiters der Schule, dem das Kind zur Aufnahme vorgestellt worden ist oder dessen Schule es besucht oder sonst von Amts wegen festzustellen, sofern dieses infolge physischer oder psychischer Behinderung dem Unterricht in der Volks- oder Hauptschule oder im Polytechnischen Lehrgang ohne sonderpädagogische Förderung nicht zu folgen vermag, aber dennoch schulfähig ist. Zuständig zur Entscheidung ist der Bezirksschulrat, in dessen Bereich das Kind seinen Wohnsitz hat; wenn das Kind bereits eine Schule besucht, ist der Bezirksschulrat, in dessen Bereich die Schule gelegen ist, zuständig. Der Bezirksschulrat hat zur Feststellung, ob ein sonderpädagogischer Förderbedarf besteht, ein sonderpädagogisches Gutachten sowie erforderlichenfalls ein schul- oder amtsärztliches Gutachten und mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes ein schulpsychologisches Gutachten einzuholen. Ferner können Eltern oder sonstige Erziehungsberechtigte im Rahmen des Verfahrens Gutachten von Personen, welche das Kind bisher pädagogisch, therapeutisch oder ärztlich betreut haben, vorlegen. Auf Antrag der Eltern oder sonstigen Erziehungsberechtigten ist eine mündliche Verhandlung anzuberaumen. Der Bezirksschulrat hat die Eltern oder sonstigen Erziehungsberechtigten auf die Möglichkeit der genannten Antragstellungen hinzuweisen.
+**Schulbesuch bei sonderpädagogischem Förderbedarf**
+§ 8. (1) Der Bezirksschulrat hat den sonderpädagogischen Förderbedarf für ein Kind auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes, auf Antrag des Leiters der Schule, dem das Kind zur Aufnahme vorgestellt worden ist oder dessen Schule es besucht oder sonst von Amts wegen festzustellen, sofern dieses infolge physischer oder psychischer Behinderung dem Unterricht in der Volks- oder Hauptschule oder im Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag, aber dennoch schulfähig ist. Zuständig zur Entscheidung ist der Bezirksschulrat, in dessen Bereich das Kind seinen Wohnsitz hat; wenn das Kind bereits eine Schule besucht, ist der Bezirksschulrat, in dessen Bereich die Schule gelegen ist, zuständig. Der Bezirksschulrat hat zur Feststellung, ob ein sonderpädagogischer Förderbedarf besteht, ein sonderpädagogisches Gutachten sowie erforderlichenfalls ein schul- oder amtsärztliches Gutachten und mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes ein schulpsychologisches Gutachten einzuholen. Ferner können Eltern oder sonstige Erziehungsberechtigte im Rahmen des Verfahrens Gutachten von Personen, welche das Kind bisher pädagogisch, therapeutisch oder ärztlich betreut haben, vorlegen. Auf Antrag der Eltern oder sonstigen Erziehungsberechtigten ist eine mündliche Verhandlung anzuberaumen. Der Bezirksschulrat hat die Eltern oder sonstigen Erziehungsberechtigten auf die Möglichkeit der genannten Antragstellungen hinzuweisen.
 (2) Im Rahmen der Verfahren gemäß Abs. 1 kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind, sofern es die Volksschule oder die Hauptschule noch nicht besucht, für höchstens fünf Monate in die Volksschule oder die Hauptschule oder eine Sonderschule der beantragten Art, sofern es die Volksschule oder die Hauptschule bereits besucht, in eine Sonderschule der beantragten Art zur Beobachtung aufgenommen werden.
 (3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, hat der Bezirksschulrat die Feststellung gemäß Abs. 1 aufzuheben. Für das Verfahren findet Abs. 1 Anwendung. Im Rahmen des Verfahrens kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind für höchstens fünf Monate in die Volksschule oder die Hauptschule zur Beobachtung aufgenommen werden.
+(3a) Bei körperbehinderten und sinnesbehinderten Schülern, die in eine Sekundarschule nach Erfüllung der allgemeinen Aufnahmsvoraussetzungen der jeweiligen Schulart aufgenommen werden, ist die Feststellung gemäß Abs. 1 aufzuheben. Dies gilt nicht beim Besuch einer Sonderschule.
 (4) Gegen die Entscheidung des Bezirksschulrates können die Eltern oder sonstigen Erziehungsberechtigten des Kindes Berufung an den Landesschulrat erheben. Gegen die Entscheidung des Landesschulrates ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12124399","since":"1993-08-01","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 8a","id":"NOR12126170","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-§ 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule (Abs. 2 letzter Satz) zu erfüllen, soweit solche Sonder- oder Volksschulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
-(2) Der Bezirksschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs die Eltern oder sonstigen Erziehungsberechtigten über die bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Die Gutachten gemäß § 8 Abs. 1 haben auch Aussagen für diese Beratung zu enthalten, sofern sie für einen sonderpädagogischen Förderbedarf sprechen. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, so hat der Bezirksschulrat zu informieren, an welcher nächstgelegenen Volksschule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
-(3) Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme des Kindes in eine Volksschule und bestehen keine entsprechenden Fördermöglichkeiten an einer Volksschule, welche das Kind bei einem ihm zumutbaren Schulweg erreichen kann, so hat der Bezirksschulrat unter Bedachtnahme auf die Gegebenheiten im Rahmen seiner Zuständigkeiten Maßnahmen zur Ermöglichung des Volksschulbesuches zu ergreifen und - im Falle der Zuständigkeit anderer Stellen - bei diesen die Durchführung der entsprechenden Maßnahmen zu beantragen.
+§ 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule (Abs. 2 letzter Satz) zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
+(2) Der Bezirksschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Die Gutachten gemäß § 8 Abs. 1 haben auch Aussagen für diese Beratung zu enthalten, sofern sie für einen sonderpädagogischen Förderbedarf sprechen. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule, so hat der Bezirksschulrat zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
+(3) Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme des Kindes in eine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule und bestehen keine entsprechenden Fördermöglichkeiten an einer derartigen Schule, welche das Kind bei einem ihm zumutbaren Schulweg erreichen kann, so hat der Bezirksschulrat unter Bedachtnahme auf die Gegebenheiten im Rahmen seiner Zuständigkeiten Maßnahmen zur Ermöglichung des Besuches der gewünschten Schulart zu ergreifen und - im Falle der Zuständigkeit anderer Stellen - bei diesen die Durchführung der entsprechenden Maßnahmen zu beantragen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12124400","since":"1993-08-01","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 8b","id":"NOR12126171","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule gemäß § 8a oder sonstige allgemeine Schule im Rahmen des Schulversuches gemäß § 131a des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 327/1988 besuchen, haben ihre allgemeine Schulpflicht in einer ihrer Eigenart und Schulfähigkeit entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
+§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule oder Unterstufe einer allgemeinbildenden höheren Schule gemäß § 8a oder nicht die Polytechnische Schule im Rahmen des Schulversuches gemäß § 131a des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 327/1988 besuchen, haben ihre allgemeine Schulpflicht in einer ihrer Eigenart und Schulfähigkeit entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12121408","since":"1985-02-22"} -->
@@ -123,32 +124,32 @@ Schulbesuch und Fernbleiben vom Unterricht
 (7) (Entfällt; BGBl. Nr. 322/1975, Art. I Z 7)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12121429","since":"1985-02-22"} -->
+<!-- {"label":"§ 10","id":"NOR12126172","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-Beurlaubung vom Schulbesuch aus dem Grunde der Mithilfe in der
-Landwirtschaft
-§ 10. (1) Im letzten (neunten) Schuljahr ihrer allgemeinen Schulpflicht können Schüler der Volksschule oder des Polytechnischen Lehrganges auf Ansuchen der Eltern oder sonstigen Erziehungsberechtigten für einen Zeitraum, der sechs Wochen des Schuljahres nicht übersteigen darf, vom Schulbesuch ganz oder teilweise beurlaubt werden, wenn und soweit ihre Mitarbeit als mithelfende Familienangehörige zur Aufrechterhaltung des landwirtschaftlichen Betriebes unumgänglich notwendig ist. (BGBl. Nr. 322/1975, Art. I Z 19)
+**Beurlaubung vom Schulbesuch aus dem Grunde der Mithilfe in der Landwirtschaft**
+§ 10. (1) Im letzten (neunten) Schuljahr ihrer allgemeinen Schulpflicht können Schüler der Volksschule oder der Polytechnischen Schule auf Ansuchen der Eltern oder sonstigen Erziehungsberechtigten für einen Zeitraum, der sechs Wochen des Schuljahres nicht übersteigen darf, vom Schulbesuch ganz oder teilweise beurlaubt werden, wenn und soweit ihre Mitarbeit als mithelfende Familienangehörige zur Aufrechterhaltung des landwirtschaftlichen Betriebes unumgänglich notwendig ist. (BGBl. Nr. 322/1975, Art. I Z 19)
 (2) Das Ansuchen ist beim Schulleiter schriftlich einzubringen, der es dem Bezirksschulrat mit seiner Stellungnahme zur Entscheidung vorzulegen hat. Gegen die Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig. Wird über das Ansuchen nicht innerhalb von zwei Wochen, nachdem es beim Schulleiter eingebracht worden ist, entschieden, so gilt es als bewilligt.
 (3) Der Bezirksschulrat hat die Beurlaubung zu widerrufen, wenn die Voraussetzungen hiefür nicht mehr gegeben sind. Gegen eine solche Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12121409","since":"1985-02-22"} -->
+<!-- {"label":"§ 11","id":"NOR12126174","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-C. Erfüllung der allgemeinen Schulpflicht durch Teilnahme an einem
-gleichwertigen Unterricht
-Besuch von Privatschulen ohne Öffentlichkeitsrecht und häuslicher
-Unterricht
-§ 11. (1) Die allgemeine Schulpflicht kann - unbeschadet des § 12 - auch durch die Teilnahme am Unterricht an einer Privatschule ohne Öffentlichkeitsrecht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule mindestens gleichwertig ist.
-(2) Die allgemeine Schulpflicht kann ferner durch die Teilnahme an häuslichem Unterricht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule - ausgenommen den Polytechnischen Lehrgang - mindestens gleichwertig ist. (BGBl. Nr. 322/1975, Art. I Z 19)
+**C. Erfüllung der allgemeinen Schulpflicht durch Teilnahme an einem gleichwertigen Unterricht**
+**Besuch von Privatschulen ohne Öffentlichkeitsrecht und häuslicher Unterricht**
+§ 11. (1) Die allgemeine Schulpflicht kann – unbeschadet des § 12 – auch durch die Teilnahme am Unterricht an einer Privatschule ohne Öffentlichkeitsrecht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule mindestens gleichwertig ist.
+(2) Die allgemeine Schulpflicht kann ferner durch die Teilnahme an häuslichem Unterricht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule – ausgenommen die Polytechnische Schule – mindestens gleichwertig ist. (BGBl. Nr. 322/1975, Art. I Z 19)
 (3) Die Eltern oder sonstigen Erziehungsberechtigten haben die Teilnahme ihres Kindes an einem im Abs. 1 oder 2 genannten Unterricht dem Bezirksschulrat jeweils vor Beginn des Schuljahres anzuzeigen. Der Bezirksschulrat kann die Teilnahme an einem solchen Unterricht innerhalb eines Monates ab dem Einlangen der Anzeige untersagen, wenn mit großer Wahrscheinlichkeit anzunehmen ist, daß die im Abs. 1 oder 2 geforderte Gleichwertigkeit des Unterrichtes nicht gegeben ist. Gegen die Entscheidung des Bezirksschulrates kann Berufung an den Landesschulrat erhoben werden; gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
 (4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich vor Schulschluß durch eine Prüfung an einer im § 5 genannten entsprechenden Schule nachzuweisen, soweit auch die Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Wird ein solcher Nachweis nicht erbracht, so hat der Bezirksschulrat anzuordnen, daß das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat. Gegen die Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12124058","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
+<!-- {"label":"§ 12","id":"NOR12126176","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-Besuch von im Inland gelegenen Schulen mit ausländischem Lehrplan
-§ 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von im Inland gelegenen Schulen, an denen nach ausländischem Lehrplan unterrichtet wird, erfüllt werden, wenn dies in zwischenstaatlichen Vereinbarungen vorgesehen, oder eine solche Schule durch Verordnung des Bundesministers für Unterricht und Kunst als zur Erfüllung der Schulpflicht geeignet anerkannt worden ist.
-(2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt und - soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt - ein zusätzlicher Unterricht nach österreichischem Lehrplan zur Erreichung des Lehrzieles einer entsprechenden österreichischen Schule erteilt wird.
+Besuch von Schulen, die keiner gesetzlich geregelten Schulart
+entsprechen
+§ 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von Schulen, die keiner gesetzlich geregelten Schulart entsprechen, erfüllt werden, wenn
+- 1. dies in zwischenstaatlichen Vereinbarungen vorgesehen ist, oder
+- 2. in dem vom Bundesminister für Unterricht und kulturelle Angelegenheiten erlassenen oder genehmigten Organisationsstatut (§ 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung) die Schule als zur Erfüllung der Schulpflicht geeignet anerkannt wird und die Schule das Öffentlichkeitsrecht besitzt.
+(2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt. Soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt, ist die Erreichung des Lehrzieles einer entsprechenden österreichischen Schule Voraussetzung.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12121411","since":"1985-02-22"} -->
@@ -160,23 +161,20 @@ Besuch von im Inland gelegenen Schulen mit ausländischem Lehrplan
 (4) Gegen Entscheidungen des Landesschulrates nach den Abs. 1 und 3 ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12124401","since":"1993-08-01","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12126177","since":"1997-09-01"} -->
 
-D. Besuch der Vorschulstufe; Zurückstellung vom Schulbesuch;
-Befreiung von der allgemeinen Schulpflicht
-Besuch der Vorschulstufe durch schulpflichtige Kinder;
-Zurückstellung schulpflichtiger Kinder vom Schulbesuch
+**D. Besuch der Vorschulstufe; Zurückstellung vom Schulbesuch; Befreiung von der allgemeinen Schulpflicht**
+**Besuch der Vorschulstufe durch schulpflichtige Kinder; Zurückstellung schulpflichtiger Kinder vom Schulbesuch**
 § 14. (1) Schulpflichtige Kinder, die noch nicht schulreif (§ 7 Abs. 2) sind und im Pflichtsprengel einer Vorschulstufe wohnen, haben das erste Jahr ihrer Schulpflicht in der Vorschulstufe zu erfüllen.
-(2) Schulpflichtige Kinder, die noch nicht schulreif (§ 7 Abs. 2) sind und im Berechtigungssprengel einer Vorschulstufe wohnen, sind - unbeschadet der Vorschriften des § 8 über die Aufnahme in die Sonderschule - vom Besuch der ersten Schulstufe zurückzustellen, sofern die Eltern oder sonstigen Erziehungsberechtigten das Kind nicht für die Aufnahme in die Vorschulstufe anmelden.
+(2) Schulpflichtige Kinder, die noch nicht schulreif (§ 7 Abs. 2) sind und im Berechtigungssprengel einer Vorschulstufe wohnen, sind – unbeschadet der Vorschriften des § 8 über die Aufnahme in die Sonderschule – vom Besuch der ersten Schulstufe zurückzustellen, sofern die Eltern oder sonstigen Erziehungsberechtigten das Kind nicht für die Aufnahme in die Vorschulstufe anmelden.
 (3) Die auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes oder von Amts wegen vorzunehmende Aufnahme in die Vorschulstufe und die Zurückstellung vom Schulbesuch darf nur vor Beginn des Schuljahres oder nach erfolgtem Schuleintritt vor dem Ende des laufenden Kalenderjahres ausgesprochen werden.
 (4) Der Antrag auf Aufnahme in die Vorschulstufe ist innerhalb der Frist für die Schülereinschreibung (§ 6 Abs. 3) oder ab Beginn des Schuljahres bis zum Ende des laufenden Kalenderjahres, im Fall des Widerrufes der vorzeitigen Aufnahme innerhalb von zwei Wochen nach dem Widerruf beim Leiter der Volksschule, an der das Kind die erste Schulstufe besuchen soll bzw. besucht, schriftlich einzubringen.
 (5) Der Schulleiter hat zur Feststellung, ob das Kind die Schulreife gemäß § 7 Abs. 2 aufweist, ein schulärztliches Gutachten einzuholen. Ferner hat er die persönliche Vorstellung des Kindes zu verlangen, wenn es die erste Schulstufe noch nicht besucht. Er hat auch ein schulpsychologisches Gutachten einzuholen, wenn dies die Eltern oder sonstigen Erziehungsberechtigten des Kindes verlangen oder dies zur Feststellung der Schulreife erforderlich erscheint und die Eltern oder sonstigen Erziehungsberechtigten des Kindes zustimmen.
-(6) Über den Antrag auf Aufnahme in die Vorschulstufe hat der Schulleiter ohne unnötigen Aufschub zu entscheiden. Die Entscheidung ist den Eltern oder sonstigen Erziehungsberechtigten des Kindes unverzüglich - im Falle der Ablehnung des Antrages unter Angabe der Gründe - schriftlich bekanntzugeben.
+(6) Über den Antrag auf Aufnahme in die Vorschulstufe hat der Schulleiter ohne unnötigen Aufschub zu entscheiden. Die Entscheidung ist den Eltern oder sonstigen Erziehungsberechtigten des Kindes unverzüglich – im Falle der Ablehnung des Antrages unter Angabe der Gründe – schriftlich bekanntzugeben.
 (7) Hat der Schulleiter den Antrag auf Aufnahme in die Vorschulstufe abgelehnt oder die Aufnahme in die Vorschulstufe von Amts wegen ausgesprochen, so wird diese Entscheidung zwei Wochen nach Bekanntgabe wirksam, sofern nicht die Eltern oder sonstigen Erziehungsberechtigten des Kindes innerhalb dieser Frist beim Bezirksschulrat einen Antrag auf Entscheidung über die Aufnahme in die Vorschulstufe einbringen. Einen solchen Antrag können die Eltern oder sonstigen Erziehungsberechtigten des Kindes auch dann einbringen, wenn der Schulleiter über den bei ihm eingebrachten Antrag nicht innerhalb von vier Wochen entschieden hat, wobei die Frist von zwei Wochen mit Ablauf der vierwöchigen Frist zu laufen beginnt. Solange die Entscheidung des Schulleiters nicht wirksam ist oder eine gegenteilige Entscheidung des Bezirksschulrates nicht vorliegt, hat das Kind die erste Schulstufe zu besuchen.
 (8) Der Bezirksschulrat hat zur Feststellung, ob das Kind die Schulreife gemäß § 7 Abs. 2 aufweist, vor seiner Entscheidung ein schul- oder amtsärztliches Gutachten einzuholen. Ferner hat er ein schulpsychologisches Gutachten einzuholen, wenn dies die Eltern oder sonstigen Erziehungsberechtigten des Kindes verlangen oder dies zur Feststellung der Schulreife erforderlich erscheint und die Eltern oder sonstigen Erziehungsberechtigten des Kindes zustimmen. Gegen die Entscheidung des Bezirksschulrates ist ein ordentliches Rechtsmittel nicht zulässig.
 (9) Für das Verfahren über die Zurückstellung vom Schulbesuch sind die Abs. 4 bis 8 sinngemäß anzuwenden.
-(9a) Schulpflichtige Kinder, für die ein sonderpädagogischer Förderbedarf festgestellt wurde (§ 8 Abs. 1), sind berechtigt, das erste Jahr ihrer Schulpflicht in der Vorschulstufe einer Volksschule zu erfüllen, sofern der Bezirksschulrat im Rahmen der Beratung gemäß § 8a Abs. 2 den Besuch der Vorschulstufe empfiehlt und die Voraussetzungen des § 8a Abs. 2 letzter Satz vorliegen.
-(10) Die Dauer des Besuches der Vorschulstufe und die Zeit, während deren ein Kind vom Schulbesuch zurückgestellt war, ist in die Dauer der allgemeinen Schulpflicht (§ 3) einzurechnen.
+(Anm.: Abs. 9a aufgehoben durch BGBl. Nr. 768/1996)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12124402","since":"1993-08-01","amended_by":"BGBl. Nr. 513/1993"} -->
@@ -208,17 +206,17 @@ Zurückstellung schulpflichtiger Kinder vom Schulbesuch
 § 17. Kinder, die sich in Österreich nur vorübergehend aufhalten, sind unter den gleichen sonstigen Voraussetzungen, wie sie für Schulpflichtige vorgesehen sind, zum Schulbesuch berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12121416","since":"1985-02-22"} -->
+<!-- {"label":"§ 18","id":"NOR12126173","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
 Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr
-§ 18. Schüler, die nach Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht das Lehrziel der Volks-, Haupt- oder Sonderschule nicht erreicht haben, sind berechtigt, ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch der Volks-, Haupt- oder Sonderschule an Stelle des Besuches des Polytechnischen Lehrganges zu erfüllen. (BGBl. Nr. 322/1975, Art. I Z 19)
+§ 18. Schüler, die nach Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht das Lehrziel der Volks-, Haupt- oder Sonderschule nicht erreicht haben, sind berechtigt, ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch der Volks-, Haupt- oder Sonderschule an Stelle des Besuches der Polytechnischen Schule zu erfüllen. (BGBl. Nr. 322/1975, Art. I Z 19)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12121417","since":"1985-02-22"} -->
+<!-- {"label":"§ 19","id":"NOR12126175","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
-Weiterbesuch der Schule in einem freiwilligen 10. Schuljahr
+**Weiterbesuch der Schule in einem freiwilligen 10. Schuljahr**
 § 19. (1) Schüler, die ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch einer Volks-, Haupt- oder Sonderschule erfüllt haben, ohne dadurch das Lehrziel der betreffenden Schulart erreicht zu haben, sind berechtigt, in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr die Volks-, Haupt- oder Sonderschule weiter zu besuchen.
-(2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht den Polytechnischen Lehrgang noch nicht besucht haben, sind - ohne Rücksicht darauf, ob sie das Lehrziel der Volks-, Haupt- oder Sonderschule erreicht haben - berechtigt, den Polytechnischen Lehrgang in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen. (BGBl. Nr. 322/1975, Art. I Z 19)
+(2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht den Polytechnischen Lehrgang noch nicht besucht haben, sind - ohne Rücksicht darauf, ob sie das Lehrziel der Volks-, Haupt- oder Sonderschule erreicht haben - berechtigt, die Polytechnische Schule in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen. (BGBl. Nr. 322/1975, Art. I Z 19)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12121418","since":"1985-02-22"} -->
@@ -247,7 +245,7 @@ Personenkreis
 (4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12126178","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 23","id":"NOR12126179","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
 
 Befreiung vom Besuch der Berufsschule
 § 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und kulturelle Angelegenheiten nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest.
@@ -286,6 +284,12 @@ Strafbestimmungen
 <!-- {"label":"§ 27","id":"NOR12121424","since":"1985-02-22"} -->
 
 § 27. (Entfällt; Art. III der Kundmachung)
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12126182","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+
+**Übergangsbestimmungen**
+§ 28. Zwischenstaatliche Vereinbarungen sowie Verordnungen gemäß § 12 Abs. 1 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. Nr. 768/1996 behalten ihre Gültigkeit.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12124403","since":"1993-08-01"} -->
