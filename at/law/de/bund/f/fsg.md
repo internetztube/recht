@@ -98,6 +98,37 @@ Allgemeine Voraussetzungen für die Erteilung einer Lenkberechtigung
 - 1. den Inhalt und den zeitlichen Umfang der Unterweisung in lebensrettenden Sofortmaßnahmen gemäß Abs. 1 Z 5 und
 - 2. den Nachweis darüber.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12158934","since":"1997-11-01","amended_by":"BGBl. I Nr. 2/1998"} -->
+
+**Lenkberechtigung für Anfänger (Probeführerschein)**
+§ 4. (1) Lenkberechtigungen für die Klassen A, B, C und D oder die Unterklasse C1, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, gelten auf zwei Jahre befristet (Probezeit). Diese Befristung ist in den Führerschein nicht einzutragen.
+(2) Die Bestimmungen über den Probeführerschein gelten auch für Lenkberechtigungen von Personen, die ihren Hauptwohnsitz (§ 5 Abs. 2) innerhalb von zwei Jahren nach Erteilung ihrer ausländischen Lenkberechtigung nach Österreich verlegen; die Befristung gilt für zwei Jahre ab Erteilung der ausländischen Lenkberechtigung.
+(3) Begeht der Besitzer der Lenkberechtigung innerhalb der Probezeit einen schweren Verstoß (Abs. 6) oder verstößt er gegen die Bestimmung des Abs. 7, so ist von der Behörde unverzüglich eine Nachschulung anzuordnen, wobei die Rechtskraft der Bestrafung wegen eines schweren Verstoßes abzuwarten ist. Berufungen gegen die Anordnung der Nachschulung haben keine aufschiebende Wirkung. Mit der Anordnung einer Nachschulung verlängert sich die Frist nach Abs. 1 jeweils um ein weiteres Jahr oder es beginnt eine neuerliche Probezeit von einem Jahr, wenn die Probezeit in der Zeit zwischen der Deliktsetzung und der Anordnung der Nachschulung abgelaufen ist; die Verlängerung oder der Neubeginn der Probezeit ist von der Wohnsitzbehörde dem Zentralen Führerscheinregister (§ 17) zu melden und in den Führerschein einzutragen. Der Besitzer des Probeführerscheines hat diesen der Wohnsitzbehörde zwecks Eintragung vorzulegen.
+(4) Personen, die eine Lenkberechtigung für die Klasse A, eingeschränkt auf die Vorstufe A (§ 18 Abs. 1), oder eine Lenkberechtigung für die Klasse C, eingeschränkt auf die Unterklasse C1 (§ 20 Abs. 3), besitzen, ist bei Anordnung einer Nachschulung gemäß Abs. 3 die Einschränkung auf die Dauer der Probezeit zu verlängern, unabhängig davon, ob der Verstoß, der zur Anordnung der Nachschulung führte, mit einem Kraftfahrzeug dieser oder einer anderen Klasse begangen wurde. Wird die Einschränkung auf die Vorstufe A oder die Unterklasse C1 gemäß der vorstehenden Bestimmung verlängert, so ist die Verlängerung oder der Neubeginn der Probezeit in den Führerschein gemäß Abs. 3 einzutragen und der Gültigkeitsbeginn der Lenkberechtigung für die Klasse A oder die Klasse C im Führerschein zu streichen.
+(5) Begeht der Besitzer der Lenkberechtigung innerhalb der dritten Verlängerung der Probezeit einen neuerlichen Verstoß gemäß Abs. 6 oder 7, so hat die Behörde unverzüglich das Entziehungsverfahren gemäß § 24 einzuleiten.
+(6) Als schwerer Verstoß gemäß Abs. 3 gelten
+- 1. Übertretungen folgender Bestimmungen der Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159:
+  - a) § 4 Abs. 1 lit. a (Fahrerflucht),
+  - b) § 7 Abs. 5 (Fahren gegen die zulässige Fahrtrichtung),
+  - c) § 16 Abs. 1 (Überholen unter gefährlichen Umständen),
+  - d) § 16 Abs. 2 lit. a (Nichtbefolgen von gemäß § 52 lit. a Z 4a und Z 4c kundgemachten Überholverboten),
+  - e) § 19 Abs. 7 (Vorrangverletzung),
+  - f) §§ 37 Abs. 3, 38 Abs. 2a, 38 Abs. 5 (Überfahren von „Halt“-Zeichen bei geregelten Kreuzungen),
+  - g) § 46 Abs. 4 lit. a und b (Fahren auf der falschen Richtungsfahrbahn auf Autobahnen);
+- 2. mit technischen Hilfsmitteln festgestellte Überschreitungen einer ziffernmäßig festgesetzten erlaubten Höchstgeschwindigkeit im Ausmaß von
+  - a) mehr als 20 km/h im Ortsgebiet oder
+  - b) mehr als 40 km/h auf Freilandstraßen;
+- 3. strafbare Handlungen gemäß den §§ 80, 81 oder 88 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, die beim Lenken eines Kraftfahrzeuges begangen wurden.
+(7) Während der Probezeit darf der Lenker ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt. Er darf während der Fahrt - einschließlich der Fahrtunterbrechungen - keinen Alkohol zu sich nehmen. Verstöße gegen diese Bestimmung sind nur mit der Anordnung einer Nachschulung (Abs. 3) zu ahnden, sofern nicht auch ein Verstoß gegen die StVO 1960 vorliegt.
+(8) Die Kosten der Nachschulung sind vom Nachzuschulenden zu tragen. Kommt der Besitzer der Lenkberechtigung der Anordnung zur Nachschulung nicht innerhalb von vier Monaten nach, so ist gemäß § 26 Abs. 6 vorzugehen.
+(9) Die Nachschulung darf nur von gemäß § 36 hiezu ermächtigten Einrichtungen durchgeführt werden. Der Bundesminister für Wissenschaft und Verkehr hat, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
+- 1. die Voraussetzungen räumlicher und personeller Art für die Ermächtigung zur Nachschulung,
+- 2. die fachlichen Voraussetzungen für die zur Nachschulung Berechtigten,
+- 3. den Inhalt und zeitlichen Umfang der Nachschulung,
+- 4. die Meldepflichten an die Behörde und
+- 5. die Kosten der Nachschulung.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12157925","since":"1997-11-01"} -->
 
@@ -427,6 +458,26 @@ Diese Einschränkung gilt nicht für das Lenken von:
 § 25. (1) Bei der Entziehung ist auch auszusprechen, für welchen Zeitraum die Lenkberechtigung entzogen wird. Dieser ist auf Grund der Ergebnisse des Ermittlungsverfahrens festzusetzen.
 (2) Bei einer Entziehung wegen mangelnder gesundheitlicher Eignung ist die Dauer der Entziehung auf Grund des gemäß § 24 Abs. 4 eingeholten Gutachtens für die Dauer der Nichteignung festzusetzen.
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens drei Monaten festzusetzen. Wurden begleitende Maßnahmen gemäß § 24 Abs. 3 angeordnet, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12158937","since":"1997-11-01","amended_by":"BGBl. I Nr. 2/1998"} -->
+
+**Sonderfälle der Entziehung**
+§ 26. (1) Wird beim Lenken eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1 lit. a StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt, die Lenkberechtigung für die Dauer von vier Wochen zu entziehen. Wenn jedoch
+- 1. auch eine der in § 7 Abs. 3 Z 3 bis 7 genannten Übertretungen vorliegt, oder
+- 2. der Lenker bei Begehung dieser Übertretung einen Verkehrsunfall verschuldet hat, oder
+- 3. der Alkoholgehalt des Blutes 1,2 g/l (1,2 Promille) oder mehr, aber weniger als 1,6 g/l (1,6 Promille), oder der Alkoholgehalt der Atemluft 0,6 mg/l oder mehr, aber weniger als 0,8 mg/l, beträgt,
+so hat die Entziehungsdauer mindestens drei Monate zu betragen.
+(2) Wird beim Lenken eines Kraftfahrzeuges erstmalig
+- 1. eine Übertretung gemäß § 99 Abs. 1 lit. a StVO 1960 begangen und beträgt der Alkoholgehalt des Blutes 1,6 g/l (1,6 Promille) oder mehr, oder der Alkoholgehalt der Atemluft 0,8 mg/l oder mehr, oder
+- 2. eine Übertretung gemäß § 99 Abs. 1 lit. b oder c StVO 1960 begangen,
+so ist die Lenkberechtigung für die Dauer von mindestens vier Monaten zu entziehen.
+(3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1, 2 oder 4 vorliegt - hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
+(4) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung, sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder Abs. 1 Z 1, Abs. 2 oder Abs. 3 anzuwenden sind, hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
+(5) Leistet der Besitzer einer Lenkberechtigung einem rechtskräftigen Bescheid mit der Aufforderung, die Gutachten gemäß § 24 Abs. 4 beizubringen, innerhalb von vier Monaten nach Zustellung des Bescheides keine Folge, so ist ihm die Lenkberechtigung jedenfalls bis zur Beibringung der Gutachten zu entziehen.
+(6) Wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder die Mitarbeit bei dieser unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
+(7) Eine Entziehung gemäß Abs. 3 und 4 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei diesen Entziehungen darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
+(8) Bei einer Entziehung nach Abs. 1 Z 3 oder Abs. 2 Z 1 hat die Behörde begleitende Maßnahmen gemäß § 24 Abs. 3 anzuordnen, bei einer Entziehung gemäß Abs. 2 Z 1 zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12157948","since":"1997-11-01"} -->
