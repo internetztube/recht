@@ -1,0 +1,74 @@
+---
+title: "Katastrophenfondsgesetz 1996"
+short: "KatFG 1996"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 201/1996"
+source_id: "10005030"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Katastrophenfondsgesetz 1996
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12055012","since":"1996-01-01"} -->
+
+**Katastrophenfonds**
+§ 1. (1) Für die zusätzliche Finanzierung von Maßnahmen zur Vorbeugung gegen künftige und zur Beseitigung von eingetretenen Katastrophenschäden sowie zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979, wird ein Katastrophenfonds als Verwaltungsfonds geschaffen.
+(2) Über die Gebarung des Fonds und die Verwendung der Mittel ist vom Bundesminister für Finanzen jeweils alle zwei Jahre bis 31. März des Folgejahres dem Nationalrat zu berichten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12055013","since":"1996-01-01"} -->
+
+**Aufbringung von Fondsmitteln**
+§ 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen und auf einem Sonderkonto des Bundes unter der Bezeichnung „Katastrophenfonds“ nutzbringend anzulegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12055015","since":"1996-01-01"} -->
+
+§ 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12055017","since":"1996-01-01"} -->
+
+**Sonder- und Schlußbestimmungen**
+§ 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
+
+## Art. 66 § 3
+<!-- {"label":"Art. 66 § 3","id":"NOR12055014","since":"1996-01-01"} -->
+
+**Verwendung der Fondsmittel**
+§ 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
+- 1. 6,25 vH für den Bund, 2,79 vH für die Länder und 7,67 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen und Erdbeben im Vermögen dieser Gebietskörperschaften eingetreten sind.
+- 2. 7,16 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
+- 3. 3,55 vH zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung folgender außergewöhnlicher Schäden im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen:
+  - a) Schäden gemäß Z 1 sowie
+  - b) Schäden durch Schneedruck, Orkan, Bergsturz und Hagel. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind.
+Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadenfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadenfall 60 vH der Beihilfe des Landes nicht übersteigen.
+- 4. 72,58 vH
+  - a) zur Beseitigung eingetretener Hochwasser- und Lawinenschäden und zur Vorbeugung gegen künftige Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148;
+  - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
+  - c) zur Finanzierung des Warn- und Alarmsystems in der Höhe von maximal 50 Millionen Schilling jährlich. Voraussetzung hiefür ist das Bestehen einer diesbezüglichen Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern;
+  - d) zur Förderung der Hagelversicherungsprämien gemäß §§ 1 und 2 Hagelversicherungs-Förderungsgesetz, BGBl. Nr. 64/1955.
+
+## Art. 66 § 5
+<!-- {"label":"Art. 66 § 5","id":"NOR12055016","since":"1996-01-01"} -->
+
+**Bereitstellung und Verwendung von Reserven des Fonds**
+§ 5. Die am 31. Dezember eines jeden Jahres gemäß § 2 veranlagten Mittel des Katastrophenfonds sowie die sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen sind zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+
+## Art. 66 § 7
+<!-- {"label":"Art. 66 § 7","id":"NOR12055018","since":"1996-01-01"} -->
+
+§ 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
+(2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
+(3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
+(4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
+
+## Art. 66 § 8
+<!-- {"label":"Art. 66 § 8","id":"NOR12055019","since":"1996-01-01"} -->
+
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
