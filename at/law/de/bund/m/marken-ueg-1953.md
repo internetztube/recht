@@ -70,17 +70,6 @@ language_status: "official"
 - 6. die Verordnung vom 9. April 1930, BGBl. Nr. 116, betreffend die Registrierung von Verbandsmarken, in der im § 1 Abs. 1 die Worte „von denen eines für die Kammer für Handel, Gewerbe und Industrie bestimmt ist und das zweite von der Kammer dem Patentamte vorzulegen ist“ entfallen sind;
 - 7. die Verordnung über den Patentgerichtshof und die Behandlung der an ihn gerichteten Berufungen (Patentgerichtshof-Verordnung), BGBl. Nr. 154/1936, in der im § 30 Abs. 2 an die Stelle der Worte „in den Markenregistern der Kammer für Handel, Gewerbe und Industrie“ die Worte „im Markenregister“ getreten sind.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40208209","since":"1953-04-19"} -->
-
-**IV. ABSCHNITT.**
-**Übergangsbestimmungen.**
-§ 4. (1) Nachgenannte, durch § 1 wieder in Kraft gesetzte österreichische Rechtsvorschriften sind mit Wirksamkeit vom 19. Juli 1947 bis auf weiteres wie folgt abgeändert worden:
-- 1. gegenstandslos; (BGBl. Nr. 103/1952.)
-- 2. im § 22 f Abs. 1 des Markenschutzgesetzes wird die Frist von einem auf zwei Monate verlängert;
-- 3. im § 22 o Abs. 1 des Markenschutzgesetzes wird die Frist von zwei Monaten auf sechs Monate verlängert. Die Bestimmung, wonach der Wiedereinsetzungsantrag spätestens binnen zwölf Monaten nach dem Tag, an dem die Frist abgelaufen ist, zu überreichen ist, entfällt. (BGBl. Nr. 210/1951, Artikel V Z. 3.)
-(2) Die Bestimmungen des Abs. 1 treten an einem vom Bundesministerium für Handel und Wiederaufbau im Verordnungsweg festzusetzenden Tag wieder außer Kraft.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40208210","since":"1953-04-19"} -->
 
