@@ -312,13 +312,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 13. die Richtlinie 1999/69/EG zur Aufhebung der Richtlinie 93/63/EWG mit Durchführungsvorschriften für die Überwachung und Überprüfung von Versorgern und Einrichtungen gemäß der Richtlinie 91/682/EWG (ABl. Nr. L 172 vom 8. Juli 1999 S 44).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12140522","since":"1997-12-01"} -->
+<!-- {"label":"§ 20","id":"NOR40022886","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Dezember 1997 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes wird das Bundesgesetz über den Verkehr mit Obstpflanzgut, BGBl. Nr. 243/1958, in der Fassung BGBl. Nr. 504/1974 aufgehoben.
 (3) Obstbaumschulen und Ziergehölzbaumschulen können als Markenbaumschulen anerkannt werden, wenn die hiefür von der Landwirtschaftskammer festgelegten Qualitätsanforderungen erfüllt werden und im Zulassungsverfahren gemäß § 8 eine diesbezügliche Bestätigung vorgelegt wird.
 (4) Obstbaumschulen, die im Sinne des Bundesgesetzes über den Verkehr mit Obstpflanzgut, BGBl. Nr. 243/1958, in der Fassung BGBl. Nr. 504/1974 als Markenbaumschulen anerkannt sind, gelten bis zur Erlassung eines Bescheids gemäß Abs. 3 - spätestens jedoch bis 1. Dezember 1998 - als anerkannte Markenbaumschulen im Sinne dieses Bundesgesetzes.
+(5) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40009080","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->

@@ -22,13 +22,13 @@ Artikel I
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12087319","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40022855","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Artikel II
-1. ABSCHNITT
-Lenkungsmaßnahmen
-Erlassung
-§ 1. (1) Der Bundesminister für Land- und Forstwirtschaft kann durch Verordnung für die im § 2 genannten Waren im Falle einer unmittelbar drohenden Störung der Versorgung oder zur Behebung einer bereits eingetretenen Störung unbedingt erforderliche Lenkungsmaßnahmen anordnen, sofern diese Störungen
+**Artikel II**
+**1. ABSCHNITT**
+**Lenkungsmaßnahmen**
+**Erlassung**
+§ 1. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung für die im § 2 genannten Waren im Falle einer unmittelbar drohenden Störung der Versorgung oder zur Behebung einer bereits eingetretenen Störung unbedingt erforderliche Lenkungsmaßnahmen anordnen, sofern diese Störungen
 - 1. keine saisonale Verknappungserscheinung darstellen und
 - 2. durch marktkonforme Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln abgewendet oder behoben werden können.
 (2) Lenkungsmaßnahmen können auch ergriffen werden, soweit es zur Erfüllung völkerrechtlicher Verpflichtungen zur Inkraftsetzung von entsprechenden Maßnahmen erforderlich ist.
@@ -76,19 +76,19 @@ Erlassung
 (2) Die Herstellung von Alkohol aus anderen landwirtschaftlichen Erzeugnissen kann Beschränkungen unterworfen werden.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12087324","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40022856","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Beauftragung des Landeshauptmannes
-§ 6. Der Bundesminister für Land- und Forstwirtschaft kann,
+**Beauftragung des Landeshauptmannes**
+§ 6. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann,
 - 1. sofern eine Störung der Versorgung nur Teile des Bundesgebietes bedroht oder betrifft und eine solche Störung dadurch besser abgewendet oder behoben werden kann, die Landeshauptmänner jener Länder, in denen die von dieser Störung der Versorgung bedrohten oder betroffenen Teile des Bundesgebietes liegen, oder
 - 2. wenn auf Grund der Art und des Umfanges der unmittelbar drohenden oder bereits eingetretenen Störung der Versorgung die bei der Anordnung von Lenkungsmaßnahmen zu berücksichtigenden Umstände in Teilen des Bundesgebietes verschieden sind oder dies sonst im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist,
 die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bundesgesetzes zustehenden Befugnisse in ihrer Gesamtheit, einzeln oder in Verbindung miteinander in seinem Namen auszuüben.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12087325","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40022858","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Anhörung der Lenkungsausschüsse
-§ 7. Vor Erlassung oder Aufhebung von Verordnungen hat der Bundesminister für Land- und Forstwirtschaft den Bundeslenkungsausschuß (§ 19 Abs. 1) und der Landeshauptmann den Landeslenkungsausschuß (§ 19 Abs. 2) anzuhören. Die Anhörung des zuständigen Ausschusses hat bei Gefahr im Verzug zu entfallen. Er ist jedoch nachträglich unverzüglich mit der Angelegenheit zu befassen.
+**Anhörung der Lenkungsausschüsse**
+§ 7. Vor Erlassung oder Aufhebung von Verordnungen hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft den Bundeslenkungsausschuß (§ 19 Abs. 1) und der Landeshauptmann den Landeslenkungsausschuß (§ 19 Abs. 2) anzuhören. Die Anhörung des zuständigen Ausschusses hat bei Gefahr im Verzug zu entfallen. Er ist jedoch nachträglich unverzüglich mit der Angelegenheit zu befassen.
 
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12087326","since":"1997-01-01"} -->
@@ -97,12 +97,12 @@ Anhörung der Lenkungsausschüsse
 § 8. (1) Die Durchführung von Verordnungen und die Kontrolle ihrer Einhaltung obliegt den Behörden der allgemeinen staatlichen Verwaltung sowie den Gemeinden im übertragenen Wirkungsbereich. Die Aufgaben, die von den einzelnen Behörden wahrzunehmen sind, sind in den die Lenkungsmaßnahmen anordnenden Verordnungen unter Berücksichtigung der Zweckmäßigkeit, Einfachheit, Raschheit, Kostenersparnis sowie Wirksamkeit der Durchführung festzulegen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12087327","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40022860","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Heranziehung der AMA
-§ 9. (1) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, ist durch Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung von Lenkungsmaßnahmen oder zur Vorbereitung dieser Maßnahmen die Agrarmarkt Austria heranzuziehen.
-(2) Im Falle des Abs. 1 untersteht die Agrarmarkt Austria hinsichtlich der Gesetzmäßigkeit ihrer Vollziehung dem Weisungs- und Aufsichtsrecht des Bundesministers für Land- und Forstwirtschaft.
-(3) Der Bundesminister für Land- und Forstwirtschaft und - soweit die Agrarmarkt Austria gemäß Abs. 1 herangezogen wird - auch die Agrarmarkt Austria sind ermächtigt, personenbezogene Daten hinsichtlich von Waren, die bei der AMA in hoheitlicher oder privatwirtschaftlicher Vollziehung über Inhaber von gewerblichen oder land- und forstwirtschaftlichen Betrieben anfallen, zum Zwecke der Durchführung der Lenkungsmaßnahmen oder zur Vorbereitung der Durchführung dieser Maßnahmen im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung im Sinne des § 13 zu verwenden.
+**Heranziehung der AMA**
+§ 9. (1) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, ist durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Durchführung von Lenkungsmaßnahmen oder zur Vorbereitung dieser Maßnahmen die Agrarmarkt Austria heranzuziehen.
+(2) Im Falle des Abs. 1 untersteht die Agrarmarkt Austria hinsichtlich der Gesetzmäßigkeit ihrer Vollziehung dem Weisungs- und Aufsichtsrecht des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und soweit die Agrarmarkt Austria gemäß Abs. 1 herangezogen wird auch die Agrarmarkt Austria sind ermächtigt, personenbezogene Daten hinsichtlich von Waren, die bei der AMA in hoheitlicher oder privatwirtschaftlicher Vollziehung über Inhaber von gewerblichen oder land- und forstwirtschaftlichen Betrieben anfallen, zum Zwecke der Durchführung der Lenkungsmaßnahmen oder zur Vorbereitung der Durchführung dieser Maßnahmen im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung im Sinne des § 13 zu verwenden.
 
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12087328","since":"1997-01-01"} -->
@@ -121,13 +121,13 @@ Heranziehung der AMA
 (3) Diesen Organen ist jederzeit Zutritt zu den Betriebsstätten und Lagerräumen und die Einsichtnahme in jene Betriebsbereiche und Aufzeichnungen zu gewähren, deren Kenntnis für die Durchführung der Lenkungsmaßnahmen unbedingt erforderlich ist. Den Organen ist jede für die Überprüfung erforderliche Auskunft zu erteilen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12087330","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40022862","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Vorsorgemaßnahmen
-§ 12. (1) Unbeschadet der Erlassung von Lenkungsmaßnahmen gemäß den §§ 3 bis 5 kann der Bundesminister für Land- und Forstwirtschaft zu Zwecken der Vorsorge im Bereich der Lebensmittelbewirtschaftung bei Eintritt von Ereignissen, die bei bestimmten Waren zu Störungen im Sinne des § 1 Abs. 1 führen können, zum Zweck der Beurteilung der eingetretenen Situation oder zum Zwecke der rascheren und zweckmäßigeren Ergreifung von Lenkungsmaßnahmen im Falle des tatsächlichen Eintritts von im § 1 Abs. 1 genannten Störungen
+§ 12. (1) Unbeschadet der Erlassung von Lenkungsmaßnahmen gemäß den §§ 3 bis 5 kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu Zwecken der Vorsorge im Bereich der Lebensmittelbewirtschaftung bei Eintritt von Ereignissen, die bei bestimmten Waren zu Störungen im Sinne des § 1 Abs. 1 führen können, zum Zweck der Beurteilung der eingetretenen Situation oder zum Zwecke der rascheren und zweckmäßigeren Ergreifung von Lenkungsmaßnahmen im Falle des tatsächlichen Eintritts von im § 1 Abs. 1 genannten Störungen
 - 1. in bezug auf diese Waren Angaben, die in Erfüllung der Auskunftspflicht nach dem Bundesstatistikgesetz 1965, BGBl. Nr. 91, in der jeweils geltenden Fassung gemacht worden sind, benützen und verarbeiten und
 - 2. bestimmte Adressaten des im § 3 Abs. 1 Z 4 genannten Personenkreises auffordern, bezüglich dieser Waren Meldungen im Sinne des § 3 Abs. 1 Z 4 zu erstatten.
-(2) Wird die Erstattung der in Abs. 1 Z 2 genannten Meldungen abgelehnt, kann der Bundesminister für Land- und Forstwirtschaft durch Bescheid die Erstattung dieser Meldungen auftragen. § 11 Abs. 2 und 3 sind anzuwenden.
+(2) Wird die Erstattung der in Abs. 1 Z 2 genannten Meldungen abgelehnt, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Bescheid die Erstattung dieser Meldungen auftragen. § 11 Abs. 2 und 3 sind anzuwenden.
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12087343","since":"1997-01-01"} -->
@@ -142,10 +142,10 @@ Vorsorgemaßnahmen
 (2) Rechtsgeschäfte, die vor dem Inkrafttreten von auf Grund dieses Bundesgesetzes erlassenen Verordnungen abgeschlossen, jedoch noch nicht oder nicht vollständig erfüllt wurden, werden aufgehoben, soweit sie noch nicht erfüllt sind und die Erfüllung einem ausgesprochenen Verbot zuwiderlaufen würde.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12087332","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40022865","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Entschädigung
-§ 15. (1) Für Vermögensnachteile, die durch Lenkungsmaßnahmen auf Grund der §§ 3 bis 5 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag vom Bundesminister für Land- und Forstwirtschaft durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von acht Wochen nach Antragstellung zu erlassen.
+**Entschädigung**
+§ 15. (1) Für Vermögensnachteile, die durch Lenkungsmaßnahmen auf Grund der §§ 3 bis 5 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von acht Wochen nach Antragstellung zu erlassen.
 (2) Innerhalb von drei Monaten nach Zustellung des Bescheides nach Abs. 1 kann die Festsetzung einer Entschädigung durch das ordentliche Gericht beantragt werden. Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen Wohnsitz, sofern der Antragsteller eine juristische Person oder Personengesellschaft des Handelsrechtes ist, diese ihren Sitz hat. Hat der Antragsteller keinen Wohnsitz beziehungsweise Sitz im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel die Maßnahme gesetzt worden ist. Das Verfahren richtet sich nach den Bestimmungen über das gerichtliche Verfahren außer Streitsachen, wobei die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, über die gerichtliche Feststellung der Entschädigung sinngemäß anzuwenden sind. Mit dem Einlangen des Antrages beim Bezirksgericht tritt der nach Abs. 1 zweiter Satz erlassene Bescheid außer Kraft. Wird der Antrag zurückgezogen, so tritt der Bescheid wieder im vollen Umfang in Kraft.
 
 ## Art. 2 § 16
@@ -161,47 +161,47 @@ Entschädigung
 § 17. Die Gemeinden sind ermächtigt, zum Zweck der Durchführung der Lenkungsmaßnahmen oder zur Vorbereitung der Durchführung dieser Maßnahmen Meldedaten auf Grund des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der jeweils geltenden Fassung zu benützen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12087335","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40022866","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-3. ABSCHNITT
-Lenkungsausschüsse
+**3. ABSCHNITT**
+**Lenkungsausschüsse**
 § 18. Zur Begutachtung von Verordnungsentwürfen, zur Beratung und Empfehlung von anderen Vollzugsmaßnahmen sowie zur Beratung in Fragen der vorbeugenden Versorgungssicherung für die im § 2 Abs. 1 genannten Waren hat sich
-- 1. der Bundesminister für Land- und Forstwirtschaft eines Bundeslenkungsausschusses und
+- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eines Bundeslenkungsausschusses und
 - 2. der jeweilige Landeshauptmann eines Landeslenkungsausschusses
 zu bedienen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12090263","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40022868","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Mitglieder
 § 19. (1) Dem Bundeslenkungsausschuß haben als Mitglieder anzugehören:
-- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für Land- und Forstwirtschaft sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für wirtschaftliche Angelegenheiten, für Arbeit, Gesundheit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Umwelt, Jugend und Familie und für Wissenschaft und Verkehr,
+- 1. ein Vertreter des Bundeskanzlers, zwei Vertreter des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Finanzen, für Inneres, für Landesverteidigung, für soziale Sicherheit und Generationen, für Wirtschaft und Arbeit und für Verkehr, Innovation und Technologie,
 - 2. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes,
 - 3. je ein Vertreter jedes Landes,
 - 4. ein Vertreter der Agrarmarkt Austria,
 - 5. je ein Vertreter des österreichischen Gemeindebundes und des österreichischen Städtebundes.
 (2) Dem Landeslenkungsausschuß haben als Mitglieder jedenfalls anzugehören:
-- 1. je ein Vertreter der Bundesminister für Land- und Forstwirtschaft, für wirtschaftliche Angelegenheiten, für Inneres und für Landesverteidigung,
+- 1. je ein Vertreter der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für Wirtschaft und Arbeit, für Inneres und für Landesverteidigung,
 - 2. je ein Vertreter der Landwirtschaftskammer, der Kammer für Arbeiter und Angestellte, der Wirtschaftskammer sowie des Österreichischen Gewerkschaftsbundes in dem jeweiligen Land.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 1 Z 2 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) sind von der jeweils entsendenden Interessenvertretung, die im Abs. 1 Z 3 genannten Mitglieder (Ersatzmitglieder) sind durch den zuständigen Landeshauptmann, die im Abs. 1 Z 4 genannten Mitglieder (Ersatzmitglieder) sind vom Vorstand der Agrarmarkt Austria, die im Abs. 1 Z 5 genannten Mitglieder (Ersatzmitglieder) sind von der entsendenden Stelle namhaft zu machen. Die Mitglieder (Ersatzmitglieder) nach Abs. 1 Z 2 bis Z 5 sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und jene nach Abs. 2 Z 2 vom jeweiligen Landeshauptmann zu bestellen und zu entlassen.
 (4) Die Mitglieder (Ersatzmitglieder) gemäß Abs. 1 und 2 üben ihre Funktion ehrenamtlich aus.
 (5) Die im Abs. 1 Z 2 und 5 und Abs. 2 Z 2 genannten Mitglieder (Ersatzmitglieder) haben Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im jeweiligen Ausschuß erwachsenden Barauslagen.
 (6) Außer den in den Abs. 1 und 2 genannten Mitgliedern (Ersatzmitgliedern) können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des jeweiligen Ausschusses teilnehmen.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12087337","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40022876","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Vorsitz
-§ 20. Den Vorsitz im Bundeslenkungsausschuß führt der Bundesminister für Land- und Forstwirtschaft und im jeweiligen Landeslenkungsausschuß der zuständige Landeshauptmann. Der Bundesminister für Land- und Forstwirtschaft kann sich dabei durch einen Beamten des Bundesministeriums für Land- und Forstwirtschaft und der jeweilige Landeshauptmann durch einen Beamten des Amtes der Landesregierung vertreten lassen.
+**Vorsitz**
+§ 20. Den Vorsitz im Bundeslenkungsausschuß führt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und im jeweiligen Landeslenkungsausschuß der zuständige Landeshauptmann. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich dabei durch einen Beamten des Bundesministeriums für Land- und Forstwirtschaft (Anm.: richtig: des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) und der jeweilige Landeshauptmann durch einen Beamten des Amtes der Landesregierung vertreten lassen.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12087338","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40022878","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Geschäftsordnung
+**Geschäftsordnung**
 § 21. (1) Die Ausschüsse nach § 19 Abs. 1 und 2 haben ihre Geschäftsordnung mit einfacher Mehrheit zu beschließen.
 (2) Die Geschäftsordnung hat die Tätigkeit des jeweiligen Ausschusses möglichst zweckmäßig zu regeln und vorzusehen, daß die Beschlußfähigkeit nach ordnungsgemäßer Ladung der Mitglieder unter Bekanntgabe der Tagesordnung gegeben ist, wenn mindestens zwei Drittel der Mitglieder (Ersatzmitglieder) anwesend sind. Sollte jedoch zu Beginn der Sitzung die erforderliche Anzahl der Mitglieder (Ersatzmitglieder) nicht anwesend sein, so hat der jeweilige Ausschuß eine Stunde nach dem in der Einladung genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder (Ersatzmitglieder) zu behandeln.
 (3) Die Geschäftsordnung hat weiters vorzusehen, daß in jenen Fällen, in denen sich die anwesenden Mitglieder (Ersatzmitglieder) nicht auf eine einheitliche Stellungnahme einigen, die Stellungnahmen aller anwesenden Mitglieder (Ersatzmitglieder) im Sitzungsprotokoll wiederzugeben sind.
-(4) Die Geschäftsordnung des Bundeslenkungsausschusses ist vom Bundesminister für Land- und Forstwirtschaft und die Geschäftsordnung des jeweiligen Landeslenkungsausschusses vom zuständigen Landeshauptmann zu genehmigen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnung den Voraussetzungen der Abs. 1 bis 3 entspricht.
+(4) Die Geschäftsordnung des Bundeslenkungsausschusses ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und die Geschäftsordnung des jeweiligen Landeslenkungsausschusses vom zuständigen Landeshauptmann zu genehmigen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnung den Voraussetzungen der Abs. 1 bis 3 entspricht.
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR12087339","since":"1997-01-01"} -->
@@ -228,26 +228,27 @@ mitzuwirken.
 (2) Die Bundespolizeibehörden haben die von ihren Organen dienstlich wahrgenommenen Verwaltungsübertretungen gemäß § 22 der zuständigen Bezirksverwaltungsbehörde anzuzeigen.
 
 ## Art. 2 § 24
-<!-- {"label":"Art. 2 § 24","id":"NOR12090264","since":"1998-12-05","amended_by":"BGBl. I Nr. 177/1998"} -->
+<!-- {"label":"Art. 2 § 24","id":"NOR40022883","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 5. ABSCHNITT
 Schlußbestimmungen
 Inkrafttreten
 § 24. (1) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft.
 (2) § 19 Abs. 1 Z 1, § 19 Abs. 3 zweiter Satz und § 25 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1998 treten mit 1. Jänner 1999 in Kraft.
-(3) Dieser Artikel tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(3) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001, tritt mit 1. Jänner 2002 in Kraft.
+(4) Dieser Artikel tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12090265","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40022884","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Vollziehung
+**Vollziehung**
 § 25. Mit der Vollziehung dieses Artikels sind betraut:
-- 1. hinsichtlich Lenkungsmaßnahmen für Düngemittel und Pflanzenschutzmittel und hinsichtlich der Vollziehung des § 3 Abs. 1 Z 3 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
-- 2. hinsichtlich Lenkungsmaßnahmen für die in § 2 Abs. 1 Z 1 genannten Waren der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler,
-- 3. hinsichtlich des § 5 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
+- 1. hinsichtlich Lenkungsmaßnahmen für Düngemittel und Pflanzenschutzmittel und hinsichtlich der Vollziehung des § 3 Abs. 1 Z 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
+- 2. hinsichtlich Lenkungsmaßnahmen für die in § 2 Abs. 1 Z 1 genannten Waren der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen,
+- 3. hinsichtlich des § 5 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. hinsichtlich der §§ 14 und 15 Abs. 2 erster bis vierter Satz der Bundesminister für Justiz,
 - 5. hinsichtlich des § 16 nach Maßgabe ihrer Zuständigkeit die Bundesregierung bzw. der Bundesminister für Finanzen,
 - 6. hinsichtlich des § 19 Abs. 1 Z 1 der Bundeskanzler bzw. nach Maßgabe ihrer Zuständigkeit die dort genannten Bundesminister,
-- 7. hinsichtlich des § 19 Abs. 2 Z 1 nach Maßgabe ihrer Zuständigkeit die Bundesminister für Land- und Forstwirtschaft, für wirtschaftliche Angelegenheiten, für Inneres und für Landesverteidigung,
+- 7. hinsichtlich des § 19 Abs. 2 Z 1 nach Maßgabe ihrer Zuständigkeit die Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für Wirtschaft und Arbeit, für Inneres und für Landesverteidigung,
 - 8. hinsichtlich des § 23 der Bundesminister für Inneres und
-- 9. hinsichtlich der übrigen Bestimmungen der Bundesminister für Land- und Forstwirtschaft.
+- 9. hinsichtlich der übrigen Bestimmungen der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
