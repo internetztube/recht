@@ -199,11 +199,24 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
+## § 263
+<!-- {"label":"§ 263","id":"NOR12093779","since":"1960-01-01"} -->
+
+**Hilflosenzuschuß.**
+§ 263. (1) Ist der Rentenberechtigte derart hilflos, daß er ständig der Wartung und Hilfe bedarf, so gebührt ihm zu der Rente ein Hilflosenzuschuß im halben Ausmaß der Rente, jedoch mindestens 300 S und höchstens 600 S monatlich. Bei der Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse außer Betracht. Zu einer Waisenrente wird Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
+(2) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Versicherung nach diesem Bundesgesetz die Kosten der Pflege trägt oder hiefür einem Fürsorgeträger nach den Bestimmungen des Abschnittes II des Fünften Teiles Ersatz leistet.
+
 ## § 282
 <!-- {"label":"§ 282","id":"NOR12093804","since":"1956-01-01"} -->
 
 **Hinterbliebenenrenten.**
 § 282. Anspruch auf Hinterbliebenenrenten besteht nach Maßgabe der entsprechend anzuwendenden §§ 257 bis 260.
+
+## § 287
+<!-- {"label":"§ 287","id":"NOR12093812","since":"1960-01-01"} -->
+
+**Hilflosenzuschuß.**
+§ 287. Für den Hilflosenzuschuß zur Knappschafts(alters)vollrente und zu Hinterbliebenenrenten gilt § 263 mit der Maßgabe, daß der Leistungszuschlag bei der Bemessung des Hilflosenzuschusses außer Betracht bleibt.
 
 ## § 290
 <!-- {"label":"§ 290","id":"NOR12093815","since":"1956-01-01"} -->
@@ -689,6 +702,19 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 § 522d. (1) Die Bemessung der am 1. Jänner 1957 laufenden Renten nach den Bestimmungen der §§ 522a und 522b Abs. 1 und die Neufeststellung der Ausgleichszulagen zu diesen Renten ist von Amts wegen vorzunehmen. Die Erhöhung der Renten aus der Pensionsversicherung der Angestellten ab 1. Jänner 1958 und die Erhöhung der Renten aus der Pensionsversicherung der Arbeiter auf den vollen Mehrbetrag (§ 522c Abs. 1) gilt nicht als Neufeststellung der Rente im Sinne des § 296.
 (2) Über die Bemessung der im Abs. 1 bezeichneten Renten ist ein schriftlicher Bescheid nur zu erteilen, wenn die Erteilung eines Bescheides bis 31. Dezember 1957 verlangt wird.
 
+## § 522e
+<!-- {"label":"§ 522e","id":"NOR12094130","since":"1960-01-01","amended_by":"BGBl. Nr. 290/1959"} -->
+
+**Umrechnung von Altrenten.**
+§ 522e. (1) Die Altrenten aus der Pensionsversicherung (§ 522a Abs. 1) sind nach Maßgabe der Abs. 2 und 3 unter weiterer Anwendung der für sie jeweils in Geltung gestandenen Bemessungsbestimmungen umzurechnen. Ergibt die Umrechnung einen höheren Rentenbetrag als bisher, so ist dieser höhere Rentenbetrag mit Wirkung ab 1. Jänner 1960 zu zahlen; anderenfalls ist bei sonst ungeändertem Tatbestand der bisherige Rentenbetrag weiter auszuzahlen.
+(2) Bei der Umrechnung von Altrenten, die ganz oder teilweise auf Anwartschaften aus der Angestelltenversicherung auf Grund von am 31. Dezember 1938 in Geltung gestandenen Bestimmungen beruhen, sind außer Betracht zu lassen:
+- a) bei den Renten, für die der Versicherungsfall vor dem 1. April 1935 eingetreten ist, die Bestimmungen der §§ 343 Abs. 4 und 347 Abs. 2 dritter bis letzter Satz des Gewerblichen Sozialversicherungsgesetzes 1938, BGBl. Nr. 1,
+- b) bei den Renten, für die der Versicherungsfall zwischen dem 31. März 1935 und dem 1. April 1952 eingetreten ist oder bei denen der Stichtag nach dem 31. März 1952 liegt, bezüglich des Ausmaßes der Leistung die Bestimmungen des § 254 Abs. 1 erster bis dritter Satz, des § 258 Abs. 3, des § 343 Abs. 4 und des § 346 Abs. 1 Z. 2 lit. b des Gewerblichen Sozialversicherungsgesetzes 1938, BGBl. Nr. 1; an Stelle dieser Bestimmungen sind bezüglich des Ausmaßes der Leistung § 28 Abs. 1 erster Halbsatz, § 33 Abs. 3 und § 127 Abs. 1 Z. 3 und 4 des Angestelltenversicherungsgesetzes 1928, BGBl. Nr. 232, anzuwenden.
+(3) Bei der Umrechnung der im Abs. 2 bezeichneten Renten und bei der Umrechnung sonstiger nach Abs. 1 in Betracht kommender Altrenten aus der Pensionsversicherung haben an die Stelle der im § 1 Abs. 1 des Rentenbemessungsgesetzes, BGBl. Nr. 151/1954, genannten Beträge von 1800 S (Versichertenrente), 900 S (Hinterbliebenenrente) und 1080 S (Witwenvollrente aus der knappschaftlichen Rentenversicherung) die Beträge von 2200 S (Versichertenrente) beziehungsweise 1100 S (Hinterbliebenenrente) und 1320 S (Witwenvollrente aus der knappschaftlichen Rentenversicherung) zu treten.
+(4) In Fällen der Wanderversicherung sind die von der Umrechnung nach Abs. 1 und 2 nicht erfaßten Teilleistungen in der bisherigen Höhe weiter zu gewähren. In der Zuständigkeit für die Feststellung und Zahlung der Leistungen tritt keine Änderung ein.
+(5) Die nach § 1 der Zweiten Verordnung über Leistungsverbesserungen in der Rentenversicherung vom 12. Oktober 1943, Deutsches RGBl. I S. 565, und nach dem Bundesgesetz über die Gewährung von Zusatzrenten zu Renten aus der Angestelltenversicherung (Zusatzrentengesetz) vom 19. Mai 1949, BGBl. Nr. 115, gewährten Rententeile dürfen durch die Umrechnung nach Abs. 1 und 2 nicht geändert werden.
+(6) Die Umrechnung ist von Amts wegen vorzunehmen. Über die Umrechnung ist ein schriftlicher Bescheid nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1961 beantragt.
+
 ## § 523
 <!-- {"label":"§ 523","id":"NOR12094138","since":"1956-01-01"} -->
 
@@ -823,16 +849,12 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160981","since":"1959-04-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160982","since":"1960-01-01"} -->
 
 **Artikel II.**
-**(Anm.: aus BGBl. Nr. 293/1958, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt hinsichtlich der Bestimmungen des Art. I Z. 2, 4 bis 6 und 9 am 1. Jänner 1959, im übrigen am 1. April 1959 in Kraft.
-(2) Für Rentenbezieher, die am 1. April 1959 in der Krankenversicherung der Rentner bei einer Gebietskrankenkasse pflichtversichert sind, bleibt diese Gebietskrankenkasse weiterhin zuständig, sofern nicht der Rentenbezieher den Übergang der Zuständigkeit auf die nach § 26 Abs. 1 Z. 3 Allgemeines Sozialversicherungsgesetz zuständige Betriebskrankenkasse beantragt. Der Antrag ist bis 31. Juli 1959 bei der Gebietskrankenkasse zu stellen, die für die Durchführung der Krankenversicherung der Rentner für ihn bisher zuständig war. Die Zuständigkeitsänderung wird mit dem auf das Einlangen des Antrages folgenden Monatsersten wirksam.
-(3) Bei der Anwendung der Bestimmung des Art. I Z. 3 lit. b darf bei Rentenberechtigten, deren Rente (Rentensonderzahlung) bereits vor dem 1. April 1959 zur Auszahlung gelangte, von der Rente (Rentensonderzahlung), wenn und solange eine Ausgleichszulage nicht gebührt, ein Einbehalt nur vorgenommen werden, wenn und soweit ein solcher Einbehalt nach den bis zum 31. März 1959 in Geltung gestandenen Vorschriften zulässig gewesen wäre.
-(4) Ergibt sich aus der Anwendung der Bestimmungen des Art. I Z. 3 lit. b und Z. 7 ein geringerer Anspruch als nach den am 31. März 1959 in Geltung gestandenen Vorschriften, so verbleibt dem Berechtigten der bisherige Rentenanspruch in unveränderter Höhe.
-(5) Die auf Grund der Bestimmungen des Art. I Z. 7 gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(6) Artikel II Abs. 2 lit. b des Bundesgesetzes vom 18. Dezember 1956, BGBl. Nr. 266/1956, wird mit 31. Dezember 1958 aufgehoben.
+**(Anm.: aus BGBl. Nr. 290/1959, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt am 1. Jänner 1960 in Kraft.
+(2) Sind die Voraussetzungen für den Anspruch auf Hilflosenzuschuß zu Hinterbliebenenrenten aus der Pensionsversicherung am 1. Jänner 1960 erfüllt, so gebührt der Hilflosenzuschuß ab diesem Tage, wenn der Antrag bis zum 30. Juni 1960 gestellt wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
