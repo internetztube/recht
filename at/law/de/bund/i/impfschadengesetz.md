@@ -35,7 +35,7 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 (3) Nach Maßgabe dieses Bundesgesetzes ist Entschädigung jedenfalls für Schäden zu leisten, die durch im jeweils ausgestellten Mutter-Kind-Paß genannte Impfungen verursacht worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12131777","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
+<!-- {"label":"§ 2","id":"NOR40020000","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 § 2. (1) Als Entschädigung sind zu leisten:
 - a) Übernahme der Kosten für die Behandlung zur Besserung oder Heilung des Impfschadens:
@@ -46,7 +46,7 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
   - 5. die mit der Behandlung verbundenen unvermeidlichen Reise- und Transportkosten, erforderlichenfalls auch für eine Begleitperson;
 - b) Übernahme der Kosten für Maßnahmen zur Rehabilitation unter sinngemäßer Anwendung der lit. a Z 1 bis 5;
 - c) wiederkehrende Geldleistungen im gleichen Ausmaß wie die entsprechenden Geldleistungen nach dem Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964 in der geltenden Fassung:
-  - 1. Beschädigtenrente gemäß §§ 23, 24, 24a, 24b und 25 HVG;
+  - 1. Beschädigtenrente gemäß §§ 21 und 23 bis 25 HVG;
   - 2. Pflegezulage gemäß § 27 HVG;
 - d) im Falle des Todes des Impfgeschädigten infolge des Impfschadens Hinterbliebenenversorgung im gleichen Ausmaß wie die entsprechenden Leistungen nach dem Heeresversorgungsgesetz:
   - 1. Sterbegeld gemäß § 30 HVG;
@@ -59,19 +59,20 @@ verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu le
 zu leisten.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12131778","since":"1991-08-01","amended_by":"BGBl. Nr. 278/1991"} -->
+<!-- {"label":"§ 2a","id":"NOR40020001","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 § 2a. (1) Hat die Schädigung Dauerfolgen nicht bewirkt, gebührt eine Entschädigung im Sinne des § 2 Abs. 1 lit. a und b nur, wenn durch die Impfung eine schwere Körperverletzung im Sinne des § 84 Abs. 1 StGB bewirkt worden ist.
-(2) Die Entschädigung nach Abs. 1 ist grundsätzlich als einmalige pauschalierte Geldleistung im Betrag von 10 000 Schilling zu leisten. Dieser Betrag erhöht sich für jeden Tag, an dem beim Geschädigten Anstaltsbedürftigkeit gegeben war, um ein Dreißigstel der Pflegezulage der höchsten Stufe.
+(2) Die Entschädigung nach Abs. 1 ist grundsätzlich als einmalige pauschalierte Geldleistung im Betrag von 883,56 Euro zu leisten. Dieser Betrag erhöht sich für jeden Tag, an dem beim Geschädigten Anstaltsbedürftigkeit gegeben war, um ein Dreißigstel der Pflegezulage der höchsten Stufe.
 (3) Eine über den im Abs. 2 genannten Betrag hinausgehende Entschädigung setzt voraus, daß der Geschädigte den Pauschalbetrag übersteigende Kosten im Sinne des § 2 Abs. 1 lit. a und b nachweist.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12131779","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
+<!-- {"label":"§ 3","id":"NOR40020002","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 § 3. (1) (Verfassungsbestimmung) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheiden in erster Instanz die Landesinvalidenämter. Gegen ihre Entscheidungen steht das Rechtsmittel der Berufung an den Bundesminister für Arbeit und Soziales zu.
-(2) Soweit dieses Bundesgesetz nichts anderes bestimmt, sind die §§ 54 bis 60, 65 bis 67, 69 bis 72, 75, 82 Abs. 1, 4 und 5, 86 Abs. 1 bis 4 und Abs. 6 sowie 92 bis 94a HVG sinngemäß anzuwenden.
+(2) Soweit dieses Bundesgesetz nichts anderes bestimmt, sind die §§ 54 bis 60, 65 bis 67, 69 bis 72, 75, 82 Abs. 1, 2, 4 und 5, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86 Abs. 1 bis 4 und Abs. 6, 87a Abs. 1 bis 3, 88 Abs. 3, 91 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
 (3) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen.
+(4) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung oder eine Ausgleichszulage nach den sozialversicherungsrechtlichen Bestimmungen ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12131780","since":"1973-08-01"} -->
@@ -111,15 +112,15 @@ zu leisten.
 § 8a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12141074","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 8b","id":"NOR40020003","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
-§ 8b. Versorgungsberechtigten, die im August 1998 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im August 1998 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte im Jahr 1998 Anspruch auf eine zusätzliche Ausgleichszulage nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 1 950 S und für die übrigen Versorgungsberechtigten 1 300 S. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
+§ 8b. Versorgungsberechtigten, die im August 1998 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im August 1998 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte im Jahr 1998 Anspruch auf eine zusätzliche Ausgleichszulage nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 141,71 Euro und für die übrigen Versorgungsberechtigten 94,47 Euro. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung. Diese Beträge gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR12143354","since":"1999-01-01","amended_by":"BGBl. I Nr. 16/1999"} -->
+<!-- {"label":"§ 8c","id":"NOR40020004","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
-§ 8c. (1) Versorgungsberechtigten, die im Juli 1999 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Juli 1999 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 900 S und für die übrigen Versorgungsberechtigten 600 S. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung.
-(2) Die Zusatzzahlung gemäß Abs. 1 ist bei Versorgungsberechtigten, die keinen Anspruch auf eine besondere Pensionszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben, um den Betrag von 300 S zu erhöhen. Versorgungsberechtigten im Sinne des Abs. 1, die eine besondere Pensionszulage 1999 von weniger als 300 S erhalten, ist die Zusatzzahlung gemäß Abs. 1 um den Differenzbetrag zu den 300 S zu erhöhen.
+§ 8c. (1) Versorgungsberechtigten, die im Juli 1999 eine vom Einkommen abhängige Leistung nach diesem Bundesgesetz beziehen, gebührt zu den im Juli 1999 auszuzahlenden Versorgungsleistungen eine Zusatzzahlung, sofern weder sie noch ihr im gemeinsamen Haushalt lebender Ehegatte Anspruch auf eine zusätzliche Ausgleichszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben. Die Zusatzzahlung beträgt für Versorgungsberechtigte, die mit dem Ehegatten im gemeinsamen Haushalt leben, 65,41 Euro und für die übrigen Versorgungsberechtigten 43,60 Euro. Haben beide Ehegatten Anspruch auf eine vom Einkommen abhängige Leistung und leben sie im gemeinsamen Haushalt, gebührt die Zusatzzahlung zur jeweils höheren einkommensabhängigen Versorgungsleistung.
+(2) Die Zusatzzahlung gemäß Abs. 1 ist bei Versorgungsberechtigten, die keinen Anspruch auf eine besondere Pensionszulage 1999 nach den sozialversicherungsrechtlichen Vorschriften haben, um den Betrag von 21,80 Euro zu erhöhen. Versorgungsberechtigten im Sinne des Abs. 1, die eine besondere Pensionszulage 1999 von weniger als 21,80 Euro erhalten, ist die Zusatzzahlung gemäß Abs. 1 um den Differenzbetrag zu den 21,80 Euro zu erhöhen.
 (3) Die Beträge gemäß Abs. 1 und 2 gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
 
 ## § 8d
