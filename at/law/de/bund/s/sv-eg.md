@@ -47,11 +47,11 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 § 3. Führt die Anwendung des Art. 28 oder 28a der Verordnung dazu, daß ein Bezieher einer Rente nach den österreichischen Rechtsvorschriften, der im Gebiet eines anderen Staates wohnt, für den die Verordnung gilt, den ihm nach einem von Österreich geschlossenen Abkommen über Soziale Sicherheit eingeräumten Anspruch auf Leistungen bei Krankheit oder Mutterschaft verliert, so ist diese Person für die Anwendung der Verordnung weiterhin so zu behandeln, als bestünde für sie ein Anspruch auf Leistungen nach den österreichischen Rechtsvorschriften, solange sie im Gebiet dieses anderen Staates wohnt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12112325","since":"1996-09-01","amended_by":"BGBl. Nr. 602/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40011128","since":"2000-01-01"} -->
 
 **Berechnung der Rente bei sich zeitlich deckenden Zeiten einer Pflichtversicherung und einer freiwilligen Versicherung**
 § 4. (1) Bei Anwendung des Art. 46 zweiter Unterabsatz der Durchführungsverordnung in bezug auf Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung nach den österreichischen Rechtsvorschriften ist der nach Art. 46 Abs. 2 der Verordnung errechnete tatsächlich geschuldete Betrag um jenen Betrag zu erhöhen, der sich aus der Anwendung eines Hundertsatzes auf die Bemessungsgrundlage ergibt, die aus diesen Zeiten einer freiwilligen Versicherung oder freiwilligen Weiterversicherung zu ermitteln ist.
-(2) Der Hundertsatz gemäß Abs. 1 beträgt für je zwölf Monate der freiwilligen Versicherung oder freiwilligen Weiterversicherung 1,83. Ein Rest von weniger als zwölf solcher Versicherungsmonate wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel dieses Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+(2) Der Hundertsatz gemäß Abs. 1 beträgt für je zwölf Monate der freiwilligen Versicherung oder freiwilligen Weiterversicherung 2 Prozentpunkte. Ein Rest von weniger als zwölf solcher Versicherungsmonate wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel dieses Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden. Der sich ergebende Hundertsatz vermindert oder erhöht sich in dem Verhältnis, in dem die Leistung wegen Inanspruchnahme vor oder nach Erreichung des Regelpensionsalters zu vermindern oder zu erhöhen ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12112326","since":"1994-01-01"} -->
@@ -66,6 +66,14 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 § 6. Ist bei Anwendung des Kapitels 8 des Titels III der Verordnung von den österreichischen Trägern eine Zulage zu den von einem anderen Staat, für den die Verordnung gilt, zu erbringenden Leistungen nach den Art. 77 oder 78 der Verordnung zu gewähren, so gilt folgendes:
 - 1. Bei der Aufteilung der Zulage auf die jeweils für Familienbeihilfen, Kinderzuschüsse oder Waisenrenten zuständigen Träger sind zunächst die einander entsprechenden österreichischen und ausländischen Leistungsbeträge gegenüberzustellen. Als Zulage ist von dem in Betracht kommenden Träger die so errechnete Differenz, höchstens jedoch die Differenz zwischen der Summe der in Betracht kommenden österreichischen und ausländischen Leistungen zu gewähren.
 - 2. Der nach den österreichischen Rechtsvorschriften für die Gewährung des Kinderzuschusses oder der Waisenrente zuständige Träger hat die für die Feststellung der Zulage erforderlichen Verfahrensschritte zu koordinieren.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40011147","since":"2000-01-01","amended_by":"BGBl. I Nr. 93/2000"} -->
+
+§ 6a. Besteht bei Anwendung eines Abkommens ein Leistungsanspruch nach den österreichischen Rechtsvorschriften nur unter Zusammenrechnung der Versicherungszeiten und ist die Leistung ausschließlich auf Grund der österreichischen Versicherungszeiten festzustellen, so beträgt
+- a) die Verminderung der Leistung wegen Inanspruchnahme vor Erreichung des Regelpensionsalters für je zwölf Monate der früheren Inanspruchnahme höchstens 5% der Summe der Steigerungspunkte,
+- b) (Anm.: tritt mit 1. 10. 2000 in Kraft)
+Bleibt ein Rest von weniger als zwölf Monaten, so wird für jeden Restmonat ein Zwölftel von 5% berücksichtigt. Der Prozentsatz ist auf drei Dezimalstellen zu runden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12108121","since":"1994-01-01"} -->
