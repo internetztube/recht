@@ -1,0 +1,155 @@
+---
+title: "Poststrukturgesetz"
+short: "PTSG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 201/1996"
+source_id: "10012622"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Poststrukturgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12156861","since":"1996-05-01"} -->
+
+**Einrichtung der Post und Telekom Austria Aktiengesellschaft**
+§ 1. (1) Zur Besorgung der bisher von der Post- und Telegraphenverwaltung wahrgenommenen Aufgaben, insbesondere auf dem Gebiet des Post-, Postauto- und Fernmeldewesens, wird eine Aktiengesellschaft errichtet. Soweit dieses Gesetz keine abweichenden Vorschriften enthält, ist das Aktiengesetz 1965, BGBl. Nr. 98, anzuwenden.
+(2) Die Aktiengesellschaft führt die Firma „Post und Telekom Austria Aktiengesellschaft”, die Bezeichnung kann als „PTA” abgekürzt werden. Die Gesellschaft hat ihren Sitz in Wien. Bis zum 31. Dezember 1999 hat eine Börseneinführung der Gesellschaft zu erfolgen.
+(3) Die Post und Telekom Austria Aktiengesellschaft ist nach kaufmännischen Grundsätzen zu führen. Dies gilt auch für die Pflicht zur Erbringung von Leistungen im öffentlichen Interesse. Unternehmensgegenstand
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12156862","since":"1996-05-01"} -->
+
+**Unternehmensgegenstand**
+§ 2. (1) Unternehmensgegenstand der Post und Telekom Austria Aktiengesellschaft ist:
+Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzungen auf dem Gebiet
+- 1. des Postdienstes,
+- 2. des Telekommunikationsdienstes (Fernmeldedienstes),
+- 3. des Paketdienstes,
+- 4. des Omnibusdienstes im Kraftfahrlinien- und Gelegenheitsverkehr,
+- 5. des Gelddienstes,
+- 6. anderer kommerzieller Leistungen für Dritte oder zusammen mit Dritten, soweit dadurch die unter Ziffer 1 bis Ziffer 5 angeführten Aufgaben nicht beeinträchtigt werden.
+(2) Die Post und Telekom Austria Aktiengesellschaft ist zu allen Geschäften und Maßnahmen berechtigt, die im Hinblick auf den übertragenen Unternehmensgegenstand notwendig oder nützlich erscheinen, insbesondere zur Errichtung von Zweigniederlassungen und Tochtergesellschaften im In- und Ausland sowie zur Beteiligung an anderen Unternehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12156863","since":"1996-05-01"} -->
+
+**Gemeinwirtschaftliche Leistungen**
+§ 3. (1) Soweit im Bereich des Post-, Postauto- und Fernmeldewesens gemeinwirtschaftliche Leistungen zu erbringen sind, sind der Umfang der Leistungen sowie die vom Bund zu tragenden Kosten im Rahmen der Bestellung durch den Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für Finanzen vertraglich zu vereinbaren.
+(2) Der Bundesminister für Wissenschaft, Verkehr und Kunst kann die Bestellung gemeinwirtschaftlicher Leistungen für Dritte davon abhängig machen, daß entsprechende Beiträge zu den Investitions- und Folgekosten geleistet werden.
+(3) Besteht die gemeinwirtschaftliche Leistung aus einer reduzierten Tarifgestaltung für einen vom Auftraggeber festgelegten Kundenkreis, so ist der Verrechnung mit dem Auftraggeber die Differenz zwischen veröffentlichtem Tarif für jedermann und dem reduzierten Tarif zugrunde zu legen. Andere gemeinwirtschaftliche Leistungen sind unter Zugrundelegen der nach der Vollkostenrechnung anfallenden Kosten sowie eines Zuschlages zur Abdeckung des anteilsmäßig für im Unternehmensplan für die laufende Periode angestrebten Gewinnes in Rechnung zu stellen.
+(4) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat alljährlich dem Nationalrat einen Bericht über die von der Post und Telekom Austria Aktiengesellschaft erbrachten gemeinwirtschaftlichen Leistungen vorzulegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12156864","since":"1996-05-01"} -->
+
+**Vorstand**
+§ 4. (1) Der Vorstand besteht aus mindestens zwei und höchstens sechs Mitgliedern, von denen eines zum Vorsitzenden (Generaldirektor) und eines zum Stellvertreter des Vorsitzenden (Generaldirektorstellvertreter) zu ernennen sind. Über die Bestellung und Abberufung von Vorstandsmitgliedern beschließt der Aufsichtsrat. Der Aufsichtsrat hat die Verteilung der Geschäfte im Vorstand zu bestimmen und eine Geschäftsordnung für den Vorstand zu erlassen. Der Aufsichtsrat bestimmt, wie die Vorstandsmitglieder die Gesellschaft nach außen vertreten. Der Aufsichtsrat kann auch bestimmen, daß Vorstandsmitglieder die Gesellschaft gemeinsam mit Prokuristen vertreten.
+(2) Die Funktionen des Vorstands sind öffentlich im Amtsblatt zur Wiener Zeitung auszuschreiben.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12156865","since":"1996-05-01"} -->
+
+**Aufsichtsrat**
+§ 5. (1) Der Aufsichtsrat besteht aus 18 Mitgliedern. Zwölf Mitglieder werden von der Hauptversammlung gewählt, eines davon über Vorschlag des Bundesministers für Finanzen. Die betriebliche Arbeitnehmervertretung entsendet aus ihrem Kreis sechs Mitglieder in den Aufsichtsrat. Die Mitgliedschaft der von der Arbeitnehmervertretung entsandten Mitglieder erlischt durch Widerruf der Entsendung durch die Arbeitnehmervertretung sowie mit dem Ende ihres Dienstverhältnisses zur Post und Telekom Austria Aktiengesellschaft. Den von der Hauptversammlung gewählten Mitgliedern des Aufsichtsrates gebührt für ihre Tätigkeit eine angemessene Vergütung, die von der Hauptversammlung jährlich festgesetzt wird. Die Mitglieder des Aufsichtsrates haben Anspruch auf Ersatz ihrer Barauslagen und auf ein angemessenes Sitzungsgeld.
+(2) Für die Rechte und Pflichten der Arbeitnehmervertreter im Aufsichtsrat gelten § 110 Abs. 3 und 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, sinngemäß.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12156867","since":"1996-05-01"} -->
+
+**Rechnungslegung und Jahresabschluß**
+§ 7. (1) Für die Unternehmensbereiche Post-, Postauto- und Telekommunikationsdienst der Post und Telekom Austria Aktiengesellschaft sind getrennte Abrechnungen zu erstellen. Leistungen eines Bereiches für einen anderen sind rechnungsmäßig zu erfassen und auszuweisen.
+(2) Werden innerhalb eines Unternehmensbereiches sowohl Dienstleistungen auf Grund besonderer oder ausschließlicher Rechte als auch im Wettbewerb erbracht, so ist dies in einer gesonderten Abrechnung darzustellen.
+(3) Der getrennten Rechnungslegung kann in einem Übergangszeitraum von zwei Jahren durch Verwendung der bestehenden Abrechnungsinstrumente entsprochen werden.
+(4) Die Dividende für das Geschäftsjahr 1996 ist direkt an den Bund abzuführen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12156870","since":"1996-05-01"} -->
+
+**Vermögensübertragung, Abgabenbefreiung**
+§ 10. (1) Das bisher im Eigentum des Bundes gestandene Vermögen der Post- und Telegraphenverwaltung einschließlich der Forderungen und Verbindlichkeiten geht im Wege der Gesamtrechtsnachfolge mit Inkrafttreten dieses Bundesgesetzes in das Eigentum der Post und Telekom Austria Aktiengesellschaft über. Von der Vermögensübertragung ausgenommen sind diejenigen Liegenschaften, welche zum Zeitpunkt des Inkrafttretens dieses Gesetzes nicht für betriebliche Zwecke der Post- und Telegraphenverwaltung, sondern ausschließlich für die Erfüllung fernmeldebehördlicher Aufgaben verwendet werden. Diese Liegenschaften sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen. Die Wertansätze für dieses Vermögen sind anläßlich der Eröffnungsbilanz festzulegen. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Ein in der Eröffnungsbilanz angesetzter Firmenwert ist längstens über 15 Jahre abzuschreiben. Die Eröffnungsbilanz hat die Besonderheiten des Post- und Fernmeldebetriebs zu berücksichtigen. Schulden sind nur in einem solchen Ausmaß zu übertragen, daß die dauerhafte Fortführung der Gesellschaft hinsichtlich der übertragenen Aufgaben nicht beeinträchtigt wird.
+(2) Die Eröffnungsbilanz bedarf der Zustimmung der Generalversammlung der Post und Telekombeteiligungsverwaltungsgesellschaft sowie des Einvernehmens mit dem Bundesminister für Finanzen.
+(3) Zum Eigentumsübergang auf die Post und Telekom Austria Aktiengesellschaft ist vom Bundesminister für Finanzen eine Amtsbestätigung auszustellen. Eine solche Amtsbestätigung gilt als Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39. Die §§ 20, 24 bis 27, 28 Abs. 2, 29 Abs. 2 Z 1, 2, 4 und 5, 31 Abs. 2 und 33 des Aktiengesetzes 1965 sind nicht anzuwenden.
+(4) Die Post und Telekom Austria Beteiligungsgesellschaft einschließlich der ihr übertragenen Anteilsrechte an der Radio Austria Aktiengesellschaft und der Österreichischen Fernmeldetechnischen Entwicklungs- und Förderungsgesellschaft m. b. H. sowie sonstiger Beteiligungen wird mit Inkrafttreten dieses Bundesgesetzes der Post und Telekom Austria Aktiengesellschaft im Wege der Gesamtrechtsnachfolge unentgeltlich übertragen. Die Post und Telekom Austria Beteiligungsgesellschaft ist unter Hinweis auf diese Rechtsfolgen im Firmenbuch zu löschen.
+(5) Die in den vorstehenden Absätzen geregelten Vermögensübertragungen sind von den bundesgesetzlichen Abgaben befreit.
+(6) Die Post und Telekom Austria Aktiengesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Bundes (Post- und Telegraphenverwaltung) ein.
+(7) Eigentumsübertragungen und sonstige Änderungen, die auf Grund des vorliegenden Bundesgesetzes erfolgen, lösen die Rechtsfolgen des § 12a Abs. 3 MRG keinesfalls aus.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12156873","since":"1996-05-01"} -->
+
+§ 13. Der Jahresabschluß der Post und Telekombeteiligungsverwaltungsgesellschaft ist im Rahmen jener Fristen aufzustellen, die für die Post und Telekom Austria Aktiengesellschaft gelten. Zwischen der Post und Telekombeteiligungsverwaltungsgesellschaft und der Post und Telekom Austria Aktiengesellschaft besteht weder ein Konzernverhältnis im Sinne des § 15 des Aktiengesetzes, noch ist die Post und Telekom Austria Aktiengesellschaft ein abhängiges Unternehmen der Post und Telekombeteiligungsverwaltungsgesellschaft.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12156875","since":"1996-05-01"} -->
+
+**Sonderbestimmungen**
+§ 15. (1) Auf die Post und Telekom Austria Aktiengesellschaft finden § 2 sowie sinngemäß § 8 Abs. 6 und § 15 Abs. 1 und 7 des Postsparkassengesetzes 1969, BGBl. Nr. 458, Anwendung. § 5 Abs. 1 Z 1 lit. c des Postsparkassengesetzes 1969 gilt auch bezüglich der Darlehen und Kredite an die Post und Telekom Austria Aktiengesellschaft und die Post und Telekombeteiligungsverwaltungsgesellschaft.
+(2) Es gelten nicht die haushaltsrechtlichen Vorschriften des Bundes. Das Gesellschaftsrechtsänderungsgesetz 1993, BGBl. Nr. 458, gilt mit der Maßgabe, daß eine Spaltung gemäß § 1 Abs. 2 Z 2 gegen Gewährung von Anteilen der neuen Gesellschaft an die übertragende Post und Telekom Austria Aktiengesellschaft zu erfolgen hat und als Unterlagen gemäß § 5 Abs. 1 Z 2 bis zum Vorliegen von drei Jahresabschlüssen der Post und Telekom Austria Aktiengesellschaft die Jahresabschlüsse und Geschäftsberichte der Post- und Telegraphenverwaltung heranzuziehen sind. Das Unternehmen unterliegt nicht den Bestimmungen des II. Teiles des Arbeitsverfassungsgesetzes 1974, BGBl. Nr. 22, des Arbeitszeitgesetzes, BGBl. Nr. 461/1969, des Arbeitsruhegesetzes, BGBl. Nr. 144/1983, des Bundesgesetzes über die Nachtarbeit der Frauen 1969, BGBl. Nr. 237, des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981, und des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967. Ausnahmen vom Arbeitszeitgesetz, vom Arbeitsruhegesetz und vom Nachtschwerarbeitsgesetz gelten so lange, bis in diesen Gesetzen besondere Bestimmungen für den Bereich der Post- und Telekommunikationsunternehmen in Kraft treten. Bei der Erbringung von Diensten auf Grund besonderer oder ausschließlicher Rechte oder des Universaldienstes finden die Bestimmungen der Gewerbeordnung 1994 keine Anwendung.
+(3) Für das Kommunalsteuergesetz 1993 gelten Personen, die gemäß § 17 zur Dienstleistung zugewiesen werden, als Dienstnehmer der Post und Telekom Austria Aktiengesellschaft oder ihres kostenersatzleistenden Tochterunternehmens. Bemessungsgrundlage der Kommunalsteuer ist der Ersatz der Aktivbezüge. Die Steuerschuld entsteht mit Ablauf des Kalendermonats, in dem Aktivbezüge ersetzt worden sind.
+(4) Die Post und Telekombeteiligungsverwaltungsgesellschaft, die Post und Telekom Austria Aktiengesellschaft sowie die Unternehmen, an denen die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist, können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12156876","since":"1996-05-01"} -->
+
+**Bildung der ersten Organe, Anmeldung zum Firmenbuch**
+§ 16. (1) Die Wahl der Mitglieder des ersten Aufsichtsrates der Post und Telekom Austria Aktiengesellschaft durch die Hauptversammlung hat binnen einer Frist von einem Monat nach Bestellung des Vorstandes der Post und Telekombeteiligungsverwaltungsgesellschaft zu erfolgen. Die Entsendung von Mitgliedern der betrieblichen Arbeitnehmervertretung in den ersten Aufsichtsrat der Post und Telekom Austria Aktiengesellschaft und in den ersten Aufsichtsrat der Post und Telekombeteiligungsverwaltungsgesellschaft hat aus dem Kreis der bisher gewählten Arbeitnehmervertreter der Post- und Telegraphenverwaltung zu erfolgen.
+(2) Die erste Sitzung des Aufsichtsrates der Post und Telekom Austria Aktiengesellschaft wird durch die Hauptversammlung anberaumt. In dieser Sitzung ist zunächst die Wahl des ersten Vorsitzenden und der Stellvertreter vorzunehmen. Bei der Wahl des ersten Vorsitzenden führt das an Lebensjahren älteste Mitglied des Aufsichtsrates den Vorsitz.
+(3) Der erste Vorstand ist auf Grund der Ergebnisse des Ausschreibungsverfahrens innerhalb einer Frist von einem Monat ab der konstituierenden Sitzung des Aufsichtsrates zu bestellen. Bis zur Bestellung des ersten Vorstandes führt der Generaldirektor für die Post- und Telegraphenverwaltung die Geschäfte der Post und Telekom Austria Aktiengesellschaft.
+(4) Die Post und Telekom Austria Aktiengesellschaft entsteht unter Ausschluß der Wirkung des § 34 Aktiengesetz 1965 mit Inkrafttreten dieses Gesetzes. Die Gesellschaft ist rückwirkend auf diesen Stichtag vom ersten Vorstand zur Eintragung in das Firmenbuch anzumelden, § 5 Z 2 des Firmenbuchgesetzes, BGBl. Nr. 10/1991, ist dabei nicht anzuwenden. Soweit in diesem Gesetz die gemäß § 17 Aktiengesetz geforderten Angaben nicht enthalten sind, sind diese in die Satzung der Gesellschaft aufzunehmen. Die Satzung ist nach Eintragung der Gesellschaft zur Eintragung nachzureichen. Die Eröffnungsbilanz muß durch einen vom Bundesminister für Finanzen bestellten beeideten Wirtschaftsprüfer geprüft und bestätigt werden, sie ist dem Aufsichtsrat zur Feststellung vorzulegen und in den Bekanntmachungsblättern zu veröffentlichen. Diese Veröffentlichung ist zum Firmenbuch einzureichen.
+(5) Das erste Geschäftsjahr endet mit 31. Dezember 1996.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12156878","since":"1996-05-01"} -->
+
+**Dienstrecht für Vertragsbedienstete**
+§ 18. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten Vertragsbediensteten werden mit Inkrafttreten dieses Bundesgesetzes Arbeitnehmer der Post und Telekom Austria Aktiengesellschaft oder eines Unternehmens, an dem die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist. Diesen Arbeitnehmern bleiben die am Tag vor dem Inkrafttreten dieses Bundesgesetzes bestehenden Rechte gewahrt.
+(2) Die in Abs. 1 genannten Dienstnehmer unterliegen dem Kollektivvertrag gemäß § 19 Abs. 4; der Bund haftet für Entgeltansprüche ohne Rücksicht auf den Zeitpunkt der Entstehung dieser Ansprüche in dem Ausmaß, auf das die Arbeitnehmer als Vertragsbedienstete des Bundes Anspruch gehabt hätten.
+(3) Die Aufgaben des Dienstgebers haben die in § 17 Abs. 2 und 3 genannten Personalämter wahrzunehmen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12156879","since":"1996-05-01"} -->
+
+**Dienstrecht für neu eintretende Bedienstete**
+§ 19. (1) Das Dienstverhältnis der neu eintretenden Bediensteten der Post und Telekom Austria Aktiengesellschaft unterliegt dem Angestelltengesetz, BGBl. Nr. 292/1921, und dem Kollektivvertrag für die Post und Telekom Austria Aktiengesellschaft.
+(2) Bis zur Erlassung von besonderen Bestimmungen im Arbeitszeitgesetz und im Arbeitsruhegesetz im Sinne des § 15 Abs. 2 vierter Satz können durch Kollektivvertrag Fragen der Arbeitszeit und der Arbeitsruhe wegen der sich aus dem Unternehmensgegenstand der Post und Telekom Austria Aktiengesellschaft ergebenden betrieblichen Besonderheiten und zur möglichst einheitlichen Gestaltung der Beschäftigungsverhältnisse der Arbeitnehmer der Post und Telekom Austria Aktiengesellschaft geregelt werden. Die Personalvertretung der bei der Post und Telekom Austria Aktiengesellschaft sowie bei Tochterunternehmen, an denen die Post und Telekom Austria Aktiengesellschaft zumindestens mehrheitlich beteiligt ist, beschäftigten Bediensteten, einschließlich der diesen gemäß § 17 zugewiesenen Beamten ist unter Berücksichtigung der betrieblichen Besonderheiten durch besonderes Bundesgesetz zu regeln. Bis zur Neubestellung der Organe gelten die bestehenden Organe als Organe der betrieblichen Arbeitnehmervertretung.
+(3) Die Post und Telekom Austria Aktiengesellschaft ist als Arbeitgeber und der Österreichische Gewerkschaftsbund, Gewerkschaft der Post- und Fernmeldebediensteten, als Arbeitnehmervertretung kollektivvertragsfähig. Dies gilt auch für Unternehmen, an denen die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist.
+(4) Die mit dem Österreichischen Gewerkschaftsbund, Gewerkschaft der Post- und Fernmeldebediensteten, vereinbarte Dienstordnung gilt mit Inkrafttreten dieses Bundesgesetzes als Kollektivvertrag.
+(5) Für Dienstverhältnisse von Personen, die fallweise jeweils bis zu zwölf Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte), kommen die Bestimmungen des Angestelltengesetzes, BGBl. Nr. 292/1921 und des Kollektivvertrages für die Post und Telekom Austria Aktiengesellschaft nicht zur Anwendung. Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
+(6) Die Post und Telekom Austria Aktiengesellschaft ist berechtigt, Lehrlinge nach dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, auszubilden.
+(7) Bis 31. Dezember 1997 ist vom Vorstand der Post und Telekom Austria Aktiengesellschaft mit dem Österreichischen Gewerkschaftsbund, Gewerkschaft der Post- und Fernmeldebediensteten, ein neuer Kollektivvertrag für die ab dem Zeitpunkt seines Inkrafttretens neu eintretenden Bediensteten zu verhandeln, der den Zielsetzungen der Schaffung von Flexibilität für die Gesellschaft und Konkurrenzfähigkeit im Hinblick auf die Wettbewerbssituation folgt. Arbeitnehmer der Post und Telekom Austria Aktiengesellschaft haben, wenn sie dies innerhalb von fünf Jahren ab Inkrafttreten dieses Kollektivvertrages erklären, mit Wirksamkeit von dem der Erklärung folgenden Monatsersten und nach den zu diesem Zeitpunkt für neu eintretende Bedienstete gültigen Bestimmungen Anspruch auf die Anwendung dieses Kollektivvertrages auf ihr Dienstverhältnis.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12156880","since":"1996-05-01"} -->
+
+**Aufhebung von Bundesgesetzen**
+§ 20. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Fernmeldeinvestitionsgesetz, BGBl. Nr. 312/1971, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 734/1995, außer Kraft. Haftungen und Verpflichtungen des Bundes für die nach diesem Gesetz bisher bis 30. April 1996 erfolgten Finanzierungen bleiben unberührt.
+(2) Weiters tritt mit Inkrafttreten dieses Bundesgesetzes das Bundesgesetz über die Einrichtung und Aufgaben der Post- und Telekom Austria Beteiligungsgesellschaft, BGBl. Nr. 638/1994, außer Kraft.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12156881","since":"1996-05-01"} -->
+
+**Übergangsbestimmungen**
+§ 21. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verwaltungsverfahren sind nach der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Rechtslage mit der Maßgabe zu Ende zu führen, daß dem gemäß § 17 Abs. 2 eingerichteten Personalamt die Funktion einer Oberbehörde und den nach § 17 Abs. 3 eingerichteten Personalämtern die Funktion der erstinstanzlichen Behörde zukommt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12156882","since":"1996-05-01"} -->
+
+**Verweisungen**
+§ 22. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+(2) Soweit in anderen Bundesgesetzen von der Post- und Telegraphenverwaltung die Rede ist, tritt die Post und Telekom Austria Aktiengesellschaft an deren Stelle.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12156883","since":"1996-05-01"} -->
+
+Vollziehung
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 2, 3 und 4 der Bundesminister für Wissenschaft, Verkehr und Kunst, hinsichtlich § 3 Abs. 1 der Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 14 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12156884","since":"1996-05-01"} -->
+
+**Inkrafttreten**
+§ 24. Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft.
