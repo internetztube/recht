@@ -219,6 +219,15 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 
 § 21d. § 2, § 3 Abs. 1, § 4 Abs. 1 Z 1, § 5 Z 1 sowie § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR12116141","since":"1998-08-19","amended_by":"BGBl. I Nr. 141/1998"} -->
+
+§ 21e. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2000 die §§ 2 Abs. 2 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/1998;
+- 2. rückwirkend mit 1.Jänner 1998 § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/1998.
+(2) § 16 tritt rückwirkend mit Ablauf des 31. Dezember 1997 außer Kraft.
+(3) § 16 in der Fassung des Bundesgesetzes BGBl. Nr. 114/1986 ist auf Personen, die am 31.Dezember 1997 auf Grund dieser Bestimmung von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, weiterhin anzuwenden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
