@@ -98,11 +98,11 @@ ist der Bezug des Mitgliedes des Landtages einschließlich einer allfälligen Am
 (Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40012477","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
+<!-- {"label":"§ 11","id":"LBG12005164","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
 
 **Artikel III**
 **§ 11**
-Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 5 Abs. 2 - auch der Monat als ganzer, in den das Ende der Amtswirksamkeit fällt.
+Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 5 Abs. 3 - auch der Monat als ganzer, in den das Ende der Amtswirksamkeit fällt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12004504","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
@@ -226,11 +226,10 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (5) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40012399","since":"1972-07-01"} -->
+<!-- {"label":"§ 29","id":"LBG12005165","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
 
-**§ 29**
-(1) Wird ein Mitglied der Landesregierung (§ 28 Abs. 1) während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 28 Abs. 3 bis 5 noch nicht sieben Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von sieben Jahren aufzuweisen hätte.
-(2) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+§ 29. (1) Wird ein Mitglied der Landesregierung (§ 28 Abs. 1) während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 28 Abs. 3 bis 5 noch nicht sieben Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von sieben Jahren aufzuweisen hätte.
+(2) Die Bestimmungen des § 9 Abs. 1, 3, 4 und 5 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40012400","since":"1972-07-01"} -->
@@ -239,20 +238,20 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40012495","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
+<!-- {"label":"§ 31","id":"LBG12005166","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
 
 **§ 31**
 Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 - a) einen Bezug nach § 3 in Verbindung mit § 5 Abs. 1,
 - b) einen Ruhebezug als Mitglied des Landtages,
 - c) eine Entschädigung oder einen Ruhebezug nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85,
-- d) Zuwendungen, die für die Tätigkeit als ein im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
-- e) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- d) Zuwendungen, die für die Tätigkeit als ein im § 1 des Bezügegesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
+- e) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer öffentlich-rechtlichen Körperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
 - f) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
 - g) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. f genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
-- h) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
+- h) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
 - i) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
-- j) ein Einkommen oder ein Ruhebezug aus einer Tätigkeit, einer früheren Tätigkeit, einer Funktion oder einer früheren Funktion in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers.
+- j) ein Einkommen oder ein Ruhebezug aus einer Tätigkeit, einer früheren Tätigkeit, einer Funktion oder einer früheren Funktion in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers,
 so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis j genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen. Werden die in lit. a bis j genannten Beträge für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
 
 ## § 32
@@ -332,10 +331,10 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 (2) Mitglieder des Landtages, die vor Inkrafttreten dieses Gesetzes aus der Funktion ausgeschieden sind und nach den bisherigen Bestimmungen nur deshalb keinen Anspruch auf laufende Zuwendung gehabt haben, weil sie das 60. Lebensjahr noch nicht vollendet haben, gebühren auf Antrag Ruhebezüge nach den Bestimmungen des Artikels IV dieses Gesetzes. Hat das ehemalige Mitglied des Landtages im Zeitpunkt des Inkrafttretens dieses Gesetzes das 55. Lebensjahr bereits vollendet, so gebühren die Ruhebezüge ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes, wenn der Antrag bis 30. Juni 1973 gestellt wird. Ansonsten gebühren die Ruhebezüge von dem auf die Antragstellung folgenden Monatsersten an, frühestens jedoch von dem auf die Vollendung des 55. Lebensjahres folgenden Monatsersten an.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40012412","since":"1972-07-01"} -->
+<!-- {"label":"§ 42","id":"LBG12005168","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
 
 **§ 42**
-Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
+Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bezügegesetz, BGBl. Nr. 273/1972, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012501","since":"1993-07-01","amended_by":"LGBl. Nr. 22/1994"} -->
