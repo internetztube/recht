@@ -180,7 +180,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Akademien geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Akademie kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Akademie in Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40035076","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40035079","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -195,9 +195,8 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
 (7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
 - 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
-- 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
+- 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 60 des Pensionsgesetzes 1965, BGBl. Nr. 340, zu leisten hat.
+(Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40035082","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
