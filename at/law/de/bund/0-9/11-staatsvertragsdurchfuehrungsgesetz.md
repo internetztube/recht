@@ -59,7 +59,7 @@ language_status: "official"
 § 7. Solange ein Entschädigungsanspruch nach den Bestimmungen dieses Bundesgesetzes nicht durch Einigung (§ 10 Abs. 1), gerichtlichen Vergleich oder durch rechtskräftige gerichtliche Entscheidung dem Grunde und der Höhe nach feststeht, kann er nicht rechtsgeschäftlich übertragen, verpfändet oder gepfändet werden. Jede nach dem Inkrafttreten dieses Bundesgesetzes vorgenommene, dieser Bestimmung widersprechende Verfügung über den Entschädigungsanspruch ist ohne rechtliche Wirkung. Eine Verfügung über den Entschädigungsanspruch durch letztwillige Erklärung ist hingegen zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40268464","since":"1963-12-31","amended_by":"BGBl. Nr. 64/1972"} -->
+<!-- {"label":"§ 8","id":"NOR12007531","since":"1972-03-08","amended_by":"BGBl. Nr. 64/1972"} -->
 
 **II. Verfahren.**
 § 8. (Anm.: Abs. 1 aufgehoben durch Art. II Z 1, BGBl. Nr. 64/1972)
@@ -310,11 +310,15 @@ Für die Teilfläche g): 50 v. H.
 (4) Mit der Vollziehung des § 35 Abs. 4 ist das Bundesministerium für Finanzen, soweit es sich um die Befreiung von Bundesverwaltungsabgaben handelt, das Bundeskanzleramt, und soweit es sich um die Befreiung von Gerichtsgebühren handelt, das Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160002","since":"1964-12-31"} -->
+<!-- {"label":"Art. 2","id":"NOR12160006","since":"1972-03-08"} -->
 
-**Artikel II.**
-**(Anm.: aus BGBl. Nr. 292/1964, zu § 35 Abs. 1, BGBl. Nr. 195/1962)**
-Verfahren, die durch rechtskräftige, dem Artikel I entgegenstehende Abgabenbescheide abgeschlossen wurden, sind über Antrag wiederaufzunehmen. Der Antrag ist bis zum 31. Dezember 1965 beim zuständigen Finanzamt einzubringen.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 64/1972, zu § 8 Abs. 1 und 2, BGBl. Nr. 195/1962)**
+**Übergangsbestimmungen und Vollziehungsklausel**
+1. § 8 Abs. 1 in der Fassung BGBl. Nr. 195/1962 wird mit Wirkung vom 31. Dezember 1963 aufgehoben.
+2. Fristgerechte Anmeldungen nach den Vorschriften des 11. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 195/1962, können auch bei Berufung auf dieses Bundesgesetz dem Umfang nach nicht erweitert werden.
+3. Eine ablehnende Erklärung des Bundesministeriums für Finanzen oder die Rechtskraft einer im gerichtlichen Verfahren ergangenen Entscheidung, mit denen Ansprüche wegen Versäumnis der Anmeldefrist 31. Dezember 1963 abgelehnt worden sind, stehen der Berücksichtigung von Ansprüchen, die nach diesem Bundesgesetz angemeldet werden können, nicht entgegen.
+4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Bestimmungen dieses Bundesgesetzes von den Gerichten anzuwenden sind, ist der Bundesminister für Justiz betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12006224","since":"1962-09-01"} -->
