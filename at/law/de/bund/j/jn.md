@@ -358,6 +358,13 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 (1) Klagen, womit ein Anspruch auf eine Sache oder ein Recht geltend gemacht wird, über welchen zwischen anderen Personen ein Rechtsstreit anhängig ist (Hauptintervention), können bis zur rechtskräftigen Entscheidung dieses Processes bei demselben Gerichte angebracht werden.
 (2) Klagen der Process- und Zustellungsbevollmächtigten wegen Gebüren und Auslagen können beim Gerichte des Hauptprocesses angebracht werden.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12020884","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+**§. 95.**
+(1) Die in den §§. 91 und 94 bezeichneten Klagen können bei den daselbst benannten Gerichten auch dann angebracht werden, wenn diese Gerichte in Gemäßheit der über die sachliche Zuständigkeit geltenden Bestimmungen zur Entscheidung über den mittels Klage geltend gemachten vermögensrechtlichen Anspruch an sich nicht zuständig wären.
+(2) Die gemäß § 94 Absatz 1, bei einem Gerichtshof erster Instanz angebrachten Klagen und die im § 94 Absatz 2, bezeichneten Klagen, wofern sie vor rechtskräftiger Beendigung des Hauptprozesses bei einem Gerichtshofe erster Instanz angebracht werden, gehören ohne Rücksicht auf den Wert des Streitgegenstandes vor den Senat oder Einzelrichter (§ 7a) des Gerichtshofes, vor dem der Hauptprozeß geführt wird. Werden jedoch die im § 94 Absatz 2, bezeichneten Klagen erst später bei einem Gerichtshof erster Instanz eingebracht, so bleibt für die Besetzung des Gerichtes der Wert des Streitgegenstandes maßgebend.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12020885","since":"1898-01-01"} -->
 
@@ -373,6 +380,25 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 **§. 102.**
 Unter mehreren zuständigen Gerichten hat der Kläger die Wahl; dieselbe ist mit der Zustellung der Klage an den Beklagten vollzogen.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR12020896","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+**Verlassenschaftsabhandlung.**
+**§. 105.**
+Zur Abhandlung von Verlassenschaften ist das Bezirksgericht berufen, bei dem der Verstorbene seinen allgemeinen Gerichtsstand in Streitsachen hatte.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12020897","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+§. 106.
+Ist ein österreichischer Staatsangehöriger im Auslande gestorben, so ist zur Abhandlung seiner Verlassenschaft das Gericht, bei welchem der Verstorbene seinen letzten allgemeinen Gerichtsstand im Inlande hatte, oder wenn sich dieser nicht ausmitteln lässt, das Gericht zuständig, in dessen Sprengel die in die Verlassenschaft gehörigen unbeweglichen Güter ganz oder zum größeren Theile, und wenn er bloß bewegliches Vermögen besessen hat, der größere Theil des im Inlande befindlichen beweglichen Vermögens gelegen ist.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12020898","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+§. 107.
+Rücksichtlich der im Geltungsgebiete dieses Gesetzes gelegenen unbeweglichen Güter eines verstorbenen Ausländers kommt die Verlassenschaftsabhandlung dem Bezirksgerichte zu, in dessen Sprengel diese unbeweglichen Güter ganz oder ihrem größeren Teile nach gelegen sind.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12020899","since":"1898-01-01"} -->
 
@@ -385,6 +411,13 @@ Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung übe
 **§. 112.**
 (1) Welche Gerichte zur Bestellung eines Curators für einzelne Streitsachen oder Geschäfte berufen sind, ist nach den für einzelne Fälle von Curatelen erlassenen besonderen Vorschriften, nach den Bestimmungen des bürgerlichen Rechtes und endlich nach den für das gerichtliche Verfahren geltenden Bestimmungen zu beurtheilen.
 (2) In Ermanglung einer anderweitigen Vorschrift ist für die Bestellung eines Curators das Bezirksgericht zuständig, bei welchem die um die Bestellung eines Curators ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+**Realangelegenheiten.**
+**§. 117.**
+Die Vornahme aller Realakte, als insbesondere eines Augenscheines und Sachverständigenbefundes, einer Inventur, Schätzung, Feilbietung, Einführung eines Verwalters kommt, soferne nicht bezüglich einzelner Akte oder bestimmter Verfahren etwas anderes angeordnet ist, dem Bezirksgerichte zu, in dessen Sprengel sich die Sache befindet.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12020916","since":"1898-01-01"} -->

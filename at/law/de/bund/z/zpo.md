@@ -981,12 +981,33 @@ Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergl
 (2) Die unter Z. 1 und 2 erwähnten Erklärungen und Anträge können auch in besonderen Schriftstücken dem Protokolle als Anlagen beigefügt werden. In diesem Falle hat deren Feststellung durch das Verhandlungsprotokoll zu unterbleiben.
 (3) Gleiches gilt hinsichtlich der verkündeten gerichtlichen Entscheidungen, wenn dieselben gleichzeitig mit der Verkündung in schriftlicher Fassung dem Protokolle beigelegt werden.
 
+## § 209
+<!-- {"label":"§ 209","id":"NOR12020342","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+**§. 209.**
+(1) In jedes Protokoll über eine mündliche Verhandlung ist nebst den Angaben, welche den Gang der Verhandlung im allgemeinen erkennen lassen, der Inhalt des auf den Sachverhalt sich beziehenden beiderseitigen Vorbringens in gedrängt zusammenfassender Darstellung aufzunehmen.
+(2) Ferner sind in dem Protokolle die von den Parteien für streitig gebliebene Anführungen angebotenen Beweismittel zu bezeichnen.
+(3) Das Gericht kann auf Antrag oder von amtswegen anordnen, dass einzelne Theile des thatsächlichen Vorbringens oder der Beweisanbietungen ausführlicher in das Protokoll aufgenommen werden.
+(4) Kann eine Verhandlung nicht an einem Tage zu Ende geführt werden, so ist bei jeder einzelnen Tagsatzung das während derselben Vorgebrachte besonders zu protokolliren.
+(5) Das Gericht kann anordnen, daß das Protokoll oder Teile davon vom Schriftführer nach den Angaben des Vorsitzenden (Diktat) in Kurzschrift aufgenommen werden.
+
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12020344","since":"1898-01-01"} -->
 
 **§. 211.**
 (1) Die im §. 209 vorgeschriebene Protokollirung kann auch in der Art geschehen, dass der Vorsitzende oder der die Verhandlung leitende Einzelrichter unverzüglich nach Beendigung der Parteiverhandlung in Gegenwart der Parteien (§. 210 Absatz 3) den aus ihrem Vorbringen sich ergebenden Sachverhalt in übersichtlicher Zusammenfassung darlegt und diese Darstellung, soweit thunlich, unter Bezugnahme auf den Inhalt der Processacten zu Protokoll gebracht wird.
 (2) Wenn der Umfang des Verhandlungsstoffes oder andere Umstände eine frühere Beurkundung nothwendig oder zweckmäßig erscheinen lassen, so kann eine derartige Protokollirung auch schon während der mündlichen Verhandlung in der Weise stattfinden, dass der Inhalt einzelner Abschnitte der Verhandlung (§§. 188, 189) zusammengefaßt und zu Protokoll gebracht wird.
+
+## § 212
+<!-- {"label":"§ 212","id":"NOR12020345","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+
+**§. 212.**
+(1) Das aufgenommene Protokoll ist den Parteien zur Durchsicht vorzulegen oder vorzulesen und von ihnen zu unterschreiben. Den Parteien ist gestattet, nach der Einsichtnahme oder Verlesung des Protokolles auf jene Punkte aufmerksam zu machen, in welchen die im Protokolle enthaltene Darlegung des Verhandlungsinhaltes dem thatsächlichen Verlaufe der Verhandlung nicht entspricht. Eine dem Gerichte nothwendig scheinende Richtigstellung des Protokollsinhaltes hat durch einen Anhang zum Protokolle zu geschehen. Bleiben dagegen die Erklärungen der Parteien unberücksichtigt, so kann gegen die bezüglichen Angaben des Verhandlungsprotokolles Widerspruch eingelegt werden.
+(2) Wenn aus diesem oder aus einem anderen Grunde von einer Partei gegen einzelne Angaben des Protokolles Widerspruch erhoben wird, ist in einem Anhange zum Protokolle zu bemerken, dass und welche Einwendungen gegen die Protokollirung erhoben wurden.
+(3) Bei Vertretung durch einen Rechtsanwalt kann vom Gerichte angeordnet werden, dass der Widerspruch durch das Überreichen einer kurzen, dem Protokolle als Anlage beizufügenden Niederschrift festgestellt werde.
+(4) Die vorstehenden Bestimmungen finden auch auf das in Kurzschrift aufgenommene Protokoll (§ 209 letzter Absatz) Anwendung.
+(5) Von dem in Kurzschrift aufgenommenen Teile des Protokolls ist eine Übertragung in Vollschrift anzufertigen, vom Richter und Schriftführer zu unterschreiben und binnen drei Tagen nach Schluß der Tagsatzung dem Protokoll als Beilage anzufügen. Die Partei kann binnen drei weiteren Tagen in die Übertragung Einsicht nehmen und gegen Fehler der Übertragung Widerspruch erheben. Der Partei ist, wenn sie dies bei der Tagsatzung beantragt hat, eine Abschrift der Übertragung binnen drei Tagen nach Schluß der Tagsatzung zuzustellen. In diesem Falle beginnt die Frist zur Erhebung des Widerspruches gegen Fehler der Übertragung mit dem Tage nach Zustellung. Der Widerspruch kann mündlich oder mit Schriftsatz erklärt werden. Infolge erhobenen Widerspruches kann die Übertragung vom Gerichte entsprechend geändert werden. Offenbare Unrichtigkeiten der Aufnahme oder der Übertragung können auch nachträglich jederzeit vom Gerichte berichtigt werden.
+(6) Die Übertragung in Vollschrift entfällt, wenn die Rechtssache durch Vergleich, Zurücknahme der Klage oder Anerkenntnisurteil bei dieser Tagsatzung erledigt und keine Protokollsabschrift begehrt wurde. Der Vergleich, die Erklärung der Zurücknahme der Klage und das Anerkenntnis sind in solchem Falle in Vollschrift zu protokollieren.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12020347","since":"1898-01-01"} -->
