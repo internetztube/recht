@@ -61,14 +61,14 @@ die in einer MV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40033022","since":"2002-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40036156","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
 **Beginn und Höhe der Beitragszahlung**
 § 6. (1) Der Arbeitgeber hat für den Arbeitnehmer ab dem Beginn des Arbeitsverhältnisses einen laufenden Beitrag in Höhe von 1,53 vH des monatlichen Entgelts sowie allfälliger Sonderzahlungen an den für den Arbeitnehmer zuständigen Träger der Krankenversicherung nach Maßgabe des § 58 Abs. 1 bis 6 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zur Weiterleitung an die MV-Kasse zu überweisen, sofern das Arbeitsverhältnis länger als einen Monat dauert. Der erste Monat ist jedenfalls beitragsfrei. Wird innerhalb eines Zeitraumes von zwölf Monaten ab dem Ende eines Arbeitsverhältnisses mit dem selben Arbeitgeber erneut ein Arbeitsverhältnis geschlossen, setzt die Beitragspflicht mit dem ersten Tag dieses Arbeitsverhältnisses ein.
 (2) Für die Eintreibung nicht rechtzeitig entrichteter Beiträge und allfälliger Verzugszinsen sind die §§ 59, 62, 64 und 410 ASVG anzuwenden. Weiters sind die §§ 65 bis 69 ASVG anzuwenden. Abweichend von § 44 Abs. 2 ASVG bestimmt sich die Fälligkeit für Abfertigungsbeiträge aus geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ASVG nach § 58 Abs. 1 ASVG. Der zuständige Träger der Krankenversicherung hat die Einhaltung der Melde- und Beitragspflichten durch den Arbeitgeber im Zuge der Sozialversicherungsprüfung gemäß § 41a ASVG zu prüfen.
-(3) Der zuständige Träger der Krankenversicherung hat die vom Arbeitgeber zu leistenden Beiträge samt Verzugszinsen an die MV-Kasse weiterzuleiten, wobei § 63 ASVG mit der Maßgabe anzuwenden ist, dass anstelle der Wortfolge “Träger der Unfall- und Pensionsversicherung” der Begriff “MV-Kasse” tritt.
+(3) Sind nach einer Sozialversicherungsprüfung gemäß § 41a ASVG vom Arbeitgeber noch Beiträge zu leisten, sind diese Beiträge samt Verzugszinsen an die MV-Kasse weiterzuleiten, wobei § 63 ASVG mit der Maßgabe anzuwenden ist, dass an Stelle der Wortfolge “Träger der Unfall- und Pensionsversicherung” der Begriff “MV-Kasse” tritt.
 (4) Für die Dauer der Inanspruchnahme der Altersteilzeit nach § 27 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, des Solidaritätsprämienmodells nach § 13 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie die Dauer einer Kurzarbeit nach § 27 Abs. 1 lit. b des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969, ist als Bemessungsgrundlage für den Beitrag des Arbeitgebers das monatliche Entgelt auf Grundlage der Arbeitszeit vor der Herabsetzung der Normalarbeitszeit heranzuziehen.
 (5) Welche Leistungen als Entgelt im Sinne der Abs. 1 bis 4 anzusehen sind, bestimmt sich nach § 49 ASVG unter Außerachtlassung der Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG und der Höchstbeitragsgrundlage nach § 108 Abs. 3 ASVG.
 
@@ -91,21 +91,21 @@ die in einer MV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 8. Die Abtretung oder Verpfändung von Abfertigungsanwartschaften im Sinne des § 3 Z 3 ist rechtsunwirksam, soweit der Anwartschaftsberechtigte darüber nicht als Abfertigungsanspruch verfügen kann. Für die Pfändung gilt die Exekutionsordnung (EO), RGBl. Nr. 79/1896.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40033025","since":"2002-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40036157","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **3. Abschnitt**
 **Auswahl und Wechsel der MV-Kasse**
 **Auswahl der MV-Kasse**
 § 9. (1) Die Auswahl der MV-Kasse hat durch eine Betriebsvereinbarung nach § 97 Abs. 1 Z 1b ArbVG oder gleichartigen österreichischen Rechtsvorschriften, zu erfolgen.
-(2) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die MV-Kasse des bisherigen Arbeitgebers weiterzuleiten. Wurde bei Beendigung des Arbeitsverhältnisses noch keine MV-Kasse gewählt und ist auch kein Arbeitgeber mehr vorhanden, der eine MV-Kasse auswählen könnte, sind die Beiträge vom jeweils zuständigen Träger der Krankenversicherung an die MV-Kasse des neuen Arbeitgebers weiterzuleiten, sofern der Arbeitnehmer innerhalb von zwölf Monaten nach Beendigung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht. Anderenfalls kann der Arbeitnehmer nach zwölf Monaten selbst eine MV-Kasse auswählen.
+(2) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen nach einer Sozialversicherungsprüfung gemäß § 41a ASVG zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die MV-Kasse des bisherigen Arbeitgebers weiterzuleiten. Wurde bei Beendigung des Arbeitsverhältnisses noch keine MV-Kasse gewählt und ist auch kein Arbeitgeber mehr vorhanden, der eine MV-Kasse auswählen könnte, sind die Beiträge vom jeweils zuständigen Träger der Krankenversicherung an die MV-Kasse des neuen Arbeitgebers weiterzuleiten, sofern der Arbeitnehmer innerhalb von zwölf Monaten nach Beendigung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht. Anderenfalls kann der Arbeitnehmer nach zwölf Monaten selbst eine MV-Kasse auswählen.
 (3) Beiträge, die mangels Auswahl einer MV-Kasse noch nicht weitergeleitet werden können, sind bis zur Weiterleitung an die MV-Kasse entsprechend § 446 ASVG zu veranlagen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033026","since":"2002-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40036158","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 § 10. (1) Für Arbeitnehmer, die von keinem Betriebsrat vertreten sind, hat die Auswahl der MV-Kasse zunächst durch den Arbeitgeber rechtzeitig zu erfolgen.
 (2) Über die beabsichtigte Auswahl der MV-Kasse sind alle Arbeitnehmer binnen einer Woche schriftlich zu informieren. Wenn mindestens ein Drittel der Arbeitnehmer binnen zwei Wochen gegen die beabsichtigte Auswahl schriftlich Einwände erhebt, muss der Arbeitgeber eine andere MV-Kasse vorschlagen. Auf Verlangen dieser Arbeitnehmer ist eine kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer zu den weiteren Beratungen über diesen Vorschlag beizuziehen. Wird trotz Einbeziehung einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer binnen zwei Wochen kein Einvernehmen über die Auswahl der MV-Kasse erzielt, hat über Antrag eines der beiden Streitteile die Schlichtungsstelle gemäß § 144 ArbVG oder gleichartigen österreichischen Rechtsvorschriften über die Auswahl der MV-Kasse zu entscheiden. Streitteile im Sinne des § 144 ArbVG oder gleichartiger österreichischer Rechtsvorschriften in einem solchen Verfahren sind der Arbeitgeber einerseits und die kollektivvertragsfähige freiwillige Interessenvertretung der Arbeitnehmer andererseits.
-(3) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die MV-Kasse des bisherigen Arbeitgebers weiterzuleiten. Wurde bei Beendigung des Arbeitsverhältnisses noch keine MV-Kasse gewählt und ist auch kein Arbeitgeber mehr vorhanden, der eine MV-Kasse auswählen könnte, sind die Beiträge vom jeweils zuständigen Träger der Krankenversicherung an die MV-Kasse des neuen Arbeitgebers weiterzuleiten, sofern der Arbeitnehmer innerhalb von zwölf Monaten nach Beendigung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht. Anderenfalls kann der Arbeitnehmer nach zwölf Monaten selbst eine MV-Kasse auswählen.
+(3) Sind bei Beendigung des Arbeitsverhältnisses noch Beiträge nach den §§ 6 und 7 samt Verzugszinsen nach einer Sozialversicherungsprüfung gemäß § 41a ASVG zu leisten, sind diese Beiträge samt Verzugszinsen vom jeweiligen Träger der Krankenversicherung an die MV-Kasse des bisherigen Arbeitgebers weiterzuleiten. Wurde bei Beendigung des Arbeitsverhältnisses noch keine MV-Kasse gewählt und ist auch kein Arbeitgeber mehr vorhanden, der eine MV-Kasse auswählen könnte, sind die Beiträge vom jeweils zuständigen Träger der Krankenversicherung an die MV-Kasse des neuen Arbeitgebers weiterzuleiten, sofern der Arbeitnehmer innerhalb von zwölf Monaten nach Beendigung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht. Anderenfalls kann der Arbeitnehmer nach zwölf Monaten selbst eine MV-Kasse auswählen.
 (4) Beiträge, die mangels Auswahl einer MV-Kasse noch nicht weitergeleitet werden können, sind bis zur Weiterleitung an die MV-Kasse entsprechend § 446 ASVG zu veranlagen.
 
 ## § 11
@@ -256,12 +256,12 @@ verlangen.
 (2) Die MV-Kasse kann eine über das Mindestausmaß gemäß Abs. 1 hinausgehende Zinsgarantie gewähren. Dieser Garantiezinssatz muss für alle Anwartschaftsberechtigten gleich sein und darf nur für ein folgendes Geschäftsjahr geändert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40033041","since":"2002-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40036159","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **Konten**
 § 25. Die MV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Abfertigungsanspruches. Die Anwartschaftsberechtigten sind jährlich zum Bilanzstichtag sowie nach Beendigung eines Arbeitsverhältnisses, für das Beiträge geleistet wurden, schriftlich über
 - 1. die zum letzten Bilanzstichtag erworbene Abfertigungsanwartschaft,
-- 2. die im Geschäftsjahr vom Arbeitgeber geleisteten Beiträge,
+- 2. die für das Geschäftsjahr vom Arbeitgeber geleisteten Beiträge,
 - 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
 - 4. die zugewiesenen Veranlagungsergebnisse sowie
 - 5. die insgesamt erworbene Abfertigungsanwartschaft zum Bilanzstichtag bzw. zum Stichtag der Erstellung des Kontoauszuges
@@ -280,7 +280,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (5) Der jeweils zuständige Träger der Krankenversicherung kann für die Einhebung und Weiterleitung der Beiträge eine Vergütung von höchstens 0,3 vH der eingehobenen Beiträge von der jeweiligen MV-Kasse einheben. Die MV-Kasse kann diese Vergütung als Barauslagen gemäß Abs. 3 Z 1 verrechnen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40033043","since":"2002-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40036160","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **Kooperation**
 § 27. (1) Die MV-Kasse ist verpflichtet, mit zumindest einem Versicherungsunternehmen, das zum Betrieb der Lebensversicherung berechtigt ist, und/oder zumindest einer Kapitalanlagegesellschaft, die zumindest einen Pensionsinvestmentfonds verwaltet, einen Dienstleistungsvertrag abzuschließen. Zweck dieses Dienstleistungsvertrages ist es, die Anwartschaftsberechtigten im Wege der MV-Kasse über die Möglichkeit der Überweisung der Abfertigung an ein Versicherungsunternehmen und/oder ein Kreditinstitut zum ausschließlichen Zwecke des Erwerbs von Anteilen an einem Pensionsinvestmentfonds gemäß § 17 Abs. 1 Z 4 oder gleichartigen österreichischen Rechtsvorschriften zu informieren. Weiters sind die MV-Kassen verpflichtet, auf die Möglichkeit der Überweisung der Abfertigung auf eine Pensionskasse in den Fällen einer bestehenden Anwartschaft im Rahmen eines Pensionskassenvertrages hinzuweisen.
@@ -290,7 +290,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (5) Die Sozialversicherungsträger sind verpflichtet, die jährlichen Beitragsgrundlagennachweise in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen. Bei unterjähriger Beendigung eines Arbeitsverhältnisses ist ein gesonderter Beitragsgrundlagennachweis von den Sozialversicherungsträgern in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen unverzüglich zur Verfügung zu stellen.
 (6) MV-Kassen dürfen die in Abs. 4 und 5 genannten Daten auch aus eigenem ausschließlich für Zwecke der Verwaltung der Anwartschaften sowie der Klärung und Abwicklung von Auszahlungstatbeständen von den Sozialversicherungsträgern im Wege des Hauptverbandes der Sozialversicherungsträger ermitteln. Für diese Zwecke darf von den Sozialversicherungsträgern ein Online-Zugriff eingeräumt werden.
 (7) Die MV-Kassen sind verpflichtet, dem Hauptverband auf automationsunterstütztem Wege unverzüglich den beitretenden Arbeitgeber und seine dazugehörenden Dienstgeberkontonummern sowie die Übertragung oder Auszahlung der Abfertigung für einen Arbeitnehmer zu melden.
-(8) Bei der Weiterleitung der Beiträge samt Verzugszinsen an die MV-Kasse ist § 63 ASVG mit der Maßgabe anzuwenden, dass der Anteil der MV-Kasse an den Einzahlungen der Dienstgeber sich aus der Multiplikation MVK-Forderung mal MVK-Schlüsselzahl errechnet. Die MVK-Schlüsselzahl sowie die näheren Regelungen bezüglich der Beitragsabfuhr gemäß § 63 ASVG sind durch Verordnung des Bundesministers für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu regeln.
+(8) Die jeweils zuständigen Träger der Krankenversicherung sind verpflichtet, die Beiträge nach den §§ 6 und 7 jeweils am Zehnten des zweitfolgenden Kalendermonats nach deren Fälligkeit (§ 6 Abs. 1 und 2) an die MV-Kasse unabhängig davon, ob der Arbeitgeber die Beiträge ordnungsgemäß geleistet hat, zur Gänze entsprechend den vorhandenen Beitragsnachweisungen (Abs. 5) abzuführen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40033044","since":"2002-07-01"} -->
@@ -322,7 +322,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 5. die Höhe der Verwaltungskosten (§ 26).
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40033046","since":"2002-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40036161","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die MV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
@@ -355,8 +355,9 @@ zum Vertrieb berechtigt sind.
   - d) die in lit. b und c genannten Wertpapiere bleiben bei der Anwendung der in lit. a vorgesehenen Grenze von 40 vH unberücksichtigt. Die Grenzen der lit. a bis c dürfen nicht kumuliert werden;
   - e) Stammaktien desselben Ausstellers dürfen nur bis zu 7,5 vH des Grundkapitals der ausstellenden Aktiengesellschaft erworben werden; Aktien desselben Ausstellers dürfen nur bis zu 10 vH des Grundkapitals der ausstellenden Aktiengesellschaft erworben werden; Schuldverschreibungen desselben Emittenten dürfen nur bis zu 10 vH des Gesamtemissionsvolumens des Emittenten erworben werden;
   - f) der Erwerb von nicht voll eingezahlten Aktien und von Bezugsrechten auf solche ist bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens zulässig, wenn die Veranlagungsbestimmungen dies ausdrücklich für zulässig erklären.
-(4) Mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungsgemeinschaft leisten, nur bei Veranlagungen gemäß Abs. 2 Z 5 zulässig.
+(4) Mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder, Guthaben bei Kreditinstituten mit Sitz in EWR-Mitgliedstaaten sowie in Schuldverschreibungen, die von einem Kreditinstitut mit Sitz in einem EWR-Mitgliedstaat ausgegeben wurden, das in Bezug auf diese Schuldverschreibungen einer besonderen staatlichen Aufsicht unterliegt, ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungsgemeinschaft leisten, nur bei Veranlagungen gemäß Abs. 2 Z 5 zulässig.
 (5) Wird bei Veranlagungen gemäß Abs. 2 Z 3 und 4, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
+(6) Die Höchstsätze des Abs. 3 Z 1 dürfen während des ersten Jahres ab Bildung einer Veranlagungsgemeinschaft und nach Beginn der Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens vorübergehend überschritten werden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40033047","since":"2002-07-01"} -->
@@ -664,7 +665,7 @@ ____________________________________________________________________
 römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40033067","since":"2002-07-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40036162","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 Anlage 2
 zu § 40
@@ -751,6 +752,8 @@ V. Auszahlungen von Abfertigungsleistungen
 - - Auszahlung als Kapitalbetrag
 - - Übertragung in eine andere MV-Kasse
 - - Überweisung an ein Versicherungsunternehmen
+- - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
+- - Überweisung an eine Pensionskasse
 VI. Ergebnis der Veranlagungsgemeinschaft
 VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
 - - Einstellung in die Abfertigungsanwartschaft
