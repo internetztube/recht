@@ -119,12 +119,12 @@ Ausbildungsausweis und Beurteilung
 (3) Aus wichtigen persönlichen Gründen kann dem Rechtspraktikanten vom Vorsteher des Gerichtes über das im Abs. 1 angeführte Ausmaß hinaus eine dem Anlaß angemessene Freistellung bis zu drei Arbeitstagen im Ausbildungsjahr gewährt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12034239","since":"1988-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12039977","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Unterbrechung und Beendigung durch Erklärung
+**Unterbrechung und Beendigung durch Erklärung**
 § 14. (1) Der Rechtspraktikant kann die Gerichtspraxis durch schriftliche Erklärung unterbrechen oder auch vor Ausschöpfung der im Zulassungsbescheid festgelegten Dauer beenden. Die schriftliche Erklärung ist spätestens zehn Arbeitstage vor der beabsichtigten Unterbrechung oder Beendigung beim Vorsteher des Gerichtes, dem der Rechtspraktikant zur Ausbildung zugewiesen ist, einzubringen. Die Erklärung ist unverzüglich an den Präsidenten des Oberlandesgerichtes weiterzuleiten.
 (2) Eine unterbrochene Gerichtspraxis kann vom Rechtspraktikanten nach vorheriger schriftlicher Meldung an den Präsidenten des Oberlandesgerichtes bis zur Ausschöpfung der im Zulassungsbescheid festgelegten Dauer fortgesetzt werden, wobei die fortzusetzende Gerichtspraxis nach einer frei gewählten Unterbrechung jeweils nur am ersten Arbeitstag eines Kalendermonates, ansonsten an dem vom Präsidenten des Oberlandesgerichtes bestimmten Arbeitstag angetreten werden darf.
-(3) Ist eine Gerichtspraxis 15 Monate unterbrochen, so gilt sie als beendet.
+(3) Ist eine Gerichtspraxis 27 Monate unterbrochen, so gilt sie als beendet.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12034240","since":"1988-01-01"} -->
@@ -139,18 +139,17 @@ Unterbrechung und Beendigung durch Erklärung
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12034242","since":"1988-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12039978","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Höhe des Ausbildungsbeitrages
-§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 70 vH des monatlichen Gehalts eines Richteramtsanwärters einschließlich allfälliger Teuerungszulagen.
-(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Haushaltszulage gemäß § 19.
+§ 17. Der Ausbildungsbeitrag beträgt für einen Kalendermonat 70 vH des monatlichen Gehalts eines Richteramtsanwärters einschließlich allfälliger Teuerungszulagen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12034243","since":"1988-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12039979","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Kürzung und Entfall des Ausbildungsbeitrages
-§ 18. (1) Einem Rechtspraktikanten, der die Gerichtspraxis vor dem letzten Arbeitstag im Monat beendet oder unterbricht oder der von der Gerichtspraxis ausgeschlossen wird, gebührt nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen ist. Sinngemäß gebührt auch bei der Sonderzahlung nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Neunzigstel der Sonderzahlung zu rechnen ist.
-(2) Solange ein Rechtspraktikant nicht die im § 9 Abs. 5 vorgesehenen Fähigkeiten aufweist, steht der Ausbildungsbeitrag für die Dauer der Ausbildung in Strafsachen nur zur Hälfte zu; sinngemäß gilt dies auch für die Sonderzahlungen.
+§ 18. (1) Einem Rechtspraktikanten, der die Gerichtspraxis vor dem letzten Arbeitstag im Monat beendet oder unterbricht oder der von der Gerichtspraxis ausgeschlossen wird, gebührt nur ein entsprechender Teilbetrag, wobei für jeden in der Gerichtspraxis zurückgelegten Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen ist.
+(2) Solange ein Rechtspraktikant nicht die im § 9 Abs. 5 vorgesehenen Fähigkeiten aufweist, steht der Ausbildungsbeitrag für die Dauer der Ausbildung in Strafsachen nur zur Hälfte zu.
 (3) Für die Zeit, in der der Rechtspraktikant eigenmächtig der Ausbildung fernbleibt, ohne einen Rechtfertigungsgrund zu bescheinigen, entfällt der Ausbildungsbeitrag, wobei Abs. 1 sinngemäß Anwendung findet.
 
 ## § 19
@@ -162,11 +161,10 @@ Kinderzulage und Fahrtkostenzuschuß
 (3) Hat der Rechtspraktikant nur deshalb keinen Anspruch auf Fahrtkostenzuschuß, weil er zur Vermeidung regelmäßiger Fahrten zwischen dem Gericht, dem er zur Ausbildung zugewiesen ist, und der nächtsgelegenen (Anm.: richtig: nächstgelegenen) Wohnung sich am Sitz des Ausbildungsgerichtes eine vorübergehende Unterkunft nimmt, so gebührt ihm als Ersatz für die Unterkunftskosten eine Aufwandsentschädigung bis zur Höhe des sonst gebührenden Fahrtkostenzuschusses. Auf diese Aufwandsentschädigung sind § 15 Abs. 5 erster Satz und § 20b Abs. 8 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12034245","since":"1988-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12039981","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Auszahlung
-§ 20. (1) Die Auszahlung des Ausbildungsbeitrages, der Haushaltszulage und des Fahrtkostenzuschusses erfolgt durch Überweisung auf ein vom Rechtspraktikanten anzugebendes Konto. Die Überweisung ist so vorzunehmen, daß dem Rechtspraktikanten die für den laufenden Kalendermonat gebührenden Beträge am letzten Arbeitstag des Monats zur Verfügung stehen.
-(2) Die Überweisung der Sonderzahlungen hat gleichzeitig mit den für die Monate Februar, Mai, August und November gebührenden Ausbildungsbeiträgen zu erfolgen. Bei Beendigung der Gerichtspraxis hat die Überweisung spätestens innerhalb eines Monats nach der Beendigung zu erfolgen.
+§ 20. Die Auszahlung des Ausbildungsbeitrages, der Kinderzulage und des Fahrtkostenzuschusses erfolgt durch Überweisung auf ein vom Rechtspraktikanten anzugebendes Konto. Die Überweisung ist so vorzunehmen, daß dem Rechtspraktikanten die für den laufenden Kalendermonat gebührenden Beträge am letzten Arbeitstag des Monats zur Verfügung stehen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12034246","since":"1988-01-01"} -->
