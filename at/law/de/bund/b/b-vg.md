@@ -84,7 +84,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (3) Jeder männliche österreichische Staatsbürger ist wehrpflichtig. Wer aus Gewissensgründen die Erfüllung der Wehrpflicht verweigert und hievon befreit wird, hat einen Ersatzdienst zu leisten. Das Nähere bestimmen die Gesetze.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12014179","since":"1993-07-31","amended_by":"BGBl. Nr. 508/1993"} -->
+<!-- {"label":"Art. 10","id":"NOR12014180","since":"1994-07-01","amended_by":"BGBl. Nr. 508/1993"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -124,7 +124,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 (6) Die näheren Bestimmungen über das Verfahren gemäß den Abs. 4 und 5 sind in einer Vereinbarung zwischen dem Bund und den Ländern (Artikel 15a) festzulegen.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12012621","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 11","id":"NOR12014181","since":"1994-07-01","amended_by":"BGBl. Nr. 508/1993"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
@@ -132,12 +132,20 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 - 3. Volkswohnungswesen mit Ausnahme der Förderung des Wohnbaus und der Wohnhaussanierung;
 - 4. Straßenpolizei;
 - 5. Assanierung;
-- 6. Binnenschiffahrt hinsichtlich der Schiffahrtskonzessionen,
-Schiffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht auf die Donau, den Bodensee, den Neusiedlersee und auf Grenzstrecken sonstiger Grenzgewässer bezieht; Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer.
+- 6. Binnenschiffahrt hinsichtlich der Schiffahrtskonzessionen, Schiffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht auf die Donau, den Bodensee, den Neusiedlersee und auf Grenzstrecken sonstiger Grenzgewässer bezieht; Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
+- 7. Umweltverträglichkeitsprüfung für Vorhaben, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist; soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, Genehmigung solcher Vorhaben.
 (2) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens, durch Bundesgesetz geregelt; abweichende Regelungen können in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen nur dann getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind.
 (3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Absatzes 1 Z. 4 und 6 bundesgesetzlich ermächtigt werden, kann durch Bundesgesetz geregelt werden.
 (4) Die Handhabung der gemäß Absatz 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
 (5) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften vorhanden ist, können durch Bundesgesetz einheitliche Emissionsgrenzwerte für Luftschadstoffe festgelegt werden. Diese dürfen in den die einzelnen Gebiete der Verwaltung regelnden Bundes- und Landesvorschriften nicht überschritten werden.
+(6) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden auch das Bürgerbeteiligungsverfahren für bundesgesetzlich zu bestimmende Vorhaben, die Beteiligung an den einem Bürgerbeteiligungsverfahren nachfolgenden Verwaltungsverfahren und die Berücksichtigung der Ergebnisse des Bürgerbeteiligungsverfahrens bei der Erteilung der für die betroffenen Vorhaben erforderlichen Genehmigungen sowie die Genehmigung der in Art. 10 Abs. 1 Z 9 genannten Vorhaben durch Bundesgesetz geregelt. Für die Vollziehung dieser Vorschriften gilt Abs. 4.
+(7) In den Angelegenheiten des Abs. 1 Z 7 steht nach Erschöpfung des Instanzenzuges im Bereich der Vollziehung jedes Landes die Entscheidung dem unabhängigen Umweltsenat zu. Dieser ist im übrigen sachlich in Betracht kommende Oberbehörde im Sinne der das Verwaltungsverfahren regelnden Vorschriften. Der unabhängige Umweltsenat besteht aus dem Vorsitzenden, Richtern und anderen rechtskundigen Mitgliedern und wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren des Senates werden durch Bundesgesetz geregelt. Seine Entscheidungen unterliegen nicht der Aufhebung oder Abänderung im Instanzenzug; die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
+(8) Erstreckt sich ein Vorhaben gemäß Abs. 1 Z 7 auf mehrere Länder, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird eine einvernehmliche Entscheidung nicht innerhalb von 18 Monaten erlassen, so geht die Zuständigkeit auf Antrag eines Landes oder einer an der Sache beteiligten Partei auf den unabhängigen Umweltsenat über.
+(9) In den in Absatz 1 Z 7 genannten Angelegenheiten stehen der Bundesregierung und den einzelnen Bundesministern gegenüber der Landesregierung die folgenden Befugnisse zu:
+- 1. die Befugnis, durch Bundesorgane in die Akten der Landesbehörden Einsicht zu nehmen;
+- 2. die Befugnis, die Übermittlung von Berichten über die Vollziehung der vom Bund erlassenen Gesetze und Verordnungen zu verlangen;
+- 3. die Befugnis, alle für die Vorbereitung der Erlassung von Gesetzen und Verordnungen durch den Bund notwendigen Auskünfte über die Vollziehung zu verlangen;
+- 4. die Befugnis, in bestimmten Fällen Auskünfte und die Vorlage von Akten zu verlangen, soweit dies zur Ausübung anderer Befugnisse notwendig ist.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12010774","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
@@ -878,7 +886,7 @@ Artikel 86. (1) Die Richter werden, sofern nicht in diesem Gesetz anderes bestim
 (2) Der dem zuständigen Bundesminister vorzulegende und der von ihm an die Bundesregierung zu leitende Besetzungsvorschlag hat, wenn genügend Bewerber vorhanden sind, mindestens drei Personen, wenn aber mehr als eine Stelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind.
 
 ## Art. 87
-<!-- {"label":"Art. 87","id":"NOR12002761","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 87","id":"NOR12014766","since":"1994-07-01","amended_by":"BGBl. Nr. 506/1994"} -->
 
 Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhängig.
 (2) In Ausübung seines richterlichen Amtes befindet sich ein Richter bei Besorgung aller ihm nach dem Gesetz und der Geschäftsverteilung zustehenden gerichtlichen Geschäfte, mit Ausschluß der Justizverwaltungssachen, die nicht nach Vorschrift des Gesetzes durch Senate oder Kommissionen zu erledigen sind.
