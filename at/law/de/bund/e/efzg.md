@@ -113,6 +113,18 @@ In den Fällen der lit. a gilt Abs. 2 zweiter Satz sinngemäß.
 - 3. Vorschüsse, die auf Erstattungsbeträge gewährt wurden.
 (2) Der Krankenversicherungsträger kann über die im Abs. 1 bezeichneten Fälle hinaus mit den einzelnen Arbeitgebern eine schriftliche Vereinbarung über die Vornahme der Aufrechnung treffen, wenn dies der Verwaltungsvereinfachung dient.
 
+## Art. 1 § 14
+<!-- {"label":"Art. 1 § 14","id":"NOR12097402","since":"1977-01-01"} -->
+
+**Erstattungsfonds der Krankenversicherungsträger**
+§ 14. (1) Die Krankenversicherungsträger haben zur Leistung der Erstattungsbeträge (§ 8) einen Fonds zu errichten (Erstattungsfonds). Die Mittel des Erstattungsfonds werden aufgebracht:
+- 1. durch Beiträge gemäß § 13,
+- 2. durch den Erstattungsausgleich gemäß § 15 Abs. 4 und
+- 3. durch sonstige Einnahmen.
+Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der Mehrertrag eines Geschäftsjahres ist einer Rücklage zuzuführen. Der Gesamtbetrag der Rücklage hat jeweils am Ende des Geschäftsjahres ein Sechstel der Aufwendungen für Erstattungsbeträge des vorangegangenen Geschäftsjahres zu betragen. Er darf dieses Sechstel nicht übersteigen; ein hernach allenfalls verbleibender Restbetrag ist an den Hauptverband zugleich mit der Vorlage der Erfolgsrechnung (Abs. 3) abzuführen. Geschäftsjahr ist das Kalenderjahr.
+(2) Die Mittel des Erstattungsfonds (Abs. 1) dürfen nur für die in diesem Abschnitt vorgeschriebenen Zwecke verwendet werden. Andere Mittel des Krankenversicherungsträgers dürfen für diese Zwecke nicht verwendet werden, jedoch sind die aus der Durchführung dieses Abschnittes erwachsenden Verwaltungskosten vom Krankenversicherungsträger zu tragen.
+(3) Die Krankenversicherungsträger haben hinsichtlich des Erstattungsfonds für jedes Geschäftsjahr einen Voranschlag und einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Hauptverband vorzulegen.
+
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR12097403","since":"1974-09-01"} -->
 
@@ -123,6 +135,13 @@ In den Fällen der lit. a gilt Abs. 2 zweiter Satz sinngemäß.
 - 1. durch die von den Krankenversicherungsträgern gemäß § 14 Abs. 1 abzuführenden Überschüsse der Erstattungsfonds;
 - 2. durch sonstige Einnahmen.
 (4) Der Hauptverband hat die zur Deckung der bei den Erstattungsfonds der einzelnen Krankenversicherungsträger ausgewiesenen Gebarungsabgänge und zur Auffüllung der Rücklage (§ 14 Abs. 1) notwendigen Beträge aus dem bei ihm errichteten Erstattungsfonds zu überweisen (Erstattungsausgleich). Auf diese Beträge kann der Hauptverband über begründeten Antrag des Krankenversicherungsträgers Vorschüsse im erforderlichen Ausmaß gewähren.
+
+## Art. 1 § 16
+<!-- {"label":"Art. 1 § 16","id":"NOR12097404","since":"1977-01-01"} -->
+
+**Festsetzung des Beitragssatzes durch Verordnung**
+§ 16. (1) Übersteigt oder unterschreitet das Vermögen des Erstattungsfonds beim Hauptverband (§ 15) voraussichtlich den Betrag, der zur Durchführung des Erstattungsausgleiches erforderlich ist, so hat der Bundesminister für soziale Verwaltung unter Bedachtnahme auf das Gutachten des Hauptverbandes (Abs. 2) durch Verordnung den Beitragssatz abweichend von dem im § 13 Abs. 3 bezeichneten Ausmaß in einer Höhe festzusetzen, die eine ausgeglichene Gebarung des Erstattungsfonds voraussichtlich sicherstellt. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
+(2) Der Bundesminister für soziale Verwaltung hat vor Erlassung der im Abs. 1 genannten Verordnung dem Hauptverband Gelegenheit zur Vorlage eines Gutachtens einzuräumen. Bei Erstellung des Gutachtens ist insbesondere auf die Entwicklung der Krankenstände und auf die Ursachen dieser Entwicklung Bedacht zu nehmen.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR12097405","since":"1974-09-01"} -->
