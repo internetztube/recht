@@ -402,7 +402,7 @@ Artikel VIa
 - 2. An die Stelle des Ausdrucks ,der Beamte des Ruhestandes und der ehemalige Beamte des Ruhestandes' tritt der Ausdruck ,Bezieher von Ruhe- und Versorgungsbezügen nach diesem Bundesgesetz'.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12014907","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12015089","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
 
 ABSCHNITT III
 Artikel VII
@@ -412,6 +412,9 @@ Artikel VII
 - 1. Die §§ 44a, 45a und 45b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
 - 2. die §§ 29 bis 29b, § 34 Abs. 3, § 43 und § 49b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
 (3) § 19a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
+(4) Es treten in Kraft:
+- 1. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. a des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. a des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1994,
+- 2. § 28 Abs. 2 in der Fassung des Art. VI Z 1 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 31 in der Fassung des Art. VI Z 2 lit. b des Bundesgesetzes BGBl. Nr. 665/1994, § 34 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 und § 44 Abs. 1 in der Fassung des Art. VI Z 4 lit. b des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12014552","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
