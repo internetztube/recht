@@ -314,11 +314,12 @@ abzudecken in der Lage ist. Sie hat jedoch mindestens 0,07 Euro pro Quadratmeter
 § 37. Die in den §§ 32 bis 36 geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40000894","since":"2000-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40026653","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Abschnitt VII
-Inkrafttreten, Vollziehung
-§ 38. Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+**Abschnitt VII**
+**Inkrafttreten, Vollziehung**
+§ 38. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+(2) § 24 Abs. 2, § 26 Abs. 3 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40000895","since":"2000-01-01"} -->

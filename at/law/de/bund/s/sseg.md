@@ -201,12 +201,13 @@ auszustellen.
 (5) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12157042","since":"1996-08-01"} -->
+<!-- {"label":"§ 17","id":"NOR40026677","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
 (2) Abweichend von Abs. 1 treten die §§ 2 Abs. 5 und 6, 7 Abs. 3, 11, 12 Abs. 4 und 7 sowie 16 Abs. 1 Z 4 und 9 hinsichtlich des STCW-Übereinkommens mit dem Tag in Kraft, an dem das Übereinkommen für Österreich in Kraft tritt.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(4) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12157043","since":"1996-08-01"} -->

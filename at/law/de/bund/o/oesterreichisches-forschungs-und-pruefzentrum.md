@@ -153,6 +153,7 @@ language_status: "official"
 (2) Wird innerhalb von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes nicht um Genehmigung angesucht, so ist spätestens nach Ablauf dieser sechs Monate der Betrieb der betreffenden Anlage einzustellen. Wird die Genehmigung einer Anlage verweigert, so ist der Betrieb der Anlage mit der Rechtskraft des betreffenden Bescheides einzustellen. Für die Auflassung solcher Anlagen gelten die §§ 83, 367 Z 25 und 368 Z 1.16 der Gewerbeordnung 1994.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12157348","since":"1997-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40026679","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-§ 18. Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
+§ 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
+(2) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
