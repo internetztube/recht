@@ -567,7 +567,7 @@ II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
 A. Zuständigkeit.
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
-- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Hauptzollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
+- a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, die Zollämter Wien, Linz, Salzburg, Graz, Klagenfurt, Innsbruck und Feldkirch, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
 - b) für Abgabenhehlerei und Monopolhehlerei die unter lit. a bezeichneten Zollämter, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind;
 - c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
@@ -577,7 +577,7 @@ A. Zuständigkeit.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
 - a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 11 000 Euro, bei allen übrigen Finanzvergehen 22 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
-(3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich oder in Ermangelung eines solchen im Bereich der ihnen übergeordneten Finanzlandesdirektionen vorzunehmen ist.
+(3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich vorzunehmen ist.
 
 ## Art. 1 § 59
 <!-- {"label":"Art. 1 § 59","id":"NOR12043090","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
