@@ -81,9 +81,9 @@ Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinte
 (2) Auf Arbeitnehmer im Sinne der §§ 1 und 2, die in der Pensionsversicherung nach dem ASVG versichert sind, ist Art. IX des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## Art. 5 § 4
-<!-- {"label":"Art. 5 § 4","id":"NOR12106331","since":"1993-01-01"} -->
+<!-- {"label":"Art. 5 § 4","id":"NOR40022532","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 4. (1) Arbeitgeber, die den Ausgleich für das gemäß § 3 Abs. 1 gebührende Zeitguthaben nicht innerhalb von sechs Monaten gewähren oder das Zeitguthaben in Geld ablösen, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 500 S bis 30000 S zu bestrafen.
+§ 4. (1) Arbeitgeber, die den Ausgleich für das gemäß § 3 Abs. 1 gebührende Zeitguthaben nicht innerhalb von sechs Monaten gewähren oder das Zeitguthaben in Geld ablösen, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## Art. 5 § 5
