@@ -3038,7 +3038,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40031304","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 100","id":"NOR40033184","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3175,6 +3175,7 @@ mit 30. September 2001,
 - 7. § 49q Abs. 1a, § 54e Abs. 1, § 56e Abs. 1 und § 89 mit 1. Juli 2002,
 - 8. das Inhaltsverzeichnis, soweit es den § 92a samt Überschrift betrifft, § 29a Abs. 4, § 29j samt Überschrift, § 29k samt Überschrift, §§ 29l bis 29n, § 49d Abs. 2 und § 92a samt Überschrift mit 1. September 2002.
 § 25 Abs. 6 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden.
+(34) § 3a, § 35 samt Überschrift, § 49f Abs. 7, § 49k, § 49l Abs. 1, § 49r, § 50 Abs. 2 Z 2, § 54f, § 55 Abs. 4, § 57 Abs. 7, § 58c, § 84 samt Überschrift und § 92c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
