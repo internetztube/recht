@@ -1351,6 +1351,22 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 § 73. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
 (2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR12106079","since":"1992-01-01"} -->
+
+Übergangsbestimmungen für Vertragslehrer
+§ 73a. (1) Wird ein Vertragslehrer der Entlohnungsgruppe l 2a 2 des Entlohnungsschemas I, auf den § 42a anzuwenden ist, außerhalb einer Volksschule auf einem für Lehrer der Entlohnungsgruppe l 2a 2 vorgesehenen Arbeitsplatz verwendet, und hätte er im Falle einer Einstufung in die Entlohnungsgruppe l 2a 1 Anspruch auf eine Dienstzulage
+- 1. gemäß § 59 Abs. 5 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit
+§ 41 Abs. 2 oder
+- 2. gemäß § 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit
+§ 41 Abs. 2,
+so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszulage.
+(2) Im Fall des Abs. 1 Z 1 gebührt die Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen dem Monatsentgelt (ohne Zulagen), das dem Vertragslehrer in der Entlohnungsgruppe l 2a 2 gebührt, und dem Monatsentgelt (ohne Zulagen), das ihm im Fall einer Überstellung in die Entlohnungsgruppe l 2a 2 ohne Anwendung des § 42a gebührt hätte.
+(3) Im Fall des Abs. 1 Z 2 gebührt die Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen dem Monatsentgelt (ohne Zulagen), das dem Vertragslehrer in der Entlohnungsgruppe l 2a 2 gebührt, und dem Betrag, der sich zusammensetzt aus
+- 1. dem Monatsentgelt (ohne Zulagen), das ihm gebühren würde, wenn er in der Entlohnungsgruppe l 2a 1 geblieben wäre, und
+- 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
+(4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
+
 ## § 73b
 <!-- {"label":"§ 73b","id":"NOR12106078","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
