@@ -98,6 +98,13 @@ language_status: "official"
 **Mitwirkung der Gemeinden**
 § 12. (Anm.: gilt gemäß Art. II Abs. 1 Z 6 BGBl. Nr. 640/1987 als Landesgesetz)
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12149285","since":"1990-08-01","amended_by":"BGBl. Nr. 460/1990"} -->
+
+**Gebührenbefreiung**
+§ 13. (1) Bestätigungen gemäß § 1 Abs. 2, § 2 Abs. 3 und § 8 Abs. 4 sowie die Beglaubigung von Unterschriften auf den zur pfandrechtlichen Sicherstellung von Darlehen errichteten Urkunden (§ 9) sind von den Stempelgebühren, die auf Grund dieses Bundesgesetzes mit dem Fonds abzuschließenden Rechtsgeschäfte sowie Bürgschaftsübernahmen des Bundes gemäß § 11 Abs. 2 sind von den Rechtsgebühren befreit. Wird ein Darlehen vom Fonds gekündigt (§ 9 Z 9), so wird es in diesem Zeitpunkt gemäß § 33 TP 8 Gebührengesetz 1957 gebührenpflichtig.
+(2) Eingaben, Amtshandlungen und Rechtsgeschäfte, die durch die Finanzierung der von den Ländern im Rahmen des Startwohnungswesens geförderten Objekte veranlaßt sind, sind von den Gerichtsgebühren befreit, wenn die Nutzfläche 90 m2 nicht übersteigt.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12149286","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
