@@ -1599,9 +1599,10 @@ Krankenpflegedienstes
 Anwendungsbereich
 § 59. (1) Dem Entlohnungsschema der Vertragsbediensteten des Krankenpflegedienstes (Entlohnungsschema K) kann nur angehören, wer
 - 1. die Voraussetzungen
-  - a) des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (im folgenden als „Krankenpflegegesetz” bezeichnet), oder
+  - a) des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, oder
   - b) des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, oder
-  - c) des Hebammengesetzes, BGBl. Nr. 310/1994,
+  - c) des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961, oder
+  - d) des Hebammengesetzes, BGBl. Nr. 310/1994,
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
@@ -1610,16 +1611,13 @@ für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
 - 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
 In diesen Fällen gilt das Erfordernis des Abs. 1 Z 1 nur dann als erfüllt, wenn der Vertragsbedienstete die vom MTD-Gesetz verlangte Voraussetzung für die Ausübung eines der medizinisch-technischen Dienste erbringt, die seiner Tätigkeit entspricht.
-(4) Die in der Anlage 1 zum BDG 1979 angeführten Diplome (Zeugnisse) über eine Ausbildung nach dem Krankenpflegegesetz werden ersetzt:
-- 1. durch ein außerhalb Österreichs erworbenes Zeugnis, wenn dieses Zeugnis nach § 52 Abs. 1 des Krankenpflegegesetzes zur Ausübung des entsprechenden Berufes berechtigt, oder
-- 2. durch eine Berechtigung nach den §§ 62 bis 65 des Krankenpflegegesetzes zur Ausübung des entsprechenden Berufes.
-(5) Auf das Entlohnungsschema K ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
+(4) Auf das Entlohnungsschema K ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12114671","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas K
-§ 60. (1) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
+§ 60. (1) Die im § 231b BDG 1979 und in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
 der Verwendungsgruppe K 1 die Entlohnungsgruppe k 1,
 der Verwendungsgruppe K 2 die Entlohnungsgruppe k 2,
 der Verwendungsgruppe K 3 die Entlohnungsgruppe k 3,
@@ -1862,19 +1860,14 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 Übergangsbestimmungen für die Vertragsbediensteten des
 Entlohnungsschemas K
 Überleitung
-§ 74. (1) Ein Vertragsbediensteter, der die Erfordernisse des § 59 erfüllt, kann durch schriftliche Erklärung seine Überleitung in das Entlohnungsschema K bewirken. Er ist dabei in jene Entlohnungsgruppe einzureihen, für die er die Einreihungserfordernisse nach § 60 erfüllt.
-(2) Die Überleitung wird mit 1. Jänner 1991 wirksam, wenn der Vertragsbedienstete die Erklärung vor Ablauf des Jahres 1991 abgibt. Wird diese Erklärung später abgegeben, so wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
-(3) Wenn jedoch der Vertragsbedienstete erst nach dem 1.Jänner 1991
-- 1. in das Dienstverhältnis aufgenommen worden ist oder
-- 2. die Erfordernisse des § 59 erfüllt,
-so wird seine Überleitung frühestens mit dem Monatsersten wirksam, an dem er erstmals beide Voraussetzungen erfüllt.
+§ 74. Ein Vertragsbediensteter, der die Erfordernisse des § 59 - allenfalls in Verbindung mit § 231b BDG 1979 - erfüllt, kann durch schriftliche Erklärung seine Überleitung in das Entlohnungsschema K bewirken. Er ist dabei in jene Entlohnungsgruppe einzureihen, für die er die Einreihungserfordernisse nach § 60 erfüllt. Die Überleitung wird mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12114678","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Sonderausbildung
-§ 75. (1) Ein Vertragsbediensteter, der mit Wirksamkeit vom 1. Jänner 1991 in das Entlohnungsschema K eingereiht wird, ist bei Erfüllung aller sonstigen Einreihungserfordernisse auch dann in die Entlohnungsgruppe k 1 oder k 3 einzureihen, wenn er für die betreffende Verwendung das Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes nicht erfüllt. Der Vertragsbedienstete ist danach so zu behandeln, als ob er diese Sonderausbildung absolviert hätte.
-(2) Vom Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes ist abzusehen, wenn
+§ 75. (1) Ein Vertragsbediensteter, der mit Wirksamkeit vom 1. Jänner 1991 in das Entlohnungsschema K eingereiht wird, ist bei Erfüllung aller sonstigen Einreihungserfordernisse auch dann in die Entlohnungsgruppe k 1 oder k 3 einzureihen, wenn er für die betreffende Verwendung das Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes in der bis zur Novelle BGBl. I Nr. 108/1997 geltenden Fassung nicht erfüllt. Der Vertragsbedienstete ist danach so zu behandeln, als ob er diese Sonderausbildung absolviert hätte.
+(2) Vom Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes in der bis zur Novelle BGBl. I Nr. 108/1997 geltenden Fassung ist abzusehen, wenn
 - 1. ein Vertragsbediensteter bis 31. Dezember 1995 auf Dauer mit einer der folgenden Verwendungen betraut wird: Medizinischtechnische Oberassistentin (medizinisch-technischer Oberassistent), Oberin (Pflegevorsteher), Oberschwester (Oberpfleger), Medizinisch-technische Stationsassistentin (Medizinisch-technischer Stationsassistent) oder Stationsschwester (Stationspfleger) und
 - 2. berücksichtigungswürdige Gründe vorliegen (insbesondere langjährige Erfahrung im Krankenpflegefachdienst oder im gehobenen medizinisch-technischen Dienst, hohes Dienstalter).
 (3) Wird in diesem Fall das Erfordernis des Abs. 2 Z 2 nicht erfüllt, sind eine Betrauung mit der betreffenden Verwendung und eine Überstellung in die entsprechende Entlohnungsgruppe unter der Auflage möglich, daß der Vertragsbedienstete diese Sonderausbildung innerhalb von drei Jahren nach erfolgter Betrauung (Überstellung) erfolgreich beendet.
