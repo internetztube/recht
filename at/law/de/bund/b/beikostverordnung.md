@@ -53,9 +53,9 @@ language_status: "official"
 - b) zusätzlich zu den Zahlenangaben Angaben über die in Anhang V enthaltenen Vitamine und Mineralstoffe (ausgedrückt in den dort angegebenen Referenzwerten) je 100 g oder 100 ml des im Handel erhältlichen Lebensmittels und gegebenenfalls je festgelegte Verzehreinheit des Lebensmittels, sofern der Gehalt mehr als 15% der Referenzwerte beträgt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12142247","since":"1998-04-29"} -->
+<!-- {"label":"§ 5","id":"NOR12143547","since":"1999-07-01","amended_by":"BGBl. II Nr. 200/1999"} -->
 
-§ 5. Getreidebeikost und andere Beikost, die dieser Verordnung nicht entsprechen, dürfen noch bis 31. März 1999 in Verkehr gebracht und bis 31. Dezember 1999 in Verkehr belassen werden.
+§ 5. Getreidebeikost und andere Beikost, die nicht dieser Verordnung, jedoch der Beikostverordnung, BGBl. II Nr. 133/1998, entsprechen, dürfen noch bis 31. Dezember 1999 in Verkehr gebracht und bis 30. Juni 2000 in Verkehr belassen werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12142248","since":"1998-04-29"} -->
@@ -157,7 +157,7 @@ ______________________________
 Diese Grenzwerte gelten auch für den Fall, daß Vitamin A und D anderer Getreidebeikost zugesetzt wird.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12142249","since":"1998-04-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR12143548","since":"1999-07-01","amended_by":"BGBl. II Nr. 200/1999"} -->
 
 **ANHANG II**
 **GRUNDZUSAMMENSETZUNG VON ANDERER BEIKOST FÜR SÄUGLINGE UND KLEINKINDER**
@@ -166,52 +166,69 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 | 1.1. | Sind Fleisch, Geflügel, Fisch, Innereien oder sonstige |
 | herkömmliche Eiweißquellen die einzigen in der |
 | Produktbezeichnung genannten Zutaten, so muß |
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 | insgesamt mindestens 40% des Gesamtproduktgewichts |
 | betragen; |
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 | mindestens 25% des Gewichts der Eiweißquellen |
 | insgesamt betragen; |
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 | mindestens 1,7 g/100 kJ (7 g/100 kcal) betragen. |
 | 1.2. | Stehen Fleisch, Geflügel, Fisch, Innereien oder sonstige |
 | herkömmliche Eiweißquellen in der Produktbezeichnung |
 | einzeln oder kombiniert an erster Stelle, so muß, |
 | unabhängig davon, ob das Produkt als Mahlzeit aufgemacht |
 | ist oder nicht, |
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 | mindestens 10% des Gesamtproduktgewichts betragen; |
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen; |
 | mindestens 25% des Gewichts der Eiweißquellen |
 | insgesamt betragen; |
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 | mindestens 1 g/100 kJ (4 g/100 kcal) betragen. |
 | 1.3. | Sind Fleisch, Geflügel, Fisch, Innereien oder sonstige |
 | herkömmliche Eiweißquellen in der Produktbezeichnung |
 | zwar einzeln oder kombiniert genannt, jedoch nicht an |
 | erster Stelle, so muß unabhängig davon, ob das Produkt als |
 | Mahlzeit aufgemacht ist oder nicht |
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 | mindestens 8% des Gesamtproduktgewichts betragen; |
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 | mindestens 25% des Gewichts der Eiweißquellen |
 | insgesamt betragen; |
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 | mindestens 0,5 g/100 kJ (2,2 g/100 kcal) betragen; |
-| - | der Gesamtgehalt des Produktes an Protein jeglicher Art |
+| – | der Gesamtgehalt des Produktes an Protein jeglicher Art |
 | mindestens 0,7 g/100 kJ (3 g/100 kcal) betragen. |
+| 1.3.a | Wenn Käse zusammen mit anderen Zutaten in der |
+| Produktbezeichnung eines nicht süßen Produktes erwähnt |
+| ist, unabhängig davon, ob das Produkt als Mahlzeit |
+| aufgemacht ist oder nicht, so |
+| – | muss der Gehalt an Protein aus Milchprodukten |
+| mindestens 0,5 g/100 kJ (2,2 g/100 kcal) betragen; |
+| – | muss der Gehalt des Produktes an Protein aus allen |
+| Quellen insgesamt mindestens 0,7 g/100 kJ |
+| (3 g/100 kcal) betragen. |
 | 1.4. | Wird das Produkt auf dem Etikett als Mahlzeit bezeichnet, |
 | sind Fleisch, Geflügel, Fisch, Innereien oder sonstige |
 | herkömmliche Eiweißquellen jedoch in der |
 | Produktbezeichnung nicht erwähnt, muß der |
 | Gesamtproteingehalt des Produktes aus allen Quellen |
 | mindestens 0,7 g/100 kJ (3 g/100 kcal) betragen. |
+| 1.4.a | Für Saucen, die als Beilage zu einer Mahlzeit aufgemacht |
+| sind, gelten nicht die Anforderungen der Z 1.1 bis 1.4. |
+| 1.4.b | Süßspeisen, bei denen in der Produktbezeichnung |
+| Milchprodukte als erste oder einzige Zutat angegeben sind, |
+| müssen mindestens 0,5 g Milchprotein/100 kJ (2,2 g |
+| Milchprotein/100 kcal) enthalten. Alle anderen Süßspeisen |
+| sind von den Anforderungen der Z 1.1 bis 1.4 |
+| ausgenommen. |
 | 1.5. | Der Zusatz von Aminosäuren ist ausschließlich zur |
 | Verbesserung des Nährwerts der vorhandenen Proteine und |
 | nur in der dafür erforderlichen Menge zulässig. |
@@ -219,13 +236,13 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 | Der Kohlenhydratgehalt von Säften und Nektar aus Obst |
 | und Gemüse, reinen Obstspeisen, Desserts oder Puddings |
 | darf höchstens folgende Werte erreichen: |
-| - | 10 g/100 ml bei Gemüsesaft und Getränken auf der |
+| – | 10 g/100 ml bei Gemüsesaft und Getränken auf der |
 | Grundlage von Gemüsesaft; |
-| - | 15 g/100 ml bei Fruchtsaft bzw. Fruchtnektar und auf |
+| – | 15 g/100 ml bei Fruchtsaft bzw. Fruchtnektar und auf |
 | deren Grundlage hergestellten Getränken; |
-| - | 20 g/100 g bei reinen Obstspeisen; |
-| - | 25 g/100 g bei Desserts und Puddings; |
-| - | 5 g/100 g bei sonstigen Getränken, die nicht aus Milch |
+| – | 20 g/100 g bei reinen Obstspeisen; |
+| – | 25 g/100 g bei Desserts und Puddings; |
+| – | 5 g/100 g bei sonstigen Getränken, die nicht aus Milch |
 | zubereitet sind. |
 | 3. | Fett |
 | 3.1. | Für Produkte gemäß 1.1 dieses Anhangs gilt: |
@@ -251,7 +268,9 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 | Gehalt an Vitamin C des Fertigproduktes mindestens |
 | 6 mg/100 kJ (25 mg/100 kcal) bzw. 25 mg/100 g betragen. |
 | Vitamin A |
-| Bei Gemüsesaft muß der Gehalt an Vitamin A des Fertigproduktes mindestens 25 μg RE/100 kJ (100 μg RE/10 kcal) 1) betragen. |
+| Bei Gemüsesaft muß der Gehalt an Vitamin A des |
+| Fertigproduktes mindestens 25 μg RE/100 kJ (100 μg |
+| RE/10 kcal) 1) betragen. |
 | Anderer Beikost darf Vitamin A nicht zugesetzt werden. |
 | Vitamin D |
 | Vitamin D darf anderer Beikost nicht zugesetzt werden. |
@@ -438,3 +457,37 @@ _______________________
 | Jod | (μg) | 70 |
 | Selen | (μg) | 10 |
 | Kupfer | (mg) | 0,4 |
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR12143549","since":"1999-07-01","amended_by":"BGBl. II Nr. 200/1999"} -->
+
+**Anhang VI**
+**Höchstmengen für Vitamine, Mineralien und Spurenelemente, wenn sie Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder zugesetzt werden**
+Die Nährstoffanforderungen beziehen sich auf das verzehrfertige Produkt, das als solches auf den Markt gebracht oder nach den Anweisungen des Herstellers rekonstituiert wird, ausgenommen Kalium und Calcium, bei denen sich die Anforderungen auf das verkaufsfertige Produkt beziehen.
+| Nährstoff | Höchstwert je 100 kcal |
+| Vitamin A (μg RE) | 180 1) |
+| Vitamin E (mg a-TE) | 3 |
+| Vitamin C (mg) | 12,5/25 2)/125 3) |
+| Thiamin (mg) | 0,25/0,5 4) |
+| Riboflavin (mg) | 0,4 |
+| Niacin (mg NE) | 4,5 |
+| Vitamin B6 (mg) | 0,35 |
+| Folsäure (μg) | 50 |
+| Vitamin B12 (μg) | 0,35 |
+| Pantothensäure (mg) | 1,5 |
+| Biotin (μg) | 10 |
+| Kalium (mg) | 160 |
+| Calcium (mg) | 80/180 5)/100 6) |
+| Magnesium (mg) | 40 |
+| Eisen (mg) | 3 |
+| Zink (mg) | 2 |
+| Kupfer (μg) | 40 |
+| Iod (μg) | 35 |
+| Mangan (mg) | 0,6 |
+_______________________
+1) Im Einklang mit den Bestimmungen der Anhänge I und II.
+2) Dieser Grenzwert gilt für mit Eisen angereicherte Produkte.
+3) Dieser Grenzwert gilt für Produkte auf Fruchtbasis, Fruchtsäfte, Fruchtnektare und Gemüsesäfte.
+4) Dieser Grenzwert gilt für verarbeitete Lebensmittel auf Getreidebasis.
+5) Dieser Grenzwert gilt für die in § 1 Abs. 1 lit. a Z i) und § 1 Abs. 1 lit. a Z ii) genannten Produkte.
+6) Dieser Grenzwert gilt für die in § 1 Abs. 1 lit. a Z iv) genannten Produkte.
