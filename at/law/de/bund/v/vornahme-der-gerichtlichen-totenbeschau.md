@@ -62,12 +62,6 @@ Solche Fälle sind insbesondere, wenn der Tod aus einem der nachstehenden Versch
 Eine gerichtliche Todtenbeschau kann in der Regel nur auf Anordnung des zuständigen Untersuchungsgerichtes vorgenommen werden.
 Wegen der hierbei oft nothwendigen Beschleunigung der Vornahme in derlei Fällen ist aber auch jedes Bezirks- (Stuhlrichter) Amt als Bezirksgericht ermächtiget, bei allen in seinem Bezirke vorkommenden Todesfällen der, in den §§. 2 und 3 erwähnten Arten gerichtliche Beschauen zu veranlassen. Nur hat es, in soferne es nicht selber Untersuchungsgericht ist, das zuständige Untersuchungsgericht ungesäumt hiervon zu benachrichtigen.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12019660","since":"1855-02-13"} -->
-
-**§. 5.**
-Jede gerichtliche Todtenbeschau ist von zwei Sanitätspersonen vorzunehmen. Ausnahmen hiervon, z. B. wenn bei bereits weit vorgeschrittener Fäulniß der Leiche ein Arzt wegen zu großer Entfernung nicht schnell genug herbei geholt werden könnte, oder eine der Sanitätspersonen zur bestimmten Stunde nicht erscheint, oder der Augenschein nur aus Anlaß einer Uebertretung vorgenommen wird u. dgl., sowie die Unterlassung der Beiziehung einer zweiten Sanitätsperson, müssen in dem Protokolle jedesmal besonders angeführt und begründet werden.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12019661","since":"1855-02-13"} -->
 
@@ -163,26 +157,6 @@ Sind die Sachverständigen verschiedener Meinung, so hat jeder für sich ein geh
 
 **§. 20.**
 In jenen Fällen, wo den Sachverständigen zur Abgabe eines gründlichen Gutachtens die eigene Einsicht der Untersuchungsacten unerläßlich erscheint, können ihnen, wenn nicht besondere Bedenken dagegen obwalten, auch die Acten selbst mitgetheilt werden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12019676","since":"1855-02-13"} -->
-
-**§. 21.**
-Wird gefunden, daß das Gutachten der Sachverständigen dunkel, unvollständig, unbestimmt, daß es im Widerspruche mit sich selbst oder mit erhobenen Thatumständen ist, oder daß die, aus den angegebenen Vordersätzen gezogenen Schlüsse nicht folgerichtig sind, oder daß die Angaben der Sachverständigen in Beziehung auf die von ihnen wahrgenommenen Thatsachen erheblich von einander abweichen, so sind dieselben von dem Untersuchungsrichter darüber zu vernehmen, und wenn sich dadurch die Zweifel nicht beheben, ist der Augenschein, soweit es möglich ist, mit Zuziehung derselben oder anderer Sachverständigen zu wiederholen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12019677","since":"1855-02-13"} -->
-
-**§. 22.**
-Das eigentliche Gutachten hat sich jedesmal darüber auszusprechen, was in dem vorliegenden Falle die, den eingetretenen Tod zunächst bewirkende Ursache gewesen und wodurch dieselbe erzeugt worden ist.
-Nach Beschaffenheit des Falles ist daher insbesondere zu erörtern:
-1. ob nach den vorhandenen Umständen als gewiß oder wahrscheinlich anzunehmen sei, daß der Tod
-- a) in Folge der wahrgenommenen Verletzungen, oder
-- b) schon vor diesen Verletzungen, oder
-- c) in Folge oder durch Mitwirkung einer zu der Verletzung hinzugekommenen und von ihr unabhängigen Ursache eingetreten sei.
-Wenn die wahrgenomenen Verletzungen als die Todesursache erkärt werden, so ist weiter zu bestimmen, ob
-2. die dem Beschuldigten zur Last gelegte Handlung schon ihrer allgemeinen Natur nach, oder wegen der eigenthümlichen Leibesbeschaffenheit oder eines besonderen Zustandes des Verletzten, oder wegen zufälliger äußerer Umstände die Todesursache geworden sei.
-In soferne sich das Gutachten nicht über alle, für die Entscheidung erheblichen Umstände verbreitet, sind hierüber von dem Untersuchungsrichter besondere Fragen an die Sachverständigen zu stellen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12019678","since":"1855-02-13"} -->
