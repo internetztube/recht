@@ -51,7 +51,7 @@ language_status: "official"
 § 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten und Zinsenzuschüsse oder Investitionszuschüsse gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12136475","since":"1993-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR12136991","since":"1994-01-12","amended_by":"BGBl. Nr. 30/1994"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
@@ -59,6 +59,7 @@ language_status: "official"
 - 2. für Zwecke der betrieblichen Umweltförderung und der Umweltförderung im Ausland (§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
 (2) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 1995 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§ 16) höchstens in dem Ausmaß zusagen, das dem Barwert von jährlich 3 900 Millionen Schilling entspricht.
+(2a) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 1995 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§ 16) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2,3 Milliarden Schilling entspricht.
 (3) Der Aufwand für Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 5 und 6 sowie § 30 Z 3 und 4 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen.
 
 ## § 7
@@ -434,7 +435,7 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12136507","since":"1993-04-01"} -->
+<!-- {"label":"§ 37","id":"NOR12136992","since":"1994-01-12","amended_by":"BGBl. Nr. 30/1994"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -446,8 +447,10 @@ VII. Abschnitt:
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranche Siedlungswasserwirtschaft (§ 6 Abs. 2a) mit einem Barwert von 2,3 Milliarden Schilling zu bedecken.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
+(7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
 (8) Die Förderungsrichtlinien für die betrieblichen Abwassermaßnahmen (Teil C der Wasserwirtschaftsfonds-Förderungsrichtlinien 1986), die Förderungsrichtlinien 1989 (betriebliche Umweltschutzmaßnahmen), die Richtlinien für Förderungen von Umweltschutzmaßnahmen im Ausland 1991, die Förderungsrichtlinien für die Altlastensanierung und -sicherung 1991 sowie die technischen Richtlinien und die Vergaberichtlinien nach dem WBFG gelten bis zum Inkrafttreten neuer Richtlinien als Richtlinien nach § 13 für die entsprechenden Abschnitte dieses Bundesgesetzes.
 (9) § 18 Abs. 5 WBFG in der bisherigen Fassung ist nur mehr auf jene Fälle anzuwenden, in denen das Ansuchen auf Ermäßigung bis längstens 31. Dezember 1992 beim Fonds eingelangt ist.
 (10) Bei der Zusicherung von Förderungen nach diesem Bundesgesetz sind die Bestimmungen des WBFG, des Umweltfondsgesetzes und des UWFG nicht mehr anzuwenden. § 2 Abs. 1 Z 1 bis 5 und Z 10 bis 12 UWFG sind ab 1. Jänner 1993 nicht mehr anzuwenden.
