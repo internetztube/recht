@@ -336,10 +336,10 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 § 30l. § 30h ist sinngemäß anzuwenden.
 
 ## § 30m
-<!-- {"label":"§ 30m","id":"NOR40036150","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 30m","id":"NOR40044076","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 30m. (1) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind als Lehrling in einem gesetzlich anerkannten Lehrverhältnis steht und eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
-(2) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben auch Vollwaisen in einem gesetzlich anerkannten Lehrverhältnis, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
+§ 30m. (1) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind als Lehrling in einem anerkannten Lehrverhältnis steht und eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
+(2) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben auch Vollwaisen in einem anerkannten Lehrverhältnis, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
 (3) Die Fahrtenbeihilfe wird gewährt, wenn der kürzeste Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Zweitwohnsitz am Ort oder in der Nähe des Ortes der betrieblichen Ausbildungsstätte in einer Richtung mindestens 2 km lang ist; für behinderte Lehrlinge wird Fahrtenbeihilfe auch dann gewährt, wenn dieser Weg weniger als 2 km lang und die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
 (4) Wird der Lehrling im Rahmen seiner Ausbildung in verschiedenen Ausbildungsstätten desselben Unternehmens abwechselnd eingesetzt, gilt als maßgeblicher Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte der Weg zwischen der Wohnung und der im Lehrvertrag ausgewiesenen betrieblichen Ausbildungsstätte. Sind im Lehrvertrag mehrere betriebliche Ausbildungsstätten ausgewiesen, ist jene Betriebsstätte maßgebend, in welcher die Ausbildung des Lehrlings überwiegend erfolgt ist.
 (5) Kein Anspruch auf Fahrtenbeihilfe besteht für Lehrlinge und behinderte Lehrlinge, welche eine unentgeltliche Beförderung oder die Lehrlingsfreifahrt auf dem Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte oder auf einem Teil dieses Weges in Anspruch nehmen können. Es besteht auch kein Anspruch auf Fahrtenbeihilfe für Lehrlinge und behinderte Lehrlinge, welche eine unentgeltliche Beförderung auf dem Weg zwischen der Wohnung und der Zweitunterkunft (§ 30n Abs. 2) oder auf einem Teil dieses Weges in Anspruch nehmen können.
@@ -666,14 +666,14 @@ gewährleisten, auf Ansuchen fördern.
 (3) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40019319","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 39g","id":"NOR40044077","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) im Jahr 2002 bis zum 1. Juli ein Pauschalbetrag von 21 802 000 € zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2003 und 2004 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen Euro zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 
 ## § 39h
-<!-- {"label":"§ 39h","id":"NOR40019320","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 39h","id":"NOR40044078","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2002 und 2003 je ein Betrag von 14 535 000 € zu zahlen.
+§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2003 und 2004 je ein Betrag von 14 535 000 € zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40013684","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -704,6 +704,15 @@ gewährleisten, auf Ansuchen fördern.
 
 § 391. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der Krankenversicherung die Abfertigungsbeiträge für Arbeitnehmer oder ehemalige Arbeitnehmer, soweit diese bei Beginn des Kinderbetreuungsgeldbezuges abgesehen vom Geschlecht die Anspruchsvoraussetzungen für Wochengeld gemäß § 162 ASVG (fiktiv) erfüllt haben, für Zeiten des Kinderbetreuungsgeldbezuges im Sinne des § 7 Abs. 4 des Betrieblichen Mitarbeitervorsorgegesetzes, BGBl. I Nr. 100/2002, oder gleichartiger österreichischer Rechtsvorschriften, zu ersetzen. Gleiches gilt für Arbeitnehmer für die Dauer einer Bildungskarenz, einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung der Normalarbeitszeit nach den §§ 11, 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartigen österreichischen Rechtsvorschriften.
 
+## § 39m
+<!-- {"label":"§ 39m","id":"NOR40044079","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 39m. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann Maßnahmen im Bereich Vereinbarkeit von Familie und Beruf auf Ansuchen fördern.
+(2) Förderungen können nur auf Grund von Richtlinien erfolgen, die im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen und im Amtsblatt zur Wiener Zeitung zu veröffentlichen sind.
+(3) Zur Steigerung der Akzeptanz sowie zur Sicherstellung der kontinuierlichen Ausweitung können bewusstseinsbildende Maßnahmen gesetzt werden.
+(4) Maßnahmen zur Vereinbarkeit von Familie und Beruf im Sinne von Abs. 1 sind unter Beachtung allgemein anerkannter wissenschaftlicher Erkenntnisse durch geeignetes Fachpersonal durchzuführen. Erforderlichenfalls kann der Bund zur entsprechenden Aus- und Weiterbildung des Fachpersonals beitragen.
+(5) Auf die Gewährung von Förderungen besteht kein Rechtsanspruch. Förderungen und Aufwendungen nach Abs. 1, Abs. 3 und Abs. 4 sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
 
@@ -729,7 +738,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40019322","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40044080","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -739,7 +748,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge,
 - c) die im § 3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge,
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
-- e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
+- e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
+- f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben.
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
@@ -1007,6 +1017,13 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 <!-- {"label":"§ 50u","id":"NOR40036154","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
 
 § 50u. Die §§ 30a Abs. 1 letzter Absatz, 30a Abs. 2 letzter Absatz, 30b Abs. 1, 30c Abs. 4, 30d Abs. 2 zweiter Satz, 30m Abs. 3, 30m Abs. 5, 30n Abs. 2, 30o Abs. 2 zweiter Satz, 30o Abs. 3, 39 Abs. 5 lit. f und 51 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 treten mit 1. September 2002 in Kraft.
+
+## § 50v
+<!-- {"label":"§ 50v","id":"NOR40044081","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 50v. (1) Die §§ 39g, 39h und 39m in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2003 folgenden Tag in Kraft.
+(2) § 41 Abs. 4 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist erstmals für den Monat Jänner 2004 anzuwenden.
+(3) § 30m Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nach dem 31. August 2003 anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40036155","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
