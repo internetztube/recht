@@ -24,7 +24,7 @@ Unternehmen, Aufgaben
 (4) Die Österreichischen Bundesbahnen sind nach kaufmännischen Grundsätzen zu führen und zu betreiben. Dies gilt auch für die Verpflichtungen im öffentlichen Interesse.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40007770","since":"2000-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40026960","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **2. Hauptstück**
 **Schieneninfrastruktur**
@@ -34,7 +34,7 @@ Unternehmen, Aufgaben
 (4) Der Bundesminister für Wissenschaft und Verkehr legt im Einvernehmen mit dem Bundesminister für Finanzen im Rahmen der Grundsätze des Bundeshaushaltes einen mehrjährigen Rahmen für Mittel für den Schieneninfrastrukturbetrieb und die Schieneninfrastrukturerhaltung fest.
 (5) Die Österreichischen Bundesbahnen haben den Unternehmensbereich Infrastruktur einschließlich der Funktionen als Fahrwegbetreiber und Zuweisungsstelle getrennt von anderen Unternehmensbereichen zu organisieren und auch das Rechnungswesen getrennt gemäß § 63 Eisenbahngesetz 1957 zu gestalten und zu führen; ein Transfer von Mitteln vom Unternehmensbereich Infrastruktur zu einem anderen Bereich ist unzulässig.
 (6) Für den Zugang zur Schieneninfrastruktur ist an den Fahrwegbetreiber ein Benützungsentgelt zu entrichten. Bei dessen Festsetzung ist von den gemäß § 67 Eisenbahngesetz 1957 festgelegten Kriterien auszugehen und für die jeweiligen Benützungsentgeltkategorien und Benützungsentgeltsätze die Zustimmung des Bundesministers für Wissenschaft und Verkehr und des Bundesministers für Finanzen einzuholen. Die Berechnung und Einhebung der Benützungsentgeltsbeträge selbst obliegt dem Fahrwegbetreiber, dem die über den gemäß Abs. 7 abzuführenden Teil der Benützungsentgelte hinaus erzielten Erlöse aus der Benützung und Verwertung der Schieneninfrastruktur verbleiben.
-(7) Die Österreichischen Bundesbahnen als Fahrwegbetreiber haben den nachfolgend bestimmten Teil der Benützungsentgelte so lange an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH zu leisten, bis die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ihren Verpflichtungen aus der Finanzierung der vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung übertragenen Schieneninfrastrukturvorhaben bezüglich der Österreichischen Bundesbahnen nachgekommen ist. Der von den Österreichischen Bundesbahnen als Fahrwegbetreiber an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH abzuführende Teil der Benützungsentgelte beträgt für das Jahr 1999 3,695 Milliarden Schilling (268 526 122,25 Euro); für die Folgejahre hat ihn der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Entwicklung am Verkehrsmarkt und das Finanzierungserfordernis für die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH unter Einholung eines Vorschlages der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH und Anhörung der Österreichischen Bundesbahnen festzusetzen.
+(7) Die Österreichischen Bundesbahnen als Fahrwegbetreiber haben den nachfolgend bestimmten Teil der Benützungsentgelte so lange an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH zu leisten, bis die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ihren Verpflichtungen aus der Finanzierung der vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung übertragenen Schieneninfrastrukturvorhaben bezüglich der Österreichischen Bundesbahnen nachgekommen ist. Der von den Österreichischen Bundesbahnen als Fahrwegbetreiber an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH abzuführende Teil der Benützungsentgelte beträgt für das Jahr 1999 268 526 122 Euro; für die Folgejahre hat ihn der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Entwicklung am Verkehrsmarkt und das Finanzierungserfordernis für die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH unter Einholung eines Vorschlages der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH und Anhörung der Österreichischen Bundesbahnen festzusetzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12078905","since":"1994-01-01"} -->
@@ -232,7 +232,7 @@ Bildung der ersten Organe
 (4) Anläßlich der Bestellung des ersten Vorstandes legt der Bundesminister für öffentliche Wirtschaft und Verkehr in einer Weisung die wesentlichen Grundsätze für die dem Vorstand obliegenden Verhandlungen über die Neugestaltung der Arbeitsverhältnisse für neu eintretende Bedienstete fest.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020707","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40026961","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 2. Abschnitt
 Übernahme der Bediensteten und der Ruhe- und
@@ -299,7 +299,7 @@ vom 1. Juli 2002 bis zum 30. September 2002 erreichen, der 17. Monat.
 (6) Durch die Vereinbarung vom 9. Dezember 1997 zwischen dem Vorstand der Österreichischen Bundesbahnen und der betrieblichen Interessenvertretung über eine Änderung der Bundesbahn-Pensionsordnung wurde auf privatvertraglicher Basis unter Bedachtnahme auf die Abs. 3, Abs. 4 und Abs. 5 das bisherige Pensionssystem der Bediensteten der Österreichischen Bundesbahnen wie folgt verändert:
 - 1. Einführung eines Durchrechnungszeitraumes bei der Berechnung der Pension und prozentuelle Begrenzung des Durchrechnungsverlustes während des Übergangszeitraumes analog dem 1. Budgetbegleitgesetz,
 - 2. Anpassung der Pensionen nach dem Anpassungssystem des ASVG,
-- 3. Einführung von Teilpensionsregelungen, wenn Pension und Erwerbseinkommen den Betrag von 12 000 S überschreiten,
+- 3. Einführung von Teilpensionsregelungen, wenn Pension und Erwerbseinkommen den Betrag von 872 Euro überschreiten,
 - 4. Annäherung des Berechnungssystems der Nebengebühren bei der Pension an jenes der Bundesbeamten durch schrittweise Anhebung des pauschalierten Nebengebührendurchschnittssatzes von 10% auf 15% und schrittweiser Anhebung der fixen Obergrenze um 25%.
 
 ## § 22
