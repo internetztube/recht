@@ -814,7 +814,7 @@ gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Ja
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR12113047","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 29d","id":"NOR12117471","since":"1999-06-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
 § 29d. Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
@@ -897,6 +897,24 @@ Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im
 Bundesrat oder in einem Landtag und Außerdienststellung
 § 29i. (1) Die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 und 9a erster und zweiter Satz des Gehaltsgesetzes 1956 sind auf Vertragsbedienstete anzuwenden.
 (2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
+
+## § 29j
+<!-- {"label":"§ 29j","id":"NOR12117143","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+Verhalten bei Gefahr
+§ 29j. Der Vertragsbedienstete, den keine mit Tätigkeiten nach § 1 Abs. 2 des Bundes-Bedienstetenschutzgesetzes - B-BSG, BGBl. I Nr. 70/1999, verbundene besondere Dienstpflichten insbesondere zur Hilfeleistung oder Gefahrenabwehr treffen und der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb im Zusammenhang mit seinem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden. Das gleiche gilt, wenn ein Vertragsbediensteter unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
+
+## § 29k
+<!-- {"label":"§ 29k","id":"NOR12117144","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte
+§ 29k. Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
+
+## § 29l
+<!-- {"label":"§ 29l","id":"NOR12117145","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+Kontrollmaßnahmen
+§ 29l. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12116818","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
