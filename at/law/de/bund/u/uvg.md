@@ -126,12 +126,12 @@ language_status: "official"
 § 14. Der Beschluß, mit dem die Vorschüsse bewilligt werden, ist dem Kind, dem Jugendwohlfahrtsträger, soweit er das Kind nicht ohnedies vertritt, dem Unterhaltsschuldner, dem Präsidenten des Oberlandesgerichts und dem Zahlungsempfänger zuzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12033659","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
+<!-- {"label":"§ 15","id":"NOR12039872","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Rechtsmittel**
 § 15. (1) Beschlüsse im Verfahren über die Gewährung von Vorschüssen können von den Beteiligten nur mit Rekurs angefochten werden. Der Bund übt sein Rekursrecht durch den Präsidenten des Oberlandesgerichts aus.
 (2) Der Rekurs kann nicht auf Umstände gestützt werden, die den Grund oder die Höhe des Unterhaltsanspruchs des Kindes betreffen, es sei denn, daß solche Umstände Tatbestandsmerkmale des § 4 Z 2 oder 3 oder des § 7 Abs. 1 sind.
-(3) Der Revisionsrekurs unterliegt nicht der Beschränkung des § 14 Abs. 2 Z 1 AußStrG.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12033660","since":"1985-11-07"} -->
@@ -259,9 +259,10 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 19)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12033677","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 32","id":"NOR12039873","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 32. Der Präsident des Oberlandesgerichts hat die im § 183 AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
+§ 32. (1) Der Präsident des Oberlandesgerichts hat die im § 183 AußStrG dem Gericht eingeräumten Auskunftsrechte, ausgenommen das in dessen Abs. 2 letzter Satz genannte Recht.
+(2) Für den Präsidenten des Oberlandesgerichts gelten – soweit ihm ein Kostenersatzanspruch zusteht – die Regelungen nach dem Bundesgesetz vom 22. Mai 1969, BGBl. Nr. 190, über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind, sinngemäß.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12033678","since":"1985-11-07"} -->
@@ -299,3 +300,17 @@ language_status: "official"
 - 1. des § 17 Abs. 1 und des § 33 der Bundesminister für Justiz im Zusammenwirken mit dem Bundesminister für Umwelt, Jugend und Familie und mit dem Bundesminister für Finanzen,
 - 2. des § 32 hinsichtlich der Auskunftserteilung durch die Träger der Sozialversicherung der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und
 - 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160361","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 15 und 32 UVG 1985, BGBl. Nr. 451/1985)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis 7 betreffen andere Rechtsvorschriften)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 13 betreffen andere Rechtsvorschriften)
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 15 bis 20 betreffen andere Rechtsvorschriften)
