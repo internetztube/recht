@@ -54,12 +54,14 @@ Beginn der Wirkung.
 (2) Tritt er eine Erbschaft nicht an oder lehnt er ein Vermächtnis oder die Annahme einer unentgeltlichen Zuwendung unter Lebenden ab, so scheidet das Recht aus der Konkursmasse aus.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12023246","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 5","id":"NOR12037256","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
-Unterhalt des Gemeinschuldners und seiner Familie §5.
+**Unterhalt des Gemeinschuldners und seiner Familie**
+**§5.**
 (1) Der Gemeinschuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Gemeinschuldner durch eigene Tätigkeit erwirbt oder was ihm während des Konkurses unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
 (2) Soweit dem Gemeinschuldner nichts zu überlassen ist, hat der Masseverwalter mit Zustimmung des Gläubigerausschusses ihm und seiner Familie das zu gewähren, was zu einer bescheidenen Lebensführung unerläßlich ist; jedoch ist der Gemeinschuldner aus der Masse nicht zu unterstützen, soweit er nach seinen Kräften zu einem Erwerb durch eigene Tätigkeit imstande ist.
 (3) Wohnt der Gemeinschuldner in einem zur Konkursmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Gemeinschuldners die Vorschriften des §105 E. O. sinngemäß anzuwenden.
+(4) Das Konkursgericht hat dem Gemeinschuldner die Miet- und sonstigen Nutzungsrechte an Wohnungen zur freien Verfügung zu überlassen, wenn sie Wohnräume betreffen, die für den Gemeinschuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen unentbehrlich sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12023247","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -120,6 +122,21 @@ Unterhalt des Gemeinschuldners und seiner Familie §5.
 (1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Konkurseröffnung durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Konkurseröffnung; sie leben jedoch wieder auf, wenn der Konkurs gemäß §166 aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach §208 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
 (2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Konkursgerichts oder auf Antrag des Masseverwalters das Verwertungsverfahren einzustellen. Die in §256, Absatz 2, E. O. für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Konkurses rechtskräftig geworden ist.
 (3) Ist bei einer vor oder nach der Konkurseröffnung durchgeführten Verwertung ein Erlös erzielt worden, so ist der auf ein solches Absonderungsrecht entfallende Teil in die Konkursmasse einzubeziehen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12037257","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Einkünfte aus einem Arbeitsverhältnis**
+§12a. (1) Aus- oder Absonderungsrechte, die vor Konkurseröffnung durch Abtretung bzw. Verpfändung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen zwei Jahre nach Ablauf des Kalendermonats, in den die Konkurseröffnung fällt.
+(2) Nur für den in Abs.1 bezeichneten Zeitraum kann der Drittschuldner gegen die Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion eine Forderung aufrechnen, die ihm gegen den Gemeinschuldner zusteht. §§19 und 20 bleiben unberührt.
+(3) Absonderungsrechte, die vor Konkurseröffnung durch gerichtliche Pfändung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen mit Ablauf des zur Zeit der Konkurseröffnung laufenden Kalendermonats. Wird der Konkurs nach dem 15. Tag des Monats eröffnet, so erlischt das Absonderungsrecht erst mit Ablauf des folgenden Kalendermonats.
+(4) Aus- und Absonderungsrechte nach Abs.1 und 3 leben wieder auf, wenn
+- 1. der Konkurs nach §§139, 166 oder 167 aufgehoben wird oder
+- 2. die gesicherte Forderung wieder auflebt oder
+- 3. das Abschöpfungsverfahren vorzeitig eingestellt wird oder
+- 4. die Restschuldbefreiung nicht erteilt oder widerrufen wird.
+(5) Aus- und Absonderungsrechte nach Abs.1 und 3, die zugunsten einer von der Restschuldbefreiung ausgenommenen Forderung erworben worden sind, leben auch bei Erteilung der Restschuldbefreiung wieder auf.
+(6) Das Gericht hat dem Drittschuldner den Zeitpunkt des Erlöschens und auf Antrag des Gläubigers das Wiederaufleben der Rechte nach Abs.1 und 3 mitzuteilen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12023254","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -390,7 +407,7 @@ Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte
 Gegen den Anfechtungsanspruch kann eine Forderung an den Gemeinschuldner nicht aufgerechnet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12023284","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 43","id":"NOR12037258","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
 Geltendmachung des Anfechtungsrechtes.
 §43.
@@ -398,7 +415,7 @@ Geltendmachung des Anfechtungsrechtes.
 (2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Konkurseröffnung geltend gemacht werden.
 (3) Der Anfechtungsberechtigte kann beim Prozeßgericht um die Anmerkung der Klage bei den bücherlichen Einlagen ansuchen, bei denen die Durchführung des Anfechtungsanspruches Eintragungen erfordert.
 (4) Diese Anmerkung hat zur Folge, daß das Urteil über die Anfechtungsklage auch gegen Personen wirkt, die nach der Anmerkung bücherliche Rechte erworben haben.
-(5) Soweit das Anfechtungsrecht vom Masseverwalter ausgeübt wird, ist das Konkursgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Masseverwalter in einen anhängigen Rechtsstreit eintritt (§37 Abs.3).
+(5) Soweit das Anfechtungsrecht vom Masseverwalter oder von den Konkursgläubigern nach §189 ausgeübt wird, ist das Konkursgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Masseverwalter in einen anhängigen Rechtsstreit eintritt (§37 Abs.3).
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12023285","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -999,7 +1016,7 @@ Bestrittene Forderungen.
 (5) Konkursgläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind und die bei der Prüfungstagsatzung nicht anwesend waren, sind vom Konkursgericht in Kenntnis zu setzen, in wie weit ihre Forderungen bestritten worden sind.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12023353","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 111","id":"NOR12037732","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Zuständigkeit für Klagen wegen bestrittener Forderungen.
 §111.
@@ -1276,7 +1293,7 @@ Antrag und Einleitung des Verfahrens.
 (3) Im Konkurse einer Erwerbs- und Wirtschaftsgenossenschaft findet ein Zwangsausgleich nicht statt.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12037412","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 141","id":"NOR12037413","since":"1995-01-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 Unzulässigkeit des Ausgleichsverfahrens
 §141. Der Antrag ist unzulässig:
@@ -1400,7 +1417,7 @@ Die Bestätigung ist zu versagen:
 - 3. wenn der Ausgleich durch eine gegen die Vorschrift des §150, Absatz 5, verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12023397","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 154","id":"NOR12037416","since":"1995-01-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 §154.
 Die Bestätigung kann versagt werden:
@@ -1415,14 +1432,14 @@ Rechtsmittel.
 Gegen die Bestätigung des Ausgleiches kann von jedem Beteiligten, der dem Ausgleiche nicht ausdrücklich zugestimmt hat, sowie von jedem Mitschuldner und Bürgen des Gemeinschuldners, gegen die Versagung der Bestätigung von dem Gemeinschuldner und jedem Konkursgläubiger, der dem Ausgleiche nicht widersprochen hat, Rekurs ergriffen werden.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12023399","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 156","id":"NOR12037261","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
-Rechtswirkung des Ausgleiches.
-§156.
+**Rechtswirkung des Ausgleiches.**
+**§156.**
 (1) Durch den rechtskräftig bestätigten Ausgleich wird der Gemeinschuldner von der Verbindlichkeit befreit, seinen Gläubigern den Ausfall, den sie erleiden, nachträglich zu ersetzen oder für die sonst gewährte Begünstigung nachträglich aufzukommen, gleichviel ob sie am Konkursverfahren oder an der Abstimmung über den Ausgleich teilgenommen oder gegen den Ausgleich gestimmt haben oder ob ihnen ein Stimmrecht überhaupt nicht gewährt worden ist.
 (2) In gleicher Weise wird der Gemeinschuldner gegenüber den Bürgen und anderen Rückgriffsberechtigten befreit.
 (3) Entgegenstehende Bestimmungen im Ausgleiche sind nur soweit gültig, als sie den Erfordernissen des §150 über die gleiche Behandlung der Gläubiger nicht widersprechen.
-(4) Der Nachlaß und die sonstigen Begünstigungen, die der Ausgleich gewährt, werden für diejenigen Gläubiger hinfällig, gegenüber welchen der Schuldner mit der Erfüllung des Ausgleichs in Verzug gerät. Ein solcher Verzug ist erst anzunehmen, wenn der Schuldner eine fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat. Die Verzugsfolgen nach dem ersten Satz treten nicht ein, wenn der Schuldner im Fall eines Ausgleichs nach §145 Abs.5 innerhalb der in diesem bestimmten Frist das Vermögen übergeben hat, selbst wenn er nach Beendigung der Tätigkeit der Sachwalter mit der Entrichtung des Betrages in Verzug gerät, für den er wegen Nichterreichung der Quote weiter haftet. Im Ausgleich kann anderes bestimmt werden; jedoch kann vom zweiten Satz nicht zum Nachteil des Schuldners abgewichen werden.
+(4) Der Nachlaß und die sonstigen Begünstigungen, die der Ausgleich gewährt, werden für diejenigen Gläubiger hinfällig, gegenüber welchen der Schuldner mit der Erfüllung des Ausgleichs in Verzug gerät. Ein solcher Verzug ist erst anzunehmen, wenn der Schuldner eine fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat. Die Verzugsfolgen nach dem ersten Satz treten nicht ein, wenn der Schuldner im Fall eines Ausgleichs nach §145 Abs.5 innerhalb der in diesem bestimmten Frist das Vermögen übergeben hat, selbst wenn er nach Beendigung der Tätigkeit der Sachwalter mit der Entrichtung des Betrages in Verzug gerät, für den er wegen Nichterreichung der Quote weiter haftet. Im Ausgleich kann anderes bestimmt werden; jedoch kann vom zweiten Satz nicht zum Nachteil des Schuldners abgewichen werden. Ist die Ausgleichsquote in Raten zu zahlen, deren Laufzeit ein Jahr übersteigt, so ist ein Verzug erst dann anzunehmen, wenn der Schuldner eine seit mindestens sechs Wochen fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat.
 (5) Die Wirkung des Wiederauflebens erstreckt sich jedoch nicht auf Forderungen, die zur Zeit der eingetretenen Säumnis mit dem im Ausgleich festgesetzten Betrage voll befriedigt waren; andere Forderungen sind mit dem Bruchteile als getilgt anzusehen, der dem Verhältnis des bezahlten Betrages zu dem nach dem Ausgleich zu zahlenden Betrage entspricht. Die Rechte, die der Ausgleich den Gläubigern gegenüber dem Gemeinschuldner oder dritten Personen einräumt, bleiben unberührt.
 (6) Gläubiger, deren Forderungen nur aus Verschulden des Gemeinschuldners im Ausgleiche unberücksichtigt geblieben sind, können nach Aufhebung des Konkurses die Bezahlung ihrer Forderungen im vollen Betrage vom Gemeinschuldner verlangen.
 (7) Die in §58, Z1, bezeichneten Forderungen können nach Abschluß des Ausgleiches nicht mehr geltend gemacht werden. Die in §58, Z2 und 3, bezeichneten Forderungen werden durch den Ausgleich nicht berührt.
@@ -1644,7 +1661,7 @@ Geringfügigkeit der Konkurse.
 §171. Soweit in der Konkursordnung nichts anderes angeordnet ist, sind auf das Verfahren die Jurisdiktionsnorm, die Zivilprozeßordnung und ihre Einführungsgesetze sinngemäß anzuwenden.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12023424","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 172","id":"NOR12037733","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 **Besondere Verfahrensvorschriften**
 §172. (1) Die Gerichtsbarkeit im Verfahren vor dem Konkursgericht übt in erster Instanz ein Mitglied des Gerichtes als Einzelrichter aus.
@@ -1697,7 +1714,7 @@ Strafanzeige.
 Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Konkursgericht verweigert, wenn er flüchtig wird oder wenn sich sonst der Verdacht einer von ihm begangenen strafbaren Handlung ergibt.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12023431","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 178","id":"NOR12037734","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 **Rechtsstreitigkeiten**
 **Zuständigkeit**
@@ -1709,7 +1726,7 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 (2) Die Zuständigkeit nach Abs.1 besteht auch für Ansprüche, die vor die Arbeits- und Sozialgerichte gehören.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12023432","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 179","id":"NOR12037735","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 **Verfahren**
 §179. Für Rechtsstreitigkeiten, die vor das Konkursgericht gehören oder gemäß §178 vor dieses gebracht werden, gelten folgende Abweichungen:
@@ -1723,6 +1740,358 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 
 **Ausländische Maßnahmen**
 §180. Für die Anerkennung von Maßnahmen, die im Ausland im Rahmen eines dem österreichischen Konkursverfahren entsprechenden Verfahren getroffen werden, insbesondere für Entscheidungen, mit denen ein Organ bestellt oder unmittelbar über im Inland gelegenes Vermögen verfügt wird, gelten §§79 bis 82, 84 EO.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12037262","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Dritter Teil**
+**Sonderbestimmungen für natürliche Personen**
+**Erstes Hauptstück**
+**Konkurs- und Schuldenregulierungsverfahren**
+**Anwendungsbereich**
+§181. Ist der Schuldner eine natürliche Person, so gelten die Bestimmungen des ordentlichen Verfahrens mit den in §§182 bis 216 festgelegten Besonderheiten.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR12037263","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Zuständigkeit**
+§182. Betreibt der Schuldner kein Unternehmen, so ist Konkursgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR12037264","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Antrag des Schuldners**
+§183. (1) Wenn es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Konkursantrag aus diesem Grund nicht abzuweisen, wenn der Schuldner
+- 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
+- 2. einen zulässigen Zahlungsplan vorlegt, dessen Annahme beantragt und bescheinigt, daß er den Zahlungsplan erfüllen wird, und
+- 3. die Einleitung eines Abschöpfungsverfahrens beantragt und bescheinigt, daß die Erteilung einer Restschuldbefreiung zu erwarten ist,
+und kein Einleitungshindernis offenkundig vorliegt.
+(2) Betreibt der Schuldner kein Unternehmen, so muß er auch bescheinigen, daß ein außergerichtlicher Ausgleich, insbesondere vor einer bevorrechteten Schuldnerberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
+(3) Die Bescheinigungen nach Abs.1 und 2 müssen in urkundlicher Form erfolgen.
+(4) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
+(5) Solange die Voraussetzungen nach Abs.1 vorliegen, ist §166 Abs.2 nicht anzuwenden.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12037265","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Verfahrenskosten**
+§184. (1) Soweit die Kosten eines nach §183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen.
+(2) Die aus Amtsgeldern gezahlten Beträge sind dem Bund unmittelbar
+- 1. aus der Konkursmasse und
+- 2. im Abschöpfungsverfahren aus den Beträgen, die der Treuhänder durch Abtretung der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlangt, und aus sonstigen Leistungen des Schuldners oder Dritter, die der Treuhänder erhält,
+zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
+(3) Der Schuldner ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, die vorläufig aus Amtsgeldern gezahlt und dem Bund noch nicht ersetzt wurden, soweit und sobald er ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Drei Jahre nach Beendigung oder Einstellung des Abschöpfungsverfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12037266","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Vermögensverzeichnis**
+§185. (1) In das Vermögensverzeichnis sind die einzelnen Vermögensstücke und Verbindlichkeiten unter Anführung ihres Betrags oder Werts aufzunehmen:
+- 1. Bei Forderungen sind die Person des Schuldners, der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Unter den Forderungen sind insbesondere die Einkünfte aus einem Arbeitsverhältnis oder sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, deren Höhe in den letzten drei Monaten (samt Sonderzahlungen) sowie die für die Ermittlung des unpfändbaren Freibetrags nach §291 Abs.1 EO abzuziehenden Beträge, die Unterhaltsverpflichtungen sowie die für die Zusammenrechnung, Erhöhung und Herabsetzung des unpfändbaren Freibetrags maßgebenden Umstände anzuführen. Es ist weiters anzugeben, ob und inwieweit die Forderungen vermutlich einbringlich sein werden. Ist eine Forderung streitig, so ist darauf hinzuweisen.
+- 2. Bei Verbindlichkeiten sind die Person des Gläubigers, der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Unter den Verbindlichkeiten sind insbesondere die laufenden Verbindlichkeiten, wie zB Wohnungskosten, Unterhaltsverpflichtungen und Versicherungsprämien, anzuführen. Bei Verbindlichkeiten, die dem Gläubiger ein Recht auf abgesonderte Befriedigung gewähren, ist die Höhe des mutmaßlichen Ausfalls anzugeben. Ist die Schuld streitig, so ist darauf hinzuweisen.
+- 3. Bei allen Gläubigern und Schuldnern, ist die Anschrift anzugeben. Ist ein Gläubiger oder ein Schuldner naher Angehöriger (§32 Abs.1) des Schuldners, so ist darauf hinzuweisen.
+(2) Im Vermögensverzeichnis hat der Schuldner auch anzugeben, ob innerhalb der letzten zwei Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zwei Jahre vor Stellung des Antrages zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie nach §29 Z1 der Anfechtung entzogen sind, außer Betracht.
+(3) Der Schuldner hat die Angaben nach Abs.1, soweit zumutbar, zu belegen.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12037267","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Eigenverwaltung**
+§186. (1) Im Schuldenregulierungsverfahren steht dem Schuldner, sofern das Gericht nicht anderes bestimmt, die Verwaltung der Konkursmasse zu (Eigenverwaltung).
+(2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Masseverwalter zu bestellen, wenn
+- 1. die Vermögensverhältnisse des Schuldners nicht überschaubar sind, insbesondere wegen der Zahl der Gläubiger und der Höhe der Verbindlichkeiten, oder
+- 2. Umstände bekannt sind, die erwarten lassen, daß die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12037268","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+Umfang der Eigenverwaltung - Verfügungsrecht des Schuldners
+§187. (1) Bei Eigenverwaltung des Schuldners gilt folgendes:
+- 1. Der Schuldner ist berechtigt, alle Sendungen nach §78 Abs.2 entgegenzunehmen.
+- 2. Die Vorschriften über die Erfüllung von Rechtsgeschäften gelten mit der Maßgabe, daß an die Stelle des Masseverwalters der Schuldner tritt.
+- 3. Verfügungen des Schuldners über Gegenstände der Konkursmasse sind nur wirksam, wenn das Konkursgericht zustimmt. §3 gilt entsprechend.
+- 4. Verbindlichkeiten, die der Schuldner nach Konkurseröffnung begründet, sind nur dann aus der Konkursmasse zu erfüllen, wenn das Konkursgericht der Begründung der Verbindlichkeit zustimmt.
+- 5. Der Schuldner ist nicht zur Empfangnahme des pfändbaren Teils der Einkünfte aus einem Arbeitsverhältnis oder sonstiger wiederkehrender Leistungen mit Einkommensersatzfunktion berechtigt. Er darf darüber auch nicht verfügen.
+- 6. Dem Schuldner steht nicht das Recht zu, die Zwangsversteigerung oder die Zwangsverwaltung einer unbeweglichen Sache der Konkursmasse zu betreiben.
+(2) Die Zustimmung nach Abs.1 Z3 und 4 kann allgemein für bestimmte Arten von Rechtshandlungen erteilt werden.
+
+## § 188
+<!-- {"label":"§ 188","id":"NOR12037269","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Feststellung der Forderungen**
+§188. (1) Bei Eigenverwaltung hat der Schuldner in der Prüfungstagsatzung bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit abzugeben; Vorbehalte des Schuldners bei Abgabe dieser Erklärungen sind unzulässig. Die vom Schuldner abgegebenen Erklärungen hat das Gericht im Anmeldungsverzeichnis anzumerken. Gibt der Schuldner zu einer Forderung keine Erklärung ab, so gilt die Forderung als anerkannt.
+(2) Eine Forderung gilt im Konkurs als festgestellt, wenn sie vom Schuldner anerkannt und von keinem hiezu berechtigten Konkursgläubiger bestritten worden ist.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12037270","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Konkursanfechtung**
+§189. Zur Anfechtung von Rechtshandlungen nach den §§27 bis 43 ist jeder Konkursgläubiger berechtigt. Aus dem Erlangten sind dem Konkursgläubiger die ihm entstandenen Kosten vorweg zu erstatten. Hat die Gläubigerversammlung den Konkursgläubiger mit der Anfechtung beauftragt, so sind diesem die entstandenen Kosten, soweit sie nicht aus dem Erlangten gedeckt werden können, aus der Konkursmasse zu ersetzen.
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12037271","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Bestellung eines Masseverwalters**
+§190. (1) Ein Masseverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht.
+(2) Das Gericht kann für einzelne, mit besonderen Schwierigkeiten verbundene Tätigkeiten von Amts wegen oder auf Antrag eines Konkursgläubigers oder des Schuldners einen Masseverwalter mit einem auf diese Tätigkeiten beschränkten Geschäftskreis bestellen.
+(3) Die nach diesem Gesetz dem Masseverwalter zugewiesenen Obliegenheiten sind, soweit ein Masseverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Konkursgericht das Exekutionsgericht um die gerichtliche Veräußerung einer Sache der Konkursmasse ersuchen.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12037272","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Öffentliche Bekanntmachungen durch Zeitungen**
+§191. Die öffentlichen Bekanntmachungen durch Zeitungen sind im Schuldenregulierungsverfahren ausschließlich im „Amtsblatt zur Wiener Zeitung” vorzunehmen.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12037273","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Vertretung des Schuldners durch eine bevorrechtete**
+**Schuldnerberatungsstelle**
+§192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine bevorrechtete Schuldnerberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich die bevorrechtete Schuldnerberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Läßt sich ein Schuldner zur Erhebung eines Rekurses durch eine bevorrechtete Schuldnerberatungsstelle vertreten, so muß das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
+
+## § 193
+<!-- {"label":"§ 193","id":"NOR12037274","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Zweites Hauptstück**
+**Zahlungsplan**
+**Antrag**
+§193. (1) Der Schuldner kann im Lauf des Konkursverfahrens den Antrag auf Annahme eines Zahlungsplans stellen. Soweit nichts anderes angeordnet ist, gelten hiefür die Bestimmungen über den Zwangsausgleich.
+(2) Die Tagsatzung zur Verhandlung und Beschlußfassung über den Zahlungsplan darf nicht vor Verwertung des Vermögens des Schuldners stattfinden. Die Tagsatzung kann mit der Verteilungstagsatzung verbunden werden.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR12037275","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Inhalt und Unzulässigkeit des Zahlungsplans**
+§194. (1) Der Schuldner muß den Konkursgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen.
+(2) Der Antrag auf Annahme eines Zahlungsplans ist unzulässig, wenn
+- 1. der Schuldner flüchtig ist oder
+- 2. der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt oder vor dem Konkursgericht nicht unterfertigt hat oder
+- 3. der Inhalt des Zahlungsplans gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder
+- 4. vor weniger als zehn Jahren ein Abschöpfungsverfahren eingeleitet wurde.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR12037276","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Versagung der Bestätigung des Zahlungsplans**
+§195. Dem Zahlungsplan ist die Bestätigung zu versagen, wenn
+- 1. ein Grund vorliegt, aus dem der Antrag auf Annahme des Zahlungsplans unzulässig ist (§194 Abs.2), oder
+- 2. die für das Verfahren und die Annahme des Zahlungsplans geltenden Vorschriften nicht beachtet worden sind, es sei denn, daß diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind, oder
+- 3. wenn der Zahlungsplan durch eine gegen §150 Abs.5 verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12037277","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Aufhebung des Konkurses - Nichtigkeit des Zahlungsplans**
+§196. (1) Der Konkurs ist nach Eintritt der Rechtskraft der Bestätigung des Zahlungsplans aufzuheben.
+(2) Zahlt der Schuldner die Masseforderungen nicht binnen einer vom Gericht angemessen festzusetzenden Frist, die drei Jahre nicht übersteigen darf, so ist der Zahlungsplan nichtig.
+
+## § 197
+<!-- {"label":"§ 197","id":"NOR12037278","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Berücksichtigung nicht angemeldeter Forderungen**
+§197. Konkursgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. §156 Abs.6 bleibt unberührt.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR12037279","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Änderung des Zahlungsplans**
+§ 198. (1) Ändert sich die Einkommens- und Vermögenslage des Schuldners ohne dessen Verschulden, sodaß er fällige Verbindlichkeiten des Zahlungsplans nicht erfüllen kann und ist im Zahlungsplan nicht darauf Bedacht genommen worden, so kann der Schuldner binnen 14 Tagen nach Mahnung durch den Gläubiger neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Hiebei gilt:
+- 1. Die in § 194 Abs. 1 vorgesehene Frist zur Beurteilung der Angemessenheit der Quote des Zahlungsplans ist um die Hälfte der Frist des Zahlungsplans, die abgelaufen ist, zu verkürzen;
+- 2. auf die Dauer des Abschöpfungsverfahrens ist die bisherige Frist des Zahlungsplans zur Hälfte anzurechnen.
+(2) Die Forderungen leben erst bei Versagung der Bestätigung des Zahlungsplans und Abweisung des Antrags auf Einleitung des Abschöpfungsverfahrens auf.
+
+## § 199
+<!-- {"label":"§ 199","id":"NOR12037280","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Drittes Hauptstück**
+**Abschöpfungsverfahren mit Restschuldbefreiung**
+**Antrag des Schuldners**
+§199. (1) Der Schuldner kann im Lauf des Konkursverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung beantragen.
+(2) Der Schuldner hat dem Antrag die Erklärung beizufügen, daß er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von sieben Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
+
+## § 200
+<!-- {"label":"§ 200","id":"NOR12037281","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Entscheidung des Konkursgerichts**
+§200. (1) Über den Antrag auf Durchführung des Abschöpfungsverfahrens ist erst zu entscheiden, wenn einem Zahlungsplan, obwohl er zulässig gewesen ist und die für das Verfahren geltenden Vorschriften beachtet worden sind, die Bestätigung versagt wurde. Anträge auf Durchführung des Abschöpfungsverfahrens, über die die Entscheidung nach Satz 1 ausgesetzt war, gelten mit dem Eintritt der Rechtskraft der Entscheidung über die Bestätigung des Zahlungsplans als nicht gestellt.
+(2) Unmittelbar vor Beschlußfassung ist eine Tagsatzung abzuhalten, die durch Anschlag an der Gerichtstafel bekanntzumachen ist und zu der der Masseverwalter, die Mitglieder des Gläubigerausschusses, die Konkursgläubiger und der Schuldner zu laden sind. In der Tagsatzung hat das Gericht zu berichten, ob Einleitungshindernisse nach §201 Abs.1 Z1, 5 und 6 vorliegen. Diese Tagsatzung soll mit der Tagsatzung zur Verhandlung und Beschlußfassung über den Zahlungsplan verbunden werden.
+(3) Der Beschluß ist durch Anschlag an der Gerichtstafel bekanntzumachen und dem Masseverwalter, den Mitgliedern des Gläubigerausschusses, den Konkursgläubigern und dem Schuldner zuzustellen.
+(4) Der Konkurs ist nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufzuheben. Für die Aufhebung des Konkurses gilt §79. In der Bekanntmachung über die Aufhebung des Konkurses ist auf den rechtskräftigen Beschluß nach Abs.1 hinzuweisen.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR12037282","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Einleitungshindernisse**
+§201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist abzuweisen, wenn
+- 1. der Schuldner wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
+- 2. der Schuldner während des Konkursverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
+- 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Konkurseröffnung vorsätzlich oder grob fahrlässig die Befriedigung der Konkursgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
+- 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Konkursforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
+- 5. dem Zahlungsplan nach §195 Z3 die Bestätigung versagt wurde oder
+- 6. vor weniger als 20 Jahren vor dem Antrag auf Konkurseröffnung ein Abschöpfungsverfahren eingeleitet wurde.
+(2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Konkursgläubigers abzuweisen. Der Konkursgläubiger hat den Abweisungsgrund glaubhaft zu machen.
+
+## § 202
+<!-- {"label":"§ 202","id":"NOR12037283","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Einleitung des Abschöpfungsverfahrens**
+§202. (1) Liegen keine Einleitungshindernisse vor, so leitet das Gericht das Abschöpfungsverfahren ein.
+(2) Zugleich bestimmt das Gericht für die Dauer des Abschöpfungsverfahrens einen Treuhänder, auf den der pfändbare Teil der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach Maßgabe der Abtretungserklärung (§199 Abs.2) übergeht.
+(3) Zum Treuhänder kann auch ein bevorrechteter Gläubigerschutzverband bestellt werden.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12037284","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Rechtsstellung des Treuhänders**
+§203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderhalbjahres an die Gläubiger zu verteilen. Hiebei sind
+- 1. die Masseforderungen,
+- 2. die Kosten des Abschöpfungsverfahrens und hierauf
+- 3. die Forderungen der Konkursgläubiger
+nach den für das Konkursverfahren geltenden Bestimmungen zu befriedigen.
+(2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Konkursgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
+(3) Der Treuhänder hat dem Gericht
+- 1. jährlich,
+- 2. nach Ablauf der Abtretungserklärung und
+- 3. bei Beendigung seiner Tätigkeit
+Rechnung zu legen.
+(4) §§84 und 87 gelten entsprechend, §87 jedoch mit der Maßgabe, daß die Enthebung von jedem Konkursgläubiger beantragt werden kann.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12037285","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Vergütung des Treuhänders**
+§204. (1) Die Vergütung des Treuhänders beträgt für die Tätigkeit nach §203 Abs.1 und 3, soweit er nicht höhere Kosten nachweist, 150S monatlich. Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
+(2) Beantragt der Treuhänder eine höhere Vergütung als nach Abs.1 oder ist die Vergütung höher als die eingehenden Beträge, so gilt
+§125.
+
+## § 205
+<!-- {"label":"§ 205","id":"NOR12037286","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Änderung des unpfändbaren Betrags der Einkünfte aus einem**
+**Arbeitsverhältnis**
+§205. (1) Auf Antrag des Treuhänders, eines Konkursgläubigers oder des Schuldners hat das Konkursgericht die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach §292 EO zusammenzurechnen, den unpfändbaren Freibetrag nach §292a EO zu erhöhen oder nach §292b EO herabzusetzen.
+(2) Der Beschluß nach Abs.1 ist durch Anschlag an der Gerichtstafel bekanntzumachen und dem Treuhänder, dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
+
+## § 206
+<!-- {"label":"§ 206","id":"NOR12037287","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Gleichbehandlung der Konkursgläubiger**
+§206. (1) Exekutionen einzelner Konkursgläubiger in das Vermögen des Schuldners sind während des Abschöpfungsverfahrens nicht zulässig.
+(2) Eine Vereinbarung des Schuldners oder anderer Personen mit einem Konkursgläubiger, wodurch diesem besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren nach Beendigung oder Einstellung des Abschöpfungsverfahrens zurückgefordert werden.
+(3) Gegen die Forderung auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Konkurses nach §§19 und 20 zur Aufrechnung berechtigt wäre.
+
+## § 207
+<!-- {"label":"§ 207","id":"NOR12037288","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Berücksichtigung nicht angemeldeter Forderungen während des Abschöpfungsverfahrens**
+§207. Konkursgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Konkursgläubiger dies dem Treuhänder angezeigt haben.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR12037289","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Konkurseröffnung während des Abschöpfungsverfahrens**
+§208. Wird während des Abschöpfungsverfahrens ein Konkurs eröffnet, so fällt das Vermögen, das vom Abschöpfungsverfahren erfaßt wird, nicht in die Konkursmasse. Dieses Vermögen ist auch der Exekution insoweit entzogen, als der Schuldner es dem Treuhänder herausgibt. Auf Antrag des Schuldners ist die Exekution einzustellen, wenn er zustimmt, daß die in Exekution gezogene Sache dem Treuhänder ausgefolgt wird.
+
+## § 209
+<!-- {"label":"§ 209","id":"NOR12037290","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Aus- und Absonderungsberechtigte**
+§209. (1) Solange der Ausfall bei einem Aus- oder Absonderungsrecht auf zukünftig fällig werdende Forderungen nicht feststeht, hat der Konkursgläubiger dem Treuhänder 14 Tage vor Ende des Kalenderhalbjahrs eine Aufstellung über die offene Forderung zu übersenden, widrigenfalls er bei dieser Verteilung nicht berücksichtigt wird. §132 Abs.2 ist erst nach Erlöschen des Aus- oder Absonderungsrechts anzuwenden.
+(2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Konkursgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach §12a dem Konkursgläubiger und dem Treuhänder mitzuteilen.
+
+## § 210
+<!-- {"label":"§ 210","id":"NOR12037291","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Obliegenheiten des Schuldners**
+§210. (1) Dem Schuldner obliegt es, während der Rechtswirksamkeit der Abtretungserklärung
+- 1. eine angemessene Erwerbstätigkeit auszuüben oder, wenn er ohne Beschäftigung ist, sich um eine solche zu bemühen und keine zumutbare Tätigkeit abzulehnen;
+- 2. Vermögen, das er von Todes wegen oder mit Rücksicht auf ein künftiges Erbrecht oder durch unentgeltliche Zuwendung erwirbt, herauszugeben;
+- 3. jeden Wechsel des Wohnsitzes oder des Drittschuldners unverzüglich dem Gericht und dem Treuhänder anzuzeigen;
+- 4. keine von der Abtretungserklärung erfaßten Bezüge und kein von
+Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
+- 5. dem Gericht und dem Treuhänder auf Verlangen Auskunft über seine Erwerbstätigkeit bzw. seine Bemühungen um eine solche sowie über seine Bezüge und sein Vermögen zu erteilen;
+- 6. Zahlungen zur Befriedigung der Gläubiger nur an den Treuhänder zu leisten;
+- 7. keinem Konkursgläubiger besondere Vorteile (§206 Abs.2) einzuräumen und
+- 8. keine neuen Schulden einzugehen, die er bei Fälligkeit nicht bezahlen kann.
+(2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte.
+
+## § 211
+<!-- {"label":"§ 211","id":"NOR12037292","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Vorzeitige Einstellung des Abschöpfungsverfahrens**
+§211. (1) Das Gericht hat auf Antrag eines Konkursgläubigers das Abschöpfungsverfahren vorzeitig einzustellen, wenn der Schuldner
+- 1. wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
+- 2. eine seiner Obliegenheiten verletzt und dadurch die Befriedigung der Konkursgläubiger beeinträchtigt; dies gilt nicht, wenn den Schuldner kein Verschulden trifft.
+Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in dem die Verurteilung bzw. die Obliegenheitsverletzung dem Konkursgläubiger bekanntgeworden ist. Er ist abzuweisen, wenn die Voraussetzungen der Z2 nicht glaubhaft gemacht werden.
+(2) Vor der Entscheidung über den Antrag nach Abs.1 Z2 sind der Treuhänder und der Schuldner zu vernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen. Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren vorzeitig einzustellen.
+(3) Das Gericht hat das Abschöpfungsverfahren bei Tod des Schuldners von Amts wegen vorzeitig einzustellen.
+(4) Der Beschluß über die vorzeitige Einstellung des Verfahrens ist öffentlich bekanntzumachen.
+(5) Mit Eintritt der Rechtskraft der Entscheidung enden die Wirksamkeit der Abtretungserklärung, das Amt des Treuhänders und die Beschränkung der Rechte der Konkursgläubiger.
+
+## § 212
+<!-- {"label":"§ 212","id":"NOR12037293","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Wiederaufnahme des Konkursverfahrens**
+§212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Konkursverfahren auf Antrag eines Konkursgläubigers wieder aufzunehmen.
+
+## § 213
+<!-- {"label":"§ 213","id":"NOR12037294","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Beendigung des Abschöpfungsverfahrens - Entscheidung über die Restschuldbefreiung**
+§213. (1) Das Gericht hat das Abschöpfungsverfahren für beendet zu erklären, wenn
+- 1. drei Jahre der Laufzeit der Abtretungserklärung verstrichen sind und die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 50% der Forderungen erhalten haben oder
+- 2. die Laufzeit der Abtretungserklärung abgelaufen ist und die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben.
+Es hat gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist. Die Entscheidung ist, wenn ein Antrag eines Konkursgläubigers auf vorzeitige Einstellung vorliegt, bis zum Eintritt der Rechtskraft dieses Beschlusses ausgesetzt. Im Fall der Z1 enden mit Eintritt der Rechtskraft der Entscheidung die Wirksamkeit der Abtretungserklärung und das Amt des Treuhänders.
+(2) Ist die Laufzeit der Abtretungserklärung abgelaufen, ohne daß die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben, dann hat das Gericht auf Antrag des Schuldners nach Billigkeit zu entscheiden, ob das Abschöpfungsverfahren beendet und der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist. Dies kann insbesondere ausgesprochen werden, wenn die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens nur geringfügig weniger als 10% der Forderungen erhalten haben oder diese Quote nur wegen hoher Verfahrenskosten unterschritten wurde.
+(3) Wenn es nicht der Billigkeit entspricht, daß der Schuldner nach Abs.2 von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit wird, kann das Gericht das Abschöpfungsverfahren für beendet erklären, die Entscheidung über die Restschuldbefreiung bis zu drei Jahren aussetzen und festlegen, inwieweit der Schuldner den sich auf die 10% Quote ergebenden offenen Forderungsbetrag einzelner oder aller Verbindlichkeiten noch erfüllen muß, damit er von den nicht erfüllten Verbindlichkeiten befreit ist. Bei der Entscheidung ist insbesondere zu berücksichtigen, ob
+- 1. der Konkursgläubiger vom Schuldner vor Konkurseröffnung oder von einem Mitschuldner oder Bürgen bereits einen Teil seiner Forderung erhalten hat,
+- 2. die Zahlungen die Höhe des Kapitals ohne Zinsen und Kosten erreichen,
+- 3. die der Konkursforderung zugrunde liegende Leistung keinen Vermögensvorteil für den Schuldner oder die von ihm als Organ vertretene Gesellschaft brachte,
+- 4. der Konkursgläubiger bei Einräumung des Kredits oder Abschluß des Abzahlungsgeschäfts wußte oder wissen mußte, daß der Schuldner die Forderung bei Fälligkeit nicht zahlen kann.
+Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
+(4) Wenn es nicht der Billigkeit entspricht, eine Entscheidung nach Abs.3 zu treffen, kann das Gericht das Abschöpfungsverfahren um höchstens drei Jahre verlängern, wenn der Schuldner die Erklärung nach §199 Abs.2 für die Dauer der Verlängerung abgibt. Nach Ablauf der Frist hat das Gericht bei Vorliegen der Voraussetzungen des Abs.1 das verlängerte Abschöpfungsverfahren für beendet zu erklären und gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
+(5) Vor der Entscheidung nach Abs.2 bis 4 sind der Treuhänder und die Konkursgläubiger zu vernehmen.
+(6) Der Beschluß über die Beendigung des Abschöpfungsverfahrens und über das Ausmaß der Restschuldbefreiung ist öffentlich bekanntzumachen.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR12037295","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Wirkung der Restschuldbefreiung**
+§214. (1) Wird die Restschuldbefreiung erteilt, so wirkt sie gegen alle Konkursgläubiger. Dies gilt auch für Gläubiger, die ihre Forderungen nicht angemeldet haben, und für Forderungen nach §58 Z1.
+(2) Die Rechte der Konkursgläubiger gegen Bürgen oder Mitschuldner des Schuldners sowie gegen Rückgriffsverpflichtete werden durch die Restschuldbefreiung nicht berührt. Der Schuldner wird jedoch gegenüber den Bürgen und anderen Rückgriffsberechtigten in gleicher Weise befreit wie gegenüber den Konkursgläubigern.
+(3) Wird ein Konkursgläubiger befriedigt, obwohl er auf Grund der Restschuldbefreiung keine Befriedigung zu beanspruchen hat, so begründet dies keine Pflicht zur Rückgabe des Erlangten.
+
+## § 215
+<!-- {"label":"§ 215","id":"NOR12037296","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Ausgenommene Forderungen**
+§ 215. Von der Erteilung der Restschuldbefreiung werden
+- 1. Verbindlichkeiten des Schuldners aus einer vorsätzlich begangenen unerlaubten Handlung oder einer vorsätzlichen strafgesetzwidrigen Unterlassung und
+- 2. Verbindlichkeiten, die nur aus Verschulden des Schuldners unberücksichtigt geblieben sind,
+nicht berührt.
+
+## § 216
+<!-- {"label":"§ 216","id":"NOR12037297","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Widerruf der Restschuldbefreiung**
+§216. (1) Auf Antrag eines Konkursgläubigers hat das Gericht die Erteilung der Restschuldbefreiung zu widerrufen, wenn sich nachträglich herausstellt, daß der Schuldner eine seiner Obliegenheiten vorsätzlich verletzt und dadurch die Befriedigung der Konkursgläubiger erheblich beeinträchtigt hat.
+(2) Der Antrag kann nur innerhalb von zwei Jahren nach Eintritt der Rechtskraft der Entscheidung über die Restschuldbefreiung gestellt werden. Er ist abzuweisen, wenn nicht glaubhaft gemacht wird, daß die Voraussetzungen des Abs.1 vorliegen und daß der Konkursgläubiger bis zum Ende der Laufzeit der Abtretungserklärung keine Kenntnis von ihnen hatte.
+(3) Vor der Entscheidung über den Antrag sind der Treuhänder und der Schuldner zu vernehmen.
+(4) Die Entscheidung, mit der die Restschuldbefreiung widerrufen wird, ist öffentlich bekanntzumachen.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12037298","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Vierter Teil**
+**Schluß- und Übergangsbestimmungen**
+**Vollziehung**
+§217. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+
+## § 218
+<!-- {"label":"§ 218","id":"NOR12037299","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Verweisungen**
+§218. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 219
 <!-- {"label":"§ 219","id":"NOR12037595","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
