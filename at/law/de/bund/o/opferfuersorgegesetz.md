@@ -24,10 +24,22 @@ language_status: "official"
 **Begünstigungen durch Nachlaß und Ermäßigungen von Studien- und Prüfungsgeldern.**
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR12092783","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
+
+§ 13b. Opfern, die Inhaber einer Amtsbescheinigung oder eines Opferausweises sind, werden Kosten, die im Zusammenhang mit einer aus politischen Gründen oder aus Gründen der Abstammung, Religion oder Nationalität verhängten Haft von einer Gerichts- oder Verwaltungsbehörde oder von der NSDAP vorgeschrieben wurden, bei Nachweis der Zahlung ersetzt. Derartige Auslagen werden, falls das Opfer nicht mehr am Leben ist, demjenigen ersetzt, der in der Lage ist, den Nachweis über die von ihm geleistete Zahlung der Kosten zu erbringen.
+
 ## § 13e
 <!-- {"label":"§ 13e","id":"NOR12092786","since":"1953-08-20","amended_by":"BGBl. Nr. 109/1953"} -->
 
 § 13e. Entschädigungen wegen politischer Maßregelung im öffentlichen Dienst werden nach Maßgabe der Bestimmungen des Bundesgesetzes vom 18. Juli 1952, BGBl. Nr. 181, gewährt.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12092794","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
+
+**Verfahrensbestimmungen.**
+§ 16. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung.
+(2) Bescheide, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
