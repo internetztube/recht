@@ -542,6 +542,22 @@ gewährt werden.
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR40006111","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Heilmittel**
+§ 86. (1) Die Heilmittel umfassen
+- a) die notwendigen Arzneien und
+- b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
+(2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben.
+(3) Für den Bezug eines jeden Heilmittels auf Rechnung des Versicherungsträgers ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 42 S (Anm. 1) zu zahlen. Werden mehrere Heilmittel auf einem Rezept verordnet, so sind so oft 42 S (Anm. 1) zu zahlen, als Heilmittel bezogen werden. An die Stelle des Betrages von 42 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1998, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 431/1997 für 1998: 43 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 44 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
+(4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
+(5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40006112","since":"1993-07-01","amended_by":"BGBl. Nr. 413/1996"} -->
 
