@@ -195,8 +195,9 @@ gewährt werden.
 (8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, gewährt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12116498","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 29","id":"NOR40013482","since":"2000-12-30"} -->
 
+Kurzarbeitsbeihilfen
 § 29. (1) Beihilfen gemäß § 27 Abs. 1 lit. b können bei empfindlichen Störungen der Wirtschaft den Dienstgebern für die als Kurzarbeitsunterstützung geleistete Entschädigung im Sinne des Abs. 2 gewährt werden, wenn
 - a) diese Störungen voraussichtlich längere Zeit andauern werden,
 - b) die regionale Geschäftsstelle des Arbeitsmarktservice rechtzeitig verständigt wurde und in einer zwischen dem Arbeitsmarktservice und dem Dienstgeber durchzuführenden Beratung, der vom Arbeitsmarktservice der Betriebsrat beizuziehen ist, unter Bedachtnahme auf die nach diesem Bundesgesetz möglichen Maßnahmen keine andere Lösungsmöglichkeit für die bestehenden Beschäftigungsschwierigkeiten gefunden wurde und
@@ -335,12 +336,12 @@ Strafbestimmungen
 § 49. Alle seit April 1945 vom Bundesministerium für soziale Verwaltung erteilten Genehmigungen zur Ausübung der gemeinnützigen oder erwerbsmäßigen Arbeitsvermittlung bleiben unter den erteilten Auflagen aufrecht. Alle sonstigen Berechtigungen zur Ausübung der Arbeitsvermittlung erlöschen drei Monate nach Inkrafttreten dieses Bundesgesetzes.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12109051","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 51a","id":"NOR40013485","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 § 51a. (1) Beihilfen nach diesem Bundesgesetz können für das Jahr 1993 und für das erste Halbjahr 1994 auch in Verfolgung übergeordneter beschäftigungspolitischer Ziele gewährt werden. Welche Förderungsinstrumente nach diesem Bundesgesetz diesfalls zum Einsatz kommen, ist in dem in der Anlagen enthaltenen beschäftigungspolitischen Sonderprogramm festgelegt. Die einzelnen Beihilfen sind nach den Bestimmungen dieses Bundesgesetzes abzuwickeln. Beihilfen, die im Rahmen dieses Sonderprogrammes für die zwischen 1. Jänner 1993 und 30. Juni 1994 begonnenen Maßnahmen gewährt werden, können noch im Jahre 1994 und im ersten Halbjahr 1995 zur Auszahlung gelangen.
 (2) Das gemäß Abs. 1 festgelegte Sonderprogramm ist mit einem maximalen Ausgabenrahmen in Höhe von einer Milliarde Schilling, die Ausgaben in den Jahren 1993, 1994 und 1995 zusammengenommen, begrenzt. Davon ist ein Ausgabenrahmen in Höhe von zusammen hundert Millionen Schilling für gemäß § 27 Abs. 1 lit. a in Verbindung mit § 28 und gemäß § 35 Abs. 1 lit. a oder b in Verbindung mit § 36 dieses Bundesgesetzes an kleinere und mittlere Unternehmen zu gewährende Beihilfen vorzusehen. Über die Gewährung solcher Beihilfen ist im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu entscheiden.
-(3) In Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele können Beihilfen gemäß § 27 Abs. 1 lit. a und gemäß § 35 Abs. 1 lit. a und b an arbeitsmarkt- und regionalpolitisch bedeutende Unternehmen einschließlich Leitunternehmen im gewerblichen Bereich gewährt werden. Im Falle von Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe sind die Bestimmungen des § 27a Abs. 1 und 3 sowie des § 35a Abs. 1 und 3 nicht anzuwenden. Nähere Richtlinien hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Finanzen zu erlassen. Über die Gewährung einer Beihilfe entscheidet der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Finanzen.
+(3) In Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele können Beihilfen gemäß § 27 Abs. 1 lit. a und gemäß § 35 Abs. 1 lit. a und b an arbeitsmarkt- und regionalpolitisch bedeutende Unternehmen einschließlich Leitunternehmen im gewerblichen Bereich gewährt werden. Im Falle von Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe sind die Bestimmungen des § 27a Abs. 1 und 3 sowie des § 35a Abs. 1 und 3 nicht anzuwenden. Nähere Richtlinien hat der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Über die Gewährung einer Beihilfe entscheidet der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen. Förderungen im Rahmen der Regionalen Innovationsprämie, die vor dem Ablauf des 31. Dezember 2000 nach anderen Richtlinien bewilligt wurden, gelten als Beihilfen im Sinne dieses Absatzes. In den vergangenen Jahren für arbeitsmarktpolitische Maßnahmen gemäß § 51a gebildete Rücklagen können auch für regional- und strukturpolitische Maßnahmen verwendet werden.
 (4) Beihilfen gemäß Abs. 1 und 3 sind endgültig aus Bundesmitteln zu bestreiten.
 (5) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 BHG für Beihilfen in Verfolgung wichtiger wirtschafts- und beschäftigungspolitischer Ziele sowie für Rettungs- und Begleitbeihilfen zur Vermeidung der Schließung erhaltungswürdiger Betriebe die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem im Bundesfinanzgesetz festgelegten Ausmaß zu übernehmen.
 
@@ -362,7 +363,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40011341","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"§ 53","id":"NOR40013486","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -376,6 +377,7 @@ Inkrafttreten und Vollziehung
 (9) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/1999 tritt mit 1. Jänner 1999 in Kraft.
 (10) Die §§ 29 Abs. 1 lit. b (Anm.: richtig: Abs. 2 lit. b) und Abs. 5 sowie 45a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (11) § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Oktober 2000 in Kraft und gilt für die Kündigung von Arbeitsverhältnissen durch den Arbeitgeber, die nach dem 30. September 2000, jedoch vor dem 1. Oktober 2002 ausgesprochen wird.
+(12) Die §§ 27a Abs. 8, 35a Abs. 4 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
