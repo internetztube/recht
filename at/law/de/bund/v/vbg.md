@@ -1063,31 +1063,58 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 <!-- {"label":"Art. 3","id":"NOR12161457","since":"1988-09-01"} -->
 
 Artikel III
-(Anm.: Zu § 36, BGBl. Nr. 86/1948)
-(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
-- 1. jener vollbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Juli 1988 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. jener vollbeschäftigten Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Juli 1988 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
-wird ab 1. Juli 1988 um 330 S erhöht. Allfällige, in Schillingbeträgen ausgedrückte Zulagen (ausgenommen die Haushaltszulage) werden um 1,2 vH erhöht.
-(2) Bei
-- 1. teilbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Juli 1988 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. teilbeschäftigten Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Juli 1988 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
-sind zunächst jenes Sonderentgelt und die Beträge jener allfälligen, in Schillingbeträgen ausgedrückten Zulagen (ausgenommen die Haushaltszulage) zu ermitteln, die ihnen im Falle der Vollbeschäftigung gebühren würden. Auf dieses Sonderentgelt (und die allfälligen Zulagen) sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von den auf diese Weise errechneten Beträgen sind schließlich jene Teile zu ermitteln, die sich unter Berücksichtigung des Beschäftigungsausmaßes ergeben. Diese Teile gelten ab 1. Juli 1988 als neues Sonderentgelt oder als neue Zulagenbeträge des teilbeschäftigten Vertragsbediensteten bzw. des teilbeschäftigten Bediensteten der Österreichischen Bundesforste.
-(3) Ergeben sich bei der Anwendung der Abs. 1 und 2 in den Endergebnissen Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch in den Endergebnissen Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
-(4) Eine Erhöhung nach den Abs. 1 bis 3 ist jedoch nur dann vorzunehmen, wenn
-- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
-- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
-(5) Die nach den Abs. 1 bis 3 in Verbindung mit Abs. 4 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 beziehungsweise im § 70 der Bundesforste-Dienstordnung 1986 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(Anm.: Zu §§ 54a und 54b VBG)
+(1) Eine Dienstzulage (Forschungszulage) gebührt in folgenden
+Hundertsätzen des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der
+Beamten der Allgemeinen Verwaltung
+1. dem Vertragsassistenten, der vollbeschäftigt ist und
+dem der Leiter der Universitäts(Hochschul)einrichtung
+bestätigt, daß der Vertragsassistent die gleiche
+Tätigkeit ausübt wie ein
+Universitäts(Hochschul)assistent ..................... 12,5 vH,
+2. dem Vertragsassistenten, der vollbeschäftigt ist, aber nicht
+unter Z 1 fällt,
+a) ab dem fünften für die Vorrückung in höhere Bezüge
+berücksichtigten Dienstjahr ....................... 7,0 vH,
+b) vom ersten bis zum vierten Dienstjahr ............. 5,0 vH,
+3. dem vollbeschäftigten Studienassistenten (der
+wissenschaftlichen bzw. künstlerischen Hilfskraft, §
+18 Abs. 2 des Hochschulassistentengesetzes 1962, BGBl.
+Nr. 216, und Art. X Abs. 5 und 6 des Bundesgesetzes
+BGBl. Nr. 148/1988) .................................. 2,0 vH.
+(2) Durch die Dienstzulage (Forschungszulage) nach Abs. 1 gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 75 vH der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(3) Eine Aufwandsentschädigung gebührt in folgenden Hundertsätzen
+des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
+Allgemeinen Verwaltung
+1. dem Vertragsassistenten, der vollbeschäftigt ist und
+dem der Leiter der Universitäts(Hochschul)einrichtung
+bestätigt, daß der Vertragsassistent die gleiche
+Tätigkeit ausübt wie ein
+Universitäts(Hochschul)assistent .................... 3,50 vH,
+2. dem Vertragsassistenten, der vollbeschäftigt ist, aber
+nicht unter Z 1 fällt,
+a) ab dem fünften für die Vorrückung in höhere
+Bezüge berücksichtigten Dienstjahr ............... 2,00 vH,
+b) vom ersten bis zum vierten Dienstjahr ............ 1,50 vH,
+3. dem halbbeschäftigten Vertragsassistenten
+a) ab dem fünften für die Vorrückung in höhere Bezüge
+berücksichtigten Dienstjahr ...................... 1,00 vH,
+b) vom ersten bis zum vierten Dienstjahr ............ 0,75 vH,
+4. dem Studienassistenten (der wissenschaftlichen bzw.
+künstlerischen Hilfskraft, § 18 Abs. 2 des
+Hochschulassistentengesetzes 1962, BGBl. Nr. 216,
+und Art. X Abs. 5 und 6 des Bundesgesetzes BGBl. Nr.
+148/1988)
+a) bei Vollbeschäftigung ............................ 1,00 vH,
+b) bei Halbbeschäftigung ............................ 0,50 vH.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161456","since":"1988-09-01"} -->
 
-Artikel IV
-(Anm.: Zu den §§ 11, 14, 22, 41 und 44 bis 44c des
-Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
-Die für die Zeiträume nach Ablauf des Jahres 1986
-- 1. an die Vertragsbediensteten ausgezahlten Bezüge und Nebengebühren und
-- 2. an die Bediensteten der Österreichischen Bundesforste ausgezahlten Bezüge
-sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge (Monatsbezüge) und Nebengebühren anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche nach Abschnitt VII der Bundesforste-Dienstordnung 1986.
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 602/1988, zu §§ 54a und 54b, BGBl. Nr. 86/1948)**
+(1) Bei Hochschullehrern, Vertragsassistenten und Mitarbeitern im Lehrbetrieb sind Nebengebühren nach den Verordnungen BGBl. Nr. 267/1973 und BGBl. Nr. 268/1973, letztere in der Fassung der Verordnung BGBl. Nr. 192/1975, die für Zeiträume nach dem 31. August 1988 ausbezahlt worden sind, auf die nach den §§ 49a und 49b des Gehaltsgesetzes 1956, nach den §§ 54a und 54b des Vertragsbedienstetengesetzes 1948 und nach Art. III gebührenden Dienstzulagen (Forschungszulagen) und Aufwandsentschädigungen anzurechnen.
+(2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161449","since":"1987-01-01"} -->
