@@ -3602,10 +3602,46 @@ Von dem Darleihensvertrage.
 **c) Darleihen in anderen verbrauchbaren Gegenständen.**
 §992. Bey Darleihen, die nicht über Geld, sondern über andere verbrauchbare Gegenstände geschlossen werden, macht es, dafern nur die Zurückstellung in der nähmlichen Gattung, Güte und Menge bedungen worden, keinen Unterschied, wenn sie in der Zwischenzeit am Werthe gestiegen oder gefallen sind.
 
+## § 993
+<!-- {"label":"§ 993","id":"NOR12018722","since":"1868-07-01"} -->
+
+Zinsen.
+§ 993. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
+## § 994
+<!-- {"label":"§ 994","id":"NOR12018723","since":"1868-07-01"} -->
+
+§ 994. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
+## § 995
+<!-- {"label":"§ 995","id":"NOR12018724","since":"1868-07-01"} -->
+
+§ 995. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
+## § 996
+<!-- {"label":"§ 996","id":"NOR12018725","since":"1868-07-01"} -->
+
+§ 996. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
+## § 997
+<!-- {"label":"§ 997","id":"NOR12018726","since":"1868-07-01"} -->
+
+§ 997. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
+## § 998
+<!-- {"label":"§ 998","id":"NOR12018727","since":"1868-07-01"} -->
+
+§ 998. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
+
 ## § 999
 <!-- {"label":"§ 999","id":"NOR12018728","since":"1812-01-01"} -->
 
 §999. Zinsen von Gelddarleihen sind in der nähmlichen Währung (Valuta), wie das Capital selbst, zu entrichten.
+
+## § 1000
+<!-- {"label":"§ 1000","id":"NOR12018729","since":"1868-07-01"} -->
+
+§ 1000. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
 
 ## § 1001
 <!-- {"label":"§ 1001","id":"NOR12018730","since":"1812-01-01"} -->
@@ -4454,6 +4490,11 @@ Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
 <!-- {"label":"§ 1195","id":"NOR12018937","since":"1812-01-01"} -->
 
 § 1195. Die Gesellschaft kann einem Mitgliede, seiner vorzüglichen Eigenschaften oder Bemühungen wegen, einen größern Gewinn bewilligen, als ihm nach seinem Antheile zukäme; nur dürfen dergleichen Ausnahmen nicht in gesetzwidrige Verabredungen oder Verkürzungen ausarten.
+
+## § 1196
+<!-- {"label":"§ 1196","id":"NOR12018938","since":"1868-07-01"} -->
+
+§ 1196. (Anm.: Aufgehoben durch § 6, RGBl. Nr. 62/1868.)
 
 ## § 1197
 <!-- {"label":"§ 1197","id":"NOR12018939","since":"1812-01-01"} -->
