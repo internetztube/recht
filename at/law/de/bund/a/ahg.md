@@ -1,0 +1,95 @@
+---
+title: "Amtshaftungsgesetz"
+short: "AHG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 20/1949"
+source_id: "10000227"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Amtshaftungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12003782","since":"1949-02-01"} -->
+
+I. Abschnitt.
+Haftpflicht.
+§ 1. (1) Der Bund, die Länder, die Bezirke, die Gemeinden, sonstige Körperschaften des öffentlichen Rechts und die Träger der Sozialversicherung - im folgenden Rechtsträger genannt - haften nach den Bestimmungen des bürgerlichen Rechts für den Schaden am Vermögen oder an der Person, den die als ihre Organe handelnden Personen in Vollziehung der Gesetze durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt haben; dem Geschädigten haftet das Organ nicht. Der Schaden ist nur in Geld zu ersetzen.
+(2) Organe im Sinne dieses Bundesgesetzes sind alle physischen Personen, wenn sie in Vollziehung der Gesetze (Gerichtsbarkeit oder Verwaltung) handeln, gleichviel, ob sie dauernd oder vorübergehend oder für den einzelnen Fall bestellt sind ob sie gewählte, ernannte oder sonstwie bestellte Organe sind und ob ihr Verhältnis zum Rechtsträger nach öffentlichem oder privatem Recht zu beurteilen ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12003783","since":"1949-02-01"} -->
+
+§ 2. (1) Bei Geltendmachung des Ersatzanspruches muß ein bestimmtes Organ nicht genannt werden; es genügt der Beweis, daß der Schaden nur durch die Rechtsverletzung eines Organes des beklagten Rechtsträgers entstanden sein konnte.
+(2) Der Ersatzanspruch besteht nicht, wenn der Geschädigte den Schaden durch Rechtsmittel oder durch Beschwerde an den Verwaltungsgerichtshof hätte abwenden können.
+(3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes und des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12003785","since":"1949-02-01"} -->
+
+§ 4. Von einem Organ kann kein Rückersatz wegen einer Handlung begehrt werden, die auf Weisung (Auftrag, Befehl) eines Vorgesetzten erfolgt ist, es sei denn, das Organ hätte die Weisung eines offenbar unzuständigen Vorgesetzten befolgt oder in Befolgung der Weisung gegen strafgesetzliche Vorschriften verstoßen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12003786","since":"1949-02-01"} -->
+
+§ 5. Das Organ kann dem Anspruch auf Rückersatz alle Einwendungen entgegensetzen, die der Rechtsträger nicht ausgeführt hat, und sich dadurch von dem Rückersatz in dem Maße befreien, als diese Einwendungen, wenn von ihnen gehörig Gebrauch gemacht worden wäre, eine andere Entscheidung über das Schadenersatzbegehren veranlaßt haben würden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12003789","since":"1949-02-01"} -->
+
+II. Abschnitt.
+Verfahren.
+§ 8. Der Geschädigte hat zunächst den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zur Anerkennung des Ersatzanspruches schriftlich aufzufordern. Kommt dem Geschädigten binnen drei Monaten nach Einlangen dieser Aufforderung beim Rechtsträger eine Erklärung über sein Begehren nicht zu oder wird innerhalb dieser Frist der Ersatz ganz oder zum Teile verweigert, so kann er den Ersatzanspruch durch Klage gegen den Rechtsträger geltend machen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12003791","since":"1949-02-01"} -->
+
+§ 10. (1) Der beklagte Rechtsträger hat den Organen, die er für den Rückersatzanspruch haftbar erachtet, den Streit zu verkünden (§ 21 ZPO.). Diese können dem Rechtsstreit als Nebenintervenienten beitreten (§ 17 ZPO.).
+(2) Hat der Rechtsträger einem Organ den Streit verkündet, so hat der Vorsitzende des Senates die für das Organ zuständige Dienstbehörde von der Klage zu benachrichtigen. Diese Behörde hat dem Gericht in angemessener Frist mitzuteilen, ob ein Disziplinarverfahren bereits eingeleitet wurde oder nunmehr eingeleitet wird.
+(3) In der Klage gegen das schuldtragende Organ auf Rückersatz kann der Rechtsträger beantragen, daß gegen den Beklagten ein Zahlungsauftrag (Mandat) erlassen werde. Über diesen Antrag ist in sinngemäßer Anwendung der §§ 550 bis 554 ZPO. zu verfahren.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12003793","since":"1949-02-01"} -->
+
+§ 12. (1) Wenn das Ergebnis eines eingeleiteten Disziplinarverfahrens für die Entscheidung des Rechtsstreites voraussichtlich von Einfluß ist, kann das Gericht selbst vor der für die mündliche Verhandlung bestimmten Tagsatzung auf Antrag oder von Amts wegen das Verfahren über die Klage bis zur Beendigung des Disziplinarverfahrens unterbrechen.
+(2) Wenn die Klage auf Ersatz des Schadens gegen den Bund oder ein Land wegen einer Rechtsverletzung erhoben wird, die bereits Gegenstand einer Anklage gemäß Artikel 142 und 143 des Bundes-Verfassungsgesetzes in der Fassung von 1929 vor dem Verfassungsgerichtshof ist, kann das Gericht sein Verfahren über die Schadenersatzklage bis zur Fällung des Erkenntnisses des Verfassungsgerichthofes (Anm.: richtig: Verfassungsgerichtshofes) unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges gerichtliches Straferkenntnis über das Verschulden eines Organes gebunden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12003794","since":"1949-02-01"} -->
+
+§ 13. (1) Im Verfahren nach diesem Bundesgesetz sind weder das Organ noch die als Zeugen oder Sachverständigen zu vernehmenden Personen zur Wahrung des Amtsgeheimnisses verpflichtet.
+(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO.), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch das Amtsgeheimnis gedeckt wären.
+(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch das Amtsgeheimnis gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine gesetzwidrige Verlautbarung (§ 309 StG.).
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12003795","since":"1949-02-01"} -->
+
+§ 14. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Rückersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organes geltend gemacht wird.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12003796","since":"1949-02-01"} -->
+
+III. Abschnitt.
+Schluß- und Übergangsbestimmungen.
+§ 15. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren die folgenden Vorschriften, soweit sie noch in Geltung stehen, ihre Wirksamkeit:
+das Hofdekret vom 14. März 1806, JGS. 758,
+das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, womit zur Durchführung des Artikels 9 StGG. vom 21. Dezember 1867, R. G. Bl. Nr. 144, über die richterliche Gewalt das Klagerecht der Parteien wegen der von richterlichen Beamten in Ausübung ihrer amtlichen Wirksamkeit zugefügten Rechtsverletzungen geregelt wird, in der geltenden Fassung,
+Artikel VI, Z. 4, und Artikel XII, Abs. (1), des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 110, betreffend die Einführung des Gesetzes über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm), § 80 des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 111, über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm),
+Artikel XI, Z. 5, des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 112, betreffend die Einführung des Gesetzes über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
+die §§ 600, 601 und 602 des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 113, über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
+die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. G. Bl. Nr. 206, über die administrative Behandlung von Syndikatsansprüchen gegen den Staat, in der geltenden Fassung, § 2, Z. 5, des Gesetzes vom 12. September 1945, St. G. Bl. Nr. 172, über die Finanzprokuratur in Wien (Prokuratursgesetz).
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12003797","since":"1949-02-01"} -->
+
+§ 16. (1) Die wegen Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, bereits anhängigen Verfahren sind nach seinen Vorschriften zu Ende zu führen.
+(2) Auf Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, die vor dem Wirksamkeitsbeginn dieses Gesetzes begangen wurden, wegen deren aber ein Verfahren noch nicht anhängig ist, finden die Bestimmungen dieses Bundesgesetzes Anwendung.
+(3) An Stelle der in anderen Gesetzen enthaltenen Hinweise auf das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, treten die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12003798","since":"1949-02-01"} -->
+
+§ 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
