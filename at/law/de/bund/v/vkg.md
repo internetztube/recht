@@ -213,6 +213,15 @@ RDG.
 (2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 7 (§ 15 Abs. 2 letzter Satz MSchG) angerechnet.
 (3) Ansprüche, die durch das Bundesgesetz BGBl. I Nr. 153/1999, neu geschaffen werden, haben nur Arbeitnehmer (Väter, Adoptiv- und Pflegeväter), wenn das Kind nach dem 31. Dezember 1999 geboren wurde. Ansprüche von Arbeitnehmern (Vätern, Adoptiv- und Pflegevätern), deren Kind vor dem 1. Jänner 2000 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40022238","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+**Übergangsbestimmungen (Option) für Geburten nach dem 30. Juni 2000, jedoch vor dem 1. Jänner 2002**
+§ 12a. (1) Arbeitnehmer (Väter, Adoptiv- und Pflegeväter), deren Kinder nach dem 30. Juni 2000, jedoch vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 103/2001 geboren wurden, können, wenn sich entweder Mutter oder Vater am Tag der Kundmachung in Karenz befindet oder einen Teil der Karenz aufgeschoben haben, binnen drei Monaten ab Kundmachung ihrem Arbeitgeber bekannt geben, ob sie Karenz bis zum Ablauf des zweiten Lebensjahres des Kindes nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 103/2001 in Anspruch nehmen.
+(2) Arbeitnehmer, deren Kinder nach dem 30. Juni 2000, jedoch vor dem 1. Jänner 2002 geboren wurden, können ab 1. Jänner 2002 eine Beschäftigung im Sinne des § 7b Abs. 2 und 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 103/2001 vereinbaren.
+(3) Vor dem 1. Jänner 2002 vereinbarte Teilzeitbeschäftigungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 153/1999 bleiben aufrecht, soweit Arbeitgeber und Arbeitnehmer nicht anderes vereinbaren.
+(4) Vor dem 1. Jänner 2002 bescheidmäßig festgelegte Teilzeitbeschäftigungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 bleiben aufrecht, soweit nicht auf Antrag des Beamten durch Bescheid eine Abänderung verfügt wird.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12106565","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
@@ -226,7 +235,7 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40002121","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40022241","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -236,6 +245,7 @@ RDG.
 (5) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Juli 1998 in Kraft.
 (6) Die §§ 2 bis 8a, § 10 Abs. 2 bis 6, 10 und 11 sowie § 12 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft.
 (7) § 10 Abs. 5 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 tritt mit 1. Jänner 2000 in Kraft.
+(8) §§ 2 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten, soweit § 12a nicht anderes bestimmt, für Arbeitnehmer, deren Kinder nach dem 31. Dezember 2001 geboren werden.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
