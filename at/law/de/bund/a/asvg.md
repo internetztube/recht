@@ -3594,6 +3594,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
+## § 459c
+<!-- {"label":"§ 459c","id":"NOR12094033","since":"1995-01-01","amended_by":"BGBl. Nr. 132/1995"} -->
+
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
+§ 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
+
 ## § 460
 <!-- {"label":"§ 460","id":"NOR12094035","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
