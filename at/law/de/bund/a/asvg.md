@@ -1646,6 +1646,21 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 **Ausnahme der Bediensteten der Donau-Save-Adria-Eisenbahn-Gesellschaft von der Versicherungspflicht.**
 § 512. Die ständigen Bediensteten des Zentraldienstes (Generaldirektion) der Donau-Save-Adria-Eisenbahn-Gesellschaft (vormals Südbahn-Gesellschaft) sind hinsichtlich ihrer Beschäftigung in diesem Dienste von der Pflichtversicherung nach diesem Bundesgesetz ausgenommen.
 
+## § 512a
+<!-- {"label":"§ 512a","id":"NOR12094114","since":"1984-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
+
+**Krankenversicherung von Beziehern einer Rente aus der Unfallversicherung, bei denen der Versicherungsfall vor dem 1. Jänner 1939 eingetreten ist.**
+§ 512a. (1) Die Bezieher einer Rente aus der Unfallversicherung, die als Schwerversehrte gelten, und die Bezieher einer Witwenrente aus der Unfallversicherung sind in der Krankenversicherung der Rentner, solange sie sich ständig im Inland aufhalten, versichert,
+- a) wenn der dem Rentenanspruch aus der Unfallversicherung zugrunde liegende Versicherungsfall vor dem 1. Jänner 1939 bei einer unselbständigen Erwerbstätigkeit eingetreten ist und
+- b) wenn sie nicht schon nach § 8 Abs. 1 Z. 1 teilversichert sind.
+(2) Die Krankenversicherung der im Abs. 1 bezeichneten Personen beginnt am 1. Jänner 1961. Sie endet mit dem Ablauf des Kalendermonates, für den letztmalig die Rente im Inland ausgezahlt wird. Zur Durchführung der Krankenversicherung sind sachlich zuständig:
+- 1. die Gebietskrankenkassen, soweit nicht der unter Z. 2 angeführte Versicherungsträger zuständig ist;
+- 2. die Versicherungsanstalt der österreichischen Eisenbahnen, wenn die Rente aus der Unfallversicherung durch diese Anstalt ausgezahlt wird.
+Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich nach dem Wohnsitz des Rentenempfängers.
+(3) Die Mittel für die Krankenversicherung der in Abs. 1 bezeichneten Personen werden durch jährliche Beiträge des für die Auszahlung der Rente zuständigen Trägers der Unfallversicherung aufgebracht. Der für ein Kalenderjahr zu entrichtende Beitrag beträgt 10,5 vH des für das jeweilige Kalenderjahr erwachsenen Aufwandes an Renten für die in Abs. 1 genannten Personen. Der Beitrag ist bis 31. März eines jeden Kalenderjahres für das vorangegangene Kalenderjahr an den Hauptverband zu überweisen. Der Hauptverband hat den Beitrag zusammen mit den Beiträgen zur Krankenversicherung der Pensionisten auf die zuständigen Träger der Krankenversicherung aufzuteilen; § 73 Abs. 4 gilt mit der Maßgabe, daß der jeweilige Jahresbeitrag den Beiträgen nach § 73 Abs. 3 und der jeweilige Rentenaufwand dem Pensionsaufwand zuzuschlagen ist.
+(4) Hinsichtlich des Anspruches auf die Leistungen der Krankenversicherung sind die im Abs. 1 bezeichneten Personen den krankenversicherten Beziehern einer Rente aus der Pensionsversicherung (§ 8 Abs. 1 Z. 1) gleichgestellt.
+(5) Die Allgemeine Unfallversicherungsanstalt und die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) haben jede für den Bestand und das Ende der Krankenversicherung bedeutsame Änderung unverzüglich dem Krankenversicherungsträger bekanntzugeben.
+
 ## § 513
 <!-- {"label":"§ 513","id":"NOR12094115","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
