@@ -29,11 +29,11 @@ Wirkung der Konkurseröffnung.
 (3) Aus dem Gesetze gebührende Unterhaltsansprüche können für die Zeit nach der Eröffnung des Konkurses im Konkurse nur geltend gemacht werden, soweit der Gemeinschuldner als Erbe des Unterhaltspflichtigen haftet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12023243","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 2","id":"NOR12039476","since":"1997-09-13","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 Beginn der Wirkung.
 §2.
-(1) Die Rechtswirkungen der Konkurseröffnung treten mit dem Beginn des Tages ein, an dem das Konkursedikt an der Gerichtstafel des Konkursgerichtes angeschlagen worden ist.
+(1) Die Rechtswirkungen der Konkurseröffnung treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Inhalts des Konkursedikts folgt.
 (2) Wird bei Rechtskraft eines Beschlusses, mit dem die Bestätigung des Ausgleichs versagt oder das Ausgleichsverfahren eingestellt wird, von Amts wegen der Konkurs eröffnet (§69 Abs.1 und 2 AO), so ist er im Eröffnungsbeschluß als Anschlußkonkurs zu bezeichnen; die nach der Konkursordnung nach dem Tag des Antrags auf Konkurseröffnung oder vom Tag der Konkurseröffnung zu berechnenden Fristen sind vom Tag des Ausgleichsantrags oder vom Tag der Eröffnung des Ausgleichsverfahrens zu berechnen. Auf die Eröffnung des Konkurses von Amts wegen nach Einstellung der Überwachung der Ausgleichserfüllung oder des fortgesetzten Verfahrens sind die Bestimmungen über den Anschlußkonkurs nicht anzuwenden.
 (3) Wird zugleich mit der Abweisung des Antrages auf Eröffnung des Ausgleichsverfahrens von Amts wegen der Konkurs eröffnet (§3, Absatz 3, AO), so sind die nach der Konkursordnung vom Tage des Antrages auf Konkurseröffnung zu berechnenden Fristen vom Tage des Antrages auf Eröffnung des Ausgleichsverfahrens zu berechnen.
 
@@ -2148,6 +2148,19 @@ nicht berührt.
 **(Anm.: aus BGBl. Nr. 370/1982, zu § 50, RGBL. Nr. 337/1914)**
 § 8. (1) Soweit in Gesetzen oder Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (2) An die Stelle von Verweisungen auf die bisher geltenden § 51 KO (erste Klasse der Konkursforderungen) und § 52 KO (zweite Klasse der Konkursforderungen) treten Verweisungen auf § 50 KO (Konkursforderung); an die Stelle von Verweisungen auf den bisher geltenden § 23 AO (bevorrechtete Forderung) tritt, sofern die betreffende Forderung im Konkurs gemäß den bisher geltenden §§ 51 und 52 KO bevorrechtet war, der Begriff „Ausgleichsforderung“.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12160333","since":"1997-09-13"} -->
+
+**Artikel XII**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 114/1997, zu den §§ 71b, 74, 80, 91, 91a, 107, 114a, 121, 130, 145, 148a, 152, 157c, 157d, 157g, 174, 200, 205, 211, 213 und 216, RGBl. Nr. 337/1914)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(Anm.: Abs. 2 und 3 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(Anm.: Abs. 4 Inkrafttretensbestimmung)
+(5) Art. I Z 44 und 51 (§§ 173a und 191 KO) treten mit 1. Jänner 2000 in Kraft. Bis zu diesem Zeitpunkt sind die in § 71b Abs. 1, § 74 Abs. 1, § 80 Abs. 1, § 91 Abs. 2, §§ 91a, 107 Abs. 2, § 114a Abs. 3, § 145 Abs. 2, § 148a Abs. 2, § 152 Abs. 2, § 157c Abs. 3, § 157d Abs. 5, § 157g Abs. 1, § 174 Abs. 2 und 3, § 211 Abs. 4, § 213 Abs. 6 und § 216 Abs. 4 KO sowie die in § 3 Abs. 2, § 4 Abs. 1, § 29 Abs. 1, § 60 Abs. 3, § 61 Abs. 5, § 64 Abs. 1 und § 65 Abs. 2 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichts, das den Beschluß faßte, sowie durch Veröffentlichungen im Amtsblatt zur Wiener Zeitung und, wenn es sich nicht um ein Schuldenregulierungsverfahren handelt, auch im Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich vorzunehmen, die bei geringfügigen Konkursen, sofern es sich nicht um die Eröffnung oder Aufhebung des Konkurses handelt, unterbleiben können; die nach § 121 Abs. 3, § 130 Abs. 1 und 4, § 200 Abs. 2 und 3, § 205 Abs. 2 KO und § 69 Abs. 3 AO angeordneten öffentlichen Bekanntmachungen durch Anschlag an der Gerichtstafel des Gerichtes, das den Beschluß faßte, vorzunehmen. Für das Eintreten der in § 2 KO und in den §§ 7 und 69 Abs. 3 AO sowie in § 85 BWG angeordneten Rechtswirkungen ist auf den Anschlag an der Gerichtstafel abzustellen.
+(6) Art. I bis III sind, soweit Abs. 2 bis 5, 9 und 10 nichts anderes bestimmen, auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. September 1997 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(Anm.: Abs. 7 bis 13 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160182","since":"1992-03-01"} -->
