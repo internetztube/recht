@@ -127,7 +127,7 @@ Auszahlung
 § 10. (1) Die Vorrückung wird gehemmt
 - 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
-- 3. durch Antritt eines Karenzurlaubes (Urlaubes gegen Entfall der Bezüge), soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch nicht ein, wenn der Karenzurlaub nach § 15 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gewährt worden ist.
+- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während eines Karenzurlaubes nach den §§ 15 bis 15b des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder nach den §§ 2 bis 5 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht ein.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
@@ -165,7 +165,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 (3) Zeiten gemäß Abs. 1 lit. b, in denen der Beamte eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzleramtes und des Bundesministeriums für Finanzen im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Beamten von besonderer Bedeutung ist.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die gemäß Abs. 2 Z 1 zu berücksichtigen wäre, wenn der Beamte auf Grund einer solchen Beschäftigung einen Anspruch auf laufende Pensionsleistungen erworben und diese nicht dem Bund abgetreten hat;
-- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach § 15 des Mutterschutzgesetzes 1979, in der geltenden Fassung, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
+- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG, in der geltenden Fassung, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
 (6) Die im Abs. 2 Z 1 und 4 lit. d und e angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
@@ -450,7 +450,7 @@ Besoldung der im Ausland verwendeten Beamten
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes
 bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 9,75 vH der Bemessungsgrundlage.
+(2) Der Pensionsbeitrag beträgt 10,0 vH der Bemessungsgrundlage.
 Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
@@ -460,9 +460,9 @@ die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeit
 einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren.
 (4) Für jene Kalendermonate der ruhegenußfähigen
 Bundesdienstzeit, in denen der Beamte wegen
-1. Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 oder 2. Präsenz- oder Zivildienstes
-keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu
-leisten.
+- 1. Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG oder
+- 2. Präsenz- oder Zivildienstes keinen Anspruch auf Bezüge hat, ist
+kein Pensionsbeitrag zu leisten.
 (5) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte
 nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 
@@ -547,9 +547,8 @@ Abfertigung
 - 2. einem Beamten, wenn er innerhalb von sechs Jahren nach der Geburt
   - a) eines eigenen Kindes,
   - b) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
-  - c) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979),
-das im Zeitpunkt des Ausscheidens noch lebt,
-freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Beamten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter) vor.
+  - c) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG),
+das im Zeitpunkt des Ausscheidens noch lebt, freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12103479","since":"1988-06-01","amended_by":"BGBl. Nr. 288/1988"} -->
