@@ -58,6 +58,15 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Das Verzeichnis hat die Familien- und Vornamen und die Geburtsdaten der Bediensteten zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gemäß § 13 des Burgenländischen Landes-Personalvertretungsgesetzes von Bedeutung sind.
 (3) Werden für eine Dienststelle gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes mehrere Organe der Dienstnehmerschaft gebildet, so sind vom Dienststellenleiter gesonderte, den für die Zwecke sprechende Verzeichnisse zu erstellen. Wird für zwei oder mehrere Dienststellen gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes ein gemeinsames Organ der Dienstnehmerschaft gebildet, so hat der gemäß § 5 Abs. 3 des Burgenländischen Landes-Personal-Vertretungsgesetzes bestimmete Leiter der zusammengefaßten Dienststellen ein Verzeichnis sämtlicher Bediensteter, die den zusammengefaßten Dienststellen angehören, zur Verfügung zu stellen. Die Leiter der einzelnen Dienststellen haben in diesem Fall dem Leiter der zusammengefaßten Dienststellen die erforderlichen Unterlagen zu liefern.
 
+## § 5
+<!-- {"label":"§ 5","id":"LBG12006041","since":"1996-06-18","amended_by":"LGBl. Nr. 63/1996"} -->
+
+**§5**
+(1) Der Dienststellenwahlausschuß hat an Hand der Verzeichnisse (§4) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die
+- a) teilbeschäftigt sind, wenn das Ausmaß der Dienstverpflichtung bei der Dienststelle am Tag der Wahlausschreibung nicht mindestens die Hälfte der vollen Dienstverpflichtung beträgt;
+- b) gemäß §13 Abs.3 des Burgenländischen Landes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
+(2) Auf Grund der Feststellungen nach Abs.1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12002627","since":"1981-02-19"} -->
 
