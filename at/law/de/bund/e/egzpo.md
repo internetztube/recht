@@ -48,15 +48,15 @@ Unberührt bleiben:
 3. Die Vorschriften, nach welchen das Obersthofmarschallamt, die dem Beklagten vorgesetzten Militärbehörden oder die geklagten Bezirken und Gemeinden übergeordneten autonomen Organe von der Anbringung von Klagen gegen Hofdiener, Militär- und Landwehrpersonen oder von Klagen gegen Bezirke und Gemeinden zu verständigen sind.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12020079","since":"1895-09-23"} -->
+<!-- {"label":"Art. 7","id":"NOR12038556","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **Artikel VII.**
 Unberührt bleiben die Vorschriften des bürgerlichen Rechtes:
-- 1. durch welche bestimmte Urkunden als öffentlich erklärt oder den inländischen öffentlichen Urkunden gleichgestellt werden;
-- 2. durch welche die Beweiskraft einer Privaturkunde von bestimmten Erfordernissen abhängig gemacht ist;
-- 3. durch welche für das Datum einer Urkunde ein von der Erklärung des Ausstellers verschiedener Beweis verlangt wird;
-- 4. durch welche die Art der Vorlegung der Handelsbücher und die Rechtsfolgen ihrer Nichtvorlegung bestimmt werden;
-- 5. die Vorschriften über die Vorlegung der Tagebücher der Handelsmäkler und der Urschrift von Notariatsurkunden.
+1. durch welche bestimmte Urkunden als öffentlich erklärt oder den inländischen öffentlichen Urkunden gleichgestellt werden;
+2. durch welche die Beweiskraft einer Privaturkunde von bestimmten Erfordernissen abhängig gemacht ist;
+3. durch welche für das Datum einer Urkunde ein von der Erklärung des Ausstellers verschiedener Beweis verlangt wird;
+4. durch welche die Art der Vorlegung der Handelsbücher und die Rechtsfolgen ihrer Nichtvorlegung bestimmt werden;
+5. die Vorschriften über die Vorlegung der Tagebücher der Handelsmakler und der Urschrift von Notariatsurkunden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12020080","since":"1895-09-23"} -->
@@ -84,11 +84,11 @@ Unberührt bleiben die Vorschriften über die Börsenschiedsgerichte, welche im 
 Der letzte Absatz des §. 6 des genannten Gesetzes tritt außer Wirksamkeit. Ferner verlieren die Börsenschiedsgerichte die ihnen durch staatlich genehmigte Statuten eingeräumte Befugnis, die Execution ihrer Schiedssprüche zu bewilligen.
 
 ## Art. 13a
-<!-- {"label":"Art. 13a","id":"NOR12020086","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 13a","id":"NOR12038557","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 **Artikel XIIIa.**
-Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut in der Richtung erweitert werden, daß dem Börsenschiedsgerichte auch Streitigkeiten aus anderen als Börsegeschäften, und zwar aus den im Börsenverkehr üblichen Effekten-, Devisen-, Valuten-, Lombard-, Eskompte- und Darlehensgeschäften, unterworfen werden, sofern sie zwischen Mitgliedern oder Besuchern einer Effektenbörse, sei es unmittelbar, sei es durch Vermittlung eines an einer Effektenbörse bestellten Handelsmäklers (Sensals), geschlossen werden und sofern die Parteien nichts anderes schriftlich vereinbart haben.
-Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Handelsmäkler.
+Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut in der Richtung erweitert werden, daß dem Börsenschiedsgerichte auch Streitigkeiten aus anderen als Börsegeschäften, und zwar aus den im Börsenverkehr üblichen Effekten-, Devisen-, Valuten-, Lombard-, Eskompte- und Darlehensgeschäften, unterworfen werden, sofern sie zwischen Mitgliedern oder Besuchern einer Effektenbörse, sei es unmittelbar, sei es durch Vermittlung eines an einer Effektenbörse bestellten Handelsmaklers (Sensals), geschlossen werden und sofern die Parteien nichts anderes schriftlich vereinbart haben.
+Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Handelsmakler.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR12020087","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
