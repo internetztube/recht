@@ -45,14 +45,14 @@ Meldepflicht und Ausnahmen von der Meldepflicht
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Bundesgendarmerie, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016966","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40050274","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 Unterkunft in Wohnungen; Anmeldung
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
 (2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen.
 (3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers - ausgenommen die Melderegisterzahl - hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
 (4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder - auf Verlangen des Meldepflichtigen - auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
-(5) (Anm.: aufgehoben durch § 23 Abs. 5 idF BGBl. I Nr. 28/2001)
+(5) Anstelle einer Anmeldung gem. Abs. 1 kann anlässlich der Anzeige der Geburt gem. § 18 Personenstandsgesetz - PStG, BGBl. Nr. 60/1983, unter Anschluss eines entsprechend vollständig ausgefüllten Meldezettels das Kind im Wege der Personenstandsbehörde und bereits vor Unterkunftnahme angemeldet werden. Die Personenstandsbehörde hat diesfalls für die für den Wohnsitz zuständige Meldebehörde die Meldedaten dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu überlassen. Absatz 4 sowie § 4a gelten sinngemäß, wobei an die Stelle des Anmeldevermerks Amtssiegel und Unterschrift des Standesbeamten treten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40016967","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -124,10 +124,11 @@ Unterkunft in Wohnungen; Anmeldung
 (7) Anstelle der Auflegung einer Gästeblattsammlung gemäß Abs.1 können Inhaber eines Beherbergungsbetriebes die Meldedaten der Gäste automationsunterstützt verarbeiten. Diesfalls erfolgt die Anmeldung gemäß §5 durch Bekanntgabe der entsprechenden Daten durch den Gast an den Inhaber des Beherbergungsbetriebes; Unterschriftsleistungen gemäß Abs.5 erfolgen auf schriftlichen Wiedergaben der zum vorgenommenen Meldevorgang verarbeiteten Daten. So gespeicherte Daten sind drei Jahre zu speichern und danach zu löschen und die unterschriebenen schriftlichen Wiedergaben zu vernichten. Der Meldebehörde und den Organen des öffentlichen Sicherheitsdienstes ist auf Verlangen jederzeit Zugriff auf die Daten zu gewähren und erforderlichenfalls sind ihnen schriftliche Wiedergaben der Meldevorgänge auszuhändigen. Der Bundesminister für Inneres kann durch Verordnung Regelungen über Datensicherheitsmaßnahmen bei der automationsunterstützten Verarbeitung von Meldedaten in Beherbergungsbetrieben festlegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40016972","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40050275","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 Änderung von Meldedaten
-§ 11. (1) Eine Ab- und gleichzeitige Neuanmeldung (Ummeldung) hat bei der Änderung eines Namens oder der Staatsangehörigkeit eines bei der Meldebehörde angemeldeten Menschen innerhalb von drei Monaten nach dem Eintritt der Änderung zu erfolgen.
+§ 11. (1) Evidenzstellen gemäß § 51 StbG 1985, BGBl. Nr. 311, haben Änderungen hinsichtlich der Staatsbürgerschaft von Menschen, die im Bundesgebiet gemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
+(1a) Personenstandsbehörden im Sinne des PStG haben Änderungen hinsichtlich des Namens oder des Geschlechts von Menschen, die im Bundesgebiet angemeldet sind, dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu übermitteln.
 (2) Eine Ummeldung innerhalb eines Monates hat zu erfolgen, wenn ohne Zusammenhang mit einem Reklamationsverfahren (§ 17) der Hauptwohnsitz zu einer Unterkunft hinverlegt oder von einer Unterkunft wegverlegt worden ist. Bei der Ummeldung zum neuen Hauptwohnsitz hat der Meldepflichtige die erfolgte Ummeldung beim bisherigen Hauptwohnsitz nachzuweisen.
 (3) Die Änderung sonstiger Meldedaten kann von der Meldebehörde formlos vorgenommen werden; dem Betroffenen ist eine Ausfertigung der geänderten Meldedaten zuzuleiten.
 
@@ -320,7 +321,7 @@ Volkszählung 2001
 § 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40050279","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40050280","since":"2005-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 3. ABSCHNITT:
 Straf-, Übergangs- und
