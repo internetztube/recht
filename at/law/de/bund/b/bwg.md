@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033122","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40043665","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -39,6 +39,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 11. die Teilnahme an der Emission Dritter eines oder mehrerer der in Z 7 lit. b bis f genannten Instrumente und die diesbezüglichen Dienstleistungen (Loroemissionsgeschäft);
 - 12. die Entgegennahme von Bauspareinlagen und die Vergabe von Bauspardarlehen nach dem Bausparkassengesetz (Bauspargeschäft);
 - 13. die Verwaltung von Kapitalanlagefonds nach dem Investmentfondsgesetz - InvFG 1993, BGBl. Nr. 532/1993 Art. II (Investmentgeschäft);
+- 13a. die Verwaltung von Immobilienfonds nach dem Immobilien-Investmentfondsgesetz - ImmoInvFG, BGBl. I Nr. 80/2003 (Immobilienfondsgeschäft);
 - 14. die Errichtung oder Verwaltung von Beteiligungsfonds nach dem Beteiligungsfondsgesetz, BGBl. Nr. 111/1982 (Beteiligungsfondsgeschäft);
 - 15. das Finanzierungsgeschäft durch Erwerb von Anteilsrechten und deren Weiterveräußerung (Kapitalfinanzierungsgeschäft);
 - 16. der Ankauf von Forderungen aus Warenlieferungen oder Dienstleistungen, die Übernahme des Risikos der Einbringlichkeit solcher Forderungen - ausgenommen die Kreditversicherung - und im Zusammenhang damit der Einzug solcher Forderungen (Factoringgeschäft);
@@ -227,7 +228,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033124","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40043667","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -243,7 +244,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 1. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Geldmarkt-, Konsortial-, Treuhand- oder Auftragsgeschäfte, insbesondere für den Bund oder andere Gebietskörperschaften und die Finanzierung von Ausfuhrgeschäften betreiben;
 - 2. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend das Garantiegeschäft oder das Kapitalfinanzierungsgeschäft betreiben;
 - 3. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben, auf Grund ihrer Satzung ausschließlich oder überwiegend mittel- oder langfristige Darlehen oder Kredite für Investitionszwecke gewähren und keine Kontokorrentkredite vergeben;
-- 4. Kreditinstitute, die zum Betrieb des Investmentgeschäfts oder des Beteiligungsfondsgeschäftes berechtigt sind;
+- 4. Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Beteiligungsfondsgeschäftes berechtigt sind;
 - 5. bereits bestehende Kreditinstitute, deren Jahresbilanzsumme 73 Millionen Euro nicht übersteigt, die keine Konzession für das Spareinlagengeschäft haben und deren Geschäftsgegenstand ausschließlich die Vergabe mittel- und langfristiger Kredite für Investitionszwecke ist und für die die Mittel überwiegend durch Ausgabe von Schuldverschreibungen aufgebracht werden;
 - 6. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Schuldverschreibungen ausgeben, deren Erlös Kreditinstituten des selben Sektors zur Verfügung gestellt wird, sofern diese Kreditinstitute als Gesamtschuldner haften;
 - 7. Kreditinstitute, die auf Grund ihrer Satzung überwiegend das Factoringgeschäft betreiben;
@@ -2152,10 +2153,10 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40033125","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 69","id":"NOR40043670","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **XIV. Aufsicht**
-§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes und des BMVG durch
+§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG und des Immobilien-Investmentfondsgesetzes durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 1 Nr. 1 erster Gedankenstrich der Richtlinie 2000/12/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15 und
@@ -2179,7 +2180,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40033126","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 70","id":"NOR40043672","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2198,7 +2199,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 1. einen Rechtsanwalt oder
 - 2. einen Wirtschaftstreuhänder
 vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers nach dem ersten Satz außer Kraft.
-(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 13 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
+(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 13 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, des Immobilien-Investmentfondsgesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
 - 1. dem Kreditinstitut unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen, es sei denn, daß dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit des Kreditinstitutes nicht sicherstellen können.
