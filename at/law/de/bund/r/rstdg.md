@@ -761,72 +761,80 @@ Sprengelrichter
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12116665","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
-Gehalt des Richters.
-§ 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
-(2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+Gehalt des Richters
+§ 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 --------------------------------------------------------------------
 in der Gehaltsgruppe
-in der ----------------------------------------------------
-Gehaltsstufe I II III
-----------------------------------------------------
+in der ------------------------------------------------------
+Gehaltsstufe R 1a R 1b R 2 R 3
+------------------------------------------------------
 Schilling
 --------------------------------------------------------------------
-1 24 864 - -
-2 27 545 - -
-3 30 230 - -
-4 32 915 - -
-5 35 599 - -
-6 38 283 - -
-7 40 971 - -
-8 42 731 44 981 -
-9 45 282 47 664 48 293
-10 47 835 50 350 50 977
-11 50 390 53 036 56 348
-12 52 941 55 720 64 402
-13 55 492 58 401 67 086
-14 58 178 63 770 69 771
-15 60 860 69 138 72 453
-16 63 547 71 824 75 139
-Ein festes Gehalt gebührt
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 82 227 S,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 82 227 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 91 361 S.
-(3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
-(4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
-(5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
-(6) Die Vorrückung der Richter wird aufgeschoben
-- 1. durch Einleitung eines Disziplinarverfahrens gegen den betreffenden Richter bis zum Abschluß des Verfahrens;
-- 2. durch Verhängung der Suspendierung des Richters bis zu ihrer Aufhebung.
-(7) Ist der Aufschiebungsgrund weggefallen, so ist die Vorrückung rückwirkend zu vollziehen. Die zufolge der Aufschiebung zurückbehaltenen Teile des Monatsbezuges und allfälliger Sonderzahlungen sind nachzuzahlen. Dies gilt jedoch nur so weit, als nicht die Vorrückung gehemmt ist oder eingestellt wird.
-(8) Die Einstellung der Vorrückung besteht darin, daß die aufgeschobene Vorrückung nicht mehr zu vollziehen ist. Die Einstellung der Vorrückung tritt ein,
+1 37 413 37 413 - -
+2 43 050 43 050 - -
+3 48 175 48 175 - -
+4 53 300 53 300 59 450 -
+5 58 425 59 963 65 600 79 950
+6 63 038 64 575 71 750 87 125
+7 66 625 68 163 77 900 94 300
+8 69 700 71 238 83 538 105 851
+Ein festes Gehalt gebührt:
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 117 070 S,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 116 647 S,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 128 820 S.
+(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+(3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
+(4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
+(5) Die Vorrückung des Richters wird aufgeschoben
+- 1. durch Einleitung eines Disziplinarverfahrens bis zu dessen Abschluß,
+- 2. durch eine Suspendierung bis zu deren Aufhebung.
+(6) Ist der Aufschiebungsgrund weggefallen, so ist die Vorrückung rückwirkend zu vollziehen; die auf Grund der Aufschiebung zurückbehaltenen Teile des Monatsbezuges und allfälliger Sonderzahlungen sind nachzuzahlen. Dies gilt jedoch nur so weit, als nicht die Vorrückung gehemmt ist oder eingestellt wird.
+(7) Die Einstellung der Vorrückung besteht darin, daß die aufgeschobene Vorrückung nicht mehr zu vollziehen ist. Die Einstellung der Vorrückung tritt ein,
 - 1. wenn der Richter entlassen wird,
 - 2. wenn über den Richter die Disziplinarstrafe der Versetzung in den Ruhestand verhängt wird,
 - 3. wenn der Richter während eines gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis austritt.
-(9) § 10 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z. 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
-- 1. Disziplinarerkenntnis, das auf die Ausschließung von der Vorrückung oder auf die Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli;
-- 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung;
-- 3. eine auf "nicht entsprechend" lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf "nicht entsprechend" lautet.
-§ 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z. 1 bis 3 angeführten Fälle anzuwenden.
-(10) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
-(11) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 12 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(12) Abweichend vom Abs. 11 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe III zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit ergeben.
-(13) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
-(14) Wird ein Richter, der sich im zeitlichen Ruhestand befunden hat, wieder in den Dienststand aufgenommen, werden abweichend vom § 14 des Gehaltsgesetzes 1956 und vom § 86 jene im zeitlichen Ruhestand verbrachte Zeiten zur Gänze für die Vorrückung in höhere Bezüge wirksam, während derer
-- 1. sein Anspruch auf Ruhebezug wegen seiner Mitgliedschaft zu einem unabhängigen Verwaltungssenat geruht hat oder
-- 2. er Mitglied eines unabhängigen Verwaltungssenates war und keinen Anspruch auf Ruhebezug hatte.
+(8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
+- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli,
+- 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
+- 3. eine auf „nicht entsprechend'' lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend'' lautet.
+§ 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
+(9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
+(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs. 11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(11) Abweichend vom Abs. 10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs. 2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 2 ergeben.
+(12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12116666","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
-Dienstalterszulage
-§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 4 097 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
-(2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
+Gehalt des Richteramtsanwärters
+§ 67. Das Gehalt beträgt
+- 1. für Richteramtsanwärter ohne Prüfung 24 184 S und
+- 2. für Richteramtsanwärter mit Prüfung 24 859 S.
+§ 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12116667","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
-Dienstzulage.
-§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+Dienstzulage
+§ 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
+1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+eine ganze Richterplanstelle und 0,6
+Richterplanstellenanteile systemisiert sind .......... 1 538 S,
+2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+drei ganze Richterplanstellen systemisiert sind ...... 2 255 S,
+3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+zehn ganze Richterplanstellen systemisiert sind ...... 3 485 S,
+4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+20 ganze Richterplanstellen systemisiert sind ........ 4 100 S,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ..... 5 228 S,
+6. Vizepräsident eines Gerichtshofes erster Instanz ..... 3 485 S,
+7. Präsident eines Gerichtshofes erster Instanz,
+soweit er nicht unter Z 8 angeführt ist .............. 9 635 S,
+8. a) Präsident des Landesgerichtes für
+Zivilrechtssachen Wien,
+b) Präsident des Landesgerichtes für Strafsachen
+Wien ............................................. 11 993 S,
+9. Vizepräsident eines Oberlandesgerichtes .............. 8 815 S.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1811,17 +1819,101 @@ Karenzurlaub
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12116668","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
-§ 168. (Anm.: Gegenstandslos)
+Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
+§ 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
+--------------------------------------------------------------------
+Gehaltsgruppe Planstelle
+--------------------------------------------------------------------
+Richter für den Sprengel des Oberlandesgerichtes
+(Sprengelrichter)
+Richter des Bezirksgerichtes
+Vorsteher/Richter des Bezirksgerichtes
+Vorsteher des Bezirksgerichtes
+I Richter des Landes-, Handelsgerichtes, des
+Jugendgerichtshofes und des Arbeits- und
+Sozialgerichtes
+Vizepräsident des Landes-, Handelsgerichtes, des
+Jugendgerichtshofes und des Arbeits- und
+Sozialgerichtes
+Präsident des Landes-, Handelsgerichtes, des
+Jugendgerichtshofes und des Arbeits- und
+Sozialgerichtes
+--------------------------------------------------------------------
+Richter des Oberlandesgerichtes
+II Senatspräsident des Oberlandesgerichtes
+Vizepräsident des Oberlandesgerichtes
+--------------------------------------------------------------------
+III Hofrat des Obersten Gerichtshofes
+Senatspräsident des Obersten Gerichtshofes
+(2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+--------------------------------------------------------------------
+in der Gehaltsgruppe
+in der ------------------------------------------------------
+Gehaltsstufe I II III
+------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 25 486 - -
+2 28 234 - -
+3 30 986 - -
+4 33 738 - -
+5 36 489 - -
+6 39 240 - -
+7 41 995 - -
+8 43 799 46 106 -
+9 46 414 48 856 49 500
+10 49 031 51 609 52 251
+11 51 650 54 362 57 757
+12 54 265 57 113 66 012
+13 56 879 59 861 68 763
+14 59 632 65 364 71 515
+15 62 382 70 866 74 264
+16 65 136 73 620 77 017
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
+(4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
+(5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(6) Abweichend vom Abs. 5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(7) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 13 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+(8) § 66 Abs. 5 bis 9 ist anzuwenden.
+
+## § 168a
+<!-- {"label":"§ 168a","id":"NOR12116669","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+
+Begünstigungen für ehemals politisch Verfolgte
+§ 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 817 S.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12117539","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 169. Personelle Maßnahmen, die im Hinblick auf dieses Bundesgesetz erforderlich sind, können sogleich nach seiner Kundmachung getroffen werden. Sie werden frühestens zugleich mit diesem Bundesgesetz wirksam.
 
+## § 169a
+<!-- {"label":"§ 169a","id":"NOR12116670","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+
+Dienstalterszulage der Richter der Gehaltsgruppen I bis III
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 199 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12116671","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
 
-§ 170. (Anm.: Gegenstandslos)
+Leistungsstrukturzulage für bestimmte Richter der
+Gehaltsgruppen I und II
+§ 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
+1. den Richtern der Gehaltsgruppe I
+in der Gehaltsstufe 10 ............................ 1 281 S,
+in der Gehaltsstufe 11 ............................ 1 179 S,
+in der Gehaltsstufe 12 ............................ 1 076 S,
+in der Gehaltsstufe 13 ............................ 974 S,
+in der Gehaltsstufe 14 ............................ 871 S,
+in der Gehaltsstufe 15 ............................ 769 S,
+in der Gehaltsstufe 16 ............................ 666 S,
+2. den Richtern der Gehaltsgruppe II
+in der Gehaltsstufe 13 ............................ 923 S,
+in der Gehaltsstufe 14 ............................ 820 S,
+in der Gehaltsstufe 15 ............................ 718 S,
+In der Gehaltsstufe 16 ............................ 615 S.
+(2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
 <!-- {"label":"§ 170a","id":"NOR12116627","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
