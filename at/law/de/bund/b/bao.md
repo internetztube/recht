@@ -497,10 +497,9 @@ A. Abgabenbehörden.
 (2) Für die Erhebung der Gesellschaftsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich die Gesellschaft ihre Geschäftsleitung oder, wenn die Geschäftsleitung nicht im Inland ist, ihren Sitz hat.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12043840","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 67","id":"NOR12052164","since":"1993-01-13"} -->
 
-§67. (1) Für die Erhebung der Versicherungssteuer und der Feuerschutzsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung des Versicherers befindet.
-(2) Ist der Ort der Geschäftsleitung nicht im Inland gelegen, so ist das Finanzamt örtlich zuständig, das sich nach den Verhältnissen des Versicherungsnehmers bei sinngemäßer Anwendung der §§55, 56 oder 58 ergibt.
+§67. Für die Erhebung der Versicherungssteuer und der Feuerschutzsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung, des Sitzes (Wohnsitzes) oder der wirtschaftlich bedeutendsten inländischen Betriebsstätte des Versicherers oder seines zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten befindet.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12043841","since":"1962-01-01"} -->
@@ -1496,10 +1495,10 @@ C. Steuermeßbeträge.
 (3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens fünfzehn Jahre nach dem Zeitpunkt der Anzeige.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR12043984","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 209a","id":"NOR12052165","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
 
 §209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt eingebracht wurde.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt oder vor Ablauf der Frist des §304 eingebracht wurde.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR12043985","since":"1986-01-01","amended_by":"BGBl. Nr. 557/1985"} -->
@@ -2011,9 +2010,9 @@ b) Berufungskommissionen - Berufungssenate.
 (3) Über Berufungen gemäß §260 Abs.2 entscheidet ein fünfgliedriger Berufungssenat, der sich aus dem Präsidenten der Finanzlandesdirektion oder einem von ihm bestimmten rechtskundigen Finanzbeamten als Vorsitzenden und vier Beisitzern zusammensetzt. Von den Beisitzern haben einer der Gruppe der ernannten und drei der Gruppe der entsendeten Mitglieder der Berufungskommission anzugehören. Ein Mitglied muß von einer gesetzlichen Berufsvertretung selbständiger Berufe, ein weiteres von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein, während das dritte Mitglied von der gesetzlichen Berufsvertretung des Berufungswerbers entsendet sein soll.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12044046","since":"1962-01-01"} -->
+<!-- {"label":"§ 271","id":"NOR12052166","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
 
-§ 271. (1) (Verfassungsbestimmung.) Die entsendeten Mitglieder der Berufungssenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+§ 271. (1) (Verfassungsbestimmung). Die Mitglieder der Berufungssenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 (2) Die entsendeten Mitglieder der Berufungssenate leisten beim Eintritt in ihre Tätigkeit vor dem Präsidenten der Finanzlandesdirektion das Gelöbnis:
 “Ich gelobe, daß ich bei den Berufungsverhandlungen ohne Ansehung
 der Person unparteiisch, nach bestem Wissen und Gewissen vorgehen, die Gesetze befolgen und, was mir durch die Verhandlungen überhaupt, insbesondere von den Verhältnissen der Abgabepflichtigen, bekannt wird, strengstens geheimgehalten werde.”
@@ -2247,9 +2246,9 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (4) Eine Wiederaufnahme des Verfahrens von Amts wegen ist unter den Voraussetzungen des Abs.1 lit.a und c und in allen Fällen zulässig, in denen Tatsachen oder Beweismittel neu hervorkommen, die im Verfahren nicht geltend gemacht worden sind, und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens einen im Spruch anders lautenden Bescheid herbeigeführt hätte.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR12044079","since":"1980-04-19"} -->
+<!-- {"label":"§ 304","id":"NOR12052167","since":"1993-01-13"} -->
 
-§304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein vor diesem Zeitpunkt eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
+§304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen sofern ihr nicht ein vor diesem Zeitpunkt oder vor Ablauf einer Frist von zehn Jahren ab dem Zeitpunkt des Entstehens des Abgabenanspruches (§4) eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR12044080","since":"1962-01-01"} -->
