@@ -18,13 +18,15 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109671","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12111634","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
 § 2. (1) Anspruch auf Familienbeihilfe haben Personen, die im Bundesgebiet einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
 - a) für minderjährige Kinder,
-- b) für volljährige Kinder, die das 27. Lebensjahr noch nicht vollendet haben und die für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist. Bei Kindern, die eine in § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, ist eine Berufsausbildung nur dann anzunehmen, wenn sie ein ordentliches Studium ernsthaft und zielstrebig betreiben. Das Studium wird ernsthaft und zielstrebig betrieben, wenn im ersten Studienabschnitt nach jedem Studienjahr die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder von Prüfungen aus Pflicht- oder Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden nachgewiesen wird. Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Die Erbringung des Studiennachweises ist Voraussetzung für den Anspruch ab dem zweiten und den folgenden Studienjahren des ersten Studienabschnittes. Der Nachweis ist erstmals zu Beginn des Studienjahres 1993/94 und unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen. Der Nachweiszeitraum wird durch eine vollständige Studienbehinderung infolge eines unvorhergesehenen oder unabwendbaren Ereignisses (zB Krankheit) oder ein nachgewiesenes Auslandsstudium verlängert. Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerung des Nachweiszeitraumes um ein Semester. Zeiten des Mutterschutzes sowie der Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres hemmen den Ablauf des Nachweiszeitraumes.
+- b) für volljährige Kinder, die das 26. Lebensjahr noch nicht vollendet haben und die für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist. Bei volljährigen Kindern, die
+  - aa) sich in Schulausbildung befinden, ist eine Berufsausbildung nur dann anzunehmen, wenn sie die jeweils festgelegte Ausbildungsdauer um nicht mehr als ein Jahr überschreiten. Hiebei bleiben Wiederholungen von Schuljahren während der Zeit der Absolvierung der allgemeinen Schulpflicht unberücksichtigt. Eine Behinderung der Schulausbildung, die durch ein unvorhergesehenes oder unabwendbares Ereignis bewirkt wird und die zur Wiederholung eines Schuljahres führt, ist auf die Schuldauer nicht anzurechnen.
+  - bb) eine in § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, ist eine Berufsausbildung nur dann anzunehmen, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als ein Semester oder die vorgesehene Ausbildungszeit um nicht mehr als ein Ausbildungsjahr überschreiten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden. Die Studienzeit wird durch ein unvorhergesehenes oder unabwendbares Ereignis (zB Krankheit) oder nachgewiesenes Auslandsstudium verlängert. Dabei bewirkt eine Studienbehinderung von jeweils drei Monaten eine Verlängerung der Studienzeit um ein Semester. Die Tätigkeit als Studentenvertreter nach dem Hochschülerschaftsgesetz 1973, BGBl. Nr. 309, während einer vollen Funktionsperiode bewirkt eine einmalige Verlängerung der Studienzeit um ein Semester. Zeiten des Mutterschutzes sowie die Pflege und Erziehung eines eigenen Kindes bis zur Vollendung des zweiten Lebensjahres hemmen den Ablauf der Studienzeit. Bei einem Studienwechsel gelten die in § 17 Studienförderungsgesetz 1992, BGBl. Nr. 305, angeführten Regelungen auch für den Anspruch auf Familienbeihilfe. Die Aufnahme als ordentlicher Hörer gilt als Anspruchsvoraussetzung für das erste Studienjahr. Anspruch ab dem zweiten Studienjahr besteht nur dann, wenn für ein vorhergehendes Studienjahr die Ablegung einer Teilprüfung der ersten Diplomprüfung oder des ersten Rigorosums oder von Prüfungen aus Pflicht- und Wahlfächern des betriebenen Studiums im Gesamtumfang von acht Semesterwochenstunden nachgewiesen wird. Der Nachweis ist unabhängig von einem Wechsel der Einrichtung oder des Studiums durch Bestätigungen der im § 3 des Studienförderungsgesetzes 1992 genannten Einrichtungen zu erbringen. Für eine Verlängerung des Nachweiszeitraumes gelten die für die Verlängerung der Studienzeit genannten Gründe sinngemäß.
 - c) für volljährige Kinder, die wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 27. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen,
 - d) für volljährige Kinder, die das 27. Lebensjahr noch nicht vollendet haben, für die Dauer von drei Monaten nach Abschluß der Berufsausbildung, sofern sie weder den Präsenzdienst noch den Zivildienst leisten,
 - e) für volljährige Kinder, die das 27. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen der Beendigung des Präsenz- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Zivildienstes begonnen oder fortgesetzt wird,
@@ -63,18 +65,18 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (3) Ist der Elternteil, der den Haushalt überwiegend führt (§ 2a Abs. 1), nicht österreichischer Staatsbürger, genügt für dessen Anspruch auf Familienbeihilfe, wenn der andere Elternteil österreichischer Staatsbürger ist oder die Voraussetzungen nach Abs. 1 oder 2 erfüllt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12095364","since":"1988-12-31","amended_by":"BGBl. Nr. 733/1988"} -->
+<!-- {"label":"§ 4","id":"NOR12111637","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 4. (1) Personen, die Anspruch auf eine gleichartige ausländische Beihilfe haben, haben keinen Anspruch auf Familienbeihilfe.
 (2) Österreichische Staatsbürger, die gemäß Abs. 1 oder gemäß § 5 Abs. 5 vom Anspruch auf die Familienbeihilfe ausgeschlossen sind, erhalten eine Ausgleichszahlung, wenn die Höhe der gleichartigen ausländischen Beihilfe, auf die sie oder eine andere Person (§ 5 Abs. 5) Anspruch haben, geringer ist als die Familienbeihilfe, die ihnen nach diesem Bundesgesetz ansonsten zu gewähren wäre.
 (3) Die Ausgleichszahlung wird in Höhe des Unterschiedsbetrages zwischen der gleichartigen ausländischen Beihilfe und der Familienbeihilfe, die nach diesem Bundesgesetz zu gewähren wäre, geleistet.
 (4) Die Ausgleichszahlung ist jährlich nach Ablauf des Kalenderjahres, wenn aber der Anspruch auf die gleichartige ausländische Beihilfe früher erlischt, nach Erlöschen dieses Anspruches über Antrag zu gewähren.
 (5) Die in ausländischer Währung gezahlten gleichartigen ausländischen Beihilfen sind nach den vom Bundesministerium für Finanzen auf Grund des § 4 Abs. 8 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223/1972, in der „Wiener Zeitung“ kundgemachten jeweiligen Durchschnittskursen in inländische Währung umzurechnen.
-(6) Die Ausgleichszahlung gilt als Familienbeihilfe im Sinne dieses Bundesgesetzes. Die Bestimmungen über die Höhe der Familienbeihilfe und die Bescheinigung des Anspruches auf die Familienbeihilfe finden jedoch auf die Ausgleichszahlung keine Anwendung.
+(6) Die Ausgleichszahlung gilt als Familienbeihilfe im Sinne dieses Bundesgesetzes; die Bestimmungen über die Höhe der Familienbeihilfe finden jedoch auf die Ausgleichszahlung keine Anwendung.
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12109693","since":"1994-11-22","amended_by":"BGBl. Nr. 902/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12111638","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 5. (1) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die das 18. Lebensjahr vollendet haben und selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400 in einem 3 500 S monatlich übersteigenden Betrag beziehen. Bei einem erheblich behinderten Kind (§ 8 Abs. 5 und 6) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte des Kindes bleiben außer Betracht:
 - a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
@@ -83,7 +85,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - d) Bezüge, die ein in Schulausbildung befindliches Kind aus einer ausschließlich während der Schulferien ausgeübten Beschäftigung bezieht.
 (2) Keinen Anspruch auf Familienbeihilfe haben Personen für Kinder, die das 18. Lebensjahr vollendet haben und im Betrieb dieser Person oder deren Ehegatten hauptberuflich tätig sind, sofern nicht ein gesetzlich anerkanntes Lehrverhältnis vorliegt, welches unmittelbar nach Beendigung der Schulausbildung des Kindes begonnen wurde. Eine hauptberufliche Tätigkeit des Kindes liegt nicht vor, wenn ein Kind, das sich in Schulausbildung befindet, ausschließlich während der Schulferien im Betrieb des Anspruchsberechtigten oder dessen Ehegatten beschäftigt ist.
 (3) Kein Anspruch auf Familienbeihilfe besteht für Kinder, denen Unterhalt von ihrem Ehegatten oder ihrem früheren Ehegatten zu leisten ist.
-(4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten, es sei denn, daß die Gegenseitigkeit durch Staatsverträge verbürgt ist.
+(4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten.
 (5) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
@@ -116,7 +118,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12110411","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 8","id":"NOR12111642","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt für jedes Kind monatlich 1 300 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalenderjahres, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S.
@@ -125,19 +127,19 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Bundesämter für Soziales und Behindertenwesen nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Bundesamtes für Soziales und Behindertenwesen einzuholen. Benötigt das Bundesamt für Soziales und Behindertenwesen hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
-(8) Die Familienbeihilfe beträgt für Kinder, die sich ständig im Ausland aufhalten und für die ein Anspruch auf Familienbeihilfe auf Grund von Staatsverträgen besteht (§ 5 Abs. 4), monatlich für jedes Kind die Hälfte des Betrages, der nach Abs. 2 als Familienbeihilfe für ein Kind vorgesehen ist, wenn die Höhe der Familienbeihilfe nach den Rechtsvorschriften des Landes, in dem sich die Kinder ständig aufhalten, geringer ist als die Hälfte der nach Abs. 2 vorgesehenen Familienbeihilfe und die Staatsverträge keine andere Regelung in bezug auf die Höhe der Familienbeihilfe vorsehen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12095374","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 10","id":"NOR12111643","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 10. (1) Die Familienbeihilfe wird nur auf Antrag gewährt; die Erhöhung der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) ist besonders zu beantragen.
 (2) Die Familienbeihilfe wird vom Beginn des Monats gewährt, in dem die Voraussetzungen für den Anspruch erfüllt werden. Der Anspruch auf Familienbeihilfe erlischt mit Ablauf des Monats, in dem eine Anspruchsvoraussetzung wegfällt oder ein Ausschließungsgrund hinzukommt.
-(3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt.
+(3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. In bezug auf geltend gemachte Ansprüche ist § 209 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden.
 (4) Für einen Monat gebührt Familienbeihilfe nur einmal.
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12095376","since":"1981-01-01","amended_by":"BGBl. Nr. 269/1980"} -->
+<!-- {"label":"§ 12","id":"NOR12111644","since":"1996-05-01"} -->
 
 § 12. (1) Das Vormundschafts- oder Pflegschaftsgericht hat eine geeignete Person zu ermächtigen, die Familienbeihilfe an Stelle des Anspruchsberechtigten in Empfang zu nehmen, wenn dieser zum Unterhalt oder zur Pflege des minderjährigen Kindes, für welches ihm die Familienbeihilfe gewährt wird, nicht angemessen beiträgt. Das Gericht hat von Amts wegen zu entscheiden, wenn es Kenntnis dieser Voraussetzungen erlangt.
 (2) Das Gericht hat den Beschluß nach Abs. 1 nach Eintritt der Rechtskraft dem Wohnsitzfinanzamt des Anspruchsberechtigten (§ 13 Abs. 1) zuzuleiten. Das Finanzamt hat sodann die Auszahlung der Familienbeihilfe an die durch das Gericht ermächtigte Person zu verfügen.
@@ -150,74 +152,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes und mindert nicht dessen Unterhaltsanspruch.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12095378","since":"1981-09-01","amended_by":"BGBl. Nr. 296/1981"} -->
+<!-- {"label":"§ 13","id":"NOR12111645","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 13. (1) Über Anträge auf Gewährung der Familienbeihilfe hat das nach dem Wohnsitz oder dem gewöhnlichen Aufenthalt des Antragstellers zuständige Finanzamt zu entscheiden.
-(2) Der Anspruch auf die Familienbeihilfe ist durch die Familienbeihilfenkarte zu bescheinigen. Insoweit einem Antrag nicht stattzugeben ist, ist ein Bescheid zu erlassen.
-(3) Die Familienbeihilfenkarte bildet die Grundlage für die Auszahlung der Familienbeihilfe; sie hat zu enthalten:
-- a) die Bezeichnung der ausstellenden Behörde,
-- b) den Vornamen und Familiennamen, die Geburtsdaten, den Beruf und die Wohnanschrift des Anspruchsberechtigten,
-- c) den Vornamen und Familiennamen, die Geburtsdaten und die Anzahl der Kinder, für die Familienbeihilfe gewährt wird,
-- d) den Zeitpunkt, ab welchem die Familienbeihilfe gewährt wird,
-- e) das Datum der Ausstellung, die Unterschrift des genehmigenden Amtsorgans und das Dienstsiegel der ausstellenden Behörde.
-(4) Den Eintragungen in der Familienbeihilfenkarte kommt die Wirkung rechtskraftfähiger Bescheide nicht zu.
-(5) Die Familienbeihilfenkarte ist einzuziehen, wenn kein Anspruch auf Familienbeihilfe mehr besteht; hievon ist die Person, für die die Familienbeihilfenkarte ausgestellt worden ist, nachweislich zu verständigen.
-(6) Familienbeihilfenkarten können zu Kontrollzwecken befristet ausgestellt werden.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12095380","since":"1978-01-01"} -->
-
-§ 15. Das gemäß § 13 Abs. 1 zuständige Finanzamt hat die Familienbeihilfenkarte entsprechend zu berichtigen und zu ergänzen, wenn die Eintragungen auf der Familienbeihilfenkarte nicht mehr den Verhältnissen entsprechen. Für eine in Verlust geratene Familienbeihilfenkarte hat das Finanzamt eine Ersatzfamilienbeihilfenkarte auszustellen.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12095381","since":"1988-12-31"} -->
-
-§ 16. (1) Die Familienbeihilfenkarte ist dem Anspruchsberechtigten auszufolgen, wenn dieser Einkünfte aus nichtselbständiger Arbeit (§ 25 des Einkommensteuergesetzes 1988) bezieht oder Bezüge erhält
-- a) aus der Arbeitslosenversicherung oder der Sozialhilfe,
-- b) aus der Kriegsopferversorgung, aus der Heeresversorgung oder aus der Opferfürsorge,
-- c) nach § 29 des Mutterschutzgesetzes, BGBl. Nr. 221/1979,
-- d) nach dem Bundesgesetz vom 4. Juli 1963 über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174, oder nach gleichartigen landesgesetzlichen Vorschriften.
-(2) Die Familienbeihilfenkarte ist weiters Personen auszufolgen, die den ordentlichen oder außerordentlichen Präsenzdienst oder Zivildienst leisten.
-(3) Treffen auf den Anspruchsberechtigten die Voraussetzungen der Abs. 1 oder 2 nicht zu, ist die Familienbeihilfenkarte dem zuständigen Finanzamt zu überlassen; das Finanzamt hat dem Anspruchsberechtigten von dem Inhalt der Familienbeihilfenkarte Mitteilung zu machen, sofern der Anspruchsberechtigte hievon nicht bereits Kenntnis hat.
-(4) Die Familienbeihilfenkarte ist dem Finanzamt zu überlassen, wenn die Familienbeihilfe gemäß § 12 einer anderen Person als dem Anspruchsberechtigten auszuzahlen ist.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR12095382","since":"1988-12-31"} -->
-
-§ 17. (1) Personen, denen die Familienbeihilfenkarte ausgefolgt worden ist, haben die Familienbeihilfenkarte ihren Dienstgebern oder den ihre Bezüge auszahlenden Stellen zu übergeben. Die Dienstgeber und die auszahlenden Stellen sind verpflichtet, die Familienbeihilfe nach Maßgabe der Eintragungen auf der Familienbeihilfenkarte gemeinsam mit den Bezügen auszuzahlen.
-(2) Dienstgeber ist, wer Bezüge im Sinne des § 25 des Einkommensteuergesetzes 1988 auszahlt. Auszahlende Stellen sind Einrichtungen, die Bezüge im Sinne des § 16 Abs. 1 lit. a bis d auszahlen und hinsichtlich der im § 16 Abs. 2 genannten Personen die den Familienunterhalt oder Entschädigungen nach dem Heeresgebührengesetz 1985, BGBl. Nr. 87, auszahlenden Dienststellen.
-(3) Die Familienbeihilfe ist, wenn ein Anspruch auf Familienunterhalt nach den Bestimmungen des Heeresgebührengesetzes 1985 oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, besteht, an die Person auszuzahlen, an die der Familienunterhalt auszuzahlen ist. Ist für mehrere Kinder Familienunterhalt zu zahlen, für die verschiedene Zahlungsempfänger bestimmt sind, so ist zur Ermittlung des auf ein Kind entfallenden Anteiles an dem Gesamtbetrag der Familienbeihilfe § 12 Abs. 3 sinngemäß anzuwenden.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12095383","since":"1968-01-01"} -->
-
-§ 18. (1) Dienstgeber sind auf Antrag von der Auszahlungsverpflichtung zu befreien, wenn sie keine Möglichkeit haben, die ausgezahlten Beihilfen mit Abgabenschuldigkeiten zu verrechnen oder wenn die Auszahlung der Familienbeihilfe für sie mit erheblichen Härten verbunden wäre.
-(2) Über Anträge gemäß Abs. 1 entscheidet das nach § 43 zuständige Finanzamt.
-(3) Ist der Dienstgeber von der Auszahlungsverpflichtung befreit, ist die Familienbeihilfenkarte dem nach § 43 zuständigen Finanzamt zu übergeben.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR12095384","since":"1968-01-01"} -->
-
-§ 19. Kommt der Dienstgeber seiner Auszahlungsverpflichtung nicht nach, ohne hievon befreit zu sein, ist die Familienbeihilfenkarte zur Auszahlung der rückständigen Familienbeihilfe dem nach § 43 zuständigen Finanzamt zur Auszahlung des Rückstandes zu übergeben.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12095385","since":"1973-01-01"} -->
-
-§ 20. (1) Die Dienstgeber und die auszahlenden Stellen sind verpflichtet, auf der Familienbeihilfenkarte die von ihnen ausgezahlten Beträge an Familienbeihilfe und den Zeitraum, für welchen die Beträge ausgezahlt wurden, einzutragen; entstehen über die Richtigkeit der Eintragungen Streitigkeiten, entscheidet das nach § 43 zuständige Finanzamt. Die Eintragungen sind von den Dienstgebern und auszahlenden Stellen bei jeder Ausfolgung der Familienbeihilfenkarte, mindestens aber zum Ende eines jeden Kalenderjahres vorzunehmen.
-(2) Die Dienstgeber und die auszahlenden Stellen sind, sofern sie die ausgezahlten Familienbeihilfen nicht aus eigenen Mitteln zu tragen haben, weiters verpflichtet, Aufzeichnungen über die Auszahlungen an Familienbeihilfen zu führen, die zu enthalten haben:
-- a) den Namen und die Anschrift des Anspruchsberechtigten,
-- b) die Behörde, die die Familienbeihilfenkarte ausgestellt hat,
-- c) die Nummer der Familienbeihilfenkarte,
-- d) die Zahl der Kinder, für die nach den Eintragungen auf der Familienbeihilfenkarte jeweils Familienbeihilfe auszuzahlen ist, und die Zahl der Kinder, für die erhöhte Familienbeihilfe (§ 8 Abs. 4) auszuzahlen ist, und
-- e) fortlaufend den Betrag der ausgezahlten Familienbeihilfe, den Zeitraum, für den die Familienbeihilfe ausgezahlt wurde, und den Tag der Auszahlung.
-Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechtigten geführt werden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12095386","since":"1985-11-27"} -->
-
-§ 21. (1) Die Dienstgeber und die auszahlenden Stellen, denen Familienbeihilfenkarten zur Auszahlung der Familienbeihilfe übergeben werden, auf denen Ansprüche auf Familienbeihilfe für abgelaufene Zeiträume bescheinigt sind, haben Rückstände an Familienbeihilfe nur für Zeiträume auszuzahlen, für welche der Berechtigte von ihnen Bezüge erhalten hat. Die Dienstgeber und die auszahlenden Stellen, welche die ausgezahlten Familienbeihilfen aus Mitteln des Ausgleichsfonds für Familienbeihilfen ersetzt erhalten, sind jedoch nicht verpflichtet, Rückstände an Familienbeihilfe für mehr als sechs Monate auszuzahlen.
-(2) Soweit die Dienstgeber und die auszahlenden Stellen Familienbeihilfe für abgelaufene Zeiträume nicht auszahlen, weil sie dazu nicht verpflichtet sind, ist die rückständige Familienbeihilfe durch das gemäß § 13 Abs. 1 zuständige Finanzamt auf Antrag auszuzahlen.
-(3) Das Recht, Familienbeihilfe auf Grund bescheinigter Ansprüche ausgezahlt zu erhalten, verjährt in fünf Jahren, gerechnet vom Ende des Kalendermonats, für den die Familienbeihilfe gebührt hat. Die Verjährung ist gehemmt, solange eine Verfassungsgerichtshof- oder Verwaltungsgerichtshofbeschwerde wegen Gewährung der Familienbeihilfe anhängig ist.
+§ 13. Über Anträge auf Gewährung der Familienbeihilfe hat das nach dem Wohnsitz oder dem gewöhnlichen Aufenthalt der antragstellenden Person zuständige Finanzamt zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12095387","since":"1968-01-01"} -->
@@ -227,24 +164,13 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 (3) Wer gemäß Abs. 1 Ersatz erhalten hat, ohne im entsprechenden Ausmaß Familienbeihilfe ausgezahlt zu haben, hat die zu Unrecht erhaltenen Beträge zurückzuzahlen. Wer Familienbeihilfe ohne Vorliegen einer Familienbeihilfenkarte oder über das nach den Eintragungen auf der Familienbeihilfenkarte gebührende Ausmaß oder ohne Vorliegen einer Auszahlungsverpflichtung ausgezahlt und ersetzt erhalten hat, hat die entsprechenden Beträge zurückzuzahlen.
 (4) Sofern in den vorstehenden Absätzen nicht anderes bestimmt ist, finden auf die Ersatzansprüche der Dienstgeber und auszahlenden Stellen sowie auf die Rückforderungsansprüche (Abs. 3) die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß Anwendung.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR12095388","since":"1968-01-01"} -->
-
-§ 23. Wer eine Familienbeihilfenkarte in Gewahrsam hat, hat die Familienbeihilfenkarte über Aufforderung eines Finanzamtes diesem vorzulegen. Sofern einer solchen Aufforderung nicht nachgekommen wird, hat das Finanzamt die Übergabe der Familienbeihilfenkarte mit Bescheid anzuordnen; gegen diesen Bescheid ist ein Rechtsmittel nicht zulässig.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR12095389","since":"1992-01-01"} -->
-
-§ 24. (1) Anspruchsberechtigten (Empfangsberechtigten), die nach den Bestimmungen dieses Bundesgesetzes ihre Familienbeihilfekarte dem Finanzamt zur Auszahlung der Familienbeihilfe überlassen haben, ist die Familienbeihilfe vierteljährlich nach Ablauf des Kalendervierteljahres oder über Antrag monatlich auszuzahlen.
-(2) Abweichend von Abs. 1 ist auf Verlangen eines Anspruchsberechtigten (Empfangsberechtigten) die Familienbeihilfe auf seinem Abgabenkonto gutzuschreiben; die Gutschrift hat spätestens zum 10. des letzten Monats des Kalendervierteljahres zu erfolgen.
-
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12095390","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
+<!-- {"label":"§ 25","id":"NOR12111646","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 25. Personen, denen Familienbeihilfe gewährt oder an Stelle des Anspruchsberechtigten ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tage des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 Abs. 1 zuständigen Finanzamt zu erfolgen.
+§ 25. Personen, denen Familienbeihilfe gewährt oder an Stelle der anspruchsberechtigten Person ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 zuständigen Finanzamt zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12095391","since":"1984-01-01","amended_by":"BGBl. Nr. 588/1983"} -->
+<!-- {"label":"§ 26","id":"NOR12115379","since":"1996-05-01","amended_by":"BGBl. I Nr. 8/1998"} -->
 
 § 26. (1) Wer Familienbeihilfe zu Unrecht bezogen hat, hat die entsprechenden Beträge zurückzuzahlen, soweit der unrechtmäßige Bezug nicht ausschließlich durch eine unrichtige Auszahlung durch den Dienstgeber oder eine auszahlende Stelle verursacht worden ist. Zurückzuzahlende Beträge können auf fällige oder fällig werdende Familienbeihilfen angerechnet werden. Die Anrechnung ist durch das Finanzamt durchzuführen. Die Familienbeihilfenkarte ist zur Durchführung der Anrechnung dem Finanzamt zu überlassen.
 (2) Durch die Bestimmung des Abs. 1 wird das Recht des Dienstgebers oder der auszahlenden Stelle auf Rückforderung irrtümlich geleisteter Beihilfenzahlungen nicht ausgeschlossen.
@@ -274,15 +200,6 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 - e) wer vorsätzlich oder grob fahrlässig Ersatzansprüche (§ 22) geltend macht, ohne Familienbeihilfe im entsprechenden Ausmaß ausgezahlt zu haben,
 sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12095395","since":"1984-01-01"} -->
-
-§ 30. (1) Das Bundesministerium für Familie, Jugend und Konsumentenschutz ist ermächtigt, zu Kontrollzwecken anzuordnen, daß
-- a) ausgestellte Familienbeihilfenkarten allgemein oder einzelner Gruppen von Anspruchsberechtigten ihre Gültigkeit verlieren,
-- b) allgemein oder für einzelne Gruppen von Anspruchsberechtigten neue Familienbeihilfenkarten ausgestellt werden,
-- c) die ungültigen Familienbeihilfenkarten einzuziehen sind.
-(2) Die Gemeinden haben bei der Erfassung der Anspruchsberechtigten und bei der Ausstellung neuer Familienbeihilfenkarten nach Abs. 1 mitzuwirken.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR12109676","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
@@ -652,7 +569,7 @@ bezieht.
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12110429","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 39","id":"NOR12111665","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -662,7 +579,7 @@ bezieht.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
 (5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
 - a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
-- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer in Höhe von 2,247 vH;
+- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - c) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
 - d) durch Beiträge der Länder (Länderbeitrag);
 - e) durch den Überschuß der Gebarung des Ausgleichsfonds für Familienbeihilfen, Sektion A.
@@ -881,12 +798,39 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
 
 ## § 50e
-<!-- {"label":"§ 50e","id":"NOR12110430","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 50e","id":"NOR12109675","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 50e. (1) § 8 Abs. 2 erster Satz und Abs. 3 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (2) Die §§ 31 Abs. 1, 31a Abs. 5 und 6, 31b Abs. 2, 31c Abs. 1, Abs. 2 und 3, 31e, 31g sowie 31h in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. August 1995 in Kraft.
 (3) Die §§ 30b Abs. 1 erster Satz, 30c Abs. 3 erster Satz, 30e Abs. 3, 30f Abs. 1, 30f Abs. 2 erster Satz, 30f Abs. 3 und 4, 30g Abs. 1 und 2, 30j Abs. 1, 30k Abs. 1, 30m Abs. 3 und 5 sowie 30p Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. September 1995 in Kraft.
 (4) Die §§ 30c Abs. 4 und 30d Abs. 2 zweiter Satz treten mit 31. August 1995 außer Kraft.
+
+## § 50f
+<!-- {"label":"§ 50f","id":"NOR12111668","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 50f. (1) § 8 Abs. 2 erster Satz und Abs. 3 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
+(2) Die §§ 31 Abs. 1, 31a Abs. 5 und 6, 31b Abs. 2, 31c Abs. 1, Abs. 2 und 3, 31e, 31g sowie 31h in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. August 1995 in Kraft.
+(3) Die §§ 30b Abs. 1 erster Satz, 30c Abs. 3 erster Satz, 30e Abs. 3, 30f Abs. 1, 30f Abs. 2 erster Satz, 30f Abs. 3 und 4, 30g Abs. 1 und 2, 30j Abs. 1, 30k Abs. 1, 30m Abs. 3 und 5 sowie 30p Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. September 1995 in Kraft.
+(4) Die §§ 30c Abs. 4 und 30d Abs. 2 zweiter Satz treten mit 31. August 1995 außer Kraft.
+
+## § 50g
+<!-- {"label":"§ 50g","id":"NOR12111669","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 50g. (1) Die §§ 4 Abs. 6, 10 Abs. 3, 12 Abs. 2, 13, 25, 26 Abs. 1, 39 Abs. 5 lit. b, 52 sowie § 2 Abs. 1 und 2 des Artikels II, BGBl. Nr. 246/1993, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 201/1996 folgenden Tag in Kraft.
+(2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 201/1996 folgenden Tag in Kraft. Soweit bestehende Staatsverträge die Gewährung von Familienbeihilfe für Kinder vorsehen, die sich ständig in einem anderen Staat aufhalten, ist § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 weiter anzuwenden, bis völkerrechtlich anderes bestimmt ist.
+(3) Die §§ 8 Abs. 8, 15 bis 21, 23, 24 und 30 sowie § 1 des Artikels II in der Fassung des Bundesgesetzes BGBl. Nr. 246/1993 treten an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 201/1996 folgenden Tag außer Kraft.
+(4) Abschnitt II in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 30. Juni 1996 nach Maßgabe folgender Bestimmungen außer Kraft:
+- 1. Für Kinder, die vor dem 1. Jänner 1997 geboren sind bzw. die vor dem 1. Jänner 1997 das erste, zweite oder vierte Lebensjahr vollenden, besteht nach den Voraussetzungen der bislang geltenden Rechtsvorschriften noch Anspruch auf den ersten bzw. zweiten und dritten Teil der Geburtenbeihilfe sowie die Sonderzahlung, soweit der Anspruch im Jahr 1996 angefallen wäre.
+- 2. Für Kinder, die vor dem 1. Jänner 1997 geboren sind, besteht weiterhin Anspruch auf den zweiten Teil der Geburtenbeihilfe, sofern die Voraussetzungen für den erhöhten ersten Teil der Geburtenbeihilfe vorliegen. Die Auszahlung kann gemeinsam erfolgen.
+- 3. In bezug auf Kinder, die vor dem 1. Juli 1996 geboren werden, sind die §§ 35a bis 35f weiter anzuwenden.
+- 4. Anträge auf Gewährung der Geburtenbeihilfe und der Sonderzahlung sind bis längstens 30. November 1997 zu stellen.
+(5) Abschnitt II in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
+(6) Die §§ 30a Abs. 6 und 39d treten mit 31. August 1996 außer Kraft. Ansprüche auf Refundierung des Beförderungsaufwandes nach § 39d können bis 31. Dezember 1996 geltend gemacht werden.
+(7) Die §§ 2 Abs. 1 lit. b, aa, 2 Abs. 1 lit. h, 6 Abs. 2 lit. g, 30a Abs. 1 lit. c und Abs. 2 lit. c, 30a Abs. 3 und 4, 30c Abs. 3, 30d Abs. 2, 30e Abs. 1 und 4, 30f Abs. 1 und Abs. 3 lit. a, 30g Abs. 1 und 3, 30h Abs. 2, 30j Abs. 1, 30k Abs. 1 und 3 sowie 51 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. September 1996 in Kraft.
+(8) Die §§ 2 Abs. 1 lit. b erster Satz, lit. d, e und g, 5 Abs. 1, 6 Abs. 2 lit. a bis c, 6 Abs. 2 lit. f sowie 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Oktober 1996 in Kraft. Für eine Vollwaise ist § 2 Abs. 1 lit. b, aa in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ab 1. September 1996 anzuwenden.
+(9) § 2 Abs. 1 lit. b zweiter bis neunter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 ist letztmalig für das Wintersemester 1996/1997 anzuwenden. Die Voraussetzungen für die Gewährung der Familienbeihilfe nach § 2 Abs. 1 lit. b, bb in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind auf der Basis des vorangegangenen Studienerfolgs erstmals für das Sommersemester 1997 maßgebend.
+(10) Die §§ 39e, 46 sowie 51 Abs. 2 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Jänner 1997 in Kraft; in bezug auf die in § 46 genannten Gebietskörperschaften und gemeinnützigen Krankenanstalten ist Abs. 4 Z 1 und 2 entsprechend anzuwenden.
+(11) § 31g in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. August 1997 in Kraft.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12109801","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -900,6 +844,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Bundesamt für Soziales und Behindertenwesen handelt, der Bundesminister für Arbeit und Soziales,
 - 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12111672","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
 
@@ -910,15 +859,8 @@ Es treten in Kraft:
 - 2. Art. 1 Z 7 und 8 dieses Bundesgesetzes mit 1.September 1994.
 - 3. Art. I Z 10 dieses Bundesgesetzes ist mit der Maßgabe anzuwenden, daß Dienstgeberbeiträge für Fälligkeitstage vor dem 15. September 1994 insoweit als zum maßgeblichen Fälligkeitstag entrichtet gelten.
 
-## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12161574","since":"1993-04-17"} -->
-
-**Artikel II**
-**(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
-§ 1. Die automationsunterstützte Auszahlung der Familienbeihilfe erfolgt im Einzelfall nur nach entsprechender Verfügung durch das Finanzamt nach Maßgabe der Kapazität. Ab automationsunterstützter Auszahlung gelten in diesem Fall, abweichend von den entsprechenden Bestimmungen des Familienlastenausgleichsgesetzes 1967 in der Fassung BGBl. Nr. 311/1992, folgende Bestimmungen.
-
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12161575","since":"1993-04-17"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12161610","since":"1996-05-01"} -->
 
 **(Anm.: aus BGBl. Nr. 246/1993, zu den §§ 46a und 46b, BGBl. Nr. 376/1967)**
 § 2. (1) Die Familienbeihilfe wird für jeweils zwei Monate innerhalb des ersten Monats durch das Wohnsitzfinanzamt ausgezahlt.
