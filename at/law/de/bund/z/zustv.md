@@ -122,14 +122,13 @@ Bestätigung des vertretungsbefugten Organs.
     - c) Vereine
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Eine inhaltlich aktuelle Amtsbescheinigung der Vereinsbehörde im Original oder Kopie über den Wortlaut, die Vertretung und den Sitz des Vereins.
-- 6. Als Nachweis, dass im Bundesgebiet kein Hauptwohnsitz besteht, gilt: Feststellung gemäß § 40a Abs. 5 Z 4 KFG 1967.
+- 6. Bei der beabsichtigten Verwendungsbestimmung im Rahmen des Schaustellergewerbes, ist ein Nachweis über die entsprechende Gewerbeberechtigung vorzulegen.
 - 7. Bei der Zulassung vorzulegende Unterlagen gemäß § 37 Abs. 2 KFG 1967:
   - a) Zu § 37 Abs. 2 lit. a KFG 1967
 Ein Typenschein, ein Einzelgenehmigungsbescheid oder ein Nachweis für die Zulassung ist ausgenommen die Fälle der Z 8 unbedingt vorzulegen.
   - b) Zu § 37 Abs. 2 lit. b KFG 1967
 Eine Versicherungsbestätigung kann im Original einzeln vorgelegt werden oder im Zulassungsantrag integriert sein. Bei der Anmeldung eines Fahrzeuges zu einem Wechselkennzeichen ist für alle aufrechten Fahrzeuge eine gültige Versicherungsbestätigung desselben Versicherers (in einem gemeinsamen Dokument oder in Einzeldokumenten) vorzulegen.
-  - c) Zu § 37 Abs. 2 lit. c KFG 1967
-Wenn ein Antrag auf Zulassung eines Fahrzeuges unter der Verwendungsbestimmung 20, 21 oder 22 gestellt wird, so ist eine Bestätigung der zuständigen gesetzlichen Interessensvertretung vorzulegen. Vorfragen dazu sind nicht von den Zulassungsstellen zu beurteilen.
+  - c) Zu § 37 Abs. 2 lit. c KFG 1967: Wenn ein Antrag auf Zulassung eines Fahrzeuges unter der Verwendungsbestimmung 20, 22, 25 oder 29 gestellt wird, so ist eine Bestätigung der zuständigen gesetzlichen Interessensvertretung vorzulegen. Vorfragen dazu sind nicht von den Zulassungsstellen zu beurteilen.
   - d) Zu § 37 Abs. 2 lit. d und e KFG 1967
 Bei der Zulassung eines Fahrzeuges nach Eigenimport ist eine Bestätigung des Finanzamtes über die steuerliche Unbedenklichkeit vorzulegen. Bei der Zulassung eines Fahrzeuges für Diplomaten ist eine Bestätigung des Bundesministeriums für auswärtige Angelegenheiten über die völkerrechtliche Steuerbefreiung vorzulegen.
   - e) Zu § 37 Abs. 2 lit. h KFG 1967
@@ -149,7 +148,8 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 - 2. Versicherungsbestätigung,
 - 3. die je nach Fallkonstellation erforderlichen Bestätigungen gemäß § 37 Abs. 2 lit. c bis h KFG 1967 (grundsätzlich in Kopie),
 - 4. Vollmacht (grundsätzlich in Kopie),
-- 5. Meldezettel, Meldebestätigung (grundsätzlich in Kopie).
+- 5. Meldezettel, Meldebestätigung (grundsätzlich in Kopie),
+- 6. Kopie des Nachweises gemäß § 7a Abs. 2 Z 6.
 (2) Im Falle einer befristeten Zulassung gemäß § 37 Abs. 4 KFG 1967 sind die Interimsbescheinigung oder der positive Prüfbefund in Kopie zum Akt zu nehmen. Die erfolgte Zulassung ist auf dem Originaldokument zu bestätigen.
 (3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel bzw. bei Ausfertigung eines Duplikats der Zulassungsbescheinigung ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein ...) bezieht, ist auf der Originalbestätigung der Vermerk “Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx”, mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen.
 (4) Andere als in den Absätzen 1 bis 3 genannte Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu sieben Jahre nach der Abmeldung des Fahrzeuges möglich sein.
