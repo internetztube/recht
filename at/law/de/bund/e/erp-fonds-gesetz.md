@@ -32,17 +32,17 @@ Zur Verwirklichung seiner Aufgaben verfügt der Fonds über
 - 4. allfällige Zuwendungen an den Fonds oder sonstige Einnahmen des Fonds.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12068904","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40023556","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 3.
-(1) Mit Inkrafttreten dieses Bundesgesetzes gehen alle Vermögenschaften und Rechte auf den Fonds über, die der Bund durch die Abwicklung jener Hilfsmaßnahmen, die die Vereinigten Staaten von Amerika im Rahmen ihres Europäischen Wiederaufbauprogrammes (European Recovery Program - ERP) Österreich gewährt haben, erworben hat (ERP-Mittel) und die dem Bund im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zustehen. Diese sind insbesondere:
+**§ 3.**
+(1) Mit Inkrafttreten dieses Bundesgesetzes gehen alle Vermögenschaften und Rechte auf den Fonds über, die der Bund durch die Abwicklung jener Hilfsmaßnahmen, die die Vereinigten Staaten von Amerika im Rahmen ihres Europäischen Wiederaufbauprogrammes (European Recovery Program – ERP) Österreich gewährt haben, erworben hat (ERP-Mittel) und die dem Bund im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zustehen. Diese sind insbesondere:
 - a) Die Guthaben der im Zusammenhang mit dem Abkommen zwischen der österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über wirtschaftliche Zusammenarbeit vom 2. Juli 1948 errichteten Konten.
 - b) Die von der Oesterreichischen Nationalbank treuhändig für den Bund (Bundesministerium für Finanzen) übernommenen Wechselforderungen für Aufbaukredite samt Anhang.
 - c) Die dem Bund unmittelbar oder über Kreditinstituten mittelbar zustehenden Forderungen aus gewährten Aufbaukrediten samt Anhang.
 - d) Die dem Bund zustehenden Ansprüche und Forderungen aus sonstigen Krediten und aus Treugaben, die aus ERP-Mitteln gewährt worden sind, samt Anhang.
 - e) Das Recht, Kredite zu gewähren, die gemäß § 82 Nationalbankgesetz 1955, BGBl. Nr. 184, seitens der Oesterreichischen Nationalbank durch Eskontierung von Finanzwechseln, die vom Kreditwerber beigebracht werden, nach Maßgabe der Bestimmungen des Abs. 2 zu finanzieren sind.
-(2) Die Summe der gemäß Abs. 1 lit. e gewährten Kredite darf jeweils den seinerzeit von der Bundesschuld bei der Oesterreichischen Nationalbank abgeschriebenen Betrag von 4.705,404.000 Schilling zuzüglich der jeweils für neue Kredite verfügbaren Zinsenüberschüsse nicht übersteigen. Die Summe der Wechselbeträge, die von der Oesterreichischen Nationalbank bisher für Aufbaukredite und jeweils für Fondskredite eskontiert wurden oder deren Eskontierung hiefür zugesagt wurde, ist auf den vorgenannten Rahmen anzurechnen.
-(3) Die in § 2 Z. 2, 3 und 4 sowie die in Abs. 1 lit. a bis d bezeichneten Vermögenschaften und Rechte werden im folgenden Eigenblock und das in Abs. 2 bezeichnete Vermögen im folgenden Nationalbankblock genannt.
+(2) Die Summe der gemäß Abs. 1 lit. e gewährten Kredite darf jeweils den seinerzeit von der Bundesschuld bei der Oesterreichischen Nationalbank abgeschriebenen Betrag von 341 955 045 € zuzüglich der jeweils für neue Kredite verfügbaren Zinsenüberschüsse nicht übersteigen. Die Summe der Wechselbeträge, die von der Oesterreichischen Nationalbank bisher für Aufbaukredite und jeweils für Fondskredite eskontiert wurden oder deren Eskontierung hiefür zugesagt wurde, ist auf den vorgenannten Rahmen anzurechnen.
+(3) Die in § 2 Z 2, 3 und 4 sowie die in Abs. 1 lit. a bis d bezeichneten Vermögenschaften und Rechte werden im folgenden Eigenblock und das in Abs. 2 bezeichnete Vermögen im folgenden Nationalbankblock genannt.
 (4) Sonstige Einzelheiten, betreffend den Nationalbankblock, insbesondere über die Aufteilung und Verwendung der Zinsen hieraus für die Bildung einer Verlustreserve und über ihre Verwendung für Kredite, sind durch Vertrag zwischen dem Fonds und der Oesterreichischen Nationalbank zu regeln.
 (5) Der Fonds ist verpflichtet, die Verluste abzudecken, die der Oesterreichischen Nationalbank ab Inkrafttreten dieses Bundesgesetzes aus der bisherigen und künftigen Eskontierung von Finanzwechseln im Sinne des § 82 des Nationalbankgesetzes 1955 (Aufbauwechsel) entstehen und die die im Abs. 4 genannte Verlustreserve überschreiten. Durch diese Verpflichtung wird die im § 82 Abs. 2 Nationalbankgesetz 1955 genannte Haftung des Bundes ersetzt. Die bisher vom Bund gemäß den Bestimmungen des Bundesgesetzes vom 30. März 1949, BGBl. Nr. 101, betreffend die Übernahme einer Haftung durch die Republik Österreich, übernommenen Haftungen erlöschen mit Inkrafttreten dieses Bundesgesetzes.
 
@@ -56,14 +56,14 @@ Zur Verwirklichung seiner Aufgaben verfügt der Fonds über
 (4) Die Gebarung des Fonds, insbesondere auch seine Gebarung mit den Mitteln des Eigenblocks, ist in der Haushaltsrechnung des Bundes nicht zu verrechnen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12068906","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40023557","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 5.
-(1) Der Fonds hat im Rahmen des Jahresprogrammes und unter Bedachtnahme auf die Bestimmung des § 4 nur mittel- und langfristige, verzinsliche Investitionskredite gegen Sicherstellung zu vergeben. Diese können in Form von Groß-, Mittel- oder Kleinkrediten vergeben werden; Großkredite in diesem Sinne sind Investitionskredite im Betrage von über fünfhunderttausend Schilling, Mittelkredite Investitionskredite im Betrage von über hunderttausend bis fünfhunderttausend Schilling, Kleinkredite Investitionskredite im Betrage ab zehntausend bis hunderttausend Schilling.
+**§ 5.**
+(1) Der Fonds hat im Rahmen des Jahresprogrammes und unter Bedachtnahme auf die Bestimmung des § 4 nur mittel- und langfristige, verzinsliche Investitionskredite gegen Sicherstellung zu vergeben. Diese können in Form von Groß-, Mittel- oder Kleinkrediten vergeben werden; Großkredite in diesem Sinne sind Investitionskredite im Betrage von über 36 340 €, Mittelkredite Investitionskredite im Betrage von über 7 270 € bis 36 340 €, Kleinkredite Investitionskredite im Betrage ab 730 € bis 7 270 €.
 (2) Im Rahmen des Jahresprogrammes und unter Bedachtnahme auf die Bestimmung des § 4 kann der Fonds
 - 1. zur wirtschaftlichen Förderung von Entwicklungsländern und der österreichischen Ausfuhr nach solchen Ländern Maßnahmen treffen, die zur Verwirklichung dieses Zieles geeignet sind,
 - 2. Kreditinstitute, deren satzungsgemäßer Hauptzweck in der Gewährung langfristiger Investitions- oder Aufschließungskredite, die den Aufgaben des Fonds entsprechen, besteht, zu diesem Zweck Darlehen gewähren,
-- 3. aus den jährlichen, auf den Eigenblock entfallenden Zinseneingängen - soweit sie nicht zur Deckung allfälliger, im Rahmen des Eigenblocks entstandener Verluste heranzuziehen sind -
+- 3. aus den jährlichen, auf den Eigenblock entfallenden Zinseneingängen – soweit sie nicht zur Deckung allfälliger, im Rahmen des Eigenblocks entstandener Verluste heranzuziehen sind
   - a) Bürgschaftseinrichtungen aus Fondsmitteln, Haftungskapital zur Deckung von Ausfällen aus übernommenen Bürgschaften für Investitionskredite zur Verfügung stellen und
   - b) Leistungen für sonstige Zwecke erbringen, die im Abkommen zwischen der österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über die ERP-Counterpart-Regelung, BGBl. Nr. 206/1962, vorgesehen sind.
 
@@ -197,13 +197,13 @@ daß die Kreditinstitute halbjährlich im nachhinein dem Fonds eine Liste der ge
 (3) Die Kreditinstitute und sonstigen Einrichtungen, die zu Einzahlungen an den Fonds verpflichtet sind, haben alle Gelder, auf die der Fonds als Mittel des Eigenblocks Anspruch hat, unmittelbar auf die gemäß Abs. 1 errichteten Konten einzuzahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12068921","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 20","id":"NOR40023558","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 VI.
 Abwicklung und Kontrolle.
 § 20.
 (1) Das ermächtigte Kreditinstitut hat entsprechend den Bestimmungen des Treuhandvertrages und des Kreditvertrages die Abwicklung des Investitionskredites mit der Sorgfalt eines ordentlichen Kaufmannes durchzuführen und insbesondere seine bestimmungsgemäße Verwendung sowie die Einhaltung der Bedingungen und Auflagen des Kreditvertrages einschließlich der Rückzahlungen und Zinsenzahlungen zu überwachen und alle außergerichtlichen und gerichtlichen Maßnahmen zur Einbringung der Kreditforderung zu ergreifen.
-(2) Ausgenommen im Zuge eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens darf der Fonds bei sonstiger Ungültigkeit keinem Nachlaß von Forderungen aus Investitionskrediten zustimmen. Entscheidungen des Fonds über eine Zustimmung zu einem Forderungsnachlaß während eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens, zur Veräußerung von bestellten Sicherheiten außerhalb eines Exekutions- oder Konkursverfahrens oder über sonstige Einbringungsmaßnahmen, deren Entscheidungen sich der Fonds in den Treuhandverträgen vorbehalten hat, hat die Geschäftsführung im Einvernehmen mit der Oesterreichischen Nationalbank und, soweit über die Zustimmung zur Gewährung des Investitionskredites nicht durch eine Fachkommission entschieden worden war, auch im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen; hievon sind je nach ihrem Wirkungsbereich die ERP-Kreditkommission oder die Fachkommissionen in Kenntnis zu setzen; sofern der Forderungsnachlaß oder der Veräußerungsverlust oder der Verlust aus einer sonstigen Einbringungsmaßnahme bei Groß- oder Mittelkrediten mehr als 20 vom Hundert oder mehr als fünfhunderttausend Schilling beträgt, bedarf die Zustimmung hiezu der Genehmigung durch die Bundesregierung.
+(2) Ausgenommen im Zuge eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens darf der Fonds bei sonstiger Ungültigkeit keinem Nachlaß von Forderungen aus Investitionskrediten zustimmen. Entscheidungen des Fonds über eine Zustimmung zu einem Forderungsnachlaß während eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens, zur Veräußerung von bestellten Sicherheiten außerhalb eines Exekutions- oder Konkursverfahrens oder über sonstige Einbringungsmaßnahmen, deren Entscheidungen sich der Fonds in den Treuhandverträgen vorbehalten hat, hat die Geschäftsführung im Einvernehmen mit der Oesterreichischen Nationalbank und, soweit über die Zustimmung zur Gewährung des Investitionskredites nicht durch eine Fachkommission entschieden worden war, auch im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen; hievon sind je nach ihrem Wirkungsbereich die ERP-Kreditkommission oder die Fachkommissionen in Kenntnis zu setzen; sofern der Forderungsnachlaß oder der Veräußerungsverlust oder der Verlust aus einer sonstigen Einbringungsmaßnahme bei Groß- oder Mittelkrediten mehr als 20 vom Hundert oder mehr als 36 340 € beträgt, bedarf die Zustimmung hiezu der Genehmigung durch die Bundesregierung.
 (3) Der Fonds darf Eigentum im Zusammenhang mit der Verwertung von bestellten Pfandrechten oder Rechten aus sonstigen Sicherheiten nur im Zuge eines Ausgleichs- oder Konkursverfahrens und insoweit erwerben, als dies die ausschließliche Möglichkeit bietet, sich vor dem Verlust des überwiegenden Teiles seiner Forderung zu schützen. Solcherart erworbenes Eigentum ist ehestens im Wege einer freiwilligen Versteigerung zu veräußern.
 
 ## § 21
