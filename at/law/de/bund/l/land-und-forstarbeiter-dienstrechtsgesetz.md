@@ -88,7 +88,7 @@ Dauer des Dienstvertrages
 (2) Läuft die Probezeit ohne Lösung des Dienstverhältnisses ab, so geht das Probedienstverhältnis mangels einer anderweitigen Vereinbarung in ein Dienstverhältnis auf unbestimmte Zeitdauer über.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12117594","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 7a","id":"NOR40031410","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Teilzeitarbeit
 § 7a. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit im Durchschnitt
@@ -110,7 +110,7 @@ unterschreitet.
 (6) Teilzeitbeschäftigte Dienstnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Dienstnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
 (7) Sofern in Normen der kollektiven Rechtsgestaltung oder in Dienstverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigung die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
 (8) Durch Normen der kollektiven Rechtsgestaltung können für spezifisch wetterabhängige Erfordernisse abweichende Regelungen von den Bestimmungen des Abs. 2 und Abs. 3 Z 2 getroffen werden.
-(9) Die Abs. 2 bis 5, 7 und 8 gelten nicht für Teilzeitbeschäftigungen nach Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221, und Eltern-Karenzurlaubsgesetz - EKUG, BGBl. Nr. 651/1989.
+(9) Die Abs. 2 bis 5, 7 und 8 gelten nicht für Teilzeitbeschäftigungen nach Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221, und Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099421","since":"1980-07-01"} -->
@@ -290,7 +290,7 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40002117","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 28","id":"NOR40031411","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abfertigung
 § 28. (1) War der Dienstnehmer durch eine bestimmte Zeit ununterbrochen beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses oder wenn dieses unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung beim Bund mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird, eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten
@@ -304,12 +304,12 @@ Abfertigung
   - b) wegen Inanspruchnahme einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
   - c) wegen Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
 - 2. Dienstnehmer
-  - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989) oder
-  - b) bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder den §§ 2 bis 6 und 9 EKUG spätestens sechs Monate nach dessen Beendigung oder
-  - c) während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG
+  - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG) oder
+  - b) bei Inanspruchnahme einer Karenz nach dem MSchG oder dem VKG spätestens sechs Monate nach dessen Beendigung oder
+  - c) während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
 das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG infolge Kündigung durch den Dienstgeber, unverschuldeter Entlassung, begründetem Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts das vorangegangene Beschäftigungsausmaß des Dienstnehmers zugrunde zu legen.
-(4b) In den Fällen des Abs. 4 Z 2 lit. c ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG infolge Kündigung durch den Dienstgeber, unverschuldeter Entlassung, begründetem Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts das vorangegangene Beschäftigungsausmaß des Dienstnehmers zugrunde zu legen.
+(4b) In den Fällen des Abs. 4 Z 2 lit. c ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
 (4c) Der Anspruch auf Abfertigung bleibt weiters erhalten, wenn der Dienstnehmer wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis auflöst oder mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
 (4d) Die Inanspruchnahme der Gleitpension ist hinsichtlich der Abfertigungsansprüche der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer gleichzuhalten. Sofern der Dienstnehmer bei Inanspruchnahme einer Gleitpension im Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß eine Abfertigung erhalten hat, sind die bis zu diesem Zeitpunkt zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
@@ -576,14 +576,14 @@ Anrechnungsbestimmungen
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40002227","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 50","id":"NOR40031412","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verbrauch des Urlaubes
 § 50. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Dienstgeber und dem Dienstnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeit des Dienstnehmers zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
 (2) Für Zeiträume, während deren ein Dienstnehmer wegen Krankheit, Unglücksfall, Arbeitsunfall oder Berufskrankheit an der Dienstleistung verhindert ist oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Dienstleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Dienstverhinderung nicht als Urlaub.
 (3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens sechs Werktage betragen.
 (4) Hat der Dienstnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Dienstgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Dienstgeber und dem Dienstnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Dienstnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Dienstgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Dienstnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
-(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG um jenen Zeitraum, der den Karenzurlaub um zehn Monate übersteigt.
+(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz nach dem MSchG oder dem VKG um jenen Zeitraum, der die Karenz um zehn Monate übersteigt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12099464","since":"1980-07-01"} -->
@@ -612,9 +612,9 @@ Urlaubsentgelt
 § 53. Vereinbarungen zwischen Dienstgeber und Dienstnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Dienstgebers vorsehen, sind rechtsunwirksam.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40002228","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40031413","since":"2002-01-01"} -->
 
-Urlaubsentschädigung
+**Urlaubsentschädigung**
 § 54. (1) Dem Dienstnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
 - 1. Entlassung ohne Verschulden des Dienstnehmers;
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers;
@@ -623,7 +623,7 @@ Urlaubsentschädigung
 - 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
 - 6. Kündigung seitens des Dienstnehmers ab dem zweiten Dienstjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
 Ist zum Zeitpunkt der Beendigung des Dienstverhältnisses der Dienstnehmer an der Dienstleistung verhindert, ohne daß der Anspruch auf das Entgelt zur Gänze fortbesteht, so ist bei Berechnung der Urlaubsentschädigung das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt bei Entfall der Dienstverhinderung zugestanden wäre.
-(2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß den §§ 15g oder 15h MSchG oder den §§ 8 oder 8a EKUG durch
+(2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß den §§ 15h und 15i MSchG oder den §§ 8 oder 8a VKG durch
 - 1. Entlassung ohne Verschulden des Dienstnehmers,
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers,
 - 3. Kündigung durch den Dienstgeber oder
