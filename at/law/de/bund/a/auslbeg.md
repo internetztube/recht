@@ -646,7 +646,7 @@ Abschnitt VIII
 § 33a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12117642","since":"1999-07-23","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40023626","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -669,6 +669,7 @@ Abschnitt VIII
 (18) § 28b in der Fassung des Bundesgesetzes BGBl. Nr. 776/1996 tritt mit 1. Jänner 1997 in Kraft.
 (19) § 1 Abs. 2 und 4, § 2 Abs. 3 lit. b, c und d, § 3 Abs. 1, 2, 3, 5, 6, 9 und 10, § 4 Abs. 3, 4, 5, 6 und 11, § 4b Abs. 1, 3 und 4, § 4c, § 5, § 11 Abs. 3, § 12, § 12a Abs. 3, § 13b Abs. 1 und 2, § 14a Abs. 1 Z 3, 4 und 5, § 18 Abs. 3, 4 und 12 bis 16, § 19 Abs. 9, § 20 Abs. 2, § 20a, § 20b Abs. 4, § 24, § 27 Abs. 4, § 27a Abs. 2, § 28 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6, § 32 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 treten mit 1. Jänner 1998 in Kraft.
 (20) Die §§ 4b Abs. 1 Z 9, 11 Abs. 2, 18 Abs. 13 Z 2, 26 Abs. 1 und 4, 28 Abs. 1 Z 2 lit. c und f und 28b in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Jänner 2000 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 1999 ereignen.
+(21) § 28 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

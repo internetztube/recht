@@ -130,11 +130,12 @@ Strafbestimmungen
 - 6. als Projektleiter im Fall des § 9 Abs. 4 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12116333","since":"1999-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40023942","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Inkrafttreten
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
 (2) Dieses Bundesgesetz ist auf Bauvorhaben im Sinne des § 6, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ab 1. Juli 2000 anzuwenden. Auf sonstige Bauvorhaben, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ist dieses Bundesgesetz nicht anzuwenden.
+(3) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12117218","since":"1999-06-25","amended_by":"BGBl. I Nr. 85/1999"} -->

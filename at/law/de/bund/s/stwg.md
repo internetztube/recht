@@ -252,9 +252,9 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 (4) § 22 gilt auch für bei Inkrafttreten dieses Bundesgesetzes bereits bestehende elektrische Leitungsanlagen und bereits eingeräumte Leitungsrechte und verbücherte Dienstbarkeiten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12090722","since":"1998-08-19","amended_by":"BGBl. I Nr. 144/1998"} -->
+<!-- {"label":"§ 29","id":"NOR40023561","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 29. Schlußbestimmungen
+**§ 29. Schlußbestimmungen**
 (1) Die Bestimmungen dieses Bundesgesetzes treten am 1. März 1968 in Kraft. Gleichzeitig damit treten unbeschadet des § 28 alle bisherigen Bestimmungen, welche in diesem Bundesgesetz behandelte Angelegenheiten des Starkstromwegerechtes regeln, außer Kraft, und zwar insbesondere
 - a) das Gesetz zur Förderung der Energiewirtschaft vom 13. Dezember 1935, GBl. f. d. L. Ö. Nr. 156/1939,
 - b) die dritte Verordnung zur Durchführung des Gesetzes zur Förderung der Energiewirtschaft vom 8. November 1938, GBl. f. d. L. Ö. Nr. 156/1939,
@@ -266,6 +266,7 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 soweit sie elektrische Leitungsanlagen für Starkstrom betreffen.
 (2) Soweit § 1a des Reichshaftpflichtgesetzes vom 7. Juni 1871, (deutsches) RGBl. S. 207, in der Fassung des Eisenbahn- und Kraftfahrzeughaftpflichtgesetzes, BGBl. Nr. 48/1959, die Haftung anders als § 21 regelt, gelten die Bestimmungen des Reichshaftpflichtgesetzes.
 (3) § 3 Abs. 2 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/1998 tritt mit 19. Februar 1999 in Kraft.
+(4) § 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12090723","since":"1999-02-19","amended_by":"BGBl. I Nr. 144/1998"} -->
