@@ -45,9 +45,9 @@ language_status: "official"
 § 6. Die Beauftragten der Geologischen Bundesanstalt sind zur Geheimhaltung der ihnen durch die in diesem Gesetz geregelten amtlichen Tätigkeit bekanntgewordenen Tatsachen verpflichtet, sofern deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist. Auch ist ihnen die Verwertung solcher Tatsachen untersagt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12068404","since":"1947-12-02"} -->
+<!-- {"label":"§ 7","id":"NOR40023537","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 7. Zuwiderhandlungen gegen die Vorschriften dieses Bundesgesetzes sind als Verwaltungsübertretungen von der Bergbehörde mit Geldstrafen bis zu 20.000 S zu belegen, sofern die Handlung nicht nach anderen gesetzlichen Vorschriften einer strengeren Bestrafung unterliegt.
+§ 7. Zuwiderhandlungen gegen die Vorschriften dieses Bundesgesetzes sind als Verwaltungsübertretungen von der Bergbehörde mit Geldstrafen bis zu 1 450 € zu belegen, sofern die Handlung nicht nach anderen gesetzlichen Vorschriften einer strengeren Bestrafung unterliegt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40023538","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
