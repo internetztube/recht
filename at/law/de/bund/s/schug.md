@@ -1256,7 +1256,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12127814","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 82","id":"NOR12127426","since":"1998-08-19","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1284,6 +1284,12 @@ Schulverzeichnisse, Protokolle, Formblätter
 - 3. § 31b Abs. 1a tritt mit 1. Jänner 1998 in Kraft,
 - 4. § 35 Abs. 1 und 1a sowie § 36 Abs. 2 treten mit 1. April 1998 in Kraft,
 - 5. § 14 Abs. 7, § 19 Abs. 2, der Entfall des § 22 Abs. 7, § 23 Abs. 1, § 63a Abs. 1 Z 1 lit. k (Ersatz des Strichpunktes durch einen Beistrich) und l, § 64 Abs. 1 Z 1 lit. m und n, § 64 Abs. 7 sowie § 68 lit. h treten mit 1. September 1998 in Kraft.
+(5e) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 133/1998 treten wie folgt in bzw. außer Kraft:
+- 1. § 82a samt Überschrift tritt mit 1. Juni 1998 in Kraft,
+- 2. § 18 Abs. 2, § 22 Abs. 1, § 26 Abs. 1, 3 und 4, § 28 Abs. 6, § 31c samt Überschrift, § 32 Abs. 1 und 2a, § 36 Abs. 4, § 37 Abs. 8, § 57 Abs. 3, § 63a Abs. 2 und 12 sowie § 78a samt Überschrift treten mit 1. September 1998 in Kraft,
+- 3. § 17 Abs. 5 sowie § 71 Abs. 2 und 8 treten mit 1. September 1999 in Kraft,
+- 4. § 32 Abs. 2a tritt mit Ablauf des 31. August 2000 außer Kraft,
+- 5. § 82a samt Überschrift tritt mit Ablauf des 31. August 2001 außer Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
