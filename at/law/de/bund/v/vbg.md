@@ -1458,11 +1458,11 @@ in der Entlohnungsstufe Schilling
 19 52 986
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12112002","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 54a","id":"NOR12112003","since":"1997-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Dienstzulage (Forschungszulage)
-§ 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
-(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 11,14% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+§ 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 10,91% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 (3) Dem halbbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 1,56% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten. Die Ansprüche nach Abs. 4 werden hiedurch nicht berührt.
 (4) Dem Vertragsassistenten, der
 - 1. eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als vollbeschäftigter Vertragsassistent oder von mehr als acht Jahren als teilbeschäftigter Vertragsassistent aufweist und
