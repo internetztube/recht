@@ -104,50 +104,51 @@ language_status: "official"
 (3) Bei Amtshandlungen nach anerbenrechtlichen Vorschriften sind für die Berechnung der Gebühr der Wert des erbhoffreien Vermögens und der Übernahmspreis zusammenzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12028910","since":"1985-04-01","amended_by":"BGBl. Nr. 100/1985"} -->
+<!-- {"label":"§ 13","id":"NOR12039986","since":"1997-07-01","amended_by":"BGBl. II Nr. 148/1997"} -->
 
 **Durchführung der Verlassenschaftsabhandlung**
 § 13. (1) Für die Durchführung aller oder doch des größten Teiles der zur Einantwortung, zur Feststellung der Heimfälligkeit, zur kridamäßigen Verteilung des Nachlasses oder zur Ausfolgung des Nachlasses erforderlichen Amtshandlungen oder für die Durchführung einer Nachtragsabhandlung beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 1 000 S 125 S,
-- 2. über 1 000 S bis einschließlich 1 500 S 188 S,
-- 3. über 1 500 S bis einschließlich 2 000 S 250 S,
-- 4. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 94 S mehr,
-- 5. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 163 S mehr,
-- 6. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 250 S mehr,
-- 7. über 60 000 S bis einschließlich 70 000 S um 322 S mehr,
-- 8. über 70 000 S bis einschließlich 80 000 S um 1 069 S und 415 S mehr,
-- 9. über 80 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 415 S mehr,
-- 10. über 100 000 S bis einschließlich 500 000 S für je angefangene weitere 25 000 S um 517 S mehr,
-- 11. über 500 000 S bis einschließlich 700 000 S für je angefangene weitere 50 000 S um 430 S mehr,
-- 12. über 700 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 399 S mehr,
-- 13. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 407 S mehr,
-- 14. über 5 000 000 S für je angefangene weitere 100 000 S um 415 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. – vorbehaltlich des § 7 – bis einschließlich 1 000 S 150 S,
+- 2. über 1 000 S bis einschließlich 1 500 S 226 S,
+- 3. über 1 500 S bis einschließlich 2 000 S 300 S,
+- 4. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 113 S mehr,
+- 5. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 196 S mehr,
+- 6. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 300 S mehr,
+- 7. über 60 000 S bis einschließlich 70 000 S um 399 S mehr,
+- 8. über 70 000 S bis einschließlich 80 000 S um 1 283 S und 498 S mehr,
+- 9. über 80 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 498 S mehr,
+- 10. über 100 000 S bis einschließlich 500 000 S für je angefangene weitere 25 000 S um 621 S mehr,
+- 11. über 500 000 S bis einschließlich 700 000 S für je angefangene weitere 50 000 S um 516 S mehr,
+- 12. über 700 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 479 S mehr,
+- 13. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 489 S mehr,
+- 14. über 5 000 000 S für je angefangene weitere 100 000 S um 498 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
 (2) Betrifft jedoch die im Abs. 1 genannte Tätigkeit hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 1 000 S 79 S,
-- 2. über 1 000 S bis einschließlich 1 500 S 118 S,
-- 3. über 1 500 S bis einschließlich 2 000 S 157 S,
-- 4. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 63 S mehr,
-- 5. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 125 S mehr,
-- 6. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 194 S mehr,
-- 7. bei einem Wert über 60 000 S bis einschließlich 70 000 S die Gebühr nach dem Abs. 1, vermindert um 938 S,
-- 8. bei einem Wert über 70 000 S bis einschließlich 15 000 000 S die Gebühr nach dem Abs. 1, vermindert um 1 173 S,
-- 9. bei einem Wert über 15 000 000 S die Gebühr nach dem Abs. 1, vermindert um 2 344 S.
+- 1. – vorbehaltlich des § 7 – bis einschließlich 1 000 S 95 S,
+- 2. über 1 000 S bis einschließlich 1 500 S 142 S,
+- 3. über 1 500 S bis einschließlich 2 000 S 189 S,
+- 4. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 76 S mehr,
+- 5. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 150 S mehr,
+- 6. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 233 S mehr,
+- 7. bei einem Wert über 60 000 S bis einschließlich 70 000 S die Gebühr nach dem Abs. 1, vermindert um 1 126 S,
+- 8. bei einem Wert über 70 000 S bis einschließlich 15 000 000 S die Gebühr nach dem Abs. 1, vermindert um 1 408 S,
+- 9. bei einem Wert über 15 000 000 S die Gebühr nach dem Abs. 1, vermindert um 2 813 S.
 (3) Die Gebühr erfaßt alle Amtshandlungen einschließlich der Todfallsaufnahme und einer Erbteilung oder der Verfassung eines Endausweises im Zug der Verlassenschaftsabhandlung. Dies gilt auch dann, wenn eine Amtshandlung wegen Gefahr im Verzug oder aus anderen wichtigen Gründen gesondert vorgenommen werden muß. Wird dem Notar nach der Todfallsaufnahme durch ihn die Durchführung der Verlassenschaftsabhandlung aufgetragen, so ist die Todfallsaufnahme nicht gesondert zu entlohnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12028911","since":"1985-04-01","amended_by":"BGBl. Nr. 100/1985"} -->
+<!-- {"label":"§ 14","id":"NOR12039987","since":"1997-07-01","amended_by":"BGBl. II Nr. 148/1997"} -->
 
 **Todfallsaufnahme**
 § 14. (1) Für die Todfallsaufnahme allein beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. – vorbehaltlich des § 7 – bis einschließlich 5 000 S 19 S,
-- 2. über 5 000 S bis einschließlich 10 000 S 32 S,
-- 3. über 10 000 S bis einschließlich 20 000 S 63 S 4. über 20 000 S bis einschließlich 50 000 S 94 S,
-- 5. über 50 000 S bis einschließlich 70 000 S 119 S,
-- 6. über 70 000 S bis einschließlich 100 000 S 149 S,
-- 7. über 100 000 S bis einschließlich 150 000 S 243 S,
-- 8. über 150 000 S bis einschließlich 200 000 S 399 S,
-- 9. über 200 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 204 S mehr,
-- 10. über 5 000 000 S für je angefangene weitere 100 000 S um 103 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 25 000 000 S entspräche.
+- 1. – vorbehaltlich des § 7 – bis einschließlich 5 000 S 23 S,
+- 2. über 5 000 S bis einschließlich 10 000 S 39 S,
+- 3. über 10 000 S bis einschließlich 20 000 S 76 S,
+- 4. über 20 000 S bis einschließlich 50 000 S 113 S,
+- 5. über 50 000 S bis einschließlich 70 000 S 143 S,
+- 6. über 70 000 S bis einschließlich 100 000 S 179 S,
+- 7. über 100 000 S bis einschließlich 150 000 S 292 S,
+- 8. über 150 000 S bis einschließlich 200 000 S 479 S,
+- 9. über 200 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 245 S mehr,
+- 10. über 5 000 000 S für je angefangene weitere 100 000 S um 124 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 25 000 000 S entspräche.
 (2) Betrifft die Todfallsaufnahme hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet und überwiegend vom Erblasser selbst bewirtschaftet worden sind, so beträgt die Gebühr 75 vH der Gebühr nach dem Abs. 1.
 (3) Hat ein anderer Notar als derjenige, dem die Durchführung der Verlassenschaftsabhandlung aufgetragen worden ist, die Todfallsaufnahme errichtet, so ist die Gebühr des § 13 um die sich für die Todfallsaufnahme allein im Regelfall ergebende Gebühr zu kürzen.
 
