@@ -17,9 +17,3 @@ language_status: "official"
 
 VI.
 Die Handelsgerichtsbarkeit wird von jedem Gerichtshofe erster Instanz für seinen Sprengel unter Beiziehung von Beisitzern aus dem Handelsstande ausgeübt.
-
-## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12000030","since":"1853-12-04"} -->
-
-VII.
-Zur Besorgung der Berggerichtsbarkeit im Erzherzogthume Oesterreich ob der Enns ist das Kreisgericht zu Steyer bestimmt.
