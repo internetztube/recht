@@ -54,9 +54,9 @@ Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbü
 (3) Der Hauptwohnsitz einer Person ist dort begründet, wo sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, hier den Mittelpunkt ihrer Lebensbeziehungen zu schaffen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen einer Person auf mehrere Wohnsitze zu, so hat sie jenen als Hauptwohnsitz zu bezeichnen, zu dem sie das überwiegende Naheverhältnis hat.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12012613","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
+<!-- {"label":"Art. 7","id":"NOR12016143","since":"1997-08-14","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen.
+Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen. Niemand darf wegen seiner Behinderung benachteiligt werden. Die Republik (Bund, Länder und Gemeinden) bekennt sich dazu, die Gleichbehandlung von behinderten und nichtbehinderten Menschen in allen Bereichen des täglichen Lebens zu gewährleisten.
 (2) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 (3) Amtsbezeichnungen können in der Form verwendet werden, die das Geschlecht des Amtsinhabers oder der Amtsinhaberin zum Ausdruck bringen. Gleiches gilt für Titel.
 
@@ -1643,7 +1643,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017379","since":"1997-07-25","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017380","since":"1997-08-14","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
