@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055878","since":"1997-07-01","amended_by":"BGBl. I Nr. 63/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12056752","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -61,6 +61,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
 (3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Versicherungsverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
+(5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12055599","since":"1997-07-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -2540,9 +2541,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 99b. Bei Verwaltungsübertretungen gemäß den §§ 98 und 99 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12052473","since":"1994-01-01"} -->
+<!-- {"label":"§ 100","id":"NOR12056783","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
-§ 100. Wer Bankgeschäfte ohne die hiefür erforderliche Berechtigung betreibt, hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Zinsen und Provisionen keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Bankgeschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
+§ 100. (1) Wer Bankgeschäfte ohne die hiefür erforderliche Berechtigung betreibt, hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Zinsen und Provisionen keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Bankgeschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
+(2) Wer Bankgeschäfte ohne die hierfür erforderliche Berechtigung betreibt, kann sich nicht auf § 1 Abs. 5 berufen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12052474","since":"1994-01-01"} -->
