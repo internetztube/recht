@@ -18,11 +18,11 @@ language_status: "official"
 § 1. Dem Zwischenstaatlichen Komitee für die Auswanderung aus Europa und seinen Beamten werden die in den Artikeln I bis VII des Übereinkommens über die Privilegien und Immunitäten der Spezialorganisationen, BGBl. Nr. 248/1950, enthaltenen Privilegien und Immunitäten mit der Maßgabe eingeräumt, daß auf den Leiter des Verbindungsbüros des Zwischenstaatlichen Komitees für die Auswanderung aus Europa in Österreich die Bestimmung des Abschnittes 21 des Übereinkommens angewendet wird, sofern er weder österreichischer Staatsbürger noch in der Republik Österreich ständig ansässig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12009936","since":"1981-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12011873","since":"1984-01-01","amended_by":"BGBl. Nr. 584/1987"} -->
 
 § 2. Zusätzlich zu den in § 1 genannten Privilegien und Immunitäten genießt das Verbindungsbüro des Zwischenstaatlichen Komitees für die Auswanderung aus Europa in Österreich auch die folgenden Vorrechte:
 - 1. Befreiung von Zollgebühren und sonstigen Abgaben, Verboten und Beschränkungen hinsichtlich der Einfuhr von Dienstwagen und Ersatzteilen für diese, soweit sie für den amtlichen Gebrauch benötigt werden.
-- 2. Die für Lieferungen und sonstige Leistungen, die das Verbindungsbüro ausschließlich für seinen amtlichen Gebrauch empfängt, in Rechnung gestellte und von ihm bezahlte Umsatzsteuer wird nach Maßgabe des Bundesgesetzes vom 19. Mai 1976, BGBl. Nr. 257, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder vergütet.
+- 2. Die für Lieferungen und sonstige Leistungen, die das Verbindungsbüro ausschließlich für seinen amtlichen Gebrauch empfängt, in Rechnung gestellte und von ihm bezahlte Umsatzsteuer wird nach Maßgabe des Bundesgesetzes vom 19. Mai 1976 über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen und berufskonsularischen Rang stehenden Mitglieder, BGBl. Nr. 257/1976, in der Fassung des Bundesgesetzes BGBl. Nr. 234/1983 vergütet. § 3 Abs. 3 des genannten Bundesgesetzes findet auf Lieferungen und sonstige Leistungen, die das Verbindungsbüro für die Verpflegung von Flüchtlingen erhält, keine Anwendung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12009937","since":"1981-01-01"} -->
