@@ -60,14 +60,14 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (3) Kubikmeter (m3) im Sinne dieses Bundesgesetzes ist der Kubikmeter (m3) bei einer Temperatur von 0 ºC und einem Druck von 1,01325 bar.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12055725","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12056893","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Erhebung der Abgabe**
 § 6. (1) Jeder, der abgabepflichtige Vorgänge im Sinne des § 1 tätigt, hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monat für die im Kalendermonat gelieferte und verbrauchte Menge Erdgas die Abgabe selbst zu berechnen und zu entrichten.
 Soweit die tatsächlich gelieferte oder verbrauchte Menge nicht innerhalb dieses Zeitraumes festgestellt wird, ist der Abgabenschuldner verpflichtet, ein Zwölftel der Abgabe für die voraussichtlich in diesem Jahr gelieferten oder verbrauchten Menge Erdgas bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
 (2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Der Abgabenschuldner, der den Gewinn gemäß § 2 Abs. 5 EStG 1988 oder gemäß § 7 Abs. 4 KStG 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermittelt, kann den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen des im vergangenenen (Anm.: richtig: vergangenen) Jahr gelieferten bzw. verbrauchten Erdgases aufzunehmen.
+(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahr) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen des im vergangenenen (Anm.: richtig: vergangenen) Jahr gelieferten bzw. verbrauchten Erdgases aufzunehmen.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
 
 ## § 7
