@@ -830,6 +830,14 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 § 116. (1) Sofern die Abgabenvorschriften nicht anderes bestimmen, sind die Abgabenbehörden berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen (§§ 21 und 22) und diese Beurteilung ihrem Bescheid zugrunde zu legen.
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
+## § 117
+<!-- {"label":"§ 117","id":"NOR12043890","since":"1984-12-22"} -->
+
+**B. Personenstands- und Betriebsaufnahme.**
+§117. (1) Zur Erfassung von Personen und Unternehmen, die bundesrechtlich geregelten Abgaben unterliegen, hat alle fünf Jahre eine Personenstands- und Betriebsaufnahme stattzufinden.
+(2) Die Durchführung der Personenstands- und Betriebsaufnahme obliegt den Gemeindebehörden. Sie werden dabei als Hilfsstellen der Finanzämter tätig und haben in dieser Hinsicht die gleichen Befugnisse wie die Finanzämter.
+(3) Die Gemeindebehörden sind berechtigt, mit der Personenstands- und Betriebsaufnahme besondere Erhebungen zu verbinden, die gemeindlichen Zwecken dienen. Für solche Erhebungen gilt Abs.2 zweiter Satz nicht.
+
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12043891","since":"1980-04-19"} -->
 
@@ -1431,6 +1439,16 @@ C. Steuermeßbeträge.
 (2) Die Verjährungsfrist beträgt bei Zöllen und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld nicht kraft Gesetzes entstanden ist, ein Jahr, bei den Verbrauchsteuern drei Jahre, bei allen übrigen Abgaben (einschließlich der Zölle und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld kraft Gesetzes entstanden ist) und bei Beiträgen fünf Jahre. Bei hinterzogenen Abgaben und Beiträgen beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Ordnungsstrafen und zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben und Beiträgen verjährt in fünf Jahren.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR12043982","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
+
+§208. (1) Die Verjährung beginnt
+- a) in den Fällen des §207 Abs.2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs.2 ein anderer Zeitpunkt bestimmt wird;
+- b) in den Fällen des §207 Abs.3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
+- c) in den Fällen des §207 Abs.4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
+- d) in den Fällen des §200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde.
+(2) Wird ein der Erbschafts- und Schenkungssteuer oder der Grunderwerbsteuer unterliegender Erwerbsvorgang nicht ordnungsgemäß der Abgabenbehörde angezeigt, so beginnt die Verjährung des Rechtes zur Festsetzung dieser Abgaben nicht vor Ablauf des Jahres, in dem die Abgabenbehörde von dem Erwerbsvorgang Kenntnis erlangt; dies gilt sinngemäß auch für die gemäß §18 Abs.3 Grunderwerbsteuergesetz1955, BGBl. Nr.140, zu erklärenden Umstände. Gilt bei der Umsatzsteuer oder bei der Abgabe von alkoholischen Getränken ein vom Kalenderjahr abweichendes Wirtschaftsjahr als Veranlagungszeitraum, so beginnt die Verjährung nicht vor Ablauf des Kalenderjahres, in dem der Veranlagungszeitraum endet.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR12043983","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
