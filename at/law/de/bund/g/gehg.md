@@ -2490,6 +2490,12 @@ Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
+## § 74b
+<!-- {"label":"§ 74b","id":"NOR40038894","since":"2002-12-31"} -->
+
+**Ruhegenussfähigkeit des Fixgehaltes**
+§ 74b. § 32 in der am 31. 12. 2002 geltenden Fassung ist mit der Maßgabe anzuwenden, dass an die Stelle der in § 32 Abs. 2 angeführten Funktionsgruppe 5 der Verwendungsgruppe A 1 die Funktionsgruppe 8 der Verwendungsgruppe E 1 tritt.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40020319","since":"2000-08-13","amended_by":"BGBl. I Nr. 87/2001"} -->
 
@@ -2535,7 +2541,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (9) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40010721","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 77","id":"NOR40038897","since":"2002-12-31","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Ergänzungszulage
 § 77. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die der Beamte des Exekutivdienstes nicht zu vertreten hat, gebührt ihm bei Anwendung des § 76 Abs. 1 bis 4 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2558,6 +2564,16 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 1. wenn der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
 - 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
 - 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte des Exekutivdienstes während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 77a erhalten hat.
+(7) (Anm.: Tritt mit 1. Jänner 2003 in Kraft)
+(8) § 32 ist auf die Ergänzungszulage nach Abs. 7 mit der Maßgabe anzuwenden, dass diese Ergänzungszulage, wenn sie der Beamte des Exekutivdienstes im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
+- 1. vier Jahren im Ausmaß von 50%,
+- 2. fünf Jahren im Ausmaß von 60%,
+- 3. sechs Jahren im Ausmaß von 70%,
+- 4. sieben Jahren im Ausmaß von 80%,
+- 5. acht Jahren im Ausmaß von 90%,
+- 6. neun Jahren im vollen Ausmaß,
+ruhegenussfähig ist. Zeiten, in denen der Beamte des Exekutivdienstes Anspruch auf ein Fixgehalt gehabt hat, und Zeiten gemäß § 32 Abs. 4 sind in diese für das Ausmaß des Ruhegenusses maßgebende Zeit einzurechnen.
+(9) (Anm.: Tritt mit 1. Jänner 2003 in Kraft)
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40020324","since":"2000-08-13","amended_by":"BGBl. I Nr. 87/2001"} -->
