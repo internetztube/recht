@@ -1477,15 +1477,6 @@ Bloß vom Älterwerden des Versicherten oder von der Verschlechterung seines Ges
 § 187. (1) Die in diesem Bundesgesetz vorgesehenen Beschränkungen der Vertragsfreiheit sind bei der Transportversicherung von Gütern, bei der Kreditversicherung und bei der Versicherung gegen Kursverluste nicht anzuwenden.
 (2) Das gleiche gilt von einer Schadensversicherung, die in der Weise genommen wird, daß die versicherten Interessen beim Abschluß des Vertrages nur der Gattung nach bezeichnet und erst nach ihrer Entstehung dem Versicherer einzeln aufgegeben werden (laufende Versicherung).
 
-## § 188
-<!-- {"label":"§ 188","id":"NOR12026627","since":"1959-04-06"} -->
-
-§ 188. (1) Die Vorschriften der §§ 38, 39 und 42 über die nicht rechtzeitige Zahlung einer Prämie, des § 165 über das Kündigungsrecht des Versicherungsnehmers und die Vorschriften der §§ 172 bis 176 und des § 178 über die Gewährung einer prämienfreien Versicherung und die Erstattung der Prämienreserve sind, soweit mit Genehmigung der Aufsichtsbehörde in den Versicherungsbedingungen abweichende Bestimmungen getroffen sind, nicht anzuwenden:
-- 1. auf Versicherungen, die bei einem Verein genommen werden, der als kleinerer Verein im Sinne der gesetzlichen Bestimmungen über die Beaufsichtigung der privaten Versicherungsunternehmungen anerkannt ist;
-- 2. auf die Sterbegeldversicherung, die Volksversicherung sowie auf sonstige Arten der Lebensversicherung mit kleineren Beträgen;
-- 3. auf die Unfallversicherung mit kleineren Beträgen.
-(2) Sind für Versicherungen mit kleineren Beträgen im Sinne des Abs. 1 Z 2 und 3 mit Genehmigung der Aufsichtsbehörde abweichende Bestimmungen getroffen, so kann deren Gültigkeit nicht unter Berufung darauf angefochten werden, daß es sich nicht um Versicherungen mit kleineren Beträgen handle.
-
 ## § 189
 <!-- {"label":"§ 189","id":"NOR12026628","since":"1959-04-06"} -->
 
