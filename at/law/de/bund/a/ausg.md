@@ -113,13 +113,14 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12113960","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12114747","since":"1999-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
 Ausschreibung
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
+(2a) Für Bewerbungen um Funktionen oder Arbeitsplätze der Funktionsgruppe 5 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe hat die Ausschreibung den Hinweis zu enthalten, daß auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika im Gesamtausmaß von mindestens sechs Monaten in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll (zB in Wirtschaftsunternehmen), erwünscht sind. Als qualifizierte Tätigkeiten oder Praktika kommen auch solche bei einer Einrichtung der Europäischen Gemeinschaften oder bei einer sonstigen zwischenstaatlichen Einrichtung in Betracht.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
 (4) Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind im „Amtsblatt zur Wiener Zeitung'' auszuschreiben. Die Ausschreibung dieser Funktionen und Arbeitsplätze kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden.
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung'' aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
@@ -260,7 +261,7 @@ Rechtsstellung der Bewerber und Bewerberinnen
 § 15e. Auf die Art, Zusammensetzung und Tätigkeit der Begutachtungskommission sind § 7 Abs. 1 Z 1 und Abs. 2 bis 6 und die §§ 9 bis 15 anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12113971","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12116658","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 ABSCHNITT VI
 WEITERBESTELLUNG
@@ -752,7 +753,7 @@ ab dem Tag der Befassung zu übermitteln.
 (4) Gibt die Aufnahmekommission innerhalb eines Monats ab der Befassung durch die für die Aufnahme zuständige Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12105084","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 62","id":"NOR12116659","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Entscheidung über die Verlängerung des Dienstverhältnisses
 § 62. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 61 Abs. 4 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
@@ -830,7 +831,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 (4) Gibt die Aufnahmekommission innerhalb von zwei Wochen ab der Befassung durch die für die Aufnahme zuständige Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12105092","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 70","id":"NOR12116660","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Entscheidung über die Verlängerung des Dienstverhältnisses
 § 70. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 69 Abs. 4 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
@@ -886,7 +887,7 @@ Aufnahmeverfahren
 (5) Gibt die Aufnahmekommission innerhalb von zwei Wochen ab der Befassung durch die das Aufnahmeverfahren durchführende Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12105098","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 76","id":"NOR12116661","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Entscheidung über die Verlängerung des Dienstverhältnisses
 § 76. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 75 Abs. 5 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
@@ -977,7 +978,7 @@ wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.
 (6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs. 3 Z 3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§ 21 und 23 sind auf diese Bekanntmachungen anzuwenden.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR12110627","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 83a","id":"NOR12116662","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986
 § 83a. Ist ein Beamter gemäß § 9 des Bundesministeriengesetzes 1986 in der bis zum 31. Dezember 1994 geltenden Fassung oder gemäß § 17b Abs. 4 des Bundesministeriengesetzes 1986 befristet mit einer Funktion betraut worden, so gilt er für die Dauer der Betrauung als gemäß § 75 BDG 1979 beurlaubt. Die Zeit der Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
@@ -998,7 +999,7 @@ Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986
 § 85. Für Ausschreibungsverfahren nach Abschnitt VII in der ab 1. September 1991 geltenden Fassung sind nur Bewerbungen gültig, die gerechnet vom Tag der Ausschreibung nicht länger als ein Jahr zurückliegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12106620","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 86","id":"NOR12116663","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Planstellenwechsel im befristeten Dienstverhältnis im Wege eines
 Ausschreibungs- und Aufnahmeverfahrens
