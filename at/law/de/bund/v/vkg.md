@@ -26,7 +26,7 @@ language_status: "official"
 - 2. Dienstverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde, soweit sie nicht gesetzlich vom Bund zu regeln sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104506","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 2","id":"NOR12115334","since":"1998-05-16","amended_by":"BGBl. I Nr. 70/1998"} -->
 
 **Anspruchsberechtigte**
 § 2. (1) Dem männlichen Arbeitnehmer ist auf sein Verlangen ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres seines Kindes zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt, das Kind überwiegend selbst betreut und
@@ -36,7 +36,7 @@ Der Karenzurlaub darf nicht unterbrochen werden Karenzurlaub nach Z 1 gebührt n
 (2) Anspruch auf Karenzurlaub unter den im Abs. 1 genannten Voraussetzungen haben auch männliche Arbeitnehmer, die
 - 1. allein oder mit ihrer Ehegattin ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen haben (Adoptivväter);
 - 2. ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen haben (Pflegeväter).
-(3) Der Vater, Adoptiv- oder Pflegevater kann neben seinem karenzierten Arbeitsverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), ausüben. Eine Verletzung der Arbeitspflicht bei dieser geringfügigen Beschäftigung hat keine Auswirkungen auf das karenzierte Arbeitsverhältnis. Die Arbeitsleistung im Rahmen der geringfügigen Beschäftigung ist zwischen Arbeitnehmer und Arbeitgeber vor jedem Arbeitseinsatz zu vereinbaren.
+(3) Der Vater, Adoptiv- oder Pflegevater kann neben seinem karenzierten Arbeitsverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 (ASVG), ausüben. Eine über die Geringfügigkeitsgrenze hinausgehende Erwerbstätigkeit ist nur vorübergehend zulässig. Eine Verletzung der Arbeitspflicht bei solchen Beschäftigungen hat keine Auswirkungen auf das karenzierte Arbeitsverhältnis. Die Arbeitsleistung im Rahmen solcher Beschäftigungen ist zwischen Arbeitnehmer und Arbeitgeber vor jedem Arbeitseinsatz zu vereinbaren.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12104507","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
