@@ -113,7 +113,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 7. Hatte eine Handlung im Sinne des § 1 Abs. 2 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 23 411 S zu ersetzen. Dieser Betrag ist ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schillinge zu runden. Auf diesen Betrag sind einmalige Leistungen, die aus Anlaß des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12096402","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"§ 8","id":"NOR12105942","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
 **Ausschlußbestimmungen**
 § 8. (1) Von den Hilfeleistungen sind Beschädigte ausgeschlossen, wenn sie
@@ -128,14 +128,15 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben.
 (4) Von Hilfeleistungen nach § 2 Z 1, Z 5 lit. c, Z 6 und Z 7 sind Personen ausgeschlossen, die ein ihnen zumutbares Heil- oder Rehabilitationsverfahren ablehnen oder durch ihr Verhalten den Erfolg eines solchen Verfahrens gefährden oder vereiteln.
 (5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es der Beschädigte oder Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
-(6) Von der orthopädischen Versorgung sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlich-rechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
+(6) Pflege- und Blindenzulagen (§ 2 Z 7) sind in dem Ausmaß zu mindern, als der Beschädigte auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen hat. Dies gilt jedoch nicht für Leistungen, die von einem Träger der Sozial- oder Behindertenhilfe gewährt werden.
+(7) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12096403","since":"1972-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR12105943","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
 **Ansuchen um Hilfeleistungen und ihre Erledigung**
 § 9. (1) Ansuchen um Hilfeleistungen sind von dem Landesinvalidenamt entgegenzunehmen, in dessen Sprengel der Leistungswerber seinen Wohnsitz hat; ist kein solcher begründet, so ist der Aufenthaltsort maßgebend. Hat der Leistungswerber seinen Wohnsitz im Ausland, hat das Landesinvalidenamt für Wien, Niederösterreich und Burgenland das Ansuchen entgegenzunehmen.
-(2) Über Ansuchen um Gewährung von Hilfeleistungen nach § 2 befindet der Bundesminister für soziale Verwaltung. Die Feststellung des Sachverhaltes und die Durchführung obliegen dem örtlich zuständigen Landesinvalidenamt nach den Weisungen des Bundesministers für soziale Verwaltung.
+(2) Über Ansuchen um Gewährung von Hilfeleistungen nach § 2 befindet das örtlich zuständige Landesinvalidenamt.
 (3) Das Landesinvalidenamt hat festzustellen, ob wegen des dem Ansuchen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwälte haben eine entsprechende Anfrage des Landesinvalidenamtes unverzüglich zu beantworten. Hat der Staatsanwalt die Anzeige zurückgelegt oder ist er von der Verfolgung oder der Anklage zurückgetreten, so hat er die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
 (4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis der Landesinvalidenämter bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis der Landesinvalidenämter bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Beschädigten nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
 
@@ -146,7 +147,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 9a. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12096405","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
+<!-- {"label":"§ 10","id":"NOR12105944","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz**
 § 10. (1) Leistungen nach § 2 Z. 1 und 7 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern das Ansuchen binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 2) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 5) gestellt wird. Für die Leistungen nach § 2 Z. 2 bis 6 und Z. 8 beträgt diese Frist zwei Jahre. Wird ein Ansuchen erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z. 1 bis 7 von dem Monat an zu erbringen, in dem um diese angesucht wird.
@@ -154,7 +155,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (3) Hilfeleistungen sind nur zu erbringen, wenn sich der Empfänger vorher verpflichtet,
 - 1. jede für den Bezug der Leistung maßgebende Änderung unverzüglich dem zuständigen Landesinvalidenamt zu melden und
 - 2. unberechtigt empfangene Hilfeleistungen zu ersetzen, falls er den Bezug oder Fortbezug der Leistung vorsätzlich oder grob fahrlässig durch unwahre Angaben, Verschweigung maßgebender Tatsachen oder Verletzung der Meldepflicht nach Z. 1 herbeigeführt hat, dies vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes.
-(4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann bei Vorliegen berücksichtigenswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers, verzichtet werden. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig.
+(4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann das Landesinvalidenamt bei Vorliegen berücksichtigungswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers oder wenn das Verfahren zur Schadloshaltung des Bundes mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum Schadensbetrage stünden, verzichten. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig; Stundungszinsen sind nicht vorzuschreiben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12096406","since":"1972-09-01"} -->
@@ -170,11 +171,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 2 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12096408","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
+<!-- {"label":"§ 13","id":"NOR12105945","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
-**Ersatz von Leistungen der Sozialhilfe**
-§ 13. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich finanzielle Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
-(2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozialhilfe aufgewendet wurden.
+**Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
+§ 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
+(2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozial- oder Behindertenhilfe aufgewendet wurden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12096409","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
@@ -233,13 +234,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 2. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161237","since":"1988-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161550","since":"1992-01-01"} -->
 
-**Artikel VI**
+**ARTIKEL VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 614/1987, zu § 1, BGBl. Nr. 288/1972)**
-(Anm.: Abs. 1 betrifft das Kriegsopferversorgungsgesetz 1957 und das Heeresversorgungsgesetz)
-(Anm.: Abs. 2 und 3 betreffen das Heeresversorgungsgesetz)
-(Anm.: Abs. 4 betrifft das Opferfürsorgegesetz und das Kriegsopferversorgungsgesetz 1957)
-(5) Der Anspruch auf Hilfe für Personen, die am 31. Dezember 1987 als Kinder im Sinne des Bundesgesetzes über die Gewährung von Hilfeleistungen an Opfer von Verbrechen galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Kinder gelten, bleibt auch über die Vollendung des 25. Lebensjahres hinaus aufrecht, solange die Voraussetzungen für einen am 31. Dezember 1987 bestandenen Anspruch auf Hilfe gegeben sind.
-(Anm.: Abs. 6 betrifft das Invalideneinstellungsgesetz 1969)
+(Anm.: zu § 2, BGBl. Nr. 288/1972)
+(1) (Anm.: Die Absätze 1 bis 8 betreffen andere Rechtsvorschriften)
+(9) Über Ansuchen um Gewährung von Hilfeleistungen gemäß § 2 des Verbrechensopfergesetzes, die am 31. Dezember 1991 anhängig sind, entscheidet ab 1. Jänner 1992 das örtlich zuständige Landesinvalidenamt. Gleiches gilt für bereits bewilligte Hilfeleistungen.
+(10) (Anm.: Die Absätze 10 bis 11 betreffen andere Rechtsvorschriften)
