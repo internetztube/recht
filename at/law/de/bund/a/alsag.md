@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043903","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40043905","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -301,10 +301,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 185/1993)
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR12139567","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 23a","id":"NOR40043923","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 23a. (1) Die Verordnung über gefährliche Abfälle, BGBl. Nr. 607/1989, tritt außer Kraft.
-(2) Bis zum Inkrafttreten einer ergänzenden oder verändernden Verordnung gemäß § 2 Abs. 6 gelten als gefährliche Abfälle im Sinne dieses Bundesgesetzes jene Abfälle, die in der Verordnung, BGBl. Nr. 49/1991, angeführt sind.
+**Verweisungen**
+§ 23a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40019237","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2001"} -->
@@ -371,7 +371,7 @@ ab 1. Jänner 2004 14,50 €,
 ab 1. Jänner 2004 21,80 €.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40036064","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"Art. 7","id":"NOR40043926","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -387,10 +387,12 @@ ab 1. Jänner 2004 21,80 €.
 (8)
 - 1. § 2 Abs. 5 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 tritt mit 1. Jänner 2001 in Kraft.
 - 2. §§ 3 Abs. 2 und 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 treten mit 1. April 2001 in Kraft.
-- 3. § 2 Abs. 5 Z 4 tritt mit dem Ablauf des 31. Dezember 2006 außer Kraft.
+- 3. § 3 Abs. 1a Z 11 tritt mit dem Ablauf des 31. Dezember 2006 außer Kraft.
 (9) Die §§ 12 Abs. 4 und 24 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2001 treten mit 1. Jänner 2001 in Kraft.
 (10) § 3 Abs. 4 und § 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 sind auf steuerbare Umsätze anzuwenden, die nach dem 1. Juli 2002 ausgeführt werden.
 (11) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 (HWG 2002) tritt mit 1. Jänner 2003 in Kraft.
+(12) § 3 Abs. 4 letzter Satz, § 10 Abs. 2 und § 12 Abs. 3 und 4, § 13 Abs. 1 und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
+(13) Sofern Abs. 12 nicht anderes bestimmt, treten § 2 Abs. 4, 16 und 17, § 3 Abs. 1, 2 und 4, § 4, § 6 Abs. 1, 2, 4, 4a und 6, § 7 Abs. 1, § 8, § 9 Abs. 1a und 2a bis 3, § 9a Abs. 1 bis 4, § 10 Abs. 1, § 11 Abs. 2, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1 und § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 mit 1. Jänner 2006 in Kraft. Zugleich treten § 2 Abs. 5 bis 7, § 20 Abs. 2, § 23a Abs. 2 sowie § 25, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

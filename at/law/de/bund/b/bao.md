@@ -354,14 +354,14 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 §48. Das Bundesministerium für Finanzen kann bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40013937","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 48a","id":"NOR40043927","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **E. Abgabenrechtliche Geheimhaltungspflicht.**
 §48a. (1) Im Zusammenhang mit der Durchführung von Abgabenverfahren, Monopolverfahren (§2 lit.b) oder Finanzstrafverfahren besteht die Verpflichtung zur abgabenrechtlichen Geheimhaltung.
 (2) Ein Beamter (§74 Z4 StGB) oder ehemaliger Beamter verletzt diese Pflicht, wenn er
 - a) der Öffentlichkeit unbekannte Verhältnisse oder Umstände eines anderen, die ihm ausschließlich kraft seines Amtes in einem Abgaben- oder Monopolverfahren oder in einem Finanzstrafverfahren anvertraut oder zugänglich geworden sind,
 - b) den Inhalt von Akten eines Abgaben- oder Monopolverfahrens oder eines Finanzstrafverfahrens oder
-- c) den Verlauf der Beratung und Abstimmung der Senate im Abgabenverfahren (§270) oder Finanzstrafverfahren
+- c) den Verlauf der Beratung und Abstimmung der Senate im Abgabenverfahren oder Finanzstrafverfahren
 unbefugt offenbart oder verwertet.
 (3) Jemand anderer als die im Abs.2 genannten Personen verletzt die abgabenrechtliche Geheimhaltungspflicht, wenn er der Öffentlichkeit unbekannte Verhältnisse oder Umstände eines anderen, die ihm ausschließlich
 - a) durch seine Tätigkeit als Sachverständiger oder als dessen Hilfskraft in einem Abgaben- oder Monopolverfahren oder in einem Finanzstrafverfahren,
@@ -530,11 +530,9 @@ A. Abgabenbehörden.
 Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sinngemäß anzuwenden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40013946","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 71","id":"NOR40043928","since":"2003-08-21"} -->
 
-§71. (1) An Stelle des örtlich zuständigen Finanz(Zoll)amtes kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, für die Erhebung einer Abgabe ein anderes sachlich zuständiges Finanz(Zoll)amt bestimmt werden, sofern nicht überwiegende Interessen der Partei entgegenstehen.
-(2) Die Verfügung gemäß Abs.1 trifft die den beteiligten Ämtern gemeinsame Oberbehörde.
-(3) Die Verfügung gemäß Abs.1 kann auch vom örtlich zuständigen Finanz(Zoll)amt erlassen werden, wenn die Partei und das Finanz(Zoll) amt, das zuständig werden soll, der Zuständigkeitsübertragung schriftlich zugestimmt haben.
+§71. Die örtlich zuständige Abgabenbehörde erster Instanz kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung oder Beschleunigung des Verfahrens, für die Erhebung einer Abgabe eine andere sachlich zuständige Abgabenbehörde erster Instanz mit Bescheid bestimmen, sofern nicht überwiegende Interessen der Partei entgegenstehen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12043845","since":"1980-04-19"} -->
@@ -699,9 +697,9 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR12057372","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 90a","id":"NOR40043929","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist so zu ermöglichen, daß die Partei sowie der von der Partei bevollmächtigte Notar, Rechtsanwalt oder Wirtschaftstreuhänder auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
+§ 90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§ 90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist so zu ermöglichen, daß die Partei sowie die in den §§ 80 ff bezeichneten Vertreter auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
 (2) Die Bewilligung zur Abfrage darf nur unter dem Vorbehalt des Widerrufs erteilt werden und kann mit Bedingungen und Auflagen, die der Datensicherheit dienen, verbunden werden. Die Bewilligung ist zu widerrufen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Bewilligung maßgebend gewesen sind, oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist.
 (3) Der technische und organisatorische Ablauf des dabei anzuwendenden Verfahrens ist durch Verordnung zu bestimmen. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
 (4) Der Bund leistet keine Gewähr für die Richtigkeit der abgefragten Daten.
@@ -781,11 +779,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 102. Wenn wichtige Gründe hiefür vorliegen, hat die Abgabenbehörde die schriftlichen Ausfertigungen mit Zustellnachweis zuzustellen. Bei Vorliegen besonders wichtiger Gründe ist die Zustellung zu eigenen Handen des Empfängers zu bewirken.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12055711","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 103","id":"NOR40043930","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
 (2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden gegenüber unwirksam, wenn sie sich nicht auf alle dem Vollmachtgeber zugedachten Erledigungen erstreckt, die im Zuge eines Verfahrens ergehen oder Abgaben betreffen, hinsichtlich derer die Gebarung gemäß §213 zusammengefaßt verbucht wird.
-(3) Wird durch einen Bescheid gemäß den §§299 oder 300 eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) bewirkt, so gilt insoweit die gegenüber dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof wirksame Zustellungsbevollmächtigung auch gegenüber der den Bescheid erlassenden Abgabenbehörde als erteilt.
+(3) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
 (4) (Anm.: aufgehoben durch BGBl. Nr.797/1996)
 
 ## § 104
@@ -815,10 +813,10 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40025130","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 111","id":"NOR40043931","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
-§111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
+§111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
 (3) Die einzelne Zwangsstrafe darf den Betrag von 2 180Euro nicht übersteigen.
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -908,7 +906,7 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §124. Wer nach Handelsrecht oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40018891","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 125","id":"NOR40043932","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer
 - a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils 400 000 Euro, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils 600 000 Euro, überstiegen hat, oder
@@ -918,7 +916,7 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 (3) Wird die Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs. 1, sofern sie nicht gemäß Abs. 4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs. 1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1. Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs. 1 lit. b am 1. Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs. 1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
 (4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs. 1 lit. a oder lit. b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs. 2 oder 3 eingetretene Verpflichtung aufzuheben.
 (5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
-(6) Zuständig für Bescheide gemäß Abs. 1 letzter Satz und Abs. 4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§ 187 oder § 188) des Unternehmers das zur Feststellung berufene Finanzamt.
+(6) Zuständig für Bescheide gemäß Abs. 1 letzter Satz und Abs. 4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§ 188) des Unternehmers das zur Feststellung berufene Finanzamt.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -990,9 +988,9 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12050430","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 135","id":"NOR40043933","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§135. Abgabepflichtigen, die die Frist zur Einreichung einer Abgabenerklärung nicht wahren, kann die Abgabenbehörde einen Zuschlag bis zu 10 Prozent der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
+§ 135. Abgabepflichtigen, die die Frist zur Einreichung einer Abgabenerklärung nicht wahren, kann die Abgabenbehörde einen Zuschlag bis zu 10 Prozent der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt. Verspätungszuschläge, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40034351","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
@@ -1132,7 +1130,7 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12057836","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 158","id":"NOR40043934","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1140,7 +1138,9 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
 (4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das
 automationsunterstützt geführte zentrale Melderegister, in das
-automationsunterstützt geführte zentrale Gewerberegister und in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
+automationsunterstützt geführte zentrale Gewerberegister in das
+automationsunterstützt geführte zentrale Vereinsregister, und in das
+automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß §47 Abs.4 des Kraftfahrgesetzes1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des §16a Abs.3 Meldegesetz1991.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1562,18 +1562,18 @@ C. Steuermeßbeträge.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40032004","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 212","id":"NOR40043935","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
-(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750Euro übersteigen, sind,
-- a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§230 Abs.3) oder
-- b) soweit infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
-Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt - abgesehen von Fällen des Abs.4 - nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
-(4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf solche Berufungen betreffende Vorlageanträge (§276 Abs.2) sinngemäß anzuwenden.
+§ 212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§ 229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§ 213), erstrecken.
+(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750 Euro übersteigen, sind,
+- a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§ 230 Abs. 3) oder
+- b) soweit infolge einer gemäß Abs. 1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
+Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat auf Antrag des Abgabepflichtigen die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt - abgesehen von Fällen des Abs. 4 - nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
+(4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf solche Berufungen betreffende Vorlageanträge (§ 276 Abs. 2) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40032006","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 212a","id":"NOR40043936","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1599,7 +1599,7 @@ erfolgte.
 (9) Für Abgabenschuldigkeiten sind
 - a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.6) oder
 - b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
-Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
+Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12056850","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
@@ -1611,7 +1611,7 @@ Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Basiszi
 (5) In den Fällen des § 19 Abs. 2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40032007","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 214","id":"NOR40043937","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
 (2) In den Fällen einer gemäß §201 Abs.4 zusammengefaßten Festsetzung von Abgaben gilt Abs.1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
@@ -1622,7 +1622,8 @@ Eine Verrechnung auf Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, darf
 - b) die in Abgabenvorschriften vorgesehene Abfuhr einbehaltener Abgabenbeträge betreffen, oder
 - c) Abgabenschuldigkeiten betreffen, die auf Grund einer Selbstanzeige festgesetzt wurden, oder
 - d) im Finanzstrafverfahren verhängte Geldstrafen und Wertersätze oder sonstige hiebei angefallene Geldansprüche betreffen, oder
-- e) Einkommensteuer, Körperschaftsteuer und Anzahlungen (§205 Abs.3) betreffen.
+- e) Einkommensteuer, Körperschaftsteuer und Anzahlungen (§205 Abs.3) betreffen, oder
+- f) Einfuhrumsatzsteuer betreffen.
 Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im Zusammenhang mit einer in den Abgabenvorschriften vorgesehenen Selbstbemessung oder Einbehaltung und Abfuhr von Abgaben entstehen.
 (5) Wurde eine Verrechnungsweisung im Sinn des Abs.4 erteilt und wurde hiebei irrtümlich eine unrichtige Abgabenart oder ein unrichtiger Zeitraum angegeben, so sind über Antrag die Rechtsfolgen der irrtümlich erteilten Verrechnungsweisung aufzuheben oder nicht herbeizuführen; dies gilt nicht für die vor der Antragstellung durchgeführten Einbringungsmaßnahmen und die im Zusammenhang mit diesen angefallenen Nebengebühren. Der Antrag kann nur binnen drei Monaten ab Erteilung der unrichtigen Verrechnungsweisung gestellt werden.
 Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 irrtümlich nicht erteilt wurde.
@@ -1644,9 +1645,9 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 i
 §216. Bestehen zwischen einem Abgabepflichtigen und der Abgabenbehörde Meinungsverschiedenheiten, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, so hat die Abgabenbehörde darüber auf Antrag zu entscheiden (Abrechnungsbescheid).
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40013978","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 217","id":"NOR40043939","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-2. Säumniszuschläge
+**2. Säumniszuschläge**
 §217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§3 Abs.2 lit.d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
 (2) Der erste Säumniszuschlag beträgt 2% des nicht zeitgerecht entrichteten Abgabenbetrages.
 (3) Ein zweiter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt ihrer Vollstreckbarkeit (§226) entrichtet ist. Ein dritter Säumniszuschlag ist für eine Abgabe zu entrichten, soweit sie nicht spätestens drei Monate nach dem Eintritt der Verpflichtung zur Entrichtung des zweiten Säumniszuschlages entrichtet ist. Der Säumniszuschlag beträgt jeweils 1% des zum maßgebenden Stichtag nicht entrichteten Abgabenbetrages. Die Dreimonatsfristen werden insoweit unterbrochen, als nach Abs.4 Anbringen oder Amtshandlungen der Verpflichtung zur Entrichtung von Säumniszuschlägen entgegenstehen. Diese Fristen beginnen mit Ablauf der sich aus Abs.4 ergebenden Zeiträume neu zu laufen.
@@ -1662,6 +1663,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des §214 Abs.4 i
 - a) für bei Veranlagung durch Anrechnung von Vorauszahlungen entstehende Gutschriften und
 - b) für Nachforderungszinsen (§205), soweit nachträglich dieselbe Abgabe betreffende Gutschriftszinsen festgesetzt werden.
 (9) Im Fall der nachträglichen rückwirkenden Zuerkennung oder Verlängerung von Zahlungsfristen hat auf Antrag des Abgabepflichtigen die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung der zuerkannten oder verlängerten Zahlungsfrist zu erfolgen.
+(10) Säumniszuschläge, die den Betrag von 50Euro nicht erreichen, sind nicht festzusetzen. Dies gilt für Abgaben, deren Selbstberechnung nach Abgabenvorschriften angeordnet oder gestattet ist, mit der Maßgabe, dass die Summe der Säumniszuschläge für Nachforderungen gleichartiger, jeweils mit einem Abgabenbescheid oder Haftungsbescheid geltend gemachter Abgaben maßgebend ist.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40247346","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -1920,10 +1922,10 @@ A. Ordentliche Rechtsmittel.
 (2) Wer einer Berufung beigetreten ist, kann die gleichen Rechte geltend machen, die dem Berufungswerber zustehen.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40032012","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 258","id":"NOR40043940","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich zu erklären. Die Abgabenbehörde hat die Beitrittserklärung der Vorlage der Berufung (§276) anzuschließen oder, falls diese schon vorgelegt ist, nachträglich vorzulegen.
-(2) Die im Abs.1 bezeichnete Abgabenbehörde hat eine Beitrittserklärung durch Bescheid zurückzuweisen,
+§ 258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich zu erklären. Die Abgabenbehörde hat die Beitrittserklärung der Vorlage der Berufung (§ 276 Abs. 6) anzuschließen oder, falls diese schon vorgelegt ist, nachträglich vorzulegen.
+(2) Die im Abs. 1 bezeichnete Abgabenbehörde hat eine Beitrittserklärung durch Bescheid zurückzuweisen,
 - a) wenn im Zeitpunkt des Einlangens der Beitrittserklärung die Entscheidung über die Berufung bereits rechtskräftig ist,
 - b) wenn sie von jemandem abgegeben wurde, der zum Beitritt nicht befugt ist. In diesem Fall darf die Berufungsentscheidung erst nach Rechtskraft des Zurückweisungsbescheides ergehen.
 
@@ -2033,14 +2035,14 @@ A. Ordentliche Rechtsmittel.
 §275. Entspricht eine Berufung nicht den im §250 Abs.1 oder Abs.2 erster Satz umschriebenen Erfordernissen, so hat die Abgabenbehörde dem Berufungswerber die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, dass die Berufung nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40032025","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 276","id":"NOR40043941","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§276. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern, aufheben oder die Berufung als unbegründet abweisen.
+§276. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern, aufheben oder die Berufung als unbegründet abweisen.
 (2) Gegen einen solchen Bescheid, der wie eine Entscheidung über die Berufung wirkt, kann innerhalb eines Monats der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz gestellt werden (Vorlageantrag). Zur Einbringung eines solchen Antrages ist der Berufungswerber und ferner jeder befugt, dem gegenüber die Berufungsvorentscheidung wirkt.
 (3) Wird ein Vorlageantrag rechtzeitig eingebracht, so gilt ungeachtet des Umstandes, dass die Wirksamkeit der Berufungsvorentscheidung dadurch nicht berührt wird, die Berufung von der Einbringung des Antrages an wiederum als unerledigt. Bei Zurücknahme des Antrages gilt die Berufung wieder als durch die Berufungsvorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der Zurücknahme aller dieser Anträge.
 (4) Auf das Recht zur Stellung des Vorlageantrages ist in der Berufungsvorentscheidung hinzuweisen. §93 Abs.4 bis 6, §245 Abs.1 zweiter Satz und Abs.2 bis 4, §249 Abs.1, §255, §256 sowie §273 Abs.1 sind sinngemäß anzuwenden.
 (5) Eine zweite Berufungsvorentscheidung darf - außer wenn sie dem Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die einen Vorlageantrag gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist. Die Zustimmung ist schriftlich oder zur Niederschrift (§87) zu erklären.
-(6) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Vorlageantrages von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen. Die Abgabenbehörde erster Instanz hat die Parteien (§78) vom Zeitpunkt der Vorlage unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen. Die Vorlage lässt das Recht zur Erlassung einer Berufungsvorentscheidung ebenso unberührt wie das Recht der Abgabenbehörde erster Instanz zur Erlassung von Bescheiden gemäß den §§85 Abs.2, 256 Abs.3, 273, 274, 275 und 281. Die Abgabenbehörde erster Instanz hat die Abgabenbehörde zweiter Instanz unverzüglich von Berufungsvorentscheidungen, von das Berufungsverfahren abschließenden Erledigungen gemäß den §§85 Abs.2, 256 Abs.3, 273, 274 und 275 sowie von Bescheiden gemäß §281 unter Anschluss einer Ausfertigung des Bescheides zu verständigen. Diese Pflicht zur Verständigung umfasst weiters Änderungen aller für die Entscheidung über die Berufung bedeutsamen tatsächlichen und rechtlichen Verhältnisse.
+(6) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Vorlageantrages von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen. Die Abgabenbehörde erster Instanz hat die Parteien (§78) vom Zeitpunkt der Vorlage unter Anschluss einer Ausfertigung des Vorlageberichtes zu verständigen. Die Vorlage lässt das Recht zur Erlassung einer Berufungsvorentscheidung ebenso unberührt wie das Recht der Abgabenbehörde erster Instanz zur Erlassung von Bescheiden gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274, 275 und 281. Die Abgabenbehörde erster Instanz hat die Abgabenbehörde zweiter Instanz unverzüglich von Berufungsvorentscheidungen, von das Berufungsverfahren abschließenden Erledigungen gemäß den §§85 Abs.2, 86a Abs.1, 256 Abs.3, 273, 274 und 275 sowie von Bescheiden gemäß §281 unter Anschluss einer Ausfertigung des Bescheides zu verständigen. Diese Pflicht zur Verständigung umfasst weiters Änderungen aller für die Entscheidung über die Berufung bedeutsamen tatsächlichen und rechtlichen Verhältnisse.
 (7) Partei im Berufungsverfahren vor der Abgabenbehörde zweiter Instanz ist auch die Abgabenbehörde erster Instanz, deren Bescheid mit Berufung angefochten ist.
 
 ## § 277
@@ -2075,13 +2077,13 @@ A. Ordentliche Rechtsmittel.
 (3) Von der Abgabenbehörde erster Instanz erlassene Aussetzungsbescheide (Abs. 1) verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Berufungsverfahrens beantragt.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40032030","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 282","id":"NOR40043942","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §282. (1) Die Entscheidung über Berufungen obliegt namens des Berufungssenates dem Referenten (§270 Abs.3), außer
 - 1. in der Berufung (§250), im Vorlageantrag (§276 Abs.2) oder in der Beitrittserklärung (§258 Abs.1) wird die Entscheidung durch den gesamten Berufungssenat beantragt oder
 - 2. der Referent verlangt, dass der gesamte Berufungssenat zu entscheiden hat.
 Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen oder wenn der Entscheidung grundsätzliche Bedeutung zukommt. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Berufungen, über die der gesamte Berufungssenat zu entscheiden hat, mit Berufungen, über die ansonsten der Referent namens des Berufungssenates zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§97) der Entscheidung über die Berufung gestellt werden.
-(2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§270 Abs.5), so können die der Abgabenbehörde zweiter Instanz gemäß §279 Abs.1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§85 Abs.2 und §275) und die Verfügungen der Aussetzung der Entscheidung gemäß §281 Abs.1.
+(2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§270 Abs.5), so können die der Abgabenbehörde zweiter Instanz gemäß §279 Abs.1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§85 Abs.2 und §275) und von Aufträgen gemäß §86a Abs.1 sowie die Verfügung der Aussetzung der Entscheidung gemäß §281 Abs.1.
 (3) Berichtigungen (§293, §293b) und Aufhebungen (§300) der gemäß Abs.1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
 (4) Die gemäß Abs.1 oder 2 ergehenden Bescheide wirken wie Bescheide des gesamten Berufungssenates.
 
@@ -2093,7 +2095,7 @@ Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere
 (3) Ein Mitglied (§ 270 Abs. 5 Z 2 und 3), bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Vorsitzenden des Berufungssenates Mitteilung zu machen.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40032032","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 284","id":"NOR40043943","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §284. (1) Über die Berufung hat eine mündliche Verhandlung stattzufinden,
 - 1. wenn es in der Berufung (§250), im Vorlageantrag (§276 Abs.2) oder in der Beitrittserklärung (§258 Abs.1) beantragt wird oder
@@ -2101,7 +2103,7 @@ Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere
 (2) Obliegt die Entscheidung über die Berufung dem gesamten Berufungssenat, so hat eine mündliche Verhandlung weiters stattzufinden,
 - 1. wenn es der Vorsitzende für erforderlich hält oder
 - 2. wenn es der Berufungssenat auf Antrag eines Mitglieds beschließt.
-(3) Der Berufungssenat kann ungeachtet eines Antrages (Abs.1 Z1) von einer mündlichen Verhandlung absehen, wenn die Berufung zurückzuweisen (§273) oder als zurückgenommen (§85 Abs.2, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären ist oder wenn eine Aufhebung nach §289 Abs.1 erfolgt.
+(3) Der Berufungssenat kann ungeachtet eines Antrages (Abs.1 Z1) von einer mündlichen Verhandlung absehen, wenn die Berufung zurückzuweisen (§273) oder als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären ist oder wenn eine Aufhebung nach §289 Abs.1 erfolgt.
 (4) Der Vorsitzende des Berufungssenates hat den Ort und den Zeitpunkt der Verhandlung zu bestimmen. Hat eine mündliche Verhandlung stattzufinden, so sind die Parteien mit dem Beifügen vorzuladen, dass ihr Fernbleiben der Durchführung der Verhandlung nicht entgegensteht.
 (5) Obliegt die Entscheidung über die Berufung dem Referenten (§270 Abs.3) und hat nach Abs.1 eine mündliche Verhandlung stattzufinden, so sind Abs.3 und 4 sowie §283 Abs.1, §285 Abs.1, 2, 5, 6 und 7 und §287 Abs.4 sinngemäß anzuwenden; hiebei sind die Obliegenheiten und Befugnisse des Vorsitzenden dem Referenten auferlegt bzw. eingeräumt.
 
@@ -2133,28 +2135,28 @@ Ein Verlangen nach Z2 ist zulässig, wenn die zu entscheidenden Fragen besondere
 (4) Wird die mündliche Verhandlung nicht vertagt, so schließt sie mit der Verkündung der Entscheidung über die Berufung, die jedoch immer auch zugestellt werden muss, oder mit der Verkündung des Beschlusses, dass die Entscheidung der schriftlichen Ausfertigung vorbehalten bleibt. Die Verkündung obliegt dem Vorsitzenden.
 
 ## § 288
-<!-- {"label":"§ 288","id":"NOR40032036","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 288","id":"NOR40043944","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-8. Berufungsentscheidung.
-§288. (1) Das Berufungsverfahren abschließende Erledigungen haben zu enthalten:
+**8. Berufungsentscheidung.**
+§ 288. (1) Das Berufungsverfahren abschließende Erledigungen der Abgabenbehörde zweiter Instanz haben zu enthalten:
 - a) die Namen der Parteien des Berufungsverfahrens und ihrer Vertreter,
 - b) die Bezeichnung des angefochtenen Bescheides,
 - c) den Spruch,
 - d) die Begründung.
-(2) Erledigungen des gesamten Berufungssenates (§270 Abs.5) haben auch die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Vorsitzenden des Berufungssenates zu unterfertigen.
+(2) Erledigungen des gesamten Berufungssenates (§ 270 Abs. 5) haben auch die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie sind vom Vorsitzenden des Berufungssenates zu unterfertigen.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR40032038","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 289","id":"NOR40043945","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§289. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde zweiter Instanz die Berufung durch Aufhebung des angefochtenen Bescheides und allfälliger Berufungsvorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erster Instanz erledigen, wenn Ermittlungen (§115 Abs.1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Im weiteren Verfahren sind die Behörden an die für die Aufhebung maßgebliche, im Aufhebungsbescheid dargelegte Rechtsanschauung gebunden. Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
+§289. (1) Ist die Berufung weder zurückzuweisen (§273) noch als zurückgenommen (§85 Abs.2, §86a Abs.1, §275) oder als gegenstandslos (§256 Abs.3, §274) zu erklären, so kann die Abgabenbehörde zweiter Instanz die Berufung durch Aufhebung des angefochtenen Bescheides und allfälliger Berufungsvorentscheidungen unter Zurückverweisung der Sache an die Abgabenbehörde erster Instanz erledigen, wenn Ermittlungen (§115 Abs.1) unterlassen wurden, bei deren Durchführung ein anders lautender Bescheid hätte erlassen werden oder eine Bescheiderteilung hätte unterbleiben können. Im weiteren Verfahren sind die Behörden an die für die Aufhebung maßgebliche, im Aufhebungsbescheid dargelegte Rechtsanschauung gebunden. Durch die Aufhebung des angefochtenen Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung dieses Bescheides befunden hat.
 (2) Außer in den Fällen des Abs.1 hat die Abgabenbehörde zweiter Instanz immer in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung ihre Anschauung an die Stelle jener der Abgabenbehörde erster Instanz zu setzen und demgemäß den angefochtenen Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Berufung als unbegründet abzuweisen.
 (3) Im Verfahren betreffend Bescheide, die Berufungsentscheidungen (Abs.2) abändern, aufheben oder ersetzen, sind die Behörden an die für die Berufungsentscheidung maßgebliche, dort dargelegte Rechtsanschauung gebunden.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR40032039","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 290","id":"NOR40043947","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 §290. (1) Im Berufungsverfahren können nur einheitliche Entscheidungen getroffen werden. Die Berufungsentscheidung wirkt für und gegen die gleichen Personen wie der angefochtene Bescheid.
-(2) Eine Berufungsentscheidung über das Bestehen und die Höhe einer Abgabenschuld, die auf Grund eines vom Haftungspflichtigen eingebrachten Rechtsmittels (§248) ergeht, wirkt auch für und gegen den Abgabepflichtigen, soweit sich nicht aus §289 Abs.3 anderes ergibt.
+(2) Eine Berufungsentscheidung über das Bestehen und die Höhe einer Abgabenschuld, die auf Grund eines vom Haftungspflichtigen eingebrachten Rechtsmittels (§248) ergeht, wirkt auch für und gegen den Abgabepflichtigen, soweit sich nicht aus §289 Abs.1 oder 3 anderes ergibt.
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR40032040","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->

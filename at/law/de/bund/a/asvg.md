@@ -617,7 +617,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40043139","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 31","id":"NOR40043141","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -779,7 +779,7 @@ zu beschließen.
 (3) Die Geschäftsführung hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen abzustimmen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40043152","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32b","id":"NOR40043153","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Monitoring und Controlling**
 § 32b. (1) Beim Hauptverband ist ein eigener Verwaltungskörper einzurichten, dem das Monitoring und Controlling des Verwaltungshandelns der Versicherungsträger obliegt (Controllinggruppe).
@@ -2451,7 +2451,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40037406","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 135","id":"NOR40043175","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 131 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2477,6 +2477,7 @@ und für deren Angehörige,
 - 5. für Personen, die an einer anzeigepflichtigen übertragbaren Krankheit leiden,
 - 6. für Personen, die auf Grund der Richtlinien gemäß § 31 Abs. 5 Z 16 hievon befreit sind.
 Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 hat der Versicherungsträger den Betrag einzubehalten, der bei der Inanspruchnahme eines Vertragsarztes als Krankenscheingebühr zu entrichten gewesen wäre.
+(3a) Bei Inanspruchnahme ärztlicher Hilfe hat der (die) Versicherte einen Kostenbeitrag nach Maßgabe der Verordnung nach § 31 Abs. 5a zu leisten.
 (4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
@@ -2586,7 +2587,7 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40121100","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 144","id":"NOR40121099","since":"2003-08-21","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **4. UNTERABSCHNITT.**
 **Anstaltspflege, medizinische Hauskrankenpflege**
@@ -2675,7 +2676,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40023663","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 153","id":"NOR40043181","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **5. UNTERABSCHNITT.**
 **Zahnbehandlung und Zahnersatz; Hilfe bei körperlichen Gebrechen.**
@@ -2684,6 +2685,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (2) Der unentbehrliche Zahnersatz kann unter Kostenbeteiligung des Versicherten gewährt werden. An Stelle der Sachleistung können auch Zuschüsse zu den Kosten eines Zahnersatzes geleistet werden. Das Nähere wird durch die Satzung des Versicherungsträgers bestimmt.
 (3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte oder Vertrags-Gruppenpraxen, Wahlärzte oder Wahl-Gruppenpraxen (§ 131 Abs. 1), nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, Wahldentisten (§ 131 Abs. 1), in eigens hiefür ausgestatteten Einrichtungen (Ambulatorien) der Versicherungsträger (des Hauptverbandes) oder in Vertragseinrichtungen gewährt. Für die Zahnbehandlung gilt hiebei § 135 Abs. 2 entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten sowie bei den Vertrags-Gruppenpraxen gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 sind oder waren.
 (4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist ein Zahnbehandlungsschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Zahnbehandlungsschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 3,63 € an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Zahnbehandlungsscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. § 135 Abs. 3 vierter und fünfter Satz ist anzuwenden.
+(4a) Bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung hat der (die) Versicherte einen Kostenbeitrag nach Maßgabe der Verordnung nach § 31 Abs. 5a zu leisten.
 (5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154
@@ -7811,7 +7813,7 @@ Die Pension gemäß Z 1 unterliegt sämtlichen Bestimmungen des ab 1. Juli 1993 
 § 552. § 122 Abs. 2 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
 
 ## § 553
-<!-- {"label":"§ 553","id":"NOR12115969","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 553","id":"NOR40043272","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. Nr. 20/1994 (52. Novelle)**
 § 553. (1) Es treten in Kraft:
@@ -7827,6 +7829,7 @@ Die Pension gemäß Z 1 unterliegt sämtlichen Bestimmungen des ab 1. Juli 1993 
 - 2. vor dem Beginn der neuen Amtsdauer mindestens während einer vollen Amtsdauer die Funktion eines Stellvertreters des Vorsitzenden eines Landesstellenausschusses ausgeübt haben.
 Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung festgesetzte Mindestausmaß nicht übersteigen.
 (7) Die Bestimmungen des § 420 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung und die darauf beruhenden Rechtsvorschriften sind, soweit sie sich auf Entschädigungsleistungen an ausgeschiedene Funktionäre und deren Hinterbliebene beziehen, auf die im Abs. 4 angeführten, aber aus ihrer Funktion bis spätestens zum Ende der Amtsdauer der alten Verwaltungskörper ausgeschiedenen Personen sowie deren Hinterbliebene weiterhin anzuwenden.
+(7a) Bezieher von Pensionen (Hinterbliebenenpensionen) nach § 420 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung haben ab 1. Jänner 2004 von dieser Leistung einen Pensionssicherungsbeitrag in der Höhe von 3,3% zu leisten. Die im Abs. 4 genannten Personen haben ab 1. Jänner 2004 einen Beitrag in der Höhe von 8% der Funktionsgebühr zu zahlen; macht der Versicherungsträger (Hauptverband) von der Ermächtigung, eine Entschädigung nach § 420 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung zu leisten, nicht Gebrauch, so sind die dafür entrichteten Beiträge auf Antrag zu erstatten.
 (8) Abweichend von § 7 des Arbeitsverfassungsgesetzes sind die im Hauptverband zusammengefaßten Versicherungsträger (§ 31 Abs. 1) mit Ausnahme der Versicherungsanstalt der österreichischen Eisenbahnen nicht kollektivvertragsfähig. Die Kollektivvertragsfähigkeit der Versicherungsanstalt der österreichischen Eisenbahnen bezieht sich nur auf die vor dem 1. Jänner 1996 in den Dienst der Anstalt getretenen Verwaltungsangestellten; sie besteht so lange weiter, als auf Grund des Bundesbahngesetzes 1992, BGBl. Nr. 825, die vor dem Inkrafttreten dieses Gesetzes bzw. längstens vor dem 1. Jänner 1995 wirksam gewordenen Bestimmungen über das Dienst-, Besoldungs- und Pensionsverhältnis der Bediensteten der Österreichischen Bundesbahnen unberührt bleiben. Die von der Versicherungsanstalt der österreichischen Eisenbahnen abgeschlossenen Kollektivverträge dürfen in Abweichung von den Richtlinien des Hauptverbandes gemäß § 31 Abs. 3 Z 9 an das für die Bediensteten der Österreichischen Bundesbahnen geltende Recht angepaßt werden.
 (9) § 80 Abs. 2 lit. a in der am 31. Dezember 1993 geltenden Fassung ist für eine vor dem 1. Jänner 1994 gemäß § 447 genehmigte Erwerbung von Liegenschaften, ferner für eine vor dem 1. Jänner 1994 gemäß § 447 genehmigte Errichtung, Erweiterung oder einen vor dem 1. Jänner 1994 gemäß § 447 genehmigten Umbau von Gebäuden nur insoweit anzuwenden, als die zur Finanzierung vorgesehenen Mittel bis 31. Dezember 1993 aufgewendet wurden. Für zur Finanzierung dieser Vorhaben nach dem 31. Dezember 1993 aufgewendete Mittel gebührt kein Bundesbeitrag.
 (10) Der Bundesbeitrag gemäß § 80 Abs. 2 lit. b gebührt letztmalig als Zuschuß zu den vor dem 1. Jänner 1993 aufgewendeten Mitteln für den Umbau von Gebäuden, der gemäß § 447 in Verbindung mit § 31 Abs. 6 lit. a in der am 31. Dezember 1993 in Geltung gestandenen Fassung deshalb nicht genehmigungspflichtig ist, weil damit keine Änderung des Verwendungszwecks verbunden ist.
@@ -8583,19 +8586,20 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 § 599. Die §§ 34 Abs. 1, 34b samt Überschrift, 41 Abs. 2 Z 4 und 5 sowie 49 Abs. 3 Z 18 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## § 600
-<!-- {"label":"§ 600","id":"NOR40034332","since":"2002-08-21","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 600","id":"NOR40043276","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 140/2002 (60. Novelle)**
 § 600. (1) Es treten in Kraft:
 - 1. mit 1. September 2002 die §§ 10 Abs. 1 und 2, 12 Abs. 1, 19a Abs. 2, 31 Abs. 5 Z 33 und 34, 32a Abs. 1, 32c, 36 Abs. 3, 49 Abs. 6, 77 Abs. 6, 123 Abs. 4 Z 1, 132a Abs. 2, 135a Abs. 2, 142 Abs. 1, 233 Abs. 2, 242 Abs. 3, 245 Abs. 4 und 8, 251a Abs. 7 und 8, 252 Abs. 2 Z 1, 292 Abs. 5, 345 Abs. 1, 348g samt Überschrift, 349a samt Überschrift, 350 Abs. 1 Z 2, 351b, 420 Abs. 2, 421 Abs. 7, 440a Abs. 2, 442 Abs. 2 Z 1 und 1a, 442a Abs. 2 Z 5 und 5a, 446 Abs. 1 und 2, 447a Abs. 2 Z 2, Abs. 3 letzter Satz und Abs. 4 letzter Satz, 447f Abs. 10, 11, 12 Z 2 und Abs. 15, 479 Abs. 1 und 2 Z 4, 567 Abs. 8 Z 2, 588 Abs. 7 und 7a sowie 593 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
 - 2. mit 1. Oktober 2002 die §§ 31 Abs. 3 Z 12 und 351c bis 351j samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
 - 3. mit 1. Jänner 2003 die §§ 26 Abs. 1 Z 5 lit. f und g, 108g Abs. 1, 178 Abs. 2, 179 Abs. 1 bis 5, 181 Abs. 1, 181b, 442 Abs. 2 Z 5 und 6, 442a Abs. 2 Z 8 und 9 sowie Abs. 3 Z 6, 445 Z 5, 447a Abs. 1, Abs. 3 erster Satz sowie Abs. 4 erster und zweiter Satz und Abs. 5 und 6, 447b samt Überschrift und 447c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
-- 4. mit 1. Jänner 2004 die §§ 5 Abs. 1 Z 5, 7 Z 4 lit. d und e, 8 Abs. 1 Z 1 lit. a sublit. aa, 31 Abs. 5 Z 16, 58 Abs. 6, 73 Abs. 1 Z 2, 135 Abs. 3, 153 Abs. 4, 309, 312 und 361 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
+- 4. mit 1. Jänner 2004 die §§ 5 Abs. 1 Z 5, 7 Z 4 lit. d und e, 8 Abs. 1 Z 1 lit. a sublit. aa, 73 Abs. 1 Z 2, 309 und 312 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
+- 4a. mit 1. Jänner 2005 die §§ 31 Abs. 5 Z 16, 58 Abs. 6, 135 Abs. 3, 153 Abs. 4 und 361 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002;
 - 5. rückwirkend mit 1. Jänner 2002 die §§ 125 Abs. 1, 130 Abs. 1 und 468 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002.
 (2) Die §§ 10a und 55 Abs. 2 treten mit Ablauf des 31. August 2002 außer Kraft.
 (3) Die §§ 447d und 447e treten mit Ablauf des 31. Dezember 2002 außer Kraft.
-(4) § 31 Abs. 5 Z 12 tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
-(4a) Der Hauptverband hat dem Bundesminister für soziale Sicherheit und Generationen bis längstens 30. September 2003 über den Zeitpunkt der flächendeckenden technischen Verfügbarkeit und Einsatzbereitschaft des ELSY zu berichten. Auf Grund dieses Berichtes kann der Bundesminister für soziale Sicherheit und Generationen durch Verordnung den Zeitpunkt des In-Kraft-Tretens der §§ 31 Abs. 5 Z 16, 58 Abs. 6, 135 Abs. 3, 153 Abs. 4 und 361 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002 bzw. des Außer-Kraft-Tretens des § 31 Abs. 5 Z 12 abweichend von Abs. 1 Z 4 bzw. von Abs. 4 festsetzen.
+(4) § 31 Abs. 5 Z 12 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(4a) Der Hauptverband hat dem Bundesminister für soziale Sicherheit und Generationen bis längstens 30. September 2003 über den Zeitpunkt der flächendeckenden technischen Verfügbarkeit und Einsatzbereitschaft des ELSY zu berichten. Auf Grund dieses Berichtes kann der Bundesminister für soziale Sicherheit und Generationen durch Verordnung den Zeitpunkt des In-Kraft-Tretens der §§ 31 Abs. 5 Z 16, 58 Abs. 6, 135 Abs. 3, 153 Abs. 4 und 361 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002 und des Bundesgesetzes BGBl. I Nr. 71/2003 bzw. des Außer-Kraft-Tretens des § 31 Abs. 5 Z 12 abweichend von Abs. 1 Z 4 bzw. von Abs. 4 festsetzen.
 (5) Personen, die am 31. Dezember 1999 nach § 8 Abs. 1 Z 1 lit. d pflichtversichert waren, sowie Pensionisten aus den in § 273 Abs. 6 GSVG genannten Berufsgruppen mit Pensionsstichtagen ab dem 1. Jänner 2000 bleiben in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert.
 (6) Die Betriebskrankenkasse Pengg gilt mit Ablauf des 31. Dezember 2002 als aufgelöst; das Bundesministerium für soziale Sicherheit und Generationen hat die bezüglich des Rechts- und Vermögensüberganges erforderlichen Anordnungen zu treffen.
 (7) Die §§ 31 Abs. 3 Z 12 und 351c bis 351j in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2002 sind nur auf jene Fälle anzuwenden, in denen die Anbotstellung nach dem 30. September 2002 erfolgt.
@@ -8650,6 +8654,211 @@ Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. O
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 28/2003**
 § 605. Die §§ 53a Abs. 1, 54 Abs. 5 und 447g Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2003 treten mit 1. Juni 2003 in Kraft.
+
+## § 606
+<!-- {"label":"§ 606","id":"NOR40043277","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Schlussbestimmungen zu Art. 73 Teil 1 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+§ 606. (1) Es treten in Kraft:
+- 1. die §§ 31 Abs. 2 Z 3 und 4, 51 Abs. 1 Z 1 lit. a bis f sowie Abs. 3 Z 1 lit. a und b sowie Abs. 6, 51e samt Überschrift, 73 Abs. 1 Z 1 und 2, Abs. 1a, 2, 3 und 4, 77 Abs. 1, 472a Abs. 2, 474 Abs. 1 sowie 479d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 mit 1. Jänner 2004;
+- 2. rückwirkend mit 1. Oktober 2002 § 53b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2003 § 575 Abs. 7;
+- 2. rückwirkend mit Ablauf des 31. März 2003 die §§ 31 Abs. 5 Z 16b, 135a, 148 Z 4a und 149 Abs. 6.
+(3) Die Verordnung nach § 31 Abs. 5a ist frühestens mit 1. Jänner 2005 in Kraft zu setzen. Dabei hat der Hauptverband für die im § 31 Abs. 5a genannten Krankenversicherungsträger einen gemeinsamen Zeitpunkt festzusetzen, zu dem erstmalig der Kostenbeitrag einzuheben ist. Für Zeiträume, ab denen der Kostenbeitrag eingehoben wird, sind die Bestimmungen der §§ 135 Abs. 3 und 153 Abs. 4 über die Krankenscheingebühr nicht mehr anzuwenden.
+(4) Abweichend von § 73 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 beläuft sich der einzubehaltende Betrag im Kalenderjahr 2004 auf 4,25 % der auszuzahlenden Leistung.
+(5) Abweichend von § 73 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 beläuft sich der einzubehaltende Betrag im Kalenderjahr 2004 auf 4,25 % der auszuzahlenden Leistung.
+(6) Abweichend von § 73 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten an die Stelle der ab 1. Jänner 2004 geltenden Prozentsätze von 181%, 174%, 403%, 181% und 316% im Kalenderjahr 2004 die Prozentsätze von 190%, 183%, 439%, 190% und 342%.
+(7) Abweichend von § 73 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 181% im Kalenderjahr 2004 der Prozentsatz von 190%.
+(8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR40043278","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+§ 607. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2004 die §§ 70b samt Überschrift, 81a letzter Satz, 91 Abs. 1 und 2, 103 Abs. 2, 108 Abs. 3, 108h Abs. 1, 227 Abs. 1 Z 1, 236 Abs. 4a, 238 Abs. 1 und 2, 239 Abs. 1, 248 Abs. 1, 248c samt Überschrift, 261 Abs. 2 bis 5, 261c Abs. 1, 284 Z 3, 289, 292 Abs. 1 und 8, 293 Abs. 1 lit. a sublit. aa, 447 Abs. 1a, 2a und 3, 460c sowie Abschnitt IVa des Vierten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
+- 2. mit 1. Juli 2004 die §§ 222 Abs. 1 Z 1, 233 Abs. 2, 236 Abs. 1 Z 2 lit. c, 254 Abs. 1 Z 3, 264 Abs. 1 Z 1 und 2, 270, 271 Abs. 1 Z 3, 276 Überschrift und Abs. 1, 279 Abs. 1 Z 3 und 460b Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2003 die §§ 40 Abs. 2 Z 2, 222 Abs. 2 Z 1 lit. c und e, 238 Abs. 5, 253a, 253c, 261 Abs. 6, 284 Z 5, 572 Abs. 10 und 10a sowie 588 Abs. 7;
+- 2. mit Ablauf des 30. Juni 2004 die §§ 222 Abs. 2 Z 1 lit. d, 236 Abs. 4 Z 2, 253 Abs. 3, 253b, 261b und 284b.
+(3) § 70b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt. Auf Versicherungsfälle, in denen der Stichtag vor dem 1. Jänner 2004 liegt, ist die zitierte Bestimmung nur dann anzuwenden, wenn der (die) Versicherte bzw. der (die) Leistungsbezieher(in) die Beitragserstattung beantragt, und zwar so, dass eine allfällige Erstattung innerhalb eines Jahres nach der Antragstellung zu erfolgen hat und die Beiträge mit den für das Kalenderjahr 2004 geltenden Aufwertungsfaktoren aufzuwerten sind. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(3a) Abweichend von § 108h Abs. 1 hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz in der Verordnung nach § 108 Abs. 5 für die Kalenderjahre 2004 und 2005 die Pensionsanpassung so vorzunehmen, dass anstelle der Vervielfachung mit dem Anpassungsfaktor wie folgt zu erhöhen ist:
+- 1. Die Erhöhung jener Pensionen, die die Höhe der Medianpension nach diesem Bundesgesetz nicht überschreiten, ist auf Grund der Erhöhung der Verbraucherpreise nach § 299a Abs. 2 vorzunehmen.
+- 2. Alle übrigen Pensionen sind mit einem Fixbetrag zu erhöhen, der der Erhöhung der Medianpension nach Z 1 entspricht.
+Medianpension im Sinne der Z 1 und 2 ist die Medianpension des Monates Jänner des dem jeweiligen Anpassungsjahr vorangegangenen Kalenderjahres. Die Höhe der Medianpension ist von der Kommission zur langfristigen Pensionssicherung (§ 108e) jeweils bis zum 31. Oktober des dem Anpassungsjahr vorangehenden Jahres festzustellen.
+(4) § 238 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Höchstausmaß von 480 monatlichen Gesamtbeitragsgrundlagen
+im Jahr 2004 durch 192,
+im Jahr 2005 durch 204,
+im Jahr 2006 durch 216,
+im Jahr 2007 durch 228,
+im Jahr 2008 durch 240,
+im Jahr 2009 durch 252,
+im Jahr 2010 durch 264,
+im Jahr 2011 durch 276,
+im Jahr 2012 durch 288,
+im Jahr 2013 durch 300,
+im Jahr 2014 durch 312,
+im Jahr 2015 durch 324,
+im Jahr 2016 durch 336,
+im Jahr 2017 durch 348,
+im Jahr 2018 durch 360,
+im Jahr 2019 durch 372,
+im Jahr 2020 durch 384,
+im Jahr 2021 durch 396,
+im Jahr 2022 durch 408,
+im Jahr 2023 durch 420,
+im Jahr 2024 durch 432,
+im Jahr 2025 durch 444,
+im Jahr 2026 durch 456 und
+im Jahr 2027 durch 468
+monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen ersetzt wird.
+(6) § 239 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist in der Zeit vom 1. Jänner 2004 bis zum Ablauf des Jahres 2027 so anzuwenden, dass der Prozentsatz von 50 für jedes Kalenderjahr vor dem Jahr 2028 um 2 zu vermindern ist.
+(7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension (Knappschaftsalterspension) spätestens am 31. Dezember 2003 erfüllen, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden.
+(8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit (vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit) oder auf vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) oder auf Gleitpension (Knappschaftsgleitpension) haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
+(9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden.
+(10) Die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) sind – mit Ausnahme der §§ 108h Abs. 1, 238, 239, 261, 261b, 284 Z 3 und 284b – auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 2004 liegt, weiterhin anzuwenden, jedoch tritt abweichend von § 253b Abs. 1
+- 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte diesen Lebensmonat vollendet
+  - – im Juli oder August oder September 2004 der 740. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2004 der 742. Lebensmonat,
+  - – im Jänner oder Februar oder März 2005 der 743. Lebensmonat,
+  - – im April oder Mai oder Juni 2005 der 744. Lebensmonat,
+  - – im Juli oder August oder September 2005 der 745. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2005 der 746. Lebensmonat,
+  - – im Jänner oder Februar oder März 2006 der 747. Lebensmonat,
+  - – im April oder Mai oder Juni 2006 der 748. Lebensmonat,
+  - – im Juli oder August oder September 2006 der 749. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2006 der 750. Lebensmonat,
+  - – im Jänner oder Februar oder März 2007 der 751. Lebensmonat,
+  - – im April oder Mai oder Juni 2007 der 752. Lebensmonat,
+  - – im Juli oder August oder September 2007 der 753. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2007 der 754. Lebensmonat,
+  - – im Jänner oder Februar oder März 2008 der 755. Lebensmonat,
+  - – im April oder Mai oder Juni 2008 der 756. Lebensmonat,
+  - – im Juli oder August oder September 2008 der 757. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2008 der 758. Lebensmonat,
+  - – im Jänner oder Februar oder März 2009 der 759. Lebensmonat,
+  - – im April oder Mai oder Juni 2009 der 760. Lebensmonat,
+  - – im Juli oder August oder September 2009 der 761. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2009 der 762. Lebensmonat,
+  - – im Jänner oder Februar oder März 2010 der 763. Lebensmonat,
+  - – im April oder Mai oder Juni 2010 der 764. Lebensmonat,
+  - – im Juli oder August oder September 2010 der 765. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2010 der 766. Lebensmonat,
+  - – im Jänner oder Februar oder März 2011 der 767. Lebensmonat,
+  - – im April oder Mai oder Juni 2011 der 768. Lebensmonat,
+  - – im Juli oder August oder September 2011 der 769. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2011 der 770. Lebensmonat,
+  - – im Jänner oder Februar oder März 2012 der 771. Lebensmonat,
+  - – im April oder Mai oder Juni 2012 der 772. Lebensmonat,
+  - – im Juli oder August oder September 2012 der 773. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2012 der 774. Lebensmonat,
+  - – im Jänner oder Februar oder März 2013 der 775. Lebensmonat,
+  - – im April oder Mai oder Juni 2013 der 776. Lebensmonat,
+  - – im Juli oder August oder September 2013 der 777. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2013 der 778. Lebensmonat,
+  - – im Jänner oder Februar oder März 2014 der 779. Lebensmonat,
+  - – im April oder Mai oder Juni 2014 der 780. Lebensmonat;
+- 2. an die Stelle des 678. Lebensmonates, wenn die Versicherte diesen Lebensmonat vollendet
+  - – im Juli oder August oder September 2004 der 680. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2004 der 682. Lebensmonat,
+  - – im Jänner oder Februar oder März 2005 der 683. Lebensmonat,
+  - – im April oder Mai oder Juni 2005 der 684. Lebensmonat,
+  - – im Juli oder August oder September 2005 der 685. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2005 der 686. Lebensmonat,
+  - – im Jänner oder Februar oder März 2006 der 687. Lebensmonat,
+  - – im April oder Mai oder Juni 2006 der 688. Lebensmonat,
+  - – im Juli oder August oder September 2006 der 689. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2006 der 690. Lebensmonat,
+  - – im Jänner oder Februar oder März 2007 der 691. Lebensmonat,
+  - – im April oder Mai oder Juni 2007 der 692. Lebensmonat,
+  - – im Juli oder August oder September 2007 der 693. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2007 der 694. Lebensmonat,
+  - – im Jänner oder Februar oder März 2008 der 695. Lebensmonat,
+  - – im April oder Mai oder Juni 2008 der 696. Lebensmonat,
+  - – im Juli oder August oder September 2008 der 697. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2008 der 698. Lebensmonat,
+  - – im Jänner oder Februar oder März 2009 der 699. Lebensmonat,
+  - – im April oder Mai oder Juni 2009 der 700. Lebensmonat,
+  - – im Juli oder August oder September 2009 der 701. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2009 der 702. Lebensmonat,
+  - – im Jänner oder Februar oder März 2010 der 703. Lebensmonat,
+  - – im April oder Mai oder Juni 2010 der 704. Lebensmonat,
+  - – im Juli oder August oder September 2010 der 705. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2010 der 706. Lebensmonat,
+  - – im Jänner oder Februar oder März 2011 der 707. Lebensmonat,
+  - – im April oder Mai oder Juni 2011 der 708. Lebensmonat,
+  - – im Juli oder August oder September 2011 der 709. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2011 der 710. Lebensmonat,
+  - – im Jänner oder Februar oder März 2012 der 711. Lebensmonat,
+  - – im April oder Mai oder Juni 2012 der 712. Lebensmonat,
+  - – im Juli oder August oder September 2012 der 713. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2012 der 714. Lebensmonat,
+  - – im Jänner oder Februar oder März 2013 der 715. Lebensmonat,
+  - – im April oder Mai oder Juni 2013 der 716. Lebensmonat,
+  - – im Juli oder August oder September 2013 der 717. Lebensmonat,
+  - – im Oktober oder November oder Dezember 2013 der 718. Lebensmonat,
+  - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
+  - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
+(11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 253b Abs. 2 weggefallen ist, ist die Verminderung nach § 261 Abs. 4 nach dem Erreichen des Regelpensionsalters auf Antrag neu festzustellen; dabei beträgt die Verminderung für jeden Monat des Bezuges der vorzeitigen Alterspension 0,35% der Leistung.
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1947 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1952 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der §§ 108h Abs. 1, 238, 239, 261 und 284 Z 3 – so anzuwenden, dass abweichend von § 253b Abs. 1
+- 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
+- 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
+dabei sind auch zu berücksichtigen:
+- – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 227a oder 228a dieses Bundesgesetzes oder §§ 116a oder 116b GSVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
+- – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3), die sich nicht mit Ersatzmonaten nach § 227a oder nach § 228a decken,
+- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG).
+§ 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten durch zwei Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt.
+(13) Auf männliche Versicherte, die nach dem 31. Dezember 1946 und vor dem 1. Juli 1948 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1951 und vor dem 1. Juli 1953 geboren sind, ist Abs. 10 so anzuwenden, dass
+- 1. an die Stelle des jeweils in Abs. 10 Z 1 genannten Lebensmonates der 738. Lebensmonat tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
+- 2. an die Stelle des jeweils in Abs. 10 Z 2 genannten Lebensmonates der 678. Lebensmonat tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
+dabei sind auch zu berücksichtigen:
+- – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 227a oder 228a dieses Bundesgesetzes oder §§ 116a oder 116b GSVG oder §§ 107a oder 107b BSVG), die sich nicht mit Beitragsmonaten decken,
+- – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3), die sich nicht mit Ersatzmonaten nach § 227a oder nach § 228a decken,
+- – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder § 116 Abs. 1 Z 3 GSVG oder § 107 Abs. 1 Z 3 BSVG).
+§ 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 15 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 15 zweiter und dritter Satz sind anzuwenden. § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt.
+(14) Abs. 13 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1946 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1951 und vor dem 1. Jänner 1964 geboren sind, so anzuwenden, dass an die Stelle des 738. Lebensmonates das 60. Lebensjahr und an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn der (die) Versicherte mehr als die Hälfte der Beitragsmonate auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden, erworben haben. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat unter Berücksichtigung von berufskundlichen und arbeitsmedizinischen Gutachten sowie nach Anhörung der gesetzlichen beruflichen Interessenvertretungen und unter Bedachtnahme auf die Liste der Berufskrankheiten (Anlage 1) bis längstens 31. Dezember 2006 mit Verordnung festzustellen, welche Tätigkeiten als besonders belastend im Sinne des ersten Satzes gelten. Diese Verordnung bedarf der Zustimmung der Bundesregierung. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jährlich bis zum 31. Oktober des Folgejahres, erstmals für das Kalenderjahr 2007 bis zum 31. Oktober 2008, der Bundesregierung einen Bericht über die statistischen und finanziellen Auswirkungen dieser Regelung vorzulegen.
+(15) § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,78 Steigerungspunkten ersetzt wird durch
+- 1. 1,96 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
+- 2. 1,92 Steigerungspunkte bei Stichtagen im Kalenderjahr 2005,
+- 3. 1,88 Steigerungspunkte bei Stichtagen im Kalenderjahr 2006,
+- 4. 1,84 Steigerungspunkte bei Stichtagen im Kalenderjahr 2007,
+- 5. 1,80 Steigerungspunkte bei Stichtagen im Kalenderjahr 2008.
+Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 248), darf in diesen Fällen 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen. Liegen jedoch mehr als 45 Versicherungsjahre vor, so beträgt die Leistung jenes Prozentausmaß der höchsten zur Anwendung kommenden Bemessungsgrundlage, das sich aus § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ergibt.
+(15a) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension oder für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – in einem der in Abs. 15 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 15 angeführten Steigerungspunkte abweichend von § 261 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
+(15b) § 261 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, jedoch tritt an die Stelle des 60. Lebensjahres bei Versicherungsfällen mit Stichtag
+- – im Kalenderjahr 2004 der 685. Lebensmonat,
+- – im Kalenderjahr 2005 der 692. Lebensmonat,
+- – im Kalenderjahr 2006 der 699. Lebensmonat,
+- – im Kalenderjahr 2007 der 706. Lebensmonat,
+- – im Kalenderjahr 2008 der 713. Lebensmonat.
+(16) § 264 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate – für das jeweilige Quartal – treten.
+(17) § 284 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Ausmaß von 1,955 Steigerungspunkten ersetzt wird durch
+- 1. 2,135 Steigerungspunkte bei Stichtagen im Kalenderjahr 2004,
+- 2. 2,095 Steigerungspunkte bei Stichtagen im Kalenderjahr 2005,
+- 3. 2,055 Steigerungspunkte bei Stichtagen im Kalenderjahr 2006,
+- 4. 2,015 Steigerungspunkte bei Stichtagen im Kalenderjahr 2007,
+- 5. 1,975 Steigerungspunkte bei Stichtagen im Kalenderjahr 2008.
+Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 248), darf in diesen Fällen 87% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen. Liegen jedoch mehr als 45 Versicherungsjahre vor, so beträgt die Leistung jenes Prozentausmaß der höchsten zur Anwendung gelangenden Bemessungsgrundlage, das sich aus § 261 Abs. 2 in Verbindung mit § 284 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ergibt.
+(17a) Auf Personen, die die Anspruchsvoraussetzungen für die Knappschaftspension oder für die vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 253b Abs. 1 Z 4) – in einem der in Abs. 17 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 17 angeführten Steigerungspunkte abweichend von § 284 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
+(18) § 292 Abs. 8 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
+- a) im Jahr 2004 ein Betrag von 26%,
+- b) im Jahr 2005 ein Betrag von 25%,
+- c) im Jahr 2006 ein Betrag von 23%,
+- d) im Jahr 2007 ein Betrag von 22%,
+- e) im Jahr 2008 ein Betrag von 21%
+des jeweiligen Richtsatzes.
+(19) Die Pensionsversicherungsträger werden in den Jahren 2004 bis 2006 ermächtigt, in den Richtlinien nach § 84 Abs. 6 zum Ausgleich besonderer Härten durch die ab 1. Jänner 2004 geltende neue Pensionsberechnung und die Anhebung des Pensionsanfallsalters (Abs. 10) vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 306, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Pensionsanfallsalters nach Abs. 10 ergibt, zu begrenzen. Abweichend von § 84 Abs. 3 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
+(20) Auf Versicherte, die nach der am 30. Juni 2004 geltenden Rechtslage Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit Stichtag 1. Juli 2004 oder 1. August 2004 oder 1. September 2004 oder 1. Oktober 2004 oder 1. November 2004 hätten und deren Arbeitsverhältnis nachweislich bis zum 30. Juni 2003 zu einem Termin in der Zeit vom 30. Juni 2004 bis zum 31. August 2004 wegen Inanspruchnahme der Pension gelöst wurde, ist § 253b Abs. 1 in der am 30. Juni 2004 geltenden Fassung anzuwenden.
+(21) Der Hauptverband hat das Pensionsrecht nach den Dienstordnungen für die Bediensteten bei den Sozialversicherungsträgern Österreichs (DO. A, DO. B und DO. C) bis spätestens 31. Dezember 2003 an die Bestimmungen der §§ 4 Abs. 1 Z 3, 91 Abs. 3 und 102 Abs. 25 des Pensionsgesetzes 1965 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzupassen.
+(22) Für Arbeitnehmerinnen und Arbeitnehmer, die eine Altersteilzeitvereinbarung im Sinne des § 27 AlVG, BGBl. Nr. 609, in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 oder einer früheren Fassung abgeschlossen haben, die vor dem 1. April 2003 wirksam geworden ist, gilt das zum 31. Dezember 2003 in Kraft stehende frühestmögliche Pensionsanfallsalter weiter. Dies gilt auch dann, wenn der Arbeitgeber nur deshalb kein Altersteilzeitgeld nach § 27 AlVG erhalten hat, weil das der verringerten Arbeitszeit entsprechende Entgelt die Höchstbeitragsgrundlage überschritten hat.
+(23) Bei Pensionen mit Stichtag nach dem 31. Dezember 2003 (Neupensionen) ist eine Vergleichsberechnung vorzunehmen. Zu diesem Zweck ist eine Vergleichspension zu ermitteln, das ist jene Pension, die sich aus der Anwendung der am 31. Dezember 2003 geltenden Rechtslage ergibt; dabei ist § 572 Abs. 10 so anzuwenden, dass sich die Zahl der monatlichen Gesamtbeitragsgrundlagen nach dem Stichtag der Neupension richtet. Die Vergleichspension ist der Neupension gegenüberzustellen. Ist die Neupension um mehr als 10% niedriger als die Vergleichspension, so gelten 90% der Vergleichspension als die gebührende Pension.
+
+## § 608
+<!-- {"label":"§ 608","id":"NOR40043279","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Schlussbestimmung zu Art. 73 Teil 3 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
+§ 608. Die §§ 31 Abs. 3 Z 13 und 4 Z 2, 32a Abs. 3, 32b Abs. 2 Z 2 und 4 sowie Abs. 3, 32d Abs. 1 bis 3, 81 Abs. 3, 81a, 108e Abs. 2, 415 Abs. 1 und 3, 416 samt Überschrift, 420 Abs. 5 Z 2 und 3, 421 Abs. 1 und 4 Z 2, 423 Abs. 5, 441b Abs. 1 und 7, 441d Abs. 1 und 2, 442a Abs. 2 Z 1, 3 und 8 sowie Abs. 9, 442c, 444 Abs. 1 und 6, 446 Abs. 3, 446a, 447 Abs. 1 und 3, 448 Abs. 1 bis 5, 449 Abs. 2 und 5, 450 Abs. 1, 452, 455 Abs. 1 und 2, 456 Abs. 1, 456a Abs. 2 bis 4 und 460 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

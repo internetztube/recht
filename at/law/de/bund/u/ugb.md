@@ -953,12 +953,12 @@ Sechster Titel.
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12038622","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 198","id":"NOR40043962","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inhalt der Bilanz**
 § 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die unversteuerten Rücklagen, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
 (2) Als Anlagevermögen sind die Gegenstände auszuweisen, die bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
-(3) Die Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes dürfen als Aktivposten ausgewiesen werden. Der Posten ist in der Bilanz vor dem Posten „Anlagevermögen“ unter der Bezeichnung „Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes“ auszuweisen.
+(3) Die Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes dürfen als Aktivposten ausgewiesen werden. Der Posten ist in der Bilanz vor dem Posten „Anlagevermögen” unter der Bezeichnung „Aufwendungen für das Ingangsetzen und Erweitern eines Betriebes” auszuweisen.
 (4) Als Umlaufvermögen sind die Gegenstände auszuweisen, die nicht bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (5) Als Rechnungsabgrenzungsposten sind auf der Aktivseite Ausgaben vor dem Abschlußstichtag auszuweisen, soweit sie Aufwand für eine bestimmte Zeit nach diesem Tag sind.
 (6) Als Rechnungsabgrenzungsposten sind auf der Passivseite Einnahmen vor dem Abschlußstichtag auszuweisen, soweit sie Ertrag für eine bestimmte Zeit nach diesem Tag sind.
@@ -970,7 +970,8 @@ Sechster Titel.
 - 4. Rückstellungen sind insbesondere zu bilden für
   - a) Anwartschaften auf Abfertigungen,
   - b) laufende Pensionen und Anwartschaften auf Pensionen,
-  - c) Kulanzen, nicht konsumierten Urlaub, Jubiläumsgelder, Heimfallasten und Produkthaftungsrisken.
+  - c) Kulanzen, nicht konsumierten Urlaub, Jubiläumsgelder, Heimfallasten und Produkthaftungsrisken,
+  - d) auf Gesetz oder Verordnung beruhende Verpflichtungen zur Rücknahme und Verwertung von Erzeugnissen.
 (9) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu niedrig, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn niedriger als das handelsrechtliche Ergebnis ist, und gleicht sich der zu niedrige Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so ist in Höhe der voraussichtlichen Steuerbelastung nachfolgender Geschäftsjahre eine Rückstellung zu bilden und in der Bilanz gesondert auszuweisen oder im Anhang gesondert anzugeben. Soweit eine unversteuerte Rücklage (§ 205) ausgewiesen ist, bedarf es einer solchen Rückstellung nicht. Die Rückstellung ist aufzulösen, sobald die höhere Steuerbelastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
 (10) Ist der dem Geschäftsjahr und früheren Geschäftsjahren zuzurechnende Steueraufwand zu hoch, weil der nach den steuerrechtlichen Vorschriften zu versteuernde Gewinn höher als das handelsrechtliche Ergebnis ist, und gleicht sich der zu hohe Steueraufwand in späteren Geschäftsjahren voraussichtlich aus, so darf in Höhe der voraussichtlichen Steuerentlastung nachfolgender Geschäftsjahre ein Abgrenzungsposten auf der Aktivseite der Bilanz gebildet werden, der gesondert auszuweisen ist. Der Betrag ist aufzulösen, sobald die Steuerentlastung eintritt oder mit ihr voraussichtlich nicht mehr zu rechnen ist.
 
@@ -2704,6 +2705,20 @@ Handelsgeschäfte.
 **SIEBENTER ABSCHNITT**
 **Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen**
 § 453. Für die Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen gilt dieses Gesetz nur insoweit, als das Eisenbahnbeförderungsgesetz, BGBl. Nr. 180/1988, in der jeweils geltenden Fassung keine besonderen Bestimmungen enthält.
+
+## § 454
+<!-- {"label":"§ 454","id":"NOR40043963","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Achter Abschnitt**
+**Investitionsersatz**
+§ 454. (1) Ein Unternehmer, der an einem vertikalen Vertriebsbindungssystem als gebundener Unternehmer im Sinne des § 30a KartG oder als selbständiger Handelsvertreter (§ 1 HVertrG) teilnimmt, hat bei Beendigung des Vertragsverhältnisses mit dem bindenden Unternehmer Anspruch auf Ersatz von Investitionen, die er nach dem Vertriebsbindungsvertrag für einen einheitlichen Vertrieb zu tätigen verpflichtet war, soweit sie bei der Vertragsbeendigung weder amortisiert noch angemessen verwertbar sind.
+(2) Der Anspruch besteht nicht, wenn
+- a) der gebundene Unternehmer das Vertragsverhältnis gekündigt oder vorzeitig aufgelöst hat, es sei denn, dass dafür ein dem bindenden Unternehmer zurechenbarer wichtiger Grund vorlag,
+- b) der bindende Unternehmer das Vertragsverhältnis aus einem dem gebundenen Unternehmer zurechenbaren wichtigen Grund gekündigt oder vorzeitig aufgelöst hat oder
+- c) der gebundene Unternehmer gemäß einer Vereinbarung mit dem bindenden Unternehmer die Rechte und Pflichten, die er nach dem Vertrag hat, einem Dritten überbindet.
+(3) Der gebundene Unternehmer verliert den Anspruch, wenn er dem bindenden Unternehmer nicht innerhalb eines Jahres nach Beendigung des Vertragsverhältnisses mitgeteilt hat, dass er seine Rechte geltend macht.
+(4) Ansprüche nach Abs. 1 können zum Nachteil des gebundenen Unternehmers im Voraus durch Vereinbarung weder aufgehoben noch beschränkt werden.
+(5) Der Ausgleichsanspruch nach § 24 HVertrG bleibt von dieser Bestimmung unberührt.
 
 ## § 474
 <!-- {"label":"§ 474","id":"NOR12021903","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -5551,7 +5566,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40034182","since":"2002-08-10","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 906","id":"NOR40043964","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5561,6 +5576,8 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (5) § 239 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2001 tritt am 1. Mai 2001 in Kraft und ist auf danach endende Geschäftsjahre anzuwenden.
 (6) § 271 Abs. 2 Z 9 und Abs. 4 Z 2 sowie § 275 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. Jänner 2002 in Kraft. § 271 Abs. 2 Z 9 und Abs. 4 Z 2 ist auf Prüfungen von Geschäftsjahren anzuwenden, die nach dem 31. Dezember 2003 beginnen und § 275 Abs. 1 und Abs. 2 auf Prüfungen von Geschäftsjahren, die nach dem 31. Dezember 2001 beginnen. Bis zur Prüfung von Geschäftsjahren, die nach dem 31. Dezember 2003 beginnen, ist § 275 Abs. 2 mit der Maßgabe anzuwenden, dass im vierten Satz der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist. Sofern in den Bestimmungen über andere Prüfungen auf § 275 verwiesen wird, ist § 275 Abs. 1 und 2 in der Fassung des BGBl. I Nr. 97/2001 anzuwenden, wenn der Prüfungsbericht nach dem 31. Dezember 2002 erstattet wird; für Berichte, die bis zum 31. Dezember 2004 erstattet werden, gilt dies mit der Maßgabe, dass im vierten Satz des Abs. 2 der Betrag von zwei Millionen Euro durch den Betrag von einer Million Euro zu ersetzen ist.
 (7) § 352 und die Aufhebung des § 353 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 treten mit 1. August 2002 in Kraft.
+(8) Rückstellungen im Sinne von § 198 Abs. 8 Z 4 lit. d für Verpflichtungen zur Rücknahme und Verwertungen von Altfahrzeugen gemäß § 5 der auf Grund von § 14 Abs. 1 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, erlassenen Altfahrzeugeverordnung vom 6. November 2002, BGBl. II Nr. 407/2002, sind erstmals im Jahresabschluss für das nach dem 5. November 2002 endende Geschäftsjahr zu bilden. Soweit sich diese Verpflichtungen auf Fahrzeuge beziehen, die vor dem 1. Juli 2002 in Verkehr gebracht wurden, darf der Unterschiedsbetrag zwischen der nach § 198 Abs. 8 Z 4 lit. d anzusetzenden Rückstellung und dem Betrag, der sich bei Ansammlung der Rückstellung in gleichmäßig bemessenen Jahresraten ergibt, als gesonderter Aktivposten, der in der Bilanz unter der Bezeichnung “Abgrenzungsposten gemäß § 906 Abs. 8 HGB” vor dem Anlagevermögen auszuweisen ist, in die Bilanz aufgenommen werden. Dabei ist ein Ansammlungszeitraum zugrundezulegen, der mit dem nach dem 5. November 2002 endenden Geschäftsjahr beginnt und mit dem letzten vor dem 1. Jänner 2007 endenden Geschäftsjahr endet. Durch den Ansatz des Aktivpostens darf der ausschüttbare Gewinn nicht erhöht werden.
+(9) § 454 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Investitionen anzuwenden, zu denen der gebundene Unternehmer zur Durchführung des Vertriebsbindungsvertrags nach In-Kraft-Treten dieser Bestimmung verpflichtet wird. Bereits bestehende Ansprüche bleiben unberührt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
