@@ -67,10 +67,33 @@ language_status: "official"
 (2) Die Zuordnung der Wirtschaftsgüter zu den einzelnen Vermögensarten hat in sinngemäßer Anwendung der Bestimmungen des Bewertungsgesetzes 1955, BGBl. Nr. 148, zu erfolgen.
 (3) Die Zusammenfassung einzelner Wirtschaftsgüter zu wirtschaftlichen Einheiten ist nach § 2 des im Abs. 2 genannten Gesetzes vorzunehmen.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12009346","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 11. (1) Bei der Ermittlung der Entschädigung ist von den für jede Vermögensart maßgeblichen Bemessungsgrundlagen auszugehen.
+(2) Bei Wirtschaftsgütern und wirtschaftlichen Einheiten ist die Entschädigung im ganzen zu ermitteln; dies gilt auch in Fällen, auf die die Bestimmungen des § 8 zutreffen.
+(3) Die Bemessungsgrundlagen sind in Rechnungseinheiten (RE) auszudrücken; die Umrechnung der Währungen hat gemäß Anlage 1 zu erfolgen. Bruchteile, die sich bei der Umrechnung in RE ergeben, sind auf volle RE aufzurunden.
+(4) (Anm.: Aufgehoben durch BG BGBl. Nr. 557/1979)
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12008391","since":"1975-09-09"} -->
 
 § 12. Sind vor Eintritt des Verlustes, besonders durch Kriegseinwirkung, Plünderung oder durch sonstige damit im Zusammenhang stehende Ereignisse, Schäden entstanden, so sind diese ihrem Ausmaß entsprechend durch einen Abschlag zu berücksichtigen. Ein Schaden von mehr als 75 vom Hundert ist einem Totalschaden gleichzuhalten.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12009347","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 13. (1) Für die Ermittlung der Höhe der Entschädigung in Schilling sind die für sämtliche Vermögensverluste eines Geschädigten festgestellten RE in Schilling umzurechnen. Die einem Geschädigten gebührende Entschädigung ist mit 100 000 RE, d. s. 640 000 S, begrenzt.
+(2) Die RE sind wie folgt in Schilling umzurechnen:
+| bis einschließlich | 5.000 RE je RE S 12.- |
+| von 5.001 RE bis einschließlich | 10.000 RE je RE S 11.- |
+| von 10.001 RE bis einschließlich | 15.000 RE je RE S 10.- |
+| von 15.001 RE bis einschließlich | 20.000 RE je RE S 9.- |
+| von 20.001 RE bis einschließlich | 25.000 RE je RE S 8.- |
+| von 25.001 RE bis einschließlich | 30.000 RE je RE S 7.- |
+| von 30.001 RE bis einschließlich | 35.000 RE je RE S 6.- |
+| von 35.001 RE bis einschließlich | 100.000 RE je RE S 5.-. |
+(3) Die Entschädigung ist für jeden Rechtsnachfolger entsprechend seinem Anteil an der Entschädigung zu ermitteln, die dem Geschädigten gebührt hätte.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12008392","since":"1975-09-09"} -->
@@ -78,6 +101,14 @@ language_status: "official"
 **B. Besondere Bestimmungen**
 **Land- und forstwirtschaftliches Vermögen**
 § 14. Die Bemessungsgrundlage für die Ermittlung der RE bei land- und forstwirtschaftlichem Vermögen richtet sich nach dem Flächenwert und den Zu- und Abschlägen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12009348","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 15. (1) Der Flächenwert beträgt 1500 RE je Hektar.
+(2) Für Gebäude eines land- und forstwirtschaftlichen Betriebes, die auch für Wohnzwecke verwendet wurden, ist ein Zuschlag zu gewähren. Dieser beträgt 20 vom Hundert des Flächenwertes, mindestens 5000 RE, höchstens jedoch 10.000 RE. Für jede wirtschaftliche Einheit ist dieser Zuschlag nur einmal zu gewähren.
+(3) Für jeden zu einer wirtschaftlichen Einheit gehörenden land- und forstwirtschaftlichen Nebenbetrieb wird ein Ergänzungszuschlag in Höhe von 10 vom Hundert des Flächenwertes, mindestens jedoch 2000 RE gewährt.
+(4) Wurde nach § 10 des UVEG, BGBl. Nr. 177/1962, Entschädigung geleistet, so ist ein Abschlag in Höhe von 7,5 vom Hundert des Flächenwertes vorzunehmen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12008393","since":"1975-09-09"} -->
@@ -129,6 +160,17 @@ language_status: "official"
 (2) Wer nach Abs. 1 Z 1 als freiberuflich tätiger Unternehmer gilt, richtet sich nach § 22 EStG 1972, BGBl. Nr. 493.
 (3) Für Unternehmer, die den Gewinn aus Gewerbebetrieb auf Grund eines Betriebsvermögensvergleiches ermittelt haben, richtet sich die Bemessungsgrundlage nach den Bestimmungen der §§ 24 bis 27.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12009349","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 23. (1) Für die Ermittlung der RE für Betriebsvermögen ist bei freiberuflich tätigen Unternehmern von einem Richtwert von 2000 RE, bei einem nichtbuchführenden Handels- und Gewerbetreibenden von einem Richtwert von 3000 RE auszugehen.
+(2) Wurde nach § 10 UVEG Entschädigung geleistet, so ist der Richtwert bei freiberuflich tätigen Unternehmern um 40 vom Hundert, bei nichtbuchführenden Handels- und Gewerbetreibenden um 25 vom Hundert zu kürzen.
+(3) Der nach Abs. 1 und 2 ermittelte Richtwert erhöht sich bei
+- 1. Ärzten mit Hausapotheke um 1000 RE;
+- 2. nichtbuchführenden Handels- und Gewerbetreibenden, wenn der in RE ausgedrückte Wert des Material- und Warenlagers der letzten vor dem 8. Mai 1945 errichteten Inventur 50 vom Hundert des nach Abs. 1 festgesetzten Richtwertes übersteigt, um den übersteigenden Betrag, höchstens jedoch um 3000 RE;
+- 3. Unternehmen gemäß § 22 Abs. 1, zu deren Betriebsvermögen außer Grundvermögen auch anderes unbewegliches Vermögen gehört, um 20 vom Hundert des in RE ausgedrückten gemeinen Wertes dieses Vermögens nach den Preisverhältnissen in Österreich zum 8. Mai 1945.
+(4) Für die Ermittlung der RE von Grundvermögen, welches zum Betriebsvermögen eines im § 22 Abs. 1 genannten Unternehmers gehört, sind die Bestimmungen der §§ 16 bis 21 anzuwenden.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12008400","since":"1975-09-09"} -->
 
@@ -151,6 +193,11 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 
 § 26. Kann die für die Ermittlung der Bemessungsgrundlage erforderliche Bilanz nicht vorgelegt oder beschafft werden, so sind 7000 RE als Bemessungsgrundlage anzusetzen.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12009350","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 27. Wurde nach § 10 UVEG Entschädigung geleistet, so sind die für die Wirtschaftsgüter ermittelten RE oder die Bemessungsgrundlage gemäß § 26 um 12,5 vom Hundert zu kürzen.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12008403","since":"1975-09-09"} -->
 
@@ -167,6 +214,13 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 **ABSCHNITT III**
 **Verfahren**
 § 35. Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet die nach dem Besatzungsschädengesetz, BGBl. Nr. 126/1958, errichtete Bundesentschädigungskommission. Die Bestimmungen der §§ 20 bis 26 des Besatzungsschädengesetzes sind mit der Maßgabe, daß die Anrufung des Verwaltungsgerichtshofes zulässig ist, anzuwenden.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12009351","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+
+§ 36. (1) Ansprüche auf Entschädigung sind bei sonstigem Ausschluß nachweislich bis zum 31. Dezember 1980 bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland anzumelden. Der Postlauf wird in die Frist nicht eingerechnet.
+(2) Die Frist ist auch gewahrt, wenn die Anmeldung bei einer anderen Finanzlandesdirektion oder beim Bundesministerium für Finanzen fristgerecht eingebracht wird.
+(3) Anmeldungen, die nicht fristgerecht eingebracht wurden, sind von der im Abs. 1 genannten Finanzlandesdirektion der Bundesentschädigungskommission zur Entscheidung vorzulegen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12008406","since":"1975-09-09"} -->
