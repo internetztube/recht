@@ -1655,13 +1655,13 @@ sowie
 - 3. die Überprüfung der Ermittlung der Risikopositionen des Wertpapier-Handelsbuches durch den Bankprüfer und durch Prüfer gemäß § 70 Abs. 1 Z 3 jederzeit möglich ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12056896","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 40","id":"NOR12056790","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 **Geldwäscherei**
 § 40. (1) Die Kredit- und Finanzinstitute haben die Identität eines Kunden festzuhalten:
 - 1. Bei Anknüpfung einer dauernden Geschäftsbeziehung, ausgenommen bei der Eröffnung von Sparbüchern; Geschäfte nach § 12 Depotgesetz gelten jedenfalls als dauernde Geschäftsbeziehung;
 - 2. bei allen nicht in den Rahmen einer dauernden Geschäftsbeziehung fallenden Transaktionen, deren Betrag sich auf mindestens 200 000 S oder Schilling-Gegenwert beläuft, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Identität dann festzuhalten, sobald der Betrag bekannt ist und festgestellt wird, daß er mindestens 200 000 S oder Schilling-Gegenwert beträgt;
-- 3. wenn der begründete Verdacht besteht, daß der Kunde objektiv an Transaktionen mitwirkt, die der Geldwäscherei (§§ 165 - ohne Rücksicht auf den dort angeführten Mindestwert und unter Einbeziehung von Vermögensbestandteilen, die aus einem Verbrechen des Täters selbst herrühren - und 278a Abs. 2 StGB) dienen.
+- 3. wenn der begründete Verdacht besteht, daß der Kunde objektiv an Transaktionen mitwirkt, die der Geldwäscherei (§ 165 - unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren - und § 278a Abs. 2 StGB) dienen.
 (2) Die Kredit- und Finanzinstitute haben den Kunden aufzufordern, bekanntzugeben, ob er die Geschäftsbeziehung (Abs. 1 Z 1, ausgenommen bei der Eröffnung von Sparbüchern) oder die Transaktion (Abs. 1 Z 2) auf eigene oder fremde Rechnung betreiben will; dieser hat der Aufforderung zu entsprechen. Gibt der Kunde bekannt, daß er die Geschäftsbeziehung (Abs. 1 Z 1, ausgenommen bei der Eröffnung von Sparbüchern) oder die Transaktion (Abs. 1 Z 2) auf fremde Rechnung betreiben will, so hat er dem Kredit- oder Finanzinstitut auch die Identität des Treugebers nachzuweisen.
 (3) Die Kredit- und Finanzinstitute haben aufzubewahren:
 - 1. Unterlagen, die einer Identifizierung nach Abs. 1 und Abs. 2 dienen, bis mindestens fünf Jahre nach Beendigung der Geschäftsbeziehung mit diesem Kunden;
@@ -1675,7 +1675,7 @@ sowie
 die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann zulässig, wenn die Identität des Kunden zuvor festgehalten und Abs. 2 entsprochen wurde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12056897","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 41","id":"NOR12056792","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 § 41. (1) Ergibt sich der begründete Verdacht,
 - 1. daß eine bereits erfolgte, eine laufende oder eine bevorstehende Transaktion der Geldwäscherei dient, oder
@@ -1688,7 +1688,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 - 2. sobald das Gericht über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 144a StPO rechtskräftig entschieden hat.
 (4) Die Kredit- und Finanzinstitute haben alle Vorgänge, die der Wahrnehmung der Abs. 1 bis 3 dienen, gegenüber Kunden und Dritten geheimzuhalten. Sobald eine Anordnung nach Abs. 3 ergangen ist, sind sie jedoch ermächtigt, den Kunden zur Behörde (Abs. 1) zu verweisen; mit Zustimmung der Behörde sind sie außerdem ermächtigt, den Kunden selbst von der Anordnung zu informieren.
 (5) Ergibt sich dem Bundesminister für Finanzen oder der Oesterreichischen Nationalbank bei Ausübung der Bankenaufsicht der Verdacht, daß eine Transaktion der Geldwäscherei dient, so haben sie die Behörde (Abs. 1) hievon unverzüglich in Kenntnis zu setzen.
-(6) Daten, die von der Behörde gemäß den Abs. 1, 2 und 5 ermittelt wurden, dürfen bei sonstiger Nichtigkeit in einem ausschließlich wegen der §§ 33 bis einschließlich 41 und 49 bis einschließlich 52 FinStrG geführten Verfahren nicht zum Nachteil des Beschuldigten oder der Nebenbeteiligten verwendet werden. Ergibt sich bei der Behörde (Abs. 1) auf Grund der gemäß Abs. 1, 2 und 5 ermittelten Daten ein Verdacht lediglich auf Verletzung der §§ 33 bis einschließlich 41 und 49 bis einschließlich 52 FinStrG, so hat sie die Anzeige gemäß § 84 StPO sowie die Anzeige an die Finanzstrafbehörden zu unterlassen.
+(6) Daten, die von der Behörde gemäß den Abs. 1, 2 und 5 ermittelt wurden, dürfen bei sonstiger Nichtigkeit in einem ausschließlich wegen eines Finanzvergehens, mit Ausnahme der in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben, geführten Verfahren nicht zum Nachteil des Beschuldigten oder der Nebenbeteiligten verwendet werden. Ergibt sich bei der Behörde (Abs. 1) auf Grund der gemäß Abs. 1, 2 und 5 ermittelten Daten lediglich ein Verdacht auf ein solches Finanzvergehen, so hat sie die Anzeige gemäß § 84 StPO oder § 81 FinStrG zu unterlassen.
 (7) Schadenersatzansprüche können aus dem Umstand, daß ein Kredit- oder Finanzinstitut oder ein dort Beschäftigter in fahrlässiger Unkenntnis, daß der Verdacht auf Geldwäscherei oder der Verdacht auf ein Zuwiderhandeln im Sinne des § 40 Abs. 2 falsch war, eine Transaktion verspätet oder nicht durchgeführt hat, nicht erhoben werden.
 (8) Der Bundesminister für Finanzen hat, sofern dies zur Wirksamkeit der Informationspflicht nach Abs. 1 erforderlich ist, mit Verordnung eine Stelle zur Beratung der Kredit- und Finanzinstitute bei der Wahrnehmung dieser Pflicht zu benennen. Dabei gelten folgende Bestimmungen:
 - 1. Kreditinstitute sind der Stelle gegenüber nicht zur Wahrnehmung des Bankgeheimnisses (§ 38) verpflichtet;
