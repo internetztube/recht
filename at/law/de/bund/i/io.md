@@ -32,6 +32,13 @@ language_status: "official"
 
 §25a. Auf Vereinbarungen, wodurch die Anwendung der §§21 bis 25 im voraus ausgeschlossen oder beschränkt wird, können sich die Vertragsteile nicht berufen.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12023273","since":"1934-09-01","amended_by":"BGBl. II Nr. 178/1934"} -->
+
+§32.
+(1) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Gemeinschuldner oder dessen Ehegatten in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl- und Pflegekinder sowie Personen, die mit dem Gemeinschuldner in außerehelicher Gemeinschaft leben. Außereheliche Verwandtschaft ist der ehelichen gleichzustellen.
+(2) Ist der Gemeinschuldner eine Gesellschaft mit beschränkter Haftung, so gelten die Gesellschafter und frühere Gesellschafter, die im letzten Jahre vor der Konkurseröffnung aus der Gesellschaft ausgeschieden sind, als nahe Angehörige der Gesellschaft. Das gleiche gilt für die nahen Angehörigen der im ersten Satz bezeichneten Gesellschafter.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12023281","since":"1915-01-01"} -->
 
