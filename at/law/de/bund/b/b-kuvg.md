@@ -1113,6 +1113,12 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 **Grundlage für die Bemessung des Krankengeldes**
 § 85. Abweichend von den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes ist Bemessungsgrundlage für das Krankengeld gemäß den §§ 138 ff ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR40062253","since":"2005-01-01"} -->
+
+**Verwendung von Chipkarten**
+§ 86. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
