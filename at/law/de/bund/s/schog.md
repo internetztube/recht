@@ -723,13 +723,14 @@ Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abge
 (5) In den Fällen der Abs. 3 und 4 finden im übrigen die Bestimmungen des § 58 sinngemäß Anwendung.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12118469","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 60","id":"NOR12118556","since":"1996-01-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
 § 60. Handelsschule.
 (1) Die Handelsschule umfaßt einen dreijährigen Bildungsgang und dient der kaufmännischen Berufsausbildung für alle Zweige der Wirtschaft.
 (2) Im Lehrplan (§ 6) der Handelsschule sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Geschichte, Geographie, Leibesübungen;
 - b) die im Hinblick auf die zukünftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Unterrichtsgegenstände.
+(3) Die Ausbildung an den Handelsschulen wird durch die Abschlußprüfung beendet.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12125582","since":"1994-09-01","amended_by":"BGBl. Nr. 642/1994"} -->
@@ -744,7 +745,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (2) Ferner können Handelsschulen oder einzelne ihrer Klassen als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 60 Abs. 2 sinngemäß anzuwenden sind.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12118471","since":"1993-01-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 62","id":"NOR12118557","since":"1996-01-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
 § 62. Fachschulen für wirtschaftliche Berufe.
 (1) Die Fachschulen für wirtschaftliche Berufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen der Erwerbung der Befähigung zur Ausübung eines Berufes in den Bereichen der Wirtschaft, Verwaltung, Ernährung, Tourismus und Kultur.
@@ -756,6 +757,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 - a) Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen; in den Lehrplänen der mehrjährigen Fachschulen für wirtschaftliche Berufe überdies Geschichte und Geographie;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
 (4) Für die Aufnahme in die einjährige Haushaltungsschule ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
+(4) Die Ausbildung an den dreijährigen Fachschulen für wirtschaftliche Berufe wird durch die Abschlußprüfung beendet.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR12118472","since":"1993-09-01"} -->
