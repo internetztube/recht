@@ -13,10 +13,10 @@ language_status: "official"
 # Überbrückungshilfengesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12094883","since":"1963-07-27"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12107139","since":"1993-10-01","amended_by":"BGBl. Nr. 300/1993"} -->
 
 Artikel I
-§ 1. (1) Scheidet ein Bundesbediensteter des Dienststandes, der von der Arbeitslosenversicherungspflicht gemäß § 1 Abs. 2 lit. a oder b des Arbeitslosenversicherungsgesetzes 1958, BGBl. Nr. 199, ausgenommen ist, nach dem Inkrafttreten dieses Bundesgesetzes aus dem Bundesdienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe- oder Versorgungsbezug oder auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1958 besteht, so ist ihm auf Antrag für die Zeit, während der er das Arbeitslosengeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Überbrückungshilfe zu gewähren.
+§ 1. (1) Scheidet ein Bundesbediensteter des Dienststandes, der von der Arbeitslosenversicherungspflicht gemäß § 1 Abs. 2 lit. a oder b des Arbeitslosenversicherungsgesetzes 1958, BGBl. Nr. 199, ausgenommen ist, nach dem Inkrafttreten dieses Bundesgesetzes aus dem Bundesdienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe- oder Versorgungsbezug besteht, so ist ihm auf Antrag für die Zeit, während der er das Arbeitslosengeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Überbrückungshilfe zu gewähren.
 (2) Abs. 1 findet keine Anwendung auf Bundesbedienstete, die durch Austritt aus dem Dienststand ausgeschieden sind.
 (3) Dem im Abs. 1 angeführten ehemaligen Bundesbediensteten ist für die Zeit, während der er Karenzurlaubsgeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Karenzurlaubshilfe zu gewähren.
 (4) Dem ehemaligen Bundesbediensteten kann auf Antrag nach Ablauf des Zeitraumes, für den ihm die Überbrückungshilfe nach Abs. 1 zusteht, für die Zeit, während der er die Notstandshilfe erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine erweiterte Überbrückungshilfe gewährt werden.
