@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40013627","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40016894","since":"2001-04-01","amended_by":"BGBl. I Nr. 27/2001"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -70,7 +70,13 @@ language_status: "official"
 - 2. das Verfüllen von Geländeunebenheiten oder das Vornehmen von Geländeanpassungen mit Abfällen einschließlich deren Einbringung in geologische Strukturen, ausgenommen jene Geländeverfüllungen oder -anpassungen, die im Zusammenhang mit einer übergeordneten Baumaßnahme eine konkrete bautechnische Funktion erfüllen (zB Dämme und Unterbauten für Straßen, Gleisanlagen oder Fundamente, Baugruben- oder Künettenverfüllungen);
 - 3. das Lagern von Abfällen;
 - 4. das Befördern von Abfällen zur langfristigen Ablagerung außerhalb des Bundesgebietes.
-(2) Von der Beitragspflicht ausgenommen ist das Ablagern, Lagern und Befördern von Abfällen, die im Zuge der Sicherung oder Sanierung von Altlasten anfallen, sowie das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
+(2) Von der Beitragspflicht ausgenommen ist
+- 1. das Ablagern, Lagern und Befördern von Abfällen, die nachweislich im Zuge der Sicherung oder Sanierung von
+  - a) im Verdachtsflächenkataster eingetragenen Verdachtsflächen oder
+  - b) im Altlastenatlas eingetragenen Altlasten anfallen,
+oder
+- 2. das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
+Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, dass Sicherungs- oder Sanierungsmaßnahmen für die entsprechende Verdachtsfläche oder Altlast genehmigt oder beauftragt wurden, zu erbringen.
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
 - 1. Die Rekultivierungsschicht wird aus kulturfähiger Erde (§ 2 Abs. 15) hergestellt, wobei Hausmüll oder hausmüllähnliche Abfälle (einschließlich Abfälle aus der mechanisch-biologischen Behandlung) nicht als Ausgangsmaterial verwendet werden, und
 - 2. die Herstellung erfolgt nach detaillierten Plänen eines konkreten Projekts, wobei die relevanten Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) gewährleistet und die Anforderungen der Anlage 1 eingehalten werden.
@@ -145,12 +151,13 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 § 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Weiters hat der Beitragsschuldner bei der erstmaligen Anmeldung des Beitrags geeignete Unterlagen insbesondere Bewilligungs- oder Kollaudierungsbescheide zum Nachweis, daß die Zuschläge gemäß § 6 Abs. 2 und 3 nicht zur Anwendung kommen, anzuschließen. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40013630","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40016896","since":"2001-04-01","amended_by":"BGBl. I Nr. 27/2001"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Beitragsschuldner seinen Sitz oder Wohnsitz hat. Hat der Beitragsschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Hauptzollamt Innsbruck zuständig.
 (2) Der Beitragschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung zuständigen Hauptzollamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
 (2a) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
+(2b) Der Beitragsschuldner hat in der Anmeldung auch die Menge an übernommenen Abfällen anzugeben, die gemäß § 3 Abs. 2 beitragsfrei sind und eine Kopie der Bestätigung gemäß § 3 Abs. 2 beizulegen.
 (3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 9a
