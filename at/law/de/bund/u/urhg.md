@@ -747,9 +747,9 @@ und der bildenden Künste.
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12038416","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
 
-Verwertungsrechte.
+**Verwertungsrechte.**
 § 67. (1) Die Verwertungsrechte der im § 66 Abs. 1 und 5 bezeichneten Personen erlöschen fünfzig Jahre nach dem Vortrag oder der Aufführung, wenn aber vor dem Ablauf dieser Frist ein Bild- oder Schallträger, auf dem der Vortrag oder die Aufführung festgehalten worden ist, veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(2) Die §§ 11, 12, 13, 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23, 24, 25 Abs. 1, 2, 3 und 5, §§ 26, 27, 28 Abs. 1, §§ 29, 31, 32, 33 Abs. 2, §§ 59a und 59b gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
+(2) Die §§ 11, 12, 13, 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23, 24, 25 Abs. 1, 2, 3 und 5, §§ 26, 27, 28 Abs. 1, §§ 29, 31, 32, 33 Abs. 2 gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12024474","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
