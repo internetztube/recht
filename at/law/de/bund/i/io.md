@@ -613,6 +613,15 @@ Rechtsmittel.
 (1) Beschlüsse des Gerichtes, womit der Konkurs eröffnet oder der Antrag auf Konkurseröffnung abgewiesen wird, können von allen Personen, deren Rechte dadurch berührt werden, angefochten werden.
 (2) Rechtsmittel gegen Beschlüsse, womit der Konkurs eröffnet wird, haben keine aufschiebende Wirkung.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR12023313","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Konkurshindernisse.
+§72.
+(1) Ist nur ein persönlicher Gläubiger vorhanden, reicht aber das Vermögen zur Deckung der Kosten des Konkursverfahrens voraussichtlich hin, so ist dem Antrage auf Konkurseröffnung dennoch stattzugeben, wenn der Antragsteller den Bestand eines Anfechtungsanspruches glaubhaft macht. Vor Abweisung des Antrages ist der Antragsteller einzuvernehmen.
+(2) Fehlt es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen, so ist der Konkurs dennoch zu eröffnen, wenn der Antragsteller einen Anfechtungsanspruch glaubhaft macht oder auf Anordnung des Gerichtes innerhalb einer bestimmten Frist einen von diesem zu bestimmenden Betrag zur Deckung der Kosten vorschußweise erlegt. Einen solchen Kostenvorschuß kann das Gericht auch dann fordern, wenn ein Anfechtungsanspruch glaubhaft gemacht wird. Wenn der Vorschuß nicht rechtzeitig erlegt wird, ist der Antrag sofort abzuweisen; darauf ist der Antragsteller zugleich mit der Anordnung aufmerksam zu machen. Die Anordnung des Kostenvorschusses erfolgt durch Beschluß; dieser ist auch jedem bevorrechteten Gläubigerschutzverband zuzustellen. Er ist nicht abgesondert anfechtbar und nicht vollstreckbar. Erlegt der Antragsteller den Kostenvorschuß rechtzeitig, so kann er dessen Ersatz nur als Masseforderung geltend machen.
+(3) Wird der Konkurs mangels hinreichenden Vermögens nicht eröffnet, so ist der Beschluß nach dem Eintritt seiner Rechtskraft öffentlich bekanntzumachen (§79 Abs.1) und dem Arbeitsamt (§75 Abs.3 Z7) sowie jedem bevorrechteten Gläubigerschutzverband zuzustellen. Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12023314","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
@@ -883,6 +892,27 @@ Inventar und Schätzung.
 **Verpflichtung des Gemeinschuldners.**
 **§99.**
 Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12023342","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Vermögensverzeichnis und Bilanz.
+§100.
+(1) Das Konkursgericht hat einen Gemeinschuldner, der vor der Konkurseröffnung ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§75) bewirkt, eine Abschrift dem Masseverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
+(2) In dem Verzeichnis sind die einzelnen Vermögensstücke und Forderungen mit der Angabe, ob und wieweit sie einbringlich sind, sowie alle Schulden unter Angabe der Adressen der Gläubiger und des zwischen ihnen und dem Gemeinschuldner etwa bestehenden Verhältnisses naher Angehörigkeit (§32) anzuführen.
+(3) Hat der Gemeinschuldner eine Bilanz vorgelegt, so ist sie vom Masseverwalter zu prüfen und zu berichtigen. Andernfalls kann das Konkursgericht dem Masseverwalter auftragen, unter Beobachtung der Vorschriften des §96, Absatz 2, selbst eine Bilanz aufzustellen.
+(4) Der Gemeinschuldner muß das Verzeichnis oder die von ihm vorgelegte Bilanz eigenhändig unterschreiben und sich zugleich bereiterklären, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe.
+(5) Sobald der Aktivstand durch das Inventar richtiggestellt ist, hat der Gemeinschuldner das Vermögensverzeichnis vor dem Konkursgericht auf Antrag des Masseverwalters oder eines Konkursgläubigers oder auf Anordnung des Konkursgerichts zu unterfertigen. Zu dieser Tagsatzung sind der Masseverwalter, die Mitglieder des Gläubigerausschusses und der Antragsteller zu laden.
+(6) Ist eine Verlassenschaft, eine Handelsgesellschaft oder eine juristische Person Gemeinschuldner, so bestimmt das Konkursgericht, ob alle oder welche von den Erben, persönlich haftenden Gesellschaftern oder Liquidatoren oder von den zur Vertretung der juristischen Person berechtigten Personen das Vermögensverzeichnis vor dem Konkursgericht zu unterfertigen haben.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12023343","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Maßregeln in Ansehung der Person des Gemeinschuldners.**
+**§101.**
+(1) Das Konkursgericht kann den Gemeinschuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Gemeinschuldner in Haft nehmen, wenn er die im §99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Konkursgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
+(2) Die Haft ist nach den Bestimmungen der §§360 bis 366 E.O. zu vollziehen. Die Gesamtdauer der nach der Konkurseröffnung verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Konkursverfahrens.
+(3) Vor der Beschlußfassung über die Haft oder deren Aufhebung ist, soweit dies tunlich ist, der Gläubigerausschuß zu vernehmen.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12023344","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1247,6 +1277,17 @@ Antrag und Einleitung des Verfahrens.
 (1) Der Gemeinschuldner (§164, Absatz 1) kann im Laufe des Konkursverfahrens den Antrag auf Abschließung eines Zwangsausgleiches stellen. Im Antrage ist anzugeben, in welcher Weise die Gläubiger befriedigt oder sichergestellt werden sollen.
 (2) Wird ein solcher Antrag gestellt und vom Konkursgerichte nicht als unzulässig zurückgewiesen, so kann das Konkursgericht nach Einvernehmung des Masseverwalters und des Gläubigerausschusses anordnen, daß mit der Verwertung der Konkursmasse bis zur Beschlußfassung durch die Gläubigerversammlung innegehalten wird.
 (3) Im Konkurse einer Erwerbs- und Wirtschaftsgenossenschaft findet ein Zwangsausgleich nicht statt.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12023383","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Unzulässigkeit des Ausgleichsverfahrens
+§141. Der Antrag ist unzulässig:
+- 1. solange der Gemeinschuldner flüchtig ist oder wenn er nach Eintritt der Zahlungsunfähigkeit wegen betrügerischer Krida rechtskräftig verurteilt worden ist;
+- 2. solange der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) nicht vorgelegt und nicht vor dem Konkursgericht unterfertigt hat;
+- 3. wenn der Inhalt des Ausgleichsvorschlags gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder wenn den Konkursgläubigern nicht angeboten wird, innerhalb eines Jahres vom Tag der Annahme des Ausgleichsvorschlags mindestens 20 vom Hundert ihrer Forderungen zu bezahlen;
+- 4. wenn der Gemeinschuldner den Zwangsausgleich mißbräuchlich vorschlägt, insbesondere, wenn der Antrag offenbar Verschleppungszwecken dient;
+- 5. wenn die Erfüllung des Ausgleichs voraussichtlich nicht möglich sein wird.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR12023384","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1651,6 +1692,13 @@ Verständigungen.
 (2) In Rekursen können neue Tatsachen, soweit sie bereits zur Zeit der Beschlußfassung in erster Instanz entstanden waren, und neue Beweismittel angeführt werden.
 (3) Das Gericht kann einem Rekurs außer in den in §522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
 
+## § 177
+<!-- {"label":"§ 177","id":"NOR12023430","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+Strafanzeige.
+§177.
+Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage des Vermögensverzeichnisses oder dessen Unterfertigung vor dem Konkursgericht verweigert, wenn er flüchtig wird oder wenn sich sonst der Verdacht einer von ihm begangenen strafbaren Handlung ergibt.
+
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12023431","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
 
@@ -1685,6 +1733,23 @@ Verständigungen.
 **(Anm.: aus BGBl. Nr. 370/1982, zu § 50, RGBL. Nr. 337/1914)**
 § 8. (1) Soweit in Gesetzen oder Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (2) An die Stelle von Verweisungen auf die bisher geltenden § 51 KO (erste Klasse der Konkursforderungen) und § 52 KO (zweite Klasse der Konkursforderungen) treten Verweisungen auf § 50 KO (Konkursforderung); an die Stelle von Verweisungen auf den bisher geltenden § 23 AO (bevorrechtete Forderung) tritt, sofern die betreffende Forderung im Konkurs gemäß den bisher geltenden §§ 51 und 52 KO bevorrechtet war, der Begriff „Ausgleichsforderung“.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160182","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu §§ 72, 100, 101, 141 und 177, RGBl. Nr. 337/1914.)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: Abs. 4 bis 10 ÜR zur EO, RGBl. Nr. 79/1896)
+(11) Art. XXVI Z 2 bis 5 und Art. XXVII sind auf Konkurs- bzw. Ausgleichsverfahren anzuwenden, die nach dem 29. Februar 1992 eröffnet wurden. Art. XXVI Z 1 ist anzuwenden, wenn nach dem 29. Februar 1992 der Konkurs mangels hinreichenden Vermögens nicht eröffnet wurde.
+(Anm.: Abs. 12 ÜR zur ZPO, RGBl. Nr. 113/1895.)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur EO, RGBl. Nr 79/1896.)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160181","since":"1989-08-01"} -->
