@@ -934,6 +934,10 @@ I (§§ 81 bis 96 Ehegesetz), I I
 I 2. Verfahren über die I I 2 000 S
 I Scheidung einer Ehe nach I I
 I § 55a Ehegesetz; I I
+I 3. Verfahren zur Anerkennung I I 990 S
+I ausländischer I I
+I Eheentscheidungen I I
+I (§ 228b AußStrG) I I
 I b) 1. Feststellung von I I 2 000 S
 I Ansprüchen auf Heiratsgut I I
 I oder Ausstattung, I I
@@ -1039,25 +1043,21 @@ Tarif-I Gegenstand I Höhe der
 post I I Gebühren
 ------I----------------------------------------------------I---------
 14 I Pauschalgebühren: I
-I 1. für die Feststellung der gesetzlichen I 990 S
-I Voraussetzungen für die Anerkennung I
-I ausländischer Entscheidungen in Ehesachen (§ 24 I
-I der 4. Durchführungsverordnung zum Ehegesetz), I
-I 2. für das Zeugnis über das in Österreich I 550 S
+I 1. für das Zeugnis über das in Österreich I 550 S
 I geltende Recht (§ 282 AußStrG), I
-I 3. für Zwischenbeglaubigungen von Urkunden für den I 130 S
+I 2. für Zwischenbeglaubigungen von Urkunden für den I 130 S
 I Auslandsverkehr, I
-I 4. für Anträge um Eintragung in die I 550 S
+I 3. für Anträge um Eintragung in die I 550 S
 I Sachverständigen- oder Dolmetscherliste, I
 I einschließlich der Ausstellung des Ausweises I
 I (§§ 8, 14 SDG), I
-I 5. für Anträge um Eintragung in die Liste der I 880 S
+I 4. für Anträge um Eintragung in die Liste der I 880 S
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
-I 6. für Anträge um Eintragung in die Liste der I
+I 5. für Anträge um Eintragung in die Liste der I
 I zugelassenen Revisoren (§ 13 Abs. 2 I
 I GenRevG 1997), I 880 S
-I 7. für die Entscheidung über den Antrag auf I
+I 6. für die Entscheidung über den Antrag auf I
 I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
 I GenRevG 1997). 12 000 S.
 I I
