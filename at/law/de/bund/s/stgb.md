@@ -1746,6 +1746,35 @@ Verlassen eines Unmündigen
 **Unterschiebung eines Kindes**
 § 200. Wer ein Kind unterschiebt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
+## § 201
+<!-- {"label":"§ 201","id":"NOR12029750","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+Zehnter Abschnitt
+Strafbare Handlungen gegen die Sittlichkeit
+Vergewaltigung
+§ 201. (1) Wer eine Person mit schwerer, gegen sie gerichteter Gewalt oder durch eine gegen sie gerichtete Drohung mit gegenwärtiger schwerer Gefahr für Leib oder Leben zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Als schwere Gewalt ist auch eine Betäubung anzusehen.
+(2) Wer außer dem Fall des Abs. 1 eine Person mit Gewalt, durch Entziehung der persönlichen Freiheit oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge oder wird die vergewaltigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, im Fall des Abs. 2 mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat die Tat den Tod der vergewaltigten Person zur Folge, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, im Fall des Abs. 2 mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+
+## § 202
+<!-- {"label":"§ 202","id":"NOR12029751","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+Geschlechtliche Nötigung
+§ 202. (1) Wer außer den Fällen des § 201 eine Person mit Gewalt oder durch gefährliche Drohung zur Vornahme oder Duldung einer geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge oder wird die genötigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, hat die Tat aber den Tod der genötigten Person zur Folge, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12029752","since":"1989-07-01"} -->
+
+Begehung in Ehe oder Lebensgemeinschaft
+§ 203. (1) Wer eine der in den §§ 201 Abs. 2 und 202 mit Strafe bedrohten Taten an seinem Ehegatten oder an der Person begeht, mit der er in außerehelicher Lebensgemeinschaft lebt, ist nur auf Antrag der verletzten Person zu verfolgen, sofern keine der im § 201 Abs. 3 oder im § 202 Abs. 2 bezeichneten Folgen eingetreten ist und die Tat von keinem der dort genannten Umstände begleitet war.
+(2) Wurde eine der im § 201 oder im § 202 mit Strafe bedrohten Taten am Ehegatten oder an der Person begangen, mit der der Täter in außerehelicher Lebensgemeinschaft lebt, so kann von der außerordentlichen Strafmilderung nach § 41 auch ohne die dort genannten Voraussetzungen Gebrauch gemacht werden, wenn die verletzte Person erklärt, weiter mit dem Täter leben zu wollen, und nach der Person des Täters sowie unter Berücksichtigung der Interessen der verletzten Person eine Aufrechterhaltung der Gemeinschaft erwartet werden kann.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12029753","since":"1989-07-01"} -->
+
+§ 204. (Anm.: Aufgehoben durch Art. I BGBl. Nr. 242/1989)
+
 ## § 205
 <!-- {"label":"§ 205","id":"NOR12029754","since":"1975-01-01"} -->
 
@@ -1780,6 +1809,12 @@ Sittliche Gefährdung von Personen unter sechzehn Jahren
 
 Gleichgeschlechtliche Unzucht mit Personen unter achtzehn Jahren
 § 209. Eine Person männlichen Geschlechtes, die nach Vollendung des neunzehnten Lebensjahres mit einer Person, die das vierzehnte, aber noch nicht das achtzehnte Lebensjahr vollendet hat, gleichgeschlechtliche Unzucht treibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 210
+<!-- {"label":"§ 210","id":"NOR12029759","since":"1989-07-01"} -->
+
+Gewerbsmäßige gleichgeschlechtliche Unzucht
+§ 210. (Anm.: Aufgehoben durch Art. I, BGBl. Nr. 243/1989.)
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->

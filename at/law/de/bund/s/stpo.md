@@ -110,6 +110,23 @@ language_status: "official"
 (2) Die Ratskammer kann in einzelnen Fällen nach Anhörung des Anklägers die dem Untersuchungsrichter zukommende Vornahme von Vorerhebungen oder die Voruntersuchung wegen Verbrechen und Vergehen, und zwar ganz oder teilweise, an ein im Sprengel des Gerichtshofes gelegenes Bezirksgericht übertragen. Sie kann jedoch diese Geschäfte jederzeit wieder an sich ziehen und ist dazu verpflichtet, sobald es der Ankläger oder der Beschuldigte beantragt.
 (3) Die Ratskammer faßt ihre Beschlüsse in Versammlungen von drei Richtern.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12030307","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+§ 13. (1) Die Gerichtshöfe erster Instanz üben ihre Tätigkeit gemäß § 10 Z. 2 durch Einzelrichter oder als Schöffengerichte aus, die mit zwei Richtern und zwei Schöffen besetzt sind. Den Vorsitz im Schöffengericht führt ein Richter.
+(2) Die Hauptverhandlung und Urteilsfällung wegen der dem Gerichtshof erster Instanz zugewiesenen strafbaren Handlungen (§ 10 Z. 2) obliegt dem Schöffengericht in den Fällen
+- 1. der Androhung einer Freiheitsstrafe, deren Höchstmaß fünf Jahre übersteigt (§ 8 Abs. 3 erster Satz),
+- 2. der Tötung auf Verlangen (§ 77 StGB), der Mitwirkung am Selbstmord (§ 78 StGB) und der Tötung eines Kindes bei der Geburt (§ 79 StGB),
+- 3. des Räuberischen Diebstahls (§ 131 StGB), der Gewaltanwendung eines Wilderers (§ 140 StGB) und des minder schweren Raubes nach § 142 Abs. 2 StGB,
+- 4. der Vergewaltigung (§ 201 StGB), der geschlechtlichen Nötigung (§ 202 StGB), der Schändung (§ 205 StGB) und der Unzucht mit Unmündigen (§ 207 StGB),
+- 5. des Landfriedensbruches und des Landzwanges (§§ 274 und 275 StGB),
+- 6. des Mißbrauches der Amtsgewalt (§ 302 StGB) und
+- 7. des § 12 des Suchtgiftgesetzes 1951,
+sonst dem Einzelrichter.
+(3) Als Rechtsmittelgerichte und in den in den §§ 260 Abs. 3, 357, 410a und 495 vorgesehenen Fällen eines außerhalb der Hauptverhandlung im schöffengerichtlichen Verfahren zu fassenden Beschlusses entscheiden die Gerichtshöfe erster Instanz durch einen Senat von drei Richtern, von denen einer den Vorsitz führt; in allen anderen Fällen einer solchen Beschlußfassung steht die Entscheidung dem Vorsitzenden allein zu.
+(4) Die Schöffen üben das Richteramt in der Hauptverhandlung in vollem Umfang aus. Soweit nichts anderes bestimmt ist, sind die für Richter geltenden Vorschriften auch auf sie anzuwenden.
+(BGBl. Nr. 423/1974, Art. I Z. 7)
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12030308","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -2055,6 +2072,15 @@ ein Gesetz verletzt oder unrichtig angewendet wurde; (BGBl. Nr. 423/1974, Art. I
 § 282. (1) Zugunsten des Angeklagten kann die Nichtigkeitsbeschwerde sowohl von ihm selbst als auch von seinem Ehegatten, seinen Verwandten in auf- und absteigender Linie und seinem Vormund und vom Staatsanwalte, gegen seinen Willen aber nur im Falle der Minderjährigkeit von den Eltern und vom Vormund ergriffen werden. Soweit es sich um die Beurteilung der geltend gemachten Nichtigkeitsgründe handelt, ist die zugunsten des Angeklagten von anderen ergriffene Nichtigkeitsbeschwerde als von ihm selbst eingelegt anzusehen.
 (2) Zum Nachteile des Angeklagten kann die Nichtigkeitsbeschwerde nur vom Staatsanwalt oder vom Privatankläger ergriffen werden.
 
+## § 283
+<!-- {"label":"§ 283","id":"NOR12030595","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+§ 283. (1) Die Berufung kann nur gegen den Ausspruch über die Strafe und gegen den Ausspruch über die privatrechtlichen Ansprüche ergriffen werden.
+(2) Wegen des Ausspruches über die Strafe kann die Berufung von allen zur Ergreifung der Nichtigkeitsbeschwerde Berechtigten ergriffen werden. Eine unterbliebene oder fehlerhafte Anrechnung einer Vorhaft oder einer im Ausland verbüßten Strafe kann mit Berufung nur dann geltend gemacht werden, wenn die Berufung zugleich aus anderen Gründen ergriffen wird.
+(3) Die im § 260 Abs. 2 erwähnte Feststellung kann zugunsten und zum Nachteil des Angeklagten mit Berufung angefochten werden.
+(4) Gegen die Entscheidung über die privatrechtlichen Ansprüche können nur der Angeklagte und dessen gesetzliche Vertreter und Erben Berufung einlegen. Gegen die Verweisung auf den Zivilrechtsweg können nach Maßgabe des § 366 Abs. 3 der Privatbeteiligte und seine Erben Berufung einlegen.
+(BGBl. Nr. 273/1971, Art. II Z. 14; BGBl. Nr. 423/1974, Art. I Z. 86)
+
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12030596","since":"1975-12-31"} -->
 
@@ -3671,6 +3697,28 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 
 **II. Erteilung von Weisungen und Bestellung eines Bewährungshelfers**
 § 494. Über die Erteilung von Weisungen und die Bestellung eines Bewährungshelfers entscheidet das Gericht mit Beschluß. Die Entscheidung obliegt in der Hauptverhandlung dem erkennenden Gericht, sonst dem Vorsitzenden.
+
+## § 494a
+<!-- {"label":"§ 494a","id":"NOR12030830","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+**III. Widerruf einer bedingten Nachsicht**
+§ 494a. (1) Wird jemand wegen einer strafbaren Handlung verurteilt, die er vor Ablauf der Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, einer bedingten Strafnachsicht oder bedingten Entlassung begangen hat, so hat das erkennende Gericht nach den folgenden Bestimmungen vorzugehen:
+- 1. Liegen die Voraussetzungen für ein Unterbleiben des nachträglichen Ausspruches der Strafe (§§ 15, 16 JGG) vor, so ist auszusprechen, daß die neue Verurteilung für einen solchen Ausspruch keinen Anlaß bildet.
+- 2. Liegen die Voraussetzungen für das Absehen vom Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung vor, so ist auszusprechen, daß von einem Widerruf aus Anlaß der neuen Verurteilung abgesehen wird.
+- 3. Liegen die Voraussetzungen für einen nachträglichen Ausspruch der Strafe (§§ 15, 16 JGG) vor, so ist die Strafe in einem Ausspruch so zu bemessen, wie wenn die Verurteilung wegen beider strafbarer Handlungen gemeinsam erfolgt wäre; im übrigen ist auszusprechen, daß in dem Verfahren, in dem der Schuldspruch unter Vorbehalt der Strafe ergangen ist, ein nachträglicher Strafausspruch nicht mehr in Betracht kommt.
+- 4. Liegen die Voraussetzungen für den Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung vor, so ist der Widerruf auszusprechen.
+(2) Ein Ausspruch nach Abs. 1 Z. 4 steht dem Einzelrichter beim Gerichtshof erster Instanz nur bei Strafen und Strafresten zu, die das Ausmaß von je fünf Jahren nicht übersteigen, und dem Bezirksgericht nur bei Strafen und Strafresten, die das Ausmaß von je neun Monaten nicht übersteigen. Der Widerruf einer bedingten Entlassung aus einer lebenslangen Freiheitsstrafe ist dem Schöffen- oder Geschwornengericht vorbehalten. Soweit das erkennende Gericht sonach eine Entscheidung nach Abs. 1 Z. 4 nicht treffen darf, hat es auszusprechen, daß die Entscheidung über den Widerruf dem Gericht vorbehalten bleibt, dem sonst die Entscheidung zukäme.
+(3) Vor der Entscheidung hat das Gericht den Ankläger, den Angeklagten und den Bewährungshelfer zu hören und Einsicht in die Akten über die frühere Verurteilung zu nehmen. Von der Anhörung des Angeklagten kann abgesehen werden, wenn das Urteil in seiner Abwesenheit gefällt wird und ein Ausspruch nach Abs. 1 Z. 1 oder 2 erfolgt. Von der Anhörung des Bewährungshelfers kann abgesehen werden, wenn das Gericht einen nachträglichen Strafausspruch oder einen Widerruf nicht in Betracht zieht. Anstelle der Einsicht in die Akten kann sich das Gericht mit der Einsicht in eine Abschrift des früheren Urteils begnügen, wenn dieses eine ausreichende Grundlage für die Entscheidung nach Abs. 1 darzustellen vermag.
+(4) Die Entscheidungen nach Abs. 1 mit Ausnahme des Strafausspruches nach Z. 3 erster Satz sowie der Vorbehalt nach Abs. 2 ergehen mit Beschluß. Der Beschluß ist gemeinsam mit dem Urteil zu verkünden und auszufertigen. Der Beschluß und sein Unterbleiben können mit Beschwerde angefochten werden. Die Beschwerde kann mit einer rechtzeitig eingebrachten Nichtigkeitsbeschwerde oder Berufung verbunden werden.
+(5) Wird eine Nichtigkeitsbeschwerde oder Berufung gegen das gleichzeitig ergangene Urteil erhoben, so entscheidet der für deren Erledigung zuständige Gerichtshof hierüber und über die Beschwerde gemeinsam.
+(6) Die Entscheidungen nach Abs. 1 Z. 1 und 2 können auch gemeinsam mit einer Strafverfügung getroffen werden. Ein Einspruch gegen die Strafverfügung setzt auch eine solche Entscheidung außer Kraft. Eine gesonderte Beschwerde gegen diese Entscheidung ist unzulässig.
+(7) In einem Beschluß, mit dem vom Widerruf einer bedingten Strafnachsicht oder bedingten Entlassung abgesehen wird, kann das erkennende Gericht auch die Probezeit verlängern; zugleich mit einem Ausspruch nach Abs. 1 Z 1 oder 2 können auch Weisungen erteilt, ein Bewährungshelfer bestellt und familien- oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden (§§ 53 Abs. 2 StGB, 15 Abs. 2 JGG).
+(8) Das erkennende Gericht hat unverzüglich alle Gerichte zu verständigen, deren Vorentscheidungen von einer Entscheidung nach den vorstehenden Bestimmungen betroffen sind.
+
+## § 494b
+<!-- {"label":"§ 494b","id":"NOR12030831","since":"1989-07-01","amended_by":"BGBl. Nr. 242/1989"} -->
+
+§ 494b. Hat das erkennende Gericht bei der Urteilsfällung einen Ausspruch nach § 494a Abs. 1 Z 3 oder 4 zu Unrecht unterlassen oder im Fall eines Ausspruches nach § 494a Abs. 1 Z 2 die Probezeit nicht verlängert und hat der Ankläger das Unterbleiben einer solchen Entscheidung nicht angefochten, so darf ein nachträglicher Ausspruch der Strafe, ein Widerruf der bedingten Nachsicht oder Entlassung oder eine Verlängerung der Probezeit aus Anlaß der neuen Verurteilung nicht mehr erfolgen, sofern die frühere Verurteilung oder die bedingte Entlassung aktenkundig war.
 
 ## § 495
 <!-- {"label":"§ 495","id":"NOR12030832","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
