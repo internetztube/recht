@@ -333,6 +333,13 @@ außer Betracht zu lassen.
 (3) Für Versicherte, die nicht oder nicht rechtzeitig abgemeldet werden, sind Beiträge bis zum Ende des Kalendermonates, in dem die Abmeldung erfolgt oder in dem der Versicherungsträger sonst von dem Ende der Versicherung Kenntnis erhält, längstens aber bis zum Ende des dritten Kalendermonates nach dem Ende der Versicherung weiter zu entrichten. Der Versicherungsträger kann auf die weitere Entrichtung der Beiträge über das Ende der Versicherung hinaus zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art rückerstatten.
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40006049","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Fälligkeit und Einzahlung der Beiträge zur Pensionsversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
+§ 33a. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Pensionsversicherung Pflichtversicherter auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz begründet, und macht der Versicherte glaubhaft, daß die Summe aus den Beitragsgrundlagen in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz einschließlich der Sonderzahlungen und (oder) den Beitragsgrundlagen in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 23 Abs. 9 lit. a für im Kalenderjahr liegende Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt.
+(2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40006052","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
 
@@ -589,6 +596,16 @@ gewährt werden.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR40006096","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Leistungen**
+§ 75. Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
+- 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 81 und 82);
+- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 83 bis 87), erforderlichenfalls medizinische Hauskrankenpflege (§ 94) oder Anstaltspflege (§§ 89 bis 93);
+- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 97, 98, 99, 99a und 99b).
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 611/1987)
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
@@ -604,6 +621,44 @@ gewährt werden.
 
 **Anspruchsberechtigung**
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR40006100","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Anspruchsberechtigung für Angehörige**
+§ 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
+- 1. wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und
+- 2. wenn sie weder nach der Vorschrift dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind, und auch für sie seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
+(2) Als Angehörige gelten:
+- 1. der Ehegatte
+  - a) eines gemäß § 2 Pflichtversicherten, sofern er seinen Lebensunterhalt überwiegend aus dem Ertrag des land(forst)wirtschaftlichen Betriebes bestreitet,
+  - b) eines gemäß § 4 Z 1 Pflichtversicherten und der Ehegatte eines gemäß § 8 Weiterversicherten unter der weiteren Voraussetzung des Abs. 6,
+- 2. die ehelichen Kinder, die legitimierten Kinder und die Wahlkinder,
+- 3. die unehelichen Kinder einer weiblichen Versicherten,
+- 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB),
+- 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben,
+- 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
+Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
+(4) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
+- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
+  - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
+  - b) erwerbslos sind.
+Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
+(5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger bei dem die Leistung zuerst in Anspruch genommen wird.
+(6) Eine im Abs. 2 Z 1 sowie Abs. 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+- a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist oder
+- b) zu den im § 4 Abs. 2 Z 6 GSVG genannten Personen gehört oder
+- c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
+- d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
+- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
+(7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß auch Personen, die nicht als Angehörige des Pflichtversicherten gelten, alle diese, sofern sie ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreiten und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgehen oder die von einem gemäß § 4 Z. 1 Pflichtversicherten überwiegend erhalten werden, den im Abs. 2 genannten Angehörigen gleichgestellt sind.
+(8) Eine im Abs. 2 Z 1 sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
+(10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
+- 1. bis zum dritten Grad verwandt oder verschwägert sind und
+- 2. ständig in Hausgemeinschaft leben.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40006101","since":"1979-01-01"} -->
@@ -767,6 +822,18 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 96b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR40006128","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Teilzeitbeihilfe**
+§ 99. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt Teilzeitbeihilfe, solange die Mutter mit ihrem neugeborenen Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt bzw. solange sich das Kind in einer Krankenanstalt in Pflege befindet.
+(2) Für den Anspruch nach Abs. 1 steht der Geburt eines Kindes die Annahme eines Wahlkindes oder die Übernahme in unentgeltliche Pflege gleich, sofern die Übernahme in Pflege in der Absicht erfolgt, das Kind als Wahlkind anzunehmen.
+(3) Teilzeitbeihilfe nach Abs. 1 gebührt im Anschluß an die Leistung nach § 98, frühestens jedoch ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
+(4) Die Teilzeitbeihilfe nach Abs. 1 beträgt 92 Schilling (Anm. 1) täglich. Mit 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2000, ist der Betrag von 92 Schilling (Anm. 1) mit dem jeweiligen Anpassungsfaktor zu vervielfachen (§ 47).
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 93 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 94 S)
 
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR40006129","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -972,6 +1039,21 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 § 121. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 111) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 130 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 141 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 134 ergebenden Höhe.
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122), eine Gleitpension (§ 122b) oder eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 122c) besteht.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR40006164","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Vorzeitige Alterspension bei langer Versicherungsdauer**
+§ 122. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 111) erfüllt ist,
+  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
+  - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
+- 4. der (die) Versicherte am Stichtag (§ 104 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes bleibt ebenfalls außer Betracht.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
+(5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40006168","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
