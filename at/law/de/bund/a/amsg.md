@@ -383,11 +383,12 @@ Dienstgeberkontonummer; auf das Arbeits- und Beschäftigungsverhältnis bezogene
 vermittlungsrelevante Betriebsdaten und sonstige vermittlungsrelevante Daten, ermächtigt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12108625","since":"1994-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR12111468","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Rechtshilfe
 § 26. (1) Alle Behörden und Ämter des Bundes, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse und die auf Grund bundesgesetzlicher Bestimmungen eingerichteten gesetzlichen Interessenvertretungen sind verpflichtet, das Arbeitsmarktservice in der Erfüllung seiner Aufgaben zu unterstützen.
 (2) Die Träger der Sozialversicherung und der Hauptverband der Österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 und Abs. 5 Z 7 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beiträge, mit denen sie versichert sind oder waren, an das Arbeitsmarktservice zu übermitteln, die für dieses eine wesentliche Voraussetzung zur Durchführung seiner Aufgaben bilden.
+(3) Die Organe und Mitarbeiter des Arbeitsmarktservice sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12108626","since":"1994-07-01"} -->
@@ -884,7 +885,7 @@ Mitwirkung des Bundesrechenamtes
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12108680","since":"1994-07-01"} -->
+<!-- {"label":"§ 78","id":"NOR12111469","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -892,6 +893,7 @@ Mitwirkung des Bundesrechenamtes
 (3) §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 15 Abs. 2 und 54 Abs. 3 und 4 treten mit 1. Juli 1995 in Kraft.
 (4) § 75 Abs. 4 und 5 tritt mit Ablauf des 30. Juni 1995 außer Kraft.
 (5) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit 1. Juli 1994 in Kraft treten.
+(6) § 26 Abs. 3 tritt mit 1. Mai 1996 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12110283","since":"1995-02-23","amended_by":"BGBl. Nr. 133/1995"} -->
