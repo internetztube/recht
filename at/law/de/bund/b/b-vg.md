@@ -84,7 +84,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (3) Jeder männliche österreichische Staatsbürger ist wehrpflichtig. Wer aus Gewissensgründen die Erfüllung der Wehrpflicht verweigert und hievon befreit wird, hat einen Ersatzdienst zu leisten. Das Nähere bestimmen die Gesetze.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12013665","since":"1992-06-06","amended_by":"BGBl. Nr. 276/1992"} -->
+<!-- {"label":"Art. 10","id":"NOR12013666","since":"1993-05-01","amended_by":"BGBl. Nr. 276/1992"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -305,7 +305,7 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 (2) Für die Dauer außerordentlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Nationalrat in einen anderen Ort des Bundesgebietes berufen.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"NOR12009290","since":"1979-03-01","amended_by":"BGBl. Nr. 92/1979"} -->
+<!-- {"label":"Art. 26","id":"NOR12014040","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die am Stichtag der Wahl das 19. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
 (2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen. Die Zahl der Abgeordneten ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerzahl der Wahlkreise, das ist der Zahl der Bundesbürger zu verteilen, die nach dem Ergebnis der letzten Volkszählung in den Wahlkreisen ihren ordentlichen Wohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
@@ -415,7 +415,7 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12013668","since":"1992-06-06","amended_by":"BGBl. Nr. 276/1992"} -->
+<!-- {"label":"Art. 41","id":"NOR12014041","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 D. Der Weg der Bundesgesetzgebung.
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
@@ -488,7 +488,7 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 (3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text des Bundesgesetzes gebunden.
 
 ## Art. 49b
-<!-- {"label":"Art. 49b","id":"NOR12012626","since":"1989-07-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 49b","id":"NOR12014042","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 Artikel49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung der Bundesgesetzgeber zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuß beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
 (2) Ein Antrag gemäß Abs.1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
@@ -557,6 +557,14 @@ Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsfü
 (2) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
 (3) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
+## Art. 52a
+<!-- {"label":"Art. 52a","id":"NOR12013615","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+
+Artikel 52a. (1) Zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit sowie von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung wählen die zuständigen Ausschüsse des Nationalrates je einen ständigen Unterausschuß. Jedem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
+(2) Die ständigen Unterausschüsse sind befugt, von den zuständigen Bundesministern alle einschlägigen Auskünfte und Einsicht in die einschlägigen Unterlagen zu verlangen. Dies gilt nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
+(3) Die ständigen Unterausschüsse können auch außerhalb der Tagungen des Nationalrates zusammentreten, wenn sich die Notwendigkeit hiezu ergibt.
+(4) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+
 ## Art. 53
 <!-- {"label":"Art. 53","id":"NOR12008099","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
@@ -576,7 +584,7 @@ Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der V
 (2) Der Hauptausschuß wählt einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
 
 ## Art. 56
-<!-- {"label":"Art. 56","id":"NOR12002730","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 56","id":"NOR12014043","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 **F. Stellung der Mitglieder des Nationalrates und des Bundesrates.**
 Artikel 56. Die Mitglieder des Nationalrates und die Mitglieder des Bundesrates sind bei der Ausübung dieses Berufes an keinen Auftrag gebunden.
@@ -746,6 +754,27 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (2) Den Bundesministern können zur Unterstützung in der Geschäftsführung und zur parlamentarischen Vertretung Staatssekretäre beigegeben werden, die in gleicher Weise wie die Bundesminister bestellt werden und aus dem Amt scheiden.
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
+## Art. 78a
+<!-- {"label":"Art. 78a","id":"NOR12013616","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+
+3. Sicherheitsbehörden des Bundes
+Artikel 78a. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres. Ihm sind die Sicherheitsdirektionen, ihnen nachgeordnet die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen als Sicherheitsbehörden nachgeordnet.
+(2) Sind Leben, Gesundheit, Freiheit oder Eigentum von Menschen gegenwärtig gefährdet oder steht eine solche Gefährdung unmittelbar bevor, so sind die Sicherheitsbehörden, ungeachtet der Zuständigkeit einer anderen Behörde zur Abwehr der Gefahr, bis zum Einschreiten der jeweils zuständigen Behörde zur ersten allgemeinen Hilfeleistung zuständig.
+(3) Inwieweit Organe der Gemeinden als Sicherheitsbehörden einzuschreiten haben, bestimmen die Bundesgesetze.
+
+## Art. 78b
+<!-- {"label":"Art. 78b","id":"NOR12013617","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+
+Artikel 78b. (1) Für jedes Land besteht eine Sicherheitsdirektion. An ihrer Spitze steht der Sicherheitsdirektor. Für Wien ist die Bundespolizeidirektion zugleich Sicherheitsdirektion, der Polizeipräsident auch Sicherheitsdirektor.
+(2) Der Bundesminister für Inneres bestellt den Sicherheitsdirektor im Einvernehmen mit dem Landeshauptmann.
+(3) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit im gesamten Land maßgebliche Weisung, die er einem Sicherheitsdirektor erteilt, dem Landeshauptmann mitzuteilen.
+
+## Art. 78c
+<!-- {"label":"Art. 78c","id":"NOR12013618","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+
+Artikel 78c. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident.
+(2) Die Errichtung von Bundespolizeidirektionen und die Festsetzung ihres örtlichen Wirkungsbereiches erfolgen durch Verordnung der Bundesregierung.
+
 ## Art. 78d
 <!-- {"label":"Art. 78d","id":"NOR12013619","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
@@ -753,9 +782,9 @@ Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach m
 (2) Eine Neuerrichtung eines Gemeindewachkörpers oder eine Änderung seiner Organisation obliegt der Gemeinde; sie sind der Bundesregierung anzuzeigen.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"NOR12012616","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
+<!-- {"label":"Art. 79","id":"NOR12013620","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
-**3. Bundesheer.**
+**4. Bundesheer.**
 Artikel79. (1) Dem Bundesheer obliegt die militärische Landesverteidigung. Es ist nach den Grundsätzen eines Milizsystems einzurichten.
 (2) Das Bundesheer ist, soweit die gesetzmäßige zivile Gewalt seine Mitwirkung in Anspruch nimmt, ferner bestimmt
 - 1. auch über den Bereich der militärischen Landesverteidigung hinaus
@@ -780,9 +809,9 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
 ## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR12006151","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 81a","id":"NOR12013621","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
-**4. Schulbehörden des Bundes.**
+**5. Schulbehörden des Bundes.**
 Artikel81a. (1) Die Verwaltung des Bundes auf dem Gebiete des Schulwesens und auf dem Gebiete des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und - soweit es sich nicht um das Hochschul- und Kunstakademiewesen sowie um das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime handelt - von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
 (2) Für den Bereich jedes Landes ist eine als Landesschulrat und für den Bereich jedes politischen Bezirkes eine als Bezirksschulrat zu bezeichnende Schulbehörde einzurichten. Im Land Wien hat der Landesschulrat auch die Aufgaben des Bezirksschulrates zu besorgen und die Bezeichnung Stadtschulrat für Wien zu führen. Der sachliche Wirkungsbereich der Landes- und Bezirksschulräte ist durch Bundesgesetz zu regeln.
 (3) Für die durch Gesetz zu regelnde Einrichtung der Schulbehörden des Bundes gelten folgende Richtlinien:
@@ -895,7 +924,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12012632","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 95","id":"NOR12014044","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -906,7 +935,7 @@ Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. D
 (4) Öffentlichen Bediensteten, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, ist die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Durch Landesverfassungsgesetz kann für solche öffentlichen Bedienstete auch im übrigen eine dem Art. 59a entsprechende Regelung getroffen werden.
 
 ## Art. 96
-<!-- {"label":"Art. 96","id":"NOR12002770","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 96","id":"NOR12014045","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
 Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wie die Mitglieder des Nationalrates; die Bestimmungen des Artikels 57 sind sinngemäß anzuwenden.
 (2) Die Bestimmungen der Artikel 32 und 33 gelten auch für die Sitzungen der Landtage und ihrer Ausschüsse.
@@ -948,7 +977,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR12013241","since":"1990-07-01","amended_by":"BGBl. Nr. 445/1990"} -->
+<!-- {"label":"Art. 102","id":"NOR12017369","since":"1993-05-01","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20 Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Absatz 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
