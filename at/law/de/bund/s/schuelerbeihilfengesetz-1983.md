@@ -27,12 +27,12 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12125567","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR12126116","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
 
 **ARTIKEL II**
 **Anspruchsberechtigte und Arten der Beihilfen**
-§1. (1) Österreichische Staatsbürger, die nach erfolgreichem Abschluß der 8. Schulstufe in der 9. Schulstufe einen Polytechnischen Lehrgang, eine mittlere Schule oder eine höhere Schule als ordentliche Schüler besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Heimbeihilfen.
-(2) Österreichische Staatsbürger, die eine mittlere oder höhere Schule ab der 10. Schulstufe oder eine Schule für Berufstätige als ordentliche Schüler oder eine Schule für den medizinisch-technischen Fachdienst oder eine Bundeshebammenlehranstalt besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Schulbeihilfen und Heimbeihilfen.
+§1. (1) Österreichische Staatsbürger, die nach erfolgreichem Abschluß der 8. Schulstufe in der 9. Schulstufe einen Polytechnischen Lehrgang, eine mittlere Schule oder eine höhere Schule als ordentliche Schüler besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Heimbeihilfen (einschließlich der Fahrtkostenbeihilfe).
+(2) Österreichische Staatsbürger, die eine mittlere oder höhere Schule ab der 10. Schulstufe oder eine Schule für Berufstätige als ordentliche Schüler oder eine Schule für den medizinisch-technischen Fachdienst oder eine Bundeshebammenlehranstalt besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen).
 (3) Die Gewährung von Beihilfen berührt den Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 (4) Als Polytechnische Lehrgänge, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr.242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr.175/1966, geregelten Schulart einschließlich der Sonderformen der höheren Schulen sowie die Forstfachschulen im Sinne des Forstgesetzes1975, BGBl. Nr.440. Ferner gelten als Schulen im Sinne dieses Bundesgesetzes die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Sonderformen der mittleren Schulen im Sinne des Schulorganisationsgesetzes, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art.14a Abs.2 lit.c des Bundes-Verfassungsgesetzes in der Fassung von 1929 und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr.320/1975, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr.140/1974, sowie die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§14 Abs.2 des Privatschulgesetzes, BGBl. Nr.224/1962), jeweils unter der Voraussetzung, daß sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1 200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden, in den Pflichtgegenständen umfassen.
 (5) Wenn für eine Privatschule
@@ -161,6 +161,12 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 (5) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
 (6) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Heimbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Befähigungs- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
+## Art. 2 § 11a
+<!-- {"label":"Art. 2 § 11a","id":"NOR12126117","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
+
+**Fahrtkostenbeihilfe**
+§11a. Bezieher von Heimbeihilfen haben Anspruch auf eine Fahrtkostenbeihilfe von 1000S.
+
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR12125575","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
 
@@ -215,15 +221,15 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht und Kunst.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12121097","since":"1983-09-09"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12126118","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
 
 **Anträge**
-§14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden.
+§14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß §11a bedarf keines besonderen Antrages.
 (2) Sofern der Schüler minderjährig ist, sind die Anträge von den Erziehungsberechtigten einzubringen.
 (3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen der Bedürftigkeit bei der in erster Instanz zuständigen Behörde einzubringen.
-(4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen. (BGBl. Nr.115/1982, Art.I Z11)
-(5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen. Die Angaben über Vermögensverhältnisse im Sinne dieses Bundesgesetzes sind von den Personen, deren Vermögen zur Beurteilung der Bedürftigkeit heranzuziehen ist, zu unterfertigen. (BGBl. Nr.115/1982, Art.I Z11)
-(6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen. (BGBl. Nr.115/1982, Art.I Z11)
+(4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen.
+(5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen. Die Angaben über Vermögensverhältnisse im Sinne dieses Bundesgesetzes sind von den Personen, deren Vermögen zur Beurteilung der Bedürftigkeit heranzuziehen ist, zu unterfertigen.
+(6) Die Erfüllung der Voraussetzungen des §2 Abs.1 Z3 und Abs.2 sowie der §§8 und 12 Abs.4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12121098","since":"1988-09-01","amended_by":"BGBl. Nr. 378/1988"} -->
@@ -254,12 +260,12 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12125576","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12126119","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
 
 **Auszahlung und Ausmaß der Beihilfen**
 §18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe unverzüglich nach ihrer Zuerkennung zu überweisen.
-(2) Die Beihilfen gemäß §§9 und 11 gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruch begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des §1 Abs.7 nur bis zum Ablauf jenes Monats in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe bei Wegfall der Voraussetzungen des §11 Abs.1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der Beihilfe gemäß §§9 und 11.
-(3) Die Beihilfen gemäß §§9 und 11 gebühren im vollen Ausmaß bzw. gemäß Abs.2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
+(2) Die Beihilfen gemäß §§9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des §1 Abs.7 nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des §11 Abs.1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der Beihilfe gemäß §§9, 11 und 11a.
+(3) Die Beihilfen gemäß §§9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs.2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
 (4) Die besondere Schulbeihilfe gemäß §10 ist möglichst in dem Monat auszuzahlen, für den sie gebührt.
 (5) Die einem minderjährigen Schüler gebührenden Beihilfen sind dem Erziehungsberechtigten auszuzahlen, zu dessen Haushalt der Schüler gehört; mit der schriftlichen Zustimmung dieses Erziehungsberechtigten sind sie dem Schüler selbst oder der natürlichen oder juristischen Person auszuzahlen, bei der der Schüler wohnt.
 
