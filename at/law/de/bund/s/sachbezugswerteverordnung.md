@@ -1,0 +1,161 @@
+---
+title: "Sachbezugswerteverordnung"
+short: "Sachbezugswerteverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 416/2001"
+source_id: "20001641"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sachbezugswerteverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40025086","since":"2001-12-01"} -->
+
+**Wert der vollen freien Station**
+§ 1. (1) Der Wert der vollen freien Station beträgt 196,20 Euro monatlich. In diesen Werten sind enthalten:
+- - Die Wohnung (ohne Beheizung und Beleuchtung) mit einem Zehntel,
+- - die Beheizung und Beleuchtung mit einem Zehntel,
+- - das erste und zweite Frühstück mit je einem Zehntel,
+- - das Mittagessen mit drei Zehntel,
+- - die Jause mit einem Zehntel,
+- - das Abendessen mit zwei Zehntel.
+(2) Wird die volle freie Station nicht nur dem Arbeitnehmer, sondern auch seinen Familienangehörigen gewährt, so erhöhen sich die genannten Beträge
+- - für den Ehegatten (Lebensgefährten) um 80%,
+- - für jedes Kind bis zum 6. Lebensjahr um 30%,
+- - für jedes nicht volljährige Kind im Alter von mehr als sechs Jahren um 40% und
+- - für jedes volljährige Kind sowie jede andere im Haushalt des Arbeitnehmers lebende Person, sofern der Arbeitgeber die volle freie Station gewährt, um 80%.
+(3) Werden im Zusammenhang mit der Gewährung der vollen freien Station Kostenersätze durch den Arbeitnehmer geleistet, vermindert sich der Betrag von 196,20 Euro um den entsprechenden Anteilswert im Sinne des Abs. 1.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40025087","since":"2001-12-01"} -->
+
+**Wohnraumbewertung**
+§ 2. (1) Der Wert des Wohnraumes, den der Arbeitgeber seinen Arbeitnehmern kostenlos oder verbilligt zur Verfügung stellt, ist mit folgenden Quadratmeterpreisen pro Monat anzusetzen:
+____________________________________________________________________
+Quadratmeterpreise in Euro
+__________________________________________________
+Kategorie 1 Kategorie 2 Kategorie 3
+_________________________________________________
+Dienstwohnungen andere Wohnungen in
+für Hausbesorger Dienstwohnungen Eigenheimen
+Portiere Einfamilien-
+häuser
+____________________________________________________________________
+Baujahr bis 1949 0,94 1,16 1,45
+____________________________________________________________________
+1950 bis 1960 1,23 1,45 1,81
+____________________________________________________________________
+1961 bis 1970 1,45 1,81 2,18
+____________________________________________________________________
+1971 bis 1980 1,67 2,18 2,61
+____________________________________________________________________
+1981 bis 1992 1,96 2,61 3,05
+____________________________________________________________________
+ab 1993 2,10 2,76 3,27
+____________________________________________________________________
+(2) Im Falle einer Generalsanierung gilt das Kalenderjahr des Abschlusses der Sanierung als Baujahr.
+(3) Die Ermittlung des Wohnflächenausmaßes ist nach den Bestimmungen der Wohnbauförderungsgesetze vorzunehmen.
+(4) Die Quadratmeterpreise beinhalten auch die üblichen Betriebskosten. Sind die Betriebskosten vom Dienstnehmer zu bezahlen, ist von den Quadratmeterpreisen ein Abschlag von 20% vorzunehmen. Bei angemieteten Wohnungen sind die Quadratmeterpreise der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten) einschließlich der vom Arbeitgeber bezahlten Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
+(5) Sofern die Heizkosten durch den Arbeitgeber bezahlt werden, ist bei allen Kategorien von Wohnraum ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m2 anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
+(6) Der Heizkostenzuschlag bei angemieteten Objekten ist ungekürzt anzusetzen. Bei angemieteten Wohnungen ist der Heizkostenzuschlag um Beiträge des Arbeitnehmers zu kürzen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40025088","since":"2001-12-01"} -->
+
+**Deputate in der Land- und Forstwirtschaft**
+§ 3. (1) Der Wert der Wohnungen, die Arbeitern in der Land- und Forstwirtschaft kostenlos oder verbilligt zur Verfügung gestellt werden, beträgt 190,80 Euro jährlich (15,90 Euro monatlich).
+(2) Für ständig in der Land- und Forstwirtschaft beschäftigte Angestellte gilt Folgendes:
+- 1. Der Wert des Grunddeputats (freie Wohnung, Beheizung und Beleuchtung) beträgt bei
+| Kategorie nach Kollektivvertrag | Familienerhalter monatlich Euro | Alleinstehende monatlich Euro |
+| I | 60,31 | 30,52 |
+| II und III | 71,94 | 38,51 |
+| IV und V | 81,39 | 42,87 |
+| VI | 95,92 | 50,87 |
+- 2. Für den unentgeltlichen Verbrauch von höchstens 70 kWh monatlich bei Angestellten mit Angehörigen bzw. höchstens 35 kWh monatlich bei alleinstehenden Angestellten ist kein Sachbezug anzusetzen. Als Familienerhalter ist jene Person anzusehen, die mindestens für eine weitere Person, mit welcher sie im gemeinsamen Haushalt lebt, sorgt oder auf Grund der lohngestaltenden Vorschriften als Familienerhalter anzuerkennen ist.
+- 3. Werden nur einzelne Bestandteile des Grunddeputats gewährt, dann sind anzusetzen:
+  - - Die Wohnung mit 40%,
+  - - die Heizung mit 50%,
+und
+  - - die Beleuchtung mit 10%.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40025089","since":"2001-12-01"} -->
+
+**Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
+§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, dann ist ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 510 Euro monatlich, anzusetzen. Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen.
+(2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezugswert im halben Betrag (0,75% der tatsächlichen Anschaffungskosten, maximal 255 Euro monatlich) anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind unbeachtlich.
+(3) Ergibt sich bei Ansatz von 0,50 Euro (Fahrzeugbenützung ohne Chauffeur) bzw. 0,72 Euro (Fahrzeugbenützung mit Chauffeur) pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sachbezugswert als nach Abs. 2, ist der geringere Sachbezugswert anzusetzen. Voraussetzung ist, dass sämtliche Fahrten lückenlos in einem Fahrtenbuch aufgezeichnet werden.
+(4) Bei Gebrauchtfahrzeugen ist für die Sachbezugsbewertung der Listenpreis im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges maßgebend. Sonderausstattungen bleiben dabei unberücksichtigt. Anstelle dieses Betrages können die nachgewiesenen tatsächlichen Anschaffungskosten (einschließlich allfälliger Sonderausstattungen und Rabatte) im Sinne des Abs. 1 des ersten Erwerbes des Kraftfahrzeuges zu Grunde gelegt werden.
+(5) Bei geleasten Kraftfahrzeugen ist der Sachbezugswert von jenen Anschaffungskosten im Sinne des Abs. 1 zu berechnen, die der Berechnung der Leasingrate zu Grunde gelegt wurden.
+(6) Bei Vorführkraftfahrzeugen sind die um 20% erhöhten tatsächlichen Anschaffungskosten im Sinne des Abs. 1 anzusetzen.
+(7) Kostenbeiträge des Arbeitnehmers an den Arbeitgeber mindern den Sachbezugswert. Bei einem einmaligen Kostenbeitrag besteht ein Wahlrecht, diesen auf acht Jahre verteilt vom laufend ermittelten Sachbezugswert abzuziehen oder den Sachbezugswert von den um den Kostenbeitrag geminderten Anschaffungskosten zu berechnen. Trägt der Arbeitnehmer Treibstoffkosten selbst, so ist der Sachbezugswert nicht zu kürzen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40025090","since":"2001-12-01"} -->
+
+**Privatnutzung eines arbeitgebereigenen Kfz-Abstell- oder Garagenplatzes**
+§ 4a. (1) Besteht für den Arbeitnehmer die Möglichkeit, das von ihm für Fahrten Wohnung Arbeitsstätte genutzte Kraftfahrzeug während der Arbeitszeit in Bereichen, die einer Parkraumbewirtschaftung unterliegen, auf einem Abstell- oder Garagenplatz des Arbeitgebers zu parken, ist ein Sachbezug von 14,53 Euro monatlich anzusetzen.
+(2) Abs. 1 ist sowohl bei arbeitnehmereigenen Kraftfahrzeugen als auch bei arbeitgebereigenen Kraftfahrzeugen, für die ein Sachbezug gemäß § 4 der Verordnung anzusetzen ist, anzuwenden.
+(3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40025091","since":"2001-12-01"} -->
+
+**Zinsenersparnisse bei zinsverbilligten oder unverzinslichen**
+**Arbeitgeberdarlehen (Gehaltsvorschüssen)**
+§ 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist mit 4,5% anzusetzen.
+(2) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist mit 4,5% des aushaftenden Kapitals (abzüglich allfälliger vom Arbeitgeber verrechneter Zinsen) zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug im Sinne des § 67 Abs. 1 und 2 des Einkommensteuergesetzes 1988. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40025092","since":"2001-12-01"} -->
+
+**Sonstige Sachbezugswerte**
+§ 6. (1)
+- 1. Holzdeputate (Brennholz), je Raummeter:
+  - a) Hartholz (ungeschnitten) 21,80 Euro
+  - b) Weichholz (ungeschnitten) 14,53 Euro
+  - c) Sägeabfallholz und Astholz 10,90 Euro
+Bei Übertragung von Holz am Stamm ist ein Abschlag von 10,90 Euro je Raummeter vorzunehmen.
+- 2. Kartoffeln, je kg 0,21 Euro
+- 3. Vollmilch, je Liter 0,65 Euro
+- 4. Butter, je kg 5,23 Euro
+- 5. Käse, je kg . 5,88 Euro
+- 6. Eier, je Stück 0,13 Euro
+- 7. Fleisch, je kg gemischte Qualität ohne Knochen
+  - a) Rindfleisch 5,45 Euro
+  - b) Schweinefleisch 3,99 Euro
+  - c) Kalbfleisch 8,72 Euro
+Schweinehälfte im Ganzen ………………………………………………………………1,81 Euro
+- 8. Ferkel, lebend 54,50 Euro
+- 9. Getreide, je 100 kg
+  - a) Roggen 13,80 Euro
+  - b) Weizen – Futtergerste 15,20 Euro
+  - c) Mais 15,98 Euro
+- 10. Mahlprodukte, je kg
+  - a) Roggenmehl 0,36 Euro
+  - b) Weizenmehl 0,43 Euro
+  - c) Weizen- und Maisgrieß 0,43 Euro
+- 11. Kohle und Koks, je 100 kg
+  - a) Steinkohle 22,67 Euro
+  - b) Briketts 28,34 Euro
+  - c) Hüttenkoks 23,98 Euro
+Bei Bezug von mehr als 1 000 kg ist ein Abschlag von 15% vorzunehmen; bei Selbstabholung ist (zusätzlich) ein Abschlag von 20% vorzunehmen.
+- 12. Strom
+Unentgeltlich oder verbilligt abgegebener Strom ist mit dem jeweils günstigsten regionalen Tarif für private Haushalte zu bewerten.
+- 13. Bereitstellung von landwirtschaftlichen Maschinen und Geräten
+Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und Geräte sind mit dem Richtwert für die Maschinenselbstkosten des österreichischen Kuratoriums für Landtechnik und Landentwicklung zu bewerten.
+(2) Sind die Aufwendungen des Arbeitgebers für die Anschaffung oder Herstellung der im § 6 angeführten Wirtschaftsgüter höher als die festgesetzten Werte, sind die jeweiligen Anschaffungs- oder Herstellungskosten als Sachbezugswert anzusetzen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40025093","since":"2001-12-01"} -->
+
+§ 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40025094","since":"2001-12-01"} -->
+
+§ 8. Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden.
