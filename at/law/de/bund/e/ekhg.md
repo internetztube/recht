@@ -123,25 +123,25 @@ ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
 (4) Der Anspruch auf Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Ersatzberechtigten Unterhalt zu gewähren hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12039849","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40021404","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Haftungshöchstbeträge.
 § 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit
-- 1. einem Kapitalsbetrag von 4 000 000 S oder
-- 2. einem jährlichen Rentenbetrag von 240 000 S
+- 1. einem Kapitalsbetrag von 292 000 Euro oder
+- 2. einem jährlichen Rentenbetrag von 17 520 Euro
 für den einzelnen Verletzten begrenzt.
 (2) Treffen Schäden, die mit einem Kapitalsbetrag abzufinden sind, mit Schäden zusammen, für die eine Rente zu gewähren ist, so kürzt sich der im Abs. 1 für die Rente festgesetzte Höchstbetrag um den Hundertsatz, den der zu leistende Kapitalsbetrag vom Kapitalshöchstbetrag ausmacht.
 (3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die in Abs. 1 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
-- 1. für den Halter eines jeden Kraftfahrzeugs 12 000 000 S;
-- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 12 000 000 S bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 6 000 000 S bezüglich der beförderten Menschen;
-- 3. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies 18 000 000 S für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
+- 1. für den Halter eines jeden Kraftfahrzeugs 876 000 Euro;
+- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 876 000 Euro bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 438 000 Euro bezüglich der beförderten Menschen;
+- 3. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies 1 314 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12039850","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40021405","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist, selbst wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, der Höhe nach mit folgenden Beträgen begrenzt:
-- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 2 000 000 S;
-- 2. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies mit 18 000 000 S für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
+- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 145 000 Euro;
+- 2. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies mit 1 314 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Für Schäden an Liegenschaften durch einen Unfall aus dem Betrieb einer Eisenbahn gelten die Haftungsbegrenzungen des Abs. 1 nicht.
 
@@ -171,10 +171,11 @@ für den einzelnen Verletzten begrenzt.
 § 20. Für Klagen, die auf Grund dieses Bundesgesetzes erhoben werden, ist auch das Gericht zuständig, in dessen Sprengel sich der Unfall ereignet hat. Bei diesem Gericht können auch anderweitige aus dem Schadenfall abgeleitete Klageansprüche gegen den Betriebsunternehmer oder den Halter oder einen sonst Ersatzpflichtigen erhoben werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12026272","since":"1959-06-01"} -->
+<!-- {"label":"§ 21","id":"NOR40021406","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Inkrafttreten.
-§ 21. Dieses Bundesgesetz tritt mit dem ersten Tage des auf die Kundmachung folgenden dritten Monats in Kraft.
+§ 21. (1) Dieses Bundesgesetz tritt mit dem ersten Tage des auf die Kundmachung folgenden dritten Monats in Kraft.
+(2) Die §§ 15, 16 und 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12026273","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->

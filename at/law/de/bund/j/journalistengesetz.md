@@ -78,13 +78,13 @@ Wird die Zeitungsunternehmung aufgelassen, so kann dem Redakteur nur unter Einha
 (2) Dem Redakteur stehen in diesem Falle gegen die Zeitungsunternehmung die im § 8 Abs. 2 bezeichneten Ansprüche zu.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12092364","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+<!-- {"label":"§ 12","id":"NOR40022550","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Wechsel der politischen Richtung
-§ 12.
-(1) Über die Frage, ob die Voraussetzungen für eine Auflösung im Sinne des § 11 Abs 1 vorliegen, entscheidet ein fünfgliedriges Schiedsgericht, das aus je zwei von den beiden Streitteilen zu bestellenden Schiedsrichtern und einem von diesen vier Schiedsrichtern mit Stimmenmehrheit zu wählenden Obmann zusammengesetzt ist.
+**Wechsel der politischen Richtung**
+**§ 12.**
+(1) Über die Frage, ob die Voraussetzungen für eine Auflösung im Sinne des § 11 Abs. 1 vorliegen, entscheidet ein fünfgliedriges Schiedsgericht, das aus je zwei von den beiden Streitteilen zu bestellenden Schiedsrichtern und einem von diesen vier Schiedsrichtern mit Stimmenmehrheit zu wählenden Obmann zusammengesetzt ist.
 (2) Der Obmann muß Mitglied der Nationalversammlung sein. Kommt die Obmannwahl nicht zustande, so wird aus den Mitgliedern der Nationalversammlung durch den Präsidenten ein Obmann bestellt.
-(3) Im übrigen finden die Vorschriften des vierten Abschnittes des sechsten Teiles der Zivilprozeßordnung über das schiedsrichterliche Verfahren Anwendung. Findet das Schiedsgericht, daß die Behauptung des Redakteurs über den Wechsel der politischen Richtung wider besseres Wissen erhoben wurde, so kann es eine Mutwillensstrafe bis zum Betrage von 6.666,27 S über ihn verhängen (§ 220 ZPO).
+(3) Im übrigen finden die Vorschriften des vierten Abschnittes des sechsten Teiles der Zivilprozeßordnung über das schiedsrichterliche Verfahren Anwendung. Findet das Schiedsgericht, daß die Behauptung des Redakteurs über den Wechsel der politischen Richtung wider besseres Wissen erhoben wurde, so kann es eine Mutwillensstrafe bis zum Betrage von 485 Euro über ihn verhängen (§ 220 ZPO).
 (4) Das Gericht ist an die Entscheidung des Schiedsgerichtes gebunden.
 
 ## § 13
