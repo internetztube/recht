@@ -913,6 +913,11 @@ Vormundschaft und Sachverwalterschaft (Kuratel)
 § 109. (1) Zur Bestellung des Vormundes oder des Sachverwalters (Kurators) und zur Besorgung der sonstigen Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern sowie über die Vormundschaft und die Sachverwalterschaft (Kuratel) dem Gericht obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
 (2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
+## § 109a
+<!-- {"label":"§ 109a","id":"NOR40013440","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 109a. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und das Recht auf persönlichen Verkehr ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften anderes bestimmt ist.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -970,12 +975,12 @@ Ansprüche des unehelichen Kindes
 (2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR12020910","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 114a","id":"NOR40013447","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 114a. (1) Für die Zuständigkeit in Eheangelegenheiten gelten die §§ 76 Abs. 1 und 104 sinngemäß.
-(2) Ist bei einem Gericht ein Antrag auf Feststellung der Rechtmäßigkeit des Verlangens auf Verlegung der gemeinsamen Wohnung, der Weigerung mitzuziehen oder der gesonderten Wohnungsnahme durch einen Ehegatten, ein Antrag auf angemessene Abgeltung der Mitwirkung im Erwerb des anderen Ehegatten oder auf Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder ein Antrag auf Untersagung der Namensführung anhängig und ist das Verfahren hierüber in erster Instanz noch nicht beendet, so ist dieses Gericht auch für jeden weiteren derartigen Antrag zuständig; dies schließt jedoch die Zulässigkeit einer Vereinbarung über die Zuständigkeit eines anderen Gerichtes nicht aus.
-(3) Der Abs. 2 gilt sinngemäß für ein Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig, die mündliche Streitverhandlung in erster Instanz aber noch nicht geschlossen ist.
-(4) Die inländische Gerichtsbarkeit in Eheangelegenheiten ist gegeben, wenn einer der Ehegatten österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat.
+§114a. (1) Für die Zuständigkeit in Eheangelegenheiten gelten die §§76 Abs.1 und 104 sinngemäß. Für die Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe ist das Gericht ausschließlich zuständig, in dessen Sprengel der Antragsteller seinen gewöhnlichen Aufenthalt hat. Fehlt ein solcher im Inland, so ist das Gericht zuständig, in dessen Sprengel der gewöhnliche Aufenthalt des Antragsgegners liegt, sonst das Bezirksgericht Innere Stadt Wien.
+(2) Ist bei einem Gericht ein Antrag auf Feststellung der Rechtmäßigkeit des Verlangens auf Verlegung der gemeinsamen Wohnung, der Weigerung mitzuziehen oder der gesonderten Wohnungsnahme durch einen Ehegatten, ein Antrag auf angemessene Abgeltung der Mitwirkung im Erwerb des anderen Ehegatten oder auf Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder ein Antrag auf Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe anhängig und ist das Verfahren hierüber in erster Instanz noch nicht beendet, so ist dieses Gericht auch für jeden weiteren derartigen Antrag zuständig; dies schließt jedoch die Zulässigkeit einer Vereinbarung über die Zuständigkeit eines anderen Gerichtes nicht aus.
+(3) Der Abs.2 gilt sinngemäß für ein Gericht, bei dem eine im §76 Abs.1 genannte Streitigkeit anhängig, die mündliche Streitverhandlung in erster Instanz aber noch nicht geschlossen ist.
+(4) Die inländische Gerichtsbarkeit in Eheangelegenheiten ist gegeben, wenn einer der Ehegatten österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat. Für die Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe ist die inländische Gerichtsbarkeit auch dann gegeben, wenn eine örtliche Zuständigkeit hiefür besteht.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12020912","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
