@@ -359,12 +359,12 @@ Allgemeine Höchststudienbeihilfe
 (4) Der Bundesminister für Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister für Unterricht und Kunst und dem Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12126011","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
+<!-- {"label":"§ 27","id":"NOR12127822","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Höchststudienbeihilfe für Selbsterhalter
-§ 27. (1) Die Höchststudienbeihilfe beträgt monatlich 8 800 S für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben und weder mit einem eigenen Elternteil noch mit einem Elternteil des Ehegatten eine gemeinsame Unterkunft haben, die zugleich den Mittelpunkt ihrer Lebensbeziehungen darstellt (Hauptwohnsitz).
+§ 27. (1) Die Höchststudienbeihilfe beträgt monatlich 8 800 S für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben.
 (2) Ein Selbsterhalt liegt nur dann vor, wenn das jährliche Einkommen im Sinne dieses Bundesgesetzes während dieser Zeit wenigstens die Höhe der jährlichen Höchststudienbeihilfe gemäß Abs. 1 erreicht hat.
-(3) Zeiten des Präsenz- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
+(3) Zeiten des Präsenz- oder Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12126012","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
@@ -622,10 +622,10 @@ Nachweise
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12126654","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 49","id":"NOR12127823","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Ruhen des Anspruches
-§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende beurlaubt oder nicht zum geförderten Studium zugelassen sind, und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder den Präsenz- oder Zivildienst leisten. Sofern die Studien- und Ausbildungsvorschriften eine Inskription vorsehen, ruht der Anspruch auch während der Semester, in denen Studierende nicht inskribiert sind.
+§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende beurlaubt oder nicht zum geförderten Studium zugelassen sind, und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder den Präsenz- oder Ausbildungs- oder Zivildienstes leisten. Sofern die Studien- und Ausbildungsvorschriften eine Inskription vorsehen, ruht der Anspruch auch während der Semester, in denen Studierende nicht inskribiert sind.
 (2) Der Anspruch ruht nicht während eines Studiums an einer Universität oder Hochschule künstlerischer Richtung im Ausland in der Dauer von höchstens vier Semestern sowie während eines Studiums an einer Fachhochschule oder an einer der Akademie gleichwertigen Einrichtung im Ausland in der Dauer von höchstens zwei Semestern.
 (3) Der Anspruch ruht während der Monate, in denen Studierende einer Berufstätigkeit von mehr als zwei Wochen nachgehen, wenn diese mehr als eine Halbbeschäftigung darstellt. Ausgenommen hievon sind die in § 8 Abs. 4 genannten Tätigkeiten. Weiters ruht der Anspruch während der Monate, in denen Studierende durch mehr als zwei Wochen Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, beziehen.
 (4) Der Anspruch ruht während der Monate, in denen Studierende Einkünfte aus Berufstätigkeit beziehen, die den Betrag gemäß § 5 Abs. 2 lit. c ASVG übersteigen. Ausgenommen hievon sind Einkünfte aus den im § 8 Abs. 4 genannten Tätigkeiten.
