@@ -399,6 +399,17 @@ Datenverkehr
 **Verweisungen**
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12083551","since":"1993-07-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+**Inkrafttreten**
+§ 43. (1) Dieses Bundesgesetz tritt
+- 1. hinsichtlich der §§ 5 bis 14, 19 bis 27, 29, 31 bis 33, 38, 39, 41 und 42 mit 1. Juli 1992,
+- 2. (Verfassungsbestimmung) hinsichtlich des § 1 mit 1. Juli 1993 und 3. hinsichtlich der übrigen Bestimmungen mit 1.Juli 1993
+in Kraft.
+(2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
+(3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12078618","since":"1993-07-01"} -->
 
