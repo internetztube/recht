@@ -111,6 +111,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Arten der Aufbringung der Mittel**
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12098497","since":"1992-01-01"} -->
+
+**Zusatzbeitrag in der Krankenversicherung**
+§ 27a. (1) Die in der Krankenversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung einen Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage (§ 25) zu leisten.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR12098498","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
 
