@@ -1995,6 +1995,19 @@ Vergütung für Unterrichtspraktika
 (3) Die Vergütung gebührt von dem Monat an, in dem der Unterrichtspraktikant seine Tätigkeit an der Schule antritt, bis zu dem Monat, in dem das Unterrichtspraktikum endet oder vorzeitig beendet wird oder der Unterrichtspraktikant einem anderen Betreuungslehrer zugewiesen wird. Für Monate während des Unterrichtsjahres, in denen dem Unterrichtspraktikanten wegen Verhinderung oder vorzeitiger Beendigung des Unterrichtspraktikums kein bzw. nur ein gekürzter Ausbildungsbeitrag zusteht, gebührt keine bzw. nur eine entsprechend gekürzte Vergütung. Wird während eines Monates ein anderer Lehrer mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut, ist die Vergütung für diesen Monat unter den Lehrern entsprechend der Dauer der Betrauung aufzuteilen.
 (4) Die Vergütungen für Unterrichtspraktika sind semesterweise im nachhinein abzurechnen.
 
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR12116728","since":"1998-09-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+
+Abgeltung für mehrtägige Schulveranstaltungen
+§ 63a. Dem Lehrer gebührt für die Teilnahme an mindestens
+zweitägigen Schulveranstaltungen mit Nächtigung, sofern er die
+pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine
+Abgeltung. Sie beträgt für jeden Tag
+in den Verwendungsgruppen L PA und L 1 ....... 11,6 Promille
+in den Verwendungsgruppen L 2 ................ 9,4 Promille und
+in der Verwendungsgruppe L 3 ................. 6,0 Promille
+des Gehalts der Gehaltsstufe 11 der Verwendungsgruppe L 1.
+
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12103502","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
