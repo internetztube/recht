@@ -44,14 +44,15 @@ Berufsbild
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
 - 1. eigenberechtigt ist,
-- 2. die für die Erfüllung der Berufspflichten notwendige körperliche, geistige und gesundheitliche Eignung und Vertrauenswürdigkeit besitzt und
-- 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde.
-(2) Einer Ausbildung gemäß Abs. 1 Z 3 ist gleichgehalten:
-- 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz) oder
-- 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen.
+- 2. die für die Erfüllung der Berufspflichten notwendige körperliche und geistige Eignung und Vertrauenswürdigkeit besitzt,
+- 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde und
+- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügt.
+(2) Nicht vertrauenswürdig ist, wer insbesondere
+- 1. wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
+- 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen medizinisch-technischen Dienstes zu befürchten ist.
 (3) Einem Diplom gemäß Abs. 1 Z 3 ist gleichgehalten:
-- 1. (Anm.: tritt mit 1. 7. 1996 in Kraft)
-- 2. (Anm.: tritt mit 1. 7. 1996 in Kraft)
+- 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz), oder
+- 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen, oder
 - 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) in einem anderen EWR-Vertragsstaat erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
 
 ## § 4
@@ -136,11 +137,15 @@ sofern dieser Tätigkeit eine Bewilligung gemäß § 7a Abs. 2 zugrunde liegt.
 <!-- {"label":"§ 7a","id":"NOR12139617","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Freiberufliche Berufsausübung
-§ 7a. (1) (Anm.: tritt mit 1. 7. 1996 in Kraft)
-(2) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+§ 7a. (1) Freiberuflich dürfen
+- 1. der physiotherapeutische Dienst,
+- 2. der Diätdienst und ernährungsmedizinische Beratungsdienst,
+- 3. der ergotherapeutische Dienst und
+- 4. der logopädisch-phoniatrisch-audiologische Dienst ausgeübt werden.
+(2) Die freiberufliche Ausübung der in Abs. 1 genannten gehobenen medizinisch-technischen Dienste bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Diese ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre den Beruf befugtermaßen durch drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß § 7 Abs. 1 ausgeübt hat.
 (3) Staatsangehörigen eines EWR-Vertragsstaates sind auch Beschäftigungszeiten vor Zulassung zur Berufsausübung in Österreich gemäß § 6b anzurechnen, wenn diese in einem anderen EWR-Vertragsstaat befugtermaßen zurückgelegt wurden.
-(4) (Anm.: tritt mit 1. 7. 1996 in Kraft)
-(5) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
+(5) Die Berechtigung zur freiberuflichen Berufsausübung ist vom Landeshauptmann zurückzunehmen, wenn die Berechtigung zur Berufsausübung gemäß § 12 entzogen wird oder wenn ein grober Verstoß gegen die Berufspflichten (§§ 11 bis 11c) vorliegt.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
@@ -173,17 +178,19 @@ zu beschränken.
 
 Berufsbezeichnung
 § 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
-- 1. „Diplomierte Physiotherapeutin'' - „Diplomierter Physiotherapeut'' (§ 1 Abs. 1);
-- 2. „Diplomierte medizinisch-technische Analytikerin'' - „Diplomierter medizinisch-technischer Analytiker'' (§ 1 Abs. 2);
-- 3. „Diplomierte radiologisch-technische Assistentin'' - „Diplomierter radiologisch-technischer Assistent'' (§ 1 Abs. 3);
-- 4. „Diplomierte Diätassistentin und ernährungsmedizinische Beraterin'' - „Diplomierter Diätassistent und ernährungsmedizinischer Berater'' (§ 1 Abs. 4);
-- 5. „Diplomierte Ergotherapeutin'' - „Diplomierter Ergotherapeut'' (§ 1 Abs. 5);
-- 6. „Diplomierte Logopädin'' - „Diplomierter Logopäde'' (§ 1 Abs. 6);
-- 7. „Diplomierte Orthoptistin'' - „Diplomierter Orthoptist'' (§ 1 Abs. 7)
+- 1. „Diplomierte Physiotherapeutin” - „Diplomierter Physiotherapeut” (§ 1 Abs. 1);
+- 2. „Diplomierte medizinisch-technische Analytikerin” - „Diplomierter medizinisch-technischer Analytiker” (§ 1 Abs. 2);
+- 3. „Diplomierte radiologisch-technische Assistentin” - „Diplomierter radiologisch-technischer Assistent” (§ 1 Abs. 3);
+- 4. „Diplomierte Diätassistentin und ernährungsmedizinische Beraterin” - „Diplomierter Diätassistent und ernährungsmedizinischer Berater” (§ 1 Abs. 4);
+- 5. „Diplomierte Ergotherapeutin” - „Diplomierter Ergotherapeut” (§ 1 Abs. 5);
+- 6. „Diplomierte Logopädin” - „Diplomierter Logopäde” (§ 1 Abs. 6);
+- 7. „Diplomierte Orthoptistin” - „Diplomierter Orthoptist” (§ 1 Abs. 7)
 zu führen.
 (2) Staatsangehörige eines EWR-Vertragsstaates, die gemäß § 6b zur Berufsausübung zugelassen sind, sind berechtigt, ihre im Heimat- oder Herkunftsmitgliedstaat gültige rechtmäßige Ausbildungsbezeichnung und deren Abkürzung in der Sprache dieses Staates zu führen, sofern diese
 - 1. nicht mit einer Berufsbezeichnung gemäß § 2 ident sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die (der) diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
+(3) Personen, die eine Sonderausbildung für Spezialaufgaben gemäß § 32 absolviert haben, dürfen neben der Berufsbezeichnung gemäß Abs. 1 eine zusätzliche Bezeichnung, die auf die absolvierte Sonderausbildung hinweist, führen.
+(4) Die Führung anderer als durch dieses Bundesgesetz zugelassener Berufsbezeichnungen sowie die Führung gesetzlich zugelassener oder verwechslungsfähiger anderer Berufsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12139602","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
