@@ -26,7 +26,7 @@ language_status: "official"
 (2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054946","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 2","id":"NOR40007755","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Steuerbefreiungen
 § 2. (1) Von der Steuer sind befreit:
@@ -39,7 +39,7 @@ Steuerbefreiungen
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
-- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, hinterlegt werden, ab dem der Hinterlegung folgenden Tag bis zum Tag, der der Wiederausfolgung vorangeht;
+- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
 - 12. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Körperbehinderung erst nachträglich beigebracht wird;
@@ -75,14 +75,18 @@ Steuerbefreiungen
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055793","since":"1996-12-31","amended_by":"BGBl. Nr. 798/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40007756","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
-- 1. Krafträdern je Kubikzentimeter
-Hubraum ..................................... 0,22 S;
+1. Krafträdern je Kubikzentimeter Hubraum
+a) bis 31. Mai 2000 .............................. 0,22 S;
+b) ab 1. Juni 2000 ............................ 0,33 S;
 - 2. allen anderen Kraftfahrzeugen
-  - a) mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen je Kilowatt der um 24 Kilowatt verringerten Motorleistung 5,50 S mindestens 55 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 600 S. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die Steuer ab dem 1. Jänner 1995 um 20 vH, sofern nicht nachgewiesen wird, daß das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
+  - a) mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen
+    - aa) bis 31. Mai 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 5,50 S, mindestens 55 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 600 S;
+    - bb) ab 1. Juni 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 8,30 S, mindestens 83 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 910 S;
+    - cc) für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer gemäß sublit. aa und bb um 20 vH, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
 b) mit einem höchsten zulässigen Gesamtgewicht von mehr als
 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges
 Gesamtgewicht
@@ -107,9 +111,11 @@ Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verring
 (2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
-1. Krafträder ..................................... 10 S;
-2. Personenkraftwagen und Kombinationskraftwagen .. 20 S;
-3. alle übrigen Kraftfahrzeuge .................... 90 S.
+1. Krafträder ......................................... 10 S;
+ab 1. Juni 2000 .................................... 15 S;
+2. Personenkraftwagen und Kombinationskraftwagen ...... 20 S;
+ab 1. Juni 2000 .................................... 30 S;
+3. alle übrigen Kraftfahrzeuge ........................ 90 S.
 (5) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 4 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
 
 ## § 6
@@ -155,13 +161,14 @@ Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verring
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12054948","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 11","id":"NOR40007757","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Inkrafttreten und Vollziehung
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
 - 2. Die §§ 1 Abs. 2; 2 Abs. 1 Z 7, 8 und 13; 2 Abs. 3; 5 Abs. 1 Z 3; 5 Abs. 2; 6 Abs. 5 und 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 629/1994 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1994 anzuwenden.
 - 3. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. Nr. 21/1995 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln am 1. Jänner 1995 hinterlegt sind oder nach dem 1. Jänner 1995 hinterlegt werden.
 - 4. Die §§ 1 Abs. 1 Z 1; 1 Abs. 1 Z 3; 2 Abs. 2 und 5 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1996 anzuwenden.
+- 5. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
