@@ -13,11 +13,11 @@ language_status: "official"
 # Äußere Rechtsverhältnisse der griechisch-orientalischen Kirche in Österreich
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12118790","since":"1967-07-15"} -->
+<!-- {"label":"§ 1","id":"NOR40020414","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-**Abschnitt I - Einleitung**
+**Abschnitt I Einleitung**
 § 1. (1) Die griechisch-orientalische Kirche in Österreich ist eine gesetzlich anerkannte Kirche im Sinne des Artikels 15 des Staatsgrundgesetzes vom 21. Dezember 1867, RGBl. Nr. 142, über die allgemeinen Rechte der Staatsbürger.
-(2) Ihr sind mit Wirkung für den staatlichen Bereich alle Personen griechisch-orientalischen (orthodoxen) Glaubensbekenntnisses zugehörig, wenn und solange sie im Bundesgebiet ihren ordentlichen Wohnsitz oder bei Fehlen eines Wohnsitzes im In- oder Ausland einen gewöhnlichen inländischen Aufenthalt haben. Diese bekenntnismäßige Zugehörigkeit zur griechisch-orientalischen Kirche in Österreich ist von der Mitgliedschaft zu einer staatlich anerkannten Kirchengemeinde nicht abhängig.
+(2) Ihr sind mit Wirkung für den staatlichen Bereich alle Personen griechisch-orientalischen (orthodoxen) Glaubensbekenntnisses zugehörig, wenn und solange sie im Bundesgebiet ihren Hauptwohnsitz oder bei Fehlen eines Wohnsitzes im In- oder Ausland einen gewöhnlichen inländischen Aufenthalt haben. Diese bekenntnismäßige Zugehörigkeit zur griechisch-orientalischen Kirche in Österreich ist von der Mitgliedschaft zu einer staatlich anerkannten Kirchengemeinde nicht abhängig.
 (3) Beabsichtigen Einrichtungen der griechisch-orientalischen Kirche in Österreich, in ihrem Namen statt der Bezeichnung „griechisch-orientalisch“ die Bezeichnung „orthodox“ mit einem vorangestellten Zusatz zu führen, so findet, sofern nicht schon bei der Errichtung einer Kirchengemeinde eine derartige Bezeichnung der Rechtsperson (§ 3 Abs. 1) gewählt wird, § 10 Abs. 5 Anwendung.
 
 ## § 2
