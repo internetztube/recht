@@ -701,6 +701,71 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 
 §96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR12043870","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
+- a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
+- b) bei mündlichen Erledigungen durch deren Verkündung.
+(2) Ist in einem Fall, in dem §191 Abs.4 oder §194 Abs.5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12043871","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+**G. Zustellungen.**
+§98. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr.200/1982, vorzunehmen.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12043872","since":"1983-03-01"} -->
+
+§99. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12043873","since":"1983-03-01"} -->
+
+§100. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12043874","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(2) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die zusammen zu veranlagen sind, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen.
+(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung ohne eigene Rechtspersönlichkeit oder an eine Personengemeinschaft gerichtet sind (§191 Abs.1 lit.a und c), sind einer nach §81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(4) (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12043875","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§ 102. Wenn wichtige Gründe hiefür vorliegen, hat die Abgabenbehörde die schriftlichen Ausfertigungen mit Zustellnachweis zuzustellen. Bei Vorliegen besonders wichtiger Gründe ist die Zustellung zu eigenen Handen des Empfängers zu bewirken.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12043876","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
+(2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden gegenüber unwirksam, wenn sie sich nicht auf alle dem Vollmachtgeber zugedachten Erledigungen erstreckt, die im Zuge eines Verfahrens ergehen oder Abgaben betreffen, hinsichtlich derer die Gebarung gemäß §213 zusammengefaßt verbucht wird.
+(3) Wird durch einen Bescheid gemäß den §§299 oder 300 eine Klaglosstellung (§33 des Verwaltungsgerichtshofgesetzes1965, BGBl. Nr.2; §86 des Verfassungsgerichtshofgesetzes1953, BGBl. Nr.85) bewirkt, so gilt insoweit die gegenüber dem Verwaltungs- oder Verfassungsgerichtshof wirksame Zustellungsbevollmächtigung auch gegenüber der den Bescheid erlassenden Abgabenbehörde als erteilt.
+(4) Wird ein Anbringen von mehreren Personen gemeinsam eingebracht, so kann, soweit nicht §101 anzuwenden ist, aus den im Abs.1 angeführten Gründen der an erster Stelle genannten Person mit Wirkung für alle Personen, die das Anbringen gestellt haben, zugestellt werden, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12043877","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§ 104. Abgabenbehörden erster Instanz gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12043878","since":"1983-03-01"} -->
+
+§105. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12043879","since":"1983-03-01"} -->
+
+§106. Zustellungen im Ausland, die nicht gemäß §11 Zustellgesetz bewirkt werden können, sind mittels eingeschriebenen Briefes gegen Rückschein zu bewirken. Ist in dem betreffenden Staat ein Rückschein bei eingeschriebenen Briefen nicht zulässig, so gilt die Zustellung als vollzogen, sobald nach dem Tag der Aufgabe zur Post die doppelte Zeit des regelmäßigen Postenlaufes verstrichen ist.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12043880","since":"1983-03-01"} -->
+
+§107. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12043881","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 

@@ -183,6 +183,16 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (2) Delegirungen aus einem Oberlandesgerichtssprengel in einen anderen sind dem Obersten Gerichtshofe vorbehalten.
 (3) Ein Antrag auf Delegirung hat keine das Verfahren aufschiebende Wirkung. Die Entscheidung über denselben erfolgt ohne vorgängige mündliche Verhandlung. Vor der Entscheidung sind jedoch dem Gerichte, welches zur Verhandlung oder Entscheidung an sich zuständig wäre, sowie den Parteien unter Bestimmung einer Frist die zur Aufklärung nöthigen Äußerungen abzufordern.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12020809","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+Beschränkung der Zuständigkeit auf den
+Gerichtsbezirk
+§ 32. (1) Jedes Gericht hat die zu seinem Wirkungskreis gehörenden Amtshandlungen innerhalb des ihm zugewiesenen Sprengels selbst vorzunehmen.
+(2) Jedoch dürfen, soweit im § 15 des Zustellgesetzes, BGBl. Nr. 200/1982, nicht anderes bestimmt ist, gerichtliche Amtshandlungen in Kasernen oder auf anderen militärisch genützten Liegenschaften nur nach vorgängiger Anzeige an den Kommandanten und unter Zuziehung eines von diesem beizugebenden Soldaten oder Bediensteten der Heeresverwaltung vorgenommen werden.
+(3) Zur Ausführung der gerichtlichen Verfügungen, die exterritoriale Personen betreffen, ist die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
+(4) Das gilt auch, wenn gerichtliche Amtshandlungen gegen Personen, die der inländischen Gerichtsbarkeit unterliegen, in den Wohnungen exterritorialer Personen vorzunehmen sind.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12020811","since":"1898-01-01"} -->
 

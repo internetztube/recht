@@ -474,6 +474,13 @@ language_status: "official"
 (2) Diese Vorladung des Privatanklägers und Privatbeteiligten sowie alle Aktenstücke, von deren Behändigung für einen Beteiligten die Frist zur Ergreifung eines Rechtsmittels oder des Einspruches gegen die Versetzung in den Anklagestand läuft, müssen entweder der Partei selbst oder ihrem bestellten Vertreter zugestellt werden.
 (3) In den in den ersten beiden Absätzen bezeichneten Fällen hat die Zustellung zu eigenen Handen des Empfängers zu geschehen. In allen anderen Fällen ist Ersatzzustellung zulässig.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR12030379","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+§ 80. (1) Auf das Verfahren bei Zustellungen sind das Zustellgesetz, BGBl. Nr. 200/1982, sowie dem Sinne nach die §§ 87, 89, 91 und 100 der Zivilprozeßordnung anzuwenden. Die §§ 422 Abs. 2, 423 und 424 werden hiedurch nicht berührt.
+(2) § 8, § 9 Abs. 2 erster Satz und Abs. 3 und § 10 des Zustellgesetzes sind außer dem Fall des § 191 nur auf Privatankläger und Privatbeteiligte, ihre Vertreter und auf die im § 444 Abs. 1 genannten Personen anzuwenden.
+(3) Organe der Bundespolizeibehörden und der Bundesgendarmerie dürfen für Zwecke der Zustellung nur in besonders gelagerten Fällen in Anspruch genommen werden, in denen ein solches Vorgehen im Interesse der Strafrechtspflege dringend geboten ist.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12030380","since":"1975-12-31"} -->
 
