@@ -1190,6 +1190,14 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (4) Der Träger der Unfallversicherung kann als Ersatz für eine von ihm zu gewährende Rente deren Kapitalswert (§ 184) fordern.
 (5) Hat der Dienstgeber oder ein ihm gemäß § 333 Abs. 4 Gleichgestellter den Arbeitsunfall nicht vorsätzlich herbeigeführt, so kann der Träger der Sozialversicherung auf den Ersatz ganz oder teilweise verzichten, wenn die wirtschaftlichen Verhältnisse des Verpflichteten dies begründen.
 
+## § 335
+<!-- {"label":"§ 335","id":"NOR12093873","since":"1991-01-01","amended_by":"BGBl. Nr. 741/1990"} -->
+
+**Schadenersatzpflicht und Haftung bei juristischen Personen.**
+§ 335. (1) Die Bestimmungen der §§ 333 und 334 sind auch anzuwenden, wenn der Dienstgeber eine juristische Person, eine offene Handelsgesellschaft bzw. offene Erwerbsgesellschaft oder eine Kommanditgesellschaft bzw. Kommandit-Erwerbsgesellschaft ist und der Arbeitsunfall oder die Berufskrankheit vorsätzlich – bei der Anwendung des § 334 auch grob fahrlässig – durch ein Mitglied des geschäftsführenden Organes der juristischen Person oder durch einen persönlich haftenden Gesellschafter einer offenen Handelsgesellschaft bzw. offenen Erwerbsgesellschaft oder einer Kommanditgesellschaft bzw. Kommandit-Erwerbsgesellschaft verursacht worden ist.
+(2) Im Falle des Abs. 1 haften mit der juristischen Person als Dienstgeber die Mitglieder des geschäftsführenden Organes oder die zur Geschäftsführung berechtigten Personen zur ungeteilten Hand, sofern die betreffenden Mitglieder des geschäftsführenden Organes beziehungsweise die zur Geschäftsführung berechtigten Personen den Arbeitsunfall vorsätzlich oder im Falle des § 334 auch grob fahrlässig verursacht haben.
+(3) Bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4, 5 und 8) sowie bei den gemäß § 8 Abs. 1 Z. 3 lit. c, h und i in der Unfallversicherung Teilversicherten steht für die Anwendung der Abs. 1 und 2 sowie der §§ 333 und 334 der Träger der Einrichtung, in der die Ausbildung beziehungsweise die Rehabilitation oder Gesundheitsvorsorge erfolgt, dem Dienstgeber gleich.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12093874","since":"1956-01-01"} -->
 
@@ -2128,7 +2136,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Auf Grund des § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung der 44. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 609/1987, nachentrichtete Beiträge sind vom zuständigen Sozialversicherungsträger von Amts wegen rückzuerstatten, sofern der Versicherte als Pflichtbeitragszeiten geltende Zeiten gemäß § 502 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nachweist.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161102","since":"1989-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161115","since":"1991-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
@@ -2220,7 +2228,7 @@ beträgt.
 (10) Abs. 9 ist auf Antrag des Versicherten auch auf bescheidmäßig zuerkannte Leistungsansprüche anzuwenden, die am 30. Juni 1990 bereits bestanden haben. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Juli 1990.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161108","since":"1990-07-01","amended_by":"BGBl. Nr. 741/1990"} -->
+<!-- {"label":"Art. 7","id":"NOR12161110","since":"1991-01-01"} -->
 
 **Artikel VII**
 **Schlußbestimmungen**
@@ -2241,26 +2249,25 @@ die im Monat Juli bezogen werden, gebührt eine außerordentliche Sonderzahlung.
 (8) Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) in der Zeit vom Jänner bis Juni 1990 liegt und bei denen § 240 im Zusammenhalt mit § 108h Abs. 4 zur Anwendung gelangt ist, sind mit Wirksamkeit ab 1. Juli 1990 neu zu bemessen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161074","since":"1984-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
+<!-- {"label":"Art. 8","id":"NOR12161111","since":"1991-01-01"} -->
 
 **Artikel VIII**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 588/1981, zu BGBl. Nr. 189/1955)**
-(1) Im Art. IX Abs. 4 und 5 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, ist der Ausdruck „Abs. 1“ jeweils durch den Ausdruck „Abs. 3“ zu ersetzen.
-(2) Abweichend von den Bestimmungen des § 80 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes leistet der Bund in der Pensionsversicherung für das Geschäftsjahr 1982 einen Beitrag in der Höhe des Betrages, um den 100,5 vH der Aufwendungen die Erträge übersteigen.
-(3) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1982 nicht vorzunehmen.
-(4) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1982 nicht zu leisten.
-(5) Der Hauptverband der österreichischen Sozialversicherungsträger hat im Jahre 1982 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) aus der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes einen Betrag von 150 Millionen Schilling zu überweisen. Dieser Betrag ist am 20. September 1982 fällig.
-(6) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1982 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 200 Millionen Schilling, der am 20. April 1982 fällig ist, und einen Betrag von 350 Millionen Schilling, der am 20. September 1982 fällig ist, zu überweisen.
-(7) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat im Jahre 1982 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 4 Millionen Schilling zu überweisen. Dieser Betrag ist am 20. September 1982 fällig.
-(8) Die Versicherungsanstalt des österreichischen Bergbaues kann für die Kalenderjahre 1982, 1983 und 1984 dem Unterstützungsfonds der Pensionsversicherung zur Aufrechterhaltung seiner Leistungsfähigkeit jährliche Überweisungen bis zum Dreifachen des sich nach § 84 Abs. 2 Z 2 lit. a des Allgemeinen Sozialversicherungsgesetzes ergebenden Ausmaßes zuführen.
-(9) § 254 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend auch für einen Bezieher einer Invaliditätspension (Berufsunfähigkeitspension, Knappschaftsvollpension) bzw. für einen Bezieher einer Pension aus dem Versicherungsfall der dauernden Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz, ohne daß ihm Maßnahmen der Rehabilitation gewährt worden sind, sofern er während des Anspruches auf diese Pension mindestens 36 Beitragsmonate der Pflichtversicherung durch eine Erwerbstätigkeit erworben hat und seine Arbeitsfähigkeit in den von ihm nach dem Anfall dieser Pension ausgeübten Berufen infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
-(10) Abs. 9 gilt entsprechend auch in Fällen, in denen der Stichtag der bereits zuerkannten Pension vor dem 1. Jänner 1982 liegt.
-(11) Die gesamten Rechte und Verbindlichkeiten der Sozialversicherungsanstalt der Bauern in ihrer Eigenschaft als Eigentümerin und Rechtsträgerin des Unfallkrankenhauses Kalwang werden mit Ablauf des 31. Dezember 1981 an die Allgemeine Unfallversicherungsanstalt übertragen.
-(12) Die Grundlage für die sich aus Abs. 11 ergebenden bücherlichen Eintragungen bildet eine vom Bundesminister für soziale Verwaltung über den Rechtsübergang ausgestellte Bestätigung.
-(13) Die sich am 31. Dezember 1981 im Dienststand befindlichen Bediensteten der Sozialversicherungsanstalt der Bauern, soweit sie zu diesem Zeitpunkt zur Dienstleistung im Unfallkrankenhaus Kalwang zugeteilt sind, werden von der Allgemeinen Unfallversicherungsanstalt übernommen. Hiebei muß jedem Bediensteten die Beibehaltung seiner am 31. Dezember 1981 erreichten dienst-, besoldungs- und pensionsrechtlichen Stellung gewährleistet sein.
-(14) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1983 nicht zu berücksichtigen.
-(15) Reicht im Geschäftsjahr 1982 bei einem Träger der Krankenversicherung die gesonderte Rücklage zur Deckung der Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen nicht aus, so sind ihm für das Jahr 1982 die übersteigenden Aufwendungen, höchstens aber 1 vH der Beitragseinnahmen, aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes) zur Verfügung zu stellen.
+**Zuschuß zu den Energiekosten**
+**(Anm.: aus BGBl. Nr. 741/1990, zu BGBl. Nr. 189/1955)**
+(1) Personen, die keinen Anspruch auf Abgeltung für Erhöhungen der Energiekosten gemäß Abs. 6 haben und die im Monat Jänner 1991 eine Ausgleichszulage zu einer Pension aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz beziehen, gebührt in diesem Monat zur Pension ein Zuschuß zu den Energiekosten. Der Zuschuß beträgt 1 000 Schilling. Haben beide Ehegatten Anspruch auf eine Pension mit Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuß nur zur höheren Pension. Haben Bezieher einer Witwen(Witwer)pension und von Waisenpensionen Anspruch auf Ausgleichszulage und leben sie im gemeinsamen Haushalt, so gebührt der Zuschuß nur zur Witwen(Witwer)pension.
+(2) Der Zuschuß ist zu im Monat Jänner 1991 laufenden Pensionen in diesem Monat, sonst zugleich mit der Aufnahme der laufenden Pensionszahlungen flüssigzumachen. Die Zuschußbeträge nach Abs. 1 gelten für Zwecke der Bemessung des Bundesbeitrages als Aufwand.
+(3) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Berechtigten zu erteilen.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten entsprechend auch für Bezieher
+- a) einer vom Einkommen abhängigen Leistung nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz;
+- b) einer Kleinrente nach dem Kleinrentnergesetz.
+(5) Der Zuschuß hat bei der Ermittlung des Nettoeinkommens (§ 292 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes, § 149 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes, § 140 Abs. 3 des Bauern-Sozialversicherungsgesetzes) außer Betracht zu bleiben.
+(6) Personen, die im Monat Dezember 1990 Anspruch auf Arbeitslosengeld, Notstandshilfe, Bevorschussung von Leistungen aus der Pensionsversicherung oder Sondernotstandshilfe für Mütter nach dem Arbeitslosenversicherungsgesetz 1977 oder auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, hatten, gebührt in dem genannten Monat zu dieser Leistung eine Abgeltung für Erhöhungen der Energiekosten, wenn das 30fache des Tagsatzes der Leistung im Dezember 1990 nachstehende Grenzen nicht übersteigt:
+- a) für Bezieher ohne Anspruch auf Familienzuschlag und Bezieher von Sonderunterstützung gemäß § 1 Abs. 1 Z 1 des Sonderunterstützungsgesetzes ohne einen Familienangehörigen: 6 000 S;
+- b) für Bezieher mit Anspruch auf mindestens einen Familienzuschlag und Bezieher von Sonderunterstützung gemäß § 1 Abs. 1 Z 1 des Sonderunterstützungsgesetzes mit mindestens einem Familienangehörigen: 8 600 S.
+Bei Beziehern von Arbeitslosengeld muß der Anfallstag der Leistung vor dem 2. September 1990 liegen.
+(7) Der Abgeltungsbetrag beträgt 1 000 S und ist im Monat Jänner 1991 flüssigzumachen.
+(8) Die Abgeltungsbeträge für Bezieher von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG) gelten als Aufwand gemäß § 60 AlVG und sind bei der Bemessung des Bundesbeitrages (§ 60 Abs. 3 AlVG) zu berücksichtigen. Die Abgeltungsbeträge für Bezieher von Sonderunterstützung gelten als Kosten gemäß § 12 des Sonderunterstützungsgesetzes. Art. II Abschnitt 5 AlVG ist nicht anzuwenden.
+(9) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Berechtigten zu erteilen.
 
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR40266716","since":"1988-01-01"} -->
