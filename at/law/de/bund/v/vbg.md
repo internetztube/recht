@@ -1126,6 +1126,11 @@ ABSCHNITT V
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR12103546","since":"1988-10-01","amended_by":"BGBl. Nr. 342/1988"} -->
+
+§ 62. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12103213","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
