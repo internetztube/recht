@@ -1051,7 +1051,7 @@ für 2001: 203 S)
 **Sonderwochengeld**
 § 79. (1) Das Sonderwochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
 (2) Im Falle einer Totgeburt gebührt das Sonderwochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
-(3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
+(3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles, für Versicherte gemäß § 1 Abs. 1 Z 17 die Beitragsgrundlage im Monat vor Eintritt des Versicherungsfalles, zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12117006","since":"1999-01-01"} -->
