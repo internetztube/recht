@@ -303,13 +303,14 @@ Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vo
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12005211","since":"1955-12-31","amended_by":"BGBl. Nr. 281/1955"} -->
+<!-- {"label":"Art. 28","id":"NOR12008097","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu zwei ordentlichen Tagungen ein, und zwar zu einer Frühjahrstagung und zu einer Herbsttagung. Die Frühjahrstagung, deren Dauer mindestens zwei Monate beträgt, soll nicht länger als bis zum 15. Juni währen, die Herbsttagung, deren Dauer mindestens vier Monate beträgt, nicht vor dem 15. Oktober beginnen.
-(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat binnen zwei Wochen zu einer außerordentlichen Tagung einzuberufen. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
+Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu einer ordentlichen Tagung ein, die nicht vor dem 15. September beginnen und nicht länger als bis zum 15. Juli des folgenden Jahres währen soll.
+(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat zu einer außerordentlichen Tagung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen zwei Wochen nach Eintreffen des Verlangens beim Bundespräsidenten zusammentritt. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
 (3) Der Bundespräsident erklärt die Tagungen des Nationalrates auf Grund Beschlusses des Nationalrates für beendet.
 (4) Bei Eröffnung einer neuen Tagung des Nationalrates innerhalb der gleichen Gesetzgebungsperiode werden die Arbeiten nach dem Stand fortgesetzt, in dem sie sich bei der Beendigung der letzten Tagung befunden haben. Bei Beendigung einer Tagung können einzelne Ausschüsse vom Nationalrat beauftragt werden, ihre Arbeiten fortzusetzen.
-(5) Innerhalb einer Tagung beruft und schließt die einzelnen Sitzungen des Nationalrates sein Präsident. Dieser ist verpflichtet, innerhalb einer Tagung eine Sitzung spätestens binnen fünf Tagen einzuberufen, wenn dies wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung verlangt.
+(5) Innerhalb einer Tagung beruft der Präsident des Nationalrates die einzelnen Sitzungen ein. Wenn innerhalb einer Tagung wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung es verlangt, ist der Präsident verpflichtet, eine Sitzung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen fünf Tagen nach Eintreffen des Verlangens beim Präsidenten zusammentritt.
+(6) Für den Fall, daß die gewählten Präsidenten des Nationalrates an der Ausübung ihres Amtes verhindert oder deren Ämter erledigt sind, hat das Bundesgesetz über die Geschäftsordnung des Nationalrates Sonderbestimmungen über die Einberufung des Nationalrates zu treffen.
 
 ## Art. 29
 <!-- {"label":"Art. 29","id":"NOR12002703","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -328,9 +329,9 @@ Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zw
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 
 ## Art. 31
-<!-- {"label":"Art. 31","id":"NOR12002705","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 31","id":"NOR12008098","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 31. Zu einem Beschluß des Nationalrates ist, soweit in diesem Gesetz nicht anderes bestimmt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
+Artikel 31. Zu einem Beschluß des Nationalrates ist, soweit in diesem Gesetz nicht anderes bestimmt oder im Bundesgesetz über die Geschäftsordnung des Nationalrates für einzelne Angelegenheiten nicht anderes festgelegt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12002706","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -474,11 +475,11 @@ Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsfü
 (3) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 53
-<!-- {"label":"Art. 53","id":"NOR12002727","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 53","id":"NOR12008099","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
 Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse einsetzen.
-(2) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
-(3) Das Verfahren der Untersuchungsausschüsse wird durch das Gesetz über die Geschäftsordnung des Nationalrates geregelt.
+(2) Die nähere Regelung hinsichtlich der Einsetzung und des Verfahrens von Untersuchungsausschüssen wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen.
+(3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
 
 ## Art. 54
 <!-- {"label":"Art. 54","id":"NOR12007827","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -486,10 +487,10 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 Artikel 54. Der Nationalrat wirkt an der Festsetzung von Eisenbahntarifen, Post- und Fernmeldegebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"NOR12002729","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 55","id":"NOR12008100","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
-(2) Der Hauptausschuß wählt aus seiner Mitte einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Die Mitglieder und Ersatzmitglieder des ständigen Unterausschusses müssen ihren Wohnsitz am Sitz des Nationalrates haben. Die Geschäftsordnung hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29, Absatz 1, vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
+Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen sowie daß dem Hauptausschuß von seiten der Bundesregierung oder eines Bundesministers Berichte zu erstatten sind. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
+(2) Der Hauptausschuß wählt aus seiner Mitte einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
 
 ## Art. 56
 <!-- {"label":"Art. 56","id":"NOR12002730","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
@@ -594,11 +595,11 @@ Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit 
 (2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, betraut der Bundespräsident ein Mitglied der Bundesregierung mit der Vertretung des Bundeskanzlers.
 
 ## Art. 70
-<!-- {"label":"Art. 70","id":"NOR12002744","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 70","id":"NOR12008101","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
 Artikel 70. (1) Der Bundeskanzler und auf seinen Vorschlag die übrigen Mitglieder der Bundesregierung werden vom Bundespräsidenten ernannt. Zur Entlassung des Bundeskanzlers oder der gesamten Bundesregierung ist ein Vorschlag nicht erforderlich; die Entlassung einzelner Mitglieder der Bundesregierung erfolgt auf Vorschlag des Bundeskanzlers. Die Gegenzeichnung erfolgt, wenn es sich um die Ernennung des Bundeskanzlers oder der gesamten Bundesregierung handelt, durch den neubestellten Bundeskanzler; die Entlassung bedarf keiner Gegenzeichnung.
 (2) Zum Bundeskanzler, Vizekanzler oder Bundesminister kann nur ernannt werden, wer zum Nationalrat wählbar ist; die Mitglieder der Bundesregierung müssen nicht dem Nationalrat angehören.
-(3) Wird vom Bundespräsidenten eine neue Bundesregierung zu einer Zeit bestellt, in welcher der Nationalrat nicht tagt, so hat er den Nationalrat binnen einer Woche zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Artikel 28, Absatz 2) einzuberufen.
+(3) Wird vom Bundespräsidenten eine neue Bundesregierung zu einer Zeit bestellt, in welcher der Nationalrat nicht tagt, so hat er den Nationalrat zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Artikel 28 Absatz 2) einzuberufen, und zwar so, daß der Nationalrat binnen einer Woche zusammentritt.
 
 ## Art. 71
 <!-- {"label":"Art. 71","id":"NOR12002745","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -625,9 +626,9 @@ Artikel 74. (1) Versagt der Nationalrat der Bundesregierung oder einzelnen ihrer
 (3) Unbeschadet der dem Bundespräsidenten nach Artikel 70, Absatz 1, sonst zustehenden Befugnis sind die Bundesregierung oder ihre einzelnen Mitglieder vom Bundespräsidenten in den gesetzlich bestimmten Fällen oder auf ihren Wunsch des Amtes zu entheben.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"NOR12002749","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 75","id":"NOR12008102","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 75. Die Mitglieder der Bundesregierung sowie die von ihnen entsendeten Vertreter sind berechtigt, an allen Beratungen des Nationalrates, des Bundesrates und der Bundesversammlung sowie der Ausschüsse dieser Vertretungskörper teilzunehmen, jedoch an solchen Beratungen des Hauptausschusses des Nationalrates, die nach den Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates grundsätzlich nichtöffentlich sind, nur auf besondere Einladung. Sie müssen auf ihr Verlangen jedesmal gehört werden. Der Nationalrat, der Bundesrat und die Bundesversammlung sowie deren Ausschüsse können die Anwesenheit der Mitglieder der Bundesregierung verlangen.
+Artikel 75. Die Mitglieder der Bundesregierung sowie die Staatssekretäre sind berechtigt, an allen Verhandlungen des Nationalrates, des Bundesrates und der Bundesversammlung sowie der Ausschüsse (Unterausschüsse) dieser Vertretungskörper teilzunehmen, jedoch an Verhandlungen des ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse des Nationalrates nur auf besondere Einladung. Sie haben nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates sowie der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal gehört zu werden. Der Nationalrat, der Bundesrat und die Bundesversammlung sowie deren Ausschüsse (Unterausschüsse) können die Anwesenheit der Mitglieder der Bundesregierung verlangen und diese um die Einleitung von Erhebungen ersuchen.
 
 ## Art. 76
 <!-- {"label":"Art. 76","id":"NOR12002750","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1022,10 +1023,16 @@ Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist
 Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
 (2) Der Präsident und der Vizepräsident des Rechnungshofes können durch Beschluß des Nationalrates abberufen werden.
 
-## Art. 124
-<!-- {"label":"Art. 124","id":"NOR12003720","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+## Art. 123a
+<!-- {"label":"Art. 123a","id":"NOR12008106","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom Vizepräsidenten und, wenn auch dieser verhindert ist, von dem rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist.
+Artikel 123a. (1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
+(2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
+
+## Art. 124
+<!-- {"label":"Art. 124","id":"NOR12008107","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+
+Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom Vizepräsidenten und, wenn auch dieser verhindert ist, von dem rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123, Absatz 1.
 
 ## Art. 125
@@ -1045,12 +1052,12 @@ Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung
 Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Bundesgesetz geregelt.
 
 ## Art. 126b
-<!-- {"label":"Art. 126b","id":"NOR12003724","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 126b","id":"NOR12008108","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
 Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, ferner die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
 (2) Der Kontrolle des Rechnungshofes unterliegt weiter die Gebarung von Unternehmungen, die der Bund allein betreibt oder an denen der Bund finanziell beteiligt ist. Überprüft der Rechnungshof die Gebarung einer solchen Unternehmung, so kann er auch die Gebarung von Unternehmungen überprüfen, an denen diese Unternehmung finanziell beteiligt ist. Einer finanziellen Beteiligung ist die treuhändige Verwaltung von Bundesvermögen, die Übernahme der Ertrags- oder Ausfallshaftung für eine Unternehmung, die Gewährung eines zur Führung einer Unternehmung notwendigen Darlehens aus Bundesmitteln oder die Zuwendung einer demselben Zwecke dienenden Beihilfe aus Bundesmitteln gleichzuhalten.
 (3) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Bundes zu überprüfen.
-(4) Der Rechnungshof hat auf begründetes Ersuchen der Bundesregierung oder eines Bundesministers in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+(4) Der Rechnungshof hat auf Beschluß des Nationalrates oder auf Verlangen von Mitgliedern des Nationalrates in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen. Die nähere Regelung wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen. Desgleichen hat der Rechnungshof auf begründetes Ersuchen der Bundesregierung oder eines Bundesministers solche Akte durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
 (5) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
 
 ## Art. 126c
@@ -1059,10 +1066,10 @@ Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, 
 Artikel 126c. Der Rechnungshof ist befugt, die Gebarung der Träger der Sozialversicherung zu überprüfen.
 
 ## Art. 126d
-<!-- {"label":"Art. 126d","id":"NOR12006077","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
+<!-- {"label":"Art. 126d","id":"NOR12008109","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
-Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit jährlich spätestens bis zur ersten Sitzung der Herbsttagung Bericht. Überdies kann der Rechnunshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist zu veröffentlichen; eine Veröffentlichung seines Inhaltes darf jedoch nicht vor Beginn der Beratung im Nationalrat erfolgen.
-(2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten. Der Ausschuß hat die Verhandlung jedes Berichtes binnen sechs Wochen durchzuführen. Dann erstattet er dem Nationalrat Bericht.
+Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit im vorausgegangenen Jahr spätestens bis 15. Oktober jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist zu veröffentlichen; eine Veröffentlichung seines Inhaltes darf jedoch nicht vor Beginn der Beratung im Nationalrat erfolgen.
+(2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
 <!-- {"label":"Art. 127","id":"NOR12003727","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
@@ -1206,7 +1213,7 @@ Artikel 139 entsprechend mit der Maßgabe anzuwenden, daß Staatsverträge, dere
 (2) Stellt der Verfassungsgerichtshof die Gesetz- oder Verfassungswidrigkeit eines Staatsvertrages fest, der durch Erlassung von Gesetzen oder Verordnungen zu erfüllen ist, so erlischt die Wirksamkeit des Beschlusses nach Artikel 50 Absatz 2 oder der Anordnung nach Artikel 65 Absatz 1 zweiter Satz.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR12005859","since":"1958-02-07","amended_by":"BGBl. Nr. 12/1958"} -->
+<!-- {"label":"Art. 141","id":"NOR12008243","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - a) über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zu den gesetzgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
@@ -1215,7 +1222,8 @@ Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - d) auf Antrag eines satzungsgebenden Organs (Vertretungskörpers) einer gesetzlichen beruflichen Vertretung auf Mandatsverlust eines der Mitglieder eines solchen Organs;
 - e) soweit in den die Wahlen regelnden Bundes- oder Landesgesetzen die Erklärung des Mandatsverlustes durch Bescheid einer Verwaltungsbehörde vorgesehen ist, über die Anfechtung solcher Bescheide, durch die der Verlust des Mandats in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wurde, nach Erschöpfung des Instanzenzuges.
 Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlverfahrens beziehungsweise auf einen gesetzlich vorgesehenen Grund für den Verlust der Mitgliedschaft in einem allgemeinen Vertretungskörper, in einem mit der Vollziehung betrauten Organ einer Gemeinde oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlich beruflichen Vertretung begründet werden. Der Verfassungsgerichtshof hat einer Wahlanfechtung stattzugeben, wenn die behauptete Rechtswidrigkeit eines Wahlverfahrens erwiesen wurde und auf das Wahlergebnis von Einfluß war. In dem Verfahren vor den Verwaltungsbehörden hat auch der allgemeine Vertretungskörper und die gesetzliche berufliche Vertretung Parteistellung.
-(2) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
+(2) Wird einer Anfechtung gemäß Absatz 1 lit. a stattgegeben und dadurch die teilweise oder gänzliche Wiederholung der Wahl des Nationalrates oder eines Landtages erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat im Zeitpunkt der Übernahme desselben durch jene Mitglieder, die bei der innerhalb von 100 Tagen nach der Zustellung des Erkenntnisses des Verfassungsgerichtshofes durchzuführenden Wiederholungswahl gewählt wurden.
+(3) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
 <!-- {"label":"Art. 142","id":"NOR12006236","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
