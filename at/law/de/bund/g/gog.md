@@ -155,12 +155,6 @@ Zuständigkeitsbestimmungen und Revisionsentscheidung durch den Obersten Gericht
 (Anm.: Aufgehoben durch § 5 BG, RGBl. 41/1907)
 Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in Senaten von sechs Räthen und einem Vorsitzenden, wenn auch die Revision gegen gleichlautende Urtheile gerichtet ist und auf deren Zulassung erkannt werden soll.
 
-## § 47
-<!-- {"label":"§ 47","id":"NOR12000122","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 47.
-(Anm.: Gegenstandslos.)
-
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
@@ -358,36 +352,6 @@ Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolg
 **Sechster Abschnitt.**
 Übergangs- und Schlußbestimmungen.
 §. 91.
-(Anm.: Gegenstandslos.)
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR12000168","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 92.
-(Anm.: Gegenstandslos.)
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR12000169","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 93.
-(Anm.: Gegenstandslos.)
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR12000170","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 94.
-(Anm.: Gegenstandslos.)
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR12000171","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 95.
-(Anm.: Gegenstandslos.)
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR12000172","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
-
-§. 96.
 (Anm.: Gegenstandslos.)
 
 ## § 97
