@@ -41,7 +41,7 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB “Beamter” umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40035050","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40048628","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Versetzung in den dauernden Ruhestand**
 § 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen
@@ -85,24 +85,19 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenussfähigen Gesamtdienstzeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40020561","since":"2003-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40043228","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Ruhegenussberechnungsgrundlage**
 § 4. Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
-- 1. Im Zeitpunkt der Ruhestandsversetzung ist die jeweilige besoldungsrechtliche Stellung des Beamten der besten 216 Beitragsmonate zu bewerten.
-- 2. Es ist für jeden Beitragsmonat - das ist jeder Monat der ruhegenussfähigen Beamtendienstzeit, für den ein Pensions(sicherungs)beitrag geleistet wurde - die Beitragsgrundlage heranzuziehen. Diese besteht aus den für die Bemessung des Pensions(sicherungs)beitrages relevanten Bestandteilen des Monatsentgeltes (= Gehalt sowie allfällige ruhegenussfahige Zulagen). Sonderzahlungen bleiben dabei außer Betracht. Ebenfalls bleiben Zeiten außer Betracht, die zwar zur ruhegenussfähigen Gesamtdienstzeit zählen, für die jedoch kein Pensionsbeitrag - wenn auch allenfalls ein besonderer Pensionsbeitrag - geleistet wurde, und zwar
+- 1. Für jeden Beitragsmonat - das ist jeder Monat der ruhegenussfähigen Beamtendienstzeit, für den ein Pensionsbeitrag geleistet wurde - ist die Beitragsgrundlage zu ermitteln. Diese besteht aus den für die Bemessung des Pensionsbeitrages relevanten Bestandteilen des Monatsentgeltes (= Gehalt sowie allfällige ruhegenussfähige Zulagen). Sonderzahlungen und der Nebengebührendurchschnittssatz bleiben dabei außer Betracht. Ebenfalls bleiben Zeiten außer Betracht, die zwar zur ruhegenussfähigen Gesamtdienstzeit zählen, für die jedoch kein Pensionsbeitrag - wenn auch allenfalls ein besonderer Pensionsbeitrag - geleistet wurde, und zwar
   - a) angerechnete Ruhegenussvordienstzeiten,
-  - b) angerechnete Ruhestandszeiten,
-  - c) zugerechnete Zeiträume und
-  - d) sonstige durch besondere Bestimmungen als ruhegenussfähig erklärte Zeiten.
-Beitragsgrundlagen aus den dem Jahr der Wirksamkeit des Ausscheidens aus dem aktiven Dienstverhältnis vorangegangenen Jahren sind mit den Aufwertungsfaktoren gemäß den §§ 108 Abs. 4 und 108c ASVG, BGBl. Nr. 189/1955, aufzuwerten.
-- 3. Liegen mindestens 216 Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe der 216 höchsten Beitragsgrundlagen nach Z 1, geteilt durch 216. Im Falle des Ausscheidens aus dem Dienststand durch Ruhestandsversetzung nach dem vollendeten
-    - a) 61. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “209”,
-    - b) 62. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “202”,
-    - c) 63. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “195”,
-    - d) 64. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “188”,
-    - e) 65. Lebensjahr tritt an die Stelle der Zahl “216” jeweils die Zahl “180”.
-Liegen weniger als die nach Z 3 jeweils zu berücksichtigenden Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe aller Beitragsgrundlagen nach Z 1 und 2, geteilt durch die Anzahl der vorhandenen Beitragsmonate.
+  - b) angerechnete Ruhestandszeiten und
+  - c) zugerechnete Zeiträume.
+- 2. Die ermittelten Beitragsgrundlagen sind mit den Aufwertungsfaktoren gemäß den §§ 108 Abs. 4 und 108c ASVG, BGBl. Nr. 189/1955, aufzuwerten.
+- 3. Ein Vierhundertachtzigstel der Summe der 480 höchsten Beitragsgrundlagen nach Z 1 und 2 bildet die Ruhegenussberechnungsgrundlage. Sind gemäß § 53a Abs. 2 oder gemäß Z 4 oder Z 5 weniger als 480 Beitragsgrundlagen heranzuziehen, so entspricht der Divisor immer der Anzahl der heranzuziehenden Beitragsmonate.
+- 4. Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 des Pensionsgesetzes 1965 (PG 1965), BGBl. Nr. 340, verringern die Anzahl der zur Ermittlung der Ruhegenussberechnungsgrundlage heranzuziehenden Beitragsmonate um höchstens 36 pro Kind, wobei sich überlagernde Zeiten der Kindererziehung abweichend von § 25a Abs. 3 zweiter Satz PG 1965 für jedes Kind gesondert zählen. Die Anzahl von 180 Beitragsmonaten darf dadurch nicht unterschritten werden.
+- 5. Zeiten einer Dienstfreistellung auf Grund einer Familienhospizkarenz verringern die zur Ermittlung der Ruhegenussberechnungsgrundlage heranzuziehenden Beitragsmonate um die Anzahl der vollen Monate der Dienstfreistellung. Die Anzahl von 180 Beitragsmonaten darf dadurch nicht unterschritten werden.
+- 6. Liegen weniger als die nach Z 3 bis 5, allenfalls in Verbindung mit § 53a Abs. 2, jeweils zu berücksichtigenden Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe aller vorhandenen Beitragsgrundlagen, geteilt durch die Anzahl der vorhandenen Beitragsmonate.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40031428","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -132,12 +127,11 @@ Liegen weniger als die nach Z 3 jeweils zu berücksichtigenden Beitragsmonate vo
 (2) Die Zeit der Beurlaubung gegen Karenz der Gebühren ist ruhegenussfähig, soweit sich aus dem jeweiligen Dienstvertrag nichts anderes ergibt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40020687","since":"2003-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40043229","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Ausmaß des Ruhegenusses**
-§ 8. (1) Der Ruhegenuss beträgt bei einer ruhegenussfähigen Gesamtdienstzeit von zehn Jahren 40 vH der Ruhegenussberechnungsgrundlage.
-(2) Dieser Hundertsatz erhöht sich für das elfte bis vierunddreißigste ruhegenussfähige Dienstjahr um je 1,7 vH und für das fünfunddreißigste ruhegenussfähige Dienstjahr um 2,2 vH der Ruhegenussberechnungsgrundlage.
-(3) Das Höchstausmaß des Ruhegenusses beträgt 83 vH der Ruhegenussberechnungsgrundlage.
+§ 8. (1) Der Ruhegenuss beträgt für die ersten zehn Dienstjahre 40% und für jedes weitere ruhegenussfähige Dienstjahr 1,229% und für jeden weiteren Dienstmonat 0,1024% der Ruhegenussberechnungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
+(2) Das Höchstausmaß des Ruhegenusses beträgt 83% der Ruhegenussberechnungsgrundlage.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40020569","since":"2001-01-01"} -->
@@ -203,7 +197,7 @@ Liegen weniger als die nach Z 3 jeweils zu berücksichtigenden Beitragsmonate vo
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40020575","since":"2000-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40048629","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Berechnungsgrundlagen für die Ermittlung des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Als Berechnungsgrundlage des überlebenden Ehegatten, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, gilt
@@ -565,7 +559,7 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 § 37a. Wird Beziehern einer Pension nach dem ASVG ein Wertausgleich nach § 299a ASVG gewährt, so gebührt Beziehern einer wiederkehrenden Leistung nach diesem Bundesgesetz unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40020632","since":"2001-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40048631","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Abschnitt V**
 **Todesfallbeitrag, Bestattungskostenbeitrag, Pflegekostenbeitrag**
@@ -742,96 +736,47 @@ angerechnet werden.
 (2) Dieses Bundesgesetz ist auf ab 1. Oktober 2000 neu anfallende Ruhe- oder Versorgungsgenüsse anzuwenden. Auf Personen, die am 30. September 2000 Anspruch auf Pensionsversorgung gegen die Österreichischen Bundesbahnen haben, sind die am 30. September geltenden Regelungen über die Pensionsversorgung der Beamten der Österreichischen Bundesbahnen, ihrer Angehörigen und Hinterbliebenen abweichend von § 1 Abs. 1 Z 2 und 3 weiterhin anzuwenden. Abweichend davon gelten die §§ 37 bis 41 dieses Bundesgesetzes sowie § 21 Abs. 3c und 4 des Bundesbahngesetzes 1992, BGBl. Nr. 825, auch für diese Personen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40020653","since":"2000-10-01"} -->
+<!-- {"label":"§ 53","id":"NOR40043231","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übergangsbestimmungen für Beamte des Dienststandes**
 § 53. (1) Für Beamte, die sich am 1. Jänner 1966 im Dienststand befunden haben, bleiben die nach den bisherigen Vorschriften erfolgten Anrechnungen von Ruhegenussvordienstzeiten aufrecht.
-(2) Wenn die Anrechnung von Ruhegenussvordienstzeiten nach der Bundesbahn-Pensionsordnung 1966 zu einem günstigeren Gesamtergebnis führte als die nach den vorhergehenden Vorschriften vorgenommene Anrechnung, ist der das Gesamtergebnis der bisherigen Anrechnung übersteigende Zeitraum aus Anlass des Ausscheidens des Beamten aus dem Dienststand insoweit zusätzlich als Ruhegenussvordienstzeit anzurechnen, als dies zum Erreichen des Höchstausmaßes des Ruhegenusses (§ 8 Abs. 3) erforderlich ist.
+(2) Wenn die Anrechnung von Ruhegenussvordienstzeiten nach der Bundesbahn-Pensionsordnung 1966 zu einem günstigeren Gesamtergebnis führte als die nach den vorhergehenden Vorschriften vorgenommene Anrechnung, ist der das Gesamtergebnis der bisherigen Anrechnung übersteigende Zeitraum aus Anlass des Ausscheidens des Beamten aus dem Dienststand insoweit zusätzlich als Ruhegenussvordienstzeit anzurechnen, als dies zum Erreichen des Höchstausmaßes des Ruhegenusses (§ 8 Abs. 2) erforderlich ist.
 (3) Soweit die Österreichischen Bundesbahnen für die zusätzlich angerechneten Ruhegenussvordienstzeiten keinen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen erhalten, ist ein besonderer Pensionsbeitrag zu leisten. Die Bestimmungen des § 49 gelten sinngemäß mit der Maßgabe, dass der Hundertsatz 7 beträgt. Die Bemessungsgrundlage dieses besonderen Pensionsbeitrages bildet das Gehalt, das dem Beamten im Zeitpunkt des Ausscheidens aus dem Dienststand gebührt hat, einschließlich der ruhegenussfähigen Zulagen.
 (4) Ergibt sich auf Grund der ruhegenussfähigen Gesamtdienstzeit bei Anwendung der bis zum In-Kraft-Treten der Bundesbahn-Pensionsordnung 1966 für die Beamten der Österreichischen Bundesbahnen geltenden pensionsrechtlichen Bestimmungen ein höherer Hundertsatz als nach § 8 Abs. 1 und 2, so ist dieser höhere Hundertsatz für das Ausmaß des Ruhe- und Versorgungsgenusses maßgebend.
 (5) Die Bestimmungen des Abs. 4 finden nur auf Bundesbahnbeamte Anwendung, die vor der Kundmachung der Bundesbahn-Pensionsordnung 1966 erstmals in den Bundesbahndienst aufgenommen worden sind.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40020886","since":"2003-01-01"} -->
+<!-- {"label":"§ 53a","id":"NOR40043232","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übergangsbestimmungen zur Durchrechnung**
 § 53a. (1) Für Beamte und Hinterbliebene, die am 31. Dezember 2002 Anspruch auf einen Ruhe- oder Versorgungsbezug haben, sowie bei der Bemessung von Versorgungsbezügen nach solchen Ruhebezügen, gelten die Bestimmungen dieses Bundesgesetzes in der bis zum 31. Dezember 2002 geltenden Fassung weiter.
-(2) Gebührt ein Ruhe- oder ein Versorgungsbezug nach einem im Dienststand verstorbenen Beamten erstmals in einem in der folgenden Tabelle bezeichneten Jahr, so ist die Zahl “216” in § 4 Z 1 durch folgende Zahlen zu ersetzen:
-____________________________________
-Jahr Zahl
-____________________________________
-2003 12
-____________________________________
-2004 24
-____________________________________
-2005 36
-____________________________________
-2006 48
-____________________________________
-2007 60
-____________________________________
-2008 72
-____________________________________
-2009 84
-____________________________________
-2010 96
-____________________________________
-2011 108
-____________________________________
-2012 120
-____________________________________
-2013 132
-____________________________________
-2014 144
-____________________________________
-2015 156
-____________________________________
-2016 168
-____________________________________
-2017 180
-____________________________________
-2018 192
-____________________________________
-2019 204
-____________________________________
-(3) Gebührt ein Ruhebezug oder ein Versorgungsbezug nach einem im Dienststand verstorbenen Beamten erstmals in einem in der folgenden Tabelle bezeichneten Jahr, so sind die jeweils letzten Zahlen in § 4 Z 3 lit. a bis e jeweils durch folgende Zahlen zu ersetzen:
-____________________________________________________________________
-Jahr lit. a lit. b lit. c lit. d lit. e
-____________________________________________________________________
-2003 11 11 10 10 10
-____________________________________________________________________
-2004 23 22 21 20 20
-____________________________________________________________________
-2005 35 33 32 31 30
-____________________________________________________________________
-2006 46 44 43 42 40
-____________________________________________________________________
-2007 58 55 54 52 50
-____________________________________________________________________
-2008 70 67 65 63 60
-____________________________________________________________________
-2009 81 78 75 73 70
-____________________________________________________________________
-2010 93 89 86 84 80
-____________________________________________________________________
-2011 105 101 97 94 90
-____________________________________________________________________
-2012 116 112 108 105 100
-____________________________________________________________________
-2013 128 124 119 115 110
-____________________________________________________________________
-2014 140 135 130 125 120
-____________________________________________________________________
-2015 152 146 140 136 130
-____________________________________________________________________
-2016 163 157 151 146 140
-____________________________________________________________________
-2017 174 169 162 157 150
-____________________________________________________________________
-2018 186 180 173 168 160
-____________________________________________________________________
-2019 197 191 184 178 170
-____________________________________________________________________
+(2) Gebührt ein Ruhe- oder ein Versorgungsbezug nach einem im Dienststand verstorbenen Beamten erstmals in einem in der folgenden Tabelle bezeichneten Jahr, so ist die Zahl „480“ in § 4 Z 3 durch folgende Zahlen zu ersetzen:
+| Jahr | Zahl |
+| 2004 | 24 |
+| 2005 | 36 |
+| 2006 | 48 |
+| 2007 | 60 |
+| 2008 | 72 |
+| 2009 | 84 |
+| 2010 | 96 |
+| 2011 | 110 |
+| 2012 | 126 |
+| 2013 | 144 |
+| 2014 | 164 |
+| 2015 | 186 |
+| 2016 | 208 |
+| 2017 | 230 |
+| 2018 | 252 |
+| 2019 | 274 |
+| 2020 | 296 |
+| 2021 | 319 |
+| 2022 | 342 |
+| 2023 | 365 |
+| 2024 | 388 |
+| 2025 | 411 |
+| 2026 | 434 |
+| 2027 | 457 |
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40043233","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -857,7 +802,7 @@ die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt 
 - 2. 40% des ruhegenussfähigen Monatsbezuges nicht unterschreiten.
 
 ## § 53d
-<!-- {"label":"§ 53d","id":"NOR40048632","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 53d","id":"NOR40048633","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 § 53d. (1) Ist der Ruhegenuss höher als nach den bis zur Einführung der Durchrechnung geltenden Bestimmungen (Vergleichspension), gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
 (2) Ist die Vergleichspension höher als der Ruhegenuss, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuss um diesen Erhöhungsbetrag zu erhöhen.
@@ -881,18 +826,100 @@ abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 § 54. Abweichend von den Bestimmungen der §§ 3 Abs. 2 lit. a und 11 lit. a bleibt Personen, die am 1. März 1985 nach der Bundesbahn-Pensionsordnung 1966 ungeachtet des Nichtbesitzes der österreichischen Staatsbürgerschaft eine Anwartschaft beziehungsweise einen Anspruch auf Pensionsversorgung (auch Unterhaltsbeitrag und dergleichen) gehabt haben, die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung gewahrt. Wird jedoch von diesen Personen die österreichische Staatsbürgerschaft nach diesem Zeitpunkt erworben und später wieder verloren, so erlöschen damit die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40020656","since":"2000-10-01"} -->
+<!-- {"label":"§ 54a","id":"NOR40043234","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übergangsbestimmungen zu § 2**
-§ 54a. An die Stelle des im § 2 Abs. 1 Z 3 angeführten Zeitraums von 18 Monaten tritt bei Erreichen der Anwartschaft auf Ruhegenuss im Höchstausmaß im Zeitraum
-- 1. vom 1. Oktober 2000 bis zum 31. Dezember 2000 ein Zeitraum von zwei Monaten,
-- 2. vom 1. Jänner 2001 bis zum 31. März 2001 ein Zeitraum von vier Monaten,
-- 3. vom 1. April 2001 bis zum 30. Juni 2001 ein Zeitraum von sechs Monaten,
-- 4. vom 1. Juli 2001 bis zum 30. September 2001 ein Zeitraum von acht Monaten,
-- 5. vom 1. Oktober 2001 bis zum 31. Dezember 2001 ein Zeitraum von zehn Monaten,
-- 6. vom 1. Jänner 2002 bis zum 31. März 2002 ein Zeitraum von zwölf Monaten,
-- 7. vom 1. April 2002 bis zum 30. Juni 2002 ein Zeitraum von 14 Monaten,
-- 8. vom 1. Juli 2002 bis zum 30. September 2002 ein Zeitraum von 16 Monaten.
+§ 54a. (1) Für Beamte, die in den in der folgenden Tabelle angegebenen Quartalen geboren sind, treten bei Ruhestandsversetzungen nach § 2 Abs. 1 Z 1 an die Stelle des dort angeführten 738. Lebensmonats und der dort angeführten ruhegenussfähigen Gesamtdienstzeit von 42 Jahren der jeweils in der mittleren Tabellenspalte angeführte Lebensmonat und die in der rechten Spalte angeführte ruhegenussfähige Gesamtdienstzeit:
+| bis einschließlich |
+| 2. Quartal 1946 | 696. | 38 Jahre und 6 Monate |
+| 3. Quartal 1946 | 698. | 38 Jahre und 8 Monate |
+| 4. Quartal 1946 | 700. | 38 Jahre und 10 Monate |
+| 1. Quartal 1947 | 701. | 38 Jahre und 11 Monate |
+| 2. Quartal 1947 | 702. | 39 Jahre |
+| 3. Quartal 1947 | 703. | 39 Jahre und 1 Monat |
+| 4. Quartal 1947 | 704. | 39 Jahre und 2 Monate |
+| 1. Quartal 1948 | 705. | 39 Jahre und 3 Monate |
+| 2. Quartal 1948 | 706. | 39 Jahre und 4 Monate |
+| 3. Quartal 1948 | 707. | 39 Jahre und 5 Monate |
+| 4. Quartal 1948 | 708. | 39 Jahre und 6 Monate |
+| 1. Quartal 1949 | 709. | 39 Jahre und 7 Monate |
+| 2. Quartal 1949 | 710. | 39 Jahre und 8 Monate |
+| 3. Quartal 1949 | 711. | 39 Jahre und 9 Monate |
+| 4. Quartal 1949 | 712. | 39 Jahre und 10 Monate |
+| 1. Quartal 1950 | 713. | 39 Jahre und 11 Monate |
+| 2. Quartal 1950 | 714. | 40 Jahre |
+| 3. Quartal 1950 | 715. | 40 Jahre und 1 Monat |
+| 4. Quartal 1950 | 716. | 40 Jahre und 2 Monate |
+| 1. Quartal 1951 | 717. | 40 Jahre und 3 Monate |
+| 2. Quartal 1951 | 718. | 40 Jahre und 4 Monate |
+| 3. Quartal 1951 | 719. | 40 Jahre und 5 Monate |
+| 4. Quartal 1951 | 720. | 40 Jahre und 6 Monate |
+| 1. Quartal 1952 | 721. | 40 Jahre und 7 Monate |
+| 2. Quartal 1952 | 722. | 40 Jahre und 8 Monate |
+| 3. Quartal 1952 | 723. | 40 Jahre und 9 Monate |
+| 4. Quartal 1952 | 724. | 40 Jahre und 10 Monate |
+| 1. Quartal 1953 | 725. | 40 Jahre und 11 Monate |
+| 2. Quartal 1953 | 726. | 41 Jahre |
+| 3. Quartal 1953 | 727. | 41 Jahre und 1 Monat |
+| 4. Quartal 1953 | 728. | 41 Jahre und 2 Monate |
+| 1. Quartal 1954 | 729. | 41 Jahre und 3 Monate |
+| 2. Quartal 1954 | 730. | 41 Jahre und 4 Monate |
+| 3. Quartal 1954 | 731. | 41 Jahre und 5 Monate |
+| 4. Quartal 1954 | 732. | 41 Jahre und 6 Monate |
+| 1. Quartal 1955 | 733. | 41 Jahre und 7 Monate |
+| 2. Quartal 1955 | 734. | 41 Jahre und 8 Monate |
+| 3. Quartal 1955 | 735. | 41 Jahre und 9 Monate |
+| 4. Quartal 1955 | 736. | 41 Jahre und 10 Monate |
+| 1. Quartal 1956 | 737. | 41 Jahre und 11 Monate |
+(2) An die Stelle der im § 2 Abs. 1 Z 3 angeführten Wartefrist von 60 Monaten tritt bei Erreichen der Anwartschaft auf Ruhegenuss im Höchstausmaß im
+- 4. Quartal 2000 eine Wartefrist von zwei Monaten,
+- 1. Quartal 2001 eine Wartefrist von vier Monaten,
+- 2. Quartal 2001 eine Wartefrist von sechs Monaten,
+- 3. Quartal 2001 eine Wartefrist von acht Monaten,
+- 4. Quartal 2001 eine Wartefrist von zehn Monaten,
+- 1. Quartal 2002 eine Wartefrist von zwölf Monaten,
+- 2. Quartal 2002 eine Wartefrist von 14 Monaten,
+- 3. Quartal 2002 eine Wartefrist von 16 Monaten.
+- 4. Quartal 2002, im Jahr 2003 oder im 1. oder 2. Quartal 2004 eine Wartefrist von 18 Monaten,
+- 3. Quartal 2004 eine Wartefrist von 20 Monaten,
+- 4. Quartal 2004 eine Wartefrist von 22 Monaten,
+- 1. Quartal 2005 eine Wartefrist von 23 Monaten,
+- 2. Quartal 2005 eine Wartefrist von 24 Monaten,
+- 3. Quartal 2005 eine Wartefrist von 25 Monaten,
+- 4. Quartal 2005 eine Wartefrist von 26 Monaten,
+- 1. Quartal 2006 eine Wartefrist von 27 Monaten,
+- 2. Quartal 2006 eine Wartefrist von 28 Monaten,
+- 3. Quartal 2006 eine Wartefrist von 29 Monaten,
+- 4. Quartal 2006 eine Wartefrist von 30 Monaten,
+- 1. Quartal 2007 eine Wartefrist von 31 Monaten,
+- 2. Quartal 2007 eine Wartefrist von 32 Monaten,
+- 3. Quartal 2007 eine Wartefrist von 33 Monaten,
+- 4. Quartal 2007 eine Wartefrist von 34 Monaten,
+- 1. Quartal 2008 eine Wartefrist von 35 Monaten,
+- 2. Quartal 2008 eine Wartefrist von 36 Monaten,
+- 3. Quartal 2008 eine Wartefrist von 37 Monaten,
+- 4. Quartal 2008 eine Wartefrist von 38 Monaten,
+- 1. Quartal 2009 eine Wartefrist von 39 Monaten,
+- 2. Quartal 2009 eine Wartefrist von 40 Monaten,
+- 3. Quartal 2009 eine Wartefrist von 41 Monaten,
+- 4. Quartal 2009 eine Wartefrist von 42 Monaten,
+- 1. Quartal 2010 eine Wartefrist von 43 Monaten,
+- 2. Quartal 2010 eine Wartefrist von 44 Monaten,
+- 3. Quartal 2010 eine Wartefrist von 45 Monaten,
+- 4. Quartal 2010 eine Wartefrist von 46 Monaten,
+- 1. Quartal 2011 eine Wartefrist von 47 Monaten,
+- 2. Quartal 2011 eine Wartefrist von 48 Monaten,
+- 3. Quartal 2011 eine Wartefrist von 49 Monaten,
+- 4. Quartal 2011 eine Wartefrist von 50 Monaten,
+- 1. Quartal 2012 eine Wartefrist von 51 Monaten,
+- 2. Quartal 2012 eine Wartefrist von 52 Monaten,
+- 3. Quartal 2012 eine Wartefrist von 53 Monaten,
+- 4. Quartal 2012 eine Wartefrist von 54 Monaten,
+- 1. Quartal 2013 eine Wartefrist von 55 Monaten,
+- 2. Quartal 2013 eine Wartefrist von 56 Monaten,
+- 3. Quartal 2013 eine Wartefrist von 57 Monaten,
+- 4. Quartal 2013 eine Wartefrist von 58 Monaten,
+- 1. Quartal 2014 eine Wartefrist von 59 Monaten.
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR40035056","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -963,7 +990,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40048634","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 60","id":"NOR40067090","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1015,7 +1042,7 @@ der Vollpension nicht überschreiten.
 § 63. Dieses Bundesgesetz ist vom Bundesminister für Verkehr, Innovation und Technologie zu vollziehen. Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der nach diesem Bundesgesetz gebührenden Leistungen mitzuwirken. Gegenüber dem Bund besteht kein Anspruch auf Ersatz des durch die Mitwirkung entstehenden Aufwandes.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40020670","since":"2003-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40058621","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Abschnitt XII**
 **Änderungen ab 1. Jänner 2003**
