@@ -1511,6 +1511,11 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 1. Er gilt unbeschränkt für Gruppenversicherte, die nach dem 31. Dezember 1994 in einen zu diesem Zeitpunkt bereits bestehenden Gruppenversicherungsvertrag aufgenommen werden. Für solche Gruppenversicherte kann der Versicherer einen anderen als den im Gruppenversicherungsvertrag vereinbarten Tarif vorsehen.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
+## § 191c
+<!-- {"label":"§ 191c","id":"NOR12038778","since":"1996-08-23","amended_by":"BGBl. Nr. 447/1996"} -->
+
+§ 191c. § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
