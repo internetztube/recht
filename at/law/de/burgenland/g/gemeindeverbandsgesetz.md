@@ -278,3 +278,55 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind mit Ausnahme von Kund
 **Durch Bundesgesetz oder Verordnung des Bundes gebildete Gemeindeverbände**
 **§ 26**
 Für Gemeindeverbände, die durch Bundesgesetz oder im Wege der Vollziehung des Bundes gebildet werden, gelten die organisationsrechtlichen Bestimmungen dieses Gesetzes.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40009306","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+
+**6. Abschnitt**
+**Sonderbestimmungen für Standesamts- und Staatsbürgerschaftsverbände**
+**§ 27**
+**Organe**
+Die Organe des Standesamtsverbandes und des Staatsbürgerschaftsverbandes sind
+- a) die Obfrau oder der Obmann und
+- b) die Verbandsversammlung.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG40009307","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+
+**§ 28**
+**Obfrau, Obmann**
+(1) Obfrau oder Obmann des Verbandes ist die Bürgermeisterin oder der Bürgermeister der Gemeinde, in der der Verband seinen Sitz hat.
+(2) Hat der Verband seinen Sitz außerhalb der verbandsangehörigen Gemeinden, ist die Obfrau oder der Obmann des Verbandes von der Verbandsversammlung zu wählen.
+(3) Der Obfrau oder dem Obmann obliegen alle Verbandsaufgaben, soweit dafür nicht die Verbandsversammlung zuständig ist.
+(4) Bei Verhinderung oder Befangenheit der Obfrau oder des Obmannes sind deren oder dessen Aufgaben durch die Person zu besorgen, die sie oder ihn als Bürgermeisterin oder als Bürgermeister vertritt.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG40009308","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+
+**§ 29**
+**Verbandsversammlung**
+(1) Die Verbandsversammlung besteht aus der Obfrau oder dem Obmann als Vorsitzende oder Vorsitzender und den übrigen Bürgermeisterinnen und Bürgermeistern der verbandsangehörigen Gemeinden. Die Vertretung eines Mitglieds der Verbandsversammlung erfolgt durch jene Person, die es als Bürgermeisterin oder als Bürgermeister vertritt.
+(2) Ist ein Mitglied der Verbandsversammlung verhindert an einer Sitzung teilzunehmen, hat es selbst für seine Vertretung zu sorgen.
+(3) Der Verbandsversammlung obliegt:
+- a) die Genehmigung des Haushaltsvoranschlags und des Rechnungsabschlusses;
+- b) die Zurkenntnisnahme des Ergebnisses der Rechnungsprüfung;
+- c) die Zurkenntnisnahme des Ergebnisses externer Prüfungen;
+- d) die Genehmigung des Protokolls;
+- e) die Wahl der Obfrau oder des Obmannes des Verbandes gemäß § 28 Abs. 2.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG40009309","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+
+**§ 30**
+**Kostenaufteilung**
+Die Differenz zwischen den Einnahmen und Ausgaben des Verbandes ist auf die verbandsangehörigen Gemeinden nach dem Verhältnis der bei der jeweils letzten Volkszählung ermittelten Einwohnerzahl dieser Gemeinden aufzuteilen.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG40009305","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+
+**7. Abschnitt**
+**Übergangsbestimmungen und Wirksamkeitsbeginn**
+**§ 31**
+(1) Durch dieses Gesetz werden bestehende landesgesetzliche Vorschriften über die Bildung und Organisation von Gemeindeverbänden nicht berührt.
+(2) Dieses Gesetz tritt mit 31. Dezember 1986 in Kraft.
+(3) Der 6. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 43/2009 tritt rückwirkend mit 31. Dezember 1986 in Kraft. Abweichend vom § 28 Abs. 2 und 4 gilt vom 31. Dezember 1986 bis 30. Juni 1997 jener Bürgermeister als zum Obmann des Gemeindeverbandes ´Standesamtsverband Bocksdorf in Stegersbach´ gewählt, der zum Obmann des nach dem Gemeindebedienstetengesetz 1971, LGBl. Nr. 13/1972, in der jeweils geltenden Fassung, gebildeten Gemeindeverbandes dieser Gemeinden gewählt wurde; dies gilt sinngemäß auch für seine Vertretung.
