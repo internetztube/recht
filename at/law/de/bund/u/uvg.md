@@ -82,25 +82,25 @@ language_status: "official"
 (BGBl. Nr. 278/1980, Art. I Z 7)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12033653","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 9","id":"NOR40013420","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Vertretung**
 § 9. (1) Wer zur Durchsetzung der Unterhaltsansprüche des Kindes berufen ist, hat dieses auch bei Stellung des Antrags auf Gewährung von Vorschüssen auf den gesetzlichen Unterhalt und in dem gerichtlichen Verfahren darüber zu vertreten.
-(2) Der Jugendwohlfahrtsträger wird mit der Zustellung des Beschlusses, mit dem Vorschüsse gewährt werden, Sachwalter des minderjährigen Kindes zur Durchsetzung der Unterhaltsansprüche.
-(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Sachwalterschaft nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2 oder 3 ist der Jugendwohlfahrtsträger zu entheben, wenn er zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag.
+(2) Der Jugendwohlfahrtsträger wird mit der Zustellung des Beschlusses, mit dem Vorschüsse gewährt werden, alleiniger gesetzlicher Vertreter des minderjährigen Kindes zur Durchsetzung der Unterhaltsansprüche.
+(3) Die Einstellung der Vorschüsse ist kein Grund zur Beendigung der Vertretung nach Abs. 2. Im Fall der Vorschußgewährung bloß nach § 4 Z 2 oder 3 ist der Jugendwohlfahrtsträger zu entheben, wenn er zur Durchsetzung des Unterhaltsanspruchs des Kindes nach der Lage des Falles nichts beizutragen vermag.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12033654","since":"1985-11-07"} -->
+<!-- {"label":"§ 10","id":"NOR40013421","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Zuständigkeit**
-§ 10. Über die Gewährung von Vorschüssen hat das Vormundschafts- oder Pflegschaftsgericht im Verfahren außer Streitsachen zu entscheiden.
+§ 10. Über die Gewährung von Vorschüssen hat das Pflegschaftsgericht im Verfahren außer Streitsachen zu entscheiden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12033655","since":"1985-11-07"} -->
+<!-- {"label":"§ 11","id":"NOR40013422","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Antrag**
 § 11. (1) Die Vorschüsse sind nur auf Antrag zu gewähren.
-(2) Soweit der Antragsteller die Voraussetzungen der Gewährung von Vorschüssen nicht auf Grund der Vormundschafts- oder Pflegschaftsakten, durch Urkunden oder sonst auf einfache Weise nachweisen kann, sind diese Voraussetzungen durch eine der Wahrheit entsprechende Erklärung des Vertreters glaubhaft zu machen; der Vertreter ist auf die strafrechtlichen Folgen einer wahrheitswidrigen Erklärung hinzuweisen.
+(2) Soweit der Antragsteller die Voraussetzungen der Gewährung von Vorschüssen nicht auf Grund der Pflegschaftsakten, durch Urkunden oder sonst auf einfache Weise nachweisen kann, sind diese Voraussetzungen durch eine der Wahrheit entsprechende Erklärung des Vertreters glaubhaft zu machen; der Vertreter ist auf die strafrechtlichen Folgen einer wahrheitswidrigen Erklärung hinzuweisen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12033656","since":"1985-11-07"} -->
@@ -194,10 +194,9 @@ language_status: "official"
 (3) Die Ersatzpflicht erlischt drei Jahre nach Auszahlung der Vorschüsse.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12033667","since":"1985-11-07"} -->
+<!-- {"label":"§ 23","id":"NOR40013432","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 23. Werden die Unterhaltsvorschüsse herabgesetzt oder eingestellt, keine Beträge nach § 19 Abs. 1 letzter Halbsatz einbehalten und ergibt sich aus der Aktenlage, daß ein Anspruch auf Ersatz zu Unrecht gewährter Vorschüsse nicht besteht, so ist dies von Amts wegen im Beschluß über die Herabsetzung oder Einstellung der Vorschüsse auszusprechen. Sonst hat, unabhängig vom Alter des Kindes, das Vormundschafts- oder Pflegschaftsgericht über den Ersatz zu Unrecht gewährter Vorschüsse auf Antrag des Päsidenten des Oberlandesgerichts im Verfahren außer Streitsachen zu entscheiden.
-(BGBl. Nr. 278/1980, Art. I Z 16)
+§ 23. Werden die Unterhaltsvorschüsse herabgesetzt oder eingestellt, keine Beträge nach § 19 Abs. 1 letzter Halbsatz einbehalten und ergibt sich aus der Aktenlage, daß ein Anspruch auf Ersatz zu Unrecht gewährter Vorschüsse nicht besteht, so ist dies von Amts wegen im Beschluß über die Herabsetzung oder Einstellung der Vorschüsse auszusprechen. Sonst hat, unabhängig vom Alter des Kindes, das Pflegschaftsgericht über den Ersatz zu Unrecht gewährter Vorschüsse auf Antrag des Päsidenten des Oberlandesgerichts im Verfahren außer Streitsachen zu entscheiden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12033668","since":"1985-11-07"} -->
@@ -222,20 +221,18 @@ language_status: "official"
 (3) Nimmt der Präsident des Oberlandesgerichts wahr, daß der Jugendwohlfahrtsträger ihre Pflicht zur Einbringung der bevorschußten Unterhaltsbeiträge ungenügend erfüllt, so hat er das Vormundschafts- oder Pflegschaftsgericht zu benachrichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12033672","since":"1985-11-07"} -->
+<!-- {"label":"§ 28","id":"NOR40013433","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 28. (1) Vorschüsse nach § 4 Z 2 hat der Unterhaltsschuldner unmittelbar dem Bund zu Handen des Präsidenten des Oberlandesgerichts zurückzuzahlen, soweit er nicht nachweist, daß er nach seinen Lebensverhältnissen außerstande gewesen ist, dem Kind Unterhaltsbeiträge bis zur Höhe der jeweils gewährten Vorschüsse zu leisten.
 (2) Der Beschluß über die Gewährung der Vorschüsse nach § 4 Z 2 gilt als Exekutionstitel; die Höhe des zu vollstreckenden Anspruchs hat das die Exekution bewilligende Gericht auf Grund einer Erklärung des Präsidenten des Oberlandesgerichts festzusetzen. Ein für den Zeitraum der Vorschußgewährung allenfalls bestehender Exekutionstitel auf Leistung des Unterhalts erlischt insoweit.
-(3) Einwendungen gegen die Rückzahlungspflicht hat der Unterhaltsschuldner, unabhängig vom Alter des Kindes, ausschließlich beim Vormundschafts- oder Pflegschaftsgericht geltend zu machen. Dieses entscheidet im Verfahren außer Streitsachen.
+(3) Einwendungen gegen die Rückzahlungspflicht hat der Unterhaltsschuldner, unabhängig vom Alter des Kindes, ausschließlich beim Pflegschaftsgericht geltend zu machen. Dieses entscheidet im Verfahren außer Streitsachen.
 (4) Die Geltendmachung von Einwendungen gilt als Grund für die Aufschiebung einer Exekution im Sinn des § 42 EO; § 44 Abs. 1 und 2 EO ist nicht anzuwenden. Soweit den Einwendungen rechtskräftig stattgegeben wird, ist die Exekution einzustellen.
-(BGBl. Nr. 278/1980, Art. I Z 17)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12033673","since":"1985-11-07"} -->
+<!-- {"label":"§ 29","id":"NOR40013434","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 29. (1) Vorschüsse nach § 4 Z 3 hat der Unterhaltsschuldner unmittelbar dem Bund zu Handen des Präsidenten des Oberlandesgerichts zurückzuzahlen, soweit dies nach den Einkommens- und Vermögensverhältnissen des Unterhaltsschuldners unter Berücksichtigung seiner Sorgepflichten und unter Beachtung der Zwecke des Strafvollzugs (§ 20 Abs. 1 StVG) aus Gründen der Billigkeit geboten scheint und seine wirtschaftliche Fähigkeit zur Schadensgutmachung nicht beeinträchtigt.
-(2) Über die Pflicht zur Rückzahlung entscheidet, unabhängig vom Alter des Kindes, das Vormundschafts- oder Pflegschaftsgericht auf Antrag des Präsidenten des Oberlandesgerichts im Verfahren außer Streitsachen.
-(BGBl. Nr. 278/1980, Art. I Z 17)
+(2) Über die Pflicht zur Rückzahlung entscheidet, unabhängig vom Alter des Kindes, das Pflegschaftsgericht auf Antrag des Präsidenten des Oberlandesgerichts im Verfahren außer Streitsachen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12033674","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -300,6 +297,16 @@ language_status: "official"
 - 1. des § 17 Abs. 1 und des § 33 der Bundesminister für Justiz im Zusammenwirken mit dem Bundesminister für Umwelt, Jugend und Familie und mit dem Bundesminister für Finanzen,
 - 2. des § 32 hinsichtlich der Auskunftserteilung durch die Träger der Sozialversicherung der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und
 - 3. des § 34a Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## Art. 18 § 5
+<!-- {"label":"Art. 18 § 5","id":"NOR40013559","since":"2001-07-01"} -->
+
+**Artikel XVIII**
+**Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 135/2000, zu den §§ 2, 9 und 30, BGBl. Nr. 451/1985)**
+§ 5. (1) Hat ein Kind zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes das 14. Lebensjahr bereits vollendet, so sind ihm Unterhaltsvorschüsse nach dem Unterhaltsvorschussgesetz 1985, BGBl. Nr. 451/1985, in der jeweils geltenden Fassung ungeachtet des Eintritts der Volljährigkeit längstens bis zum Ende des Monats, in dem das Kind das 19. Lebensjahr vollendet, wie bisher weiter zu gewähren. Solange die Vorschüsse gewährt werden, bleibt die gesetzliche Vertretung des Jugendwohlfahrtsträgers unberührt und der Übergang der Unterhaltsforderungen des Kindes auf den Bund tritt nicht ein.
+(2) Das anspruchsberechtigte Kind hat aber, abgesehen vom Verlangen auf Einstellung der Unterhaltsvorschüsse, das Recht, die Auszahlung an sich selbst zu verlangen. In diesen Fällen treffen das Kind insbesondere die Pflichten nach § 21 und § 22 Unterhaltsvorschussgesetz. Soll dieses Verlangen Wirkungen für den Folgemonat entfalten, muss es bis spätestens Fünfzehnten des laufenden Monats bei Gericht eingelangt sein.
+(3) Beantragt ein Volljähriger, der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes das vierzehnte Lebensjahr vollendet hat, die Gewährung von Unterhaltsvorschüssen bis längstens zum Ende des Monats, in dem er das neunzehnte Lebensjahr vollendet, so wird mit der Rechtskraft der Bewilligung der Jugendwohlfahrtsträger für die Dauer der Vorschussgewährung kraft Gesetzes Vertreter zur Durchsetzung der Unterhaltsansprüche. Die Auszahlung hat an das anspruchsberechtigte Kind selbst zu erfolgen; dieses treffen insbesondere die Pflichten nach § 21 und § 22 Unterhaltsvorschussgesetz. Der Übergang der Unterhaltsforderungen auf den Bund tritt nicht ein, solange Unterhaltsvorschüsse gewährt werden.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160361","since":"1998-01-01"} -->
