@@ -350,10 +350,10 @@ bleiben unberührt.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12040977","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+<!-- {"label":"§ 41","id":"NOR12040978","since":"2000-01-01","amended_by":"BGBl. I Nr. 74/1999"} -->
 
 **Verfahren und Zustellungen**
-§ 41. Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen.
+§ 41. Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen. Bleibt dies gleichfalls erfolglos, so erfolgt die öffentliche Bekanntmachung durch Aufnahme in die Ediktsdatei. Die Zustellung gilt als bewirkt, wenn zwei Wochen nach der Aufnahme in die Ediktsdatei verstrichen sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
