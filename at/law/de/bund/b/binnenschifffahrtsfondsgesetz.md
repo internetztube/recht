@@ -1,0 +1,101 @@
+---
+title: "Binnenschifffahrtsfondsgesetz"
+short: "Binnenschifffahrtsfondsgesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 69/2000"
+source_id: "20000826"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Binnenschifffahrtsfondsgesetz
+
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR40010206","since":"1999-04-29"} -->
+
+**Artikel I**
+**Binnenschifffahrtsfonds**
+§ 1. (1) Gemäß den Bestimmungen der Verordnung (EG) Nr. 718/1999 des Rates vom 29. März 1999 über kapazitätsbezogene Maßnahmen für die Binnenschifffahrtsflotten der Gemeinschaft (Amtsblatt der EG Nr. L 90 vom 2. April 1999, S. 1), nachstehend „EU-Kapazitätsbestimmungen“ genannt, wird der beim Bundesministerium für Verkehr, Innovation und Technologie gemäß den Bestimmungen des Bundesgesetzes über die Strukturbereinigung in der Binnenschifffahrt, BGBl. Nr. 386/1996, als Fonds öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtete und nach außen vom Bundesminister für Verkehr, Innovation und Technologie vertretene Österreichische Abwrackfonds für die Binnenschifffahrt mit dem Sitz in Wien unter der Bezeichnung „Österreichischer Binnenschifffahrtsfonds“ (nachstehend „Fonds“ genannt) weitergeführt.
+(2) Die Verwaltung des Fonds und die Tragung der damit verbundenen zwingend erforderlichen Kosten obliegt dem Bundesministerium für Verkehr, Innovation und Technologie.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien für die bei der Verwaltung des Fonds zur Anwendung kommenden Verrechnungsvorschriften zu erstellen.
+
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR40010207","since":"1999-04-29"} -->
+
+**Aufgaben des Fonds**
+§ 2. (1) Aufgaben des Fonds sind die gemäß den EU-Kapazitätsbestimmungen den nationalen Binnenschifffahrtsfonds ausdrücklich zugewiesenen.
+(2) Die von den EU-Kapazitätsbestimmungen vorgeschriebenen Konten sind als Sonderverrechnungskonten im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie zu führen. Zusätzlich ist ein nationales Sonderverrechnungskonto für finanzielle Mittel des Fonds, die von den genannten Bestimmungen der Europäischen Union nicht erfasst werden, zu führen.
+(3) Der Fonds hat dem Bundesministerium für Verkehr, Innovation und Technologie über seine Tätigkeit und seine Finanzlage im abgelaufenen Kalenderjahr zu berichten.
+(4) Der Fonds hat die Wirtschaftskammer Österreich über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union in Angelegenheiten der Verwaltung des Fonds zu unterrichten; ihr ist binnen angemessener Frist Gelegenheit zur Stellungnahme zu geben.
+(5) Die Wirtschaftskammer Österreich und der Fachverband der Schifffahrtsunternehmungen haben im Rahmen ihres Wirkungsbereichs den Fonds bei der Wahrnehmung der ihm übertragenen Aufgaben zu unterstützen.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR40010208","since":"1999-04-29"} -->
+
+**Verfahren**
+§ 3. (1) Anträge und Meldungen gemäß den EU-Kapazitätsbestimmungen sind beim Fonds einzubringen. Über Aufforderung des Fonds sind über die ordnungsgemäße Erfüllung von Verpflichtungen gemäß den EU-Kapazitätsbestimmungen geeignete Nachweise eines zum selben Zweck in einem Mitgliedstaat der Europäischen Union eingerichteten Fonds, einer anerkannten Klassifikationsgesellschaft, eines Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) oder einer sonst geeigneten Einrichtung oder Person öffentlichen Glaubens vorzulegen. Die Kosten für diese Nachweise trägt der Antragsteller.
+(2) Die Erledigung von Anträgen gemäß Abs. 1 und die Vorschreibung zur Erbringung einer Leistung gemäß den EU-Kapazitätsbestimmungen haben durch Bescheid zu erfolgen.
+(3) Das Verfahren vor dem Fonds richtet sich nach den für die Behörden der allgemeinen staatlichen Verwaltung geltenden Bestimmungen und in Angelegenheiten der Verwaltungsvollstreckung nach dem Verwaltungsvollstreckungsgesetz.
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR40010209","since":"1999-04-29"} -->
+
+**Gebühren- und Abgabenbefreiung**
+§ 4. Der Fonds ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften und Amtshandlungen sind von den Stempel- und sonstigen Gebühren sowie den Verwaltungsabgaben befreit.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR40010210","since":"1999-04-29"} -->
+
+**Haftung und Kostentragung des Bundes**
+§ 5. (1) Der Bundesminister für Finanzen ist ermächtigt, nach Maßgabe des § 66 BHG im Namen des Bundes die Haftung als Bürge und Zahler (§ 1357 ABGB) in einem jeweils im Bundesfinanzgesetz festgelegten Ausmaß für Kredite von Kreditinstituten zu übernehmen, die der Fonds aufnimmt, um seine Verpflichtungen, die sich aus der Durchführung der EU-Kapazitätsbestimmungen samt Durchführungsbestimmungen ergeben, erfüllen zu können.
+(2) Der Fonds hat sich für Kreditoperationen gemäß Abs. 1 der Österreichischen Bundesfinanzierungsagentur zu bedienen.
+
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR40010211","since":"1999-04-29"} -->
+
+**Inbetriebnahme von Donauschiffen**
+§ 6. Eigentümer und Verfügungsberechtigte (§ 2 Z 27 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 9/1998) über Schiffe, die ausschließlich auf der Donau (und deren Nebenflüssen) bis Kelheim fahren, haben die beabsichtigte erstmalige Inbetriebnahme von Schiffskapazitäten auf dem Gebiet der Europäischen Union zwei Monate vorher dem Fonds zu melden. Der Fonds hat diese Meldung an die beteiligten Mitgliedstaaten und die Europäische Kommission weiterzuleiten.
+
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR40010212","since":"1999-04-29"} -->
+
+**Auskunftspflicht**
+§ 7. Die Eigentümer der Schiffe, die den EU-Kapazitätsbestimmungen sowie den Bestimmungen dieses Bundesgesetzes unterliegen, haben dem Fonds die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln. Dies gilt auch für die über diese Schiffe Verfügungsberechtigten.
+
+## Art. 1 § 9
+<!-- {"label":"Art. 1 § 9","id":"NOR40010214","since":"1999-04-29"} -->
+
+**Übergangsbestimmungen**
+§ 9. Nach bisheriger Rechtsordnung gemäß § 1 Abs. 4 des Bundesgesetzes über die Strukturbereinigung in der Binnenschifffahrt erlassene Richtlinien behalten bis zur Erlassung von Richtlinien auf der Grundlage dieses Bundesgesetzes ihre Gültigkeit.
+
+## Art. 1 § 10
+<!-- {"label":"Art. 1 § 10","id":"NOR40010215","since":"1999-04-29"} -->
+
+**Auflösung des Fonds**
+§ 10. Die Auflösung des Fonds bedarf einer gesonderten bundesgesetzlichen Regelung.
+
+## Art. 1 § 11
+<!-- {"label":"Art. 1 § 11","id":"NOR40010216","since":"1999-04-29"} -->
+
+**Vollziehung**
+§ 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich § 1 Abs. 3 und § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut. Mit der Vollziehung des § 4 und des § 5 Abs. 1 ist der Bundesminister für Finanzen betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40010217","since":"1999-04-29"} -->
+
+**Artikel II**
+**Änderung bestehender Rechtsvorschriften**
+(Anm.: Änderung des Bundesfinanzierungsgesetzes, BGBl. Nr. 763/1992)
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40010218","since":"1999-04-29"} -->
+
+**Artikel III**
+**Schlussbestimmungen**
+**Inkrafttreten**
+(1) Dieses Bundesgesetz tritt mit dem Tag des Inkrafttretens der Verordnung (EG) Nr. 718/1999 des Rates vom 29. März 1999 (ABl. Nr. L 90 vom 2. April 1999, S. 1), somit am 29. April 1999, in Kraft.
+(2) Abweichend von Abs. 1 tritt § 8 mit dem der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft.
+**Außerkrafttreten bestehender Rechtsvorschriften**
+Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über die Strukturbereinigung in der Binnenschifffahrt, BGBl. Nr. 386/1996, außer Kraft.
