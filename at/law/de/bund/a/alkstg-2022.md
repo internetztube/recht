@@ -32,15 +32,15 @@ language_status: "official"
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12053330","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40007947","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 **Steuersätze**
-§ 2. (1) Die Alkoholsteuer beträgt 10 000 S je 100 l A (Regelsatz).
-(2) Die Alkoholsteuer ermäßigt sich auf 5 400 S je 100 l A, für Alkohol, der
+§ 2. (1) Die Alkoholsteuer beträgt 1 000 Euro je 100 l A (Regelsatz). Für Erzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Alkoholsteuer 13 800 S je 100 l A.
+(2) Die Alkoholsteuer ermäßigt sich auf 54 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der
 - 1. unter Abfindung (§ 55) im Rahmen der Erzeugungsmenge (§ 65 Abs. 1) oder
-- 2. in Verschlußbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
+- 2. in Verschlussbrennereien (§ 20) mit einer Jahreserzeugung bis zu 400 l A
 hergestellt worden ist.
-(3) Die Alkoholsteuer ermäßigt sich auf 9 000 S je 100 l A, für Alkohol, der unter Abfindung bis höchstens 100 l A über die Erzeugungsmenge hinaus hergestellt wird.
+(3) Die Alkoholsteuer ermäßigt sich auf 90 vH des im Abs. 1 angeführten Steuersatzes für Alkohol, der unter Abfindung bis höchstens 100 l A über die Erzeugungsmenge hinaus hergestellt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12053331","since":"1995-01-01"} -->
@@ -1285,6 +1285,12 @@ S 23, vom 26. Mai 1941, RMinBl. S 141, und vom 20. April 1943, RZBl. S 81, ausge
 (5) § 1 Abs. 8, § 4 Abs. 3, § 4 Abs. 4 Z 6 und 7, § 8 Abs. 1, § 8 Abs. 2, § 9, § 10, § 11 Abs. 1 und 2, § 13 Abs. 2 Z 3, § 16 Abs. 1 letzter Satz, § 20 Abs. 3, § 25 Abs. 2 Z 5, § 28 Abs. 6, § 29 Abs. 3, § 31 Abs. 5 bis 7, § 33 Abs. 2, § 38 Abs. 2 bis 4, § 39 Abs. 1 und 3 letzter Satz, § 40 Abs. 2, § 41 Abs. 1 erster Satz, § 41 Abs. 3 erster Satz und Abs. 4, § 42 Abs. 2 bis 4, § 43 Abs. 2, § 44, § 45 Abs. 3, § 46 Abs. 3 bis 5, § 48 Abs. 1 letzter Satz, § 48 Abs. 2, § 51 Abs. 3, § 52 Abs. 1 erster Satz, § 52 Abs. 2 erster Satz, § 52 Abs. 3 erster Satz, § 52 Abs. 5 erster Satz, § 52 Abs. 6 erster und vierter Satz, § 52 Abs. 7 bis 9, § 53 einschließlich der Überschrift, § 54 Abs. 3 letzter Satz, § 70 Abs. 1 einschließlich der Überschrift, § 71 Abs. 5, § 72 Z 1 lit. e, § 74 Abs. 2 letzter Satz, § 77 Abs. 1 Z 2 lit. e, § 85 Abs. 1, § 86 Abs. 1 Z 2 und 3, § 86 Abs. 3, § 103 Abs. 1 erster Satz und § 111 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 treten am 1. September 1996 in Kraft. § 51 Abs. 4 tritt mit Ablauf des 31. August 1996 außer Kraft.
 ______________________________________
 1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## § 116a
+<!-- {"label":"§ 116a","id":"NOR40007948","since":"2000-06-01"} -->
+
+§ 116a. (1) § 2 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist auf Erzeugnisse anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
+(2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Erzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. Juni 2000 entsteht.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
