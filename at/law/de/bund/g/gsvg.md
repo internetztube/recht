@@ -1215,7 +1215,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§ 158); er kann Maßnahmen der Gesundheitsvorsorge (§ 169) treffen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12098595","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 113","id":"NOR12116037","since":"1996-09-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
 **Eintritt des Versicherungsfalles**
 § 113. (1) Der Versicherungsfall gilt als eingetreten:
@@ -1378,6 +1378,34 @@ Ersatzmonat gemäß § 116a oder § 116b,
 leistungsunwirksamer Ersatzmonat.
 (2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
+## § 120
+<!-- {"label":"§ 120","id":"NOR12098607","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Wartezeit**
+§ 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
+(2) Die Wartezeit entfällt für eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit oder aus dem Versicherungsfall des Todes,
+- a) wenn der Versicherungsfall die Folge eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 und 176 bzw. 177 des Allgemeinen Sozialversicherungsgesetzes) ist, der (die) bei einem in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz Pflichtversicherten bzw. bei einem nach § 19a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten eingetreten ist, oder
+- b) wenn der Stichtag (§ 113 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes beruhen, erworben hat, oder
+- c) wenn der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige geltenden versorgungsrechtlichen Vorschriften ist.
+(3) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 113 Abs. 2) Versicherungsmonate im Sinne dieses Bundesgesetzes in folgender Mindestzahl vorliegen:
+- 1. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes
+  - a) wenn der Stichtag vor Vollendung des 50. Lebensjahres liegt, 60 Monate;
+  - b) wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, erhöht sich die Wartezeit nach lit. a je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils einen Monat bis zum Höchstausmaß von 180 Monaten;
+- 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
+  - a) für die Alterspension 180 Monate;
+  - b) für die vorzeitige Alterspension wegen Erwerbsunfähigkeit 180 Beitragsmonate der Pflichtversicherung;
+  - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate.
+(4) Die gemäß Abs. 3 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
+- 1. im Falle des Abs. 3 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
+- 2. im Falle des Abs. 3 Z 2 lit. a bis c innerhalb der letzten 360 Kalendermonate vor dem Stichtag liegen.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
+(5) Fallen in die Zeiträume gemäß Abs. 4 neutrale Monate (§ 121), so verlängern sich die Zeiträume um diese Monate.
+(6) Die Wartezeit ist auch erfüllt
+- 1. für die Alterspension und für Leistungen aus einem Versicherungsfall der Erwerbsunfähigkeit und des Todes, wenn bis zum Stichtag
+  - a) mindestens 180 Beitragsmonate oder
+  - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
+- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension und die vorzeitige Alterspension wegen Erwerbsunfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind.
+
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12098608","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1396,6 +1424,51 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 7. die Zeit, die zwischen der Erfüllung der Voraussetzungen für den Anspruch auf eine Leistung aus einem Versicherungsfall des Alters und der Antragstellung auf die Leistung liegt;
 - 8. die Zeit zwischen dem Eintritt des Versicherungsfalles und dem Stichtag, wenn jedoch der Antrag auf eine Leistung gemäß § 112 Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt wird, zwischen dem Zeitpunkt der Antragstellung und dem Stichtag (§ 113 Abs. 2);
 - 9. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12098609","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage**
+§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127 bzw. § 127a) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
+(2) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
+  - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - c) Beitragsmonate nach dem Bauern-Sozialversicherungsgesetz, die vor dem 1. Jänner 1972 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+- 2. Beitragsmonate der freiwilligen Versicherung, die auch Zeiten enthalten, während welcher Krankengeld, Arbeitslosengeld, Notstandshilfe oder Karenzurlaubsgeld aus gesetzlicher Versicherung bezogen wurde, wenn es für den Versicherten günstiger ist; dies gilt entsprechend auch für Beitragsmonate der Pflichtversicherung, welche Zeiten enthalten, während welcher berufliche Maßnahmen der Rehabilitation (§ 161 dieses Bundesgesetzes sowie §§ 198 bzw. 303 des Allgemeinen Sozialversicherungsgesetzes und § 153 des Bauern-Sozialversicherungsgesetzes) gewährt wurden bzw. Zeiten einer Beschäftigung enthalten, zu deren Ausübung ihn diese Maßnahmen befähigt haben;
+- 3. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, während welcher der Versicherte eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice bezogen hat;
+- 4. Beitragsmonate der Pflichtversicherung, die Zeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz bzw. 226 Abs. 2 lit. c zweiter Halbsatz des Allgemeinen Sozialversicherungsgesetzes enthalten;
+- 5. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 175 dieses Bundesgesetzes bzw. § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. § 167 des Bauern-Sozialversicherungsgesetzes geleistet worden ist;
+- 6. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
+(3) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12098611","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage für Zeiten der Kindererziehung (§ 116a)**
+§ 123. (1) Die Bemessungsgrundlage für Zeiten der Kindererziehung beträgt 6 500 S (Anm. 1). An die Stelle des Betrages von 6 500 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+(2) Überschneiden sich Zeiten der Kindererziehung mit Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes oder einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß den §§ 122 bzw. 126 anzuwenden. Überschneiden sich Zeiten der Kindererziehung mit Monaten einer leistungsunwirksamen Ersatzzeit, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß Abs. 1 anzuwenden.
+(3) Überschneiden sich Zeiten der Kindererziehung und andere Versicherungsmonate mit Ausnahme von Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes, einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes und einer leistungsunwirksamen Ersatzzeit, wird für diese sich überschneidenden Zeiten die Bemessungsgrundlage gemäß den §§ 122 bzw. 126 und die Bemessungsgrundlage gemäß Abs. 1 zusammengezählt.
+(Anm.: Abs. 4 aufgehoben durch Art. 35 Z 35, BGBl. Nr. 201/1996)
+(_________________
+Anm. 1: gemäß BGBl. Nr. 889/1993 für 1994: 5 945 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 6 111 S
+gemäß BGBl. Nr. 808/1995 für 1996: 6 252 S
+gemäß BGBl. Nr. 201/1996 ab 1.9.1996: 6 500 S
+gemäß BGBl. Nr. 732/1996 für 1997: 6 500 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 6 586 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 6 685 S)
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12098613","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages**
+§ 125. Für die Berechnung des Steigerungsbetrages gemäß §§ 139 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 122 Abs. 1, 123, 126) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12098614","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage in besonderen Fällen**
+§ 126. Läßt sich eine Bemessungsgrundlage gemäß § 122 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12098615","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
