@@ -25,7 +25,7 @@ language_status: "official"
 - 5. das Bezirksgericht Hernals;
 - 6. das Bezirksgericht Döbling;
 - 7. das Bezirksgericht Floridsdorf;
-(Anm.: Z 8 tritt mit 1.1.1986 in Kraft)
+- 8. das Bezirksgericht Donaustadt;
 - 9. das Bezirksgericht Liesing;
 - 10. das Bezirksgericht für Handelssachen Wien;
 - 11. das Exekutionsgericht Wien;
@@ -35,7 +35,7 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR12011385","since":"1986-01-01"} -->
 
 § 2. Soweit in den §§ 3 bis 5 nichts anderes bestimmt ist, umfaßt der Sprengel
-- 1. (Anm.: Z 1 erster Halbsatz tritt mit 1.1.1986 in Kraft) außerdem
+- 1. des Bezirksgerichtes Innere Stadt Wien die Bezirke I und III bis IX; außerdem
   - a) in zivilgerichtlichen Rechtshilfesachen auch die Bezirke X bis XIX;
   - b) in allen zivilgerichtlichen Angelegenheiten, die nach einer gesetzlichen Vorschrift dem Bezirksgericht am Sitz eines Gerichtshofes I. Instanz in Wien zugewiesen sind, den Sprengel des betreffenden Gerichtshofes;
   - c) in allen Angelegenheiten der Führung der Landtafel, soweit die unbeweglichen Sachen, die bisher Gegenstand der Landtafel waren, in Wien, Niederösterreich oder dem Burgenland liegen, das Gebiet dieser Bundesländer;
@@ -46,7 +46,8 @@ language_status: "official"
 - 4. des Bezirksgerichtes Fünfhaus die Bezirke XII und XV;
 - 5. des Bezirksgerichtes Hernals die Bezirke XVI und XVII;
 - 6. des Bezirksgerichtes Döbling die Bezirke XVIII und XIX;
-(Anm.: Z 7 und 8 treten mit 1.1.1986 in Kraft)
+- 7. des Bezirksgerichtes Floridsdorf die Bezirke XX und XXI, außerdem in Rechtssachen nach dem Anerbengesetz, BGBl. Nr. 106/1958, in der jeweils geltenden Fassung sowie in Land- und Fischereipachtsachen auch die Bezirke I bis XIX und XXII;
+- 8. des Bezirksgerichtes Donaustadt die Bezirke II und XXII;
 - 9. des Bezirksgerichtes Liesing den XXIII. Bezirk.
 
 ## § 3
@@ -58,7 +59,7 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR12011387","since":"1986-01-01"} -->
 
 § 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt, soweit im Abs. 2 nichts anderes angeordnet ist:
-(Anm.: Z 1 tritt mit 1.1.1986 in Kraft)
+- 1. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 EO, ausgenommen die Exekution auf ein in einem öffentlichen Buch eingetragenes unbewegliches Gut durch zwangsweise Pfandrechtsbegründung und durch bücherliche Vormerkung des Pfandrechtes sowie die Exekution auf bücherlich eingetragene Rechte an einem solchen Gut, die Bezirke I und III bis IX;
 - 2. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO auch die Bezirke X bis XIX;
 - 3. in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 19 EO, ausgenommen die Exekution durch zwangsweise Pfandrechtsbegründung und durch bücherliche Vormerkung des Pfandrechtes sowie die Exekution auf bücherlich eingetragene Rechte an einem im § 19 EO angeführten Gut, die im § 2 Z 1 lit. c, d oder e genannten Gebiete.
 (2) Exekutionen nach § 349 EO sind von dem Bezirksgericht durchzuführen, in dessen Sprengel der Bestandgegenstand liegt oder die erste Exekutionshandlung vorzunehmen ist.
