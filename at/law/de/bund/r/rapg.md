@@ -171,6 +171,21 @@ Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
 (2) Die Prüfungswerber haben Prüfungsgebühren (Justizverwaltungsgebühren) zu entrichten.
 (3) Die Höhe der Vergütungen und der Prüfungsgebühren im Sinn der Abs. 1 und 2 ist durch Verordnung des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Rechtsanwaltsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Prüfungsgebühren auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160283","since":"1993-01-15"} -->
+
+**Artikel V**
+**Inkrafttreten, Vollziehung**
+**(Anm.: aus BGBl. Nr. 21/1983, zu den §§ 2, 6, 7, 8, 12, 13, 15, 20, 22 und 25, BGBl. Nr. 556/1985)**
+(Anm.: Z 1 und 2 Inkrafttretensbestimmungen)
+- 3. Ab 1. Jänner 1993 ist die Rechtsanwaltsprüfung in der sich aus dem Art. III ergebenden Form abzulegen.
+- 4. Rechtsanwaltsanwärter, die bis zum 31. März 1993 die Voraussetzungen für die Ablegung der ersten Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen erfüllen und sich bis dahin zu dieser Teilprüfung anmelden, können auf ihren Antrag die erste Teilprüfung noch nach den bisherigen Bestimmungen ablegen.
+- 5. Rechtsanwaltsanwärter, die die erste Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen am 1. Jänner 1993 bereits abgelegt haben oder nach der Z 4 noch ablegen, sind infolge Anrechnung der ersten Teilprüfung befreit:
+  - a) bei der schriftlichen Prüfung von den Arbeiten im Strafrecht und im Zivilrecht;
+  - b) bei der mündlichen Prüfung von den Gegenständen Zivilgerichtliches Verfahrensrecht; Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts; Verwaltungsverfahrensrecht und Verwaltungsstrafrecht; Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht.
+Rechtsanwaltsanwärter, die am 1. Jänner 1993 bereits die schriftliche, nicht aber die mündliche Prüfung der zweiten Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen abgelegt haben, sind darüber hinaus zur Gänze von der Ablegung der schriftlichen Prüfung befreit.
+- 6. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz betraut.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12033886","since":"1987-05-01","amended_by":"BGBl. Nr. 163/1987"} -->
 
