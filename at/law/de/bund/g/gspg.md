@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Das Recht zur Durchführung von Glücksspielen ist, soweit in diesem Bundesgesetz nicht anderes bestimmt wird, dem Bund vorbehalten (Glücksspielmonopol).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12050459","since":"1990-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12051254","since":"1992-01-01","amended_by":"BGBl. Nr. 344/1991"} -->
 
 Ausnahmen aus dem Glücksspielmonopol
 § 4. (1) Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden, unterliegen nicht dem Glücksspielmonopol, wenn kein Bankhalter mitwirkt oder der Einsatz 5 S nicht übersteigt.
@@ -44,6 +44,7 @@ wenn
 - 2. der Gewinn den Betrag oder den Gegenwert von 200 S nicht übersteigt.
 (3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 5 S nicht übersteigt und es sich um die Schaustellergeschäfte des "Fadenziehens", "Stoppelziehens", "Glücksrades", "Blinkers", "Fische- oder Entenangelns", "Plattenangelns", "Fische- oder Entenangelns mit Magneten", "Plattenangelns mit Magneten", "Zahlenkesselspiels", "Zetteltopfspiels" sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
 (4) Lebensversicherungsverträge, nach denen die in Ab- und Erlebensfall zu leistende Versicherungssumme für den Fall der Auslosung vorzeitig zu zahlen ist, unterliegen nicht dem Glücksspielmonopol.
+(5) Glückshäfen, Juxausspielungen und Tombolaspiele unterliegen nicht dem Glücksspielmonopol, solange das zusammengerechnete Spielkapital solcher Ausspielungen desselben Veranstalters 50 000 S im Kalenderjahr nicht übersteigt und wenn mit der Ausspielung nicht persönliche Interessen der Veranstalter oder Erwerbszwecke verfolgt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12050463","since":"1990-01-01"} -->
