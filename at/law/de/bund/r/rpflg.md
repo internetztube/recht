@@ -203,7 +203,7 @@ language_status: "official"
 - 2. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12035035","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 19","id":"NOR12039874","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Wirkungskreis in Pflegschaftssachen**
 § 19. (1) Der Wirkungskreis in Pflegschaftssachen umfaßt:
@@ -222,7 +222,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
   - a) eines Sachwalters für behinderte Personen einschließlich der Beendigung, Einschränkung oder Erweiterung der Sachwalterschaft,
   - b) eines Sachwalters für Ungeborene nach § 274 ABGB,
   - c) eines Kurators für Abwesende, wenn sie nicht österreichische Staatsbürger sind oder wenn Anhaltspunkte für deren Aufenthalt im Ausland gegeben sind, sowie für unbekannte Teilnehmer an einem Geschäft nach § 276 ABGB;
-- 8. alle pflegschaftsgerichtlichen Verfügungen über Personen,
+- 8. alle nicht rein vermögensrechtlichen Entscheidungen über Personen,
   - a) die nicht österreichische Staatsbürger sind oder die ihren gewöhnlichen Aufenthalt im Ausland haben,
   - b) die im geschlossenen Bereich einer Krankenanstalt angehalten werden sollen oder angehalten werden;
 - 9. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von der Staatsanwaltschaft zurückgelegter und dem Pflegschaftsgericht übermittelter Anzeigen.
@@ -244,7 +244,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12038057","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12039875","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
@@ -255,7 +255,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
   - c) einer Zweigniederlassung einer ausländischen Gesellschaft mit beschränkter Haftung;
   - d) einer Privatstiftung;
 - 2. Beschlüsse über die Eintragungen
-  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde,
+  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als einer Million Schilling,
   - b) der Auflösung von Kapitalgesellschaften, Genossenschaften, Versicherungsvereinen auf Gegenseitigkeit und Privatstiftungen, ausgenommen die Fälle, in denen die Auflösung schon auf Grund gesetzlicher Vorschriften erfolgt ist,
   - c) der Nichtigkeit von Hauptversammlungs-, Generalversammlungs- und Gesellschafterbeschlüssen sowie von Beschlüssen des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit;
 - 3. die Entscheidung über die gerichtliche Bestellung und Abberufung von
@@ -499,6 +499,21 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (Anm.: Abs. 2 bis 6 betreffen andere Rechtsvorschriften)
 (7) Art. IV (RpflG) ist auf Verfahren anzuwenden, die nach dem 30. September 1997 eröffnet werden.
 (Anm.: Abs. 8 bis 13 betreffen andere Rechtsvorschriften)
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160362","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 19 und 22, BGBl. Nr. 560/1985)
+- 1. Dieses Bundesgesetz tritt – soweit im folgenden nichts anderes bestimmt ist – in Kraft:
+  - a) hinsichtlich des Art. III (§§ 16, 26, 45 und 47 RAO) mit dem 1. Dezember 1997;
+  - b) hinsichtlich des Art. IX (GOG) mit dem 1. Februar 1998;
+  - c) hinsichtlich der Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaft pflichtgesetz) und XX (Rohrleitungsgesetz) mit dem 1. Juli 1998;
+  - d) hinsichtlich aller übrigen Bestimmungen am 1. Jänner 1998.
+(Anm.: Z 2 bis 7 betreffen andere Rechtsvorschriften)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 20 betreffen andere Rechtsvorschriften)
 
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->

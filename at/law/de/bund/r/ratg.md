@@ -61,6 +61,11 @@ Bemessungsgrundlage
 (3) Abs. 2 gilt auch im Rechtsmittelverfahren, für die Kosten der im Instanzenzug untergeordneten Gerichte jedoch nur dann, wenn diese Kosten von dem Gericht höherer Instanz bestimmt werden. Wurden die Entscheidungen untergeordneter Gerichte im Instanzenzug ganz oder teilweise aufgehoben, so ist der neuen Entscheidung über die Hauptsache auch bei der Bestimmung der Kosten jener Gerichte, deren Entscheidungen aufgehoben worden sind, der zuletzt festgesetzte Streitwert zugrunde zu legen.
 (4) Abs. 3 gilt auch dann, wenn der nach § 6 für die Bewertung maßgebende Umrechnungskurs sich während des Instanzenzuges geändert hat.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40016650","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+§ 11. Bei Anträgen auf Kostenbestimmung und bei Kostenrekursen dient als Bemessungsgrundlage gegenüber dem Gegner der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der ersiegte oder aberkannte Kostenbetrag nicht 1 300 S, so besteht gegenüber dem Gegner nur ein Anspruch auf Ersatz der Barauslagen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40016651","since":"1981-03-10","amended_by":"BGBl. Nr. 116/1981"} -->
 
@@ -147,6 +152,21 @@ jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Ei
 
 **Abgesonderte Schriftsätze**
 § 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40016662","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+Einheitssatz für Nebenleistungen
+§ 23. (1) Bei Entlohnung von Leistungen, die unter die Tarifposten 1, 2, 3, 4 oder 7 fallen, gebührt an Stelle aller unter die Tarifposten 5, 6 und 8 fallenden Nebenleistungen und an Stelle des Ersatzes für die Postgebühren im Inland ein Einheitssatz.
+(2) Der Rechtsanwalt kann jedoch gegenüber der von ihm vertretenen Partei statt des Einheitssatzes die einzelnen im Abs. 1 angeführten Nebenleistungen verrechnen.
+(3) Der Einheitssatz beträgt bei einem Streitwert bis einschließlich 140 000 S 60 vH, bei einem Streitwert über 140 000 S 50 vH der Verdienstsumme ausschließlich der Reisekosten, der Entschädigung für Zeitversäumnis und der sonstigen Auslagen.
+(4) Der Einheitssatz umfaßt nicht solche Nebenleistungen im Zug außergerichtlicher mündlicher oder schriftlicher Verhandlungen, die vor oder während eines gerichtlichen Verfahrens zur Vermeidung eines Rechtsstreites oder zur Herbeiführung eines Vergleiches vorgenommen worden sind, falls sie einen erheblichen Aufwand an Zeit und Mühe verursacht haben. Sie sind nach der für jede einzelne Leistung geltenden Tarifpost zu entlohnen. Das gleiche gilt für Nebenleistungen, wenn die Rechtssache beendet worden ist, ehe die den Nebenleistungen entsprechende Hauptleistung verrichtet wurde.
+(5) Für Leistungen, die unter die Tarifpost 3 Abschnitt A Z. II, Abschnitt B Z. II, Abschnitt C Z. II oder Tarifpost 4 Abschnitt I Z. 5, 6, Abschnitt II fallen, ist der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen, wenn der Rechtsanwalt die Leistung an einem Ort außerhalb des Sitzes seiner Kanzlei vornimmt oder mit der Vornahme dieser Leistung einen anderen Rechtsanwalt beauftragt und keinen Anspruch auf Ersatz der Reisekosten und auf Entschädigung für Zeitversäumnis geltend macht oder das Gericht ihm einen solchen Anspruch nicht zuerkennt, weil er sich durch einen am Gerichtsort ansässigen Rechtsanwalt hätte vertreten lassen können.
+(6) In Rechtsstreitigkeiten, in denen ein bedingter Zahlungsbefehl (§ 448 der Zivilprozeßordnung) zu erlassen ist und keine erste Tagsatzung stattfindet oder in denen die erste Tagsatzung nach § 243 Abs. 4 der Zivilprozeßordnung entfällt, ist - vorbehaltlich des Abs. 7 - auch für die Klage, die Beantwortung der Klage und den Einspruch gegen den Zahlungsbefehl der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen.
+(7) In Rechtsstreitigkeiten, in denen die Zahlung eines 5 000 S nicht übersteigenden Geldbetrags begehrt wird und ein bedingter Zahlungsbefehl (§ 448 der Zivilprozeßordnung) zu erlassen ist, gebührt für die in der Tarifpost 2 genannten Klagen der Einheitssatz nach Abs. 3. Wird gegen den Zahlungsbefehl Einspruch erhoben und findet keine erste Tagsatzung statt, so ist stattdessen für die Klage der doppelte Einheitssatz zuzusprechen.
+(8) Für Anträge auf Exekutionsbewilligung sowie für Anträge des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 ist der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen.
+(9) In Berufungsverfahren, in denen keine Beweise aufgenommen oder keine sonstigen Ergänzungen des Verfahrens vorgenommen werden, ist für die Berufung und die Berufungsbeantwortung der auf diese Leistungen entfallende Teil des Einheitssatzes dreifach - im Fall der Verrichtung einer Berufungsverhandlung nach Abs. 5 vierfach - zuzusprechen; damit sind auch alle mit der Verrichtung der Berufungsverhandlung verbundenen Leistungen abgegolten.
+(10) Der Abs. 9 gilt nicht für Berufungsverfahren, in denen § 501 Abs. 1 ZPO anzuwenden ist.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40016663","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
