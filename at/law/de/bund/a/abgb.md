@@ -4466,7 +4466,7 @@ Gemeinschaftliche Rechte der Theilhaber.
 (2) In bezug auf die Bedeutung und Wirkung von Handlungen und Unterlassungen ist auf die im redlichen Verkehr geltenden Gewohnheiten und Gebräuche Rücksicht zu nehmen.
 
 ## § 864
-<!-- {"label":"§ 864","id":"NOR12018586","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 864","id":"NOR12039263","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 § 864. Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
 
@@ -6957,7 +6957,7 @@ Absonderung des Vermögens in dem Falle:
 § 1297. Es wird aber auch vermuthet, daß jeder welcher den Verstandesgebrauch besitzt, eines solchen Grades des Fleißes und der Aufmerksamkeit fähig sey, welcher bey gewöhnlichen Fähigkeiten angewendet werden kann. Wer bey Handlungen, woraus eine Verkürzung der Rechte eines Anderen entsteht, diesen Grad des Fleißes oder der Aufmerksamkeit unterläßt, macht sich eines Versehens schuldig.
 
 ## § 1298
-<!-- {"label":"§ 1298","id":"NOR12019040","since":"1812-01-01"} -->
+<!-- {"label":"§ 1298","id":"NOR12039264","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 §1298. Wer vorgibt, daß er an der Erfüllung seiner vertragsmäßigen oder gesetzlichen Verbindlichkeit ohne sein Verschulden verhindert worden sey, dem liegt der Beweis ob.
 
@@ -7136,9 +7136,10 @@ Absonderung des Vermögens in dem Falle:
 § 1327. Erfolgt aus einer körperlichen Verletzung der Tod, so müssen nicht nur alle Kosten, sondern auch den Hinterbliebenen, für deren Unterhalt der Getötete nach dem Gesetze zu sorgen hatte, das, was ihnen dadurch entgangen ist, ersetzt werden.
 
 ## § 1328
-<!-- {"label":"§ 1328","id":"NOR12019072","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1328","id":"NOR12038990","since":"1997-01-01","amended_by":"BGBl. Nr. 759/1996"} -->
 
-§1328. Wer eine Frauensperson durch eine strafbare Handlung oder sonst durch Hinterlist, Drohungen oder Mißbrauch eines Abhängigkeitsverhältnisses zur Gestattung der außerehelichen Beiwohnung bestimmt, hat ihr den erlittenen Schaden und entgangenen Gewinn zu ersetzen.
+**1a. an der geschlechtlichen Selbstbestimmung**
+§ 1328. Wer jemanden durch eine strafbare Handlung oder sonst durch Hinterlist, Drohung oder Ausnutzung eines Abhängigkeits- oder Autoritätsverhältnisses zur Beiwohnung oder sonst zu geschlechtlichen Handlungen mißbraucht, hat ihm den erlittenen Schaden und den entgangenen Gewinn zu ersetzen sowie eine angemessene Entschädigung für die erlittene Beeinträchtigung zu leisten.
 
 ## § 1329
 <!-- {"label":"§ 1329","id":"NOR12019073","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
