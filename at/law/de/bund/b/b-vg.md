@@ -1547,7 +1547,7 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12014613","since":"1993-07-31","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"Art. 151","id":"NOR12014933","since":"1994-04-09","amended_by":"BGBl. Nr. 268/1994"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1560,7 +1560,8 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 3. Art.142 Abs.2 lit.h tritt mit 1.Jänner 2001 in Kraft.
 (7) Art.11 Abs.7 und 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.508/1993 tritt mit Ablauf des 31.Dezember 2000 außer Kraft. Am 31.Dezember 2000 vor dem unabhängigen Umweltsenat anhängige Verfahren sind nach der bis 31.Dezember 2000 für die Zuständigkeit geltenden Rechtslage zu Ende zu führen.
 (5) Art.102 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.532/1993 tritt mit dem 1.Jänner 1994 in Kraft.
-(Anm.: Durch ein Redaktionsversehen wurde der Abs.5 ein zweites Mal vergeben. Bereinigung erfolgte mit BGBl.I Nr.2/1997.)
+(Anm.: durch ein Redaktionsversehen wurde der Abs.5 ein zweites Mal vergeben)
+(8) Artikel54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.268/1994 tritt mit 1.April 1994 in Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
