@@ -1002,7 +1002,7 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 Diplomprüfung
 § 83. (1) Die Ausbildung an der Akademie für Sozialarbeit wird durch die Diplomprüfung beendet. Die erfolgreich abgelegte Diplomprüfung berechtigt zur Führung des geschützten Titels „Diplomsozialarbeiter/Diplomsozialarbeiterin''.
 (2) Die erfolgreiche Ablegung der Diplomprüfung berechtigt Absolventen, die ohne Reifeprüfung die Akademie für Sozialarbeit besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
-(3) Kurse zur Ausbildung in Spezialbereichen der Sozialarbeit können mit Zusatzprüfungen zur Diplomprüfung abgeschlossen werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 20/1998)
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12126536","since":"1996-12-31"} -->
@@ -1131,7 +1131,7 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 Reife- und Diplomprüfung
 § 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik wird durch die Reife- und Diplomprüfung abgeschlossen.
 (2) Die Kollegs (§ 103 Abs. 3) schließen mit einer Diplomprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen.
-(3) Die Lehrgänge (§ 103 Abs. 3) schließen mit der Diplomprüfung für Sondererzieher, Facherzieher bzw. Heimleiter ab.
+(3) Die Lehrgänge zur Ausbildung von Sondererziehern (§ 103 Abs. 3) schließen mit der Diplomprüfung für Sondererzieher ab.
 (4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung'' oder die „Befähigungsprüfung'' abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung'' bzw. die „Diplomprüfung'' gemäß Abs. 1 bis 3 gleichgestellt.
 
