@@ -163,6 +163,16 @@ ABSCHNITT V
 
 § 28. Im § 5 Abs. 2 des Glücksspielgesetzes, BGBl. Nr. 169/1962, sind die Worte „des Österreichischen Postsparkassenamtes'' durch die Worte „der Österreichischen Postsparkasse'' zu ersetzen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12069435","since":"1993-07-31","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1970 in Kraft. Mit diesem Zeitpunkt treten außer Kraft:
+- a) das Postsparkassengesetz, BGBl. Nr. 9/1927, in der Fassung der
+I. Novelle zum Postsparkassengesetz, BGBl. Nr. 104/1931, soweit es noch in Geltung steht;
+- b) die Postsparkassenordnung, GBl.f.d.L.Ö. Nr. 620/1938.
+(2) § 5 Z 3 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 763/1992 tritt mit 1. Jänner 1993 in Kraft.
+(3) Die §§ 1 Abs. 4 und 5, 5, 11 Abs. 1, 12, 16, 19 und 23 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 treten mit dem 1. Jänner 1994 in Kraft; die §§ 6 und 25 treten mit dem 1. Jänner 1994 außer Kraft.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12069436","since":"1970-01-01"} -->
 
