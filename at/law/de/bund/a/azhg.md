@@ -214,12 +214,13 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 § 16. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40010289","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40014156","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
 (2) § 12 Abs. 4 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
+(4) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12017526","since":"1999-04-01"} -->
