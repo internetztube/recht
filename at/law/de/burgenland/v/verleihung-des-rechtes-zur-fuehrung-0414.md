@@ -1,0 +1,25 @@
+---
+title: "Verleihung des Rechtes zur Führung der Bezeichnung „Marktgemeinde” an die Gemeinde Stoob"
+short: "VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0414"
+type: "landesrecht"
+first_published: "LGBl. Nr. 36/1979"
+source_id: "20000414"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Verleihung des Rechtes zur Führung der Bezeichnung „Marktgemeinde” an die Gemeinde Stoob
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40006234","since":"1979-05-01"} -->
+
+**§ 1**
+Der Gemeinde Stoob wird das Recht zur Führung der Bezeichnung „Marktgemeinde” verliehen.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40006235","since":"1979-05-01"} -->
+
+**§ 2**
+Diese Verordnung tritt mit 1. Mai 1979 in Kraft.
