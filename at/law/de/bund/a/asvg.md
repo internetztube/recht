@@ -391,6 +391,17 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR12093492","since":"1996-07-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Vorläufige und endgültige allgemeine Beitragsgrundlage für die nach § 4 Abs. 4 und 5 Versicherten**
+§ 44a. (1) Für die nach § 4 Abs. 4 oder 5 versicherten Personen ist dann, wenn zum Zeitpunkt des Vertragsabschlusses
+- 1. die Höhe des vereinbarten Entgeltes oder
+- 2. die Dauer der vereinbarten Tätigkeit (Leistungserbringung)
+noch nicht feststeht, als vorläufige allgemeine Beitragsgrundlage der Betrag gemäß § 5a Abs. 1, erhöht um einen Schilling, heranzuziehen.
+(2) Für die endgültige Ermittlung der allgemeinen Beitragsgrundlage ist ein Jahresausgleich durchzuführen, wobei § 44 Abs. 8 anzuwenden ist. Die Beiträge sind auf Grund der endgültigen allgemeinen Beitragsgrundlage nachzubemessen. Ist die endgültige allgemeine Beitragsgrundlage ausschließlich auf Grund von Versicherungsverhältnissen gemäß § 4 Abs. 4 und 5 zu berechnen, so ist als endgültige allgemeine Beitragsgrundlage die vorläufige allgemeine Beitragsgrundlage heranzuziehen, wenn diese höher ist.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 600/1996)
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12093493","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
