@@ -1342,6 +1342,12 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 (3) Gegenstand der Feststellung gemäß Abs.1 und 2 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
 (4) Die Vorschriften des Abs.1 finden keine Anwendung, wenn das unbewegliche Vermögen (Abs.1 lit.a und d) nicht im Inland gelegen oder wenn in den Fällen des Abs.1 lit.b die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat. Eine Feststellung nach Abs.1 lit.d hat zu unterbleiben, wenn hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht.
 
+## § 190
+<!-- {"label":"§ 190","id":"NOR12043964","since":"1986-01-01","amended_by":"BGBl. Nr. 537/1985"} -->
+
+§190. (1) Auf Feststellungen gemäß §§185 bis 189 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Dies gilt auch für Bescheide, mit denen ausgesprochen wird, daß die vorgenannten Feststellungen zu unterbleiben haben.
+(2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12043966","since":"1962-01-01"} -->
 
