@@ -57,7 +57,7 @@ language_status: "official"
 § 6. Zur Untersagung von Verhaltensweisen gemäß §§ 1, 3 und 3a, von ungerechtfertigten Bedingungen gemäß § 2 sowie zur Anordnung, Beschränkung oder Aufhebung einer Lieferpflicht gemäß § 4 ist, sofern der Anspruch ausschließlich auf dieses Bundesgesetz gestützt wird, das Kartellgericht beim Oberlandesgericht Wien zuständig. Die Bestimmungen des Kartellgesetzes über die Gerichtsorganisation sind sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12036401","since":"1993-11-01","amended_by":"BGBl. Nr. 693/1993"} -->
+<!-- {"label":"§ 7","id":"NOR40023316","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 § 7. (1) Für das Verfahren vor dem Kartellgericht und vor dem Kartellobergericht gelten die allgemeinen Bestimmungen des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen einschließlich des Grundsatzes, daß kein Kostenersatz stattfindet, mit den in § 94 Abs. 1 Kartellgesetz unter Z 2, 3, 5 und 6 festgelegten Besonderheiten, soweit im folgenden nichts anderes bestimmt wird.
 (2) Zum Antrag nach den §§ 1 bis 4 sind berechtigt
@@ -70,12 +70,12 @@ auch wenn sie nicht Antragsteller sind, haben sie im Verfahren Parteistellung;
 (5) Tatsachen oder Beweismittel, die nach dem Inhalt der Akten vor dem Kartellgericht nicht vorgekommen sind, dürfen im Rechtsmittelverfahren nur vorgebracht werden, wenn glaubhaft gemacht wird (§ 274 ZPO), daß die Tatsachen erst nach Fällung der Entscheidung des Kartellgerichtes eingetreten oder daß sie, ebenso wie die neu beantragten Beweismittel, ohne Verschulden der Partei erst nach diesem Zeitpunkt bekannt geworden sind, oder daß die Partei ohne ihr Verschulden außerstande war, die neuen Tatsachen oder Beweismittel rechtzeitig geltend zu machen.
 (6) Der Abschluß eines Vergleiches ist zulässig; er unterliegt keiner Gebühr.
 (7) Das Kartellgericht hat vor seiner Entscheidung den Paritätischen Ausschuß für Kartellangelegenheiten anzuhören. Dieser hat seine Äußerung binnen drei Wochen nach Einlangen der Aufforderung durch den Vorsitzenden des Kartellgerichtes zu erstatten. Diese Anhörungspflicht gilt nicht für Verfahren nach Abs. 4.
-(8) Rechtskräftige Entscheidungen des Kartellgerichtes und des Kartellobergerichtes sind Exekutionstitel. Betreibender Gläubiger ist in den Fällen der §§ 1 bis 3a der von der Verhaltensweise betroffene Unternehmer, im Falle des § 4 der nicht belieferte Letztverkäufer. Ist ein auf solche Art Betroffener nicht vorhanden, kann Exekution vom Antragsteller geführt werden. Die Bewilligung und der Vollzug der Exekution ist auf Grund von Titeln nach den §§ 1 bis 3a bei dem Bezirksgericht, in dessen Sprengel der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat (§§ 66, 75 JN), sonst bei dem im § 18 EO bezeichneten Bezirksgericht zu beantragen. Die Höhe der einzelnen Strafverfügung darf 200 000 S, der Gesamtbetrag der gemäß §§ 354 und 355 EO gegen einen Verpflichteten verhängten Geldstrafe darf 3 000 000 S nicht übersteigen.
-(9) Als Gerichtsgebühr ist eine Rahmengebühr zwischen 1 000 S und 50 000 S festzusetzen. Zahlungspflichtig ist der Belangte im Falle seines Unterliegens. Die §§ 119 und 122 bis 126 des Kartellgesetzes sind anzuwenden.
+(8) Rechtskräftige Entscheidungen des Kartellgerichtes und des Kartellobergerichtes sind Exekutionstitel. Betreibender Gläubiger ist in den Fällen der §§ 1 bis 3a der von der Verhaltensweise betroffene Unternehmer, im Falle des § 4 der nicht belieferte Letztverkäufer. Ist ein auf solche Art Betroffener nicht vorhanden, kann Exekution vom Antragsteller geführt werden. Die Bewilligung und der Vollzug der Exekution ist auf Grund von Titeln nach den §§ 1 bis 3a bei dem Bezirksgericht, in dessen Sprengel der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat (§§ 66, 75 JN), sonst bei dem im § 18 EO bezeichneten Bezirksgericht zu beantragen.
+(9) Als Gerichtsgebühr ist eine Rahmengebühr zwischen 70 Euro und 3 500 Euro festzusetzen. Zahlungspflichtig ist der Belangte im Falle seines Unterliegens. Die §§ 119 und 122 bis 126 des Kartellgesetzes sind anzuwenden.
 (10) Der Vorsitzende des Kartellgerichtes kann einer Partei auf deren Antrag die Befugnis zusprechen, die rechtskräftige Entscheidung über eine Verhaltensweise gemäß §§ 1, 2 und 3a binnen einer bestimmten Frist auf Kosten des Gegners zu veröffentlichen. Umfang und Art der Veröffentlichung sind im Beschluß zu bestimmen. Der Vorsitzende des Kartellgerichtes hat auf Antrag mit Beschluß die Kosten der Veröffentlichung festzusetzen und dem Gegner den Ersatz aufzuerlegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12031198","since":"1977-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40023317","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmungen**
 § 8. (1) Wer den Bestimmungen des § 5 Abs. 1 oder 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu bestrafen. Hiebei ist § 370 der Gewerbeordnung 1973 anzuwenden.
@@ -98,3 +98,16 @@ auch wenn sie nicht Antragsteller sind, haben sie im Verfahren Parteistellung;
 
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1977 in Kraft.
 (2) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40024060","since":"2002-01-01"} -->
+
+**Artikel 13**
+**In-Kraft-Treten, Aufhebungen, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 131/2001, zu § 7, BGBl. Nr. 392/1977)**
+1. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+4. Bis zum Ablauf des 31. Dezember 2001 nicht verwendete Gerichtskostenmarken können bis 30. Juni 2002 an die Rechnungsführer der Gerichte gegen entsprechende Eurobeträge rückverkauft werden.
+5. Freistempelmaschinen mit Gebühreneinstellung sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung beim Oberlandesgericht zur Vorschussabrechnung vorzuführen; Überschussbeträge sind in Eurobeträgen zurückzuzahlen; Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
+(Anm.: Z 6 betrifft andere Rechtsvorschrift)
+7. § 7 Abs. 8 des Bundesgesetzes zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Strafantrag nach dem 31. Dezember 2001 bei Gericht eingelangt ist. § 7 Abs. 9 des Bundesgesetzes zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen in der Fassung dieses Bundesgesetzes ist auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
