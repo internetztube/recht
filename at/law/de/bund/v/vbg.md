@@ -12,6 +12,21 @@ language_status: "official"
 
 # Vertragsbedienstetengesetz 1948
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12094511","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+Dienstvertrag
+§ 4. (1) Dem Vertragsbediensteten ist eine schriftliche Ausfertigung des Dienstvertrages und allfälliger Nachträge zum Dienstvertrag auszufolgen. Die Ausfertigung ist von beiden Vertragsteilen zu unterschreiben.
+(2) Der Dienstvertrag hat jedenfalls Bestimmungen darüber zu enthalten,
+- a) in welchem Zeitpunkt das Dienstverhältnis beginnt,
+- b) ob der Vertragsbedienstete für einen bestimmten Dienstort oder für einen örtlichen Verwaltungsbereich aufgenommen wird,
+- c) ob das Dienstverhältnis auf Probe, auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen wird,
+- d) für welche Beschäftigungsart der Vertragsbedienstete aufgenommen wird und welchem Entlohnungsschema und welcher Entlohnungsgruppe er demgemäß zugewiesen wird,
+- e) ob der Vertragsbedienstete während der vollen täglichen Arbeitszeit oder nur während eines Teiles derselben beschäftigt werden soll (Vollbeschäftigung oder Teilbeschäftigung),
+- f) daß dieses Bundesgesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung auf das Dienstverhältnis Anwendung finden.
+(3) Das Dienstverhältnis gilt nur dann als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Arbeit oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monates eingegangen werden.
+(4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12092799","since":"1948-07-01"} -->
 
@@ -43,6 +58,51 @@ Nebenbeschäftigung
 Haushaltszulage
 § 16. Die Vertragsbediensteten beziehen Haushaltszulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12094512","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+Im Ausland verwendete Vertragsbedienstete
+§ 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+**Zeugnis**
+§ 31. Beim Ausscheiden aus dem Dienstverhältnis ist dem Vertragsbediensteten ein schriftliches Zeugnis über die Dauer und die Art seiner Dienstleistung auszustellen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12094514","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+Kündigung
+§ 32. (1) Der Dienstgeber kann ein Dienstverhältnis, das ununterbrochen ein Jahr gedauert hat, nur schriftlich und mit Angabe des Grundes kündigen. Der einjährige Zeitraum verlängert sich auf zwei Jahre, wenn das Ausmaß der Wochenarbeitszeit weniger als die Hälfte der für einen vollbeschäftigten Vertragsbediensteten vorgeschriebenen Arbeitszeit beträgt.
+(2) Ein Grund, der den Dienstgeber nach Ablauf der im Abs. 1 genannten Frist zur Kündigung berechtigt, liegt insbesondere vor,
+- a) wenn der Vertragsbedienstete seine Dienstpflicht gröblich verletzt, sofern nicht die Entlassung in Frage kommt;
+- b) wenn der Vertragsbedienstete sich für eine entsprechende Verwendung als geistig oder körperlich ungeeignet erweist;
+- c) wenn der Vertragsbedienstete den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt;
+- d) wenn der Vertragsbedienstete eine im Dienstvertrag vereinbarte Fachprüfung nicht rechtzeitig und mit Erfolg ablegt;
+- e) wenn der Vertragsbedienstete handlungsunfähig wird;
+- f) wenn sich erweist, daß das gegenwärtige oder frühere Verhalten des Vertragsbediensteten dem Ansehen oder den Interessen des Dienstes abträglich ist, soferne nicht die Entlassung in Frage kommt;
+- g) wenn eine Änderung des Arbeitsumfanges, der Organisation des Dienstes oder der Arbeitsbedingungen die Kündigung notwendig macht, es sei denn, daß das Dienstverhältnis des Vertragsbediensteten durch die Kündigung in einem Zeitpunkt enden würde, in dem er das 50. Lebensjahr vollendet und bereits zehn Jahre in diesem Dienstverhältnis zugebracht hat;
+- h) wenn der Vertragsbedienstete vor dem Zeitpunkt der Beendigung des Dienstverhältnisses das für Leistungen aus dem Versicherungsfall des Alters in der gesetzlichen Pensionsversicherung vorgeschriebene Anfallsalter erreicht hat;
+- i) wenn der Vertragsbedienstete, der das 65. Lebensjahr vollendet hat, einen Anspruch auf einen Ruhegenuß aus einem öffentlichen Dienstverhältnis hat oder mit Erfolg geltend machen kann.
+(3) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Vertragsbediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12094515","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+Kündigungsfristen
+§ 33. (1) Die Kündigungsfrist beträgt für beide Teile nach
+einer Dauer des Dienstverhältnisses von
+weniger als 6 Monaten ........................... 1 Woche,
+6 Monaten ....................................... 2 Wochen,
+1 Jahr .......................................... 1 Monat,
+2 Jahren ........................................ 2 Monate,
+5 Jahren ........................................ 3 Monate,
+10 Jahren ........................................ 4 Monate,
+15 Jahren ........................................ 5 Monate.
+Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
+(2) Während der Kündigungsfrist sind dem Vertragsbediensteten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden zum Aufsuchen eines neuen Dienstpostens ohne Schmälerung des Entgeltes freizugeben.
+
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
 
@@ -55,6 +115,13 @@ Auszahlung der Jahresentlohnung und der Dienstzulagen
 
 Vergütung für Mehrdienstleistung
 § 45. Die Vorschriften des § 61 des Gehaltsgesetzes 1956 gelten sinngemäß für Vertragslehrer des Entlohnungsschemas I L.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12094516","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+
+Kündigung der Vertragslehrer des Entlohnungsschemas II L
+§ 48. (1) Die Kündigungsbeschränkung des § 32 Abs. 2 lit. g gilt nicht für teilbeschäftigte Vertragslehrer.
+(2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33 Abs. 2 ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12092803","since":"1948-07-01"} -->
@@ -97,3 +164,11 @@ ABSCHNITT III
 <!-- {"label":"§ 57","id":"NOR12092808","since":"1948-07-01"} -->
 
 § 57. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161132","since":"1961-07-01"} -->
+
+**Artikel V**
+**(Anm.: aus BGBl. Nr. 165/1961, zu § 22, BGBl. Nr. 86/1948)**
+(1) Die Bestimmungen der auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der bisher geltenden Fassung erlassenen Reisegebührenvorschrift 1955, BGBl. Nr. 113, bleiben als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der Fassung des Artikels I Z 15 dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
+(2) (Anm.: Gegenstandslos)
