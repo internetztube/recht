@@ -1,0 +1,28 @@
+---
+title: "Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund"
+short: "Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 142/2000"
+source_id: "20001057"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40013772","since":"2000-12-30"} -->
+
+§ 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, die Anteilsrechte an der Donau Transport Entwicklungsgesellschaft m.b.H. für den Bund zum Preis von 5 240 805,25 S zu erwerben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40013774","since":"2000-12-30"} -->
+
+§ 2. Die Verwaltung der Anteilsrechte des Bundes an der Donau Transport Entwicklungsgesellschaft m.b.H. obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40013775","since":"2000-12-30"} -->
+
+§ 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
