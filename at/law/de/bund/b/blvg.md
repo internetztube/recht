@@ -119,6 +119,7 @@ bis 3 ! 8 ! 7 ! 6
 - 4. 12 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 300 Kurstagen zu betreuen hat,
 - 5. 14 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von mehr als 300 Kurstagen zu betreuen hat.
 Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGBl. Nr. 201/1975 geregelten Lehrplan geführt werden, sind die Schultage den Kurstagen gleichzuhalten. Als Schultag ist ein Kalendertag nur einmal zu zählen.
+(15) An Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen sowie der Berater im land- und forstwirtschaftlichen Beratungswesen vermindert sich, wenn diese Akademien zugleich Land- und forstwirtschaftliche berufspädagogische Akademie und Land- und forstwirtschaftliches berufspädagogisches Institut sind, das Ausmaß der Lehrverpflichtung nachstehend angeführter Lehrer wie folgt: die des mit der ständigen verwaltungsmäßigen Unterstützung des Leiters beauftragten Lehrers um vier Wochenstunden der Lehrverpflichtungsgruppe III, die des mit der Leitung der Lehrerfortbildung und des mit der Leitung der Beraterfortbildung beauftragten Lehrers um je vier Wochenstunden der Lehrverpflichtungsgruppe III.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095173","since":"1984-09-01","amended_by":"BGBl. Nr. 551/1984"} -->
