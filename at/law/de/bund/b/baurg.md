@@ -57,10 +57,10 @@ Dem Bauberechtigten stehen am Bauwerk die Rechte des Eigentümers und an dem Gru
 Die für Gebäude geltenden Vorschriften finden auf das Baurecht entsprechende Anwendung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40253589","since":"1912-06-15"} -->
+<!-- {"label":"§ 7","id":"NOR12023178","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
 **§ 7.**
-Ein Pfandrecht an einem Baurecht ist als gesetzmäßig sicher (§§ 230 und 1374 a. b. G. B.) anzusehen, wenn die Belastung nicht die Hälfte des Wertes des Baurechtes übersteigt und die Schuld durch die vereinbarten Annuitäten oder durch gleichmäßige in Zeitabschnitten von höchstens einem Jahre fällige Ratenzahlungen spätestens im fünften Jahre vor Erlöschen des Baurechtes berichtigt sein wird.
+Ein Pfandrecht an einem Baurecht ist als gesetzmäßig sicher (§ 1374 a. b. G. B.) anzusehen, wenn die Belastung nicht die Hälfte des Wertes des Baurechtes übersteigt und die Schuld durch die vereinbarten Annuitäten oder durch gleichmäßige in Zeitabschnitten von höchstens einem Jahre fällige Ratenzahlungen spätestens im fünften Jahre vor Erlöschen des Baurechtes berichtigt sein wird.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12023179","since":"1912-06-15"} -->
