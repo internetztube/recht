@@ -797,6 +797,14 @@ Artikel 90
 Abgabenfreiheit
 Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
+## Art. 91
+<!-- {"label":"Art. 91","id":"LBG12002422","since":"1982-10-04","amended_by":"LGBl. Nr. 22/2002"} -->
+
+Artikel 91
+Inkrafttreten
+(1) Dieses Landes-Verfassungsgesetz tritt am 4. Oktober 1982 in Kraft. Gleichzeitig tritt das Landes-Verfassungsgesetz vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, außer Kraft.
+(2) Die Bestimmungen über die Zusammensetzung der Landesregierung (Artikel 51 Absatz 1) und die Wahl ihrer Mitglieder (Artikel 53 Absätze 2 und 7) sowie über die Gebarungskontrolle (Artikel 74 bis 80) treten mit Beginn der nach dem 30. September 1982 neu anlaufenden Gesetzgebungsperiode des Landtages in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012021","since":"1982-10-04"} -->
 
