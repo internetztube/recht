@@ -12,10 +12,22 @@ language_status: "official"
 
 # Medizinisch-technischer Fachdienst und Sanitätshilfsdienste
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12130820","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**I. TEIL.**
+**Allgemeine Bestimmungen.**
+§ 1. Der Krankenpflegefachdienst, der medizinisch-technische Fachdienst sowie die Sanitätshilfsdienste dürfen berufsmäßig nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12130821","since":"1961-09-01"} -->
 
 § 2. Die Ausübung der unter dieses Bundesgesetz fallenden Tätigkeiten im Rahmen anderer als der durch dieses Bundesgesetz oder durch sonstige gesetzliche Vorschriften auf dem Gebiete des Gesundheitswesens geregelten Berufe, die Führung anderer als der gesetzlich zugelassenen Berufsbezeichnungen, die Führung gesetzlicher oder verwechslungsfähiger anderer Berufsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12130906","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 3. Auf die berufsmäßige Ausübung der in den §§ 5, 37, 43a und 44 angeführten Tätigkeiten findet die Gewerbeordnung 1973 keine Anwendung. Hilfeleistungen in der Nachbarschafts-, Familien- und Haushaltshilfe, ferner die der Gewerbeordnung 1973 unterliegenden Tätigkeiten der Fußpfleger(innen), Kosmetiker(innen) und Masseur(innen) werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12130822","since":"1961-09-01"} -->
@@ -75,6 +87,12 @@ B. Dauer und Art der Ausbildung in Krankenpflegeschulen
 (3) Der Träger der Krankenpflegeschule hat den Krankenpflegeschülern(innen) Verpflegung und Dienstkleidung zu gewähren. Sofern die Aufnahme in die Krankenpflegeschule nicht unter Erteilung der Nachsicht vom Erfordernis der österreichischen Staatsbürgerschaft (§ 9 Abs. 7) erfolgt ist, haben die Krankenpflegeschüler(innen) auch Anspruch auf eine monatliche Entschädigung, die nach Anhören der gesetzlichen Vertretung der Dienstnehmer vom Rechtsträger der Krankenpflegeschule ihrer Höhe nach festzusetzen und zu leisten ist. Diese Entschädigung ist im Krankheitsfalle für die Dauer von drei Monaten, längstens jedoch bis zum Ausscheiden aus der Krankenpflegeschule weiterzuzahlen.
 (4) Wir eine Krankenpflegeschule internatsmäßig geführt, richtet sich der Anspruch auf Verpflegung und Beistellung der Dienstkleidung (Abs. 3) gegen den Träger des Internats.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12130830","since":"1993-01-01"} -->
+
+§ 12. (1) Krankenpflegeschüler(innen), die sich während der Ausbildung zum Krankenpflegeberuf zufolge mangelnder körperlicher, geistiger oder gesundheitlicher Eignung oder wegen Nichterreichens des Ausbildungszieles als untauglich erweisen oder wegen solcher strafrechtlicher Verfehlungen rechtskräftig verurteilt worden sind, die eine verläßliche Berufsausübung nicht erwarten lassen, sind vom weiteren Besuch der Schule auszuschließen. Mit einem Ausschluß ist außerdem bei groben Dienstverletzungen oder groben Verstößen gegen die Anstalts- und Unterrichtsordnung vorzugehen. Den Ausschluß spricht die nach § 8 gebildete Kommission aus. § 8 Abs. 2 ist anzuwenden. Von jedem Ausschluß ist der Landeshauptmann in Kenntnis zu setzen.
+(2) Die gesundheitliche Eignung der Krankenpflegeschüler(innen) ist während der Ausbildungszeit durch jährlich durchzuführende Kontrolluntersuchungen zu überprüfen.
+
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12130831","since":"1973-09-01"} -->
 
@@ -96,6 +114,13 @@ Ausbildung im Rahmen eines Dienstverhältnisses
 
 § 13. Die näheren Bestimmungen über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über den Lehrplan und den Betrieb von Krankenpflegeschulen sind nach Maßgabe einer geordneten und zweckmäßigen Ausbildung für den Krankenpflegeberuf vom Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen. Hiebei sind insbesondere auch die Unterkunfts- und Ausbildungsbedingungen festzulegen und ist sicherzustellen, daß Schüler(innen) zu einer praktischen Unterweisung am Krankenbett und im Operationssaal erst mit Erreichung des Alters von 17 Jahren und zur praktischen Einführung in das Gebiet der Röntgen- und Isotopenkunde erst nach Vollendung des 18. Lebensjahres herangezogen werden. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12130834","since":"1993-01-01"} -->
+
+§ 15. (1) Über erfolgreich abgelegte Prüfungen erhalten Krankenpflegeschüler(innen) nur bei Verlassen der Schule ein Prüfungszeugnis. Das auf Grund der Prüfungen im zweiten und dritten Ausbildungsjahr festgestellte Ausbildungsergebnis ist jedoch entsprechend zu vermerken und den Krankenpflegeschülern(-schülerinnen) schriftlich mitzuteilen.
+(2) Personen, die die Diplomprüfung mit Erfolg abgelegt haben, erhalten ein Diplom. Im Diplom ist unter Berücksichtigung der besonderen Ausbildung die Tätigkeit, für die es gilt, sowie auch die der betreffenden Person zukommende Berufsbezeichnung (§ 23) anzuführen.
+(3) (Anm.: Aufgehoben durch Z 14, BGBl. Nr. 872/1992.)
+
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12130908","since":"1973-09-01"} -->
 
@@ -115,6 +140,14 @@ A. Ausbildungsstätten.
 § 17. (1) Die Ausbildung in der psychiatrischen Krankenpflege darf nur an Krankenanstalten erfolgen, welche die zur praktischen Unterweisung notwendigen Fachabteilungen besitzen, mit allen für die Erreichung des Ausbildungszweckes erforderlichen Lehr- und Hilfskräften sowie Lehrmitteln ausgestattet und als Ausbildungsstätten für die psychiatrische Krankenpflege anerkannt sind.
 (2) Hinsichtlich der Anerkennung von Krankenanstalten als Ausbildungsstätten für die psychiatrische Krankenpflege gemäß Abs. 1 gelten die Bestimmungen des § 7 Abs. 3 bis 5 sinngemäß.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12130837","since":"1993-01-01"} -->
+
+§ 18. (1) In der psychiatrischen Krankenpflege dürfen nur Personen ausgebildet werten, die den Voraussetzungen des § 9 Abs. 1 lit. a, c und d unter Bedachtnahme auf die Bestimmungen des § 9 Abs. 3, 5 und 7 entsprechen und die allgemeine Schulpflicht erfolgreich absolviert haben. Das Lebensalter darf nicht unter 18 und nicht über 35 Jahre betragen, jedoch können Überschreitungen der Altersgrenze nachgesehen werden, wenn nicht die Ausbildung betreffende Rücksichten entgegenstehen.
+(2) Die Ausbildung hat im Rahmen eines Dienstverhältnisses als Lernpfleger(in) zum Rechtsträger der Ausbildungsstätte zu erfolgen. Einem solchen Dienstverhältnis ist bei Angehörigen religiöser Orden und Kongregationen die Verwendung im Rahmen eines zwischen dem religiösen Orden oder der Kongregation und dem Rechtsträger der Anstalt abgeschlossenen Werkvertrages gleichzuhalten.
+(3) Eine in der psychiatrischen Krankenpflege in Ausbildung stehende Person ist vom weiteren Unterricht auszuschließen und ihr Dienstverhältnis als Lernpfleger(in) ist zu lösen, wenn sie sich zufolge mangelnder körperlicher, geistiger oder gesundheitlicher Eignung oder wegen Nichterreichens des Ausbildungszieles als untauglich zum Berufe eines (einer) psychiatrischen Krankenpflegers (-pflegerin) erweist oder wegen einer solchen strafrechtlichen Verfehlung rechtskräftig verurteilt worden ist, die eine verläßliche Berufsausübung nicht mehr erwarten läßt. Mit einem Ausschluß ist außerdem bei groben Dienstverletzungen vorzugehen. Als Dienstverletzungen gelten auch Verstöße gegen die Anstalts- und Unterrichtsordnung. Die Verhängung einer Maßnahme im Sinne der vorstehenden Bestimmungen bedingt den Ausschluß von jeder weiteren Verwendung in der psychiatrischen Krankenpflege. Vor einem Ausschluß wegen Nichterreichens des Ausbildungszieles ist die Prüfungskommission zu hören.
+(4) Die gesundheitliche Eignung der Lernpfleger(innen) ist in der im § 12 Abs. 2 angeführten Art zu prüfen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12130838","since":"1969-07-01"} -->
 
@@ -122,10 +155,29 @@ B. Dauer und Art der Ausbildung.
 § 19. (1) Die Ausbildung in der psychiatrischen Krankenpflege dauert drei Jahre. Sie umfaßt insbesondere die im § 10 Abs. 1 angeführten Fächer, ferner die Grundzüge der Psychiatrie, der Psychologie, der Neurologie und der psychiatrischen Medizin. Die Ausbildung ist unter besonderer Berücksichtigung der Pflege bei geistigen und seelischen Erkrankungen sowie der Pflege bei Nervenerkrankungen durchzuführen.
 (2) Für Personen, die bereits ein Diplom in einem Zweig des Krankenpflegefachdienstes (§ 4) erworben haben, dauert die Ausbildung in der psychiatrischen Krankenpflege ein Jahr. Die Ausbildung hat ergänzend auf jenen Sachgebieten zu erfolgen, deren Beherrschung für die psychiatrische Krankenpflege erforderlich ist.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12130839","since":"1993-01-01"} -->
+
+Ausbildung im Rahmen eines Dienstverhältnisses
+§ 19a. (1) Personen, die sich der Ausbildung als Pflegehelfer(in), Stationsgehilfe(in), Operationsgehilfe(in) oder Sanitätsgehilfe(in) gemäß diesem Bundesgesetz unterzogen und die vorgeschriebene Kursabschlußprüfung mit Erfolg abgelegt haben, können im Rahmen eines Dienstverhältnisses in der psychiatrischen Krankenpflege an einer Ausbildungsstätte für die psychiatrische Krankenpflege (§ 17) ausgebildet werden, sofern sie folgende Voraussetzungen erfüllen:
+- a) ein Lebensalter von mindestens 25 und höchstens 45 Jahren,
+- b) eine Tätigkeit in einem Dienstverhältnis als Pflegehelfer(in), Stationsgehilfe(in), Operationsgehilfe(in) oder Sanitätsgehilfe(in) durch drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung nach Absolvierung der für diesen Beruf vorgeschriebenen Kursabschlußprüfung,
+- c) die zur Erfüllung der Berufspflichten im Krankenpflegefachdienst nötigen körperlichen und geistigen Fähigkeiten,
+- d) Unbescholtenheit und
+- e) die erfolgreiche Absolvierung der allgemeinen Schulpflicht.
+(2) Die Aufnahmekommission kann hinsichtlich der Höchstaltersgrenze Nachsicht erteilen, wenn nicht die Ausbildung betreffende Gründe entgegenstehen.
+(3) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre und sechs Monate; sie umfaßt insbesondere die in § 19 Abs. 1 angeführten Sachgebiete hinsichtlich Inhalts und Umfangs unter Berücksichtigung der in der vorangegangenen Ausbildung im Sanitätshilfsdienst nach §§ 43a, 44 lit. a, b oder c erworbenen theoretischen und praktischen Kenntnisse.
+(4) § 18 Abs. 3 findet hinsichtlich des Ausschlusses vom weiteren Unterricht Anwendung.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12130840","since":"1961-09-01"} -->
 
 § 20. Die näheren Bestimmungen über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über den Lehrplan und den Betrieb von Ausbildungsstätten für die psychiatrische Krankenpflege sind nach Maßgabe einer geordneten und zweckmäßigen Ausbildung für den Beruf eines psychiatrischen Krankenpflegers (einer psychiatrischen Krankenschwester) vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12130841","since":"1993-01-01"} -->
+
+§ 21. Zur Beurteilung des Vorliegens der entsprechenden geistigen Reife (§ 6 Abs. 1) sowie zur Beurteilung des Ausbildungserfolges in der psychiatrischen Krankenpflege durch Prüfungen, deren Bezeichnung und die auszustellenden Zeugnisse sind die §§ 14 und 15 anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12130842","since":"1961-09-01"} -->
@@ -142,10 +194,116 @@ Berufsbezeichnungen.
 - b) "Diplomierte Kinderkranken- und Säuglingsschwester" - "Diplomierter Kinderkranken- und Säuglingspfleger" (§ 5 Abs. 2);
 - c) "Diplomierte psychiatrische Krankenschwester" - ''Diplomierter psychiatrischer Krankenpfleger" (§ 5 Abs. 3).
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12130846","since":"1993-01-01"} -->
+
+§ 26. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12130847","since":"1993-01-01"} -->
+
+§ 27. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12130848","since":"1993-01-01"} -->
+
+§ 28. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12130849","since":"1993-01-01"} -->
+
+§ 29. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12130850","since":"1993-01-01"} -->
+
+§ 30. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12130851","since":"1993-01-01"} -->
+
+§ 31. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12130852","since":"1993-01-01"} -->
+
+§ 32. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12130853","since":"1993-01-01"} -->
+
+§ 33. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12130854","since":"1993-01-01"} -->
+
+§ 34. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12130855","since":"1993-01-01"} -->
+
+§ 35. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12130907","since":"1993-01-01"} -->
+
+§ 35a. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12130856","since":"1993-01-01"} -->
+
+§ 36. (Anm.: Aufgehoben durch BGBl. Nr. 872/1992.)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12130857","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**III. Teil.**
+**Medizinisch-technischer Fachdienst**
+**Begriffsbestimmung**
+§ 37. (1) Der medizinisch-technische Fachdienst umfaßt die Ausführung einfacher medizinisch-technischer Laboratoriumsmethoden, einfacher physiotherapeutischer Behandlungen sowie Hilfeleistungen bei der Anwendung von Röntgenstrahlen zu diagnostischen und therapeutischen Zwecken.
+(2) Die im Abs. 1 angeführten Tätigkeiten dürfen nur nach ärztlicher Anordnung und unter ärztlicher Aufsicht vorgenommen werden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12130858","since":"1993-01-01"} -->
+
+**Ausbildung im medizinisch-technischen Fachdienst.**
+§ 38. (1) Die Ausbildung für den medizinisch-technischen Fachdienst darf nur an Schulen für den medizinisch-technischen Fachdienst erfolgen.
+(2) Schulen für den medizinisch-technischen Fachdienst können nur an Krankenanstalten errichtet werden, welche die zur praktischen Ausbildung notwendigen Fachabteilungen besitzen und mit den für die Erreichung der Ausbildungszwecke erforderlichen Lehr- und Hilfskräften sowie Lehrmitteln ausgestattet sind.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12130860","since":"1973-09-01","amended_by":"BGBl. Nr. 197/1973"} -->
 
 § 40. Hinsichtlich der Aufnahme in Schulen für den medizinischtechnischen Fachdienst und der Voraussetzungen hiefür gelten die Bestimmungen der §§ 8 und 9 Abs. 1 lit. a bis d sowie Abs. 2 bis 7 sinngemäß; ferner ist ein Lebensalter nicht unter 17 Jahre und die erfolgreiche Absolvierung der allgemeinen Schulpflicht nachzuweisen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12130861","since":"1993-01-01"} -->
+
+§ 41. (1) Die Ausbildung im medizinisch-technischen Fachdienst dauert 30 Monate. Sie hat einen theoretischen und praktischen Unterricht insbesondere in den nachstehend angeführten Unterrichtsgegenständen zu umfassen:
+- a) Unterweisung in der praktischen Krankenpflege und in besonderen Verrichtungen im Ambulatoriumsdienst in der Dauer von zwei Monaten;
+- b) Anatomie und Physiologie;
+- c) Pathologie;
+- d) Hygiene;
+- e) Einführung in die Physik;
+- f) einfache medizinisch-technische Laboratoriumsmethoden;
+- g) Hilfeleistungen bei der Anwendung von Röntgenstrahlen zu diagnostischen und therapeutischen Zwecken;
+- h) einfache physiotherapeutische Behandlungen;
+- i) Erste Hilfe und Verbandslehre;
+- j) Grundzüge des Sanitäts-, Arbeits- und Sozialversicherungsrechtes;
+- k) Grundzüge der Betriebsführung im Krankenhaus.
+(2) Für diplomierte Krankenpflegepersonen (§ 23) sowie für Personen, die eine Unterweisung in der praktischen Krankenpflege und in besonderen Verrichtungen im Ambulatoriumsdienst in der Dauer von mindestens zwei Monaten nachweisen können, dauert die Ausbildung 28 Monate.
+(3) Die näheren Bestimmungen über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über den Lehrplan und den Betrieb von Schulen für den medizinisch-technischen Fachdienst sind nach Maßgabe einer geordneten und zweckmäßigen Ausbildung für den medizinisch-technischen Fachdienst vom Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen und ist sicherzustellen, daß die praktische Unterweisung auf dem Gebiet der Hilfeleistungen bei der Anwendung von Röntgenstrahlen zu diagnostischen und therapeutischen Zwecken nicht vor Vollendung des 18. Lebensjahres des Schülers (der Schülerin) stattfindet. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils festgelegte Normalarbeitszeit nicht überschreitet.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12130862","since":"1993-01-01"} -->
+
+§ 42. (1) Hinsichtlich der Beurteilung des Ausbildungserfolges an Schulen für den medizinisch-technischen Fachdienst durch Prüfungen, deren Bezeichnungen und der darüber auszustellenden Zeugnisse gelten die §§ 14 und 15. Hinsichtlich des Ausschlusses von Schüler(inne)n der Schulen für den medizinisch-technischen Fachdienst gilt § 12.
+(2) Nähere Vorschriften über die Durchführung der Prüfungen, über die Zusammensetzung der Prüfungskommission, die Abstimmung und Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse (Diplome) sind nach Maßgabe der Erfordernisse des medizinisch-technischen Fachdienstes vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
+(3) Hat ein(e) Schüler(in) einer Schule für den medizinischtechnischen Fachdienst bereits erfolgreich Prüfungen im Rahmen der Ausbildung in einem Krankenpflegefachdienst oder in einem gehobenen medizinisch-technischen Dienst oder im Rahmen eines Universitätsstudiums vor nicht mehr als fünf Jahren abgelegt, so sind ihm (ihr) die erwähnten Prüfungen durch die medizinisch-technische Fachschule insoweit anzurechnen, als sie hinsichtlich Inhalts und Umfangs gleichwertig sind. Die Anrechnung befreit von der Ablegung der Prüfungen aus den jeweiligen Fächern. Inwieweit solche Prüfungen im einzelnen gleichwertig sind, ist durch Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz festzulegen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12130863","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 43. Wer zur berufsmäßigen Ausübung des medizinisch-technischen Fachdienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung „Diplomierte medizinischtechnische Fachkraft“ (§ 37) zu führen.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR12130864","since":"1990-07-27"} -->
@@ -181,6 +339,19 @@ Pflegehelfer
 - 3. im Rahmen von Institutionen, die Hauskrankenpflege anbieten,
 zu erfolgen.
 
+## § 43f
+<!-- {"label":"§ 43f","id":"NOR12130869","since":"1993-01-01"} -->
+
+§ 43f. (1) Die Abhaltung von Lehrgängen für die Ausbildung von Pflegehelfer(inne)n bedarf der Bewilligung des Landeshauptmannes.
+(2) Eine Bewilligung gemäß Abs. 1 darf nur erteilt werden, wenn
+- 1. die für die Abhaltung der theoretischen Ausbildung erforderlichen Räumlichkeiten sowie Lehrmittel zur Verfügung stehen,
+- 2. die erforderlichen Lehrkräfte für die theoretische und praktische Ausbildung zur Verfügung stehen, die fachlich und pädagogisch hiefür geeignet sind und über die nötige Berufserfahrung verfügen,
+- 3. die Erfordernisse der §§ 43b, 43d und 43e erfüllt sind,
+- 4. die von den in § 43d Abs. 3 genannten Einrichtungen erbrachten Leistungen nach Art und Umfang gewährleisten, daß sich die erforderlichen praktischen Kenntnisse und Erfahrungen aneignen können und
+- 5. in den in § 43d Abs. 3 genannten Einrichtungen eine ausreichende Anzahl von diplomierten Krankenpflegepersonen und sonstigen Fachkräften tätig ist, sodaß eine fachgerechte praktische Ausbildung unter Anleitung und Aufsicht gewährleistet ist.
+(3) Eine Bewilligung gemäß Abs. 1 ist zurückzunehmen, wenn die Voraussetzungen des Abs. 2 nicht oder nicht mehr gegeben sind.
+(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 oder 3 ist eine Berufung nicht zulässig.
+
 ## § 43g
 <!-- {"label":"§ 43g","id":"NOR12130870","since":"1990-07-27"} -->
 
@@ -198,6 +369,13 @@ zu erfolgen.
 - 1. welche Schulen im Sinne des Abs. 1 Z 3 anerkannt werden,
 - 2. Art und Dauer der von den im Abs. 1 genannten Personen jeweils zu absolvierenden Ergänzungsausbildung, wobei auch auf die Dauer der Berufserfahrung Bedacht zu nehmen ist.
 
+## § 43i
+<!-- {"label":"§ 43i","id":"NOR12130872","since":"1993-01-01"} -->
+
+§ 43i. (1) Personen, die eine kommissionelle Prüfung mit Erfolg abgelegt haben, erhalten ein Zeugnis, in dem der Prüfungserfolg sowie die Berufsbezeichnung anzuführen sind.
+(2) Im Sinne des Abs. 3 ist als Berufsbezeichnung zu führen:
+"Pflegehelfer" - "Pflegehelferin".
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12130909","since":"1990-07-27","amended_by":"BGBl. Nr. 449/1990"} -->
 
@@ -214,6 +392,18 @@ Sonstige Sanitätshilfsdienste.
 - h) Tätigkeiten, welche sich auf die Anwendung der Thermo-, Hydro- und Balneotherapie sowie der Heilmassage im beschränkten Umfange erstrecken;
 - i) einfache Hilfsdienste bei der Behandlung von Menschen durch den Gebrauch von Handfertigkeiten und handwerklichen Tätigkeiten zu Zwecken der Heilung und Rehabilitation;
 - k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12130874","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 45. (1) Die Ausbildung in den Sanitätshilfsdiensten gemäß § 44 hat in Kursen zu erfolgen.
+(2) Kurse für die Ausbildung in den im § 44 lit. a bis i angeführten Hilfsdiensten können nur in Verbindung mit Krankenanstalten eingerichtet werden.
+(3) Die Ausbildung in dem im § 44 lit. k genannten Hilfsdienst ist in Kursen durchzuführen, die der Landeshauptmann für den Bereich des betreffenden Bundeslandes bei Bedarf einzurichten hat.
+(4) Für die Einrichtung und Abhaltung von Kursen für die Ausbildung in den Sanitätshilfsdiensten ist jeweils der Bedarf maßgebend.
+(5) Auf die Abhaltung der Kurse nach Abs. 2 findet § 7 Abs. 4 bis 6 Anwendung. Die Leitung der Kurse hat durch einen (eine) hiefür fachlich geeigneten (geeignete) Arzt (Ärztin) zu erfolgen. Die Bewilligung zur Abhaltung von Kursen ist nur zu erteilen, wenn die erforderlichen Lehr- und Hilfskräfte zur Verfügung stehen und die zur ordnungsgemäßen Ausbildung notwendigen Lehrmittel vorhanden sind. Gegen derartige Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
+(6) In den Sanitätshilfsdiensten dürfen nur Personen ausgebildet werden, die den Voraussetzungen des § 9 Abs. 1 lit. a, c und d unter Bedachtnahme auf die Bestimmungen des § 9 Abs. 3, 5 und 7 entsprechen. Das Lebensalter darf nicht unter 17 Jahre betragen. Blinde sind von der Ausbildung zum Heilbademeister und Heilmasseur (§ 44 lit. h) nicht ausgeschlossen, sofern sie sonst körperlich und gesundheitlich geeignet sind; sie können aber nur die Berechtigung zur Ausübung der Heilmassage erlangen.
+(7) Bewerber zur Ausbildung in dem im § 44 lit i angeführten Sanitätshilfsdienst haben neben den im Abs. 6 angeführten Voraussetzungen die bestandene Gesellenprüfung in einem handwerksmäßigen Gewerbe oder den mit Erfolg zurückgelegten Besuch einer gewerblichen Unterrichtsanstalt, der der Ablegung der Gesellenprüfung gleichgehalten wird, nachzuweisen.
+(8) Über die Zulassung von Bewerbern zur Ausbildung hat die Stelle zu entscheiden, die den Kurs veranstaltet. Es sind jene Bewerber zuzulassen, welche die im Abs. 6 und 7 angeführten Voraussetzungen erfüllen. Übersteigt die Zahl der Bewerber die Zahl der verfügbaren Plätze, so sind jene Bewerber zuzulassen, die für die Ausübung der Sanitätshilfsdienste besonders geeignet sind.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12130875","since":"1961-09-01"} -->
@@ -240,10 +430,136 @@ Sonstige Sanitätshilfsdienste.
 (3) Die Kursabschlußprüfungen sind von einer Prüfungskommission abzunehmen. Die Prüfungskommission besteht aus dem leitenden Sanitätsbeamten des Landes oder dessen Stellvertreter als Vorsitzenden, dem Kursleiter, dem Vortragenden sowie einem Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer als Mitglieder. Sie ist auf Vorschlag des Rechtsträgers der Anstalt, an der die Kurse abgehalten werden, vom Landeshauptmann zu bestellen. Im übrigen finden auf die Zugehörigkeit zur Kommission die Bestimmungen des § 14 Abs. 4 sinngemäß Anwendung.
 (4) Die Zulassung zu einer Kursabschlußprüfung in dem im § 44 lit. b angeführten Sanitätshilfsdienst darf nur erfolgen, wenn der Prüfungswerber eine mindestens sechsmonatige Tätigkeit in diesem Sanitätshilfsdienst nachweist.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12130878","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 49. (1) Kursteilnehmer(innen), die eine Kursabschlußprüfung mit Erfolg abgelegt haben, erhalten ein Kursabschlußzeugnis, in dem der Prüfungserfolg, die Tätigkeit, für die es gilt, und die Berufsbezeichnung anzuführen sind. Blinde erhalten, wenn sie einen Ausbildungskurs in dem im § 44 lit. h angeführten Sanitätshilfsdienst absolviert haben, ein Kursabschlußzeugnis, das nur zur Ausübung der Heilmassage berechtigt. Der Nachweis über eine mit Erfolg abgeschlossene Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer ist vom Landeshauptmann als dem Zeugnis über eine erfolgreich abgeschlossene Ausbildung in den im § 44 lit. a bis d, f und k umschriebenen Tätigkeiten gleichwertig anzuerkennen, wenn die Ausbildung im Bundesheer die für die Ausübung dieser Tätigkeiten erforderlichen Kenntnisse und Fähigkeiten vermittelt hat.
+(2) Die ausbildenden Stellen haben dem Landeshauptmann über ihre Tätigkeit und den Ausbildungserfolg zu berichten.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12130879","since":"1961-09-01"} -->
 
 § 50. Nähere Vorschriften über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über die Lehrpläne der Kurse, die Durchführung der Kursabschlußprüfungen, die Wiederholung dieser Prüfungen, ferner über die Zusammensetzung der Prüfungskommission und schließlich über Form und Inhalt der Kursabschlußzeugnisse sind nach Maßgabe der Erfordernisse des jeweiligen Sanitätshilfsdienstes vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12130880","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 51. Im Sinne der Bestimmungen des § 49 sind als Berufsbezeichnungen zu führen:
+- a) "Sanitätsgehilfe" - "Sanitätsgehilfin" (§ 44 lit. a);
+- b) "Stationsgehilfe" - "Stationsgehilfin" (§ 44 lit. b);
+- c) "Operationsgehilfe" - "Operationsgehilfin" (§ 44 lit. c);
+- d) "Laborgehilfe" - "Laborgehilfin" (§ 44 lit. d);
+- e) "Prosekturgehilfe" - "Prosekturgehilfin" (§ 44 lit. e);
+- f) "Ordinationsgehilfe" - "Ordinationsgehilfin" (§ 44 lit. f);
+- g) "Heilbadgehilfe" - Heilbadgehilfin" (§ 44 lit. g);
+- h) "Heilbademeister und Heilmasseur" - "Heilbademeisterin und Heilmasseurin" (§ 44 lit. h);
+von Blinden: "Heilmasseur" - "Heilmasseurin";
+- i) "Ergotherapiegehilfe" - "Ergotherapiegehilfin" (§ 44 lit. i),
+- k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
+
+## § 52c
+<!-- {"label":"§ 52c","id":"NOR12130884","since":"1993-01-01"} -->
+
+**Nostrifikation mittels Staatsvertrages oder Verordnung**
+§ 52c. (1) Ausländische Urkunden sind den entsprechenden, in diesem Bundesgesetz geregelten österreichischen Zeugnissen oder Diplomen gleichgehalten, wenn dies in Staatsverträgen oder durch Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz festgestellt worden ist. In einer derartigen Verordnung können Bedingungen betreffend Ergänzungsausbildungen und Ergänzungsprüfungen festgelegt werden, bei deren Erfüllung die im Ausland zurückgelegte Ausbildung der österreichischen gleichwertig ist. Hinsichtlich der Voraussetzungen für die Gleichwertigkeit gilt § 52b.
+(2) Der Landeshauptmann hat auf Antrag über die Gleichwertigkeit der ausländischen Urkunde gemäß Abs. 1 eine Bestätigung auszustellen. Diese Bestätigungen haben auch die in der Verordnung gemäß Abs. 1 festgelegten Bedingungen, bei deren Erfüllung die ausländische Urkunde gleichwertig ist, zu enthalten.
+
+## § 52d
+<!-- {"label":"§ 52d","id":"NOR12130885","since":"1993-01-01"} -->
+
+**Ergänzungsausbildung und -prüfung**
+§ 52d. (1) Über die Zulassung zur ergänzenden Ausbildung gemäß § 52b entscheidet die gemäß § 8 gebildete Kommission.
+(2) Hinsichtlich des Ausschlusses von der Ausbildung, der Durchführung der Prüfungen, der Zusammensetzung der Prüfungskommission, der Wertung der Prüfungsergebnisse und der Voraussetzungen, unter denen Prüfungen wiederholt werden können, sind die in diesem Bundesgesetz getroffenen Regelungen über die Ausbildung in Österreich anzuwenden.
+(3) Die erfolgreiche Absolvierung der ergänzenden theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Anerkennungsbescheid oder in der Bestätigung gemäß § 52c Abs. 2 einzutragen. Die Berechtigung zur Ausübung der entsprechenden beruflichen Tätigkeit entsteht erst mit Eintragung.
+(4) Personen, deren ausländische Urkunde über eine erfolgreich abgeschlossene Ausbildung im Krankenpflegefachdienst gemäß § 52b Abs. 2 unter Bedingungen bescheidmäßig nostrifiziert wurde, oder denen eine Bestätigung gemäß § 52c Abs. 2 ausgestellt wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides oder ab Ausstellung der Bestätigung im Rahmen eines Dienstverhältnisses als Pflegehelfer(in) die erforderliche Ergänzungsausbildung machen. Diese Frist ist nicht verlängerbar.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12130886","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 53. (1) Die Pflege gesunder Wöchnerinnen und gesunder Neugeborener schließt für die Dauer der ersten zehn Tage nach der Entbindung jede krankenpflegerische Tätigkeit aus.
+(2) Im Falle eines Mangels an diplomierten Krankenpflegepersonen in Krankenanstalten kann der Landeshauptmann auf Antrag nach Anhörung der gesetzlichen Interessenvertretung der Dienstnehmer eine Tätigkeit von Kinderkranken- und Säuglingsschwestern(-pflegern), psychiatrischen Krankenschwestern(-pflegern) sowie Hebammen in der allgemeinen Krankenpflege bewilligen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12130887","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**Berufspflichten**
+§ 54. (1) Personen, die eine in diesem Bundesgesetz geregelte berufliche Tätigkeit ausüben, haben den Anordnungen des (der) verantwortlichen Arztes (Ärztin) Folge zu leisten. Jede eigenmächtige Heilbehandlung ist zu unterlassen.
+(2) Eine zur berufsmäßigen Ausübung des Krankenpflegefachdienstes berechtigte Person ist befugt, subkutane oder intramuskuläre Injektionen sowie Blutabnahmen aus der Vene nach ärztlicher Anordnung vorzunehmen, wenn sie der verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt im Einzelfall hiezu ermächtigt hat.
+(3) Eine zur berufsmäßigen Ausübung des Krankenpflegefachdienstes berechtigte Person ist befugt, in Abteilungen von Krankenanstalten, in denen wegen der Besonderheiten der Tätigkeiten (insbesondere Anästhesien, Dialyse- und Intensivbehandlungen) die Anwesenheit eines zur selbständigen Berufsausbildung berechtigten Arztes ständig gegeben ist, intravenöse Injektionen und Infusionen nach ärztlicher Anordnung vorzunehmen, wenn sie der verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt im Einzelfall hiezu ermächtigt hat.
+(4) Eine zur berufsmäßigen Ausübung des medizinisch-technischen Fachdienstes berechtigte Person ist befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt (Ärztin) im Einzelfall hiezu ermächtigt hat.
+(5) Eine zur Berufsausübung als Pflegehelfer berechtigte Person ist befugt, subkutane Insulininjektionen nach ärztlicher Anordnung vorzunehmen, wenn sie hiefür theoretisch und praktisch geschult wurde und sie der verantwortliche, zur selbständigen Berufsausübung berechtigte Arzt im Einzelfall hiezu ermächtigt hat. Nähere Vorschriften über Abhaltung, Inhalt und Umfang der Schulung sind durch Verordnung des Bundeskanzlers festzulegen, für die Durchführung hat der Landeshauptmann zu sorgen; über den erfolgreichen Abschluß sind Bestätigungen auszustellen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12130888","since":"1993-01-01"} -->
+
+§ 55. (Anm: Aufgehoben durch Z 37, BGBl. 872/1992.)
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12130889","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+Zurücknahme der Berufsberechtigung
+§ 56. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung eines in diesem Bundesgesetz geregelten Berufes zurückzunehmen, wenn die körperliche und gesundheitliche Eignung oder die für die Berufsausübung erforderliche Verläßlichkeit nicht gegeben ist.
+(2) Aus Anlaß der Zurücknahme der Berufsberechtigung sind das Diplom oder Zeugnis, der Berufsausweis und der Berechtigungsbescheid zur freiberuflichen Tätigkeit einzuziehen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung nach Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berechtigung durch den Landeshauptmann wieder zu erteilen. Die im Abs. 2 genannten Dokumente sind wieder auszufolgen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12130890","since":"1993-01-01"} -->
+
+§ 57. (Anm: Aufgehoben durch Z 38, BGBl. 872/1992.)
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12130891","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**2. Hauptstück.**
+**Fortbildung und Sonderausbildung im Krankenpflegefachdienst und im medizinisch-technischen Fachdienst**
+**Fortbildung**
+§ 57a. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und unter Berücksichtigung des Fortschrittes der Wissenschaft können Personen, die zur Ausübung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes oder eines Sanitätshilfsdienstes berechtigt sind, Fortbildungskurse besuchen.
+(2) Fortbildungskurse gemäß Abs. 1 sind vom Leiter (von der Leiterin) des Fortbildungskurses dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Fortbildungskurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen oder fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
+(3) Über den regelmäßigen Besuch des Fortbildungskurses ist eine Bestätigung auszustellen.
+(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Fortbildungskurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten und zweckmäßigen Kursbetrieb erlassen.
+
+## § 57b
+<!-- {"label":"§ 57b","id":"NOR12130892","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**Sonderausbildung**
+§ 57b. (1) Zur Erlangung zusätzlicher, für die Ausübung von Spezial-, Lehr- und Führungsaufgaben erforderlicher Kenntnisse und Fähigkeiten können für Personen, die ein Diplom im Krankenpflegefachdienst (§ 4) besitzen, Sonderausbildungskurse eingerichtet werden. Diese sind am Sitz einer Ausbildungsstätte zu errichten, sofern nicht die Erreichung des Ausbildungszieles anderes erfordert. Die Sonderausbildungskurse haben je nach Ausbildungsinhalt unter der Leitung einer diplomierten Krankenpflegeperson oder eines (einer) Arztes (Ärztin) zu stehen.
+(2) Die Abhaltung eines Sonderausbildungskurses gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung einer die jeweiligen Berufserfordernisse berücksichtigenden ausreichenden Ausbildung gewährleistet sind. Gegen derartige Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
+(3) Nach Abschluß eines Kurses nach Abs. 1 ist von einer Prüfungskommission eine Prüfung abzunehmen. Die Prüfungskommission besteht aus dem leitenden Sanitätsbeamten des Landes oder dessen Stellvertreter als Vorsitzenden, dem Kursleiter, dem Vortragenden sowie einem Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer als Mitglieder und ist vom Landeshauptmann zu bestellen. Im übrigen finden auf die Zugehörigkeit zur Kommission die Bestimmungen des § 14 Abs. 4 sinngemäß Anwendung.
+(4) Über die erfolgreich abgelegte Prüfung ist ein Lehrgangszeugnis auszustellen. Die Sonderausbildung ist auf dem Diplom zu vermerken.
+(5) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse erlassen.
+(6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung feststellen, daß Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der jeweils geltenden Fassung, oder Lehrgänge gemäß § 40a leg. cit. den gemäß § 57b Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer die jeweiligen Berufserfordernisse berücksichtigende ausreichende Ausbildung gewährleisten.
+
+## § 57c
+<!-- {"label":"§ 57c","id":"NOR12130893","since":"1993-01-01"} -->
+
+§ 57c. (Anm.: Aufgehoben durch Z 44, BGBl. Nr. 872/1992.)
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12130894","since":"1993-01-01"} -->
+
+**3. Hauptstück.**
+**Anstaltsordnungen.**
+§ 58. (1) Die Leitung der in diesem Bundesgesetz geregelten Schulen, Ausbildungsstätten, Lehrgänge und Kurse hat den im Rahmen der Ausbildung durchzuführenden Dienst- und Unterrichtsbetrieb durch eine Anstalts- und Unterrichtsordnung festzulegen und für deren Einhaltung zu sorgen.
+(2) Die Anstalts- und Unterrichtsordnung hat Rechte und Pflichten der Lehr-, Hilfs- und Führungskräfte sowie der auszubildenden Personen für den theoretischen und praktischen Unterricht sowie für das Internat zu umfassen.
+(3) Die Anstaltsordnung ist vor Aufnahme des Unterrichtsbetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12130895","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+**4. Hauptstück.**
+**Strafbestimmungen.**
+§ 59. (Anm.: aufgehoben durch Z 46, BGBl. Nr. 872/1992)
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12130896","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 60. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. eine unter dieses Bundesgesetz fallende Tätigkeit ausübt, ohne hiezu berechtigt zu sein oder jemanden, der hiezu nicht berechtigt ist, zu einer derartigen Tätigkeit heranzieht.
+- 2. die in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 23, 43, 43i Abs. 2, 51) führt, ohne hiezu berechtigt zu sein,
+- 3. ein Geheimnis offenbart oder verwertet, das ihm (ihr) bei der berufsmäßigen Ausübung einer in diesem Bundesgesetz geregelten Tätigkeiten anvertraut oder sonst zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine (ihre) Tätigkeit in Anspruch genommen hat oder für die er (sie) in Anspruch genommen worden ist,
+- 4. durch Handlungen oder Unterlassungen den Bestimmungen der §§ 52, 52a Abs. 1, 52e Abs. 3 oder 54 zuwiderhandelt,
+- 5. Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
+(2) Der Versuch ist strafbar.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12130897","since":"1969-07-01","amended_by":"BGBl. Nr. 95/1969"} -->
@@ -290,6 +606,19 @@ Sonstige Sanitätshilfsdienste.
 
 § 67. (1) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung, bezüglich der §§ 13, 16, 20, 22, 24, 36, 41, 42, 50, 58 und 63 im Einvernehmen mit dem Bundesministerium für Unterricht und bezüglich des § 12a Abs. 3 sowie des § 49 Abs. 1 letzter Satz im Einvernehmen mit dem Bundesministerium für Landesverteidigung betraut.
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12130904","since":"1993-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+
+§ 68. (1) Die Änderung des Titels, § 1, § 3, § 7 Abs. 5 und 6, § 12 Abs. 1, § 12a, § 14 Abs. 2 und 5, § 18 Abs. 3, § 19a, § 21, § 37 Abs. 1, § 41 Abs. 1 lit. h, § 42, § 43, § 43f Abs. 1 und 4, § 43i Abs. 1, § 45 Abs. 5, § 49 Abs. 1, § 51 lit. i, § 52 Abs. 1 Z 1, 2, 3 und 6 samt Überschrift, § 52 Abs. 2 bis 9, § 52a Abs. 1 bis 5 samt Überschrift, § 52b Abs. 1 und 2 samt Überschrift, § 52c samt Überschrift, § 52d samt Überschrift, § 53 Abs. 2, § 54 Abs. 1 und 4 samt Überschrift, § 56 samt Überschrift, die Überschrift des 2. Hauptstückes des V. Teiles, § 57a samt Überschrift, § 57b Abs. 1, 2, 5 und 6 samt Überschrift, § 58, § 60 und § 68 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) § 7 Abs. 3, § 8 Abs. 1, § 14 Abs. 3, § 39 und § 43e in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. September 1993 in Kraft.
+(3) § 15 Abs. 3, die Überschrift des III. Teiles "Medizinischtechnische Dienste", das 1. Hauptstück (§§ 25 und 26) und das
+2. Hauptstück (§§ 27 bis 36) samt Überschriften sowie die Bezeichnungen "3. Hauptstück", "4. Hauptstück" und "5. Hauptstück" samt Überschrift "Gemeinsame Bestimmungen" des III. Teiles, § 55, § 57, § 57c und § 59 in der Fassung vor dem Bundesgesetz BGBl. Nr. 872/1992 treten mit Ablauf des 31. Dezember 1992 außer Kraft.
+(4) § 9 Abs. 1 lit. a und Abs. 7, § 52 Abs. 1 Z 4 und 5, § 52a Abs. 6 und § 52b Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen)*1) in Kraft.
+(5) Eine Ausbildung in den gehobenen medizinisch-technischen Diensten kann bis spätestens 31. August 1993 in medizinischtechnischen Schulen nach den vor dem 1. September 1992 geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste begonnen werden. Die Bestimmungen über die medizinisch-technischen Schulen gelten in diesem Fall bis 31. August 1996 weiter mit der Maßgabe, daß Schüler(innen), die eine Wiederholungsprüfung auch nur in einem Fach nicht bestanden haben, ihre Ausbildung unter Berücksichtigung der bisherigen Ausbildungsinhalte nach den Bestimmungen des MTD-Gesetzes, BGBl. Nr. 460/1992, fortzusetzen haben. Über die Anrechnung der Ausbildungsinhalte entscheidet die Aufnahmekommission.
+(6) Personen, die ihre Ausbildung im physiotherapeutischen Dienst, im Diät- und ernährungsmedizinischen Beratungsdienst, im ergotherapeutischen Dienst oder im logopädisch-phoniatrischaudiologischen Dienst gemäß dem Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste erfolgreich absolviert haben, dürfen ihren Beruf freiberuflich mit einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes ausüben. Diese ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre den betreffenden Beruf befugtermaßen durch zwei Jahre vollbeschäftigt gemäß § 52 Abs. 4 leg. cit. ausgeübt hat.
+(7) Der 1. Teil der Verordnung betreffend die Ausbildung und Prüfung in den medizinisch-technischen Diensten (Ausbildungs- und Prüfungsordnung für die medizinisch-technischen Dienste), BGBl. Nr. 560/1974 samt Anlagen 1 bis 9 gilt als Bundesgesetz bis zum Ablauf des 31. August 1996 weiter. Gleiches gilt für § 63 dieser Verordnung hinsichtlich der gehobenen medizinisch-technischen Dienste. Dieses Bundesgesetz gilt für jene Ausbildungen, die nach den vor dem 1. September 1992 geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste begonnen wurden.
+(8) Verfahren gemäß §§ 7 Abs. 5, 43f Abs. 1 und 57b Abs. 2, die am 31. Dezember 1992 beim Bundesminister für Gesundheit, Sport und Konsumentenschutz anhängig sind, sind ab 1. Jänner 1993 durch den örtlich zuständigen Landeshauptmann fortzusetzen. Anhängige Verfahren gemäß § 52a, 52b und 52d sind vom Bundesminister für Gesundheit Sport und Konsumentenschutz fortzusetzen und abzuschließen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161696","since":"1990-07-27"} -->
