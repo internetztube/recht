@@ -558,6 +558,14 @@ Berichtswesen
 (3) Der von der Bundeskanzlerin oder vom Bundeskanzler der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung im Bundesdienst zu enthalten.
 (4) Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres, erstmalig zum 1. Oktober 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
 
+## § 54
+<!-- {"label":"§ 54","id":"NOR12108307","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
+
+Inkrafttreten
+§ 54. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
+(2) Dieses Bundesgesetz ist auf Sachverhalte anzuwenden, die nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag verwirklicht wurden.
+(3) Die Überschrift nach § 49 im Inhaltsverzeichnis, § 2 Abs. 3a, § 4 erster Satz, § 18 Abs. 1, § 19 Abs. 1 erster Satz, § 20 Z 6, § 21 Abs. 2 Z 4, § 23 Abs. 4, § 32 Abs. 2 Z 2, § 41 Abs. 2, § 53 Abs. 1 und § 53 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12106983","since":"1993-02-13"} -->
 
