@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12113656","since":"1997-01-17","amended_by":"BGBl. II Nr. 14/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12113671","since":"1997-04-04","amended_by":"BGBl. II Nr. 92/1997"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -745,6 +745,8 @@ Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenums�
 - 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
 - 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
 Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
+- 23. Betrieb eines Call Centers
+Entgegennahme und Weiterleitung telefonischer Notrufe, Aufträge, Anfragen, Informationen und entsprechendes Telefonservice für alle gesetzlich erlaubten Tätigkeiten.
 XVII. Handel
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
