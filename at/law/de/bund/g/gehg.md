@@ -1439,7 +1439,7 @@ Dienstalterszulage
 (2) Für Lehrer der Verwendungsgruppen L 2b 3 und L 2b 2 beträgt die Dienstalterszulage abweichend vom Abs. 1 jedoch 3 129 S.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12113904","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 57","id":"NOR12113905","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen.
@@ -2742,20 +2742,22 @@ M ZUO 1, M ZUO 2 und MZCh.
 (4) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12113911","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 99","id":"NOR12114592","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Pflegedienstzulage und Pflegedienst-Chargenzulage für Militärpersonen
+**Pflegedienstzulage und Pflegedienst-Chargenzulage für Militärpersonen**
 § 99. Die §§ 123 und 124 sind auf Militärpersonen in den Verwendungsgruppen M BUO 1, M BUO 2, M ZUO 1, M ZUO 2 und M ZCh mit der Maßgabe anzuwenden, daß
 - 1. Sanitätsunteroffiziere mit
-  - a) einer im Krankenpflegegesetz in der jeweils geltenden Fassung vorgesehenen Ausbildung für den Krankenpflegefachdienst oder
-  - b) der erfolgreich abgelegten Prüfung für Unteroffiziere des Truppendienstes mit der Fachrichtung „Sanitätsdienst'' und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
+  - a) einer Berufsberechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, oder
+  - b) der erfolgreich abgelegten Prüfung für Unteroffiziere des Truppendienstes mit der Fachrichtung „Sanitätsdienst“
+und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
 - 2. Sanitätschargen mit
-  - a) einer im Krankenpflegegesetz in der jeweils geltenden Fassung vorgesehenen Ausbildung für einen der Sanitätshilfsdienste oder
+  - a) einer im Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961, vorgesehenen Berufsberechtigung zur Ausübung des betreffenden Sanitätshilfsdienstes gemäß dem MTF-SHD-G oder
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
-und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen. Die Worte „der Dienstklasse III'' im § 123 Abs. 2 Z 3 lit. a und b sind nicht anzuwenden.
+und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes
+entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a und b sind nicht anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12109266","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 100","id":"NOR12114593","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Militärpersonen in einer Verwendung des Krankenpflegedienstes
 § 100. (1) Militärpersonen der Verwendungsgruppen M BUO 1, M BUO 2, M ZUO 1, M ZUO 2 und M ZCh, die die Erfordernisse des § 231a Abs. 1 Z 1 und 2 BDG 1979 erfüllen, gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine ruhegenußfähige Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
@@ -2764,10 +2766,9 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 (3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz, in der Sanitätsschule und bei einer Stellungskommission
-  - a) im Krankenpflegefachdienst oder
-  - b) als Pflegehelfer oder
-  - c) als Sanitäts-, Stations- oder Prosektursgehilfe oder
-  - d) als Sanitätsunteroffizier, der Bediensteten Lehrinhalte nach dem Krankenpflegegesetz vermittelt.
+  - a) in einem Gesundheits- und Krankenpflegeberuf nach dem GuKG oder
+  - b) als Sanitäts-, Stations- oder Prosektursgehilfe oder
+  - c) als Sanitätsunteroffizier, der Bediensteten Lehrinhalte nach dem GuKG oder MTF-SHD-G vermittelt.
 (4) Ist das jeweilige Gehalt (zuzüglich der im Abs. 5 Z 1 angeführten Zulagen) einer im Abs. 1 angeführten Militärperson niedriger als das Gehalt (zuzüglich der im Abs. 5 Z 2 angeführten Zulagen), das einem Beamten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Verwendungsgruppe der Beamten des Krankenpflegedienstes zukommen würde, so gebührt der Militärperson eine Ergänzungszulage auf dieses Gehalt (zuzüglich der im Abs. 5 Z 2 angeführten Zulagen).
 (5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
 - 1. beim jeweiligen Gehalt der im Abs. 1 angeführten Militärperson:
@@ -3482,10 +3483,10 @@ Verwendungsabgeltung
 (4) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12110210","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 123","id":"NOR12114608","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Pflegedienstzulage
-§ 123. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes, BGBl. Nr. 102/1961, des MTD-Gesetzes, BGBl. Nr. 460/1992, oder des Hebammengesetzes, BGBl. Nr. 310/1994, berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
+§ 123. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des GuKG, des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, des MTF-SHD-G oder des Hebammengesetzes, BGBl. Nr. 310/1994, berechtigt sind, gebührt für die Dauer der einschlägigen Verwendung eine ruhegenußfähige Pflegedienstzulage.
 (2) Die Pflegedienstzulage beträgt monatlich
 - 1. für Beamte der Sanitätshilfsdienste 561 S,
 - 2. für Beamte der medizinisch-technischen Dienste 1 472 S,
@@ -3494,10 +3495,10 @@ Pflegedienstzulage
   - b) ab der Gehaltsstufe 10 der Dienstklasse III 1 768 S.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12110211","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 124","id":"NOR12114609","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Pflegedienst-Chargenzulage
-§ 124. (1) Beamten des Krankenpflegefachdienstes, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes in der jeweils geltenden Fassung berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
+§ 124. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des § 1 Z 1 GuKG berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
 - 1. für Stationspfleger und Stationsschwestern 2 196 S,
 - 2. für Oberpfleger und Oberschwestern 2 826 S,
@@ -3564,7 +3565,7 @@ Omnibuslenkerzulage
 eine Omnibuslenkerzulage von 778 S.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12110722","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 131","id":"NOR12114610","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Beamte in Unteroffiziersfunktion
 § 131. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 357 S.
@@ -3573,10 +3574,10 @@ Beamte in Unteroffiziersfunktion
 - 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im § 98 Abs. 2 Z 1 genannten Betrages erhöht.
 (3) Die §§ 123 und 124 sind auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
 - 1. Sanitätsunteroffiziere mit
-  - a) einer im Krankenpflegegesetz vorgesehenen Ausbildung für den Krankenpflegefachdienst oder
+  - a) einer Berufsberechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege nach dem GuKG oder
   - b) der erfolgreich abgelegten Prüfung für Unteroffiziere des Truppendienstes mit der Fachrichtung „Sanitätsdienst'' und einschlägiger Verwendung Beamten des Krankenpflegefachdienstes und
 - 2. Sanitätschargen mit
-  - a) einer im Krankenpflegegesetz vorgesehenen Ausbildung für einen der Sanitätshilfsdienste oder
+  - a) einer im MTF-SHD-G vorgesehenen Berufsberechtigung zur Ausübung des betreffenden Sanitätshilfsdienstes gemäß dem MTF-SHD-G oder
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
 und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
 (4) § 13 Abs. 1 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
