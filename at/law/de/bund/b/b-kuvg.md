@@ -96,6 +96,14 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 42. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12095517","since":"1973-01-01"} -->
+
+**Hilflosenzuschuß**
+§ 47. (1) Beziehern einer Vollrente, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt auf Antrag zu der Rente ein Hilflosenzuschuß, wenn die Hilflosigkeit durch den Dienstunfall oder die Berufskrankheit verursacht worden ist.
+(2) Der Hilflosenzuschuß gebührt im Ausmaß der halben monatlichen Vollrente (§ 103 Abs. 2 Z. 1), höchstens jedoch mit dem Betrag von 1800 S. Dieser Betrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956, BGBl. Nr. 54, einschließlich einer allfälligen Teuerungszulage ändert. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse (§ 105) und die Zusatzrente für Schwerversehrte (§ 104) außer Betracht.
+(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12095525","since":"1967-07-01"} -->
 
@@ -111,6 +119,18 @@ language_status: "official"
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten)**
 § 60. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
 
+## § 69
+<!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+
+**Zahnbehandlung und Zahnersatz**
+§ 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
+(2) Die Versicherungsanstalt hat den unentbehrlichen Zahnersatz zu gewähren.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten oder durch Wahldentisten oder durch Ärzte beziehungsweise Dentisten in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt oder in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In der Satzung und im Vertrag nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die am 31. Dezember 1972 Gegenstand eines Vertrages waren.
+(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragsarzt oder Vertragsdentisten oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt ist ein Zahnbehandlungsschein vorzulegen.
+(5) Bei der Inanspruchnahme der Zahnbehandlung (der Gewährung des Zahnersatzes) als Sachleistung hat der Versicherte einen Behandlungsbeitrag zu entrichten. § 63 Abs. 4 ist entsprechend anzuwenden, wobei im Falle der Inanspruchnahme skelettierter Metallprothesen einschließlich der Klammerzähne sowie von kieferorthopädischen Behandlungen die Satzung auch einen höheren Behandlungsbeitrag vorsehen kann.
+(6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
+(7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 83 entsprechend.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12095553","since":"1967-07-01"} -->
 
@@ -123,6 +143,12 @@ language_status: "official"
 **Heilmittel und Heilbehelfe**
 § 77. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 64 und 65 gewährt.
 (2) Als freiwillige Leistungen können von der Versicherungsanstalt auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12095558","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+
+**Pflege in einer Krankenanstalt**
+§ 78. Für die Entbindung ist Pflege in einer Krankenanstalt zu gewähren; die Bestimmungen der §§ 59, 67 und 68 sind hiebei entsprechend anzuwenden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12095559","since":"1968-07-01","amended_by":"BGBl. Nr. 284/1968"} -->
@@ -137,6 +163,21 @@ language_status: "official"
 
 **Entbindungsbeitrag**
 § 80. Als Entbindungsbeitrag gebühren für jedes Kind sowie für jede Totgeburt 10 v. H. der Bemessungsgrundlage nach § 79 Abs. 3.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12095564","since":"1973-01-01"} -->
+
+**Bestattungskostenbeitrag**
+§ 84. (1) Beim Tode des Versicherten oder des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) wird Bestattungskostenbeitrag gewährt.
+(2) Gebührt auf Grund dienstrechtlicher Vorschriften ein Todesfallbeitrag, so besteht kein Anspruch auf Bestattungskostenbeitrag.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12095569","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+
+**Eintritt des Versicherungsfalles**
+§ 89. Der Versicherungsfall gilt als eingetreten:
+- 1. bei Dienstunfällen mit dem Unfallereignis;
+- 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12095578","since":"1967-07-01"} -->
@@ -181,6 +222,12 @@ language_status: "official"
 **Zusatzrente für Schwerversehrte**
 § 104. (1) Schwerversehrten (§ 103 Abs. 3) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12095592","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+
+**Ruhen der Versehrtenrente bei Anstaltspflege**
+§ 106. Wird einem Versehrten wegen der Folgen eines Dienstunfalles oder wegen einer Berufskrankheit Anstaltspflege aus der Unfallversicherung gewährt, so ruht während dieser Zeit die auf Grund dieses Versicherungsfalles gebührende Versehrtenrente einschließlich allfälliger Kinderzuschüsse. Das Ruhen tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Anstaltspflege bzw. vor Beginn einer die Anstaltspflege verursachenden Dienstunfähigkeit gebührte.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12095595","since":"1967-07-01"} -->
@@ -303,14 +350,19 @@ language_status: "official"
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161171","since":"1971-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161172","since":"1973-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 388/1970, zu BGBl. Nr. 200/1967)**
-(1) Ehrenamtlich tätige Bewährungshelfer, die nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden und die bei einem Versicherungsunternehmen am 1. Jänner 1971 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1971 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Das Recht der Aufkündigung steht auch privaten Vereinigungen, denen die Führung der Bewährungshilfe übertragen ist, hinsichtlich der von ihnen für ehrenamtlich tätige Bewährungshelfer abgeschlossenen Versicherungsverträge zu, sofern diese Personen nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
-(2) Die erstmaligen Meldungen der Beitragsgrundlage für die nur in der Unfallversicherung Pflichtversicherten sind von den Dienstgebern bis 31. Jänner 1971 zu erstatten. Die Beiträge zur Unfallversicherung für die Monate Jänner und Feber 1971 sind bei der Versicherungsanstalt bis zum 15. März 1971 einzuzahlen.
-(3) Die von der Versicherungsanstalt für das Kalenderjahr 1970 eingehobenen Vorschüsse auf die Beiträge zur Unfallversicherung sind nach den vor dem 1. Jänner 1971 in Geltung gestandenen Vorschriften bis 30. September 1971 abzurechnen.
-(4) Personen, die im Monat Dezember 1970 Anspruch auf eine laufende Geldleistung aus der Unfallversicherung haben, gebührt diese Geldleistung ab 1. Jänner 1971 für die weitere Anspruchsdauer in der sich bei früherem Wirksamkeitsbeginn der Bestimmung des § 93 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 11 lit. b dieses Bundesgesetzes ergebenden Höhe, wenn dies für den Leistungsempfänger günstiger ist.
+**(Anm.: aus BGBl. Nr. 35/1973, zu BGBl. Nr. 200/1967)**
+(1) Ortsvorsteher (Ortsvertreter), die nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden und die bei einem Versicherungsunternehmen am 1. Jänner 1973 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1973 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
+(2) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 1 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
+(3) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Kranken- bzw. Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz am 1. Jänner 1973 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1973 zu erstatten. Die Bestimmungen der §§ 11 bis 14, 16 und 17 des Beamten-Kranken- und Unfallversicherungsgesetzes sind entsprechend anzuwenden.
+(4) Für rückständige Beiträge aus der Zeit vor dem 1. Jänner 1973 sind Verzugszinsen, soweit sie nicht bereits vorgeschrieben sind, in entsprechender Anwendung des § 23 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 12 zu berechnen.
+(5) Die Bestimmungen des Art. I Z. 16 und 19 lit. a gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
+(6) Die Bestimmungen des § 52a des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 26 sind für das Geschäftsjahr 1974 mit der Maßgabe anzuwenden, daß sich die dort bezeichneten Aufwendungen der Versicherungsanstalt in einem Rahmen zu bewegen haben, der 0,1 v. H. der Summe der Beitragsgrundlagen (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) zuzüglich der beitragspflichtigen Sonderzahlungen im Geschäftsjahr 1973 entspricht.
+(7) Die Bestimmungen des § 56 Abs. 2 und 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 29 lit. a und b gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
+(8) Die Bestimmungen des Art. I Z. 50 lit. a gelten ab 1. Jänner 1973 auch für Versicherungsfälle, die vor dem 1. Jänner 1973 eingetreten sind.
+(9) Die Bestimmungen des Art. I Z. 51 sind nur anzuwenden, wenn der Tod nach dem 31. Dezember 1973 eingetreten ist.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
