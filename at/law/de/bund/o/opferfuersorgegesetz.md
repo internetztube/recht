@@ -135,7 +135,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105936","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 11","id":"NOR12106921","since":"1993-01-01","amended_by":"BGBl. Nr. 17/1993"} -->
 
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
@@ -143,10 +143,10 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (3) Hinterbliebenenrente gebührt den Inhabern einer Amtsbescheinigung nach § 1 Abs. 3 lit. a oder b; sie ist in der Höhe der Grundrente zu leisten, die Witwen nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 gebührt. Elternpaare erhalten die Hinterbliebenenrente in der Höhe der Elternpaarrente nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957.
 (4) Opfer- und Hinterbliebenenrente (Abs. 2 und 3) sind im übrigen nach den jeweils für die Entschädigung der Kriegsopfer geltenden Grundsätzen und Bestimmungen und im Ausmaß der für die Kriegsopfer vorgesehenen Vergütungen zu leisten.
 (5) Die Unterhaltsrente ist zur Sicherung des Lebensunterhaltes an Inhaber einer Amtsbescheinigung auf die Dauer und in dem Ausmaß zu leisten, als deren Einkommen die Höhe der Unterhaltsrente nicht erreicht. Die Unterhaltsrente beträgt monatlich für
-| a) anspruchsberechtigte Opfer | 9 291 S, |
-| b) anspruchsberechtigte Hinterbliebene | 8 283 S, |
-| c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 11 887 S. |
-Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 1993 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmung des § 11a vervielfachten Beträge.
+| a) anspruchsberechtigte Opfer | 9 791 S, |
+| b) anspruchsberechtigte Hinterbliebene | 8 783 S, |
+| c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 12 537 S. |
+Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmungen des § 11a vervielfachten Beträge.
 (6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die unmittelbar vor dem Tod im Bezug einer Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 60 vH gestanden sind, erhalten, ohne daß ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
 (7) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Inhabern einer Amtsbescheinigung erhalten bei Bedürftigkeit eine Beihilfe im Höchstausmaß des sich gemäß § 36 Abs. 2 zweiter Satz des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, ergebenden Betrages. Die Beihilfe ist insoweit zu leisten, als das Einkommen der Witwe (des Witwers) oder der Lebensgefährtin (des Lebensgefährten) beziehungweise der Waise das Ausmaß der Unterhaltsrente zuzüglich eines Betrages von zwei Dritteln der Hinterbliebenenrente nicht erreicht. Sie gebührt mindestens im Betrag von 70 S monatlich.
 (8) Für die Leistung der Unterhaltsrente, der Beihilfen und der Zulagen gelten im übrigen die Vorschriften des Abs. 4 sinngemäß.
@@ -159,11 +159,11 @@ Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt 
 (Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12105937","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 11a","id":"NOR12106922","since":"1993-01-01","amended_by":"BGBl. Nr. 17/1993"} -->
 
 **Anpassung von Versorgungsleistungen**
 § 11a. (1) Der Bundesminister für soziale Verwaltung hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes 1955, BGBl. Nr. 189, festgesetzten Anpassungsfaktor auch für den Bereich des Opferfürsorgegesetzes mit Verordnung für verbindlich zu erklären. Der aus dem Ausgleichstaxfonds bereitgestellte Betrag (§ 6 Z 5), die Zulage (§ 11 Abs. 2), die Unterhaltsrenten (§ 11 Abs. 5) und das Sterbegeld (§ 12a) sind mit Wirkung vom 1. Jänner eines jeden Jahres mit diesem Anpassungsfaktor zu vervielfachen.
-(2) Die Anpassung ist in der Weise vorzunehmen, daß die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978, der im § 6 Z 5 angeführte Betrag mit Wirkung vom 1. Jänner 1991, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1992 und die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1993 mit dem jeweiligen Anpassungsfaktor (Abs. 1) zu vervielfachen und sodann auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Vervielfachung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
+(2) Die Anpassung ist in der Weise vorzunehmen, daß die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978, der im § 6 Z 5 angeführte Betrag mit Wirkung vom 1. Jänner 1991, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1992 und die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1994 mit dem jeweiligen Anpassungsfaktor (Abs. 1) zu vervielfachen und sodann auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Vervielfachung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
 (3) Der Bundesminister für soziale Verwaltung hat die sich aus Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen.
 (4) Der für das Kalenderjahr 1990 gemäß Abs. 1 festgesetzte Anpassungsfaktor ist um 0,01 zu erhöhen; die mit dem erhöhten Anpassungsfaktor vervielfachten Beträge sind mit Wirkung vom 1. Jänner 1991 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres der Anpassung zugrunde zu legen.
 
