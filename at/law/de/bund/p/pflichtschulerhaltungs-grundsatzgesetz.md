@@ -22,6 +22,18 @@ language_status: "official"
 
 § 3. Öffentliche Hauptschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden hauptschulfähigen Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule besuchen können.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12118175","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
+
+§ 4a. Öffentliche Polytechnische Lehrgänge haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg den Polytechnischen Lehrgang besuchen können. Öffentliche Polytechnische Lehrgänge können sowohl als selbständige Schulen als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen bestehen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12118176","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
+
+§ 5. (1) Öffentliche Berufsschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle der Berufsschulpflicht unterliegenden Personen eine ihrem Lehrberuf entsprechende Berufsschule bei einem ihnen zumutbaren Schulweg besuchen können.
+(2) Nach Maßgabe des Bedarfes haben öffentliche Berufsschulen (Abs. 1) entweder als ganzjährige Berufsschulen oder, erforderlichenfalls unter Angliederung eines Schülerheimes (§ 6), als lehrgangsmäßige Berufsschulen oder als saisonmäßige Berufsschulen zu bestehen.
+(3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
+
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12118170","since":"1963-04-26"} -->
 
@@ -32,6 +44,14 @@ language_status: "official"
 
 § 6. (1) Öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind, können entweder selbständig oder im organisatorischen Zusammenhang mit einer öffentlichen Pflichtschule bestehen.
 (2) Die Bestimmungen des § 7 Abs. 1, 2 und 4 sowie der §§ 8, 10, 11 Abs. 3 und des § 12 finden auf solche Schülerheime sinngemäß mit der Maßgabe Anwendung, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12118178","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
+
+§ 7. (1) In jeder Schule ist eine der Anzahl der Klassen entsprechende Zahl von Unterrichts- und Nebenräumen einzurichten.
+(2) Jede Schule hat in ihrer baulichen Gestaltung und in ihrer Einrichtung den Grundsätzen der Pädagogik und der Schulhygiene zu entsprechen und jene Lehrmittel aufzuweisen, die im Lehrplan für die betreffende Schulart vorgesehen sind. Als staatliche Symbole sind zumindest in jedem Klassenraum das Bundeswappen und in jeder Schule ein Bild des Bundespräsidenten anzubringen.
+(3) Die Schulen, insbesondere die Volks-, Haupt- und Sonderschulen, die Polytechnischen Lehrgänge sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Lehrgänge sowie die Berufsschulen einschließlich der hauswirtschaftlichen Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein.
+(4) Wohnungen für den Schulleiter und die Lehrer sowie für den Schulwart können inner- oder außerhalb des Schulgebäudes vorgesehen werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12118180","since":"1955-08-06"} -->
@@ -87,6 +107,12 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 - h) Zweite Verordnung zur Durchführung der Verordnung über die vorläufige Regelung des Berufsschulwesens in den Reichsgauen Kärnten, Niederdonau, Oberdonau, Salzburg, Steiermark und Tirol-Vorarlberg vom 22. Juli 1942, Deutsches RGBl. I S. 499;
 - i) Verordnung zur vorläufigen Regelung der Errichtung und Unterhaltung der Hauptschulen vom 31. März 1943, Deutsches RGBl. I S. 249;
 - j) § 22 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12118192","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
+
+§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht und Kunst betraut.
+(2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161634","since":"1963-04-26","amended_by":"BGBl. Nr. 325/1975"} -->
