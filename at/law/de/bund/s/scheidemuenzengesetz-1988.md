@@ -144,25 +144,26 @@ alle übrigen Nennwerte ohne Begrenzung.
 § 16. Neu geprägte Handelsmünzen nach § 15 Abs. 1 müssen in der Zusammensetzung ihrer Legierung, ihren Ausmaßen und ihrem Aussehen den gesetzlichen Vorschriften entsprechen, die für ihre seinerzeitige Ausprägung gegolten haben; sie haben ein Prägejahr zu tragen, das in die Zeit ihrer seinerzeitigen Ausprägung in der für die Neuprägung gewählten Ausstattung fällt. Die Prägung darf nicht in Ausstattungen erfolgen, in denen sie für besondere Anlässe als Gedenkmünzen geprägt wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12050033","since":"1989-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12057040","since":"1998-04-25","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 **Verbote und Strafbestimmungen**
 § 17. (1) Verboten ist
 - 1. die unbefugte Nachprägung von Handelsmünzen der in § 15 Abs. 1 bezeichneten Sorten sowie die Einfuhr und Verbreitung solcher unbefugt nachgeprägten Handelsmünzen;
 - 2. die Verwendung der Worte „Goldmünzen“ oder „Silbermünzen“ oder von Bezeichnungen inländischer oder ausländischer Münzen für sich allein oder in einer Wortverbindung für Gold- oder Silberstücke, die nicht auf Grund einer inländischen oder ausländischen Rechtsvorschrift mit einem bestimmten Feingehalt ausgeprägt wurden, bei der Verkaufswerbung oder beim Verkauf;
 die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen auf solche Goldstücke wird jedoch hiedurch nicht berührt;
-- 3. die Herstellung, die Einfuhr und die Verbreitung von Erzeugnissen, die wegen ihrer Ähnlichkeit mit Scheidemünzen oder Handelsmünzen zur Verwechslung mit diesen geeignet sind.
-(2) Wer den Verboten des Abs. 1 Z 1 und 3 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 100 000 S, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+- 3. die Herstellung, die Einfuhr und die Verbreitung von Erzeugnissen, die wegen ihrer Ähnlichkeit mit Scheidemünzen oder Handelsmünzen zur Verwechslung mit diesen geeignet sind;
+- 4. die Herstellung, die Einfuhr und die Verbreitung von Medaillen, die wegen ihrer Ähnlichkeit mit den auf Euro-Münzen befindlichen Münzbildern oder den für deren künftige Ausprägung bereits festgelegten Münzbildern zur Verwechslung mit diesen geeignet sind. Auf Medaillen darf die Bezeichnung Euro oder Cent(s) in Verbindung mit der Angabe einer Zahl nicht enthalten sein.
+(2) Wer den Verboten des Abs. 1 Z 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 100 000 S, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
 (3) Wer dem Verbot des Abs. 1 Z 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedacht ist, mit Geldstrafe bis zu 50 000 S zu bestrafen.
 (4) Gegenstände, auf die sich eine nach Abs. 2 strafbare Handlung bezieht, sind zu Gunsten des Bundes für verfallen zu erklären.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12050035","since":"1989-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12057041","since":"1998-04-25","amended_by":"BGBl. I Nr. 60/1998"} -->
 
-§ 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 besteht.
+§ 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 und 4 besteht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12051533","since":"1992-01-11","amended_by":"BGBl. Nr. 22/1992"} -->
+<!-- {"label":"§ 19","id":"NOR12057048","since":"1998-04-25","amended_by":"BGBl. I Nr. 60/1998"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
@@ -172,6 +173,9 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 - 2. das Bundesgesetz, BGBl. Nr. 303/1976, über die Ausprägung von Goldmünzen (Bundesgoldmünzengesetz 1976);
 - 3. das Bundesgesetz, BGBl. Nr. 133/1964, über die Ausprägung von Goldmünzen (Goldmünzengesetz).
 (4) Die §§ 11 Abs. 2 und 21 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1992 treten mit 1. Jänner 1989 in Kraft.
+(5) (Anm.: Tritt am 1.1.2002 in Kraft)
+(6) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 tritt mit der Teilnahme Österreichs an der dritten Stufe der Wirtschafts- und Währungsunion (WWU) ohne Ausnahmeregelung im Sinne des Artikels 109k des Vertrages zur Gründung der Europäischen Gemeinschaft (EG-Vertrag) in Kraft.
+(7) § 10 Abs. 2 und 4 sowie § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten unter der Bedingung, daß Österreich im Zeitpunkt der ersten Ausgabe von auf Euro lautenden Scheidemünzen bereits an der dritten Stufe der WWU ohne Ausnahmeregelung im Sinne des Artikels 109k EG-Vertrag teilnimmt, zu diesem Zeitpunkt in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12050039","since":"1989-01-01"} -->
