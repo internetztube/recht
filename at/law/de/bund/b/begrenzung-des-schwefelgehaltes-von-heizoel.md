@@ -24,21 +24,21 @@ language_status: "official"
 § 2. In genehmigungspflichtigen und in bereits genehmigten Betriebsanlagen dürfen nur Heizöle verfeuert werden, deren Schwefelgehalt die im § 3 angegebenen Grenzwerte nicht überschreitet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12076107","since":"1989-02-15"} -->
+<!-- {"label":"§ 3","id":"NOR12083421","since":"1994-07-16","amended_by":"BGBl. Nr. 545/1994"} -->
 
 § 3. Der Schwefelgehalt darf folgende Grenzwerte, ausgedrückt in prozentuellen Masseanteilen, nicht überschreiten:
-1. bei Heizöl extra leicht - Ofenheizöl ............ 0,20%,
-2. bei Heizöl leicht ............................... 0,30%,
-3. bei Heizöl mittel ............................... 0,60%,
-4. bei Heizöl schwer
-a) bis einschließlich 31. Dezember 1991 ......... 2,00%,
-b) ab 1. Jänner 1992 ............................ 1,00%.
+- 1. bei Heizöl extra leicht – Ofenheizöl 0,10%,
+- 2. bei Heizöl leicht 0,20%,
+- 3. bei Heizöl mittel 0,60%,
+- 4. bei Heizöl schwer
+- a) bis einschließlich 31. Dezember 1991 2,00%,
+- b) ab 1. Jänner 1992 1,00%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12076108","since":"1989-02-15"} -->
+<!-- {"label":"§ 4","id":"NOR12083422","since":"1994-07-16","amended_by":"BGBl. Nr. 545/1994"} -->
 
-§ 4. (1) Lagerbestände an Heizöl, das den Anforderungen des § 3 Z 1 oder 2 nicht entspricht, dürfen bis einschließlich 30. Juni 1989 von Gewerbetreibenden verkauft werden.
-(2) In unter § 2 fallenden Betriebsanlagen mit Ablauf des 30. Juni 1989 vorhandene Lagerbestände an Heizöl, das den Anforderungen des § 3 Z 1 oder 2 nicht entspricht, dürfen aufgebraucht werden.
+§ 4. (1) Lagerbestände an Heizöl, das den Anforderungen des § 3 Z 1 oder 2 nicht entspricht, dürfen bis zum Ablauf von vier Monaten nach Kundmachung der Verordnung BGBl. Nr. 545/1994 von Gewerbetreibenden verkauft werden.
+(2) In unter § 2 fallenden Betriebsanlagen mit Ablauf der im Abs. 1 angeführten Frist vorhandene Lagerbestände an Heizöl, das den Anforderungen des § 3 Z 1 oder 2 nicht entspricht, dürfen aufgebraucht werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12076109","since":"1989-02-15"} -->
