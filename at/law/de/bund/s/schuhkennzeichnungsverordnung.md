@@ -55,6 +55,11 @@ enthalten.
 
 § 6. Zu den in dieser Verordnung vorgeschriebenen Angaben können weitere schriftliche Angaben hinzukommen, die gegebenenfalls auf der Kennzeichnung vermerkt werden.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12038386","since":"1996-03-23","amended_by":"BGBl. Nr. 129/1996"} -->
+
+§ 7. Der Hersteller oder sein im Europäischen Wirtschaftsraum niedergelassener Bevollmächtigter ist für die Anbringung der Kennzeichnung und die Richtigkeit der Angaben verantwortlich. Ist weder der Hersteller noch sein Bevollmächtigter im Europäischen Wirtschaftsraum niedergelassen, so muß der für das erste Inverkehrbringen im Europäischen Wirtschaftsraum Verantwortliche für diese Angaben sorgen. Der Einzelhändler ist dafür verantwortlich, daß die von ihm angebotenen Schuherzeugnisse entsprechend den Bestimmungen dieser Verordnung gekennzeichnet sind.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12037920","since":"1996-03-23"} -->
 
