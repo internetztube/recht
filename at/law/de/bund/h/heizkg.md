@@ -217,10 +217,10 @@ und
 (3) Die Abrechnung samt der Belegsammlung ist an einer geeigneten Stelle zur Einsicht durch die Wärmeabnehmer aufzulegen. Der Zeitraum für die Einsicht muß mindestens vier Wochen betragen. Auf Verlangen eines Wärmeabnehmers sind von den Belegen sowie der Gesamtaufstellung (Abs. 2) auf seine Kosten Abschriften, Ablichtungen oder weitere Ausdrucke für ihn anzufertigen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12078892","since":"1992-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40023851","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Durchsetzung der Abrechnung**
-§ 20. Wird die Abrechnung nicht gehörig gelegt oder die Einsicht in die Belege nicht gewährt (§§ 16 bis 19), so ist der Wärmeabgeber auf Antrag eines Wärmeabnehmers vom Gericht dazu unter Androhung einer Geldstrafe bis zu 80 000 S zu verhalten. Die Geldstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
+§ 20. Wird die Abrechnung nicht gehörig gelegt oder die Einsicht in die Belege nicht gewährt (§§ 16 bis 19), so ist der Wärmeabgeber auf Antrag eines Wärmeabnehmers vom Gericht dazu unter Androhung einer Geldstrafe bis zu 5 800 € zu verhalten. Die Geldstrafe ist zu verhängen, wenn dem Auftrag ungerechtfertigterweise nicht entsprochen wird; sie kann auch wiederholt verhängt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12078893","since":"1992-10-01"} -->
