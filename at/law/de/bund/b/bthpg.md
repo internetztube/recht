@@ -163,14 +163,16 @@ Ruhegenußberechnungsgrundlage
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
-(2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den zeitlichen Ruhestand und dem Ablauf des Tages liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1, allenfalls in Verbindung mit § 18h Abs. 1, nicht jedoch in Verbindung mit § 18g, bewirken können hätte, oder gemäß § 2b in der ab 1. November 2017 geltenden Fassung in den Ruhestand versetzt worden oder übergetreten wäre, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenußbemessungsgrundlage ist auf zwei Kommastellen zu runden.
-(Anm.: Abs. 2a tritt mit 1.1.2005 in Kraft)
+(2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
+(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,14 Prozentpunkte pro Monat, wenn der Bundestheaterbedienstete 180 Schwerarbeitsmonate aufzuweisen hat. Dieser Wert verringert sich für jeweils weitere zwölf Monate Schwerarbeit um 0,0033 Prozentpunkte, darf jedoch
+0,0566 Prozentpunkte nicht unterschreiten. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenussbemessungsgrundlage ist auf zwei Kommastellen zu runden.
 (2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2008 erfüllt werden.
-(3) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
+(3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
+(4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
 - 1. der Bundestheaterbedienstete im Dienststand verstorben ist oder
 - 2. wenn die Ruhestandsversetzung wegen Dienstunfähigkeit überwiegend auf einen Dienstunfall oder mehrere Dienstunfälle [§§ 90 und 91 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967] oder eine Berufskrankheit zurückzuführen ist und dem Bundestheaterbediensteten auf Grund dieses Dienstunfalls oder dieser Dienstunfälle oder dieser Berufskrankheit vom zuständigen Unfallversicherungsträger rechtskräftig eine Versehrtenrente oder die Anhebung einer bereits bestehenden Versehrtenrente nach dem B-KUVG zugesprochen wurde. Der rechtskräftig festgestellte Anspruch auf Versehrtenrente muss - allenfalls auch auf Grund rückwirkender Zuerkennung - zum Zeitpunkt des Anfalls des Ruhegenusses bestehen. Fällt der Anspruch auf Versehrtenrente (Anhebung der Versehrtenrente) spätestens mit Wirkung vom Zeitpunkt des Anfalls des Ruhebezuges rückwirkend weg, so ist die Kürzung nach Abs. 2 rückwirkend vorzunehmen und die sich daraus unter Bedachtnahme auf § 40 des Pensionsgesetzes 1965 ergebende Bundesforderung gegen künftige wiederkehrende Leistungen aufzurechnen. Gebührt dem Bundestheaterbediensteten deswegen keine (erhöhte) Versehrtenrente auf Grund des die Dienstunfähigkeit verursachenden Dienstunfalls (Dienstunfälle) oder der die Dienstunfähigkeit verursachenden Berufskrankheit, weil er bereits Anspruch auf Vollrente hat, so findet dennoch keine Kürzung nach Abs. 2 statt, wenn die Versicherungsanstalt öffentlich Bediensteter bescheinigt, dass dieser Dienstunfall (Dienstunfälle) oder diese Berufskrankheit für sich allein eine Minderung der Erwerbsfähigkeit im Ausmaß von mindestens 10% bewirkt hat. In einem sonstigen Dienstverhältnis zu einer Gebietskörperschaft oder zu den Österreichischen Bundestheatern oder deren Rechtsnachfolgern erlittene Arbeitsunfälle gelten als Dienstunfälle nach den §§ 90 und 91 B-KUVG und auf Grund solcher Arbeitsunfälle gebührende Unfallrenten als Versehrtenrenten nach dem B-KUVG.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 86/2001)
-(6) Die Ruhegenußbemessungsgrundlage darf 62% der Ruhegenußberechnungsgrundlage nicht unterschreiten.
+(5) Die Ruhegenussbemessungsgrundlage darf 62% der Ruhegenussberechnungsgrundlage nicht unterschreiten und 90,08% der Ruhegenussberechnungsgrundlage nicht überschreiten.
+(Anm.: Abs. 6 tritt mit 1.1.2011 in Kraft)
 (7) Bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von mindestens 396 Monaten darf die Ruhegenussbemessungsgrundlage abweichend von Abs. 6 71% der Ruhegenussberechnungsgrundlage nicht unterschreiten. Dieser Prozentsatz vermindert sich für jeweils zwölf auf 396 fehlende Monate der als Ballettmitglied zurückgelegten Dienstzeit um einen Prozentpunkt, darf jedoch 62 nicht unterschreiten.
 (8) Zur als Ballettmitglied zurückgelegten Dienstzeit im Sinne des Abs. 7 zählen
 - 1. jeder Monat des Dienstverhältnisses, für den das Ballettmitglied einen erhöhten Pensionsbeitrag nach § 10 Abs. 2 Z 1 oder Abs. 3 Z 1 geleistet hat, und
@@ -343,6 +345,8 @@ des Ruhegenusses.
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40066968","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
+**ABSCHNITT II**
+**ÜBERGANGSBESTIMMUNGEN**
 **Übergangsbestimmungen zur Novelle BGBl. Nr. 297/1995**
 § 18a. (1) Die §§ 3 Abs. 1, § 4 Abs. 1 und 5b Abs. 7 sind auf Bundestheaterbedienstete, die vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft aufgenommen worden sind und seither bis zum Zeitpunkt ihres Ausscheidens aus dem Dienststand oder ihres Todes ununterbrochen in einem Dienstverhältnis zu einer österreichischen Gebietskörperschaft stehen oder unter Wahrung der Anwartschaft auf Ruhegenuß nach diesem Bundesgesetz aus dem Dienstverhältnis ausgeschieden sind, mit folgenden Maßgaben anzuwenden:
 - 1. Die zur Entstehung des Anspruches auf Ruhegenuß erforderliche Gesamtdienstzeit beträgt abweichend von § 3 Abs. 1 zehn Jahre.
@@ -563,32 +567,31 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 ## § 18k
 <!-- {"label":"§ 18k","id":"NOR40058666","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Erhöhung des Ruhebezuges
-§ 18k. (1) Anlässlich der Bemessung des Ruhebezuges ist - allenfalls nach Anwendung der §§ 18d bis 18f - ein weiterer Vergleichsruhebezug unter Anwendung aller am 31. Dezember 2003 geltenden Bemessungsvorschriften zu berechnen. Falls erforderlich ist der Ruhebezug durch einen Erhöhungsbetrag soweit zu erhöhen, dass er 90% des Vergleichsruhebezuges beträgt.
-(1a) (Anm.: Tritt mit 1.1.2005 in Kraft.)
+**Erhöhung des Ruhebezuges**
+§ 18k. (1) Anlässlich der Bemessung des Ruhebezuges ist allenfalls nach Anwendung der §§ 18d bis 18f ein weiterer Vergleichsruhebezug unter Anwendung aller am 31. Dezember 2003 geltenden Bemessungsvorschriften zu berechnen. Falls erforderlich ist der Ruhebezug durch einen Erhöhungsbetrag soweit zu erhöhen, dass er 90% des Vergleichsruhebezuges beträgt.
+(1a) Bei einer Ruhestandsversetzung nach § 2f ist der Ruhebezug – allenfalls unter Anwendung der §§ 18d bis 18f im Rahmen der Vergleichsberechnung nach Abs. 1 ohne Anwendung des § 5b Abs. 2 zu bemessen. Der sich aus dieser Vergleichsberechnung allenfalls ergebende Erhöhungsbetrag gebührt zum unter Anwendung des § 5b Abs. 2 und der §§ 18d bis 18f bemessenen Ruhebezug.
 (1b) An die Stelle des im Abs. 1 zweiter Satz genannten Prozentsatzes von 90% treten für die erstmalige Pensionsbemessung die in der folgenden Tabelle angeführten Prozentsätze, wobei jeweils der für dasjenige Jahr geltende Prozentsatz anzuwenden ist, in dem frühestens ein Pensionsanspruch aufgrund einer Ruhestandsversetzung nach § 2b Abs. 1 (in Verbindung mit § 18g oder § 18h Abs. 1), § 2e oder 2f bestanden hat:
-Jahr Prozentsatz
-__________________________________________
-2004 oder früher 95%
-2005 94,75%
-2006 94,5%
-2007 94,25%
-2008 94%
-2009 93,75%
-2010 93,5%
-2011 93,25%
-2012 93%
-2013 92,75%
-2014 92,5%
-2015 92,25%
-2016 92%
-2017 91,75%
-2018 91,5%
-2019 91,25%
-2020 91%
-2021 90,75%
-2022 90,5%
-2023 90,25%
+| Jahr | Prozentsatz |
+| 2004 oder früher | 95% |
+| 2005 | 94,75% |
+| 2006 | 94,5% |
+| 2007 | 94,25% |
+| 2008 | 94% |
+| 2009 | 93,75% |
+| 2010 | 93,5% |
+| 2011 | 93,25% |
+| 2012 | 93% |
+| 2013 | 92,75% |
+| 2014 | 92,5% |
+| 2015 | 92,25% |
+| 2016 | 92% |
+| 2017 | 91,75% |
+| 2018 | 91,5% |
+| 2019 | 91,25% |
+| 2020 | 91% |
+| 2021 | 90,75% |
+| 2022 | 90,5% |
+| 2023 | 90,25% |
 (2) Eine allfällige Kürzung nach § 5b und eine allfällige Zurechnung nach § 9 des Pensionsgesetzes 1965 sind im Rahmen der Bemessung des Vergleichsruhebezuges bis zum Ablauf jenes Monates zu berechnen, zu dem der Bundestheaterbedienstete nach der am 31. Dezember 2003 geltenden Rechtslage frühestens auf seinen Antrag in den Ruhestand versetzt werden können hätte.
 
 ## § 18l
@@ -653,6 +656,8 @@ Kontomitteilung
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40058777","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
+**ABSCHNITT IV**
+**SCHLUSSBESTIMMUNGEN**
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
 (2) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können vom Tage seiner Kundmachung an erlassen werden, treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
