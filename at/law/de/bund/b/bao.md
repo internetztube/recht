@@ -224,13 +224,13 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 § 28. Eine selbständige, nachhaltige Betätigung, die mit Gewinnabsicht unternommen wird und sich als Beteiligung am allgemeinen wirtschaftlichen Verkehr darstellt, ist Gewerbebetrieb im Sinn der Abgabenvorschriften, wenn die Betätigung weder als Ausübung der Land- und Forstwirtschaft noch als Ausübung eines freien Berufes noch als eine andere selbständige Arbeit im Sinn des Einkommensteuerrechtes anzusehen ist. Ein Gewerbebetrieb liegt, wenn seine Voraussetzungen im übrigen gegeben sind, auch dann vor, wenn das Streben nach Gewinn (die Gewinnabsicht) nur ein Nebenzweck ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12043800","since":"1962-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12052916","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §29. (1) Betriebsstätte im Sinn der Abgabenvorschriften ist jede feste örtliche Anlage oder Einrichtung, die der Ausübung eines Gewerbebetriebes dient.
 (2) Als Betriebsstätten gelten insbesondere
 - a) die Stätte, an der sich die Geschäftsleitung befindet;
 - b) Zweigniederlassungen, Fabrikationsstätten, Warenlager, Ein- und Verkaufsstellen, Landungsbrücken (Anlegestellen von Schiffahrtsgesellschaften), Geschäftsstellen und sonstige Geschäftseinrichtungen, die dem Unternehmer oder seinem ständigen Vertreter zur Ausübung des Gewerbes dienen;
-- c) Bauausführungen, deren Dauer zwölf Monate überstiegen hat oder voraussichtlich übersteigen wird.
+- c) Bauausführungen, deren Dauer sechs Monate überstiegen hat oder voraussichtlich übersteigen wird.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12043801","since":"1962-01-01"} -->
@@ -423,12 +423,12 @@ A. Abgabenbehörden.
 (2) Für die einheitlichen und gesonderten Feststellungen der Einkünfte aus Vermietung und Verpachtung unbeweglichen Vermögens (§188 Abs.1 lit.d) ist das Lagefinanzamt (§53 Abs.1 lit.a) örtlich zuständig.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12050422","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 55","id":"NOR12052918","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §55. (1) Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben (unbeschränkt Steuerpflichtige), ist unbeschadet der Bestimmungen der §§57 und 59 das Wohnsitzfinanzamt (Abs.2) örtlich zuständig, soweit nicht nach Abs.3, 4, 5 oder 6 ein anderes Finanzamt zuständig ist.
 (2) Wohnsitzfinanzamt ist jenes Finanzamt, in dessen Bereich der Abgabepflichtige einen Wohnsitz oder in Ermangelung eines Wohnsitzes seinen gewöhnlichen Aufenthalt (§26) hat. Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter gilt als Wohnsitzfinanzamt jenes, in dessen Bereich sich der Abgabepflichtige vorwiegend aufhält.
 (3) Unterhält eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, als Einzelunternehmer nur einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit), so ist, falls ansonsten eine gesonderte Feststellung gemäß §187 vorzunehmen wäre, für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person jenes Finanzamt örtlich zuständig, das nach §54 Abs.1 eine solche gesonderte Feststellung vorzunehmen hätte.
-(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt und hat diese ihre Geschäftsleitung in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig. Dies gilt nicht, wenn die natürliche Person in dieser Gemeinde als Einzelunternehmer zumindest einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit) unterhält, für den bei Vorliegen aller Voraussetzungen eine gesonderte Feststellung gemäß §187 in Betracht käme.
+(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit mit Geschäftsleitung in einer sich über die Amtsbereiche mehrerer Finanzämter, darunter den des Wohnsitzfinanzamtes der natürlichen Person, erstreckenden Gemeinde beteiligt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig. Dies gilt nicht, wenn die natürliche Person in dieser Gemeinde als Einzelunternehmer zumindest einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit) unterhält, für den bei Vorliegen aller Voraussetzungen eine gesonderte Feststellung gemäß §187 in Betracht käme.
 (5) Die Zuständigkeitsbestimmungen der Abs.3 und 4 gelten für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen auch dann, wenn nur eine dieser Personen einen Betrieb unterhält oder wenn nur eine der zusammen zu veranlagenden Personen als Mitunternehmer an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt ist, ohne daß eine andere der zusammen zu veranlagenden Personen einen Betrieb unterhält.
 (6) Wäre auf Grund der vorstehenden Bestimmungen für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen nicht bloß ein Finanzamt örtlich zuständig, so ist von diesen mehreren Finanzämtern jenes zuständig, das erstmals vom Vorhandensein steuerpflichtigen Vermögens Kenntnis erlangt hat.
 
@@ -900,21 +900,17 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §124. Wer nach Handelsrecht oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12043898","since":"1981-01-01","amended_by":"BGBl. Nr. 336/1981"} -->
+<!-- {"label":"§ 125","id":"NOR12052919","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
-§ 125. (1) Wenn sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer und Unternehmen, die nach dem letzten Feststellungsbescheid oder nach dem letzten Abgabenbescheid, ausgenommen Bescheide über die Festsetzung von Vorauszahlungen, entweder
-- a) einen Umsatz gemäß § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, jedoch ausgenommen die Umsätze gemäß § 6 Z 8 und 9 und § 10 Abs. 2 Z 5 des Umsatzsteuergesetzes 1972, die bei Erzielung außerordentlicher Einkünfte im Sinne der einkommensteuerrechtlichen Vorschriften ausgeführten Umsätze, die Umsätze aus selbständiger Arbeit im Sinne der einkommensteuerrechtlichen Vorschriften und die im Rahmen land- und forstwirtschaftlicher Betriebe im Sinne der umsatzsteuerrechtlichen Vorschriften ausgeführten Umsätze, von mehr als 3 500 000 S oder
-- b) im Rahmen land- und forstwirtschaftlicher Betriebe im Sinne der umsatzsteuerrechtlichen Vorschriften ausgeführte Umsätze gemäß § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1972, jedoch ausgenommen die Umsätze gemäß § 6 Z 8 und 9 und § 10 Abs. 2 Z 5 des Umsatzsteuergesetzes 1972 und die bei Erzielung außerordentlicher Einkünfte im Sinne der einkommensteuerrechtlichen Vorschriften ausgeführten Umsätze, von mehr als 3 500 000 S oder
-- c) ein Betriebsvermögen im Sinne der §§ 57 und 59 des Bewertungsgesetzes 1955, BGBl. Nr. 148, mit einem Einheitswert von mehr als 900 000 S oder
-- d) ein land- und forstwirtschaftliches Vermögen mit einem Einheitswert von mehr als 900 000 S oder
-- e) einen Gewinn aus Land- und Forstwirtschaft oder aus Gewerbebetrieb, jeweils ausgenommen Sanierungsgewinne und außerordentliche Einkünfte im Sinne der einkommensteuerrechtlichen Vorschriften, von mehr als 195 000 S
-gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen und Ertrag Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen.
-(2) Das Finanzamt hat darüber hinaus, sofern nicht schon die Verpflichtung zur Buchführung gemäß Abs. 1 besteht, zur Buchführung zu verpflichten, wenn der nach den Grundsätzen des ersten Abschnittes des zweiten Teiles der Bewertungsgesetzes 1955 unter Berücksichtigung von Zupachtungen und Verpachtungen zum 1. Jänner eines Jahres zu ermittelnde Wert der bei Unterhalten eines zum land- und forstwirtschaftlichen Vermögen gehörenden Betriebes selbstbewirtschafteten Fläche 900 000 S übersteigt. Eine solche Verpflichtung hat jedoch zu unterbleiben, wenn erstmalig zu einem 1. Jänner die betreffende Grenze um nicht mehr als 15 v. H. überschritten wird. Überschreitet der Wert der selbstbewirtschafteten Fläche zum nächstfolgenden 1. Jänner abermals die betreffende Grenze, so ist eine solche Verpflichtung auszusprechen. Eine Verpflichtung im Sinne dieses Absatzes ist über Antrag nach Wegfall der Voraussetzungen wieder aufzuheben.
-(3) Die Verpflichtung zur Buchführung gemäß Abs. 1 lit. d ist vom Finanzamt über Antrag aufzuheben, wenn der nach den Grundsätzen des ersten Abschnittes des zweiten Teiles des Bewertungsgesetzes 1955 unter Berücksichtigung von Zupachtungen und Verpachtungen zum 1. Jänner eines Jahres zu ermittelnde Wert der bei Unterhalten eines zum land- und forstwirtschaftlichen Vermögen gehörenden Betriebes selbstbewirtschafteten Fläche 900 000 S nicht übersteigt. Bei Wegfall dieser Voraussetzung ist die Begünstigung zu widerrufen (§ 294).
-(4) Die Verpflichtung zur Buchführung wegen Überschreitens der Grenze des Abs. 1 lit. a und lit. b erstreckt sich nur auf jene Betriebe des Abgabepflichtigen, deren Umsätze jeweils für die Beurteilung, ob die maßgebliche Grenze überschritten ist, heranzuziehen sind. Gründet sich die Verpflichtung zur Buchführung nicht auf Abs. 1 lit. a oder lit. b, so erstreckt sie sich nur auf jene Betriebe, mit denen eine der übrigen maßgeblichen Grenzen überschritten ist.
-(5) Bei Land- und Forstwirten, die gemäß Abs. 1 lit. b, lit. d oder lit. e oder gemäß Abs. 2 erster Satz zur Führung von Büchern verpflichtet sind oder ohne gesetzliche Verpflichtung Bücher führen, braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Der Bundesminister für Finanzen bestimmt durch Verordnung, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
-(6) Die Verpflichtung zur Buchführung ist vom Beginn des Kalenderjahres an zu erfüllen, das auf die Zustellung des maßgeblichen Feststellungs- oder Abgabenbescheides im Sinne des Abs. 1, des zur Buchführung verpflichtenden Bescheides im Sinne des Abs. 2 oder des Bescheides gemäß Abs. 3 letzter Satz folgt; gründet sich die Verpflichtung zur Buchführung auf Abs. 1, ist auf die Verpflichtung im maßgeblichen Feststellungs- oder Abgabenbescheid hinzuweisen. Ergibt ein späterer Bescheid den Wegfall der Voraussetzungen für die Verpflichtung zur Buchführung, so erlischt diese mit dem Ablauf des Kalender(Wirtschafts)jahres, in dem dieser Bescheid zugestellt wurde.
-(7) Werden eine oder mehrere Grenzen des Abs. 1 erstmalig, und zwar um nicht mehr als 15 v. H., überschritten, so wird die Verpflichtung nach Abs. 1 nur dann wirksam, wenn im nächstfolgenden Feststellungs- oder Abgabenbescheid die betreffende Grenze abermals überschritten wird; in diesem Fall sind die Bestimmungen des Abs. 6, soweit sie sich auf eine Verpflichtung zur Buchführung nach Abs. 1 beziehen, sinngemäß anzuwenden.
+§125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus §124 ergibt, sind Unternehmer
+- a) für einen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§31), dessen Umsatz in zwei aufeinanderfolgenden Kalenderjahren jeweils fünf Millionen Schilling, bei Lebensmitteleinzelhändlern und Gemischtwarenhändlern jeweils acht Millionen Schilling, überstiegen hat, oder
+- b) für einen land- und forstwirtschaftlichen Betrieb, dessen Wert zum 1.Jänner eines Jahres zwei Millionen Schilling überstiegen hat,
+verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen regelmäßig Abschlüsse zu machen. Als Unternehmer im Sinn dieser Bestimmung gilt jedenfalls eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer im Sinn der einkommensteuerrechtlichen Vorschriften anzusehen sind; diesfalls sind die Umsätze des Gesellschafters maßgeblich, dem die Unternehmerstellung im Sinn der umsatzsteuerrechtlichen Vorschriften zukommt. Umsätze im Sinn der lit.a sind Umsätze gemäß §1 Abs.1 Z1 und 2 Umsatzsteuergesetz1972 zuzüglich der Umsätze aus im Ausland ausgeführten Leistungen. Keine Umsätze im Sinn der lit.a sind jedoch Umsätze gemäß §6 Z8 und 9 und §10 Abs.2 Z5 Umsatzsteuergesetz1972, Umsätze, die - wären sie im Inland ausgeführt worden - unter §6 Z8 und 9 und §10 Abs.2 Z5 Umsatzsteuergesetz1972 fallen würden, Umsätze aus selbständiger Arbeit im Sinn der einkommensteuerrechtlichen Vorschriften, Umsätze aus Geschäftsveräußerungen im Sinn des §4 Abs.7 Umsatzsteuergesetz1972 sowie bei der Erzielung von Entschädigungen im Sinn des §32 Z1 Einkommensteuergesetz1988 und aus besonderen Waldnutzungen im Sinn der einkommensteuerrechtlichen Vorschriften ausgeführte Umsätze. Als Wert im Sinn der lit.b ist der um den Wert der Zupachtungen erhöhte und um den Wert der Verpachtungen verminderte Einheitswert in seiner zuletzt maßgeblichen Höhe anzusetzen, wobei der Ermittlung des Wertes der Zupachtungen und Verpachtungen der nach der Art der Nutzung der betroffenen Flächen maßgebliche, bei der Feststellung des Einheitswertes des Betriebes angewendete Hektarsatz und in Ermangelung eines solchen der bei der Feststellung des Einheitswertes des Verpächterbetriebes für die verpachteten Flächen angewendete Hektarsatz, den das Finanzamt auf Anfrage dem Pächter mitzuteilen hat, zugrunde zu legen ist. Im Einheitswertbescheid ausgewiesene Abschläge und Zuschläge (§40 Bewertungsgesetz1955) sind entsprechend zu berücksichtigen. Ist auf den Pachtgegenstand ein Hektarsatz nicht anzuwenden, so ist insoweit der darauf entfallende Ertragswert zugrunde zu legen. Eine Berücksichtigung der Abschläge und Zuschläge sowie des Ertragswertes hat bei der Wertermittlung nur insoweit zu erfolgen als das Finanzamt diese Werte auf Antrag, erforderlichenfalls von Amts wegen festgestellt hat.
+(2) Sind die Voraussetzungen des Abs.1 lit.a erfüllt, so tritt die Verpflichtung nach Abs.1 mit Beginn des darauf zweitfolgenden Kalenderjahres ein, sofern sie nicht gemäß Abs.4 aufgehoben wird. Eine nach Abs.1 lit.a eingetretene Verpflichtung erlischt, wenn die dort genannte Grenze in zwei aufeinanderfolgenden Kalenderjahren nicht überschritten wird, mit Beginn des darauffolgenden Kalenderjahres.
+(3) Wird die Grenze des Abs.1 lit.b am 1.Jänner eines Jahres überschritten, so tritt die Verpflichtung nach Abs.1, sofern sie nicht gemäß Abs.4 aufgehoben wird, mit Beginn des darauf zweitfolgenden Kalenderjahres ein, wobei für die Wertermittlung im Sinn des Abs.1 nur solche Bescheide maßgeblich sind, die vor dem genannten 1.Jänner ergangen sind. Dies gilt entsprechend bei Nichtüberschreiten der Grenze des Abs.1 lit.b am 1.Jänner eines Jahres für das Erlöschen der Verpflichtung nach Abs.1 mit der Maßgabe, daß die Verpflichtung bereits mit Beginn dieses Kalenderjahres erlischt.
+(4) Macht der Unternehmer glaubhaft, daß die Grenzen des Abs.1 lit.a oder lit.b nur vorübergehend und auf Grund besonderer Umstände überschritten worden sind, so hat das Finanzamt auf Antrag eine nach Abs.2 oder 3 eingetretene Verpflichtung aufzuheben.
+(5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
+(6) Zuständig für Bescheide gemäß Abs.1 letzter Satz und Abs.4 ist das für die Erhebung der Abgaben vom Einkommen des Unternehmers oder in den Fällen der Feststellung der Einkünfte (§187 oder §188) des Unternehmers das zur Feststellung berufene Finanzamt.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -952,11 +948,11 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12050429","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 131","id":"NOR12052920","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §131. (1) Unbeschadet anderer gesetzlicher Anordnungen sind Bücher, die gemäß den §§124 oder 125 zu führen sind oder ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§126 bis 130 bezeichneten Art im Inland zu führen. Eine danach gegebene Verpflichtung zur Führung von Büchern oder Aufzeichnungen im Inland entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb oder einer im Ausland gelegenen Betriebsstätte zuzuordnen sind, wenn hierüber im Ausland entsprechende Bücher oder Aufzeichnungen geführt werden und durch allenfalls notwendige Anpassungsmaßnahmen die Einhaltung der für die Erhebung von Abgaben bedeutsamen Vorschriften gewährleistet ist; soweit eine Verpflichtung zur Einsichtgewährung besteht, sind derartige Bücher oder Aufzeichnungen über Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Falls dies nach dem Recht des Staates, in dem diese Bücher oder Aufzeichnungen geführt werden, nicht zulässig ist, genügt die Beibringung urschriftgetreuer Wiedergaben. Bücher oder Aufzeichnungen brauchen ferner insoweit nicht im Inland geführt zu werden, als das für die Erhebung der Umsatzsteuer zuständige Finanzamt für den Einzelfall über Antrag die Führung im Ausland bewilligt hat. Die Bewilligung darf sich nur auf solche Bücher oder Aufzeichnungen erstrecken, die im Anschluß an im Inland geführte Grundaufzeichnungen geführt werden. Dabei muß gewährleistet sein, daß die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist. Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie für die ohne gesetzliche Verpflichtung geführten Bücher gelten insbesondere die folgenden Vorschriften:
 - 1. Sie sollen in einer lebenden Sprache und mit den Schriftzeichen einer solchen geführt werden. Soweit Bücher und Aufzeichnungen nicht in einer für den Abgabepflichtigen im Abgabenverfahren zugelassenen Amtssprache geführt werden, hat der Abgabepflichtige auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung der vorgelegten Kontoauszüge, Bilanzabschriften oder Belege beizubringen. Soweit es für die Durchführung einer abgabenbehördlichen Prüfung (§§147 bis 153) erforderlich ist, hat der Abgabepflichtige auf seine Kosten für die Übersetzung der eingesehenen Bücher und Aufzeichnungen in eine für ihn zugelassene Amtssprache Sorge zu tragen; hiebei genügt die Beistellung eines geeigneten Dolmetschers.
-- 2. Die Eintragungen sollen der Zeitfolge nach geordnet, vollständig, richtig und zeitgerecht vorgenommen werden. Die Vornahme von Eintragungen für einen Kalendermonat in die für Zwecke der Erhebung der Abgaben vom Umsatz, Einkommen und Ertrag, ausgenommen Abzugssteuern, zu führenden Bücher und Aufzeichnungen ist zeitgerecht, wenn sie spätestens einen Monat und zehn Tage nach Ablauf des Kalendermonats erfolgt. An die Stelle des Kalendermonats tritt das Kalendervierteljahr, wenn dieses auf Grund umsatzsteuerrechtlicher Vorschriften für den Abgabenpflichtigen Voranmeldungszeitraum ist. Soweit nach §§124 oder 125 eine Verpflichtung zur Führung von Büchern besteht oder soweit ohne gesetzliche Verpflichtung Bücher geführt werden, sollen Bareingänge und Barausgänge, in allen übrigen Fällen die Bareinnahmen und Barausgaben täglich in geeigneter Weise festgehalten werden.
+- 2. Die Eintragungen sollen der Zeitfolge nach geordnet, vollständig, richtig und zeitgerecht vorgenommen werden. Die Vornahme von Eintragungen für einen Kalendermonat in die für Zwecke der Erhebung der Abgaben vom Umsatz, Einkommen und Ertrag, ausgenommen Abzugssteuern, zu führenden Bücher und Aufzeichnungen ist zeitgerecht, wenn sie spätestens einen Monat und 15 Tage nach Ablauf des Kalendermonats erfolgt. An die Stelle des Kalendermonats tritt das Kalendervierteljahr, wenn dieses auf Grund umsatzsteuerrechtlicher Vorschriften für den Abgabenpflichtigen Voranmeldungszeitraum ist. Soweit nach §§124 oder 125 eine Verpflichtung zur Führung von Büchern besteht oder soweit ohne gesetzliche Verpflichtung Bücher geführt werden, sollen Bareingänge und Barausgänge, in allen übrigen Fällen die Bareinnahmen und Barausgaben täglich in geeigneter Weise festgehalten werden.
 - 3. Die Bezeichnung der Konten und Bücher soll erkennen lassen, welche Geschäftsvorgänge auf diesen Konten (in diesen Büchern) verzeichnet werden. Konten, die den Verkehr mit Geschäftsfreunden verzeichnen, sollen die Namen und Anschriften der Geschäftsfreunde ausweisen.
 - 4. Soweit Bücher oder Aufzeichnungen gebunden geführt werden, sollen sie nach Maßgabe der Eintragungen Blatt für Blatt oder Seite für Seite mit fortlaufenden Zahlen versehen sein. Werden Bücher oder Aufzeichnungen auf losen Blättern geführt, so sollen diese in einem laufend geführten Verzeichnis (Kontenregister) festgehalten werden.
 - 5. Die zu Büchern oder Aufzeichnungen gehörigen Belege sollen derart geordnet aufbewahrt werden, daß die Überprüfung der Eintragungen jederzeit möglich ist.
@@ -1127,13 +1123,16 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12043932","since":"1962-01-01"} -->
+<!-- {"label":"§ 158","id":"NOR12052921","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs.1 darf mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind.
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
-(4) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
+(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das
+automationsunterstützt geführte Grundbuch und in das
+automationsunterstützt geführte Firmenbuch zu nehmen. Diese Berechtigung umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs.
+(5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12043933","since":"1962-01-01"} -->
@@ -1141,11 +1140,11 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12052630","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"§ 160","id":"NOR12052922","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen.
-(2) Eintragungen in das Firmenbuch, denen kapitalverkehrsteuerpflichtige Vorgänge zugrunde liegen, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Kapitalverkehrssteuern Bedenken nicht entgegenstehen.
-(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs-und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
+(2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
+(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
 
 ## § 161
@@ -1331,7 +1330,7 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unternehmers zuständig ist.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12043962","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 188","id":"NOR12052923","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §188. (1) Einheitlich und gesondert werden festgestellt die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
@@ -1340,7 +1339,7 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 - d) aus Vermietung und Verpachtung unbeweglichen Vermögens, wenn an den Einkünften mehrere Personen beteiligt sind.
 (2) Werden zusammen mit den Einkünften, für die eine einheitliche Feststellung nach Abs.1 stattfindet, andere gemeinschaftliche Einkünfte, insbesondere Einkünfte aus Kapitalvermögen, verwaltet, so hat die einheitliche Feststellung auch diese anderen Einkünfte zu erfassen.
 (3) Gegenstand der Feststellung gemäß Abs.1 und 2 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
-(4) Die Vorschriften des Abs.1 finden keine Anwendung, wenn das unbewegliche Vermögen (Abs.1 lit.a und d) nicht im Inland gelegen oder wenn in den Fällen des Abs.1 lit.b die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat. Eine Feststellung nach Abs.1 lit.d hat zu unterbleiben, wenn hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht.
+(4) Die Vorschriften des Abs.1 finden keine Anwendung, wenn das unbewegliche Vermögen (Abs.1 lit.a und d) nicht im Inland gelegen oder wenn in den Fällen des Abs.1 lit.b die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat. Eine Feststellung nach Abs.1 lit.d hat zu unterbleiben, wenn hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht. Die Vorschriften des Abs.1 finden ferner keine Anwendung bei nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, wenn ihr alleiniger Zweck sich auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR12043703","since":"1987-07-18"} -->
@@ -1469,12 +1468,12 @@ C. Steuermeßbeträge.
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12043981","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 207","id":"NOR12052924","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
 (2) Die Verjährungsfrist beträgt bei Zöllen und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld nicht kraft Gesetzes entstanden ist, ein Jahr, bei den Verbrauchsteuern drei Jahre, bei allen übrigen Abgaben (einschließlich der Zölle und sonstigen Eingangs- und Ausgangsabgaben, soweit die Abgabenschuld kraft Gesetzes entstanden ist) und bei Beiträgen fünf Jahre. Bei hinterzogenen Abgaben und Beiträgen beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
-(3) Das Recht zur Verhängung von Ordnungsstrafen und zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
+(3) Das Recht zur Verhängung von Zwangsstrafen und Ordnungsstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
 (4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben und Beiträgen verjährt in fünf Jahren.
 
 ## § 208
@@ -1534,16 +1533,20 @@ A. Fälligkeit, Entrichtung und Nebengebühren im Einhebungsverfahren.
 (4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12043728","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 212","id":"NOR12052925","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§213), erstrecken.
-(2) Übersteigen Abgabenschuldigkeiten, für die infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt, den Betrag von insgesamt 10000S, so sind Stundungszinsen in Höhe von 6 Prozent über dem im Zeitpunkt des Zahlungsaufschubes jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
+(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 10000
+S übersteigen, sind,
+- a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§230 Abs.3 oder 4) oder
+- b) soweit infolge einer gemäß Abs.1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
+Stundungszinsen in Höhe von vier Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
 (3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§294), so ist für die Entrichtung des noch aushaftenden
 Abgabenbetrages eine Nachfrist von zwei Wochen zu setzen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Berufungen gegen die Abweisung derartiger Ansuchen und auf Anträge auf Entscheidung über solche Berufungen durch die Abgabenbehörde zweiter Instanz (§276) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR12043707","since":"1987-12-01","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 212a","id":"NOR12052926","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, ist auf Antrag des Abgabepflichtigen insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Berufungserledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Berufung die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -1566,7 +1569,10 @@ Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichteru
 erfolgte.
 (7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs.5) oder eines die Aussetzung betreffenden Bescheides gemäß §294 zu.
 (8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§213 Abs.1) sowie Guthaben (§215 Abs.4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist §214 Abs.4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
-(9) Soweit für Abgabenschuldigkeiten infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt, sind Aussetzungszinsen unter Anwendung des sich aus §212 Abs.2 für Stundungszinsen ergebenden Zinsfußes zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Aussetzungszinsen sind vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
+(9) Für Abgabenschuldigkeiten sind
+- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch festgesetzt werden (§230 Abs.6) oder
+- b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
+Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12043988","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1641,10 +1647,10 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (2) Eine für eine Abgabe zustehende gesetzliche Zahlungsfrist gilt auch für den diese Abgabe betreffenden Säumniszuschlag.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12050433","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 221","id":"NOR12052928","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §221. (1) Die Verpflichtung zur Entrichtung eines Säumniszuschlages entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefaßt verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit Ablauf der dort genannten Frist.
-(2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 4000S nicht erreicht.
+(2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 10000S nicht erreicht.
 
 ## § 221a
 <!-- {"label":"§ 221a","id":"NOR12043711","since":"1987-07-18"} -->
@@ -1661,13 +1667,13 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (5) Abs.2 ist auf Bescheide über die Festsetzung von Vorauszahlungen nicht anzuwenden, wenn die Abänderung oder Aufhebung eines solchen Bescheides nicht auf Grund von Bestimmungen dieses Bundesgesetzes erfolgt.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40247345","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 222","id":"NOR12052930","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **B. Sicherheitsleistung und Geltendmachung von Haftungen.**
 **1. Sicherheitsleistung.**
 § 222. (1) Die Bestellung einer nach den Abgabenvorschriften zu leistenden oder vom Abgabepflichtigen angebotenen Sicherheit erfolgt durch Erlag von Geld oder von inländischen Wertpapieren, die sich nach den hierüber bestehenden Vorschriften zur Anlegung der Gelder von Minderjährigen eignen, und nur in Ermangelung solcher durch Erlag von anderen inländischen, an einer Börse notierten Wertpapieren, die nach Ermessen der Abgabenbehörde genügende Deckung bieten. Die Wertpapiere dürfen nicht außer Kurs gesetzt und müssen mit den laufenden Zins- oder Gewinnanteilscheinen und Erneuerungsscheinen versehen sein. Sie sind nach dem Kurs des Erlagstages zu bewerten und bei der Abgabenbehörde zu hinterlegen. Diese kann auch Einlagebücher einer inländischen Bank als Sicherheitsleistung zulassen.
 (2) Mit dem Erlag bei der Abgabenbehörde wird an dem Gegenstand des Erlages ein Pfandrecht für den Anspruch begründet, in Ansehung dessen die Sicherheitsleistung erfolgt.
-(3) Die Abgabenbehörde kann, wenn der zur Sicherheitsleistung Verpflichtete eine Sicherheit nach Abs. 1 nicht oder nur schwer zu beschaffen vermag, eine Sicherheitsleistung mittels einer gesetzliche Sicherheit bietenden Hypothek an einem inländischen Grundstück, durch zahlungsfähige inländische Bürgen (§ 1357 ABGB), durch Verpfändung von Bankdepots oder durch Abtretung von Forderungen gegen zahlungsfähige inländische Schuldner zulassen.
+(3) Die Abgabenbehörde kann, wenn der zur Sicherheitsleistung Verpflichtete eine Sicherheit nach Abs. 1 nicht oder nur schwer beschaffen kann, eine Sicherheitsleistung mittels einer gesetzliche Sicherheit bietenden Hypothek an einem inländischen Grundstück, mittels einer Bankgarantie, durch zahlungsfähige inländische Bürgen (§ 1357 ABGB), durch Verpfändung von Bankdepots oder durch Abtretung von Forderungen gegen zahlungsfähige inländische Schuldner zulassen.
 (4) In Abgabenvorschriften enthaltene besondere Bestimmungen über die Art der Sicherheitsleistung bleiben unberührt.
 
 ## § 223
@@ -1933,7 +1939,7 @@ A. Ordentliche Rechtsmittel.
 (3) Das Berufungsverfahren ist ohne Teilnahme der Beitrittsberechtigten fortzusetzen, wenn deren Beitrittserklärung nicht innerhalb eines Monates nach Zustellung der Mitteilung (Abs. 2) abgegeben wird.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12044035","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 260","id":"NOR12052929","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 - 6. Entscheidungsbefugnis.
 - a) Allgemeine Bestimmungen.
@@ -1942,7 +1948,7 @@ A. Ordentliche Rechtsmittel.
 - a) Feststellungsbescheide über Feststellungen gemäß §186, soweit sie wirtschaftliche Einheiten oder Untereinheiten des Betriebsvermögens (mit Ausnahme von Betriebsgrundstücken) betreffen, sowie über Feststellungen gemäß §§187 und 188;
 - b) Bescheide, mit denen ausgesprochen wird, daß Feststellungen gemäß lit.a zu unterbleiben haben;
 - c) Meßbescheide über den einheitlichen Steuermeßbetrag nach dem Gewerbeertrag und dem Gewerbekapital;
-- d) Abgabenbescheide (§§198, 200) über die veranlagte Einkommensteuer, die veranlagte Körperschaftsteuer, die Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital, die Vermögensteuer, das Erbschaftssteueräquivalent, die Umsatzsteuer (mit Ausnahme der Einfuhrumsatzsteuer) und die Abgabe von alkoholischen Getränken, soweit diese nicht anläßlich der Einfuhr in das Zollgebiet erhoben wird; ferner gegen Bescheide, mit denen festgestellt wird, daß eine Veranlagung hinsichtlich einer der vorgenannten Abgaben unterbleibt, oder die aussprechen, daß eine dieser Abgaben nicht festgesetzt wird;
+- d) Abgabenbescheide (§§198, 200) über die veranlagte Einkommensteuer (mit Ausnahme von Bescheiden, in denen keine anderen als lohnsteuerpflichtige Einkünfte im einkommensteuerrechtlichen Sinn erfaßt sind), die veranlagte Körperschaftsteuer, die Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital, die Vermögensteuer, das Erbschaftssteueräquivalent, die Umsatzsteuer (mit Ausnahme der Einfuhrumsatzsteuer) und die Abgabe von alkoholischen Getränken, soweit diese nicht anläßlich der Einfuhr in das Zollgebiet erhoben wird; ferner gegen Bescheide, mit denen festgestellt wird, daß eine Veranlagung hinsichtlich einer der vorgenannten Abgaben unterbleibt, oder die aussprechen, daß eine dieser Abgaben nicht festgesetzt wird;
 - e) Bescheide, mit denen ein durch einen Bescheid im Sinn der lit.a bis d abgeschlossenes Verfahren wiederaufgenommen oder ein Antrag auf Wiederaufnahme eines solchen Verfahrens abgewiesen wird.
 
 ## § 261
@@ -2003,11 +2009,11 @@ b) Berufungskommissionen - Berufungssenate.
 (2) Das Bundesministerium für Finanzen kann die ihm gemäß §§263 und 266 zustehenden Rechte zur Bestimmung der Mitgliederzahl und Zusammensetzung der Kommissionen sowie zur Ernennung von Kommissionsmitgliedern den Präsidenten der Finanzlandesdirektionen übertragen.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12044045","since":"1969-05-09","amended_by":"BGBl. Nr. 134/1969"} -->
+<!-- {"label":"§ 270","id":"NOR12052931","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 §270. (1) Der Präsident der Finanzlandesdirektion bildet aus der Berufungskommission (§263) die Berufungssenate und weist diesen die Senatsmitglieder und Stellvertreter in erforderlicher Anzahl zu.
 (2) Die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung, die der Präsident der Finanzlandesdirektion bestimmt, sind durch Anschlag an der Amtstafel zu veröffentlichen.
-(3) Über Berufungen gemäß §260 Abs.2 entscheidet ein fünfgliedriger Berufungssenat, der sich aus dem Präsidenten der Finanzlandesdirektion oder einem von ihm bestimmten rechtskundigen Finanzbeamten als Vorsitzenden und vier Beisitzern zusammensetzt. Von den Beisitzern haben einer der Gruppe der ernannten und drei der Gruppe der entsendeten Mitglieder der Berufungskommission anzugehören. Ein Mitglied muß von einer gesetzlichen Berufsvertretung selbständiger Berufe, ein weiteres von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein, während das dritte Mitglied von der gesetzlichen Berufsvertretung des Berufungswerbers entsendet sein soll.
+(3) Über Berufungen gemäß §260 Abs.2 entscheidet ein fünfgliedriger Berufungssenat, der sich aus dem Präsidenten der Finanzlandesdirektion oder einem von ihm bestimmten Finanzbeamten als Vorsitzenden und vier Beisitzern zusammensetzt. Von den Beisitzern haben einer der Gruppe der ernannten und drei der Gruppe der entsendeten Mitglieder der Berufungskommission anzugehören. Ein Mitglied muß von einer gesetzlichen Berufsvertretung selbständiger Berufe, ein weiteres von einer gesetzlichen Berufsvertretung unselbständiger Berufe entsendet sein, während das dritte Mitglied von der gesetzlichen Berufsvertretung des Berufungswerbers entsendet sein soll.
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12052166","since":"1993-01-13","amended_by":"BGBl. Nr. 12/1993"} -->
@@ -2464,3 +2470,21 @@ Z. 1b Gerichts- und Justizverwaltungsgebührengesetz 1962 nicht zu entrichten.
 **(Anm.: aus BGBl. Nr. 695/1991, zu § 117 Abs. 1, BGBl. Nr. 194/1961)**
 - 1. Die gemäß § 117 Abs. 1 der Bundesabgabenordnung im Kalenderjahr 1992 durchzuführende Personenstands- und Betriebsaufnahme verschiebt sich um ein Jahr.
 (Anm.: Z 2 Vollziehungsklausel)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12160689","since":"1993-12-01"} -->
+
+**Artikel XXIV**
+**Bundesabgabenordnung**
+**(Anm.: aus BGBl. Nr. 818/1993, zu den §§ 29, 125, 131, 188, 212, 212a, 221 und 260, BGBl. Nr. 194/1961)**
+Die Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch BGBl. Nr. 694/1993, wird wie folgt geändert:
+(Anm.: Z 1 bis Z 14 betreffen die Änderungen der Bundesabgabenordnung)
+- 15. § 29 Abs. 1 und § 29 Abs. 2 lit. b in der Fassung der Z 1 und 2 treten mit 1. Jänner 1994 in Kraft. § 29 Abs. 2 lit. c in der Fassung der Z 3 ist auf Bauausführungen anzuwenden, die nach dem 31. Dezember 1993 begonnen werden.
+- 16. Die §§ 117 und 118, ausgenommen § 118 Abs. 2 letzter Satz, sind ab 1. Jänner 1993 nicht mehr anzuwenden.
+- 17. § 125 in der Fassung der Z 5 ist auf Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
+- 18. § 131 Abs. 1 Z 2 in der Fassung der Z 6 ist für Zeiträume nach dem 31. Dezember 1993 anzuwenden.
+- 19. § 188 Abs. 4 dritter Satz ist für Zeiträume nach dem 31. Dezember 1993 anzuwenden.
+- 20. § 212 Abs. 2 in der Fassung der Z 11 ist, soweit hievon Zeiträume nach dem 31. Dezember 1993 betroffen sind, anzuwenden.
+- 21. § 212a Abs. 9 in der Fassung der Z 12 ist, soweit hievon Zeiträume nach dem 31. Dezember 1993 betroffen sind, anzuwenden.
+- 22. § 221 Abs. 2 in der Fassung der Z 13 ist auf Fälle anzuwenden, in denen die Abgabenschuldigkeit, hinsichtlich derer die Verpflichtung der Entrichtung des Säumniszuschlages eintritt, nach dem 20. Februar 1994 fällig wird.
+- 23. § 260 Abs. 2 lit. d in der Fassung der Z 14 ist auf Berufungen, die Zeiträume nach dem 31. Dezember 1993 betreffen, anzuwenden.

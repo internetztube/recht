@@ -114,11 +114,11 @@ ab 1. Jänner 1997 120 S.
 § 8. Der Beitragschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage getrennt nach § 6 Z 1 und 2 sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Die Aufzeichnungen und die Belege, die für die Beitragserhebung von Bedeutung sind, müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12136052","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12136790","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Finanzamt, das für die Erhebung der Umsatzsteuer des Beitragschuldners zuständig ist oder im Fall der Umsatzsteuerpflicht des Beitragschuldners in Betracht käme.
-(2) Der Beitragschuldner hat spätestens am zehnten Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
+(2) Der Beitragschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr (Anmeldungszeitraum) zweitfolgenden Kalendermonates eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Beitrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Beitragschuldner hat den Beitrag spätestens am Fälligkeitstag zu entrichten.
 (3) Ein gemäß § 201 BAO, in der jeweils geltenden Fassung, festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 10
@@ -272,3 +272,13 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Juli 1989 in Kraft.
 (2) Der II. Abschnitt und der § 20 des Art. I treten mit 1. Jänner 1990 in Kraft.
 (3) § 12 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. April 1993 in Kraft.
+
+## Art. 19
+<!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
+
+**Artikel XIX**
+**Altlastensanierungsgesetz**
+**(Anm.: aus BGBl. Nr. 818/1993, zu § 9, BGBl. Nr. 299/1989)**
+Das Altlastensanierungsgesetz, BGBl. Nr. 299/ 1989, zuletzt geändert durch BGBl. Nr. 185/1993, wird wie folgt geändert:
+(Anm.: Z 1 betrifft die Änderung des Altlastensanierungsgesetzes)
+- 2. Z 1 ist erstmals für Fälligkeiten des Kalenderjahres 1994 anzuwenden.
