@@ -80,12 +80,6 @@ Gerichte Bezirksgerichte.
 Jedes Bezirksgericht ist mit einem Bezirksrichter (Vorsteher des Bezirksgerichtes) und der erforderlichen Anzahl von Einzelrichtern besetzt; außerdem sind nach Bedarf richterliche Hilfsbeamte zu bestellen.
 Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und zwar auch für mehr als ein Drittheil der für jeden Oberlandesgerichtssprengel jeweilig systemisierten Bezirksrichterstellen (Gesetz vom 3. Juni 1894, R. G. Bl. Nr. 106, betreffend die Einreihung eines Theiles der Bezirksrichter in die VII. Rangsclasse), Landesgerichtsräthe bestellt werden.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR12000103","since":"1959-05-22"} -->
-
-§. 28.
-(Anm.: Aufgehoben durch Abs. 1 BG, BGBl. Nr. 126/1959)
-
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12000104","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
