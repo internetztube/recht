@@ -403,7 +403,7 @@ Listen der fachkundigen Laienrichter - Einsichtsrecht
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12015035","since":"1995-01-01"} -->
 
-IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
+**IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen**
 § 35. (1) Der Bundesminister für Justiz hat die Abhaltung regelmäßiger Gerichtstage in Arbeits- und Sozialrechtssachen am Sitz eines Bezirksgerichts durch Verordnung anzuordnen, wenn
 - 1. für die Personen, die sich im Sprengel dieses oder eines benachbarten Bezirksgerichts aufhalten, das Erscheinen vor dem Landesgericht mit Schwierigkeiten verbunden wäre und
 - 2. der aus dem Bezirksgerichtssprengel sowie allenfalls aus seinen benachbarten Bezirksgerichtssprengeln zu erwartende Geschäftsanfall es für zweckmäßig erscheinen läßt.
@@ -414,7 +414,7 @@ IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
 (6) Die angeordneten Gerichtstage sind von denjenigen Vorsitzenden oder Senaten durchzuführen, die mit Arbeits- und Sozialrechtssachen betraut sind.
 (7) Liegt der für die örtliche Zuständigkeit maßgebende Ort in einem Gerichtstagsbereich, so ist die Rechtsstreitigkeit ausschließlich im Rahmen angeordneter Gerichtstage zu verhandeln. Kommen mehr Orte für die örtliche Zuständigkeit in Betracht und liegen diese in verschiedenen Gerichtstagsbereichen oder einzelne in Bezirksgerichtssprengeln, für die keine Gerichtstage angeordnet sind, so richtet sich der Verhandlungsort nach der vom Kläger in der Klage getroffenen Wahl; hat er eine solche nicht getroffen, so ist für den Verhandlungsort jener Ort maßgebend, der von den gegebenen in der Reihenfolge der §§ 4 bis 6 oder 7 an erster Stelle steht. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn die Parteien Gegenteiliges beantragen.
 (8) Auch beim Bezirksgericht des maßgebenden Gerichtstagsorts können Schriftsätze angebracht oder Anträge zu Protokoll erklärt werden. Diese sind unverzüglich an das zuständige Landesgericht als Arbeits- und Sozialgericht weiterzuleiten.
-(9) Befinden sich die Sitze des Gerichtshofs erster Instanz und des Berufungsgerichts nicht am selben Ort, so sind, sofern die Parteien nicht übereinstimmend Gegenteiliges beantragen, die Berufungsverhandlungen am Sitz des Gerichtshofs erster Instanz durchzuführen, wenn dadurch weder das Verfahren verzögert noch der Kostenaufwand erhöht wird.
+(9) Befinden sich die Sitze des Gerichtshofs erster Instanz und des Berufungsgerichts nicht am selben Ort, so ist auf Antrag einer Partei die Berufungsverhandlung am Sitz des Gerichtshofs erster Instanz durchzuführen, wenn dadurch weder das Verfahren verzögert noch der Kostenaufwand erhöht wird.
 (10) Eine Verletzung der Abs. 7 und 9 kann durch ein Rechtsmittel nicht geltend gemacht werden.
 
 ## § 36
