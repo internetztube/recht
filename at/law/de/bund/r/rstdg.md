@@ -692,11 +692,11 @@ Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR12106088","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 64a","id":"NOR12111929","since":"1996-08-01"} -->
 
-Bekanntgabe des Besitzes eines Bescheides nach
-dem Behinderteneinstellungsgesetz
-§ 64a. Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
+Meldepflichten
+§ 64a. (1) Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
+(2) Ist eine Dienstverhinderung des Richters ganz oder teilweise auf das Einwirken Dritter zurückzuführen, hat der Richter dies unverzüglich seiner Dienstbehörde zu melden. Auf Verlangen der Dienstbehörde hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekanntzugeben.
 
 ## § 64b
 <!-- {"label":"§ 64b","id":"NOR12107820","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1135,29 +1135,28 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 78. Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder einer anderen Dienststelle sowie dem Präsidenten eines anderen Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12107828","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 79","id":"NOR12111933","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-Außerdienststellung
-§ 79. § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme (Anm.: richtig: Maßgabe) anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
+**Außerdienststellung**
+§ 79. Die §§ 17 bis 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßgabe anzuwenden, daß anstelle der Bestimmungen über die Verfügung im § 17 Abs. 4 BDG 1979 § 82 anzuwenden ist und bei Anwendung des § 17 Abs. 5 BDG 1979 als Dienstbehörde das im § 82 angeführte Dienstgericht tätig wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12107829","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 82","id":"NOR12111934","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 **Unfreiwillige Versetzung auf eine andere Planstelle**
 § 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
 - 1. vom Richter nicht verschuldete, außerhalb seiner Amtsausübung gelegene Umstände sein Ansehen und seine Tätigkeit auf seiner Planstelle dauernd so schwer beeinträchtigen, daß das Verbleiben des Richters auf seiner Planstelle der Rechtspflege zum Abbruch gereichen würde;
 - 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Bezirksgericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
-- 3. der Richter die Voraussetzungen eines der im § 17 Abs. 2 BDG 1979 angeführten Tatbestände erfüllt.
+- 3. der Richter die Voraussetzungen eines der im § 17 Abs. 4 BDG 1979 angeführten Tatbestände erfüllt.
 (2) Ist die Versetzung des Richters auf eine andere Planstelle aus den im Abs. 1 Z 3 genannten Gründen nicht möglich, hat das Dienstgericht dies mit Beschluß auszusprechen. Der Richter ist sodann für die Dauer der Mandatsausübung außer Dienst zu stellen.
-(3) Für eine Entscheidung gemäß Abs. 1 Z 3 oder Abs. 2 ist der Oberste Gerichtshof als Dienstgericht zuständig. Der Oberste Gerichtshof hat vor einer solchen Entscheidung dem gemäß § 17 Abs. 4 oder Abs. 5 BDG 1979 in Betracht kommenden Organ Gelegenheit zur Stellungnahme zu geben.
+(3) Für eine Entscheidung gemäß Abs. 1 Z 3 oder Abs. 2 ist der Oberste Gerichtshof als Dienstgericht zuständig.
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12110072","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 83","id":"NOR12111935","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Anspruch auf Versetzung in den zeitlichen Ruhestand.
-§ 83. (1) Der Richter hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er dienstunfähig ist.
-(2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 Z 1 BDG 1979 angeführten Funktionen inne hat.
+§ 83. Der Richter hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er dienstunfähig ist.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12107830","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1809,6 +1808,11 @@ Fristen.
 Übergangs- und Schlußvorschriften.
 § 166. Einen Antrag nach § 76a Abs. 1 kann der Richter hinsichtlich eines Kindes, das vor dem 1. Juli 1992 geboren ist, bis zum 1. September 1992 auch ohne Einhaltung der im § 76a Abs. 4 festgelegten Frist stellen.
 
+## § 166a
+<!-- {"label":"§ 166a","id":"NOR12111936","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+§ 166a. (Verfassungsbestimmung) Ein Richter, der vor dem 1. August 1996 gemäß § 83 Abs. 2 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung in den zeitlichen Ruhestand versetzt worden ist, ist nach Einholung von Besetzungsvorschlägen der Personalsenate für die Zeit ab 1. Jänner 1997 durch Ernennung zu reaktivieren. Wenn der Richter zustimmt, kann die Reaktivierung schon zu einem früheren Monatsersten, frühestens jedoch mit 1. August 1996, erfolgen. § 85 Abs. 3 zweiter Satz ist anzuwenden.
+
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12107834","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
@@ -1846,7 +1850,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12111460","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 173","id":"NOR12111937","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1890,6 +1894,9 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
   - 3. a) § 68 letzter Satz in der Fassung des Art. 7 Z 2,
   - b) § 68a in der Fassung des Art. 7 Z 4
 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
+(14) § 64a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit dem der Kundmachung des Bundesgesetzes BGBl Nr. 375/1996 folgenden Tag in Kraft.
+(15) (Verfassungsbestimmung) § 166a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. August 1996 in Kraft.
+(16) § 79 samt Überschrift, § 82 Abs. 1 und 3 und § 83 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
