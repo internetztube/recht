@@ -13,11 +13,11 @@ language_status: "official"
 # Gebühren für Verwahrnisse der gerichtlichen Verwahrungsabteilungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12026933","since":"1962-07-18"} -->
+<!-- {"label":"§ 1","id":"NOR40023281","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Gegenstand, Gebührenbefreiung.**
 § 1. (1) Für die Verwahrung von Bargeld, Wertpapieren und sonstigen Wertgegenständen durch die Verwahrungsabteilungen bei den Oberlandesgerichten ist eine Verwahrungsgebühr und für die von diesen Abteilungen vorgenommenen Umsatzgeschäfte (§ 5 Abs. 1) ist eine Gebühr für Umsatzgeschäfte zu entrichten; außerdem sind die Barauslagen zu ersetzen.
-(2) Die Entrichtung der Verwahrungsgebühr entfällt bei Verwahrnissen, deren Gesamtwert 400 S nicht übersteigt; dasselbe gilt, sobald der Gesamtwert auf oder unter diesen Betrag sinkt.
+(2) Die Entrichtung der Verwahrungsgebühr entfällt bei Verwahrnissen, deren Gesamtwert 30 Euro nicht übersteigt; dasselbe gilt, sobald der Gesamtwert auf oder unter diesen Betrag sinkt.
 (3) Von den Verwahrungsgebühren und den Gebühren für Umsatzgeschäfte sind befreit:
 - a) Verwahrnisse im strafgerichtlichen Verfahren, falls nicht die Aufbewahrung nach Beendigung des Strafverfahrens in eine solche nach dem bürgerlichen Recht übergeht; die Verwahrungsdauer ist in diesem Fall vom Zeitpunkt des Überganges zu berechnen;
 - b) Verwahrnisse, die außerhalb eines Rechtsstreites zur Sicherstellung eines Anspruches des Bundes, eines öffentlich-rechtlichen Fonds, dessen Abgang der Bund zu decken hat, oder eines der im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- oder Bundesbetriebes erlegt werden;
@@ -30,7 +30,7 @@ language_status: "official"
 (4) Soweit andere Vorschriften eine Befreiung von den in diesem Bundesgesetz geregelten Gebühren vorsehen, bleiben sie unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12026935","since":"1962-07-18"} -->
+<!-- {"label":"§ 2","id":"NOR40023283","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Bemessungsgrundlage.**
 § 2. (1) Als Wert ist anzunehmen:
@@ -40,8 +40,8 @@ language_status: "official"
 - 4. bei Pfandscheinen der aus dem Schein ersichtliche Schätzwert des verpfändeten Gegenstandes abzüglich der darauf lastenden Darlehenssumme;
 - 5. bei Sparbüchern und sonstigen Einlagebüchern der aus dem Buch ersichtliche Stand am Tage der Ausfolgebewilligung; bei Abhebungen ist die Höhe des abgehobenen Betrages maßgebend;
 - 6. bei Kostbarkeiten und nicht gängigen Münzen der beim Erlag erhobene Schätzwert.
-(2) Für die Wertbestimmung von Beträgen, die in ausländischer Währung ausgedrückt sind, gilt § 5 Abs. 3 des Bundesgesetzes über die Gerichts- und Justizverwaltungsgebühren, BGBl. Nr. 75/1950, sinngemäß.
-(3) Wenn ein Wertbetrag nicht ein ganzzahliges Vielfaches von 10 S beträgt, ist er auf die nächst höheren 10 S aufzurunden.
+(2) Für die Wertbestimmung von Beträgen, die in ausländischer Währung ausgedrückt sind, gilt § 6 Abs. 3 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, entsprechend.
+(3) Ein nicht in vollen Euro bestehender Wertbetrag ist auf den nächsthöheren Eurobetrag aufzurunden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12026937","since":"1962-07-18"} -->
@@ -52,22 +52,22 @@ language_status: "official"
 (3) Ein angefangenes Jahr ist bei der Berechnung der Dauer für voll anzusehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12026939","since":"1962-07-18"} -->
+<!-- {"label":"§ 4","id":"NOR40023284","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Höhe der Verwahrungsgebühr.**
 § 4. (1) Die Verwahrungsgebühr beträgt für je ein Jahr:
 - a) bei den im § 2 Abs. 1 Z. 1 bis 5 angeführten Verwahrnissen 1 v. T.,
 - b) bei den im § 2 Abs. 1 Z. 6 angeführten Verwahrnissen und bei Barerlägen in in- und ausländischer Währung 2 v. T. vom Werte,
-- c) bei Urkunden, die in Geld umsetzbar sind, jedoch nicht zu den im § 2 Abs. 1 Z. 1 bis 5 angeführten Urkunden gehören, 3 S.
-(2) Die Gebühren sind nach vollen Schillingbeträgen zu berechnen. Beträge über 50 Groschen sind dabei nach oben, Beträge bis 50 Groschen nach unten auf volle Schillinge auf- oder abzurunden. Die Mindestgebühr beträgt jedoch 1 S.
+- c) bei Urkunden, die in Geld umsetzbar sind, jedoch nicht zu den im § 2 Abs. 1 Z. 1 bis 5 angeführten Urkunden gehören, 20 Cent.
+(2) Die nach Abs. 1 und 3 berechneten Gebühren sind auf volle 10 Cent auf- oder abzurunden, wobei Beträge bis einschließlich 5 Cent abgerundet und Beträge über 5 Cent aufgerundet werden. Die Mindestgebühr beträgt jedoch 10 Cent.
 (3) Für die Berechnung der Gebühr sind die Werte aller unter einer Masse durch die gleiche Zeit verwahrten Gegenstände derselben Gebührenstufe zusammenzurechnen, doch sind mehreren Eigentümern gemeinsam gehörige Gegenstände so zu behandeln, als ob die Anteile gesondert verwahrt würden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12036402","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40023285","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Gebühren für Umsatzgeschäfte.**
 § 5. (1) Für Umsatzgeschäfte, die durch Organe der Verwahrungsabteilungen besorgt werden, sind die folgenden Gebühren zu entrichten:
-- a) für Einlagen und Abhebungen von wenigstens 400 S bei Kreditinstituten oder dem Österreichischen Postsparkassenamt 1 v. T. des erlegten oder des abgehobenen Betrages;
+- a) für Einlagen und Abhebungen von wenigstens 30 Euro bei Kreditinstituten oder dem Österreichischen Postsparkassenamt 1 v. T. des erlegten oder des abgehobenen Betrages;
 - b) für An- und Verkäufe von Wertpapieren 1 v. T. des Kurswertes; haben die betreffenden Wertpapiere keinen Kurswert, so ist der tatsächliche Kauf- oder Verkaufspreis zugrunde zu legen;
 - c) für Wertpapiererläge bei Kreditinstituten oder dem Österreichischen Postsparkassenamt 1 v. T. vom Nennwert; keine Gebühr ist zu entrichten, wenn die Wertpapiere zur Fortsetzung der gerichtlichen Verwahrung von der Verwahrungsabteilung in die Verwahrung eines Kreditinstitutes oder des Postsparkassenamtes übergeben werden oder die Übergabe sich als Ausfolgung an die Partei darstellt;
 - d) für Geltendmachung, An- und Verkäufe von Bezugsrechten 1 v. T. der zu beziehenden oder zu leistenden Werte;
@@ -80,10 +80,10 @@ language_status: "official"
 (4) Für die Einlösung im Inland zahlbarer Wertpapiere, für die Einlösung von Zins- oder Gewinnanteilscheinen, für die Behebung von Erneuerungsscheinen, für den Umtausch von Wertpapieren bei Konvertierungen und von Interimsscheinen gegen endgültige Stücke, sowie für alle sonstigen, nicht im Abs. 1 angeführten Umsatzgeschäfte sind keine Gebühren zu entrichten; allfällige Barauslagen sind zu vergüten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12026943","since":"1962-07-18"} -->
+<!-- {"label":"§ 6","id":"NOR40023286","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Berechnung der Gebühren, Stundung.**
-§ 6. (1) Die Gebühren (§§ 4 und 5) sind von der Verwahrungsabteilung zu berechnen. Einem Berichtigungsantrag kann der Leiter der Verwahrungsabteilung selbst stattgeben, wenn es sich um eine offenbare Unrichtigkeit handelt; sonst entscheidet der Präsident des Oberlandesgerichtes. Im übrigen gilt § 7 des Gerichtlichen Einbringungsgesetzes 1948 sinngemäß.
+§ 6. (1) Die Gebühren (§§ 4 und 5) sind von der Verwahrungsabteilung zu berechnen. Einem Berichtigungsantrag kann der Leiter der Verwahrungsabteilung selbst stattgeben, wenn es sich um eine offenbare Unrichtigkeit handelt; sonst entscheidet der Präsident des Oberlandesgerichtes. Im übrigen gilt § 7 des Gerichtlichen Einbringungsgesetzes 1962 entsprechend.
 (2) Das Verwahrschaftsgericht hat festzustellen, ob eine Befreiung von den Gebühren (§ 1 Abs. 3 und 4) besteht.
 (3) Auf Antrag kann das Verwahrschaftsgericht auch die Stundung der Gebühren bewilligen, wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und angemessene Sicherheit geleistet wird. Ferner ist die Stundung von Amts wegen zu bewilligen, wenn dies die Ausfolgung eines Verwahrnisses an einen Vollstrecker zur Vornahme einer Exekutionshandlung erfordert.
 (4) In den Fällen der Abs. 2 und 3 entscheidet das Verwahrschaftsgericht in dem Verfahren, in welchem über die Ausfolgung zu entscheiden ist. Von der Entscheidung ist die Verwahrungsabteilung zu verständigen.
@@ -96,21 +96,36 @@ language_status: "official"
 (2) Mit dem Erlag wird an dem Verwahrnis ein Pfandrecht für die Gebühren und Barauslagen im Range des Erlagstages begründet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12026946","since":"1962-07-18"} -->
+<!-- {"label":"§ 8","id":"NOR40023288","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Einbringung der Gebühren.**
 § 8. (1) Die Gebühren und Barauslagen sind bei der Ausfolgung zu entrichten. Vor Berichtigung der Gebühren und Barauslagen darf der verwahrte Gegenstand – außer im Falle des § 1 Abs. 2 – nur ausgefolgt werden, wenn das Verwahrschaftsgericht die Befreiung von der Gebühr festgestellt oder eine Stundung der Gebühr bewilligt hat (§ 6 Abs. 2 und 3).
-(2) Für die Einbringung von Gebühren und Barauslagen, soweit sie nicht nach Abs. 1 unmittelbar entrichtet werden, gelten die Vorschriften des Gerichtlichen Einbringungsgesetzes 1948 sinngemäß.
+(2) Für die Einbringung von Gebühren und Barauslagen, soweit sie nicht nach Abs. 1 unmittelbar entrichtet werden, gelten die Vorschriften des Gerichtlichen Einbringungsgesetzes 1962 entsprechend.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12026947","since":"1962-07-18"} -->
+<!-- {"label":"§ 9","id":"NOR40023290","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Übergangsbestimmungen.**
 § 9. (1) Die Vorschriften dieses Bundesgesetzes sind auf Verwahrnisse anzuwenden, deren Ausfolgung nach dem Inkrafttreten dieses Bundesgesetzes bewilligt wird.
 (2) Gebühren und Barauslagen, die nach den bisher geltenden Vorschriften entrichtet wurden, sind in die nach den Vorschriften dieses Bundesgesetzes zu berechnenden Gebühren und Barauslagen einzurechnen. Eine Rückerstattung allfälliger Mehrbeträge findet nicht statt.
+(3) Die durch die Euro-Gerichtsgebühren-Novelle, BGBl. I Nr. 131/2001, geänderten Bestimmungen sind auf Verwahrnisse anzuwenden, deren Ausfolgung nach dem 31. Dezember 2001 bewilligt wird. Abs. 2 gilt entsprechend.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12026948","since":"1962-07-18"} -->
+<!-- {"label":"§ 10","id":"NOR40023291","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Vollziehung.**
-§ 10. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz betraut.
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40024058","since":"2002-01-01"} -->
+
+**Artikel 13**
+**In-Kraft-Treten, Aufhebungen, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 131/2001, zu den §§ 1, 2, 4, 5, 6 und 8, BGBl. Nr. 182/1962)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und Z 3 betreffen andere Rechtsvorschriften)
+- 4. Bis zum Ablauf des 31. Dezember 2001 nicht verwendete Gerichtskostenmarken können bis 30. Juni 2002 an die Rechnungsführer der Gerichte gegen entsprechende Eurobeträge rückverkauft werden.
+- 5. Freistempelmaschinen mit Gebühreneinstellung sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung beim Oberlandesgericht zur Vorschussabrechnung vorzuführen;
+Überschussbeträge sind in Eurobeträgen zurückzuzahlen;
+Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
+(Anm.: Z 6 und Z 7 betreffen andere Rechtsvorschriften)
