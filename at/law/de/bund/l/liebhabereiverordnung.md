@@ -1,0 +1,88 @@
+---
+title: "Liebhabereiverordnung"
+short: "Liebhabereiverordnung"
+type: "verordnungen"
+first_published: "BGBl. Nr. 33/1993"
+source_id: "10004804"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Liebhabereiverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12052121","since":"1993-01-16"} -->
+
+Abschnitt I
+Einkommen- und Körperschaftsteuer
+§ 1. (1) Einkünfte liegen vor bei einer Betätigung (einer Tätigkeit oder einem Rechtsverhältnis), die
+- - durch die Absicht veranlaßt ist, einen Gesamtgewinn oder einen Gesamtüberschuß der Einnahmen über die Werbungskosten (§ 3) zu erzielen, und
+- - nicht unter Abs. 2 fällt.
+Voraussetzung ist, daß die Absicht anhand objektiver Umstände (§ 2 Abs. 1 und 3) nachvollziehbar ist. Das Vorliegen einer derartigen Absicht ist für jede organisatorisch in sich geschlossene und mit einer gewissen Selbständigkeit ausgestattete Einheit gesondert zu beurteilen.
+(2) Liebhaberei ist bei einer Betätigung anzunehmen, wenn Verluste entstehen
+- 1. aus der Bewirtschaftung von Wirtschaftsgütern, die sich nach der Verkehrsauffassung in einem besonderen Maß für eine Nutzung im Rahmen der Lebensführung eignen (zB Wirtschaftsgüter, die der Sport- und Freizeitausübung dienen, Luxuswirtschaftsgüter, Wirtschaftsgüter, die der Befriedigung des persönlichen Wohnbedürfnisses dienen) und typischerweise einer besonderen in der Lebensführung begründeten Neigung entsprechen oder
+- 2. aus Tätigkeiten, die typischerweise auf eine besondere in der Lebensführung begründete Neigung zurückzuführen sind.
+Die Annahme von Liebhaberei kann in diesen Fällen nach Maßgabe des § 2 Abs. 4 ausgeschlossen sein. Das Vorliegen der Voraussetzungen der Z 1 und 2 ist für jede organisatorisch in sich geschlossene und mit einer gewissen Selbständigkeit ausgestattete Einheit gesondert zu beurteilen.
+(3) Liebhaberei liegt nicht vor, wenn eine Betätigung bei einer einzelnen Einheit im Sinn des Abs. 1 vorletzter Satz, die im wirtschaftlichen Zusammenhang mit weiteren Einheiten steht, aus Gründen der Gesamtrentabilität, der Marktpräsenz oder der wirtschaftlichen Verflechtung aufrechterhalten wird.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12052122","since":"1993-01-16"} -->
+
+§ 2. (1) Fallen bei Betätigungen im Sinn des § 1 Abs. 1 Verluste an, so ist das Vorliegen der Absicht, einen Gesamtgewinn oder Gesamtüberschuß der Einnahmen über die Werbungskosten (§ 3) zu erzielen, insbesondere anhand folgender Umstände zu beurteilen:
+- 1. Ausmaß und Entwicklung der Verluste,
+- 2. Verhältnis der Verluste zu den Gewinnen oder Überschüssen,
+- 3. Ursachen, auf Grund deren im Gegensatz zu vergleichbaren Betrieben, Tätigkeiten oder Rechtsverhältnissen kein Gewinn oder Überschuß erzielt wird,
+- 4. marktgerechtes Verhalten im Hinblick auf angebotene Leistungen,
+- 5. marktgerechtes Verhalten im Hinblick auf die Preisgestaltung,
+- 6. Art und Ausmaß der Bemühungen zur Verbesserung der Ertragslage durch strukturverbessernde Maßnahmen (zB Rationalisierungsmaßnahmen).
+(2) Innerhalb der ersten drei Kalenderjahre (Wirtschaftsjahre) ab Beginn einer Betätigung (zB Eröffnung eines Betriebes) im Sinn des § 1 Abs. 1, längstens jedoch innerhalb der ersten fünf Kalenderjahre (Wirtschaftsjahre) ab dem erstmaligen Anfallen von Aufwendungen (Ausgaben) für diese Betätigung liegen jedenfalls Einkünfte vor (Anlaufzeitraum). Dieser Zeitraum wird durch die Übertragung der Grundlagen der Betätigung auf Dritte nicht unterbrochen. Nach Ablauf dieses Zeitraumes ist unter Berücksichtigung der Verhältnisse auch innerhalb dieses Zeitraumes nach dem Gesamtbild der Verhältnisse zu beurteilen, ob weiterhin vom Vorliegen von Einkünften auszugehen ist. Ein Anlaufzeitraum im Sinn des ersten Satzes darf nicht angenommen werden, wenn nach den Umständen des Einzelfalls damit zu rechnen ist, daß die Betätigung vor dem Erzielen eines Gesamtgewinnes (Gesamtüberschusses) beendet wird.
+(3) Abs. 2 gilt nicht für Betätigungen im Zusammenhang mit der entgeltlichen Überlassung von Gebäuden. Das Vorliegen einer Absicht im Sinn des § 1 Abs. 1 ist in diesem Fall nach dem Verhältnis des Zeitraumes, innerhalb dessen ein Gesamtgewinn oder Gesamtüberschuß geplant ist, zum üblichen Kalkulationszeitraum zu beurteilen.
+(4) Bei Betätigungen gemäß § 1 Abs. 2 liegt Liebhaberei dann nicht vor, wenn die Art der Bewirtschaftung oder der Tätigkeit in einem überschaubaren Zeitraum einen Gesamtgewinn oder Gesamtüberschuß der Einnahmen über die Werbungskosten (§ 3) erwarten läßt. Andernfalls ist das Vorliegen von Liebhaberei ab Beginn dieser Betätigung so lange anzunehmen, als die Art der Bewirtschaftung oder der Tätigkeit nicht im Sinn des vorstehenden Satzes geändert wird.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12052123","since":"1993-01-16"} -->
+
+§ 3. (1) Unter Gesamtgewinn ist der Gesamtbetrag der Gewinne zuzüglich steuerfreier Einnahmen abzüglich des Gesamtbetrags der Verluste zu verstehen. Steuerfreie Einnahmen sind nur insoweit anzusetzen, als sie nicht zu einer Kürzung von Aufwendungen (Ausgaben) führen. Wertänderungen von Grund und Boden, der zum Anlagevermögen gehört, sind nur bei der Gewinnermittlung nach § 5 EStG 1988 anzusetzen.
+(2) Unter Gesamtüberschuß ist der Gesamtbetrag der Überschüsse der Einnahmen über die Werbungskosten abzüglich des Gesamtbetrags der Verluste zu verstehen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12052124","since":"1993-01-16"} -->
+
+§ 4. (1) Die §§ 1 bis 3 sind auch bei Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit anzuwenden.
+(2) Es ist zuerst für die Personenvereinigung (Personengemeinschaft) zu prüfen, ob die gemeinschaftliche Betätigung als Liebhaberei im Sinn des § 1 zu beurteilen ist.
+(3) Zusätzlich ist gesondert zu prüfen, ob jeweils beim einzelnen Gesellschafter (Mitglied) Liebhaberei vorliegt. Dabei sind auch besondere Vergütungen (Einnahmen) und Aufwendungen (Ausgaben) der einzelnen Gesellschafter (Mitglieder) zu berücksichtigen.
+(4) Bei der Prüfung im Sinn des Abs. 3 ist weiters darauf Bedacht zu nehmen, ob nach den Umständen des Einzelfalls damit zu rechnen ist, daß der Gesellschafter (das Mitglied) vor dem Erzielen eines anteiligen Gesamtgewinnes (Gesamtüberschusses) aus der Personenvereinigung (Personengemeinschaft) ausscheidet. In diesem Fall ist auch für den Zeitraum gemäß § 2 Abs. 2 das Vorliegen von Liebhaberei zu prüfen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12052125","since":"1993-01-16"} -->
+
+§ 5. Die §§ 1 bis 5 sind nicht anzuwenden auf
+- 1. Betriebe gewerblicher Art von Körperschaften des öffentlichen Rechts (§ 2 KStG 1988),
+- 2. juristische Personen des privaten Rechts, an denen unmittelbar oder mittelbar ausschließlich Körperschaften des öffentlichen Rechts beteiligt sind, soweit § 2 Abs. 4 dritter Satz KStG 1988 anzuwenden ist,
+- 3. Körperschaften, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 47 BAO dienen, und
+- 4. wirtschaftliche Geschäftsbetriebe im Sinn des § 31 BAO.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12052126","since":"1993-01-16"} -->
+
+**Abschnitt II**
+**Umsatzsteuer**
+§ 6. Liebhaberei im umsatzsteuerlichen Sinn kann nur bei Betätigungen im Sinne des § 1 Abs. 2, nicht hingegen bei anderen Betätigungen vorliegen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12052127","since":"1993-01-16"} -->
+
+**Abschnitt III**
+**Bundesabgabenordnung**
+§ 7. Ergehen Bescheide gemäß § 200 Abs. 1 BAO vorläufig, weil zwar noch ungewiß, aber wahrscheinlich ist, daß Liebhaberei vorliegt, so berührt dies nicht die Verpflichtung zur Führung von Büchern und Aufzeichnungen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12052128","since":"1993-01-16"} -->
+
+Abschnitt IV
+§ 8. (1) Abschnitt I und II sind anzuwenden
+- 1. bei der Einkommen- und Körperschaftsteuer erstmalig bei der Veranlagung für das Jahr 1993
+- 2. bei der Umsatzsteuer ab dem 1. Jänner 1993.
+(2) Die Verordnung vom 18. Mai 1990, BGBl. Nr. 322/1990, tritt mit 31. Dezember 1992 außer Kraft.
