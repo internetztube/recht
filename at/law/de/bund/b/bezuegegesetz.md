@@ -360,13 +360,17 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (6) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 4 § 26
-<!-- {"label":"Art. 4 § 26","id":"NOR12015622","since":"1996-02-03","amended_by":"BGBl. Nr. 44/1996"} -->
+<!-- {"label":"Art. 4 § 26","id":"NOR12015859","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 26. (1) 80 v. H. des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges.
+§ 26. (1) 80 v. H. des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
+- 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
+- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Nationalrates oder des Bundesrates nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,1667 Prozentpunkte zu kürzen ist.
 (2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
 - 1. für jedes weitere ruhebezugsfähige Jahr um 2% und
 - 2. für jedes restliche ruhebezugsfähige Monat um 0,167% der Bemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
-(3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
+(3) Der Ruhebezug darf
+- 1. die Bemessungsgrundlage nach Abs. 1 nicht überschreiten und
+- 2. 48% des Bezuges nach § 25 Abs. 1 nicht unterschreiten.
 
 ## Art. 4 § 27
 <!-- {"label":"Art. 4 § 27","id":"NOR12015324","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -395,7 +399,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Nationalrates oder des Bundesrates, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 25 Abs. 1.
 
 ## Art. 4 § 29a
-<!-- {"label":"Art. 4 § 29a","id":"NOR12015326","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 4 § 29a","id":"NOR12015869","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 29a. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Als Ruhebezug nach Abs. 1 gilt der Ruhebezug, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Nationalrates oder des Bundesrates und dem Bezug nach § 25 Abs. 1 entspricht.
@@ -405,7 +409,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
 
 ## Art. 4 § 29b
-<!-- {"label":"Art. 4 § 29b","id":"NOR12014547","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"Art. 4 § 29b","id":"NOR12015870","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 29b. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
@@ -469,18 +473,24 @@ Artikel VI
 (6) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 
 ## Art. 6 § 36
-<!-- {"label":"Art. 6 § 36","id":"NOR12007584","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+<!-- {"label":"Art. 6 § 36","id":"NOR12015871","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 36. (1) Wird ein oberstes Organ im Sinne des § 35 Abs. 1 während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 noch nicht vier Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von vier Jahren aufzuweisen hätte.
 (2) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 (3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten und des Vizepräsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
-<!-- {"label":"Art. 6 § 37","id":"NOR12015623","since":"1996-02-03","amended_by":"BGBl. Nr. 44/1996"} -->
+<!-- {"label":"Art. 6 § 37","id":"NOR12015860","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50% des Bezuges nach § 35 Abs. 2 und erhöht sich
+§ 37. (1) Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50% des Bezuges nach § 35 Abs. 2 und erhöht sich
 - 1. für jedes weitere Jahr der Funktionsdauer um 6% und
-- 2. für jedes restliche Monat der Funktionsdauer um 0,5% dieses Bezuges. Der Ruhebezug darf 80% des Bezuges nach § 35 Abs. 2 nicht übersteigen.
+- 2. für jedes restliche Monat der Funktionsdauer um 0,5% dieses Bezuges.
+(2) § 4 Abs. 3 und 4 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
+- 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
+- 2. der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das oberste Organ nicht zur weiteren Funktionsausübung unfähig geworden wäre, um ein Vierhundertachtzigstel, höchstens jedoch um 108 Vierhundertachtzigstel, zu kürzen ist.
+(3) Der Ruhebezug darf
+- 1. 80% des Bezuges nach § 35 Abs. 2 nicht übersteigen und
+- 2. 50% dieses Bezuges nicht unterschreiten.
 
 ## Art. 6 § 38
 <!-- {"label":"Art. 6 § 38","id":"NOR12015328","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -568,14 +578,18 @@ Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (5) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 6 § 44c
-<!-- {"label":"Art. 6 § 44c","id":"NOR12015421","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44c","id":"NOR12015861","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 44c. (1) 80% des Bezuges nach § 44b Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges.
+§ 44c. (1) 80% des Bezuges nach § 44b Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
+- 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
+- 2. die Bemessungsgrundlage des Ruhebezuges für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied des Europäischen Parlaments nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,1667 Prozentpunkte zu kürzen ist.
 (2) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtdienstzeit von zehn Jahren 60% der Bemessungsgrundlage nach Abs. 1 und erhöht sich
 - 1. für jedes weitere Jahr der ruhebezugsfähigen Gesamtdienstzeit um 2% und
 - 2. für jedes restliche Monat der ruhebezugsfähigen Gesamtdienstzeit um 0,167%
 der Bemessungsgrundlage.
-(3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
+(3) Der Ruhebezug darf
+- 1. die Bemessungsgrundlage nach Abs. 1 nicht überschreiten und
+- 2. 48% des Bezuges nach § 44b Abs. 1 nicht unterschreiten.
 
 ## Art. 6 § 44d
 <!-- {"label":"Art. 6 § 44d","id":"NOR12015335","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -604,7 +618,7 @@ der Bemessungsgrundlage.
 (2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Europäischen Parlaments, die der Ermittlung des Versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 44b Abs. 1.
 
 ## Art. 6 § 44g
-<!-- {"label":"Art. 6 § 44g","id":"NOR12015338","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44g","id":"NOR12015872","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 44g. (1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Europäischen Parlaments am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Als Ruhebezug nach Abs. 1 gilt der Ruhebezug, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Europäischen Parlaments und dem Bezug nach § 44b Abs. 1 entspricht.
@@ -614,7 +628,7 @@ der Bemessungsgrundlage.
 (6) Abweichend vom Abs. 5 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 3 heranzuziehen.
 
 ## Art. 6 § 44h
-<!-- {"label":"Art. 6 § 44h","id":"NOR12015339","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44h","id":"NOR12015873","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 44h. Der Waisenversorgungsbezug beträgt
 - 1. für jede Halbwaise 24%,
@@ -653,7 +667,7 @@ Artikel VIb
   - b) vom 1. Jänner 1996 bis zum 31. Dezember 1996 um 3,99% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12015543","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12015863","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -684,6 +698,9 @@ ABSCHNITT III
 (10) Es treten in Kraft:
 - 1. § 47b in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1995,
 - 2. § 12 Abs. 4, § 19a, § 23g Abs. 4 und § 44m Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996.
+(11) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
+- 1. § 26 Abs. 1 und 3, § 37, § 44c Abs. 1 und 3 und § 49 mit 1. Mai 1996,
+- 2. § 44m mit 1. Juni 1996.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -732,6 +749,11 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 - 1. Die Ruhebezüge gebühren frühestens ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes, wenn der Antrag binnen sechs Monaten nach dem Inkrafttreten gestellt wird. In allen übrigen Fällen gebührt der Ruhebezug frühestens von dem der Einbringung des Antrages folgenden Monatsersten an.
 - 2. Mit der Erlangung des Anspruches auf Ruhebezug erlischt ein außerordentlicher Versorgungsgenuß. Die nach diesem Zeitpunkt allenfalls noch ausgezahlten außerordentlichen Versorgungsgenüsse sind auf die nach den Bestimmungen der Artikel IV und VI gebührenden Ruhebezüge anzurechnen.
 (2) Auf die Hinterbliebenen von obersten Organen sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
+
+## Art. 7 § 49
+<!-- {"label":"Art. 7 § 49","id":"NOR12015864","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 49. Auf Mitglieder des Nationalrates oder des Bundesrates, oberste Organe und Mitglieder des Europäischen Parlaments, deren Verfahren betreffend das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung vor dem 16. Februar 1996 eingeleitet worden ist, sind die §§ 26 Abs. 1, 37 und 44c Abs. 1 in der bis zum Ablauf des 30. April 1996 geltenden Fassung weiter anzuwenden.
 
 ## Art. 7 § 49a
 <!-- {"label":"Art. 7 § 49a","id":"NOR12013290","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
