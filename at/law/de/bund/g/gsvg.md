@@ -3844,6 +3844,28 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 § 278. (1) Personen, die im Juni 1999 Anspruch auf eine oder mehrere Pensionen haben, gebührt zu der (höchsten) für Juni 1999 auszuzahlenden Pension eine besondere Pensionszulage; diese beträgt bei Anspruch auf eine Ausgleichszulage 300 S, sonst 3,5% des Gesamtpensionseinkommens, höchstens jedoch 300 S.
 (2) Als Gesamtpensionseinkommen im Sinne des Abs. 1 gilt die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung.
 
+## § 279
+<!-- {"label":"§ 279","id":"NOR12117251","since":"1999-06-25","amended_by":"BGBl. I Nr. 86/1999"} -->
+
+**Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 86/1999**
+§ 279. (1) § 5 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/1999 tritt rückwirkend mit 1. Jänner 1998 in Kraft.
+(2) § 273 Abs. 4 tritt rückwirkend mit Ablauf des 31. Dezember 1997 außer Kraft.
+(3) Abweichend von § 27 Abs. 1 Z 3 haben die im § 3 Abs. 3 in der am 31. Dezember 1999 geltenden Fassung genannten Personen, die ab 1. Jänner 2000 gemäß § 2 Abs. 1 Z 4 in der Pensionsversicherung pflichtversichert sind, als Beitrag in den Jahren 2000 bis 2002 14,5%, im Jahr
+2003 14,75%
+2004 15%
+2005 15,5%
+2006 16%
+2007 16,5%
+2008 17%
+2009 17,5%
+2010 18%
+2011 18,5%
+2012 19%
+2013 19,5%
+2014 20% und ab dem Jahr
+2015 20,25%
+der Beitragsgrundlage zu leisten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
