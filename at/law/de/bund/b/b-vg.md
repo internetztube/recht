@@ -261,7 +261,7 @@ Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständi
 Artikel 17. Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40024396","since":"1999-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 18","id":"NOR40024397","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden.
 (2) Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.
@@ -322,10 +322,10 @@ Artikel 23a. (1) Die von der Republik Österreich zu entsendenden Abgeordneten z
 (6) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
 
 ## Art. 23b
-<!-- {"label":"Art. 23b","id":"NOR12015124","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 23b","id":"NOR40024399","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 23b. (1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Europäischen Parlament bewerben, die für die Bewerbung um das Mandat erforderliche freie Zeit zu gewähren. Öffentlich Bedienstete, die zu Mitgliedern des Europäischen Parlaments gewählt wurden, sind für die Dauer der Mandatsausübung unter Entfall der Dienstbezüge außer Dienst zu stellen. Das Nähere wird durch Gesetz geregelt.
-(2) Hochschullehrer können eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit auch während der Zugehörigkeit zum Europäischen Parlament fortsetzen. Die Dienstbezüge für diese Tätigkeit sind entsprechend den tatsächlich erbrachten Leistungen zu bemessen, dürfen aber 25% der Bezüge eines Hochschullehrers nicht übersteigen.
+(2) Universitätslehrer können eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit auch während der Zugehörigkeit zum Europäischen Parlament fortsetzen. Die Dienstbezüge für diese Tätigkeit sind entsprechend den tatsächlich erbrachten Leistungen zu bemessen, dürfen aber 25% der Bezüge eines Universitätslehrers nicht übersteigen.
 (3) Insoweit dieses Bundesverfassungsgesetz die Unvereinbarkeit von Funktionen mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Nationalrat vorsieht, sind diese Funktionen auch mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Europäischen Parlament unvereinbar.
 
 ## Art. 23c
@@ -476,10 +476,10 @@ Artikel37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz n
 Artikel 38. Der Nationalrat und der Bundesrat treten als Bundesversammlung in gemeinsamer öffentlicher Sitzung zur Angelobung des Bundespräsidenten, ferner zur Beschlußfassung über eine Kriegserklärung am Sitz des Nationalrates zusammen.
 
 ## Art. 39
-<!-- {"label":"Art. 39","id":"NOR12008920","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
+<!-- {"label":"Art. 39","id":"NOR40024403","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 39. (1) Die Bundesversammlung wird - abgesehen von den Fällen des Artikels 60, Absatz 6, des Artikels 63, Absatz 2, des Artikels 64, Absatz 4 und des Artikels 68, Absatz 2 - vom Bundespräsidenten einberufen. Der Vorsitz wird abwechselnd vom Präsidenten des Nationalrates und vom Vorsitzenden des Bundesrates, das erstemal von jenem, geführt.
-(2) In der Bundesversammlung wird die Geschäftsordnung des Nationalrates sinngemäß angewendet.
+(2) In der Bundesversammlung wird das Bundesgesetz über die Geschäftsordnung des Nationalrates sinngemäß angewendet.
 (3) Die Bestimmungen des Artikels 33 gelten auch für die Sitzungen der Bundesversammlung.
 
 ## Art. 40
@@ -1005,10 +1005,10 @@ Artikel 90. (1) Die Verhandlungen in Zivil- und Strafrechtssachen vor dem erkenn
 (2) Im Strafverfahren gilt der Anklageprozeß.
 
 ## Art. 91
-<!-- {"label":"Art. 91","id":"NOR12002765","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 91","id":"NOR40024404","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 91. (1) Das Volk hat an der Rechtsprechung mitzuwirken.
-(2) Bei den mit schweren Strafen bedrohten Verbrechen, die das Gesetz zu bezeichnen hat, sowie bei allen politischen Verbrechen und Vergehen entscheiden Geschworne über die Schuld des Angeklagten.
+(2) Bei den mit schweren Strafen bedrohten Verbrechen, die das Gesetz zu bezeichnen hat, sowie bei allen politischen Verbrechen und Vergehen entscheiden Geschworene über die Schuld des Angeklagten.
 (3) Im Strafverfahren wegen anderer strafbarer Handlungen nehmen Schöffen an der Rechtsprechung teil, wenn die zu verhängende Strafe ein vom Gesetz zu bestimmendes Maß überschreitet.
 
 ## Art. 92
