@@ -12,6 +12,15 @@ language_status: "official"
 
 # Insolvenz-Entgeltsicherungsgesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12098252","since":"1987-01-01","amended_by":"BGBl. Nr. 395/1986"} -->
+
+§ 2. Die Bestimmungen dieses Bundesgesetzes finden auf Ansprüche von
+- 1. Heimarbeitern,
+- 2. Personen, die gemäß § 3 des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, den Entgeltschutz für Heimarbeit genießen, gegen ihren Auftraggeber aus dem Beschäftigungsverhältnis und
+- 3. arbeitnehmerähnlichen Personen gemäß § 51 Abs. 3 Z 2 des Arbeits- und Sozialgerichtgesetzes, BGBl. Nr. 104/1985
+sinngemäß Anwendung.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12098259","since":"1984-01-01","amended_by":"BGBl. Nr. 613/1983"} -->
 
