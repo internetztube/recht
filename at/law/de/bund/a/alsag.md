@@ -385,7 +385,7 @@ ab 1. Jänner 2004 14,50 €,
 ab 1. Jänner 2004 21,80 €.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40043926","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 7","id":"NOR40059779","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -406,7 +406,9 @@ ab 1. Jänner 2004 21,80 €.
 (10) § 3 Abs. 4 und § 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 sind auf steuerbare Umsätze anzuwenden, die nach dem 1. Juli 2002 ausgeführt werden.
 (11) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 (HWG 2002) tritt mit 1. Jänner 2003 in Kraft.
 (12) § 3 Abs. 4 letzter Satz, § 10 Abs. 2 und § 12 Abs. 3 und 4, § 13 Abs. 1 und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
-(13) Sofern Abs. 12 nicht anderes bestimmt, treten § 2 Abs. 4, 16 und 17, § 3 Abs. 1, 2 und 4, § 4, § 6 Abs. 1, 2, 4, 4a und 6, § 7 Abs. 1, § 8, § 9 Abs. 1a und 2a bis 3, § 9a Abs. 1 bis 4, § 10 Abs. 1, § 11 Abs. 2, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1 und § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 mit 1. Jänner 2006 in Kraft. Zugleich treten § 2 Abs. 5 bis 7, § 20 Abs. 2, § 23a Abs. 2 sowie § 25, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+(13) Sofern Abs. 12 nicht anderes bestimmt, treten § 2 Abs. 4, 16 und 17, § 3 Abs. 1, 2 und 4, § 4, § 6 Abs. 1, 2, 4, 4a und 6, § 7 Abs. 1, § 8, § 9 Abs. 1a und 2a bis 3, § 9a Abs. 1 bis 4, § 10 Abs. 1, § 11 Abs. 2, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1 und § 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 mit 1. Jänner 2006 in Kraft. Zugleich treten § 2 Abs. 5 bis 7, § 20 Abs. 2, § 23a sowie § 25, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+(14) § 3 Abs. 1a ist nicht auf Sachverhalte anzuwenden, die sich im Zeitraum vom 1. Jänner 2005 bis 31. Dezember 2005 ereignen.
+(15) § 3 Abs. 2, § 12 Abs. 4, § 13 Abs. 1 und 2, § 14 Abs. 1 und 2, § 17 Abs. 2, § 22 Abs. 1 und § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft. Zugleich treten § 13 Abs. 3 und § 14 Abs. 5, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

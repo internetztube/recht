@@ -675,7 +675,7 @@ Abgabenrechtliche Bestimmung
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40051209","since":"2004-04-28","amended_by":"BGBl. I Nr. 28/2004"} -->
+<!-- {"label":"§ 34","id":"NOR40059408","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -704,6 +704,7 @@ Abgabenrechtliche Bestimmung
 (24) Die §§ 1 Abs. 2 lit. f, 2 Abs. 5a und 4 Abs. 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2003 treten mit 1. Jänner 2004 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2003 ereignen.
 (25) Die §§ 4 Abs. 3 Z 7, 4b, 5 Abs. 3, 18 Abs. 12, 28 Abs. 1 und 32a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2004 treten mit 1. Mai 2004 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2004 ereignen.
 (26) § 32 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2004 tritt mit 1. Juni 2004 in Kraft.
+(27) § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2004 ereignen.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
