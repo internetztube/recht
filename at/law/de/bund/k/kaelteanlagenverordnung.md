@@ -22,12 +22,6 @@ language_status: "official"
 (2) Die Bestimmungen dieser Verordnung über den Schutz der Nachbarschaft gelten nur für solche Betriebe der im Abs. 1 genannten Art, deren Betriebsanlage einer Genehmigung nach dem III. Hauptstück der Gewerbeordnung bedarf.
 (3) Soweit in dieser Verordnung von Dienstnehmern gesprochen wird, sind darunter auch Lehrlinge zu verstehen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12095987","since":"1995-01-01"} -->
-
-Anwendung der Allgemeinen Dienstnehmerschutzverordnung
-§ 2. (Anm.: Aufgehoben durch Art. I § 124 Abs. 3 Z 9, BGBl. Nr. 450/1994.)
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095988","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
 
@@ -235,12 +229,6 @@ Anwendung der Allgemeinen Dienstnehmerschutzverordnung
 § 26. (Anm.: Abs. 1 und 2 aufgehoben durch Art. I § 124 Abs. 3 Z 8, BGBl. Nr. 450/1994.)
 (3) Wenn es zum Schutz der Nachbarschaft erforderlich ist, kann die Gewerbebehörde bei der Genehmigung eines Betriebes, der unter die Bestimmungen des § 1 Abs. 1 und 2 dieser Verordnung fällt, gemäß dem III. Hauptstück der Gewerbeordnung Maßnahmen vorschreiben, die über die Vorschriften dieser Verordnung hinausgehen.
 (4) Die Gewerbebehörde kann bei der Genehmigung eines Betriebes, der unter die Bestimmungen des § 1 Abs. 1 und 2 dieser Verordnung fällt, gemäß dem III. Hauptstück der Gewerbeordnung auch andere als in dieser Verordnung vorgeschriebene Vorkehrungen bedingen, wenn und soweit die Belange des Nachbarschaftsschutzes dies zulassen und die Belange des Dienstnehmerschutzes nicht beeinträchtigt werden.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12096012","since":"1995-01-01"} -->
-
-Behördenzuständigkeit
-§ 27. (Anm.: Aufgehoben durch Art. I § 124 Abs. 3 Z 8, BGBl. Nr. 450/1994.)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12096013","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
