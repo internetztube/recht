@@ -613,7 +613,7 @@ Berichtswesen
 (4) Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres, erstmalig zum 1. Oktober 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40010309","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 51","id":"NOR40014020","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Inkrafttreten
 § 51. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -625,6 +625,7 @@ Inkrafttreten
 (7) § 1 Abs. 1 Z 3 und 3a, § 2 Abs. 5 und § 39 Abs. 1 Z 2 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (8) Das Inhaltsverzeichnis, § 6, § 7 Abs. 1, § 9, § 10, § 14, § 15, § 18 Abs. 2, § 20 Z 6, § 21 Abs. 2 bis 4 und 6, § 23 Abs. 8, § 25 Abs. 3, § 27 Abs. 4, § 29 Abs. 2 Z 4 und Abs. 3, § 31 Abs. 2, § 34 Abs. 1, § 37 Abs. 4 bis 9, § 40 Abs. 2, § 41 Abs. 1 und 3 zweiter Satz, § 42, § 43, die Überschriften vor § 46, § 46 samt Überschrift, § 47 samt Überschrift, die Überschrift 7. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 und die §§ 48 bis 52 sowie die Aufhebung des § 2 Abs. 3a, des § 29 Abs. 2 Z 5 und der §§ 46 bis 48, 50 und 51 samt Überschriften durch das Bundesgesetz BGBl. I Nr. 132/1999 treten mit 1. Jänner 2000 in Kraft.
 (9) § 21 Abs. 1, Abs. 2 Z 1 und 3 und Abs. 4 bis 6, § 24 Abs. 7, § 32 Abs. 1 und 4 und § 50 Abs. 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
+(10) § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12116425","since":"2000-01-01"} -->
