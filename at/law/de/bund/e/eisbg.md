@@ -51,6 +51,12 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 
 § 10. Eisenbahnanlagen sind Bauten, ortsfeste eisenbahntechnische Einrichtungen und Grundstücke einer Eisenbahn, die ganz oder teilweise, unmittelbar oder mittelbar der Abwicklung oder Sicherung des Eisenbahnbetriebes oder Eisenbahnverkehrs dienen. Ein räumlicher Zusammenhang mit der Fahrbahn ist nicht erforderlich.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12146258","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
+
+Eigener Wirkungsbereich der Gemeinde
+§ 13a. Das den Gemeinden gemäß § 17 Abs. 3 und § 34 Abs. 3 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12146263","since":"1957-03-08"} -->
 

@@ -559,6 +559,12 @@ Die Verpflichtung, wahrgenommene Unfälle und Störungen in der Zivilluftfahrt u
 § 138. Zulassung ausländischer Beobachter.
 Der Heimatstaat eines ausländischen Zivilluftfahrzeuges, das im Bundesgebiet verunglückt, ist berechtigt, einen Beobachter zu der Unfallsuntersuchung zu entsenden, wenn er bei Unfällen österreichischer Zivilluftfahrzeuge auf seinem Staatsgebiet einen österreichischen Beobachter zur Unfallsuntersuchung zuläßt. Anderslautende zwischenstaatliche Vereinbarungen bleiben unberührt.
 
+## § 140a
+<!-- {"label":"§ 140a","id":"NOR12145789","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
+
+Eigener Wirkungsbereich der Gemeinde
+§ 140a. Das den Gemeinden gemäß den §§ 70 Abs. 2 und 3, 82 Abs. 2, 105 Abs. 1 und 117 Abs. 2 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
+
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12145791","since":"1958-01-01"} -->
 
