@@ -264,7 +264,8 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
   - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz und nach den §§ 59, 60 VAG,
   - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften und nach § 61 VAG,
-  - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993.
+  - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993;
+- 5. Angelegenheiten nach dem EWIVG.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12033916","since":"1986-01-01"} -->
