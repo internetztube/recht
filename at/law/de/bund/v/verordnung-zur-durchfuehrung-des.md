@@ -45,6 +45,20 @@ Als bäuerliche Brandschadenversicherungsvereine im Sinne des § 1, Abs. (3), de
 § 5. Abrundung.
 Steuerbeträge bis zu 5 Groschen sind zu vernachlässigen, Beträge von mehr als 5 Groschen sind auf 10 Groschen aufzurunden.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12042099","since":"1973-09-01","amended_by":"BGBl. Nr. 494/1973"} -->
+
+**§ 6. Steuerberechnung bei Zusammenfassung mehrerer Versicherungen**
+Wird das Versicherungsentgelt für eine Versicherung, die außer der Feuerversicherung noch andere Versicherungen umfaßt, nur in einem Gesamtbetrag angegeben, so ist die Steuer nur von dem auf die Feuerversicherung entfallenden Teil des Gesamtbetrages zu berechnen.
+Hiebei ist die Steuer bei der
+- 1. Atomreaktorenversicherung von 46,3 v. H.,
+- 2. Versicherung von Elektro-Anlagen und -Geräten von 5 v. H.,
+- 3. Haushaltsversicherung von 25 v. H.,
+- 4. Kraftfahrzeug-Kaskoverversicherung von 0,25 v. H.,
+- 5. Kühlgutversicherung von 5 v. H.,
+- 6. Transport-Lagerversicherung, wenn die einzelne Lagerung länger als zwei Monate währt, von 40 v. H.
+des Gesamtbetrages zu berechnen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12042100","since":"1948-04-01"} -->
 
