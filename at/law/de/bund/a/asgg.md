@@ -473,14 +473,14 @@ Verfahrensbesonderheiten
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12015038","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40019659","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Vertretung
 § 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
 - 1. Rechtsanwälte;
 - 2. Funktionäre und Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder in Betracht käme, wenn diese noch berufstätig wäre oder ihren Aufenthalt im Inland hätte; die Funktionäre oder Arbeitnehmer bedürfen einer Befugnis der Interessenvertretung oder Berufsvereinigung;
 - 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Hauptverbandes der österreichischen Sozialversicherungsträger;
-- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 handelt, die Bediensteten der Bundesämter für Soziales und Behindertenwesen hinsichtlich der beklagten Parteien;
+- 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 handelt, die Dienstnehmer, Prokuristen oder Geschäftsführer der Insolvenz-Ausfallgeld-Fonds-Service GmbH hinsichtlich der beklagten Parteien;
 - 5. wenn es sich um Rechtsstreitigkeiten handelt, die Ansprüche nach dem BPGG zum Inhalt haben, die Bediensteten der sonstigen Entscheidungsträger nach § 22 Abs. 1 Z 3 bis 8 BPGG hinsichtlich der beklagten Parteien.
 (2) Vor den Gerichten erster Instanz dürfen sich die Parteien außer durch qualifizierte Personen noch vertreten lassen:
 - 1. Arbeitgeber durch einen ihrer Arbeitnehmer oder einen ihrer Prokuristen, auch wenn dieser kein Arbeitnehmer ist, oder durch ein Mitglied ihrer geschäftsführenden Organe;
@@ -735,10 +735,10 @@ Verfahrensvereinfachungen
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12014953","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 66","id":"NOR40019660","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Einteilung der Parteien
-§ 66. (1) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf Träger der Sozialhilfe, Bundesämter für Soziales und Behindertenwesen (§ 10 IESG) und sonstige Entscheidungsträger (§ 22 Abs. 1 Z 3 bis 8 BPGG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
+§ 66. (1) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsträger beziehen, sind auch auf Träger der Sozialhilfe, Geschäftsstellen der Insolvenz-Ausfallgeld-Fonds-Service GmbH (§ 10 IESG) und sonstige Entscheidungsträger (§ 22 Abs. 1 Z 3 bis 8 BPGG) anzuwenden, diejenigen Bestimmungen, die sich auf Versicherte beziehen, auf alle anderen Parteien.
 (2) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsleistungen beziehen, sind auch auf Leistungen nach dem BPGG anzuwenden.
 
 ## § 67
@@ -991,7 +991,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12017595","since":"1999-07-23","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 98","id":"NOR40019661","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -1004,6 +1004,7 @@ Inkrafttreten
 (6) § 5b und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit dem 22. September 1996 in Kraft.
 (7) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt mit 1. Juli 1997 in Kraft.
 (8) § 4 Abs. 1 Z 1 lit. e und § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Jänner 2000 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 1999 ereignen.
+(9) § 40 Abs. 1 Z 4 und § 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2001 treten mit 1. August 2001 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
