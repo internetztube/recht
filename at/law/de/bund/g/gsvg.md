@@ -1578,6 +1578,27 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterpension wegen Erwerbsunfähigkeit (§ 131c) besteht.
 
+## § 131a
+<!-- {"label":"§ 131a","id":"NOR12098622","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Vorzeitige Alterspension bei Arbeitslosigkeit**
+§ 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 120) erfüllt ist,
+- 2. am Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind; hat der (die) Versicherte mindestens 120 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben, so werden auch Ersatzmonate gemäß § 116a dieses Bundesgesetzes, gemäß §§ 227a und 228a des Allgemeinen Sozialversicherungsgesetzes und gemäß § 107a des Bauern-Sozialversicherungsgesetzes berücksichtigt, und
+- 3. der (die) Versicherte am Stichtag (§ 113 Abs. 2) die Voraussetzung des § 131 Abs. 1 Z 4 erfüllt und innerhalb der letzten fünfzehn Monate vor dem Stichtag (§ 113 Abs. 2) mindestens 52 Wochen wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung bezogen hat,
+für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetzungen für einen solchen Anspruch haben jedoch Beitragsmonate der freiwilligen Versicherung für die Erfüllung der Wartezeit außer Ansatz zu bleiben.
+(2) Dem Bezug von Geldleistungen aus der Arbeitslosenversicherung stehen gleich
+- 1. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes,
+- 2. eine Ersatzzeit gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes,
+- 3. ein Zeitraum von höchstens neun Monaten, für den eine Vergütung aus Anlaß der Beendigung des Dienstverhältnisses (§ 49 Abs. 3 Z 7 des Allgemeinen Sozialversicherungsgesetzes) gewährt wird,
+- 4. Zeiten der Arbeitslosigkeit, für die Kündigungsentschädigung, Urlaubsentschädigung oder Urlaubsabfindung gebührt,
+- 5. Zeiten des Bezuges von Überbrückungshilfe nach dem Überbrückungshilfegesetz,
+- 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
+- 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b des Allgemeinen Sozialversicherungsgesetzes, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 131 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
+(5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 131c) besteht.
+
 ## § 131b
 <!-- {"label":"§ 131b","id":"NOR12098623","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1597,6 +1618,18 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (7) Stellt der Versicherte vor Vollendung des 65. Lebensjahres, die Versicherte vor Vollendung des 60. Lebensjahres die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, ist die gemäß § 139 ermittelte Pension gemäß § 143 zu erhöhen und gebührt ab dem folgenden Monatsersten als vorzeitige Alterspension bei langer Versicherungsdauer.
 (8) Besteht bis zur Vollendung des 65. Lebensjahres bei männlichen Versicherten bzw. des 60. Lebensjahres bei weiblichen Versicherten Anspruch auf Gleitpension, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
 (9) Ein Antrag auf Gleitpension gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 131c) besteht.
+
+## § 131c
+<!-- {"label":"§ 131c","id":"NOR12098624","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
+§ 131c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
+- 1. die Wartezeit erfüllt hat (§ 120),
+- 2. innerhalb der letzten 36 Kalendermonate vor dem Stichtag 24 Beitragsmonate der Pflichtversicherung oder innerhalb der letzten 180 Kalendermonate vor dem Stichtag 36 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nachweist und
+- 3. infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, die er (sie) zuletzt durch mindestens 60 Kalendermonate ausgeübt hat.
+Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 131 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12098625","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1686,6 +1719,25 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 **Waisenpension**
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
+## § 139
+<!-- {"label":"§ 139","id":"NOR12098634","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Alters(Erwerbsunfähigkeits)pension, Ausmaß**
+§ 139. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 141 Abs. 1. Zur Erwerbsunfähigkeitspension gebührt ein Zurechnungszuschlag nach Maßgabe des § 140. Der Steigerungsbetrag ist ein Hundertsatz der Gesamtbemessungsgrundlage (§ 125).
+(2) Der Hundertsatz gemäß Abs. 1 beträgt
+- 1. für Versicherungsmonate mit Ausnahme von Versicherungsmonaten für Zeiten der Kindererziehung (§ 116a oder § 116b) für je zwölf Versicherungsmonate
+bis zum 360. Monat 1,830,
+vom 361. Monat an 1,675;
+- 2. für Versicherungsmonate für Zeiten der Kindererziehung für je zwölf Versicherungsmonate 1,830.
+Ein Rest von weniger als zwölf Versicherungsmonaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des nach der zeitlichen Lagerung in Betracht kommenden Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme
+- 1. einer Leistung nach Vollendung des 61. Lebensjahres bei Männern bzw. nach Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu erhöhen;
+- 2. einer Leistung vor Vollendung des 61. Lebensjahres bei Männern bzw. vor Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu vermindern.
+Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat.
+(4) In den Fällen des Abs. 3 Z 1 beträgt der Prozentsatz der Erhöhung für jeden Monat der späteren Inanspruchnahme ab dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen 0,320000. Dieser Prozentsatz vermindert sich bei Vorliegen von mehr als 360 Versicherungsmonaten für jeden weiteren Versicherungsmonat um 0,000643. Dabei sind höchstens 48 Monate des späteren Pensionsantrittes zu berücksichtigen.
+(5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 60 vH der Gesamtbemessungsgrundlage.
+(6) Der Steigerungsbetrag gemäß Abs. 1 darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
+
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12098636","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
@@ -1702,6 +1754,20 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 
 **Anrechnung von Beiträgen zur freiwilligen Versicherung für die Höherversicherung**
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12098638","since":"1996-09-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
+§ 143. (1) Wird in den Fällen der §§ 130 Abs. 2 und 131b, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, und verzichtet der (die) Versicherte in den Fällen des § 131b auf die Gleitpension, oder vollendet der (die) Versicherte in den Fällen des § 131b das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß Abs. 3 und 4 zu berechnen ist.
+(2) In den Fällen der §§ 131, 131a und 131c, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(3) Der Hundertsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist für je zwölf Kalendermonate der Inanspruchnahme der Teilpension
+bei einer Teilpension von 70 vH und mehr mit dem Faktor 1,009,
+bei einer Teilpension von 50 vH mit dem Faktor 1,015
+zu vervielfachen. Der Wegfall der Teilpension gemäß § 131b Abs. 5 und 6 ist dabei einer Teilpension von 50 vH gleichzuhalten. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
+(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
+(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger oder dem Bauern-Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
+(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 
 ## § 143a
 <!-- {"label":"§ 143a","id":"NOR12098639","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
