@@ -78,11 +78,11 @@ language_status: "official"
 § 9. Über Vermögenswerte, die auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangen und als Sondervermögen anzusehen sind, ist bei Überschuldung oder Zahlungsunfähigkeit ein abgesondertes Konkursverfahren zulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40268423","since":"1956-07-31"} -->
+<!-- {"label":"§ 10","id":"NOR12005507","since":"1957-06-30","amended_by":"BGBl. Nr. 177/1957"} -->
 
 **Verwaltung des ehemaligen Eigentums des Deutschen Reiches und seiner Einrichtungen.**
 § 10. (1) Zur Verwaltung der in das Eigentum der Republik Österreich übergegangenen ehemaligen Vermögenswerte des Deutschen Reiches oder seiner Einrichtungen sind die mit dem entsprechenden Aufgabenkreis betrauten Bundesdienststellen und – soweit der Landeshauptmann gemäß Art. 104 B.-VG. in der Fassung von 1929 mit einem solchen Aufgabenkreis betraut ist – dieser zuständig. Soweit besondere öffentliche Verwaltungseinrichtungen des Bundes nicht bestehen, ist das Bundesministerium für Finanzen zuständig.
-(2) Die Republik Österreich kann innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes durch schriftliche Erklärung der nach Abs. 1 zur Verwaltung der in das Eigentum der Republik Österreich übergegangenen Vermögenswerte zuständigen Dienststelle in Verträge des Deutschen Reiches oder seiner Einrichtungen eintreten, die bis zum 27. Juli 1955 nicht oder nicht ganz erfüllt worden sind oder deren Dauer noch nicht abgelaufen ist.
+(2) Die Republik Österreich kann bis 30. Juni 1958 durch schriftliche Erklärung der nach Abs. 1 zur Verwaltung der in das Eigentum der Republik Österreich übergegangenen Vermögenswerte zuständigen Dienststelle in Verträge des Deutschen Reiches oder seiner Einrichtungen eintreten, die bis zum 27. Juli 1955 nicht oder nicht ganz erfüllt worden sind oder deren Dauer noch nicht abgelaufen ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12005508","since":"1956-07-31"} -->
@@ -147,12 +147,12 @@ language_status: "official"
 (2) Vermögenswerte, die am 27. Juli 1955 ausschließlich zur Unterbringung oder unmittelbaren Versorgung von Truppen in Österreich zu Manöverzwecken oder sonstigen militärischen Zwecken in Österreich beschlagnahmt waren, gelten nicht als Vermögenswerte im Sinne des Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40268426","since":"1956-07-31"} -->
+<!-- {"label":"§ 19","id":"NOR40268427","since":"1957-06-30","amended_by":"BGBl. Nr. 177/1957"} -->
 
 **Gläubigeraufruf.**
 § 19. (1) Für die im § 18 genannten Unternehmen und Betriebe kann, solange sie abgesondert verwaltet werden, vom Eigentümer oder im Falle einer öffentlichen Verwaltung vom öffentlichen Verwalter mit Genehmigung des Bundesministeriums für Finanzen bis 30. September 1956 ein Gläubigeraufruf im „Amtsblatt zur Wiener Zeitung“ verlautbart werden. Das Ende der Anmeldungsfrist, die Folgen der nicht rechtzeitigen Anmeldung sowie die Stelle, bei der die Ansprüche anzumelden sind, sind in der Verlautbarung anzuführen.
 (2) Die Ansprüche sind bis längstens 31. Dezember 1956 bei der im Aufruf genannten Stelle anzumelden. Nicht rechtzeitig angemeldete Ansprüche erlöschen, soweit sie nicht grundbücherlich sichergestellt sind.
-(3) Vom Tage der Verlautbarung des Gläubigeraufrufes an können Ansprüche aus Dienstverhältnissen, die sich auf die Zeit vor der Übergabe des Unternehmens oder des Betriebes beziehen, sonstige Ansprüche, sofern sie vor der Übergabe des Unternehmens oder des Betriebes entstanden sind, bis zum 30. Juni 1957 weder bei einer inländischen Behörde geltend gemacht noch im Inlande vollstreckt werden; diese Zeiten werden in eine Verjährungs- oder Ausschlußfrist nicht eingerechnet. Je nach der Art des Anspruches sind bis zu den im vorangehenden Satz genannten Zeitpunkten anhängige streitige Verfahren auf Antrag einer Partei zu unterbrechen, anhängige Zwangsvollstreckungen aufzuschieben. Die Zeit, für welche die Exekution aufgeschoben wurde, wird in die Fristen der §§ 216 und 256 der EO. nicht eingerechnet.
+(3) Vom Tage der Verlautbarung des Gläubigeraufrufes an können Ansprüche aus Dienstverhältnissen, die sich auf die Zeit vor der Übergabe des Unternehmens oder des Betriebes beziehen, bis zum 30. Juni 1957, sonstige Ansprüche, sofern sie vor der Übergabe des Unternehmens oder des Betriebes entstanden sind, bis zum 30. Juni 1958 weder bei einer inländischen Behörde geltend gemacht noch im Inlande vollstreckt werden; diese Zeiten werden in eine Verjährungs- oder Ausschlußfrist nicht eingerechnet. Je nach der Art des Anspruches sind bis zu den im vorangehenden Satz genannten Zeitpunkten anhängige streitige Verfahren auf Antrag einer Partei zu unterbrechen, anhängige Zwangsvollstreckungen aufzuschieben. Die Zeit, für welche die Exekution aufgeschoben wurde, wird in die Fristen der §§ 216 und 256 der EO. nicht eingerechnet.
 (4) Die Zulässigkeit von Feststellungsklagen wird durch Abs. 3 nicht ausgeschlossen.
 
 ## § 20
@@ -168,11 +168,11 @@ language_status: "official"
 (7) Ansprüche auf Förderabgaben von Bitumen (Bruttoprozente) können nur auf Grund einer besonderen bundesgesetzlichen Regelung geltend gemacht werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40268428","since":"1956-07-31"} -->
+<!-- {"label":"§ 21","id":"NOR40268429","since":"1957-06-30","amended_by":"BGBl. Nr. 177/1957"} -->
 
 **Miet- und pachtrechtliche Sondervorschriften.**
 § 21. (1) Die Bestimmungen des § 20 Abs. 1, 2 und 4 sind auf Mietverträge über Wohnräume, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes für Wohnzwecke verwendet wurden, nicht anzuwenden.
-(2) Pachtverträge über land- und forstwirtschaftlich genutzte Liegenschaften, die zwischen der Inanspruchnahme der Liegenschaft durch eine der Vier Mächte und der Übergabe an die Republik Österreich abgeschlossen worden sind, enden am 31. Dezember 1957, es sei denn, daß sich aus dem Inhalt des Vertrages ein früherer Auflösungszeitpunkt ergibt. Eine Abänderung, Verlängerung oder Wiederinkraftsetzung derartiger Verträge durch das Pachtamt ist unzulässig.
+(2) Pachtverträge über land- und forstwirtschaftlich genutzte Liegenschaften, die zwischen der Inanspruchnahme der Liegenschaft durch eine der Vier Mächte und der Übergabe an die Republik Österreich abgeschlossen worden sind, enden am 31. Oktober 1958, es sei denn, daß sich aus dem Inhalt des Vertrages ein früherer Auflösungszeitpunkt ergibt. Eine Abänderung, Verlängerung oder Wiederinkraftsetzung derartiger Verträge durch das Pachtamt ist unzulässig. Ist jedoch bis 31. August 1957 über eine Liegenschaft eine Vereinbarung über Kauf oder Pacht im Rahmen einer Aktion zur Aufstockung bäuerlicher Betriebe erzielt worden, so endet der ursprüngliche Pachtvertrag über diese Liegenschaft spätestens am 31. Dezember 1957.
 (3) Für die Frage der Rechtswirksamkeit der in Abs. 1 und 2 genannten Bestandverträge macht es keinen Unterschied, ob die Verträge durch Organe oder Beauftragte einer der Vier Mächte oder durch einen nach dem Privatrecht Verfügungsberechtigten eingegangen worden sind.
 
 ## § 22
