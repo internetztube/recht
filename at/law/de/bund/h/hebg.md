@@ -15,10 +15,10 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40066120","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
 
-1. Abschnitt
-Berufsbezeichnung
+**1. Abschnitt**
+**Berufsbezeichnung**
 § 1. (1) Die Berufsbezeichnung Hebamme darf nur von Personen geführt werden, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind. Sie gilt für weibliche und männliche Berufsangehörige.
-(2) Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind, dürfen die im Heimat- und Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern diese
+(2) Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) oder der Schweizerischen Eidgenossenschaft, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind, dürfen die im Heimat- und Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern diese
 - 1. nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt und
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die/der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 (3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
@@ -281,13 +281,13 @@ Freiberufliche Berufsausübung
 <!-- {"label":"§ 21","id":"NOR40066130","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Vorübergehende freiberufliche Berufsausübung - EWR
-§ 21. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens, die über eine Berechtigung zur Ausübung des Hebammenberufes im Herkunftsstaat verfügen, können ihren Beruf in Österreich vorübergehend ausüben, wenn
+§ 21. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft, die über eine Berechtigung zur Ausübung des Hebammenberufes im Herkunftsstaat verfügen, können ihren Beruf in Österreich vorübergehend ausüben, wenn
 - 1. sie dies dem Landeshauptmann des Bundeslandes, in dem der Beruf ausgeübt werden soll, vorher anzeigen, wobei in dringenden Fällen die Anzeige unverzüglich nach Erbringung der Dienstleistung erfolgen kann,
 - 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende die Tätigkeit als Hebamme im Mitgliedstaat ihrer/seiner Niederlassung rechtmäßig ausübt, und
 - 3. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende im Besitz eines Diploms, Prüfungszeugnisses oder eines sonstigen Befähigungsnachweises gemäß § 12 ist.
 (2) Die Bescheinigungen gemäß Abs. 1 Z 2 und 3 dürfen bei ihrer Vorlage nicht älter als 12 Monate sein.
 (3) Die in Abs. 1 genannten Personen haben bei Erbringung der Dienstleistungen die gleichen Rechte und Pflichten wie österreichische Staatsbürger. Wird einer Behörde ein Verstoß einer dieser Personen gegen diese Pflichten bekannt, so ist unverzüglich die zuständige Behörde des Mitgliedstaates der Niederlassung davon zu unterrichten.
-(4) Das österreichische Hebammengremium hat österreichischen Hebammen sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die den Hebammenberuf in Österreich rechtmäßig ausüben, auf Antrag für Zwecke der Dienstleistungserbringung in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
+(4) Das Österreichische Hebammengremium hat österreichischen Hebammen sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in Österreich rechtmäßig ausüben, auf Antrag für Zwecke der Dienstleistungserbringung in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12137395","since":"1994-04-29"} -->
