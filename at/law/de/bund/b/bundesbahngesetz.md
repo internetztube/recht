@@ -24,7 +24,7 @@ Unternehmen, Aufgaben
 (4) Die Österreichischen Bundesbahnen sind nach kaufmännischen Grundsätzen zu führen und zu betreiben. Dies gilt auch für die Verpflichtungen im öffentlichen Interesse.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40026960","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40043215","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **2. Hauptstück**
 **Schieneninfrastruktur**
@@ -35,6 +35,7 @@ Unternehmen, Aufgaben
 (5) Die Österreichischen Bundesbahnen haben den Unternehmensbereich Infrastruktur einschließlich der Funktionen als Fahrwegbetreiber und Zuweisungsstelle getrennt von anderen Unternehmensbereichen zu organisieren und auch das Rechnungswesen getrennt gemäß § 63 Eisenbahngesetz 1957 zu gestalten und zu führen; ein Transfer von Mitteln vom Unternehmensbereich Infrastruktur zu einem anderen Bereich ist unzulässig.
 (6) Für den Zugang zur Schieneninfrastruktur ist an den Fahrwegbetreiber ein Benützungsentgelt zu entrichten. Bei dessen Festsetzung ist von den gemäß § 67 Eisenbahngesetz 1957 festgelegten Kriterien auszugehen und für die jeweiligen Benützungsentgeltkategorien und Benützungsentgeltsätze die Zustimmung des Bundesministers für Wissenschaft und Verkehr und des Bundesministers für Finanzen einzuholen. Die Berechnung und Einhebung der Benützungsentgeltsbeträge selbst obliegt dem Fahrwegbetreiber, dem die über den gemäß Abs. 7 abzuführenden Teil der Benützungsentgelte hinaus erzielten Erlöse aus der Benützung und Verwertung der Schieneninfrastruktur verbleiben.
 (7) Die Österreichischen Bundesbahnen als Fahrwegbetreiber haben den nachfolgend bestimmten Teil der Benützungsentgelte so lange an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH zu leisten, bis die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ihren Verpflichtungen aus der Finanzierung der vom Bundesminister für Verkehr, Innovation und Technologie durch Verordnung übertragenen Schieneninfrastrukturvorhaben bezüglich der Österreichischen Bundesbahnen nachgekommen ist. Der von den Österreichischen Bundesbahnen als Fahrwegbetreiber an die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH abzuführende Teil der Benützungsentgelte beträgt für das Jahr 1999 268 526 122 Euro; für die Folgejahre hat ihn der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Entwicklung am Verkehrsmarkt und das Finanzierungserfordernis für die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH unter Einholung eines Vorschlages der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH und Anhörung der Österreichischen Bundesbahnen festzusetzen.
+(8) Der Bund kann nach Maßgabe der Ermächtigung im jeweiligen Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG für Anleihen, Darlehen, Kredite und sonstige Kreditoperationen der ÖBB für die Schieneninfrastruktur eine Haftung gemäß § 66 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, übernehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12078905","since":"1994-01-01"} -->
@@ -330,7 +331,7 @@ Vollziehung
 öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 2, 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40026962","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40043217","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **4. Teil**
 **Inkrafttreten**
@@ -343,3 +344,6 @@ Vollziehung
 (6) § 2 Abs. 6 letzter Satz und § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
 (7) § 21 Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 tritt mit 1. Oktober 2000 in Kraft.
 (8) § 2 Abs. 7 und § 21 Abs. 6 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
+(9) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
+- 1. § 2 Abs. 8 am Tage nach der Kundmachung dieses Bundesgesetzes,
+- 2. § 21 Abs. 3c und 4 und Abs. 5 Z 1 und 4 mit 1. Jänner 2004.
