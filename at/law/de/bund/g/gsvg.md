@@ -395,7 +395,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 23","id":"NOR40021909","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
-§ 23. Personen, die der ihnen auf Grund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+§ 23. Personen, die der ihnen auf Grund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 440 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12098491","since":"1979-01-01"} -->
@@ -557,7 +557,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Der gemäß Abs. 1 anzuwendende Faktor ergibt sich aus der Teilung der Höchstbeitragsgrundlage des Jahres, für das die Beiträge entrichtet werden, durch die Höchstbeitragsgrundlage des Jahres, aus dem die gemäß Abs. 1 heranzuziehende Beitragsgrundlage stammt.
 (3) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach den wirtschaftlichen Verhältnissen des Antragstellers gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 und 2 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter der Mindestbeitragsgrundlage (§ 25 Abs. 4) zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der gemäß Abs. 1 und 2 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das gemäß Abs. 1 und 2 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
 (4) § 30 Abs. 3 gilt entsprechend.
-(5) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt. Der vervielfachte Betrag ist auf volle Schilling zu runden. Dieser Betrag darf jedoch die jeweils in Betracht kommende Mindestbeitragsgrundlage (§ 25 Abs. 4 bzw. § 236 lit. a) nicht unterschreiten und die Höchstbeitragsgrundlage (§ 25 Abs. 5) nicht überschreiten.
+(5) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt. Der vervielfachte Betrag ist auf Cent zu runden. Dieser Betrag darf jedoch die jeweils in Betracht kommende Mindestbeitragsgrundlage (§ 25 Abs. 4 bzw. § 236 lit. a) nicht unterschreiten und die Höchstbeitragsgrundlage (§ 25 Abs. 5) nicht überschreiten.
 (6) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit im Abs. 9 nicht anderes bestimmt wird.
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 Abs. 3 nicht übersteigen.
 (8) Die Beiträge nach den Abs. 6 und 7 sind vom Versicherten selbst zu tragen, soweit im folgenden Absatz nichts anderes bestimmt wird. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
@@ -570,12 +570,6 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 34. (1) In der Pensionsversicherung nach diesem Bundesgesetz hat der Bund dem Versicherungsträger aus dem Steueraufkommen der gemäß § 2 Abs. 1 Z 1 bis 3 Pflichtversicherten für jedes Geschäftsjahr einen Betrag in der Höhe der für dieses Jahr fällig gewordenen Beiträge zur Pensionsversicherung gemäß § 27 Abs. 1 Z 2 zu überweisen.
 (2) Über den Betrag gemäß Abs. 1 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
 (3) Der dem Versicherungsträger als Träger der Pensionsversicherung gemäß Abs. 1 und 2 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
-
-## § 34a
-<!-- {"label":"§ 34a","id":"NOR12098507","since":"1995-01-01"} -->
-
-§ 34a. (1) Abweichend von § 34 Abs. 2 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich aus dem nach § 34 Abs. 2 zu ermittelnden Betrag vermindert um 300 Millionen Schilling ergibt.
-(2) Abweichend von § 34 Abs. 2 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 34a Abs. 2 und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR12098508","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -591,7 +585,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Werden die Beiträge durch den Versicherungsträger für die Beitragsmonate eines Kalendervierteljahres gemeinsam vorgeschrieben, so sind diese Beiträge mit dem Ablauf des zweiten Monates des betreffenden Kalendervierteljahres fällig. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden vorgeschrieben, so sind sie mit dem Letzten des zweiten Monates des Kalendervierteljahres fällig, in dem die Vorschreibung erfolgt.
 (3) Ergibt die Feststellung der endgültigen Beitragsgrundlage gemäß § 25 Abs. 6 eine Beitragsschuld des Versicherten, so ist diese in vier gleichen Teilbeträgen jeweils am Letzten des zweiten Monates der Kalendervierteljahre, die der Beitragsfeststellung folgen, abzustatten. Das gleiche gilt für den Ausgleichsbeitrag gemäß § 27 Abs. 8 mit der Maßgabe, daß anstelle der Beitragsfeststellung die Kundmachung der Verordnung tritt. Solche Beiträge sind jedenfalls mit dem Ablauf des Kalendermonates fällig, das dem Ende der Pflichtversicherung folgt. Auf Antrag des Versicherten kann, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint, die Beitragsschuld gestundet bzw. deren Abstattung in Raten bewilligt werden. Eine Stundung der Beitragsschuld ist bis zum Ablauf von zwei Jahren nach Fälligkeit zulässig. Die Abstattung in Raten hat innerhalb von zwei Jahren zu erfolgen.
 (4) Ist im Zeitpunkt der Feststellung der endgültigen Beitragsgrundlage gemäß § 25 Abs. 6 die Pflichtversicherung bereits beendet und ergibt sich aus dieser Feststellung eine Beitragsschuld, so sind diese Beiträge mit dem Ablauf des zweiten Kalendermonates fällig, der dieser Beitragsfeststellung folgt. Das gleiche gilt für den Ausgleichsbeitrag gemäß § 27 Abs. 8 mit der Maßgabe, daß anstelle der Beitragsfeststellung die Kundmachung der Verordnung tritt. Abs. 3 vierter Satz gilt entsprechend.
-(5) Werden die Beiträge nicht innerhalb von 15 Tagen nach der Fälligkeit eingezahlt, so sind von diesen rückständigen Beiträgen Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus der jeweiligen von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf volle 10 S abgerundet werden. Der Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch die Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
+(5) Werden die Beiträge nicht innerhalb von 15 Tagen nach der Fälligkeit eingezahlt, so sind von diesen rückständigen Beiträgen Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus der jeweiligen von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden. Der Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch die Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
 (6) Versicherte, deren Pflichtversicherung nach Vorliegen des rechtskräftigen Einkommensteuerbescheides oder eines sonstigen maßgeblichen Einkommensnachweises für das maßgebliche Beitragsjahr rückwirkend festgestellt wird, haben zu den Beiträgen auf Grund der Beitragsgrundlage gemäß § 25 einen Zuschlag in der Höhe von 9,3% der Beiträge zu leisten. Dies gilt nicht für Personen, die einen Antrag nach § 3 Abs. 1 Z 2 gestellt haben. Auf diesen Zuschlag sind alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften anzuwenden.
 (7) Auf Antrag des Versicherten kann, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint und er glaubhaft macht, daß seine Einkünfte im laufenden Kalenderjahr wesentlich geringer als im drittvorangegangenen Kalenderjahr sein werden, die Beitragsschuld auf Grund der vorläufigen Beitragsgrundlage (§ 25a) gestundet werden. Eine Stundung der Beitragsschuld ist bis zum Ablauf von zwei Jahren nach Feststellung der endgültigen Beitragsgrundlage zulässig.
 
@@ -626,7 +620,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 37. (1) Dem Versicherungsträger ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (2) Der Versicherungsträger hat zur Eintreibung nicht rechtzeitig entrichteter Beiträge einen Rückstandsausweis auszufertigen. Dieser Ausweis hat den Namen und die Anschrift des Beitragsschuldners, den rückständigen Betrag, die Art des Rückstandes samt Nebengebühren, den Beitragszeitraum, auf den die rückständigen Beiträge entfallen, allenfalls vorgeschriebene Verzugszinsen und sonstige Nebengebühren sowie den Vermerk des Versicherungsträgers zu enthalten, daß der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung. Im Rückstandsausweis können, wenn dies aus Gründen der Verwaltungsvereinfachung angezeigt erscheint, die Beiträge zur Kranken-, Unfall- und Pensionsversicherung als einheitliche Summe und die darauf entfallenden Verzugszinsen und Nebengebühren ebenfalls als einheitliche Summe ausgewiesen werden.
 (3) Vor Ausstellung eines Rückstandsausweises ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
-(4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 20 S. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger.
+(4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12098513","since":"1979-01-01"} -->
@@ -769,8 +763,8 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40021915","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
-**Anpassung fester Beträge**
-§ 51. Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge sind auf volle Schillinge zu runden. Die sich hienach ergebenden Beträge sind kundzumachen.
+**Anpassung und Aufwertung fester Beträge**
+§ 51. Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden. Die sich hienach ergebenden Beträge sind kundzumachen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12098527","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
@@ -1232,11 +1226,12 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen,
 soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten bezogen werden.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S (Anm. 1) zu zahlen. An die Stelle des Betrages von 55 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,07 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
 (_____________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 4,14 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 4,25 €)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40027118","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -1334,13 +1329,17 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Der Versicherungsträger als Krankenversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation dem Versicherungsträger als Pensionsversicherungsträger oder einem anderen Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
 (5) Der Versicherungsträger als Krankenversicherungsträger hat die von ihm jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 169 zu koordinieren und aufeinander abzustimmen.
 (6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 169) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
-(________________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 5,81 € (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+___________________________
+(Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 5,91 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 6,06 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 6,19 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 6,33 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 6,52 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 6,68 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 6,83 €
+gemäß BGBl. II Nr. 346/2008 für 2009: 7,00 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 
 ## § 99b
 <!-- {"label":"§ 99b","id":"NOR12098581","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -1412,12 +1411,18 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Die Voraussetzung des Abs. 3 entfällt, wenn
 - 1. infolge der örtlichen Lage des Betriebes eine Hilfe oder Nachbarschaftshilfe nicht herangezogen werden kann, oder
 - 2. wegen der Art der der Wöchnerin zustehenden Berechtigung zur Ausübung der die Pflichtversicherung begründenden selbständigen Erwerbstätigkeit der Einsatz einer Hilfe zur Entlastung der Wöchnerin nicht zulässig ist.
-(5) Das tägliche Wochengeld nach Abs. 3 beträgt 300 S (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. Dieser Betrag wird jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG erhöht, erstmals zum 1. Jänner 1999.
+(5) Das tägliche Wochengeld nach Abs. 3 beträgt 22,46 € (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
 (6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat aufgrund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
 (Anm.: Abs. 7 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 101/2000)
 (8) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
-(________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 22,71 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 22,82 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 23,05 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 23,40 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 23,99 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 24,37 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 24,78 €)
 
 ## § 102b
 <!-- {"label":"§ 102b","id":"NOR40241508","since":"2021-12-31","amended_by":"BGBl. I Nr. 237/2021"} -->
@@ -1758,7 +1763,7 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 <!-- {"label":"§ 122","id":"NOR40022394","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Bemessungsgrundlage**
-§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
+§ 122. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 127) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 143 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf Cent aufzurunden.
 (2) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
   - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - b) Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
@@ -1783,7 +1788,7 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 <!-- {"label":"§ 125","id":"NOR40021941","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages**
-§ 125. Für die Berechnung des Steigerungsbetrages gemäß §§ 139 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 122 Abs. 1, 123, 126) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Monate, die gemäß § 139 Abs. 3 Versicherungsmonaten gleichzuhalten sind, gelten auch bei Anwendung des ersten und zweiten Satzes als Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
+§ 125. Für die Berechnung des Steigerungsbetrages gemäß §§ 139 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 122 Abs. 1, 123, 126) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Monate, die gemäß § 139 Abs. 3 Versicherungsmonaten gleichzuhalten sind, gelten auch bei Anwendung des ersten und zweiten Satzes als Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf Cent aufzurunden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12098614","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1827,7 +1832,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 - 3. der Weiter- oder Selbstversicherung die Beitragsgrundlage gemäß § 33 dieses Bundesgesetzes oder gemäß § 26 bzw. § 191 Abs. 3 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes;
 - 4. gemäß § 115 Abs. 5 die hiefür in Betracht kommende Beitragsgrundlage;
 - 5. nach § 115 Abs. 1 Z 5 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a und 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist.
-(2) Die sich gemäß Abs. 1 ergebende Beitragsgrundlage darf jedoch 500 S nicht unterschreiten und, soweit es sich um Beitragsgrundlagen gemäß Abs. 1 Z 2 und 4 handelt, den Betrag von 3 600 S nicht überschreiten.
+(2) Die sich gemäß Abs. 1 ergebende Beitragsgrundlage darf jedoch 36,34 € nicht unterschreiten und, soweit es sich um Beitragsgrundlagen gemäß Abs. 1 Z 2 und 4 handelt, den Betrag von 261,62 € nicht überschreiten.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40027121","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -2142,7 +2147,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 
 **Kinderzuschüsse**
 § 144. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 128) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
-(2) Der Kinderzuschuß beträgt 400 S monatlich.
+(2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40021960","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -2157,12 +2162,12 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 141) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 141) zuzuschlagen.
 (2) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage der Witwe (des Witwers) in Prozent an der Berechnungsgrundlage des (der) Verstorbenen errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden Prozentpunkt des Anteiles, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach unten hin mit Null und nach oben hin mit 60 begrenzt. Teile von Prozentpunkten des Anteiles sind verhältnismäßig zu berücksichtigen.
 (3) Als Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 gilt für den Fall, daß die Witwe (der Witwer) im Zeitpunkt des Todes des (der) Versicherten
-- 1. keine Pension aus der Pensionsversicherung bezieht, die zu dem durch den Tod ausgelösten Stichtag (§ 113 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 122, erhöht um 11 vH, aufgerundet auf volle Schilling;
-- 2. eine Pension aus der Pensionsversicherung bezieht, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 122 Abs. 1, 126), erhöht um 11 vH, aufgerundet auf volle Schilling. Die §§ 50 Abs. 4 und 143 sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
+- 1. keine Pension aus der Pensionsversicherung bezieht, die zu dem durch den Tod ausgelösten Stichtag (§ 113 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 122, erhöht um 11 vH, aufgerundet auf Cent;
+- 2. eine Pension aus der Pensionsversicherung bezieht, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 122 Abs. 1, 126), erhöht um 11 vH, aufgerundet auf Cent. Die §§ 50 Abs. 4 und 143 sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
 Kommen sowohl Berechnungsgrundlagen nach diesem Bundesgesetz als auch solche gemäß Abs. 5 in Betracht, so sind diese zusammenzuzählen, es sei denn, daß die Berechnungsgrundlage nach diesem Bundesgesetz bereits Teil einer Berechnungsgrundlage nach den Bestimmungen einer Altersversorgung gemäß Abs. 5 ist. In diesem Fall gilt als Berechnungsgrundlage die Berechnungsgrundlage nach Abs. 5.
 (4) Als Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 gilt für den Fall, daß er (sie) im Zeitpunkt des Todes
-- 1. keine Pension aus der Pensionsversicherung bezog, die zu dem durch den Tod ausgelösten Stichtag (§ 113 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 122, erhöht um 11 vH, aufgerundet auf volle Schilling;
-- 2. eine Pension aus der Pensionsversicherung bezog, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 122 Abs. 1, 126), erhöht um 11 vH, aufgerundet auf volle Schilling. Die §§ 50 Abs. 4 und 143 sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
+- 1. keine Pension aus der Pensionsversicherung bezog, die zu dem durch den Tod ausgelösten Stichtag (§ 113 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 122, erhöht um 11 vH, aufgerundet auf Cent;
+- 2. eine Pension aus der Pensionsversicherung bezog, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 122 Abs. 1, 126), erhöht um 11 vH, aufgerundet auf Cent. Die §§ 50 Abs. 4 und 143 sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
 Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 (5) Der Versicherung in der Pensionsversicherung oder dem Bezug einer Pension aus der Pensionsversicherung im Sinne der Abs. 3 und 4 sind Anwartschaften oder Ansprüche auf Pensionsversorgung
 - 1. auf Grund des Pensionsgesetzes 1965, BGBl. Nr. 340,
@@ -2181,7 +2186,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 11. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes pensionsversicherungsfreier Dienstverhältnisse,
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen. Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
-(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 20 000 S (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 20 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 20 000 S (Anm. 1). An die Stelle des Betrages von 20 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. Als eigenes Einkommen gelten:
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 1 465,08 € (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 1 465,08 € (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 1 465,08 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. Als eigenes Einkommen gelten:
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die im § 1 Z 4 lit. c des Teilpensionsgesetzes genannten Bezüge.
 - 3. wiederkehrende Geldleistungen
@@ -2204,8 +2209,9 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(_________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 20 160 S)
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 479/2002 für 2003: 1 488,61 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 1 503,50 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -2279,26 +2285,26 @@ Anm. 2: für 2001: 2 057 S)
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 11 859 S (Anm. 1),
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 8 312 S (Anm. 2),
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S (Anm. 2),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 874,76 € (Anm. 1),
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 613,14 € (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 613,14 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S (Anm. 3),
-falls beide Elternteile verstorben sind 4 661 S (Anm. 4),
-  - bb) nach Vollendung des 24. Lebensjahres 5 516 S (Anm. 5),
-falls beide Elternteile verstorben sind 8 312 S (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 885 S (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
-(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
+  - aa) bis zur Vollendung des 24. Lebensjahres 228,99 € (Anm. 3),
+falls beide Elternteile verstorben sind 343,82 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 406,90 € (Anm. 5),
+falls beide Elternteile verstorben sind 613,14 € (Anm. 2).
+Der Richtsatz nach lit. a erhöht sich um 65,26 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 12 037 S
-Anm. 2: für 2001: 8 437 S
-Anm. 3: für 2001: 3 151 S
-Anm. 4: für 2001: 4 731 S
-Anm. 5: für 2001: 5 599 S
-Anm. 6: für 2001: 898 S)
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 900,13 €
+Anm. 2: für 2002: 630,92 €
+Anm. 3: für 2002: 235,63 €
+Anm. 4: für 2002: 353,79 €
+Anm. 5: für 2002: 418,70 €
+Anm. 6: für 2002: 67,15 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40027125","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
@@ -2510,19 +2516,35 @@ für 2001: 203 S)
 **Geldleistungen während der Gewährung von Maßnahmen der Gesundheitsvorsorge durch den Versicherungsträger**
 § 170. (1) Für die Dauer der Unterbringung eines Versicherten in einer der im § 169 Abs. 2 genannten Einrichtungen hat der Versicherungsträger dem Versicherten Familiengeld für seine Angehörigen (§ 83), wenn sie ihren gewöhnlichen Aufenthalt im Inland haben, bzw. Taggeld zu gewähren, wenn ein Krankengeldanspruch gemäß § 139 Abs. 1 bis 4 des Allgemeinen Sozialversicherungsgesetzes weggefallen ist. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
 (2) Leistungen gemäß Abs. 1 sind nur zu gewähren, wenn der Versicherte das Ruhen seines Gewerbebetriebes bzw. seiner Befugnis zur Ausübung der die Pflichtversicherung begründenden Erwerbstätigkeit angezeigt hat und wenn unmittelbar vor Erstattung der Anzeige die persönliche Arbeitsleistung des Versicherten zur Aufrechterhaltung des Betriebes notwendig war.
-(3) Das Familiengeld beträgt 27 S täglich, das Taggeld beträgt 12 S täglich.
+(3) Das Familiengeld beträgt 1,96 € täglich, das Taggeld beträgt 0,87 € täglich.
 (4) Kommen mehrere Angehörige (§ 159) in Betracht, ist der Anspruch auf Familiengeld gegeben, wenn die Voraussetzungen dafür auch nur bei einem Angehörigen erfüllt sind.
-(5) Anspruch auf Familiengeld besteht nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund von Pensions(Renten)ansprüchen aus der Unfallversicherung oder aus einer Pensionsversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 2 707 S (Anm. 1) monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
-(____________________
-Anm. 1: gemäß BGBl. Nr. 854/1992 für 1993: 3 716 S
-gemäß BGBl. Nr. 889/1993 für 1994: 3 939 S
-gemäß BGBl. Nr. 1026/1994 für 1995: 4 136 S
-gemäß BGBl. Nr. 808/1995 für 1996: 4 314 S
-gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 4 590 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 4 673 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 4 766 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
+(5) Anspruch auf Familiengeld besteht nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund von Pensions(Renten)ansprüchen aus der Unfallversicherung oder aus einer Pensionsversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 355,01 € (Anm. 1) monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 361,40 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 370,80 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 378,96 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 387,68 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 399,31 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 408,89 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 418,29 €
+gemäß BGBl. II Nr. 346/2008 für 2009: 428,75 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 439,04 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 448,26 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 450,95 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 463,58 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 473,78 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 486,57 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 498,25 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 510,21 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 525,01 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 535,51 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 552,11 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 570,33 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 582,31 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 600,36 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 621,37 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 660,52 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12098668","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
@@ -3121,7 +3143,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 **Vorläufiger Verwalter**
 § 223. (1) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der aus Vertretern der Versicherten bestehen soll und dessen Aufgaben und Befugnisse vom Bundesminister für Arbeit und Soziales bestimmt werden; die Vorschriften der §§ 197 Abs. 2 bis 6 und 205 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 198 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
 (2) Die Bestimmungen des Abs. 1 über die Auflösung eines Verwaltungskörpers und die Übertragung der vorläufigen Geschäftsführung und Vertretung auf einen vorläufigen Verwalter sind entsprechend anzuwenden, solange und soweit ein Verwaltungskörper die ihm obliegenden Geschäfte nicht ausführt.
-(3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 200 000 S, über den Abschluß von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch den Bundesminister für Arbeit und Soziales als Aufsichtsbehörde.
+(3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 14 534,57 €, über den Abschluß von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch den Bundesminister für Arbeit und Soziales als Aufsichtsbehörde.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12098728","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
@@ -3300,18 +3322,60 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 **Mindestbeitragsgrundlage**
 § 236. Bei den in Art. II Abs. 3 der 24. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 705/1976, bzw. im Art. II Abs. 6 der 5. Novelle zum Gewerblichen Selbständigen-Krankenversicherungsgesetz 1971, BGBl. Nr. 706/1976, bezeichneten Personen gilt abweichend von der Vorschrift des § 25 Abs. 4 als Mindestbeitragsgrundlage
-- a) in der Pensionsversicherung der Betrag von 4 920 S (Anm. 1) bei Versicherten nach Art. II Abs. 1 der 21. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 32/1973, der Betrag von 2 746 S (Anm. 2),
-- b) in der Krankenversicherung der Betrag von 2 746 S (Anm. 2).
+- a) in der Pensionsversicherung der Betrag von 644,83 € (Anm. 1) bei Versicherten nach Art. II Abs. 1 der 21. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 32/1973, der Betrag von 360,02 € (Anm. 2),
+- b) in der Krankenversicherung der Betrag von 360,02 € (Anm. 2).
 An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 431/1997 für 1998: 8 337 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 8 487 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 8 657 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 8 873 S
-Anm. 2: für 1998: 4 654 S
-für 1999: 4 738 S
-für 2000: 4 833 S
-für 2001: 4 954 S)
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 656,44 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 673,51 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 688,33 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 704,16 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 725,28 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 742,69 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 759,77 €
+gemäß BGBl. II Nr. 346/2008 für 2009: 778,76 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 797,45 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 814,20 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 819,09 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 842,02 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 860,54 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 883,77 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 904,98 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 926,70 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 953,57 €
+gemäß BGBl. II Nr. 329/2018, für 2019: 972,64 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 002,79 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 035,88 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 057,63 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 1 090,42 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1 128,58 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 199,68 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 287,26 €
+Anm. 2: für 2002: 366,50 €
+für 2003: 376,03 €
+für 2004: 384,30 €
+für 2005: 393,14 €
+für 2006: 404,93 €
+für 2007: 414,65 €
+für 2008: 424,19 €
+für 2009: 434,79 €
+für 2010: 445,22 €
+für 2011: 454,57 €
+für 2012: 457,30 €
+für 2013: 470,10 €
+für 2014: 480,44 €
+für 2015: 493,41 €
+für 2016: 505,25 €
+für 2017: 517,38 €
+für 2018: 532,38 €
+für 2019: 543,03 €
+für 2020: 559,86 €
+für 2021: 578,34 €
+für 2022: 590,49 €
+für 2023: 608,80 €
+für 2024: 630,11 €
+für 2025: 669,81 €
+für 2026: 718,71 €)
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR12098746","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
@@ -3419,12 +3483,6 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 **Schlußbestimmungen**
 **Anwendung des Gewerblichen Sozialversicherungsgesetzes**
 § 246. Wenn in anderen Gesetzen auf Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des Gewerblichen Selbständigen-Krankenversicherungsgesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
-
-## § 246a
-<!-- {"label":"§ 246a","id":"NOR12098757","since":"1986-01-01"} -->
-
-**Sonderbestimmung für Zollausschlußgebiete**
-§ 246a. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
 
 ## § 247
 <!-- {"label":"§ 247","id":"NOR12098758","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
