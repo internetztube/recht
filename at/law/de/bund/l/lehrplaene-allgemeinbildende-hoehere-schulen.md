@@ -27,3 +27,10 @@ language_status: "official"
 - 2. hinsichtlich der 6. Klasse mit 1. September 1994
 - 3. hinsichtlich der 7. Klasse mit 1. September 1995 und
 - 4. hinsichtlich der 8. Klasse mit 1. September 1996.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40070512","since":"2000-05-12","amended_by":"BGBl. II Nr. 133/2000"} -->
+
+**Artikel IV**
+**Bekanntmachung**
+Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
