@@ -12,13 +12,6 @@ language_status: "official"
 
 # Strafvollzugsanpassungsgesetz
 
-## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12029535","since":"1975-01-01"} -->
-
-**Artikel I**
-**Änderungen des Strafvollzugsgesetzes**
-(Anm.: Änderung des Strafvollzugsgesetzes, BGBl. Nr. 144/1969)
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12029536","since":"1975-01-01"} -->
 
