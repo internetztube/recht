@@ -79,38 +79,10 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (3) Daneben können auch allenfalls erforderliche Umschuldungen und Prolongationen von Kreditoperationen vorgenommen werden.
 (4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
-## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12157010","since":"1996-08-01"} -->
-
-§ 6. (Anm.: Art. II) (1) Der Bundesminister für Finanzen wird ermächtigt, für die von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 5 durchzuführenden Kreditoperationen namens des Bundes Haftungen als Bürge und Zahler gemäß § 1357 des Allgemeinen bürgerlichen Gesetzbuches oder in der Form von Garantien zu übernehmen.
-(2) Der Bundesminister für Finanzen darf von der in Abs. 1 erteilten Ermächtigung nur Gebrauch machen, wenn
-- a) der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung 77 400 Millionen Schilling an Kapital und 77 400 Millionen Schilling an Zinsen und Kosten nicht übersteigt.
-- b) die Kreditoperation im Einzelfall den Betrag (Gegenwert) von 6 000 Millionen Schilling an Kapital nicht übersteigt,
-- c) die Laufzeit der Kreditoperation im Einzelfall 30 Jahre nicht übersteigt,
-- d) die Laufzeit der Kreditoperation nicht nach dem 31. Dezember 2015 endet,
-- e) die prozentuelle Gesamtbelastung bei Kreditoperationen in inländischer oder ausländischer Währung unter Zugrundelegung der im § 65b Abs. 2 BHG umschriebenen finanzmathematischen Formel das im § 65b Abs. 1 BHG bestimmte jeweilige Höchstausmaß zum Zeitpunkt der Konditionenvereinbarung nicht überschreitet. Beträgt bei Kreditoperationen in inländischer Währung der geltende Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank 1% oder weniger oder beträgt bei Kreditoperationen in ausländischer Währung das arithmetische Mittel der im § 65b Abs. 1 Z 3 BHG angeführten offiziellen Diskontsätze 1% oder weniger, so können die Kreditoperationen eine höhere prozentuelle Gesamtbelastung aufweisen, wenn der Bund als Haftungsträger hieraus wirtschaftliche Vorteile erwarten kann.
-- f) (Anm.: aufgehoben durch BGBl. Nr. 383/1996)
-(3) (Anm.: aufgehoben durch BGBl. Nr. 383/1996)
-(4) (Anm.: aufgehoben durch BGBl. Nr. 383/1996)
-(5) (Anm.: aufgehoben durch BGBl. Nr. 383/1996)
-(6) Wird die Haftung des Bundes gemäß Abs. 1 und Abs. 2 für Kreditoperationen in ausländischer Währung übernommen, so sind diese zu den im Zeitpunkt der Haftungsübernahme vom Bundesminister für Finanzen jeweils festgesetzten Kassenwerten auf die genannten Höchstbeträge anzurechnen.
-(7) Der Bundesminister für Finanzen wird ermächtigt, die gemäß Abs. 1 und Abs. 2 übernommenen Haftungen über die vertraglich vereinbarte Laufzeit zu erstrecken,
-- a) wenn eine Prolongierung der Fälligkeit der Verpflichtungen aus Kreditoperationen vertraglich vorgesehen ist und vom Schuldner in Anspruch genommen wird oder zur Vermeidung einer Inanspruchnahme des Bundes aus der Haftung infolge unvorhersehbar eingetretener wirtschaftlicher und finanzieller Schwierigkeiten des Hauptschuldners geboten ist und der Gläubiger zustimmt,
-- b) wenn die Mehrleistungen an Zinsen im Haftungsrahmen für Zinsen und Kosten Deckung finden und
-- c) wenn die sich jeweils ergebende Gesamtlaufzeit die in Abs. 2 lit. c und d festgesetzte Laufzeit nicht übersteigt.
-
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR12149199","since":"1987-01-01"} -->
 
 § 7. (Anm.: Art. II) Für die Übernahme der Haftung durch den Bund ist kein Entgelt zu entrichten.
-
-## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12149200","since":"1991-08-03"} -->
-
-§ 8. (Anm.: Art. II) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat den in § 2 Abs. 3 genannten Gesellschaften die zur Erfüllung ihrer Aufgaben notwendigen Gelder auf Grund des Bauzeit- und Kostenplanes bzw. Finanzierungsplanes (Abs. 2) je nach Bedarf zuzuweisen.
-(2) Die im § 2 Abs. 3 genannten Gesellschaften haben im Wege der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft dem Bundesminister für wirtschaftliche Angelegenheiten bezüglich jener Bundesstraßenteilstrecken, mit deren Planung und Errichtung sie betraut sind, rechtzeitig Bauzeit- und Kostenpläne und bezüglich jener Bundesstraßenteilstrecken, mit deren Erhaltung sie betraut sind, auch Pläne für Erhaltungsmaßnahmen und allfällige Erweiterungsmaßnahmen zur Genehmigung vorzulegen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesminister für Finanzen jährlich bis 30. Juni detaillierte Finanzierungspläne für das Folgejahr vorzulegen.
-(3) Die Verwendung der Gelder ist gegenüber der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft entsprechend nachzuweisen.
-(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters die aus der Bestimmung des § 2 Abs. 2 erwachsenden Verpflichtungen in der Form zu erfüllen, daß die entsprechenden Beträge dem Bund (Bundesministerium für wirtschaftliche Angelegenheiten) über Anforderung überwiesen werden.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12149201","since":"1988-07-01","amended_by":"BGBl. Nr. 325/1988"} -->
@@ -122,11 +94,6 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 <!-- {"label":"Art. 2 § 10","id":"NOR12157544","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 10. (Anm.: Art. II) Der Bund, vertreten durch den Bundesminister für wirtschaftliche Angelegenheiten, hat nach Maßgabe der im jährlichen Bundesfinanzgesetz erteilten Ermächtigung dafür Sorge zu tragen, daß der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die zur Erfüllung ihrer Aufgaben und Aufrechterhaltung der Liquidität und des Eigenkapitals notwendigen Mittel zur Verfügung stehen, soweit die Aufgaben in den jährlich im vorhinein mit dem Bund abgestimmten Kostenplänen für Planung, Bau, Erhaltung, Finanzierung und Verwaltung umfaßt sind.
-
-## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR12149203","since":"1982-11-01"} -->
-
-§ 11. (Anm.: Art. II) Die Forderung der Autobahnen- und Schnellstraßen-Finanzierungs- Aktiengesellschaft gegen den Bund auf Kostenersatz gemäß § 10 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Gesellschaft einzusetzen, den sie für die Finanzierung der in § 2 genannten Vorhaben und zur Deckung ihrer Kosten aufgewendet hat.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR12157545","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -154,26 +121,6 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 <!-- {"label":"Art. 2 § 16","id":"NOR12157548","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 16. (Anm.: Art. II) Art. II § 6 Abs. 2 lit. a bis d, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes 1997 außer Kraft.
-
-## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12149206","since":"1982-11-01"} -->
-
-Artikel III
-Überschreitungsermächtigung
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, im Jahre 1982 die beim finanzgesetzlichen Ansatz 1/54072 infolge der Bereitstellung des Grundkapitals gemäß Artikel II § 1 anfallenden Mehrausgaben bis zur Höhe von 25 Millionen Schilling zu tätigen und die dadurch eintretende Jahresausgabenüberschreitung in Mehreinnahmen beim finanzgesetzlichen Ansatz 2/54074 zu bedecken.
-
-## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12149207","since":"1982-11-01"} -->
-
-§ 2. (Anm.: Art. III) Die Überweisungen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zur Finanzierung von Baumaßnahmen gemäß Artikel II § 2 Abs. 2 sind in der Anlage I (Bundesvoranschlag) zum Bundesfinanzgesetz 1982 bei dem neu zu eröffnenden Ansatz 2/64305 „Beitrag der ASFINAG'' zu vereinnahmen.
-
-## Art. 3 § 3
-<!-- {"label":"Art. 3 § 3","id":"NOR12149208","since":"1982-11-01"} -->
-
-§ 3. (Anm.: Art. III) Die beim Ansatz 2/64305 „Beitrag der ASFINAG'' anfallenden Mehreinnahmen sind zur Bedeckung der mit Bundesgesetz vom 1. April 1982, BGBl. Nr. 167 (Budgetüberschreitungsgesetz 1982) bei den finanzgesetzlichen Ansätzen 1/64303 „Bundesstraßenverwaltung (sonstige Gebarung);
-Bundesstraßen B; Anlagen'' mit 165 300 000 Schilling, 1/64313 „Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen S;
-Anlagen'' mit 329 300 000 Schilling und 1/64333 Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen A;
-Anlagen'' mit 1 005 400 000 Schilling genehmigten Überschreitungen heranzuziehen. Demgemäß vermindert sich die im § 2 lit. b des Bundesgesetzes BGBl. Nr. 167/1982 angeführte Bedeckung um den Betrag von 1 500 000 000 Schilling.
 
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR12149209","since":"1991-08-03"} -->
@@ -273,61 +220,6 @@ Artikel V
 <!-- {"label":"Art. 5 § 2","id":"NOR12149218","since":"1982-11-01"} -->
 
 § 2. (Anm.: Art. V) Die in Artikel II § 2 Abs. 3 angeführten Rechtsvorschriften werden unter Berücksichtigung der Bestimmungen dieses Bundesgesetzes durch ein besonderes Bundesgesetz neu geregelt.
-
-## Art. 6 § 1
-<!-- {"label":"Art. 6 § 1","id":"NOR12149219","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
-
-Artikel VI
-Finanzierung von Bundeshochbauten
-§ 1. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters die Finanzierung von Hochbauten des Bundes für die Bereiche der Schulen der Unterrichtsverwaltung, der Schulen der Wissenschaftsverwaltung, der Bauten für die Landesverteidigung und der sonstigen Bundesgebäude bis zu einem Kostenbetrag von 5 000 Millionen Schilling zu übernehmen.
-
-## Art. 6 § 2
-<!-- {"label":"Art. 6 § 2","id":"NOR12149220","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
-
-§ 2. (Anm.: Art. VI) Für die zur Erfüllung der Aufgabe gemäß § 1 erforderlichen Kreditoperationen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und Haftungsübernahmen des Bundes gelten die Bestimmungen des Artikels II § 5 und § 6 sinngemäß.
-Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 5 000 Millionen Schilling an Kapital und 5 000 Millionen Schilling an Zinsen und Kosten nicht übersteigen.
-
-## Art. 6 § 3
-<!-- {"label":"Art. 6 § 3","id":"NOR12149221","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
-
-§ 3. (Anm.: Art. VI) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.
-
-## Art. 7 § 1
-<!-- {"label":"Art. 7 § 1","id":"NOR12149222","since":"1993-01-01","amended_by":"BGBl. Nr. 963/1993"} -->
-
-Artikel VII
-Finanzierung von Eisenbahn-Hochleistungsstrecken
-§ 1. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung der Planung von Eisenbahnen gemäß dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, zu übernehmen.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Finanzierung des Baues folgender Eisenbahnen, soweit diese gemäß dem Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, zu Hochleistungsstrecken erklärt werden, zu übernehmen:
-- a) Strecke Wien - Salzburg inklusive Verbindungsstrecke zwischen Westbahn und Südbahn im Raum Wien,
-- b) Strecke Wien - Spielfeld, Neubau Semmeringtunnel,
-- c) Passau bzw. Bischofshofen - Spielfeld-Straß einschließlich Traun - Marchtrenk sowie Bruck an der Mur - St. Michael,
-- d) Tauernstrecke Salzburg - Rosenbach, Schwarzach/St. Veit - Spittal an der Drau,
-- e) Brennerachse, Umfahrung Innsbruck und Kufstein - Fritzens/Wattens,
-- f) Innsbruck - Staatsgrenze bei Feldkirch, St. Jakob - St. Anton,
-- g) Wien - Pottendorf - Wiener Neustadt,
-- h) Wien - Staatsgrenze bei Nickelsdorf.
-(3) Die Finanzierung ist für einen Kostenbetrag von bis zu 23 000 Millionen Schilling zu übernehmen.
-(4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat ferner die Finanzierung sonstiger Investitionsausgaben für Eisenbahnanlagen der Österreichischen Bundesbahnen für einen Kostenbetrag von bis zu 900 Millionen Schilling im Jahr 1993 zu übernehmen. Der im Abs. 3 festgelegte Gesamtfinanzierungsrahmen gilt auch für diese Ausgaben.
-
-## Art. 7 § 2
-<!-- {"label":"Art. 7 § 2","id":"NOR12149223","since":"1991-08-03","amended_by":"BGBl. Nr. 419/1991"} -->
-
-§ 2. (Anm.: Art. VII) (1) Für die zur Erfüllung der Aufgabe gemäß § 1 erforderlichen Kreditoperationen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und Haftungsübernahmen des Bundes gelten die Bestimmungen des Artikels II § 5 und § 6 sinngemäß.
-(2) Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 23 000 Millionen Schilling an Kapital und 23 000 Millionen Schilling an Zinsen und Kosten nicht übersteigen.
-
-## Art. 7 § 3
-<!-- {"label":"Art. 7 § 3","id":"NOR12149227","since":"1993-01-01","amended_by":"BGBl. Nr. 963/1993"} -->
-
-§ 3. (Anm.: Art. VII) (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat der mit Hochleistungsstreckengesetz, BGBl. Nr. 135/1989, eingerichteten Gesellschaft, soweit diese mit Planung und Bau von Hochleistungsstrecken gemäß § 1 betraut ist, die notwendigen Gelder auf Grund des Bauzeit- und Kostenplanes bzw. Finanzierungsplanes nach Bedarf zuzuweisen.
-(2) Die im Abs. 1 bezeichnete Gesellschaft hat im Wege der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft dem Bundesminister für öffentliche Wirtschaft und Verkehr bezüglich jener Hochleistungsstrecken, mit deren Planung und Errichtung sie betraut ist, rechtzeitig Bauzeit- und Kostenpläne zur Genehmigung vorzulegen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat dem Bundesminister für Finanzen jährlich bis 30. Juni detaillierte Finanzierungspläne für das Folgejahr vorzulegen.
-(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters den Österreichischen Bundesbahnen, soweit diese den Bau von Hochleistungsstrecken gemäß § 1 Abs. 2 und sonstiger Eisenbahnanlagen gemäß § 1 Abs. 4 durchführen, die notwendigen Gelder nach Bedarf zuzuweisen. Die Bestimmungen der Abs. 1 und 2 über die Bauzeit- und Kostenpläne sowie Finanzierungspläne gelten sinngemäß.
-(4) Die Verwendung der Gelder ist gegenüber der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nachzuweisen.
-
-## Art. 7 § 4
-<!-- {"label":"Art. 7 § 4","id":"NOR12149228","since":"1989-03-24","amended_by":"BGBl. Nr. 136/1989"} -->
-
-§ 4. (Anm.: Art. VII) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.''
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR12149229","since":"1991-08-03"} -->
