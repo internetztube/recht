@@ -341,7 +341,10 @@ festzusetzen.
 (4) Pauschalierte Nebengebühren sind mit dem jeweiligen Monatsbezug im voraus auszuzahlen.
 (5) Der Anspruch auf pauschalierte Nebengebühren wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die pauschalierte Nebengebühr von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt.
 (6) Die pauschalierte Nebengebühr ist neu zu bemessen, wenn sich der ihrer Bemessung zugrunde liegende Sachverhalt wesentlich geändert hat. Die Neubemessung wird im Falle der Erhöhung der pauschalierten Nebengebühr mit dem auf die Änderung folgenden Monatsersten, in allen anderen Fällen mit dem auf die Zustellung des Bescheides folgenden Monatsersten wirksam.
-(7) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
+(7) Tritt ein Beamter mit Anspruch auf eine durch Verordnung pauschalierte Nebengebühr unmittelbar
+- 1. nach Ablauf eines Karenzurlaubes oder
+- 2. im Anschluß an einen Präsenz- oder Zivildienst erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so gebührt ihm diese Nebengebühr für den betreffenden Kalendermonat in dem Ausmaß, das sich aus § 13 Abs. 4 ergibt.
+(8) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12109517","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -2240,7 +2243,7 @@ ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
 ------------------------------------------
 Anwendungsbereich und Gehalt
-§ 82a. (1) Dieser Abschnitt ist auf die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung anzuwenden.
+§ 82a. (1) Dieser Abschnitt ist auf die Beamten der Post- und Telegraphenverwaltung und auf die Beamten in der Fernmeldehoheitsverwaltung im Fernmeldezentralbüro, in den nachgeordneten Fernmeldebüros sowie im Frequenz- und Zulassungsbüro anzuwenden.
 (2) Das Gehalt des Beamten der Post- und Telegraphenverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
 ---------------------------------------------------------------------
 in in der Verwendungsgruppe
@@ -2288,14 +2291,15 @@ Außerordentliche Vorrückung und Dienstalterszulage
 Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
-in den Gehaltsstufen ab der
-auf in der ---------------------------- Gehalts-
-Arbeitsplätzen Dienstzu- 1 bis 10 11 bis 14 stufe 15
-der Verwendungs- lagen- -----------------------------------------
-gruppe gruppe Schilling
+auf Arbeits- in den Gehaltsstufen ab der Gehalts-
+plätzen der in der Dienst- ---------------------- stufe 15
+Verwendungs- zulagengruppe 1 bis 10 11 bis 14
+gruppe ---------------------------------------
+Schilling
 ---------------------------------------------------------------------
 S 13 216 25 233 40 373
 1 11 640 14 549 26 188
+1b 8 729 14 549 26 188
 PT 1 2 8 729 11 640 23 276
 3 8 001 10 912 14 549
 3b 7 272 10 185 14 549
@@ -2303,148 +2307,157 @@ PT 1 2 8 729 11 640 23 276
 S 11 978 17 005 21 134
 1 7 272 10 185 12 367
 1b 1 456 6 547 12 367
-PT 2 2 2 910 6 547 8 729
-2b 1 019 2 910 8 729
+2 2 910 6 547 8 729
+PT 2 2b 1 019 2 910 8 729
 3 1 456 2 910 5 820
 3b 1 019 2 910 5 820
 ---------------------------------------------------------------------
 1 1 456 2 910 4 366
-PT 3 1b 1 019 2 910 4 366
-2 1 019 2 037 3 054
+1b 1 019 2 910 4 366
+PT 3 2 1 019 2 037 3 054
 3 726 1 164 1 599
 ---------------------------------------------------------------------
 PT 4 1 650 946 1 380
 ---------------------------------------------------------------------
 PT 5 1 291 436 584
-(2) Den Dienstzulagengruppen werden folgende Richtfunktionen
-zugewiesen:
 ---------------------------------------------------------------------
-in der der im
-Verwen- Dienst- ---------------------------------------------------
-dungs- zulagen- Verwaltungs- Post- Postauto- Fernmelde-
-gruppe gruppe dienst dienst dienst dienst
----------------------------------------------------------------------
-Leiter einer Leiter des
-S Gruppe in - - Fernmelde-
-einer Dion technischen
-Zentral-
-amtes
--------------------------------------------------------------
-Leiter der Leiter des
-Postauto- Fernmelde-
-1 - - leitung betriebs-
-Wien amtes Wien,
-Graz oder
-Linz
--------------------------------------------------------------
-Leiter einer - Leiter Leiter
-PT 1 2 Abteilung in einer eines
-einer Dion sonstigen sonstigen
-Postauto- Fernmelde-
-leitung betriebs-
-amtes
--------------------------------------------------------------
-Postauto- Stellver-
-dienst treter des
-3 - - Control- Leiters
-ler A eines Fern-
-meldebe-
-triebsamtes
--------------------------------------------------------------
-Referent A in
-3b der GenDion - - -
----------------------------------------------------------------------
-S Leiter des FGA - - -
--------------------------------------------------------------
-Referent A in Leiter Leiter Leiter
-einer Dion eines einer der Techni-
-1 Postamtes Abteilung schen
-I. Klasse, in einer Stelle in
-erster Postauto- einem Fern-
-Stufe leitung meldebe-
-triebsamt
--------------------------------------------------------------
-Referent B in
-der GenDion,
-1b Referent B 1 - - -
-in einer Dion
--------------------------------------------------------------
-Stellvertreter Leiter Leiter Leiter
-des Leiters eines einer eines
-des Rechen- Postamtes Postauto- Betriebsbe-
-zentrums I. Klasse, stelle zirkes mit
-2 zweiter (bzw. Post- mehr als
-PT 2 Stufe garage) I 15 000
-Teilnehmern
-oder eines
-Betriebsbe-
-zirkes B in
-einem Fern-
-meldebe-
-triebsamt
--------------------------------------------------------------
-Referent B 2 Referent in
-in einer Dion gehobener
-2b - - technischer
-Verwendung
-im Fern-
-meldetech-
-nischen
-Zentralamt
--------------------------------------------------------------
-Leiter der Leiter Leiter Leiter
-3 RZ-Planung eines einer eines
-Postamtes Postauto- Kabelmeß-
-I. Klasse, stelle und
-dritter (bzw. Post- Instandhal-
-Stufe garage) II tungs-
-dienstes
--------------------------------------------------------------
-Referent B 3
-3b in einer Dion - - -
----------------------------------------------------------------------
-Anwendungsor- Leiter Leiter Leiter
-ganisator eines einer einer
-1 Postamtes Postauto- Planungs-
-II. stelle gruppe in
-Klasse, (bzw. einer Bau-
-erster Postgarage) und Pla-
-Stufe III nungsstelle
--------------------------------------------------------------
-Referent B 4 - - -
-1b in einer Dion
--------------------------------------------------------------
-PT 3 Programmierer Leiter Leiter Meßspe-
-2 eines einer zialist
-Postamtes Postauto-
-II. stelle
-Klasse, (bzw.
-zweiter Postgarage)
-Stufe IV
--------------------------------------------------------------
-Leiter Leiter Systemtech-
-eines einer niker/OES
-3 - Postamtes Postauto- im Turnus-
-II. stelle dienst mit
-Klasse, (bzw. regelmäßi-
-dritter Postgarage) gem Nacht-
-Stufe V dienst
----------------------------------------------------------------------
-Leiter Heimauf-
-PT 4 1 - eines - aufsicht in
-Postamtes einem Lehr-
-II. Klasse, lingswohn-
-Stufe 4b heim
----------------------------------------------------------------------
-PT 5 1 - Leiter
-eines - -
-Postamtes
-III. Klasse
-Die in der Tabelle verwendeten Abkürzungen bedeuten:
-- 1. "Dion": Post- und Telegraphendirektion,
-- 2. "GenDion": Generaldirektion für die Post- und Telegraphenverwaltung,
-- 3. "OES": Österreichisches elektronisches System (Österreichisches digitales Telefonsystem) und
-- 4. "RZ": Rechenzentrum.
+(2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
+1. in der Verwendungsgruppe PT 1:
+1.1. in der Dienstzulagengruppe S:
+1.1.1. im Verwaltungsdienst:
+Leiter einer Gruppe in einer Post- und Telegraphendirektion,
+1.1.2. im Fernmeldedienst:
+Leiter des Fernmeldetechnischen Zentralamtes,
+1.1.3. in der Fernmeldehoheitsverwaltung:
+Leiter einer Abteilung im Fernmeldezentralbüro,
+1.2. in der Dienstzulagengruppe 1:
+1.2.1. im Postautodienst:
+Leiter der Postautoleitung Wien,
+1.2.2. im Fernmeldedienst:
+Leiter des Fernmeldebetriebsamtes Wien, Graz oder Linz,
+1.3. in der Dienstzulagengruppe 1b:
+1.3.1. im Verwaltungsdienst:
+Leiter eines Referates in der Generaldirektion für die Post- und Telegraphenverwaltung,
+1.3.2. in der Fernmeldehoheitsverwaltung:
+Leiter eines Referates im Fernmeldezentralbüro,
+1.4. in der Dienstzulagengruppe 2:
+1.4.1. im Verwaltungsdienst:
+Leiter einer Abteilung in einer Post- und Telegraphendirektion,
+1.4.2. im Postautodienst:
+Leiter einer Postautoleitung (ausgenommen Wien),
+1.4.3. im Fernmeldedienst:
+Leiter eines Fernmeldebetriebsamtes (ausgenommen Wien, Graz, Linz),
+1.4.4. in der Fernmeldehoheitsverwaltung:
+Leiter eines Fernmeldebüros,
+1.5. in der Dienstzulagengruppe 3:
+1.5.1. im Verwaltungsdienst:
+Referent A in der Generaldirektion für die Post- und Telegraphenverwaltung,
+1.5.2. im Postautodienst:
+Postautodienst - Controller A,
+1.5.3. im Fernmeldedienst:
+Stellvertreter des Leiters eines Fernmeldebetriebsamtes,
+1.5.4. in der Fernmeldehoheitsverwaltung:
+Referent A im Fernmeldezentralbüro,
+1.6. in der Dienstzulagengruppe 3b:
+1.6.1. im Verwaltungsdienst:
+Leiter eines Referates in einer Abteilung einer Post- und Telegraphendirektion,
+2. in der Verwendungsgruppe PT 2:
+2.1. in der Dienstzulagengruppe S:
+2.1.1. im Verwaltungsdienst:
+Leiter des Fernmeldegebührenamtes,
+2.2. in der Dienstzulagengruppe 1:
+2.2.1. im Verwaltungsdienst:
+Referent A in einer Post- und Telegraphendirektion,
+2.2.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, erster Stufe,
+2.2.3. im Postautodienst:
+Leiter einer Abteilung in einer Postautoleitung
+2.2.4. im Fernmeldedienst:
+Leiter der Technischen Stelle in einem Fernmeldebetriebsamt,
+2.2.5. in der Fernmeldehoheitsverwaltung:
+Referent A im Fernmeldebüro,
+2.3. in der Dienstzulagengruppe 1b:
+2.3.1. im Verwaltungsdienst:
+Referent B in der Generaldirektion für die Post- und Telegraphenverwaltung und Referent B 1 in einer Post- und Telegraphendirektion,
+2.3.2. in der Fernmeldehoheitsverwaltung:
+Referent B im Fernmeldezentralbüro,
+2.4. in der Dienstzulagengruppe 2:
+2.4.1. im Verwaltungsdienst:
+Stellvertreter des Leiters des Rechenzentrums,
+2.4.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, zweiter Stufe,
+2.4.3. im Postautodienst:
+Leiter einer Postautostelle I,
+2.4.4. im Fernmeldedienst:
+Leiter eines Betriebsbezirkes mit mehr als 15 000 Teilnehmern oder eines Betriebsbezirkes B in einem Fernmeldebetriebsamt,
+2.4.5. in der Fernmeldehoheitsverwaltung:
+Leiter der Funküberwachungsstelle Wien,
+2.5. in der Dienstzulagengruppe 2b:
+2.5.1. im Verwaltungsdienst:
+Referent B 2 in einer Post- und Telegraphendirektion,
+2.5.2. im Fernmeldedienst:
+Referent in gehobener technischer Verwendung im Fernmeldetechnischen Zentralamt,
+2.5.3. in der Fernmeldehoheitsverwaltung:
+Referent B in gehobener technischer Verwendung im Frequenzbüro und im Zulassungsbüro,
+2.6. in der Dienstzulagengruppe 3:
+2.6.1. im Verwaltungsdienst:
+Leiter der RZ-Planung,
+2.6.2. im Postdienst:
+Leiter eines Postamtes I. Klasse, dritter Stufe,
+2.6.3. im Postautodienst:
+Leiter einer Postautostelle II,
+2.6.4. im Fernmeldedienst:
+Leiter eines Kabelmeß- und -instandhaltungsdienstes,
+2.6.5. in der Fernmeldehoheitsverwaltung:
+Leiter einer Funküberwachungsstelle (ausgenommen Wien),
+2.7. in der Dienstzulagengruppe 3b:
+2.7.1. im Verwaltungsdienst:
+Referent B 3 in einer Post- und Telegraphendirektion,
+2.7.2. in der Fernmeldehoheitsverwaltung:
+Referent B in einem Fernmeldebüro,
+3. in der Verwendungsgruppe PT 3:
+3.1. in der Dienstzulagengruppe 1:
+3.1.1. im Verwaltungsdienst:
+Anwendungsorganisator im Rechenzentrum,
+3.1.2. im Postdienst:
+Leiter eines Postamtes II. Klasse, erster Stufe,
+3.1.3. im Postautodienst:
+Leiter einer Postautostelle III,
+3.1.4. im Fernmeldedienst:
+Leiter einer Planungsgruppe in einer Bau- und Planungsstelle für Kommunikationstechnik,
+3.1.5. in der Fernmeldehoheitsverwaltung:
+Leiter eines Funküberwachungsbereiches,
+3.2. in der Dienstzulagengruppe 1b:
+3.2.1. im Verwaltungsdienst:
+Referent B 4 in einer Post- und Telegraphendirektion,
+3.3. in der Dienstzulagengruppe 2:
+3.3.1. im Verwaltungsdienst:
+Programmierer im Rechenzentrum,
+3.3.2. im Postdienst:
+Leiter eines Postamtes II. Klasse, zweiter Stufe,
+3.3.3. im Postautodienst:
+Leiter einer Postautostelle IV,
+3.3.4. im Fernmeldedienst:
+Meßspezialist,
+3.3.5. in der Fernmeldehoheitsverwaltung:
+Leiter der EDV- und Evidenzstelle in einer Funküberwachungsstelle,
+3.4. in der Dienstzulagengruppe 3:
+3.4.1. im Postdienst:
+Leiter eines Postamtes II. Klasse, dritter Stufe,
+3.4.2. im Postautodienst:
+Leiter einer Postautostelle V,
+3.4.3. im Fernmeldedienst:
+Systemtechniker/OES im Turnusdienst mit regelmäßigem Nachtdienst,
+4. in der Verwendungsgruppe PT 4:
+4.1. in der Dienstzulagengruppe 1:
+4.1.1. im Postdienst:
+Leiter eines Postamtes II. Klasse, Stufe 4b,
+4.1.2. im Fernmeldedienst:
+Heimaufsicht in einem Lehrlingswohnheim,
+5. in der Verwendungsgruppe PT 5:
+5.1. in der Dienstzulagengruppe 1:
+5.1.1. im Postdienst:
+Leiter eines Postamtes III. Klasse.
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
 (4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
