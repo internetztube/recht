@@ -1413,7 +1413,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 § 102. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40006134","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 103","id":"NOR40011611","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Leistungen**
 § 103. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
@@ -1421,8 +1421,8 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
   - a) die Alterspension (§ 121),
   - b) die vorzeitige Alterspension bei langer Versicherungsdauer (§ 122),
   - c) die vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a),
-  - d) die Gleitpension (§ 122b),
-  - e) die vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 122c);
+  - d) die Gleitpension (§ 122b);
+(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§ 123);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenpensionen (§ 126),
@@ -1606,7 +1606,7 @@ leistungsunwirksamer Ersatzmonat
 (2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40006148","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 111","id":"NOR40011612","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Wartezeit**
 § 111. (1) Der Anspruch auf jede der im § 103 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 110 erfüllt ist.
@@ -1620,7 +1620,7 @@ leistungsunwirksamer Ersatzmonat
   - b) wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, erhöht sich die Wartezeit nach lit. a je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils einen Monat bis zum Höchstausmaß von 180 Monaten;
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension 180 Monate;
-  - b) für die vorzeitige Alterspension wegen Erwerbsunfähigkeit 180 Beitragsmonate der Pflichtversicherung;
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 43/2000)
   - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate.
 (4) Die gemäß Abs. 3 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
 - 1. im Falle des Abs. 3 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
@@ -1631,7 +1631,7 @@ leistungsunwirksamer Ersatzmonat
 - 1. für die Alterspension und für Leistungen aus einem Versicherungsfall der Erwerbsunfähigkeit und des Todes, wenn bis zum Stichtag
   - a) mindestens 180 Beitragsmonate oder
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
-- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension und die vorzeitige Alterspension wegen Erwerbsunfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
+- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
 - 3. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
 
 ## § 112
@@ -1775,14 +1775,14 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 - 3. Bei Anwendung der Bestimmungen des § 134 sind die Alterspension gemäß § 253 Abs. 2 ASVG bzw. § 130 Abs. 2 GSVG der Alterspension gemäß § 121 Abs. 2 gleichzuhalten.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40006163","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 121","id":"NOR40011613","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **2. Unterabschnitt**
 **Besondere Bestimmungen**
 **Alterspension**
 § 121. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 111) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 130 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 141 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 134 ergebenden Höhe.
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122), eine Gleitpension (§ 122b) oder eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 122c) besteht.
+(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122) oder eine Gleitpension (§ 122b) besteht.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40006164","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1870,17 +1870,6 @@ für 2000: 24 506 S)
 (9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 130 ermittelte Pension nach § 134 zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
 (10) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
-## § 122c
-<!-- {"label":"§ 122c","id":"NOR40006167","since":"1998-01-01"} -->
-
-**Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
-§ 122c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
-- 1. die Wartezeit erfüllt hat (§ 111),
-- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist und infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die der (die) Versicherte zuletzt durch mindestens 60 Kalendermonate ausgeübt hat und wenn dessen (deren) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war, sofern dieser regelwidrige körperliche oder geistige Zustand bereits seit mindestens 20 Wochen andauert. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 122 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Als Zeiten einer Erwerbstätigkeit gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
-(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
-(4) Ein Antrag auf vorzeitige Alterspension wegen Erwerbsunfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
-
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40034974","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
@@ -1899,7 +1888,7 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 
 (4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 150 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 23 Abs. 9) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40034978","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 124","id":"NOR40034977","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -1995,11 +1984,11 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40006182","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 134","id":"NOR40011615","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 134. (1) Wird in den Fällen des § 121 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 122b Abs. 9.
-(2) In den Fällen der §§ 122, 122a und 122c, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 121 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(2) In den Fällen der §§ 122 und 122a, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 121 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
   - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
@@ -3114,7 +3103,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (Anm.: Z 6 und 7 aufgehoben durch BGBl. Nr. 104/1985)
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40006285","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 183","id":"NOR40011616","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **VIERTER TEIL**
 **Aufbau der Verwaltung**
@@ -3122,7 +3111,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **Haupt-, Landes- und Außenstellen**
 § 183. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle, durch Landesstellen und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
 (2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet. Die Hauptstelle hat die Verwaltung des Versicherungsträgers zu führen, soweit nicht einzelne Aufgaben durch Gesetz den Landesstellen zugewiesen sind.
-(3) Der Versicherungsträger hat für jedes Bundesland eine Landesstelle zu errichten, deren Sitz durch die Satzung zu bestimmen ist. Die Landesstellen haben für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
+(3) Der Versicherungsträger hat für die Bundesländer Niederösterreich und Wien eine gemeinsame und für jedes weitere Bundesland eine eigene Landesstelle zu errichten, deren jeweiliger Sitz durch die Satzung zu bestimmen ist. Die Landesstellen haben für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
 - 1. Entgegennahme der Meldungen;
 - 2. Standesführung und Kontrolle der Versicherten und Leistungsempfänger;
 - 3. Feststellung der Versicherungspflicht und der Versicherungsberechtigung;
@@ -3172,7 +3161,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40006288","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 186","id":"NOR40011682","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 186. (1) Die Versicherungsvertreter sind von den örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten nach ihrer fachlichen Eignung in die Verwaltungskörper des Versicherungsträgers zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
@@ -3221,20 +3210,20 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 § 190. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40006293","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 191","id":"NOR40011618","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Zusammensetzung der Verwaltungskörper**
 § 191. (1) Die Zahl der Versicherungsvertreter beträgt:
-- 1. in der Generalversammlung 60,
-- 2. im Vorstand 14,
-- 3. in der Kontrollversammlung 9,
+- 1. in der Generalversammlung 60;
+- 2. im Vorstand 14;
+- 3. in der Kontrollversammlung 9;
 - 4. in den Landesstellenausschüssen
-Niederösterreich 10,
+Niederösterreich/Wien 13,
 Oberösterreich und Steiermark jeweils 8,
 Burgenland und Kärnten jeweils 6,
-Salzburg und Tirol jeweils 5,
-Wien und Vorarlberg jeweils 3.
-(2) Die Mitglieder des Vorstandes und der Landesstellenausschüsse gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Versicherungsvertreter in der Generalversammlung in der Gruppe anzurechnen, der sie im Vorstand und in den Landesstellenausschüssen angehören.
+Salzburg und Tirol jeweils 5 und
+Vorarlberg 3.
+(2) Die Vorsitzenden der Landesstellenausschüsse sowie ein dem Bundesland Wien zuzurechnendes Mitglied des gemeinsamen Landesstellenausschusses Niederösterreich/Wien gehören gleichzeitig dem Vorstand an. Die Mitglieder des Vorstandes und der Landesstellenausschüsse gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Versicherungsvertreter in der Generalversammlung in der Gruppe anzurechnen, der sie im Vorstand und in den Landesstellenausschüssen angehören.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR40006294","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
@@ -3326,18 +3315,22 @@ Wien und Vorarlberg jeweils 3.
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40006303","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 201","id":"NOR40011619","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **ABSCHNITT IIIa**
 **Beirat**
 **Aufgaben des Beirates**
 § 201. (1) Der Versicherungsträger hat zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 202) an seinem Sitz einen Beirat zu errichten.
 (2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
-(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 202 Abs. 1 Z 1 oder 3 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
+(5) Der Vorsitzende des Beirates und sein Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
+- 1. an den Sitzungen der Generalversammlung und des Vorstandes mit beratender Stimme teilzunehmen;
+- 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
+(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 202 Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40006304","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 202","id":"NOR40011620","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Mitglieder des Beirates**
 § 202. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
@@ -3346,10 +3339,9 @@ Wien und Vorarlberg jeweils 3.
 - 3. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
 (2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohnsitz oder Betriebssitz im Gebiet der Republik Österreich haben. Überdies müssen sie zu diesem Zeitpunkt dem Versicherungsträger als Leistungsberechtigte oder Pflichtversicherte angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 202b Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
 (3) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(4) § 185 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
-- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 201 Abs. 2,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung und des Vorstandes (§ 213 Abs. 1 Z 5)
-gebühren.
+(4) § 185 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
+- 1. für die Teilnahme an Sitzungen des Beirates nach § 201 Abs. 2 höchstens viermal im Kalenderjahr,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung, des Vorstandes und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
 ## § 202a
 <!-- {"label":"§ 202a","id":"NOR40006305","since":"1994-01-01"} -->
@@ -3361,7 +3353,7 @@ gebühren.
 (2) § 189 erster und zweiter Satz ist anzuwenden.
 
 ## § 202b
-<!-- {"label":"§ 202b","id":"NOR40006306","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 202b","id":"NOR40011621","since":"2000-07-01"} -->
 
 **Bestellung der Beiratsmitglieder**
 § 202b. (1) Die Mitglieder des beim Versicherungsträger errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 190) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
@@ -3392,7 +3384,7 @@ gebühren.
 - 3. einem Sechstel aus Vertretern der im § 202 Abs. 1 Z 3 bezeichneten Gruppe.
 
 ## § 202e
-<!-- {"label":"§ 202e","id":"NOR40006309","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 202e","id":"NOR40011622","since":"2000-07-01"} -->
 
 **Vorsitz im Beirat, Sitzungen**
 § 202e. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 202 Abs. 1 Z 1 und Z 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
@@ -3485,7 +3477,7 @@ gebühren.
 § 212. Die Kosten der vom Bundesminister für Arbeit und Soziales als Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat der Versicherungsträger durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des Versicherungsträgers zu bestimmen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40006321","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 213","id":"NOR40011623","since":"2000-07-01"} -->
 
 **ABSCHNITT VI**
 **Satzung, Krankenordnung und Geschäftsordnungen**
