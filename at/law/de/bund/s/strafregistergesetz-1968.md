@@ -62,3 +62,20 @@ Gemeinsame Bestimmungen für Auskünfte und Bescheinigungen
 (3) Tilgungen ausländischer Verurteilungen nach dem Recht des Staates, in dem die Verurteilung erfolgt ist, sind in Auskünften und Bescheinigungen zu berücksichtigen, sobald die Tilgung der Bundespolizeidirektion Wien mit einer öffentlichen Urkunde mitgeteilt worden ist.
 (4) Sind im Strafregister keine oder nur solche Verurteilungen enthalten, die in die Auskunft bzw. Bescheinigung nicht aufgenommen werden dürfen, so hat die Auskunft bzw. Bescheinigung zu lauten:
 "Im Strafregister scheint keine Verurteilung auf."
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12027828","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
+
+Schlußbestimmungen
+§ 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
+(2) Gleichzeitig treten folgende Rechtsvorschriften außer Kraft:
+- 1. die Strafregisterverordnung 1933, BGBl. Nr. 258;
+- 2. § 21 der Vollzugsanweisung der Staatsämter für Justiz, für Inneres und Unterricht und für soziale Verwaltung im Einvernehmen mit dem Staatsamt für Finanzen vom 23. September 1920, StGBl. Nr. 438, zur Durchführung des Gesetzes über die bedingte Verurteilung;
+- 3. § 8 Abs. 3 der Durchführungsverordnung zum Arbeitshausgesetz, BGBl. Nr. 232/1933;
+- 4. Abs. 2 und 3 des § 22 der Verordnung der Bundesministerien für Justiz, für Inneres und für soziale Verwaltung vom 4. August 1960, BGBl. Nr. 172, über die bedingte Entlassung.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
+
+**Vollziehungsklausel**
+§ 15. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerien für Inneres und für Justiz, je nach ihrem Wirkungskreis, betraut.
