@@ -607,7 +607,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40016381","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40016382","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -6318,7 +6318,7 @@ anzugehören haben.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40027958","since":"2001-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 447f","id":"NOR40027959","since":"2001-03-01","amended_by":"BGBl. I Nr. 1/2002"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Länder (Landesfonds) für die Jahre 2001 bis 2004 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2001 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2000 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2001 gegenüber dem Jahr 2000 gestiegen sind. Die Pauschalbeiträge für die Jahre 2002, 2003 und 2004 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus dem Zusatzbeitrag für Angehörige und aus den Krankenversicherungsbeiträgen von Zusatzpensionsleistungen sowie Einnahmen aus dem Behandlungsbeitrag-Ambulanz sind bei der Berechnung der Steigerungssätze für die Jahre 2001 bis 2004 nicht zu berücksichtigen.
@@ -6613,11 +6613,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR12094035","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 460","id":"NOR40016410","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
-§ 460. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten der Versicherungsträger (des Hauptverbandes) durch privatrechtliche Verträge zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand (Verbandsvorstand); eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Die Versicherungsträger und der Hauptverband haben unter Rücksichtnahme auf ihre wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für ihren Bereich einen Dienstpostenplan zu erstellen.
+§ 460. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten der Versicherungsträger (des Hauptverbandes) durch privatrechtliche Verträge unter Beachtung der §§ 460b und 460c zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand (Verbandsvorstand); eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Die Versicherungsträger und der Hauptverband haben unter Rücksichtnahme auf ihre wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für ihren Bereich einen Dienstpostenplan zu erstellen.
 (2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
 (3) Die Bediensteten der Versicherungsträger (des Hauptverbandes) unterstehen dienstlich dem Vorstand (Verbandsvorstand). Der Obmann (Präsident) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
 (4) Der leitende Angestellte und der leitende Arzt der im § 427 Abs. 1 Z 1 bis 6 genannten Versicherungsträger bzw. des Hauptverbandes dürfen erst nach vorher eingeholter Zustimmung des Bundesministers für Arbeit und Soziales bestellt und entlassen werden.
@@ -6634,17 +6634,35 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 460b
-<!-- {"label":"§ 460b","id":"NOR12094037","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 460b","id":"NOR40016413","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Mittel für Pensionen nach den Dienstordnungen**
+§ 460b. Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
+- 1. von den Bezügen bis zur Höchstbeitragsgrundlage (§ 45)
+  - a) für Bedienstete, die zuletzt nach dem 31. Dezember 1995 in den Dienst eingetreten sind 1,3%,
+  - b) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf vorzeitige Alterspension nach § 253b Abs. 1 maßgebende Lebensalter nach dem 1. Juni 2021 erreichen werden 1,3%,
+  - c) für alle übrigen Bediensteten 2,3%;
+- 2. von den den Höchstbetrag nach Z 1 übersteigenden Bezügen bis zum Zweifachen dieses Höchstbetrages 10,55%,
+- 3. von den den Höchstbetrag nach Z 2 übersteigenden Bezügen 10,8%.
+
+## § 460c
+<!-- {"label":"§ 460c","id":"NOR40016414","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Sicherungsbeitrag für Pensionen nach den Dienstordnungen**
+§ 460c. Bezieher von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen einen Beitrag in der Höhe von 2,3% zu leisten.
+
+## § 460d
+<!-- {"label":"§ 460d","id":"NOR40016411","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT X**
 **Elektronische Datenverarbeitung**
-§ 460b. Die Versicherungsnummer nach § 31 Abs. 3 Z. 14 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
+§ 460d. Die Versicherungsnummer nach § 31 Abs. 3 Z. 14 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
-## § 460c
-<!-- {"label":"§ 460c","id":"NOR12094038","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+## § 460e
+<!-- {"label":"§ 460e","id":"NOR40016412","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Berechtigung zur Datenverarbeitung**
-§ 460c. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+§ 460e. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
@@ -6896,7 +6914,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 § 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
 
 ## § 479
-<!-- {"label":"§ 479","id":"NOR12117679","since":"1999-07-01","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 479","id":"NOR40016424","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **3. UNTERABSCHNITT.**
 **Pensionsversicherung.**
@@ -6906,7 +6924,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 - 1. von den Bestimmungen des Ersten Teiles die §§ 8 Abs. 1 Z. 1 lit. b, 10 Abs. 7, 21, 22, 32, 38, 40, 42, 43, 60 Abs. 1 und 3, 61, 62, 64 mit der Maßgabe, daß im Abs. 2 an Stelle des nach § 58 Abs. 6 berufenen Versicherungsträgers der Träger der zusätzlichen Pensionsversicherung tritt, 65 bis 69, 73 Abs. 3 und 4, 79 Abs. 1, 81, 84 Abs. 1, Abs. 3 Z 2 lit. a, Abs. 5 Z 2 lit. a und Abs. 6, 86, 87, 96, 97, 98, 98a, 101, 102 Abs. 3, 103, 104 Abs. 3 und 5, 107, 107a, 109 bis 114;
 - 2. von den Bestimmungen des Fünften Teiles die §§ 321 und 332 bis 337;
 - 3. die Bestimmungen des Siebenten Teiles;
-- 4. von den Bestimmungen des Achten Teiles die §§ 421 bis 425, 426 Abs. 1 Z 2 und Abs. 2, 431 bis 434 mit der Maßgabe, daß eine gültige Beschlußfassung über die Satzung und deren Änderung, soweit es sich um Beiträge und Leistungen handelt, oder über die Auflösung eines Trägers der zusätzlichen Pensionsversicherung nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen in jeder der beiden Gruppen erfolgen kann, 436 bis 438, 443, 444, 446, 447, 448 bis 453, 455 Abs. 1, 460, 460a und 460c; § 421 für den Bereich des Pensionsinstitutes der Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft mit der weiteren Maßgabe, daß die Versicherungsvertreter aus der Gruppe der Dienstgeber vom Betriebsunternehmer Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft zu entsenden sind.
+- 4. von den Bestimmungen des Achten Teiles die §§ 421 bis 425, 426 Abs. 1 Z 2 und Abs. 2, 431 bis 434 mit der Maßgabe, daß eine gültige Beschlußfassung über die Satzung und deren Änderung, soweit es sich um Beiträge und Leistungen handelt, oder über die Auflösung eines Trägers der zusätzlichen Pensionsversicherung nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen in jeder der beiden Gruppen erfolgen kann, 436 bis 438, 443, 444, 446, 447, 448 bis 453, 455 Abs. 1, 460, 460a und 460e; § 421 für den Bereich des Pensionsinstitutes der Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft mit der weiteren Maßgabe, daß die Versicherungsvertreter aus der Gruppe der Dienstgeber vom Betriebsunternehmer Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft zu entsenden sind.
 (3) Die in die Verwaltungskörper der in Abs. 1 bezeichneten Pensionsinstitute berufenen Versicherungsvertreter und die Mitglieder der bei diesen eingerichteten Beiräte unterliegen der Unfallversicherung im Sinne des § 8 Abs. 1 Z. 3 lit. e.
 (4) Die finanzielle Leistungsfähigkeit der in Abs. 1 bezeichneten Pensionsinstitute ist gegeben, wenn und solange der Abgang in der versicherungstechnischen Bilanz 5% der bilanzierten Summe nicht überschreitet. Bei Überschreiten dieses Betrages sind zur Deckung des Abganges die Versicherungsleistungen zu vermindern oder die Beiträge zu erhöhen.
 
