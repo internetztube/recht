@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40039605","since":"2003-03-01","amended_by":"BGBl. II Nr. 157/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40042026","since":"2003-06-28","amended_by":"BGBl. II Nr. 310/2003"} -->
 
 §1. An der Universität Graz werden eingerichtet:
 (1) An der Naturwissenschaftlichen Fakultät:
@@ -61,17 +61,21 @@ schaften”,
 abgekürzt jeweils
 “Mag. rer. nat.”
 ____________________________________________________________________
-Umwelt- Diplomstudium 10 “Magistra der
-system- Naturwissen
-wissenschaften schaften” bzw.
-(gemeinsam mit “Magister der
-der Sozial- und Naturwissen-
-Wirtschaftswissen- schaften”,
-schaftlichen lateinisch
-Fakultät) “Magistra rerum
-Diplomstudium naturalium” bzw.
-“Magister rerum
-naturalium”,
+Umweltsystem- Bakkalaureatsstudium “Bakkalaurea der
+wissenschaften Umweltsystemwissen- Naturwissen-
+(gemeinsam mit schaften 6 schaften” bzw.
+der Sozial- und “Bakkalaureus der
+Wirtschaftswissen- Naturwissen-
+schaftlichen schaften”,
+Fakultät) abgekürzt jeweils
+“Bakk. rer. nat.”
+__________________________________________________
+Magisterstudium “Magistra der
+Umweltsystemwissen- Naturwissen-
+schaften 4 schaften” bzw.
+“Magister der
+Naturwissen-
+schaften”,
 abgekürzt jeweils
 “Mag. rer. nat.”
 ____________________________________________________________________
@@ -123,17 +127,21 @@ wissenschaften”,
 abgekürzt “Mag.
 rer. soc. oec.”
 ____________________________________________________________________
-Umwelt- Diplomstudium 10 “Magistra der
-systemwissen- Naturwissen-
-schaften schaften” bzw.
-(gemeinsam mit “Magister der
-der Natur- Naturwissen-
-wissenschaft- schaften”,
-lichen Fakultät) lateinisch
-“Magistra rerum
-naturalium” bzw.
-“Magister rerum
-naturalium”,
+Umweltsystem- Bakkalaureatsstudium “Bakkalaurea der
+wissenschaften Umweltsystemwissen- Naturwissen-
+(gemeinsam mit schaften 6 schaften” bzw.
+der Naturwissen- “Bakkalaureus der
+schaftlichen Naturwissen-
+Fakultät) schaften”,
+abgekürzt jeweils
+“Bakk. rer. nat.”
+__________________________________________________
+Magisterstudium “Magistra der
+Umweltsystemwissen- Naturwissen-
+schaften 4 schaften” bzw.
+“Magister der
+Naturwissen-
+schaften”,
 abgekürzt jeweils
 “Mag. rer. nat.”
 ____________________________________________________________________
