@@ -38,6 +38,41 @@ gebührt;
 genannten Organe oder Funktionäre,
 wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40020545","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+
+**2. Abschnitt**
+**Zusammentreffen von Pension und Erwerbseinkommen**
+Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen
+§ 2. (1) Übt eine Pensionistin oder ein Pensionist in einem Kalendermonat eine Erwerbstätigkeit aus, aus der sie oder er ein Erwerbseinkommen bezieht, so wandelt sich der Anspruch auf Vollpension für den betreffenden Kalendermonat in einen Anspruch auf Teilpension. Diese Folge tritt auch dann ein, wenn am Fälligkeitstag der einzelnen Pension keine Erwerbstätigkeit ausgeübt wird.
+(2) Die Höhe der Teilpension wird wie folgt ermittelt:
+- 1. Das Erwerbseinkommen ist mit der Vollpension zusammenzurechnen. Die Summe bildet das Gesamteinkommen.
+- 2. Bei Zusammentreffen mehrerer Ansprüche auf Pensionen gilt die Summe dieser Ansprüche als Vollpension; der sich ergebende Ruhensbetrag ist in diesem Fall zunächst von der höchsten, übersteigt jedoch der Ruhensbetrag diese, von der jeweils nächsthöheren Pension in Abzug zu bringen. Nur teilweise zahlbare Pensionen sind dabei nur im tatsächlich gebührenden Ausmaß und nicht zahlbare Pensionen nicht zu berücksichtigen.
+3. Vom Gesamteinkommen ruhen,
+a) wenn die Versetzung in den Ruhestand vor dem vollendeten
+738. Lebensmonat wirksam geworden ist,
+von den ersten 12 000 S ............................... 0%,
+von den weiteren 6 000 S .............................. 30%,
+von den weiteren 6 000 S .............................. 40%,
+von allen weiteren Beträgen ........................... 50%;
+b) wenn die Versetzung in den Ruhestand zum oder nach dem
+vollendeten 738. Lebensmonat, aber vor dem vollendeten 65.
+Lebensjahr wirksam geworden oder nach § 15 oder § 15a,
+jeweils in Verbindung mit § 236b oder § 236c des Beamten-
+Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder
+nach entsprechenden bundesgesetzlichen Bestimmungen
+erfolgt ist,
+von den ersten 18 000 S ............................... 0%,
+von den weiteren 6 000 S .............................. 30%,
+von den weiteren 6 000 S .............................. 40%,
+von allen weiteren Beträgen ........................... 50%.
+- 4. Der Ruhensbetrag darf
+  - a) weder 50% der Vollpension
+  - b) noch das Erwerbseinkommen
+überschreiten.
+- 5. Die um den Ruhensbetrag gemäß Z 3 und 4 gekürzte Vollpension ergibt die Teilpension.
+(3) Mit Ablauf des Monates, in dem die Pensionistin oder der Pensionist sein 65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension wieder in einen Anspruch auf Vollpension.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12112857","since":"2001-01-01"} -->
 
@@ -57,6 +92,32 @@ wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß �
 
 **Anpassung der Betragsgrenzen**
 § 5. Die im § 2 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40020547","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+
+**3. Abschnitt**
+**Übergangs- und Schlußbestimmungen**
+**Übergangsbestimmungen**
+§ 6. (1) Dieses Bundesgesetz ist nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
+(2) Erwerbseinkommen gemäß § 1 Z 4 lit. c sind dem Gesamteinkommen nur dann hinzuzurechnen, wenn die jeweilige Funktion, auf Grund der ein Erwerbseinkommen bezogen wird, nach dem 31. Dezember 2000 erstmals oder neuerlich angetreten wird.
+(3) Abweichend von § 2 Abs. 2 Z 4 lit. a darf der Ruhensbetrag
+- 1. im Jahr 2001 10%,
+- 2. im Jahr 2002 20%,
+- 3. im Jahr 2003 30% und
+- 4. im Jahr 2004 40%
+der Vollpension nicht überschreiten.
+(4) Für Pensionistinnen oder Pensionisten, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2 Abs. 2 Z 3 lit. a und lit. b jeweils angeführten
+- 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich 1. Oktober 1940 ............... 720.
+2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
+2. Jänner 1941 bis 1. April 1941 ................. 724.
+2. April 1941 bis 1. Juli 1941 ................... 726.
+2. Juli 1941 bis 1. Oktober 1941 ................. 728.
+2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
+2. Jänner 1942 bis 1. April 1942 ................. 732.
+2. April 1942 bis 1. Juli 1942 ................... 734.
+2. Juli 1942 bis 1. Oktober 1942 ................. 736.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12112861","since":"2001-01-01"} -->
