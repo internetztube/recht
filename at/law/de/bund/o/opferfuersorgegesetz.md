@@ -100,6 +100,14 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 **Begünstigungen durch Nachlaß und Ermäßigungen von Studien- und Prüfungsgeldern.**
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR12092778","since":"1983-01-01","amended_by":"BGBl. Nr. 650/1982"} -->
+
+**Pfändung und Abtretung von Versorgungsleistungen.**
+§ 11b. (1) Die Ansprüche auf Geldleistungen nach diesem Bundesgesetz können, soweit im folgenden nichts anderes bestimmt wird, rechtswirksam nur zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Versorgungsberechtigten verpfändet oder gepfändet werden, und zwar mit der Beschränkung, daß der nach § 5 des Lohnpfändungsgesetzes 1955, BGBl. Nr. 51, nicht der Pfändung unterliegende Betrag, mindestens jedoch die Hälfte der Bezüge freibleiben muß. Die Hilflosenzulage (§ 11 Abs. 12), das Sterbegeld (§ 12a) und die gemäß § 2 Abs. 2 in sinngemäßer Anwendung der Bestimmungen des Kriegsopferversorgungsgesetzes 1957 zu leistende Pflege- oder Blindenzulage (§§ 18, 19 KOVG 1957), Blindenführzulage (§ 20 KOVG 1957), Zuschuß (§§ 14 und 46b KOVG 1957) sowie das Kleider- und Wäschepauschale (Abschnitt VII der Anlage zu § 32 KOVG 1957) können weder verpfändet noch gepfändet werden.
+(2) Die Anwendung der Bestimmungen des Abs. 1 kann durch ein zwischen dem Verpflichteten und dem Gläubiger getroffenes Übereinkommen weder ausgeschlossen noch begrenzt werden. Jede dieser Vorschrift widersprechende Verfügung durch Abtretung, Anweisung oder durch ein anderes Rechtsgeschäft ist ohne rechtliche Wirkung.
+(3) Der Versorgungsberechtigte kann bei Vorliegen berücksichtigungswürdiger Gründe seine Versorgungsgebühren für bestimmte Zeit ganz oder zum Teil abtreten. Es bedarf hiezu der Zustimmung des Landeshauptmannes, der vorher die Rentenkommission zu hören hat.
+
 ## § 11c
 <!-- {"label":"§ 11c","id":"NOR12092779","since":"1981-01-01","amended_by":"BGBl. Nr. 582/1980"} -->
 
@@ -219,6 +227,18 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 **Verfahrensbestimmungen.**
 § 16. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung.
 (2) Bescheide, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12092795","since":"1983-01-01","amended_by":"BGBl. Nr. 650/1982"} -->
+
+**Opferfürsorgekommission.**
+§ 17. (1) Beim Bundesministerium für soziale Verwaltung wird eine Opferfürsorgekommission gebildet. Die Mitglieder dieser Kommission und die erforderlichen Stellvertreter werden von der Bundesregierung bestellt. Die Opferfürsorgekommission hat die Aufgabe, den Bundesminister für soziale Verwaltung in Angelegenheiten der Durchführung dieses Bundesgesetzes zu beraten. Sie ist bei Entscheidungen des Bundesministers für soziale Verwaltung über Berufungen gegen Bescheide des Landeshauptmannes in Rentenangelegenheiten und bei der Vergabe von Mitteln aus der Sonderfürsorge in Notstandsfällen zu hören.
+(2) Die Opferfürsorgekommission besteht aus acht Mitgliedern. Den Vorschlag für die Bestellung erstatten für:
+- a) je zwei Mitglieder (deren Stellvertreter) der Bundesminister für soziale Verwaltung und der Bundesminister für Finanzen aus dem Stand ihrer Beamten;
+- b) je ein Mitglied (dessen Stellvertreter) die Bundesleitungen der ÖVP-Kameradschaft der politisch Verfolgten, des Bundes sozialistischer Freiheitskämpfer und Opfer des Faschismus, des Bundesverbandes österreichischer Widerstandskämpfer und Opfer des Faschismus (KZ-Verband) und der Bundesverband der Israelitischen Kultusgemeinden Österreichs.
+(3) Die Bundesregierung kann Mitglieder (Stellvertreter) der Opferfürsorgekommission ihrer Funktion entheben; zur Enthebung der auf Grund des Abs. 2 lit. b bestellten Mitglieder bedarf es eines Antrages der in Betracht kommenden Organisation.
+(4) Den Vorsitz in der Opferfürsorgekommission führt eines der auf Vorschlag des Bundesministers für soziale Verwaltung bestellten Mitglieder.
+(5) Die Geschäftsordnung der Opferfürsorgekommission erläßt der Bundesminister für soziale Verwaltung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12092796","since":"1970-01-01","amended_by":"BGBl. Nr. 205/1969"} -->
