@@ -2255,7 +2255,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 - 2. rückwirkend mit 1. August 1996 § 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996;
 - 3. rückwirkend mit 1. Mai 1996 § 7 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996.
 (2) Die §§ 50 Abs. 2, 58 Abs. 3, 59 Abs. 1, 63 Abs. 4, 67, 68, 68a, 96 Abs. 4 und 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten mit 1. Jänner 1997 in Kraft.
-(3) Mit 1. Jänner 2001 treten die in Abs. 2 genannten Bestimmungen in der am 31. Dezember 1996 geltenden Fassung wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 5/2001)
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 68 Abs. 1 und 2 und 96 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 1997 in Kraft zu setzen.
 (5) Die am 31. Dezember 1996 in Kraft stehenden privatrechtlichen Verträge mit Krankenanstalten, die ab 1. Jänner 1997 landesfondsfinanziert sind, gelten ab diesem Zeitpunkt als privatrechtliche Verträge gemäß § 148 Z 10 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996.
 (6) Für eine Anstaltspflege vor dem 1. Jänner 1997, die nach Verpflegstagen abgerechnet wird, ist § 125 Abs. 1 in der am 31. Dezember 1996 geltenden Fassung weiterhin anzuwenden.
