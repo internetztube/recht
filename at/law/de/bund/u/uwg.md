@@ -84,6 +84,42 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 (2) Der Benützende ist dem Verletzten zum Ersatz des Schadens verpflichtet, wenn er wußte oder wissen mußte, daß die mißbräuchliche Art der Benützung geeignet war, Verwechslungen hervorzurufen.
 (3) Der besonderen Bezeichnung eines Unternehmens stehen registrierte Marken, ferner solche Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12035995","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+
+**Zugaben**
+§ 9a. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs
+- 1. in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind, ankündigt, daß er Verbrauchern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) gewährt, oder
+- 2. Unternehmern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) anbietet, ankündigt oder gewährt,
+kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt auch dann, wenn die Unentgeltlichkeit der Zugabe durch Gesamtpreise für Waren oder Leistungen, durch Scheinpreise für eine Zugabe oder auf andere Art verschleiert wird.
+(2) Abs. 1 ist nicht anzuwenden, wenn die Zugabe besteht
+- 1. in handelsüblichem Zugehör zur Ware oder handelsüblichen Nebenleistungen,
+- 2. in Warenproben,
+- 3. in Reklamegegenständen, die als solche durch eine auffallend sichtbare und dauerhafte Bezeichnung des reklametreibenden Unternehmens gekennzeichnet sind,
+- 4. in geringwertigen Zuwendungen (Prämien) oder geringwertigen Kleinigkeiten, sofern letztere nicht für Zusammenstellungen bestimmt sind, die einen die Summe der Werte der gewährten Einzelgegenstände übersteigenden Wert besitzen,
+- 5. in einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag, der der Ware nicht beigefügt ist,
+- 6. in einer bestimmten oder lediglich nach Bruchteilen zu berechnenden Menge derselben Ware,
+- 7. in der Erteilung von Auskünften oder Ratschlägen oder
+- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 5 S und der Gesamtwert der ausgespielten Preise 300 000 S nicht überschreitet.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR12035996","since":"1992-04-01"} -->
+
+**Unzulässige Mengenbeschränkungen**
+§ 9b. Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind,
+- 1. die Abgabe von Waren je Käufer mengenmäßig beschränkt oder
+- 2. den Anschein eines besonders günstigen Angebots durch Preisangaben oder sonstige Angaben über Waren hervorruft, tatsächlich aber deren Abgabe je Käufer mengenmäßig beschränkt,
+kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR12035997","since":"1992-04-01"} -->
+
+**Verkauf gegen Vorlage von Einkaufsausweisen, Berechtigungsscheinen und dergleichen**
+§ 9c. Wer an Personen, die hinsichtlich der betreffenden Waren Verbraucher sind,
+- 1. Einkaufsausweise, Berechtigungsscheine und dergleichen, die zu einem wiederholten Bezug von Waren berechtigen, ausgibt oder
+- 2. Waren gegen Vorlage derartiger Ausweise verkauft,
+kann auf Unterlassung in Anspruch genommen werden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12033583","since":"1984-11-23"} -->
 
@@ -115,12 +151,11 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 § 13. Wer den §§ 10 bis 12 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12033587","since":"1984-11-23"} -->
+<!-- {"label":"§ 14","id":"NOR12035998","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 2. Allgemeine Bestimmungen
 Anspruch auf Unterlassung
-§ 14. In den Fällen der §§ 1, 2, 3, 6a und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 2 und 6a kann der Anspruch auf Unterlassung auch vom Österreichischen Arbeiterkammertag, von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund geltend gemacht werden.
-(BGBl. Nr. 120/1980, Art. I Z 8)
+§ 14. In den Fällen der §§ 1, 2, 3, 6a, 9a, 9b, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 2, 6a, 9a, 9b und 9c kann der Anspruch auf Unterlassung auch von der Bundesarbeitskammer, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund geltend gemacht werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12033588","since":"1984-11-23"} -->
@@ -141,12 +176,11 @@ Anspruch auf Unterlassung
 § 17. Sind für einen Schaden, dessen Ersatz auf Grund dieses Gesetzes zu leisten ist, mehrere Personen verantwortlich, so haften sie zur ungeteilten Hand.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12033591","since":"1984-11-23"} -->
+<!-- {"label":"§ 18","id":"NOR12035999","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 **Bestimmungen über die Haftung für Handlungen im Betrieb eines**
 **Unternehmens**
-§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 2, 6a, 7, 9, 10 Abs. 1, 11 Abs. 2, 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
-(BGBl. Nr. 120/1980, Art. I Z 9)
+§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 2, 6a, 7, 9, 9a, 9b, 9c, 10 Abs. 1, 11 Abs. 2 und 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12033592","since":"1984-11-23"} -->
@@ -164,10 +198,10 @@ Anspruch auf Unterlassung
 (BGBl. Nr. 120/1980, Art. I Z 11)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12033594","since":"1984-11-23"} -->
+<!-- {"label":"§ 21","id":"NOR12036000","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 **Einstellung unerlaubter Mitteilungen in Druckwerken**
-§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 7, 9 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerkes befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebotes erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerkes oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
+§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 7, 9, 9a und 9b vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
 (2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 24 ist anzuwenden.
 (3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 anzuwenden.
 
@@ -207,37 +241,35 @@ VERWALTUNGSRECHTLICHE BESTIMMUNGEN
 (4) Das vom Kunden Geleistete kann gegen Verzicht auf die Lieferung der Ware oder auf die Verrichtung der Leistung oder gegen Rückstellung der schon empfangenen Ware zurückgefordert werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12033601","since":"1984-11-23"} -->
+<!-- {"label":"§ 28","id":"NOR12036001","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
-§ 28. Es ist verboten, Waren oder Leistungen in der Form zu vertreiben, daß die Lieferung der Ware oder die Verrichtung der Leistung oder eine neben der Ware oder Leistung zu gewährende Zuwendung (Prämie) vom Ergebnis einer Verlosung oder einem anderen Zufall abhängig gemacht ist.
-(BGBl. Nr. 74/1971, Art. I Z 7)
+§ 28. Es ist verboten, Waren oder Leistungen in der Form zu vertreiben, daß die Lieferung der Ware oder die Verrichtung der Leistung vom Ergebnis einer Verlosung oder einem anderen Zufall abhängig gemacht ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12033602","since":"1984-11-23"} -->
+<!-- {"label":"§ 29","id":"NOR12036002","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 § 29. (1) Es ist untersagt, im geschäftlichen Verkehr durch Zusenden von Einladungen, Berechtigungsscheinen u. dgl. oder überhaupt durch schriftliche Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, zum Abschluß der in den §§ 27 und 28 verbotenen Verträge aufzufordern.
-(2) Zuwiderhandlungen gegen dieses Verbot oder gegen die in den §§ 27 und 28 ausgesprochenen Verbote sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden.
-(BGBl. Nr. 74/1971, Art. I Z 8)
+(2) Wer diesem Verbot oder den in den §§ 27 und 28 ausgesprochenen Verboten zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12033603","since":"1984-11-23"} -->
+<!-- {"label":"§ 30","id":"NOR12036003","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 2. Verbot des Hinweises auf eine Konkursmasse beim Verkauf von Waren
 § 30. (1) Wird in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, der Verkauf von Waren angekündigt, die aus einer Konkursmasse stammen, aber nicht mehr zum Bestand der Konkursmasse gehören, so ist dabei jede Bezugnahme auf die Herkunft der Ware aus einer Konkursmasse verboten.
-(2) Zuwiderhandlungen gegen dieses Verbot sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+(2) Wer diesem Verbot zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12033604","since":"1984-11-23"} -->
+<!-- {"label":"§ 31","id":"NOR12036004","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
 3. Anmaßung von Auszeichnungen und Vorrechten
 § 31. (1) Es ist untersagt, beim Betrieb eines Unternehmens dem Inhaber oder dem Unternehmen eine ihnen nicht zustehende Auszeichnung beizulegen oder fälschlich den Besitz einer von einer Behörde anerkannten oder verliehenen Befähigung, Befugnis oder Berechtigung zuzuschreiben oder eine Auszeichnung oder eine auf eines der erwähnten Vorrechte hinweisende Bezeichnung in einer Weise zu gebrauchen, die zur Täuschung über den Anlaß oder Grund der Verleihung der Auszeichnung oder über den Umfang des Vorrechts geeignet ist.
 (2) Mit Verordnung können Vorschriften darüber erlassen werden, welche Auszeichnungen und welche die im Abs. 1 angeführten Vorrechte betreffenden Bezeichnungen beim Betrieb eines Unternehmens geführt werden dürfen und in welcher Art und Weise der gestattete Gebrauch zulässig ist.
-(3) Übertretungen des im Abs. 1 ausgesprochenen Verbotes und der Anordnungen der auf Grund des Abs. 2 erlassenen Verordnungen sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+(3) Wer dem im Abs. 1 ausgesprochenen Verbot und den Vorschriften der auf Grund des Abs. 2 erlassenen Verordnungen zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12033605","since":"1984-11-23"} -->
+<!-- {"label":"§ 32","id":"NOR12036005","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
-4. Vorschriften über Kennzeichnungen (BGBl. Nr. 120/1980, Art. I Z 13)
+4. Vorschriften über Kennzeichnungen
 § 32. (1) Mit Verordnung kann angeordnet werden, daß bestimmte Waren
 - 1. nur in vorgeschriebenen Mengen, Verpackungen oder unter Einhaltung eines bestimmten Verhältnisses zwischen Verpackungsgröße und Füllmenge,
 - 2. nur unter Ersichtlichmachung
@@ -245,39 +277,90 @@ VERWALTUNGSRECHTLICHE BESTIMMUNGEN
   - b) der Menge (Gewicht, Maß, Zahl),
   - c) der Beschaffenheit (einschließlich der für die Verwendung wesentlichen Angaben),
   - d) der für den ordnungsgemäßen Gebrauch und die Pflege wesentlichen Angaben,
-  - e) des Preises (auch in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten) sowie
-  - f) der örtlichen Herkunft
+  - e) des Preises für Waren, die nicht dem Preisauszeichnungsgesetz, BGBl. Nr. 146/1992, in der jeweils geltenden Fassung unterliegen,
+  - f) des Preises in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten sowie
+  - g) der örtlichen Herkunft
 gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
 (2) Mit Verordnung kann angeordnet werden, daß bestimmte Dienstleistungen
 - 1. nur in vorgeschriebenen Mengeneinheiten (insbesondere Leistungs-, Maß- oder Zeiteinheiten),
 - 2. nur unter Ersichtlichmachung
   - a) des Namens (Firma) und des Geschäftssitzes desjenigen, der die Dienstleistung anbietet oder erbringt,
-  - b) der Menge (insbesondere Leistung, Maß, Zeit) sowie
-  - c) der Beschaffenheit (einschließlich der für den Empfänger der Dienstleistung wesentlichen Angaben)
-gewerbsmäßig angeboten oder erbracht werden dürfen.
+  - b) der Menge (insbesondere Leistung, Maß, Zeit),
+  - c) der Beschaffenheit (einschließlich der für den Empfänger der Dienstleistung wesentlichen Angaben) sowie
+  - d) des Preises
+gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht für Dienstleistungen, deren Anbieten der Gewerbeordnung 1973 in der jeweils geltenden Fassung unterliegt.
 (3) Die Verordnungen nach den Abs. 1 oder 2 können angeben, wie die Beschaffenheitsmerkmale festzustellen sind; dabei ist auf den jeweiligen Stand der Technik Bedacht zu nehmen. Die Verordnungen können auch bestimmen, wie, wo (bei Waren nach Tunlichkeit auf diesen) und wann die vorgeschriebenen Kennzeichnungen anzubringen sind, und deren Inhalt sowie die wegen der Beschaffenheit der Waren oder Dienstleistungen oder besonderer Verhältnisse gestatteten Abweichungen oder Ausnahmen sowie die zur Einhaltung der Verordnung geeigneten Überwachungsmaßregeln festlegen. Je nach Art der Waren oder Dienstleistungen können sich die Verordnungen auf alle oder auch nur auf einzelne Kennzeichnungsmerkmale beziehen. Weiters können Verordnungen nach Abs. 1 auf Waren beschränkt werden, die zur Entnahme durch Kunden bestimmt sind. In Vorschriften über Warenkennzeichnung kann auch vorgesehen werden, daß für ihre Einhaltung nur der Hersteller oder Importeur verantwortlich ist.
 (4) In Verordnungen nach Abs. 1 können für Waren, deren Gewicht oder Größe sich infolge ihrer natürlichen Beschaffenheit während des Aufbewahrens in der Regel verringert, die hiefür statthaften Grenzen besonders festgesetzt werden.
 (5) Mit Verordnung können auch bestimmte Bezeichnungen für Waren und Dienstleistungen vorgeschrieben, zugelassen oder verboten werden. Die vorstehenden Absätze gelten, soweit sie anwendbar sind, auch für diese Verordnung.
-(6) Die Abs. 1, 3 und 5 sind auf Lebensmittel, Verzehrprodukte und Zusatzstoffe nur insoweit anzuwenden, als durch Verordnung angeordnet werden kann, daß diese Waren nur in vorgeschriebenen Mengeneinheiten oder nur unter Ersichtlichmachung des Preises (auch in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten) feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
-(BGBl. Nr. 120/1980, Art. I Z 13)
+(6) Die Abs. 1, 3 und 5 sind auf Lebensmittel, Verzehrprodukte und Zusatzstoffe nur insoweit anzuwenden, als durch Verordnung angeordnet werden kann, daß diese Waren nur in vorgeschriebenen Mengeneinheiten oder nur unter Ersichtlichmachung des Preises in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12033606","since":"1984-11-23"} -->
+<!-- {"label":"§ 33","id":"NOR12036006","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
-§ 33. (1) Wer den Vorschriften einer auf Grund des § 32 erlassenen Verordnung zuwiderhandelt, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+§ 33. (1) Wer den Vorschriften einer auf Grund des § 32 erlassenen Verordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
 (2) Im Fall der Bestrafung wegen Verstoßes gegen eine nach § 32 erlassene Kennzeichnungsverordnung ist auf Anbringung der fehlenden vorschriftsmäßigen Kennzeichnung auf den der Verfügung des Bestraften unterliegenden Gegenständen, gegebenenfalls unter Beseitigung der vorhandenen unrichtigen oder vorschriftswidrigen Kennzeichnung oder nach Erfordernis der diese tragenden Umhüllung oder Verpackung, oder, wenn eines oder das andere nicht möglich ist, auf den Verfall dieser Gegenstände zu erkennen. (BGBl. Nr. 120/1980, Art. I Z 14)
 (3) Wenn einer nach § 32 Abs. 5 erlassenen Verordnung zuwidergehandelt wurde, ist im Fall der Bestrafung die Beseitigung der unrichtigen oder vorschriftswidrigen oder die Anbringung der fehlenden vorschriftsmäßigen Bezeichnung der der Verfügung des Bestraften unterliegenden Gegenstände oder, wenn dies nicht möglich ist, deren Verfall anzuordnen. (BGBl. Nr. 120/1980, Art. I Z 14)
 (4) Zur Sicherung dieser Maßregeln, die auf Kosten des Verurteilten zu vollziehen sind, kann die Bezirksverwaltungsbehörde schon während des Verfahrens die Beschlagnahme der Gegenstände verfügen, durch deren den Anordnungen der Verordnung nicht entsprechende Beschaffenheit die Übertretung begangen wurde.
 (5) Ist die Verfolgung oder Verurteilung einer bestimmten Person nicht zulässig oder nicht ausführbar, so können die nach den Abs. 2 bis 4 zulässigen Verfügungen hinsichtlich der für den geschäftlichen Verkehr bestimmten Gegenstände selbständig getroffen werden. Gegen die Verfügung, die allen Beteiligten bekanntzugeben ist, steht jedem Beteiligten die Beschwerde zu.
 (6) Einer gegen die Beschlagnahme (Abs. 4 oder 5) erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 
-## § 34
-<!-- {"label":"§ 34","id":"NOR12033607","since":"1984-11-23"} -->
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR12036007","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
 
-5. Allgemeine Bestimmungen zu den §§ 27 bis 33
+4a. Ankündigung von Ausverkäufen
+§ 33a. (1) Unter Ankündigung eines Ausverkaufes im Sinne dieses Bundesgesetzes werden alle öffentlichen Bekanntmachungen oder für einen größeren Kreis von Personen bestimmten Mitteilungen verstanden, die auf die Absicht schließen lassen, Waren in größeren Mengen beschleunigt im Kleinverkauf abzusetzen, und zugleich geeignet sind, den Eindruck zu erwecken, daß der Gewerbetreibende durch besondere Umstände genötigt ist, beschleunigt zu verkaufen, und deshalb seine Waren zu außerordentlich vorteilhaften Bedingungen oder Preisen anbietet. Bekanntmachungen oder Mitteilungen, in denen die Worte „Ausverkauf“, „Liquidationsverkauf“, „Räumungsverkauf“, „Schnellverkauf“, „Verkauf zu Schleuderpreisen“, „Wir räumen unser Lager“ oder Worte ähnlichen Sinnes vorkommen, gelten jedenfalls als Ankündigung eines Ausverkaufes.
+(2) Nicht unter die Bestimmungen der §§ 33a bis 33e fallen jedoch Bekanntmachungen und Mitteilungen über Saisonschlußverkäufe, Saisonräumungsverkäufe, Inventurverkäufe und dergleichen und im bezüglichen Geschäftszweig und zu bestimmten Jahreszeiten allgemein übliche Sonderverkäufe (zB „Weiße Woche“, „Mantelwoche“).
+
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR12036008","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+
+§ 33b. Die Ankündigung eines Ausverkaufes ist nur mit Bewilligung der nach dem Standorte des Ausverkaufes zuständigen Bezirksverwaltungsbehörde zulässig. Das Ansuchen um die Bewilligung ist schriftlich einzubringen und hat nachstehende Angaben zu enthalten:
+- 1. die zu veräußernden Waren nach Menge, Beschaffenheit und Verkaufswert;
+- 2. den genauen Standort des Ausverkaufes;
+- 3. den Zeitraum, währenddessen der Ausverkauf stattfinden soll;
+- 4. die Gründe, aus denen der Ausverkauf stattfinden soll, wie Ableben des Geschäftsinhabers, Einstellung des Gewerbebetriebes oder Auflassung einer bestimmten Warengattung, Übersiedlung des Geschäftes, Elementarereignisse und dergleichen;
+- 5. im Falle der Ausübung des Gewerbes durch einen Pächter die Zustimmungserklärung des Verpächters zur Ankündigung eines Ausverkaufes, wenn die Bewilligung des Ansuchens die Endigung der Gewerbeberechtigung gemäß § 33e Abs. 1 oder die teilweise Endigung der Gewerbeberechtigung gemäß § 33e Abs. 3 nach sich zieht.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR12036009","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+
+§ 33c. (1) Die Bezirksverwaltungsbehörde hat vor der Entscheidung über das Ansuchen die nach dem Standort des Ausverkaufes zuständige Landeskammer der gewerblichen Wirtschaft aufzufordern, innerhalb einer Frist von zwei Wochen ein Gutachten abzugeben.
+(2) Die Bezirksverwaltungsbehörde hat über das Ansuchen binnen einem Monat nach dessen Einlangen zu entscheiden.
+(3) Die Bewilligung ist zu verweigern, wenn keine Gründe im Sinne des § 33b Z 4 vorliegen oder wenn der Verkauf nicht für einen durchgehenden Zeitraum angekündigt werden soll. Die Bewilligung ist außerdem zu verweigern, wenn der Verkauf in die Zeit vom Beginn der vorletzten Woche vor Ostern bis Pfingsten, vom 15. November bis Weihnachten fallen oder länger als ein halbes Jahr dauern soll, es sei denn, es handelt sich um die Fälle des Todes des Gewerbetreibenden, um Elementarereignisse oder andere ebenso rücksichtswürdige Fälle. Besteht der Gewerbebetrieb noch nicht volle drei Jahre, so ist die Bewilligung nur in den Fällen des Todes des Gewerbetreibenden, von Elementarereignissen oder in anderen ebenso rücksichtswürdigen Fällen zu erteilen.
+(4) Der Bewilligungsbescheid hat in seinem Spruch nachstehende Angaben zu enthalten:
+- 1. die zu veräußernden Waren nach Menge, Beschaffenheit und Verkaufswert;
+- 2. den genauen Standort des Ausverkaufes;
+- 3. den Zeitraum, währenddessen der Ausverkauf stattfinden soll;
+- 4. den Grund, aus dem der Ausverkauf stattfinden soll.
+
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR12036010","since":"1992-04-01"} -->
+
+§ 33d. (1) Jede Ankündigung des Ausverkaufes hat die Gründe des beschleunigten Verkaufes, den Zeitraum, währenddessen der Ausverkauf stattfinden soll, und eine allgemeine Bezeichnung der zum Verkauf gelangenden Waren zu enthalten. Diese Angaben müssen dem Bewilligungsbescheid entsprechen.
+(2) Nach Ablauf des im Bewilligungsbescheid angegebenen Verkaufszeitraumes ist jede Ankündigung eines Ausverkaufes zu unterlassen.
+(3) Während des im Bewilligungsbescheid angegebenen Verkaufszeitraumes ist der Verkauf der in der Ankündigung bezeichneten Waren nur in der im Bewilligungsbescheid angegebenen Menge gestattet. Jeder Nachschub von Waren dieser Gattungen ist verboten.
+(4) Hat die Bezirksverwaltungsbehörde eine Übertretung des Abs. 3 festgestellt, so hat sie, unbeschadet der Bestrafung, dem Gewerbetreibenden unverzüglich die Unterlassung jeder weiteren Ankündigung aufzutragen.
+
+## § 33e
+<!-- {"label":"§ 33e","id":"NOR12036011","since":"1992-04-01"} -->
+
+§ 33e. (1) Wurde die Bewilligung zur Ankündigung wegen gänzlicher Auflassung des Geschäftes erteilt, so endigt mit dem Ablauf des im Bewilligungsbescheid angegebenen Verkaufszeitraumes die der Verkaufstätigkeit zugrunde liegende Gewerbeberechtigung bzw. das Recht zur Ausübung des der Verkaufstätigkeit zugrundeliegenden Gewerbes in der betreffenden weiteren Betriebsstätte. Der Inhaber dieser Gewerbeberechtigung sowie im Falle der Verpachtung des Gewerbes auch der Pächter dürfen während der nachfolgenden drei Jahre in der Gemeinde des bisherigen Standortes weder einen gleichartigen Gewerbebetrieb eröffnen oder pachten noch sich an einem solchen in einer Weise beteiligen, daß ihnen hieraus ein Gewinn zufließen kann. Ist der Träger der Bewilligung eine Personengesellschaft des Handelsrechtes oder eine eingetragene Erwerbsgesellschaft, so gilt das Verbot auch für die persönlich haftenden Gesellschafter. Ist der Träger der Bewilligung eine juristische Person, so gilt das Verbot auch für Personen mit einem maßgebenden Einfluß auf den Betrieb der Geschäfte der juristischen Person. Während dieses Zeitraumes dürfen sie sich auch nicht als persönlich haftende Gesellschafter oder Kommanditisten an einer Personengesellschaft des Handelsrechtes oder einer eingetragenen Erwerbsgesellschaft beteiligen, die in der Gemeinde des bisherigen Standortes ein gleichartiges Gewerbe ausübt oder dessen Ausübung einem Pächter überträgt.
+(2) Die Bezirksverwaltungsbehörde kann Ausnahmen von dem Verbot gemäß Abs. 1 bewilligen, wenn eine nicht vom Einschreiter verschuldete Änderung der Umstände, die für die Auflassung des Gewerbebetriebes maßgebend war, eingetreten ist, oder die Nichtbewilligung der Ausnahme eine schwerwiegende wirtschaftliche Beeinträchtigung des Einschreiters zur Folge hätte. Vor der Entscheidung über ein solches Ansuchen ist die nach dem Standort zuständige Landeskammer der gewerblichen Wirtschaft aufzufordern, innerhalb einer Frist von vier Wochen ein Gutachten abzugeben.
+(3) Die Abs. 1 und 2 gelten sinngemäß, wenn die Bewilligung wegen Auflassung einer bestimmten Warengattung erteilt worden ist.
+(4) Die Abs. 1 bis 3 gelten sinngemäß auch dann, wenn jemand den Ausverkauf ohne Bewilligung ankündigt. Die betreffende Gewerbeberechtigung endigt hiebei mit der tatsächlichen Beendigung der Ankündigung des Ausverkaufes; die Bezirksverwaltungsbehörde hat diese Endigung mit Bescheid festzustellen.
+
+## § 33f
+<!-- {"label":"§ 33f","id":"NOR12036012","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+
+§ 33f. Wer den Bestimmungen der §§ 33b, 33d Abs. 1 bis 3 und 33e Abs. 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen. Bei Übertretungen des § 33d Abs. 3 ist zusätzlich die Strafe des Verfalls der nachgeschobenen Waren auszusprechen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12036013","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+
+**5. Allgemeine Bestimmungen zu den §§ 27 bis 33f**
 § 34. (1) Den in diesem Abschnitt dem Täter angedrohten Strafen unterliegt auch, wer einen anderen zu der Handlung anstiftet oder wer ihm dazu Beihilfe leistet. § 19 ist entsprechend anzuwenden.
-(2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in den §§ 29 Abs. 2, 30 Abs. 2, 31 Abs. 3 oder 33 Abs. 1 bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet. (BGBl. Nr. 120/1980, Art. I Z 15)
-(3) Wer den Vorschriften dieses Abschnittes zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden. (BGBl. Nr. 88/1975, Art. I Z 5)
+(2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in den §§ 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(3) Wer den Vorschriften dieses Abschnittes zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12033608","since":"1984-11-23"} -->
