@@ -525,9 +525,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 35. Mit diesem Bundesgesetz wird die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, umgesetzt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12017407","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40013436","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 36. § 2a Abs. 2 bis 4, § 2b Abs. 1, § 2d, § 5, § 5b Abs. 1 und Abs. 5, § 5d Abs. 1 und 2, § 5g Abs. 2 und 3, § 5f (Anm.: von Novelle nicht betroffen), § 5h, § 8, § 12 Abs. 4, § 25 Abs. 4, § 27 Abs. 1, 3, 4 und 5, § 29 Abs. 6 (Anm.: von Novelle nicht betroffen), § 29a, § 30 Abs. 1, § 32 (Anm.: von Novelle nicht betroffen), §§ 33 bis 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 treten mit 1. Jänner 1999 in Kraft.
+§ 36. (1) § 2a Abs. 2 bis 4, § 2b Abs. 1, § 2d, § 5, § 5b Abs. 1 und Abs. 5, § 5d Abs. 1 und 2, § 5g Abs. 2 und 3, § 5f (Anm.: von Novelle nicht betroffen), § 5h, § 8, § 12 Abs. 4, § 25 Abs. 4, § 27 Abs. 1, 3, 4 und 5, § 29 Abs. 6 (Anm.: von Novelle nicht betroffen), § 29a, § 30 Abs. 1, § 32 (Anm.: von Novelle nicht betroffen), §§ 33 bis 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 treten mit 1. Jänner 1999 in Kraft.
+(2) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160104","since":"1999-01-06"} -->
