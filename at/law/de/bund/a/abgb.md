@@ -247,11 +247,16 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 (3) In den Fällen der Abs. 1 und 2 kann jeder der Ehegatten vor oder auch nach der Verlegung der Wohnung oder der gesonderten Wohnungnahme die Entscheidung des Gerichtes beantragen. Das Gericht hat im Verfahren außer Streitsachen festzustellen, ob das Verlangen auf Verlegung der gemeinsamen Wohnung oder die Weigerung mitzuziehen oder die gesonderte Wohnungnahme durch einen Ehegatten rechtmäßig war oder ist. Es hat bei der Entscheidung auf die gesamten Umstände der Familie, besonders auf das Wohl der Kinder, Bedacht zu nehmen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12017782","since":"1986-03-01","amended_by":"BGBl. Nr. 97/1986"} -->
+<!-- {"label":"§ 93","id":"NOR12037933","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-§ 93. (1) Die Ehegatten haben den gleichen Familiennamen zu führen. Dieser ist der Familienname eines der Ehegatten, den die Verlobten vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde als gemeinsamen Familiennamen bestimmt haben. Mangels einer solchen Bestimmung wird der Familienname des Mannes gemeinsamer Familienname.
-(2) Derjenige Ehegatte, der nach Abs. 1 den Familiennamen des anderen Ehegatten als gemeinsamen Familiennamen zu führen hat, hat hiebei das höchstpersönliche Recht, seinen bisherigen Familiennamen unter Setzung eines Bindestrichs nachzustellen. Er hat das Recht zu verlangen, daß er in Urkunden aller Art mit diesem Doppelnamen bezeichnet wird. Die Führung der Personenstandsbücher und die Ausstellung von Personenstandsurkunden werden durch diese Anordnungen nicht berührt.
-(3) Ein Familienname, der von einem früheren Ehegatten aus einer geschiedenen oder aufgehobenen Ehe abgeleitet wird, darf weder im Sinn des Abs. 1 als gemeinsamer Familienname bestimmt oder geführt noch im Sinn des Abs. 2 nachgestellt werden; dann beziehen sich die Abs. 1 und 2 auf den zuletzt vor der Schließung der geschiedenen oder aufgehobenen Ehe geführten Familiennamen.
+§ 93. (1) Die Ehegatten führen den gleichen Familiennamen. Dieser ist der Familienname eines der Ehegatten, den die Verlobten vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde als gemeinsamen Familiennamen bestimmt haben. Mangels einer solchen Bestimmung wird der Familienname des Mannes gemeinsamer Familienname.
+(2) Derjenige Verlobte, der nach Abs. 1 als Ehegatte den Familiennamen des anderen als gemeinsamen Familiennamen zu führen hat, kann dem Standesbeamten gegenüber vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde erklären, bei der Führung des gemeinsamen Familiennamens diesem seinen bisherigen Familiennamen unter Setzung eines Bindestrichs zwischen den beiden Namen voran- oder nachzustellen. Dieser Ehegatte ist zur Führung des Doppelnamens verpflichtet. Eine andere Person kann ihren Namen nur vom gemeinsamen Familiennamen ableiten.
+(3) Derjenige Verlobte, der nach Abs. 1 mangels einer Bestimmung den Familiennamen des anderen Ehegatten als gemeinsamen Familiennamen zu führen hätte, kann dem Standesbeamten gegenüber vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde erklären, seinen bisherigen Familiennamen weiterzuführen; auf Grund einer solchen Erklärung führt jeder Ehegatte seinen bisherigen Familiennamen weiter. In diesem Fall haben die Verlobten den Familiennamen der aus der Ehe stammenden Kinder zu bestimmen (§ 139 Abs. 2).
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR12037934","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+
+§ 93a. Eine Person, deren Ehe aufgelöst ist, kann dem Standesbeamten gegenüber in öffentlicher oder öffentlich beglaubigter Urkunde erklären, einen früheren Familiennamen wieder anzunehmen. Ein Familienname, der von einem früheren Ehegatten aus einer geschiedenen oder aufgehobenen Ehe abgeleitet wird, darf nur wieder angenommen werden, wenn aus dieser früheren Ehe Nachkommenschaft vorhanden ist.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12017783","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
@@ -320,12 +325,13 @@ Vermutung der Ehelichkeit
 (2) Träfe die Vermutung des Abs. 1 auch auf einen Mann zu, mit dem die Mutter nach Eingehung, Auflösung oder Nichtigerklärung ihrer Ehe eine weitere Ehe geschlossen hat, so gilt sie nur für diesen Mann. Wird die diesbezügliche Abstammung des Kindes mit Erfolg bestritten, so gilt die Vermutung mit dem Eintritt der Rechtskraft der Entscheidung für den ersten Ehemann; frühestens mit diesem Zeitpunkt beginnt für ihn die Frist zur Bestreitung der Ehelichkeit.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12017829","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 139","id":"NOR12037935","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-Rechtsverhältnisse zwischen Eltern und
-ehelichen Kindern
-Name
-§ 139. Das eheliche Kind erhält den gemeinsamen Familiennamen der Eltern. Stimmen die Familiennamen des Vaters und der Mutter nicht überein, so erhält das Kind den letzten gemeinsamen Familiennamen der Eltern, sofern ihn ein Elternteil im Zeitpunkt der Geburt des Kindes noch führt; sonst oder in Ermangelung eines früheren gemeinsamen Familiennamens den Familiennamen des Vaters.
+**Rechtsverhältnisse zwischen Eltern und ehelichen Kindern**
+**Name**
+§ 139. (1) Haben die Eltern einen gemeinsamen Familiennamen, so erhält das Kind diesen.
+(2) Haben die Eltern keinen gemeinsamen Familiennamen, so erhält das Kind den Familiennamen, den die Eltern dem Standesbeamten gegenüber vor oder bei der Eheschließung in öffentlicher oder öffentlich beglaubigter Urkunde zum Familiennamen der aus der Ehe stammenden Kinder bestimmt haben. Hiezu können die Eltern nur den Familiennamen eines Elternteils bestimmen.
+(3) Mangels einer Bestimmung nach Abs. 2 erhält das Kind den Familiennamen des Vaters.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12017830","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -503,22 +509,22 @@ b) durch die nachfolgene Ehe
 § 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
 
 ## § 162a
-<!-- {"label":"§ 162a","id":"NOR12017861","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 162a","id":"NOR12037936","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-§ 162a. (1) Das legitimierte Kind erhält den gemeinsamen Familiennamen der Eltern. Stimmen die Familiennamen der Eltern nicht überein, so erhält das legitimierte Kind den Familiennamen des Vaters.
+§ 162a. (1) Wird ein Kind legitimiert, so gilt § 139 entsprechend.
 (2) Wird ein bereits mündiges Kind legitimiert, so gilt der Abs. 1 nur, wenn das Kind der Namensänderung zustimmt.
 
 ## § 162b
-<!-- {"label":"§ 162b","id":"NOR12017862","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 162b","id":"NOR12037937","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-§ 162b. Wird ein Ehegatte legitimiert, so ändert sich der Familienname, den die Ehegatten gemeinsam führen, nur, wenn beide Ehegatten der Namensänderung zustimmen; sonst führen sie den bisherigen Familiennamen weiter, es ändert sich, unter der Voraussetzung des § 162a Abs. 2, nur der Geschlechtsname des Legitimierten.
+§ 162b. Wird ein Ehegatte legitimiert, so ändert sich der gemeinsame Familienname nur, wenn beide Ehegatten der Namensänderung zustimmen. Sonst ändert sich, unter der Voraussetzung des § 162a Abs. 2, nur der Familienname des Legitimierten.
 
 ## § 162c
-<!-- {"label":"§ 162c","id":"NOR12017863","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 162c","id":"NOR12037938","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-§ 162c. (1) Führt ein Kind des Legitimierten einen von diesem allein abgeleiteten Familiennamen, so geht der vom Legitimierten erworbene Familienname (Geschlechtsname) auf das Kind über.
+§ 162c. (1) Führt ein Kind des Legitimierten einen von diesem allein abgeleiteten Familiennamen, so geht der vom Legitimierten erworbene Familienname auf das Kind über.
 (2) Ist das Kind des Legitimierten im Zeitpunkt der Legitimation bereits mündig, so gilt der Abs. 1 nur, wenn das Kind der Namensänderung zustimmt.
-(3) Leitet das Kind aber seinen Familiennamen auch vom Ehegatten oder einem noch lebenden früheren Ehegatten des Legitimierten ab, so tritt der Übergang nur ein, wenn der Ehegatte dem Übergang zugestimmt hat.
+(3) Im übrigen gelten für das Kind des Legitimierten die §§ 139, 162a und 162b entsprechend.
 
 ## § 162d
 <!-- {"label":"§ 162d","id":"NOR12017864","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
@@ -588,30 +594,10 @@ b) durch die nachfolgene Ehe
 § 164d. Die in den §§ 163c bis 164c angeführten Rechtshandlungen können auch von den Rechtsnachfolgern der genannten Personen oder gegen diese gesetzt werden.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12017874","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 165","id":"NOR12037939","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-Rechtsverhältnisse zwischen Eltern und
-unehelichen Kindern
-§ 165. Das uneheliche Kind erhält den Geschlechtsnamen der Mutter.
-
-## § 165a
-<!-- {"label":"§ 165a","id":"NOR12017875","since":"1989-07-01"} -->
-
-§ 165a. (1) Der Ehemann der Mutter oder der Vater kann dem minderjährigen Kinde seinen Familiennamen geben.
-(2) Diese Namensgebung bedarf der Zustimmung der Mutter, des gesetzlichen Vertreters des Kindes und des Kindes selbst, wenn es das 14. Lebensjahr vollendet hat. Im Falle der Namensgebung durch den Ehemann der Mutter ist außerdem die Zustimmung des Vaters, im Falle der Namensgebung durch den Vater die Zustimmung seiner Ehefrau und die des Ehemannes der Mutter erforderlich.
-(3) Hat das Kind nach dem Abs. 1 bereits den Familiennamen eines Ehemannes der Mutter oder seines Vaters erhalten, so bedarf eine spätere Namensgebung außerdem der gerichtlichen Genehmigung. Das Gericht hat die Genehmigung zu erteilen, wenn die spätere Namensgebung dem Wohle des Kindes entspricht.
-
-## § 165b
-<!-- {"label":"§ 165b","id":"NOR12017876","since":"1971-07-01"} -->
-
-§ 165b. (1) Das Zustimmungsrecht einer der im § 165a Abs. 2 genannten Personen entfällt, wenn sie zu einer verständigen Äußerung nicht nur vorübergehend unfähig, ihr Aufenthalt seit mindestens sechs Monaten unbekannt ist oder die Verbindung mit ihr nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden könnte. Das Zustimmungsrecht der Ehefrau des Vaters oder des Ehemannes der Mutter entfällt, wenn die häusliche Gemeinschaft der Ehegatten seit mindestens drei Jahren aufgehoben ist. Über den Entfall des Zustimmungsrechtes hat in jedem Fall das Gericht, auf Antrag eines Beteiligten, zu entscheiden.
-(2) Wird eine der nach dem § 165a Abs. 2 erforderlichen Zustimmungen ohne gerechtfertigten Grund verweigert, so hat sie das Gericht auf Antrag eines Beteiligten zu ersetzen, wenn dies dem Wohle des Kindes entspricht; die Zustimmung des Kindes kann nicht ersetzt werden.
-
-## § 165c
-<!-- {"label":"§ 165c","id":"NOR12017877","since":"1971-07-01"} -->
-
-§ 165c. (1) Die Namensgebung und die Zustimmungen hierzu sind dem Standesbeamten in öffentlicher oder öffentlich beglaubigter Urkunde zu erklären.
-(2) Die Namensgebung kommt zustande, sobald die erforderlichen Erklärungen und, gegebenenfalls, die gerichtlichen Entscheidungen dem Standesbeamten zugekommen sind.
+**Rechtsverhältnisse zwischen Eltern und unehelichen Kindern**
+§ 165. Das uneheliche Kind erhält den Familiennamen der Mutter.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR12017878","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -769,17 +755,10 @@ Bewilligung.
 (2) Bei der gesetzlichen Erbfolge in das Vermögen des Wahlkindes in der zweiten Linie gehen die Wahleltern und deren Nachkommen einerseits den leiblichen Eltern und deren Nachkommen andererseits vor; ist das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen worden und sind sowohl der Wahlvater (die Wahlmutter) oder dessen (deren) Nachkommen als auch die leibliche Mutter (der eheliche Vater) oder deren (dessen) Nachkommen vorhanden, so fällt der Nachlaß je zur Hälfte auf den Stamm des Wahlvaters (der Wahlmutter) und den der leiblichen Mutter (des ehelichen Vaters).
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12017903","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 183","id":"NOR12037940","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
-§ 183. (1) Das Wahlkind erhält den Familiennamen des Annehmenden. Wird ein Ehegatte an Kindesstatt angenommen, so ändert sich der Familienname, den die Ehegatten gemeinsam führen, wenn der andere Ehegatte dem vor der gerichtlichen Bewilligung zugestimmt hat; sonst führen sie den bisherigen Familiennamen weiter, es ändert sich nur der Geschlechtsname des Angenommenen.
-(2) Nehmen Ehegatten gemeinsam oder nimmt ein Ehegatte das leibliche Kind des anderen an und stimmen die Familiennamen der Ehegatten nicht überein, so erhält (behält) das Wahlkind den Familiennamen des Wahlvaters (Vaters).
-(3) Bleiben bei einer Annahme nur durch einen Wahlvater (eine Wahlmutter) allein die familienrechtlichen Beziehungen des minderjährigen Wahlkindes zu seinem leiblichen Elternteil im Sinn des § 182 Abs. 2 dritter Satz (Anm.: richtig: zweiter Satz) aufrecht und führt das Wahlkind einen von diesem Elternteil abgeleiteten Familiennamen, so behält es diesen.
-
-## § 183a
-<!-- {"label":"§ 183a","id":"NOR12017904","since":"1978-01-01"} -->
-
-§ 183a. (1) Hat das Wahlkind ein bei Wirksamwerden der Annahme noch minderjähriges eheliches, uneheliches oder angenommenes Kind und führt dieses einen von ihm allein abgeleiteten Familiennamen, so geht der vom Wahlkind durch die Annahme erworbene Familienname (Geschlechtsname) auf dieses Kind über.
-(2) Leitet dieses Kind aber seinen Familiennamen auch von dem Ehegatten oder einem noch lebenden früheren Ehegatten des Wahlkindes ab, so tritt der Übergang nur ein, wenn dieser Ehegatte dem vor der gerichtlichen Bewilligung zugestimmt hat.
+§ 183. (1) Wird das Wahlkind nur von einer Person an Kindesstatt angenommen und erlöschen die familienrechtlichen Beziehungen zum anderen Elternteil im Sinn des § 182 Abs. 2 zweiter Satz, so erhält das Wahlkind den Familiennamen des Annehmenden. Die §§ 162a Abs. 2 bis 162d gelten entsprechend.
+(2) Im übrigen gelten für die Ableitung des Familiennamens des Wahlkindes von den Wahleltern beziehungsweise von einem Wahlelternteil und demjenigen Elternteil, zu dem die familienrechtlichen Beziehungen aufrecht geblieben sind, die §§ 139 sowie 162a Abs. 2 bis 162d entsprechend.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12017905","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
