@@ -1267,14 +1267,14 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (4) Die gemäß Abs. 2 und 3 vorgeschriebenen Bedingungen und Auflagen sind von der zuständigen Behörde auf Antrag des Arbeitgebers abzuändern oder aufzuheben, wenn die Voraussetzungen für die Vorschreibung nicht mehr vorliegen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12108991","since":"1995-01-01"} -->
+<!-- {"label":"§ 94","id":"NOR12109999","since":"1995-07-15","amended_by":"BGBl. Nr. 457/1995"} -->
 
 **Sonstige Genehmigungen und Vorschreibungen**
 § 94. (1) In folgenden Verfahren sind die mit dem Genehmigungsgegenstand zusammenhängenden Belange des Arbeitnehmerschutzes zu berücksichtigen:
 - 1. Genehmigung einer Rohrleitungsanlage gemäß § 17 des Rohrleitungsgesetzes, BGBl. Nr. 411/1975,
 - 2. Genehmigung von Anlagen nach dem Starkstromwegegesetz, BGBl. Nr. 70/1968,
 - 3. Genehmigung von Dampfkesselanlagen gemäß § 4 des Luftreinhaltegesetzes für Kesselanlagen, BGBl. Nr. 380/1988,
-- 4. Bewilligung von Einrichtungen, Arbeitsmitteln usw. nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, dem Luftfahrtgesetz 1957, BGBl. Nr. 253, dem Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, und dem Seeschiffahrtsgesetz 1990, BGBl. Nr. 174/1989, soweit nicht § 93 anzuwenden ist,
+- 4. Bewilligung von Einrichtungen, Arbeitsmitteln usw. nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, dem Luftfahrtgesetz 1957, BGBl. Nr. 253, dem Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, und dem Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, soweit nicht § 93 anzuwenden ist,
 - 5. Genehmigung von Anlagen und Einrichtungen nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969, und
 - 6. Genehmigung von Anlagen nach §§ 31a, 31c, 32, 40 und 41 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215.
 (2) Die genannten Anlagen dürfen nur genehmigt werden, wenn Arbeitnehmerschutzvorschriften der Genehmigung nicht entgegenstehen und zu erwarten ist, daß überhaupt oder bei Einhaltung der erforderlichenfalls vorzuschreibenden geeigneten Bedingungen und Auflagen die nach den Umständen des Einzelfalles voraussehbaren Gefährdungen für die Sicherheit und Gesundheit der Arbeitnehmer vermieden werden. Dies gilt auch für die Genehmigung einer Änderung derartiger Anlagen.
