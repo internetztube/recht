@@ -355,7 +355,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12109053","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 53","id":"NOR12116710","since":"1999-01-13","amended_by":"BGBl. I Nr. 13/1999"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -366,6 +366,7 @@ Inkrafttreten und Vollziehung
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
 (7) Die §§ 11 Abs. 2, 13 Abs. 2, 17, 17a, 17b (Anm.: wurde nicht novelliert), 17c, 17d, 17e, 18, 27, 27a, 29 Abs. 1 und 2, 30, 31, 32, 33, 34, 35, 35a, 39, 45a Abs. 1, 5, 6, 7 und 8, 45b Abs. 1, 46 Abs. 1, 47, 47a und 48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 1 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen und regionalen Geschäftsstellen des Arbeitsmarktservice.
 (8) §§ 15, 17, 17c, 18, 29 bis 33, 45a, 45b, 46 und 51a in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Juli 1994 in Kraft.
+(9) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/1999 tritt mit 1. Jänner 1999 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
