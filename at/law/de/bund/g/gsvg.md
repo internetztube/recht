@@ -1311,7 +1311,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 <!-- {"label":"§ 98","id":"NOR40015881","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu anderen als in § 97 genannten Krankenanstalten**
-§ 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3 und 4 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
+§ 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3, 4 und 6 ASVG sind anzuwenden.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
 
 ## § 98a
@@ -2622,7 +2622,7 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 <!-- {"label":"§ 182a","id":"NOR40015884","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
-§ 182a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+§ 182a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR12098681","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
