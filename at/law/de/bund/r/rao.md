@@ -12,6 +12,22 @@ language_status: "official"
 
 # Rechtsanwaltsordnung
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40012430","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§. 2.
+(1) Die zur Ausübung der Rechtsanwaltschaft erforderliche praktische Verwendung hat in der rechtsberuflichen Tätigkeit bei Gericht und bei einem Rechtsanwalt zu bestehen; sie kann außerdem in der rechtsberuflichen Tätigkeit bei einem Notar oder, wenn die Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich ist, bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem beeideten Wirtschaftsprüfer und Steuerberater bestehen. Die Tätigkeit bei der Finanzprokuratur ist der bei einem Rechtsanwalt gleichzuhalten. Die praktische Verwendung bei einem Rechtsanwalt ist nur anrechenbar, soweit diese Tätigkeit hauptberuflich und ohne Beeinträchtigung durch eine andere berufliche Tätigkeit ausgeübt wird. Eine praktische Verwendung bei einem Rechtsanwalt in Form einer Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989, ist anrechenbar, wenn sie zumindest die Hälfte der Normalarbeitszeit umfaßt; sie ist im Ausmaß der tatsächlich geleisteten Tätigkeit zu berücksichtigen.
+(2) Die praktische Verwendung im Sinn des Abs. 1 hat fünf Jahre zu dauern. Hievon sind im Inland mindestens neun Monate bei Gericht und mindestens drei Jahre bei einem Rechtsanwalt zu verbringen.
+(3) Auf die Dauer der praktischen Verwendung, die nicht zwingend bei Gericht oder einem Rechtsanwalt im Inland zu verbringen ist, sind auch anzurechnen:
+- 1. Zeiten des Doktoratsstudiums bis zum Höchstausmaß von sechs Monaten, wenn an einer inländischen Universität der akademische Grad eines Doktors der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt wurde;
+- 2. eine im Sinn des Abs. 1 gleichartige praktische Verwendung im Ausland, wenn diese Tätigkeit für die Ausübung der Rechtsanwaltschaft dienlich gewesen ist.
+(4) Die praktische Verwendung kann frühestens vom erfolgreichen Abschluß der im § 1 Abs. 2 lit. c genannten Studien an gerechnet werden. Eine mehrfache Berücksichtigung von Zeiten nach Abs. 1 bis 3 ist ausgeschlossen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40012432","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 4. Wo und in welcher Weise und Art die Rechtsanwaltsprüfung abzulegen ist, wird durch das Rechtsanwaltsprüfungsgesetz, BGBl. Nr. 556/1985, geregelt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40012433","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
@@ -38,6 +54,25 @@ language_status: "official"
 (1) Vor Eintragung in die Liste der Rechtsanwälte hat der Bewerber das folgende Gelöbnis abzulegen:
 Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm.: jetzt Republik Österreich) Republik treu zu sein, die Grundgesetze sowie alle anderen Gesetze und gültigen Vorschriften unverbrüchlich zu beobachten und meine Pflichten als Rechtsanwalt gewissenhaft zu erfüllen.
 (2) Das Gelöbnis ist in die Hände des Präsidenten der Rechtsanwaltskammer oder seines Stellvertreters abzulegen. Es ist in Fällen der Übersiedlung an einen andern Ort zur Ausübung der Rechtsanwaltschaft nicht zu erneuern.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40012437","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 7a. (1) Rechtsanwälte sind berechtigt, auch außerhalb ihres Kanzleisitzes Kanzleiniederlassungen einzurichten, wenn die Leitung jeder dieser Niederlassungen einem Rechtsanwalt übertragen wird, der seinen Kanzleisitz an der Adresse der Niederlassung hat.
+(2) Die Errichtung einer Kanzleiniederlassung bedarf der Genehmigung der Rechtsanwaltskammer, der der Rechtsanwalt angehört. Liegt eine der beabsichtigten Kanzleiniederlassungen im Sprengel einer anderen Rechtsanwaltskammer, so ist diese anzuhören. Die Bewilligung ist zu erteilen, wenn die im Abs. 1 genannte Voraussetzung erfüllt ist.
+(3) § 5 Abs. 2 zweiter Satz, § 5a und § 21 letzter Satz gelten sinngemäß.
+(4) Sowohl die Kanzlei als auch die Niederlassungen sind Abgabestellen im Sinn des § 13 Abs. 4 ZustG.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40012438","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+II. Abschnitt.
+Rechte und Pflichten der Rechtsanwälte.
+§ 8. (1) Das Vertretungsrecht eines Rechtsanwalts erstreckt sich auf alle Gerichte und Behörden der Republik Österreich und umfaßt die Befugnis zur berufsmäßigen Parteienvertretung in allen gerichtlichen und außergerichtlichen, in allen öffentlichen und privaten Angelegenheiten. Vor allen Gerichten und Behörden ersetzt die Berufung auf die Bevollmächtigung deren urkundlichen Nachweis.
+(2) Die Befugnis zur umfassenden berufsmäßigen Parteienvertretung im Sinn des Abs. 1 ist den Rechtsanwälten vorbehalten. Die Berufsbefugnisse der Notare, Patentanwälte, Wirtschaftstreuhänder und Ziviltechniker werden hiedurch nicht berührt.
+(3) Jedenfalls unberührt bleiben auch Parteienvertretungen auf Grund sonstiger gesetzlicher Bestimmungen, der Wirkungsbereich von gesetzlichen Interessenvertretungen und von freiwilligen kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber oder der Arbeitnehmer, die Auskunftserteilung oder Beistandsleistung durch Personen oder Vereinigungen, soweit sie nicht unmittelbar oder mittelbar dem Ziel wirtschaftlicher Vorteile dieser Personen oder Vereinigungen dienen, sowie Befugnisse, die in den Berechtigungsumfang von gebundenen oder konzessionierten Gewerben oder von Handwerkern fallen.
+(4) Die Berufsbezeichnung Rechtsanwalt dürfen nur die in den Listen der Rechtsanwaltskammern eingetragenen Personen führen. Andere Personen, die auf Grund ausländischer Vorschriften die Berufsbezeichnung Rechtsanwalt zu führen berechtigt sind, dürfen in der Republik Österreich diese Berufsbezeichnung nur mit dem Hinweis auf den Ort ihres Kanzleisitzes im Ausland führen.
+(5) Wird ein Rechtsanwalt als Mediator tätig, so hat er auch dabei die ihn als Rechtsanwalt treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40012439","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -76,6 +111,23 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 <!-- {"label":"§ 14","id":"NOR40012444","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
 § 14. Der Rechtsanwalt ist berechtigt, im Verhinderungsfalle einen andern Rechtsanwalt unter gesetzlicher Haftung zu substituiren; in Fällen von andauernder Verhinderung oder längerer Abwesenheit ist die Substitution dem Ausschusse der Rechtsanwaltskammer anzuzeigen, welcher dieß auch dem betreffenden Oberlandesgerichte zur Verständigung an die ihm unterstehenden Gerichte mitzutheilen hat. Einer Urlaubsbewilligung zu einer längeren Abwesenheit bedarf der Rechtsanwalt nicht.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40012445","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 15. (1) Ist die Beiziehung eines Rechtsanwalts gesetzlich vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen bei ihm in Verwendung stehenden, substitutionsberechtigten Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
+(2) Substitutionsberechtigt ist ein Rechtsanwaltsanwärter, der die Rechtsanwaltsprüfung mit Erfolg abgelegt hat. Das Erfordernis der Rechtsanwaltsprüfung kann auf Ansuchen eines Rechtsanwalts vom Ausschuß der Rechtsanwaltskammer aus rücksichtswürdigen Gründen denjenigen bei ihm in Verwendung stehenden Rechtsanwaltsanwärtern erlassen werden, die an einer inländischen Universität das Doktorat der Rechte oder, für Absolventen des Diplomstudiums nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften, den akademischen Grad eines Magisters der Rechtswissenschaften erlangt haben und mindestens eine neunmonatige zivil- und strafgerichtliche Praxis bei einem Gerichtshof erster Instanz und bei einem Bezirksgericht sowie eine achtzehnmonatige praktische Verwendung bei einem Rechtsanwalt oder bei der Finanzprokuratur nachzuweisen vermögen. Die Nachsicht der Rechtsanwaltsprüfung gilt jedoch nur für die Dauer der Verwendung des Rechtsanwaltsanwärters bei demjenigen Rechtsanwalt, auf dessen Ansuchen sie bewilligt wurde.
+(3) Ist die Beiziehung eines Rechtsanwalts gesetzlich nicht vorgeschrieben, so kann sich der Rechtsanwalt vor allen Gerichten und Behörden auch durch einen anderen bei ihm in Verwendung stehenden Rechtsanwaltsanwärter unter seiner Verantwortung vertreten lassen; die Unterfertigung von Eingaben an Gerichte und Behörden durch einen Rechtsanwaltsanwärter ist jedoch unzulässig.
+(4) Der Ausschuß der Rechtsanwaltskammer hat den bei einem Rechtsanwalt in Verwendung stehenden Rechtsanwaltsanwärtern Legitimationsurkunden auszustellen, aus denen die Substitutionsberechtigung nach Abs. 2 (große Legitimationsurkunde) oder die Vertretungsbefugnis nach Abs. 3 (kleine Legitimationsurkunde) ersichtlich ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40012446","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§. 16. (1) Der Rechtsanwalt ist jederzeit berechtigt, sich eine bestimmte Belohnung zu bedingen; er ist jedoch nicht berechtigt, eine ihm anvertraute Streitsache ganz oder theilweise an sich zu lösen.
+(2) Der nach den §§ 45 oder 45a bestellte Rechtsanwalt hat die Vertretung oder Verteidigung der Partei nach Maßgabe des Bestellungsbescheides zu übernehmen und mit der gleichen Sorgfalt wie ein frei gewählter Rechtsanwalt zu besorgen. Er hat an die von ihm vertretene oder verteidigte Partei, vorbehaltlich weitergehender verfahrensrechtlicher Vorschriften, nur so weit einen Entlohnungsanspruch, als ihr der unterlegene Gegner Kosten ersetzt.
+(3) Für die Leistungen, für die die nach den §§ 45 oder 45a bestellten Rechtsanwälte zufolge verfahrensrechtlicher Vorschriften sonst keinen Entlohnungsanspruch hätten, haben die in der Liste einer österreichischen Rechtsanwaltskammer eingetragenen Rechtsanwälte an diese Rechtsanwaltskammer einen Anspruch darauf, daß sie jedem von ihnen aus dem ihr zugewiesenen Betrag der Pauschalvergütung einen gleichen Anteil auf seinen Beitrag zur Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung anrechnet, soweit nicht ein Anspruch auf Vergütung nach Abs. 4 besteht.
+(4) In Verfahren, in denen der nach den §§ 45 oder 45a bestellte Rechtsanwalt innerhalb eines Jahres mehr als zehn Verhandlungstage oder insgesamt mehr als 50 Verhandlungsstunden tätig wird, hat er unter den Voraussetzungen des Abs. 3 für alle jährlich darüber hinausgehenden Leistungen an die Rechtanwaltskammer Anspruch auf eine angemessene Vergütung. Auf diese Vergütung ist dem Rechtsanwalt auf sein Verlangen nach Maßgabe von Vorschußzahlungen nach § 47 Abs. 5 letzter Satz von der Rechtsanwaltskammer ein angemessener Vorschuß zu gewähren. Über die Höhe der Vergütung sowie über die Gewährung des Vorschusses und über dessen Höhe entscheidet der Ausschuß. Ist die Vergütung, die der Rechtsanwalt erhält, geringer als der ihm gewährte Vorschuß, so hat der Rechtsanwalt den betreffenden Betrag dem Ausschuß der Rechtsanwaltskammer zurückzuerstatten.
+(5) Die Regelungen der Abs. 3 und 4 sind auch sinngemäß anzuwenden, wenn sich der Entlohnungsanspruch eines nach § 41 Abs. 3 StPO bestellten Amtsverteidigers trotz Ausschöpfung der ihm zur Hereinbringung zumutbaren Schritte als uneinbringlich erweist und dies vom Ausschuß der Rechtsanwaltskammer festgestellt wurde.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40012448","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -119,10 +171,31 @@ Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm
 
 §. 21. Die Wahl und Aenderung des Kanzleisitzes ist dem Rechtsanwalt gestattet; jedoch hat er vor seiner Uebersiedlung die Anzeige hievon bei dem Ausschusse seiner Rechtsanwaltskammer, sowie bei jenem des neugewählten Kanzleisitzes zu erstatten. Diese Anzeige ist vom Ausschusse der Rechtsanwaltskammer durch die Wiener und amtliche Landeszeitung kund zu machen und hievon das Oberlandesgericht, der oberste Gerichtshof und das Staatsamt für Justiz in Kenntniß zu setzen.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40012454","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 21a. (1) Jeder Rechtsanwalt ist verpflichtet, vor Eintragung in die Liste der Rechtsanwälte dem Ausschuß der Rechtsanwaltskammer nachzuweisen, daß zur Deckung der aus seiner Berufstätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Berufstätigkeit aufrechtzuerhalten und dies der Rechtsanwaltskammer auf Verlangen nachzuweisen.
+(2) Kommt der Rechtsanwalt seiner Verpflichtung zur Aufrechterhaltung der Haftpflichtversicherung trotz Aufforderung durch den Ausschuß der Rechtsanwaltskammer nicht nach, so hat ihm der Ausschuß bis zur Erbringung des Nachweises über die Erfüllung dieser Verpflichtung die Ausübung der Rechtsanwaltschaft zu untersagen.
+(3) Die Mindestversicherungssumme hat insgesamt 5 600 000 S für jeden Versicherungsfall zu betragen. Bei einer Rechtsanwalts-Partnerschaft muß die Versicherung auch Schadenersatzansprüche decken, die gegen einen Rechtsanwalt auf Grund seiner Gesellschafterstellung bestehen.
+(4) Bei einer Rechtsanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung muß die Mindestversicherungssumme insgesamt 33 600 000 S für jeden Versicherungsfall betragen. Wird die Berufshaftpflichtversicherung nicht oder nicht im vorgeschriebenen Umfang unterhalten, so haften neben der Gesellschaft auch die Rechtsanwalts-Gesellschafter unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
+(5) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
+(6) Die Versicherer sind verpflichtet, der zuständigen Rechtsanwaltskammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der zuständigen Rechtsanwaltskammer über solche Umstände Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
+
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40012455","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
 
 § 21b. Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
+
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR40012457","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 21d. (1) Jeder der Gesellschaft angehörende Rechtsanwalt hat für die Einhaltung der Bestimmungen des § 21 c und der Anmeldungspflicht nach § 1a Abs. 2 und 3 zu sorgen, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags; er darf auch keine diesen Bestimmungen widersprechende tatsächliche Übung einhalten.
+(2) Er ist für die Erfüllung seiner Berufs- und Standespflichten persönlich verantwortlich; diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
+
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40012459","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 21f. Zum Liquidator einer aufgelösten Rechtsanwalts-Gesellschaft darf nur ein Rechtsanwalt bestellt werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40012461","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -143,6 +216,25 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 §. 24. (1) Der Präsident, die Präsidenten-Stellvertreter und die Mitglieder des Ausschusses werden in geheimer Wahl mittelst Stimmzettel aus der Mitte der Kammermitglieder in deren Plenarversammlung mit absoluter Stimmenmehrheit der Anwesenden gewählt.
 (2) Wird dieß weder bei dem ersten noch zweiten Wahlgange erzielt, so gelangen diejenigen, welche im zweiten Wahlgange die relativ meisten Stimmen erhielten, in die engere Wahl.
 (3) Die Zahl der in die engere Wahl zu bringenden Personen ist immer die doppelte der Anzahl der zu wählenden. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gebrachte Person fällt, ist ungültig.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40012464","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 25. (1) Der Präsident, die Präsidenten-Stellvertreter und die übrigen Mitglieder des Ausschusses sind für eine Amtsdauer von drei Jahren zu wählen; scheidet während dieser Zeit einer der Gewählten aus und findet eine Ersatzwahl statt, so tritt der neu Gewählte für die restliche Amtsdauer an die Stelle des Ausgeschiedenen. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 24 Abs. 1 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Plenarversammlung erforderlich ist.
+(2) Nach Ablauf der Amtsdauer haben die Gewählten ihre Amtstätigkeit bis zur Wahl ihrer Nachfolger weiter auszuüben.
+(3) Eine Wiederwahl ist zulässig, doch sind die Gewählten zur Annahme dieser Wiederwahl nicht verpflichtet.
+(4) Die Geschäftsordnung der Rechtsanwaltskammer kann bestimmen, daß im Fall der Neuwahl des gesamten Ausschusses die Präsidenten-Stellvertreter und ein Teil der Mitglieder des Ausschusses schon während der Amtsdauer von drei Jahren ausscheiden, um auf diese Weise eine möglichst gleichmäßige Führung der Geschäfte des Ausschusses zu gewährleisten.
+(5) Das Ergebnis jeder Wahl ist dem Bundesminister für Justiz, dem Obersten Gerichtshof und dem nach dem Sitz der Rechtsanwaltskammer zuständigen Oberlandesgericht mitzuteilen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40012465","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§. 26.
+(1) Der Ausschuß besteht in Rechtsanwaltskammern, in deren Liste am 31. Dezember des der Wahl des Ausschusses vorangegangenen Kalenderjahrs nicht mehr als 50 Rechtsanwälte eingetragen sind, aus 5 Mitgliedern, mit 51 bis 100 Rechtsanwälten aus 8 Mitgliedern, mit 101 bis 250 Rechtsanwälten aus 10 Mitgliedern, mit 251 bis 1 000 Rechtsanwälten aus 15 Mitgliedern und mit mehr als 1 000 Rechtsanwälten aus 30 Mitgliedern. Der Präsident und die Präsidenten-Stellvertreter sind Mitglieder des Ausschusses.
+(2) Besteht der Ausschuß aus mindestens 10 Mitgliedern, so sind die im § 28 Abs. 1 lit. b, d, f, g, h und i aufgezählten Aufgaben, ferner die Aufsicht über Rechtsanwälte und Rechtsanwaltsanwärter, die Bestellung von Rechtsanwälten nach den §§ 45 oder 45a und die Beschlußfassung nach § 16 Abs. 5 sowie die Zuerkennung von Leistungen aus der Versorgungseinrichtung in Abteilungen zu erledigen. Die Abteilungen bestehen aus 5 Ausschußmitgliedern. Der Ausschuß hat die Abteilungen zusammenzusetzen und die Geschäfte unter die Abteilungen zu verteilen.
+(3) Im Ausschuß und in den Abteilungen führen der Präsident, ein Präsidenten-Stellvertreter oder das an Lebensjahren älteste Mitglied den Vorsitz.
+(4) Der Ausschuß und die Abteilungen entscheiden mit einfacher Mehrheit. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht. Zur Beschlußfassung des Ausschusses und der Abteilungen ist jeweils die Anwesenheit von mindestens der Hälfte ihrer Mitglieder erforderlich. Zur Ausstellung von Beglaubigungsurkunden für Kanzleibeamte (§ 28 Abs. 1 lit. b) sowie, wenn eine sofortige beschlussfassung erforderlich ist, zur Bestellung von Rechtsanwälten nach § 28 Abs. 1 lit. h und nach den §§ 45 oder 45a ist das vom Ausschuß oder der Abteilung dazu bestimmte Mitglied namens des Ausschusses oder der Abteilung berufen. Wird nach der Geschäftsordnung der Kammer bei der Bestellung von Rechtsanwälten nach den §§ 45 oder 45a das in alphabetischer Reihenfolge nächste Kammermitglied herangezogen, so kann der betreffende Beschluß ohne gesonderte Beschlußfassung von der Kammerkanzlei im Namen des Ausschusses oder der Abteilung ausgefertigt werden.
+(5) Gegen den Beschluß einer Abteilung kann binnen 14 Tagen nach Zustellung des Beschlusses Vorstellung erhoben werden; über diese entscheidet der Ausschuß.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40012466","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
@@ -179,6 +271,16 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß für nötig findet oder wenn es ein Fünftel der Kammermitglieder verlangt.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40012469","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§. 30.
+(1) Um die Eintragung in die Liste der Rechtsanwaltsanwärter zu erwirken, ist beim Eintritte in die Praxis bei einem Rechtsanwalte die Anzeige an den Ausschuß unter Nachweisung (Anm.: jetzt: der österreichischen Staatsbürgerschaft) und der Erfüllung der zum Eintritte in die Gerichtspraxis vorgeschriebenen Erfordernisse zu erstatten und wird diese Praxis erst von dem Tage des Einlangens dieser Anzeige gerechnet.
+(2) Ebenso ist jeder Rechtsanwalt verpflichtet, von jedem Austritte eines Candidaten, sowie von jeder einen Monat übersteigenden Verhinderung desselben in Ausübung dieser Praxis die Anzeige an den Ausschuß zu erstatten.
+(3) Die Eintragung in die Liste ist zu verweigern, wenn der Bewerber eine Handlung begangen hat, die ihn des Vertrauens unwürdig macht. Der Ausschuß hat die etwa notwendigen Erhebungen zu pflegen und, wenn die Eintragung verweigert werden soll, den Bewerber vorher einzuvernehmen.
+(4) Gegen die Verweigerung der Eintragung in die Liste der Rechtsanwaltsanwärter, gegen die Löschung aus dieser Liste und gegen die Verweigerung der Bestätigung der Rechtsanwaltspraxis steht den Beteiligten das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 59 ff DSt) zu. Die Bestimmungen des zweiten Absatzes des § 5a sind anzuwenden.
+(5) Die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -193,6 +295,27 @@ Die Rechtsanwaltskammer und deren Ausschuß.
 (4) Das Recht der Gerichte zur Aufrechterhaltung der Ordnung bei Gerichtsverhandlungen bleibt jedoch unberührt.
 (5) Das in den bestehenden Gesetzen über das Civil- und Strafverfahren begründete Recht zur Verhängung von Geldstrafen kann auch gegen Rechtsanwälte geübt werden.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR40012473","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+IV. Abschnitt.
+Erlöschung der Rechtsanwaltschaft.
+§ 34. (1) Die Berechtigung zur Ausübung der Rechtsanwaltschaft erlischt:
+- 1. bei Verlust der österreichischen Staatsbürgerschaft;
+- 2. bei Verlust der Eigenberechtigung;
+- 3. bei Verzicht;
+- 4. bei rechtskräftiger Eröffnung des Konkurses oder rechtskräftiger Abweisung eines Konkursantrags mangels kostendeckenden Vermögens;
+- 5. bei Streichung von der Liste auf Grund eines Disziplinarerkenntnisses;
+- 6. durch Tod.
+(2) Die Berechtigung zur Ausübung der Rechtsanwaltschaft ruht:
+- 1. in den Fällen des § 20;
+- 2. bei Untersagung der Ausübung der Rechtsanwaltschaft im Rahmen eines Disziplinarverfahrens oder durch den Ausschuß mangels Aufrechterhaltung der Haftpflichtversicherung nach § 21a Abs. 2;
+- 3. wenn über einen Rechtsanwalt das Verfahren zur Bestellung eines Sachwalters eingeleitet und nach § 238 AußStrG fortgesetzt wird und ihm der Ausschuß wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes die Ausübung der Rechtsanwaltschaft bis zur rechtskräftigen Beendigung des Sachwalterbestellungsverfahrens untersagt.
+(3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an die Oberste Berufungs- und Disziplinarkommission (§§ 59 ff DSt) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 2 und 3 hat die Berufung keine aufschiebende Wirkung.
+(4) Dem Rechtsanwalt ist in den Fällen des Abs. 1 und 2 ein mittlerweiliger Stellvertreter zu bestellen. Ein mittlerweiliger Stellvertreter ist auch bei Erkrankung oder Abwesenheit eines Rechtsanwalts für die Dauer der Verhinderung zu bestellen, wenn der Rechtsanwalt nicht selbst einen Substituten nach § 14 namhaft gemacht hat oder namhaft machen konnte; in diesem Fall kommt dem mittlerweiligen Stellvertreter die Stellung eines Substituten nach § 14 zu.
+(5) Rechtsanwaltsanwärter, die die österreichische Staatsbürgerschaft verloren haben, sind in der Liste zu löschen.
+(6) Abs. 1 Z 1 und Abs. 5 gelten sinngemäß für den Verlust der Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum bleibt.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40012474","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
@@ -201,6 +324,28 @@ V. ABSCHNITT
 § 35. (1) Der Österreichische Rechtsanwaltskammertag setzt sich aus den Rechtsanwaltskammern Österreichs zusammen. Er ist eine Körperschaft des öffentlichen Rechtes und hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
 (2) Der Österreichische Rechtsanwaltskammertag ist berechtigt, das Staatswappen zu führen; sein Amtssiegel hat das Staatswappen und die Umschrift "Österreichischer Rechtsanwaltskammertag" zu enthalten.
 (3) Der Österreichische Rechtsanwaltskammertag ist, soweit es die österreichische Rechtsanwaltschaft in ihrer Gesamtheit betrifft, zur Wahrung ihrer Rechte und Angelegenheiten sowie zu ihrer Vertretung berufen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40012475","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 36. (1) Dem Österreichischen Rechtsanwaltskammertag obliegen besonders
+- 1. die Erstattung von Gesetzesvorschlägen und Gutachten zu Gesetzesentwürfen sowie die Anzeige von Mängeln der Rechtspflege und Verwaltung bei der zuständigen Stelle und die Erstattung von Vorschlägen zur Verbesserung von Rechtspflege und Verwaltung;
+- 2. die Beschlußfassung über Maßnahmen zur Förderung der Ausübung des Rechtsanwaltsberufs.
+(2) Hierdurch werden Rechte der Rechtsanwaltskammern nicht berührt.
+(3) Jede Rechtsanwaltskammer kann dem Österreichischen Rechtsanwaltskammertag mit dessen Zustimmung die Verwaltung der Versorgungseinrichtung der Rechtsanwaltskammer sowie die Durchführung und Anerkennung der für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen übertragen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40012476","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 37. Der Österreichische Rechtsanwaltskammertag kann Richtlinien erlassen
+- 1. zur Ausübung des Rechtsanwaltsberufs;
+- 2. zur Überwachung der Pflichten des Rechtsanwalts;
+- 2a. für die Ausübung der Tätigkeit eines mittlerweiligen Stellvertreters, insbesondere über seine Rechte und Pflichten dem Rechtsanwalt, dem ehemaligen Rechtsanwalt oder dessen Rechtsnachfolger gegenüber sowie über seine Entlohnung, zur Wahrung der Interessen der betroffenen Parteien und über die Führung der Kanzlei;
+- 2b. für die Festlegung von Pflichten im Zusammenhang mit der Übernahme und Durchführung von Treuhandschaften, insbesondere von Melde-, Auskunfts- und Versicherungspflichten, sowie für die Schaffung und Führung von verbindlichen Einrichtungen, die der Sicherung und Überwachung der Erfüllung dieser Pflichten dienen und die auch mittels automationsunterstütztem Datenverkehr geführt werden können;
+- 3. für die Ausbildung von Rechtsanwaltsanwärtern, im besonderen über Art, Umfang und Gegenstand von Ausbildungsveranstaltungen, an denen der Rechtsanwaltsanwärter als Voraussetzung für die Zulassung zur Rechtsanwaltsprüfung teilzunehmen hat, sowie für die Anrechenbarkeit ihrer praktischen Verwendung; in den Richtlinien kann den Rechtsanwaltsanwärtern auch die Möglichkeit eingeräumt werden, an einem Teil der Ausbildungsveranstaltungen erst nach Ablegung der Rechtsanwaltsprüfung und vor Eintragung in die Liste der Rechtsanwälte teilzunehmen;
+- 4. für die von den Rechtsanwälten für ihre Leistungen zu vereinbarenden Entlohnungen;
+- 5. für die Vergabe von Standesauszeichnungen;
+- 6. zur Festlegung der Verpflichtung nach § 9 Abs. 1a.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40012477","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -227,6 +372,14 @@ V. ABSCHNITT
 - 5. die Beschlußfassung über Anträge mindestens zweier Rechtsanwaltskammern in Angelegenheiten, die nicht bereits im Präsidentenrat beraten wurden;
 - 6. die Genehmigung des jährlichen Rechnungsabschlusses und des Voranschlags sowie die jährliche Feststellung der Höhe der Kosten des Österreichischen Rechtsanwaltskammertags;
 - 7. die Erlassung der Geschäftsordnung des Österreichischen Rechtsanwaltskammertags.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40012480","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 41. (1) Die Vertreterversammlung wählt aus den Mitgliedern der einzelnen Rechtsanwaltskammern den Präsidenten und zwei Präsidenten-Stellvertreter des Österreichischen Rechtsanwaltskammertags. Sie gehören für die Dauer ihres Amtes der Vertreterversammlung auch dann an, wenn sie nicht Delegierte sind, haben jedoch in diesem Fall - vorbehaltlich des § 40 Abs. 2 letzter Satz - kein Stimmrecht.
+(2) Die Amtsdauer des Präsidenten und der Präsidenten-Stellvertreter beträgt drei Jahre. Der § 25 Abs. 2 und 3 gilt sinngemäß. Für die Abberufung des Präsidenten und der Präsidenten-Stellvertreter gilt § 40 Abs. 1 und 2 mit der Maßgabe, daß dafür eine Mehrheit von zwei Dritteln der in geheimer Wahl mit Stimmzetteln abgegebenen Stimmen der Vertreterversammlung erforderlich ist.
+(3) Der Präsident oder einer der Präsidenten-Stellvertreter führt den Vorsitz in der Vertreterversammlung.
+(4) Der Präsident hat die Vertreterversammlung nach Bedarf, mindestens jedoch einmal jährlich und überdies auf Verlangen von zwei Rechtsanwaltskammern oder von mindestens fünf Delegierten jederzeit einzuberufen. Zwischen Einberufung und Tagung hat ein Zeitraum von mindestens vierzehn Tagen zu liegen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40012481","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
@@ -269,12 +422,74 @@ Bestellung von Rechtsanwälten, besonders zur Verfahrenshilfe
 § 46. (1) Die Ausschüsse der Rechtsanwaltskammern haben bei der Bestellung nach festen Regeln vorzugehen; diese haben eine möglichst gleichmäßige Heranziehung und Belastung der der betreffenden Kammer angehörenden Rechtsanwälte unter besonderer Berücksichtigung der örtlichen Verhältnisse zu gewährleisten. Diese Regeln sind in den Geschäftsordnungen der Ausschüsse festzulegen.
 (2) Die Geschäftsordnungen können jedoch allgemeine Gesichtspunkte festlegen, nach denen Rechtsanwälte aus wichtigen Gründen von der Heranziehung ganz oder teilweise befreit sind. Als wichtige Gründe sind besonders die Ausübung einer mit erheblichem Zeitaufwand verbundenen Tätigkeit im Dienst der Rechtsanwaltschaft oder persönliche Umstände anzusehen, die die Heranziehung als besondere Härte erscheinen ließen.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR40012487","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+VII. ABSCHNITT
+Pauschalvergütung
+Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung
+§ 47. (1) Der Bund hat dem Österreichischen Rechtsanwaltskammertag für die Leistungen der nach § 45 bestellten Rechtsanwälte, für die diese zufolge verfahrensrechtlicher Vorschriften sonst keinen Entlohnungsanspruch hätten, jährlich spätestens zum 30. September für das laufende Kalenderjahr eine angemessene Pauschalvergütung zu zahlen. Auf die für das laufende Kalenderjahr zu zahlende Pauschalvergütung sind Vorauszahlungen in angemessenen Raten zu leisten.
+(2) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ist eine Pauschalvergütung von 32,000.000 S jährlich als angemessen anzusehen.
+(3) Der Bundesminister für Justiz hat im Einvernehmen mit dem Bundesminister für Finanzen und dem Hauptausschuß des Nationalrats durch Verordnung die Höhe der Pauschalvergütung entsprechend neu festzusetzen, wenn
+- 1. sich die wirtschaftlichen Verhältnisse wesentlich geändert haben,
+- 2. die Anzahl der jährlichen Bestellungen oder der Umfang der Leistungen im Sinn des Abs. 1 um mehr als 20 vH gestiegen oder gesunken ist oder
+- 3. es sich als notwendig erweist, die Vergütung für die Leistungen im Sinn des Abs. 1 dort, wo keine gesetzlichen Tarife bestehen, der Entlohnung anzunähern, die nach den Standesrichtlinien der Rechtsanwälte als angemessen angesehen wird.
+(4) Bei der Beurteilung der Frage, ob eine Veränderung im Sinn des Abs. 3 Z 1 oder 2 eingetreten ist, ist von jenem Zeitpunkt auszugehen, bis zu dem diese Umstände bei der letzten Neufestsetzung berücksichtigt worden sind.
+(5) Für nach § 16 Abs. 4 erster Satz erbrachte Leistungen ist eine angemessene Pauschalvergütung gesondert festzusetzen. Diese Leistungen bleiben bei der Neufestsetzung der Pauschalvergütung nach Abs. 3 außer Betracht. Abs. 3 erster Halbsatz ist anzuwenden. Auf die mit Verordnung gesondert festzusetzende Pauschalvergütung kann der Bundesminister für Justiz dem Österreichischen Rechtsanwaltskammertag auf dessen Antrag für bereits erbrachte Verfahrenshilfeleistungen im Rahmen der jeweils im Bundesfinanzgesetz für diese Zwecke verfügbaren Mittel einen angemessenen Vorschuß gewähren; ist die tatsächlich festgesetzte Pauschalvergütung geringer als der gewährte Vorschuß, so hat der Österreichische Rechtsanwaltskammertag dem Bundesminister für Justiz den betreffenden Betrag zurückzuerstatten.
+(6) Die vorangehenden Bestimmungen sind auch sinngemäß auf die Fälle des § 16 Abs. 5 anzuwenden.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40012489","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
 § 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung ihrer Mitglieder für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Mitgliedes mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten.
 (2) Zwei oder mehr Rechtsanwaltskammern können auch eine gemeinsame Versorgungseinrichtung mit einer einheitlichen Satzung schaffen.
 (3) Kommt eine Rechtsanwaltskammer ihrer Pflicht zur Schaffung und Aufrechterhaltung der Versorgungseinrichtung trotz Aufforderung durch den Bundesminister für Justiz nicht oder nicht in einer dem Gesetz entsprechenden Weise nach, so hat der Bundesminister für Justiz durch Verordnung die Satzung zu erlassen. Eine solche Verordnung tritt außer Kraft, sobald die Rechtsanwaltskammer den gesetzgemäßen Zustand herstellt. Der Bundesminister für Justiz hat das Außerkrafttreten im Bundesgesetzblatt kundzumachen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40012490","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 50. (1) Jeder Rechtsanwalt und seine Hinterbliebenen haben bei Vorliegen der Voraussetzungen und bei Eintritt des Versorgungsfalls Anspruch auf Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung.
+(2) Dieser Anspruch ist in den Satzungen der Versorgungseinrichtungen nach festen Regeln festzusetzen. Hierbei sind folgende Grundsätze zu beachten:
+- 1. Anspruchsberechtigt sind nur Rechtsanwälte, die zur Zeit des Eintritts des Versorgungsfalls in die Liste einer österreichischen Rechtsanwaltskammer eingetragen gewesen sind, sowie die Witwe beziehungsweise der Witwer (der geschiedene Ehegatte) und die Kinder eines Rechtsanwalts, der im Zeitpunkt seines Todes in die Liste einer österreichischen Rechtsanwaltskammer eingetragen gewesen ist oder einen Anspruch auf eine Versorgungsleistung gehabt hat.
+- 2. Voraussetzungen für den Anspruch sind
+  - a) die Eintragung in der Liste einer österreichischen Rechtsanwaltskammer durch insgesamt zehn Jahre; diese Frist erhöht sich auf fünfzehn Jahre, wenn der Rechtsanwalt erstmals nach Vollendung seines 50. Lebensjahrs eingetragen worden ist. Für den Fall der Altersversorgung muß der Rechtsanwalt mindestens fünf Jahre ohne Unterbrechung unmittelbar vor Eintritt des Versorgungsfalls eingetragen gewesen sein. Die Frist von zehn Jahren vermindert sich für den Fall der Berufsunfähigkeits- und der Hinterbliebenenversorgung auf fünf Jahre, wenn der Rechtsanwalt erstmals vor Vollendung seines 50. Lebensjahrs eingetragen worden ist;
+  - b) im Fall der Altersversorgung die Vollendung des 68. Lebensjahrs;
+  - c) im Fall der Alters- und der Berufsunfähigkeitsversorgung der Verzicht auf die Ausübung der Rechtsanwaltschaft;
+  - d) im Fall der Witwen-(Witwer-)versorgung, daß die Ehe vor Vollendung des 65. Lebensjahrs des verstorbenen Rechtsanwalts geschlossen worden ist, es sei denn, daß der Altersunterschied zwischen dem verstorbenen Rechtsanwalt und der Witwe beziehungsweise dem Witwer weniger als 30 Jahre beträgt oder daß der Ehe Kinder entstammen;
+  - e) im Fall der Versorgung des geschiedenen Ehegatten, daß
+    - aa) der verstorbene Rechtsanwalt zur Zeit des Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteils, eines gerichtlichen Vergleichs oder einer vor Auflösung der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte, sofern und solange der geschiedene Ehegatte nicht eine neue Ehe geschlossen hat,
+    - bb) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+    - cc) die Ehe mindestens fünfzehn Jahre gedauert und
+    - dd) der Ehegatte im Zeitpunkt des Eintritts der Rechtskraft des Urteils auf Auflösung der Ehe das 40. Lebensjahr vollendet hat.
+Die unter lit. dd genannte Voraussetzung entfällt, wenn der Ehegatte seit dem Zeitpunkt des Eintritts der Rechtskraft des Urteils erwerbsunfähig ist oder nach dem Tod des Rechtsanwalts eine Waisenrente im Sinn der Z 1 anfällt, sofern dieses Kind aus der aufgelösten Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des Rechtsanwalts ständig in Hausgemeinschaft mit dem anspruchsberechtigten Ehegatten lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+- 3. Jeder Versorgungsanspruch wird mit Ablauf des Monats wirksam, in dem alle Voraussetzungen des betreffenden Anspruchs erfüllt sind.
+- 4. Der Versorgungsanspruch der Witwe beziehungsweise des Witwers (des geschiedenen Ehegatten) endet mit ihrer Wiederverehelichung.
+- 5. Der Versorgungsanspruch des Kindes endet mit dem der Vollendung des 19. Lebensjahrs folgenden Jahresletzten; im Fall einer darüber hinausgehenden ordnungsgemäßen Berufsausbildung mit deren Abschluß, spätestens jedoch mit dem letzten Tag des Jahres, in dem das Kind das 26. Lebensjahr vollendet hat.
+(3) In den Satzungen der Versorgungseinrichtungen können auch über die im Abs. 2 festgelegten Grundsätze hinausgehende, für die Versorgungsberechtigten günstigere Regelungen festgesetzt werden, insbesondere ein günstigeres Anfallsalter sowie günstigere Wartezeiten; bei der Berufsunfähigkeits- und Hinterbliebenenversorgung kann auf das Erfordernis der Wartezeit ganz verzichtet werden. Die Satzungen können auch vorsehen, daß ehemalige Rechtsanwälte sowie deren Hinterbliebene bei Weiterentrichtung von Beiträgen in die Versorgungseinrichtung, bei deren Höhe der Entfall der Erbringung von Verfahrenshilfeleistungen zu berücksichtigen ist, anspruchsberechtigt bleiben. Zusätzlich zu den auf dem Umlagesystem beruhenden Versorgungseinrichtungen können in den Satzungen auch nach dem Kapitaldeckungsverfahren gestaltete Versorgungseinrichtungen geschaffen werden, bei denen die Versorgungsansprüche ausschließlich nach den eingezahlten Beträgen und Prämien berechnet werden, auf das Erfordernis der Wartezeit ganz verzichtet werden kann und der Verzicht auf die Ausübung der Rechtsanwaltschaft keine Anspruchsvoraussetzung ist.
+(4) Die Rechtsanwaltskammern können auch Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehörigen sowie sonstiger Personen, die Leistungen aus der Versorgungseinrichtung (§ 49) beziehen, für den Fall der Krankheit schaffen, die die Voraussetzungen des § 5 GSVG erfüllen. Diese Einrichtungen können auch in einer von der Rechtsanwaltskammer abgeschlossenen vertraglichen Gruppenversicherung bestehen.
+(5) Bei der Bemessung von zusätzlichen Leistungen nach Abs. 3 und 4 ist auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40012491","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 51. Die Plenarversammlung der Rechtsanwaltskammer hat alljährlich eine Leistungsordnung und eine Umlagenordnung zu beschließen. In der Leistungsordnung ist die Höhe der von der Versorgungseinrichtung zu erbringenden Leistungen festzusetzen, in der Umlagenordnung die Höhe der Beiträge zur Aufbringung der dazu notwendigen Mittel.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40012492","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 52. (1) Der Mindestanspruch aus der Versorgungseinrichtung entspricht den nach § 293 Abs. 1 und 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. Nr. 31/1973 jeweils geltenden Richtsätzen. Er erhöht sich für jedes vollendete Jahr, das der Rechtsanwalt länger als die Mindestzeit (§ 50 Abs. 2 Z. 2) eingetragen gewesene ist, um 1 v. H. dieser Richtsätze.
+(2) Sind nach einem Rechtsanwalt zwei oder mehr Personen mit Anspruch auf Hinterbliebenenversorgung vorhanden, so darf die Summe der Leistungen für diese Anspruchsberechtigten nicht höher sein als die Leistung, auf die der Rechtsanwalt selbst Anspruch hätte. Innerhalb dieses Höchstausmaßes sind die Leistungen an die einzelnen Anspruchsberechtigten verhältnismäßig zu kürzen.
+(3) Erreicht die Summe der in einem Kalenderjahr von der Versorgungseinrichtung erbrachten Leistungen nicht mindestens die Höhe des der betreffenden Rechtsanwaltskammer zukommenden Teiles der Pauschalvergütung, so ist der unter Berücksichtigung des § 53 Abs. 1 zweiter Satz verbleibende Rest dieses Teiles auf die Anspruchsberechtigten im Verhältnis ihrer Ansprüche aus den Abs. 1 und 2 aufzuteilen.
+(4) Die Leistungsordnung kann über die vorstehenden Bestimmungen hinausgehende Leistungen vorsehen, besonders höhere Versorgungsleistungen, um den Anspruchsberechtigten eine den durchschnittlichen Lebensverhältnissen eines Rechtsanwalts angemessene Lebensführung zu ermöglichen, sowie angemessene Todfallsbeiträge und Abfindungsleistungen. Sie kann auch nach der Dauer der Eintragung in die Liste einer Rechtsanwaltskammer oder der Dauer der Beitragszahlung in eine Versorgungseinrichtung einer Rechtsanwaltskammer oder dem Zeitpunkt der Inanspruchnahme der Versorgungsleistung abgestufte Leistungen vorsehen. Bei der Bemessung solcher zusätzlicher Leistungen ist jedoch auf die wirtschaftliche Leistungsfähigkeit der Kammermitglieder Bedacht zu nehmen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40012493","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+
+§ 53. (1) Die Umlagenordnung hat die Beiträge für die Versorgungseinrichtung so zu bemessen, daß unter Berücksichtigung des der betreffenden Rechtsanwaltskammer zukommenden Teiles der Pauschalvergütung die für die Versorgungseinrichtung erforderlichen Mittel aufgebracht werden. Die Umlagenordnung kann jedoch bestimmen, daß jährlich eine Rücklage von höchstens 20 vH der erforderlichen Mittel angelegt wird, doch darf die Rücklage nie mehr als 200 vH der jährlich erforderlichen Mittel übersteigen. Diese Regeln gelten nicht für eine Versorgungseinrichtung nach dem Kapitaldeckungsverfahren.
+(2) Die Beiträge sind für alle Kammermitglieder gleich hoch zu bemessen. Die Umlagenordnung kann jedoch bestimmen, daß
+- 1. Kammermitglieder, die bereits die Voraussetzungen zur Inanspruchnahme der Versorgungseinrichtung erfüllen, Leistungen aus dieser jedoch nicht in Anspruch nehmen, von der Leistung der Umlage ganz oder teilweise befreit werden;
+- 2. die Höhe der Umlagen nach Alter, Geschlecht und Dauer der Standeszugehörigkeit der Rechtsanwälte abgestuft wird;
+- 3. Umlagen in berücksichtigungswürdigen Fällen gestundet und allfällige Rückstände mit den Leistungen aus der Versorgungseinrichtung aufgerechnet werden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40012494","since":"1973-12-01","amended_by":"BGBl. Nr. 570/1973"} -->
