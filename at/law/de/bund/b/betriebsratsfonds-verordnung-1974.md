@@ -17,6 +17,14 @@ language_status: "official"
 
 § 2. Der Betriebsinhaber hat die Umlagen vom Arbeitsentgelt einzubehalten und die einbehaltenen Beträge bei jeder Lohn- oder Gehaltsauszahlung (Überweisung) an den Betriebsratsfonds (§ 3) abzuführen. Der Betriebsrat hat dem Betriebsinhaber die Stelle, an die die einbehaltenen Beträge zu überweisen bzw. einzuzahlen sind, schriftlich bekanntzugeben.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12097419","since":"1976-01-14","amended_by":"BGBl. Nr. 11/1976"} -->
+
+**Betriebsratsfonds**
+§ 3. (1) Die Eingänge aus der Betriebsratsumlage sowie sonstige für die im § 1 Abs. 1 bezeichneten Zwecke bestimmten Vermögenschaften bilden den mit Rechtspersönlichkeit ausgestatteten Betriebsratsfonds.
+(2) Die Mittel des Betriebsratsfonds dürfen nur zu den im § 1 Abs. 1 bezeichneten Zwecken verwendet werden.
+(3) Jede Errichtung eines Betriebsratsfonds ist vom Betriebsrat unverzüglich schriftlich der zuständigen Arbeiterkammer bekanntzugeben.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12097425","since":"1974-08-17"} -->
 
@@ -55,6 +63,11 @@ language_status: "official"
 **Wahl**
 § 21. (1) Wurde die Einhebung einer Betriebsratsumlage beschlossen (§ 1), so hat die Betriebs(Gruppen)versammlung einen Rechnungsprüfer und einen Stellvertreter, in Betrieben (Arbeitnehmergruppen) mit mehr als zwanzig Arbeitnehmern zwei Rechnungsprüfer und zwei Stellvertreter zu wählen.
 (2) Die erstmalige Wahl der Rechnungsprüfer (Stellvertreter) hat in der Versammlung, in der die Einhebung einer Betriebsratsumlage beschlossen wurde, zu erfolgen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12097440","since":"1976-01-14","amended_by":"BGBl. Nr. 11/1976"} -->
+
+§ 22. Die Rechnungsprüfer (Stellvertreter) sind aus dem Kreis der stimmberechtigten Arbeitnehmer, die nicht Mitglieder (Ersatzmitglieder) des Betriebsrates sind, mit Mehrheit der abgegebenen Stimmen zu wählen. Außer in den Fällen des § 25a bedarf es nicht der Einreichung von schriftlichen Wahlvorschlägen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12097441","since":"1974-08-17"} -->
@@ -103,6 +116,12 @@ language_status: "official"
 <!-- {"label":"§ 39","id":"NOR12097458","since":"1974-08-17"} -->
 
 § 39. Der Betriebsinhaber hat die Zentralbetriebsratsumlage von der einbehaltenen Betriebsratsumlage in Abzug zu bringen und bei jeder Lohn- oder Gehaltsauszahlung (Überweisung) an den Zentralbetriebsratsfonds abzuführen. § 2 zweiter Satz gilt sinngemäß.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12097462","since":"1976-01-14","amended_by":"BGBl. Nr. 11/1976"} -->
+
+**Rechnungsprüfer**
+§ 43. Zur Überprüfung der Verwaltung und Gebarung des Zentralbetriebsratsfonds hat die Betriebsräteversammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Zentralbetriebsrat nicht angehören. Im übrigen sind die §§ 21 bis 25, 26, 27 Abs. 1 Z 1 bis 4, Abs. 2 und 3 sowie 28 bis 31 sinngemäß anzuwenden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12097463","since":"1974-08-17"} -->
