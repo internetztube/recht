@@ -40,11 +40,6 @@ language_status: "official"
 § 3. (1) Für Tätigkeiten gemäß § 1, für die an Sonntagen und Feiertagen ein besonderer regionaler Bedarf besteht, der in den im § 2 Abs. 1 Z 1 lit. a angeführten Vorschriften nicht oder nicht ausreichend berücksichtigt ist, hat der Landeshauptmann nach Anhörung der zuständigen Landeskammer der gewerblichen Wirtschaft und der zuständigen Kammer für Arbeiter und Angestellte durch Verordnung jene Zeiten festzulegen, in denen diese Tätigkeiten an Sonntagen und Feiertagen zur Deckung des besonderen regionalen Bedarfs ausgeübt werden dürfen. Die Verordnung hat auch zu berücksichtigen, ob sich der besondere regionale Bedarf auf das ganze Land oder nur auf ein Teilgebiet erstreckt sowie ob er das ganze Jahr über oder nur saisonal oder nur an bestimmten Sonntagen und Feiertagen besteht. In der Verordnung hat unberücksichtigt zu bleiben, ob im Gewerbebetrieb Arbeitnehmer beschäftigt werden oder nicht.
 (2) Verordnungen gemäß Abs. 1 sind dem Bundesminister für Handel, Gewerbe und Industrie jeweils zur Kenntnis zu bringen.
 
-## § 3a
-<!-- {"label":"§ 3a","id":"NOR12073787","since":"1990-11-30"} -->
-
-§ 3a. Der Landeshauptmann kann unbeschadet des § 3 durch Verordnung nach Anhörung der zuständigen Landeskammer der gewerblichen Wirtschaft und der zuständigen Kammer für Arbeiter und Angestellte das Offenhalten der Verkaufsstellen (§ 1 Abs. 1 bis 3 Öffnungszeitengesetz, BGBl. Nr. 156/1958, zuletzt geändert durch BGBl. Nr. 633a/1989) am 8. Dezember zulassen, wenn dieser auf einen Samstag fällt.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12073788","since":"1984-07-01"} -->
 
