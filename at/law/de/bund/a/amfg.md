@@ -299,6 +299,13 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 - a) voraussichtlich mit Personen besetzt werden, die bereits in einem Dienstverhältnis zum betreffenden Dienstgeber stehen, oder
 - b) auf Grund einer durch Rechtsvorschriften geregelten Personalplanung festgelegt, jedoch zur Einziehung vorgesehen sind.
 
+## § 46
+<!-- {"label":"§ 46","id":"NOR12095905","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+
+Meldungen der Krankenversicherungsträger
+§ 46. (1) Die Träger der Krankenversicherung haben das nach dem Standort des Betriebes zuständige Arbeitsamt von den An- und Abmeldungen in Kenntnis zu setzen.
+(2) Die Richtlinien gemäß § 41 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes über Form und Inhalt der An- und Abmeldungen von Dienstnehmern zur Sozialversicherung haben auf die den Dienststellen der Arbeitsmarktverwaltung gemäß § 1 übertragenen Aufgaben Bedacht zu nehmen.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12095906","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
 
