@@ -150,6 +150,15 @@ Artikel III
 (2) Den Landeshauptmännern gebühren die im Abs. 1 erster Satz genannten Vergütungen, wenn die Dienstreise in Angelegenheiten der mittelbaren Bundesverwaltung unternommen worden ist.
 (3) Die Abs. 1 und 2 finden auf Dienstreisen insoweit keine Anwendung, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
+## Art. 3 § 19a
+<!-- {"label":"Art. 3 § 19a","id":"NOR12013163","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
+
+§ 19a. (1) Die Bezüge, die den im § 1 Abs. 1 genannten obersten Organen gebühren, sind für die Zeit ab 1. April 1990 auf der Bemessungsgrundlage des Gehaltes eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung der Dienstklasse IX in der im März 1990 geltenden Höhe zu ermitteln. Das ermittelte Ergebnis ist
+- 1. bei den Mitgliedern des Bundesrates um den Betrag von 175 S und
+- 2. bei den übrigen im § 1 Abs. 1 genannten obersten Organen um den Betrag von 350 S
+zu erhöhen.
+(2) Auf die Bemessung der nach § 8 Abs. 1 gebührenden Amtszulage, des nach § 9 Abs. 1 gebührenden Auslagenersatzes und der nach § 18 Abs. 4 gebührenden Entfernungszulage ist Abs. 1 mit Ausnahme des letzten Satzes anzuwenden.
+
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12007567","since":"1972-07-01"} -->
 
@@ -384,6 +393,11 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 - 1. Die Ruhebezüge gebühren frühestens ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes, wenn der Antrag binnen sechs Monaten nach dem Inkrafttreten gestellt wird. In allen übrigen Fällen gebührt der Ruhebezug frühestens von dem der Einbringung des Antrages folgenden Monatsersten an.
 - 2. Mit der Erlangung des Anspruches auf Ruhebezug erlischt ein außerordentlicher Versorgungsgenuß. Die nach diesem Zeitpunkt allenfalls noch ausgezahlten außerordentlichen Versorgungsgenüsse sind auf die nach den Bestimmungen der Artikel IV und VI gebührenden Ruhebezüge anzurechnen.
 (2) Auf die Hinterbliebenen von obersten Organen sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
+
+## Art. 7 § 49
+<!-- {"label":"Art. 7 § 49","id":"NOR12013164","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
+
+§ 49. Bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß den Abschnitten II oder III gebühren, ist von der nach § 19a ermittelten Bezugshöhe auszugehen.
 
 ## Art. 7 § 50
 <!-- {"label":"Art. 7 § 50","id":"NOR12007599","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
