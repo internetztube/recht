@@ -1,0 +1,44 @@
+---
+title: "Trennung der Gemeinde Eltendorf"
+short: "TRENNUNG-DER-GEMEINDE-ELTENDORF"
+type: "landesrecht"
+first_published: "LGBl. Nr. 101/1991"
+source_id: "20000282"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Trennung der Gemeinde Eltendorf
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40004422","since":"1992-01-01"} -->
+
+**§ 1**
+**Trennung**
+Die Gemeinde Eltendorf wird in zwei Gemeinden getrennt. Damit hört diese Gemeinde als eigene Gemeinde zu bestehen auf.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40004423","since":"1992-01-01"} -->
+
+**§ 2**
+**Gemeindenamen und Gemeindegebiet**
+(1) Als Namen der neuen Gemeinden werden bestimmt:
+- - Eltendorf
+- - Königsdorf
+(2) Das Gemeindegebiet der neuen Gemeinde Eltendorf umfasst das Gebiet der Katastralgemeinden Eltendorf und Zahling, jenes der neuen Gemeinde Königsdorf das Gebiet der Katastralgemeinde Königsdorf.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40004424","since":"1992-01-01"} -->
+
+**§ 3**
+**Vermögensauseinandersetzung**
+Grundlage für die Vermögensauseinandersetzung bildet das vom Gemeinderat der Stammgemeinde Eltendorf am 2. August 1991 beschlossene vollständige Übereinkommen.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40004425","since":"1992-01-01"} -->
+
+**§ 4**
+**Inkrafttreten**
+Diese Verordnung tritt am 1. Jänner 1992 in Kraft.
