@@ -113,6 +113,16 @@ weniger als 6 Monaten ........................... 1 Woche,
 Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
 (2) Während der Kündigungsfrist sind dem Vertragsbediensteten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden zum Aufsuchen eines neuen Dienstpostens ohne Schmälerung des Entgeltes freizugeben.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12098124","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+§ 42a. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 663/1977)
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR12098125","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+§ 42b. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 663/1977)
+
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
 
