@@ -143,14 +143,14 @@ oder
 (5) Der Bundesminister für Umwelt, Jugend und Familie hat im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes durch Verordnung die gefahrengeneigten Anlagen gemäß Abs. 2 sowie Art und Weise der Information über die Gefahr von Störfällen einschließlich der Mitwirkung der über die Gefahr von Störfällen zu informierenden Behörden (Abs. 1) näher zu bestimmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12136661","since":"1993-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40022797","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Strafbestimmung**
 § 15. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
-- a) mit Geldstrafe bis zu 50 000 S, im Wiederholungsfall bis zu 100 000 S, wer
+- a) mit Geldstrafe bis zu 3 630 Euro, im Wiederholungsfall bis zu 7 270 Euro, wer
   - 1. der Meldepflicht entgegen einer gemäß § 12 erlassenen Verordnung oder
   - 2. der Pflicht zur Bekanntmachung von Emissionsdaten gemäß § 13 nicht nachkommt, oder
-- b) mit Geldstrafe bis zu 100 000 S, im Wiederholungsfall bis zu 200 000 S, wer der Informationspflicht über die Gefahr von Störfällen gemäß § 14 nicht nachkommt.
+- b) mit Geldstrafe bis zu 7 270 Euro, im Wiederholungsfall bis zu 14 530 Euro, wer der Informationspflicht über die Gefahr von Störfällen gemäß § 14 nicht nachkommt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12136662","since":"1993-07-01"} -->

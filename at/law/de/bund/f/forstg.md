@@ -1833,7 +1833,7 @@ sofern der Waldeigentümer den zu begutachtenden Sachverhalt nachzuweisen imstan
 (4) Die Behörde kann die Abgabe von Gutachten gemäß Abs. 2, für die umfangreiche Erhebungen erforderlich wären oder für die ausreichende Unterlagen nicht beigebracht werden, ablehnen.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12139786","since":"1996-08-21","amended_by":"BGBl. Nr. 419/1996"} -->
+<!-- {"label":"§ 174","id":"NOR40022812","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Strafbestimmungen**
 § 174. (1) Wer
@@ -1940,9 +1940,9 @@ Vermehrungsgut entgegen der gemäß Z 15 näher bezeichneten Übergangsregelung 
 - 15. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
 begeht eine Verwaltungsübertretung.
 Diese Übertretungen sind in den Fällen
-  - 1. der lit. a mit einer Geldstrafe bis zu 100 000 S oder mit Arrest bis zu vier Wochen,
-  - 2. der lit. b mit einer Geldstrafe bis zu 50 000 S oder mit Arrest bis zu zwei Wochen,
-  - 3. der lit. c mit einer Geldstrafe bis zu 5 000 S oder mit Arrest bis zu einer Woche
+  - 1. der lit. a mit einer Geldstrafe bis zu 7 270 Euro oder mit Arrest bis zu vier Wochen,
+  - 2. der lit. b mit einer Geldstrafe bis zu 3 630 Euro oder mit Arrest bis zu zwei Wochen,
+  - 3. der lit. c mit einer Geldstrafe bis zu 360 Euro oder mit Arrest bis zu einer Woche
 zu ahnden.
 (2) Die Strafe des Verfalles von Gegenständen, auf die sich die strafbare Handlung gemäß Abs. 1 oder Abs. 4 lit. b Z 2, 3 und 4 bezieht, oder des Erlöses aus der Verwertung dieser Gegenstände sowie von Werkzeugen und Transportmitteln, die gewöhnlich zur Gewinnung und Beförderung von Forstprodukten Verwendung finden, kann ausgesprochen werden; im Falle des Abs. 1 dann, wenn diese Gegenstände, Werkzeuge oder Transportmittel mit einer in lit. a Z 4, 7, 12, 19, 28 bis 30, 35 bis 39 oder in lit. b Z 12, 22 bis 24, 32 und 34 des Abs. 1 näher bezeichneten Verwaltungsübertretung im Zusammenhang stehen.
 (3) Die Behörde hat im Straferkenntnis, womit jemand einer nach diesem Bundesgesetz strafbaren Übertretung schuldig erkannt wird, auf Antrag des Geschädigten auch über die aus dieser Übertretung abgeleiteten privatrechtlichen Ansprüche des Geschädigten an den Beschuldigten zu entscheiden (§ 57 des Verwaltungsstrafgesetzes 1950).
@@ -1960,9 +1960,9 @@ zu ahnden.
 - d) Pilz- und Beerensammelveranstaltungen durchführt oder daran teilnimmt;
 - e) Wald entgegen dem Verbot des § 33 Abs. 3 im Bereich von Aufstiegshilfen außerhalb markierter Pisten oder Schirouten benützt.
 Diese Übertretungen sind in den Fällen
-- 1. der lit. a, der lit. b Z 2 und der lit. c mit einer Geldstrafe bis zu 2 000 S,
-- 2. der lit. b Z 1, 3 und 4 und der lit. d und e mit einer Geldstrafe bis zu 10 000 S oder mit Arrest bis zu einer Woche,
-- 3. der lit. b Z 5 bis 7 mit einer Geldstrafe bis zu 50 000 S oder mit Arrest bis zu zwei Wochen
+- 1. der lit. a, der lit. b Z 2 und der lit. c mit einer Geldstrafe bis zu 150 Euro,
+- 2. der lit. b Z 1, 3 und 4 und der lit. d und e mit einer Geldstrafe bis zu 730 Euro oder mit Arrest bis zu einer Woche,
+- 3. der lit. b Z 5 bis 7 mit einer Geldstrafe bis zu 3 630 Euro oder mit Arrest bis zu zwei Wochen
 zu ahnden.
 (5) Bei Vorliegen besonders erschwerender Umstände können die in den Abs. 1 und 4 angeführten Strafen auch nebeneinander verhängt werden.
 (6) Unbefugt im Sinne des Abs. 4 lit. b handelt, wer

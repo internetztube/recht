@@ -318,7 +318,7 @@ B oder D gemäß Anhang 2 berührt wird und zu erwarten ist, dass unter Berücks
 (5) Bedingt der Bau einer Hochleistungsstrecke, für die die Erlassung einer Trassenverordnung gemäß § 3 Abs. 1 des Hochleistungsstreckengesetzes vorgesehen, aber keine Umweltverträglichkeitsprüfung nach Abs. 1, 2 oder 3 durchzuführen ist, eine im Anhang 1 angeführte Begleitmaßnahme, die mit diesem Vorhaben in einem räumlichen und sachlichen Zusammenhang steht, so ist für das Gesamtvorhaben (Hochleistungsstrecke und Begleitmaßnahme) eine Umweltverträglichkeitsprüfung nach den Bestimmungen dieses Abschnittes durchzuführen. Ist für die Begleitmaßnahme das vereinfachte Verfahren vorgesehen, so ist dieses Verfahren anzuwenden. Für alle nachfolgenden Genehmigungsverfahren ist keine neuerliche Umweltverträglichkeitsprüfung durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40011177","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40025745","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Verfahren, Behörde**
 § 24. (1) Im Verfahren zur Erlassung einer Verordnung, für die gemäß § 23a oder § 23b eine Umweltverträglichkeitsprüfung durchzuführen ist, sind die für die Umweltverträglichkeitsprüfung notwendigen Ermittlungen durchzuführen; es findet jedoch kein konzentriertes Genehmigungsverfahren statt.
@@ -550,12 +550,12 @@ BESONDERE BESTIMMUNGEN FÜR WASSERWIRTSCHAFTLICH BEDEUTSAME VORHABEN
 § 44. Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Nationalrat alle drei Jahre, erstmals 1998, über die Vollziehung dieses Bundesgesetzes und nach anderen Bundesgesetzen durchgeführten Umweltverträglichkeitsprüfungen, unbeschadet diesbezüglicher Angaben im Gewässerschutzbericht gemäß § 33e WRG 1959, zu berichten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40011271","since":"2000-08-11","amended_by":"BGBl. I Nr. 89/2000"} -->
+<!-- {"label":"§ 45","id":"NOR40022844","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Strafbestimmungen**
 § 45. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Landesregierung zu bestrafen mit einer Geldstrafe
-- 1. bis zu 400 000 S, wer ein UVP-pflichtiges Vorhaben (§§ 3, 3a, 23a und 23b) ohne die nach diesem Bundesgesetz erforderliche Genehmigung (§§ 17, 24h) durchführt oder betreibt;
-- 2. bis zu 200 000 S, wer
+- 1. bis zu 29 070 €, wer ein UVP-pflichtiges Vorhaben (§§ 3, 3a, 23a und 23b) ohne die nach diesem Bundesgesetz erforderliche Genehmigung (§§ 17, 24h) durchführt oder betreibt;
+- 2. bis zu 14 530 €, wer
   - a) Nebenbestimmungen (Auflagen und sonstige Pflichten) nach § 17 Abs. 2 bis 4 oder § 20 Abs. 4 nicht einhält,
   - b) der Anzeigepflicht gemäß § 20 Abs. 1 nicht nachkommt,
   - c) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
