@@ -176,7 +176,7 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 § 18. Der Bundesminister für Justiz hat die Zulassung als Revisor auf dessen Antrag oder, wenn Umstände eintreten, auf Grund derer die ordnungsgemäße Erfüllung seiner Aufgaben nicht mehr gewährleistet ist, von Amts wegen zu widerrufen und den Revisor aus der Liste der zugelassenen Revisoren zu streichen; Revisionsverbände und Gerichte haben das Bundesministerium für Justiz von derartigen Umständen unverzüglich in Kenntnis zu setzen.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR40032808","since":"2002-07-17","amended_by":"BGBl. I Nr. 108/2002"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40053040","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Dritter Abschnitt**
 **Revisionsverbände**
@@ -188,7 +188,7 @@ wesentliche Grundlagen der betrieblichen Finanzverwaltung.
 - 1. den örtlichen und sachlichen Wirkungsbereich sowie Bestimmungen über die Bestellung der Revisoren sowie die Durchführung der Revisionen zu enthalten;
 - 2. die Voraussetzungen für die Aufnahme in den Revisionsverband und den Ausschluß aus diesem festzulegen und dabei Genossenschaften, die nach ihrem Sitz und dem Gegenstand ihres Unternehmens in seinen örtlichen und sachlichen Wirkungsbereich fallen, Anspruch auf Aufnahme und Verbleib zur Durchführung der Pflichtrevision einzuräumen, wenn deren Aufnahme und Verbleib keine wichtigen Gründe entgegenstehen; und
 - 3. sicherzustellen, daß die durch den Verband bestellten Revisoren in Fragen der Revision unabhängig und weisungsfrei sind.
-(3) Der Revisionsverband kann neben der Revision die gemeinsame Wahrnehmung der Interessen seiner Mitglieder sowie deren Beratung und Betreuung bezwecken. Andere Zwecke darf er nicht verfolgen.
+(3) Der Revisionsverband kann neben der Revision die gemeinsame Wahrnehmung der Interessen seiner Mitglieder sowie deren Beratung und Betreuung bezwecken; er ist dabei auch zur Übernahme der geschäftsmäßigen Vertretung seiner Mitglieder vor Abgabenbehörden befugt. Andere Zwecke darf er nicht verfolgen.
 (4) Die für die Anerkennung zuständige Behörde kann die Anerkennung von der Erfüllung von Auflagen abhängig machen.
 (5) Das Dienstverhältnis eines Revisors, der Angestellter eines anerkannten Revisionsverbands im Sinn des Angestelltengesetzes, BGBl. Nr. 292/1921, ist, kann vom Verband nur aus wichtigem Grund gekündigt werden. Unbeschadet des Rechts zur vorzeitigen Entlassung gemäß § 27 Angestelltengesetz sind als wichtige Gründe, die den Verband zur Auflösung des Dienstverhältnisses berechtigen, insbesondere anzusehen:
 - 1. mangelnde Aktivität zur beruflichen Weiterbildung;
