@@ -678,6 +678,18 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 § 50. (1) Mit Tätigkeiten, die mit gesundheitsgefährdender Lärmeinwirkung verbunden sind, dürfen Arbeitnehmer nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit eine arbeitsmedizinische Untersuchung der Hörfähigkeit durchgeführt wurde. Für diese Untersuchung gelten die Bestimmungen über Eignungsuntersuchungen.
 (2) Arbeitgeber haben dafür zu sorgen, daß Arbeitnehmer, die einer gesundheitsgefährdenden Lärmeinwirkung ausgesetzt sind, sich in regelmäßigen Abständen einer arbeitsmedizinischen Untersuchung der Hörfähigkeit unterziehen.
 
+## § 51
+<!-- {"label":"§ 51","id":"NOR12108948","since":"1997-03-01"} -->
+
+**Sonstige besondere Untersuchungen**
+§ 51. (1) Wenn im Hinblick auf die spezifische mit einer Tätigkeit verbundene Gesundheitsgefährdung nach arbeitsmedizinischen Erkenntnissen oder nach dem jeweiligen Stand der Technik besondere ärztliche Untersuchungen geboten erscheinen, müssen Arbeitgeber dafür sorgen, daß Arbeitnehmer, die eine solche Tätigkeit ausüben oder ausüben sollen, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer solchen besonderen Untersuchung unterziehen können.
+(2) Tätigkeiten im Sinne des Abs. 1 sind solche, bei denen Arbeitnehmer
+- 1. besonderen physikalischen Einwirkungen ausgesetzt sind oder
+- 2. den Einwirkungen gefährlicher Arbeitsstoffe ausgesetzt sind oder
+- 3. besonders belastenden Arbeitsbedingungen ausgesetzt sind oder
+- 4. bei deren Ausübung durch gesundheitlich nicht geeignete Arbeitnehmer eine besondere Gefahr für diese selbst oder für andere Personen entstehen kann.
+(3) Gelangt dem Arbeitsinspektorat zur Kenntnis, daß bei einem Arbeitnehmer eine Erkrankung aufgetreten ist, die auf eine Tätigkeit im Sinne des Abs. 2 zurückzuführen sein könnte, so kann es die Vornahme von besonderen Untersuchungen auch hinsichtlich anderer Arbeitnehmer empfehlen, die mit derartigen Tätigkeiten beschäftigt werden.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12108949","since":"1995-07-01"} -->
 
@@ -719,6 +731,16 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Das Arbeitsinspektorat kann im Bescheid aussprechen, daß das Beschäftigungsverbot erst nach Ablauf einer bestimmten Frist wirksam wird, wenn dies aus arbeitsmedizinischen Gründen unter Berücksichtigung der Arbeitsbedingungen vertretbar ist.
 (4) Ist anzunehmen, daß die gesundheitliche Eignung in absehbarer Zeit wieder gegeben ist, so ist im Bescheid festzulegen, zu welchem Zeitpunkt eine neuerliche Untersuchung frühestens erfolgen soll. In diesem Fall darf der Arbeitnehmer mit den im Bescheid angeführten Tätigkeiten wieder beschäftigt werden, wenn eine Folgeuntersuchung die Beurteilung „geeignet“ ergeben hat.
 (5) Die Aufhebung des Beschäftigungsverbotes hat auf Antrag des Arbeitgebers oder des Arbeitnehmers oder von amtswegen zu erfolgen, wenn auf Grund einer Folgeuntersuchung festgestellt wird, daß die gesundheitliche Eignung für die betreffende Tätigkeit wieder gegeben ist.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12108952","since":"1997-03-01"} -->
+
+**Durchführung von sonstigen besonderen Untersuchungen**
+§ 55. (1) Die untersuchenden Ärzte haben beider Durchführung von wiederkehrenden Untersuchungen der Hörfähigkeit und bei sonstigen besonderen Untersuchungen wie folgt vorzugehen:
+- 1. Sofern für die Durchführung von solchen Untersuchungen einheitliche Richtlinien erlassen wurden, sind die Untersuchungen nach diesen Richtlinien durchzuführen.
+- 2. Die Ergebnisse der Untersuchungen sind in einem Befund festzuhalten.
+- 3. Der Befund ist dem Arbeitnehmer auf Verlangen zu übermitteln und zu erläutern.
+(2) Die Ärzte der Arbeitsinspektion sind verpflichtet, dem Arbeitnehmer auf Verlangen den Befund zu erläutern.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12108953","since":"1995-01-01"} -->
