@@ -83,3 +83,8 @@ von 1 001 S bis 5 000 S ........................... bis zu 140 S
 
 § 4. (1) In den sich aus den §§ 2 und 3 ergebenden Höchstbeträgen ist die Umsatzsteuer nicht enthalten.
 (2) Die in Schillingbeträgen ausgewiesenen Gebührensätze erhöhen oder vermindern sich in jenem Ausmaß, in dem der Jahresdurchschnitt des VPI 1986 (Basis Jahresdurchschnitt 1994 = 100%) oder ein an seine Stelle tretender Index von der jeweils letzten vom Statistischen Zentralamt veröffentlichten Jahresdurchschnittszahl abweicht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40025243","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
+
+§ 5. § 2 Z 1 bis 3, § 3 Z 1 bis 6 und § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 490/2001 treten mit 1. Jänner 2002 in Kraft.
