@@ -51,17 +51,27 @@ language_status: "official"
 § 6. (1) Die Bestimmungen des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr. 88/1948, und des Schulerhaltungs-Kompetenzgesetzes, BGBl. Nr. 162/1955, sowie die für die Schulen mit deutscher Unterrichtssprache geltenden verfassungsgesetzlichen Kompetenzvorschriften werden durch die Verfassungsbestimmungen des Artikels I dieses Bundesgesetzes nicht berührt.
 (2) Inwieweit der Bund an der Kostentragung des personellen und des sachlichen Mehraufwandes, der sich auf Grund dieses Bundesgesetzes hinsichtlich der für die slowenische Minderheit im besonderen in Betracht kommenden öffentlichen Volks- und Hauptschulen ergibt, mitzuwirken hat, ist durch Bundesgesetz zu regeln. Dieses Bundesgesetz ist bis zum 30. Juni 1960 zu erlassen.
 
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12118249","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+
+**b) Allgemeine Bestimmungen.**
+§ 7. Das Recht, die slowenische Sprache als Unterrichtssprache zu gebrauchen oder als Pflichtgegenstand zu erlernen, ist jedem Schüler in dem gemäß § 10 Abs. 1 dieses Bundesgesetzes umschriebenen Gebiet in den gemäß § 10 Abs. 1 dieses Bundesgesetzes festzulegenden Schulen zu gewähren, sofern dies der Wille des gesetzlichen Vertreters ist. Ein Schüler kann nur mit Willen seines gesetzlichen Vertreters verhalten werden, die slowenische Sprache als Unterrichtssprache zu gebrauchen oder als Pflichtgegenstand zu erlernen.
+
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12118250","since":"1959-04-15"} -->
 
 § 8. Der Erteilung des Unterrichtes in slowenischer Unterrichtssprache steht nicht entgegen, daß die deutsche Sprache als Staatssprache der Republik Österreich (Artikel 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929) als Pflichtgegenstand vorzusehen ist.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161635","since":"1988-09-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161637","since":"1990-07-14"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 326/1988, zu § 16a, BGBl. Nr. 101/1959)**
-Die Schulbehörde erster Instanz kann aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder bei Mangel an entsprechenden Lehrern) ein Abweichen von § 16a Z 1 bis 3 des Minderheiten-Schulgesetzes für Kärnten in der Fassung des Art. I Z 3 bewilligen; hiebei darf im Fall des § 16a Z 1 nur die Untergrenze von sieben Schülern unterschritten und im Fall des § 16a Z 2 nur die Teilungszahl von neun Schülern überschritten werden.
+**(Anm.: aus BGBl. Nr. 420/1990 zu BGBl. Nr. 101/1959)**
+(1) In Kärnten ist insbesondere für österreichische Staatsbürger der slowenischen Minderheit eine zweisprachige Handelsakademie zu errichten.
+(2) Auf die zweisprachige Handelsakademie finden mit den in den folgenden Absätzen angeführten Abweichungen die für Handelsakademien allgemein geltenden Vorschriften Anwendung.
+(3) An der zweisprachigen Handelsakademie ist der Unterricht in allen Klassen in etwa gleichem Ausmaß in slowenischer und deutscher Unterrichtssprache zu erteilen.
+(4) Im sprachlichen Bereich sind als Pflichtgegenstände Deutsch, Slowenisch, Englisch und eine weitere lebende Fremdsprache vorzusehen.
+(5) In die zweisprachige Handelsakademie sind nur Schüler aufzunehmen, die nachzuweisen vermögen, daß ihre Kenntnisse in der slowenischen Sprache für den weiteren Schulfortgang ausreichend sind.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12118251","since":"1959-04-15"} -->
@@ -70,6 +80,32 @@ Die Schulbehörde erster Instanz kann aus besonderen Gründen (zB zur Erhaltung 
 **Grundsatzbestimmungen.**
 § 9. (1) Für die Ausführungsgesetzgebung (§ 3 im Zusammenhalte mit § 4 Abs. 1) gelten die in den nachstehenden Paragraphen dieses Artikels II aufgestellten Grundsätze.
 (2) (Verfassungsbestimmung.) Die im vorliegenden Artikel II aufgestellten Grundsätze können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert, ergänzt oder aufgehoben werden.
+
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12118252","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+
+§ 10. (1) Die örtliche Festlegung der für die slowenische Minderheit im besonderen in Betracht kommenden Volks- und Hauptschulen hat für jene Gemeinden zu erfolgen, in denen zu Beginn des Schuljahres 1958/59 der Unterricht an Volks- und Hauptschulen zweisprachig erteilt wurde.
+(2) Die Ausführungsgesetzgebung hat Vorsorge zu treffen, daß in dem im Abs. 1 umschriebenen Gebiet alle Volks- und Hauptschüler, die von ihren Erziehungsberechtigten hiefür angemeldet werden, den Unterricht in einer der im § 12 genannten, für die slowenische Minderheit im besonderen in Betracht kommenden Schule erhalten können. Diese Vorsorge ist hinsichtlich der im § 12 lit. a genannten Schulen unter Bedachtnahme auf die nach den Schulerhaltungsvorschriften notwendigen Schülerzahlen, hinsichtlich der im § 12 lit. b und c genannten Schulen (Klassen, Abteilungen) auf jeden Fall zu treffen.
+(3) Für die Schulen gemäß Abs. 1 sind unter Bedachtnahme auf Abs. 2 Berechtigungssprengel festzulegen. Die Berechtigungssprengel für im § 12 lit. a genannten Schulen sind unter Bedachtnahme auf die auf Grund des § 13 des Pflichtschulerhaltungs-Grundsatzgesetzes, BGBl. Nr. 163/1955, in der jeweils geltenden Fassung erlassenen ausführungsgesetzlichen Bestimmungen festzulegen. Die Berechtigungssprengel für die im § 12 lit. b und c genannten Schulen umfassen jeweils das Gebiet der für die betreffenden Schulen gemäß den genannten ausführungsgesetzlichen Bestimmungen festgelegten allgemeinen Schulsprengel.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12118253","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+
+§ 11. (1) Neben den gemäß § 10 festgelegten Schulen sind jene Schulen als für die slowenische Minderheit in Betracht kommende Volks- und Hauptschulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im Artikel 7 Z 2 des Staatsvertrages BGBl. Nr. 152/1955 festgelegten Rechtsanspruches besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend), für Hauptschulen gemäß § 12 lit. a an einer Klasse auf jeder Schulstufe und für Abteilungen an Hauptschulen gemäß § 12 lit. c an einer Abteilung auf jeder Schulstufe. Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
+- 1. eine Vorschulgruppe (mit einem Unterricht an drei Tagen) ab vier Anmeldungen,
+- 2. eine Vorschulklasse ab sieben Anmeldungen,
+- 3. eine Klasse auf der 1. bis 4. Schulstufe ab sieben Anmeldungen,
+- 4. eine Klasse ab der 5. Schulstufe ab neun Anmeldungen,
+- 5. eine Abteilung an Hauptschulen ab fünf Anmeldungen.
+(2) Für Schulen gemäß Abs. 1 sind Berechtigungssprengel so festzulegen, daß der gesamte über das durch § 10 Abs. 1 umschriebene Gebiet hinausgehende Bereich Kärntens durch diese Berechtigungssprengel erfaßt wird, wobei Berechtigungssprengel auch auf Schulen gemäß § 10 Abs. 1 bezogen werden können, an denen tatsächlich zweisprachiger Unterricht erteilt wird.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161638","since":"1990-07-14"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 420/1990, zu § 12, BGBl. Nr. 101/1959)**
+(1) An den im § 12 des Minderheiten-Schulgesetzes für Kärnten genannten Volks- und Hauptschulen (Klassen und Abteilungen), am Bundesgymnasium für Slowenen in Klagenfurt sowie an der zweisprachigen Handelsakademie ist bei der Anmeldung der Antrag zu stellen, ob die Jahreszeugnisse in Deutsch und Slowenisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
+(2) Abs. 1 gilt sinngemäß für Schulnachrichten gemäß § 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung sowie für Schulbesuchsbestätigungen im Sinne dieses Bundesgesetzes.
 
 ## Art. 3 § 12
 <!-- {"label":"Art. 3 § 12","id":"NOR12118254","since":"1959-04-15"} -->
@@ -113,6 +149,12 @@ Die Schulbehörde erster Instanz kann aus besonderen Gründen (zB zur Erhaltung 
 - 2. sind auf der 1. bis 3 Schulstufe mindestens je neun Kinder zum zweisprachigen Unterricht angemeldet bzw. nicht angemeldet, so sind auf diesen Schulstufen Parallelklassen zu führen;
 - 3. in Klassen der 1. bis 3. Schulstufe, in welchen zum zweisprachigen Unterricht angemeldete Schüler gemeinsam mit nicht angemeldeten Schülern unterrichtet werden, ist ein weiterer Lehrer zur eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit in Pflichtgegenständen (ausgenommen Religion) für 14 Wochenstunden zu bestellen (Zweitlehrer); sofern zur Erreichung des vollen Ausmaßes der Lehrverpflichtung der Einsatz des Zweitlehrers in dieser Verwendung in einer weiteren Klasse erforderlich ist, ist das Ausmaß der Verwendung als Zweitlehrer in den einzelnen Klassen mit Zustimmung der Schulbehörde erster Instanz entsprechend zu vermindern, wobei das Ausmaß die Hälfte des für die Pflichtgegenstände (ausgenommen Religion) in den betreffenden Schulstufen vorgesehenen Wochenstundenausmaßes nicht unterschreiten darf;
 - 4. für gemäß § 13 zum zweisprachigen Unterricht angemeldete Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ist ein zusätzlicher Förderunterricht in Slowenisch anzubieten, der ab drei Schülern (erforderlichenfalls schulstufenübergreifend) zu führen ist.
+
+## Art. 3 § 17
+<!-- {"label":"Art. 3 § 17","id":"NOR12118260","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+
+§ 17. (1) An Volks- und Hauptschulen mit deutscher Unterrichtssprache kann die Landesschulbehörde die slowenische Sprache als unverbindlichen Unterrichtsgegenstand einführen. Dieser Unterricht kann, soweit dies tunlich ist, gemeinsam mit dem Unterricht in slowenischer Sprache in den in der Schule eingerichteten zweisprachigen Volksschulklassen oder Volksschulabteilungen beziehungsweise slowenischsprachigen Hauptschulabteilungen erfolgen.
+(2) In dem im § 10 Abs. 1 umschriebenen Gebiet ist ab fünf Schülern an Volksschulen eine unverbindliche Übung Slowenisch und an Hauptschulen ein Freigegenstand Slowenisch unter Einrechnung und Einbindung eines Förderunterrichtes in Slowenisch zu führen.
 
 ## Art. 3 § 18
 <!-- {"label":"Art. 3 § 18","id":"NOR12118261","since":"1959-04-15"} -->
@@ -197,6 +239,17 @@ Die Schulbehörde erster Instanz kann aus besonderen Gründen (zB zur Erhaltung 
 (1) Dieses Bundesgesetz tritt mit 1. September 1988 in Kraft. § 16a Z 1 und 3 ist im Schuljahr 1988/89 jedoch nur für die Vorschulstufe sowie die 1. und 2. Schulstufe, § 16a Z 2 ist im Schuljahr 1988/89 jedoch nur für die Vorschulstufe sowie die 1. Schulstufe und im Schuljahr 1989/90 nur für die Vorschulstufe sowie die 1. und 2. Schulstufe anzuwenden.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit 1. September 1988 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf den durch dieses Bundesgesetz geregelten Gebieten ist der Bundesminister für Unterricht, Kunst und Sport betraut.
+
+## Art. 6 § 31
+<!-- {"label":"Art. 6 § 31","id":"NOR12118274","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+
+**Artikel VI.**
+**Schulaufsicht.**
+§ 31. Beim Landesschulrat für Kärnten ist eine Abteilung für die Angelegenheiten
+- a) der Volks- und Hauptschulen mit slowenischer Unterrichtssprache,
+- b) des Unterrichtes in slowenischer Sprache an den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) und an den slowenischsprachigen Hauptschulabteilungen, sowie
+- c) der Bundesmittelschule mit slowenischer Unterrichtssprache und der zweisprachigen Handelsakademie
+einzurichten.
 
 ## Art. 6 § 32
 <!-- {"label":"Art. 6 § 32","id":"NOR12118275","since":"1959-04-15"} -->
