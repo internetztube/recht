@@ -225,16 +225,6 @@ wie sie verloren werde.
 **Rechtliche Wirkung des Rücktrittes vom Eheverlöbnisse.**
 § 46. Nur bleibt dem Theile, von dessen Seite keine gegründete Ursache zu dem Rücktritte entstanden ist, der Anspruch auf den Ersatz des wirklichen Schadens vorbehalten, welchen er aus diesem Rücktritte zu leiden beweisen kann.
 
-## § 71
-<!-- {"label":"§ 71","id":"NOR12017761","since":"1869-02-19"} -->
-
-§ 71. (Anm.: Aufgehoben durch Art. III, RGBl. Nr. 4/1869.)
-
-## § 77
-<!-- {"label":"§ 77","id":"NOR12017767","since":"1869-02-19"} -->
-
-§ 77. (Anm.: Aufgehoben durch Art. III, RGBl. Nr. 4/1869.)
-
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
