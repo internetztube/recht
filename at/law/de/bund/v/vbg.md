@@ -449,7 +449,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12105366","since":"1991-01-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 26","id":"NOR12107427","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -800,7 +800,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12105368","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 35","id":"NOR12107428","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -852,10 +852,12 @@ Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dien
 hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12095275","since":"1966-07-13","amended_by":"BGBl. Nr. 110/1966"} -->
+<!-- {"label":"§ 36","id":"NOR12107161","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 Sonderverträge
-§ 36. In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von den Bestimmungen dieses Bundesgesetzes abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
+§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(2) Der Bundeskanzler kann im Einvernehmen mit dem Bundesminister für Finanzen bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen eine generelle Genehmigung erteilt werden.
+(3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12104072","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
@@ -1219,7 +1221,7 @@ Vertragslehrer
 - 3. § 4 Abs. 4 und 5 BDG 1979.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12104077","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 51","id":"NOR12107162","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 Vertragsassistenten
 § 51. (1) Vertragsassistenten sind auf bestimmte Zeit aufgenommene Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -1229,7 +1231,7 @@ Vertragsassistenten
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
 - 3. für eine vorübergehende Verwendung, für die der Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur zulässig, wenn es besondere Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
+(5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12106074","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
@@ -1510,7 +1512,7 @@ Verweisungen auf andere Bundesgesetze
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12106077","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 72a","id":"NOR12107429","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Übergangsbestimmung zu § 26
 § 72a. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
@@ -1569,7 +1571,7 @@ Entlohnungsstufe Schilling
 (9) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 5 angeführten Vertragslehrer unter den Voraussetzungen des § 61 Abs. 5 des Gehaltsgesetzes 1956 eine Vergütung in der Höhe von 25% des in Abs. 5 oder 6 angeführten Betrages. Treffen jedoch auf diese Unterrichtsstunde auch die Voraussetzungen des Abs. 7 (allenfalls in Verbindung mit Abs. 8) zu, so gebührt anstelle dieser Vergütung eine Vergütung für Mehrdienstleistung nach § 61 Abs. 5 des Gehaltsgesetzes 1956.
 
 ## § 73c
-<!-- {"label":"§ 73c","id":"NOR12106650","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 73c","id":"NOR12107431","since":"1993-07-01"} -->
 
 § 73c. Wenn es für den Vertragslehrer günstiger ist, sind in der Zeit vom 1. September 1992 bis zum 31. Jänner 1993 anstelle des § 41 Abs. 5 bis 12 und des § 44a Abs. 1 und 5 in der geltenden Fassung § 41 und § 44a Abs. 1 und 5 in der bis zum Ablauf des 31. August 1992 geltenden Fassung anzuwenden.
 
