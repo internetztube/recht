@@ -118,7 +118,7 @@ Durchführung der Aufnahms- und Eignungsprüfungen
 (5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12124449","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12124413","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 4. ABSCHNITT
 UNTERRICHTSORDNUNG
@@ -167,6 +167,21 @@ Förderunterricht
 (7) Soweit nicht eine Verpflichtung zur Teilnahme am Förderunterricht gemäß Abs. 6 besteht, können sich Schüler nach Feststellung der Förderungsbedürftigkeit durch den unterrichtenden Lehrer zur Teilnahme am Förderunterricht anmelden. Die Anmeldung gilt nur für den betreffenden Kurs des Förderunterrichtes oder - sofern ein Kurs lehrplanmäßig nicht vorgesehen ist - für die für den betreffenden Schüler vorgesehene Dauer des Förderunterrichtes.
 (8) Bei Wegfall der Förderungsbedürftigkeit kann sich der Schüler von der weiteren Teilnahme am Förderunterricht abmelden. Sofern nach Feststellung des Lehrers die Förderungsbedürftigkeit noch besteht, bedarf die Abmeldung der Zustimmung des Schulleiters.
 (9) Der Bundesminister für Unterricht und Kunst kann durch Verordnung das Ausmaß für die Teilnahme eines Schülers am Förderunterricht in einem Unterrichtsjahr beschränken; hiebei ist auf die Anforderungen des Lehrplanes der einzelnen Schulstufen im Verhältnis zur durchschnittlichen Belastbarkeit der Schüler und auf die Förderungsbedürftigkeit der Schüler Bedacht zu nehmen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12124414","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+
+Betreuungsteil
+§ 12a. (1) Der Besuch des Betreuungsteiles ganztägiger Schulformen bedarf einer Anmeldung. Bezüglich der Anmeldung gilt
+- 1. für ganztägige Schulformen mit getrennter Abfolge des Unterrichts- und des Betreuungsteiles:
+  - a) Die Anmeldung kann anläßlich der Anmeldung zur Aufnahme in die Schule sowie innerhalb einer vom Schulleiter einzuräumenden Frist von mindestens drei Tagen und längstens einer Woche (wobei diese Frist einen Sonntag einzuschließen hat) erfolgen; nach dieser Frist ist ein Anmeldung zulässig, wenn dadurch keine zusätzliche Gruppe erforderlich ist.
+  - b) Die Anmeldung kann sich auf alle Schultage oder auf einzelne Tage einer Woche beziehen.
+  - c) Die Anmeldung gilt nur für das betreffende Unterrichtsjahr.
+- 2. für ganztägige Schulformen mit verschränkter Abfolge des Unterrichts- und Betreuungsteiles:
+  - a) Die Regelung der Z 1 lit. a gilt auch hier.
+  - b) Die Anmeldung kann sich nur auf alle Schultage erstrecken.
+  - c) Die Anmeldung gilt für die Dauer des Besuches der betreffenden Schule.
+(2) Während des Unterrichtsjahres kann eine Abmeldung vom Betreuungsteil nur zum Ende des ersten Semesters erfolgen. Diese Abmeldung hat spätestens einen Monat vor Ende des ersten Semesters zu erfolgen. Sofern an der Schule keine entsprechenden Klassen mit bloßem Unterrichtsteil oder ohne verschränkter Form von Unterrichts- und Betreuungsteil bestehen, ist nur eine Abmeldung von der Schule möglich.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12124122","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
@@ -220,7 +235,7 @@ Unterrichtssprache
 (3) Darüber hinaus kann der Bundesminister für Unterricht und Kunst auf Antrag der Schulbehörde erster Instanz die Verwendung einer lebenden Fremdsprache als Unterrichtssprache in einer öffentlichen Schule anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Bei Privatschulen ist die Verwendung einer lebenden Fremdsprache auf Ansuchen des Schulerhalters bei Vorliegen dieser Voraussetzungen vom Bundesminister für Unterricht und Kunst zu bewilligen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12124448","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 17","id":"NOR12124415","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 5. ABSCHNITT
 UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG
@@ -485,7 +500,7 @@ Höchstdauer des Schulbesuches
 (8) Auf Ansuchen des Schülers kann die Schulbehörde erster Instanz die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12121777","since":"1986-09-06"} -->
+<!-- {"label":"§ 33","id":"NOR12124420","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Beendigung des Schulbesuches
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -496,10 +511,11 @@ Beendigung des Schulbesuches
 - d) mit dem Zeitpunkt, in dem feststeht, daß ein Schüler im Falle des Weiterbesuches die gemäß § 32 zulässige Höchstdauer des Schulbesuches überschreitet;
 - e) mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 49), eines Widerrufes der vorzeitigen Aufnahme in die Volksschule (§ 7 Abs. 8 des Schulpflichtgesetzes 1985) oder einer Zurückstellung vom Schulbesuch (§ 14 des Schulpflichtgesetzes 1985).
 (3) Der Zeitpunkt und der Grund der Beendigung des Schulbesuches sind auf dem Jahreszeugnis (§ 22 Abs. 1), wenn jedoch das Ende des Schulbesuches nicht mit dem Abschluß einer Schulstufe zusammenfällt, auf der Schulbesuchsbestätigung (§ 22 Abs. 10) ersichtlich zu machen.
-(4) Wenn ein Schüler den Besuch einer allgemeinbildenden höheren Schule gemäß Abs. 2 lit. d beendet, darf er in eine allgemeinbildende höhere Schule nicht aufgenommen werden, ausgenommen in ein Aufbaugymnasium oder -realgymnasium oder in ein Gymnasium oder Realgymnasium für Berufstätige. Die erwähnte Ausnahme findet jedoch auf Schüler, die die zulässige Höchstdauer des Schulbesuches in einem Aufbaugymnasium oder -realgymnasium oder in einem Gymnasium oder Realgymnasium für Berufstätige überschreiten, keine Anwendung. (BGBl. Nr. 367/1982, Art. I Z 34)
+(4) Wenn ein Schüler den Besuch einer allgemeinbildenden höheren Schule gemäß Abs. 2 lit. d beendet, darf er in eine allgemeinbildende höhere Schule nicht aufgenommen werden, ausgenommen in ein Aufbaugymnasium oder -realgymnasium oder in ein Gymnasium oder Realgymnasium für Berufstätige. Die erwähnte Ausnahme findet jedoch auf Schüler, die die zulässige Höchstdauer des Schulbesuches in einem Aufbaugymnasium oder -realgymnasium oder in einem Gymnasium oder Realgymnasium für Berufstätige überschreiten, keine Anwendung.
 (5) Wenn ein Schüler den Besuch einer berufsbildenden mittleren oder höheren Schule oder einer mittleren oder höheren Schule der Lehrer- oder Erzieherbildung gemäß Abs. 2 lit. d beendet, darf er in eine Schule gleicher Fachrichtung nicht aufgenommen werden, ausgenommen in Schulen für Berufstätige und in Lehrgänge und Kurse.
 (6) Die Möglichkeit der Ablegung von Externistenprüfungen (§ 42) bleibt von den Abs. 4 und 5 unberührt.
 (7) Wenn ein Schüler, der der allgemeinen Schulpflicht unterliegt, gemäß Abs. 2 aufhört, Schüler einer Schule zu sein, hat der Schulleiter unverzüglich den nach dem Wohnsitz des Schülers zuständigen Bezirksschulrat davon in Kenntnis zu setzen, der für die Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes 1985 zu sorgen hat.
+(7a) Sofern an ganztägigen Schulformen der Beitrag für den Betreuungsteil trotz Mahnung durch drei Monate nicht bezahlt worden ist, endet die Schülereigenschaft für den Betreuungsteil. Damit hört der Schüler an ganztägigen Schulformen mit verschränkter Abfolge des Unterrichts- und Betreuungsteiles auf, Schüler auch des Unterrichtsteiles dieser Schulform zu sein. An ganztägigen Schulformen mit getrennter Abfolge des Unterrichts- und Betreuungsteiles bleibt der Schüler Schüler des Unterrichtsteiles.
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 34
@@ -629,13 +645,13 @@ Externistenprüfungen
 (15) Die näheren Vorschriften über die Externistenprüfungen hat der Bundesminister für Unterricht und Kunst auf Grund der vorstehenden Absätze durch Verordnung zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12121780","since":"1986-09-06"} -->
+<!-- {"label":"§ 43","id":"NOR12124423","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 9. ABSCHNITT
 SCHULORDNUNG
 Pflichten der Schüler
-§ 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den Freigegenständen und unverbindlichen Übungen, für die sie angemeldet sind, regelmäßig teilzunehmen, sich an den verpflichtend vorgeschriebenen Schulveranstaltungen zu beteiligen und die notwendigen Unterrichtsmittel mitzubringen. (BGBl. Nr. 211/1986, Art. I Z 22)
-(2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers, an Höheren Internatsschulen auch eines Erziehers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist. (BGBl. Nr. 211/1986, Art. I Z 22)
+§ 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den Freigegenständen und unverbindlichen Übungen, für die sie angemeldet sind, regelmäßig teilzunehmen, sich an den verpflichtend vorgeschriebenen Schulveranstaltungen zu beteiligen und die notwendigen Unterrichtsmittel mitzubringen. Schüler, die zum Betreuungsteil an ganztägigen Schulformen angemeldet sind, haben auch den Betreuungsteil regelmäßig und pünktlich zu besuchen.
+(2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers, an Höheren Internatsschulen auch eines Erziehers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12124145","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
@@ -645,7 +661,7 @@ Schulordnung und Hausordnung
 (2) Der Vertrag über die Aufnahme in die Privatschule (§ 5 Abs. 6) kann über das Verhalten der Schüler in der Schule und bei Schulveranstaltungen, über Maßnahmen zur Sicherheit der Schüler in der Schule und bei Schulveranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes Vorschriften enthalten, die von der gemäß Abs. 1 zu erlassenden Verordnung des Bundesministers für Unterricht und Kunst abweichen oder sie ergänzen. Solche Ergänzungen oder Abweichungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12121781","since":"1986-09-06"} -->
+<!-- {"label":"§ 45","id":"NOR12124424","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Fernbleiben von der Schule
 § 45. (1) Das Fernbleiben vom Unterricht ist nur zulässig:
@@ -653,10 +669,13 @@ Fernbleiben von der Schule
 - b) bei Erlaubnis zum Fernbleiben (Abs. 4),
 - c) bei Befreiung von der Teilnahme an einzelnen Unterrichtsgegenständen (§ 11 Abs. 6).
 (2) Eine gerechtfertigte Verhinderung ist insbesondere: Krankheit des Schülers; mit der Gefahr der Übertragung verbundene Krankheit von Hausangehörigen des Schülers; Krankheit der Eltern oder anderer Angehöriger, wenn sie vorübergehend der Hilfe des Schülers unbedingt bedürfen; außergewöhnliche Ereignisse im Leben des Schülers oder in der Familie des Schülers; Ungangbarkeit des Schulweges oder schlechte Witterung, wenn die Gesundheit des Schülers dadurch gefährdet ist; Dauer der Beschäftigungsverbote im Sinne der Bestimmungen über den Mutterschutz.
-(3) Der Schüler hat den Klassenvorstand oder den Schulleiter von jeder Verhinderung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Klassenvorstandes oder des Schulleiters hat die Benachrichtigung jedenfalls schriftlich zu erfolgen. Bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit oder bei häufigerem krankheitsbedingtem kürzerem Fernbleiben kann der Klassenvorstand oder der Schulleiter die Vorlage eines ärztlichen Zeugnisses verlangen, sofern Zweifel darüber bestehen, ob eine Krankheit oder Erholungsbedürftigkeit gegeben war. (BGBl. Nr. 211/1986, Art. I Z 24)
+(3) Der Schüler hat den Klassenvorstand oder den Schulleiter von jeder Verhinderung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Klassenvorstandes oder des Schulleiters hat die Benachrichtigung jedenfalls schriftlich zu erfolgen. Bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit oder bei häufigerem krankheitsbedingtem kürzerem Fernbleiben kann der Klassenvorstand oder der Schulleiter die Vorlage eines ärztlichen Zeugnisses verlangen, sofern Zweifel darüber bestehen, ob eine Krankheit oder Erholungsbedürftigkeit gegeben war.
 (4) Auf Ansuchen des Schülers kann für einzelne Stunden bis zu einem Tag der Klassenvorstand, darüber hinaus der Schulleiter (der Abteilungsvorstand) die Erlaubnis zum Fernbleiben aus wichtigen Gründen erteilen.
 (5) Wenn ein Schüler einer mittleren oder höheren Schule länger als eine Woche dem Unterricht fernbleibt, ohne das Fernbleiben zu rechtfertigen (Abs. 3) und auch auf schriftliche Aufforderung hin eine Mitteilung binnen einer weiteren Woche nicht eintrifft, so gilt der Schüler als vom Schulbesuch abgemeldet (§ 33 Abs. 2 lit. c). Die Wiederaufnahme des Schülers ist nur mit Bewilligung der Schulbehörde erster Instanz zulässig, die nur dann zu erteilen ist, wenn das Fernbleiben nachträglich gerechtfertigt wird und die Unterlassung der Mitteilung an die Schule aus rücksichtswürdigen Gründen unterblieben ist.
 (6) Für die der Schulpflicht unterliegenden Schüler sind anstelle der vorhergehenden Absätze § 9, § 22 Abs. 3 und § 23 des Schulpflichtgesetzes 1985 anzuwenden.
+(7) Das Fernbleiben vom Betreuungsteil an ganztägigen Schulformen ist nur zulässig:
+- a) bei gerechtfertigter Verhinderung (Abs. 2 und 3),
+- b) bei Erlaubnis zum Fernbleiben, die aus vertretbaren Gründen vom Schulleiter oder Leiter des Betreuungsteiles zu erteilen ist.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12121782","since":"1986-09-06"} -->
@@ -669,10 +688,10 @@ schulfremde Werbung
 (3) Jede Werbung für schulfremde Zwecke im Schulbereich ist verboten.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12121783","since":"1986-09-06"} -->
+<!-- {"label":"§ 47","id":"NOR12124425","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
-Mitwirkung der Schule an der Erziehung
-§ 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der Schulbehörde erster Instanz ausgesprochen werden.
+**Mitwirkung der Schule an der Erziehung**
+§ 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der Schulbehörde erster Instanz ausgesprochen werden. Der erste Satz gilt auch für Erzieher im Betreuungsteil an ganztägigen Schulformen.
 (2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen. Wenn mit einer solchen Maßnahme nicht das Auslangen gefunden werden kann, kann die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) die Stellung eines Antrages auf Ausschluß des Schülers (§ 49 Abs. 2) androhen.
 (3) Körperliche Züchtigung, beleidigende Äußerungen und Kollektivstrafen sind verboten.
 (4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 48 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
@@ -704,14 +723,14 @@ Ausschluß eines Schülers
 § 50. Die §§ 43 bis 49 sind auf nicht schulpflichtige außerordentliche Schüler sinngemäß anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12121786","since":"1986-09-06"} -->
+<!-- {"label":"§ 51","id":"NOR12124427","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 10. ABSCHNITT
 FUNKTIONEN DES LEHRERS; LEHRERKONFERENZEN
 Lehrer
 § 51. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die dem § 17 entsprechende Unterrichts- und Erziehungsarbeit. Er hat den Unterricht sorgfältig vorzubereiten.
-(2) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat der Lehrer erforderlichenfalls die Funktionen eines Klassenvorstandes, Werkstätten- oder Bauhofleiters, Kustos, Fachkoordinators sowie eines Mitgliedes einer Prüfungskommission zu übernehmen und an den Lehrerkonferenzen teilzunehmen. (BGBl. Nr. 211/1986, Art. I Z 26)
-(3) Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen - ausgenommen die zwischen dem Vormittags- und dem Nachmittagsunterricht liegende Zeit - und unmittelbar nach Beendigung des Unterrichtes beim Verlassen der Schule sowie bei allen Schulveranstaltungen und schulbezogenen Veranstaltungen innerhalb und außerhalb des Schulhauses zu beaufsichtigen, soweit dies nach dem Alter und der geistigen Reife der Schüler erforderlich ist. Hiebei hat er insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren. (BGBl. Nr. 211/1986, Art. I Z 27)
+(2) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat der Lehrer erforderlichenfalls die Funktionen eines Klassenvorstandes, Werkstätten- oder Bauhofleiters, Kustos, Fachkoordinators sowie eines Mitgliedes einer Prüfungskommission zu übernehmen und an den Lehrerkonferenzen teilzunehmen.
+(3) Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen - ausgenommen die zwischen dem Vormittags- und dem Nachmittagsunterricht liegende Zeit - und unmittelbar nach Beendigung des Unterrichtes beim Verlassen der Schule sowie bei allen Schulveranstaltungen und schulbezogenen Veranstaltungen innerhalb und außerhalb des Schulhauses zu beaufsichtigen, soweit dies nach dem Alter und der geistigen Reife der Schüler erforderlich ist. Hiebei hat er insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren. Dies gilt sinngemäß für den Betreuungsteil an ganztägigen Schulformen, wobei an die Stelle des Unterrichtes der Betreuungsteil tritt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12124147","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
@@ -758,8 +777,15 @@ Abteilungsvorstand und Fachvorstand
 (3) Dem Fachvorstand obliegt die Betreuung einer Gruppe fachlicher Unterrichtsgegenstände in Unterordnung unter den Schulleiter.
 (4) Die dem Abteilungsvorstand und dem Fachvorstand im einzelnen obliegenden Pflichten sind durch Dienstanweisungen des Bundesministers für Unterricht und Kunst festzulegen.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR12124429","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+
+**Erzieher**
+§ 55a. (1) Der Erzieher an ganztägigen Schulformen hat das Recht und die Pflicht, an der Gestaltung des Betreuungsteiles unter Bedachtnahme auf freizeitpädagogische Erfordernisse mitzuwirken. Seine Hauptaufgabe ist die dem § 2 Abs. 3 des Schulorganisationsgesetzes entsprechende Erziehungsarbeit. Er hat diese im erforderlichen Ausmaß vorzubereiten.
+(2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und an Lehrerkonferenzen, die Angelegenheiten des Betreuungsteiles betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
+
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12124151","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 56","id":"NOR12124430","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Schulleiter
 § 56. (1) Der Schulleiter ist zur Besorgung aller Angelegenheiten nach diesem Bundesgesetz zuständig, sofern dieses nicht die Zuständigkeit anderer schulischer Organe oder der Schulbehörden festlegt.
@@ -769,9 +795,10 @@ Schulleiter
 (5) Pflichten, die dem Schulleiter auf Grund von anderen, insbesondere von dienstrechtlichen Vorschriften obliegen, bleiben unberührt.
 (6) In Schulen, an denen ein ständiger Stellvertreter des Schulleiters bestellt ist, hat dieser den Schulleiter bei der Erfüllung seiner Aufgaben zu unterstützen. Die ihm im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und Kunst festzulegen.
 (7) In Schulen, in denen ein Lehrer zur Unterstützung des Schulleiters bestellt wird, obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit der pädagogischen Arbeit in der Schule stehen. Die diesem Lehrer im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und Kunst festzulegen.
+(8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des Bundesministers für Unterricht und Kunst oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12124447","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 57","id":"NOR12124431","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Lehrerkonferenzen
 § 57. (1) Lehrerkonferenzen sind die Schulkonferenz, die Abteilungskonferenz, die Werkstättenlehrer(Bauhoflehrer)konferenz und die Klassenkonferenz.
@@ -884,7 +911,7 @@ Diese haben folgende Rechte:
 (BGBl. Nr. 211/1986, Art. I Z 36)
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12124432","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 62","id":"NOR12124446","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Beratung zwischen Lehrern und Erziehungsberechtigten
 § 62. (1) Lehrer und Erziehungsberechtigte haben eine möglichst enge Zusammenarbeit in allen Fragen der Erziehung und des Unterrichtes der Schüler zu pflegen. Zu diesem Zweck sind Einzelaussprachen (§ 19 Abs. 1) und gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten über Fragen der Erziehung, den Leistungsstand, den geeignetsten Bildungsweg (§ 3 Abs. 1 des Schulorganisationsgesetzes), die Schulgesundheitspflege und den gemeinsamen Unterricht von Kindern ohne und mit sonderpädagogischem Förderbedarf durchzuführen.
@@ -1050,7 +1077,7 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12124433","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 70","id":"NOR12124450","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Verfahren
 § 70. (1) Soweit zur Durchführung von Verfahren auf Grund dieses Bundesgesetzes andere Organe als die Schulbehörden des Bundes (Schulleiter, Lehrerkonferenz, Prüfungskommission usw.) berufen sind, sind in den nachstehend angeführten Angelegenheiten die Abs. 2 bis 4 anzuwenden:
