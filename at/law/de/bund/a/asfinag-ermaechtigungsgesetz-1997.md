@@ -60,24 +60,19 @@ language_status: "official"
 § 9. Der Fruchtgenußvertrag gemäß § 2 hat vorzusehen, daß die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auch die Verpflichtung des Bundes gemäß §§ 7 und 7a des Bundesstraßengesetzes, BGBl. Nr. 286/1971, die unter § 2 bezeichneten Straßen zu planen, zu bauen und zu erhalten, übernimmt und den Bund diesbezüglich schad- und klaglos hält. Dies gilt auch für jene Teilstrecken, die bereits bisher an die Alpen Straßen Aktiengesellschaft und die Österreichische Autobahnen- und Schnellstraßen AG übertragen wurden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12157532","since":"1997-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40028922","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-§ 10. In dem mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 2 abzuschließenden Fruchtgenußvertrag ist dem Bundesminister für wirtschaftliche Angelegenheiten das Recht einzuräumen, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Zielvorgaben zu setzen und eine begleitende Kontrolle hinsichtlich der Maßnahmen der Gesellschaft einschließlich der Planungsmaßnahmen durchzuführen. Insbesondere ist vorzusorgen, daß dem Bundesminister für wirtschaftliche Angelegenheiten die Erlassung der für die technische Durchführung anzuwendenden Vorschriften vorbehalten bleibt und ihm jährlich im vorhinein sämtliche Kostenpläne für Planung, Bau, Erhaltung und Verwaltung vorgelegt werden.
+§ 10. In dem mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 2 abzuschließenden Fruchtgenußvertrag ist dem Bundesminister für Verkehr, Innovation und Technologie das Recht einzuräumen, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Zielvorgaben zu setzen und eine begleitende Kontrolle hinsichtlich der Maßnahmen der Gesellschaft einschließlich der Planungsmaßnahmen durchzuführen. Insbesondere ist vorzusorgen, daß dem Bundesminister für Verkehr, Innovation und Technologie die Erlassung der für die technische Durchführung anzuwendenden Vorschriften vorbehalten bleibt und ihm jährlich im vorhinein sämtliche Kostenpläne für Planung, Bau, Erhaltung und Verwaltung vorgelegt werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12157533","since":"1997-01-01"} -->
 
 § 11. Die für die Errichtung neuer, dem Recht der Fruchtnießung unterliegenden Strecken oder für die Erfüllung sonstiger, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft übertragenen Aufgaben notwendigen Grundflächen und sonstigen dinglichen Rechte sind von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft im Auftrag, im Namen und auf Rechnung des Bundes (Bundesstraßenverwaltung) zu erwerben. In gleicher Weise vertritt die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft oder in ihrem Auftrag die Alpen Straßen AG oder die Österreichische Autobahnen- und Schnellstraßen AG den Bund (Bundesstraßenverwaltung) in allen Verwaltungs- und Gerichtsverfahren, die Bundesstraßenstrecken gemäß § 2 betreffen. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat für den Fall des Fruchtgenußerwerbes an den von ihr im Namen des Bundes erworbenen Grundflächen und dinglichen Rechten einen Kaufpreis in Höhe aller Kosten, die dem Bund aus dem Erwerb der Grundflächen und der Straßenerrichtung auf diesen Grundflächen entstanden sind, zu entrichten. Der Erwerb des Fruchtgenußrechtes an diesen Grundflächen, insbesondere den darauf errichteten Straßen, sowie an dinglichen Rechten erfolgt durch Bezahlung des Kaufpreises. § 481 ABGB ist nicht anzuwenden.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12157534","since":"1997-01-01"} -->
-
-§ 12. Innerhalb eines Zeitraumes von fünf Jahren ab Übertragung des Fruchtgenußrechtes gemäß § 2 müssen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die von ihr mit der Erfüllung der mit der Einräumung des Fruchtgenußrechtes verbundenen Aufgaben betrauten Bundesländer die zur Durchführung ihrer Aufgaben nach der Gewerbeordnung 1994, BGBl. Nr. 194/1994, und dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, jeweils in der geltenden Fassung, erforderlichen Befähigungen, Berechtigungen und Nachweise nicht erbringen.
-
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12157535","since":"1997-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40028923","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist mit Ausnahme der §§ 10 und 12 der Bundesminister für Finanzen betraut, wobei hinsichtlich der §§ 2, 7 und 9 das Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten herzustellen ist. Die Vollziehung des § 10 obliegt dem Bundesminister für wirtschaftliche Angelegenheiten, soweit davon Finanzierungsmaßnahmen betroffen sind, im Einvernehmen mit dem Bundesminister für Finanzen. Die Vollziehung des § 12 obliegt dem Bundesminister für wirtschaftliche Angelegenheiten.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist mit Ausnahme der §§ 10 und 12 der Bundesminister für Finanzen betraut, wobei hinsichtlich der §§ 2, 7 und 9 das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen ist. Die Vollziehung des § 10 obliegt dem Bundesminister für Verkehr, Innovation und Technologie, soweit davon Finanzierungsmaßnahmen betroffen sind, im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12157536","since":"1997-01-01"} -->

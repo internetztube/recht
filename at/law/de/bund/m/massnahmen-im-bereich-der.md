@@ -19,12 +19,14 @@ language_status: "official"
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 das Aktiengesetzes 1965 ist nicht zu bestellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12157537","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40028924","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
-§ 2. (1) Die neue Gesellschaft führt den Namen „Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft'' und hat ihren Sitz in Salzburg. Ihr Grundkapital beträgt 1 444 Millionen Schilling.
-(2) Aktien an der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft sind den Aktionären der sich vereinigenden Gesellschaften, nämlich dem Bund und den Ländern Kärnten, Oberösterreich, Salzburg, Steiermark und Wien, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 1 Abs. 1 genannten Gesellschaften entspricht.
-(3) Den Ländern können weiters Aktien des Bundes zum Nominalwert veräußert werden, wobei dem Bund mindestens 51% und den Ländern zusammen höchstens 49% des Grundkapitals vorbehalten bleiben; hiebei können auch die in Abs. 2 nicht umfaßten Länder Burgenland und Niederösterreich einbezogen werden. Der Bund kann Aktien der Länder erwerben.
+§ 2. (1) Die neue Gesellschaft führt den Namen „Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft“ und hat ihren Sitz in Salzburg. Ihr Grundkapital beträgt 1 444 Millionen Schilling.
+(2) Aktien an der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und den Ländern Kärnten, Oberösterreich, Salzburg, Steiermark und Wien, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 1 Abs. 1 genannten Gesellschaften entspricht.
+(3) Den Ländern können weiters Aktien der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zum Nominalwert veräußert werden, wobei der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft mindestens 51% und den Ländern zusammen höchstens 49% des Grundkapitals vorbehalten bleiben; hiebei können auch die in Abs. 2 nicht umfaßten Länder Burgenland und Niederösterreich einbezogen werden. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft kann Aktien der Länder erwerben.
 (4) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
+(5) Die Gesellschaft kann durch Beschluss der Hauptversammlung in eine Gesellschaft mit beschränkter Haftung umgewandelt werden.
+(6) Die Gesellschaft und die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft können unter Ausschluss der Abwicklung verschmolzen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12153344","since":"1992-12-30"} -->
@@ -33,10 +35,10 @@ language_status: "official"
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 des Aktiengesetzes 1965 ist nicht zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12153345","since":"1992-12-30"} -->
+<!-- {"label":"§ 4","id":"NOR40028925","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
 § 4. (1) Die nach § 3 geschaffene neue Gesellschaft führt den Namen Alpen Straßen Aktiengesellschaft und hat ihren Sitz in Innsbruck. Ihr Grundkapital beträgt 600 Millionen Schilling.
-(2) Aktien an der Alpen Straßen Aktiengesellschaft sind den Aktionären der sich vereinigenden Gesellschaften, nämlich dem Bund und den Ländern Tirol und Vorarlberg, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 3 genannten Gesellschaften entspricht. § 2 Abs. 3 gilt sinngemäß.
+(2) Aktien an der Alpen Straßen Aktiengesellschaft sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und den Ländern Tirol und Vorarlberg, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 3 genannten Gesellschaften entspricht. § 2 Abs. 3 gilt sinngemäß.
 (3) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
 
 ## § 5
