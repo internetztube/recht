@@ -827,7 +827,7 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 <!-- {"label":"§ 34","id":"NOR40033211","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Meldung von Änderungen.**
-§ 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
+§ 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, Wechsel in das neue Abfertigungssystem nach § 47 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach vergleichbaren österreichischen Rechtsvorschriften, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
 (2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jeden Beitragszeitraumes die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus bezahlten Entgelte zu melden. Ferner hat er jährlich im Nachhinein für jeden einzelnen Versicherten einen Nachweis über die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen zu erbringen. Die Fristen für die Vorlage dieser Meldungen sind in der Satzung des Krankenversicherungsträgers zu regeln.
 
 ## § 34a
@@ -934,7 +934,8 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 - 1. die Dienstgeberkontonummer;
 - 2. Familienname, Vorname(n) und Versicherungsnummer bzw. Geburtsdatum des Beschäftigten;
 - 3. Ort und Tag der Beschäftigungsaufnahme;
-- 4. die Art der Versicherung.
+- 4. die Art der Versicherung;
+- 5. Tag des Beginns der Beitragszahlung nach dem BMVG oder vergleichbaren österreichischen Rechtsvorschriften.
 Wenn die Anmeldung nur diese Mindestangaben enthält, sind die noch fehlenden Angaben innerhalb von sieben Tagen ab Beginn der Pflichtversicherung nachzusenden.
 (3) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
 (4) Meldungen dürfen nur dann außerhalb elektronischer Datenfernübertragung ordnungsgemäß erstattet werden, soweit dies in Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 29) vorgesehen ist. Diese Richtlinien haben
@@ -1057,7 +1058,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - 16. die Benützung von Einrichtungen und Anlagen, die der Dienstgeber allen Dienstnehmern oder bestimmten Gruppen seiner Dienstnehmer zur Verfügung stellt (zum Beispiel von Erholungs- und Kurheimen, Kindergärten, Betriebsbibliotheken, Sportanlagen);
 - 17. die Teilnahme an Betriebsveranstaltungen und die hiebei empfangenen üblichen Sachzuwendungen, soweit deren Kosten das herkömmliche Ausmaß nicht übersteigen (zum Beispiel Betriebsausflüge, kulturelle Veranstaltungen, Betriebsfeiern);
   - 18. a) Aufwendungen des Dienstgebers für die Zukunftsicherung seiner Dienstnehmer, soweit diese Aufwendungen für alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer getätigt werden oder dem Betriebsratsfonds zufließen und für den einzelnen Dienstnehmer 300 € jährlich nicht übersteigen;
-  - b) Beiträge, die der Dienstgeber für seine Dienstnehmer im Sinne des § 2 Z 1 des Betriebspensionsgesetzes leistet, soweit sie nach § 4 Abs. 4 Z 2 lit. a bzw. § 26 Z 7 des Einkommensteuergesetzes 1988 nicht der Einkommen(Lohn)steuerpflicht unterliegen;
+  - b) Beiträge, die der Dienstgeber für seine Dienstnehmer im Sinne des § 2 Z 1 des Betriebspensionsgesetzes oder im Sinne der §§ 6 und 7 BMVG oder vergleichbarer österreichischer Rechtsvorschriften leistet, soweit sie nach § 4 Abs. 4 Z 2 lit. a bzw. § 26 Z 7 des Einkommensteuergesetzes 1988 nicht der Einkommen(Lohn)steuerpflicht unterliegen;
   - c) der Vorteil aus der unentgeltlichen oder verbilligten Abgabe von Beteiligungen am Unternehmen des Dienstgebers oder an mit diesem verbundenen Konzernunternehmen, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. b EStG 1988 einkommensteuerbefreit ist;
   - d) der Vorteil aus der Ausübung von nicht übertragbaren Optionen auf Beteiligungen am Unternehmen des Dienstgebers oder an mit diesem verbundenen Konzernunternehmen, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. c EStG 1988 einkommensteuerbefreit ist;
 - 19. Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Dienstgeberdarlehen, soweit das Darlehen 7 300 € nicht übersteigt;

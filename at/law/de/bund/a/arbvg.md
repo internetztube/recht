@@ -1045,12 +1045,13 @@ Arbeitsschutz
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12115337","since":"1998-05-16","amended_by":"BGBl. I Nr. 69/1998"} -->
+<!-- {"label":"§ 97","id":"NOR40033116","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Betriebsvereinbarungen
 § 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
 - 1. Allgemeine Ordnungsvorschriften, die das Verhalten der Arbeitnehmer im Betrieb regeln;
 - 1a. Grundsätze der betrieblichen Beschäftigung von Arbeitnehmern, die im Rahmen einer Arbeitskräfteüberlassung tätig sind;
+- 1b. Auswahl der Mitarbeitervorsorgekasse (MV-Kasse) nach dem Betrieblichen Mitarbeitervorsorgegesetz - BMVG, BGBl. I Nr. 100/2002;
 - 2. generelle Festsetzung des Beginns und Endes der täglichen Arbeitszeit, der Dauer und Lage der Arbeitspausen und der Verteilung der Arbeitszeit auf die einzelnen Wochentage;
 - 3. Art und Weise der Abrechnung und insbesondere Zeit und Ort der Auszahlung der Bezüge;
 - 4. Maßnahmen zur Verhinderung, Beseitigung oder Milderung der Folgen einer Betriebsänderung im Sinne des § 109 Abs. 1 Z 1 bis 6, sofern diese wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich bringt;
@@ -1077,7 +1078,8 @@ Betriebsvereinbarungen
 - 23. Feststellung der maßgeblichen wirtschaftlichen Bedeutung eines fachlichen Wirtschaftsbereiches für den Betrieb im Sinne des § 9 Abs. 3;
 - 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 62b);
 - 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
-- 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf.
+- 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf;
+- 26. Festlegung von Rahmenbedingungen für die in § 47 Abs. 3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG.
 (2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle.
 (3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
 (4) Die Kündigung einer Betriebsvereinbarung gemäß Abs. 1 Z 18a ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
@@ -1273,7 +1275,7 @@ binnen drei Tagen ab Kenntnisnahme beim Betriebsinhaber Einspruch erheben. Diese
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Wirtschaftskammer Österreich und von der Bundeskammer für Arbeiter und Angestellte entsendet.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12112285","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 113","id":"NOR40033117","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Abschnitt 5**
 **Organzuständigkeit**
@@ -1306,7 +1308,8 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
   - g) Mitwirkung bei Betriebsänderungen gemäß § 109.
 - 3. Wahrnehmung der Rechte gemäß § 89 Z 3 hinsichtlich geplanter und in Bau befindlicher Betriebsstätten des Unternehmens, für die noch kein Betriebsrat zuständig ist;
 - 4. Entsendung von Arbeitnehmervertretern in das besondere Verhandlungsgremium (§§ 179, 180) und in den Europäischen Betriebsrat (§ 193);
-- 5. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 189, 190 oder 206 abgeschlossenen Vereinbarungen.
+- 5. Mitwirkung an den Unterrichtungs- und Anhörungsverfahren gemäß den nach den §§ 189, 190 oder 206 abgeschlossenen Vereinbarungen;
+- 6. Abschluss von Betriebsvereinbarungen nach § 97 Abs. 1 Z 1b.
 (5) In Konzernen, in denen eine Konzernvertretung errichtet ist, werden folgende Befugnisse von dieser ausgeübt:
 - 1. Entsendung von Arbeitnehmervertretern in den Aufsichtsrat gemäß § 110 Abs. 6b;
 - 2. soweit die Interessen der Arbeitnehmerschaft von mehr als einem Unternehmen im Konzern betroffen sind:
