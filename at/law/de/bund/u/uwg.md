@@ -164,16 +164,6 @@ Anspruch auf Unterlassung
 (2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 24 ist anzuwenden.
 (3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 anzuwenden.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12033595","since":"1984-11-23"} -->
-
-§ 22. (Entfallen samt Überschrift; BGBl. Nr. 135/1983, Art. XVII § 3 Z 3; Art. V Abs. 2 der Kundmachung)
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12033596","since":"1984-11-23"} -->
-
-§ 23. (Entfallen samt Überschrift; BGBl. Nr. 135/1983, Art. XVII § 3 Z 3; Art. V Abs. 2 der Kundmachung)
-
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12033597","since":"1984-11-23"} -->
 
