@@ -133,14 +133,6 @@ Kommunalsteuerprüfung
 (2) Die Gemeinden haben den Finanzämtern (§ 81 EStG 1988) und den Krankenversicherungsträgern (§ 23 Abs. 1 ASVG) alle für die Erhebung der Kommunalsteuer bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verwendet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verwendung nicht notwendiger Daten (Ballastwissen, Überschusswissen) ist unzulässig. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
 (3) Der Aufwand für die Kommunalsteuerprüfung ist bei Prüfungen durch das Finanzamt vom Bund, bei Prüfungen durch den Krankenversicherungsträger vom Krankenversicherungsträger zu tragen.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40025066","since":"2001-12-19"} -->
-
-Strafbestimmungen
-§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 58 135 Euro, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
-(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 435 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
-(3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40034462","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
