@@ -461,6 +461,13 @@ Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen w
 (1) Mit dem jeweiligen Wirksamwerden der Bestimmungen dieses Bundesgesetzes (§ 131) treten die entsprechenden bisherigen gesetzlichen Vorschriften über die Organisation der in diesem Bundesgesetz geregelten Schularten außer Kraft.
 (2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161643","since":"1990-09-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 327/1988, zu BGBl. Nr. 242/1962)**
+Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161639","since":"1989-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
 
