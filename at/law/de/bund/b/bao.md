@@ -1583,6 +1583,12 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 
 §219. Der Säumniszuschlag beträgt 2% des nicht zeitgerecht entrichteten Abgabenbetrages.
 
+## § 220
+<!-- {"label":"§ 220","id":"NOR12043995","since":"1986-01-01"} -->
+
+§220. (1) Der Säumniszuschlag wird im Zeitpunkt des Eintrittes der Verpflichtung zu seiner Entrichtung fällig.
+(2) Eine für eine Abgabe zustehende gesetzliche Zahlungsfrist gilt auch für den diese Abgabe betreffenden Säumniszuschlag.
+
 ## § 221
 <!-- {"label":"§ 221","id":"NOR12043996","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
