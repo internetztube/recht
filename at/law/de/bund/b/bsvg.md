@@ -141,6 +141,21 @@ language_status: "official"
 **Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
 § 21. Personen, die der ihnen auf Grund dieses Bundesgesetzes oder einer Bevollmächtigung gemäß § 16 Abs. 3 obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40006033","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**ABSCHNITT V**
+**Aufbringung der Mittel**
+**Arten der Aufbringung der Mittel**
+§ 22. (1) Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten und durch einen Beitrag des Bundes aufzubringen.
+(2) Die Mittel der Unfallversicherung sind, soweit sie nicht durch gemäß den §§ 51 und 74 des Allgemeinen Sozialversicherungsgesetzes zu bemessende Beiträge für die im § 28 Z 2 lit. b, c, d, h und j des Allgemeinen Sozialversicherungsgesetzes genannten Personen sowie durch sonstige Einnahmen gedeckt sind, durch
+- a) Betriebsbeiträge gemäß § 30 Abs. 1 und 2,
+- b) einen Zuschlag gemäß § 30 Abs. 3 bis 5,
+- c) Beiträge gemäß § 30 Abs. 6,
+- d) Beiträge gemäß § 30 Abs. 7,
+- e) einen Beitrag des Bundes gemäß § 31 Abs. 4
+aufzubringen.
+
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40006036","since":"1992-01-01"} -->
 
@@ -244,6 +259,17 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 (3) Für Versicherte, die nicht oder nicht rechtzeitig abgemeldet werden, sind Beiträge bis zum Ende des Kalendermonates, in dem die Abmeldung erfolgt oder in dem der Versicherungsträger sonst von dem Ende der Versicherung Kenntnis erhält, längstens aber bis zum Ende des dritten Kalendermonates nach dem Ende der Versicherung weiter zu entrichten. Der Versicherungsträger kann auf die weitere Entrichtung der Beiträge über das Ende der Versicherung hinaus zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art rückerstatten.
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR40006052","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Beitragszuschlag**
+§ 34. (1) Wird die Anmeldung zur Pflichtversicherung nicht oder verspätet erstattet, kann der Versicherungsträger den gemäß § 16 meldepflichtigen Personen folgenden Beitragszuschlag vorschreiben:
+- 1. Wenn eine Anmeldung zur Pflichtversicherung nicht erstattet worden ist, kann ein Beitragszuschlag bis zur Höhe des nachzuzahlenden Beitrages vorgeschrieben werden.
+- 2. Wenn eine Anmeldung zur Pflichtversicherung verspätet erstattet worden ist, kann ein Beitragszuschlag bis zur Höhe der Beiträge, die auf die Zeit des Beginnes der Pflichtversicherung bis zum Eintreffen der verspäteten Meldung entfallen, vorgeschrieben werden.
+Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen gemäß § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht unterschreiten.
+(2) Werden die Beiträge zur Pflichtversicherung nicht innerhalb von zwei Wochen nach der Fälligkeit eingezahlt, ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
+(3) Nach erfolgloser Mahnung gemäß Abs. 2 hat der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5 v. H. des eingemahnten Beitrages vorzuschreiben. Der Beitragszuschlag kann bis zum Ausmaß des eingemahnten Beitrages erhöht werden.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40006053","since":"1979-01-01"} -->
 
@@ -265,6 +291,29 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
 § 37. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40006056","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Sicherung der Beiträge; Haftung für Beitragsschuldigkeiten**
+§ 38. (1) Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
+(2) Wird ein Betrieb übereignet, so haftet der Erwerber für Beiträge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage beim Versicherungsträger haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist.
+(3) Abs. 2 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Wege des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+(4) Geht der Betrieb auf
+- 1. einen Angehörigen des Betriebsvorgängers gemäß Abs. 5,
+- 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 6 oder
+- 3. eine Person mit wesentlichem Einfluß auf die Geschäftsführung des Betriebsvorgängers (zB Geschäftsführer, leitender Angestellter, Prokurist)
+über, so haftet dieser Betriebsnachfolger ohne Rücksicht auf das dem Betriebsübergang zugrunde liegende Rechtsgeschäft wie ein Erwerber gemäß Abs. 2, solange er nicht nachweist, daß er die Beitragsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb des Vorgängers nicht kennen konnte.
+(5) Angehörige gemäß Abs. 4 Z 1 sind:
+- 1. der Ehegatte;
+- 2. die Verwandten in gerader Linie und die Verwandten zweiten und dritten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
+- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
+- 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
+- 5. der Lebensgefährte;
+- 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Konkursordnung genannten Personen.
+(6) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§ 22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(Anm.: Abs. 7 aufgehoben durch VfGH, BGBl. Nr. 247/1992)
+(8) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Handelsgesellschaft, offene Erwerbsgesellschaft, Kommanditgesellschaft, Kommandit-Erwerbsgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40006057","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
@@ -527,6 +576,29 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (3) § 87 Abs. 8 gilt sinngemäß.
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR40006124","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
+§ 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
+(2) Die Maßnahmen gemäß Abs. 1 umfassen:
+- 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel;
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z 1 und 2 genannten Maßnahmen erforderlich sind.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 413/1996)
+In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
+(3) Die in Abs. 2 angeführten Maßnahmen sind beim Versicherungsträger als Pensionsversicherungsträger oder beim Versicherungsträger als Unfallversicherungsträger oder einem anderen Unfallversicherungsträger zu beantragen, die den Antrag unverzüglich an den Versicherungsträger als Krankenversicherungsträger oder einen anderen zuständigen Krankenversicherungsträger weiterzuleiten haben, soweit sie diese Maßnahmen nicht selbst gemäß den §§ 152 Abs. 2, 161 Abs. 2 Z 4 oder gemäß § 189 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gewähren bzw. zu gewähren haben oder ihre Gewährung gemäß § 152 Abs. 2 oder gemäß § 191 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes an sich ziehen.
+(4) Der Versicherungsträger als Träger der Krankenversicherung kann die Durchführung von medizinischen Maßnahmen der Rehabilitation dem Versicherungsträger als Pensionsversicherungsträger oder einem anderen Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
+(5) Der Versicherungsträger als Krankenversicherungsträger hat die von ihm jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 160 zu koordinieren und aufeinander abzustimmen.
+(6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 161) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
+(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 47 der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(____________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+
 ## § 96b
 <!-- {"label":"§ 96b","id":"NOR40006125","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
 
@@ -583,6 +655,24 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 **Allgemeine Bestimmungen**
 **Aufgaben**
 § 102. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR40006136","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Versicherungszeiten**
+§ 105. Unter Versicherungszeiten sind die in den §§ 106 und 108 angeführten Beitragszeiten und die in den §§ 107, 107a, 107b und 108 angeführten Ersatzzeiten zu verstehen.
+
+## § 107b
+<!-- {"label":"§ 107b","id":"NOR40006140","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Ersatzzeiten für Zeiten der Kindererziehung vor dem 1. Jänner 1956**
+§ 107b. (1) Als Ersatzzeiten aus der Zeit vor dem 1. Jänner 1956 gelten überdies bei einer (einem) Versicherten,
+- 1. die (der) im Zeitpunkt der Geburt ihren (seinen) Wohnsitz im Inland hatte, und
+- 2. die (der) ihr (sein) Kind (§ 107a Abs. 2 Z 1 bis 3) tatsächlich und überwiegend erzogen hat,
+die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
+(2) Liegt die Geburt eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt; endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
+(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(4) Im Falle des Abs. 3 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40006142","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
@@ -675,6 +765,12 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (6) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1985 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 45) aufzuwerten und mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Verwaltung nach versicherungsmathematischen Grundsätzen festzusetzen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (7) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 6 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
 
+## § 133
+<!-- {"label":"§ 133","id":"NOR40006181","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Anrechnung von Beiträgen zur freiwilligen Versicherung für die Höherversicherung**
+§ 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
+
 ## § 134a
 <!-- {"label":"§ 134a","id":"NOR40006183","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
 
@@ -697,6 +793,18 @@ Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 311 S
 gemäß BGBl. II Nr. 431/1997 für 1998: 315 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 320 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 322 S)
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR40006187","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Abfertigung und Wiederaufleben der Witwen(Witwer)pension**
+§ 137. (1) Der Bezieherin (Dem Bezieher) einer Witwen(Witwer)pension (§ 127), ausgenommen die Bezieherin (der Bezieher) einer Witwen(Witwer)pension nach § 127 Abs. 2, die (der) sich wiederverehelicht hat, gebührt eine Abfertigung in der Höhe des 35fachen der Witwen(Witwer)pension, auf die sie (er) im Zeitpunkt der Schließung der neuen Ehe Anspruch gehabt hat, ausschließlich einer Ausgleichszulage, die in diesem Zeitpunkt gebührt haben.
+(2) Wird die neue Ehe durch den Tod des Ehegatten, durch Scheidung oder durch Aufhebung aufgelöst oder wird die neue Ehe für nichtig erklärt, so lebt der Anspruch auf die Witwen(Witwer)pension (Abs. 1) auf Antrag wieder auf, wenn
+- a) die Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der in Abs. 1 bezeichneten Person aufgelöst worden ist oder
+- b) bei Nichtigerklärung der Ehe diese Person als schuldlos anzusehen ist.
+(3) Der Anspruch lebt in der unter Bedachtnahme auf § 46 sich ergebenden Höhe mit dem der Antragstellung folgenden Monatsersten, frühestens jedoch mit dem Monatsersten wieder auf, der dem Ablauf von zweieinhalb Jahren nach dem seinerzeitigen Erlöschen des Anspruches folgt.
+(4) Auf die wiederaufgelebte Witwen(Witwer)pension sind laufende Unterhaltsleistungen und die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte anzurechnen, die der Witwe (dem Witwer) aufgrund aufgelöster oder für nichtig erklärter, vor dem Wiederaufleben der Witwen(Witwer)pension geschlossener Ehen gebühren oder darüber hinaus zufließen. Eine Anrechnung laufender Unterhaltsleistungen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden. Erhält die Witwe (der Witwer) statt laufender Unterhaltsleistungen eine Kapitalabfindung, so ist auf die Pension ein Vierzehntel des Betrages anzurechnen, der sich bei der Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Witwe (des Witwers) unter, so entfällt die Anrechnung.
+(5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)pension bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam, in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40006188","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
@@ -734,6 +842,21 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Anwendung der Bestimmungen über die Pensionen auf die Ausgleichszulage**
 § 143. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf die Ausgleichszulage, auf das bei der Feststellung der Ausgleichszulage zu beobachtende Verfahren und auf das Leistungsstreitverfahren über die Ausgleichszulage die Bestimmungen dieses Bundesgesetzes über die Pensionen aus der Pensionsversicherung anzuwenden.
 (2) Bei Anwendung der Bestimmungen der §§ 57a, 58 und 59 ist die Ausgleichszulage außer Betracht zu lassen.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR40006195","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Höhe und Feststellung der Ausgleichszulage**
+§ 144. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 140) und den gemäß § 142 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 141) andererseits.
+(2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 140) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 140 Abs. 4 lit. h und 141 Abs. 2 sind von Amts wegen festzustellen.
+(3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Nachzahlung einer Leistung aus der gesetzlichen Kranken-, Unfall- oder Pensionsversicherung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
+(5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
+(6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
+- 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 141 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
+- 2. Für Zeiträume, in denen wegen Auslandsaufenthaltes keine Ausgleichszulage gebührt hat, ist anstelle des Richtsatzes die Pensionshöhe anzusetzen, für Zeiträume, in denen die Pension wegen Haft ruht, die Pension in der den Angehörigen gebührenden Höhe.
+- 3. Die Summe gemäß Z 1 und 2 ist um den Gesamtbetrag der im maßgeblichen Kalenderjahr gebührenden Pensionen einschließlich Sonderzahlungen und Ausgleichszulagen, des sonstigen Nettoeinkommens, der gemäß § 142 anzurechnenden Unterhaltsansprüche und der gemäß § 140 Abs. 5 bis 7 und 9 bis 11 anzurechnenden Einkünfte aus land- und forstwirtschaftlichen Betrieben, erhöht um die für die Monate Mai bzw. Oktober anzurechnenden Unterhaltsansprüche bzw. Einkünfte zu vermindern. Ergibt sich dabei ein Mehrbetrag gegenüber dem zur Auszahlung gelangten Betrag an Ausgleichszulage, ist der Mehrbetrag dem Pensionsberechtigten zu erstatten.
+(7) Die Bestimmungen der Abs. 5 und 6 gelten entsprechend auch für Fälle, in denen nur für Teile eines Kalenderjahres Anspruch auf die Pension bestanden hat.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40006196","since":"1979-01-01"} -->
@@ -796,6 +919,33 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 
 **Vereinbarung zur Durchführung der Rehabilitation**
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR40006258","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Gesundheitsvorsorge des Versicherungsträgers**
+§ 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
+(2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage
+- 1. Fürsorge für Genesende (z. B. durch Unterbringung in einem Genesungsheim);
+- 2. Unterbringung in einem Erholungsheim;
+- 3. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes);
+- 4. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 5. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+§ 100 Abs. 3 gilt entsprechend.
+(3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
+(4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 151) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
+(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
+Anm. 2: für 1997: 187 S
+für 1998: 191 S
+für 1999: 194 S
+für 2000: 198 S
+für 2001: 203 S)
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR40006259","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
@@ -905,6 +1055,14 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 170a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR40006273","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**3. Unterabschnitt**
+**Verwaltungshilfe**
+§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+(2) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Versicherungsträger unverzüglich zu benachrichtigen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40006274","since":"1979-01-01"} -->
@@ -1304,6 +1462,28 @@ gebühren.
 **Kosten der Aufsicht**
 § 212. Die Kosten der vom Bundesminister für Arbeit und Soziales als Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat der Versicherungsträger durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des Versicherungsträgers zu bestimmen.
 
+## § 213
+<!-- {"label":"§ 213","id":"NOR40006321","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**ABSCHNITT VI**
+**Satzung, Krankenordnung und Geschäftsordnungen**
+**Satzung**
+§ 213. (1) Die Satzung hat, soweit dies gesetzlich vorgesehen und nicht der Regelung durch die Krankenordnung überlassen ist, die Tätigkeit des Versicherungsträgers zu regeln und insbesondere Bestimmungen zu enthalten:
+- 1. über Rechte und Pflichten der Versicherten (Anspruchsberechtigten) sowie der Beitragsschuldner;
+- 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
+- 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte einzuladen sind;
+- 4. über die Zahl der Mitglieder des Beirates und deren Bestellung;
+- 5. über die Teilnahme des Vorsitzenden und des Vorsitzenden-Stellvertreters des Beirates an den Sitzungen der Generalversammlung und des Vorstandes mit beratender Stimme.
+(2) Durch die Satzung des Versicherungsträgers kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung oder des Vorstandes fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger entgehenden Vorteiles vorläufig durch Verfügung des Obmannes des Versicherungsträgers zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
+(3) Änderungen der Satzung des Versicherungsträgers, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 181) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 181) geändert hat.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR40006322","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Krankenordnung**
+§ 214. (1) Der Versicherungsträger hat eine Krankenordnung aufzustellen, die insbesondere die Pflichten der Versicherten und der Leistungsempfänger im Leistungsfalle, das Verfahren bei Inanspruchnahme von Leistungen der Krankenversicherung und die Kontrolle der Kranken zu regeln hat. § 215 ist anzuwenden.
+(2) Änderungen der Krankenordnung, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 181) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 181) geändert hat.
+
 ## § 215
 <!-- {"label":"§ 215","id":"NOR40006323","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
 
@@ -1513,6 +1693,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Sonderbestimmung für Zollausschlußgebiete**
 § 235a. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR40006350","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Ersatzzeiten**
+§ 236. Die in der Zeit zwischen dem 12. März 1938 und dem 10. April 1945 im Geltungsbereich der reichsrechtlichen Sozialversicherung außerhalb des Gebietes der Republik Österreich zurückgelegten Zeiten der im § 107 Abs. 7 erster Satz angegebenen Art sind nach Maßgabe der entsprechend anzuwendenden Vorschriften des § 107 Abs. 7 erster Satz dann als Ersatzzeiten anzusehen, wenn der Versicherte unmittelbar vor dem 13. März 1938 seinen Wohnsitz im Gebiet der Republik Österreich gehabt hat und zu den Personen gehört, die gemäß § 1, § 2 oder § 2a des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276, die österreichische Staatsbürgerschaft besitzen.
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR40006351","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
