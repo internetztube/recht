@@ -61,10 +61,11 @@ l A
 bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Teil oder die Teile der Brenndauer, innerhalb welchen an einem Tag Alkohol hergestellt wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12054310","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12056159","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
 
 § 6. (1) Vor Ermittlung der Brenndauer ist das anzuwendende Herstellungsverfahren festzulegen. Zu unterscheiden ist zwischen Verfahren, bei welchen Alkohol durch Rohbrände gewonnen und anschließend durch Feinbrände (Lutterbrand) gereinigt wird und anderen Verfahren. Die Brenndauer ist zu berechnen, indem die angemeldete Maischemenge in Hektoliter mit einer für das anzuwendende Herstellungsverfahren und das verwendete einfache Brenngerät maßgeblichen Konstanten multipliziert wird. Die Konstante ist der Anlage zu entnehmen. Bruchteile einer Stunde sind auf volle Stunden aufzurunden.
 (2) Abfindungsberechtigte können eine längere als nach Abs. 1 zulässige Brenndauer erwirken, wenn, in der Abfindungsanmeldung erklärte, nachweislich stichhaltige Gründe eine solche Verlängerung rechtfertigen. Ein solcher Grund ist insbesondere dann als stichhaltig anzusehen, wenn beim Feinbrand ein besonders zeitaufwendiges Verfahren angewandt wird.
+(3) Wurde für Zwecke der Ermittlung der Brenndauer ein Probebetrieb auf einem einfachen Brenngerät durchgeführt, so ist die für dieses Gerät festgestellte Konstante bei der Berechnung nach Abs. 1 heranzuziehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12054311","since":"1995-01-01"} -->
@@ -104,33 +105,28 @@ bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Te
 (3) § 6 Abs. 3 und die Anlage zu § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 77/1997 treten mit 1. Mai 1997 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12054886","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR12056160","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
 
 **Anlage zu § 6 der VO-Abfindung**
 **Konstanten zur Ermittlung der Brenndauer**
 **Brenndauer = angemeldete Maischemenge in Hektoliter x Konstante**
-| Füllraum der Brennblase | Konstante A | Konstante B *) | Konstante C **) |
-| Art des Brennverfahrens |
-| Roh- und Feinbrand | Dreiviertelbrennen |
-| bis 30 | 16,0 | 10,0 |
-| 35 | 13,6 | 8,5 |
-| 40 | 11,8 | 7,5 |
-| 45 | 10,4 | 6,6 |
-| 50 | 9,3 | 6,0 |
-| 55 | 8,4 | 5,4 |
-| 60 | 7,6 | 5,0 |
-| 65 | 7,0 | 4,5 |
-| 70 | 6,4 | 4,2 |
-| 80 | 5,5 | 3,7 | 3,4 |
-| 90 | 4,8 | 3,4 | 3,2 |
-| 100 | 4,2 | 3,2 | 3,0 |
-| 110 | 4,0 | 3,0 | 2,9 |
-| 120 | 4,0 | 3,0 | 2,8 |
-| 130 | 4,0 | 3,0 | 2,7 |
-| 140 | 4,0 | 3,0 | 2,6 |
-| 150 | 4,0 | 3,0 | 2,5 |
+| Füllraum der Brennblase in Liter | Konstante A | Konstante B |
+| Brennverfahren |
+| Roh- und Feinbrand | Dreiviertelbrennen, Verstärkungsanlagen |
+| bis 10 | 43,3 | 27,2 |
+| 20 | 22,1 | 13,9 |
+| 30 | 15,0 | 9,4 |
+| 40 | 11,5 | 7,2 |
+| 50 | 9,4 | 5,9 |
+| 60 | 7,9 | 5,0 |
+| 70 | 6,9 | 4,4 |
+| 80 | 6,2 | 3,9 |
+| 90 | 5,6 | 3,5 |
+| 100 | 5,1 | 3,2 |
+| 110 | 4,7 | 3,0 |
+| 120 | 4,4 | 2,8 |
+| 130 | 4,1 | 2,6 |
+| 140 | 3,9 | 2,5 |
+| 150 | 3,7 | 2,3 |
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
-Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit
-*) Dampfüberleitungsrohr Konstante B
-**) Verstärkungsanlagen (Böden, Dephlegmator) Konstante C
-anzuwenden.
+Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AStMG) die Konstante B anzuwenden.
