@@ -313,13 +313,14 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 § 18b. Auf Bundestheaterbedienstete, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, ist § 5 in der bis zum Ablauf des 30. April 1996 geltenden Fassung weiter anzuwenden.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"NOR12114772","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 18c","id":"NOR12114773","since":"2000-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 138/1997**
 § 18c. (Anm.: Abs. 1 bis 3 treten mit 1.1.2003 in Kraft)
 (4) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder, Bläser und Solosänger, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 32 Jahre und 11 Monate anrechenbare Gesamtdienstzeit benötigen, um 1,87 Prozentpunkte.
 (5) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 8 in Verbindung mit § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für die sonstigen Bundestheaterbediensteten, die zur Erlangung eines Ruhegenusses im Ausmaß der vollen Ruhegenußbemessungsgrundlage 40 Jahre anrechenbare Gesamtdienstzeit benötigen, um 1,5 Prozentpunkte.
-(Anm.: Abs. 6 und 7 treten mit 1.1.2003 in Kraft)
+(6) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Ballettmitglieder, Bläser und Solosänger, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,87 Prozentpunkte.
+(7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094453","since":"1958-09-01"} -->
