@@ -20,9 +20,9 @@ language_status: "official"
 § 1. Die Bestimmungen dieser Verordnung gelten für alle Betriebe, die der Aufsicht der Bergbehörde unterstehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40008600","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 2","id":"NOR40026255","since":"2002-01-09"} -->
 
-Eröffnung und Einstellung von Bergbaubetrieben.
+**Eröffnung und Einstellung von Bergbaubetrieben.**
 § 2. Jede Neu- oder Wiedereröffnung und jede dauernde oder zeitweise Einstellung eines Bergbaubetriebes ist der Berghauptmannschaft mindestens vier Wochen vorher anzuzeigen.
 
 ## § 4
@@ -114,10 +114,9 @@ Eröffnung und Einstellung von Bergbaubetrieben.
 (2) Über das Eintreten oder den Verlauf von Senkungen sind markscheiderische Untersuchungen durchzuführen, wenn diese notwendig sind, um rechtzeitig Maßnahmen zum Schutze der Oberfläche treffen zu können.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40008615","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 17","id":"NOR40026256","since":"2002-01-09"} -->
 
-Anzeige von der Annäherung der Gruben- oder
-Tagbaue an besonders schutzbedürftige Taganlagen.
+**Anzeige von der Annäherung der Gruben- oder Tagbaue an besonders schutzbedürftige Taganlagen.**
 § 17. (1) Nähern sich Gruben- oder Tagbaue Eisenbahnen, öffentlichen Wegen, Gebäuden, Wasserläufen, Teichen, Wasserbehältern oder anderen Taganlagen, deren Beschädigung die öffentliche Sicherheit gefährden würde, so hat der Betriebsleiter dafür Sorge zu tragen, daß dies der Berghauptmannschaft angezeigt wird.
 (2) Gleichzeitig ist die Bezirksverwaltungsbehörde durch Übermittlung einer Abschrift der Anzeige zu verständigen.
 
@@ -143,9 +142,9 @@ sowie Brikettfabriken.
 § 20. Wasserzuflüsse in das Tagbaugelände sind abzufangen und auf sichere Weise abzuführen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40008619","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 21","id":"NOR40026257","since":"2002-01-09"} -->
 
-Abraum- und Gewinnungsarbeiten.
+**Abraum- und Gewinnungsarbeiten.**
 § 21. (1) In Tagbauen muß stets von oben nach unten abgeräumt und abgebaut werden.
 (2) Bei größerer Mächtigkeit sind mehrere Strossen (Etagen) anzulegen. Höhe, Böschung und Breite der Strossen sind je nach der Festigkeit und Standfestigkeit der Überlagerung und der Lagerstätte so zu bemessen, wie es der Schutz der Oberfläche und die Sicherheit der Arbeiter erfordert.
 (3) Die Höhe der Bruchwand darf 10 m nicht überschreiten. Ausnahmen kann die Berghauptmannschaft bewilligen.
@@ -173,9 +172,9 @@ Abraum- und Gewinnungsarbeiten.
 (3) Seile und Gürtel, die infolge Beschädigungen oder Abnützung oder wegen ihres Alters nicht mehr die nötige Festigkeit besitzen, sind abzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40008623","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40026258","since":"2002-01-09"} -->
 
-Baggerbetrieb.
+**Baggerbetrieb.**
 § 25. (1) Beim Abräumen mit Baggern darf die Abraumstrosse nicht höher sein, als der Bagger greifen kann. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Anlassen und Verschieben des Baggers sind rechtzeitig vorher durch Signal anzukündigen. Am Bagger sind Signaltafeln anzubringen.
 (3) Im Schwenkbereich von Baggern, vor den Schüttvorrichtungen und in den Baggertoren darf sich niemand aufhalten. Dieses Verbot ist an den Baggern anzuschlagen.
@@ -215,7 +214,7 @@ Hiezu gehören insbesondere:
 § 28. Wasseransammlungen über Tage, die den Grubenbetrieb gefährden können, sind abzuleiten oder sonst unschädlich zu machen. Haben sich solche Ansammlungen erst nachträglich gebildet, so sind die in gefährlicher Nähe umgehenden Grubenbaue bis zur durchgeführten Ableitung oder Unschädlichmachung des Wassers einzustellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40008627","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 29","id":"NOR40026259","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 29. Das Anfahren ganzer Gruben oder größerer Bauabteilungen, die mit Wasser oder schlechten Wettern gefüllt sein können, muß nach einem Plan durchgeführt werden, der ein sicheres Arbeiten gewährleistet. Der Plan bedarf der Genehmigung durch die Berghauptmannschaft.
 
@@ -234,9 +233,9 @@ Hiezu gehören insbesondere:
 (2) Der Ausbau der seigeren oder geneigten Grubenbaue ist nach Notwendigkeit, mindestens aber monatlich einmal, von den etwa auf ihm liegenden Gezähestücken, Steinen u. dgl. zu säubern, durch deren Herabfallen Personen gefährdet werden können.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40008630","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 32","id":"NOR40026260","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Grubenausbau.
+**Grubenausbau.**
 § 32. (1) Sämtliche Grubenbaue müssen gegen Stein- und Kohlenfall gesichert und für die Dauer ihrer Benützung in sicherem Zustand erhalten werden.
 (2) Der Ausbau muß den Gebirgsverhältnissen entsprechen. Nur bei festem, erfahrungsgemäß zuverlässigem Gebirge darf jeglicher Ausbau fehlen.
 (3) Der Ausbau hat dem Ortsbetrieb so nahe und so rasch als möglich zu folgen.
@@ -295,9 +294,9 @@ Grubenausbau.
 (2) Wenn beim Füllen von Sinkwerkern in Salzbergwerken wegen brüchigen, klüftigen Himmels ein plötzliches Aufsteigen der Wässer (der Sole) in den Ankehrschurf (die Püttengrube) zu befürchten ist, so muß der dort beschäftigte Wässerer angegurtet und durch einen Gehilfen vom Sinkwerkskopf (von der Püttenstatt) aus am Seile gehalten werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40008638","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 40","id":"NOR40026261","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Abbau in Kohlengruben.
+**Abbau in Kohlengruben.**
 § 40. (1) Bei der Aus- und Vorrichtung in Kohlengruben ist jede überflüssige Flözdurchörterung zu vermeiden.
 (2) Die Vorrichtung hat dem Abbau zeitlich möglichst kurz voranzugehen. Ausgenommen sind hievon Schwimmsandgruben, in denen die Vorrichtung auch zur Entwässerung der Sande dient.
 (3) Der Abbau ist in regelmäßigen Fronten zu führen, wobei die Bildung einspringender Frontwinkel möglichst vermieden werden soll. Ausnahmen kann die Berghauptmannschaft bewilligen.
@@ -331,7 +330,7 @@ Abbau in Kohlengruben.
 (3) Bei Arbeiten in oder unter den Fördertrummen seigerer oder geneigter Schächte und Gesenke ist während der Dauer der Arbeit die Förderung auszusetzen oder es sind Vorkehrungen zu treffen, die eine Gefährdung der Arbeiter durch den Förderbetrieb zuverlässig ausschließen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40008642","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 44","id":"NOR40026262","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 44. Das gleichzeitige Ausmauern und Abteufen von Schächten sowie das Weiterteufen oder Aufbrechen von Schächten, in denen Förderung umgeht, ist nach einer Arbeitsanweisung des Betriebsleiters durchzuführen, die den besonderen Gefahren bei diesen Arbeiten Rechnung trägt. Die Anweisung bedarf der Genehmigung der Berghauptmannschaft.
 
@@ -390,9 +389,9 @@ Abbau in Kohlengruben.
 § 52. Auf geneigter Bahn stehende Förderwagen sind so festzulegen, daß sie nicht selbsttätig in Bewegung kommen können.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40008651","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 53","id":"NOR40026263","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-2. Handförderung.
+**2. Handförderung.**
 § 53. (1) Bei Handförderung unter Tage muß das Licht des Förderers entgegenkommenden Personen sichtbar sein.
 (2) In Strecken mit einem Gefälle von mehr als 50 vom Tausend sind die Förderwagen in zuverlässiger Weise zu bremsen.
 (3) Die Förderer müssen mit ihren Wagen auf söhligen oder ansteigenden Bahnen einen Mindestabstand von 10 m und auf fallenden einen Mindestabstand von 20 m einhalten.
@@ -489,9 +488,9 @@ Abbau in Kohlengruben.
 (4) Wird nicht von der Bremsstätte, sondern von Zwischenläufen aus abgebremst, so muß das Bremswerk von jedem Anschlagpunkt aus leicht gehandhabt werden können, ohne daß der Bremser genötigt ist, in den Schacht oder Bremsberg zu treten.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40008667","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 69","id":"NOR40026264","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Stärke der Bremsen.
+**Stärke der Bremsen.**
 § 69. Die Bremsen der Fördermaschinen, Haspel- und Bremswerke müssen so stark sein, daß sie die höchste vorkommende Vollbelastung allein, also ohne Abzug der Leerbelastung oder des Gegengewichtes, abzubremsen imstande sind. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 70
@@ -510,9 +509,9 @@ Stärke der Bremsen.
 (2) Die Förderwagen müssen auf den Gestellen durch geeignete Vorrichtungen zuverlässig festgehalten werden, sodaß sie während des Treibens nicht abrollen können.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40008670","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 72","id":"NOR40026265","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Anschlagpunkte.
+**Anschlagpunkte.**
 § 72. (1) Alle Zugänge (Bedienungsöffnungen) von Schächten, Brems- und Haspelbergen müssen mit möglichst selbsttätigen Verschlüssen versehen sein, die so eingerichtet sind, daß Fördergefäße ohne Öffnen des Verschlusses nicht eingeschoben werden können. Bei seigeren Schächten müssen diese Verschlüsse derart beschaffen sein, daß niemand unbeabsichtigt ohne deren Beseitigung oder Öffnung in den abgesperrten Raum gelangen kann.
 (2) Außer diesen Verschlüssen sind an den Anschlagpunkten seigerer oder mehr als 30 Grad geneigter Schächte vor den Schachtöffnungen in entsprechender Höhe eiserne Querstangen und an der Sohle Randleisten als Stütze und Halt für den Anschläger anzubringen. Wenn ein selbsttätiger Schachtverschluß vorhanden ist, darf die Querstange fehlen.
 (3) Für Schächte mit besonderen Beschickungseinrichtungen kann die Berghauptmannschaft die erforderlichen Ausnahmen von den Bestimmungen des Abs. 1 gewähren.
@@ -539,9 +538,9 @@ Anschlagpunkte.
 (3) In Schachtfüllörtern mit zweiseitiger Bedienung sind die beiden Förderseiten unmittelbar am Schacht durch einen gesicherten Fahrweg zu verbinden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40008674","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 76","id":"NOR40026266","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Signalgebung und sonstige Verständigung.
+**Signalgebung und sonstige Verständigung.**
 § 76. (1) In allen mit Fördereinrichtungen versehenen Schächten und in allen mehr als 20 m langen Brems- und Haspelbergen müssen besondere Signalvorrichtungen angebracht sein, die gestatten, zwischen den einzelnen Anschlagpunkten und der Hängebank oder den Brems- und Haspelständen deutliche Signale zu wechseln. Solche Signalvorrichtungen müssen auch zwischen Hängebank und Fördermaschinenraum vorhanden sein.
 (2) Bei Kontrollfahrten muß eine Signalgebung auch vom Fördergestell aus möglich sein.
 (3) Sind in einem Schachte mehrere Fördereinrichtungen in Betrieb, so muß für jede eine besondere Signalvorrichtung vorhanden sein. Die Signale der einzelnen Fördereinrichtungen müssen voneinander deutlich zu unterscheiden sein.
@@ -561,7 +560,7 @@ Signalgebung und sonstige Verständigung.
 § 78. An allen Orten, an denen Fördersignale gegeben oder empfangen werden, müssen deutlich lesbare Signaltafeln angebracht sein.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40008677","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 79","id":"NOR40026267","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 79. Bei allen Schächten mit Gestell- oder Gefäßförderung sind zwischen dem Stande des Fördermaschinisten und dem obersten Anschlagspunkt sowie zwischen diesen und den Füllörtern Sprachrohre oder Fernsprecher einzurichten. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -676,11 +675,11 @@ Signalgebung und sonstige Verständigung.
 (4) Die Abfülleinrichtungen der Rollöcher und Rutschen müssen gefahrlos bedient werden können.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40008694","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 96","id":"NOR40026268","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-VII. FAHRUNG.
-1. Allgemeines.
-Fahrbare Tagausgänge.
+**VII. FAHRUNG.**
+**1. Allgemeines.**
+**Fahrbare Tagausgänge.**
 § 96. (1) Jeder in Betrieb befindliche Bergbau muß, abgesehen von der Zeit der ersten Auffahrung (Schachtteufung) und der notwendigen Durchschlagsarbeiten, mit mindestens zwei voneinander getrennten, fahrbaren Ausgängen versehen sein, die von allen Betriebspunkten des Grubengebäudes zu jeder Zeit erreichbar sind. Diese Ausgänge müssen in ihrer ganzen Erstreckung mindestens 30 m voneinander entfernt sein und dürfen nicht in demselben Gebäude zu Tage ausgehen. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Sind nur zwei Tagausgänge vorhanden, so ist, wenn einer unfahrbar wird, dies sogleich der Berghauptmannschaft zu melden.
 
@@ -692,9 +691,9 @@ Fahrbare Tagausgänge.
 (2) Die Mannschaftsfahrwege sind nötigenfalls durch Tafeln, Richtungspfeile od. dgl. derart zu bezeichnen, daß sie von den fahrenden Mannschaften leicht und sicher gefunden werden können.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40008696","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 98","id":"NOR40026269","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Verbot der Benützung der Fördereinrichtungen zum Fahren.
+**Verbot der Benützung der Fördereinrichtungen zum Fahren.**
 § 98. (1) Die Benützung der Fördereinrichtungen zum Fahren ist nur zwecks Untersuchung und Instandhaltung des Ausbaues und der Betriebseinrichtungen sowie zur Beförderung verletzter oder erkrankter Personen gestattet, soweit dies notwendig ist. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Bei Zuwiderhandlungen gegen diese Bestimmung ist auch der Lokomotivführer, Fördermaschinist, Anschläger, Bremser oder Bandwärter verantwortlich, wenn er die Benützung geduldet hat.
 
@@ -718,9 +717,9 @@ Verbot der Benützung der Fördereinrichtungen zum Fahren.
 (3) Werden Strecken mit Lokomotivförderung von Fahrstrecken gekreuzt, so sind in diesen beiderseits der Förderstrecke Schranken und Warnungstafeln („Achtung auf den Zug“) anzubringen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40008700","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 102","id":"NOR40026270","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Fahrstrecken.
+**Fahrstrecken.**
 § 102. (1) Fahrstrecken, deren Sohle unter Wasser steht oder stark aufgeweicht ist, sind nach Vorschrift des § 54 trockenzulegen oder mit einem festen Tretwerk zu versehen.
 (2) Im Fahrweg liegende Seigen (Röschen) sind verläßlich zu überdecken, danebenliegende bei mehr als 1/2 m Tiefe einzudecken. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -813,11 +812,11 @@ Fahrstrecken.
 (2) Absturzgefährliche Stellen dieser Fahrwege sind durch standfeste Geländer oder mindestens an einer Seite durch Anhaltestangen zu sichern.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40008712","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 114","id":"NOR40026271","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-VIII. BELEUCHTUNG UNTER TAGE.
-1. Allgemeines.
-Feste Beleuchtung.
+**VIII. BELEUCHTUNG UNTER TAGE.**
+**1. Allgemeines.**
+**Feste Beleuchtung.**
 § 114. Zur festen Beleuchtung der Füllörter, Brems- und Haspelstände, Anschlagpunkte und anderer Grubenräume dürfen nur geschlossene Lampen, deren Glasgehäuse gegen Zertrümmerung geschützt sind, verwendet werden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 115
@@ -990,10 +989,10 @@ Feste Beleuchtung.
 § 137. Benzin-Sicherheitslampen dürfen unter Tage nur von Personen verwendet werden, die in der Behandlung der Lampen unterwiesen und über ihren Zweck sowie über die bei unvorsichtiger Handhabung in Schlagwettern drohenden Gefahren belehrt worden sind.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40008736","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 138","id":"NOR40026272","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-IX. LAGERUNG VON BRENNBAREN FLÜSSIGKEITEN UNTER TAGE.
-§ 138. (1) Die Lagerung von brennbaren Flüssigkeiten mit einem Flammpunkt unter 21 Grad C in der Grube ist verboten.
+**IX. LAGERUNG VON BRENNBAREN FLÜSSIGKEITEN UNTER TAGE.**
+§ 138. (1) Die Lagerung von brennbaren Flüssigkeiten mit einem Flammpunkt unter 21 ºC in der Grube ist verboten.
 (2) Die Lagerung von anderen brennbaren Flüssigkeiten in der Grube kann die Berghauptmannschaft bewilligen, wenn unbeschadet der Verpflichtung des Bergbautreibenden zur sinngemäßen Anwendung der Vorschriften über die Lagerung von brennbaren Flüssigkeiten (§ 352 Abs. 1)
 - a) der Lagerraum und die anstoßenden Grubenräume bis zu einer Entfernung von 10 m von den Zugängen feuerbeständig ausgebaut sind,
 - b) brennbare Flüssigkeit auch bei Lagerung der höchstzulässigen Menge nicht aus dem Lagerraum ausfließen kann,
@@ -1030,17 +1029,16 @@ Handhabung der Sprengstoffe und Zündmittel.
 (4) Sprengstoffe und sprengkräftige Zündmittel sind bis zur Verwendung getrennt zu halten. Sie dürfen zusammen nicht an ein und dieselbe Person ausgegeben, nicht von ein und derselben Person getragen, nicht in demselben Fahrzeug oder Fördergefäß befördert und nicht in demselben Behälter verwahrt werden.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40008740","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 142","id":"NOR40026273","since":"2002-01-09"} -->
 
 § 142. Sind Sprengstoffe, sprengkräftige Zündmittel oder Zündmaschinen abhanden gekommen, so ist dies unverzüglich der Aufsicht zu melden und vom Betriebsleiter der Berghauptmannschaft anzuzeigen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40008741","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 143","id":"NOR40026274","since":"2002-01-09"} -->
 
 2. Beförderung von Sprengstoffen und Zündmitteln
 zu den Lagerräumen.
-§ 143. Die angelieferten Sprengstoffe und Zündmittel dürfen nur unter der Leitung sachkundiger und verläßlicher Personen, die der Betriebsleiter dazu bestimmt hat, übernommen und zu den Lagerräumen befördert werden. Die Namen dieser Personen sind in das Fahrbuch (§ 351) einzutragen und, soweit es sich nicht um bergbehördlich anerkannte oder zugelassene Aufseher handelt, der Berghauptmannschaft
-bekanntzugeben.
+§ 143. Die angelieferten Sprengstoffe und Zündmittel dürfen nur unter der Leitung sachkundiger und verläßlicher Personen, die der Betriebsleiter dazu bestimmt hat, übernommen und zu den Lagerräumen befördert werden. Die Namen dieser Personen sind in das Fahrbuch (§ 351) einzutragen und, soweit es sich nicht um bergbehördlich anerkannte oder zugelassene Aufseher handelt, der Berghauptmannschaft bekanntzugeben.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40008742","since":"1975-10-01"} -->
@@ -1063,14 +1061,14 @@ bekanntzugeben.
 (3) Das Verbot des Betretens durch Unbefugte (§ 9 Abs. 1), das Rauchverbot (§ 141 Abs. 1) und das Verbot der Verwendung von Feuer und offenem Licht (§ 141 Abs. 2) sind bei jedem Sprengstoff- und Zündmittellager auf Tafeln in deutlicher Schrift ersichtlich zu machen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40008745","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 147","id":"NOR40026275","since":"2002-01-09"} -->
 
 § 147. (1) Sprengkapseln sowie sprengkräftige Zünder dürfen bis zu einer Höchstzahl von 25 Stück ohne behördliche Bewilligung, bis zu einer Menge von 1000 Stück mit Bewilligung der Berghauptmannschaft aufbewahrt werden, wenn die Aufbewahrung in Räumen erfolgt, die den Bedingungen des Punktes 7 der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, entsprechen.
 (2) In allen anderen Fällen müssen sprengkräftige Zündmittel in eigenen Verbrauchslagern eingelagert werden. Zur Herstellung und zur Benützung dieser Lager bedarf es der Bewilligung der Bergbehörde. Die Vorschriften des Schieß- und Sprengmittelgesetzes in der Fassung der Verordnung GBl. f. d. L. Ö. Nr. 483/1938 sind sinngemäß mit der Maßgabe anzuwenden, daß die Zündmittel als Sprengmittel von der Beschaffenheit und dem Gewicht der in den Zündmitteln enthaltenen Sprengstoffe zu behandeln sind.
 (3) Detonierende Zündschnüre müssen getrennt von anderen sprengkräftigen Zündmitteln, Zündschnuranzünder getrennt von anderen Zündmitteln verwahrt werden.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40008746","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 148","id":"NOR40026276","since":"2002-01-09"} -->
 
 4. Ausgabe der Sprengstoffe und Zündmittel und
 Behandlung bis zum Gebrauch.
@@ -1099,7 +1097,7 @@ Verfahren bei der Ausgabe.
 (2) Nitroglyzerinhältige Sprengstoffe dürfen nicht in gefrorenem Zustand ausgegeben werden.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40008750","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 152","id":"NOR40026277","since":"2002-01-09"} -->
 
 § 152. (1) Sprengstoffe und Zündmittel sind in der Reihenfolge ihrer Anlieferung auszugeben.
 (2) Die Menge an Sprengstoffen und die Anzahl der Sprengkapseln und der sprengkräftigen Zünder, die an einen Empfangsberechtigten ausgegeben wird, ist auf den voraussichtlichen Tagesbedarf zu beschränken. Ausnahmen kann die Berghauptmannschaft bei Vorliegen besonderer Betriebsverhältnisse bewilligen.
@@ -1129,7 +1127,7 @@ Schießkisten.
 (4) Über die Lagermenge in den Schießkisten sowie über den Verbrauch sind vom Schießbefugten Aufzeichnungen zu führen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40008754","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 156","id":"NOR40026278","since":"2002-01-09"} -->
 
 Rückgabe nicht verbrauchter Sprengstoffe und Zündmittel.
 § 156. (1) Die nicht verbrauchten Sprengstoffe und Zündmittel müssen von Sprengörtern unter Tage, wenn diese länger als 32 Stunden außer Belegung stehen, über Tage jedesmal nach beendeter Schicht, in den im § 154 Abs. 2 genannten Behältern in den Ausgaberaum zurückgebracht werden.
@@ -1192,7 +1190,7 @@ beendet!
 § 164. Einzelne Schüsse außerhalb der allgemeinen Schußzeiten abzutun ist im Tagbau nur mit Zustimmung der die Schießarbeit leitenden Person gestattet.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40008763","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 165","id":"NOR40026279","since":"2002-01-09"} -->
 
 § 165. Ist es beim Schießen im Tagbau nicht zu vermeiden, daß abgesprengte Gebirgstrümmer über den Tagbaurand hinausgeschleudert werden, so haben aufzustellende Posten Gefährdete zu warnen, sofern dies nicht mit Bewilligung der Berghauptmannschaft auf andere geeignete Weise erfolgt.
 
@@ -1202,7 +1200,7 @@ beendet!
 § 166. Wenn in der Nähe des Sprengortes keine genügende Deckung gegen die Sprengwirkung gefunden werden kann, sind besondere Fluchtörter anzulegen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40008765","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 167","id":"NOR40026280","since":"2002-01-09"} -->
 
 Abtun der Schüsse.
 § 167. (1) Beim Schachtabteufen darf nur mit elektrischer Zündung geschossen werden.
@@ -1314,7 +1312,7 @@ kohlenstaubgefährdeten Gruben.
 § 183. Unter welchen Bedingungen die Schießarbeit in schlagwetter- und kohlenstaubgefährdeten Gruben angewendet werden darf, wird im Abschnitt XIII bestimmt.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40008782","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 184","id":"NOR40026281","since":"2002-01-09"} -->
 
 Großbohrlochsprengungen.
 § 184. (1) Großbohrlochsprengungen (Tiefbohrlochsprengungen), das sind Sprengungen, bei denen die Bohrlöcher einen Durchmesser von mindestens 75 mm und eine Tiefe von mehr als 12 m haben, müssen spätestens eine Woche vorher der Berghauptmannschaft angezeigt werden.
@@ -1327,11 +1325,11 @@ Großbohrlochsprengungen.
 (8) Für seismische Großbohrlochsprengungen finden die Abs. 1 bis 4 und 7 keine Anwendung. Vor Durchführung solcher Sprengungen ist jedoch der Berghauptmannschaft die Lage der Profillinie spätestens eine Woche vorher anzuzeigen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40008783","since":"1999-01-01","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 185","id":"NOR40026282","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-XI. FEUERSGEFAHR.
-Feuerlöscheinrichtungen.
-Feuerlöschpläne.
+**XI. FEUERSGEFAHR.**
+**Feuerlöscheinrichtungen.**
+**Feuerlöschpläne.**
 § 185. (1) Bei jedem Bergbau müssen ausreichende Feuerlöscheinrichtungen zur Verfügung stehen und Arbeiter in genügender Zahl in ihrem Gebrauch ausgebildet sein.
 (2) Solche Einrichtungen sind im Falle des § 187 Abs. 2, insbesondere auch in der Nähe der einziehenden Schächte und Stollen, an leicht zugänglichen Orten vorzusehen.
 (3) An besonders gefährlichen Stellen sind Feuerlöscher bereitzuhalten. Diese sind mindestens einmal jährlich auf Betriebsfähigkeit zu prüfen. Das Datum der letzten Überprüfung ist am Gerät zu vermerken.
@@ -1340,9 +1338,9 @@ Feuerlöschpläne.
 (6) Die Berghauptmannschaft kann für größere Anlagen vorschreiben, daß unter Mitwirkung eines Brandsachverständigen zur wirksamen Verhütung und Bekämpfung von Bränden ein Feuerlöschplan aufgestellt und ihr zur Genehmigung vorgelegt werde.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40008784","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 186","id":"NOR40026283","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Sicherung einziehender Grubenöffnungen.
+**Sicherung einziehender Grubenöffnungen.**
 § 186. Für den Ausbau von Schächten, die zur Führung des einziehenden Hauptwetterstromes dienen, ist unbrennbares Material zu verwenden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 187
@@ -1354,7 +1352,7 @@ Sicherung einziehender Grubenöffnungen.
 (4) In der Nähe unbeaufsichtigter einziehender Grubenöffnungen dürfen feuergefährliche Gebäude oder Gegenstände nicht geduldet werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40008786","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 188","id":"NOR40026284","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 188. Besitzt eine Grube nur einen wettereinziehenden Einbau, so kann die Berghauptmannschaft die Herstellung einer zweiten Tagöffnung anordnen, wenn eine Umkehrung der Wetterrichtung nicht möglich ist. Die zweite Tagöffnung muß ermöglichen, frische Wetter auch dann in die Grube zu leiten, wenn die eine Öffnung über Tage wetterdicht abgeschlossen werden muß.
 
@@ -1372,9 +1370,9 @@ Sicherung einziehender Grubenöffnungen.
 (2) Die Arbeiter, besonders die in den Schächten beschäftigten Anschläger, sind über das Verhalten bei Ausbruch eines Schachtbrandes durch Anschläge in der Mannschaftsstube, auf der Hängebank und in den Füllörtern zu belehren.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40008789","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 191","id":"NOR40026285","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Feuerungsanlagen unter Tage.
+**Feuerungsanlagen unter Tage.**
 § 191. Feuerungsanlagen jeder Art sind unter Tage verboten. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 192
@@ -1392,9 +1390,9 @@ Feuerungsanlagen unter Tage.
 (3) Wettertücher müssen feuerhemmend ausgeführt sein.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40008792","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 194","id":"NOR40026286","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Lokomotivabstellräume unter Tage.
+**Lokomotivabstellräume unter Tage.**
 § 194. (1) Lokomotivabstellräume unter Tage dürfen nur mit geschlossenem Geleuchte betreten werden. Sie müssen feuerbeständig absperrbar, mit Bergbaufeuerlöschern ausgestattet und feuerbeständig ausgebaut sein.
 (2) Die Anlegung solcher Räume im einziehenden Wetterstrom ist verboten. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -1405,9 +1403,9 @@ Lokomotivabstellräume unter Tage.
 § 195. Offenes Geleuchte ist stets derart aufzuhängen oder hinzustellen, daß es Holz oder andere brennbare Stoffe nicht entzündet.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40008794","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 196","id":"NOR40026287","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Verbot des Rauchens in der Grube.
+**Verbot des Rauchens in der Grube.**
 § 196. In der Grube darf nicht geraucht werden. Die Berghauptmannschaft kann Ausnahmen bewilligen.
 
 ## § 197
@@ -1443,9 +1441,9 @@ Verbot des Rauchens in der Grube.
 (2) Wettertüren in Förderstrecken, die beim Durchfördern durch Anstoßen der Fördergefäße geöffnet werden, sind durch entsprechend angebrachte Puffer gegen Beschädigung zu schützen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40008799","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 201","id":"NOR40026288","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Wetteruntersuchungen.
+**Wetteruntersuchungen.**
 § 201. Die Berghauptmannschaft kann in Zweifelsfällen zur Feststellung, ob die Wetterversorgung einer Grube ausreichend ist (§ 197 Abs. 1), Wetteruntersuchungen anordnen und zu diesem Zwecke insbesondere vorschreiben, daß
 - a) die Menge und Temperatur der Wetter fallweise oder in bestimmten Zeitabschnitten gemessen werden,
 - b) ein Wetterriß geführt wird, aus dem alle wichtigen Einzelheiten der Wetterführung und die Lage der ihr dienenden Einrichtungen sowie der Wettermeßstellen zu entnehmen sind,
@@ -1471,7 +1469,7 @@ Wetteruntersuchungen.
 § 204. Auch wenn in einer Grube schlechte Wetter noch nicht wahrgenommen wurden, ist sie stets aufmerksam auf das Auftreten von Schlagwettern und anderen schlechten Wettern zu beobachten.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40008803","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 205","id":"NOR40026289","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 205. Das erste Auftreten von schlagenden und bösen Wettern ist unverzüglich der Berghauptmannschaft zu melden. Überdies sind bei jedem Auftreten von schlechten Wettern die Belegörter oder andere Stellen der Grube, an denen sie beobachtet wurden, täglich im Wetterbuch (§ 202) zu vermerken. Auch ist einzutragen, ob und wie dem Auftreten der schlechten Wetter begegnet worden ist.
 
@@ -1503,24 +1501,23 @@ Wetteruntersuchungen.
 § 209. Die Bewetterung benachbarter Gruben ist so einzurichten, daß gegenseitige Störungen der Wetterwirtschaft und sonstige Nachteile vermieden werden.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40008808","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 210","id":"NOR40026290","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-XIII. GRUBENBRAND DURCH SELBSTENTZÜNDUNG,
-SCHLAGWETTER UND KOHLENSTAUB.
-1. Allgemeines.
-Brand-, schlagwetter- und kohlenstaubgefährdete Gruben.
+**XIII. GRUBENBRAND DURCH SELBSTENTZÜNDUNG, SCHLAGWETTER UND KOHLENSTAUB.**
+**1. Allgemeines.**
+**Brand-, schlagwetter- und kohlenstaubgefährdete Gruben.**
 § 210. (1) Die Vorschriften dieses Abschnittes finden auf solche Gruben Anwendung, deren Kohle oder Nebengestein zur Selbstentzündung neigt oder in denen Schlagwetter in gefährlichen Mengen oder gefährlicher Kohlenstaub auftreten.
 (2) Welche Gruben in diesem Sinne als brand-, schlagwetter- oder kohlenstaubgefährdet zu gelten haben, hat die Berghauptmannschaft mit Bescheid festzusetzen.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40008809","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 211","id":"NOR40026291","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Erzeugung des Wetterzuges.
+**Erzeugung des Wetterzuges.**
 § 211. (1) Brand-, schlagwetter- und kohlenstaubgefährdete Gruben müssen künstlich und ununterbrochen bewettert werden.
 (2) Die Berghauptmannschaft kann natürliche Bewetterung gestatten, wenn Einrichtungen vorhanden sind, die im Bedarfsfalle sofort eine künstliche Bewetterung ermöglichen.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40008810","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 212","id":"NOR40026292","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 212. (1) In schlagwetter- und kohlenstaubgefährdeten Gruben soll die künstliche Hauptbewetterung saugend sein. In brandgefährdeten Gruben darf sie sowohl blasend als auch saugend sein. Eine Änderung der gewählten Bewetterungsart darf außer in Notfällen nur dann vorgenommen werden, wenn der Berghauptmannschaft die Zweckmäßigkeit der Änderung nachgewiesen wurde.
 (2) Die Sonderbewetterung darf saugend oder blasend erfolgen. Die blasende darf aber für die Ortsbelegschaft nicht gesundheitsschädigend wirken.
@@ -1541,9 +1538,9 @@ Erzeugung des Wetterzuges.
 § 214. Es muß Vorsorge getroffen sein, daß Beschädigungen der Abschlüsse von Wetterschächten rasch behoben werden können.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40008813","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 215","id":"NOR40026293","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Wettermenge.
+**Wettermenge.**
 § 215. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben ist die Gesamtwettermenge so zu bemessen, daß unbeschadet der Bestimmung des § 197 Abs. 1 auf jeden in der Grube beschäftigten Arbeiter mindestens 3 m3 in der Minute entfallen. Der Berechnung ist die größte Belegschaft einer Schicht zugrunde zu legen.
 (2) Für einzelne Bauabteilungen kann die Berghauptmannschaft Ausnahmen bewilligen. Die zugeführte Wettermenge darf jedoch 2 m3 auf den Arbeiter in der Minute nicht unterschreiten.
 
@@ -1562,38 +1559,37 @@ Wettermenge.
 (3) In allen Hauptwetterwegen, die einer laufenden Erhaltung bedürfen, sind Fördereinrichtungen zu erhalten, die ihre dauernde und leichte Instandhaltung ermöglichen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40008816","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 218","id":"NOR40026294","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Aufsteigende Wetterführung.
+**Aufsteigende Wetterführung.**
 § 218. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben müssen die Hauptwetterströme, abgesehen von einziehenden Hauptwetterströmen, aufsteigend geführt werden. Ausgenommen sind ausziehende Wetterströme, die keine belegten Baue mehr berühren.
 (2) Für einzelne Bauabteilungen kann die Berghauptmannschaft Ausnahmen bewilligen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40008817","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 219","id":"NOR40026295","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Wetterabteilungen.
+**Wetterabteilungen.**
 § 219. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben ist die Bewetterung so einzurichten, daß möglichst viele Abteilungen mit gesonderten Wetterströmen geschaffen werden. Diese Wetterabteilungen sind so voneinander zu trennen, daß das Überströmen von Wettern aus einer Abteilung in die andere vermieden wird.
 (2) In einer Wetterabteilung dürfen nicht mehr als einhundert Mann gleichzeitig beschäftigt werden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40008818","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 220","id":"NOR40026296","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Trennung und Verteilung der Wetter.
+**Trennung und Verteilung der Wetter.**
 § 220. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben sind die Verbindungen zwischen Wetterabteilungen oder zwischen einziehenden und ausziehenden Hauptwetterströmen durch Dämme oder, wenn sie aus Betriebsrücksichten fahrbar bleiben müssen, durch feuersicher ausgeführte Dammtüren abzuschließen, die auch im Falle eines Zündschlages die Trennung der Wetterströme gewährleisten.
 (2) Die gleichzeitige Auf- und Abwärtsführung der Wetter in einem Schachte ohne Verwendung von Wetterlutten ist, abgesehen während der Zeit des Abteufens und der nötigen Durchschlagsarbeiten, verboten.
 (3) Aus Segeltuch oder ähnlichen Stoffen hergestellte Wetterscheider oder Wetterlutten dürfen nur bis zu einer Länge von 50 m, vom Ortsstoß gerechnet, verwendet werden.
 (4) In Bremsbergen und in sonstigen geneigten Strecken mit Gestell- oder Wagenförderung dürfen Wettertüren oder Wettertücher nicht angebracht werden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40008819","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 221","id":"NOR40026297","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 221. In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben ist vor Durchführung von Maßnahmen, durch welche gegenseitige Störungen der Wetterwirtschaft benachbarter Gruben verhindert werden sollen, die Genehmigung der Berghauptmannschaft einzuholen. Dieser ist unverzüglich anzuzeigen, wenn ein Grubenbau der Nachbargrube auf 30 m nahegekommen ist.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40008820","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 222","id":"NOR40026298","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Besondere Bestimmungen über Zu- und Abführung
-der Wetter.
+**Besondere Bestimmungen über Zu- und Abführung der Wetter.**
 § 222. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben ist die Führung der Wetter zu belegten Bauen durch den Alten Mann und ihre Abführung von belegten Bauen ohne Erhaltung einer Wetterabzugstrecke ausschließlich durch den Alten Mann untersagt. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (2) Die Rückführung der beim Schachtabteufen oder auf noch nicht durchgeschlagenen Sohlen benützten Wetter in den Einziehstrom der ganzen Grube oder einzelner Wetterabteilungen ist mit Bewilligung der Berghauptmannschaft zulässig, wenn durch die Rückführung die auffrischende Wirkung des Einziehstromes nicht beeinträchtigt wird.
 (3) Wetterdurchhiebe dürfen auch unter Benützung von Wetterbohrlöchern aufgefahren werden, wenn diese ausreichenden Querschnitt haben und Vorsorge getroffen ist, daß die Bohrlöcher sich nicht verstopfen.
@@ -1612,9 +1608,9 @@ der Wetter.
 § 224. In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben sollen die einzelnen Belegörter vom Wetterstrom unmittelbar bespült werden. Besonders gilt dies von Örtern, wo das Anfahren von Bläsern oder Ansammlungen schlechter Wetter zu befürchten sind.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40008823","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 225","id":"NOR40026299","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Abbaubetrieb.
+**Abbaubetrieb.**
 § 225. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben ist der Abbaubetrieb heimwärts zu führen. Ausnahmen kann die Berghauptmannschaft bewilligen. Beim Fortschreiten des Abbaubetriebes in die Teufe darf mit dem Abbau einer neuen Sohle nicht eher begonnen werden, als bis der Durchschlag mit der höheren Sohle hergestellt und die Wetterführung dahin gesichert ist.
 (2) Im Abbau sollen die Wetter möglichst nahe an den Arbeitsstoß herangeführt werden.
 (3) Der Betrieb von Abbauen mit Bewetterung lediglich durch Diffusion ist möglichst zu vermeiden.
@@ -1659,9 +1655,9 @@ Abbaubetrieb.
 § 231. In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben sind die Betriebskanzlei und eine Stelle nächst dem Tagkranz des Hauptförderschachtes mit geeigneten Punkten der Grube durch Fernsprecher zu verbinden.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40008830","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 232","id":"NOR40026300","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Grubenaufsicht.
+**Grubenaufsicht.**
 § 232. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben müssen während der ganzen Zeit des Betriebes unter Tage so viele Aufsichtspersonen eingesetzt sein, daß auf eine von ihnen nicht mehr als 50 Grubenarbeiter entfallen. Diese Zahl kann für besonders gefährdete Gruben durch die Berghauptmannschaft herabgesetzt werden.
 (2) Jedes belegte Ort der Grube ist mindestens zweimal in der Schicht von zuständigen Aufsichtspersonen zu befahren.
 
@@ -1672,9 +1668,9 @@ Grubenaufsicht.
 § 233. In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben muß zur Vertretung des Betriebsleiters auch während kurzer Abwesenheit oder Verhinderungen eine geeignete Aufsichtsperson zur Verfügung stehen.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40008832","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 234","id":"NOR40026301","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Dienstanweisungen für die Arbeiter und Grubenaufseher.
+**Dienstanweisungen für die Arbeiter und Grubenaufseher.**
 § 234. (1) In brand-, schlagwetter- und kohlenstaubgefährdeten Gruben sind für die Arbeiter und für die Grubenaufseher Dienstanweisungen zu erstellen, die sie auf ihre besonderen Pflichten zur Bekämpfung der Brand-, Schlagwetter- und Kohlenstaubgefahr aufmerksam machen und ihr Verhalten bei Grubenbränden, Schlagwetter- und Kohlenstaubentzündungen regeln.
 (2) Diese Dienstanweisungen bedürfen der Genehmigung durch die Berghauptmannschaft.
 (3) Die Dienstanweisung für die Arbeiter ist in der Mannschaftsstube anzuschlagen und jedem neu eintretenden Arbeiter auszufolgen. Die Arbeiter sind möglichst oft auch mündlich zu unterweisen.
@@ -1700,9 +1696,9 @@ Dienstanweisungen für die Arbeiter und Grubenaufseher.
 § 237. In brandgefährdeten Gruben ist der Grubenausbau besonders sorgfältig herzustellen und instand zu halten, um der Entstehung von Verbrüchen und von Hohlräumen hinter dem Ausbau vorzubeugen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40008836","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 238","id":"NOR40026302","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Abbau.
+**Abbau.**
 § 238. (1) In brandgefährdeten Gruben ist der Abbau schnell und vollständig durchzuführen. Ausgekohlte Abbaue sind entweder dicht zu Bruch zu werfen oder zu versetzen. Bei Unterbrechungen des Abbaubetriebes ist brandgefährlicher Verbruch wetterdicht abzuschließen.
 (2) Beim Abbau unter Brandschiefern, alten Brandherden oder unreinem und brühendem Versatz sind die ausgekohlten Räume mit gutartigen Bergen soweit als nötig zu versetzen. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -1744,9 +1740,9 @@ Abbau.
 (3) Bei Brandgewältigungen sind Atemschutz- und Wiederbelebungsgeräte gebrauchsfertig bereitzuhalten.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40008842","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 244","id":"NOR40026303","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Maßnahmen nach Absperrung eines Brandherdes.
+**Maßnahmen nach Absperrung eines Brandherdes.**
 § 244. (1) Ist ein Brandherd abgesperrt worden und besteht die Möglichkeit, daß im abgeschlossenen Raum eine Entzündung brennbarer Gasgemische erfolgt, so ist die Belegschaft aus den durch einen Zündschlag gefährdeten Grubenräumen zurückzuziehen.
 (2) Die Wiederbelegung darf erst erfolgen, wenn die Untersuchung der Zusammensetzung der eingeschlossenen Wetter ergeben hat, daß die Gefahr eines Zündschlages nicht mehr besteht. Dies ist vor der Wiederbelegung vom Betriebsleiter der Berghauptmannschaft mit den Ergebnissen der Gasanalysen zu melden.
 
@@ -1762,9 +1758,9 @@ Maßnahmen nach Absperrung eines Brandherdes.
 § 246. Von abgesperrten Brandherden ist einseitiger Wetterdruck abzuhalten.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40008845","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 247","id":"NOR40026304","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Öffnung und Gewältigung abgesperrter Brandfelder.
+**Öffnung und Gewältigung abgesperrter Brandfelder.**
 § 247. (1) Die Öffnung und Gewältigung abgesperrter Brandfelder muß nach einem Gewältigungsplan durchgeführt werden, der ein sicheres Arbeiten gewährleistet. Der Plan bedarf der Genehmigung durch die Berghauptmannschaft.
 (2) Die Öffnung und Gewältigung in frischen Wettern ist nur dann zulässig, wenn die Untersuchung der eingeschlossenen Wetter ergeben hat, daß das Feuer erloschen und eine Wiederentzündung unwahrscheinlich ist.
 
@@ -1789,10 +1785,10 @@ Maßnahmen nach Absperrung eines Brandherdes.
 § 250. Über alle Brühungen und Brände sind Vormerkungen mit genauen Angaben über Ort, Zeit und Ursache ihrer Entstehung, über ihren Verlauf und über die Art der Gewältigung zu führen.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR40008849","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 251","id":"NOR40026305","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-3. Sondervorschriften für schlagwettergefährdete Gruben.
-Allgemeines.
+**3. Sondervorschriften für schlagwettergefährdete Gruben.**
+**Allgemeines.**
 § 251. In schlagwettergefährdeten Gruben dürfen Geräte mit offener Flamme oder zündfähiger Funkenbildung nicht verwendet werden. Ausnahmen kann die Berghauptmannschaft im Wettereinziehstrom bewilligen.
 
 ## § 254
@@ -1810,9 +1806,9 @@ Allgemeines.
 (2) Erreicht der Grubengasgehalt eines Ortes 2 1/2 vom Hundert oder ist bei einem Grubengasgehalt von 1 1/2 vom Hundert gleichzeitig fein verteilter trockener Kohlenstaub vorhanden, so ist, wenn dieser nicht vor Beginn der Arbeiten ungefährlich gemacht worden ist, nach Vorschrift des § 203 Abs. 3 das Ort einzustellen und abzukreuzen. Dem Betriebsleiter ist davon Meldung zu erstatten.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40008855","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 257","id":"NOR40026306","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Ausrichtung und Vorrichtung.
+**Ausrichtung und Vorrichtung.**
 § 257. (1) In schlagwettergefährdeten Gruben darf aus einem schwebenden, noch nicht durchgeschlagenen Bau eine streichende oder schräg aufwärts führende Strecke nur zur Herstellung einer Wetterverbindung und nur mit einem Ort oder Doppeltrieb aufgefahren werden. Während einer solchen Auffahrung muß der Vortrieb der Schwebenden eingestellt werden.
 (2) Das gleichzeitige Auffahren mehrerer schwebender Vorrichtungsbaue (das Begleitort ausgenommen) von derselben Streichenden ist nicht zulässig. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
@@ -1840,9 +1836,9 @@ Ausrichtung und Vorrichtung.
 § 261. In schlagwettergefährdeten Gruben dürfen die nach § 215 Abs. 1 erforderlichen Wettermengen in Schichten mit schwächerer oder keiner Belegung nicht verringert werden.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40008860","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 262","id":"NOR40026307","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Fälle zulässiger Abwärtsbewetterung.
+**Fälle zulässiger Abwärtsbewetterung.**
 § 262. (1) Abwärts dürfen in schlagwettergefährdeten Gruben die Wetter, abgesehen vom einziehenden Hauptwetterstrom, nur geführt werden:
 - a) in Bauen mit weniger als 5 Grad Einfallen,
 - b) in Sohlbauen bis zu 10 m seigerer Teufe und in abfallenden Aus- und Vorrichtungsbauen,
@@ -1865,9 +1861,9 @@ Fälle zulässiger Abwärtsbewetterung.
 (3) Die Ergebnisse dieser Untersuchungen und Beobachtungen sind laufend im Wetterbuch zu verzeichnen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40008863","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 265","id":"NOR40026308","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Verbot der Riementriebe.
+**Verbot der Riementriebe.**
 § 265. In schlagwettergefährdeten Gruben dürfen Riementriebe nicht verwendet werden. Ausnahmen kann die Berghauptmannschaft bewilligen.
 
 ## § 266
@@ -1905,7 +1901,7 @@ Verbot der Riementriebe.
 geschaffen und Wasserschleier oder Wassertrogsperren eingebaut werden, um die Fortpflanzung eines Kohlenstaub-Zündschlages zu verhindern.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40008871","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 273","id":"NOR40026309","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 273. Die Berghauptmannschaft kann von den Vorschriften der §§ 269 bis 272 Ausnahmen bewilligen.
 
@@ -1968,7 +1964,7 @@ Fluchtörter.
 § 281. In schlagwetter- und kohlenstaubgefährdeten Gruben ist für jedes Sprengort ein Fluchtort zu bestimmen und als solches zu bezeichnen. Dieses Fluchtort darf nicht im ausziehenden Wetterstrom des Sprengortes liegen.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40008883","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 285","id":"NOR40026311","since":"2002-01-09"} -->
 
 Schießvorschriften.
 § 285. (1) In schlagwetter- und kohlenstaubgefährdeten Gruben sind für die Durchführung der Schießarbeit Schießvorschriften aufzustellen, in denen auch der Dienst der Schießbefugten zu regeln ist.
@@ -1982,13 +1978,13 @@ Schießvorschriften.
 § 286. Bei jedem Betrieb mit untertägigem Bergbau ist nach den Bestimmungen der Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr. 21/1972, ein Grubenrettungsdienst einzurichten.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40008885","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 287","id":"NOR40026312","since":"2002-01-09"} -->
 
 § 287. (1) In Betrieben, in denen über Tag mit dem Auftreten unatembarer Gase oder Dämpfe gerechnet werden muß, sind Gasspür- und Wiederbelebungsgeräte in ausreichender Anzahl bereit zu halten.
 (2) Ist das Auftreten der in Abs. 1 genannten Gase oder Dämpfe in einem Ausmaß zu erwarten, daß zur Bergung gefährdeter Personen in solche Gase oder Dämpfe vorgedrungen werden müßte, sind außerdem Atemschutzgeräte in ausreichender Anzahl bereit zu halten und Personen in genügender Zahl für den Gebrauch und die Wartung dieser Geräte auszubilden (Gasschutzwehr). Für die Bewilligung von Ausnahmen ist die Berghauptmannschaft zuständig. In Betrieben mit eingerichtetem Grubenrettungsdienst kann dieser für die Aufgaben der Gasschutzwehr herangezogen werden.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR40008887","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 289","id":"NOR40026313","since":"2002-01-09"} -->
 
 § 289. Für die Leitung der Gasschutzwehr ist eine Person zu bestellen, die hiefür die erforderlichen Kenntnisse und Erfahrungen aufweist. Die Bestellung ist der Berghauptmannschaft zu melden.
 
@@ -2016,7 +2012,7 @@ Schießvorschriften.
 § 293. Der Betriebsleiter hat dafür zu sorgen, daß das Verbandzimmer dauernd rein gehalten wird und der Schlüssel zum Verbandzimmer an einer jederzeit zugänglichen Stelle verwahrt wird. Der Verwahrungsort des Schlüssels ist beim Eingang zum Verbandzimmer zu vermerken.
 
 ## § 294
-<!-- {"label":"§ 294","id":"NOR40008892","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 294","id":"NOR40026315","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 294. Für kleine, wenig gefährliche Betriebe kann die Berghauptmannschaft von der Verpflichtung der Bereithaltung eines Verbandraumes Ausnahmen bewilligen, wenn wenigstens eine Tragbahre mit drei Decken und ein Verbandkasten mit den nötigen Instrumenten und Verbandmitteln in der Betriebskanzlei bereitgehalten werden.
 
@@ -2061,9 +2057,9 @@ Schießvorschriften.
 (2) Die zur Überwachung verpflichtete Person hat ein Verzeichnis der vorhandenen Behelfe für die Erste Hilfe und der in dieser ausgebildeten Personen anzulegen und am laufenden zu erhalten.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR40008899","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 301","id":"NOR40026316","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Fernsprechverbindung.
+**Fernsprechverbindung.**
 § 301. Die Berghauptmannschaft kann die Errichtung einer Fernsprechanlage zwischen Betrieb und Betriebskanzlei anordnen, wenn eine rasche Anforderung notwendiger Hilfeleistungen auf andere Weise nicht möglich ist.
 
 ## § 302
@@ -2118,7 +2114,7 @@ Fernsprechverbindung.
 (2) Die Anlernung ist in der Weise durchzuführen, daß die Angelernten imstande sind, die in Frage kommenden Arbeiten ordentlich zu verrichten und den hiebei drohenden Gefahren wirksam zu begegnen.
 
 ## § 331
-<!-- {"label":"§ 331","id":"NOR40008931","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 331","id":"NOR40026318","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 331. (1) Zu selbständigen Häuerarbeiten dürfen nur Personen verwendet werden, die nach einem dreijährigen Bergbaulehrgang durch eine Prüfung (Knappenprüfung) die für Bergknappen erforderlichen Kenntnisse nachgewiesen, hierauf durch mindestens zwei Jahre Häuerarbeiten verrichtet und dann nach Besuch eines Häuerkurses durch eine weitere Prüfung (Häuerprüfung) die Eignung zur Durchführung selbständiger Häuerarbeiten nachgewiesen haben.
 (2) Zu selbständigen Häuerarbeiten dürfen auch Personen ohne Knappenprüfung verwendet werden, wenn sie nach entsprechender Anlernung durch mindestens zwei Jahre Häuerarbeiten verrichtet, einen Häuerkurs besucht und nach Vollendung des 21. Lebensjahres die Häuerprüfung abgelegt haben.
@@ -2132,12 +2128,12 @@ Fernsprechverbindung.
 § 332. Für jede Arbeitskür ist ein zur selbständigen Ausführung von Häuerarbeiten befähigter Arbeiter als Kürführer zu bestimmen. Ist das Arbeitsort in mehreren Schichten belegt, so ist für jede Schicht ein Kürführer zu bestimmen.
 
 ## § 333
-<!-- {"label":"§ 333","id":"NOR40008933","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 333","id":"NOR40026319","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 333. Für die Leitung und Überwachung der Ausbildung ist ein Ausbildungsleiter zu bestellen, der sich in Betrieben mit einer Belegschaft von mehr als 1000 Mann hauptsächlich mit dieser Aufgabe zu befassen hat. Die Berghauptmannschaft kann die Bestellung eines gemeinsamen Ausbildungsleiters für mehrere gleichartige benachbarte Bergbaue bewilligen, wenn die Erreichung des Ausbildungszieles hiedurch nicht beeinträchtigt wird.
 
 ## § 334
-<!-- {"label":"§ 334","id":"NOR40008934","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 334","id":"NOR40026320","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 334. (1) Als Kürführer, Fördermaschinisten, Schießmänner, Wettermänner, Anschläger, Bremser, Lokomotivführer, Maschinen- und Kesselwärter dürfen nur solche Personen bestellt werden, die deutsch sprechen, lesen und schreiben können sowie ihre Befähigung zur vorgesehenen Tätigkeit nachgewiesen haben.
 (2) Die Befähigung zur Bedienung von Fahrzeugen und von Maschinen zur Personenbeförderung ist der Berghauptmannschaft nachzuweisen.
@@ -2169,9 +2165,9 @@ Fernsprechverbindung.
 § 338. Bei jedem Bergbau muß ein der Stärke der Belegschaft entsprechender Raum (Mannschaftsstube) vorhanden sein, in dem die Arbeiter sich umkleiden und aufhalten können. Dieser Raum muß rein, gut gelüftet und nötigenfalls geheizt sein.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR40008939","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 339","id":"NOR40026321","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Sanitäre Einrichtungen.
+**Sanitäre Einrichtungen.**
 § 339. (1) Den Arbeitern muß Gelegenheit geboten werden, sich nach der Schicht mit einwandfreiem Wasser gründlich zu reinigen.
 (2) Für Arbeiter, die Hitze, Staub oder starker Verschmutzung ausgesetzt sind, ist eine Brausebadanlage zu errichten. Ausnahmen kann die Berghauptmannschaft bewilligen.
 (3) Für Arbeiter unter 18 Jahren und für Arbeiterinnen sind besondere Reinigungsräume vorzusehen.
@@ -2217,11 +2213,10 @@ Sanitäre Einrichtungen.
 § 345. Bohrhämmer sind mit besonderen Vorrichtungen zu halten oder zu stützen, soweit es die Arbeit zuläßt.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40008947","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 347","id":"NOR40026322","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-XIX. VERSCHIEDENES - SCHLUSSBESTIMMUNGEN.
-Anzeige über Unfälle und andere gefährliche
-Ereignisse im Bergbaubetrieb.
+**XIX. VERSCHIEDENES SCHLUSSBESTIMMUNGEN.**
+**Anzeige über Unfälle und andere gefährliche Ereignisse im Bergbaubetrieb.**
 § 347. (1) Jeder Unfall im Betrieb ist unverzüglich dem Betriebsleiter zu melden.
 (2) Die Betriebsleiter haben tödliche und schwere Unfälle sowie Fälle von Berufskrankheiten sogleich, andere Betriebsunfälle binnen angemessener Frist der Berghauptmannschaft anzuzeigen.
 (3) Tödliche Unfälle sind der Berghauptmannschaft zunächst telegraphisch oder fernmündlich anzuzeigen.
@@ -2234,21 +2229,21 @@ Ereignisse im Bergbaubetrieb.
 § 348. Als schwer hat jeder Unfall zu gelten, der eine Berufsstörung in der Dauer von mindestens 20 Kalendertagen zur Folge hat oder mit Rücksicht auf die Erheblichkeit der erlittenen Körperbeschädigung oder Gesundheitsstörung an sich als schwer erscheint.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40008949","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 349","id":"NOR40026323","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 349. (1) An Orten, wo sich ein tödlicher oder schwerer Unfall ereignet hat, darf vor der bergbehördlichen Unfallerhebung nichts geändert werden.
 (2) Hievon darf, soweit als nötig, abgegangen werden, wenn es die Bergungs- oder Rettungsarbeiten oder Rücksichten auf die Aufrechterhaltung oder Sicherheit des Betriebes erfordern oder wenn die Unfallerhebung nicht binnen fünf Tagen nach Erstattung der Anzeige vorgenommen wird. Doch ist in solchen Fällen ein Plan über die Lage zur Zeit des Unfalles anzufertigen und bei der späteren Erhebung dem Vertreter der Berghauptmannschaft vorzulegen.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40008950","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 350","id":"NOR40026324","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 350. (1) Die Anzeigen über sonstige gefährliche Ereignisse im Bergbaubetrieb sind der Berghauptmannschaft unverzüglich zu erstatten. Zur Erläuterung sind, wenn nötig, entsprechende Lagepläne oder Skizzen beizulegen.
 (2) Gefährliche Ereignisse von besonderer Bedeutung (Schlagwetter- oder Kohlenstaubentzündungen, Wassereinbrüche, gleichzeitige Unfälle mehrerer Personen u. dgl.) sind zunächst fernmündlich oder telegraphisch zu melden.
 
 ## § 351
-<!-- {"label":"§ 351","id":"NOR40008951","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 351","id":"NOR40026325","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Fahrbuch.
+**Fahrbuch.**
 § 351. Bei jedem Bergbau sind sämtliche bergpolizeilichen Verfügungen der Berghauptmannschaft, die den Bergbau betreffen, in einem eigenen Buche (Fahrbuch) zu sammeln.
 
 ## § 352
@@ -2275,12 +2270,10 @@ Bauordnung des betreffenden Bundeslandes und Feuerpolizeiordnung des betreffende
 (3) Allen Arbeitern müssen die für ihre Tätigkeit wesentlichen Vorschriften mindestens zweimal im Jahre in Erinnerung gebracht werden.
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR40008954","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 354","id":"NOR40026326","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Ausnahmen.
-§ 354. (1) Die Bewilligung von Ausnahmen von den Vorschriften dieser Bergpolizeiverordnung ist dem Bundesministerium für Handel und Wiederaufbau vorbehalten, soweit nicht hiezu nach den Vorschriften dieser Verordnung die Berghauptmannschaft ermächtigt ist.
-(2) Ausnahmen gemäß Abs. 1 dürfen nur bewilligt werden, wenn die Gefahr, die durch die betreffende Vorschrift verhütet werden soll, im gegebenen Falle nicht besteht oder durch andere Maßnahmen verhütet wird.
-(3) In Fällen dringender Gefahr für Leben und Gesundheit von Menschen oder für den Bestand des Bergbaues kann, soweit nötig, ohne besondere Bewilligung von diesen Vorschriften abgegangen werden.
+**Ausnahmen.**
+§ 354. Ausnahmen von den Bestimmungen dieser Verordnung erteilt der Bundesminister für Wirtschaft und Arbeit, soweit zur Erteilung von Ausnahmen nicht die im § 171 Abs. 1 des Mineralrohstoffgesetzes MinroG, BGBl. I Nr. 38/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2002, angeführte Behörde zuständig ist.
 
 ## § 355
 <!-- {"label":"§ 355","id":"NOR40008955","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
