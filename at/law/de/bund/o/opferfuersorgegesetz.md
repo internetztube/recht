@@ -24,6 +24,11 @@ language_status: "official"
 **Begünstigungen durch Nachlaß und Ermäßigungen von Studien- und Prüfungsgeldern.**
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
+## § 13e
+<!-- {"label":"§ 13e","id":"NOR12092786","since":"1953-08-20","amended_by":"BGBl. Nr. 109/1953"} -->
+
+§ 13e. Entschädigungen wegen politischer Maßregelung im öffentlichen Dienst werden nach Maßgabe der Bestimmungen des Bundesgesetzes vom 18. Juli 1952, BGBl. Nr. 181, gewährt.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
 
