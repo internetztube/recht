@@ -261,29 +261,10 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (6) Mit „Nicht genügend“ sind Leistungen zu beurteilen, mit denen der Schüler nicht einmal alle Erfordernisse für die Beurteilung mit „Genügend“ (Abs. 5) erfüllt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12119642","since":"1977-09-01","amended_by":"BGBl. Nr. 439/1977"} -->
+<!-- {"label":"§ 15","id":"NOR12126774","since":"1998-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-Besondere Bestimmungen über die Leistungsbeurteilung
-bei den schriftlichen Leistungsfeststellungen
-§ 15. (1) Die Rechtschreibung ist bei schriftlichen Leistungsfeststellungen nach Maßgabe des Lehrplanes zu beurteilen. Dabei sind, sofern die betreffende schriftliche Leistungsfeststellung nicht ausschließlich der Überprüfung der Rechtschreibkenntnisse dient, zu tolerieren
-- a) in den allgemeinbildenden und berufsbildenden Schulen sowie den Anstalten der Lehrerbildung und der Erzieherbildung
-  - aa) besondere Fälle der Groß- und Kleinschreibung wie verblaßte Substantivierungen und Fügungen mit übertragener Bedeutung (z. B. es tut not, es ist das wichtigste, daß ..., im dunklen tappen) und bestimmte zusammengesetzte Zeitwörter bzw. deren Auflösung (z. B. fährt rad, läuft eis, fährt Auto, Schi),
-  - bb) Groß- bzw. Kleinschreibung nach Doppelpunkt,
-  - cc) Grenz- und Zweifelsfälle der Zusammen- und Getrenntschreibung (z. B. auf Grund, freihalten, zuwegebringen),
-  - dd) Grenzfälle der Beistrichsetzung bei Nennformen und Nennformgruppen, bei Mittelwortgruppen sowie den beiordnenden Bindewörtern „und'' und „oder'',
-  - ee) Silbentrennung (generell nach Sprechsilben),
-- b) in den allgemeinbildenden Pflichtschulen und der Unterstufe der allgemeinbildenden höheren Schulen überdies
-  - aa) die Groß- bzw. Kleinschreibung von Substantiven, die die Funktion einer anderen Wortart übernommen haben (z. B. heute abend, punkt 12 Uhr, er ist schuld),
-  - bb) Verstöße, die zwar etymologisch offensichtlich gerechtfertigt wären, aber nicht der geltenden Rechtschreibung entsprechen (z. B. überschwenglich, behende),
-  - cc) Verstöße in der Beistrichsetzung, die nicht sinnstörend wirken, z. B. vor „sondern'' und „aber'',
-  - dd) schwierige bzw. seltene Fremdwörter, sofern sie nicht nach Maßgabe des Lehrplanes zur Fachsprache des betreffenden Unterrichtsgegenstandes zählen,
-- c) in der 1. bis 4. Schulstufe der allgemeinbildenden Pflichtschulen sowie in der 1. bis 5. Schulstufe der Allgemeinen Sonderschule überdies
-  - aa) Substantivierungen aller Art,
-  - bb) Anrede-Fürwörter,
-  - cc) die Unterscheidung zwischen „daß'' und „das'',
-  - dd) Interpunktionen bei der direkten Rede,
-  - ee) die gesamte Beistrichsetzung,
-  - ff) Fremdwörter.
+**Besondere Bestimmungen über die Leistungsbeurteilung bei den schriftlichen Leistungsfeststellungen**
+§ 15. (1) Die Rechtschreibung ist bei schriftlichen Leistungsfeststellungen nach Maßgabe des Lehrplanes und unter Zugrundelegung der gemeinsamen Absichtserklärung zur Neuregelung der deutschen Rechtschreibung vom 1. Juli 1996 zu beurteilen. In den Schuljahren 1998/99 bis 2005/06 sind Abweichungen von der neuen Rechtschreibung, die der bisherigen Rechtschreibung entsprechen, nach der neuen Rechtschreibung zu korrigieren aber nicht als Fehler zu bewerten.
 (2) Für die Beurteilung von schriftlichen Leistungsfeststellungen sind nur die im § 14 Abs. 1 angeführten Beurteilungsstufen (Noten) zu verwenden und in Worten einzusetzen. Zusätze zu diesen Noten sind, soweit es sich nicht um Zusätze nach § 11 Abs. 3 letzter Satz handelt, unzulässig.
 (3) Identische Rechtschreibfehler und Formenfehler (ausgenommen in Mathematik und Darstellender Geometrie) sind in derselben schriftlichen Leistungsfeststellung grundsätzlich nur einmal zu werten; wenn diese Fehler jedoch im Rahmen einer Aufgabe oder Teilaufgabe, die ausschließlich auf die Überprüfung der Beherrschung der betreffenden sprachlichen Erscheinung abzielt, mehrmals vorkommen, ist diese Bestimmung nicht anzuwenden. Folgefehler sind nicht zu werten. Tritt in einer Schularbeit aus Mathematik oder Darstellender Geometrie derselbe Denkfehler in einer Aufgabe mehrmals auf, so ist dieser Denkfehler nur einmal zu werten. Letzteres gilt sinngemäß auch für sachliche Fehler in einer Schularbeit aus Biologie und Umweltkunde oder Physik.
 (4) Falls vom Schüler bei einer schriftlichen Leistungsfeststellung statt der gestellten Aufgabe anderes bearbeitet wurde, ist zu prüfen, ob im Sinne der Definition der Beurteilungsstufen (§ 14) noch von einer Leistung betreffend die gestellten Anforderungen gesprochen werden kann. Dies gilt auch für den Fall, daß die Arbeit die gesamte Themenstellung verfehlt.
@@ -437,16 +418,8 @@ Nicht zufriedenstellend.
 **6. ABSCHNITT**
 (Anm.: § 23 samt Überschrift ist mit Ablauf des 31. August 1997 außer Kraft getreten (vgl. § 25))
 
-## § 23a
-<!-- {"label":"§ 23a","id":"NOR12126779","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
-
-**7. ABSCHNITT**
-**SCHLUSSBESTIMMUNGEN**
-**Übergangsbestimmung**
-§ 23a. Bis zum 31. August 1998 ist die Verwendung der neuen Rechtschreibung nicht als Fehler zu korrigieren und zu bewerten.
-
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12126780","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 24","id":"NOR40171208","since":"1998-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Inkrafttreten**
 § 24. (1) Diese Verordnung tritt mit 1. September 1974 in Kraft.
