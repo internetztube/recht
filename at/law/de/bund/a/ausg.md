@@ -152,13 +152,13 @@ einzurichten.
 (6) (Verfassungsbestimmung) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12113963","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12115407","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Ständige Begutachtungskommission
 § 8. Für die ständigen Begutachtungskommissionen (§ 7 Abs. 1 Z 2) gilt ferner:
 - 1. Die Funktionsdauer beträgt fünf Jahre.
 - 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und, um eine dem § 7 Abs. 2 letzter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen, die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
-- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Ableistung des Präsenzdienstes oder des Zivildienstes.
+- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 - 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland sowie mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
@@ -407,7 +407,7 @@ Bestellung der Mitglieder der Aufnahmekommission
 - 3. gegen wen ein Disziplinarverfahren eingeleitet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12105056","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 34","id":"NOR12115408","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
 § 34. (1) (Verfassungsbestimmung) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
@@ -417,7 +417,7 @@ Bestellung der Mitglieder der Aufnahmekommission
   - a) der Suspendierung,
   - b) der Außerdienststellung,
   - c) eines Urlaubes von mehr als drei Monaten und
-  - d) der Ableistung des Präsenzdienstes oder des Zivildienstes.
+  - d) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (3) Die Mitgliedschaft zur Aufnahmekommission endet
 - 1. mit dem Ablauf der Funktionsdauer,
 - 2. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
@@ -906,7 +906,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12113981","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 83","id":"NOR12115409","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -926,7 +926,7 @@ vorgesehen sind.
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
 - 1. Militärpersonen (mit Ausnahme der Verwendungsgruppen M BO 1 und M ZO 1),
   - a) deren letzte Verwendung im Bundesdienst oder
-  - b) deren Präsenzdienst in der Mindestdauer von 12 Monaten nicht länger als drei Jahre zurückliegt,
+  - b) deren Präsenz- oder Ausbildungsdienst in der Mindestdauer von 12 Monaten nicht länger als drei Jahre zurückliegt,
 - 2. Verwendung als Zivilbediensteter in einer handwerklichen Tätigkeit oder in einer technischen Tätigkeit des mittleren Dienstes oder des Fachdienstes
   - a) in einer Anstalt oder einem Lager des Heeres-Materialamtes oder
   - b) bei einer Fliegerwerft,
