@@ -59,13 +59,14 @@ Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle
 (4) Die Zusammenfassung oder Trennung von Dienststellen ist im "Amtsblatt zur Wiener Zeitung" und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12099007","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+<!-- {"label":"§ 5","id":"NOR12106100","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
-Dienststellenversammlung
+**Dienststellenversammlung**
 § 5. (1) In Dienststellen mit mindestens fünf Bediensteten bildet die Gesamtheit der Bediensteten die Dienststellenversammlung.
 (2) Der Dienststellenversammlung obliegt:
 - a) die Behandlung von Berichten des Dienststellenausschusses (Vertrauenspersonen);
-- b) die Beschlußfassung über die Enthebung des Dienststellenausschusses (Vertrauenspersonen).
+- b) die Beschlußfassung über die Enthebung des Dienststellenausschusses (Vertrauenspersonen);
+- c) die Beschlußfassung über den Übergang der Zuständigkeiten des Dienststellenausschusses an den Fach(Zentral)ausschuß nach § 23 Abs. 3.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12103040","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
@@ -94,7 +95,7 @@ Dienststellenausschüsse
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12106103","since":"1991-11-27","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12106101","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -135,24 +136,26 @@ Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vo
 - d) in den Angelegenheiten der §§ 27 und 28 tätig zu werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103042","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 10","id":"NOR12106104","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 § 10. (1) Beabsichtigte Maßnahmen des Dienststellenleiters im Sinne des § 9 Abs. 1 sind dem Dienststellenausschuß spätestens zwei Wochen vor ihrer Durchführung nachweislich zur Kenntnis zu bringen.
 (2) Maßnahmen, hinsichtlich derer mit dem Dienststellenausschuß das Einvernehmen herzustellen ist (§ 9 Abs. 2), sind spätestens zwei Wochen vor ihrer beabsichtigten Durchführung dem Dienststellenausschuß nachweislich zur Kenntnis zu bringen. Das Einvernehmen ist hergestellt, wenn der Dienststellenausschuß zur geplanten Maßnahme die ausdrückliche Zustimmung gibt oder sich innerhalb einer Frist von zwei Wochen nach Mitteilung der geplanten Maßnahme nicht äußert. Der Dienststellenausschuß kann innerhalb der zweiwöchigen Frist Einwendungen erheben und allenfalls Gegenvorschläge machen. Die Einwendungen oder Gegenvorschläge sind zu begründen.
 (3) Die im zweiten und dritten Satz des Abs. 2 genannte Frist kann auf begründeten Antrag des Dienststellenausschusses angemessen verlängert werden. Bei Maßnahmen, die keinen Aufschub erleiden dürfen, kann eine kürzere Äußerungsfrist bestimmt werden. Auf Maßnahmen, die sofort getroffen werden müssen, insbesondere bei drohender Gefahr und in Katastrophenfällen, sowie bei Alarm- und Einsatzübungen sind die Bestimmungen der Abs. 1 und 2 nicht anzuwenden; der Dienststellenausschuß ist jedoch unverzüglich von der getroffenen Maßnahme zu verständigen.
 (4) Der Leiter der Dienststelle hat sich auf Verlangen des Dienststellenausschusses mit diesem über Anträge, Anregungen und Vorschläge dieses Ausschusses zu beraten; einem solchen Verlangen ist binnen zwei Wochen Rechnung zu tragen. Das Beratungsergebnis ist vom Dienststellenleiter in Form einer Niederschrift festzuhalten.
-(5) Kommt eine Verständigung im Sinne des § 9 Abs. 1 oder ein Einvernehmen im Sinne des § 9 Abs. 2 nicht zustande oder entspricht der Leiter der Dienststelle den schriftlichen Einwendungen des Dienststellenausschusses binnen zwei Wochen nicht im vollen Umfang, so hat er dies dem Dienststellenausschuß unter Angabe der Gründe ohne unnötigen Aufschub schriftlich bekanntzugeben. Dasselbe gilt, wenn der Leiter der Dienststelle glaubt, schriftlich eingebrachten Anträgen, Anregungen und Vorschlägen des Dienststellenausschusses (Abs. 4) nicht nachkommen zu können. Wenn es der Dienststellenausschuß in diesen Fällen innerhalb einer Frist von zwei Wochen verlangt, so ist die Angelegenheit im Dienstweg der sachlich zuständigen übergeordneten Dienststelle, bei der ein für die Angelegenheit zuständiger Fachausschuß errichtet ist, wenn eine solche Dienststelle nicht besteht, der Zentralstelle binnen zwei Wochen vorzulegen. Eine schriftliche Äußerung des Dienststellenausschusses ist in diesem Falle dem Vorlageakt anzuschließen. Auf Verlangen des Dienststellenausschusses haben Maßnahmen im Sinne des § 9 Abs. 1, ausgenommen die in lit. h, i, k, l und n genannten, hinsichtlich der der Dienststellenausschuß Einwendungen oder Gegenvorschläge vorgebracht hat, so lange zu unterbleiben, bis über diese Einwendungen oder Gegenvorschläge endgültig abgesprochen ist.
+(5) Kommt eine Verständigung im Sinne des § 9 Abs. 1 oder ein Einvernehmen im Sinne des § 9 Abs. 2 nicht zustande oder entspricht der Leiter der Dienststelle den schriftlichen Einwendungen des Dienststellenausschusses binnen zwei Wochen nicht im vollen Umfang, so hat er dies dem Dienststellenausschuß unter Angabe der Gründe ohne unnötigen Aufschub schriftlich bekanntzugeben. Dasselbe gilt, wenn der Leiter der Dienststelle glaubt, schriftlich eingebrachten Anträgen, Anregungen und Vorschlägen des Dienststellenausschusses (Abs. 4) nicht nachkommen zu können. Wenn es der Dienststellenausschuß in diesen Fällen innerhalb einer Frist von zwei Wochen verlangt, so ist die Angelegenheit im Dienstweg der sachlich zuständigen übergeordneten Dienststelle, bei der ein für die Angelegenheit zuständiger Fachausschuß errichtet ist, wenn eine solche Dienststelle nicht besteht, der Zentralstelle binnen zwei Wochen vorzulegen. Eine schriftliche Äußerung des Dienststellenausschusses ist in diesem Falle dem Vorlageakt anzuschließen. Auf Verlangen des Dienststellenausschusses haben Maßnahmen im Sinne des § 9 Abs. 1, ausgenommen die in lit. h, i, k, l, n und o genannten, hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge vorgebracht hat, so lange zu unterbleiben, bis über diese Einwendungen oder Gegenvorschläge endgültig abgesprochen ist.
 (6) Der Leiter der übergeordneten Dienststelle hat, wenn er den Einwendungen oder Anträgen (Anregungen, Vorschlägen) nicht entspricht, binnen zwei Wochen Beratungen mit dem bei seiner Dienststelle gebildeten und für die Angelegenheit zuständigen Fachausschuß aufzunehmen. Das Ergebnis der Beratungen ist vom Leiter der Dienststelle schriftlich festzuhalten; eine Ausfertigung ist dem Fachausschuß ohne unnötigen Aufschub zuzustellen. Haben die Beratungen zu keinem Einvernehmen geführt, so ist die Angelegenheit binnen zwei Wochen der Zentralstelle vorzulegen, wenn dies der Fachausschuß binnen zwei Wochen nach Zustellung der schriftlichen Ausfertigung verlangt.
 (7) Wird zwischen den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstelle und dem zuständigen Zentralausschuß kein Einvernehmen erzielt, so entscheidet der zuständige Leiter der Zentralstelle ohne unnötigen Aufschub nach Beratung der Angelegenheit mit dem Zentralausschuß. Der Leiter der Zentralstelle hat, sofern es der Zentralausschuß verlangt, vor seiner Entscheidung ein Gutachten der Personalvertretungs-Aufsichtskommission (§§ 39 ff.) einzuholen. Entspricht der Leiter der Zentralstelle dem Verlangen des Zentralausschusses nicht binnen zwei Wochen, so kann der Zentralausschuß den Antrag binnen weiteren zwei Wochen bei der Personalvertretungs-Aufsichtskommission stellen. Langt dieses Gutachten nicht binnen vier Wochen ab dem Zeitpunkt seiner Anforderung beim Leiter der Zentralstelle ein, so ist dieser berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
 (8) Die Entscheidung des Leiters der Zentralstelle gemäß Abs. 7 hat nach dem Grundsatz zu erfolgen, daß durch die zu treffende Maßnahme soziale sowie dienstrechtliche Härten für die Bediensteten vermieden werden. Kann eine soziale oder dienstrechtliche Härte jedoch nicht gänzlich vermieden werden, ist so vorzugehen, daß nur eine möglichst geringe Zahl von Bediensteten hiedurch betroffen wird.
 (9) Maßnahmen nach § 9 Abs. 1 lit. i, die unter Verletzung der Bestimmungen dieses Bundesgesetzes getroffen wurden, sind aufgrund eines Antrages des betroffenen Bediensteten nach den für sein Dienstverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären, wenn der Antrag (die Klage) innerhalb von sechs Wochen gestellt (eingebracht) wird. Die Frist beginnt mit Ablauf des Tages, an dem der betroffene Bedienstete von der Gesetzesverletzung Kenntnis erlangt hat, spätestens jedoch sechs Monate nach dem Tag, mit dessen Ablauf das Dienstverhältnis durch die Maßnahme gemäß § 9 Abs. 1 lit. i endet.
+(10) Bestehen in einer Angelegenheit des § 9 Abs. 1 Mitwirkungsrechte mehrerer Organe der Personalvertretung eines Ressorts oder ist in einer Angelegenheit des § 9 Abs. 2 das Einvernehmen mit mehreren Organen der Personalvertretung eines Ressorts herzustellen, so sind diese gemeinsam zu befassen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12103043","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 10a","id":"NOR12106105","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Akteneinsicht
 § 10a. (1) Der Leiter der Dienststelle hat den Personalvertretern die Einsicht und Abschriftnahme (Ablichtung) der Akten oder Aktenteile oder der automationsunterstützt aufgezeichneten Dienstnehmerdaten zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung im § 9 übertragenen Aufgaben erforderlich ist.
-(2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt darf nur mit Zustimmung des betroffenen Bediensteten erfolgen. Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
+(2) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, soweit deren Einsichtnahme durch den Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
+(3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12105637","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -333,7 +336,7 @@ Dienststellen(Fach-, Zentral)ausschuß
 (6) Über das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß entscheidet im Streitfalle der Zentralwahlausschuß auf Antrag des betroffenen Personalvertreters oder des Ausschusses, dem dieser Personalvertreter angehört. Kommt ein Antrag dieses Ausschusses nicht zustande, so ist jedes Mitglied dieses Ausschusses berechtigt, den Antrag an den Zentralwahlausschuß zu stellen. Auf das einzuleitende Verfahren ist das AVG anzuwenden. Die Entscheidung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12103051","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 22","id":"NOR12106108","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Geschäftsführung des Dienststellenausschusses
 § 22. (1) Die erste Sitzung des Dienststellenausschusses ist von seinem an Lebensjahren ältesten Mitglied, im Falle seiner Verhinderung oder Säumigkeit vom jeweils nächstältesten Mitglied, spätestens drei Wochen nach der Verlautbarung des Wahlergebnisses für einen Sitzungstermin spätestens acht Wochen nach der Verlautbarung des Wahlergebnisses einzuberufen. In der ersten Sitzung wählt der Dienststellenausschuß aus seiner Mitte einen Vorsitzenden und seinen (seine) Stellvertreter sowie den (die) Schriftführer. Gehören zwei Drittel des Dienststellenausschusses nicht ein und derselben Wählergruppe an, so ist der (von mehreren der erste) Vorsitzendenstellvertreter aus jener Wählergruppe zu wählen, die bei der Wahl als zweitstärkste hervorgegangen ist; diesfalls hat die stärkste Wählergruppe Anspruch auf den Vorsitzenden. Die Stärke einer Wählergruppe ist nach der Anzahl ihrer Mandate im Dienststellenausschuß, bei gleichem Mandatsstand nach der Zahl der für sie abgegebenen Wählerstimmen zu beurteilen.
@@ -343,13 +346,12 @@ Geschäftsführung des Dienststellenausschusses
 (5) Der Dienststellenausschuß kann beschließen, daß bestimmte Aufgaben einem Unterausschuß des Dienststellenausschusses zur Beratung und Vorbereitung übertragen werden. Unterausschüsse des Dienststellenausschusses können entweder für die Funktionsdauer des Dienststellenausschusses oder für den Einzelfall gebildet werden. Wenn der Dienststellenausschuß aus mehr als 25 Mitgliedern besteht, so sind Unterausschüsse für die Funktionsdauer des Dienststellenausschusses zu bilden.
 (6) Den Beratungen des Dienststellenausschusses und den Beratungen eines Unterausschusses im Sinne des Abs. 5 können auch sachverständige Bedienstete beigezogen werden, die dem Ausschuß als Mitglieder nicht angehören. Diese Bediensteten dürfen wegen Äußerungen oder Handlungen, die sie als Sachverständige gemacht bzw. gesetzt haben, nur mit Zustimmung des Ausschusses, dem sie beigezogen wurden, dienstrechtlich zur Verantwortung gezogen werden. Im übrigen finden die Bestimmungen des § 28 sinngemäß Anwendung.
 (7) Die näheren Bestimmungen über die Geschäftsführung sind durch Verordnung zu erlassen.
-(8) Der Dienststellenausschuß kann durch Beschluß die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluß bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluß des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuß und unterliegt insoweit der Aufsicht der Personalvertretungs-Aufsichtskommission (§ 41).
+(8) Der Dienststellenausschuß kann durch Beschluß die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluß bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluß des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuß und unterliegt insoweit der Aufsicht der Personalvertretungs-Aufsichtskommission (§ 41 Abs. 1 bis 4).
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12099011","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+<!-- {"label":"§ 23","id":"NOR12106109","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
-Beendigung der Tätigkeit des
-Dienststellen(Fach-, Zentral)ausschusses
+**Beendigung der Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses**
 § 23. (1) Die Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses endet mit Ablauf der Zeit, für die er gewählt wurde.
 (2) Vor Ablauf der im Abs. 1 bezeichneten Zeit endet die Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses:
 - a) wenn die Dienststelle, für die der Dienststellenausschuß gebildet ist, oder die Dienststelle, bei der der Fach(Zentral)ausschuß errichtet ist, aufgelassen wird;
@@ -359,7 +361,7 @@ Dienststellen(Fach-, Zentral)ausschusses
 - e) wenn der Dienststellen(Fach-, Zentral)ausschuß gemäß § 41 Abs. 4 aufgelöst wird;
 - f) wenn der Dienststellen(Fach-, Zentral)ausschuß bei Anwesenheit von mindestens drei Vierteln seiner Mitglieder mit mindestens zwei Dritteln der abgegebenen Stimmen den Rücktritt beschließt;
 - g) wenn die Dienststellenversammlung die Enthebung des Dienststellenausschusses beschließt (§ 5 Abs. 2 lit. b).
-(3) Der Dienststellen(Fach-, Zentral)ausschuß führt nach Ablauf seiner gesetzlichen Tätigkeitsperiode und in den Fällen des Abs. 2 lit. b bis g die Geschäfte bis zum Zusammentritt des neuen Dienststellen(Fach-, Zentral)ausschusses weiter.
+(3) Der Dienststellen(Fach-, Zentral)ausschuß führt nach Ablauf seiner gesetzlichen Tätigkeitsperiode und in den Fällen des Abs. 2 lit. b bis g die Geschäfte bis zum Zusammentritt des neuen Dienststellen(Fach-, Zentral)ausschusses weiter, es sei denn, die Dienststellenversammlung beschließt, daß die Zuständigkeiten des Dienststellenausschusses auf den Fach(Zentral)ausschuß übergehen.
 (4) Der die Geschäfte weiterführende Dienststellen(Fach-, Zentral)ausschuß (§ 23 Abs. 3) hat die Beendigung seiner Tätigkeit im Sinne des § 23 Abs. 2 lit. c bis g unverzüglich dem zuständigen Zentralwahlausschuß mitzuteilen; im übrigen ist im Sinne des § 20 vorzugehen.
 
 ## § 24
@@ -379,14 +381,19 @@ Dienststellen(Fach-, Zentral)ausschusses
 § 24b. Ist in einer Dienststelle, bei der bisher Vertrauenspersonen gewählt wurden, nunmehr gemäß § 8 Abs. 1 ein Dienststellenausschuß zu wählen, so sind die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle wahrzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12100064","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+<!-- {"label":"§ 25","id":"NOR12106110","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Rechte und Pflichten der Personalvertreter
 § 25. (1) Die Personalvertreter sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden. Die Leiter der Dienststellen dürfen die Personalvertreter in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Die Personalvertreter dagegen haben ihre Tätigkeit möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben. Der Personalvertreter darf, solange die Dienststelle, der er angehört, insbesondere bei drohender Gefahr oder in Katastrophenfällen, Sofortmaßnahmen durchzuführen hat, seine Funktion nur insoweit ausüben, als er dadurch an der Erfüllung seiner Dienstpflichten nicht beeinträchtigt wird. Das gleiche gilt für Personalvertreter, die einer Dienststelle angehören, die an einer Einsatz- oder Alarmübung des Bundesheeres teilnimmt.
+(1a) Die von einem Personalvertreter außerhalb seiner Dienstzeit erbrachte Personalvertretungstätigkeit gilt als Dienst, wenn sie über die übliche Betreuungstätigkeit der Personalvertretung hinausgeht und - auch hinsichtlich ihrer zeitlichen Festlegung - auf einer Initiative des Dienstgebers beruht.
 (2) Die Tätigkeit als Personalvertreter ist ein unbesoldetes Ehrenamt, das, soweit im folgenden nichts anderes bestimmt wird, neben den Berufspflichten auszuüben ist; dabei ist jedoch auf die zusätzliche Belastung aus der Tätigkeit als Personalvertreter Rücksicht zu nehmen. Aus seiner Tätigkeit als Personalvertreter darf einem Bediensteten bei der Leistungsfeststellung und der dienstlichen Laufbahn kein Nachteil erwachsen.
 (3) Die Bestimmungen der Abs. 1 und 2 finden auf die Mitglieder der Wahlausschüsse sinngemäße Anwendung.
 (4) Den Personalvertretern, den Mitgliedern der Wahlausschüsse und den nach § 22 Abs. 6 beigezogenen Bediensteten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Auf Antrag des Zentralausschusses sind von der zuständigen Zentralstelle im Bereich eines jeden Zentralausschusses jedenfalls ein Bediensteter, bei mehr als 700 wahlberechtigten Bediensteten zwei, bei mehr als 3000 wahlberechtigten Bediensteten drei und für je weitere 3000 wahlberechtigte Bedienstete ein weiterer Personalvertreter unter Fortzahlung der laufenden Bezüge, mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren, vom Dienst freizustellen.
 (5) Durch Verordnung kann bestimmt werden, daß über die im Abs. 4 genannten Zahlen hinaus Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme von Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienste freizustellen sind, wenn dies auf Grund des besonderen Arbeitsanfalles und der dadurch entstehenden besonderen Arbeitsbelastung der Personalvertreter notwendig ist.
+(6) Soweit es die dienstlichen Erfordernisse gestatten, hat der Dienststellenleiter den Personalvertretern die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
+- 1. Personalvertretungsrecht,
+- 2. Dienst- und Besoldungsrecht (einschließlich Dienstrechtsverfahren) und
+- 3. Reden und Verhandeln.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12105642","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -441,11 +448,11 @@ Vertrauenspersonen
 (2) Die Bestimmungen über die Dienststellenversammlung finden auf Dienststellen, in denen Vertrauenspersonen zu bestellen sind, sinngemäße Anwendung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12103056","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 31","id":"NOR12106112","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 § 31. (1) Die Vertrauenspersonen werden durch Wahl für die Dauer von vier Jahren bestellt. Im übrigen finden auf die Wahl der Vertrauenspersonen die Bestimmungen der §§ 15, 16, 20 und 21 mit der Maßgabe sinngemäße Anwendung, daß keine eigenen Dienststellenwahlausschüsse zu bilden sind und die Aufgaben dieser vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle wahrzunehmen sind.
 (2) Hinsichtlich des Ruhens und der Beendigung der Tätigkeit der Vertrauenspersonen finden die Bestimmungen des § 21, des § 23 und des § 24 sinngemäße Anwendung; die Tätigkeit der Vertrauenspersonen endigt außer in den vorstehend angeführten Fällen auch dann, wenn die Vertrauenspersonen zurücktreten und keine Vertretung mehr vorhanden ist. In letzterem Falle ist wie im § 24 zweiter Satz vorgesehen vorzugehen.
-(3) Hinsichtlich der persönlichen Rechte und Pflichten der Vertrauenspersonen finden die Bestimmungen des § 25 Abs. 1, 2 und 4 erster Satz und der §§ 26 bis 28 sinngemäße Anwendung.
+(3) Auf die persönlichen Rechte und Pflichten der Vertrauenspersonen sind § 25 Abs. 1, 1a, 2 und 4 erster Satz und die §§ 26 bis 28 anzuwenden.
 (4) Den Vertrauenspersonen stehen die im § 9 aufgezählten Befugnisse zu. Die Bestimmungen des § 10 finden mit der Maßgabe sinngemäße Anwendung, daß vor der Befassung des Fach- oder Zentralausschusses (§ 10 Abs. 5) die Angelegenheit dem Leiter der sachlich zuständigen übergeordneten Dienststelle vorzulegen ist, der in einem solchen Falle den bei seiner Dienststelle errichteten Dienststellenausschuß anzuhören hat.
 
 ## § 32
@@ -539,13 +546,20 @@ im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwe
 (5) Scheiden Mitglieder der Kommission während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Kommissionsmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12097666","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
+<!-- {"label":"§ 41","id":"NOR12106113","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 Zuständigkeit und Aufsichtsmittel der Kommission
 § 41. Die Kommission hat als erste und oberste Instanz von Amts wegen oder auf Antrag desjenigen, der eine Verletzung seiner Rechte behauptet, über die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung zu entscheiden.
 (2) Die Kommission hat dabei allfällige Beschlüsse der Organe der Personalvertretung, die den Bestimmungen dieses Bundesgesetzes widersprechen, aufzuheben und im übrigen jedenfalls die Gesetzmäßigkeit oder Gesetzwidrigkeit der den Gegenstand des Verfahrens bildenden Geschäftsführung festzustellen.
 (3) Die Bestimmungen des Abs. 1 und 2 finden auf Bescheide und Verordnungen der Organe der Personalvertretung keine Anwendung.
 (4) Die Kommission hat ein Organ der Personalvertretung aufzulösen, wenn es seine Pflichten dauernd verletzt. Zur Antragstellung ist der Leiter der Zentralstelle zuständig, in dessen Bereich das Personalvertretungsorgan eingerichtet ist. Im übrigen ist er auch zur Antragstellung im Sinne des Abs. 1 berechtigt.
+(5) Behauptet ein Organ der Personalvertretung, daß ein Organ des Dienstgebers Bestimmungen dieses Bundesgesetzes innerhalb des letzten Jahres wiederholt verletzt habe, so hat die Kommission auf Antrag des Organes der Personalvertretung die Gesetzmäßigkeit oder die Gesetzwidrigkeit des den Gegenstand des Verfahrens bildenden Verhaltens festzustellen.
+(6) Anträge nach Abs. 5 sind im Wege des Zentralausschusses zu stellen. Gelangt der Zentralausschuß zu der Ansicht, daß der Antrag unbegründet ist, so hat er sich mit dem Dienststellen(Fach)ausschuß zu beraten. Kommt ein Einvernehmen nicht zustande, so hat der Zentralausschuß den Antrag an die Kommission weiterzuleiten.
+(7) Die Feststellungen der Kommission zu Anträgen nach den Abs. 5 und 6 sind nachweislich zuzustellen:
+- 1. den am Verfahren beteiligten Organen der Personalvertretung,
+- 2. dem Organ des Dienstgebers, dessen Verhalten den Gegenstand des Verfahrens bildete,
+- 3. dem Leiter der zuständigen Dienstbehörde und
+- 4. dem zuständigen Bundesminister.
 
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR12105647","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -588,11 +602,11 @@ Vergütung
 - h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12101806","since":"1986-01-01","amended_by":"BGBl. Nr. 295/1985"} -->
+<!-- {"label":"§ 43","id":"NOR12106114","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
 
 ABSCHNITT VI
 Schlußbestimmungen
-§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, findet § 47 des Wehrgesetzes 1978, BGBl. Nr. 150, keine Anwendung. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1985, BGBl. Nr. 294, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
+§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 50 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1985, BGBl. Nr. 294, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095288","since":"1967-04-14"} -->
