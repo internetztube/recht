@@ -39,11 +39,39 @@ Allgemeine Bestimmungen für das Verfahren der Agrarbehörden.
 **Beteiligte, Parteien.**
 § 4. Die Bestimmungen der Verwaltungsvorschriften, wer in einem Agrarverfahren als unmittelbar oder mittelbar Beteiligter anzusehen ist und welche Rechte ihm zustehen, bleiben unberührt. Ein solcher Beteiligter ist Partei im Sinne des § 8 AVG. 1950.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12058512","since":"1977-09-01","amended_by":"BGBl. Nr. 391/1977"} -->
+
+**Vertreter**
+§ 5. (1) Die Bestimmungen der Verwaltungsvorschriften über die Vertretung und Bevollmächtigung bleiben unberührt.
+(2) Den Miteigentümern eines dem Agrarverfahren unterworfenen Grundstückes kann von der Behörde aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden Frist einen gemeinsamen Vertreter für die Dauer des Agrarverfahrens zu bestellen.
+(3) Einer Partei, die außerhalb der Gemeinden wohnt, in denen dem Agrarverfahren unterworfene Grundstücke liegen, kann von der Behörde aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden Frist einen im Gebiet dieser Gemeinden wohnhaften Zustellungsbevollmächtigten namhaft zu machen.
+(4) Kommen die in den Abs. 2 und 3 genannten Personen diesem Auftrag nicht nach, so hat die Behörde von Amts wegen den gemeinsamen Vertreter oder Zustellungsbevollmächtigten zu bestellen.
+(5) Die gegen Bescheide nach den Abs. 2 bis 4 eingebrachten Berufungen haben keine aufschiebende Wirkung.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12058513","since":"1950-09-01"} -->
 
 **Anbringen.**
 § 6. Genehmigungspflichtige Verträge sind unter Anschluß einer zweiten Ausfertigung oder beglaubigten Abschrift für den Amtsgebrauch vorzulegen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12058514","since":"1977-09-01","amended_by":"BGBl. Nr. 391/1977"} -->
+
+**Erlassung von Bescheiden; Berufungen**
+§ 7. (1) Ausweise, Pläne, Listen, Register und Verzeichnisse, durch die Rechte oder Rechtsverhältnisse festgestellt oder gestaltet werden, sind Bescheide im Sinne des AVG. 1950. Inhalt und Form dieser Bescheide richten sich nach den Verwaltungsvorschriften.
+(2) Im Agrarverfahren können Bescheide auch durch Auflage zur allgemeinen Einsicht während einer bestimmten Dauer erlassen werden. Die Dauer und der Ort der Auflage sind so zu bestimmen, daß jede Partei innerhalb einer Frist von mindestens zwei Wochen Einsicht nehmen kann. Die Dauer und der Ort der Auflage sind den Parteien schriftlich bekanntzugeben und an der Amtstafel der Behörde sowie an den Amtstafeln der Gemeinden, in denen dem Agrarverfahren unterworfene Grundstücke liegen, kundzumachen. Für jede Partei beginnt die Auflagefrist nicht vor dem Tag der Zustellung dieser Verständigung. Die Verständigung der Parteien und die Kundmachung an den Amtstafeln haben eine Rechtsmittelbelehrung im Sinne des Abs. 3 zu enthalten.
+(3) Berufungen sind binnen zwei Wochen schriftlich in zweifacher Ausfertigung bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat. Die Frist beginnt mit dem auf den Ablauf der Dauer der Auflage folgenden Tag.
+(4) Die Behörde kann vor der Vorlage von Berufungen oder Aufsichtsbeschwerden an die Oberbehörde die Bereinigung der Angelegenheit durch ein Parteiübereinkommen versuchen und, wenn ein solches zustande kommt und dagegen keine Bedenken sprechen, ihren Bescheid selbst entsprechend abändern.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12058515","since":"1977-09-01","amended_by":"BGBl. Nr. 391/1977"} -->
+
+**Zusammenlegung**
+§ 7a. (1) Die Behörde hat vor der Erlassung des Besitzstandsausweises, des Bewertungsplanes und, sofern keine vorläufige Übernahme der Grundabfindung stattgefunden hat, des Zusammenlegungsplanes den Parteien das Ergebnis des Ermittlungsverfahrens in geeigneter Weise zur Kenntnis zu bringen, auf Verlangen zu erläutern und den Parteien Gelegenheit zur Stellungnahme zu geben.
+(2) Die Behörde hat einer Partei auf Verlangen einen Auszug aus dem Besitzstandsausweis oder Bewertungsplan, ausgenommen die kartographischen Darstellungen, auszufolgen, der die in das Verfahren einbezogenen Grundstücke der Partei umfaßt. Ebenso hat die Behörde einer Partei auf Verlangen einen Auszug aus dem Zusammenlegungsplan, ausgenommen die kartographischen Darstellungen, auszufolgen, der den Abfindungsanspruch und die Grundabfindungen der Partei sowie allfällige, die Partei betreffende Gegenleistungen ausweist.
+(3) Jeder Partei steht das Berufungsrecht gegen den Bewertungsplan sowohl hinsichtlich ihrer eigenen als auch hinsichtlich fremder Grundstücke zu.
+(4) Im Falle einer vorläufigen Übernahme der Grundabfindungen ist der Zusammenlegungsplan spätestens drei Jahre nach Eintritt der Rechtskraft des Bescheides, mit dem die vorläufige Übernahme angeordnet wurde, zu erlassen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12058516","since":"1950-09-01"} -->
@@ -79,6 +107,11 @@ Besondere Bestimmungen für das Verfahren vor den Agrarsenaten.
 (2) Zunächst hat der Berichterstatter einen Vortrag zu erstatten. Danach ist der Gegenstand durch Entgegennahme der Parteienerklärungen, Einvernahme der Zeugen und eingehende Erörterung der rechtlichen und wirtschaftlichen Verhältnisse klarzustellen. Vor dem Eingehen in die Hauptsache ist über die Zuständigkeit des Senates und andere Fragen verfahrensrechtlicher Art zu verhandeln und zu entscheiden. Die Frage, ob es sich um eine zivilrechtliche Streitigkeit handelt, über welche außerhalb eines Verfahrens vor den Agrarbehörden die ordentlichen Gerichte zu entscheiden hätten, ist von den Agrarsenaten zu entscheiden. (Die Worte „in der für solche Streitfälle selbst im Bundesgesetz vom 28. Juli 1925, BGBl. Nr. 281, vorgesehenen Zusammensetzung“ werden als nicht mehr geltend festgestellt. BGBl. Nr. 133/1937, Artikel III §§ 5 und 6 und Artikel IV § 11 in der Fassung BGBl. Nr. 179/1947.)
 (3) Der Vorsitzende hat die Verhandlung zu schließen, sobald er den Gegenstand für genügend geklärt hält. Wenn über den Anspruch mehrerer Parteien oder über mehrere Ansprüche einer oder mehrerer Parteien verhandelt wird, kann der Schluß der Verhandlung auch hinsichtlich einzelner Parteien oder Ansprüche ausgesprochen werden. Die Verhandlung kann auch vor vollständiger Klarstellung aller rechtlichen und wirtschaftlichen Verhältnisse geschlossen werden, wenn der Senat beschließt, eine ergänzende Erhebung durch die untere Instanz oder Abgeordnete des Senates vornehmen zu lassen und die Parteien auf ihre Zuziehung zur Verhandlung über das Ergebnis dieser Erhebung verzichten oder der Senat die Zuziehung für entbehrlich hält.
 (4) Soweit eine Verhandlung nicht gemäß Abs. 3 zum Abschlusse gebracht werden kann, ist sie zu verlegen. Hinsichtlich der Zuziehung der Parteien zur fortgesetzten Verhandlung gelten die Bestimmungen des § 9; im Falle der Anwesenheit der Partei genügt die mündliche Verständigung.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12058527","since":"1977-09-01"} -->
+
+§ 10a. (Anm.: Aufgehoben durch Art. I Z 4 des BG, BGBl. Nr. 391/1977)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12058519","since":"1950-09-01"} -->
