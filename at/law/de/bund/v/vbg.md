@@ -69,7 +69,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40013544","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 2c","id":"NOR40038810","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -100,10 +100,10 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40031205","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 2e","id":"NOR40034664","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Wahrnehmung der Dienstgeberzuständigkeit
-§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. Diese Zuständigkeiten können mit Verordnung der Bundesregierung ganz oder zum Teil einer nachgeordneten Dienststelle als Personalstelle übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Dienststelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
+**Wahrnehmung der Dienstgeberzuständigkeit**
+§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind für die Dienstrechtsangelegenheiten der der Zentralstelle angehörenden Vertragsbediensteten als Personalstelle in erster Instanz zuständig. Die den obersten Verwaltungsorganen nachgeordneten, vom jeweiligen Bundesminister durch Verordnung bezeichneten Dienststellen, die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. In Dienstrechtsangelegenheiten eines Vertragsbediensteten, der eine unmittelbar nachgeordnete Personalstelle leitet oder einer beim obersten Verwaltungsorgan eingerichteten Dienststelle ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist jedoch das oberste Verwaltungsorgan als Personalstelle zuständig.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 (3) Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegen dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Die Zuständigkeit des Leiters der Dienststelle erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Vertragsbediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (4) Welche Dienststelle als Personalstelle im einzelnen Fall zuständig ist, richtet sich bei Vertragsbediensteten nach der Dienststelle, der der Bedienstete angehört, und bei der Begründung eines Dienstverhältnisses nach der Dienststelle, bei der die Anstellung angestrebt wird. Ist die Dienststelle, der der Vertragsbedienstete angehört, nicht gleichzeitig Personalstelle, ist für sie jene Personalstelle zuständig, zu der sie auf Grund der Organisationsvorschriften gehört.
@@ -270,7 +270,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013545","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40038811","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -323,7 +323,7 @@ der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
 der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40013546","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40038813","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -469,7 +469,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 (2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40013547","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40038814","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Nebengebühren, Zulagen und Vergütungen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. § 15a, § 16 Abs. 8 und § 17 Abs. 6 des Gehaltsgesetzes 1956 sind auf alle Fälle von Teilbeschäftigungen anzuwenden.
@@ -530,15 +530,16 @@ Im Ausland verwendete Vertragsbedienstete
 (4) Eine Dienstfreistellung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40031206","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40034667","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vorschuß und Geldaushilfe
-§ 25. (1) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Ansuchen ein Vorschuß bis zur Höhe des zweifachen Monatsentgeltes gewährt werden. Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
-(2) Der Vorschuß ist durch Abzug vom gebührenden Monatsentgelt längstens binnen 18 Monaten hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Vertragsbediensteten billige Rücksicht zu nehmen. Der Vertragsbedienstete kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Vertragsbedienstete aus dem Dienstverhältnis aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Vertragsbediensteten zustehenden Geldleistungen herangezogen werden.
-(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
-(4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
-(5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
-(6) Dem Vertragsbediensteten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
+§ 25. (1) Dem Vertragsbediensteten kann auf Ansuchen ein Vorschuss bis zur Höhe von höchstens 7 300 € gewährt werden, wenn er
+- 1. unverschuldet in Notlage geraten ist oder
+- 2. sonst berücksichtigungswürdige Gründe vorliegen. Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+(2) Der Vorschuss ist durch Abzug vom gebührenden Monatsentgelt längstens binnen 120 Monaten hereinzubringen. Scheidet der Vertragsbedienstete vor Tilgung des Vorschusses aus dem Dienstverhältnis aus, so sind zur Rückzahlung die dem ausscheidenden Vertragsbediensteten zustehenden Geldleistungen heranzuziehen.
+(3) Die Abs. 1 und 2 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
+(4) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+(5) Dem Vertragsbediensteten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
 - 1. nach Mitteilung des Staatsanwaltes die Anzeige zurückgelegt oder
 - 2. das Strafverfahren eingestellt oder
 - 3. der Vertragsbedienstete freigesprochen
@@ -737,13 +738,21 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12110533","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 29","id":"NOR40034669","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Heimaturlaub
-§ 29. (1) Der Vertragsbedienstete, der bei einer Dienststelle des Bundes außerhalb Europas verwendet wird oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation außerhalb Europas tätig ist, hat in angemessenen Zeitabständen Anspruch auf Heimaturlaub.
-(2) Das Ausmaß des Heimaturlaubes und die Festsetzung der Zeitabstände zwischen den Heimaturlauben hat so zu erfolgen, daß durch diesen Urlaub die Verbindung mit der Heimat aufrechterhalten werden kann und, soweit am Dienstort ungünstige klimatische Verhältnisse herrschen, für diese Verhältnisse ein Ausgleich geschaffen wird.
-(3) In jenem Kalenderjahr, in dem der Heimaturlaub gebührt, entfällt der Anspruch auf Erholungsurlaub.
-(4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Kinderzulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
+§ 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
+(2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
+- 1. von jeweils zwölf Monaten in Abidjan, Addis Abeba, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Lagos, Managua, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
+- 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Harare, Kairo, Kampala, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
+- 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
+Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
+(3) Wird ein außerhalb Europas verwendeter Vertragsbediensteter unmittelbar an einen anderen außerhalb Europas gelegenen Dienstort versetzt, ist eine seit dem Dienstantritt oder seit dem letzten Heimaturlaub verbliebene restliche Verwendungsdauer am früheren Dienstort der Verwendungsdauer am neuen Dienstort im Verhältnis der nach Abs. 2 Z 1 bis 3 jeweils in Betracht kommenden Monate hinzuzuzählen.
+(4) Das Ausmaß des Heimaturlaubes beträgt 36 Werktage, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 48 Werktage.
+(5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
+(6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
+(7) §§ 27b, 27c, 27e Abs. 1, 27g, 27h und 28 gelten auch für den Heimaturlaub.
+(8) Die Abs. 1 bis 7 sind nicht auf den Vertragsbediensteten anzuwenden, der gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet ist.
 
 ## § 29a
 <!-- {"label":"§ 29a","id":"NOR40031213","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -838,7 +847,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40031218","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29g","id":"NOR40034671","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -859,7 +868,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Vertragsbediensteten und
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
   - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
-  - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
+  - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten pensionsbeitragspflichtig wären.
 (7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung sind § 12e und § 12f Abs. 4 GehG anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
@@ -1036,7 +1045,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40033161","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40212481","since":"2003-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Anwendung des BMVG**
 § 35. (1) Das Betriebliche Mitarbeitervorsorgegesetz (BMVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
@@ -1141,7 +1150,7 @@ aufweisen.
 - 6. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 4 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40034674","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40038816","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1306,7 +1315,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 (2) § 40 Abs. 2 bis 5 ist auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40034676","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 44","id":"NOR40038817","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1335,7 +1344,7 @@ l 2b 1 734,4
 l 3 694,8
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40034677","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 44a","id":"NOR40038819","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1367,7 +1376,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 61,2Euro jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40013560","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44b","id":"NOR40038820","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 571,6 Euro, wenn sie in einer Schülergruppe oder Klasse,
@@ -1382,7 +1391,7 @@ leistungsdifferenzierten Unterricht erteilen.
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40013561","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44c","id":"NOR40038821","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 in der Entlohnungsgruppe l 1 ....................... 3 423,3 Euro,
@@ -1598,7 +1607,7 @@ Sonderbestimmungen für akademische Funktionäre
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40033167","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 49f","id":"NOR40034678","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 2. Unterabschnitt
 Professoren
@@ -1627,7 +1636,7 @@ ausüben. Diese Professoren und Vertragsprofessoren gemäß § 57 sind einander 
 Die Hochschulbildung im Sinne der Z 1 kann auch durch eine gleich zu wertende künstlerische oder künstlerisch-wissenschaftliche Eignung ersetzt werden.
 (5) Die Universität (Universität der Künste) hat sich bei ihrer Meinungsbildung einer anerkannten Methode der Personalauswahl zu bedienen.
 (6) Im Dienstvertrag sind die Fachbezeichnung und die Universität oder Universität der Künste anzuführen.
-(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6 sowie § 35 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Professoren ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b sowie 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (8) Eine Versetzung (§ 6) oder eine Dienstzuteilung (§ 6a) ist nur mit Zustimmung des Professors zulässig. Keiner solchen Zustimmung bedarf es bei Auflassung des betreffenden Faches an der Universität (Universität der Künste) im Rahmen studienrechtlicher Änderungen. Die Versetzung oder Dienstzuteilung obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur und ist an die Zustimmung der beteiligten Universitäten (Universitäten der Künste) gebunden.
 (9) § 32 Abs. 2 Z 4 und Abs. 3 bis 5 ist nicht anzuwenden. Eine Kündigung ist weiters dann nicht zulässig, wenn sie wegen der vom Universitätsprofessor in Forschung (Entwicklung und Erschließung der Künste) oder Lehre vertretenen Auffassung oder Methode (Vorliegen eines verpönten Motivs) erfolgt. § 32 Abs. 2 Z 7 ist mit der Maßgabe anzuwenden, dass eine Kündigung erst mit Wirksamkeit des Ablaufs des Studienjahres erfolgen darf, in dem der Professor das 65. Lebensjahr vollendet.
 
@@ -1697,12 +1706,12 @@ Abfertigung
 (6) Auf die Abfertigung von Universitätsprofessoren ist § 84 anzuwenden.
 
 ## § 49l
-<!-- {"label":"§ 49l","id":"NOR40033171","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 49l","id":"NOR40034679","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 3. Unterabschnitt
 Assistenten
 Aufnahme
-§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 4 Abs. 4, 4a, 9 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27d, 29, 30 Abs. 5 und 6 sowie § 35 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+§ 49l. (1) Auf Assistenten ist der Abschnitt I mit Ausnahme der §§ 2b bis 2d, 4 Abs. 4, 4a, 10 bis 15a, 19, 22 Abs. 2 bis 6, 22a, 26, 27d sowie § 30 Abs. 5 und 6 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Zum Assistenten können Personen bestellt werden, die
 - 1. ein für die Verwendung in Betracht kommendes Doktoratsstudium abgeschlossen haben oder
 - 2. eine für die Verwendung in Betracht kommende und dem Doktorat gleich zu wertende künstlerische, künstlerisch-wissenschaftliche oder wissenschaftliche Befähigung besitzen.
@@ -1764,7 +1773,7 @@ Dienstzeit
 (5) Die vom Assistenten erbrachten wissenschaftlichen (künstlerischen) Leistungen sind nach Maßgabe besonderer Rechtsvorschriften im Rahmen einer späteren Grundausbildung für eine andere Verwendung im Bundesdienst angemessen zu berücksichtigen. Hiebei ist auf Antrag des Assistenten die Stellungnahme eines von ihm namhaft gemachten Experten einzuholen.
 
 ## § 49q
-<!-- {"label":"§ 49q","id":"NOR40031269","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 49q","id":"NOR40038823","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Entgelt
 § 49q. (1) Das jährliche Bruttoentgelt bei Vollbeschäftigung beträgt
@@ -1801,7 +1810,7 @@ Abfertigung
 - 4. 20% bei einer Aufnahme innerhalb von 48 Monaten zurückzuzahlen.
 
 ## § 49s
-<!-- {"label":"§ 49s","id":"NOR40019857","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49s","id":"NOR40034680","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 4. Unterabschnitt
 Staff Scientists
@@ -1810,7 +1819,7 @@ Allgemeines
 - 1. ein für die Verwendung in Betracht kommendes Doktoratsstudium abgeschlossen haben oder
 - 2. eine für die Verwendung in Betracht kommende und dem Doktorat gleich zu wertende künstlerische, künstlerisch-wissenschaftliche oder wissenschaftliche Befähigung besitzen.
 (2) Auf Staff Scientists sind anzuwenden:
-- 1. der Abschnitt 1 mit Ausnahme der §§ 2b bis 2d, 10 bis 14, 22 Abs. 2 bis 6, 22a, 27d, 29 sowie 30 Abs. 5 und 6 insoweit, als sich aus den folgenden Bestimmungen nicht anderes ergibt;
+- 1. der Abschnitt 1 mit Ausnahme der §§ 2b bis 2d, 10 bis 14, 22 Abs. 2 bis 6, 22a, 27d sowie 30 Abs. 5 und 6 insoweit, als sich aus den folgenden Bestimmungen nicht anderes ergibt;
 - 2. die §§ 49b bis 49e sowie § 49o und § 49p Abs. 2, 3 und 5 insoweit, als dies der Art ihrer Verwendung im Sinne der Organisationsvorschriften entspricht.
 (3) Arbeitsplätze für Staff Scientists dürfen von der Universitätsleitung nur dann eingerichtet werden, wenn
 - 1. in der betreffenden Organisationseinheit der Universität (Universität der Künste) der Bedarf nach einem solchen Arbeitsplatz besteht und
@@ -1842,7 +1851,7 @@ zugeordnet.
 (3) Die Aufgaben des Staff Scientist sind vom Institutsvorstand unter Berücksichtigung der Widmung des Arbeitsplatzes schriftlich festzulegen und bei Bedarf anzupassen. Der Staff Scientist und sein unmittelbarer Dienstvorgesetzter sind hiezu anzuhören. Der Staff Scientist hat seine dienstlichen Aufgaben persönlich und, soweit der Gegenstand nicht anderes erfordert, an der Universität (Universität der Künste) zu erfüllen.
 
 ## § 49v
-<!-- {"label":"§ 49v","id":"NOR40019860","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49v","id":"NOR40038824","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Entgelt
 § 49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
@@ -1978,7 +1987,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten und an Universitäten der Künste in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40013562","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40038825","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -2038,7 +2047,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 54e
-<!-- {"label":"§ 54e","id":"NOR40031277","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 54e","id":"NOR40038826","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
@@ -2055,7 +2064,7 @@ Krankenanstalt
 § 54f. § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 84 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40033180","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40034682","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Abschnitt IV
 Sonderbestimmungen für Vertragsprofessoren an Universitäten und
@@ -2065,7 +2074,7 @@ Vertragsdozenten
 (1a) Abs. 1 ist auf einen Vertragslehrer an Universitäten und Universitäten der Künste (§ 50) und auf einen Vertragsbediensteten des höheren Dienstes in wissenschaftlicher Verwendung mit einer für ihre Verwendung in Betracht kommenden Lehrbefugnis als Universitätsdozent anzuwenden, wenn sie organisationsrechtlich zur Gruppe der Universitätsassistenten (§ 29 UOG 1993, § 30 KUOG) gehören oder wie ein Vertragsassistent verwendet werden.
 (2) Ein vor der Überstellung allenfalls noch gemäß den §§ 52 oder 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
-(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6, 35 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 und 3, 3b, 4 Abs. 4, 4a, 10 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
 ## § 55a
@@ -2076,7 +2085,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor''.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40013564","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40038827","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
@@ -2132,7 +2141,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 56e
-<!-- {"label":"§ 56e","id":"NOR40031278","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 56e","id":"NOR40038828","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder
 zahnärztlichen Aufgaben im Rahmen einer öffentlichen
@@ -2141,7 +2150,7 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40034683","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 57","id":"NOR40034684","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Vertragsprofessoren
 Aufnahme
@@ -2233,7 +2242,7 @@ der Verwendungsgruppe K 5 die Entlohnungsgruppe k 5,
 der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40013567","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40038829","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -2368,15 +2377,13 @@ angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von 
 - 2. Vertragsbedienstete während ihrer Verwendung im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12117498","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 67","id":"NOR40034710","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Dienstliche Ausbildung
-§ 67. (1) Der Dienstgeber hat dafür zu sorgen, daß dem Vertragsbediensteten der Entlohnungsschemata v oder h die für die Erfüllung seiner dienstlichen Aufgaben erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten so rechtzeitig vermittelt werden, daß er die dienstliche Ausbildung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist erfolgreich absolvieren kann.
-(2) Die Vertragsbediensteten der Entlohnungsschemata v und h sind verpflichtet, innerhalb der für ihre Entlohnungsgruppe vorgesehenen Ausbildungsphase jene Grundausbildung erfolgreich zu absolvieren, die nach dem BDG 1979 und den auf Grund des BDG 1979 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für einen Beamten vorgesehen ist, der auf dem betreffenden Arbeitsplatz verwendet wird oder verwendet werden soll. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden.
-(3) Der Dienstgeber hat den Vertragsbediensteten der nach Abs. 2 in Betracht kommenden Grundausbildung und Dienstprüfung zuzuweisen. In der Grundausbildungsverordnung kann die Zuständigkeit zur Zuweisung zur Dienstprüfung der mit der Durchführung des vorangehenden Lehrganges beauftragten Stelle übertragen werden. Erfolgt die Zuweisung nicht so rechtzeitig, daß der Vertragsbedienstete sie innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
-(3a) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 dritter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
-(4) Der Dienstgeber kann anderweitige erfolgreiche Ausbildungen und Prüfungen des Vertragsbediensteten auf die Grundausbildung insoweit anrechnen, als dies mit Rücksicht auf die Aufgabenstellung des Arbeitsplatzes zweckmäßig erscheint.
-(5) Soweit die Abs. 1 bis 4 nicht anderes anordnen, sind die für die Beamten geltenden Bestimmungen über die Grundausbildung unabhängig davon, ob der Vertragsbedienstete die Planstelle eines Bundesbeamten anstrebt, anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen, die für die Zulassung (Zuweisung) zur Grundausbildung oder zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB Abschluß eines Hochschulstudiums, Ablegung der Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
+§ 67. (1) Der 3. Abschnitt des Allgemeinen Teils des BDG 1979 ist nach Maßgabe der Abs. 2 bis 4 auf Vertragsbedienstete anzuwenden. Nicht anzuwenden sind die Bestimmungen, die für die Zuweisung zur Grundausbildung oder für die Zulassung zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB den Abschluss eines Hochschulstudiums oder die Ablegung der Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
+(2) Die Vertragsbediensteten der Entlohnungsschemata v und h sind verpflichtet, jene Grundausbildung zu absolvieren, die nach dem BDG 1979 und den auf Grund des BDG 1979 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für einen Beamten vorgesehen ist, der auf dem betreffenden Arbeitsplatz verwendet wird oder verwendet werden soll. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden. Der Dienstgeber hat dafür zu sorgen, dass dem Vertragsbediensteten der Entlohnungsschemata v oder h die Grundausbildung so rechtzeitig vermittelt wird, dass er die Dienstprüfung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Ausbildungsphase ablegen kann.
+(3) Der Dienstgeber hat den Vertragsbediensteten der nach Abs. 2 in Betracht kommenden Grundausbildung zuzuweisen. Erfolgt die Zuweisung nicht so rechtzeitig, dass der Vertragsbedienstete die Grundausbildung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist abschließen kann, gilt die Ausbildungsphase abweichend von § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
+(4) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 zweiter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40010590","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2424,7 +2431,7 @@ Ist jedoch in diesen Fällen der Arbeitsplatz, mit dem der Vertragsbedienstete b
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40013568","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 71","id":"NOR40038830","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
 § 71. (1) Das Monatsentgelt des vollbeschäftigten
@@ -2494,7 +2501,7 @@ _____________________________________________________________________
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40013569","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 72","id":"NOR40038831","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Höhe des Monatsentgelts während der Ausbildungsphase
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
@@ -2557,7 +2564,7 @@ _____________________________________________________________________
 21 1 750,0 1 629,3 1 589,6
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40031281","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 73","id":"NOR40038832","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2588,7 +2595,7 @@ v4/3, h2/3 72,5
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40013571","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 74","id":"NOR40038833","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
@@ -2698,14 +2705,20 @@ eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BP
 **Verschwiegenheitspflicht sonstiger Organe**
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
-## § 80
-<!-- {"label":"§ 80","id":"NOR40013541","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40034712","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Abschnitt VIII
-Übergangsbestimmungen
-1. Unterabschnitt
-Allgemeine Übergangsbestimmungen
-Befristung von Dienstverhältnissen in besonderen Fällen
+**Abschnitt VIII**
+**Übergangsbestimmungen**
+**1. Unterabschnitt**
+**Allgemeine Übergangsbestimmungen**
+**Wahrnehmung der Dienstgeberzuständigkeit**
+§ 79a. § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, gilt für den Wirkungsbereich des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassene Verordnung des jeweiligen Bundesministers in Kraft tritt.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40034713","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Befristung von Dienstverhältnissen in besonderen Fällen**
 § 80. Für Vertragsbedienstete,
 - 1. deren Dienstverhältnis vor dem 1. Jänner 1999 begonnen hat oder
 - 2. deren Dienstverhältnis erst nach Ablauf des Jahres 1998 begonnen hat, die aber während eines vor dem Beginn des Jahres 1999 gelegenen Zeitraumes in einem Bundesdienstverhältnis gestanden sind,
@@ -2716,6 +2729,12 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 
 **Verjährung**
 § 81. Die Verjährungsbestimmungen des § 18a sind auf alle im § 18a Abs. 1 und 2 umschriebenen Forderungen anzuwenden, über die bis zum 1. Juli 1997 noch nicht rechtskräftig entschieden worden ist. Dies gilt jedoch nicht für solche Forderungen, die Gegenstand eines am 1. Juli 1997 anhängigen Gerichtsverfahrens sind.
+
+## § 81a
+<!-- {"label":"§ 81a","id":"NOR40034714","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Vorschuss**
+§ 81a. § 25 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, um die ab dem 1. Jänner 2003 angesucht wird. Auf Vorschüsse, um die vor diesem Zeitpunkt angesucht wurde, ist § 25 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40034716","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -2760,6 +2779,13 @@ gestellt werden.
 - 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
 nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
 (16) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1. September 2002 erfolgen, ist anstelle des § 26 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 § 26 Abs. 3 in der bis zum 31. August 2002 geltenden Fassung weiterhin anzuwenden.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40034717","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+Heimaturlaub
+§ 82a. (1) Hat ein Vertragsbediensteter am 1. Jänner 2003 die für seinen Dienstort gemäß § 2 Abs. 1 der Heimaturlaubsverordnung, BGBl. Nr. 120/1985, zuletzt geändert durch die Verordnung BGBl. II Nr. 174/2002, erforderliche Verwendungsdauer vollendet, so ist auf den fälligen Heimaturlaub die bisherige Regelung anzuwenden.
+(2) Befindet sich ein Vertragsbediensteter am 1. Jänner 2003 im Heimaturlaub, so ist auf diesen Heimaturlaub die bisherige Regelung anzuwenden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -3000,7 +3026,7 @@ Abfertigung der Vertragslehrer
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40013572","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 95","id":"NOR40038834","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Abschnitt IX
 Schlußbestimmungen
