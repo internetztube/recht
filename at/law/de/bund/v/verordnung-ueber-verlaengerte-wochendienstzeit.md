@@ -27,6 +27,21 @@ language_status: "official"
 - d) Personen, die nach § 11a des Wehrgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 96/1969 in einer Offiziersfunktion verwendet werden,
 beträgt 41 Stunden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12099904","since":"1982-05-23"} -->
+
+(Anm.: § 3 aufgehoben durch die Verordnung BGBl. Nr. 17/1982)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12099905","since":"1982-05-23"} -->
+
+(Anm.: § 4 aufgehoben durch die Verordnung BGBl. Nr. 17/1982)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12099906","since":"1982-05-23"} -->
+
+(Anm.: § 5 aufgehoben durch die Verordnung BGBl. Nr. 17/1982)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096849","since":"1975-01-01"} -->
 
