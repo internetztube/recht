@@ -21,7 +21,7 @@ Definitionen
 (2) Unter Meßgeräteteilen im Sinne dieser Verordnung sind einzelne, meßtechnisch bedeutsame Teile oder Zusatzeinrichtungen zu verstehen, die bei mehreren Meßgeräten Verwendung finden können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12153292","since":"1993-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12153418","since":"1994-01-01"} -->
 
 Abschnitt II
 Arten der Zulassung
@@ -33,7 +33,7 @@ Arten der Zulassung
 (4) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12153293","since":"1993-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12153419","since":"1994-01-01"} -->
 
 Abschnitt III
 Antrag auf Zulassung
@@ -45,7 +45,7 @@ Antrag auf Zulassung
 (3) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12153294","since":"1993-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12153420","since":"1994-01-01"} -->
 
 § 4. (1) Der Antrag hat zu enthalten:
 - 1. Name und Anschrift des Antragstellers;
@@ -216,6 +216,50 @@ Das Bundesamt für Eich- und Vermessungswesen hat die Ordnungszahlen festzulegen
 <!-- {"label":"§ 21","id":"NOR12153311","since":"1993-01-01"} -->
 
 § 21. Die Größe der Stempel, die nach dem jeweiligen Verwendungszweck in Frage kommenden Arten ihrer Ausführung sowie die Größe und Form der Ziffern sind vom Bundesamt für Eich- und Vermessungswesen festzusetzen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12153312","since":"1994-01-01"} -->
+
+**Abschnitt IX**
+**EWG-Zulassungsbezeichnungen und EWG-Eichstempel**
+§ 22. Die EWG-Zulassungsbezeichnungen haben das folgende Aussehen:
+- 1. Das Zeichen für die EWG-Bauartzulassung hat die Form eines stilisierten „Epsilon”. Es enthält für die vom Bundesamt für Eich- und Vermessungswesen zugelassenen Meßgeräte im oberen Teil den Buchstaben „A” sowie die letzten zwei Ziffern des Zulassungsjahres (JJ). Die Kennzeichnung im unteren Teil weist auf die Art oder Bauart des Meßgerätes oder Meßgeräteteiles hin:
+(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+- 2. Bei einer beschränkten EWG-Bauartzulassung wird vor das Zeichen nach Z 1 der Buchstabe „P” von gleicher Größe gesetzt:
+(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+- 3. Das Zeichen für allgemein zur EWG-Ersteichung zugelassene Meßgeräte hat die Form eines stilisierten spiegelbildlichen „Epsilon”:
+(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+- 4. Das EWG-Zulassungszeichen eines Meßgerätes, für das keine EWG-Ersteichung vorgeschrieben ist, besteht aus dem Zeichen nach Z 1 in einem Sechseck:
+(Anm.: Zeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12153313","since":"1994-01-01"} -->
+
+§ 23. Der EWG-Eichstempel besteht aus dem Eichzeichen (gleichzeitig Sicherungszeichen) und dem Jahreszeichen. Diese haben folgendes Aussehen:
+- 1. Das Eichzeichen für die EWG-Ersteichung besteht aus einem stilisierten „e”. Es enthält in der oberen Hälfte das Kennzeichen „A” sowie in der unteren Hälfte die Ordnungszahlen der prüfenden Eichbehörde gemäß § 19 Abs. 2 Z 2:
+(Anm.: Eichzeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+- 2. Das Jahreszeichen für die EWG-Ersteichung besteht aus den beiden letzten Ziffern des Jahres der Eichung (JJ) in einer sechseckigen Umrandung:
+(Anm.: Jahreszeichen nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+- 3. Eichstempel für die EWG-Ersteichung von Längenmaßen, der an Stelle des Zeichens nach Z 1 und 2 verwendet werden kann:
+(Anm.: Eichstempel nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12153314","since":"1994-01-01"} -->
+
+§ 24. (1) Die EWG-Ersteichung kann in einem oder mehreren Vorgängen erfolgen.
+(2) Wenn in den Eichvorschriften nichts anderes festgelegt ist,
+- 1. erfolgt die EWG-Ersteichung in einem einzigen Vorgang bei Meßgeräten, die beim Verlassen des Herstellungsbetriebs ein einheitliches Ganzes darstellen, dh. die grundsätzlich ohne vorherige Zerlegung an den Gebrauchsort überführt werden können;
+- 2. erfolgt die EWG-Ersteichung in zwei oder mehr Vorgängen bei Meßgeräten, deren ordnungsgemäße Arbeitsweise von den Einbau- bzw. Verwendungsbedingungen abhängt.
+Dabei soll der erste Teil des Eichvorgangs ermöglichen, vor allem die Übereinstimmung des Meßgerätes mit der zugelassenen Bauart oder - bei nicht bauartzulassungspflichtigen Geräten - mit den einschlägigen Vorschriften zu gewährleisten.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12153315","since":"1994-01-01"} -->
+
+§ 25. (1) Ist in den Eichvorschriften der Ort der EWG-Ersteichung nicht festgelegt, so erfolgt bei den in einem Vorgang geprüften Meßgeräten die Eichung an dem von der Eichbehörde hierfür bestimmten Ort.
+(2) Bei den in zwei oder mehr Vorgängen geprüften Meßgeräten hat der letzte Eichvorgang am Aufstellungsort zu erfolgen.
+(3) Insbesondere dann, wenn die Eichung nicht in ständigen Amtsstellen vorgenommen wird, kann die Eichbehörde vom Antragsteller verlangen,
+- 1. ihm die Normalgeräte sowie die angemessenen Prüfungshilfsmittel und das fachkundige Personal zur Verfügung zu stellen, die für die Eichung erforderlich sind,
+- 2. eine Ausfertigung der EWG-Zulassungsbescheinigung vorzulegen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12153316","since":"1993-01-01"} -->
