@@ -531,12 +531,34 @@ Einreihung in Entlohnungsschemas
 § 39. (1) Die Vertragslehrer sind, sofern im Abs. 2 nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
 (2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12099609","since":"1981-07-01","amended_by":"BGBl. Nr. 307/1981"} -->
+
+Entlohnungsgruppen des Entlohnungsschemas I L
+§ 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
+(2) Die im § 161 des Beamten-Dienstrechtsgesetzes 1979 und in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
+der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
+der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
+der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
+der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
+der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
+der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
+(3) Neben den durch Abs. 2 festgelegten Voraussetzungen für die Einreihung in die Entlohnungsgruppen I L gelten weiters die in der Anlage zu diesem Absatz angeführten Voraussetzungen.
+(4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12098104","since":"1977-06-01","amended_by":"BGBl. Nr. 319/1977"} -->
 
 Überstellung
 § 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
 (2) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist bei Anwendung des § 15 Abs. 8 die Ergänzungszulage von dem Monatsentgelt zu berechnen, das dem Vertragslehrer im Entlohnungsschema II L unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes gebührt hätte.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12099610","since":"1981-07-01","amended_by":"BGBl. Nr. 307/1981"} -->
+
+Entlohnungsgruppen des Entlohnungsschemas II L
+§ 43. (1) Das Entlohnungsschema II L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
+(2) Für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L sind die Bestimmungen des § 40 Abs. 2 bis 4 anzuwenden.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
@@ -664,6 +686,13 @@ Artikel IV
 **(Anm.: aus BGBl. Nr. 165/1961, zu § 22, BGBl. Nr. 86/1948)**
 (1) Die Bestimmungen der auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der bisher geltenden Fassung erlassenen Reisegebührenvorschrift 1955, BGBl. Nr. 113, bleiben als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der Fassung des Artikels I Z 15 dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
 (2) (Anm.: Gegenstandslos)
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161334","since":"1981-07-01"} -->
+
+**Artikel VI**
+**(Anm.: aus BGBl. Nr. 307/1981, zu den §§ 13 und 40 Abs. 2, BGBl. Nr. 86/1948)**
+Die §§ 186 bis 188, 193 Abs. 2 und 198 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sind auf die entsprechenden Vertragsbediensteten des Entlohnungsschemas II und auf die entsprechenden Vertragslehrer sinngemäß anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12098121","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
