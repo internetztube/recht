@@ -2484,9 +2484,9 @@ Die Dienstzulage beträgt im Fall der Z 1 50 vH und im Fall der Z 2 75 vH der im
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161444","since":"1987-01-01"} -->
 
-**Artikel VII**
-**(Anm.: aus BGBl. Nr. 387/1986, zu § 62a Abs. 2, 3 und 5, BGBl. Nr. 54/1956)**
-Auf die Vergütung nach § 62a Abs. 2, 3 und 5 des Gehaltsgesetzes 1956 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
+Artikel VII
+(Anm.: Zu den §§ 28 ff des Gehaltsgesetzes BGBl. Nr. 54/1956)
+Die für die Zeiträume nach Ablauf des Jahres 1986 ausgezahlten Bezüge sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161445","since":"1986-08-01"} -->
