@@ -1,0 +1,104 @@
+---
+title: "Bundesbediensteten-Sozialplangesetz"
+short: "BB-SozPG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 138/1997"
+source_id: "10009047"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesbediensteten-Sozialplangesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12112864","since":"1997-12-30"} -->
+
+**1. Abschnitt**
+**Allgemeine Bestimmungen**
+**Sachlicher Geltungsbereich**
+§ 1. Dieses Bundesgesetz gilt für Bundesbeamte, die einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesen sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12112865","since":"1997-12-30"} -->
+
+**Karenzurlaub vor Ruhestandsversetzung**
+§ 2. (1) Einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesene Beamte können frühestens mit dem Monatsersten, der der Vollendung ihres 55. Lebensjahres folgt, von Amts wegen unter Entfall der Bezüge beurlaubt (karenziert) werden, wenn keine wichtigen dienstlichen Gründe entgegenstehen und der Beamte
+- 1. der Karenzierung vor Antritt des Karenzurlaubes schriftlich zustimmt,
+- 2. abweichend von § 15 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, gleichzeitig die schriftliche Erklärung abgibt, spätestens mit dem 30. Juni oder 31. Dezember, der jeweils auf die Vollendung seines 60. Lebensjahres folgt, aus dem Dienststand ausscheiden zu wollen und
+- 3. sich vor Antritt des Karenzurlaubes schriftlich verpflichtet, während des Karenzurlaubes keine erwerbsmäßige Nebenbeschäftigung auszuüben, aus der er ein die jeweilige Geringfügigkeitsgrenze nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigendes Entgelt bezieht.
+(2) Auf Karenzurlaube nach Abs. 1 sind die §§ 75 bis 75b BDG 1979 nicht anzuwenden.
+(3) Karenzurlaube nach Abs. 1 sind für zeitabhängige Rechte zu berücksichtigen.
+(4) Der Beamte kann die Erklärung nach Abs. 1 Z 2 nicht widerrufen. Er ist zu dem in der Erklärung angegebenen Datum in den Ruhestand zu versetzen.
+(5) Die Dienstbehörde hat nach § 2 karenzierte Beamte vor Antritt des Karenzurlaubes auf die Möglichkeit einer Aufrechterhaltung der Krankenversicherung gemäß § 7 Abs. 2 Z 3 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, hinzuweisen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12112867","since":"1997-12-30"} -->
+
+**Maßnahmen, die aus sozialen Gründen getroffen werden können**
+§ 4. (1) Die ausgegliederte Einrichtung kann nach § 2 karenzierten Beamten aus sozialen Gründen monatlich wiederkehrende Geldleistungen zahlen, deren Höhe in einer Betriebsvereinbarung nach § 97 Abs. 1 Z 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, oder gleichartigen bundesgesetzlichen Bestimmungen zu regeln ist. Von solchen Geldleistungen ist von der ausgegliederten Einrichtung kein Beitrag zur Deckung des Pensionsaufwandes an den Bund zu leisten. Solche Geldleistungen gelten als Einkünfte aus nichtselbständiger Arbeit im Sinne des § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
+(2) In einer Betriebsvereinbarung nach Abs. 1 kann weiters geregelt werden, daß die ausgegliederte Einrichtung aus sozialen Gründen
+- 1. ganz oder teilweise auf die Pensionsbeiträge der nach § 2 karenzierten Beamten verzichten und
+- 2. nach § 2 karenzierten Beamten, die eine Aufrechterhaltung der Krankenversicherung nach § 7 Abs. 2 Z 3 B-KUVG in Anspruch nehmen, die dem Dienstnehmerbeitrag in der Krankenversicherung entsprechenden Beitragsteile ganz oder teilweise ersetzen kann.
+(3) Hält der karenzierte Beamte die Verpflichtung zur Nichtausübung einer erwerbsmäßigen Nebenbeschäftigung nach § 2 Abs. 1 Z 3 nicht ein, ruht ein allfälliger Anspruch auf monatlich wiederkehrende Geldleistungen nach Abs. 1 gegenüber der ausgegliederten Einrichtung auf die Dauer der erwerbsmäßigen Nebenbeschäftigung. Ein Anspruch auf Nachzahlung der wiederkehrenden Geldleistungen nach Beendigung der erwerbsmäßigen Nebenbeschäftigung besteht nicht.
+(4) Der Bund haftet jedem nach § 2 karenzierten Beamten für die Befriedigung seiner nach den Abs. 1 und 2 gegen die ausgegliederte Einrichtung erwachsenden Forderungen wie ein Ausfallbürge (§ 1356 ABGB).
+(5) Leistungen nach den Abs. 1 und 2 begründen keine Pflichtversicherung des karenzierten Beamten in der gesetzlichen Sozialversicherung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12112868","since":"1997-12-30"} -->
+
+**Zeitlicher Geltungsbereich**
+§ 5. (1) Die §§ 2 bis 4 gelten für Einrichtungen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ausgegliedert sind, bis zum Ablauf des 31. Dezember 2002. Für nach diesem Zeitpunkt ausgegliederte Einrichtungen gelten die §§ 2 bis 4 jeweils in den ersten fünf Jahren nach der Wirksamkeit der Ausgliederung.
+(2) Auf vor Ablauf der Geltung angetretene Karenzurlaube nach § 2 sind die §§ 2 bis 4 weiterhin anzuwenden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12112869","since":"1997-12-30"} -->
+
+**Beschäftigungsausmaß**
+§ 6. Mit Zustimmung des Beamten kann seine regelmäßige Wochendienstzeit abweichend von § 50a BDG 1979 bis auf ein Viertel des für die Vollbeschäftigung vorgesehenen Ausmaßes herabgesetzt werden. Zeiten der Herabsetzung der Wochendienstzeit unter die Hälfte des für die Vollbeschäftigung vorgesehenen Ausmaßes sind abweichend von § 8 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, nur zur Hälfte für die Vorrückung wirksam.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12112870","since":"1997-12-30"} -->
+
+**Karenzurlaub**
+§ 7. Geht ein Beamter im Rahmen eines Karenzurlaubes nach § 75 BDG 1979 ein privatrechtliches Dienstverhältnis zur ausgegliederten Einrichtung, der er zur dauernden Dienstleistung zugewiesen ist, ein, so ist die Zeit dieses Karenzurlaubes nicht bei der Berechnung der Gesamtdauer des Karenzurlaubes nach § 75 Abs. 3 Z 1 BDG 1979 zu berücksichtigen. Auf solche Karenzurlaube sind nicht anzuwenden:
+- 1. § 75a Abs. 2 BDG 1979 und
+- 2. § 308 Abs. 4 erster Satz ASVG.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12112871","since":"1997-12-30"} -->
+
+**Leistungsorientierte Zuschläge**
+§ 8. Die ausgegliederte Einrichtung kann ihr zur Dienstleistung zugewiesenen Beamten wegen besonderer Leistungen nicht ruhegenußfähige Zuschläge zum Monatsbezug auszahlen. Von diesen Zuschlägen ist von der ausgegliederten Einrichtung kein Beitrag zur Deckung des Pensionsaufwandes an den Bund zu leisten.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12112872","since":"1997-12-30"} -->
+
+**2. Abschnitt**
+**Sonderbestimmungen für die Post und Telekom Austria**
+**Aktiengesellschaft und deren Tochterunternehmen**
+§ 9. (1) Für die Dauer des Karenzurlaubes nach § 2 hat der Beamte gegenüber der Post und Telekom Austria Aktiengesellschaft oder einem Unternehmen, an dem die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist, Anspruch auf monatlich wiederkehrende Geldleistungen in Höhe von 80%
+- 1. des Monatsbezuges gemäß § 3 Abs. 2 des Gehaltsgesetzes 1956, der seiner besoldungsrechtlichen Stellung im Zeitpunkt der Karenzierung entspricht, und
+- 2. der Sonderzahlungen.
+(2) Der von der Post und Telekom Austria Aktiengesellschaft oder einem Unternehmen, an dem die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist, an den Bund zu leistende Ersatzbetrag nach § 3 beträgt für jeden nach § 2 karenzierten Beamten 130 000 S.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12112873","since":"1997-12-30"} -->
+
+**3. Abschnitt**
+§ 10 (Anm.: Änderung des Poststrukturgesetzes, BGBl. Nr. 201/1996)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12112874","since":"1997-12-30"} -->
+
+**4. Abschnitt**
+**Schlußbestimmungen**
+**Verweisungen auf andere Bundesgesetze**
+§ 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese - sofern nicht ausdrücklich anderes angeordnet wird - in der jeweils geltenden Fassung anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12112875","since":"1997-12-30"} -->
+
+**Vollziehung**
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
