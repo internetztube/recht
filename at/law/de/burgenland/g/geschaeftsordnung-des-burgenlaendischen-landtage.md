@@ -12,6 +12,677 @@ language_status: "official"
 
 # Geschäftsordnung des Burgenländischen Landtages
 
+## § 1
+<!-- {"label":"§ 1","id":"LBG12002424","since":"1982-10-04"} -->
+
+**I. Einberufung und Bildung des Landtages**
+**§ 1**
+**Aufgaben des Landtages**
+Der Landtag übt die Gesetzgebung des Landes aus und wirkt an der Vollziehung nach Maßgabe der Landesverfassung mit.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12002425","since":"1982-10-04"} -->
+
+**§ 2**
+**Verhandlungssprache**
+Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Ausschüsse.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12002426","since":"1982-10-04"} -->
+
+**§ 3**
+**Einberufung zur ersten Sitzung**
+(1) Der neue Landtag ist vom Präsidenten des alten Landtages schriftlich so einzuberufen, daß die Abhaltung seiner ersten Sitzung innerhalb von vier Wochen nach der Wahl möglich ist.
+(2) Die Landtagsabgeordneten haben sich zu der in der Einladung festgesetzten Stunde im angegebenen Sitzungssaal zu versammeln.
+(3) Der Präsident des alten Landtages eröffnet die Sitzung und führt bis zur Wahl des neuen Präsidenten den Vorsitz.
+(4) Er hat zwei Landtagsabgeordnete zur vorläufigen Besorgung der Geschäfte der Schriftführer zu berufen. Diese dürfen nicht derselben politischen Partei angehören.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12002427","since":"1982-10-04"} -->
+
+**§ 4**
+**Angelobung der Landtagsabgeordneten**
+(1) Die Landtagsabgeordneten haben bei ihrem Eintritt in den Landtag über Aufforderung des Präsidenten des alten Landtages durch die Worte „Ich gelobe“ unverbrüchliche Treue der Republik Österreich und dem Burgenland, stete und volle Beachtung der Gesetze und gewissenhafte Erfüllung ihrer Pflichten zu geloben.
+(2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40010638","since":"1982-10-04"} -->
+
+**Wahl der Präsidenten des Landtages**
+§ 5. (1) Der Landtag wählt aus seiner Mitte den Präsidenten, den Zweiten Präsidenten und den Dritten Präsidenten. Die Präsidenten bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt, bis der neue Landtag die neuen Präsidenten gewählt hat.
+(2) Der Präsident, der Zweite Präsident und der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Präsident zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
+(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 7 zu wählen.
+(4) Der Präsident wird vom Landtag auf Grund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten parei mit mindestens der Hälfte der abgegebenen Stimmen gewählt. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(6) Die Erstattung des Wahlvorschlages für den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
+(7) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 und 8 gewählt.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40010639","since":"1982-10-04"} -->
+
+**Abberufung der Präsidenten des Landtages**
+§ 6. (1) Der Landtag kann den Präsidenten, den Zweiten Präsidenten sowie den Dritten Präsidenten auf Grund eines Mißtrauensantrages durch Beschluß abberufen.
+(2) Ein Mißtrauensantrag gegen den Präsidenten kann gültig nur von mehr als der Hälfte der Mitglieder des Landtages gestellt werden. Ein Mißtrauensantrag gegen den Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
+(3) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Stimme mehr als der einfachen Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
+(4) Wurden die Präsidenten in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einer Stimme mehr als der einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12002428","since":"1982-10-04"} -->
+
+**§ 7**
+**Vertretung der Präsidenten des Landtages**
+(1) Im Falle der Verhinderung wird der Präsident durch den Zweiten Präsidenten und bei dessen Verhinderung durch den Dritten Präsidenten vertreten.
+(2) Der Präsident kann sich bei der Führung des Vorsitzes im Landtag durch den Zweiten Präsidenten oder den Dritten Präsidenten vertreten lassen.
+(3) Wenn die gewählten Präsidenten an der Ausübung ihres Amtes verhindert oder ihre Ämter erledigt sind, führt der an Jahren älteste Landtagsabgeordnete den Vorsitz im Landtag, sofern er an der Ausübung seiner Funktionen nicht gehindert ist und einer Partei angehört, die im Zeitpunkt der Verhinderung der Gewählten oder der Erledigung der Ämter im Präsidium des Landtages vertreten war; dieser Landtagsabgeordnete hat den Landtag sofort einzuberufen und nach Eröffnung der Sitzung die Wahl von drei Vorsitzenden, welche die Funktionen der verhinderten Präsidenten übernehmen oder im Falle der Erledigung der Ämter, die Wahl der Präsidenten vornehmen zu lassen.
+(4) Wenn er dieser Pflicht binnen drei Tagen, vom Eintritt der Verhinderung der Präsidenten oder der Erledigung der Ämter an gerechnet, nicht nachkommt, gehen die vorher genannten Rechte an den nächsten jeweils ältesten Landtagsabgeordneten über, bei dem die im Absatz 3 angeführten Voraussetzungen zutreffen.
+(5) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens einer der an der Ausübung ihrer Funktionen verhinderten Präsidenten sein Amt wieder ausüben kann.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40010640","since":"1982-10-04"} -->
+
+**Wahl der Mitglieder der Landesregierung**
+§ 8. (1) Die Landesregierung wird vom Landtag für die Dauer der Gesetzgebungsperiode in der ersten Sitzung des Landtages gewählt. Die Mitglieder der Landesregierung bleiben jedoch auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt bis die neue Landesregierung gewählt ist.
+(2) Der Landeshauptmann, der Landeshauptmann-Stellvertreter und die übrigen Mitglieder der Landesregierung werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Mandat in der Landesregierung zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
+(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Landeshauptmann, der Landeshauptmann-Stellvertreter und die übrigen Mitglieder der Landesregierung nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
+(4) Der Landeshauptmann wird vom Landtag auf Grund eines Wahlvorschlages der mandatsstärksten, bei gleicher mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei mit mindestens der Hälfte der abgegebenen Stimmen gewählt. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Landeshauptmann in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(5) Der Landeshauptmann-Stellvertreter wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Landeshauptmann-Stellvertreter ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Landeshauptmann-Stellvertreter in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
+(6) Erhält der Wahlvorschlag der mandatsstärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei nicht die erforderliche Stimmenanzahl und stellt diese Partei auch auf Grund eines gesonderten Wahlganges nicht den Landeshauptmann, dann steht dieser Partei das Vorschlagsrecht für die Wahl des Landeshauptmann-Stellvertreters zu. Der zweite und dritte Satz des Absatzes 5 sind anzuwenden.
+(7) Die übrigen Mitglieder der Landesregierung werden unter Einrechnung des Landeshauptmannes und des Landeshauptmann-Stellvertreters nach den Grundsätzen der Verhältniswahl wie folgt gewählt:
+- 1. Die Zahl der nach dem Verhältniswahlrecht den einzelnen Parteien zukommenden Mandate ist wie folgt zu berechnen:
+Die Zahlen der Mandate der einzelnen Parteien im Landtag sind, nach ihrer Größe geordnet, nebeneinander zu schreiben; unter jede dieser Zahlen ist die Hälfte zu schreiben, darunter das Drittel, das Viertel usw. Alle so angeschriebenen Zahlen sind nach ihrer Größe geordnet und beginnend mit der größten Zahl, mit Leitzahlen (1, 2, 3 usw.) bis zu jener Zahl zu numerieren, die der Anzahl der zu vergebenden Mandate entspricht. Die auf diese Weise mit der letzten Leitzahl bezeichnete Zahl ist die Wahlzahl. Jede Partei erhält soviele Mandate, wie die Wahlzahl in der Zahl ihrer Mandate im Landtag enthalten ist.
+- 2. Haben danach zwei oder mehrere Parteien den gleichen Anspruch auf ein oder mehrere Mandate, ist unter Zugrundelegung der Parteilandessummen sinngemäß wie unter Ziffer 1 vorzugehen. Ist auch hiedurch eine Zuteilung von Mandaten nicht möglich, entscheidet das Los.
+- 3. Die Wahl erfolgt auf Grund von Wahlvorschlägen jener Parteien, denen die betreffenden Mandate in der Landesregierung zukommen. Die auf den Wahlvorschlägen genannten Bewerber sind gewählt, wenn die Wahlvorschläge mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, die die Wahlvorschläge eingebracht haben, erhalten. Erhalten diese Wahlvorschläge nicht die erforderliche Stimmenanzahl, dann werden die betreffenden Mitglieder der Landesregierung in einem gesonderten Wahlgang ohne Bindung an diese Wahlvorschläge mit einfacher Stimmenmehrheit gewählt.
+(8) Erstattet eine Partei, der gemäß Absatz 7 Mandate in der Landesregierung zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder der Landesregierung mit einfacher Stimmenmehrheit gewählt.
+(9) Die Wahlvorschläge für die Mitglieder der Landesregierung sind gültig, wenn sie von mehr als der Hälfte der Landtagsabgeordneten jener Parteien unterzeichnet sind, die die Wahlvorschläge eingebracht haben.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG12002429","since":"1982-10-04"} -->
+
+**§ 9**
+**Angelobung der Mitglieder der Landesregierung**
+(1) Der Landeshauptmann leistet bei Antritt seines Amtes vor dem Landtag das Gelöbnis: „Ich gelobe, daß ich die Verfassung und alle Gesetze des Landes getreu beachten und meine Pflichten nach bestem Wissen und Gewissen erfüllen werde.“
+(2) Die übrigen Mitglieder der Landesregierung leisten dieses Gelöbnis vor dem Landtag in die Hand des Landeshauptmannes.
+(3) Die Bestellungsurkunden des Landeshauptmannes und der übrigen Mitglieder der Landesregierung sind vom Präsidenten des Landtages mit dem Tag der Angelobung gemäß Absatz 1 und 2 auszufertigen und, soweit es sich um die übrigen Mitglieder der Landesregierung handelt, vom Landeshauptmann gegenzuzeichnen.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG40010641","since":"1982-10-04"} -->
+
+**Landtagsklubs**
+§ 10. (1) Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs sowie jede Neubestellung der Obmänner und der geschäftsführenden Obmänner sind dem Präsidenten des Landtages schriftlich mitzuteilen.
+(2) Den Klubs sind zur Erfüllung ihrer parlamentarischen Aufgaben das erforderliche Personal und die notwendigen Sacheinrichtungen zur Verfügung zu stellen.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40010642","since":"1982-10-04"} -->
+
+Präsidialkonferenz
+§ 11. (1) Die Präsidenten des Landtages, die Obmänner und geschäftsführenden Obmänner der Klubs sind Mitglieder der Präsidialkonferenz.
+(2) Die Präsidialkonferenz ist ein beratendes Organ. Sie wird vom Präsidenten einberufen und geleitet. Die Einberufung hat zu erfolgen, wenn dies ein Mitglied verlangt. Die Präsidialkonferenz erstattet insbesondere Vorschläge zur Erstellung und Durchführung der Arbeitspläne, zur Festlegung der Tagesordnungen und der Sitzungszeiten des Landtages, zur Zuweisung von Vorlagen an die Ausschüsse sowie zur Koordinierung der Sitzungszeiten der Ausschüsse.
+(3) Der Präsident erläßt nach Beratung in der Präsidialkonferenz die Hausordnung.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12002430","since":"1982-10-04"} -->
+
+**II. Geschäftsführung der Präsidenten des Landtages und Landtagsdirektion**
+**§ 12**
+**Geschäftsführung des Präsidenten des Landtages**
+(1) Der Präsident wacht darüber, daß die Würde und die Rechte des Landtages gewahrt, die dem Landtag obliegenden Aufgaben erfüllt und die Verhandlungen ohne unnötigen Aufschub durchgeführt werden.
+(2) Der Präsident hat den Ort, die Tagesordnung und die Dauer jeder Sitzung des Landtages zu bestimmen, führt den Vorsitz, leitet die Verhandlungen, eröffnet und schließt die Sitzungen.
+(3) Er handhabt die Geschäftsordnung und achtet auf deren Einhaltung, erteilt das Wort, stellt die Fragen zur Abstimmung und spricht das Ergebnis aus.
+(4) Der Präsident führt die erforderlichen Zuweisungen der im § 20 Abs. 1 aufgezählten Verhandlungsgegenstände in der auf ihr Einlangen folgenden Sitzung des Landtages an die Ausschüsse durch.
+(5) Er hat das Recht der Entgegennahme und der Zuteilung aller an den Landtag gelangenden Schriftstücke.
+(6) Wahlen auf die Tagesordnung zu stellen, ist der Präsident jederzeit berechtigt.
+(7) Er handhabt die Hausordnung und hat für die Aufrechterhaltung der Ruhe und Ordnung im Sitzungssaal und in den Räumen des Landtages zu sorgen. Er ist jederzeit, insbesondere im Falle einer Störung, berechtigt, die Sitzung auf längstens 48 Stunden zu unterbrechen oder zu schließen; er kann die Entfernung einzelner Ruhestörer und die Räumung der Galerie verfügen.
+(8) Dem Präsidenten obliegt die Vertretung des Landtages und seiner Ausschüsse nach außen. Er unterzeichnet schriftliche Ausfertigungen, die vom Landtag ausgehen.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG40010643","since":"1982-10-04"} -->
+
+Gemeinsam auszuübende Rechte der Präsidenten des Landtages
+§ 13. (1) Der Präsident bereitet im Einvernehmen mit dem Zweiten und Dritten Präsidenten den Voranschlag betreffend den Landtag vor und übermittelt ihn samt Anlagen der Landesregierung.
+(2) Der Präsident hat im Einvernehmen mit dem Zweiten und Dritten Präsidenten im Rahmen des beschlossenen Landesvoranschlages die Ausgaben für den Landtag zu bewilligen. Ebenso ist vorzugehen bei der Auswahl des Personals und dessen Zuweisung an die Landtagsklubs (§ 10 Absatz 2).
+(3) Der Präsident kann im Einvernehmen mit dem Zweiten und Dritten Präsidenten Änderungen im Text eines Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vornehmen.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG40010644","since":"1982-10-04"} -->
+
+Landtagsdirektion
+§ 14. (1) Zur Besorgung der parlamentarischen Dienste und der Verwaltungsangelegenheiten im Bereich des Landtages ist die Landtagsdirektion berufen, die dem Präsidenten des Landtages untersteht. Sie ist die ständige Geschäftsstelle des Landtages, seiner Ausschüsse, der Präsidenten und der Präsidialkonferenz.
+(2) Der Präsident des Landtages bestellt im Einvernehmen mit der Landesregierung den Landtagsdirektor, den Landtagsdirektor-Stellvertreter und die übrigen Bediensteten der Landtagsdirektion. Bei der Bestellung der den Landtagsklubs zuzuweisenden Bediensteten ist darüber hinaus das Einvernehmen mit dem Zweiten und Dritten Präsidenten des Landtages herzustellen.
+(3) Die Leitung der Landtagsdirektion obliegt, unbeschadet des Weisungsrechtes des Präsidenten des Landtages, dem Landtagsdirektor. Der Landtagsdirektor und sein Stellvertreter müssen rechtskundige Verwaltungsbeamte sein.
+(4) Die Bediensteten des Landtages sind hinsichtlich ihrer Stellung, Pflichten und Rechte den Landesbediensteten gleichgestellt.
+(5) Soweit es zur Besorgung der Aufgaben der Landtagsdirektion und der Landtagsklubs erforderlich ist, kann der Präsident des Landtages im Einvernehmen mit der Landesregierung fallweise auch andere Bedienstete des Amtes der Landesregierung verwenden und Einrichtungen des Amtes der Landesregierung benützen.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG12002431","since":"1982-10-04"} -->
+
+**§ 15**
+**Schriftführer und Ordner**
+(1) Die Schriftführer haben den Präsidenten des Landtages bei der Geschäftsführung zu unterstützen.
+(2) Sie besorgen insbesondere die notwendigen Verlesungen im Landtag und wirken bei der Ermittlung des Ergebnisses der Abstimmungen und Wahlen mit. Des weiteren haben sie die amtliche Verhandlungsschrift auf ihre Richtigkeit zu prüfen und mitzuunterfertigen.
+(3) Die Ordner haben den Präsidenten des Landtages bei der Handhabung der Hausordnung, insbesondere bei der Aufrechterhaltung der Ruhe und Ordnung im Sitzungssaal zu unterstützen.
+(4) Die zwei Schriftführer und die zwei Ordner sind aus der Mitte des Landtages im Anschluß an die Wahl der Präsidenten des Landtages nach den Grundsätzen der Verhältniswahl zu wählen.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG12002432","since":"1982-10-04"} -->
+
+**III. Rechte und Pflichten der Landtagsabgeordneten**
+**§ 16**
+**Hinterlegung des Wahlscheines, Sitz und Stimme**
+(1) Jedem Landtagsabgeordneten ist nach seiner Wahl oder nach seiner Berufung als Ersatzmann von der Landeswahlbehörde ein Wahlschein auszustellen. Dieser ist vor Eintritt in den Landtag in der Landtagsdirektion zu hinterlegen.
+(2) Jeder Landtagsabgeordnete, dessen Wahlschein in der Landtagsdirektion hinterlegt ist, hat für die Dauer der jeweiligen Gesetzgebungsperiode so lange Sitz und Stimme im Landtag, als sein Mandat nicht erloschen ist.
+(3) Die Landtagsdirektion hat jedem Landtagsabgeordneten, für den der Wahlschein hinterlegt ist, eine amtliche Legitimation mit seinem Lichtbild auszustellen.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG12002433","since":"1982-10-04"} -->
+
+**§ 17**
+**Teilnahmepflicht**
+(1) Jeder Landtagsabgeordnete ist verpflichtet, an den Sitzungen des Landtages und der Ausschüsse, in die er gewählt ist, teilzunehmen. Er muß jede auf ihn gefallene Wahl annehmen. Aus triftigen Gründen kann ihn der Landtag davon entbinden.
+(2) Ein Landtagsabgeordneter, der wegen Krankheit oder anderen triftigen Gründen verhindert ist, an Sitzungen des Landtages oder seiner Ausschüsse teilzunehmen, hat dies dem Präsidenten des Landtages vor Beginn der Sitzung unter Angabe von Gründen mitzuteilen. Diese Mitteilung kann auch durch den Klub erfolgen, dem der verhinderte Landtagsabgeordnete angehört.
+(3) Teilt ein Landtagsabgeordneter dem Präsidenten des Landtages eine Verhinderung von mehr als 30 Tagen mit und ist diese nicht durch Krankheit begründet, so hat der Präsident des Landtages dies dem Landtag bekanntzugeben. Wird gegen die Triftigkeit des Grundes der Abwesenheit eine Einwendung erhoben, so entscheidet der Landtag ohne Debatte, ob der Landtagsabgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Landtages wieder teilzunehmen.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG40010645","since":"1982-10-04"} -->
+
+Mandatsverlust
+§ 18. (1) Ein Landtagsabgeordneter wird seines Mandates verlustig:
+- a) wenn er die Angelobung nicht in der im Artikel 23 L-VG vorgeschriebenen Weise oder überhaupt nicht leistet oder sie unter Bedingungen oder Vorbehalten leisten will;
+- b) wenn er durch 30 Tage den Eintritt in den Landtag verzögert hat oder durch 30 Tage ohne einen vom Landtag anerkannten triftigen Grund den Sitzungen des Landtages ferngeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Landtag gerichteten Aufforderung des Präsidenten des Landtages, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
+- c) wenn seine Wahl durch den Verfassungsgerichtshof für ungültig erklärt wird;
+- d) wenn er nach erfolgter Wahl die Wählbarkeit verliert;
+- e) wegen Unvereinbarkeit.
+(2) Wird einer der im Absatz 1 lit. a, bis e vorgesehenen Fälle dem Präsidenten des Landtages zur Kenntnis gebracht, so hat er dies dem Landtag bekanntzugeben, der mit einfacher Mehrheit über den im Artikel 141 Absatz 1 lit. c B-VG vorgesehenen Antrag beschließt.
+(3) Wird ein Beschluß nach Absatz 2 vom Landtag gefaßt, so hat der Präsident des Landtages den Antrag namens des Landtages beim Verfassungsgerichthof einzubringen.
+(4) Nach Einlangen eines Erkenntnisses des Verfassungsgerichtshofes beim Präsidenten des Landtages, mit dem der Verlust eines Mandates ausgesprochen wird, hat der Präsident des Landtages jene Person, die durch das Erkenntnis des Verfassungsgerichtshofes ihres Mandates für verlustig erklärt worden ist, hievon zu verständigen. Der Verlust des Mandates tritt an jenem Tag ein, der der Zustellung des Erkenntnisses an den Präsidenten des Landtages folgt. Der Präsident des Landtages hat in der nächsten Sitzung des Landtages das Erkenntnis bekanntzugeben.
+(5) Absatz 4 gilt sinngemäß auch für den Fall, daß der Verfassungsgerichthof einer Wahlanfechtung stattgegeben hat, weil eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist.
+(6) Im Falle des Artikels 141 Absatz 2 B-VG verlieren die betroffenen Landtagsabgeordneten ihr Mandat erst mit dem Zeitpunkt der Hinterlegung der Wahlscheine der bei der Wiederholungswahl gewählten Landtagsabgeordneten in der Landtagsdirektion.
+(7) Verzichtet ein Landtagsabgeordneter auf die weitere Ausübung seines Mandates, so wird dieser Verzicht mit dem Einlangen der Mitteilung der Landeswahlbehörde beim Präsidenten des Landtages rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG12002435","since":"1982-10-04"} -->
+
+**IV. Rechte und Pflichten der Mitglieder der Landesregierung**
+**§ 19**
+**Teilnahmerecht und -pflicht**
+(1) Die Mitglieder der Landesregierung sind berechtigt, an allen Beratungen des Landtages teilzunehmen. Sie können zu wiederholten Malen und jederzeit, jedoch ohne Unterbrechung eines Redners, zum jeweiligen Verhandlungsgegenstand das Wort ergreifen. Ein Stimmrecht kommt ihnen nicht zu.
+(2) Dem Verlangen von mindestens einem Drittel der Mitglieder des Landtages auf die Anwesenheit von Mitgliedern der Landesregierung ist zu entsprechen.
+(3) Diese Bestimmungen gelten sinngemäß auch für die Beratungen in den Ausschüssen.
+
+## § 20
+<!-- {"label":"§ 20","id":"LBG40010646","since":"1982-10-04"} -->
+
+V. Verhandlungsgegenstände des Landtages und Verfahren
+Verhandlungsgegenstände
+§ 20. (1) Gegenstände der Verhandlung im Landtag sind:
+- 1. Volksbegehren
+- 2. selbständige Anträge von Landtagsabgeordneten
+- 3. selbständige Anträge von Ausschüssen
+- 4. Vorlagen der Landesregierung
+- 5. Vereinbarungen des landes mit dem Bund oder mit anderen Ländern
+- 6. Berichte über den Verkehr des Landtages nach außen
+- 7. Berichte der Landesregierung
+- 8. Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes
+- 9. Berichte des Landeskontrollausschusses
+- 10. Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung
+- 11. Anfragen und Anfragebeantwortungen
+- 12. Wahlen
+- 13. Berichte von Untersuchungsausschüssen
+- 14. Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages
+- 15. Ersuchen im Zusammenhang mit der behördlichen Verfolgung von Landtagsabgeordneten
+- 16. Bittschriften und Eingaben an den Landtag
+- 17. Einsetzung von Landesausschüssen
+- 18. Berichte der Landesausschüsse
+- 19. Entschließungen und Abhaltung von Enqueten
+(2) Verhandlungsgegenstände, die vor Beendigung der Gesetzgebungsperiode nicht abschließend behandelt werden, gelten als erledigt.
+
+## § 21
+<!-- {"label":"§ 21","id":"LBG12002436","since":"1982-10-04"} -->
+
+**§ 21**
+**Volksbegehren**
+(1) Bei Festlegung der Tagesordnung des Landtages haben Volksbegehren vor allen übrigen Gegenständen Vorrang.
+(2) Die Vorberatung eines Volksbegehrens hat innerhalb von drei Monaten nach Zuweisung durch den Präsidenten des Landtages an den Ausschuß zu beginnen; nach weiteren sechs Monaten ist dem Landtag jedenfalls ein Bericht zu erstatten.
+
+## § 22
+<!-- {"label":"§ 22","id":"LBG40010647","since":"1982-10-04"} -->
+
+Selbständige Anträge von Landtagsabgeordneten
+§ 22. (1) Jeder Landtagsabgeordnete ist berechtigt, selbständige Anträge zu stellen.
+(2) Jeder Antrag muß unter Einrechnung des Antragstellers von mindestens vier Landtagsabgeordneten unterstützt sein. Die Unterstützung erfolgt durch das Beisetzen der eigenhändigen Unterschrift oder auf die vom Präsidenten des Landtages im Landtag gestellte Frage durch Erheben von den Sitzen.
+(3) Selbständige Anträge einzelner Landtagsabgeordneter, welche sich nicht auf eine Vorlage der Landesregierung beziehen, müssen in der Landtagsdirektion schriftlich eingebracht und der Vorberatung in einem Ausschuß unterzogen werden.
+(4) Sie müssen mit der Formel versehen sein: „Der Landtag wolle beschließen“; ferner den Wortlaut des zu fassenden Beschlusses und die Bezeichnung des Ausschusses, welchem er zur Vorberatung zugewiesen werden soll, enthalten.
+(5) Selbständige Anträge sind unter Anschluß von fünf Abschriften bei der Landtagsdirektion mindestens eine Stunde vor Beginn der Sitzung einzubringen, widrigenfalls sie erst im Einlauf der nächsten Sitzung berücksichtigt werden.
+(6) Jeder gehörig unterstützte selbständige Antrag eines Landtagsabgeordneten oder eines Ausschusses wird vervielfältigt und an die Landtagsabgeordneten verteilt.
+(7) Die Verlesung eines selbständigen Antrages findet nur auf Anordnung des Präsidenten oder über einen ohne Debatte zu fassenden Beschluß des Landtages statt.
+(8) Selbständige Anträge können bis zum Beginn der Abstimmung im Ausschuß vom Antragsteller geändert oder zurückgezogen werden. Die Zurückziehung eines selbständigen Antrages ist vom Präsidenten des Landtages dem Landtag mitzuteilen. Über die Mitteilung findet keine Debatte statt.
+(9) Hat der Ausschuß die Vorberatung eines selbständigen Antrages nicht binnen sechs Monaten nach Zuweisung durch den Präsidenten des Landtages begonnen, so kann von jedem Antragsteller verlangt werden, daß innerhalb von sechs Monaten ab Übergabe des Verlangens mit der Vorberatung begonnen wird. Ein solches Verlangen ist dem Präsidenten des Landtages schriftlich zu übergeben, der hievon dem Landtag Mitteilung macht und die Verständigung des Obmannes des Ausschusses durch die Landtagsdirektion veranlaßt.
+(10) Anträge, die eine über den Landesvoranschlag hinausgehende Belastung des Landes vorsehen oder bewirken, sind vom Präsidenten des Landtages vor Behandlung im Landtag dem Finanzausschuß mit dem Auftrag zuzuweisen, innerhalb von höchstens drei Monaten eine gutächtliche Äußerung abzugeben. Wenn innerhalb dieser Frist kein Gutachten erstattet wird, ist der Antrag der geschäftsordnungsmäßigen Behandlung zu unterziehen.
+
+## § 23
+<!-- {"label":"§ 23","id":"LBG12002437","since":"1982-10-04"} -->
+
+Selbständige Anträge von Ausschüssen
+§ 23. (1) Jeder Ausschuß kann selbständige Anträge auf Erlassung von Gesetzen oder Fassung von Beschlüssen stellen, die mit den dem Ausschuß zur Vorberatung zugewiesenen Gegenständen in Verbindung stehen. § 22 Absatz 10 ist anzuwenden.
+(2) Der Landtag beschließt, ob über einen solchen Antrag unmittelbar in die zweite Lesung einzugehen ist oder ob er einem anderen Ausschuß zur neuerlichen Vorberatung zugewiesen werden soll.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG12002438","since":"1982-10-04"} -->
+
+Dringlichkeitsanträge
+§ 24. (1) Anträge, welche ohne Ausschußberatung im Landtag zur Verhandlung gelangen sollen, sind als dringlich zu bezeichnen und von wenigstens einem Viertel der Landtagsabgeordneten unterfertigt mindestens eine Stunde vor Beginn der Sitzung in der Landtagsdirektion einzubringen. Kein Landtagsabgeordneter darf mehr als zwei dringliche Anträge unterstützen, die in derselben Sitzung eingebracht werden.
+(2) Gesetzesentwürfe dürfen nicht im Dringlichkeitswege verhandelt werden.
+(3) Dringlichkeitsanträge sind, wenn der Präsident des Landtages keine andere Verfügung trifft oder der Landtag nichts anderes beschließt, erst nach Erledigung der Tagesordnung zu verhandeln. Es findet hierüber keine Debatte statt. Die Verhandlung hat jedoch spätestens um 16 Uhr zu beginnen.
+(4) Der als erster Antragsteller unterfertigte Landtagsabgeordnete erhält nur zur Begründung der Dringlichkeit das Wort. Über die Dringlichkeit ist ohne Debatte abzustimmen.
+(5) Wird dem Antrag die Dringlichkeit durch Beschluß zuerkannt, so ist in die Verhandlungen über den Gegenstand selbst einzugehen.
+(6) Wird die Dringlichkeit abgelehnt, so ist der Antrag dem zuständigen Ausschuß zur geschäftsordnungsgemäßen Behandlung zuzuweisen.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG40010648","since":"1982-10-04"} -->
+
+Vorlagen der Landesregierung
+§ 25. (1) Vorlagen der Landesregierung bedürfen keiner Unterstützung und können ohne Vorberatung nicht abgelehnt werden.
+(2) Der Landtag kann ausnahmsweise in besonders dringlichen Fällen beschließen, daß über eine Vorlage der Landesregierung im Landtag schriftlich oder mündlich berichtet wird, ohne daß dieselbe einem Ausschuß zur Vorberatung zugewiesen wird. Über diese Vorlage hat das nach der Geschäftsordnung der Landesregierung zuständige Mitglied der Landesregierung zu berichten.
+(3) Die Landesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschuß ändern oder zurückziehen; die Zurückziehung ist vom Präsidenten des Landtages dem Landtag mitzuteilen. Über die Mitteilung findet keine Debatte statt.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG40010649","since":"1982-10-04"} -->
+
+Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern
+§ 26. (1) Vereinbarungen mit dem Bund oder mit anderen Ländern über Angelegenheiten des jeweiligen Wirkungsbereiches, die auch die Landesgesetzgebung binden sollen, sind von der Landesregierung dem Landtag als Vorlage der Landesregierung zuzuleiten.
+(2) Bei Vereinbarungen, die auch die Landesverfassungsgesetzgebung binden sollen, sind im Genehmigungsbeschluß des Landtages die Vereinbarung oder in der Vereinbarung enthaltene Bestimmungen ausdrücklich als „verfassungsändernd“ zu bezeichnen.
+(3) Anläßlich der Genehmigung einer solchen Vereinbarung kann der Landtag beschließen, daß die Vereinbarung durch Erlassung von Gesetzen zu erfüllen ist. Der Beschluß verpflichtet die Landesregierung zur Vorlage eines Gesetzesvorschlages an den Landtag.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40010650","since":"1982-10-04"} -->
+
+**Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes**
+§ 27. (1) Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung des Landes zu beauftragen.
+(2) Die Landesregierung hat Berichte ds Rechnungshofes samt allfälligen Äußerungen der Landesregierung, des bürgermeisters oder enderer betroffener Organe und einer allfälligen Gegenäußerung des Rechnungshofes dem Landtag als Vorlage der Landesregierung vorzulegen.
+(3) Über die Berichte des Rechnungshofes hat der Ausschuß die Vorberatung binnen sechs Monaten zu beginnen.
+(4) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen des Landtages sowie seiner Ausschüsse und deren Unterausschüsse über die Berichte des Rechnungshofes teilzunehmen.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG12002439","since":"1982-10-04"} -->
+
+**§ 28**
+**Überprüfung der Geschäftsführung der Landesregierung, Auskunftsrecht und Akteneinsicht**
+(1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen.
+(2) Dem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
+(3) Jeder Landtagsabgeordnete hat das Recht, von den Mitgliedern der Landesregierung Auskünfte über Angelegenheiten einzuholen, die Gegenstand einer Verhandlung des Landtages sind. Hiebei ist die erforderliche Akteneinsicht zu gewähren.
+(4) Wird dem Begehren des Landtagsabgeordneten nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG40010651","since":"1982-10-04"} -->
+
+**Schriftliche Anfragen**
+§ 29. (1) Anfragen, die ein Landtagsabgeordneter innerhalb einer Tagung an die Landesregierung oder eines ihrer Mitglieder richten will, sind beim Präsidenten des landtages mit mindestens drei Abschriften einzubringen. Sie müssen vom Fragesteller und einem weiteren Landtagsabgeordneten eigenhändig unterschrieben sein.
+(2) Der Präsident des Landtages hat die Anfrage an das zuständige Mitglied der Landesregierung weiterzuleiten. Fragesteller können ihre Anfrage schriftlich bis zum Einlangen der Beantwortung beim Präsidenten des landtages zurückziehen. Der Präsident des Landtages teilt dies in der nächstfolgenden Sitzung dem Landtag mit und veranlaßt die Verständigung des Befragten.
+(3) Der Befragte hat innerhalb von sechs Wochen mündlich oder schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Auf Debatten über mündliche Beantwortung finden die Bestimmungen des § 64 sinngemäß Anwendung.
+(4) Die Anfrage und ihre Beantwortung sind in der amtlichen Verhandlungsschrift und im Sitzungsbericht (Stenographische Protokolle) aufzunehmen.
+(5) Wenn es der Landtag beschließt oder mindestens ein Drittel der Landtagsabgeordneten es verlangt, hat über die schriftliche Beantwortung einer Anfrage in der Sitzung, in welcher der Präsident des Landtages das Einlangen der Anfragebeantwortung bekanntgegeben hat, vor Eingang in die Tagesordnung oder nach deren Erledigung eine Debatte stattzufinden.
+(6) Richtet sich das Verlangen auf Durchführung der Debatte vor Eingang in die Tagesordnung, so hat der Präsident des Landtages das Recht, diese Debatte an den Schluß der Sitzung, aber nicht über 16 Uhr hinaus, zu verlegen.
+(7) Bei der Debatte über eine Anfragebeantwortung darf kein Redner länger als 20 Minuten sprechen.
+(8) Bei einer solchen Debatte kann nur ein allfällig begründeter Antrag gestellt werden, daß der Landtag die Beantwortung als begründet oder als nicht ausreichend begründet erachte.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG12002440","since":"1982-10-04"} -->
+
+Dringliche Anfragen
+§ 30. (1) Der Landtag kann ohne Debatte beschließen oder mindestens sechs Landtagsabgeordnete können verlangen, daß eine in derselben Sitzung eingebrachte schriftliche Anfrage an ein Mitglied der Landesregierung vom Fragesteller vor Eingang in die Tagesordnung oder nach deren Erledigung mündlich begründet werde und hierauf eine Debatte über den Gegenstand stattfinde. Dem Antrag ist stattzugeben, wenn er von mindestens einem Viertel der Landtagsabgeordneten unterstützt wird.
+(2) Das befragte Mitglied der Landesregierung ist verpflichtet, nach der Begründung der Anfrage und vor Eingang in die Debatte eine Stellungnahme zum Gegenstand abzugeben.
+(3) Richtet sich das Verlangen darauf, die dringliche Behandlung einer Anfrage noch vor Eingang in die Tagesordnung durchzuführen, so hat der Präsident des Landtages das Recht, diese an den Schluß der Sitzung, aber nicht über 16 Uhr hinaus, zu verlegen.
+(4) Bei der Debatte über dringliche Anfragen darf kein Redner länger als 20 Minuten sprechen.
+(5) In dieser Debatte dürfen nur Entschließungsanträge gestellt werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG40010653","since":"1982-10-04"} -->
+
+Kurze mündliche Anfragen
+§ 31. (1) Jeder Landtagsabgeordnete kann in den Sitzungen des Landtages kurze mündliche Anfragen an die Mitglieder der Landesregierung richten.
+(2) Das befragte Mitglied der Landesregierung ist verpflichtet, die Anfragen mündlich in derselben Sitzung, in der sie aufgerufen werden, zu beantworten. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
+(3) Fragesteller können ihre Anfragen bis zum Aufruf in der Fragestunde zurückziehen.
+(4) Jede Sitzung des Landtages beginnt mit einer Fragestunde; Ausnahmen bestimmt der Präsident des Landtages nach Beratung in der Präsidialkonferenz. Die Fragestunde darf 60 Minuten nicht überschreiten.
+(5) Zulässig sind kurze Fragen im Sinne des § 28. Jede Anfrage darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
+(6) Anfragen, die diese Bedingungen nicht erfüllen, werden vom Präsidenten des Landtages an den anfragenden Landtagsabgeordneten zurückgestellt.
+(7) Die Anfragen sind im Wege der Landtagsdirektion in dreifacher Ausfertigung spätestens am vierten Tage vor der Sitzung des Landtages, in der die Frage aufgerufen werden soll, einzubringen. In diese Frist werden Samstage, Sonntage und gesetzliche Feiertage nicht eingerechnet. Die Landtagsdirektion hat die eingebrachten Anfragen dem Befragten unverzüglich mitzuteilen.
+(8) Der Präsident des Landtages ruft in der Fragestunde die Anfragen entsprechend ihrem Einlangen auf. Beim Aufruf wird die Frag durch einen Schriftführer verlesen.
+(9) Der Aufruf unterbleibt, wenn der anfragende Landtagsabgeordnete nicht anwesend ist.
+(10) Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt.
+(11) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, bis zu zwei Zusatzfragen zu stellen. Danach können auch andere Landtagsabgeordnete, jedoch höchstens drei, je eine weitere Zusatzfrage stellen. Jede Zusatzfrage muß in unmittelbarem Zusammenhang mit der Hauptfrage stehen.
+(12) Melden sich mehrere Landtagsabgeordnete gleichzeitig zu einer weiteren Zusatzfrage zum Wort, so bestimmt der Präsident des Landtages die Reihenfolge, in der die weiteren Zusatzfragen zu stellen sind, wobei er auf eine Abwechslung zwischen den Fragestellern verschiedener Klubs Bedacht zu nehmen hat.
+(13) Sofern Anfragen nicht innerhalb von acht Wochen nach ihrem Einlangen beim Präsidenten des Landtages aufgerufen wurden, weil während dieser Zeit keine Landtagssitzung stattfindet, kann der Fragesteller binnen weiterer acht Tage erklären, daß er eine schriftliche Beantwortung wünscht. Die schriftliche Beantwortung hat binnen zwei Wochen nach dieser Erklärung des Fragestellers zu erfolgen. Ist die Erteilung der gewünschten Auskunft nicht möglich, so ist dies in der schriftlichen Beantwortung zu begründen. Der Präsident des Landtages gibt das Einlangen der schriftlichen Beantwortung in der nächstfolgenden Sitzung des Landtages bekannt.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG12002441","since":"1982-10-04"} -->
+
+Anfragen an den Präsidenten des Landtages und die Obmänner der Ausschüsse
+§ 32. (1) Jeder Landtagsabgeordneter hat das Recht, an den Präsidenten und an die Obmänner der Ausschüsse schriftliche Anfragen zu richten.
+(2) Der Befragte kann mündlich oder schriftlich antworten. Ist demm Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG12002442","since":"1982-10-04"} -->
+
+**§ 33**
+**Anfechtung von Landesgesetzen**
+(1) Mindestens ein Drittel der Landtagsabgeordneten kann beantragen, daß ein Landesgesetz zur Gänze oder daß bestimmte Stellen eines Landesgesetzes vom Verfassungsgerichtshof als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Landesgesetzes sprechenden Bedenken im einzelnen darzulegen.
+(2) Die Landtagsabgeordneten, die einen Antrag im Sinne des Absatzes 1 gestellt haben, haben außerdem einen Bevollmächtigten oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstunterzeichnete Antragsteller als Bevollmächtigter.
+(3) Die Landtagsabgeordneten, die einen Antrag im Sinne des Absatzes 1 gestellt haben, haben den Präsidenten des Landtages unverzüglich davon in Kenntnis zu setzen. Der Präsident des Landtages hat die Anfechtung allen Landtagsabgeordneten mitzuteilen.
+
+## § 34
+<!-- {"label":"§ 34","id":"LBG40010655","since":"1982-10-04"} -->
+
+**Bittschriften und Eingaben**
+§ 34. (1) Bittschriften und andere Eingaben an den Landtag sind vom Präsidenten des Landtages mit Rücksicht auf ihren Inhalt an diejenigen Ausschüsse, die zur Vorberatung verwandter Gegenstände eingesetzt sind, zu verweisen.
+(2) Bittschriften und andere Eingaben sind in der Landtagsdirektion mit kurzer Angabe ihres Inhaltes in ein Verzeichnis einzurtragen.
+(3) Bittschriften und andere Eingaben, die bis zum Schluß der ordentlichen Tagung nicht erledigt wurden, sind vom Präsidenten des Landtages an die Landesregierung zur geeigneten Verfügung weiterzuleiten.
+
+## § 35
+<!-- {"label":"§ 35","id":"LBG40010656","since":"1982-10-04"} -->
+
+Entschließungen und Abhaltung von Enqueten
+§ 35. (1) Der Landtag ist befugt, seinen Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
+(2) Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel der Landtagsabgeordneten eine parlamentarische Enquete über Angelegenheiten seines Wirkungsbereiches abzuhalten. Hiebei sind, soweit dies einer umfassenden Information dient, schriftliche Äußerungen einzuholen, sowie Sachverständige und andere Auskunftspersonen beizuziehen.
+(3) Der Antrag auf Abhaltung einer Enquete ist dem Präsidenten des Landtages schriftlich einzubringen und hat jedenfalls Gegenstand, Teilnehmer und einen Vorschlag über den Tag der Enquete zu enthalten. Der Präsident des Landtages hat die Enquete so einzuberufen, daß sie innerhalb von vier Wochen ab dem vorgeschlagenen Tag abgehalten werden kann.
+
+## § 36
+<!-- {"label":"§ 36","id":"LBG40010657","since":"1982-10-04"} -->
+
+**Vervielfältigung und Verteilung von Verhandlungsunterlagen**
+§ 36. Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige Anträge von Ausschüssen, Vorlagen der Landesregierung, Vereinbarungen des Landes mit dem bund oder mit anderen Ländern, Berichte über den Verkehr des Landtages nach außen, Berichte der Landesregierung, Regierungserklärungen, Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes, Berichte des Landeskontrollausschusses, Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung, Anfragen und Anfragebeanwortungen, Berichte und Minderheitsberichte von Ausschüssen, Berichte des Immunitätsausschusses, Bittschriften und Eingaben an den Landtag und Berichte der Landesausschüsse sind zu vervielfältigen und an die Landtagsabgeordneten zu verteilen.
+
+## § 37
+<!-- {"label":"§ 37","id":"LBG12002443","since":"1982-10-04"} -->
+
+**§ 37**
+**Sachliche Immunität**
+Wahrheitsgetreue Berichte über die Verhandlung in den öffentlichen Sitzungen des Landtages und seiner Ausschüsse bleiben von jeder rechtlichen Verantwortung frei.
+
+## § 38
+<!-- {"label":"§ 38","id":"LBG40010658","since":"1982-10-04"} -->
+
+VI. Bildung der Ausschüsse und Verfahren
+Bildung der Ausschüsse
+§ 38. (1) Zur Vorberatung der Verhandlungsgegenstände hat der Landtag Ausschüsse zu bilden. Sie können als ständige Ausschüsse zur Vorberatung bestimmter Gattungen von Geschäften oder als besondere Ausschüsse ur Vorberatung einzelner Geschäfte bestellt werden. In den Ausschüssen sind die Parteien nach dem Verhältnis ihrer Stärke vertreten. Die Anzahl der Mitglieder und Ersatzmitglieder wird vom Landtag durch Beschluß bestimmt.
+(2) Die Zuteilung der auf jede Partei entfallenden Anzahl von Obmännern, ihren Stellvertretern, Schriftführern sowie der Mitglieder erfolgt durch den Präsidenten des Landtages mittels der Wahlzahl, die wie folgt zu berechnen ist: Die Anzahl der Landtagsabgeordneten, die den einzelnen Parteien angehören, wird nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede Summe wird die Hälfte geschrieben, darunter das Drittel, das Viertel und nach Bedarf die weiterfolgenden Teilzahlen. Als Wahlzahl gilt die Zahl, welche in der Reihe die sovielte ist, als die Zahl der zu vergebenden Ausschußmitglieder beträgt. Auf jede Partei entfallen so viele Mitglieder, als die Wahlzahl in der Anzahl der Landtagsabgeordneten enthalten ist, die der betreffenden Partei angehören.
+(3) Die Wahl (Abwahl) erfolgt auf Grund von Wahlvorschlägen jener Parteien, denen die betreffenden Mandate in den Ausschüssen zukommen. Die auf den Wahlvorschlägen genannten Bewerber sind gewählt, wenn die Wahlvorschläge mehr als die Hälfte der Stimmen jener Parteien, die die Wahlvorschläge eingebracht haben, erhalten.
+
+## § 39
+<!-- {"label":"§ 39","id":"LBG12002444","since":"1982-10-04"} -->
+
+**§ 39**
+**Konstituierung der Ausschüsse**
+(1) Die Konstituierung der Ausschüsse erfolgt durch den Präsidenten des Landtages, der den Vorsitz bis zur Wahl des Obmannes führt.
+(2) Jeder Ausschuß wählt einen Obmann und so viele Obmann-Stellvertreter und Schriftführer, als für notwendig erachtet werden.
+(3) Das Ergebnis der Wahl ist dem Präsidenten des Landtages bekanntzugeben und von diesem dem Landtag mitzuteilen.
+
+## § 40
+<!-- {"label":"§ 40","id":"LBG12002445","since":"1982-10-04"} -->
+
+**§ 40**
+**Rechte und Pflichten des Obmannes**
+(1) Der Obmann und im Falle seiner Verhinderung sein Stellvertreter bestimmt die Tagesordnung, beruft den Ausschuß zu seinen Sitzungen ein, eröffnet und schließt die Sitzungen, handhabt die Geschäftsordnung und achtet auf deren Beobachtung, sorgt für die Aufrechterhaltung der Ruhe und Ordnung während der Sitzung und ist auch berechtigt, die Sitzung auf längstens 24 Stunden zu unterbrechen. Eine Vertagung der Sitzung bedarf eines Beschlusses.
+(2) Der Obmann hat den Ausschuß einzuberufen, wenn es zur Beratung eines zugewiesenen Gegenstandes erforderlich ist, wenn er es sonst für notwendig hält oder wenn es ein Viertel der Mitglieder des Ausschusses unter gleichzeitiger Einbringung eines Antrages verlangt. Dem Verlangen ist binnen zwei Wochen zu entsprechen. Das gleiche gilt auch für die Fortführung vertagter Sitzungen.
+(3) Im Zusammenhang mit der Vorberatung eines Verhandlungsgegenstandes kann der Obmann mit Zustimmung des Präsidenten des Landtages die Mitglieder des Ausschusses zu Besichtigungen und Anhörungen an Ort und Stelle einladen.
+(4) In der Landtagsdirektion ist ein Terminplan mit Angabe der Tagesordnung über die Sitzungen der Ausschüsse und Unterausschüsse aufzulegen.
+
+## § 41
+<!-- {"label":"§ 41","id":"LBG40010660","since":"1982-10-04"} -->
+
+**Zutritt zu den Ausschußsitzungen**
+§ 41. (1) Die Ausschußsitzungen sind nicht öffentlich. Die Mitglieder des Landtagspräsidiums, der Landesregierung, der Landesamtsdirektor und der Landtagsdirektor können mit beratender Stimme teilnehmen. Dem Ausschuß nicht angehörige Landtagsabgeordnete können den Sitzungen als Zuhörer beiwohnen, ohne sich aber an der Beratung und Abstimmung beteiligen zu dürfen.
+(2) Landesbedienstete, die von dem Regierungsmitglied, in dessen Geschäftsbereich der vom Ausschuß zu behandelnde Gegenstand fällt, beigezogen werden, können mit Zustimmung des Ausschusses an der betreffenden Sitzung mit beratender Stimme teilnehmen. § 42 Absatz 5 gilt sinngemäß.
+(3) Über die Veröffentlichung von Berichten über die beratenden Verhandlungsgegenstände hat der Obmann unter Bedachtnahme auf die Bestimmungen des § 43 zu entscheiden.
+(4) Ausnahmsweise kann ein Ausschuß Sitzungen oder Abschnitte einer Sitzung mit Ausschluß aller Personen abhalten, die weder dem Landtag angehören noch gemäß § 19 Absatz 1 und 3 bzw. § 27 Absatz 3 zur Teilnahme an den Verhandlungen berechtigt sind.
+
+## § 42
+<!-- {"label":"§ 42","id":"LBG12002446","since":"1982-10-04"} -->
+
+**§ 42**
+**Beiziehung von Nichtmitgliedern**
+(1) Landtagsabgeordnete können zur Teilnahme an den Sitzungen mit beratender Stimme beigezogen werden.
+(2) Zur Begründung eines selbständigen Antrages ist der Antragsteller, wenn er nicht selbst Mitglied des Ausschusses ist, einzuladen. Von mehreren Antragstellern ist stets nur der Erstunterzeichnete zu laden.
+(3) Die Ausschüsse haben das Recht, durch den Präsidenten des Landtages Sachverständige, Auskunftspersonen oder Interessenvertreter zur mündlichen Anhörung oder zur Abgabe eines schriftlichen Gutachtens einzuladen. Für die Bewilligung der damit verbundenen Kosten ist § 13 Absatz 2 anzuwenden. Kommt es bei der Auswahl dieser Personen zu keiner Einigung im Ausschuß, so ist auf Verlangen mindestens eines Drittels der Ausschußmitglieder eine solche Anzahl von Personen einzuladen, daß eine ausgewogene Meinungsbildung möglich ist.
+(4) Wenn dem Ausschuß die Beiziehung von Landesbediensteten erforderlich erscheint, hat die Einladung durch den Landesamtsdirektor zu erfolgen. Dieser hat vorher die Zustimmung der Landesregierung bzw. des zuständigen Mitgliedes der Landesregierung einzuholen.
+(5) Die nach Absatz 3 und 4 beigezogenen Personen haben nach ihrer Anhörung bzw. Erstattung ihres Gutachtens den Sitzungsraum zu verlassen, wenn der Ausschuß nicht etwas anderes beschließt.
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG12002447","since":"1982-10-04"} -->
+
+**§ 43**
+**Vertrauliche Sitzungen**
+(1) Die Ausschüsse können beschließen, daß und inwieweit ihre Verhandlungen sowie die von ihnen gefaßten Beschlüsse vertraulich sind. Zu einem solchen Beschluß ist eine Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen erforderlich.
+(2) Mitteilungen über deren Verlauf und die Beschlüsse vertraulicher Sitzungen an die Öffentlichkeit sind untersagt.
+
+## § 44
+<!-- {"label":"§ 44","id":"LBG12002448","since":"1982-10-04"} -->
+
+**§ 44**
+**Teilnahmepflicht und Erlöschen des Ausschußmandates**
+(1) Die Ausschußmitglieder sind verpflichtet, an den Sitzungen und Arbeiten des Ausschusses teilzunehmen.
+(2) Das Ausschußmandat erlischt, wenn das Mitglied es zurücklegt, wenn es abgewählt wird oder wenn der Ausschuß neu gebildet wird.
+(3) Das Erlöschen des Ausschußmandates wird, außer im Falle einer Neubildung des Ausschusses, mit dem Einlangen der diesbezüglichen Mitteilung beim Präsidenten des Landtages wirksam. Dieser hat hievon dem Obmann des Ausschusses Mitteilung zu machen und erforderlichenfalls die Wahl eines neuen Mitgliedes zu veranlassen.
+(4) Ist ein Ausschußmitglied verhindert, so kann es sich durch ein Ersatzmitglied des Ausschusses vertreten lassen.
+(5) Zu den Ausschußsitzungen sind auch die Ersatzmitglieder einzuladen.
+
+## § 45
+<!-- {"label":"§ 45","id":"LBG12002449","since":"1982-10-04"} -->
+
+**§ 45**
+**Beschlußfähigkeit und Geschäftsbehandlung**
+(1) Jeder Ausschuß ist beschlußfähig, wenn mehr als die Hälfte seiner Mitglieder einschließlich des Obmannes oder eines seiner Stellvertreter anwesend sind. Die Anwesenheit der zur Beschlußfähigkeit erforderlichen Anzahl der Mitglieder ist nur bei Abstimmungen und Wahlen notwendig.
+(2) Jeder Beschluß wird, soweit in diesem Gesetz nicht anderes bestimmt ist, mit Stimmenmehrheit der anwesenden Ausschußmitglieder gefaßt. Der Vorsitzende übt sein Stimmrecht gleich den anderen Mitgliedern aus. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
+(3) Der Ausschuß kann mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Mitglieder beschließen, daß die Redezeit eines jeden Redners, mit Ausnahme des Berichterstatters, ein bestimmtes Ausmaß nicht überschreiten darf. In keinem Fall darf aber die Redezeit auf weniger als 20 Minuten herabgesetzt werden.
+(4) Der Ausschuß kann, solange ein Bericht an den Landtag nicht erstattet ist, seine Beschlüsse jederzeit abändern.
+(5) Ein Beschluß, mit dem ein Verhandlungsgegenstand von der Tagesordnung eines Ausschusses abgesetzt werden soll, bedarf einer Mehrheit von mindestens zwei Dritteln der Ausschußmitglieder.
+(6) Für das Verfahren in den Ausschüssen und Unterausschüssen gelten, soweit nicht besondere Regelungen getroffen sind, sinngemäß jene, die für die Sitzungen des Landtages anzuwenden sind.
+
+## § 46
+<!-- {"label":"§ 46","id":"LBG12002450","since":"1982-10-04"} -->
+
+**§ 46**
+**Berichterstattung der Ausschüsse**
+(1) Der Ausschuß hat aus seiner Mitte vor Beginn der Beratungen über einen Verhandlungsgegenstand einen Berichterstatter zu wählen, welcher auch im Namen des Ausschusses im Landtag zu berichten hat. Der Berichterstatter hat das Ergebnis der Beratung in einem schriftlichen Antrag zusammenzufassen und die Beschlüsse der Mehrheit zu vertreten.
+(2) Ist der gewählte Berichterstatter verhindert oder lehnt er die Berichterstattung ab, so hat der Ausschuß einen neuen Berichterstatter zu wählen. Kann kein Berichterstatter gewählt werden, so hat der Obmann des Ausschusses die Aufgaben des Berichterstatters zu übernehmen.
+(3) Jeder Ausschußantrag ist vom Vorsitzenden und vom Berichterstatter, im Falle des Absatzes 2 zweiter Satz nur vom Vorsitzenden, zu unterzeichnen und der Landtagsdirektion zur Vorlage an den Präsidenten des Landtages zu übergeben.
+(4) Sind mehrere Ausschüsse mit einem Verhandlungsgegenstand befaßt, dann können diese gemeinsam beraten und einen gemeinsamen Berichterstatter bestimmen, sofern kein Mitglied der betroffenen Ausschüsse einen Einwand erhebt. Den Vorsitz führt dabei der Obmann des Ausschusses, dem der Verhandlungsgegenstand als erstem zugewiesen wurde.
+
+## § 47
+<!-- {"label":"§ 47","id":"LBG12002451","since":"1982-10-04"} -->
+
+**§ 47**
+**Minderheitsberichte**
+(1) Mindestens ein Drittel der Mitglieder des Ausschusses hat das Recht, einen besonderen schriftlichen Bericht zu erstatten.
+(2) Ein Minderheitsbericht ist entweder mit dem Hauptbericht des Ausschusses oder spätestens 24 Stunden vor Beginn der Landtagssitzung, in der der Gegenstand zur Verhandlung gelangt, der Landtagsdirektion zur Vorlage an den Präsidenten des Landtages zu übergeben. Der Hauptbericht und der Minderheitsbericht sind zu vervielfältigen. Die mündliche Berichterstattung über einen Minderheitsbericht ist unzulässig.
+
+## § 48
+<!-- {"label":"§ 48","id":"LBG12002452","since":"1982-10-04"} -->
+
+**§ 48**
+**Entscheidung über Vorfragen**
+Sollte der Bericht des Ausschusses von einer Vorfrage abhängen, so kann der Ausschuß dem Landtag einen Antrag auf Klärung dieser Vorfrage vorlegen und erst nach deren Erledigung die Beratung fortsetzen.
+
+## § 49
+<!-- {"label":"§ 49","id":"LBG12002453","since":"1982-10-04"} -->
+
+**§ 49**
+**Verhandlungsschrift**
+(1) Über die Sitzungen der Ausschüsse werden Verhandlungsschriften geführt, welche vom Vorsitzenden und vom Schriftführer gefertigt und vom ersteren der Landtagsdirektion übergeben werden. Die Protokollführung wird durch Bedienstete der Landtagsdirektion besorgt.
+(2) In diesen Verhandlungsschriften sind die Namen aller anwesenden Mitglieder und Teilnehmer zu verzeichnen.
+(3) Die Verhandlungsschriften enthalten alle im Verlauf der Sitzung gestellten Anträge, die Art ihrer Erledigung, die gefaßten Beschlüsse und, wenn dies der Ausschuß beschließt, auch eine auszugsweise Darstellung der Verhandlungen.
+(4) Eine Verhandlungsschrift gilt als genehmigt, wenn gegen ihre Fassung bis zur nächsten Sitzung des Ausschusses keine Einwendung erhoben wurde.
+
+## § 50
+<!-- {"label":"§ 50","id":"LBG12002454","since":"1982-10-04"} -->
+
+**§ 50**
+**Unterausschüsse**
+(1) Ein Ausschuß kann zur Vorbehandlung eines ihm zugewiesenen Gegenstandes und zur Berichterstattung hierüber an ihn, einen Unterausschuß einsetzen. Dem Unterausschuß kommt beratender Charakter zu. Die §§ 19 und 39 bis 44 gelten sinngemäß.
+(2) Der Unterausschuß hat dem Ausschuß über das Ergebnis seiner Verhandlungen durch den Vorsitzenden mündlich oder schriftlich zu berichten. Anträge zur Vorlage, über die im Unterausschuß Einverständnis erzielt wurde, sind dem Ausschuß schriftlich vorzulegen. Dem Unterausschuß kann vom Ausschuß jederzeit, auch während der Verhandlungen über den Gegenstand im Unterausschuß, eine Frist zur Berichterstattung gesetzt werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"LBG12002455","since":"1982-10-04"} -->
+
+**§ 51**
+**Immunitätsausschuß**
+(1) Ersuchen um Zustimmung zur behördlichen Verfolgung eines Landtagsabgeordneten gemäß Artikel 24 Absatz 2 und 3 erster Satz L-VG, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des Artikels 24 Absatz 3 L-VG, Mitteilungen von Behörden gemäß Artikel 24 Absatz 5 L-VG sowie Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages weist der Präsident des Landtages dem mit diesen Angelegenheiten betrauten ständigen Ausschuß (Immunitätsausschuß) sofort nach dem Einlangen zu.
+(2) Über Auslieferungsbegehren hat der Ausschuß dem Landtag so rechtzeitig Bericht zu erstatten, daß dieser spätestens am vorletzten Tag der gemäß Artikel 24 Absatz 4 L-VG vorgesehenen achtwöchigen Frist hierüber abstimmen kann.
+(3) Für den Fall, daß der Ausschuß nicht rechtzeitig Bericht erstattet, hat der Präsident des Landtages das Auslieferungsbegehren spätestens am vorletzten Tag der achtwöchigen Frist zur Abstimmung zu stellen.
+
+## § 52
+<!-- {"label":"§ 52","id":"LBG12002456","since":"1982-10-04"} -->
+
+Landesausschüsse
+§ 52. (1) Der Landtag kann zur Beratung allgemein bedeutsamer Angelegenheiten der Regierungspolitik Landesausschüsse einsetzen.
+(2) Einem Landesausschuß gehören an: die sachlich zuständigen Mitglieder der Landesregierung, Mitglieder des Landtages und die Vorstände der sachlich zuständigen Abteilungen des Amtes der Landesregierung.
+(3) Die Mitglieder des Landtages werden vom Landtag in den Landesausschuß nach dem Grundsatz der Verhältniswahl (§ 38 Absatz 2) entsendet.
+(4) Ein Landesausschuß kann nach Bedarf Sachverständiger beiziehen. Diesen kommt ein Stimmrecht nicht zu.
+(5) Die erstmalige Einberufung eines Landesausschusses und seine Konstituierung obliegen dem Präsidenten des Landtages. Er führt bis zur Wahl des Obmannes den Vorsitz.
+(6) Der Landesausschuß wählt einen Obmann und so viele Obmann-Stellvertreter, als für notwendig erachtet werden.
+(7) Ein Landesausschuß ist einzusetzen, wenn dies ein Mitglied der Landesregierung oder mindestens ein Drittel der Mitglieder des Landtages beantragen.
+(8) Über die Ergebnisse der Beratungen des Ausschusses hat der Obmann einen schriftlichen Bericht an den Landtag zu erstatten. Mindestens ein Drittel der Mitglieder des Ausschusses, die aus dem Landtag entsendet sind, hat das Recht, einen besonderen schriftlichen Bericht zu erstatten.
+(9) Die Bestimmungen über die Bildung der Ausschüsse und die Geschäftsbehandlung in den Ausschüssen (§§ 38 bis 49) sind im übrigen sinngemäß anzuwenden.
+
+## § 53
+<!-- {"label":"§ 53","id":"LBG40011979","since":"1982-10-04"} -->
+
+**Untersuchungsausschüsse**
+§ 53. (1) Der Landtag kann durch Beschluß Untersuchungsausschüsse einsetzen. Der Antrag ist beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder in der Präsidialkonferenz vertretenen Partei angehören.
+(2) An Verhandlungen der Untersuchungsausschüsse des Landtages dürfen Mitglieder der Landesregierung nur auf Grund einer besonderen Einladung teilnehmen.
+(3) Alle öffentlichen Ämter sowie Unternehmungen, Anstalten, Stiftungen und Fonds, die der Kontrolle des Kontrollamtes unterliegen (Artikel 74 Absatz 1 L-VG), sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebung in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
+(4) Für Beweiserhebungen der Untersuchungsausschüsse sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950 sinngemäß anzuwenden.
+
+## § 54
+<!-- {"label":"§ 54","id":"LBG40011980","since":"1982-10-04"} -->
+
+**VII. Tagungen und Sitzungen des Landtages**
+**Einberufung**
+§ 54. (1) Der Präsident des Landtages beruft den Landtag in jedem Jahr zu einer ordentlichen Tagung und innerhalb der Tagung zu den einzelnen Sitzungen ein. Die ordentliche Tagung soll nicht vor dem 15. September beginnen und nicht länger als bis zum 1. August des folgenden Jahres währen. Der Präsident des Landtages kann den Landtag auch zu außerordentlichen Tagungen einberufen.
+(2) Wenn die Landesregierung oder mindestens ein Sechstel der Landtagsabgeordneten es verlangen, so hat der Präsident des Landtages den Landtag binnen einer Woche so einzuberufen, daß er innerhalb einer weiteren Woche zusammentreten kann. Sofern diese in die tagungsfreie Zeit fällt, hat der Präsident des Landtages zugleich auch eine außerordentliche Tagung einzuberufen.
+(3) Zeit und Tagesordnung der Sitzungen sind vom Präsidenten des Landtages schriftlich mindestens 24 Stunden vor der Sitzung den Landtagsabgeordneten und den Landtagsklubs mitzuteilen, es sei denn, daß außerordentliche Verhältnisse die Einhaltung der Frist nicht zulassen.
+
+## § 55
+<!-- {"label":"§ 55","id":"LBG12002457","since":"1982-10-04"} -->
+
+**§ 55**
+**Öffentlichkeit**
+(1) Die Sitzungen des Landtages sind öffentlich.
+(2) Die Öffentlichkeit wird ausgeschlossen, wenn es vom Präsidenten des Landtages oder von mindestens einem Sechstel der anwesenden Landtagsabgeordneten verlangt und vom Landtag nach Entfernung der Zuhörer beschlossen wird.
+(3) Die Vornahme von Ton- und Bildaufnahmen bedarf der Bewilligung des Präsidenten des Landtages.
+
+## § 56
+<!-- {"label":"§ 56","id":"LBG12002458","since":"1982-10-04"} -->
+
+**§ 56**
+**Verlauf**
+(1) Der Präsident des Landtages eröffnet die Sitzung zur anberaumten Stunde ohne Rücksicht auf die Anzahl der anwesenden Landtagsabgeordneten.
+(2) Der Präsident des Landtages stellt fest, ob die Landtagsabgeordneten in beschlußfähiger Anzahl anwesend sind. Ist die Beschlußfähigkeit nicht gegeben, so hat der Präsident des Landtages die Sitzung zu unterbrechen oder zu schließen.
+(3) Er bringt den Einlauf zur Kenntnis und macht die ihm sonst notwendig erscheinenden Mitteilungen. Insbesondere gibt er die Namen der entschuldigten Landtagsabgeordneten bekannt. Weitere Mitteilungen kann der Präsident des Landtages während der ganzen Sitzung vorbringen.
+(4) Wenn gegen die Verhandlungsschrift der letzten Sitzung keine Einwendung erhoben wurde, erklärt sie der Präsident des Landtages als genehmigt.
+(5) Der Präsident des Landtages verliest die Tagesordnung. Gegen diese Tagesordnung können nur sogleich nach Verlesung Einwendungen erhoben oder Gegenanträge gestellt werden. Wahlen kann der Präsident des Landtages aus eigenem auf die Tagesordnung setzen.
+(6) Der Präsident des Landtages kann vor Verlesung der Tagesordnung eine Umstellung der Verhandlungsgegenstände vornehmen. Wird Einspruch erhoben, so entscheidet der Landtag ohne Debatte.
+(7) Auf Vorschlag des Präsidenten des Landtages oder auf Antrag eines Landtagsabgeordneten kann der Landtag mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Landtagsabgeordneten vor Verkündung des Überganges zur Tagesordnung beschließen, daß ein Verhandlungsgegenstand von der Tagesordnung abgesetzt oder daß ein nicht auf der Tagesordnung stehender Verhandlungsgegenstand in Verhandlung genommen wird.
+(8) Mit Verkündung des Überganges zur Tagesordnung durch den Präsidenten des Landtages tritt der Landtag in die Geschäftsbehandlung ein.
+(9) Der Präsident des Landtages verkündet vor Schließung jeder Sitzung nach Möglichkeit Tag, Stunde und Tagesordnung der nächsten Sitzung. Wird eine Einwendung erhoben oder ein Gegenantrag gestellt, so entscheidet der Landtag. Über alle in einem solchen Fall erhobenen Einwendungen und Gegenanträge findet nur eine Debatte statt, in der der Präsident des Landtages die Redezeit eines jeden Redners bis auf fünf Minuten beschränken kann. Werden die Gegenanträge abgelehnt, so bleibt es bei dem Vorschlag des Präsidenten des Landtages.
+(10) Der Landtag kann nur durch Beschluß vertagt werden. Die Wiedereinberufung erfolgt durch den Präsidenten des Landtages. Dieser ist verpflichtet, den Landtag sofort einzuberufen, wenn dies mindestens ein Sechstel der Landtagsabgeordneten, der Landeshauptmann oder die Landesregierung verlangen.
+
+## § 57
+<!-- {"label":"§ 57","id":"LBG12002459","since":"1982-10-04"} -->
+
+**VIII. Geschäftsbehandlung in den Sitzungen des Landtages**
+**§ 57**
+**Erste Lesung**
+(1) Die Debatte bei der ersten Lesung hat sich auf die Besprechung der allgemeinen Grundsätze der Vorlage oder des Antrages zu beschränken.
+(2) Anträge dürfen bei dieser Debatte nur darüber gestellt werden, ob die Vorlage oder der Antrag einem schon bestehenden oder einem erst zu wählenden Ausschuß zugewiesen werden soll. Wird kein derartiger Antrag gestellt oder hat eine erste Lesung nicht stattgefunden, so verfügt der Präsident die Zuweisung.
+(3) Selbständige Anträge von Ausschüssen werden nach § 23 behandelt.
+(4) Eine Vorlage der Landesregierung wird nur dann in erste Lesung genommen, wenn dies vom Landtag beschlossen wird. Ein darauf abzielender Antrag muß spätestens in der nächsten Sitzung, nachdem die Vorlage verteilt worden ist, gestellt werden.
+(5) Der selbständige Antrag eines Landtagsabgeordneten wird auf dessen Verlangen in erste Lesung genommen. Bei der ersten Lesung eines solchen Antrages erhalten der Antragsteller, bei mehreren Antragstellern verschiedener Parteien nur die von ihnen bezeichneten Antragsteller das Wort zur Begründung.
+
+## § 58
+<!-- {"label":"§ 58","id":"LBG12002460","since":"1982-10-04"} -->
+
+**§ 58**
+**Fristsetzung**
+(1) Der Landtag kann auf Vorschlag des Präsidenten des Landtages oder auf Antrag eines Landtagsabgeordneten jederzeit - auch während der Verhandlung über einen Gegenstand im Ausschuß - dem Ausschuß eine Frist zur Berichterstattung setzen. Die Bekanntgabe eines diesbezüglichen Vorschlages durch den Präsidenten des Landtages oder die Stellung eines solchen Antrages hat vor Eingang in die Tagesordnung einer Sitzung zu erfolgen. Die Abstimmung hierüber ist vom Präsidenten des Landtages nach Beendigung der Verhandlungen in dieser Sitzung vorzunehmen.
+(2) Wenn es mindestens ein Drittel der Landtagsabgeordneten verlangt, darf die zur Berichterstattung gesetzte Frist einen Zeitraum von sechs Monaten nicht überschreiten.
+
+## § 59
+<!-- {"label":"§ 59","id":"LBG12002461","since":"1982-10-04"} -->
+
+**§ 59**
+**Zweite Lesung**
+(1) Die zweite Lesung besteht aus der allgemeinen Debatte über die Vorlage als Ganzes (Generaldebatte) und den Beratungen über einzelne Teile der Vorlage (Spezialdebatte) sowie den Abstimmungen. Generaldebatte und Spezialdebatte werden unter einem abgeführt, wenn der Landtag auf Antrag des Berichterstatters nicht anderes beschließt.
+(2) Die zweite Lesung darf in der Regel nicht vor Ablauf von 24 Stunden nach erfolgter Verteilung des Berichtes stattfinden (§ 36). Nur auf Grund eines Vorschlages des Präsidenten des Landtages und des darüber mit einer Mehrheit von zwei Dritteln der Landtagsabgeordneten gefaßten Beschlusses kann von der Vervielfältigung des Ausschußberichtes oder von der 24-stündigen Frist abgesehen werden.
+(3) Nach Ablauf einer dem Ausschuß zur Berichterstattung gestellten Frist hat die zweite Lesung selbst dann zu beginnen, wenn ein schriftlicher Ausschußbericht nicht vorliegt und nur mündlich berichtet wurde.
+(4) Sollte der Ausschuß auch nicht in der Lage sein, mündlich Bericht zu erstatten, so bestimmt der Präsident des Landtages den Berichterstatter.
+
+## § 60
+<!-- {"label":"§ 60","id":"LBG12002462","since":"1982-10-04"} -->
+
+**§ 60**
+**Generaldebatte**
+(1) Werden Generaldebatte und Spezialdebatte getrennt durchgeführt, kann während der Generaldebatte der Antrag auf Vertagung, auf Rückverweisung an den Ausschuß oder auf Zuweisung an einen anderen Ausschuß gestellt werden. Die Beschlußfassung über solche Anträge erfolgt am Schluß der Generaldebatte.
+(2) Am Schluß der Generaldebatte ist ferner darüber abzustimmen, ob der Landtag in die Spezialdebatte eingeht.
+(3) Beschließt der Landtag, in die Spezialdebatte einzugehen, so folgt diese unmittelbar der Generaldebatte. Wird das Eingehen in die Spezialdebatte abgelehnt, ist die Vorlage verworfen.
+
+## § 61
+<!-- {"label":"§ 61","id":"LBG12002463","since":"1982-10-04"} -->
+
+Spezialdebatte
+§ 61. (1) Am Beginn der Spezialdebatte bestimmt der Präsident des Landtages, welche Teile der Vorlage für sich oder vereint zur Beratung und Beschlußfassung kommen. Hiebei hat er den Grundsatz zu beachten, daß die Teilung der Spezialdebatte in einer die Übersichtlichkeit der Beratung fördernden Weise erfolgt. Wird eine Einwendung erhoben, entscheidet der Landtag ohne Debatte.
+(2) Liegen mehrere Gesamtanträge vor, so beschließt der Landtag, welcher derselben der Spezialdebatte zugrunde zu legen ist.
+(3) Abänderungs- und Zusatzanträge können von jedem Landtagsabgeordneten zu jedem einzelnen Teil, sobald die Spezialdebatte über ihn eröffnet ist, gestellt werden und sind, wenn sie von mindestens vier Landtagsabgeordneten einschließlich des Antragstellers unterstützt werden, in die Verhandlung einzubeziehen. Die Unterstützung erfolgt, wenn die Anträge nicht von vier Landtagsabgeordneten unterfertigt sind, auf die Unterstützungsfrage des Präsidenten des Landtages durch Erheben von den Sitzen.
+(4) Diese Anträge sind dem Präsidenten des Landtages schriftlich zu überreichen und von einem der unterfertigten Landtagsabgeordneten zu verlesen.
+(5) Dem Landtag steht das Recht zu, jeden solchen Antrag an den Ausschuß zu verweisen und bis zur Erstattung eines neuerlichen Ausschußberichtes über die Vorlage die Verhandlung zu vertagen.
+(6) Nach Beratung jedes Teiles der Vorlage hat die Abstimmung über denselben zu erfolgen. Der Landtag kann vor der Abstimmung beschließen, die Verhandlung zu vertagen oder den Verhandlungsgegenstand nochmals an den Ausschuß zu verweisen oder zur Tagesordnung überzugehen. Beschließt der Landtag, über den Verhandlungsgegenstand zur Tagesordnung überzugehen, ist die Vorlage verworfen.
+
+## § 62
+<!-- {"label":"§ 62","id":"LBG12002464","since":"1982-10-04"} -->
+
+**§ 62**
+**Rückverweisung an den Ausschuß**
+(1) Werden Generaldebatte und Spezialdebatte unter einem durchgeführt, sind die Bestimmungen des § 61 Absatz 2 bis 5 sinngemäß anzuwenden.
+(2) Auch wenn Generaldebatte und Spezialdebatte unter einem durchgeführt werden, kann der Präsident des Landtages bestimmen, daß Teile der Vorlage für sich zur Debatte und Abstimmung kommen. Wird eine Einwendung erhoben, entscheidet der Landtag ohne Debatte.
+(3) Der Landtag kann vor jeder Abstimmung über die Vorlage beschließen, die Verhandlung zu vertagen, die Vorlage an den Ausschuß rückzuverweisen oder einem anderen Ausschuß zuzuweisen oder zur Tagesordnung überzugehen. Beschließt der Landtag, zur Tagesordnung überzugehen, ist die Vorlage verworfen.
+
+## § 63
+<!-- {"label":"§ 63","id":"LBG12002465","since":"1982-10-04"} -->
+
+**§ 63**
+**Dritte Lesung**
+(1) Nachdem die Vorlage in zweiter Lesung beschlossen ist, wird die dritte Lesung, das ist die Abstimmung im ganzen, vorgenommen. Auf Vorschlag des Präsidenten des Landtages oder Antrag eines Landtagsabgeordneten kann der Landtag beschließen, daß die dritte Lesung nicht unmittelbar nach der zweiten Lesung durchgeführt, sondern auf einen späteren Zeitpunkt vertagt wird.
+(2) In der dritten Lesung können nur Anträge auf Behebung von Widersprüchen, die sich bei der Beschlußfassung in zweiter Lesung ergeben haben, gestellt werden; ferner können Schreib-, Sprach- und Druckfehler richtiggestellt werden. Entschließungsanträge können in der dritten Lesung nicht mehr eingebracht werden.
+(3) Eine Debatte über Anträge in der dritten Lesung ist nur zulässig, wenn es der Landtag im einzelnen Fall beschließt. Die Redezeit ist für jeden Redner bei einer solchen Debatte auf fünf Minuten beschränkt.
+
+## § 64
+<!-- {"label":"§ 64","id":"LBG12002466","since":"1982-10-04"} -->
+
+Wortmeldung und Wortergreifung
+§ 64. (1) Jene Landtagsabgeordneten, die zu einem in der Sitzung in Verhandlung stehenden Gegenstand zu sprechen wünschen, haben sich bei einem vom Präsidenten des Landtages zu diesem Zweck bestimmten Bediensteten der Landtagsdirektion mit der Angabe, ob sie „für“ oder „gegen“ sprechen werden, zu melden. Diese Meldung kann auch durch einen vom Klub hiezu bestimmten Landtagsabgeordneten erfolgen. Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
+(2) Die gemeldeten Landtagsabgeordneten gelangen in der Reihenfolge der Anmeldung zum Wort, wobei der erste „Gegen“-Redner beginnt und sodann zwischen „Für“- und „Gegen“-Rednern abgewechselt wird.
+(3) Bei gleichzeitiger Anmeldung zweier oder mehrerer „Für“-Redner oder zwei oder mehrerer „Gegen“-Redner bestimmt der Präsident des Landtages die Reihenfolge, in der sie zum Wort kommen, in der Weise, daß die verschiedenen Standpunkte zu einem Verhandlungsgegenstand gebührend zu Geltung kommen sowie daß auf die zahlenmäßige Stärke der Klubs und auf einen Wechsel zwischen den Rednern verschiedener Klubs Bedacht genommen wird.
+(4) Jedem Redner steht es frei, sobald er zum Wort gelangt, einen anderen Landtagsabgeordneten sein Recht abzutreten; jedoch darf das Wort einem Redner, der über den Verhandlungsgegenstand schon zweimal gesprochen hat, nicht abgetreten werden.
+(5) Wer, zur Rede aufgefordert, im Sitzungssaal nicht anwesend ist, verliert das Wort.
+(6) Will der Präsident des Landtages als Redner das Wort ergreifen, so verläßt er seinen Präsidentensitz und nimmt ihn in der Regel erst nach Erledigung des Verhandlungsgegenstandes wieder ein.
+(7) Die Berichterstatter der Ausschüsse und die übrigen Redner aus dem Landtag sprechen von Rednerbühnen aus. Nur in Angelegenheiten der Geschäftsbehandlung sowie in besonderen Fällen, in denen der Präsident des Landtages die Erlaubnis hiezu erteilt, sprechen die Landtagsabgeordneten von ihrem Platz aus.
+(8) Die Mitglieder der Landesregierung sprechen, wenn sie sich gemäß § 19 zum Wort melden, von der Regierungsbank aus.
+
+## § 65
+<!-- {"label":"§ 65","id":"LBG12002467","since":"1982-10-04"} -->
+
+Tatsächliche Berichtigung
+§ 65. (1) Wenn sich im Lauf einer Verhandlung ein Landtagsabgeordneter zur tatsächlichen Berichtigung zum Wort meldet, hat ihm der Präsident des Landtages unmittelbar nach der nächsten Unterbrechung der Debatte oder wenn die Debatte noch an demselben Tag geschlossen wird, nach der Schlußrede des Berichterstatters das Wort zu erteilen.
+(2) Eine tatsächliche Berichtigung darf die Dauer von fünf Minuten nicht überschreiten.
+(3) Eine Erwiderung auf eine tatsächliche Berichtigung ist nur dann zulässig, wenn es sich um eine persönliche Angelegenheit des sich meldenden Landtagsabgeordneten handelt. Sie darf fünf Minuten nicht überschreiten.
+(4) Ausnahmsweise kann der Präsident des Landtages nach eigenem Ermessen einem Redner auf dessen Ersuchen die für eine tatsächliche Berichtigung oder die Erwiderung darauf eingeräumte Redezeit erstrecken.
+
+## § 66
+<!-- {"label":"§ 66","id":"LBG12002468","since":"1982-10-04"} -->
+
+**§ 66**
+**Wortmeldungen zur Geschäftsordnung**
+(1) Wortmeldungen zur Geschäftsordnung und Anträge zur Geschäftsbehandlung können ohne Unterbrechung eines Redners jederzeit auch mündlich vorgebracht werden. Solche Anträge können vom Präsidenten des Landtages ohne Debatte zur Abstimmung gebracht werden. Läßt er eine Debatte zu, so kann er die Redezeit für jeden Redner auf fünf Minuten beschränken.
+(2) Werden in der Debatte Anträge auf Absetzung von Verhandlungsgegenständen von der Tagesordnung, auf Vertagung, auf Zurückverweisung an den Ausschuß oder auf Zuweisung an einen anderen Ausschuß gestellt, so erhält nur mehr der Berichterstatter das Wort, worauf über diesen Antrag ohne weiter Debatte abzustimmen ist.
+
 ## § 67
 <!-- {"label":"§ 67","id":"LBG40011981","since":"1981-10-04"} -->
 
@@ -19,6 +690,37 @@ language_status: "official"
 **Redezeit**
 (1) Der Landtag kann mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Mitglieder des Landtages auf Vorschlag des Präsidenten des Landtages oder auf Antrag eines Landtagsabgeordneten sowohl für die Generaldebatte als auch für die Spezialdebatte beschließen, daß die Redezeit eines jeden Redners ein bestimmtes Ausmaß nicht überschreiten darf. Der Beschluß ist ohne Debatte zu fassen. Diese Beschränkung gilt nicht für den Berichterstatter.
 (2) Auf weniger als eine halbe Stunde darf die Redezeit nicht herabgesetzt werden.
+
+## § 68
+<!-- {"label":"§ 68","id":"LBG12002469","since":"1982-10-04"} -->
+
+**§ 68**
+**Schluß der Rednerliste**
+(1) Sobald zu einer Vorlage wenigstens zwei Debattenredner gesprochen haben, kann jederzeit, jedoch ohne Unterbrechung eines Redners, der Antrag auf Schluß der Rednerliste gestellt werden, der vom Präsidenten des Landtages sofort zur Abstimmung zu bringen ist.
+(2) Wird der Antrag auf Schluß der Rednerliste angenommen, so erhalten nur mehr die bereits vorgemerkten Redner der Reihe nach das Wort.
+
+## § 69
+<!-- {"label":"§ 69","id":"LBG12002470","since":"1982-10-04"} -->
+
+Schluß der Debatte
+§ 69. (1) Der Antrag auf Schluß der Debatte kann, nachdem wenigstens zwei Debattenredner gesprochen haben, jederzeit, jedoch ohne Unterbrechung eines Redners gestellt werden und ist vom Präsidenten des Landtages ohne Unterstützungsfrage zur Abstimmung zu bringen
+(2) Spricht sich die Mehrheit für den Schluß der Debatte aus, so können die für und gegen die Vorlage eingeschriebenen Debattenredner je einen Redner aus ihrer Mitte bestimmen.
+(3) Landtagsabgeordnete, die einen Abänderungsantrag stellen wollen, können, falls Schluß der Debatte beschlossen wurde, ihren Antrag sogleich nach ausgesprochenem Schluß dem Präsidenten des Landtages übergeben, der ihn dem Landtag mitteilt, und wenn der Antrag nicht durch Unterfertigung gehörig unterstützt ist, die Unterstützungsfrage stellt.
+(4) Nach Schluß der Debatte dürfen nur die bestimmten Redner, der Berichterstatter und bei einem selbständigen Antrag von Landtagsabgeordneten der Antragsteller das Wort ergreifen.
+(5) Ergreift ein Mitglied der Landesregierung nach Schluß der Debatte das Wort, so gilt diese aufs neue eröffnet.
+(6) Bei der Debatte über den Landesvoranschlag, ferner bei der zweiten Lesung von Verfassungsgesetzen muß von jeder Partei, die einen Landtagsabgeordneten in einen den Landesvoranschlag bzw. das Verfassungsgesetz vorberatenden Ausschuß entsendet hat, mindestens ein Redner zum Wort kommen können.
+
+## § 70
+<!-- {"label":"§ 70","id":"LBG12002471","since":"1982-10-04"} -->
+
+Reihung der Anträge
+§ 70. (1) Die Abstimmungen über verschiedene Anträge sind derart zu reihen, daß die wahre Meinung der Mehrheit des Landtages zum Ausdruck gelangt.
+(2) Es werden daher in der Regel die abändernden Anträge vor dem Hauptantrag, und zwar die weitergehenden vor den übrigen, zur Abstimmung gebracht.
+(3) Nach Abschluß der Beratung verkündet der Präsident des Landtages den Eingang in das Abstimmungsverfahren. Er hat den Verhandlungsgegenstand, über den jeweils abgestimmt wird, genau zu bezeichnen.
+(4) Jeder Landtagsabgeordnete kann einen Antrag auf Berichtigung der vom Präsidenten des Landtages ausgesprochenen Fassung und Ordnung der Anträge stellen, welcher, wenn der Präsident des Landtages dem Antrag nicht beitritt, nach der hierüber zu eröffnenden Debatte zur Abstimmung gebracht werden muß.
+(5) Der Präsident des Landtages kann, wenn er die Gründe als ausreichend dargelegt erachtet, die Debatte für erledigt erklären. Er kann in der Debatte die Redezeit für jeden Redner bis auf fünf Minuten beschränken.
+(6) Jeder Landtagsabgeordnete kann verlangen, daß über bestimmte Teile eines Antrages getrennt abgestimmt wird.
+(7) Es steht dem Präsidenten des Landtages auch frei, sofern er es zur Vereinfachung oder Klarstellung der Abstimmung oder zur Beseitigung unnötiger Abstimmungen für zweckmäßig erachtet, vorerst einen grundsätzlichen Antrag zur Beschlußfassung zu bringen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"LBG40011982","since":"1981-10-04"} -->
@@ -37,6 +739,26 @@ language_status: "official"
 (10) Wurde ein Mitglied der Landesregierung auf Grund der Bestimmungen des § 8 Absatz 7 letzter Satz oder des § 8 Absatz 8 gewählt, kann ein Beschluß, mit dem dieses Mitglied abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einer Stimme mehr als der einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
 (11) Zu einem Beschluß auf Auflösung des Landtages ist die Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten erforderlich.
 
+## § 72
+<!-- {"label":"§ 72","id":"LBG12002472","since":"1982-10-04"} -->
+
+Ausübung des Stimmrechtes
+§ 72. (1) Alle Landtagsabgeordneten haben ihr Stimmrecht persönlich auszuüben.
+(2) Die Abgabe der Stimme darf nur durch Bejahung oder Verneinung der Anträge ohne Begründung stattfinden.
+(3) Keinem in der Sitzung anwesenden Landtagsabgeordneten ist es gestattet, sich der Abstimmung zu enthalten.
+(4) Wer bei einer Abstimmung nicht anwesend ist, darf nachträglich seine Stimme nicht abgeben.
+
+## § 73
+<!-- {"label":"§ 73","id":"LBG12002473","since":"1982-10-04"} -->
+
+Abstimmung
+§ 73. (1) Die Abstimmung erfolgt grundsätzlich durch Aufstehen und Sitzenbleiben, außer der Präsident des Landtages ordnet ausdrücklich die Abstimmung durch Handerheben an.
+(2) Der Präsident des Landtages kann jedoch nach eigenem Ermessen von vornherein, oder wenn ihm das Ergebnis der Abstimmung zweifelhaft erscheint, die namentliche Abstimmung anordnen. Wenn mindestens sechs Landtagsabgeordnete vor Eingang in das Abstimmungsverfahren die Durchführung einer namentlichen Abstimmung verlangen, ist diesem Verlangen ohne weiteres stattzugeben.
+(3) Jedem Landtagsabgeordneten steht es frei, vor jeder Abstimmung zu verlangen, daß der Präsident des Landtages die Zahl der für oder gegen den Antrag Stimmenden bekannt gibt.
+(4) Bei einer namentlichen Abstimmung ist folgender Vorgang einzuhalten: Sobald die Abstimmung vom Präsidenten des Landtages angeordnet ist, haben die Landtagsabgeordneten ihre Plätze einzunehmen. Vom Präsidenten des Landtages bestimmte Bedienstete der Landtagsdirektion begeben sich zu den ihnen zugewiesenen Bankreihen und nehmen von jedem Landtagsabgeordneten dessen Stimmzettel in Empfang. Die Stimmzettel tragen die Namen der Landtagsabgeordneten und die Bezeichnung „ja“ oder „nein“. Die Stimmzettel sind in zwei verschiedenen Farben herzustellen, je nach dem sie auf „ja“ oder „nein“ lauten. Die Landtagsdirektion hat jedem Landtagsabgeordneten eine entsprechende Anzahl vorgedruckter Stimmzettel zur Verfügung zu stellen. Die mit der Abnahme der Stimmzettel beauftragten Bediensteten haben, sobald der Präsident des Landtages die Abstimmung für beendigt erklärt, jeder für sich die Stimmzählung vorzunehmen und deren Ergebnis dem Präsidenten des Landtages sofort mitzuteilen, der das Gesamtergebnis verkündet. Die Namen der Landtagsabgeordneten sind, je nach dem sie mit „ja“ oder „nein“ gestimmt haben, in die Stenographischen Protokolle der Sitzung aufzunehmen.
+(5) Auf Vorschlag des Präsidenten des Landtages oder auf den Antrag von zehn Landtagsabgeordneten kann der Landtag eine geheime Abstimmung beschließen. Diese findet durch Abgabe von Stimmzetteln statt, die mit „ja“ oder „nein“ vorgedruckt sind. Die Landtagsabgeordneten werden namentlich aufgerufen. Die Abstimmenden werden gezählt, und jeder legt seinen Stimmzettel in eine gemeinsame Urne.
+(6) Bei Stimmengleichheit gilt der Antrag als abgelehnt.
+
 ## § 74
 <!-- {"label":"§ 74","id":"LBG40011983","since":"1981-10-04"} -->
 
@@ -45,6 +767,37 @@ language_status: "official"
 (1) Jede Wahl wird im Landtag mit Stimmzetteln vorgenommen.
 (2) Die Landtagsabgeordneten werden zur Hinterlegung des Wahlzettels in den Urnen namentlich aufgerufen und gezählt. Wer beim Aufruf seines Namens nicht anwesend ist, darf nachträglich keinen Wahlzettel abgeben. Stimmt die Zahl der Wahlzettel mit der der wirklich Stimmenden nicht überein, so ist die Wahl zu wiederholen, falls die überzähligen Stimmen das Ergebnis der Wahl beeinflussen könnten.
 (3) Leere Stimmzettel sind ungültig.
+
+## § 75
+<!-- {"label":"§ 75","id":"LBG12002474","since":"1982-10-04"} -->
+
+**§ 75**
+**Engere Wahl und Losentscheidung**
+(1) Wird bei der ersten Wahl die geforderte Stimmenmehrheit nicht erzielt, so wird in gleicher Weise eine zweite Wahl vorgenommen.
+(2) Ergibt sich auch bei dieser nicht die geforderte Stimmenmehrheit, so findet die engere Wahl statt. In diese kommen diejenigen, welche bei der zweiten Wahl die meisten Stimmen erhielten, in der doppelten Anzahl der zu Wählenden.
+(3) Haben bei der zweiten Wahl mehrere Bewerber gleichviele Stimmen, so entscheidet das Los, wer von ihnen in die engere Wahl kommt.
+(4) Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so entscheidet ebenfalls das Los.
+
+## § 76
+<!-- {"label":"§ 76","id":"LBG12002475","since":"1982-10-04"} -->
+
+**§ 76**
+**Amtliche Verhandlungsschrift**
+(1) Über jede Sitzung ist durch einen vom Präsidenten des Landtages bestimmten Bediensteten der Landtagsdirektion eine Verhandlungsschrift zu führen. Sie hat den zeitlichen Ablauf der Sitzungen, Mitteilungen des Präsidenten, Anträge zur Geschäftsordnung, die Verhandlungsgegenstände, das Ergebnis der Abstimmung und die gefaßten Beschlüsse zu enthalten.
+(2) Die Verhandlungsschrift ist von den Schriftführern zu prüfen und in der Landtagsdirektion bis zur nächsten Sitzung, in welcher sie durch den Präsidenten des Landtages bestätigt wird, zur Einsicht der Landtagsabgeordneten aufzulegen.
+(3) Bedenken gegen die Fassung oder den Inhalt der Verhandlungsschrift sind dem Präsidenten des Landtages außerhalb der Sitzung mitzuteilen. Findet er dieselben begründet, nimmt er die Berichtigung vor.
+(4) Wenn der Präsident des Landtages die geforderte Berichtigung für nicht begründet hält, steht es dem Landtagsabgeordneten, welcher sie verlangt hat, frei, in der nächsten Sitzung einen schriftlichen Antrag auf Berichtigung zu stellen.
+(5) Über eine unter Ausschluß der Öffentlichkeit abgehaltene Sitzung wird eine eigene Verhandlungsschrift verfaßt und noch in derselben Sitzung vorgelegt und genehmigt; ob sie veröffentlicht wird, hängt von dem noch während des Ausschlusses der Öffentlichkeit gefaßten Beschluß des Landtages ab.
+
+## § 77
+<!-- {"label":"§ 77","id":"LBG12002476","since":"1982-10-04"} -->
+
+Sitzungsberichte
+§ 77. (1) Über die öffentlichen Sitzungen des Landtages werden von Bediensteten der Landtagsdirektion an Hand von Tonbandaufnahmen oder stenographischen Aufzeichnungen Sitzungsberichte (Stenographische Protokolle) verfaßt und vervielfältigt herausgegeben. Sie haben die vollständige Darstellung der Verhandlungen zu enthalten. Der Wortlaut von Gesetzen ist nicht aufzunehmen, sondern nur ein entsprechender Hinweis.
+(2) Jeder Redner erhält vor der Vervielfältigung seiner Ausführungen den Sitzungsbericht zwecks allfälliger Vornahme stilistischer Änderungen übermittelt. Werden innerhalb von acht Tagen keine Einwendungen erhoben, ist der Sitzungsbericht zu vervielfältigen. Werden Einwendungen erhoben und tritt der Präsident des Landtages diesen nicht bei, dann sind sie in ihrem vollen Wortlaut anzumerken.
+(3) Änderungen im Text von Beschlüssen können auf gemeinsamen Beschluß der Präsidenten des Landtages zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden; für Gesetzesbeschlüsse gilt dies nur insoweit, als sie noch nicht verlautbart sind.
+(4) Die im § 20 angeführten Verhandlungsgegenstände mit Ausnahme der Ersuchen um Zustimmung zur behördlichen Verfolgung von Landtagsabgeordneten, der Ersuchen um Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages und der Bittschriften und Eingaben werden als Beilagen zu den Stenographischen Protokollen herausgegeben. Dasselbe gilt für die schriftlichen Anfragen und Anfragebeantwortungen sowie die Berichte der Ausschüsse bzw. Minderheitsberichte.
+(5) Die Stenographischen Protokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
 <!-- {"label":"§ 78","id":"LBG40011984","since":"1981-10-04"} -->
@@ -60,6 +813,14 @@ language_status: "official"
 (4) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 (5) Die Sitzungen des Kontrollausschusses sind vertraulich. Der Kontrollausschuß kann durch einen mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßten Beschluß die Vertraulichkeit aufheben.
 (6) Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
+
+## § 79
+<!-- {"label":"§ 79","id":"LBG12002477","since":"1982-10-04"} -->
+
+Einberufung und Beschlußfähigkeit
+§ 79. (1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Vorstand des Kontrollamtes beantragt wird.
+(2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
+(3) Die Tagesordnung wird vom Obmann festgelegt.
 
 ## § 80
 <!-- {"label":"§ 80","id":"LBG40011985","since":"1981-10-04"} -->
@@ -80,3 +841,140 @@ language_status: "official"
 (4) Das Kontrollamt hat auf begründetes Ersuchen der Landesregierung in deren Wirkungsbereich fallende besondere Akte der Gebahrungsüberprüfung durchzuführen und das Ergebnis der Landesregierung und dem Kontrollausschuß mitzuteilen.
 (5) Die der Überprüfung des Kontrollausschusses unterliegenden Einrichtungen (Artikel 74 Absatz 1 L-VG) haben dem Kontrollamt alle verlangten Auskünfte zu erteilen und jedem Verlangen zu entsprechen, das das Kontrollamt zum Zwecke der Durchführung der Überprüfung im einzelnen Fall stellt. Insbesondere sind über Verlangen die einschlägigen Bücher, Akten und Belege zu übermitteln oder bei einer an Ort und Stelle durchgeführten Prüfung vorzulegen.
 (6) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten.
+
+## § 82
+<!-- {"label":"§ 82","id":"LBG12002479","since":"1982-10-04"} -->
+
+X. Ordnungsbestimmungen
+Ordnungsbefugnisse des Präsidenten des Landtages
+§ 82. (1) Der Präsident kann im Zuge der Beratungen auch während der Rede eines zur Teilnahme an den Beratungen Berechtigten das Wort ergreifen.
+(2) Sobald der Präsident zu sprechen beginnt, hat der Redner seine Rede solange zu unterbrechen, bis der Präsident seine Ausführungen beendet hat, widrigenfalls ihm das Wort entzogen werden kann.
+(3) Abweichungen vom Gegenstand ziehen den Ruf des Präsidenten „zur Sache“ nach sich. Nach dem dritten Ruf „zur Sache“ kann der Präsident dem Redner das Wort entziehen.
+(4) Wurde einem Redner wegen Abweichung vom Gegenstand das Wort entzogen, so kann der Landtag ohne Debatte beschließen, daß er den Redner dennoch hören will.
+(5) Wenn jemand, der zur Teilnehme an den Beratungen des Landtages berechtigt ist, den Anstand oder die Sitte verletzt oder beleidigende Äußerungen gebraucht, spricht der Präsident die Mißbilligung darüber durch den Ruf „zur Ordnung“ aus. Im besonderen kann der Präsident die Rede unterbrechen und einem Redner nach dem dritten Ruf „zur Ordnung“ das Wort entziehen.
+(6) Wenn jemand, der zur Teilnahme an den Beratungen des Landtages berechtigt ist, Anlaß zum Ordnungsruf gegeben hat, kann dieser vom Präsidenten auch am Schluß derselben Sitzung oder am Beginn der nächsten Sitzung ausgesprochen werden.
+(7) Ein Ruf „zur Sache“ oder „zur Ordnung“ kann von jedem, der zur Teilnahme an den Beratungen berechtigt ist, vom Präsidenten verlangt werden. Der Präsident entscheidet hierüber endgültig.
+
+## § 83
+<!-- {"label":"§ 83","id":"LBG12002480","since":"1982-10-04"} -->
+
+Abordnungen
+§ 83. Abordnungen werden weder zu den Verhandlungen des Landtages noch seiner Ausschüsse zugelassen.
+
+## § 84
+<!-- {"label":"§ 84","id":"LBG12002481","since":"1982-10-04"} -->
+
+XI. Schlussbestimmungen
+Änderung der Geschäftsorndung
+§ 84. Dieses Gesetz kann nur auf Grund von selbständigen Anträgen von Landtagsabgeordneten geändert werden. Solche Anträge sind nach Durchführung der ersten Lesung einer Ausschußberatung zu unterziehen. Der Ausschuß hat schriftlich Bericht zu erstatten.
+
+## § 85
+<!-- {"label":"§ 85","id":"LBG12002482","since":"1982-10-04"} -->
+
+Inkrafttreten
+§ 85. (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(2) Gleichzeitig tritt das Gesetz vom 25. April 1924, betreffend die Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 27 i. d.g.F. außer Kraft.
+(3) (Verfassungsbestimmung) Gleichzeitig treten die Bestimmungen der §§ 28 D und 80 A des Gesetzes vom 25. April 1924, betreffend die Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 27 i. d.g.F. außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40002744","since":"1982-10-04"} -->
+
+**GESCHÄFTSORDNUNG DES BURGENLÄNDISCHEN LANDTAGES**
+I. EINBERUFUNG UND BILDUNG DES LANDTAGES
+§ 1 Aufgaben des Landtages
+§ 2 Verhandlungssprache
+§ 3 Einberufung zur ersten Sitzung
+§ 4 Angelobung der Landtagsabgeordneten
+§ 5 Wahl der Präsidenten des Landtages
+§ 6 Abberufung der Präsidenten des Landtages
+§ 7 Vertretung der Präsidenten des Landtages
+§ 8 Wahl der Mitglieder der Landesregierung
+§ 9 Angelobung der Mitglieder der Landesregierung
+§ 10 Landtagsklubs
+§ 11 Präsidialkonferenz
+II. GESCHÄFTSFÜHRUNG DER PRÄSIDENTEN DES LANDTAGES UND
+LANDTAGSDIREKTION
+§ 12 Geschäftsführung des Präsidenten des Landtages
+§ 13 Gemeinsam auszuübende Rechte der Präsidenten des Landtages
+§ 14 Landtagsdirektion
+§ 15 Schriftführer und Ordner
+III. RECHTE UND PFLICHTEN DER LANDTAGSABGEORDNETEN
+§ 16 Hinterlegung des Wahlscheines , Sitz und Stimme
+§ 17 Teilnahmepflicht
+§ 18 Mandatsverlust
+IV. RECHTE UND PFLICHTEN DER MITGLIEDER DER LANDESREGIERUNG
+§ 19 Teilnahmerecht und –pflicht
+V. VERHANDLUNGSGEGENSTÄNDE DES LANDTAGES UND VERFAHREN
+§ 20 Verhandlungsgegenstände
+§ 21 Volksbegehren
+§ 22 Selbständige Anträge von Landtagsabgeordneten
+§ 23 Selbständige Anträge von Ausschüsse
+§ 24 Dringlichkeitsanträge
+§ 25 Vorlagen der Landesregierung
+§ 26 Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern
+§ 27 Prüfungsaufträge an den Rechnungshof, Berichte des
+Rechnungshofes
+§ 28 Überprüfung der Geschäftsführung der Landesregierung,
+Auskunftsrecht und Akteneinsicht
+§ 29 Schriftliche Anfrage
+§ 30 Dringliche Anfrage
+§ 31 Kurze mündliche Anfrage
+§ 32 Anfragen an den Präsidenten des Landtages und die Obmänner der
+Ausschüsse
+§ 33 Anfechtung von Landesgesetzen
+§ 34 Bittschriften und Eingaben
+§ 35 Entschließungen und Abhaltung von Enqueten
+§ 36 Vervielfältigung und Verteilung von Verhandlungsunterlagen
+§ 37 Sachliche Immunität
+VI. BILDUNG DER AUSSCHÜSSE UND VERFAHREN
+§ 38 Bildung der Ausschüsse
+§ 39 Konstituierung der Ausschüsse
+§ 40 Rechte und Pflichten des Obmannes
+§ 41 Zutritt zu den Ausschußsitzungen
+§ 42 Beiziehung von Nichtmitgliedern
+§ 43 Vertrauliche Sitzungen
+§ 44 Teilnahmepflicht und Erlöschen des Ausschussmandates
+§ 45 Beschlußfähigkeit und Geschäftsbehandlung
+§ 46 Berichterstattung der Ausschüsse
+§ 47 Minderheitsberichte
+§ 48 Entscheidung über Vorfragen
+§ 49 Verhandlungsschrift
+§ 50 Unterausschüsse
+§ 51 Immunitätsausschuß
+§ 52 Landesausschüsse
+§ 53 Untersuchungsausschüsse
+VII.TAGUNGEN UND SITZUNGEN DES LANDTAGES
+§ 54 Einberufung
+§ 55 Öffentlichkeit
+§ 56 Verlauf
+VIII. GESCHÄFTSBEHANDLUNG IN DEN SITZUNGEN DES LANDTAGES
+§ 57 Erste Lesung
+§ 58 Fristsetzung
+§ 59 Zweite Lesung
+§ 60 Generaldebatte
+§ 61 Spezialdebatte
+§ 62 Rückverweisung an den Ausschuß
+§ 63 Dritte Lesung
+§ 64 Wortmeldung und Wortergreifung
+§ 65 Tatsächliche Berichtigung
+§ 66 Wortmeldungen ur Geschäftsordnung
+§ 67 Redezeit
+§ 68 Schluß der Rednerliste
+§ 69 Schluß der Debatte
+§ 70 Reihung der Anträge
+§ 71 Beschlußfähigkeit und Beschlusserfordernisse
+§ 72 Ausübung des Stimmrechtes
+§ 73 Abstimmung
+§ 74 Durchführung von Wahlen
+§ 75 Engere Wahl und Losentscheidung
+§ 76 Amtliche Verhandlungsschrift
+§ 77 Sitzungsberichte
+IX. GEBARUNGSKONTROLLE DES LANDES
+§ 78 Landeskontrollauschuß
+§ 79 Einberufung und Beschlussfähigkeit
+X. ORDNUNGSBESTIMMUNGEN
+§ 80 Ordnungsbefugnisse des Präsidenten des Landtages
+§ 81 Abordnungen
+XI. SCHLUSSBESTIMMUNGEN
+§ 82 Änderung der Geschäftsordnung
+§ 83 Inkrafttreten
