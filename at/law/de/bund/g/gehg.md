@@ -2131,12 +2131,14 @@ Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt dem Beamten d
 (9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 82d
-<!-- {"label":"§ 82d","id":"NOR12100157","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
+<!-- {"label":"§ 82d","id":"NOR12103003","since":"1987-07-01","amended_by":"BGBl. Nr. 237/1987"} -->
 
 Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
-§ 82d. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe seiner Besoldungsgruppe verwendet wird und der nicht zum Beamten dieser Verwendungsgruppe ernannt ist, gebührt eine ruhegenußfähige Verwendungszulage im Ausmaß von 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt der gleichen Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
-(2) Abs. 1 ist auf Beamte, die solche Tätigkeiten nicht dauernd, aber mindestens während eines Kalendermonates ausüben, mit der Maßgabe anzuwenden, daß hiefür an Stelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
-(3) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
+§ 82d. (1) Dem Beamten der Post- und Telegraphenverwaltung
+gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
+(2) Ist für die dauernde Verwendung in der Verwendungsgruppe PT 2 eine niedrigere Dienstzulage als jene, die dem Beamten in der niedrigeren Verwendungsgruppe gebührt, vorgesehen, so beträgt die ruhegenußfähige Verwendungszulage 50 vH des Betrages, der sich aus dem Unterschiedsbetrag zwischen den Gehältern nach Abs. 1 nach Abzug des Unterschiedsbetrages zwischen den Dienstzulagenansprüchen der niedrigeren und der höheren Verwendungsgruppe ergibt.
+(3) Abs. 1 ist auf Beamte, die solche Tätigkeiten nicht dauernd, aber mindestens während eines Kalendermonates ausüben, mit der Maßgabe anzuwenden, daß hiefür an Stelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
+(4) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
 
 ## § 82e
 <!-- {"label":"§ 82e","id":"NOR12100319","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
@@ -2506,20 +2508,37 @@ durchzuführen.
 (5) Bei Beamten, auf die Abs. 1 angewendet worden ist und die innerhalb eines Jahres ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert wurden oder werden, kann aus Anlaß dieser Beförderung mit ihrer Wirksamkeit die besoldungsrechtliche Stellung im Einvernehmen mit dem Bundeskanzler unter Bedachtnahme auf Abs. 2 günstiger festgesetzt werden, als sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161433","since":"1987-01-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161446","since":"1987-07-01"} -->
 
 Artikel IX
-(Anm.: Zu § 24a Abs. 2 Z 1 und Abs. 4 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-Solange es militärische Rücksichten erfordern, ist bei vom Bund gemieteten Wohnungen abweichend vom § 24a Abs. 2 Z 1 und Abs. 4 erster Satz des Gehaltsgesetzes 1956 als Bemessungsgrundlage für die Grundvergütung der gemittelte Wert jener Hauptmietzinse heranzuziehen, die der Bund jeweils bei Neuvermietung von im Eigentum des Bundes stehenden Wohnungen erster und zweiter Qualität üblicherweise erhalten würde.
+(Anm.: Zu den §§ 24a und 24b des Gehaltsgesetzes BGBl. Nr. 54/1956)
+(1) Für eine im Ausland gelegene Dienstwohnung oder sonstige Räumlichkeit, die einem bei einer österreichischen Dienststelle im Ausland verwendeten Beamten überlassen oder zugewiesen worden ist, sind die Grundvergütung, die Anteile an den Betriebskosten und an den öffentlichen Abgaben sowie an den Nebenkosten nach Maßgabe der folgenden Absätze festzusetzen.
+(2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 4 erster Satz des Gehaltsgesetzes 1956 jener Betrag, der sich aus
+- 1. dem Wert, den der Bund jeweils bei Neuvermietung einer Wohnung erster Qualität mit einer bestimmten Wohnnutzfläche im Inland üblicherweise erhalten würde, und
+- 2. nach einer Bemessung dieses Wertes unter sinngemäßer Anwendung des § 21 Abs. 2 des Gehaltsgesetzes 1956
+ergibt.
+(3) Die Wohnnutzfläche gemäß Abs. 2 wird für
+- 1. Leiter einer Dienststelle mit 120 m2,
+- 2. zugeteiltes diplomatisches und konsularisches Personal mit 90 m2,
+- 3. technisches und administratives Personal mit 60 m2 und
+- 4. Hilfspersonal mit 40 m2
+bestimmt.
+(4) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten, den öffentlichen Abgaben sowie an den Nebenkosten sind gemäß § 24b Abs. 5 des Gehaltsgesetzes 1956 und nach einer Bemessung nach Abs. 2 Z 2 in monatlichen Pauschalbeträgen festzusetzen.
+(5) Das Benützungsentgelt gemäß § 24 a Abs. 5 des Gehaltsgesetzes 1956 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161428","since":"1987-01-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12161439","since":"1987-07-01"} -->
 
 Artikel X
-(Anm.: Zu den §§ 24a und 24b des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Grundvergütungen, die vor dem 1. Jänner 1987 für Dienst- oder Naturalwohnungen (nicht jedoch für die im § 24b Abs. 6 genannten Dienstwohnungen) mit rechtskräftigem Bescheid festgelegt worden sind, bleiben unverändert.
-(2) Ist für eine Dienst- oder Naturalwohnung, die dem Beamten vor dem 1. Jänner 1987 überlassen oder zugewiesen worden ist, die Grundvergütung bis zum 1. Jänner 1987 noch nicht mit rechtskräftigem Bescheid festgesetzt worden, so ist die Grundvergütung nach den Bemessungsgrundlagen festzusetzen, die am Tage der Überlassung oder Zuweisung der Dienst- oder Naturalwohnung maßgebend gewesen sind.
-(3) Die Höhe der nach Abs. 1 oder 2 ermittelten oder festgesetzten Grundvergütung bildet zum Stichtag 1. Jänner 1987 die Basis für die im § 24a Abs. 4 des Gehaltsgesetzes 1956 vorgesehene Wertsicherung.
+(Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes BGBl. Nr. 54/1956)
+(1) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(2) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(3) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(4) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(5) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(6) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(7) (Anm.: Übergangsrecht zum BDG 1979 BGBl. Nr. 333/1979)
+(8) Wird ein Beamter gemäß Abs. 1 bis 7 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161386","since":"1985-01-01"} -->
