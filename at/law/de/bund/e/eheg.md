@@ -28,6 +28,15 @@ A. Ehefähigkeit
 **Geschäftsunfähigkeit**
 Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12024699","since":"1978-01-01"} -->
+
+**§ 3**
+**Einwilligung des gesetzlichen Vertreters und des Erziehungsberechtigten**
+(1) Wer minderjährig oder aus anderen Gründen in der Geschäftsfähigkeit beschränkt ist, bedarf zur Eingehung einer Ehe der Einwilligung seines gesetzlichen Vertreters.
+(2) Außerdem bedarf er der Einwilligung desjenigen, dem seine Pflege und Erziehung zustehen.
+(3) Werden die nach den Abs. 1 und 2 erforderlichen Einwilligungen verweigert, so hat das Gericht sie auf Antrag des Verlobten, der ihrer bedarf, zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
 
@@ -110,6 +119,11 @@ Klagebefugnis
 
 **III. Folgen der Nichtigkeit**
 § 29. (Anm.: aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12024753","since":"1978-01-01"} -->
+
+§ 30. (Anm.: Aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
@@ -461,6 +475,11 @@ Bei Wiederverheiratung des Verpflichteten finden die Vorschriften des § 1604 de
 **f) Unterhaltsverträge**
 **§ 80**
 Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidung der Ehe Vereinbarungen treffen. Ist eine Vereinbarung dieser Art vor Rechtskraft des Scheidungsurteils getroffen worden, so ist sie nicht schon deshalb nichtig, weil sie die Scheidung erleichtert oder ermöglicht hat; sie ist jedoch nichtig, wenn die Ehegatten im Zusammenhang mit der Vereinbarung einen nicht oder nicht mehr bestehenden Scheidungsgrund geltend gemacht hatten oder wenn sich anderweitig aus dem Inhalt der Vereinbarung oder aus sonstigen Umständen des Falles ergibt, daß sie den guten Sitten widerspricht.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12024844","since":"1978-01-01"} -->
+
+§ 103. (Anm.: Aufgehoben durch Art. II, Z 4, BGBl. Nr. 403/1977.)
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
