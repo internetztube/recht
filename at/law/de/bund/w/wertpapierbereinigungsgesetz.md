@@ -179,11 +179,11 @@ Findet die Untergruppe a in den verbleibenden Stücken volle Deckung, so ist die
 (6) Rechtsvorgänger haben auf Verlangen ihrer Rechtsnachfolger über die nach Abs. 2 und 3 maßgebenden Tatsachen Auskunft zu erteilen, Beweis(Bescheinigungs)mittel auszufolgen und soweit als möglich auf Kosten der Rechtsnachfolger zu beschaffen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40261057","since":"1954-08-27"} -->
+<!-- {"label":"§ 16","id":"NOR12025421","since":"1956-08-09","amended_by":"BGBl. Nr. 174/1956"} -->
 
 **§ 16. Kundmachung bereinigter Wertpapiere und Entscheidungen der Prüfstelle.**
 (1) Das Bundesministerium für Finanzen hat die Nummern der bereinigten Wertpapiere der 1., 2., 3. und 4. Gruppe im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
-(2) Die Bescheide der Prüfstelle über Wertpapiere der 5., 6. oder 7. Gruppe sowie die Bescheide der Prüfstelle, mit denen eine Anmeldung in der 1., 2., 3., 4., 5., 6. oder 7. Gruppe nicht oder nur teilweise anerkannt oder auf eine ungünstigere als die angemeldete Gruppe erkannt wird, sind dem Anmelder zuzustellen; es ist hievon die Anmeldestelle durch Übermittlung einer Ausfertigung der Bescheide zu verständigen.
+(2) Die Bescheide der Prüfstelle über Wertpapiere der 5., 6. und 7. Gruppe sowie die Bescheide der Prüfstelle, mit denen eine Anmeldung nicht oder nur teilweise anerkannt oder auf eine andere als die angemeldete Gruppe erkannt wird, sind dem Anmelder zuzustellen; es ist hievon die Anmeldestelle durch Übermittlung einer Ausfertigung der Bescheide zu verständigen.
 (3) Der Bescheid tritt außer Kraft, wenn der Anmelder binnen sechs Wochen nach Zustellung die Entscheidung des Gerichtes (§ 20) beantragt. Entscheidet in den Fällen des Abs. 2 die Prüfstelle nicht binnen sechs Monaten nach dem Ende der Anmeldefrist, so kann der Anmelder die Entscheidung des Gerichtes beantragen (§ 20).
 
 ## § 17
@@ -208,11 +208,11 @@ Findet die Untergruppe a in den verbleibenden Stücken volle Deckung, so ist die
 (8) Bei Ausgabe der neuen Wertpapierurkunden ist die sich aus der Bereinigung ergebende Stückelung – auch abweichend von den Anleihebedingungen – zu berücksichtigen. Aktiengesellschaften können demgemäß nach Genehmigung des Bundesministeriums für Justiz Aktien im Nennbetrag von hundert, zweihundert und fünfhunderter Schilling ausgeben, soweit eine solche Stückelung nach dem Ergebnis der Bereinigung erforderlich ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40261058","since":"1954-08-27"} -->
+<!-- {"label":"§ 19","id":"NOR40261059","since":"1956-08-09","amended_by":"BGBl. Nr. 174/1956"} -->
 
 **§ 19. Entschädigung für Nachzügler und Behandlung der Reststücke.**
 (1) Gegen die Versäumung der Anmeldefrist findet eine Wiedereinsetzung in den vorigen Stand nicht statt. Es können jedoch binnen einem Jahr vom Tage der Kundmachung gemäß § 12 Anmeldungen aufgerufener, gemäß § 17 Abs. 1 kraftlos gewordener Wertpapiere bei der Prüfstelle nachgeholt werden (Nachzügler); in der Kundmachung gemäß § 12 ist darauf hinzuweisen. Die Bestimmungen der §§ 4 bis 16 sind sinngemäß anzuwenden. Eine Kennzeichnung vorgelegter Stücke ist jedoch nicht zulässig.
-(2) Die Prüfstelle hat die auf die Nachzügler entfallenden Stücke innerhalb einer nach Anhörung der Wiener Börsekammer vom Bundesministerium für Finanzen festzusetzenden Frist bestmöglich zu verkaufen; der Erlös ist auf die berechtigten Nachzügler anteilsmäßig aufzuteilen.
+(2) Übersteigt der von den Nachzüglern angemeldete Gesamtnennbetrag einer nicht verlosbaren Wertpapierart nicht den Gesamtnennbetrag der auf die Nachzügler entfallenden Stücke, so erhalten die Nachzügler die auf sie entfallenden Stücke. Ist der von den Nachzüglern angemeldete Gesamtnennbetrag jedoch höher oder ist die Wertpapierart verlosbar, so hat die Prüfstelle die auf die Nachzügler entfallenden Stücke innerhalb einer nach Anhörung der Wiener Börsekammer vom Bundesministerium für Finanzen festzusetzenden Frist bestmöglich zu verkaufen; der Erlös ist auf die berechtigten Nachzügler anteilsmäßig aufzuteilen.
 (3) Die nach Bereinigung und nach Entschädigung der Nachzügler verbleibenden Reststücke bleiben in treuhändiger Verwahrung der Österreichischen Kontollbank Aktiengesellschaft, bis ein Bundesgesetz ihre Verwendung regelt.
 
 ## § 20
@@ -245,12 +245,12 @@ Aufgebotsverfahren nach dem Kraftloserklärungsgesetz 1951, die im Zeitpunkt der
 (3) Bei einer Bereinigung gemäß § 14 werden Nebenurkunden gemäß den für die Bereinigung der Haupturkunden geltenden Bestimmungen bereinigt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40261060","since":"1954-08-27"} -->
+<!-- {"label":"§ 23","id":"NOR40261061","since":"1956-08-09","amended_by":"BGBl. Nr. 174/1956"} -->
 
 **§ 23. Zinsen und Gewinnanteile.**
 (1) Zinsen und Gewinnanteile aufgerufener Wertpapiere der 1. und 4. Gruppe dürfen von der Kundmachung des Aufrufes bis zur Kennzeichnung der Wertpapiere, von Wertpapieren der anderen Gruppen von der Kundmachung des Aufrufes bis zur Kundmachung der Bereinigung der Wertpapiere nicht ausbezahlt werden.
-(2) Der Anfang und die Fortsetzung der Verjährung sind von der Kundmachung des Aufrufes bis zur Kundmachung der Bereinigung gehemmt.
-(3) Das Ende von Fristen, innerhalb deren vereinbarungsgemäß inländische Schuldverschreibungen (Zinsscheine) oder Aktien (Gewinnanteilscheine) dem Aussteller zur Einlösung vorzulegen sind, gilt, sofern dies in den Zeitraum von der Kundmachung des Aufrufes bis zur Kundmachung der Bereinigung fällt, bis zum Ablauf von sechs Monaten nach der Kundmachung der Bereinigung als hinausgeschoben.
+(2) Der Anfang und die Fortsetzung der Verjährungsfrist sind von der Kundmachung des Aufrufes bis zur Kundmachung der Bereinigung gehemmt. Ist die Verjährungsfrist schon vor der Kundmachung des Aufrufes abgelaufen, so kann das Recht noch binnen sechs Monaten nach Kundmachung der Bereinigung geltend gemacht werden.
+(3) Das Ende von Fristen, innerhalb deren vereinbarungsgemäß inländische Schuldverschreibungen (Zinsscheine) oder Aktien (Gewinnanteilscheine) dem Aussteller zur Einlösung vorzulegen sind, gilt bis zum Ablauf von sechs Monaten nach der Kundmachung der Bereinigung hinausgeschoben.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12025429","since":"1954-08-27"} -->
@@ -259,13 +259,14 @@ Aufgebotsverfahren nach dem Kraftloserklärungsgesetz 1951, die im Zeitpunkt der
 Ist die Teilnahme an einer Hauptversammlung oder die Ausübung des Stimmrechtes von der Hinterlegung der Aktien abhängig, so gelten von der Kundmachung des Aufrufes bis zur Bereinigung der aufgerufenen Wertpapiere auch die Anmeldestellen als Hinterlegungstellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40261062","since":"1954-08-27"} -->
+<!-- {"label":"§ 25","id":"NOR40261063","since":"1956-08-09","amended_by":"BGBl. Nr. 174/1956"} -->
 
 **§ 25. Besondere Verlosung.**
 (1) Durch Verlosung tilgbare Wertpapiere werden an die Berechtigten der 6., 7. und anderer Gruppen, die gemäß § 14 Abs. 3 gekürzt werden, sowie auf Stücke gemäß § 19 Abs. 2 und 3 durch eine besondere Verlosung aufgeteilt.
-(2) Zinsen oder Gewinnanteile, die auf gemäß Abs. 1 zugeteilte verloste Stücke entfallen, werden auf die Berechtigten anteilsmäßig nach dem Nennbetrag der ihnen gehörigen Haupturkunden aufgeteilt.
+(2) Zins- und Gewinnanteilscheine, die auf gemäß Abs. 1 zugeteilte Stücke entfallen und vor dem Tage der besonderen Verlosung fällig geworden sind, werden auf die Berechtigten anteilsmäßig nach dem Nennbetrag der ihnen gehörigen Haupturkunden aufgeteilt.
 (3) Die näheren Bestimmungen über die besondere Verlosung trifft das Bundesministerium für Finanzen mit Verordnung.
 (4) Verloste Stücke einer aufgerufenen Wertpapierart, werden erst eingelöst, sobald sie als bereinigt gekennzeichnet oder gemäß § 17 neu zugewiesen worden sind.
+(5) Das Bundesministerium für Finanzen kann die Durchführung der besonderen Verlosung der Österreichischen Kontrollbank Aktiengesellschaft übertragen. Der Aussteller hat die vom Bundesministerium für Finanzen zu bestimmenden Kosten der besonderen Verlosung zu ersetzen; sie sind vom Aussteller binnen sechs Wochen nach Zustellung des Bescheides zu bezahlen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12025431","since":"1954-08-27"} -->
@@ -320,3 +321,12 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) Hinsichtlich des § 20 Abs. 1 zweiter Satz das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen;
 - b) hinsichtlich des § 11 Abs. 4, des übrigen § 20, der §§ 26, 27 Abs. 2 und des § 31 das Bundesministerium für Justiz;
 - c) hinsichtlich der übrigen Paragraphen das Bundesministerium für Finanzen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160199","since":"1956-08-09"} -->
+
+**Artikel II.**
+**Übergangsbestimmungen.**
+**(Anm.: aus BGBl. Nr. 174/1956, zu § 23, BGBl. Nr. 188/1954)**
+- 1. Die im § 23 Abs. 2 zweiter Satz des Wertpapierbereinigungsgesetzes, BGBl. Nr. 188/1954, in der Fassung dieses Bundesgesetzes vorgesehene Frist von sechs Monaten endet keinesfalls vor Ablauf von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes.
+- 2. Durch die Bestimmung des § 23 Abs. 3 des Wertpapierbereinigungsgesetzes, BGBl. Nr. 188/1954, in der Fassung dieses Bundesgesetzes werden die Vorschriften des Bundesgesetzes über die Hinausschiebung des Endes von Fristen zur Vorlegung inländischer Wertpapiere, BGBl. Nr. 80/1953, im übrigen nicht berührt.
