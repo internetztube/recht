@@ -36,7 +36,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12052326","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12052327","since":"1993-05-01","amended_by":"BGBl. Nr. 254/1993"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -71,7 +71,7 @@ language_status: "official"
   - d) die Steuerbefreiung steht – von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen – nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12051692","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12052328","since":"1993-05-01","amended_by":"BGBl. Nr. 254/1993"} -->
 
 § 5. Steuerberechnung.
 (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
@@ -85,6 +85,7 @@ language_status: "official"
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
 (5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt anzusetzen.
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
+(7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12052329","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
