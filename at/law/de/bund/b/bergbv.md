@@ -17,6 +17,11 @@ language_status: "official"
 
 § 1. Das Bergbuch wird aus den Bergbucheinlagen gebildet, die entweder mit Zahlen oder in anderer Weise, wenn möglich unter Angabe des Namens des Betriebes (zum Beispiel „Eisenerzbergbau Höllenstein“) zu bezeichnen sind. Die Bergbucheinlagen bestehen aus dem Besitzstandsblatt, dem Eigentumsblatt und dem Lastenblatt.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12025338","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+
+§ 2. Zu jeder Bergbucheinlage sind Lagerungskarten (§§ 37, 45 und 135 des Berggesetzes 1975), für Liegenschaften Mappenblätter zu führen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12025339","since":"1954-09-25"} -->
 
