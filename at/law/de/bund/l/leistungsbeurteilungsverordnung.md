@@ -169,3 +169,10 @@ Interpretation;
 (9) Einem Schüler, der am Antreten zu einer Feststellungs- oder Nachtragsprüfung gerechtfertigterweise gehindert ist, ist unverzüglich nach Wegfall des Hinderungsgrundes ein neuer Termin zu setzen. Der neue Termin darf nicht nach dem auf das zu beurteilende Unterrichtsjahr folgenden 30. November, in lehrgangsmäßigen und saisonmäßigen Berufsschulen nicht nach der ersten Unterrichtswoche der nächsten Schulstufe liegen.
 (10) Fällt der Prüfungstermin in das folgende Unterrichtsjahr, so ist der Schüler bis zu diesem Termin zur Teilnahme am Unterricht der Schulstufe berechtigt, die er bei positivem Prüfungsergebnis besuchen dürfte. Für das neue Unterrichtsjahr erhaltene Leistungsbeurteilungen haben auf die Leistungsbeurteilung für das vorangegangene Unterrichtsjahr keine Auswirkung.
 (11) Die Wiederholung einer Feststellungs- oder Nachtragsprüfung ist nicht zulässig.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12119650","since":"1989-09-01","amended_by":"BGBl. Nr. 395/1989"} -->
+
+**6. ABSCHNITT**
+**Verbesserung vorangegangener Leistungsbeurteilungen durch den erfolgreichen Besuch des Polytechnischen Lehrganges**
+§ 23. Die im Polytechnischen Lehrgang in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erreichte Beurteilungsstufe (Note) der gleichen oder einer höheren Leistungsgruppe gilt auch für die entsprechenden Pflichtgegenstände einer allgemeinbildenden Pflichtschule auf der 8. Schulstufe, wenn sich daraus eine Verbesserung der Leistungsbeurteilung ergibt; dies ist der Fall, wenn entweder eine höhere Leistungsgruppe oder eine bessere Note erreicht wurde. Dies gilt auch für die 4. Klasse der allgemeinbildenden höheren Schule, sofern die bessere Note in der ersten Leistungsgruppe erreicht wurde.
