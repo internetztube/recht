@@ -38,11 +38,11 @@ language_status: "official"
 § 3. Die in einem aktiven Dienstverhältnis zum Dorotheum stehenden Bediensteten sind ab 1. Jänner 1979 Arbeitnehmer der Gesellschaft.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12072505","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12087679","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 4. (1) Ab 1. Jänner 1979 kommt der Bund für die Pensionsansprüche der in den §§ 14 und 15 des Dorotheums-Bedienstetengesetzes, BGBl. Nr. 194/1968, genannten Bediensteten, ihrer Angehörigen und Hinterbliebenen auf, die diese im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Dorotheums-Bedienstetengesetzes gegen das Dorotheum gehabt haben. Der ruhegenußfähige Monatsbezug der Dorotheumsbediensteten des Ruhestandes ändert sich ab 1. Jänner 1979 um denselben Hundertsatz, um den sich bei einem Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V ändert.
 (2) Ab 1. Jänner 1979 ist das Bundesrechenamt für die öffentlich-rechtlich Bediensteten des Dorotheums, ihre Hinterbliebenen und Angehörigen Dienstbehörde. Gegen Bescheide der Dienstbehörde steht die Berufung an das Bundesministerium für Finanzen offen.
-(3) Auf die vom Absatz 1 erfaßten Pensionsansprüche ist das Pensionsgesetz 1965, BGBl. Nr. 340/1965, - einschließlich der Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d - in der jeweils geltenden Fassung anzuwenden.
+(3) Auf die von Abs. 1 erfaßten Pensionsansprüche sind die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12072506","since":"1979-02-21"} -->
@@ -97,14 +97,10 @@ language_status: "official"
 - 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12160904","since":"1993-05-27"} -->
+<!-- {"label":"Art. 15","id":"NOR12160912","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Artikel XV**
 **(Verfassungsbestimmung)**
-**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**Bemessung von Versorgungsbezügen**
 **(Anm.: aus BGBl. Nr. 334/1993, zu § 4, BGBl. Nr. 66/1979)**
-- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
-- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-- 3. Es treten in Kraft
-  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
