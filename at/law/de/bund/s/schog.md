@@ -94,8 +94,8 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128646","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
-**Lehrpläne**
-§ 6. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan” führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, daß zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
+Lehrpläne
+§ 6. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat für die in diesem Bundesgesetz geregelten Schulen, mit Ausnahme der in § 3 Abs. 5 Z 2 und 3 genannten Akademien, Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Landesschulräte sind vor Erlassung solcher Verordnungen zu hören. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat die einzelnen Schulen zu ermächtigen, in einem vorzugebenden Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien für Sozialarbeit die Bezeichnung „Studienplan'' führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen derselben Schulart (Schulform, Fachrichtung) und der Übertrittsmöglichkeiten im Sinne des § 3 Abs. 1 vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, haben die Schulbehörden erster Instanz die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen. Für Berufsschulen können bei Bedarf die zusätzlichen Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten erlassen werden. Der Bundesminister kann bei Bedarf bestimmen, dass zusätzliche Lehrplanbestimmungen statt von den einzelnen Schulen von den Landesschulräten zu erlassen sind; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten erfolgen.
 (2) Die Lehrpläne haben zu enthalten:
 - a) die allgemeinen Bildungsziele,
 - b) die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
@@ -103,11 +103,8 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 - d) die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie die Übertrittsmöglichkeiten erforderlich ist und
 - e) die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel),
 - f) soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben.
-(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt
-- a) an den Akademien dem Ständigen Ausschuß,
-- b) an den übrigen Schulen dem Schulforum bzw. dem Schulgemeinschaftsausschuß.
-Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monates kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen. Die Schulbehörde erster Instanz hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
-(4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige und für Akademien die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist. Weiters können auf Grund der Aufgaben der einzelnen Schularten sowie der österreichischen Schule (§ 2) durch schulautonome Lehrplanbestimmungen (durch die Studienpläne) im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den im II. Hauptstück genannten Unterrichtsgegenständen weitere Pflichtgegenstände und verbindliche Übungen festgelegt werden.
+(3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt an den Akademien für Sozialarbeit dem Ständigen Ausschuss und an den übrigen Schulen (mit Ausnahme der in § 3 Abs. 5 Z 2 und 3 genannten Akademien) dem Schulforum bzw. dem Schulgemeinschaftsausschuss. Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten, an Berufsschulen auch den Lehrberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen. Die Schulbehörde erster Instanz hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+(4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen für Schulen für Berufstätige und für Akademien für Sozialarbeit die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist. Weiters können auf Grund der Aufgaben der einzelnen Schularten sowie der österreichischen Schule (§ 2) durch schulautonome Lehrplanbestimmungen (durch die Studienpläne) im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den im II. Hauptstück genannten Unterrichtsgegenständen weitere Pflichtgegenstände und verbindliche Übungen festgelegt werden.
 (4a) Betreuungspläne sind für die gegenstandsbezogene und individuelle Lernzeit ganztägiger Schulformen festzusetzen. Hiebei ist festzulegen, daß die Lernzeit der Festigung und Förderung der Unterrichtsarbeit im Unterrichtsteil, nicht jedoch der Erarbeitung neuer Lehrinhalte zu dienen hat. Die gegenstandsbezogene Lernzeit hat wöchentlich zwei bis vier Stunden zu umfassen.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
@@ -131,16 +128,17 @@ Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden 
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - a) Unter öffentlichen Schulen jene Schulen, die von gesetzlichen Schulerhaltern (Artikel 14 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215) errichtet und erhalten werden;
 - b) unter Privatschulen jene Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden und gemäß den Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
-- c) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
-- d) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
-- e) unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
-- f) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
+- c) unter Schülern auch Studierende an Schulen für Berufstätige und an Akademien;
+- d) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
+- e) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
+- f) unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
+- g) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
   - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
   - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, für Schüler, die auf den Übertritt in eine höhere Leistungsgruppe vorbereitet werden sollen und für Schüler, deren Übertritt in eine niedrigere Leistungsgruppe verhindert werden soll;
-- g) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
-- h) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
-- i) unter ganztägigen Schulformen Schulen, an denen neben dem Unterrichtsteil ein Betreuungsteil angeboten wird, wobei zum Besuch des Betreuungsteiles eine Anmeldung erforderlich ist und der Betreuungsteil aus folgenden Bereichen besteht:
+- h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
+- i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
+- j) unter ganztägigen Schulformen Schulen, an denen neben dem Unterrichtsteil ein Betreuungsteil angeboten wird, wobei zum Besuch des Betreuungsteiles eine Anmeldung erforderlich ist und der Betreuungsteil aus folgenden Bereichen besteht:
   - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht,
   - bb) individuelle Lernzeit,
   - cc) Freizeit (einschließlich Verpflegung).
@@ -159,6 +157,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 (2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Unterricht und kulturelle Angelegenheiten erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den Bundesminister für Unterricht und kulturelle Angelegenheiten erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
 (3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Übungsschulen sind, die in Abs. 1 lit. a bis f genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
+(3a) Abweichend von Abs. 1 und 2 sind die in Abs. 1 lit. a bis f genannten Bestimmungen hinsichtlich der öffentlichen Berufspädagogischen Akademien, Pädagogischen Akademien und Pädagogischen Institute nach Maßgabe der zur Verfügung stehenden sachlichen, planstellenmäßigen und finanziellen Ressourcen durch die Studienkommissionen zu erlassen.
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
@@ -1023,7 +1022,8 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 **TEIL C.**
 **Anstalten der Lehrerbildung und der Erzieherbildung.**
 **Abschnitt I.**
-**Bildungsanstalten für Kindergartenpädagogik**
+**Höhere Anstalten der Lehrerbildung und der Erzieherbildung**
+**1. Bildungsanstalten für Kindergartenpädagogik**
 **Aufgabe der Bildungsanstalten für Kindergartenpädagogik**
 § 94. (1) Die Bildungsanstalten für Kindergartenpädagogik haben die Aufgabe, den Schülern jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten erforderlich sind, und sie zugleich zur Hochschulreife zu führen.
 (2) An den Bildungsanstalten für Kindergartenpädagogik können Schüler auch zu Erziehern an Horten ausgebildet werden.
@@ -1091,8 +1091,7 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12128650","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
-**Abschnitt II.**
-**Bildungsanstalten für Sozialpädagogik.**
+**2. Bildungsanstalten für Sozialpädagogik**
 **Aufgabe der Bildungsanstalten für Sozialpädagogik**
 § 102. Die Bildungsanstalten für Sozialpädagogik haben die Aufgabe, die Schüler zu Erziehern heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Erziehungsaufgaben in Horten, Heimen, Tagesheimstätten und im Betreuungsteil ganztägiger Schulformen sowie in der außerschulischen Jugendarbeit zu erfüllen, und sie zugleich zur Hochschulreife zu führen.
 
@@ -1180,18 +1179,6 @@ Reife- und Diplomprüfung
 (6) An den Berufspädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und Lehrerfortbildung zu dienen haben.
 (7) An den einzelnen Berufspädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Berufspädagogischen Akademie, die Abteilungsvorstände, je ein von den Lehrern jeder Abteilung zu wählender Lehrervertreter sowie je ein von der Studentenvertretung jeder Abteilung zu entsendender Studentenvertreter angehört. An privaten Berufspädagogischen Akademien gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
 
-## § 112
-<!-- {"label":"§ 112","id":"NOR12118523","since":"1993-09-01"} -->
-
-**§ 112. Lehrplan der Berufspädagogischen Akademien**
-(1) Im Lehrplan (§ 6) der Berufspädagogischen Akademien sind als Pflichtgegenstände vorzusehen:
-- a) Humanwissenschaften (insbesondere Religionspädagogik, Erziehungswissenschaft, Unterrichtswissenschaft, Pädagogische Psychologie, Pädagogische Soziologie, Betriebssoziologie, Schulrecht, Biologische Grundlagen der Erziehung, Gesundheitslehre, Schul- und Arbeitshygiene);
-- b) Didaktik und Schulpraktische Ausbildung;
-- c) Fachwissenschaften und Fachdidaktik eines oder mehrerer Gegenstände entsprechend dem Ausbildungsziel der einzelnen Abteilungen der Berufspädagogischen Akademie (§ 111 Abs. 4);
-- d) ergänzende Studienveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind.
-(2) Für Lehrer, die in einem Dienstverhältnis stehen oder standen, können in den Lehrplänen verkürzte Studiengänge vorgesehen werden, wenn von diesen Personen im Hinblick auf die in der praktischen Unterrichtsarbeit gewonnenen Erfahrungen und die Absolvierung von einschlägigen Lehrveranstaltungen, die an Pädagogischen Instituten einzurichten sind, die Erreichung des Bildungszieles der betreffenden Lehramtsausbildung erwartet werden kann.
-(3) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
-
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12128653","since":"1999-09-01"} -->
 
@@ -1216,14 +1203,13 @@ Reife- und Diplomprüfung
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12128654","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
-**§ 114. Lehramtsprüfung**
-(1) Die Ausbildung an den Berufspädagogischen Akademien schließt ab:
-- a) bei der Lehramtsausbildung für Berufsschulen mit der Lehramtsprüfung für Berufsschulen;
-- b) bei der Lehramtsausbildung für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht mit der Lehramtsprüfung für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
-- c) bei der Lehramtsausbildung für den technischen und gewerblichen Fachunterricht mit der Lehramtsprüfung für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
-- d) bei der Lehramtsausbildung für Textverarbeitung mit der Lehramtsprüfung für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie).
-(2) Die Lehramtsprüfung ist vor einer Prüfungskommission abzulegen, deren Vorsitzender vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu bestellen ist.
-(3) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Berufspädagogische Akademie nach Ablegung einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen Akademie. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
+**Diplomprüfung für das Lehramt**
+§ 114. (1) Die Ausbildung an den Berufspädagogischen Akademien schließt ab:
+- a) beim Lehramt für Berufsschulen mit der Diplomprüfung für das Lehramt an Berufsschulen;
+- b) beim Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht mit der Diplomprüfung für das Lehramt für den ernährungswirtschaftlichen und haushaltsökonomischen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
+- c) beim Lehramt für den technischen und gewerblichen Fachunterricht mit der Diplomprüfung für das Lehramt für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
+- d) beim Lehramt für Textverarbeitung mit der Diplomprüfung für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie).
+(2) Die erfolgreiche Ablegung einer Diplomprüfung für ein Lehramt (Abs. 1) berechtigt Personen, die die Berufspädagogische Akademie nach Ablegung einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Universität, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen Akademie. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12128655","since":"1999-09-01"} -->
@@ -1242,7 +1228,7 @@ Die öffentlichen Berufspädagogischen Akademien führen die Bezeichnung „Beru
 <!-- {"label":"§ 117","id":"NOR12128656","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
 **§ 117. Kuratorien der Berufspädagogischen Akademien des Bundes**
-(1) An jeder Berufspädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Berufspädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsvorstände und der Lehrer der Berufspädagogischen Akademie sowie die Beratung des Direktors obliegen.
+(1) An jeder Berufspädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Berufspädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsleiter und der Lehrer der Berufspädagogischen Akademie sowie die Beratung des Direktors obliegen.
 (2) Dem Kuratorium haben als Mitglieder anzugehören:
 - a) mit beschließender Stimme:
 der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates), in dessen örtlichem Zuständigkeitsbereich die Berufspädagogische Akademie des Bundes liegt, als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
@@ -1265,7 +1251,12 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 <!-- {"label":"§ 119","id":"NOR12128658","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
 § 119. Aufbau der Pädagogischen Akademien
-(1) An den Pädagogischen Akademien können Studiengänge für das Lehramt an Volksschulen, für das Lehramt an Hauptschulen und Polytechnischen Schulen sowie für das Lehramt an Sonderschulen geführt werden.
+(1) Die Pädagogischen Akademien können in folgende Abteilungen gegliedert werden:
+- 1. Abteilung für das Lehramt für Volksschulen,
+- 2. Abteilung für das Lehramt für Hauptschulen und für Polytechnische Schulen,
+- 3. Abteilung für das Lehramt für Sonderschulen,
+- 4. Abteilung für die Übungsschule,
+- 5. Abteilung für die schulpraktische Ausbildung.
 (2) Die Studiengänge haben 6 Semester zu umfassen.
 (3) Die Studienveranstaltungen gliedern sich in Vorlesungen, Seminare, Übungen sowie Schul- und Erziehungspraxis.
 (4) Jeder Pädagogischen Akademie ist eine Übungsschule einzugliedern. Diese kann umfassen: eine Volksschule, eine Hauptschule und eine Sonderschule. Neben den Übungsschulen sind geeignete Schulen in der erforderlichen Zahl als Besuchsschulen zu bestimmen, wobei auch Polytechnische Schulen mit einzuschließen sind.
@@ -1275,28 +1266,7 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 (8) Eine Übungssonderschule hat eine mindestens dreiklassige Allgemeine Sonderschule sowie mindestens eine Klasse für mehrfach behinderte Kinder zu umfassen. Die Zahl der Schüler in einer Klasse einer Übungssonderschule darf höchstens 15 betragen, in Klassen mit mehrfach behinderten Kindern höchstens 10.
 (8a) Übungsschulen können auch als ganztägige Schulen geführt werden.
 (9) An den Pädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und der Lehrerfortbildung zu dienen haben.
-(10) An den einzelnen Pädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Pädagogischen Akademie, die Abteilungsvorstände, je ein von den Lehrern der einzelnen Studiengänge zu wählende Lehrervertreter sowie je ein von der Studentenvertretung jedes Studienganges zu entsendender Studentenvertreter angehört. An privaten Pädagogischen Akademien gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
-
-## § 120
-<!-- {"label":"§ 120","id":"NOR12118531","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
-
-**Lehrplan der Pädagogischen Akademie**
-§ 120. (1) Im Lehrplan aller im § 119 Abs. 1 genannten Studiengänge sind folgende Pflichtgegenstände vorzusehen:
-- a) Humanwissenschaften (insbesondere Religionspädagogik, Erziehungswissenschaft, Unterrichtswissenschaft, Pädagogische Psychologie, Pädagogische Soziologie, Biologische Grundlagen der Erziehung, Schulhygiene, Schulrecht);
-- b) Schulpraktische Ausbildung (insbesondere Unterrichtsbesuche, Unterrichtsanalysen, Lehrverhaltenstraining, Lehrübungen, Lehr- und Unterrichtsbesprechungen, Stadt- und Landschulpraktika; ferner ein außerschulisches Erziehungspraktikum);
-- c) ergänzende Studienveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind (insbesondere Unterrichtstechnologie und Mediendidaktik, Politische Bildung, Einführung in die Erwachsenenbildung und in die außerschulische Jugenderziehung).
-(2) Im Lehrplan des Studienganges für das Lehramt an Volksschulen sind neben den im Abs. 1 genannten Pflichtgegenständen folgende Pflichtgegenstände vorzusehen:
-- a) Didaktik (insbesondere Didaktik der Vorschulstufe, Elementardidaktik sowie Didaktik der in der Grundschule vorgesehenen Unterrichtsgegenstände);
-- b) ergänzende Studienveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit als Volksschullehrer erforderlich sind.
-(3) Im Lehrplan des Studienganges für das Lehramt an Hauptschulen und Polytechnischen Schulen sind neben den im Abs. 1 genannten Pflichtgegenständen vorzusehen:
-- a) als alternativer Pflichtgegenstand: Deutsch oder Mathematik oder Lebende Fremdsprache;
-- b) als alternativer Pflichtgegenstand die Fachwissenschaft eines bestimmten Gegenstandes oder einer Gegenstandsgruppe der Hauptschule und (oder) des Polytechnischen Lehrganges;
-- c) als Pflichtgegenstand die den in lit. a und b genannten alternativen Pflichtgegenständen entsprechenden Fachdidaktiken.
-(4) Im Lehrplan des Studiengangs für das Lehramt an Sonderschulen sind neben den im Abs. 1 genannten Pflichtgegenständen folgende Pflichtgegenstände vorzusehen:
-- a) Didaktik (insbesondere Elementardidaktik sowie Didaktik der in der Sonderschule vorgesehenen Unterrichtsgegenstände);
-- b) ergänzende Studienveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit als Sonderschullehrer erforderlich sind;
-- c) schwerpunktmäßige Ausbildung für mindestens zwei Sonderschularten.
-(5) Ein erfolgreich abgeschlossenes Studium an einer Religionspädagogischen Akademie (Studiengang für das Lehramt an Hauptschulen und Polytechnischen Schulen) ersetzt den alternativen Pflichtgegenstand gemäß Abs. 3 lit. a; die Wahl eines unter lit. a genannten alternativen Pflichtgegenstandes ist jedoch zulässig.
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 96/1999)
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12118532","since":"1978-09-01"} -->
@@ -1307,9 +1277,13 @@ Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgrei
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12128659","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
 
-§ 122. Lehramtsprüfung
-(1) Die Ausbildung an den Pädagogischen Akademien schließt entsprechend dem Studiengang mit der Lehramtsprüfung für Volksschulen, für Hauptschulen, für Polytechnische Schulen oder für Sonderschulen ab; sofern die Ausbildung im Lehrgang für Hauptschulen und Polytechnische Schulen einen nur an einer dieser Schularten geführten Unterrichtsgegenstand erfaßt, hat sich die Lehramtsprüfung auf diesen Bereich zu beschränken. Die Lehramtsprüfung ist vor einer Prüfungskommission abzulegen, deren Vorsitzender vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu bestellen ist.
-(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Pädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
+**Diplomprüfung für das Lehramt**
+§ 122. (1) Die Ausbildung an den Pädagogischen Akademien schließt ab:
+- a) beim Lehramt für Volksschulen mit der Diplomprüfung für das Lehramt an Volksschulen;
+- b) beim Lehramt für Hauptschulen und für Polytechnische Schulen mit der Diplomprüfung für das Lehramt an Hauptschulen und an Polytechnischen Schulen;
+- c) beim Lehramt für Sonderschulen mit der Diplomprüfung für das Lehramt an Sonderschulen.
+Sofern die Ausbildung im Diplomstudium für das Lehramt an Hauptschulen und an Polytechnischen Schulen einen nur an einer dieser Schularten geführten Unterrichtsgegenstand erfasst, hat sich die Diplomprüfung auf diesen Bereich zu beschränken.
+(2) Die erfolgreiche Ablegung einer Diplomprüfung berechtigt Personen, die die Pädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Universität, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12128660","since":"1999-09-01"} -->
@@ -1326,7 +1300,7 @@ Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgrei
 
 § 124. Pädagogische Akademien des Bundes.
 (1) Die öffentlichen Pädagogischen Akademien haben die Bezeichnung „Pädagogische Akademien des Bundes“ unter Anführung des Bundeslandes, in dem sie errichtet sind, zu führen.
-(2) An jeder Pädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Pädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsvorstände und der Lehrer der Pädagogischen Akademie sowie die Beratung des Direktors obliegen.
+(2) An jeder Pädagogischen Akademie des Bundes ist ein Kuratorium einzurichten, dem die unmittelbare Verwaltung der Pädagogischen Akademie auf dem Gebiete der Schulerhaltung, die Erstattung von Dreiervorschlägen für die Bestellung des Direktors, der Abteilungsleiter und der Lehrer der Pädagogischen Akademie sowie die Beratung des Direktors obliegen.
 (3) Dem Kuratorium haben als Mitglieder anzugehören:
 - a) mit beschließender Stimme:
 Der Präsident des Landesschulrates (der Amtsführende Präsident des Landesschulrates) als Vorsitzender und zehn weitere vom Kollegium des Landesschulrates zu bestellende Mitglieder;
@@ -1358,13 +1332,6 @@ Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Son
 - d) Abteilung für Lehrer an berufsbildenden Schulen (ausgenommen die Berufsschullehrer).
 Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bundesland diese Abteilungen an einem anderen öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen Institut bestehen.
 (2) Die Bildungsaufgaben der Pädagogischen Institute sind durch Vorlesungen, Seminare und Übungen zu erfüllen, die auch abteilungsübergreifend geführt werden können, sofern dies vom Inhalt der Veranstaltung zweckmäßig ist; sie können auch im Zusammenwirken mit Pädagogischen Akademien und Berufspädagogischen Akademien, mit Universitäten und Hochschulen sowie mit Einrichtungen der Erwachsenenbildung durchgeführt werden.
-
-## § 126a
-<!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
-
-**Lehrpläne**
-§ 126a. (1) Für Lehrgänge, die im Hinblick auf das Dienstrecht oder sonst wegen des Erreichens einer Befähigung mit einer Prüfung abschließen, ist ein Lehrplan (§ 6) zu erlassen. Dieser hat als Pflichtgegenstände jene Gebiete zu erfassen, die Gegenstand der Prüfung sind, sowie ergänzende Unterrichtsveranstaltungen vorzusehen, die für die Tätigkeit als Lehrer erforderlich sind.
-(2) Für Lehrgänge, die mindestens ein Semester dauern, kann ein Lehrplan erlassen werden, der Unterrichtsveranstaltungen in Gebieten zu enthalten hat, die für die Tätigkeit als Lehrer förderlich sind.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12118539","since":"1983-09-01"} -->
@@ -1549,6 +1516,12 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 2. Im Lehrplan (§ 6) des Vorbereitungslehrganges sind als Pflichtgegenstände vorzusehen: Religion, Humanwissenschaften, Deutsch, Mathematik, Biologie und Umweltkunde, Physik, Chemie sowie alternativ ein erweiterter Unterricht in Deutsch oder in Mathematik. Ferner ist in diesem Lehrplan als Freigegenstand Lebende Fremdsprache vorzusehen.
 (3) Für Absolventen des Vorbereitungslehrganges, die den Studiengang für das Lehramt an Volksschulen besuchen, entfallen die mit der Ausbildung für Werkerziehung (textiler Bereich) zusammenhängenden Pflichtgegenstände und für jene, die den Studiengang für das Lehramt an Hauptschulen oder Polytechnischen Lehrgängen besuchen, entfällt der Pflichtgegenstand gemäß § 120 Abs. 3 lit. b und die diesem entsprechenden Fachdidaktiken; sie sind jedoch zum Besuch dieser Pflichtgegenstände berechtigt.
 (4) Die erfolgreiche Ablegung einer Lehramtsprüfung an einer Pädagogischen Akademie nach dem Besuch eines Vorbereitungslehrganges berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
+
+## § 131e
+<!-- {"label":"§ 131e","id":"NOR12128664","since":"1999-09-01","amended_by":"BGBl. I Nr. 96/1999"} -->
+
+§ 131e. (1) Zur Vorbereitung der Entwicklung von Hochschulstudien für die Ausbildung der Pflichtschullehrer im Sinne des § 1 des Bundesgesetzes über die Studien an Akademien und über die Schaffung von Hochschulen für pädagogische Berufe können Versuche an Akademien durchgeführt werden. Die Genehmigung durch den Bundesminister für Unterricht und kulturelle Angelegenheiten darf nur dann erfolgen, wenn die Bedeckung der finanziellen Auswirkungen gegeben ist, die erforderlichen organisatorischen und inhaltlichen Voraussetzungen vorliegen und die Evaluierungs- und Planungskommission positiv Stellung genommen hat. Der Versuch an einer Akademie bedarf eines Antrages oder der Anhörung der Studienkommission der Akademie, an der das Studium durchgeführt wird. Wird ein Versuch von mehreren Akademien gemeinsam durchgeführt, so ist die Anhörung aller beteiligten Akademien erforderlich. Dem örtlich zuständigen Landesschulrat und bei Religionspädagogischen Akademien und Religionspädagogischen Instituten den jeweils kirchlichen oder religionsgesellschaftlichen Stellen ist Gelegenheit zur Stellungnahme zu geben. Die Durchführung eines Versuches an einer Akademie ist an der betreffenden Akademie auf geeignete Weise kundzumachen.
+(2) Für Schulversuche im Sinne des Abs. 1 ist § 7 Abs. 1 bis 4, 6 und 7 sinngemäß anzuwenden.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
