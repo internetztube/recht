@@ -441,11 +441,11 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (3) Die Bestimmungen des dritten Buches des Handelsgesetzbuchs finden nur insoweit Anwendung, als sie mit diesem Bundesgesetz in Einklang stehen; insbesondere sind die §§ 199 sowie 244 bis 267 des Handelsgesetzbuchs nicht anzuwenden.
 
 ## Art. 12 § 68
-<!-- {"label":"Art. 12 § 68","id":"NOR12057011","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 12 § 68","id":"NOR40061646","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 § 68. (1) Bis längstens 31. Mai des dem Geschäftsjahr folgenden Kalenderjahres hat das Direktorium einen Geschäftsbericht über das abgelaufene Geschäftsjahr sowie den um den Anhang erweiterten und von den Rechnungsprüfern geprüften Jahresabschluß dem Generalrat zur Genehmigung vorzulegen.
 (2) Nach Genehmigung durch den Generalrat sind der Geschäftsbericht und der Jahresabschluß der Generalversammlung zur Beschlußfassung vorzulegen.
-(3) Auf den Geschäftsbericht finden die Bestimmungen des § 243 Abs. 1 und 2, mit Ausnahme von Abs. 2 Z 2, HGB Anwendung.
+(3) Auf den Geschäftsbericht finden die Bestimmungen des § 243 Abs. 1 bis 3, mit Ausnahme von Abs. 2 letzter Satz und Abs. 3 Z 2 und Z 5, HGB Anwendung.
 
 ## Art. 12 § 69
 <!-- {"label":"Art. 12 § 69","id":"NOR12057013","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
