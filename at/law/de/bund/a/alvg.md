@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12115457","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12114836","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -27,6 +27,7 @@ language_status: "official"
 - g) Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§§ 33 bzw. 41 Abs. 4 des Wehrgesetzes 1978, BGBl. Nr. 150), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
 - i) Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 des Allgemeinen Sozialversicherungsgesetzes berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt,
+- j) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten),
 soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
@@ -156,7 +157,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12115544","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12114837","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -178,14 +179,14 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 (5) Die Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt, die im Auftrag des Arbeitsmarktservice erfolgt, gilt nicht als Beschäftigung im Sinne des Abs. 1.
 (6) Als arbeitslos gilt jedoch,
 - a) wer aus einer oder mehreren Beschäftigungen ein Entgelt erzielt, das die im § 5 Abs. 2 ASVG angeführten Beträge nicht übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung und der pauschalierte Ersatz für Materialkosten unberücksichtigt bleiben;
-- b) wer einen land(forst)wirtschaftlichen Betrieb besitzt, dessen nach den jeweils geltenden gesetzlichen Vorschriften festgestellter Einheitswert 54 000 Schilling nicht übersteigt;
+- b) wer einen land(forst)wirtschaftlichen Betrieb auf eigene Rechnung und Gefahr führt, dessen Einheitswert 60 000 S nicht übersteigt;
 - c) wer auf andere Art selbständig erwerbstätig ist bzw. selbständig arbeitet und daraus ein Einkommen gemäß § 36a erzielt oder im Zeitraum der selbständigen Erwerbstätigkeit bzw. der selbständigen Arbeit einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des Umsatzes die im § 5 Abs. 2 ASVG angeführten Beträge übersteigt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist, sofern das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die im § 5 Abs. 2 ASVG angeführten Beträge nicht übersteigen würde;
 - e) wer als geschäftsführender Gesellschafter aus dieser Tätigkeit ein Einkommen gemäß § 36a oder einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des auf Grund seiner Anteile aliquotierten Umsatzes der Gesellschaft die im § 5 Abs. 2 ASVG angeführten Beträge übersteigt.
 (7) Unbeschadet des Abs. 3 lit. a gilt als arbeitslos auch eine Frau (ein Mann), bei der (dem) die Voraussetzung für den Anspruch auf Karenzgeld nach dem Karenzgeldgesetz vor Ablauf des Karenzurlaubes deswegen weggefallen ist, weil ihr (sein) Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubes war, gestorben ist und der Dienstgeber einer vorzeitigen Beendigung des Karenzurlaubes nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer des Karenzurlaubes kein Dienstverhältnis mit einem anderen Dienstgeber besteht. Dies gilt auch, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
 (8) Ebenso gilt als arbeitslos, wer auf Grund eines allenfalls auch ungerechtfertigten Ausspruches über die Lösung seines einen Kündigungs- oder Entlassungsschutz genießenden Dienstverhältnisses nicht beschäftigt wird, und zwar bis zu dem Zeitpunkt, in dem durch die zuständige Behörde das allfällige Weiterbestehen des Beschäftigungsverhältnisses rechtskräftig entschieden oder vor der zuständigen Behörde ein Vergleich geschlossen wurde.
-(9) Der Umsatz gemäß § 12 Abs. 6 lit. c wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr, in dem Arbeitslosengeld bezogen wird, festgestellt. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
-(10) Bis zur Erlassung und Vorlage des Bescheides ist die Frage der Arbeitslosigkeit bzw. der Einkommenshöhe, insbesondere auf Grund einer eidesstattlichen Erklärung des Arbeitslosen über die Höhe seines Umsatzes bzw. seiner Einkünfte, einer allenfalls bereits erfolgten Einkommensteuererklärung bzw. eines Umsatz- bzw. Einkommensteuerbescheides aus einem früheren Jahr vorzunehmen.
+(9) Der im § 12 Abs. 6 lit. b genannte Betrag ist mit Wirkung ab 1. Jänner eines jeden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Schilling zu runden, wobei Beträge unter fünf Schilling zu vernachlässigen sind.
+(Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 148/1998)
 (Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 297/1995)
 
 ## Art. 2 § 13
@@ -220,35 +221,34 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12115494","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR12114839","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
-§ 15. (1) Die Rahmenfristen nach § 14 Abs. 1 bis 3 verlängern sich um maximal drei Jahre
-- 1. um Zeiträume, in denen der Arbeitslose im Inland
-  - a) in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
-  - b) arbeitsuchend bei der regionalen Geschäftsstelle gemeldet gewesen ist oder Sondernotstandshilfe (§ 39) bezogen hat;
-  - c) eine Abfertigung aus einem Dienstverhältnis bezogen hat;
-  - d) sich einer Ausbildung oder beruflichen Maßnahme der Rehabilitation unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
-  - e) Präsenz- oder Ausbildungs- oder Zivildienst geleistet hat;
-  - f) einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld oder Weiterbildungsgeld bezogen hat;
-  - g) ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
-  - h) eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
-  - i) nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
-  - j) auf behördliche Anordnung angehalten worden ist;
-  - k) selbständig erwerbstätig gewesen ist und
-- 2. um Zeiträume, in denen der Arbeitslose im Ausland
-  - a) sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
-  - b) eine der in Z 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
-(2) Die Rahmenfristen nach § 14 Abs. 1 bis 3 verlängern sich weiters
-- 1. um Zeiträume, in denen der Arbeitslose im Inland
-  - a) Krankengeld bzw. Wochengeld bezogen hat oder in einer Heil- oder Pflegeanstalt untergebracht gewesen ist;
-  - b) wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 dieses Bundesgesetzes gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
-  - c) einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war und
-- 2. um Zeiträume, in denen der Arbeitslose im Ausland eine der in Z 1 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
-(3) Der Bundesminister für soziale Verwaltung kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
-(4) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
+§ 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
+- 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
+- 2. selbständig erwerbstätig gewesen ist;
+- 3. arbeitsuchend bei der regionalen Geschäftsstelle gemeldet gewesen ist oder Sondernotstandshilfe (§ 39) bezogen hat;
+- 4. eine Abfertigung aus einem Dienstverhältnis bezogen hat;
+- 5. sich einer Ausbildung oder beruflichen Maßnahme der Rehabilitation unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
+- 6. Präsenz- oder Ausbildungs- oder Zivildienst geleistet hat;
+- 7. einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld oder Weiterbildungsgeld bezogen hat;
+- 8. ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
+- 9. eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
+- 10. auf behördliche Anordnung angehalten worden ist.
+(2) Die Rahmenfrist verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Ausland
+- 1. sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
+- 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
+(3) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Inland
+- 1. Krankengeld bzw. Wochengeld bezogen hat oder in einer Heil- oder Pflegeanstalt untergebracht gewesen ist;
+- 2. nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
+- 3. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
+- 4. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war.
+(4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen der Arbeitslose im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
+(5) Die Rahmenfrist verlängert sich weiters um Zeiträume, für die der Arbeitslose einen Sicherungsbeitrag gemäß § 5d AMPFG entrichtet hat.
+(6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
+(7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12115495","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12114840","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -261,7 +261,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - g) des Aufenthaltes im Ausland, soweit nicht Abs. 3 oder Regelungen auf Grund internationaler Verträge anzuwenden sind,
 - h) des Präsenz- oder Ausbildungs- oder Zivildienstes,
 - i) des Bezuges von Karenzgeld,
-- j) des Bezuges von Übergangsgeld aus der gesetzlichen Pensions- und Unfallversicherung,
+- j) des Bezuges von Weiterbildungsgeld,
 - k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
 - l) des Zeitraumes, für den Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses oder nach den Bestimmungen des Bauarbeiter-Urlaubsgesetzes 1972 zu einem späteren Zeitpunkt gebührt bzw. gewährt wird, nach Maßgabe des Abs. 4,
 - m) des Bezuges von Leistungen nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963 in der jeweils geltenden Fassung.
@@ -277,7 +277,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12114841","since":"1998-08-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12114842","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -312,13 +312,13 @@ Ist ein Betrieb während des Karenzurlaubes aus Anlaß der Elternschaft endgült
 (10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12113786","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR12114843","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
 - a) wenn die Geltendmachung innerhalb eines Zeitraumes von drei Jahren gerechnet vom Tag des letzten Bezuges des Arbeitslosengeldes, erfolgt und
 - b) wenn, abgesehen von der Anwartschaft, die Voraussetzungen für den Anspruch erfüllt sind.
-Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2. Liegt der für die Bemessung der Höhe des Fortbezuges maßgebliche Verdienst weiter als drei Jahre vor dem Tag der Geltendmachung des Fortbezuges zurück, so findet § 21 Abs. 2 (Vervielfachung des seinerzeitigen Entgeltes) sinngemäß Anwendung, ausgenommen es ist § 21 Abs. 9 (Vervielfachung des Arbeitslosengeldes) anzuwenden.
+Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5. Liegt der für die Bemessung der Höhe des Fortbezuges maßgebliche Verdienst weiter als drei Jahre vor dem Tag der Geltendmachung des Fortbezuges zurück, so findet § 21 Abs. 2 (Vervielfachung des seinerzeitigen Entgeltes) sinngemäß Anwendung, ausgenommen es ist § 21 Abs. 9 (Vervielfachung des Arbeitslosengeldes) anzuwenden.
 (2) Der Anspruch auf Fortbezug des Arbeitslosengeldes (Abs. 1) ist nicht gegeben, wenn der Arbeitslose die Voraussetzungen für eine neue Anwartschaft erfüllt und ihm daraus ein Anspruch auf Arbeitslosengeld zusteht, der sowohl hinsichtlich der Dauer des Bezuges als auch hinsichtlich des Ausmaßes des Arbeitslosengeldes nicht geringer ist als der Anspruch auf Grund des früher zuerkannten Anspruches auf Arbeitslosengeld.
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
@@ -336,9 +336,9 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12113419","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12114844","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
-§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen keine Jahresbeitragsgrundlagen des letzten bzw. vorletzten Jahres vor, so sind jeweils die Jahresbeitragsgrundlagen des zuletzt vorliegenden Kalenderjahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht.(Anm. 1) In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen eine Herabsetzung der Arbeitszeit im Sinne des § 27 Abs. 1 oder eine Beschäftigung neben einer Gleitpension (§ 253c ASVG) vorliegt, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
+§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen eine Herabsetzung der Arbeitszeit im Sinne des § 27 Abs. 1 oder der Bezug von Karenz(urlaubs)geld bei Teilzeitbeschäftigung oder eine Beschäftigung neben einer Gleitpension (§ 253c ASVG) vorliegt, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
 (3) Als Grundbetrag des Arbeitslosengeldes gebührt täglich:
 | Lohnklasse | bei einem Arbeitsverdienst | Grundbetrag täglich |
@@ -629,9 +629,7 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 - 3. War der Arbeitslose Grenzgänger, so ist das im Ausland erzielte Entgelt maßgeblich.
 (8) Abweichend von Abs. 1 ist ein für den Anspruch auf Arbeitslosengeld herangezogenes Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis entweder arbeitslosenversicherungspflichtige Beschäftigungszeiten mit einer Gesamtdauer von 26 Wochen vorliegen oder sich ein höheres maßgebliches Entgelt ergibt. War im Zeitpunkt des Eintrittes der Arbeitslosigkeit bei Männern das 50., bei Frauen das 45. Lebensjahr vollendet, so ist das hiebei für den Anspruch auf Arbeitslosengeld herangezogene Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis sich ein höheres maßgebliches Entgelt ergibt.
 (9) Wurde ein Bezug des Arbeitslosengeldes gemäß § 18 Abs. 2 lit. c oder Abs. 5 vor mehr als zwei Jahren zuerkannt, so ist der Grundbetrag dieses Arbeitslosengeldes mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen.
-(Anm.: Abs. 10 aufgehoben durch BGBl. Nr. 201/1996)
-(_______
-Anm. 1: Die Novellierungsanweisung des Artikel 5 Z 6, BGBl. I Nr. 139/1997 lautet: „6. Im § 21 Abs. 1 wird im ersten Satz ... Im vierten Satz entfällt der Ausdruck „Kurzarbeit oder“. …“ Offensichtlich gemeint ist im fünften Satz.)
+(10) Besteht der Leistungsanspruch nur auf Grund einer Rahmenfristerstreckung um Zeiträume, für die der Versicherte einen Sicherungsbeitrag entrichtet hat, so darf der tägliche Grundbetrag der Leistung mit keinem höheren Betrag als einem Dreißigstel des Ausgleichszulagenrichtsatzes (§ 293 Abs. 1 lit. a sublit. bb ASVG) festgesetzt werden.
 
 ## Art. 2 § 21a
 <!-- {"label":"Art. 2 § 21a","id":"NOR12115447","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
@@ -649,7 +647,7 @@ Anm. 1: Die Novellierungsanweisung des Artikel 5 Z 6, BGBl. I Nr. 139/1997 laute
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR12113792","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR12114845","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -664,8 +662,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (4) Der Vorschuß ist in der Höhe des gebührenden Arbeitslosengeldes bzw. der gebührenden Notstandshilfe zu gewähren, darf jedoch die durchschnittliche Höhe der Leistungen nach Abs. 1 Z 1 bzw. der Leistungen nach Abs. 1 Z 2 nicht übersteigen. Sofern der regionalen Geschäftsstelle des Arbeitsmarktservice auf Grund einer schriftlichen Mitteilung des Sozialversicherungsträgers bekannt ist, daß die zu erwartende Leistung niedriger sein wird, ist die Vorschußleistung entsprechend zu vermindern. Der Vorschuß ist im Falle des Abs. 1 Z 2 rückwirkend ab dem Stichtag für die Pension zu gewähren, sofern der Pensionswerber den Antrag binnen 14 Tagen nach Ausstellung der Bestätigung gemäß Abs. 2 Z 3 gestellt hat.
 (5) Hat eine regionale Geschäftsstelle einen Vorschuß nach Abs. 1 oder Arbeitslosengeld bzw. Notstandshilfe gewährt, so geht ein Anspruch des Arbeitslosen auf eine Leistung gemäß Abs. 1 Z 1 oder Abs. 1 Z 2 für denselben Zeitraum auf den Bund zugunsten der Gebarung Arbeitsmarktpolitik in der Höhe der von der regionalen Geschäftsstelle gewährten Leistung, mit Ausnahme der Krankenversicherungsbeiträge, über, sobald die regionale Geschäftsstelle beim Träger der Sozialversicherung den Übergang des Anspruches geltend macht (Legalzession). Der Übergang des Anspruches wird nur bis zur Höhe der nachzuzahlenden Beträge wirksam und ist vorrangig zu befriedigen.
 (6) Die Krankenversicherungsbeiträge, die aus den Mitteln der Arbeitslosenversicherung (§ 42 Abs. 3) für den im Abs. 5 bezeichneten Zeitraum geleistet wurden, sind von den Trägern der gesetzlichen Krankenversicherung im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu erstatten, und zwar mit dem nach § 73 Abs. 2 ASVG festgelegten Prozentsatz von jenen Beträgen, die von den Pensionsversicherungsträgern gemäß Abs. 5 rückerstattet wurden.
-(7) Ruht die Bevorschussung von Leistungen aus der Pensionsversicherung gemäß § 16 Abs. 1 lit. e, so gebührt den zuschlagsberechtigten Personen im Sinne des § 20 Abs. 2, die sich im Inland aufhalten und zu deren Unterhalt der Anspruchsberechtigte tatsächlich wesentlich beigetragen hat, eine Leistung in der Höhe der halben ruhenden Bevorschussung mit Ausnahme allfälliger Familienzuschläge. Zu dieser Leistung gebühren allfällige Familienzuschläge. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte (Lebensgefährte), Kinder (Stiefkinder, Wahlkinder, Pflegekinder), Enkel. Abs. 5 und § 89 Abs. 6 ASVG sind auf diese Leistung anzuwenden.
-(8) Wird eine Pension gemäß Abs. 1 nicht zuerkannt, so gilt der Vorschuß in der geleisteten Dauer und Höhe als Arbeitslosengeld bzw. Notstandshilfe, dh. daß insbesondere keine allfällige Differenznachzahlung erfolgt und die Bezugsdauer gemäß § 18 verkürzt wird.
+(7) Wird eine Pension gemäß Abs. 1 nicht zuerkannt, so gilt der Vorschuß in der geleisteten Dauer und Höhe als Arbeitslosengeld bzw. Notstandshilfe, dh. daß insbesondere keine allfällige Differenznachzahlung erfolgt und die Bezugsdauer gemäß § 18 verkürzt wird.
 
 ## Art. 2 § 24
 <!-- {"label":"Art. 2 § 24","id":"NOR12098186","since":"1977-12-22"} -->
@@ -675,9 +672,9 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12113793","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR12114846","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
-§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich auf Grund seines bzw. seines Angehörigen nachträglich vorgelegten Einkommen- bzw. Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß der Empfänger nicht arbeitslos im Sinne des § 12 Abs. 3 lit. g war.
+§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß der Empfänger nicht arbeitslos im Sinne des § 12 Abs. 3 lit. g war.
 (2) Wird ein Empfänger von Arbeitslosengeld (Notstandshilfe) bei einer Tätigkeit gemäß § 12 Abs. 3 lit. a, b, d oder g betreten, die er nicht unverzüglich der zuständigen regionalen Geschäftsstelle angezeigt hat (§ 50), so gilt die unwiderlegliche Rechtsvermutung, daß diese Tätigkeit über der Geringfügigkeitsgrenze entlohnt ist. Das Arbeitslosengeld (die Notstandshilfe) für zumindest zwei Wochen ist rückzufordern. Darüber hinaus verliert der Arbeitslose für die Dauer von acht auf die Beendigung der verschwiegenen Tätigkeit folgenden Wochen den Anspruch auf Arbeitslosengeld (Notstandshilfe). Erfolgte in einem solchen Fall keine zeitgerechte Meldung durch den Dienstgeber an den zuständigen Träger der Krankenversicherung, so ist dem Dienstgeber von der regionalen Geschäftsstelle des Arbeitsmarktservice ein Sonderbeitrag in der doppelten Höhe des Dienstgeber- und des Dienstnehmeranteiles zur Arbeitslosenversicherung (§ 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) für die Dauer von sechs Wochen vorzuschreiben. Als Bemessungsgrundlage dient der jeweilige Kollektivvertragslohn bzw., falls kein Kollektivvertrag gilt, der Anspruchslohn. Die Vorschreibung gilt als vollstreckbarer Titel und ist im Wege der gerichtlichen Exekution eintreibbar.
 (3) Wenn eine dritte Person eine ihr nach diesem Bundesgesetz obliegende Anzeige vorsätzlich oder aus grober Fahrlässigkeit unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
 (4) Rückforderungen, die gemäß Abs. 1 vorgeschrieben wurden, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung mit der Maßgabe aufgerechnet werden, daß dem Leistungsbezieher die Hälfte des Leistungsbezuges freibleiben muß; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist. Die regionalen Geschäftsstellen können anläßlich der Vorschreibung von Rückforderungen Ratenzahlungen gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
@@ -687,7 +684,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (8) Rückforderungen von Karenzgeld oder Teilzeitbeihilfe gemäß § 39 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12113420","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12114847","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Abschnitt 2
 Leistungen zur Beschäftigungsförderung
@@ -697,6 +694,7 @@ Weiterbildungsgeld
 - 2. Bei einer Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG muß die Einstellung einer nicht nur geringfügig beschäftigten Ersatzarbeitskraft, die zuvor Arbeitslosengeld oder Notstandshilfe bezogen hat, nachgewiesen werden.
 (2) Zeiten, die für die Beurteilung der Anwartschaft auf Arbeitslosengeld oder Karenzgeld herangezogen wurden, können bei der Beurteilung der Anwartschaft nochmals berücksichtigt werden.
 (3) Bei Vorliegen einer Beschäftigung oder einer selbständigen Erwerbstätigkeit gebührt kein Weiterbildungsgeld, es sei denn, daß § 12 Abs. 6 lit. a, b, c, d oder e (Geringfügigkeit) zutrifft.
+(4) Die Lösung des Dienstverhältnisses durch den Arbeitgeber während der Inanspruchnahme einer Bildungskarenz steht der Gewährung von Weiterbildungsgeld nicht entgegen.
 
 ## Art. 2 § 27
 <!-- {"label":"Art. 2 § 27","id":"NOR12113421","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -717,7 +715,7 @@ Gemeinsame Bestimmungen
 (3) Weiterbildungsgeld und Solidaritätsprämie gelten als Ersatzleistungen gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12115449","since":"1998-04-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR12114848","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Abschnitt 3
 Notstandshilfe
@@ -725,7 +723,7 @@ Voraussetzungen des Anspruches
 § 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Karenzgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
 (2) Notstandshilfe ist nur zu gewähren, wenn der (die) Arbeitslose der Vermittlung zur Verfügung steht (§ 7 Abs. 2), die Voraussetzungen gemäß § 34 erfüllt und sich in Notlage befindet.
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
-(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2.
+(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
 (5) Der Anspruch auf Karenz(urlaubs)geld ist erschöpft, wenn das Höchstausmaß erreicht ist. Der Anspruch auf Karenz(urlaubs)geld gilt auch als erschöpft, wenn nach Beendigung des Bezuges von Karenz(urlaubs)geld wegen Aufnahme eines Dienstverhältnisses das Dienstverhältnis vor Erfüllung der Anwartschaft endet. Der Anspruch auf Karenz(urlaubs)geld gilt weiters als erschöpft, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
 
 ## Art. 2 § 34
@@ -766,7 +764,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) § 21a ist mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12115546","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12114849","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -775,22 +773,21 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 1. Steuerfreie Bezüge gemäß § 3 Abs. 1 Z 3 lit. b bis e, Z 4 lit. a, lit. c zur Hälfte und lit. e, Z 5 lit. a bis d, Z 8 bis 12, Z 15 lit. a, Z 15 lit. b, Z 22 bis 24 und § 112 Z 1 EStG 1988;
 - 2. die Beträge nach den §§ 10, 10a, 12, 18 Abs. 1 Z 4 sowie Abs. 6 und 7, 24 Abs. 4, 27 Abs. 3, 31 Abs. 3, 36, 41 Abs. 3 sowie 112 Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden;
 - 3. Sonderunterstützungen nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, und die besondere Schulbeihilfe nach dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455.
-(4) Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
-- 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
-- 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
+(4) Bei der Ermittlung des Einkommens aus einem land(forst)wirtschaftlichen Betrieb gelten 4 vH des Einheitswertes als monatliches Einkommen. Werden bei Einkünften aus einer anderen selbständigen Erwerbstätigkeit Gewinne nicht nach Führung ordnungsgemäßer Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte um 10 vH zu erhöhen.
 (5) Das Einkommen ist wie folgt nachzuweisen:
-- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides; liegt noch kein rechtskräftiger Einkommensteuerbescheid vor, so ist das Einkommen auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen;
+- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides für das Kalenderjahr, in dem die Leistung nach diesem Bundesgesetz bezogen wird, und bis zum Vorliegen dieses Bescheides auf Grund einer jeweils monatlich im nachhinein abzugebenden Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise;
 - 2. bei Einkünften aus nicht selbständiger Arbeit durch die Vorlage einer aktuellen Lohnbestätigung;
-- 3. bei Einkünften aus Land- und Forstwirtschaft, die nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt werden, durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
+- 3. bei Einkünften aus Land- und Forstwirtschaft durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
 - 4. bei steuerfreien Bezügen durch eine Bestätigung der bezugsliquidierenden Stelle.
 (6) Über Sonderausgaben, allfällige steuerfreie Bezüge und Beträge gemäß Abs. 3 Z 2 ist eine Erklärung abzugeben.
+(7) Als monatliches Einkommen gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahreseinkommens, bei nur vorübergehender selbständiger Erwerbstätigkeit das anteilsmäßige Einkommen in den Monaten, in denen selbständige Erwerbstätigkeit vorlag. Bis zum Vorliegen des Einkommensteuerbescheides für das betreffende Kalenderjahr ist das Einkommen in einem bestimmten Kalendermonat jeweils durch Zusammenrechnung des für diesen Kalendermonat nachgewiesenen Einkommens mit den für frühere Kalendermonate desselben Kalenderjahres nachgewiesenen Einkommen geteilt durch die Anzahl der Monate im Kalenderjahr, für die eine Einkommenserklärung vorliegt, zu ermitteln.
 
 ## Art. 2 § 36b
-<!-- {"label":"Art. 2 § 36b","id":"NOR12115547","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
+<!-- {"label":"Art. 2 § 36b","id":"NOR12114850","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Umsatz**
-§ 36b. (Anm.: Abs. 1 aufgehoben durch VfGH, BGBl. I Nr. 56/1998)
-(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen.
+§ 36b. (1) Der Umsatz wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr, in dem die Leistung nach diesem Bundesgesetz bezogen wird, festgestellt. Bis zum Vorliegen dieses Bescheides ist der Umsatz auf Grund einer jeweils monatlich im nachhinein abzugebenden Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen.
+(2) Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag. Bis zum Vorliegen des Umsatzsteuerbescheides für das betreffende Kalenderjahr ist der Umsatz in einem bestimmten Kalendermonat jeweils durch Zusammenrechnung des für diesen Kalendermonat nachgewiesenen Umsatzes mit den für frühere Kalendermonate desselben Kalenderjahres nachgewiesenen Umsätzen geteilt durch die Anzahl der Monate im Kalenderjahr, für die eine Umsatzerklärung vorliegt, zu ermitteln.
 
 ## Art. 2 § 36c
 <!-- {"label":"Art. 2 § 36c","id":"NOR12113795","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
@@ -804,10 +801,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 36a Abs. 5 und § 36b Abs. 2 vorlegt bzw. keine Erklärung nach § 36a Abs. 6 und § 36b Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Familienzuschlag und auf Notstandshilfe gegeben.
 
 ## Art. 2 § 37
-<!-- {"label":"Art. 2 § 37","id":"NOR12111704","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 37","id":"NOR12114851","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Fortbezug der Notstandshilfe
-§ 37. Wenn der Arbeitslose den Bezug der Notstandshilfe unterbricht, kann ihm innerhalb von drei Jahren, gerechnet vom Tag des letzten Bezuges der Notstandshilfe, der Fortbezug der Notstandshilfe gewährt werden, sofern er die sonstigen Bedingungen für die Gewährung der Notstandshilfe erfüllt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2.
+§ 37. Wenn der Arbeitslose den Bezug der Notstandshilfe unterbricht, kann ihm innerhalb von drei Jahren, gerechnet vom Tag des letzten Bezuges der Notstandshilfe, der Fortbezug der Notstandshilfe gewährt werden, sofern er die sonstigen Bedingungen für die Gewährung der Notstandshilfe erfüllt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 3 bis 5.
 
 ## Art. 2 § 38
 <!-- {"label":"Art. 2 § 38","id":"NOR12098204","since":"1977-12-22"} -->
