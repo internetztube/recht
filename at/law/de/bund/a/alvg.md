@@ -1093,7 +1093,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12113381","since":"1997-11-07","amended_by":"BGBl. I Nr. 126/1997"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12113429","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1134,12 +1134,12 @@ Strafbestimmungen
 (38) § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Jänner 1997 in Kraft.
 (39) Die §§ 6, 12 Abs. 7, 14 Abs. 7 bis 9, 15 Abs. 1, 16 Abs. 1, 18 Abs. 8, 19 Abs. 3, 20 Abs. 2, 23, 25 Abs. 8, 33 Abs. 1 und 4, 34 Abs. 4, 36 Abs. 6, 36a Abs. 1, 36c Abs. 6, 39, 41, 44, 47 Abs. 1, 51, 54 und 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 ist dieses Bundesgesetz weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 (40) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 tritt mit 1. Jänner 1998 in Kraft und gilt für Zuerkennungen ab 1. Jänner 1998. Für die übrigen Fälle ist diese Bestimmung weiterhin in der am 31. Dezember 1997 geltenden Fassung anzuwenden. Die §§ 33 Abs. 2 und 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/1997 treten mit 1. Jänner 2000 in Kraft und gelten für Fälle, deren Arbeitslosengeld- oder Karenz(urlaubs)geldanspruch frühestens mit Ablauf des 31. Dezember 1999 erschöpft war. Für die übrigen Fälle sind diese Bestimmungen weiterhin in der am 31. Dezember 1999 geltenden Fassung anzuwenden. § 51 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Juli 1997 in Kraft.
-(Anm.: Abs. 41 wurde nicht vergeben)
-(Anm.: Abs. 42 wurde nicht vergeben)
+(41) § 1 Abs. 1, 2 und 4, § 6 Abs. 1, § 12 Abs. 3 und 6, § 14 Abs. 8, § 15 Abs. 1 Z 1 lit. f und Abs. 2 Z 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 26, § 27, § 28, § 36 Abs. 1 und Abs. 3 lit. A, § 40a, § 41 Abs. 1, § 44 Abs. 1, § 46 Abs. 1 und 4 sowie § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+(42) (Anm.: wurde nicht vergeben)
 (43) § 18 Abs. 7 und Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12113804","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12113430","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 Außerkrafttreten
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1147,7 +1147,7 @@ Außerkrafttreten
 (3) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
 (4) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (5) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
-(6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung weiterhin anzuwenden.
+(6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12112260","since":"1996-05-01","amended_by":"BGBl. Nr. 600/1996"} -->
