@@ -192,7 +192,7 @@ aus ....... “ beizufügen.
 (5) Hat ein Kandidat die Prüfung nicht bestanden, so ist er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40010140","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 17","id":"LBG40010141","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen über das Disziplinarverfahren**
@@ -200,9 +200,9 @@ aus ....... “ beizufügen.
 **Disziplinarbehörden**
 Disziplinarbehörden sind
 - 1. der Bürgermeister (Obmann des Gemeindeverbandsausschusses);
-dieser ist zuständig zur Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Gemeindebeamten;
-- 2. die Disziplinarkommission für Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen, zur Entscheidung über Berufungen gegen Disziplinarverfügungen und zur Entscheidung über Berufungen gegen Suspendierungen durch den Bürgermeister (Obmann des Gemeindeverbandsausschusses) hinsichtlich der Gemeindebeamten;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1978); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse und Berufungsentscheidungen der Disziplinarkommission für Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+dieser ist zuständig zur vorläufigen Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Gemeindebeamten;
+- 2. die Disziplinarkommission für Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung gegen Suspendierungen hinsichtlich der Gemeindebeamten;
+- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1985); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40010143","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
@@ -242,7 +242,7 @@ Die Landesregierung hat für die Disziplinarkommission aus dem Stande der rechts
 Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Disziplinarkommission fünf Mitglieder dafür aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12006044","since":"1972-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40010147","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
 
 **5. Abschnitt**
 **Kostentragung**
@@ -251,8 +251,8 @@ Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich in der Diszi
 (1) Das Land hat, soferne in Abs. 2 nicht anderes bestimmt wird, den Gemeinden und Gemeindeverbänden den Aufwand zu ersetzen, der durch die Anwendung der für die Landesbeamten geltenden pensionsrechtlichen Bestimmungen auf Gemeindebeamte und deren Hinterbliebene erwächst.
 (2) Absatz 1 findet auf den Mehraufwand, der durch die Beförderung eines Gemeindebeamten in die Dienstklasse VII erwächst, nur dann Anwendung, wenn
 - a) der Gemeindebeamte Leiter eines Gemeindeamtes oder des Amtes eines Gemeindeverbandes ist,
-- b) der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 30 Jahren aufweist und
-- c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt; die Anzahl dieser Bewilligungen darf den zehnten Teil der Zahl der Dienstposten, die von Leitern von Gemeindeämtern besetzt sind, nicht überschreiten. Ergibt sich bei Berechnung dieses Verhältnisses keine ganze Zahl, so sind die sich ergebenden Bruchteile auf die nächsthöhere ganze Zahl aufzurunden.
+- b) der Gemeindebeamte eine für die Vorrückung in höhere Bezüge berücksichtigte Dienstzeit von mindestens 28 Jahren aufweist und
+- c) die Landesregierung unter Bedachtnahme auf die Fähigkeiten und Leistungen des Gemeindebeamten und den Umfang der Gemeindegeschäfte die Übernahme dieses Mehraufwandes bewilligt.
 (3) Die Gemeinden und Gemeindeverbände haben dem Land zu dem nach Maßgabe der Abs. 1 und 2 zu tragenden Pensionsaufwand einen Beitrag in der Höhe des dreifachen Pensionsbeitrages, den der Gemeindebeamte jeweils zu erbringen hat, zu leisten. In den Fällen, in denen Abs. 1 auf Gemeindebeamte der Dienstklasse VII hinsichtlich des Mehraufwandes keine Anwendung findet (Abs. 2), haben die Gemeinden und Gemeindeverbände dem Land einen Beitrag zu leisten, der sich nach dem Pensionsbeitrag bemißt, den der Gemeindebeamte zu entrichten hätte, wäre er nicht in die Dienstklasse VII befördert worden.
 (4) Die Beiträge (Abs. 3) sind binnen eines Monates nach Fälligkeit der Bezüge dem Amt der Landesregierung zu überweisen. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
 
@@ -348,12 +348,12 @@ Gemeindevertragsbedienstete, die bei Inkrafttreten dieses Gesetzes gemäß § 5 
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40010179","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 32","id":"LBG40010180","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1971, LGBl. Nr. 31, in der jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Die im Landesvertragsbedienstetengesetz 1971 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, dem Bürgermeister (Obmann des Gemeindeverbandsausschusses) zu.
+(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten die Bestimmungen des Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Die im Landesvertragsbedienstetengesetz 1985 der Landesregierung eingeräumten Befugnisse stehen, soweit gesetzlich nicht anderes bestimmt wird, dem Bürgermeister (Obmann des Gemeindeverbandsausschusses) zu.
 (3) Über die nachstehend angeführten Angelegenheiten hat, unbeschadet der Bestimmungen des Abs. 4, der Gemeinderat (Gemeindeverbandsausschuß) zu entscheiden und zu beschließen:
 - 1. Erlassung von Verordnungen
 - 2. Aufnahme von Gemeindevertragsbediensteten
@@ -363,7 +363,7 @@ Vertragsbedienstetengesetz 1948, BGBl. Nr 86, mit Ausnahme der Reisegebühren un
 - 5. Bewilligung eines Sonderurlaubes von mehr als zwei Wochen und eines Karenzurlaubes nach den Bestimmungen des Vertragsbedienstetengesetzes 1948
 - 6. Kündigung, einverständliche Lösung und vorzeitige Auflösung des Dienstverhältnisses
 - 7. Abschluß von Dienstverträgen mit Gemeindevertragsbediensteten, in denen Regelungen getroffen werden, die von den Bestimmungen des Vertragsbedienstetengesetzes 1948 abweichen.
-(4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1971 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 58 Abs. 4), obliegt der Landesregierung.
+(4) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach dem Landesvertragsbediensteten 1985 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 58 Abs. 4), obliegt der Landesregierung.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG12001659","since":"1972-01-01"} -->
@@ -433,11 +433,11 @@ zu betragen.
 (2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenen Gehaltsgesetzes 1956 (§ 88 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4) sowie die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) obliegt der Landesregierung.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40010188","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 39","id":"LBG40010189","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
 
 **§ 39**
 **Vertragsbedienstete**
-(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen die Bestimmungen des Landesvertragsbedienstetengesetz 1971, LGBl. Nr. 31, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(1) Soweit gesetzlich nicht anderes bestimmt wird, sind auf die in einem privatrechtlichen Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Personen die Bestimmungen des Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung des Monatsentgeltes an geänderte Lebenshaltungskosten auf Grund des nach Abs. 1 anzuwendenden Vertragsbedienstetengesetzes 1948 (§ 53 Abs. 4) obliegt der Landesregierung.
 
 ## § 40
@@ -448,16 +448,16 @@ zu betragen.
 Die Freistädte Eisenstadt und Rust haben ihre in diesem Teil des Gesetzes geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010191","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 41","id":"LBG40010192","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
 
 **2. Abschnitt**
 **Bestimmungen über das Disziplinarverfahren gegen Beamte**
 **§ 41**
 **Disziplinarbehörden**
 Disziplinarbehörden sind
-- 1. der Stadtsenat; dieser ist zuständig zur Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Beamten der Stadt;
-- 2. die Disziplinarkommission für Landesbeamte (§ 7 des Landesbeamtengesetzes 1978); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen, zur Entscheidung über Berufungen gegen Disziplinarverfügungen und zur Entscheidung über Berufungen gegen Suspendierungen durch den Stadtsenat hinsichtlich der Beamten der Stadt;
-- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1978); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse und Berufungsentscheidungen der Disziplinarkommission für Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 1. der Stadtsenat; dieser ist zuständig zur vorläufigen Suspendierung (§ 112 BDG 1979) und zur Erlassung von Disziplinarverfügungen (§ 131 BDG 1979) hinsichtlich der Beamten der Stadt;
+- 2. die Disziplinarkommission für Landesbeamte (§ 7 des Landesbeamtengesetzes 1985); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamten der Stadt;
+- 3. die Disziplinaroberkommission für Landesbeamte (§ 8 des Landesbeamtengesetzes 1985); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamte steht kein ordentliches Rechtsmittel zu.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG40010194","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
