@@ -670,10 +670,10 @@ Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fac
 (2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12118464","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+<!-- {"label":"§ 55","id":"NOR12126515","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 **Aufnahmsvoraussetzungen**
-§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist – soweit im folgenden nicht anderes bestimmt ist – die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist.
+§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist der erfolgreiche Abschluß der 8. Schulstufe. Sofern der Aufnahmsbewerber in eine mindestens dreijährige berufsbildende mittlere Schule in einem leistungsdifferenzierten Pflichtgegenstand der Hauptschule zum Abschluß der 4. Klasse in der niedrigsten Leistungsgruppe war, hat er im betreffenden Pflichtgegenstand eine Aufnahmsprüfung abzulegen; eine derartige Aufnahmsprüfung entfällt nach erfolgreichem Besuch der Polytechnischen Schule in der 9. Schulstufe.
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 56
@@ -691,13 +691,14 @@ Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fac
 § 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12118467","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 58","id":"NOR12126517","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 **Besondere Bestimmungen.**
 **§ 58. Gewerbliche, technische und kunstgewerbliche Fachschulen.**
 (1) Die gewerblichen, technischen und kunstgewerblichen Fachschulen umfassen einen zwei- bis vierjährigen Bildungsgang. Sie dienen der Erlernung eines oder mehrerer Gewerbe oder der Ausbildung auf technischem oder kunstgewerblichem Gebiet. Hiebei ist in einem Werkstättenunterricht oder in einem sonstigen praktischen Unterricht eine sichere handwerkliche oder sonstige praktische Fertigkeit zu vermitteln.
 (2) Gewerbliche, technische und kunstgewerbliche Fachschulen für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Die Leitungen der Fachabteilungen einer Schule unterstehen der gemeinsamen Schulleitung.
 (3) Gewerblichen und technischen Fachschulen können Versuchsanstalten angegliedert werden. Solche Schulen führen die Bezeichnung „Lehr- und Versuchsanstalt“ mit Anführung der Fachrichtung.
+(3a) An den kunstgewerblichen Fachschulen ist durch eine Eignungsprüfung festzustellen, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
 (4) In den Lehrplänen (§ 6) für die einzelnen Fachrichtungen der gewerblichen, technischen und kunstgewerblichen Fachschulen sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte, Geographie, Politische Bildung, Leibesübungen;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fremdsprachlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen und rechtlichen Unterrichtsgegenstände, ferner Pflichtpraktika.
@@ -747,7 +748,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (2) Ferner können Handelsschulen oder einzelne ihrer Klassen als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 60 Abs. 2 sinngemäß anzuwenden sind.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12118557","since":"1996-01-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 62","id":"NOR12126522","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 § 62. Fachschulen für wirtschaftliche Berufe.
 (1) Die Fachschulen für wirtschaftliche Berufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen der Erwerbung der Befähigung zur Ausübung eines Berufes in den Bereichen der Wirtschaft, Verwaltung, Ernährung, Tourismus und Kultur.
@@ -758,7 +759,6 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (3) In den Lehrplänen (§ 6) der einzelnen Arten der Fachschulen für wirtschaftliche Berufe sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen; in den Lehrplänen der mehrjährigen Fachschulen für wirtschaftliche Berufe überdies Geschichte und Geographie;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
-(4) Für die Aufnahme in die einjährige Haushaltungsschule ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (4) Die Ausbildung an den dreijährigen Fachschulen für wirtschaftliche Berufe wird durch die Abschlußprüfung beendet.
 
 ## § 62a
@@ -772,7 +772,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (2) Für die Lehrpläne sind die Bestimmungen des § 62 Abs. 3 nach den Erfordernissen der betreffenden Ausbildung sinngemäß anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12126524","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 63","id":"NOR12126525","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 **§ 63. Fachschulen für Sozialberufe**
 (1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
@@ -836,17 +836,21 @@ Berufsbildende höhere Schulen sind:
 - d) Sonderformen der in a bis c genannten Arten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12118479","since":"1986-09-01","amended_by":"BGBl. Nr. 371/1986"} -->
+<!-- {"label":"§ 68","id":"NOR12126527","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-**Aufnahmsvoraussetzungen**
-§ 68. Voraussetzung für die Aufnahme in eine berufsbildende höhere Schule ist die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist. Die Aufnahmsprüfung entfällt bei den Sonderformen für Berufstätige, Kollegs, Aufbaulehrgängen und Speziallehrgängen, soweit für diese nicht anderes bestimmt ist. § 55 Abs. 2 ist anzuwenden.
+Aufnahmsvoraussetzungen
+§ 68. (1) Voraussetzung für die Aufnahme in eine berufsbildende höhere Schule ist
+- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut'' enthält, oder
+- 2. der erfolgreiche Abschluß der 4. oder einer höheren Klasse der allgemeinbildenden höheren Schule.
+Aufnahmswerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung entfällt bei den Sonderformen für Berufstätige, Kollegs, Aufbaulehrgängen und Speziallehrgängen.
+(2) An höheren technischen und gewerblichen Lehranstalten mit besonderen Anforderungen in künstlerischer Hinsicht ist durch eine Eignungsprüfung festzustellen, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12118480","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 69","id":"NOR12126529","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-§ 69. Reifeprüfung.
-(1) Die Ausbildung an den berufsbildenden höheren Schulen wird durch die Reifeprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+**Reife- und Diplomprüfung**
+§ 69. (1) Die Ausbildung an den berufsbildenden höheren Schulen wird durch die Reife- und Diplomprüfung abgeschlossen.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12118481","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
@@ -876,7 +880,7 @@ Berufsbildende höhere Schulen sind:
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen fremdsprachlichen, mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Unterrichtsgegenstände, ferner Pflichtpraktika.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12118484","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 73","id":"NOR12126531","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 **§ 73. Sonderformen der Höheren technischen und gewerblichen Lehranstalten.**
 (1) Als Sonderformen der Höheren technischen und gewerblichen Lehranstalten können geführt werden:
@@ -885,7 +889,7 @@ Berufsbildende höhere Schulen sind:
   - 2. der erfolgreiche Abschluß einer einschlägigen Fachschule oder
   - 3. der erfolgreiche Abschluß einer einschlägigen Werkmeisterschule oder
   - 4. für Bewerber, die weder eine Lehrabschlußprüfung in einem entsprechenden Lehrberuf erfolgreich abgelegt noch eine einschlägige Fachschule oder Werkmeisterschule erfolgreich abgeschlossen haben, ist der erfolgreiche Besuch des Vorbereitungslehrganges (§ 59 Abs. 1 Z 2 lit. b) mit praktischem Unterricht Aufnahmsvoraussetzung.
-- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Fachrichtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren technischen oder gewerblichen Lehranstalt zu führen. Der Ausbildungsgang wird durch eine Reifeprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
+- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Fachrichtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren technischen oder gewerblichen Lehranstalt zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
 - c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren technischen oder gewerblichen Lehranstalt zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
 - d) Speziallehrgänge, welche die Aufgabe haben, Personen, die eine höhere Schule oder im betreffenden Fachbereich einen mittleren Speziallehrgang erfolgreich abgeschlossen haben, eine Spezialausbildung oder Ergänzung ihrer Fachausbildung zu vermitteln; sie haben bis zu vier Semester zu umfassen. Die Speziallehrgänge können auch als Schulen für Berufstätige geführt werden.
 (2) Die Lehrpläne der Höheren technischen und gewerblichen Lehranstalten für Berufstätige (Abs. 1 lit. a) und der Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schulen im wesentlichen nach den Lehrplänen gemäß § 72 Abs. 5 zu richten, wobei der Werkstättenunterricht oder sonstige praktische Unterricht entfallen kann. Für die Lehrpläne der Kollegs (Abs. 1 lit. c) gelten die Bestimmungen des § 72 Abs. 5 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind. Für die Lehrpläne der Speziallehrgänge (Abs. 1 lit. d) sind die Bestimmungen des § 72 Abs. 5 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden, wobei je nach dem Ausbildungsziel Einschränkungen für Absolventen bestimmter Vorbildung vorgenommen werden können.
@@ -903,12 +907,12 @@ Berufsbildende höhere Schulen sind:
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Unterrichtsgegenstände.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12118486","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 75","id":"NOR12126532","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 § 75. Sonderformen der Handelsakademie.
 (1) Als Sonderformen der Handelsakademie können geführt werden:
 - a) Handelsakademien für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer Handelsakademie zu führen.
-- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Handelsschule oder einen Vorbereitungslehrgang kaufmännischer Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Handelsakademie zu führen. Der Ausbildungsgang wird durch eine Reifeprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
+- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Handelsschule oder einen Vorbereitungslehrgang kaufmännischer Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Handelsakademie zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
 - c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Handelsakademie zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
 - d) Speziallehrgänge, welche die Aufgabe haben, Personen, die eine höhere Schule oder im betreffenden Fachbereich einen mittleren Speziallehrgang erfolgreich abgeschlossen haben, eine Spezialausbildung oder Ergänzung ihrer Fachausbildung zu vermitteln; sie haben bis zu vier Semester zu umfassen. Die Speziallehrgänge können auch als Schulen für Berufstätige geführt werden.
 (2) Die Lehrpläne der Handelsakademie für Berufstätige (Abs. 1 lit. a) und Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im wesentlichen nach den Lehrplänen gemäß § 74 Abs. 2 zu richten. Für die Lehrpläne des Kollegs (Abs. 1 lit. c) gelten die Bestimmungen des § 74 Abs. 2 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind. Für die Lehrpläne der Speziallehrgänge (Abs. 1 lit. d) sind die Bestimmungen des § 74 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden, wobei je nach dem Ausbildungsziel Einschränkungen für Absolventen bestimmter Vorbildung vorgenommen werden können.
@@ -1042,15 +1046,15 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (2) Für die Lehrpläne der Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) sind die Bestimmungen des Abs. 1 mit der Maßgabe anzuwenden, daß die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die Vorbildung möglichen Einschränkungen vorzunehmen sind.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12118508","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 97","id":"NOR12126537","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-Aufnahmsvoraussetzungen
+**Aufnahmsvoraussetzungen**
 § 97. (1) Die Aufnahme in eine Bildungsanstalt für Kindergartenpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
-(2) Die Aufnahme in Lehrgänge für Sonderkindergartenpädagogik (§ 95 Abs. 3) setzt die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärten voraus.
+(2) Die Aufnahme in Lehrgänge für Sonderkindergartenpädagogik (§ 95 Abs. 3) setzt die Befähigung zur Ausübung des Berufes der Kindergärtnerin bzw. des Kindergärtners voraus.
 (3) Die Aufnahme in ein Kolleg (§ 95 Abs. 3a) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12126538","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 98","id":"NOR12126539","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 **Reife- und Befähigungsprüfung**
 § 98. (1) Die Ausbildung an der Bildungsanstalt für Kindergartenpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Kindergärten, im Falle des § 94 Abs. 2 Befähigungsprüfung für Kindergärten und Horte ist, ab.
@@ -1109,15 +1113,15 @@ Aufbau der Bildungsanstalten für Sozialpädagogik
 (3) Für die Lehrpläne der Lehrgänge (§ 103 Abs. 3) sind die Bestimmungen des Abs. 1 mit der Maßgabe anzuwenden, daß die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die Vorbildung möglichen Einschränkungen vorzunehmen sind.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12118516","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 105","id":"NOR12126541","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 Aufnahmsvoraussetzungen
 § 105. (1) Die Aufnahme in eine Bildungsanstalt für Sozialpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
 (2) Die Aufnahme in ein Kolleg (§ 103 Abs. 3) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
-(3) Die Aufnahme in Lehrgänge (§ 103 Abs. 3) setzt die erfolgreiche Ablegung der Befähigungsprüfung für Erzieher voraus.
+(3) Die Aufnahme in Lehrgänge (§ 103 Abs. 3) setzt die Befähigung zur Ausübung des Berufes des Erziehers voraus.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12126542","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 106","id":"NOR12126543","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
 Reife- und Befähigungsprüfung
 § 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Erzieher ist, ab.
