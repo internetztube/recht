@@ -456,21 +456,21 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 §24. Sind verheiratete Beamte oder Beamte mit Anspruch auf Kinderzulage länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12104831","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 25","id":"NOR40046896","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
 
 **ABSCHNITT VI**
-**Sonderbestimmungen für Dienstverrichtungen**
-**im Ausland**
-§25. (1) Die Bestimmungen der Abschnitte I bis V sind, soweit in diesem Abschnitt nicht anderes bestimmt ist,
+**Sonderbestimmungen für Dienstverrichtungen im Ausland**
+§ 25. (1) Die Bestimmungen der Abschnitte I bis V sind, soweit in diesem Abschnitt nicht anderes bestimmt ist,
 - a) auf Dienstreisen in das Ausland, soweit sie nicht von lit.c erfaßt werden,
 - b) auf Dienstreisen von einer im Ausland gelegenen Dienststelle (Dienstverrichtungsstelle) aus, soweit sie nicht von lit.c erfaßt werden,
 - c) auf Dienstreisen nach im Ausland gelegenen Grenzorten,
 - d) auf Dienstverrichtungen im ausländischen Dienstort und
 - e) auf Dienstzuteilungen zu im Ausland gelegenen Dienststellen
 anzuwenden.
-(2) Dienstreisen nach Abs.1 lit.a bedürfen der Bewilligung des zuständigen Bundesministers. Solche Dienstreisen dürfen nur in dem Umfang angeordnet oder bewilligt werden, in dem sie unter Bedachtnahme auf Zweckmäßigkeit und Sparsamkeit erforderlich sind.
-(3) Als Grenzort im Sinne des Abs.1 lit.c gelten die im benachbarten Ausland gelegenen Orte, deren Ortsgrenze von der Bundesgrenze in der Luftlinie nicht mehr als 15 Kilometer entfernt ist.
-(4) Als Dienstreisen im Sinne des Abs.1 lit.c gelten auch Dienstreisen in ein Zollausschlußgebiet.
+(2) Dienstreisen nach Abs. 1 lit. a bedürfen der Bewilligung des zuständigen Bundesministers. Solche Dienstreisen dürfen nur in dem Umfang angeordnet oder bewilligt werden, in dem sie unter Bedachtnahme auf Zweckmäßigkeit und Sparsamkeit erforderlich sind.
+(2a) Eine Dienstreise nach Abs. 1 lit. a ist zu bewilligen, wenn sie im Rahmen der Rechtsprechung zur Durchführung oder zur Beteiligung an einer Beweisaufnahme im Ausland rechtskräftig angeordnet wurde.
+(3) Als Grenzort im Sinne des Abs. 1 lit. c gelten die im benachbarten Ausland gelegenen Orte, deren Ortsgrenze von der Bundesgrenze in der Luftlinie nicht mehr als 15 Kilometer entfernt ist.
+(4) Als Dienstreisen im Sinne des Abs. 1 lit. c gelten auch Dienstreisen in ein Zollausschlußgebiet.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40013990","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
