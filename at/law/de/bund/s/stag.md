@@ -63,6 +63,14 @@ Referate und Gruppen
 (5) Während des Kalenderjahres darf die Geschäftsverteilung nur aus schwerwiegenden Gründen geändert werden.
 (6) Im Gebäude jeder staatsanwaltschaftlichen Behörde ist eine Geschäftsverteilungsübersicht anzuschlagen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12014809","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+Rufbereitschaft und Journaldienst
+§ 6a. (1) Bei den Staatsanwaltschaften besteht außerhalb der Dienststunden Rufbereitschaft. Die Rufbereitschaft ist von einem Staatsanwalt zu leisten; bei kleineren Staatsanwaltschaften kann sie auch von einem Staatsanwalt einer benachbarten Staatsanwaltschaft geleistet werden. Die Einteilung der Staatsanwälte zur Rufbereitschaft hat der Leiter der Staatsanwaltschaft so vorzunehmen, daß eine möglichst gleichmäßige Heranziehung der Staatsanwälte erfolgt. Ist die Rufbereitschaft für zwei Staatsanwaltschaften zu leisten, haben die Leiter dieser Staatsanwaltschaften die Einteilung im Einvernehmen zu treffen. Die Einteilung kann von den betroffenen Staatsanwälten einvernehmlich gegen vorherige Meldung an den Leiter der Staatsanwaltschaft (die Leiter der Staatsanwaltschaften) abgeändert werden.
+(2) Während der Rufbereitschaft hat der Staatsanwalt seinen Aufenthalt so zu wählen, daß er unter Verwendung der zur Verfügung stehenden technischen Kommunikationsmittel jederzeit erreichbar ist und binnen kürzester Zeit außerhalb der Dienststunden anfallende Amtshandlungen vornehmen kann, mit deren Durchführung nicht bis zum Beginn der nächsten Dienststunden oder des nächsten Journaldienstes zugewartet werden kann.
+(3) Der Bundesminister für Justiz kann nach Maßgabe des durchschnittlichen Anfalls dringlicher Amtshandlungen anordnen, daß bei einzelnen Staatsanwaltschaften während bestimmter Zeiträume anstelle der Rufbereitschaft Journaldienst zu leisten ist. Während des Journaldienstes hat der für den betreffenden Tag zur Rufbereitschaft eingeteilte Staatsanwalt in den dafür bestimmten Amtsräumen der Staatsanwaltschaft anwesend zu sein, sofern er nicht auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft oder des Journaldienstes auswärtige Amtshandlungen durchzuführen hat.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12011463","since":"1986-07-01"} -->
 
@@ -288,6 +296,21 @@ Behörden
 **Abschnitt VIII**
 **Mitwirkung staatsanwaltschaftlicher Behörden in bürgerlichen Rechtssachen**
 § 38. Soweit den staatsanwaltschaftlichen Behörden Aufgaben im Zusammenhang mit bürgerlichen Rechtssachen obliegen, sind die Vorschriften dieses Gesetzes sinngemäß anzuwenden. Bezirksanwälte sind mit Tätigkeiten in bürgerlichen Rechtssachen nicht zu betrauen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12014814","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**ABSCHNITT X**
+**Gleichbehandlung**
+§ 40. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12014815","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**ABSCHNITT XI**
+**Schlußbestimmungen**
+**Verweisungen auf andere Bundesgesetze**
+§ 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR12011457","since":"1986-07-01"} -->
