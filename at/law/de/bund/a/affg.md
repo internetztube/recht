@@ -13,12 +13,16 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12069152","since":"1995-10-26","amended_by":"BGBl. Nr. 704/1995"} -->
+<!-- {"label":"§ 1","id":"NOR12090176","since":"1998-09-01","amended_by":"BGBl. I Nr. 81/1998"} -->
 
 § 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2001 namens des Bundes Haftungen in Form von Garantien für von der Oesterreichischen Kontrollbank Aktiengesellschaft durchzuführende Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, wenn der Erlös der Kreditoperationen
 - a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung übernommen hat, oder
 - b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen einer Förderung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung entsprechen und für die ein Kreditversicherer die Haftung übernommen hat, oder
-- c) zur vollen oder teilweisen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen im Inland, für die eine Garantie der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung/Ost-West-Fonds im Rahmen des Garantiegesetzes 1977 in der jeweils geltenden Fassung, oder der BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft m. b. H. übernommen wurde, oder
+- c) zur vollen oder teilweisen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen im Inland, für die eine Garantie der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung/Ost-West-Fonds im Rahmen des Garantiegesetzes 1977 in der jeweils geltenden Fassung, der BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft m. b. H oder für die eine Haftung einer internationalen Organisation,
+(i) bei der die Republik Österreich Mitglied ist oder
+(ii) die im Finanzbereich oder in der Entwicklungshilfe tätig
+ist,
+übernommen wurde, oder
 - d) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens der Oesterreichischen Kontrollbank Aktiengesellschaft, oder
 - e) zur Bezahlung von Verpflichtungen der Oesterreichischen Kontrollbank Aktiengesellschaft, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
 dient.
