@@ -89,11 +89,12 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 § 8. Der besondere Erstattungsbetrag nach § 2 Abs. 1 ist binnen sechs Monaten ab dem Tag fällig, an dem die Mitteilung des Organs der Europäischen Gemeinschaften, dem der Versicherte angehört bzw. angehört hat, über den Zeitpunkt, in dem der Antrag nach § 2 Abs. 2 nicht mehr zurückgezogen werden kann, bei dem nach § 7 zuständigen Versicherungsträger einlangt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12116530","since":"1999-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40035440","since":"2002-07-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Im besonderen Erstattungsbetrag nicht berücksichtigte Beiträge**
-§ 9. (1) Dienstnehmerbeiträge, Beiträge auf Grund einer selbständigen Erwerbstätigkeit bzw. einer freiwilligen Versicherung sowie Überweisungsbeträge nach den §§ 311 oder 314 ASVG oder nach § 175 GSVG oder nach § 167 BSVG oder nach § 63 NVG 1972, die im besonderen Erstattungsbetrag nach § 2 Abs. 1 nicht berücksichtigt sind, sind auf Antrag der in § 2 Abs. 2 genannten Personen an diese aufgewertet mit dem für das Jahr der Entrichtung bzw. Überweisung geltenden Aufwertungsfaktor (§ 108 Abs. 4 ASVG) zu erstatten.
+§ 9. (1) Dienstnehmerbeiträge und Beiträge auf Grund einer selbständigen Erwerbstätigkeit bzw. einer freiwilligen Versicherung, die im besonderen Erstattungsbetrag nach § 2 Abs. 1 nicht berücksichtigt sind, sind auf Antrag der in § 2 Abs. 2 genannten Personen an diese aufgewertet mit dem für das Jahr der Entrichtung bzw. Überweisung geltenden Aufwertungsfaktor (§ 108 Abs. 4 ASVG) zu erstatten.
 (2) Der Antrag nach Abs. 1 ist binnen sechs Monaten ab jenem Zeitpunkt zu stellen, in dem der Antrag auf Leistung des besonderen Erstattungsbetrages nach § 2 Abs. 2 nicht mehr zurückgezogen werden kann.
+(3) Ein für nach dem Zeitpunkt der Aufnahme in ein Dienstverhältnis zu den Europäischen Gemeinschaften liegende Zeiten im pensionsversicherungsfreien Dienstverhältnis in Betracht kommender Überweisungsbetrag nach den §§ 311 oder 314 ASVG oder nach § 175 GSVG oder nach § 167 BSVG oder nach § 63 NVG 1972 ist vom ehemaligen Dienstgeber unter Abzug allenfalls noch aushaftender Pensionsbeiträge innerhalb von sechs Monaten ab dem Zeitpunkt der Beendigung des pensionsversicherungsfreien Dienstverhältnisses von Amts wegen direkt an den Versicherten auszuzahlen. Der Überweisungsbetrag ist mit dem für das Jahr des Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis geltenden Aufwertungsfaktor (§ 108 Abs. 4 ASVG) aufzuwerten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12116531","since":"1999-03-01"} -->
