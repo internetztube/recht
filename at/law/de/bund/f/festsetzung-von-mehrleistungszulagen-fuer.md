@@ -39,7 +39,8 @@ language_status: "official"
 - 2. alle Briefumschläge mit und ohne Rückschein sowie die Zustellscheine mit 2 Zeilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12107185","since":"1993-05-20","amended_by":"BGBl. Nr. 329/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40021705","since":"2001-08-25","amended_by":"BGBl. II Nr. 312/2001"} -->
 
 § 5. (1) Diese Verordnung tritt mit 1. Dezember 1972 in Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. Nr. 329/1993 tritt mit 1. Mai 1993 in Kraft.
+(3) § 3 Abs. 2 dritter Satz in der Fassung der Verordnung BGBl. II Nr. 312/2001 tritt mit 1. Jänner 2002 in Kraft.
