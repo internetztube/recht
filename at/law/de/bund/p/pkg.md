@@ -420,8 +420,8 @@ Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß §
 - 1. Forderungsrechte:
   - a) Auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird, dazu gehören insbesondere Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, fundierte Bankschuldverschreibungen, Wandelschuldverschreibungen, Kassenobligationen und commercial papers;
   - b) Kredite und Ausleihungen
-    - aa) an den Bund oder an die Länder;
-    - bb) mit Haftung des Bundes oder eines Landes für die Verzinsung und Rückzahlung;
+    - aa) an den Bund, ein Bundesland, einen anderen EWR-Mitgliedstaat oder einen Gliedstaat eines anderen EWR-Mitgliedstaates;
+    - bb) mit Haftung des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates für die Verzinsung und Rückzahlung;
     - cc) mit Haftung eines Kreditinstitutes im Sinne von § 2 Z 20 lit. a und b BWG für Verzinsung und Rückzahlung;
     - dd) Hypothekardarlehen;
     - ee) an beitragleistende Arbeitgeber im Rahmen eines Konzernclearings;
@@ -432,13 +432,13 @@ Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß §
 - 1. Wertpapiere gemäß Abs. 1 Z 1 und 2, ausgenommen Kassenobligationen, commercial papers und Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates,
   - a) müssen an einer Wertpapierbörse im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden und
   - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, daß die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
-- 2. Veranlagungen in auf Schilling lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
+- 2. Veranlagungen in auf Euro lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
 - 3. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2 sind mit höchstens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 4. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 3 sind mit höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 5. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 1 und 2 sowie in Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, sind mit insgesamt höchstens 45 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenzen gemäß Z 3 und 4 sind Veranlagungen in
   - a) auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 1 Z 2 mit höchstens 25 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens und
   - b) Vermögenswerten gemäß Abs. 1 Z 3, die sich im Ausland befinden, mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
-- 6. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 desselben Ausstellers mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von zwei Ausstellern, von denen der eine am Grundkapital (Stammkapital) des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Veranlagungen in Vermögenswerten desselben Ausstellers; Wertpapiere über Optionsrechte sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann; bei indirekten Veranlagungen in Indices muß nicht durchgerechnet werden;
+- 6. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 desselben Ausstellers mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates sind mit höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt; Veranlagungen in Vermögenswerten von zwei Ausstellern, von denen der eine am Grundkapital (Stammkapital) des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Veranlagungen in Vermögenswerten desselben Ausstellers; Wertpapiere über Optionsrechte sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann; bei indirekten Veranlagungen in Indices muß nicht durchgerechnet werden;
 - 7. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2, die einem Aussteller im Sinne der Z 6 zuzuordnen sind, sind mit höchstens 4 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 8. Veranlagungen in Wertpapieren über Optionsrechte sind mit insgesamt 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 9. Veranlagungen in Aktien einer Aktiengesellschaft sind mit höchstens 5 vH des Grundkapitals dieser Aktiengesellschaft begrenzt;
@@ -473,7 +473,7 @@ der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH de
 - 2. andere Subfonds insgesamt bis höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden.
 Für Subfonds, die der Richtlinie 85/611/EWG unterliegen, können die Vereinfachungen des Abs. 4 angewendet werden.
 (6) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 3.
-(7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Schilling lautenden Veranlagungen zugeordnet werden.
+(7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12088348","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -789,6 +789,8 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 3. (Zu § 25) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Veranlagungen, die die Grenzen des § 25 überschreiten, dürfen nicht mehr erhöht werden; sie sind bis innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes an die Grenzen des § 25 anzupassen.
 - 4. (zu § 25 Abs. 4 Z 2)
 In § 25 Abs. 4 Z 2 ist das Wort „Euro“ bis 1. Jänner 1999 durch das Wort „Schilling“ zu ersetzen.
+- 5. (zu § 25 Abs. 2 Z 2, Abs. 4 Z 2 und Abs. 7)
+Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 3. Stufe der WWU teilnehmen, sind den auf Euro lautenden Veranlagungen gleichzusetzen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
