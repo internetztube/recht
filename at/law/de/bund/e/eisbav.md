@@ -13,7 +13,7 @@ language_status: "official"
 # Eisenbahn-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40049799","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40060811","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -24,7 +24,9 @@ language_status: "official"
 4. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
 (4) Die Bestimmungen des Anhangs 3 (Handzeichen) der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit der
 5. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
-(5) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
+(5) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
+(6) Der 7. Abschnitt dieser Verordnung ist nicht anzuwenden auf Arbeitsmittel, die nach den im Anhang A angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, in Verkehr gebracht wurden oder nach den im Anhang B angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, aufgestellt wurden oder betrieben werden.
+(7) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40001329","since":"2000-01-01"} -->
@@ -295,15 +297,14 @@ sein.
 - 8. Koordination mit anderen Arbeitgebern bei der Durchführung und Überwachung der Sicherungsmaßnahmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40002142","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 26","id":"NOR40060812","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
 
 **Sicherungsmaßnahmen**
-§ 26. (1) Bei der Festlegung der Sicherungsmaßnahmen für Bauarbeiten im Gefahrenraum von Gleisen müssen Arbeitgeber sicherstellen, daß entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder der Gefahrenraum der Gleise vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt wird.
-(2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Gefahrenraum von Gleisen in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen.
-(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch technische Abhängigkeiten sicherzustellen, daß die Arbeitnehmer vor Zulassung der Fahrt eines Schienenfahrzeuges verständigt werden und die Fahrt erst nach erfolgter Zustimmung zugelassen wird.
-(4) Sind Maßnahmen gemäß Abs. 2 und 3 nicht möglich, so ist durch technische Maßnahmen vorzusorgen, daß die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird.
-Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen vorzusehen.
-(5) Sind Maßnahmen gemäß Abs. 2 bis 4 nicht möglich, so ist durch Sicherungsposten vorzusorgen, daß die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird.
+§ 26. (1) Bei der Festlegung der Sicherungsmaßnahmen für Bauarbeiten im Gefahrenraum von Gleisen müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder der Gefahrenraum der Gleise vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt wird.
+(2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Gefahrenraum von Gleisen in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen. Für Fahrten im Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
+(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch den Einsatz dauernd installierter technischer Einrichtungen vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen vorzusehen.
+(4) Sind Maßnahmen gemäß Abs. 2 und 3 nicht möglich, so ist durch mobile technische Einrichtungen vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird. Erforderlichenfalls sind zusätzlich betriebliche Maßnahmen vorzusehen.
+(5) Sind Maßnahmen gemäß Abs. 2 bis 4 nicht möglich, so ist durch Sicherungsposten vorzusorgen, dass die Annäherung eines Schienenfahrzeuges rechtzeitig wahrgenommen wird.
 Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (6) Sind Maßnahmen gemäß Abs. 2 bis 5 nicht möglich, so darf die Fahrt eines Schienenfahrzeuges erst nach Räumung des Gefahrenraumes des Gleises zugelassen werden.
 
@@ -412,6 +413,115 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 **Signale**
 § 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale gemäß Anlage 1 der Eisenbahnverordnung 2003, BGBl. II Nr. 209/2003, zu verwenden.
 (2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40060815","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**6. Abschnitt**
+**Allgemeine Bestimmungen für Arbeitsmittel**
+**Abnahmeprüfung**
+§ 38. (1) Folgende Arbeitsmittel sind vor der ersten Inbetriebnahme einer Abnahmeprüfung zu unterziehen:
+- 1. Drehscheiben und Schiebebühnen,
+- 2. Wagenkippanlagen,
+- 3. Eisenbahnsicherungsanlagen,
+- 4. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
+- 5. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen - SAS),
+- 6. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
+- 7. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
+(2) Die Abnahmeprüfung nach Abs. 1 muss mindestens die Prüfinhalte des § 7 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
+(3) Für Abnahmeprüfungen nach Abs. 1 sind Personen gemäß § 7 Abs. 3 Z 1 bis Z 3 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, heranzuziehen.
+(4) Für Abnahmeprüfungen nach Abs. 1 Z 6 dürfen auch Personen gemäß § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, herangezogen werden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40060816","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Wiederkehrende Prüfung**
+§ 39. (1) Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen:
+- 1. Triebfahrzeuge,
+- 2. Drehscheiben und Schiebebühnen,
+- 3. Wagenkippanlagen,
+- 4. Eisenbahnsicherungsanlagen,
+- 5. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
+- 6. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen - SAS),
+- 7. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
+- 8. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
+(2) Die wiederkehrende Prüfung muss mindestens die Prüfinhalte des § 8 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
+(3) Für wiederkehrende Prüfungen nach Abs. 1 sind Personen gemäß § 7 Abs. 3 oder nach § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, oder sonstige geeignete fachkundige Personen heranzuziehen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40060817","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Prüfung nach außergewöhnlichen Ereignissen**
+§ 40. (1) Arbeitsmittel, bei denen wiederkehrende Prüfungen durchzuführen sind (§ 39 Abs. 1), sind nach außergewöhnlichen Ereignissen, die schädliche Einwirkungen auf die Sicherheit des Arbeitsmittels haben können, auf ihren ordnungsgemäßen Zustand zu prüfen. Zu den außergewöhnlichen Ereignissen zählen insbesondere die in § 9 Abs. 1 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, angeführten Ereignisse.
+(2) Zu diesen Prüfungen sind Personen gemäß § 7 Abs. 3 oder nach § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, oder sonstige geeignete fachkundige Personen heranzuziehen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40060818","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Prüfung nach Aufstellung**
+§ 41. (1) Für den Fall, dass die folgenden Arbeitsmittel ortsveränderlich eingesetzt werden, sind sie nach jeder Aufstellung an einem neuen Einsatzort vor ihrer Verwendung einer Prüfung zu unterziehen:
+- 1. Eisenbahnsicherungsanlagen,
+- 2. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
+- 3. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS).
+(2) Die Prüfung nach Aufstellung muss mindestens die Prüfinhalte des § 10 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
+(3) Für die Prüfung nach Aufstellung sind geeignete fachkundige Personen heranzuziehen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40060819","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Sicherheits- und Gesundheitsschutzdokumente**
+§ 42. (1) Einem Antrag auf Bewilligung von Arbeitsmitteln im Sinne des 7. Abschnittes sind Sicherheits- und Gesundheitsschutzdokumente in dreifacher Ausfertigung anzuschließen, soweit die Erstellung dieser Dokumente im Zeitpunkt der Antragstellung bereits möglich ist.
+(2) Sofern ein Antrag gemäß Abs. 1 von einer vom Arbeitgeber verschiedenen Person gestellt wird, ist der Arbeitgeber bei der Erstellung der Sicherheits- und Gesundheitsschutzdokumente soweit wie möglich einzubinden.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40060820","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**7. Abschnitt**
+**Beschaffenheit von Arbeitsmitteln**
+**Drehscheiben und Schiebebühnen**
+§ 43. (1) Bei Drehscheiben und Schiebebühnen müssen Feststelleinrichtungen vorhanden sein, mit denen von den auf ihnen angebrachten Gleisen zu weiterführenden Gleisen ein gefahrloser Übergang von Schienenfahrzeugen sichergestellt werden kann.
+(2) Zwischen Aufbauten von Drehscheiben oder Schiebebühnen und Teilen der Umgebung muss ein seitlicher Sicherheitsabstand von mindestens 0,5 m bis zu einer Höhe von 2,0 m über der jeweiligen Standfläche von Arbeitnehmern vorhanden sein.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40060821","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Seil- und Kettenzuganlagen**
+§ 44. (1) Seil- und Kettenzuganlagen müssen so gebaut sein, dass Schienenfahrzeuge nur mit einer Geschwindigkeit von höchstens 5 km/h bewegt werden können.
+(2) Seil- und Kettenzuganlagen müssen eine Sicherung gegen Inbetriebnahme durch Unbefugte besitzen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40060822","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Hemmschuhe**
+§ 45. (1) Hemmschuhe müssen der Schienenart entsprechen. Sie müssen auffallend gekennzeichnet sein, wenn dies zu ihrer Unterscheidung erforderlich ist.
+(2) Für Hemmschuhe müssen geeignete und leicht erreichbare Ablagestellen vorhanden sein.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40060823","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Schienenfahrzeuge**
+§ 46. (1) Schienenfahrzeuge müssen so beschaffen sein, dass sie ihrem Bestimmungszweck entsprechend sicher betrieben werden können.
+(2) Schienenfahrzeuge, die mit der Hand gekuppelt werden, müssen an den Stirnseiten so gestaltet sein, dass ein gefahrloses Kuppeln möglich ist und für diese Tätigkeit ausreichend Raum vorhanden ist. Dies gilt nicht, wenn zum Kuppeln nicht zwischen die Schienenfahrzeuge getreten werden muss.
+(3) Unter Puffern von Schienenfahrzeugen, unter denen Arbeitnehmer zum Kuppeln gebückt hindurchgehen müssen, müssen Kupplerhandgriffe angebracht sein.
+(4) Schienenfahrzeuge müssen im Bereich jeder Stirnseite so eingerichtet sein, dass Arbeitnehmer, die Verschubarbeiten durchführen, sicher mitfahren können. Ein Rückhaltesystem gemäß § 53 Abs. 2 der Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000, ist nicht erforderlich.
+(5) Abs. 4 gilt nicht für Schienenfahrzeuge, bei denen das Mitfahren beim Verschieben nicht erforderlich ist.
+(6) Einrichtungen zum Mitfahren beim Bewegen von Schienenfahrzeugen sowie Arbeitsplätze auf Schienenfahrzeugen müssen so beschaffen und bemessen sein, dass die Arbeitnehmer genügend Raum für ihre Tätigkeit haben und sich gegen Absturz sichern können. Die Einrichtungen müssen sicher zugänglich sein.
+(7) Türen von Triebfahrzeugen und Steuerwagen, die dem Zugang zu Führerständen dienen, müssen vom Boden aus öffenbar eingerichtet sein.
+(8) Bewegliche Fahrzeugteile an Schienenfahrzeugen müssen gegen unbeabsichtigtes Bewegen in den jeweiligen Endstellungen gesichert werden können, wenn durch deren Bewegung Arbeitnehmer gefährdet werden können.
+(9) Schienenfahrzeuge müssen die für den Schutz der Arbeitnehmer erforderlichen Anschriften und Kennzeichnungen tragen.
+(10) Triebfahrzeuge und Steuerwagen müssen über eine akustische Warnvorrichtung verfügen.
+(11) Triebfahrzeuge und Steuerwagen müssen über abblendbare Scheinwerfer verfügen.
+(12) Triebfahrzeuge müssen über Einrichtungen verfügen, mit denen sie angehalten werden können.
+(13) Triebfahrzeuge müssen eine Sicherung gegen Inbetriebnahme durch Unbefugte besitzen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40060824","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+
+**Führerstände von Triebfahrzeugen und Steuerwagen**
+§ 47. (1) Führerstände von Triebfahrzeugen und Steuerwagen müssen so gestaltet und angeordnet sein, dass diese Fahrzeuge sicher geführt werden können. Insbesondere müssen eine ausreichende Bewegungsfreiheit und ein ausreichendes Sichtfeld vorhanden sein. Der Fahrzeugführerplatz, insbesondere der Fahrzeugführersitz, muss nach den allgemein anerkannten sicherheitstechnischen Regeln und Erkenntnissen eingerichtet sein.
+(2) Führerstände von Triebfahrzeugen und Steuerwagen müssen so gestaltet sein, dass keine Sichtbeeinträchtigung durch störende Lichtreflexionen zu erwarten ist.
+(3) Führerstände von Triebfahrzeugen und Steuerwagen müssen mit technischen Einrichtungen ausgestattet sein, die eine Regelung der Raumtemperatur, insbesondere eine Senkung der Raumtemperatur, ermöglichen. Dies gilt nicht für Dampflokomotiven mit nicht geschlossenem Führerstand.
+(4) Führerstände von Triebfahrzeugen und Steuerwagen müssen so gebaut sein, dass sie im Notfall rasch verlassen werden können.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40060825","since":"2004-12-22","amended_by":"BGBl. II Nr. 505/2004"} -->
