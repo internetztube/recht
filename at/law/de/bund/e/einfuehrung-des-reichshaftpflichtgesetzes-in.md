@@ -31,12 +31,6 @@ Die Geldrente ist für drei Monate vorauszuzahlen. Statt der Rente kann der Ersa
 **Artikel III**
 Im § 8 treten an die Stelle der Worte „des Bürgerlichen Gesetzbuches“ die Worte „des Allgemeinen Bürgerlichen Gesetzbuches“.
 
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12024917","since":"1959-06-01"} -->
-
-Artikel IV
-(Anm.: Aufgehoben durch § 22 Abs. 1 Z 1 EKHG, BGBl. Nr. 48/1959.)
-
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12024918","since":"1940-05-04"} -->
 
