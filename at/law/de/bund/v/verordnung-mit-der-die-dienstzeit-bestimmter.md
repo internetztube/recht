@@ -31,9 +31,10 @@ beträgt 50 Stunden.
 (2) Diese Wochendienstzeit ist im mehrmonatlichen Durchschnitt zu erbringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12110829","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12112252","since":"1996-11-01","amended_by":"BGBl. Nr. 596/1996"} -->
 
 § 3. (1) Es treten in Kraft:
 - 1. §§ 1 und 3 mit 1. Jänner 1995,
 - 2. § 2 mit 1. September 1995.
 (2) Der § 2 der Verordnung der Bundesregierung, mit der die Wochendienstzeit bestimmter Bedienstetengruppen im Bundesdienst verlängert wird, BGBl. Nr. 799/1974, tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
+(3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. Nr. 598/1996 tritt mit 1. September 1996 in Kraft.
