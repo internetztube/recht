@@ -1,0 +1,45 @@
+---
+title: "Impfschadengesetz"
+short: "Impfschadengesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 371/1973"
+source_id: "10010356"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Impfschadengesetz
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12131780","since":"1973-08-01"} -->
+
+§ 4. Der Anspruch auf Entschädigung für einen Impfschaden ist binnen drei Jahren von dem Zeitpunkt an, in welchem der Schaden dem Geschädigten bekannt wurde, geltend zu machen. Ist dem Geschädigten der Schaden nicht bekanntgeworden, so erlischt der Anspruch auf Entschädigung 30 Jahre nach der Vornahme der die Schädigung verursachenden Impfung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12131782","since":"1973-08-01"} -->
+
+§ 5. Andere, über die Leistungen nach diesem Bundesgesetz hinausgehende Ansprüche auf Grund anderer Rechtsvorschriften bleiben unberührt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12131783","since":"1973-08-01"} -->
+
+§ 6. (1) Die auf Grund dieses Bundesgesetzes gewährten, in Geld bestehenden Versorgungsleistungen unterliegen nicht der Einkommensteuer.
+(2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Entschädigung für Impfschäden sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben befreit.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12131784","since":"1973-08-01"} -->
+
+§ 7. (1) Ein auf Grund der Bestimmungen des § 14 Abs. 1 lit. c des Bundesgesetzes BGBl. Nr. 156/1948 bereits anerkannter Impfschaden ist als Impfschaden im Sinne dieses Bundesgesetzes zu entschädigen. Die für solche Impfschäden bisher geleisteten Entschädigungen sind bis zu einer Entscheidung über die Entschädigung nach diesem Bundesgesetz in der bisherigen Höhe weiterzuleisten.
+(2) Die in Abs. 1 genannten Leistungen sind mit Wirksamkeit vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes als Leistungen nach diesem Bundesgesetz zuzuerkennen. Hiebei gelten die bisher gewährten Unterstützungsbeiträge als Pflegebeitrag und Renten als Beschädigtenrente. Sind diese Leistungen in ihrer Höhe geringer als die nach diesem Bundesgesetz vorgesehenen Leistungen, so sind sie auf das entsprechende Ausmaß zu erhöhen; sind sie höher, im bisherigen Ausmaß weiterzuleisten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12131836","since":"1973-08-01"} -->
+
+(Anm.: § 8 Änderung des BG, BGBl. Nr. 156/1948)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12131786","since":"1973-08-01"} -->
+
+§ 9. Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
