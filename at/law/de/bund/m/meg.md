@@ -286,11 +286,13 @@ weiterzugeben.
 (3) Unbeschadet der Bestimmungen des §7 ist der Hersteller der in Abs.2 angeführten Messgeräte verpflichtet, die erstmalige Eichung zu veranlassen; bei im Ausland hergestellten Messgeräten trifft diese Verpflichtung denjenigen, der diese Messgeräte im Inland als erster vermittelt, abgibt oder erwirbt.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR12145311","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 12b","id":"NOR40035113","since":"2003-01-01","amended_by":"BGBl. I Nr. 146/2002"} -->
 
-§ 12b. (1) Dosimeter für Photonenstrahlung - soweit es sich nicht um Dosimeter mit Ionisationskammern, Szintillationszählern oder Zählrohren handelt - dürfen für die in § 8 Abs. 1 Z 13, in § 11 Z 4 und in § 13 Abs. 2 Z 6 vorgesehenen Anwendungsgebiete nur dann verwendet werden, wenn sie von durch das Bundesamt für Eich- und Vermessungswesen zugelassenen Stellen (Auswertestellen) ausgegeben und ausgewertet sowie regelmäßig einer meßtechnischen Kontrolle (Abs. 2) durch das Bundesamt für Eich- und Vermessungswesen unterzogen werden.
-(2) Die meßtechnische Kontrolle ist auf Antrag der Auswertestelle vom Bundesamt für Eich- und Vermessungswesen durch monatliche stichprobenweise Prüfung der von den Auswertestellen ausgegebenen Dosimeter vorzunehmen. Die Prüfung hat sich auf 1% der monatlich ausgegebenen Dosimeter, jedoch mindestens 20 Stück, aber höchstens 100 Stück, zu erstrecken. Die näheren Bestimmungen über die Durchführung der meßtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
-(3) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die meßtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung von Auswertestellen festzulegen, wobei auf § 38 Abs. 2 Bedacht zu nehmen ist.
+§12b. (1) Messgeräte für ionisierende Strahlung, die von Dosismessstellen bei individuellen Dosisüberwachungen sowie bei Inkorporationsüberwachungen von beruflich strahlenexponierten Personen eingesetzt werden, dürfen von diesen nur dann ausgegeben und ausgewertet werden, wenn diese Dosismessstelle durch das Bundesamt für Eich- und Vermessungswesen zugelassen wurden und die Messgeräte regelmäßig einer messtechnischen Kontrolle (Abs.2 und 3) durch das Bundesamt für Eich- und Vermessungswesen unterzogen wurde.
+(2) Die messtechnische Kontrolle für Messgeräte zur individuellen Dosisüberwachung (Dosimeter) ist auf Antrag der Dosismessstelle vom Bundesamt für Eich- und Vermessungswesen durch mindestens jährliche stichprobenweise Prüfung von der Dosismessstelle ausgegebenen Dosimeter vorzunehmen. Die Prüfung hat sich auf 1% der monatlich ausgegebenen Dosimeter, jedoch auf mindestens 20 Stück, höchstens jedoch 100 Stück zu erstrecken.
+(3) Die messtechnische Kontrolle für Messgeräte zur Inkorporationsüberwachung ist auf Antrag der Dosismessstelle vom Bundesamt für Eich- und Vermessungswesen durch jährliche Vergleichsmessungen durchzuführen.
+(4) Das Bundesamt für Eich- und Vermessungswesen hat in den Eichvorschriften die messtechnischen Bedingungen für die Zulassung und die Aufhebung der Zulassung von Dosismessstellen festzulegen, wobei auf §38 Abs.2 dieses Bundesgesetzes und §34 Abs.3 des Strahlenschutzgesetzes, BGBl. Nr.227/1969, idF des Strahlenschutz-EU-Anpassungsgesetzes, BGBl.I Nr.146/2002, Bedacht zu nehmen ist. Die näheren Bestimmungen über die Durchführung der messtechnischen Kontrolle sind in den Eichvorschriften festzulegen.
+(5) Die Bestimmungen der eichpolizeilichen Revision (Abschnitt D) sind sinngemäß anzuwenden.
 
 ## § 12c
 <!-- {"label":"§ 12c","id":"NOR12155534","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
@@ -896,10 +898,10 @@ ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BG
 (2) Bestimmungen über die als Schiffseichung bezeichnete Vermessung der Binnenschiffe werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40030590","since":"2002-05-25","amended_by":"BGBl. I Nr. 85/2002"} -->
+<!-- {"label":"§ 70","id":"NOR40035114","since":"2003-01-01","amended_by":"BGBl. I Nr. 146/2002"} -->
 
-§ 70. (1) Die Verordnung über die Neufassung der Eichordnung vom 24. Jänner 1942, Reichsgesetzblatt I, Seite 63, sowie die Eichordnung vom 24. Jänner 1942 (Amtsblatt der Physikalisch-Technischen Reichsanstalt, 15. Reihe, Beilage zu Nr. 10) treten, soweit sie noch in Geltung stehen, außer Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 12b im Einvernehmen mit dem Bundeskanzler, hinsichtlich der §§ 27 und 28 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des § 57 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+§70. (1) Die Verordnung über die Neufassung der Eichordnung vom 24.Jänner 1942, Reichsgesetzblatt I, Seite 63, sowie die Eichordnung vom 24.Jänner 1942 (Amtsblatt der Physikalisch-Technischen Reichsanstalt, 15. Reihe, Beilage zu Nr.10) treten, soweit sie noch in Geltung stehen, außer Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des §12b im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hinsichtlich der §§27 und 28 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des §57 Abs.1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40035115","since":"2002-08-21","amended_by":"BGBl. I Nr. 146/2002"} -->
