@@ -36,6 +36,15 @@ language_status: "official"
 (3) Unter Entgelt im Sinne dieses Bundesgesetzes ist auch das Erwerbseinkommen als selbständiger Pecher zu verstehen.
 (BGBl. Nr. 17/1962, Art. I Z. 9)
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161260","since":"1988-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 232/1988, zu § 18, BGBl. Nr. 609/1977)**
+(1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
+(2) Die Bestimmungen des Art. I sind auch auf Ansprüche von Arbeitslosengeld anzuwenden, die im Falle des § 18 Abs. 5 im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes und im Falle des § 18 Abs. 2 lit. c im Zeitpunkt des Inkrafttretens einer Verordnung gemäß § 18 Abs. 4 bestehen oder gemäß § 16 AlVG ruhen.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
+
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12098170","since":"1977-12-22"} -->
 
