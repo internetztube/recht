@@ -2654,7 +2654,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 <!-- {"label":"§ 150","id":"NOR40016452","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
-§ 150. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn
+§ 150. (1) War die Anstaltspflege notwendig, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn
 - 1. für die Gewährung der Anstaltspflege durch den Versicherungsträger nicht Vorsorge getroffen werden kann, weil landesfondsfinanzierte Krankenanstalten nicht zur Verfügung stehen und Verträge gemäß § 149 nicht zustande kommen, oder
 - 2. der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 149 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
 (2) Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit aller Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis der Versicherten festzusetzen.
