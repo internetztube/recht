@@ -33,19 +33,19 @@ language_status: "official"
 (2) Antragsteller bzw. dessen bevollmächtigter Stellvertreter kann jede Person sein, die in der Wählerevidenz (Wählerevidenzgesetz 1973, BGBl. Nr. 601) einer Gemeinde des Landes Burgenland eingetragen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002504","since":"1982-10-04"} -->
+<!-- {"label":"§ 3","id":"LBG40003073","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
 **§ 3**
 **Auskunftspflicht der Landesregierung und Kundmachung der Bürgerinitiative**
-(1) Der Antragsteller (oder dessen bevollmächtigter Stellvertreter) einer Initiative, die von mindestens 10 von Hundert zum Landtag wahlberechtigten Bürgern unterstützt wird (§ 4 Absatz 2 bis 4), die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren ordentlichen Wohnsitz haben, kann verlangen, daß die Landesregierung über das Vorhaben, auf das sich die Initiative bezieht, Auskünfte erteilt. Einem solchen Verlangen ist innerhalb von sechs Wochen zu entsprechen, sofern nicht Gründe der Amtsverschwiegenheit entgegenstehen.
+(1) Der Antragsteller (oder dessen bevollmächtigter Stellvertreter) einer Initiative, die von mindestens 10 von Hundert zum Landtag wahlberechtigten Bürgern unterstützt wird (§ 4 Absatz 2 bis 4), die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Hauptwohnsitz haben, kann verlangen, daß die Landesregierung über das Vorhaben, auf das sich die Initiative bezieht, Auskünfte erteilt. Einem solchen Verlangen ist innerhalb von sechs Wochen zu entsprechen, sofern nicht Gründe der Amtsverschwiegenheit entgegenstehen.
 (2) Der Antragsteller (oder dessen bevollmächtigter Stellvertreter) einer Initiative kann, sofern die Voraussetzung gemäß Absatz 1 erfüllt ist, verlangen, daß sein Antrag durch Kundmachung im Landesamtsblatt sowie durch Anschlag an der Amtstafel der betroffenen Gemeinde bekanntgemacht wird. Diesem Verlangen ist innerhalb von sechs Wochen zu entsprechen, sofern nicht öffentliche Interessen entgegenstehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002505","since":"1982-10-04"} -->
+<!-- {"label":"§ 4","id":"LBG40003074","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
 **§ 4**
 **Behandlungspflicht von Bürgerinitiativen**
-(1) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie vom mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren ordentlichen Wohnsitz haben, unterstützt wird.
+(1) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie vom mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Hauptwohnsitz haben, unterstützt wird.
 (2) Die Befürworter der Initiative (§ 2 Absatz 1) haben sich eigenhändig unter Angabe ihres Familien- und Vornamens, des Geburtsdatums und ihrer Wohnadresse in Antragslisten (Muster Anlage 1) einzutragen. Die Antragslisten sind fortlaufend zu numerieren.
 (3) Den Antragslisten ist für jeden Befürworter eine Bestätigung der Gemeinde anzuschließen, daß dieser in der Wählerevidenz als wahlberechtigt eingetragen ist (Muster Anlage 2). Die Gemeinden haben solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 (4) Jeder Befürworter darf sich nur einmal in den Antragslisten eintragen.
