@@ -162,11 +162,11 @@ Alle Organe des Bundes, der Länder und Gemeinden einschließlich der durch die 
 (2) Soweit eine eigene evangelische Gefangenenseelsorge eingerichtet wird, können als Gefangenenseelsorger nur geistliche Amtsträger bestellt werden, die von der Evangelischen Kirchenleitung hiezu schriftlich ermächtigt sind. Gefangenenseelsorger, denen die Evangelische Kirchenleitung diese Ermächtigung schriftlich entzieht, sind unverzüglich ihres Amtes als Gefangenenseelsorger zu entheben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40255943","since":"1961-07-20"} -->
+<!-- {"label":"§ 20","id":"NOR40255944","since":"1970-01-01","amended_by":"BGBl. Nr. 5/1970"} -->
 
 **§ 20. Wiederkehrende Zuschüsse aus Mitteln des Bundes.**
-(1) Im Hinblick auf den Wegfall der Leistungen, die der Evangelischen Kirche aus dem kaiserlichen Patent vom 8. April 1861, RGBl. Nr. 41, zustanden, hat der Bund der Evangelischen Kirche beginnend mit. dem Jahre 1961 alljährlich folgende Leistungen zu erbringen:
-- a) einen Betrag von 3,250.000 S,
+(1) Im Hinblick auf den Wegfall der Leistungen, die der Evangelischen Kirche aus dem kaiserlichen Patent vom 8. April 1861, RGBl. Nr. 41, zustanden, hat der Bund der Evangelischen Kirche beginnend mit dem Jahre 1970 alljährlich folgende Leistungen zu erbringen:
+- a) einen Betrag von 4,355.000 S,
 - b) den Gegenwert der jeweiligen Bezüge von 81 Kirchenbediensteten unter Zugrundelegung eines Durchschnittsbezuges; als solcher wird der jeweilige Gehalt eines Bundesbeamten der Verwendungsgruppe A, Dienstklasse IV, 4. Gehaltsstufe zuzüglich Sonderzahlungen und Teuerungszuschlägen angenommen.
 (2) Die Zahlung ist jeweils in vier gleichen Teilbeträgen bis längstens 31. Mai, 31. Juli, 30. September und 30. November eines jeden Jahres zu Handen der Evangelischen Kirchenleitung zu leisten.
 (3) Die Zahlung der nach Abs. 2 für das Jahr 1961 bereits fälligen Teilbeträge ist innerhalb eines Monates nach Inkrafttreten dieses Bundesgesetzes zu leisten.
