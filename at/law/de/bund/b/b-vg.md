@@ -1246,7 +1246,7 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 ## Art. 122
 <!-- {"label":"Art. 122","id":"NOR12015136","since":"1997-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
-Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
+Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung und der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung des Bundes fallen, als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung sowie der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung der Länder fallen, als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
 (3) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
 (4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
