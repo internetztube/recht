@@ -68,6 +68,13 @@ language_status: "official"
 (2) Eines der Programme des Hörfunks ist ein Regionalprogramm, das von den Länderstudios gestaltet wird. In den Programmen des Fernsehens sind die Interessen der Länder zu berücksichtigen. Die Beiträge werden von den Landesintendanten festgelegt.
 (3) Das vierte Hörfunkprogramm, dessen Versorgungsgrad sich nach § 2 des Regionalradiogesetzes, BGBl. Nr. 506/1993, bestimmt, hat vorwiegend fremdsprachig zu sein.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40009411","since":"2000-07-12","amended_by":"BGBl. I Nr. 49/2000"} -->
+
+§ 3a. (1) Für den Fall, dass der Österreichische Rundfunk ausschließlich Übertragungsrechte an einem Ereignis von erheblicher gesellschaftlicher Bedeutung erworben hat, das auf einer im Sinne des Abs. 2 veröffentlichten Liste angeführt ist, darf er diese ausschließlichen Übertragungsrechte nicht in der Weise ausüben, dass einem bedeutenden Teil der Öffentlichkeit in einem Mitgliedstaat die Möglichkeit vorenthalten wird, die von diesem Mitgliedstaat gemäß Abs. 2 bezeichneten Ereignisse als direkte Gesamt- oder Teilberichterstattung oder, sofern in öffentlichem Interesse aus objektiven Gründen erforderlich oder angemessen, als zeitversetzte Gesamt- oder Teilberichterstattung in einer frei zugänglichen Fernsehsendung zu verfolgen, wie dies von dem Mitgliedstaat gemäß Abs. 2 festgelegt worden ist.
+(2) Als Ereignis von erheblicher gesellschaftlicher Bedeutung gilt ein Ereignis, welches in einer Liste eines Mitgliedstaates der Europäischen Union angeführt ist, die im Amtsblatt der Europäischen Gemeinschaften entsprechend dem Art. 3a Abs. 1 und 2 der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, veröffentlicht wurde.
+(3) Der Österreichische Rundfunk kommt der Verpflichtung gemäß Abs. 1 auch dann nach, wenn er in nachweislicher und zumutbarer Weise unter Zugrundelegung angemessener marktüblicher Bedingungen bestrebt war, den frei zugänglichen Empfang des jeweiligen Ereignisses im Sinne der von einem Mitgliedstaat festgelegten Weise zu ermöglichen. In Streitfällen über das Ausmaß der Verpflichtung nach Abs. 1 kann die Kommission zur Wahrung des Rundfunkgesetzes angerufen werden. Die Kommission hat unter Beiziehung der Beteiligten auf eine Einigung hinzuwirken und über die Verhandlung sowie deren Ergebnis ein Protokoll aufzunehmen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12017391","since":"1999-01-06","amended_by":"BGBl. I Nr. 1/1999"} -->
 
@@ -465,13 +472,14 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (5) Die Entscheidungen der Kommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12017402","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"§ 29a","id":"NOR40009412","since":"2000-07-12","amended_by":"BGBl. I Nr. 49/2000"} -->
 
 § 29a. (1) Der Österreichische Rundfunk begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 000 S zu bestrafen, wenn er
 - 1. die Programmgrundsätze des § 2a verletzt oder
 - 2. den § 5 Abs. 4 bis 6, Abs. 7 zweiter Satz oder Abs. 8 bis 10 oder den §§ 5a bis 5g zuwiderhandelt.
-(2) Eine Verwaltungsübertretung gemäß Abs. 1 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
-(3) Verwaltungsstrafen gemäß Abs. 1 sind durch die Kommission in der gemäß § 28 ausgelosten Senatsbesetzung zu verhängen.
+(2) Der Österreichische Rundfunk begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe in der Höhe von 500 000 S bis zu 800 000 S zu bestrafen, wenn er gegen die Bestimmung des § 3a verstößt.
+(3) Eine Verwaltungsübertretung gemäß Abs. 1 oder 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+(4) Verwaltungsstrafen gemäß Abs. 1 oder 2 sind durch die Kommission in der gemäß § 28 ausgelosten Senatsbesetzung zu verhängen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12017403","since":"1999-01-01"} -->
@@ -512,9 +520,9 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12017406","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40009413","since":"2000-07-12","amended_by":"BGBl. I Nr. 49/2000"} -->
 
-§ 35. Durch dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 wird die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, umgesetzt.
+§ 35. Mit diesem Bundesgesetz wird die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, umgesetzt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12017407","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
