@@ -82,7 +82,7 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112721","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40013520","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Ausmaß des Insolvenz-Ausfallgeldes
 § 3. (1) Das Insolvenz-Ausfallgeld gebührt, vorbehaltlich § 3d, in inländischer Währung in der Höhe des gesicherten Anspruches, vermindert um die Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung, unbeschadet § 13a Abs. 1, und vermindert um jene gesetzlichen Abzüge, die von anderen öffentlich-rechtlichen Körperschaften im Insolvenzverfahren geltend zu machen sind. Ist dieser Anspruch nicht auf eine Geldleistung gerichtet oder ist sein Geldbetrag unbestimmt oder nicht in inländischer Währung festgesetzt, so ist der Schätzwert zum Zeitpunkt der Eröffnung des Konkurses oder eines anderen Insolvenzverfahrens (§ 1 Abs. 1 Z 1 und 2) bzw. zum Zeitpunkt eines Beschlusses nach § 1 Abs. 1 Z 3 bis 6 (Stichtag) maßgebend. Betagte Forderungen gelten als fällig. Betagte unverzinsliche Forderungen können nur in dem Betrag geltend gemacht werden, der mit Hinzurechnung der gesetzlichen Zinsen von dem im zweiten Satz genannten Zeitpunkt bis zur Fälligkeit dem vollen Betrag der Forderung gleichkommt.
@@ -90,7 +90,7 @@ Ausmaß des Insolvenz-Ausfallgeldes
 (3) Der Berechnung des Insolvenz-Ausfallgeldes für gesicherte Ansprüche sind unbeschadet des zweiten Satzes nur die gesetzlichen oder kollektivvertraglichen Kündigungsfristen unter Bedachtnahme auf die Kündigungstermine und die gesetzlichen Kündigungsbeschränkungen zugrunde zu legen. Eine einzelvertragliche Anrechnung von Vordienstzeiten ist unter Bedachtnahme auf § 1 Abs. 3 Z 2 der Berechnung des Insolvenz-Ausfallgeldes nur insoweit zugrunde zu legen, als es sich um die Anrechnung von tatsächlich geleisteten Beschäftigungszeiten handelt oder solche Zeiten nicht bereits bei früheren Beendigungsansprüchen berücksichtigt wurden. Der erste und zweite Satz finden auch auf befristete Arbeitsverhältnisse Anwendung; der erste Satz jedoch nur dann, wenn das Arbeitsverhältnis nicht vorher durch Fristablauf endet.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12117161","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 3a","id":"NOR40013521","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Für laufendes Entgelt
 vor der Insolvenz
@@ -161,7 +161,7 @@ Zuständigkeit
 (4) Das gemäß Abs. 1 oder 2 zuständige Bundesamt für Soziales und Behindertenwesen und der Insolvenz-Ausfallgeld-Fonds sind ermächtigt, im Zuge des Verfahrens nach diesem Bundesgesetz anfallende Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, zum Zweck des automationsunterstützten Datenverkehrs zu ermitteln und zu verarbeiten. Daten im vorstehenden Sinn sind Name und Anschrift des Anspruchsberechtigten, im Falle einer Rechtsvertretung die des Rechtsvertreters, Name bzw. Firmenbezeichnung des Arbeitgebers samt Anschrift einschließlich der Angabe der Wirtschaftsklasse, die Bezeichnung des Gerichtes und der Insolvenz nach § 1 Abs. 1 samt Aktenzeichen, die Ansprüche einschließlich ihrer zeitlichen Lagerung und arbeitsrechtlichen Qualifikation, für die Insolvenz-Ausfallgeld beantragt wird, der als Insolvenz-Ausfallgeld zugesprochene Betrag einschließlich dessen insolvenzrechtlichen Ranges und allfällige bereits zuerkannte Vorschüsse hierauf sowie bei Berücksichtigung von Pfändungen nach § 7 Abs. 6 bzw. § 8 Abs. 1 und von Vorschußrückzahlungen nach § 16 Abs. 2 und 4 des Arbeitslosenversicherungsgesetzes (AlVG), BGBl. Nr. 609/1977, die Anschrift bzw. Bezeichnung des betreibenden Gläubigers bzw. die Bezeichnung der regionalen Geschäftsstelle des Arbeitsmarktservice und die errechneten Beträge sowie bei Pfändungen auch Bezeichnung und Aktenzeichen des Gerichtes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12117162","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40013522","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Antrag
 § 6. (1) Der Antrag auf Insolvenz-Ausfallgeld ist bei sonstigem Ausschluß binnen sechs Monaten ab Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. binnen sechs Monaten ab Kenntnis von dem Beschluß nach § 1 Abs. 1 Z 3 bis 6 zu stellen. Diese Frist beginnt neuerlich zu laufen, wenn
@@ -181,7 +181,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (7) Wird Insolvenz-Ausfallgeld auf Grund eines Beschlusses gemäß § 1 Abs. 1 Z 4, 5 oder 6 begehrt, so sind die Abs. 3 und 4 nicht anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12117163","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40009819","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 Entscheidung und Auszahlung
 § 7. (1) Das Bundesamt für Soziales und Behindertenwesen ist bei der Beurteilung des Vorliegens eines gesicherten Anspruches an die hierüber ergangenen gerichtlichen Entscheidungen gebunden, die gegenüber dem Antragsteller rechtskräftig geworden sind. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt wurde, sofern diese Gerichtsentscheidung vor weniger als sechs Monaten vor Eröffnung des Konkurses oder vor Erlassung eines nach § 1 Abs. 1 gleichzuhaltenden Gerichtsbeschlusses rechtskräftig geworden ist. Soweit der dritte Satz des § 6 Abs. 5 anzuwenden ist, hat das Bundesamt für Soziales und Behindertenwesen dem Antrag ohne weitere Prüfung insoweit stattzugeben, als nach dem übersendeten Auszug (Abschrift) des Anmeldungsverzeichnisses der gesicherte Anspruch im Konkurs oder im Ausgleichsverfahren festgestellt ist, es sei denn, daß die gerichtliche Feststellung auf einer nicht bindenden gerichtlichen Entscheidung im Sinne des zweiten Satzes beruht. Im übrigen sind die §§ 45 bis 55 AVG anzuwenden. Zur Ermittlung des Nettoanspruches nach § 3 Abs. 1 erster Satz ist das Bundesamt für Soziales und Behindertenwesen berechtigt, einen Steuerberater heranzuziehen, wenn hiezu der Arbeitgeber nach § 6 Abs. 4 nicht in der Lage ist. Durch den fristgerechten Antrag (§ 6 Abs. 1) werden Verjährungs- und Verfallfristen unterbrochen.
@@ -192,7 +192,7 @@ Entscheidung und Auszahlung
 (6) Im Falle der Pfändung, Verpfändung oder Übertragung der gesicherten Ansprüche sind die entsprechenden Teilbeträge des Insolvenz-Ausfallgeldes bzw. des Vorschusses hierauf dem Berechtigten zu zahlen, sofern die diesbezüglichen Urkunden oder gerichtlichen Entscheidungen dem Bundesamt für Soziales und Behindertenwesen vor der Erlassung des Bescheides nach Abs. 2 bzw. vor der Ausstellung der Mitteilung nach § 4 vorgelegt werden. § 8 Abs. 1 ist sinngemäß anzuwenden.
 (6a) Trotz der Voraussetzungen des Abs. 6 ist die Pfändung, Verpfändung oder Übertragung gegenüber dem Insolvenz-Ausfallgeld-Fonds rechtsunwirksam und daher die Auszahlung an den Anspruchsberechtigten vorzunehmen, wenn gesicherte Ansprüche (§ 1 Abs. 2) für den Gläubiger oder Zessionar erkennbar zur Vorfinanzierung des Entgelts für vor dem Stichtag (§ 3 Abs. 1) liegende Ansprüche gepfändet, verpfändet oder übertragen worden sind, es sei denn, daß diese Vorfinanzierung nach einem Reorganisationsplan oder mit Zustimmung des Reorganisationsprüfers im Sinne des Unternehmensreorganisationsgesetzes, BGBl. I Nr. 106/1997, erfolgt. Stellt das Gericht das Reorganisationsverfahren wegen Zahlungsunfähigkeit oder Überschuldung ein, so sind nach dem Einstellungsbeschluß fällig werdende Ansprüche an den Anspruchsberechtigten auszuzahlen.
 (7) Ist unter Bedachtnahme auf § 1 Abs. 3 Z 1 der Arbeitnehmer auf Grund eines Urteiles nach der Konkursordnung oder der Anfechtungsordnung verpflichtet, erhaltene Zahlungen für Ansprüche aus dem Arbeitsverhältnis zurückzuerstatten, so geht diese Verpflichtung mit der rechtzeitigen Beantragung (§ 6 Abs. 1) auf den Insolvenz-Ausfallgeld-Fonds über. Diese Verpflichtung besteht auch dann, wenn der Arbeitnehmer auf Grund einer nachweislich ihm zugegangenen schriftlichen Aufforderung solche Zahlungen für Ansprüche aus dem Arbeitsverhältnis zurückzuerstatten hat.
-(8) Insolvenz-Ausfallgeld für Pensionskassenbeiträge, die den Arbeitnehmern als Teil des laufenden Entgelts bis zur Beendigung des Arbeitsverhältnisses oder im Rahmen der Kündigungsentschädigung, Urlaubsentschädigung oder -abfindung oder der Sonderzahlungen gebühren, ist in die Pensionskasse einzuzahlen.
+(8) Insolvenz-Ausfallgeld für Pensionskassenbeiträge, die den Arbeitnehmern als Teil des laufenden Entgelts bis zur Beendigung des Arbeitsverhältnisses oder im Rahmen der Kündigungsentschädigung, Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) oder der Sonderzahlungen gebühren, ist in die Pensionskasse einzuzahlen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12098258","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -222,7 +222,7 @@ Widerruf und Rückforderung
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich oder Ausgleich dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40007776","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40013523","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Aufbringung der Mittel und Deckung des Aufwandes
 § 12. (1) Der Leistungsaufwand nach diesem Bundesgesetz und der Verwaltungsaufwand des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
@@ -239,7 +239,7 @@ Aufbringung der Mittel und Deckung des Aufwandes
 (6) Der Insolvenz-Ausfallgeld-Fonds hat im Jahr 2000 2 000 Millionen Schilling in zwei gleichen Teilraten am 1. Juli 2000 und am 1. Dezember 2000 an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12112737","since":"1997-09-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40013524","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Insolvenz-Ausfallgeld-Fonds
 § 13. (1) Die Mittel gemäß § 12 Abs. 1 sind einem Insolvenz-Ausfallgeld-Fonds (im folgenden „Fonds'' bezeichnet) zuzuführen. Dieser Fonds wird beim Bundesministerium für soziale Verwaltung eingerichtet und besitzt Rechtspersönlichkeit. Der Fonds wird vom Bundesminister für soziale Verwaltung vertreten. Überträgt der Bundesminister für soziale Verwaltung die Verwaltung des Fonds durch Geschäftsordnung an Bundesdienststellen, so hat der Fonds dem Bund den dadurch entstehenden Verwaltungsaufwand jährlich im nachhinein zu vergüten. Der Fonds ist überdies berechtigt, zur rascheren und effizienteren Erfüllung der Aufgaben nach diesem Bundesgesetz dem Bund die hiefür erforderlichen finanziellen Mittel zweckgebunden auf Grund eines jährlich zu erstellenden Planes als Zuwendungen aus Fondsmitteln ohne gesonderte Vergütung durch den Bund zur Verfügung zu stellen. Der Fonds ist berechtigt, zur Erfüllung der im fünften Satz genannten Aufgaben im eigenen Namen oder für den Bund Arbeitsverhältnisse zu begründen und Werkverträge abzuschließen. Die Vergütung nach dem vierten Satz wird mit dem 14fachen Jahresbezug eines Beamten der Allgemeinen Verwaltung der Dienstklasse V, Gehaltsstufe 2, einschließlich der Verwaltungsdienstzulage, festgesetzt. Die finanziellen Mittel nach dem fünften Satz dürfen jährlich nicht den Gegenwert des 35fachen Jahresbezugs im Sinne des siebenten Satzes überschreiten.
@@ -273,11 +273,11 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR12112733","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 13b","id":"NOR40009820","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-Ersatz von Abfertigungszahlungen an die Bauarbeiter-Urlaubs- und
-Abfertigungskasse
-§ 13b. Der Insolvenz-Ausfallgeld-Fonds hat der Bauarbeiter-Urlaubs- und Abfertigungskasse jene Abfertigungszahlungen zu ersetzen, die diese gemäß der Abschnitte I und III des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, an einen Arbeitnehmer zur Auszahlung gebracht hat, wenn dieser zuletzt bei einem Arbeitgeber beschäftigt war, der im Sinne des § 1 Abs. 1 insolvent ist. Hat die Bauarbeiter-Urlaubs- und Abfertigungskasse die Arbeitnehmer eines solchen Arbeitgebers zur Gänze abgerechnet, so hat sie diese ausbezahlten Beträge unter Anfügung der entsprechenden Nachweise kalendervierteljährlich beim Insolvenz-Ausfallgeld-Fonds geltend zu machen.
+**Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz**
+§ 13b. (1) Vom Arbeitgeber zu leistende Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, schuldet der Insolvenz-Ausfallgeld-Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse, soweit diese längstens zwei Jahre vor der Konkurseröffnung oder einem gemäß § 1 Abs. 1 gleichgestellten Beschluss rückständig sind. Die Verrechnung hat zwischen der Bauarbeiter-Urlaubs- und Abfertigungskasse und dem Fonds nach Maßgabe der folgenden Bestimmungen im direkten Wege zu erfolgen.
+(2) § 13a Abs. 3 und 4 gelten mit der Maßgabe, dass an die Stelle der Sozialversicherungsträger und der Dienstnehmerbeitragsanteile die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Zuschläge treten. Auf die Jahresabrechnungen nach § 13a Abs. 3 hat der Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse vierteljährliche Abschlagszahlungen im Ausmaß von je einem Viertel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13c
 <!-- {"label":"§ 13c","id":"NOR12117164","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
