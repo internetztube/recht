@@ -18,7 +18,7 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgängen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109462","since":"1994-09-01","amended_by":"BGBl. Nr. 644/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12114004","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -32,7 +32,8 @@ language_status: "official"
 - f) bezüglich der Pflegefreistellung der Landesvertragslehrer anstelle der §§29d und 47 Abs.2 des Vertragsbedienstetengesetzes1948 der §59 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - g) bezüglich der Zuweisung und Versetzung der Landesvertragslehrer zusätzlich zu §6 des Vertragsbedienstetengesetzes1948 der §19 Abs.1 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
-- i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist.
+- i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
+- j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095278","since":"1966-09-01"} -->
