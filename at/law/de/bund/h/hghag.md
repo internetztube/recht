@@ -117,11 +117,11 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 § 8. Der Dienstgeber hat bei der Regelung der einzelnen Dienstleistungen dafür zu sorgen, daß weder die verlangten Verrichtungen noch die Arbeitsgeräte und Arbeitsräume das Leben, die Gesundheit, die Sittlichkeit und das Eigentum des Dienstnehmers gefährden. Bei Erfüllung dieser Pflicht hat der Dienstgeber auf das Lebensalter, das Geschlecht und den allgemeinen Zustand des Dienstnehmers entsprechend Rücksicht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40260923","since":"1977-01-01","amended_by":"BGBl. Nr. 390/1976"} -->
+<!-- {"label":"§ 9","id":"NOR40260924","since":"1984-01-01","amended_by":"BGBl. Nr. 81/1983"} -->
 
 **Urlaub.**
 § 9. (1) Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den, soweit im folgenden nicht anderes bestimmt ist, die Vorschriften des Art. I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390, anzuwenden sind.
-(2) Während des Urlaubes gebührt dem Dienstnehmer neben den auf die Urlaubszeit entfallenden, nach § 3 Abs. 2 abzugeltenden Sachleistungen und auf den gleichen Zeitraum entfallenden Geldbezügen ein Urlaubszuschuß. Dieser Zuschuß beträgt bei einem Urlaubsanspruch von 24 Werktagen das zweifache und bei einem Urlaubsanspruch von 30 Werktagen das zweieinhalbfache der monatlichen Geldbezüge.
+(2) Während des Urlaubes gebührt dem Dienstnehmer neben den auf die Urlaubszeit entfallenden, nach § 3 Abs. 2 abzugeltenden Sachleistungen und auf den gleichen Zeitraum entfallenden Geldbezügen ein Urlaubszuschuß. Dieser Zuschuß beträgt bei einer für den Urlaubsanspruch anrechenbaren Dienstzeit von weniger als 20 Jahren das Zweifache und nach Vollendung des 20. Jahres das Zweieinhalbfache der monatlichen Geldbezüge.
 (3) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
 
 ## § 10
