@@ -739,6 +739,11 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR12014556","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 88a. § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12004643","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
 
@@ -751,3 +756,16 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 **(Anm.: zu § 82 BGBl. Nr. 85/1953)**
 (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (2) Am 1. Jänner 1991 anhängige Verfahren über Beschwerden gemäß § 82 Abs. 2 Verfassungsgerichtshofgesetz alte Fassung sind vom Verfassungsgerichtshof nach der bisherigen Rechtslage zu Ende zu führen.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12160087","since":"1993-05-27"} -->
+
+**Artikel XV**
+**(Verfassungsbestimmung)**
+**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 5h und 88a (jetzt: § 89), BGBl. Nr. 85/1953)**
+- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
+- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
+- 3. Es treten in Kraft
+  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
