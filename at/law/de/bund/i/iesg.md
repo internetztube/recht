@@ -323,7 +323,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40009821","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 17a","id":"NOR40013525","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -348,6 +348,8 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (20) § 13b in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und ist anzuwenden, wenn der Beschluss über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 nach dem 31. Dezember 2000 gefasst wurde.
 (21) Der Insolvenz-Ausfallgeld-Fonds hat der Bauarbeiter-Urlaubs- und Abfertigungskasse die Abfertigungszahlungen gemäß § 13b in der Fassung vor dem Bundesgesetz BGBl. I Nr. 44/2000 auch nach dem 31. Dezember 2000 zu ersetzen, wenn der Beschluss über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 vor dem 1. Jänner 2001 gefasst wurde.
 (22) Im Zeitraum bis 31. Dezember 2002 sind die vierteljährlichen Abschlagszahlungen gemäß § 13b Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 in der Höhe von 80 vH der von der Bauarbeiter-Urlaubs- und Abfertigungskasse im vorhergehenden Quartal in Insolvenzverfahren nach § 1 Abs. 1 angemeldeten Zuschläge zu gewähren.
+(23) § 3 Abs. 2, die Überschrift zu § 3a und § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Insolvenzverfahren anzuwenden, wenn der Beschluss über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder der sonst nach § 1 maßgebende Beschluss nach dem 31. Dezember 2000 gefasst wird.
+(24) § 6 Abs. 2, § 12 Abs. 7 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
