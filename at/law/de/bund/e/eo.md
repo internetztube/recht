@@ -2562,6 +2562,13 @@ Die Haft darf nur verhängt werden, wenn der maßgebliche Sachverhalt bewiesen i
 (1) Von der Verhängung der Haft gegen eine in einem öffentlichen Amte oder Dienste stehende Person oder gegen den Bediensteten einer dem öffentlichen Verkehre dienenden Unternehmung ist dem unmittelbar Vorgesetzten dieser Person oder der vorgesetzten Dienstbehörde gleichzeitig mit der Verhaftung Anzeige zu machen.
 (2) Muss zur Wahrung der öffentlichen Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Anhaltung eintreten, so darf die Verhaftung erst dann erfolgen, wenn für die Stellvertretung Vorsorge getroffen ist. Das hiezu Erforderliche ist von dem Vorgesetzten des Verpflichteten ohne Verzug nach empfangener Verständigung von dem Haftbeschlusse zu verfügen.
 
+## § 364
+<!-- {"label":"§ 364","id":"NOR12021315","since":"1989-08-01"} -->
+
+**§. 364.**
+(1) Gegen einen Schiffer, gegen Personen der Schiffsmannschaft und gegen alle übrigen auf einem Seeschiffe angestellten Personen kann die Haft nicht vollzogen werden, wenn dieses Schiff zum Abgehen fertig (segelfertig) ist und für die zur Schiffsmannschaft gehörige oder sonst auf dem Seeschiffe angestellte Person nicht unverzüglich ein tauglicher Ersatzmann beschafft werden kann.
+(2) Werden verhaftete Personen zu einem mobilisirten Truppentheile oder auf ein in den Kriegsdienst gestelltes Fahrzeug einberufen, so ist die Haft für die Dauer dieser Verwendung zu unterbrechen.
+
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12021316","since":"1898-01-01"} -->
 
