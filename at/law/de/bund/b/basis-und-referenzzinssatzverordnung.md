@@ -13,9 +13,9 @@ language_status: "official"
 # Basis- und Referenzzinssatzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12040683","since":"1999-01-22"} -->
+<!-- {"label":"§ 1","id":"NOR40034343","since":"2002-08-01","amended_by":"BGBl. II Nr. 309/2002"} -->
 
-§ 1. Als Grundlage zur Feststellung von Veränderungen des Basiszinssatzes (Art. I § 1 Abs. 1 des 1. Euro-JuBeG) wird der Zinssatz für die Einlagefazilität bestimmt.
+§ 1. Als Grundlage zur Feststellung von Veränderungen des Basiszinssatzes (Art. I § 1 Abs. 1 des 1. Euro-JuBeg) wird der von der Europäischen Zentralbank auf ihre Hauptrefinanzierungsoperationen angewendete Zinssatz bestimmt. Bezugsgröße ist bei Festsatztendern der Fixzinssatz, bei variablen Tenderverfahren der marginale Zinssatz.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12040684","since":"1999-01-22"} -->
