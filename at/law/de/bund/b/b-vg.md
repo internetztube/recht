@@ -20,10 +20,12 @@ language_status: "official"
 Artikel 1. Österreich ist eine demokratische Republik. Ihr Recht geht vom Volk aus.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12002676","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 2","id":"NOR12161803","since":"1984-08-01"} -->
 
-Artikel 2. (1) Österreich ist ein Bundesstaat.
-(2) Der Bundesstaat wird gebildet aus den selbständigen Ländern: Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg, Wien.
+Artikel II
+(Anm.: Zu Art. 132, 144)
+(1) Art. 132 des Bundes-Verfassungsgesetzes in der Fassung des Art. I dieses Bundesverfassungsgesetzes gilt nicht für Säumnisbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Bundesverfassungsgesetzes beim Verwaltungsgerichtshof anhängig sind.
+(2) Art. 144 des Bundes-Verfassungsgesetzes in der Fassung des Art. I dieses Bundesverfassungsgesetzes gilt nicht für Beschwerden, die vor dem 1. Jänner 1981 beim Verfassungsgerichtshof anhängig gemacht wurden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12002677","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1159,9 +1161,9 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 Art. 131a. Gegen die Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person kann diese Person Beschwerde erheben, wenn sie durch die betreffende Maßnahme in ihren Rechten verletzt zu sein behauptet.
 
 ## Art. 132
-<!-- {"label":"Art. 132","id":"NOR12003567","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 132","id":"NOR12010832","since":"1984-08-01","amended_by":"BGBl. Nr. 296/1984"} -->
 
-Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war.
+Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
 
 ## Art. 133
 <!-- {"label":"Art. 133","id":"NOR12007995","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -1289,11 +1291,11 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12010038","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 144","id":"NOR12010833","since":"1984-08-01","amended_by":"BGBl. Nr. 296/1984"} -->
 
 Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Unter den gleichen Voraussetzungen erkennt der Verfassungsgerichtshof auch über Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden, sofern ein solcher in Betracht kommt.
-(2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluß ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
-(3) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde oder durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ein Recht im Sinne des Abs. 1 nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Dies gilt sinngemäß bei Beschlüssen nach Abs. 2.
+(2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluß ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
+(3) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde oder durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ein Recht im Sinne des Abs. 1 nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Dies gilt sinngemäß bei Beschlüssen nach Abs. 2.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
