@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12105692","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 1","id":"NOR12107153","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 **ABSCHNITT I.**
 **Allgemeine Bestimmungen.**
@@ -47,7 +47,9 @@ language_status: "official"
   - cc) mit einem sonstigen Bühnendienstvertrag verpflichtetes Mitglied das 50. Lebensjahr oder als
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
 - o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1990, BGBl. Nr. 305, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
-(4) Bundestheaterbedienstete, die die österreichische Staatsbürgerschaft nicht besitzen, sowie die unter Abs. 3 lit. n aufgezählten Bediensteten können auf Antrag der Bundestheater mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen dem Anwendungsbereich dieses Bundesgesetzes unterstellt werden, wenn dies im Interesse der Bundestheater gelegen ist.
+(4) Wenn es im Interesse der Bundestheater gelegen ist, können auf Antrag der Bundestheater und mit Zustimmung des Bundesministers für Finanzen auch Bundestheaterbedienstete dem Anwendungsbereich dieses Bundesgesetzes unterstellt werden, die
+- 1. die österreichische Staatsbürgerschaft nicht besitzen oder
+- 2. im Abs. 3 lit. n angeführt sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12094458","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -64,7 +66,7 @@ language_status: "official"
 (7) Kommt der Bundestheaterbedienstete den im Abs. 5 oder 6 vorgesehenen Anordnungen des Dienstgebers nicht nach, entfällt ab dem Zeitpunkt der Weigerung bis zur Erfüllung der vorgesehenen Verpflichtung sein Ruhegenuß. Ebenso entfällt der Ruhegenuß während des Zeitraumes einer nicht genehmigten erwerbsmäßigen Tätigkeit. Ein entstandener Übergenuß ist hereinzubringen. Eine Nachzahlung findet nicht statt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12094435","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
+<!-- {"label":"§ 2a","id":"NOR12107154","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 **Versetzung (Übertritt) in den dauernden Ruhestand**
 § 2a. (1) Der Bundestheaterbedienstete hat bei Vorliegen der sonstigen Voraussetzungen (§ 3) nach Ablauf des Monats, in dem er das 60. Lebensjahr vollendet hat, Anspruch auf Versetzung in den dauernden Ruhestand.
@@ -75,7 +77,10 @@ language_status: "official"
 - d) wenn der Bundestheaterbedienstete das 60. Lebensjahr vollendet hat und bis zu diesem Zeitpunkt den Anspruch auf den vollen Ruhegenuß zwar erreichen hätte können, aber nur deswegen nicht erreicht hat, weil er seit seiner Unterstellung unter dieses Gesetz aus Gründen, die in seiner Person liegen, ausgenommen Krankheit, je Spieljahr den Bundestheatern nicht in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 - e) wenn der Bundestheaterbedienstete das 60. Lebensjahr vollendet hat und sich im zeitlichen Ruhestand befindet.
 (3) Der Bundestheaterbedienstete scheidet mit Ablauf des 65. Jahres nach dem Jahre seiner Geburt von Gesetzes wegen aus dem Dienstverhältnis aus, ein Bundestheaterbediensteter des künstlerischen Personals mit Ablauf des Spieljahres, das im 65. Jahr nach dem Jahre seiner Geburt endet; erfüllt er zu diesem Zeitpunkt die Voraussetzungen des § 3, tritt er in den dauernden Ruhestand.
-(4) Aus künstlerischen oder betrieblichen Gründen kann der Fortbestand des Dienstverhältnisses über die Altersgrenze gemäß Abs. 3 hinaus mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen auf jeweils ein Jahr, bei Schauspielern auf jeweils zwei Jahre, vertraglich vereinbart werden, wenn zu diesem Zeitpunkt die für die Erlangung des Anspruches auf den vollen Ruhegenuß erforderliche Dienstzeit bereits erreicht ist und der Bedienstete ferner eine tatsächliche Dienstzeit von mindestens zehn Jahren bei den Bundestheatern aufzuweisen hat.
+(4) Aus künstlerischen oder betrieblichen Gründen kann der Fortbestand des Dienstverhältnisses über die Altersgrenze gemäß Abs. 3 hinaus auf jeweils ein Jahr, bei Schauspielern auf jeweils zwei Jahre, vertraglich vereinbart werden, wenn der Bedienstete zu diesem Zeitpunkt
+- 1. die für die Erlangung des Anspruches auf den vollen Ruhegenuß erforderliche Dienstzeit aufweist und
+- 2. bei den Bundestheatern eine tatsächliche Dienstzeit von mindestens zehn Jahren zurückgelegt hat.
+Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR12094436","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
