@@ -13,11 +13,11 @@ language_status: "official"
 # Austro Control-Gebührenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12082064","since":"1994-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12084953","since":"1995-08-01","amended_by":"BGBl. Nr. 453/1995"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
-§ 1. Die Parteien haben für jede in ihrem Interesse liegende Amtshandlung der Austro Control GmbH die gemäß Abschnitt II festgesetzten Gebühren zu entrichten.
+§ 1. Die Parteien haben für jede in ihrem Interesse liegende Amtshandlung der Austro Control GmbH die gemäß Abschnitt II festgesetzten Gebühren zuzüglich Umsatzsteuer zu entrichten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12082065","since":"1994-01-01"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 § 7. Sie ist auf zum Zeitpunkt ihres Inkrafttretens anhängige Verwaltungsverfahren nicht anzuwenden. In diesen Fällen gelten die §§ 77 und 78 AVG 1991, BGBl. Nr. 51, in der Fassung BGBl. Nr. 866/1992.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12082071","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12084954","since":"1995-08-01","amended_by":"BGBl. Nr. 453/1995"} -->
 
 **II. Abschnitt**
 Gebühr
@@ -239,10 +239,18 @@ p) Starthilfen ................................. 5 000
 q) Schleppkörper ............................... 2 000
 r) tragbare Funksende-, Funkempfangsanlagen
 und Atemgeräte .............................. 1 000
-s) Rettungsgeräte ............................... 3 000
+s) Rettungsgeräte .............................. 3 000
 t) Fesselballone über 20 kg, Flugmodelle über
 20 kg und Drachen über 7,5 kg................ 2 000
 u) Ausrüstung .................................. 3 000
+v) Luftfahrzeuge, welche vom Antragsteller in
+Eigenbau (Amateurbau) hergestellt wurden
+(inklusive der Gebühren gemäß den TP 48
+bis 51) ..................................... 12 000
+w) Luftfahrzeuge, welche vom Antragsteller
+konstruiert und in Eigenbau hergestellt
+wurden (inklusive der Gebühren gemäß den
+TP 48 bis 51) ............................... 24 000
 29. Erstzulassung, beinhaltend die Stückprüfung
 (§ 37 ZLLV), die Ausstellung des
 Lufttüchtigkeitszeugnisses bzw. Prüfscheines
