@@ -2115,7 +2115,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 171","id":"NOR40023308","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Vollziehung**
-§ 171. (1) Mit der Vollziehung ist hinsichtlich der Bestimmung des § 30, soweit sie sich auf die Befreiung von den Gerichts- und Justizverwaltungsgebühren bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung und dem Bundesministerium für Finanzen, soweit sie sich auf die Befreiung von den Bundesverwaltungsabgaben bezieht, die Bundesregierung, hinsichtlich der Bestimmung des § 129, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung betraut.
+§ 171. (1) Mit der Vollziehung ist hinsichtlich der Bestimmung des § 30, soweit sie sich auf die Befreiung von den Bundesverwaltungsabgaben bezieht, die Bundesregierung, hinsichtlich der Bestimmung des § 129, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung betraut.
 (2) Mit der Vollziehung der §§68 und 96 Abs. 4, die gemäß Art. 12 Abs. 1 Z. 2 des Bundes-Verfassungesgesetzes in die Kompetenz der Länder fällt, ist die zuständige Landesregierung, mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes das Bundesministerium für soziale Verwaltung betraut.
 (3) Mit der Vollziehung des § 153a in der Fassung des Bundesgesetzes BGBl. Nr. 679/1991 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (4) Mit der Vollziehung des § 159d in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales betraut.
@@ -2299,7 +2299,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlußbestimmungen zu Art. XXI des Bundesgesetzes BGBl. I Nr. 106/1999**
 § 192. (1) Die §§ 23 und 44 Abs. 1 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
-(2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+(2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes in der am 31. Dezember 2001 geltenden Fassung) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40027235","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
