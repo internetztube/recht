@@ -13,11 +13,11 @@ language_status: "official"
 # Schieneninfrastrukturfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12088723","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12090305","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
 
 **Artikel 94**
 **Unternehmenszweck**
-§ 1. Für Zwecke der Finanzierung der Investitionen der Schieneninfrastruktur, der Hauptbahnen und Nebenbahnen (Regionalbahnen) ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschänkter (Anm.: richtig: beschränkter) Haftung mit einem Stammkapital von mindestens 10 Millionen Schilling mit Sitz in Wien zu errichten, welche die Bezeichnung „Schieneninfrastrukturfinanzierungs-Gesellschaft mbH“, im folgenden Gesellschaft genannt, führt, deren Anteile zumindest zu 51% dem Bund vorbehalten sind.
+§ 1. Für Zwecke der Finanzierung der Investitionen der Schieneninfrastruktur der Hauptbahnen und Nebenbahnen (Regionalbahnen) ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschänkter (Anm.: richtig: beschränkter) Haftung mit einem Stammkapital von mindestens 10 Millionen Schilling mit Sitz in Wien zu errichten, welche die Bezeichnung „Schieneninfrastrukturfinanzierungs-Gesellschaft mbH“, im folgenden Gesellschaft genannt, führt, deren Anteile zumindest zu 51% dem Bund vorbehalten sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12087693","since":"1996-07-01"} -->
