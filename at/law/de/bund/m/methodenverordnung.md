@@ -13,217 +13,179 @@ language_status: "official"
 # Methodenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12134849","since":"1989-10-18"} -->
+<!-- {"label":"§ 1","id":"NOR12143907","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 1. Für die Untersuchung von Wein und Obstwein auf die im Anhang genannten Kriterien (Parameter) sind die dort vorgeschriebenen Methoden heranzuziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12134850","since":"1989-10-18"} -->
+<!-- {"label":"§ 2","id":"NOR12143908","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 2. Im Anhang nicht genannte, aber in der Praxis gebräuchliche Methoden dürfen angewendet werden, sofern dies aus Gründen der Raschheit, Einfachheit und Kostenersparnis geboten ist und vergleichbare Ergebnisse erreicht werden. Ergibt diese Untersuchung den Verdacht, daß der Wein nicht den weinrechtlichen Bestimmungen entspricht, sind die im Anhang genannten Methoden heranzuziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12134851","since":"1989-10-18"} -->
+<!-- {"label":"§ 3","id":"NOR12143909","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 3. § 1 schließt jedoch eine weiterführende Untersuchung auf nicht im Anhang genannte Kriterien nicht aus, wenn dies für die Begutachtung notwendig ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12134852","since":"1989-10-18"} -->
+<!-- {"label":"§ 4","id":"NOR12143910","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 4. Für den Fall, daß für eine Untersuchung im Anhang mehrere Methoden vorgesehen sind oder nicht im Anhang angeführte Methoden verwendet werden, ist die angewandte Methode im Untersuchungszeugnis anzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12134853","since":"1989-10-18"} -->
+<!-- {"label":"§ 5","id":"NOR12143911","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 5. Der auf dem Flaschenschild angegebene Alkoholgehalt darf um höchstens 0,5 Vol.-%, bei Qualitätsweinen, die mehr als 3 Jahre in Flaschen gelagert wurden, und bei Schaumweinen um 0,8 Vol.-%, vom tatsächlichen Wert abweichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12137578","since":"1994-07-01","amended_by":"BGBl. Nr. 479/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12143912","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
 § 6. Der Gehalt an unvergorenem Zucker darf
 - 1. bei einem Restzuckergehalt bis 10 g/l um höchstens 0,5 g/l,
 - 2. bei einem Restzuckergehalt ab 10 g/l um höchstens 5% von der angegebenen Bezeichnung abweichen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12142993","since":"1998-12-31","amended_by":"BGBl. II Nr. 466/1998"} -->
+<!-- {"label":"Anl. 1","id":"NOR12143913","since":"1999-07-24","amended_by":"BGBl. I Nr. 141/1999"} -->
 
-Anhang
---------
-- 1. RELATIVE DICHTE:
+**Anhang**
+**1. RELATIVE DICHTE:**
 Definition:
-Die relative Dichte ist die Beziehung der Volumenmasse von Wein (oder von Most) bei 20 Grad C zur Volumenmasse von Wasser bei derselben Temperatur, ausgedrückt als Dezimalzahl mit
-20
-4 Dezimalstellen. Ihr Symbol ist d oder einfach d, wenn keine
-20
-Verwechslung möglich ist.
-Methoden:
-  - 1. Pyknometrie
-  - 2. Dichtemessung nach dem Biegeschwingerprinzip
-- 2. ALKOHOL:
+Die relative Dichte ist die Beziehung der Volumenmasse von Wein (oder von Most) bei 20 ºC zur Volumenmasse von Wasser bei derselben Temperatur, ausgedrückt als Dezimalzahl mit 4 Dezimalstellen. Ihr Symbol ist
+/Dokumente/Bundesnormen/NOR12143913/image001.png
+oder einfach d, wenn keine Verwechslung möglich ist.
+**Methoden:**
+- 1. Pyknometrie
+- 2. Dichtemessung nach dem Biegeschwingerprinzip
+**2. ALKOHOL:**
 Definition:
-Der Alkoholgehalt wird in Volumenprozent (Vol.-%) auf 10 Volumenprozent genau angegeben. Er ist gleich der Anzahl der Liter Äthanol, die in 100 Litern Wein enthalten sind. Beide Volumina werden bei 20 Grad C gemessen.
-Methoden:
+Der Alkoholgehalt wird in Volumenprozent (Vol.-%) auf 10–1 Volumenprozent genau angegeben. Er ist gleich der Anzahl der Liter Äthanol, die in 100 Litern Wein enthalten sind. Beide Volumina werden bei 20 ºC gemessen.
+**Methoden:**
 Destillation der Probe und Bestimmung der Dichte des auf das ursprüngliche Probenvolumen gebrachten Destillates mittels
-  - 1. Pyknometrie
-  - 2. Dichtemessung nach dem Biegeschwingerprinzip
-- 3. GESAMT-TROCKENEXTRAKT:
+- 1. Pyknometrie
+- 2. Dichtemessung nach dem Biegeschwingerprinzip
+**3. GESAMT-TROCKENEXTRAKT:**
 Definition:
-Der Gesamt-Trockenextrakt ist die Gesamtheit der im Wein enthaltenen löslichen Stoffe, die sich beim Abdestillieren des wäßrig-alkoholischen Anteiles nicht verflüchtigen. Er wird in Gramm
--1
-pro Liter auf 10 g genau angegeben.
-Methoden:
-  - 1. Extrakt-Berechnung nach Tabarie (bei Weinen über 50 g/l Gesamt-Trockenextrakt)
-  - 2. Gravimetrie (bei Weinen bis 50 g/l Gesamt-Trockenextrakt)
-- 4. ZUCKERFREIER EXTRAKT:
+Der Gesamt-Trockenextrakt ist die Gesamtheit der im Wein enthaltenen löslichen Stoffe, die sich beim Abdestillieren des wäßrig-alkoholischen Anteiles nicht verflüchtigen. Er wird in Gramm pro Liter auf 10– 1 g genau angegeben.
+**Methoden:**
+- 1. Extrakt-Berechnung nach Tabarié (bei Weinen über 50 g/l Gesamt-Trockenextrakt)
+- 2. Gravimetrie (bei Weinen bis 50 g/l Gesamt-Trockenextrakt)
+**4. ZUCKERFREIER EXTRAKT:**
 Definition:
-Der „zuckerfreie Extrakt'' ist der „Gesamt-Trockenextrakt''
-abzüglich des „reduzierenden Zuckers'' und allfällig vorhandener
--1
-Saccharose. Er wird in Gramm pro Liter auf 10 g genau angegeben.
-Methode:
+Der „zuckerfreie Extrakt“ ist der „Gesamt-Trockenextrakt“ abzüglich des „reduzierenden Zuckers“ und allfällig vorhandener Saccharose. Er wird in Gramm pro Liter auf 10–1 g genau angegeben.
+**Methode**
 Berechnung
-- 5. EXTRAKTREST:
+**5. EXTRAKTREST:**
 Definition:
-Der Extraktrest ist der „zuckerfreie Extrakt'' abzüglich der als Weinsäure berechneten „nicht flüchtigen Säure''. Er wird in Gramm
--1
-pro Liter auf 10 g genau angegeben.
-Methode:
+Der Extraktrest ist der „zuckerfreie Extrakt“ abzüglich der als Weinsäure berechneten „nicht flüchtigen Säure“. Er wird in Gramm pro Liter auf 10–1 g genau angegeben.
+**Methode:**
 Berechnung
-- 6. REDUZIERENDER ZUCKER:
+**6. REDUZIERENDER ZUCKER:**
 Definition:
-Der reduzierende Zucker ist die Summe der Substanzen, die vermöge ihrer Reduktionswirkung auf eine alkalische Kupferlösung bestimmt werden. Der Zuckergehalt wird als Invertzucker in Gramm pro Liter
--1
-auf 10 g genau angegeben.
-Methoden:
-  - 1. Gravimetrische Methode
-  - 2. Jodometrische Methode (bei Weinen bis 25 g/l reduzierendem Zucker)
-- 7. SACCHAROSE (Zucker):
-Methoden:
-  - 1. Quantitative gravimetrische Methode
-  - 2. Dünnschichtchromatographisches Nachweisverfahren
-  - 3. Farbtest
-- 8. OPTISCHES DREHVERMÖGEN:
+Der reduzierende Zucker ist die Summe der Substanzen, die vermöge ihrer Reduktionswirkung auf eine alkalische Kupferlösung bestimmt werden. Der Zuckergehalt wird als Invertzucker in Gramm pro Liter auf 10–1 g genau angegeben.
+**Methoden:**
+- 1. Gravimetrische Methode
+- 2. Jodometrische Methode (bei Weinen bis 25 g/l reduzierendem Zucker)
+**7. SACCHAROSE (Zucker):**
+**Methoden:**
+- 1. Quantitative gravimetrische Methode
+- 2. Dünnschichtchromatographisches Nachweisverfahren
+- 3. Farbtest
+**8. OPTISCHES DREHVERMÖGEN:**
 Definition:
-Das optische Drehvermögen wird durch den Gehalt der Probe an optisch aktiven Substanzen, welche die Schwingungsebene eines durch die Probe geleiteten polarisierten Lichtbündels verändern, bewirkt. Es wird für Na -Licht und eine Proben-Schichtdicke von 200 mm bei D -1
-20 Grad C in (+/-) Kreisgraden (Grad) auf 10 Grad genau angegeben.
-Methode:
+Das optische Drehvermögen wird durch den Gehalt der Probe an optisch aktiven Substanzen, welche die Schwingungsebene eines durch die Probe geleiteten polarisierten Lichtbündels verändern, bewirkt. Es wird für NaD-Licht und eine Proben-Schichtdicke von 200 mm bei 20 ºC in (
+/Dokumente/Bundesnormen/NOR12143913/image002.png
+) Kreisgraden (°) auf 10–1 Grad genau angegeben.
+**Methode:**
 Polarimetrie
-- 9. TITRIERBARE SÄURE:
+**9. TITRIERBARE SÄURE:**
 Definition:
-Die titrierbare Säure ist die Summe aller Säuren, die bei der Titration des entkarbonatisierten Weines (Mostes) mit Lauge auf pH 7 erfaßt werden. Sie wird in Gramm Weinsäure (bei Kern- und Steinobstweinen als Äpfelsäure, bei Beerenobstweinen als
--1
-Citronensäure) pro Liter auf 10 g genau angegeben.
-Methoden:
-  - 1. Potentiometrie
-  - 2. Acidimetrie
-- 10. FLÜCHTIGE SÄURE:
+Die titrierbare Säure ist die Summe aller Säuren, die bei der Titration des entkarbonatisierten Weines (Mostes) mit Lauge auf pH7 erfaßt werden. Sie wird in Gramm Weinsäure (bei Kern- und Steinobstweinen als Äpfelsäure, bei Beerenobstweinen als Citronensäure) pro Liter auf 10–1 g genau angegeben.
+**Methoden:**
+- 1. Potentiometrie
+- 2. Acidimetrie
+**10. FLÜCHTIGE SÄURE:**
 Definition:
-Die flüchtige Säure besteht aus den mit Wasserdampf aus dem Wein (Most) abdestillierten organischen Säuren, wie hauptsächlich Essigsäure und ihren Homologen. Sie wird in Gramm Essigsäure pro
--1
-Liter auf 10 g genau angegeben.
-Methode:
+Die flüchtige Säure besteht aus den mit Wasserdampf aus dem Wein (Most) abdestillierten organischen Säuren, wie hauptsächlich Essigsäure und ihren Homologen. Sie wird in Gramm Essigsäure pro Liter auf 10–1 g genau angegeben.
+**Methode:**
 Wasserdampfdestillation
-- 11. NICHT FLÜCHTIGE SÄURE:
+**11. NICHT FLÜCHTIGE SÄURE:**
 Definition:
-Die nicht flüchtige Säure wird aus der Differenz titrierbare Säure abzüglich flüchtige Säure berechnet. Hiefür ist der als Essigsäure ermittelte Wert der flüchtigen Säure durch Multiplikation mit 1,25 auf Weinsäure umzurechnen. Die nicht flüchtige Säure wird in Gramm
--1
-Weinsäure pro Liter auf 10 g genau angegeben.
-Methode:
+Die nicht flüchtige Säure wird aus der Differenz titrierbare Säure abzüglich flüchtige Säure berechnet. Hiefür ist der als Essigsäure ermittelte Wert der flüchtigen Säure durch Multiplikation mit 1,25 auf Weinsäure umzurechnen. Die nicht flüchtige Säure wird in Gramm Weinsäure pro Liter auf 10–1 g genau angegeben.
+**Methode:**
 Berechnung
-- 12. WEINSÄURE:
-Methode:
-Die Weinsäure wird als Kaliumhydrogentartrat unter Bedingungen, die
-ihre Löslichkeit auf ein Minimum verringern, gefällt und
-acidimetrisch bestimmt. Die Weinsäure wird in Gramm pro Liter auf
--1
-10 g genau angegeben.
-13. FREIE SCHWEFLIGE SÄURE:
+**12. WEINSÄURE:**
+**Methode:**
+Die Weinsäure wird als Kaliumhydrogentartrat unter Bedingungen, die ihre Löslichkeit auf ein Minimum verringern, gefällt und acidimetrisch bestimmt. Die Weinsäure wird in Gramm pro Liter auf 10–1 g genau angegeben.
+**13. FREIE SCHWEFLIGE SÄURE:**
 Definition:
-2
-Die freie Schweflige Säure, im Wein als SO , H SO , HSO - und SO -
-2 2 3 3 3
-vorliegend, wird als Schwefligsäureanhydrid unter definierten
-Analysenbedingungen erfaßt. Die freie Schweflige Säure wird unter
-Anführung der verwendeten Methode in Milligramm
-Schwefligsäureanhydrid (SO ) pro Liter angegeben.
-2
-Methoden:
-  - 1. Acidimetrische Methode
-  - 2. Jodometrische Methode
-- 14. GESAMTE SCHWEFLIGE SÄURE:
+Die freie Schweflige Säure, im Wein als SO2, H2SO3, HSO3– und SO32– vorliegend, wird als Schwefligsäureanhydrid unter definierten Analysenbedingungen erfaßt. Die freie Schweflige Säure wird unter Anführung der verwendeten Methode in Milligramm Schwefligsäureanhydrid (SO2) pro Liter angegeben.
+**Methoden:**
+- 1. Acidimetrische Methode
+- 2. Jodometrische Methode
+**14. GESAMTE SCHWEFLIGE SÄURE:**
 Definition:
-Die gesamte Schweflige Säure ist die Summe der freien und der insbesondere an Weinsubstanzen mit Aldehyd- oder Ketogruppen gebundenen Schwefligen Säure. Die gesamte Schweflige Säure wird in Milligramm Schwefligsäureanhydrid (SO ) pro Liter angegeben.
-2
-Methode:
+Die gesamte Schweflige Säure ist die Summe der freien und der insbesondere an Weinsubstanzen mit Aldehyd- oder Ketogruppen gebundenen Schwefligen Säure. Die gesamte Schweflige Säure wird in Milligramm Schwefligsäureanhydrid (SO2) pro Liter angegeben.
+**Methode:**
 Acidimetrie
-- 15. ASCORBINSÄURE:
+**15. ASCORBINSÄURE:**
 Definition:
 Die im Wein enthaltene (zugesetzte) Ascorbinsäure wird aufgrund ihres Reduktionsvermögens annähernd bestimmt. Der Ascorbinsäuregehalt wird in Milligramm pro Liter angegeben und auf 10 Milligramm genau bestimmt.
-Methode:
-  - 1. Jodometrie
-  - 2. Enzymatische Methode
-  - 3. Hochdruckflüssigkeitschromatographische Methode
-- 16. ASCHE:
+**Methode:**
+- 1. Jodometrie
+- 2. Enzymatische Methode
+- 3. Hochdruckflüssigkeitschromatographische Methode
+**16. ASCHE:**
 Definition:
-Als Asche wird die Gesamtheit der nach der vollständigen Verbrennung des Eindampfrückstandes des Weines zurückbleibenden Mineralstoffe bezeichnet, in der die Gesamtmenge der Kationen (außer Ammonium) in Form von Carbonaten oder anderen wasserfreien Mineralsalzen
--2
-enthalten ist. Der Aschegehalt wird in Gramm pro Liter auf 10 g
-genau angegeben.
-Methode:
-Eine abgemessene Menge des Weines (Mostes) wird zur Trockene eingedampft und bei einer Temperatur von 525 Grad C +/- 25 Grad C bis zur vollständigen Verbrennung des Kohlenstoffes geglüht.
-- 17. GESAMT-PHOSPHOR:
+Als Asche wird die Gesamtheit der nach der vollständigen Verbrennung des Eindampfrückstandes des Weines zurückbleibenden Mineralstoffe bezeichnet, in der die Gesamtmenge der Kationen (außer Ammonium) in Form von Carbonaten oder anderen wasserfreien Mineralsalzen enthalten ist. Der Aschegehalt wird in Gramm pro Liter auf 10–2 g genau angegeben.
+**Methode:**
+Eine abgemessene Menge des Weines (Mostes) wird zur Trockene eingedampft und bei einer Temperatur von 525 ºC
+/Dokumente/Bundesnormen/NOR12143913/image003.png
+25 ºC bis zur vollständigen Verbrennung des Kohlenstoffes geglüht.
+**17. GESAMT-PHOSPHOR:**
 Definition:
-Der Gesamt-Phosphor enthält die Summe aller anorganischen und
-organischen Phosphorverbindungen des Weines (Mostes), die nach
-Veraschung als Phosphat in der Weinasche vorliegen. Der Gesamt-
--2
-Phosphor wird in Gramm P O pro Liter auf 10 g genau angegeben.
-2 5
-Methode:
+Der Gesamt-Phosphor enthält die Summe aller anorganischen und organischen Phosphorverbindungen des Weines (Mostes), die nach Veraschung als Phosphat in der Weinasche vorliegen. Der Gesamt-Phosphor wird in Gramm P2O5 pro Liter auf 10–2 g genau angegeben.
+**Methode:**
 Zu der mittels Ionenaustauscher von den Kationen befreiten und mit Lauge auf pH 4,6 eingestellten Aschelösung wird ein Überschuß von Cer(III)chlorid zugesetzt und die durch Bildung von unlöslichem Cer(III)phosphat freigesetzte Säure mit Lauge bis pH 4,6 titriert.
-- 18. SULFATE:
+**18. SULFATE:**
 Definition:
-Die im Wein enthaltene Sulfatmenge wird in Gramm Kaliumsulfat pro
--2
-Liter auf 10 g genau angegeben.
-Methoden:
-  - 1. Gravimetrische Bestimmung über Bariumsulfatfällung
-  - 2. Grenzwerttest
+Die im Wein enthaltene Sulfatmenge wird in Gramm Kaliumsulfat pro Liter auf 10–2 g genau angegeben.
+**Methoden:**
+- 1. Gravimetrische Bestimmung über Bariumsulfatfällung
+- 2. Grenzwerttest
 - 19. CALCIUM:
-Methode:
+**Methode:**
 Atomabsorption (AAS)
-- 20. KUPFER:
-Methode:
+**20. KUPFER:**
+**Methode:**
 Atomabsorption (AAS)
-- 21. URSPRÜNGLICHES MOSTGEWICHT:
+**21. URSPRÜNGLICHES MOSTGEWICHT:**
 Definition:
-Die Berechnung des ursprünglichen Mostgewichtes beruht auf dem Alkohol- und dem Gesamt-Trockenextraktgehalt des Weines. Es wird in Graden Klosterneuburger Mostwaage (Grad KMW) auf ein halbes Grad genau angegeben.
-Die Toleranzgrenze im Falle einer Beanstandung wegen Überzuckerung (übermäßige Lesegutaufbesserung) beträgt 1 Grad KMW.
-Methode:
+Die Berechnung des ursprünglichen Mostgewichtes beruht auf dem Alkohol- und dem Gesamt-Trockenextraktgehalt des Weines. Es wird in Graden Klosterneuburger Mostwaage (°KMW) auf ein halbes Grad genau angegeben.
+Die Toleranzgrenze im Falle einer Beanstandung wegen Überzuckerung (übermäßige Lesegutaufbesserung) beträgt 1°KMW.
+**Methode:**
 Berechnung
 Berechnungsformel:
-Grad KMW = Alkohol (Vol.-%) x 1,2 + Gesamt-Trockenextrakt (g/l) x 0,07 + 2,5
-- 22. HYDROXYMETHYLFURFURAL:
+°KMW = Alkohol (Vol.-%) x 1,2 + Gesamt-Trockenextrakt (g/l) x 0,07 + 2,5
+**22. HYDROXYMETHYLFURFURAL:**
 Definition:
 Hydroxymethylfurfural, das beim Erhitzen von Most oder zuckerhältigem Wein entsteht, wird als wichtigster der Furanaldehyde zusammen mit diesen durch Reaktion mit p-Toluidin und Barbitursäure aufgrund der entstehenden Rotfärbung nachgewiesen.
-Methode:
+**Methode:**
 Colorimetrie
-- 23. KÜNSTLICHER FREMDFARBSTOFF:
+**23. KÜNSTLICHER FREMDFARBSTOFF:**
 Definition:
 Die hauptsächlich zur Fälschung verwendeten sauren synthetischen Farbstoffe werden aufgrund ihrer Affinität zu tierischen Fasern in mineralsaurer Lösung auf einem Stückchen Wollfaden fixiert und sofern erforderlich mit weiteren (insbesondere chromatographischen) Verfahren identifiziert.
-Methode:
+**Methode:**
 Wollfadenmethode
-- 24. MALVIDINDIGLUCOSID:
+**24. MALVIDINDIGLUCOSID:**
 Definition:
-Malvidindiglucosid ist ein für Direktträgertrauben und -weine
-spezifischer Anthocyanfarbstoff.
-Methode:
+Malvidindiglucosid ist ein für Direktträgertrauben und –weine spezifischer Anthocyanfarbstoff.
+**Methode:**
 Malvidindiglucosid wird papierchromatographisch isoliert und visuell aufgrund seiner ziegelroten Fluoreszenz im UV-Licht (Bereich 360 nm) nachgewiesen.
-- 25. SORBINSÄURE (Konservierungsmittel):
-Methoden:
-  - 1. Hochdruckflüssigkeitschromatographische (HPLC)Bestimmung
-  - 2. Spektralphotometrische Bestimmung
+**25. SORBINSÄURE (Konservierungsmittel):**
+**Methoden:**
+- 1. Hochdruckflüssigkeitschromatographische (HPLC)Bestimmung
+- 2. Spektralphotometrische Bestimmung
 Die Toleranzgrenze beträgt 5,0 mg Sorbinsäure pro Liter Wein.
-- 26. DIETHYLENGLYKOL (Verfälschungsmittel):
-Methode:
+**26. DIETHYLENGLYKOL (Verfälschungsmittel):**
+**Methode:**
 Die Bestimmung des Diethylenglykols (DEG) in Wein wird gaschromatographisch (GC) vorgenommen, wobei die Absicherung von DEG-positiven Befunden massenspektrometrisch (MS) zu erfolgen hat. Werte unter 2 mg pro Liter Wein dürfen nicht auf das Vorhandensein von zugesetztem DEG zurückgeführt werden.
