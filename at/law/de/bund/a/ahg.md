@@ -51,6 +51,13 @@ Verfahren.
 (2) Hat der Rechtsträger einem Organ den Streit verkündet, so hat der Vorsitzende des Senates die für das Organ zuständige Dienstbehörde von der Klage zu benachrichtigen. Diese Behörde hat dem Gericht in angemessener Frist mitzuteilen, ob ein Disziplinarverfahren bereits eingeleitet wurde oder nunmehr eingeleitet wird.
 (3) In der Klage gegen das schuldtragende Organ auf Rückersatz kann der Rechtsträger beantragen, daß gegen den Beklagten ein Zahlungsauftrag (Mandat) erlassen werde. Über diesen Antrag ist in sinngemäßer Anwendung der §§ 550 bis 554 ZPO. zu verfahren.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12003792","since":"1952-05-01","amended_by":"BGBl. Nr. 60/1952"} -->
+
+§ 11. (1) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit des Bescheides einer Verwaltungsbehörde abhängig, über die noch kein Erkenntnis des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes vorliegt, und hält das Gericht den Bescheid für rechtswidrig, so hat es, sofern die Klage nicht gemäß § 2 Abs. 2 abzuweisen ist, das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Beschwerde (Antrag) nach Artikel 131 Abs. 2 des Bundes-Verfassungsgesetzes die Feststellung der Rechtswidrigkeit des Bescheides zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
+(2) Die Bestimmungen des Abs. 1 gelten nicht, wenn der Bescheid in einer Angelegenheit erlassen wurde, die nach Artikel 133 des Bundes-Verfassungsgesetzes von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
+(3) Die im Artikel 89 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes festgelegten Verpflichtungen der Gerichte bleiben unberührt.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12003793","since":"1949-02-01"} -->
 
