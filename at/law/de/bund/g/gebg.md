@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12050418","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 14","id":"NOR12051720","since":"1992-09-01","amended_by":"BGBl. Nr. 469/1992"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -439,26 +439,24 @@ Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Ein
 der An- oder Abmeldung auf den Meldezetteln angebracht werden;
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden.
 Tarifpost
-15 Anmeldungen nach dem Außenhandelsgesetz 1968
-(1) Anmeldungen gemäß § 3 Abs. 1, 2 oder 3 sowie
+15 Anmeldungen nach dem Außenhandelsgesetz 1984
+(1) Anmeldungen gemäß § 3 Abs. 1 oder 2 sowie
 Anmeldungen auf Grund von Verordnungen gemäß § 5 Abs. 1
-des Außenhandelsgesetzes 1968 vom ersten Bogen
+oder 2 des Außenhandelsgesetzes 1984 vom ersten Bogen
 1. für Waren bis zu einem Wert von 15 000 S .......... 120 S;
-2. für Waren im Werte von mehr als 15 000 S bis
-einschließlich 40 000 S ........................... S 240,-;
-3. für Waren, deren Wert 40 000 S übersteigt ......... S 300,-;
-4. für Waren, die gegeneinander ausgetauscht werden
-sollen (Kompensationsgeschäfte) ................... S 400.-.
+2. für Waren im Wert von mehr als 15 000 S bis
+einschließlich 40 000 S ........................... 240 S;
+3. für Waren, deren Wert 40 000 S übersteigt ......... 300 S.
 (2) Als Anmeldungen gemäß Abs. 1 gelten auch Ansuchen um Verlängerung der Geltungsdauer von Bewilligungen oder um Erhöhung des bewilligten Wertes.
 (3) Gebührenfrei sind:
 - 1. alle sonstigen Eingaben in Angelegenheiten des Außenhandelsgesetzes, ausgenommen Ansuchen um
 Änderung erteilter Bewilligungen;
 - 2. Gleichschriften von Anmeldungen und von Ansuchen um Änderung erteilter Bewilligungen;
 - 3. die den Anmeldungen anzuschließenden Proforma-Rechnungen, devisenrechtlichen
-Bescheinigungen der Oesterreichischen Nationalbank, Befürwortungen öffentlich-rechtlicher Stellen und sonstigen Nachweise gemäß § 9 Abs. 1 letzter Satz des Außenhandelsgesetzes 1968;
+Bescheinigungen der Oesterreichischen Nationalbank, Befürwortungen öffentlich-rechtlicher Stellen und sonstigen Nachweise gemäß § 9 Abs. 1 des Außenhandelsgesetzes 1984;
 - 4. Anträge auf Erteilung von Aus- und Einfuhrbewilligungen durch die Zollämter in
-vereinfachter Form gemäß § 7 Abs. 2 des Außenhandelsgesetzes 1968;
-- 5. Anträge auf Erteilung des Sichtvermerkes auf der Kopie einer Rechnung oder Proforma-Rechnung gemäß § 7 Abs. 3 des Außenhandelsgesetzes 1968.
+vereinfachter Form gemäß § 7 Abs. 2 des Außenhandelsgesetzes 1984;
+- 5. Anträge auf Erteilung des Sichtvermerkes auf der Kopie einer Rechnung oder Proforma-Rechnung gemäß § 7 Abs. 3 des Außenhandelsgesetzes 1984.
 Tarifpost
 16 Anmeldungen für Zwecke der amtlichen Handelsstatistik
 (1) Anmeldungen (Anmeldescheine, Durchschriften der
