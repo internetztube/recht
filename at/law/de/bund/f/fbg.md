@@ -21,7 +21,7 @@ language_status: "official"
 (2) Das Firmenbuch dient der Verzeichnung und Offenlegung von Tatsachen, die nach diesem Bundesgesetz oder nach sonstigen gesetzlichen Vorschriften einzutragen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12038182","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
+<!-- {"label":"§ 2","id":"NOR40053032","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Hauptbuch**
 § 2. Das Hauptbuch ist zur Eintragung der folgenden Rechtsträger bestimmt:
@@ -37,7 +37,8 @@ language_status: "official"
 - 10. Sparkassen;
 - 11. Privatstiftungen;
 - 12. Europäische wirtschaftliche Interessenvereinigungen;
-- 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
+- 13. Europäische Gesellschaften (SE);
+- 14. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12036746","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
@@ -76,16 +77,24 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12040553","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40053033","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
-- 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien);
+- 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG sowie die Spaltung nach dem SpaltG;
+- 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
-bei Gesellschaften mit beschränkter Haftung außerdem:
-- 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
+- 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40053034","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+
+§ 5a. Bei Europäischen Gesellschaften (SE) sind die für Aktiengesellschaften gemäß § 5 vorgesehenen Angaben sowie folgende weitere Angaben einzutragen:
+- 1. im Fall der Sitzverlegung nach Österreich die bisherige Firma, der bisherige Sitz, das Register, bei dem die Gesellschaft geführt wurde, und die bisherige Nummer der Eintragung in dieses Register;
+- 2. die beabsichtigte Verlegung des Sitzes in einen anderen Mitgliedstaat;
+- 3. bei der Eintragung der Mitglieder des Verwaltungsrats (§ 3 Z 8) auch eine allfällige Funktion als Vorsitzender, Stellvertreter des Vorsitzenden oder geschäftsführender Direktor.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12039223","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
@@ -206,7 +215,7 @@ Allgemeines
 bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039224","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40053035","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
@@ -214,6 +223,7 @@ bleiben unberührt.
 - a) von der Eintragung eines persönlich haftenden Gesellschafters einer Personengesellschaft des Handelsrechts oder einer Erwerbsgesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
 - b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
 - c) von Änderungen der Firma, der Rechtsform und des Sitzes einer Personengesellschaft des Handelsrechtes, einer Erwerbsgesellschaft oder einer Gesellschaft mit beschränkter Haftung.
+(2a) Von allen Eintragungen ist die Oesterreichische Nationalbank, soweit sie diese Daten für ihr gesetzlich oder gemeinschaftsrechtlich zugewiesene Aufgaben benötigt, zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten anzuordnen, dass diese Benachrichtigungen gegen Kostenersatz auf elektronischem Weg erfolgen.
 (3) Diese Benachrichtigungen sind nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg durchzuführen.
 
 ## § 23
@@ -284,14 +294,14 @@ bleiben unberührt.
 (2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12039262","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
+<!-- {"label":"§ 33","id":"NOR40053036","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
 § 33. (1) Die Einsicht in das Hauptbuch (§ 9 HGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
 (2) In die in die Urkundensammlung aufgenommenen Urkunden ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Soweit der Inhalt von Urkunden in der Datenbank des Firmenbuchs gespeichert ist (§ 29 Abs. 2), können auf Verlangen auch Ausdrucke dieser Urkunden ausgefertigt werden.
 (3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
-(5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister im Firmenbuchauszug wiedergegeben werden.
+(5) Auf Verlangen können auch die im § 13 Abs. 2 angeführten Daten aus dem zentralen Gewerberegister sowie die OeNB-Identnummer im Firmenbuchauszug wiedergegeben werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12036750","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
@@ -350,10 +360,11 @@ bleiben unberührt.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12040978","since":"2000-01-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+<!-- {"label":"§ 41","id":"NOR40053037","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Verfahren und Zustellungen**
-§ 41. Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen. Bleibt dies gleichfalls erfolglos, so erfolgt die öffentliche Bekanntmachung durch Aufnahme in die Ediktsdatei. Die Zustellung gilt als bewirkt, wenn zwei Wochen nach der Aufnahme in die Ediktsdatei verstrichen sind.
+§ 41. (1) Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen. Bleibt dies gleichfalls erfolglos, so erfolgt die öffentliche Bekanntmachung durch Aufnahme in die Ediktsdatei. Die Zustellung gilt als bewirkt, wenn zwei Wochen nach der Aufnahme in die Ediktsdatei verstrichen sind.
+(2) Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 HGB) als bewirkt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
