@@ -1,0 +1,63 @@
+---
+title: "Land- und forstwirtschaftliche Berufsschulen"
+short: "Land- und forstwirtschaftliche Berufsschulen"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 319/1975"
+source_id: "10009405"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Land- und forstwirtschaftliche Berufsschulen
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12119956","since":"1975-06-13"} -->
+
+**Artikel I**
+Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und forstwirtschaftlichen Berufsschulen werden gemäß Art. 14a Abs. 4 lit. a des Bundes-Verfassungsgesetzes in der Fassung von 1929 folgende Grundsätze aufgestellt:
+
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12119957","since":"1975-06-13"} -->
+
+**Aufgaben der land- und forstwirtschaftlichen Berufsschule**
+§ 1. Die land- und forstwirtschaftliche Berufsschule hat die Aufgabe,
+- a) den Schülern die schulische Grundausbildung für eine Berufstätigkeit in der Land- und Forstwirtschaft zu vermitteln,
+- b) die Schüler zu demokratischen, heimat- und berufsverbundenen sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden,
+- c) die Allgemeinbildung der Schüler entsprechend ihrer künftigen Berufstätigkeit zu erweitern und zu vertiefen sowie insbesondere auch die Grundlage für die spätere fachliche Weiterbildung des Schülers zu schaffen.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12119959","since":"1975-06-13"} -->
+
+Pflichtgegenstände
+§ 3. Als Pflichtgegenstände sind jedenfalls Religion, Rechnen, Deutsch (einschließlich Schriftverkehr), Politische Bildung, Lebenskunde und Leibesübungen sowie die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtgsgegenstände vorzusehen.
+
+## Art. 1 § 4
+<!-- {"label":"Art. 1 § 4","id":"NOR12119960","since":"1975-06-13"} -->
+
+**Übertritt von der Schule eines Landes in die Schule eines anderen Landes**
+§ 4. Die in der land- und forstwirtschaftlichen Berufsschule eines Landes zurückgelegte Schulzeit ist für die Erfüllung der land- und forstwirtschaftlichen Berufsschulpflicht in einem anderen Bundesland anzurechnen.
+
+## Art. 1 § 5
+<!-- {"label":"Art. 1 § 5","id":"NOR12119961","since":"1975-06-13"} -->
+
+**Schulgeldfreiheit**
+§ 5. Der Besuch der land- und forstwirtschaftlichen Berufsschulen ist unentgeltlich. Die Einhebung von höchstens kostendeckenden Lern- und Arbeitsmittelbeiträgen und Unfallversicherungsprämien wird hiedurch nicht berührt.
+
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR12119962","since":"1975-06-13"} -->
+
+**Öffentlichkeitsrecht**
+§ 6. (1) An private land- und forstwirtschaftliche Berufsschulen kann das Öffentlichkeitsrecht nur verliehen werden, wenn die Privatschule Gewähr für die Erreichung desselben Bildungszieles wie die entsprechende öffentliche Schule bietet.
+(2) Mit der Verleihung des Öffentlichkeitsrechtes sind folgende Rechtswirkungen verbunden:
+- a) der Privatschule wird das Recht übertragen, Zeugnisse über den Erfolg des Schulbesuches auszustellen, die mit der Beweiskraft öffentlicher Urkunden und mit den gleichen Rechtswirkungen ausgestattet sind wie Zeugnisse gleichartiger öffentlicher Schulen;
+- b) an der Privatschule können die für die betreffende Schulart vorgesehenen Prüfungen abgehalten werden;
+- c) der Privatschule können Lehramtsanwärter, die sich damit einverstanden erklären, zur Einführung in die Praxis des Lehramtes mit Zustimmung des Schulerhalters zugewiesen werden;
+- d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nichts anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
+
+## Art. 1 § 8
+<!-- {"label":"Art. 1 § 8","id":"NOR12119964","since":"1975-06-13"} -->
+
+**Wahrnehmung der Rechte des Bundes**
+§ 8. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Unterricht und Kunst betraut.
