@@ -176,6 +176,12 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 **Besondere Vorschriften für Pflegegebührenforderungen.**
 (Anm.: § 47 aufgehoben durch BGBl. Nr. 282/1988)
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12130409","since":"1991-01-01","amended_by":"BGBl. Nr. 157/1990"} -->
+
+**Hauptstück C.**
+(Anm.: § 49 aufgehoben durch BGBl. Nr. 157/1990)
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12130422","since":"1957-01-08"} -->
 
