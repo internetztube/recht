@@ -838,6 +838,16 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 (4) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können Pensionen zurückgehalten werden.
 (5) Die Pensionen und das Übergangsgeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
 
+## § 73
+<!-- {"label":"§ 73","id":"NOR12098550","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Pensionssonderzahlungen**
+§ 73. (1) Zu den in den Monaten April bzw. September bezogenen Pensionen gebührt je eine Sonderzahlung.
+(2) Wird die Pension einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Pension einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. September ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 61a zu berechnen.
+(4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Pensionen in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensionszahlung flüssigzumachen.
+(5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensionsberechtigten zu erteilen.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12098552","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
@@ -858,6 +868,13 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderung des Versicherungsträgers auf Grund der Rückforderungsbescheide ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 77 Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12098554","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
+§ 77. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+(2) Der Anspruch auf Kostenersatz gemäß § 85 Abs. 2 lit. b und c sowie auf Pflegekostenzuschuß gemäß § 98a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12098555","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -965,6 +982,39 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 **Sonderregelung für Pensionisten**
 § 84. Ist der Pensionist (§ 3 Abs. 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
+## § 85
+<!-- {"label":"§ 85","id":"NOR12098562","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Art der Leistungserbringung**
+§ 85. (1) Die Leistungen der Krankenversicherung nach diesem Bundesgesetz sind Geldleistungen oder Sachleistungen.
+(2) Geldleistungen werden erbracht,
+- a) wenn es sich um Leistungen handelt, die nach den einschlägigen Bestimmungen dieses Bundesgesetzes oder der Satzung in Geld zu gewähren sind;
+- b) wenn bei anderen Leistungen als Anstaltspflege ein Anspruch auf Sachleistung gegeben ist, der Anspruchsberechtigte jedoch die Sachleistung nicht in Anspruch nimmt, durch Kostenersätze bis zur Höhe jenes Betrages, den der Versicherungsträger bei Inanspruchnahme der Leistung als Sachleistung aufzuwenden gehabt hätte, abzüglich des vom Versicherten zu leistenden Kostenanteiles gemäß § 86 bzw. bei Heilmitteln durch Kostenersätze im Ausmaß von 80 v. H. der Kosten nach der für Privatbezieher geltenden Arzneitaxe abzüglich der Rezeptgebühr;
+- c) wenn kein Anspruch auf Sachleistung gegeben ist, durch Kostenersätze nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt, bis zur Höhe von 80 v. H. der dem Versicherten für die jeweilige Leistung erwachsenen Kosten, bzw. bei Heilmitteln durch Kostenersätze im Ausmaß von 80 v. H. der Kosten nach der für Privatbezieher geltenden Arzneitaxe, abzüglich des Betrages der Rezeptgebühr (§ 92 Abs. 3), die im Falle einer Sachleistung zu entrichten wäre.
+(3) Sachleistungen sind Leistungen, die vom Versicherungsträger durch einen Vertragspartner gegen direkte Verrechnung der vertragsmäßigen Kosten oder durch eine eigene Einrichtung erbracht werden. Der Versicherungsträger kann in seiner Satzung bestimmen, daß für Versicherte, deren Einkünfte einen in der Satzung festzusetzenden Betrag überschreiten, anstelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
+(4) Soweit vertragliche Regelungen für alle oder einzelne Gruppen von Versicherten oder für bestimmte Leistungen nicht bestehen, sind an Stelle von Sachleistungen Geldleistungen durch Kostenersätze nach Maßgabe der Bestimmungen des Abs. 2 lit. c zu gewähren. Versicherten, die vor Eintritt des vertragslosen Zustandes Anspruch auf Sachleistungen hatten, sind Kostenersätze nach Maßgabe der Bestimmungen des Abs. 2 lit. b zu gewähren. Der Versicherungsträger kann diese Kostenersätze durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
+(5) Ein Anspruch auf Sachleistungen im Sinne des Abs. 3 steht jedenfalls den Versicherten zu, deren Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausschließlich auf der Ausübung einer diese Pflichtversicherung begründenden selbständigen Erwerbstätigkeit beruht und für die eine vorläufige Beitragsgrundlage gemäß § 25a festgestellt wird.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12098563","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Kostenbeteiligung**
+§ 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20 vH von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen, skelettierte Metallprothesen und Vollmetallkronen an Klammerzähnen bei Teilprothesen anstelle der 20%igen Kostenbeteiligung höhere Zuzahlungen durch den Versicherten vorsehen.
+(2) Im Falle einer Geldleistung im Sinne der Bestimmungen des § 85 Abs. 2 lit. b ist der Kostenanteil oder die Zuzahlung vom Erstattungsbetrag in Abzug zu bringen.
+(3) Der Kostenanteil für Sachleistungen ist bei Bestehen einer diesbezüglichen Vereinbarung mit den Vertragspartnern von diesen, ansonsten nachträglich vom Versicherungsträger einzuheben. Im Falle der Einhebung durch den Versicherungsträger ist der Kostenanteil längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Der Kostenanteil kann, wenn dies der Verwaltungsvereinfachung dient, auch gemeinsam mit den Beiträgen vorgeschrieben werden, in diesem Fall wird er mit den Beiträgen fällig. Im übrigen gelten für die Einhebung des Anteiles die Bestimmungen der §§ 37 bis 42 entsprechend. Die gemäß Abs. 1 letzter Satz zu entrichtende Zuzahlung ist im Falle der Sachleistung vom Versicherten direkt an den Vertragszahnarzt (Dentisten) zu entrichten.
+(4) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
+(5) Der Versicherte hat keinen Kostenanteil zu bezahlen:
+- a) bei Sachleistungen gemäß den §§ 88, 89, 89a, 99, 101 und 102 Abs. 2 sowie bei Leistungen gemäß § 99a mit Ausnahme der Zuzahlung gemäß § 99a Abs. 7;
+- b) bei anzeigepflichtigen übertragbaren Krankheiten;
+- c) bei Dialysebehandlungen infolge Nierenerkrankungen;
+- d) bei der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit gemäß § 80 Abs. 2.
+(6) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen,
+- a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 15 S nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
+- b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vom Hauptverband der österreichischen Sozialversicherungsträger abgeschlossene vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
+- c) bei Sachleistungen, wenn durch die vom Hauptverband der österreichischen Sozialversicherungsträger abgeschlossenen vertraglichen Regelungen die Vergütung rückwirkend erhöht wird, für den auf die Erhöhung entfallenden Kostenanteil;
+- d) wenn eine besondere soziale Schutzbedürftigkeit des Versicherten vorliegt und nicht § 93 Abs. 2 anzuwenden ist.
+(7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12098564","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
@@ -1009,6 +1059,21 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden.
 (3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12098569","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Ärztliche Hilfe**
+§ 91. (1) Ärztliche Hilfe wird durch freiberuflich tätige Ärzte oder durch Ärzte in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 3c des Ärztegesetzes 1984) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+- 1. eine auf Grund ärztlicher Verschreibung erforderliche
+  - a) physiotherapeutische,
+  - b) logopädisch-phoniatrisch-audiologische oder
+  - c) ergotherapeutische
+Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
+- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
+(2) Besondere Untersuchungen, ambulant durchzuführende Operationen und Behandlungen sowie physikalische Heilbehandlung werden auch durch Krankenanstalten, die durch Landesfonds finanziert werden (landesfondsfinanzierte Krankenanstalten) und Kuranstalten gewährt.
+(3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12098570","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1063,11 +1128,37 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (2) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
 (3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
 
+## § 96
+<!-- {"label":"§ 96","id":"NOR12098574","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Kostentragung und Kostenersatz an Versicherte bei Anstaltspflege**
+§ 96. (1) Anstaltspflege ist in der allgemeinen Gebührenklasse einer Krankenanstalt zu gewähren.
+(2) Für Versicherte, die ärztliche Hilfe nur in Form von Geldleistungen gemäß § 85 Abs. 2 lit. c erhalten, kann die Satzung bestimmen, daß im Falle der Wahl einer Krankenanstalt ohne allgemeine Gebührenklasse oder der Wahl einer höheren Gebührenklasse (Sonderklasse) Kostenersätze für Sondergebühren und Operationen nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt, gewährt werden. Im Vergütungstarif können auch Pauschalsätze festgelegt werden. Diese Leistungen dürfen 80 v. H. der in Rechnung gestellten Beträge nicht überschreiten. Bei Vorliegen einer Berechtigung im Sinne des § 25 Abs. 7 und 8 entsteht die Anspruchsberechtigung auf diese Leistungen nach Ablauf von sechs Monaten ab Beginn der Berechtigung; § 105 Abs. 2 gilt entsprechend; die Frist von sechs Monaten verkürzt sich um die Dauer eines unmittelbar vor dem Beginn dieser Berechtigung bestandenen Anspruches auf Geldleistungen gemäß § 85 Abs. 2 lit. c.
+
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR12098575","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
 **Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
 § 96a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Versicherungsträger unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12098576","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu den Krankenanstalten, die über Landesfonds finanziert werden**
+§ 97. (Grundsatzbestimmung) Für die Regelung der Beziehungen des Versicherungsträgers zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12098577","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu anderen als in § 97 genannten Krankenanstalten**
+§ 98. (1) Der Erkrankte kann auch in eine andere als in § 97 genannte Krankenanstalt aufgenommen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 97 gleichzuhalten. § 149 Abs. 3 und 4 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
+(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
+
+## § 98a
+<!-- {"label":"§ 98a","id":"NOR12098578","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
+§ 98a. Wenn ein Anspruch auf Anstaltspflege als Sachleistung gegeben ist, der Anspruchsberechtigte jedoch die Sachleistung nicht in Anspruch nimmt, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten. Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12098579","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
@@ -2074,6 +2165,26 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 159. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 83.
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
+## § 160
+<!-- {"label":"§ 160","id":"NOR12098657","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Medizinische Maßnahmen**
+§ 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
+- 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202 des Allgemeinen Sozialversicherungsgesetzes;
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 412/1996)
+In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
+(2) Die Maßnahmen nach Abs. 1 werden vom Versicherungsträger als Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Versicherungsträger als Pensionsversicherungsträger kann die Gewährung der vom Versicherungsträger als Krankenversicherungsträger oder von einem anderen Krankenversicherungsträger nach Maßgabe des § 99a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des anderen Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Versicherungsträger hat in diesen Fällen dem anderen Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den anderen Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+(3) Grundsatzbestimmung. Gemäß Artikel 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß der Versicherungsträger im Rahmen der im § 148 des Allgemeinen Sozialversicherungsgesetzes geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern nach dem Allgemeinen Sozialversicherungsgesetz gleichgestellt ist.
+(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12098658","since":"1979-01-01"} -->
 
@@ -2352,6 +2463,19 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall dieser Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
 
+## § 190
+<!-- {"label":"§ 190","id":"NOR12098688","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT III**
+**Schadenersatz und Haftung**
+**Übergang von Schadenersatzansprüchen auf den Versicherungsträger**
+§ 190. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen oder für die als Familienangehörige im Rahmen der Familienversicherung bzw. als Angehörige gemäß § 83 Leistungen zu gewähren sind, den Ersatz des Schadens, der ihnen durch den Versicherungsfall erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, geht der Anspruch auf den Versicherungsträger insoweit über, als dieser Leistungen zu erbringen hat. Der Anspruch umfaßt auch die Aufwendungen des Landesfonds, die nach § 148 Z 2 des Allgemeinen Sozialversicherungsgesetzes von der Krankenanstalt in Rechnung gestellt werden. Der Versicherungsträger hat dem Landesfonds jenen Teil der Regreßeinnahmen, der nicht durch Mittel der Sozialversicherung gemäß § 447f Abs. 1 des Allgemeinen Sozialversicherungsgesetzes gedeckt ist, abzüglich eines anteilsmäßigen Verwaltungskostenersatzes für die Geltendmachung, zu überweisen. Ansprüche auf Schmerzengeld gehen auf den Versicherungsträger nicht über. Die Kosten einer Krankenbehandlung sind mit dem doppelten Betrag der für die Gewährung der ärztlichen Hilfe erwachsenen Kosten abzugelten.
+(2) Der Versicherungsträger kann Ersatzbeträge, die der Ersatzpflichtige dem Versicherten (Familienangehörigen bzw. Angehörigen) oder seinen Hinterbliebenen in Unkenntnis des Überganges des Anspruches gemäß Abs. 1 geleistet hat, auf die nach diesem Bundesgesetz zustehenden Leistungsansprüche ganz oder zum Teil anrechnen. Soweit hienach Ersatzbeträge angerechnet werden, erlischt der gemäß Abs. 1 auf den Versicherungsträger übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
+(3) Der Versicherungsträger kann einen im Sinne der Abs. 1 und 2 auf ihn übergegangenen Schadenersatzanspruch gegen eine Person, die als Dienstnehmer im Zeitpunkt des schädigenden Ereignisses in demselben Betrieb wie der Verletzte oder Getötete beschäftigt war, nur geltend machen, wenn
+- a) der Dienstnehmer den Versicherungsfall vorsätzlich oder grob fahrlässig verursacht hat oder
+- b) der Versicherungsfall durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht.
+In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruch unbeschadet der Bestimmungen des § 191 über das Zusammentreffen von Schadenersatzansprüchen verschiedener Versicherungsträger und den Vorrang eines gerichtlich festgestellten Schmerzengeldanspruches nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme geltend machen, es sei denn, daß der Versicherungsfall durch den Dienstnehmer vorsätzlich oder grob fahrlässig verursacht worden ist.
+
 ## § 191
 <!-- {"label":"§ 191","id":"NOR12098689","since":"1979-01-01"} -->
 
@@ -2376,6 +2500,21 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
 - 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR12098692","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT V**
+**Verfahren**
+§ 194. (1) Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gelten die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. zur Gewährung der Rechts- und Verwaltungshilfe im Sinne des § 360 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, insbesondere in Beitragsangelegenheiten auch die Kammern, die als gesetzliche berufliche Vertretungen der gemäß den §§ 2 und 3 Versicherten in Betracht kommen, verpflichtet sind; die Kammern sind insbesondere verpflichtet, dem Versicherungsträger auch unaufgefordert alle zur Durchführung der Versicherung erforderlichen Mitteilungen über ihre Mitglieder zu machen. Beginn und Ende der Kammermitgliedschaft eines jeden Mitgliedes sind dem Versicherungsträger unverzüglich bekanntzugeben;
+  - 2. a) an Stelle eines Antrages auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit der Antrag auf eine Pension aus den Versicherungsfällen der Erwerbsunfähigkeit auch als Antrag auf Leistungen der Rehabilitation gilt;
+  - b) an Stelle der im § 361 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes angeführten Kostenersätze und Pflegekostenzuschüsse die Kostenersätze gemäß § 85 Abs. 2 lit. b und c sowie die Pflegekostenzuschüsse gemäß § 98a zu treten haben und diese Kostenersätze von den gemäß § 77 bezugsberechtigten Personen beantragt werden können;
+- 3. als Leistungssache im Sinne des § 354 des Allgemeinen Sozialversicherungsgesetzes (Sozialrechtssache im Sinne des § 65 Z 4 des Arbeits- und Sozialgerichtsgesetzes) auch die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 117a) und die Feststellung der Erwerbsunfähigkeit (§ 133a) außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten gilt.
+(Anm.: Z 4 bis 6 aufgehoben durch BGBl. Nr. 104/1985)
+(2) Ist im Verfahren vor dem Versicherungsträger oder vor den Verwaltungsbehörden über die Versicherungspflicht strittig, ob eine freiberufliche Tätigkeit als bildender Künstler im Sinne des § 3 Abs. 3 Z. 4 gegeben ist, ist ein Gutachten des Bundesministeriums für Unterricht und Kunst (Anm. 1) einzuholen. In allen jenen Fällen, in denen keine vom Bundesminister für Unterricht und Kunst (Anm. 1) im Einvernehmen mit dem Bundesminister für soziale Verwaltung durch Verordnung bezeichnete Kunstschule absolviert wurde, hat das Bundesministerium für Unterricht und Kunst (Anm. 1) eine Kommission zu hören. Diese Kommission besteht aus einem Vertreter des Bundesministeriums für Unterricht und Kunst (Anm. 1) als Vorsitzenden und sechs Mitgliedern von Vereinigungen bildender Künstler. Die näheren Bestimmungen über die Errichtung und Tätigkeit der Kommission sowie über die Bestellung ihrer Mitglieder werden durch Verordnung des Bundesministers für Unterricht und Kunst (Anm. 1) im Einvernehmen mit dem Bundesminister für soziale Verwaltung getroffen. Diese Verordnung hat auch ein Verzeichnis der Vereinigungen bildender Künstler zu enthalten, die zur Entsendung von Mitgliedern der Kommission berufen sind. Als solche kommen Vereinigungen bildender Künstler nicht in Betracht, die sich vorwiegend mit der Förderung von wirtschaftlichen Interessen befassen und deren Satzungen die Aufnahme von Personen zulassen, die keine Gewähr für eine schöpferische Kunstentfaltung bieten.
+(________________
+Anm. 1: Z 76 der Novelle BGBl. Nr. 412/1996 lautet: „Im § 194 Abs. 2 wird jeweils der Ausdruck „Bundesministerium für Unterricht, Kunst und Sport“ mit seinen entsprechenden Endungen durch den Ausdruck „Bundesministerium für Wissenschaft, Verkehr und Kunst“ mit seinen entsprechenden Endungen und jeweils der Ausdruck „Bundesminister für Unterricht, Kunst und Sport“ mit seinen entsprechenden Endungen durch den Ausdruck „Bundesminister für Wissenschaft, Verkehr und Kunst“ mit seinen entsprechenden Endungen ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR12098693","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
