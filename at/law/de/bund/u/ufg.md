@@ -13,14 +13,14 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028825","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40043852","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **1. Abschnitt:**
-**FÖRDERUNGSZIELE**
-§ 1. Ziele der Förderung nach diesem Bundesgesetz sind
+**ZIELE**
+§ 1. Ziele dieses Bundesgesetzes sind:
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich der betrieblichen Abwässer und Gewährleistung einer ausreichenden Wasserversorgung (Siedlungswasserwirtschaft);
 - 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
-- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei anlagenbezogenen Maßnahmen im Ausland (Umweltförderung im Ausland), die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umweltschutzziele gemäß § 23 Abs. 2 dienen;
+- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß § 23 Abs. 2 und § 35 ff dienen.
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
 ## § 2
@@ -45,23 +45,27 @@ language_status: "official"
 § 4. Ein Rechtsanspruch auf Förderung besteht nicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12141261","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40043853","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Förderungsarten**
-§ 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten- und Zinsenzuschüsse oder Investitionszuschüsse, für laufende Altlastensanierungs- oder -sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch sonstige Zuschüsse, gewährt werden.
+**Mitteleinsatz**
+§ 5. Zur Erreichung der Ziele dieses Bundesgesetzes können
+- 1. Förderungen durch Gewährung von Finanzierungs- oder Investitionszuschüssen sowie für laufende Altlastensanierungs- oder sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch durch Gewährung von sonstigen Zuschüssen getätigt oder
+- 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40036083","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40043854","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Mittelaufbringung**
-§ 6. (1) Die Mittel für Förderungen und Aufträge gemäß § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4 sowie § 33a (§ 12 Abs. 8) nach diesem Bundesgesetz werden aufgebracht
-- 1. für Zwecke der Siedlungswasserwirtschaft (§ 16 ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
-- 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
-- 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
-(1a) Die Mittel für die Abwicklung der Förderungen werden aufgebracht:
-- 1. für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 37 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland und Umweltförderung im Ausland (§§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
-- 3. für Zwecke der Altlastensanierung (§§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der jeweils geltenden Fassung).
+§ 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
+- 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
+- 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
+- 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
+- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
+(1a) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
+- 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) ab dem Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 52 Abs. 5a);
+- 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
+- 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
+- 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt höchstens 283,424 Millionen €,
 - 2. im Jahr 2001 einem Barwert von insgesamt höchstens 254,355 Millionen € und in den Jahren 2002 bis 2004 jeweils einem Barwert von insgesamt höchstens 218,019 Millionen €
@@ -69,17 +73,23 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 (2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragerteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2004 neuerlich zugesagt werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
-(3) Der Aufwand für Aufträge nach § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4 sowie § 33a (§ 12 Abs. 8) ist ganz oder teilweise aus Mitteln gemäß Abs. 1, jener für die sonstigen, im Zusammenhang mit diesem Bundesgesetz stehenden Maßnahmen gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1a zu tragen.
+(2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung.
+(3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
+- 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
+- 2. Aufträge nach § 24 Z 4 und 5 sowie § 27a;
+- 3. Aufträge nach § 30 Z 3 und 4 sowie § 33a;
+- 4. Aufträge nach § 37 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2d.
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12139552","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40043855","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Kommissionen**
-§ 7. Zur Beratung des Bundesministers für Umwelt, Jugend und Familie bei der Entscheidung über Förderungsansuchen, der Erstellung der Richtlinien (§ 13) und der Förderungsprogramme werden folgende Kommissionen eingerichtet
+§ 7. Zur Beratung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
 - 1. Kommission in Angelegenheiten der Siedlungswasserwirtschaft;
 - 2. Kommission in Angelegenheiten der Umweltförderung im Inland und Umweltförderung im Ausland;
-- 3. Kommission in Angelegenheiten der Altlastensanierung.
+- 3. Kommission in Angelegenheiten der Altlastensanierung;
+- 4. Kommission in Angelegenheiten des österreichischen JI/CDM-Programms.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40028827","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
@@ -102,9 +112,9 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 (4) Die Empfehlungen einer Kommission können nur unter Anwesenheit von mindestens der Hälfte der Mitglieder mit Stimmenmehrheit verabschiedet werden. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Stimmenthaltung ist nicht zulässig. Die Beratungen und Beschlußfassungen einer Kommission sind nach der auf Vorschlag der jeweiligen Kommission zu erlassenden Geschäftsordnung vorzunehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12136479","since":"1993-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40043856","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 10. (1) Die Empfehlungen der Kommissionen für die Entscheidung über Förderungsansuchen an den Bundesminister für Umwelt, Jugend und Familie sind unter Bedachtnahme auf die entsprechenden gesetzlichen Bestimmungen, die Bestimmungen der Richtlinien, der Förderungsprogramme und der finanziellen Bedeckung zu geben.
+§ 10. (1) Die Empfehlungen der Kommissionen für die Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten an den Bundesminister für Umwelt, Jugend und Familie sind unter Bedachtnahme auf die entsprechenden gesetzlichen Bestimmungen, die Bestimmungen der Richtlinien, der Förderungs- oder Ankaufsprogramme und der finanziellen Bedeckung zu geben.
 (2) Für die Tätigkeit der Kommissionsmitglieder wird keine Entschädigung geleistet.
 (3) Die Mitglieder und Ersatzmitglieder einer Kommission sind zur gewissenhaften und objektiven Ausübung ihrer Funktion verpflichtet.
 (4) Die Mitglieder und Ersatzmitglieder einer Kommission dürfen ein als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis, das ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
@@ -135,7 +145,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40028828","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40043857","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Förderungsverfahren**
 § 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
@@ -145,10 +155,10 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 (5) Nach stattgebender Entscheidung des Bundesministers für Umwelt, Jugend und Familie hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
 (6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen.
 (7) Im Förderungsvertrag gemäß Abs. 5 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
-(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4 sowie § 33a oder von sonstigen, im Zusammenhang mit den Förderungen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere Maßnahmen zur Optimierung der Förderungen, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
+(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40028829","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40058508","since":"2003-08-21","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Richtlinien**
 § 13. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien für die Durchführung der Förderungen zu erlassen.
@@ -180,9 +190,9 @@ herzustellen.
 (6) Die vom Bundesminister für Umwelt, Jugend und Familie zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung” zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung” ersetzt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12141264","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 14","id":"NOR40043859","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 (WRG), BGBl. Nr. 215/1959 in der jeweils geltenden Fassung, erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
+§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Erfolg und Effizienz der Förderungen und Ankäufe in ökologischer und ökonomischer Hinsicht in regelmäßigen Abständen, spätestens jedoch alle drei Jahre, zu untersuchen und zu bewerten und dem Bundeskanzler und dem Bundesminister für Finanzen sowie dem Nationalrat im Rahmen des Berichts nach Abs. 4 zur Kenntnis zu bringen. Ein nach § 33e Wasserrechtsgesetz 1959 (WRG), BGBl. Nr. 215/1959 in der jeweils geltenden Fassung, erstellter Gewässerschutzbericht ist dabei zu berücksichtigen.
 (2) Berichte und Analysen der mit der Durchführung betrauten Abwicklungsstelle sind ebenfalls dem Bundeskanzler und dem Bundesminister für Finanzen umgehend zur Kenntnis zu bringen.
 (3) Der Bundesminister für Umwelt, Jugend und Familie bzw. die Abwicklungsstelle haben dem Bundeskanzler und dem Bundesminister für Finanzen über dessen Ersuchen Auskünfte in bezug auf Förderungsprogramme, Einzelförderungen und daraus erwachsende finanzielle Verpflichtungen zu erteilen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat über die Vollziehung dieses Bundesgesetzes sowie über die dem Bund daraus erwachsenden Belastungen dem Nationalrat bis spätestens 1. Juni des Folgejahres zu berichten.
@@ -195,10 +205,11 @@ herzustellen.
 (2) Die Darlehens- und Kreditverträge, für die Annuitäten- oder Zinsenzuschüsse gewährt werden, sind von den Rechtsgeschäftsgebühren befreit. Wird die Förderung aufgekündigt, so werden Darlehens- und Kreditverträge mit der Aufkündigung nach dem Gebührengesetz 1957, BGBl. Nr. 267 in der jeweils geltenden Fassung, gebührenpflichtig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12136485","since":"1993-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40043860","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 II. Abschnitt:
 **SIEDLUNGSWASSERWIRTSCHAFT**
+**Ziele**
 § 16. Ziele der Förderung von Maßnahmen zur Wasservorsorge, Wasserversorgung und Abwasserentsorgung sind
 - 1. der Schutz des ober- und unterirdischen Wassers vor Verunreinigungen, die Versorgung der Bevölkerung mit hygienisch einwandfreiem Trinkwasser sowie die Bereitstellung von Nutz- und Feuerlöschwasser;
 - 2. die Sicherstellung eines sparsamen Verbrauches von Wasser;
@@ -272,11 +283,12 @@ II. Abschnitt:
 (4) Bei der Besorgung seiner Aufgaben hat sich der Arbeitskreis der Verbindungsstelle der Bundesländer zu bedienen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40028831","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40043861","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 III. Abschnitt:
 **UMWELTFÖRDERUNG IM INLAND**
 **UND UMWELTFÖRDERUNG IM AUSLAND**
+**Ziele**
 § 23. (1) Ziele der Umweltförderung im Inland sind
 - 1. die Verwirklichung von Umweltschutzmaßnahmen, deren Erfolg die gemeinschaftsrechtlich vorgegebenen umweltrelevanten Verpflichtungen erheblich übersteigt (zB Vorzieheffekt);
 - 2. die Sicherstellung einer größtmöglichen Verminderung von Emissionen;
@@ -286,7 +298,7 @@ III. Abschnitt:
 - 2. die Umsetzung von nationalen, gemeinschaftsrechtlichen oder internationalen Klimaschutzzielen durch Maßnahmen im Ausland gemäß § 24 Z 6 lit. b.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40028832","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40043862","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Förderungsgegenstand**
 § 24. Es können gefördert werden
@@ -300,10 +312,10 @@ III. Abschnitt:
 - 5. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Studien, Gutachten, generelle Projekte und Detailprojekte, die im Zusammenhang mit den in Z 1 bis 3 genannten Maßnahmen notwendig sind, einschließlich der hiefür erforderlichen Vorleistungen und Versuche;
 - 6. materielle und immaterielle Leistungen im Rahmen der Vorbereitung oder Durchführung anlagenbezogener Investitionen
   - a) in der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien oder der Republik Ungarn, die der Reinhaltung der Luft oder der Gewässer dienen und durch die wesentliche umweltbelastende Auswirkungen auf Österreich vermindert oder hintangehalten werden;
-  - b) in Ländern, mit denen bilaterale Abkommen zur Reduktion von Emissionen klimarelevanter Gase existieren, die zur Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Reduktionsziele gesetzt werden, sofern die Reduktionseinheiten für Österreich anrechenbar sind. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft und Arbeit jene Länder, in denen diese Leistungen gefördert werden können, per Verordnung festzulegen.
+  - b) in Ländern, mit denen bilaterale Abkommen zur Reduktion von Emissionen klimarelevanter Gase existieren, die zur Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Reduktionsziele gesetzt werden, sofern die Reduktionseinheiten für Österreich anrechenbar sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40028833","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40043863","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
@@ -311,7 +323,7 @@ III. Abschnitt:
 - 2. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Regionalstudien, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen oder Unternehmen erstellt werden.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
-(4) Für die Bereitstellung von Förderungsmitteln im Rahmen der Umweltförderung im Ausland sind die Prüfkriterien für Maßnahmen in Österreich sinngemäß anzuwenden, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind.
+(4) Für die Bereitstellung von Förderungsmitteln im Rahmen der Umweltförderung im Ausland sind die Prüfkriterien für Maßnahmen in Österreich sinngemäß anzuwenden, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind. Für Maßnahmen gemäß § 24 Z 6 lit. b sind darüber hinaus die Prüfkriterien des österreichischen JI/CDM-Programms (§ 35 ff) sinngemäß anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40028834","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
@@ -355,10 +367,11 @@ III. Abschnitt:
 - 5. je einem Vertreter der im Hauptausschuß des Nationalrates vertretenen parlamentarischen Klubs.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12136499","since":"1993-04-01"} -->
+<!-- {"label":"§ 29","id":"NOR40043864","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 IV. Abschnitt:
 **ALTLASTENSANIERUNG**
+**Ziele**
 § 29. Förderungsziele der Altlastensanierung sind
 - 1. Sanierung von Altlasten mit dem größtmöglichen ökologischen Nutzen unter gesamtwirtschaftlich vertretbarem Kostenaufwand;
 - 2. Sicherung von Altlasten, wenn diese unter Bedachtnahme auf die Gefährdung vertretbar ist und eine Sanierung derzeit nicht oder nur mit unverhältnismäßig hohem Aufwand durchführbar ist;
@@ -386,17 +399,16 @@ IV. Abschnitt:
 - 5. das Verursacherprinzip berücksichtigt wird.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12139549","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40043865","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Förderungswerber**
 § 32. Ein Ansuchen auf Förderung kann gestellt werden von
 - 1. einer Gemeinde oder einem Gemeindeverband;
 - 2. einem Abfallverband;
 - 3. einem Land;
-- 4. einem Unternehmen, dessen überwiegender Unternehmensgegenstand die Altlastensanierung und die Abfallbehandlung ist;
-- 5. dem Eigentümer oder Verfügungsberechtigten
+- 4. dem Eigentümer oder Verfügungsberechtigten
 einer Liegenschaft, auf der sich eine Altlast befindet;
-- 6. dem Verpflichteten gemäß §§ 79, 83 Gewerbeordnung - GewO, BGBl. Nr. 194/1994, in der geltenden Fassung, §§ 21a, 31 und 138 Wasserrechtsgesetz 1959 - WRG 1959, BGBl. Nr. 215/1959, in der geltenden Fassung oder § 32 Abfallwirtschaftsgesetz - AWG, BGBl. Nr. 325/1990, in der geltenden Fassung;
+- 6. dem Verpflichteten gemäß §§ 79, 83 Gewerbeordnung GewO, BGBl. Nr. 194/1994, in der geltenden Fassung, §§ 21a, 31 und 138 Wasserrechtsgesetz 1959 WRG 1959, BGBl. Nr. 215/1959, in der geltenden Fassung oder § 32 Abfallwirtschaftsgesetz AWG, BGBl. Nr. 325/1990, in der geltenden Fassung;
 - 7. Institutionen oder Personen, die zur Durchführung von Studien, Projekten und deren Publikation, die im Zusammenhang mit der Altlastensanierung oder Altlastensicherung notwendig sind, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien, befähigt sind.
 
 ## § 33
@@ -435,31 +447,128 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Kommission berät den Bundesminister für Umwelt, Jugend und Familie auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung sowie der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40028838","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40043866","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-V. Abschnitt:
-**VOLLZIEHUNG**
-§ 35. Mit der Vollziehung dieses Bundesgesetzes sind
-- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen
-  - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1, der Richtlinien nach § 13 Abs. 2 sowie der Verordnung nach § 24 Z 6 lit. b;
-  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend Siedlungswasserwirtschaft, Umweltförderung im Inland und Umweltförderung im Ausland, hinsichtlich der Richtlinien nach § 13 Abs. 3 sowie der Verordnung nach § 24 Z 6 lit. b;
-- 2. der Bundesminister für Finanzen hinsichtlich § 15;
-- 3. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Übrigen
-betraut.
+**V. Abschnitt**
+**Österreichisches JI/CDM-Programm**
+**Ziel**
+§ 35. Ziel dieses Programms ist es, mit der Anwendung der im Protokoll von Kyoto zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen vorgesehenen projektbezogenen flexiblen Mechanismen “Gemeinsame Umsetzung - Joint Implementation” und “Mechanismus für umweltverträgliche Entwicklung - Clean Development Mechanism” (JI- und CDM-Programm) im Rahmen der nationalen Ziele des Klimaschutzes und im Einklang mit den Zielen der Nachhaltigkeit einen Beitrag zur Erreichung des österreichischen Reduktionsziels von 13% der Emissionen von Treibhausgasen gemäß Anhang II der Entscheidung des Rates der Europäischen Gemeinschaft vom 25. April 2002 über die Ratifikation des Kyoto-Protokolls durch die Gemeinschaft zu leisten. Soweit Projekte in Entwicklungsländern durchgeführt werden, sind die Ziele und Prinzipien der österreichischen Entwicklungspolitik gemäß § 1 des Bundesgesetzes über die Entwicklungszusammenarbeit, BGBl. I Nr. 49/2002, zu berücksichtigen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12136506","since":"1993-04-01"} -->
+<!-- {"label":"§ 36","id":"NOR40043867","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-VI. Abschnitt:
-**PERSONALÜBERGANG**
-§ 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
+**Begriffsbestimmungen**
+§ 36. (1) „Gemeinsame Umsetzung“ bezeichnet die gemeinsame Durchführung von emissionsreduzierenden Projekten durch zwei Vertragsparteien gemäß der Anlage I des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen, BGBl. Nr. 414/1994.
+(2) „Mechanismus für umweltverträgliche Entwicklung“ bezeichnet die Durchführung von Projekten in einer Vertragspartei, die nicht der Anlage I des Rahmenübereinkommens angehört.
+(3) Eine Emissionsreduktionseinheit entspricht einer metrischen Tonne Kohlendioxid-Äquivalent, berechnet unter Verwendung der globalen Erwärmungspotentiale gemäß Entscheidung 2/CP.3 der Vertragsparteienkonferenz des Rahmenübereinkommens.
+(4) Anbieter im Sinne dieses Gesetzes bezeichnet jede natürliche oder juristische Person, die dem österreichischen JI/CDM-Programm die Ansprüche auf Emissionsreduktionseinheiten aus einem Projekt zum Kauf anbietet.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40036084","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 37","id":"NOR40043868","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Gegenstand des Programms**
+§ 37. (1) Gegenstand des Programms ist der Ankauf von Emissionsreduktionseinheiten aus Projekten, die zur Vermeidung oder Verringerung von Emissionen von Treibhausgasen im Sinne der relevanten völkerrechtlich verbindlichen Übereinkünfte führen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann Ansprüche auf Emissionsreduktionseinheiten, die aus Projekten gemäß Abs. 1 resultieren, mit Mitteln des Programms zur Erfüllung des österreichischen Reduktionsziels (§ 35) ankaufen.
+(3) Immaterielle Leistungen, wie etwa Grundsatzkonzepte, Studien, Gutachten, generelle Projekte und Detailprojekte, die im Zusammenhang mit den in Abs. 1 genannten Projekten erforderlich sind, einschließlich der hierfür erforderlichen Vorleistungen und Versuche, können aus Mitteln des Programms unterstützt werden.
+(4) Ansprüche auf Emissionsreduktionseinheiten aus Projekten, die Gegenstand der Förderung gemäß § 24 Z 6 lit. b sind, sind nicht Gegenstand dieses Programms.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40043869","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Anerkennung als JI/CDM-Projekt**
+§ 38. Die Anerkennung eines Projekts als JI- oder CDM-Projekt erfolgt durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Sie setzt jedenfalls voraus, dass das Projekt die in den relevanten völkerrechtlich verbindlichen Übereinkünften und in den Richtlinien gemäß § 43 festgelegten Kriterien erfüllt.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40043870","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Voraussetzungen für den Ankauf von Ansprüchen auf**
+**Emissionsreduktionseinheiten**
+§ 39. (1) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 setzt zusätzlich zu den in § 38 genannten Erfordernissen voraus, dass
+- 1. das Gastland dem Projekt und im Fall von JI dem Transfer von Emissionsreduktionseinheiten verbindlich zustimmt;
+- 2. die Reduktionseinheiten für Österreich anrechenbar sind;
+- 3. die Maßnahme den Anforderungen der Richtlinien (§ 43) entspricht;
+- 4. die Finanzierung der Maßnahme unter Berücksichtigung des Ankaufs der Ansprüche auf Emissionsreduktionseinheiten sichergestellt ist;
+- 5. die Ziele und Prinzipien der österreichischen Entwicklungspolitik berücksichtigt werden, sofern das Projekt in einem Entwicklungsland durchgeführt wird.
+(2) Nähere Bestimmungen insbesondere betreffend die Projektkriterien und die bevorzugten Projekttypen sind in den Richtlinien gemäß § 43 zu regeln.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Mitteln des Programms Beteiligungen an Fonds (wie zB Kohlenstofffonds, Kohlenstofffazilitäten bei internationalen Finanzierungsinstitutionen wie EBRD, Weltbank ua.) zum Ankauf von Emissionsreduktionen aus JI- und CDM-Projekten eingehen. Die näheren Bedingungen für die Beteiligung an derartigen Fonds sind in den Richtlinien gemäß § 43 zu regeln.
+(4) Die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Ankauf von Ansprüchen auf Reduktionseinheiten aus einem Projekt gemäß § 37 Abs. 1 bedeutet gleichzeitig die Anerkennung des Projekts als JIoder CDM-Projekt durch die Republik Österreich.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40043871","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 40. Der Anbieter hat sich bei Anbotslegung und in der Folge über den gesamten Zeitraum der Abwicklung hin zu verpflichten, die gemäß § 46 betraute Abwicklungsstelle darüber zu informieren, ob für das Projekt Unterstützungsleistungen österreichischer oder ausländischer Institutionen, wie Förderungen oder Garantien, beantragt oder gewährt werden. Dies ist auch der Kommission gemäß § 45 mitzuteilen. Die Abwicklungsstelle ist verpflichtet, die mit der Abwicklung dieser finanziellen Unterstützung betrauten Institutionen über den beabsichtigten oder erfolgten Ankauf von Ansprüchen auf Emissionsreduktionseinheiten nach diesem Bundesgesetz zu benachrichtigen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40043872","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 41. Ein Rechtsanspruch des Anbieters auf den Ankauf von Ansprüchen auf Emissionsreduktionseinheiten aus Mitteln des JI/CDM-Programms besteht nicht.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40043873","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Verfahren**
+§ 42. (1) Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten können von jeder natürlichen oder juristischen Person, die Projekte gemäß § 37 Abs. 1 durchführt oder an solchen Projekten beteiligt ist, unter Anschluss der erforderlichen Unterlagen bei der Abwicklungsstelle vorgelegt werden.
+(2) Die Bestimmungen des § 12 Abs. 2 bis 8 sind unbeschadet des Abs. 3 sinngemäß anzuwenden.
+(3) Soweit der Anbieter für das Projekt gleichzeitig ein Ansuchen auf eine staatliche Garantie bei der Austria Wirtschaftsservice GmbH oder im Wege der Oesterreichischen Kontrollbank AG stellt, können die Unterlagen auch bei diesen Stellen eingereicht werden. In diesen Fällen übermittelt die Einreichstelle die Anbote gemäß diesem Programm an die Abwicklungsstelle. Diese bezieht die Prüfergebnisse der Einreichstellen hinsichtlich jener Aspekte des Anbots, die im Rahmen der Bearbeitung des Garantieansuchens von der Einreichstelle geprüft werden, in die Bewertung des Anbots ein.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40043875","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 44. Die Abwicklungsstelle hat in ihre Tätigkeit, insbesondere bei der Projektidentifikation und Projektauswahl, die relevanten Finanzierungs- und Garantieinstitutionen, die für die Abwicklung staatlicher Entwicklungszusammenarbeit zuständigen Stellen sowie andere Institutionen, die über Expertise im Bereich der projektbezogenen Mechanismen des Kyoto-Protokolls verfügen, einzubeziehen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40043876","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Kommission**
+§ 45. Die gemäß § 7 Z 4 (österreichisches JI/CDM-Programm) eingerichtete Kommission besteht aus
+- 1. zwei Vertretern des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 2. je einem Vertreter
+  - a) des Bundeskanzleramtes;
+  - b) des Bundesministeriums für auswärtige Angelegenheiten;
+  - c) des Bundesministeriums für Wirtschaft und Arbeit;
+  - d) des Bundesministeriums für Finanzen;
+  - e) des Bundesministeriums für Verkehr, Innovation und Technologie;
+- 3. je einem Vertreter
+  - a) der Wirtschaftskammer Österreich;
+  - b) der Bundesarbeitskammer;
+  - c) des Österreichischen Gewerkschaftsbundes;
+  - d) der Präsidentenkonferenz der Landwirtschaftskammern;
+  - e) der Industriellenvereinigung;
+- 4. einem Vertreter der Länder,
+- 5. je einem Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40043878","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Registerstelle**
+§ 47. Mit der Führung des nationalen Registers ist eine geeignete Stelle (Registerstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, die Registerstelle und deren Aufgaben per Verordnung festzulegen und einen Vertrag für die inhaltliche Ausgestaltung der Tätigkeit der Registerstelle abzuschließen. Dabei gelten die Bestimmungen gemäß § 11 Abs. 2 bis 6 sinngemäß.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40043880","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Abschnitt VI**
+**VOLLZIEHUNG**
+§ 49. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen
+  - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2 und 4 und § 43;
+  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Umweltförderung im Inland und Umweltförderung im Ausland und § 43;
+  - c) mit dem Bundesminister für auswärtige Angelegenheiten hinsichtlich der Richtlinien nach § 43;
+- 2. der Bundesminister für Finanzen hinsichtlich § 15;
+- 3. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Übrigen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40043881","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Abschnitt VII**
+**PERSONALÜBERGANG**
+§ 50. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40043882","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
-§ 37. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
+§ 51. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
 (2) Der Fonds wird mit Inkrafttreten dieses Bundesgesetzes vom Bundesminister für Umwelt, Jugend und Familie vertreten. Dabei hat sich der Bundesminister für Umwelt, Jugend und Familie zur Abwicklung der Geschäfte der gemäß § 11 betrauten Abwicklungsstelle als Geschäftsführung zu bedienen.
 (3) Die Aufgaben der Wasserwirtschaftsfondskommission (§ 21 WBFG) werden von der Kommission in Angelegenheiten der Siedlungswasserwirtschaft (§ 7 Z 1) wahrgenommen.
 (4) Der Fonds kann
@@ -481,15 +590,22 @@ VII. Abschnitt:
 (10) Bei der Zusicherung von Förderungen nach diesem Bundesgesetz sind die Bestimmungen des WBFG, des Umweltfondsgesetzes und des UWFG nicht mehr anzuwenden. § 2 Abs. 1 Z 1 bis 5 und Z 10 bis 12 UWFG sind ab 1. Jänner 1993 nicht mehr anzuwenden.
 (11) Für Anträge gemäß § 12 WBFG, die vor dem 31. Dezember 1992 beim Fonds eingelangt sind, ist in den Richtlinien gemäß § 13 dieses Bundesgesetzes ein vereinfachtes Verfahren vorzusehen. Die Höhe der Förderung ist dafür zunächst in dem voraussichtlich zu erwartenden Ausmaß abzuschätzen, sie hat jedoch mindestens 20% der förderbaren Investitionskosten zu betragen. Stellt sich bei der endgültigen Festlegung heraus, daß die vorläufig geschätzte Förderungshöhe über oder unter der endgültigen Förderungshöhe liegt, so sind die Annuitätenzuschüsse entsprechend anzupassen und bereits ausbezahlte zu hohe Förderungsbeträge zurückzubezahlen. Werden die auf Grund dieser Richtlinie erforderlichen Unterlagen nicht bis zum 31. Dezember 1995 vorgelegt, so ist nach Setzung einer angemessenen Nachfrist das Förderungsausmaß in diesen Fällen endgültig auf 20% der förderbaren Investitionskosten festzulegen.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR40028840","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+## § 52
+<!-- {"label":"§ 52","id":"NOR40043883","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Geschlechtsneutrale Funktionsbezeichnungen**
+§ 52. Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40043884","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
-§ 38. (1) Dieses Bundesgesetz tritt am 1. April 1993 in Kraft.
-(2) § 6 Abs. 2a in der Fassung BGBl. I Nr. 96/1997 tritt mit 1. Jänner 1996 in Kraft.
-(3) § 11 Abs. 2 zweiter Satz und Abs. 11 treten mit Inkrafttreten des BGBl. I Nr. 96/1997 außer Kraft.
-(4) § 11 Abs. 2 erster Satz in der Fassung BGBl. Nr. 185/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
-(5) § 11 Abs. 1 und § 37 Abs. 2 zweiter Satz, jeweils in der Fassung BGBl. I Nr. 96/1997, treten mit 1. Jänner 1998 in Kraft.
-(6) § 6 Abs. 2 lit. a und lit. b, § 6 Abs. 2a sowie § 37 Abs. 5a und Abs. 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
-(6) (Anm.: richtig (7)) § 11 Abs. 1 in der Fassung BGBl. I Nr. 47/2002 tritt mit 1. Jänner 2004 in Kraft.
-(7) (Anm.: richtig (8)) Die Betragsänderung im zweiten Satz des § 21 tritt mit 1. Jänner 2002 in Kraft.
+§ 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
+(2) § 6 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1997 tritt mit 1. Jänner 1996 in Kraft.
+(3) § 6 Abs. 2 lit. a und lit. b, § 6 Abs. 2a sowie § 37 Abs. 5a und Abs. 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) § 11 Abs. 1 und § 37 Abs. 2 zweiter Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1997, treten mit 1. Jänner 1998 in Kraft.
+(5) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 tritt mit 1. Jänner 2004 in Kraft.
+(6) § 11 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
+(7) § 11 Abs. 2 zweiter Satz und Abs. 11 tritt mit In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 96/1997 außer Kraft.
+(8) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 tritt mit 1. Jänner 2002 in Kraft.
+(9) § 1 Einleitung und Z 3, § 5, § 6 Abs. 1, 1a, 2b (Anm.: richtig: 2d) und Abs. 3, § 7, § 10 Abs. 1, § 12 Abs. 8, § 13 Abs. 5 und 6, § 14 Abs. 1, § 24 Z 6 lit. b, § 25 Abs. 4, § 32 Z 4, § 35 bis § 49 sowie § 52 und 53, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, treten mit dem Tag nach der Kundmachung in Kraft.
