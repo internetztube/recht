@@ -30,11 +30,6 @@ language_status: "official"
 
 § 3. Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung kann verstaatlichte Anteilsrechte, Unternehmungen und Betriebe mit Zustimmung des Hauptausschusses des Nationalrates veräußern, soferne es mit dem Staatsinteresse vereinbar ist. Bei Veräußerungen sind Gebietskörperschaften, sonstige öffentlich-rechtliche Körperschaften sowie Erwerbs- und Wirtschaftsgenossenschaften vorzugsweise zu berücksichtigen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12068237","since":"1946-09-17"} -->
-
-§ 4. Die Eingänge aus Kaufpreisen und Erträgen der verstaatlichten Anteilsrechte, Unternehmungen und Betriebe sind, soweit sie nicht zu Entschädigungen verwendet werden, einem Investitionsfonds für verstaatlichte Unternehmungen zuzuweisen, der vom Bundesministerium für Vermögenssicherung und Wirtschaftsplanung verwaltet wird.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12068238","since":"1946-09-17"} -->
 
