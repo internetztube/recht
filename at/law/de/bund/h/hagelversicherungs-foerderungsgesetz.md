@@ -33,6 +33,12 @@ language_status: "official"
 § 4. Die Überprüfung der bedingungsgemäßen Verwendung der gesamten Beihilfe bleibt dem Bund vorbehalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261320","since":"1961-07-21","amended_by":"BGBl. Nr. 186/1961"} -->
+<!-- {"label":"§ 5","id":"NOR40261321","since":"1963-12-14","amended_by":"BGBl. Nr. 289/1963"} -->
 
-§ 5. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+§ 5. (1) Die Österreichische Hagelversicherungsanstalt kann in ihren Bilanzen aus einem allfälligen Gewinn zur Deckung von Verlusten jeweils Beträge einer Rücklage steuerfrei zuführen, bis diese die Höhe der zweifachen Eigenbehaltsprämie des mit dem Bilanzstichtag abgeschlossenen Geschäftsjahres erreicht oder nach Entnahme zur Deckung von Wertminderungen oder sonstigen Verlusten wieder erreicht hat. Eine Zuführung zu einer Rücklage zum Ausgleich des schwankenden Jahresbedarfes findet daneben nicht statt.
+(2) Die in der Bilanz der Österreichischen Hagelversicherungsanstalt ausgewiesene Verlustrücklage ist auf die Rücklage gemäß Abs. 1 anzurechnen. Die vor Inkrafttreten dieses Bundesgesetzes erfolgten Zuführungen zu dieser Verlustrücklage sind im Jahre ihrer Zuführung bei Ermittlung des steuerpflichtigen Einkommens abzugsfähig.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40261323","since":"1963-12-14","amended_by":"BGBl. Nr. 289/1963"} -->
+
+§ 6. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
