@@ -189,7 +189,7 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12109201","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 12a","id":"NOR12114545","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -1227,43 +1227,76 @@ Schilling
 (7) Wird ein außerordentlicher Universitätsprofessor zum ordentlichen Universitäts(Hochschul)professor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem 12 Jahre übersteigenden Ausmaß als ordentlicher Universitäts(Hochschul)professor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (8) § 12 ist auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden; diese Bestimmungen sind jedoch bei Ordentlichen Universitäts(Hochschul)professoren, die aus einem anderen Dienstverhältnis als Bundesbeamter zum Ordentlichen Universitäts(Hochschul)professor überstellt wurden, hinsichtlich der Festsetzung der besoldungsrechtlichen Stellung im früheren Dienstverhältnis anzuwenden.
 
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR12113282","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Gehalt der Universitäts(Hochschul)dozenten
+§ 48a. (1) Das Gehalt des Universitäts(Hochschul)dozenten (§ 154 Z 1 lit. b und Z 2 lit. b BDG 1979) beträgt:
+--------------------------------------------------------------
+in der Gehaltsstufe Schilling
+--------------------------------------------------------------
+1 -
+2 23 583
+3 24 366
+4 25 145
+5 31 025
+6 32 925
+7 34 823
+8 36 723
+9 38 624
+10 40 524
+11 42 424
+12 44 325
+13 46 225
+14 48 129
+15 50 403
+16 53 040
+17 55 677
+18 58 314
+(2) Das Gehalt des Universitäts(Hochschul)dozenten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 2.
+(3) Bei der Überstellung eines Universitäts(Hochschul)assistenten mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitäts(Hochschul)dozent zurückgelegt hätte.
+(4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitäts(Hochschul)dozenten zunächst zum Universitäts(Hochschul)assistenten ernannt worden wäre.
+
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12111544","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 49a","id":"NOR12113284","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Dienstzulage (Forschungszulage)
 § 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
-(2) Die Ansprüche nach § 48 Abs. 2 werden durch Abs. 1 nicht berührt.
-(3) Die Dienstzulage (Forschungszulage) beträgt in Hundertsätzen
+(2) Die Ansprüche nach § 49 Abs. 2 werden durch Abs. 1 nicht berührt.
+(3) Die Dienstzulage (Forschungszulage) beträgt in Prozentsätzen
 des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
 Allgemeinen Verwaltung für
-1. Ordentliche Universitäts(Hochschul)professoren sowie
-Außerordentliche Universitätsprofessoren gemäß § 154
-Z 1 lit. a und b und Z 2 lit. a BDG 1979 ........... 17,45%,
-2. Universitäts(Hochschul)assistenten gemäß § 154 Z 1
-lit. c und d und Z 2 lit. b und c BDG 1979 ......... 10,91%.
+1. Universitäts(Hochschul)professoren gemäß § 154
+Z 1 lit. a und Z 2 lit. a
+BDG 1979 sowie Universitäts(Hochschul)dozenten
+gemäß § 154 Z 1 lit. b und Z 2 lit. b .............. 17,45%,
+2. Universitäts(Hochschul)assistenten gemäß § 154
+Z 1 lit. c und Z 2 lit. c
+BDG 1979 ........................................... 10,91%.
 
 ## § 49b
-<!-- {"label":"§ 49b","id":"NOR12103565","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
+<!-- {"label":"§ 49b","id":"NOR12113285","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Aufwandsentschädigung
 § 49b. Dem Hochschullehrer gebührt eine Aufwandsentschädigung. Sie
 beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der
 Dienstklasse V der Beamten der Allgemeinen Verwaltung für
-1. Ordentliche Universitäts(Hochschul)professoren sowie
-Außerordentliche Universitätsprofessoren gemäß § 154
-Z 1 lit. a und b und Z 2 lit. a BDG 1979 ............ 4,00 vH,
-2. Universitäts(Hochschul)assistenten gemäß § 154 Z 1
-lit. c und d und Z 2 lit. b und c BDG 1979 .......... 3,50 vH.
+1. Universitäts(Hochschul)professoren gemäß § 154
+Z 1 lit. a und Z 2 lit. a
+BDG 1979 sowie Universitäts(Hochschul)dozenten
+gemäß § 154 Z 1 lit. b und Z 2 lit. b ............ 4,00%,
+2. Universitäts(Hochschul)assistenten gemäß § 154
+Z 1 lit. c und Z 2 lit. c
+BDG 1979 ......................................... 3,50%.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12110171","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 50","id":"NOR12113286","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Dienstalterszulage
-§ 50. (1) Dem Universitäts(Hochschul)assistenten gebührt eine Dienstalterszulage nach § 56 Abs. 1.
-(2) Dem außerordentlichen Universitätsprofessor oder ordentlichen Universitäts(Hochschul)professor, der als außerordentlicher Universitätsprofessor oder ordentlicher Universitäts(Hochschul)professor des Dienststandes vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage.
-(3) Die Dienstalterszulage des außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen, die Dienstalterszulage des ordentlichen Universitäts(Hochschul)professors beträgt 7 445 S.
-(4) Hat der Universitäts(Hochschul)professor im Zeitpunkt der Emeritierung mindestens zwei Jahre in der höchsten Gehaltsstufe verbracht, so gebührt ihm die Dienstalterszulage mit diesem Zeitpunkt im halben Ausmaß.
-(5) In den Fällen der Abs. 2 und 4 sind die Bestimmungen der §§ 8 und 10 sinngemäß anzuwenden.
+§ 50. (1) Dem Universitäts(Hochschul)assistenten gebührt eine Dienstalterszulage gemäß § 56 Abs. 1.
+(2) Dem Universitäts(Hochschul)dozenten, dem Universitätsprofessor (§ 21 UOG 1993), dem Außerordentlichen Universitätsprofessor und dem Ordentlichen Universitäts(Hochschul)professor, der in seiner Verwendungsgruppe im Dienststand vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
+(3) Die Dienstalterszulage des Universitäts(Hochschul)dozenten und des Außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen.
+(4) Die Dienstalterszulage des Universitätsprofessors (§ 21 UOG 1993) und des Ordentlichen Universitäts(Hochschul)professors beträgt 7 445 S.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR12098319","since":"1978-01-01","amended_by":"BGBl. Nr. 345/1978"} -->
@@ -1275,30 +1308,23 @@ Universitäts(Hochschul)professoren
 (3) Mit Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12111241","since":"1996-10-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 51","id":"NOR12113288","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-Kollegiengeld an Universitäten
-§ 51. (1) Ordentlichen und außerordentlichen Universitätsprofessoren sowie Universitätsassistenten, die zur verantwortlichen Mitarbeit bei Lehrveranstaltungen herangezogen werden (§ 184 Abs. 2 BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
-(2) Die Kollegiengeldabgeltung für die im Abs. 1 angeführten Universitätsprofessoren besteht aus einem Grundbetrag und Zuschlägen.
-- a) Der Grundbetrag gebührt in voller Höhe nach einer tatsächlichen Lehrtätigkeit von wenigstens sechs Wochenstunden im Semester und beträgt ab 1. Oktober 1973 12 000 S im Semester. Die Kollegiengeldabgeltung erhöht sich jeweils mit 1. Oktober des folgenden Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangenen Jahr ansteigt.
-- b) Zum Grundbetrag kommt ein Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen der Lehrtätigkeit von sechs Wochenstunden im Semester wenigstens zwei Wochenstunden für Seminare, Privatissima, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen aufgewendet hat.
-- c) Zum Grundbetrag kommt ein weiterer Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen seiner Lehrbefugnis wenigstens acht Wochenstunden abgehalten hat und davon wenigstens vier Stunden auf Seminare, Privatissima, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen entfallen sind.
-- d) Zum Grundbetrag kommt ein Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen seiner Lehrbefugnis wenigstens 10 Wochenstunden abgehalten hat und davon wenigstens vier Wochenstunden auf Seminare, Übungen, Arbeitsgemeinschaften, Repetitorien, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen entfallen sind. Liegen auch die Voraussetzungen der lit. b oder c vor, so gebühren die Zuschläge nach lit. b oder c zusätzlich zum Zuschlag nach lit. d.
-(3) Lehrveranstaltungen, die der Universitätsprofessor gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975 - UOG, § 19 Abs. 2 Z 1 lit. a bis e des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993 - UOG 1993) abhält, sind auf die im Abs. 2 genannte Zahl der Wochenstunden anteilsmäßig anzurechnen.
-(4) Lehrveranstaltungen, die der Universitätsprofessor gemeinsam mit verantwortlich tätigen Universitätsassistenten (Vertragsassistenten) oder mit anderen verantwortlich tätigen wissenschaftlichen Beamten abhält, sind dem Universitätsprofessor auf die in Abs. 2 genannten Wochenstundenzahlen zur Gänze anzurechnen, falls er persönlich während der ganzen angekündigten Zeit tätig war und er selbst eine Gruppe im Sinne des Abs. 8 lit. c oder e angeleitet und betreut hat; trifft diese Voraussetzung nicht zu, so sind solche Lehrveranstaltungen nur auf die in Abs. 2 lit. a und d genannte Wochenstundenzahl mit einem Viertel der angekündigten Zeit der Lehrveranstaltung anzurechnen, für die in Abs. 2 lit. a genannte Wochenstundenzahl jedoch nur bis zum Höchstausmaß von zwei Stunden.
-(5) Lehrt der Universitätsprofessor weniger als sechs Wochenstunden im Semester, so vermindert sich der Grundbetrag um je 25 vH für jede auf sechs fehlende Wochenstunde im Semester. Zuschläge nach Abs. 2 lit. b, c und d gebühren in diesen Fällen nicht.
-(6) Übt der Universitätsprofessor seine Lehrtätigkeit nur während eines Teiles des Semesters aus, so vermindert sich die Kollegiengeldabgeltung nach dem Verhältnis seiner tatsächlichen Lehrtätigkeit zu seiner auf das ganze Semester bezogenen vollen Lehrverpflichtung.
-(7) Wenn nach den Studienvorschriften Lehrveranstaltungen eines Fachgebietes auf zwei Semester eines Studienjahres ungleich verteilt sind, ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der gemäß Abs. 1 bis 4 anrechenbaren Wochenstundenzahl im Studienjahr auszugehen.
-(8) Einem Universitätsassistenten, der bei Pflichtlehrveranstaltungen ohne remunerierten Lehrauftrag im Sinne des § 184 Abs. 2 BDG 1979 mitgearbeitet hat, gebührt in den nachstehend angeführten Fällen eine Kollegiengeldabgeltung in der Höhe eines Achtels des Grundbetrages gemäß Abs. 2 lit. a für jede Wochenstunde im Semester, höchstens jedoch in der Höhe des Grundbetrages.
-- a) Die Abgeltung gebührt nur für Lehrveranstaltungen, an denen wenigstens 30 Hörer teilnehmen.
-- b) Die Abgeltung gebührt für die einzige abgehaltene, zur Erfüllung des Studienplanes notwendige Pflichtveranstaltung ihrer Art. c) Ist eine dieser Pflichtveranstaltungen, soweit es sich um
-Proseminare, Übungen, Arbeitsgemeinschaften oder Repetitorien handelt, in Gruppen für je 30 Hörer abgehalten worden, so gebührt die Abgeltung jedem Assistenten, der die Lehrveranstaltungen für eine Gruppe abgehalten hat. Einem Assistenten, der eine Lehrveranstaltung in mehreren solchen Gruppen zu verschiedenen Zeiten abgehalten hat, gebührt die Abgeltung für jede Gruppe.
-- d) Verlangt eine intensiv geführte Übung aus pädagogischen Gründen nicht die Teilung der Lehrveranstaltung in mehrere Gruppen, wohl aber die Betreuung einer großen Zahl von Studierenden durch mehrere Assistenten, so gebührt die Abgeltung für eine solche Lehrveranstaltung jedem Assistenten, der während der vollen angekündigten Zeit der Lehrveranstaltung wenigstens 30 Hörer angeleitet und betreut hat.
-- e) Die Abgeltung gebührt für Übungen in Laboratorien mit besonders gefährlichen Geräten bei einer Betreuung von wenigstens 10 Hörern, falls aus Gründen der Unfallverhütung eine besonders genaue Überwachung notwendig ist.
-(9) Alle Lehrveranstaltungen eines ordentlichen oder außerordentlichen Universitätsprofessors an der eigenen oder einer anderen Fakultät oder Universität oder Akademie der bildenden Künste oder Kunsthochschule sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Remunerierte Lehraufträge nach § 43 UOG oder § 30 UOG 1993 dürfen nur für eine 10 Wochenstunden im Semester übersteigende Lehrtätigkeit, an der eigenen Fakultät und Universität überdies nur zur Vertretung eines vorübergehend unbesetzten Dienstpostens eines ordentlichen Universitätsprofessors, erteilt werden.
+Kollegiengeldabgeltung an Universitäten
+§ 51. (1) Universitätsprofessoren (§ 154 Z 1 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 1 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
+(2) Der Grundbetrag von 50 500 S gebührt für eine tatsächliche Lehrtätigkeit von acht Semesterstunden (§ 7 Abs. 3 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997). Der Grundbetrag erhöht sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
+(3) Für eine über acht Semesterstunden hinausgehende Lehrtätigkeit gebührt ein Zuschlag von 10% des Grundbetrages je Semesterstunde. Die gesamte Kollegiengeldabgeltung darf für Universitätsprofessoren 140% und für Universitätsdozenten 120% des Grundbetrages nicht übersteigen.
+(4) Der Grundbetrag vermindert sich um je 12,5% für jede auf acht fehlende Semesterstunde. Für eine Lehrtätigkeit von weniger als drei Semesterstunden gebührt keine Kollegiengeldabgeltung.
+(5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 lit. a bis e UOG 1993) oder mit einem Lehrbeauftragten abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
+(6) Erfüllt der Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
+(7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
+(8) Alle Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität oder Hochschule künstlerischer Richtung sind in die Berechnung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Hochschule künstlerischer Richtung bestätigt worden ist.
+(9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Hochschule künstlerischer Richtung sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Hochschule künstlerischer Richtung bestätigt worden ist.
+(10) Werden einem Universitätsprofessor oder Universitätsdozenten von einer anderen Fakultät, Universität oder Hochschule künstlerischer Richtung Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitäts(Hochschul)professors bestimmt sind und überdies die gesamte Lehrtätigkeit des Universitätsprofessors über zwölf Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über zehn Semesterstunden hinausgeht.
+(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12103226","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 51a","id":"NOR12114569","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Kollegiengeldabgeltung an Kunsthochschulen und an der Akademie
 der bildenden Künste
@@ -1322,7 +1348,7 @@ d I 20
 (3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Höchstbetrag nicht überschritten werden.
 
 ## § 51b
-<!-- {"label":"§ 51b","id":"NOR12111210","since":"1994-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 51b","id":"NOR12098083","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
 
 Amtszulagen
 § 51b. (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG an Universitäten sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären an Kunsthochschulen und an der Akademie der bildenden Künste in Wien gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
@@ -1355,7 +1381,7 @@ für den Dekan 70 000 60 000 45 000 30 000
 (9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
 
 ## § 51c
-<!-- {"label":"§ 51c","id":"NOR12113899","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 51c","id":"NOR12111211","since":"1994-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 § 51c. (1) Den nicht hauptamtlichen Vizerektoren, den Dekanen, Studiendekanen, Vizestudiendekanen, Vorsitzenden der Senate, Universitätskollegien, Fakultätskollegien und der Studienkommissionen der Universitäten gebührt für die Dauer der tatsächlichen Ausübung der Funktion gemäß UOG 1993 eine Amtszulage.
 (2) Bei der Bemessung der Amtszulage ist auf die mit der betreffenden Funktion verbundene besondere Verantwortung und auf die durchschnittliche Mehrbelastung gegenüber der hauptberuflichen Funktion als Universitätslehrer Bedacht zu nehmen. Eine allfällige gänzliche oder teilweise Befreiung von den Dienstpflichten als Universitätslehrer ist zu berücksichtigen.
@@ -1365,7 +1391,7 @@ für den Dekan 70 000 60 000 45 000 30 000
 (6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12101018","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 52","id":"NOR12114570","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Besoldungsrechtliche Begünstigungen für ordentliche
 Universitäts(Hochschul)professoren
@@ -1377,8 +1403,64 @@ Universitäts(Hochschul)professoren
 (3) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschaftler oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
 (4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
 
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12113292","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Besoldungsrechtliche Begünstigungen für ordentliche
+Universitäts(Hochschul)professoren
+§ 52a. (1) Soweit es zur Gewinnung eines Wissenschaftlers oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum ordentlichen Universitäts(Hochschul)professor folgende besoldungsrechtliche Begünstigungen gewähren:
+- 1. ein höheres als das nach § 48 gebührende Gehalt;
+- 2. eine höhere als die nach den §§ 51 und 51a gebührende Kollegiengeldabgeltung;
+- 3. den Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und einen Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen.
+(2) Die Begünstigungen nach Abs. 1 Z 1 und 2 kann der Bundespräsident auch gewähren, um die Berufung eines ordentlichen Universitäts(Hochschul)professors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
+(3) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschaftler oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
+(4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12113290","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+Amtszulagen
+§ 53 (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG an Universitäten sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären an Kunsthochschulen und an der Akademie der bildenden Künste in Wien gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
+(2) Die Amtszulagengruppe richtet sich nach der Zahl der ordentlichen inskribierten Hörer des vorangegangenen Studienjahres auf Grund der Österreichischen Hochschulstatistik des Österreichischen Statistischen Zentralamtes.
+(3) Es werden zugewiesen
+------------------------------------------------------------------
+der Amtszu-
+lagengruppe I II III IV
+------------------------------------------------------------------
+Universitäten mehr als mehr als mehr als 2 000 oder
+(Hochschulen) 10 000 5 000 2 000 weniger
+mit Hörern Hörern Hörern Hörern
+------------------------------------------------------------------
+Fakultäten mehr als mehr als mehr als 2 000 oder
+mit 10 000 5 000 2 000 weniger
+Hörern Hörern Hörern Hörern
+(4) Die Amtszulage beträgt im Studienjahr
+------------------------------------------------------------------
+in der Amtszu- I II III IV
+lagengruppe -------------------------------------------------
+Schilling
+------------------------------------------------------------------
+für den Rektor 130 000 105 000 85 000 70 000
+------------------------------------------------------------------
+für den Dekan 70 000 60 000 45 000 30 000
+(5) Dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Stellvertreter des Dekans gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
+(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
+(7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
+(8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
+(9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
+
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR12113291","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+§ 53a. (1) Den nicht hauptamtlichen Vizerektoren, den Dekanen, Vizedekanen, Studiendekanen, Vizestudiendekanen, den Vorsitzenden der Senate, Universitätskollegien und Fakultätskollegien sowie den Vorsitzenden der Studienkommissionen der Universitäten gebührt für die Dauer der tatsächlichen Ausübung der Funktion gemäß UOG 1993 eine Amtszulage. Den Vorsitzenden der Studienkommissionen gebührt eine Amtszulage überdies nur nach Maßgabe des vollen Wirksamwerdens des Universitäts-Studiengesetzes.
+(2) Bei der Bemessung der Amtszulage ist auf die mit der betreffenden Funktion verbundene besondere Verantwortung und auf die durchschnittliche Mehrbelastung gegenüber der hauptberuflichen Funktion als Universitätslehrer Bedacht zu nehmen. Eine allfällige gänzliche oder teilweise Befreiung von den Dienstpflichten als Universitätslehrer ist zu berücksichtigen.
+(3) Mit dieser Amtszulage gelten alle mit der Ausübung der betreffenden akademischen Funktion verbundenen Mehrbelastungen als abgegolten.
+(4) Die jeweilige Höhe der Amtszulagen für ein Studienjahr ist durch Verordnung des für die Angelegenheiten der Universitäten zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+(5) Wird die im Abs. 1 genannte Funktion länger als einen Monat hindurch nicht ausgeübt, ruht der Anspruch auf Amtszulage bis zur Wiederausübung der Funktion.
+(6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
+
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12110480","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 54","id":"NOR12113294","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 Abfertigung
 § 54. (1) Dem Universitäts(Hochschul)assistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
@@ -1391,7 +1473,7 @@ b) bei einer tatsächlichen Verwendungsdauer
 von mehr als sechs Jahren .............. 8 Monatsbezüge
 ohne die
 Dienstzulage
-gemäß § 48 Abs. 2,
+gemäß § 49 Abs. 2,
 3. § 177 BDG 1979 ............................ 10 Monatsbezüge.
 (3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
