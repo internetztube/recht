@@ -274,6 +274,12 @@ des Betriebes zulässig ist;
 (2) Bei der Bemessung der Höhe der Geldstrafe nach Abs. 1 ist insbesondere auf den durch die Überlassung erzielten Ertrag oder sonstigen wirtschaftlichen Vorteil Bedacht zu nehmen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, zu.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12107374","since":"1993-07-10","amended_by":"BGBl. Nr. 460/1993"} -->
+
+**Inkrafttreten**
+§ 23. § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 460/1993 tritt mit 1. Juli 1993 in Kraft.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
 
