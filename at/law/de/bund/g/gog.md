@@ -96,7 +96,7 @@ Wenn bei Ernennung eines Kanzleibeamten oder Gerichtsdieners Personen übergange
 In Ansehung der Ernennung des Kanzlei- und Dienerpersonales des Obersten Gerichts- und Cassationshofes sowie in Ansehung der Ernennung der Beamten der gerichtlichen Rechnungsdepartments und Depositenämter und der Beamten und Aufseher der Gerichtshofsgefängnisse bleiben bis zur Erlassung neuer Vorschriften die bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Anordnungen in Geltung.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12000099","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 24","id":"NOR12012663","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 **Zweiter Abschnitt.**
 Gerichte Bezirksgerichte.
@@ -105,14 +105,14 @@ Jedes Bezirksgericht ist mit einem Bezirksrichter (Vorsteher des Bezirksgerichte
 Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und zwar auch für mehr als ein Drittheil der für jeden Oberlandesgerichtssprengel jeweilig systemisierten Bezirksrichterstellen (Gesetz vom 3. Juni 1894, R. G. Bl. Nr. 106, betreffend die Einreihung eines Theiles der Bezirksrichter in die VII. Rangsclasse), Landesgerichtsräthe bestellt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12000100","since":"1962-05-01","amended_by":"BGBl. Nr. 305/1961"} -->
+<!-- {"label":"§ 25","id":"NOR12012664","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 §. 25.
 (1) Dem Vorsteher des Bezirksgerichtes steht die Ausübung der dem Bezirksgerichte zukommenden Gerichtsbarkeit zu; außerdem obliegt ihm die allgemeine Dienstaufsicht. Die Einzelrichter werden auf Vorschlag des Präsidenten des Oberlandesgerichtes vom Justizminister aus der Zahl der für das Richteramt befähigten und für das betreffende Bezirksgericht ernannten richterlichen Beamten (Rathssecretäre, Adjuncten) bestellt.
 (Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12000101","since":"1965-09-01","amended_by":"BGBl. Nr. 197/1965"} -->
+<!-- {"label":"§ 26","id":"NOR12012665","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 §. 26.
 (Anm.: Aufgehoben durch Art. II BG, BGBl. Nr. 197/1965)
@@ -120,7 +120,7 @@ Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und
 (3) Die Gültigkeit der Amtshandlungen eines Einzelrichters wird dadurch nicht berührt, dass dieser Act nach der Geschäftsvertheilung von einem der anderen Einzelrichter desselben Bezirksgerichtes vorzunehmen gewesen wäre.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12000102","since":"1962-05-01","amended_by":"BGBl. Nr. 305/1961"} -->
+<!-- {"label":"§ 27","id":"NOR12012666","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 §. 27.
 (1) Mehrere Einzelrichter desselben Bezirksgerichtes vertreten sich wechselseitig in der vom Präsidenten des übergeordneten Gerichtshofes erster Instanz bestimmten Reihenfolge. Bei Verhinderung des Bezirksrichters oder bei Erledigung seiner Stelle sind, sofern nicht der Präsident des übergeordneten Gerichtshofes erster Instanz eine andere Anordnung trifft, die übrigen Einzelrichter nach ihrem Range zur Vertretung des Bezirksrichters berufen.
@@ -136,7 +136,7 @@ Welche Geschäfts- und Amtshandlungen auf den Gerichtstagen vorgenommen werden d
 Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erledigenden Geschäfte als Amtssitz des betreffenden Bezirksgerichtes.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12000105","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 30","id":"NOR12012668","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Gerichtshöfe erster Instanz.
 §. 30.
@@ -160,6 +160,13 @@ Außer den Vorsitzenden und den ständigen Mitgliedern der einzelnen Senate sind
 Dies gilt auch für Handelssenate.
 Einem Senate in Civilsachen, den Rahtskammern oder einem zur Ausübung der Strafgerichtsbarkeit berufenen Senate darf nicht mehr als ein mit dem Stimmrecht betrauter richterlicher Beamter (§. 30, Absatz 3) als Mitglied angehören.
 Für die Bildung der Gerichtshöfe des Geschwornengerichtes bleiben die Vorschriften der Strafprocessordnung in Wirksamkeit.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12000108","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+§. 33.
+Bei den Bezirksgerichten sind der selben Gerichtsabteilung sowohl die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2c und Abs. 3 JN als auch die Außerstreitangelegenheiten nach §§ 109 bis 114a JN zuzuweisen; sie sind, wenn sie wegen des Geschäftsumfanges mehreren Abteilungen zuzuweisen sind, so zu verteilen, daß alle die selben Personen (Ehegatten oder Kinder) betreffenden familienrechtlichen Angelegenheiten zu der selben Gerichtsabteilung gehören.
+Bei den Landes- und Kreisgerichten sind die im Abs. 1 genannten familienrechtlichen Angelegenheiten dem selben Rechtsmittelsenat zuzuweisen; der Abs. 1 zweiter Halbsatz ist sinngemäß anzuwenden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12000109","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
