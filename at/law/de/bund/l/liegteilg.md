@@ -54,10 +54,10 @@ II. Abschreibung.
 (2) Die Anmerkung ist gleichzeitig mit der Bewilligung der Abschreibung, spätestens aber zwei Jahre nach der Bewilligung der Anmerkung von Amts wegen zu löschen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12023812","since":"1930-04-07"} -->
+<!-- {"label":"§ 6","id":"NOR40046946","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 6. (1) Die Aufforderung ist nach den für die Zustellung von Klagen geltenden Vorschriften zuzustellen.
-(2) Die Frist für den Einspruch kann nicht erstreckt werden. Bei ihrer Berechnung dürfen Ferial-, Sonn- oder Feiertage sowie die Tage des Postenlaufes nicht abgerechnet werden. Wiedereinsetzung gegen die Versäumung der Frist findet nicht statt.
+(2) Die Frist für den Einspruch kann nicht erstreckt werden. Bei ihrer Berechnung dürfen die Tage des Postenlaufes nicht abgerechnet werden. Wiedereinsetzung gegen die Versäumung der Frist findet nicht statt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12160185","since":"1944-10-01"} -->
@@ -201,9 +201,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40021881","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40046947","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 28. (1) Erlangt das Buchgericht durch eine Mitteilung der Vermessungsbehörde oder aus Anlaß einer Verlassenschaftsabhandlung amtliche Kenntnis, daß die bücherliche Eintragung des Eigentums unterblieben ist, so hat es der säumigen Partei nach deren Einvernehmung eine Frist zu bestimmen, innerhalb welcher sie die Ordnung des Grundbuchsstandes zu bewirken oder sich über die Schritte auzuweisen hat, die sie zur Beseitigung entgegenstehender Hindernisse unternommen hat.
+§ 28. (1) Erlangt das Buchgericht durch eine Mitteilung der Vermessungsbehörde amtliche Kenntnis, daß die bücherliche Eintragung des Eigentums unterblieben ist, so hat es der säumigen Partei nach deren Einvernehmung eine Frist zu bestimmen, innerhalb welcher sie die Ordnung des Grundbuchsstandes zu bewirken oder sich über die Schritte auzuweisen hat, die sie zur Beseitigung entgegenstehender Hindernisse unternommen hat.
 (2) In gleicher Weise ist vorzugehen, wenn der Ersteher im Fall einer Zwangsversteigerung mit dem Antrag auf Einverleibung seines Eigentums und Löschung der nicht übernommenen Lasten und Rechte (§ 237 E. O.) säumig und das Exekutionsgericht zugleich Grundbuchsgericht ist; andernfalls hat das Exekutionsgericht das Grundbuchsgericht von der Säumigkeit des Erstehers zu verständigen, worauf dieses nach Absatz 1 vorzugehen hat.
 (3) Das Überschreiten der Frist, deren Einhaltung von Amts wegen zu überwachen ist, wird durch eine im vorhinein anzudrohende und im Falle der Wiederholung zu steigernde Geldstrafe bis 500 Euro geahndet.
 (4) Das Verfahren hat sich nach den Bestimmungen über das Verfahren in Angelegenheiten außer Streitsachen zu richten.
@@ -214,14 +214,6 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 28a. (1) Betreffen die angezeigten Veränderungen Grundstücke, bezüglich deren das Grundbuch bei mehreren Gerichten geführt wird, so haben diese Gerichte miteinander das Einvernehmen zu pflegen. Das Gericht, bei dem der Anmeldungsbogen eingebracht wurde, hat bei seinen Erhebungen (Vernehmungen) auch auf die bei dem anderen Gericht vorzunehmenden Amtshandlungen Bedacht zu nehmen, dem anderen Gerichte den zweiten Durchschlag oder eine Abschrift des Anmeldungsbogens und der aufgenommenen, zur Erledigung notwendigen Protokolle zu übersenden und hiebei mitzuteilen, welche Erledigung es beabsichtigt.
 (2) Sind die beiden Gerichte einig, so erlassen sie entsprechende Beschlüsse. Ist nach Ansicht beider Gerichte ein Auftrag zur Herstellung der Grundbuchsordnung zu erteilen, so obliegt das weitere Verfahren ausschließlich dem Gerichte, dessen Grundstück verkleinert werden soll.
 (3) Sind die beiden Gerichte verschiedener Meinung, so ist zunächst die Ansicht des Gerichtes maßgebend, das eine weitergehende Veränderung annimmt, zum Beispiel nicht eine Mappenberechtigung, sondern die Erteilung eines Auftrages zur Herstellung der Grundbuchsordnung beabsichtigt. Erwächst dieser Beschluß in Rechtskraft, so sind beide Gerichte an diese Entscheidung gebunden.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12023836","since":"1930-04-07"} -->
-
-§ 29. (1) Die grundbücherlichen Eintragungen, deren Grundlagen im Lauf einer Verlassenschaftsabhandlung in einer den Erfordernissen der Einverleibung entsprechenden Form festgestellt wurden, sind in Ermangelung eines entsprechenden Ansuchens der Beteiligten durch das Verlassenschaftsgericht nach Eintritt der Rechtskraft der Einantwortung von Amts wegen zu bewirken, wenn die für die Bewilligung der Eintragung erforderlichen Urkunden, soweit sie nicht Ausfertigungen der Entscheidungen des Verlassenschaftsgerichtes sind, diesem Gerichte vorliegen. Mit den von Amts wegen zu treffenden Verfügungen ist, wenn nicht eine entgegenstehende Erklärung der Beteiligten vorliegt, in der Regel (Absatz 4) bis zum Ablaufe von sechs Wochen nach Eintritt der Rechtskraft der Einantwortung innezuhalten.
-(2) Die erforderlichen Urkundenabschriften hat die Partei dem Verlassenschaftsgerichte rechtzeitig vorzulegen. Geschieht dies nicht, so sind sie von Amts wegen gegen Einhebung des Doppelten der für gerichtliche Abschriften zu entrichtenden Gebühr anzufertigen.
-(3) Wird das öffentliche Buch, in dem die Eintragungen zu vollziehen sind, nicht bei dem Verlassenschaftsgerichte geführt, so hat dieses das zuständige Buchgericht um den Vollzug der Eintragung zu ersuchen.
-(4) Wird ein Nachlaß vor der Bemessung und Sicherstellung oder Berichtigung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben eingeantwortet, so sind die bücherlichen Eintragungen im Sinne des Absatzes 1 ohne Zustimmung der Finanzbehörde von Amts wegen erst ein Jahr nach dem Tage des Einantwortungsbeschlusses vorzunehmen (§ 27 des Gesetzes vom 6. Februar 1919, St. G. Bl. Nr. 98). Wird jedoch die Berichtigung oder ausreichende Sicherstellung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben dem Gerichte von der Finanzbehörde vor Ablauf der einjährigen Frist mitgeteilt, so ist die Eintragung sofort, aber nicht vor Ablauf von sechs Wochen nach Eintritt der Rechtskraft des Einantwortungsbeschlusses einzuleiten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12023786","since":"1975-07-01"} -->
@@ -286,6 +278,14 @@ Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten
 **(Anm.: aus BGBl. Nr. 166/1961, zu § 13, BGBl. Nr. 3/1930)**
 Bei der Anwendung des § 13 Abs. 5 lit. c des Liegenschaftteilungsgesetzes sind lastenfreie Abschreibungen von einem belasteten Grundbuchskörper, die vor dem Wirksamwerden dieses Bundesgesetzes vorgenommen worden sind, solchen auf Grund des § 13 Abs. 5 lit. c des Liegenschaftsteilungesgesetzes in seiner nunmehrigen Fassung gleichzuhalten.
 
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046948","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 6 und 28, BGBl. Nr. 3/1930)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160350","since":"1998-01-01"} -->
 
@@ -300,3 +300,12 @@ Bei der Anwendung des § 13 Abs. 5 lit. c des Liegenschaftteilungsgesetzes sind 
 (Anm.: Z 2 bis 15 betreffen andere Rechtsvorschriften)
 - 16. Der Art. XI Z 3 (§ 28 LiegenschaftsteilungsG) ist auf Verhalten anzuwenden, die nach dem 31. Dezember 1997 gesetzt worden sind.
 (Anm.: Z 17 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 32 § 8
+<!-- {"label":"Art. 32 § 8","id":"NOR40047191","since":"2005-01-01"} -->
+
+**Artikel XXXII**
+**In-Kraft-Treten, Aufhebung von Gesetzen**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 28 und 29, BGBl. Nr. 3/1930)**
+§ 8. §§ 28 und 29 LiegTG in der Fassung dieses Bundesgesetzes ist auf Abhandlungsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden oder werden konnten.
