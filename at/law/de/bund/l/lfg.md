@@ -742,6 +742,25 @@ Bodeneinrichtungen.
 (1) Die Errichtung und jede Änderung einer militärischen Bodeneinrichtung, das ist eine Bodeneinrichtung auf einem Militärflugplatz, obliegt dem Bundesminister für Landesverteidigung. Dieser hat das Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr herzustellen, wenn die Höhe der Bodeneinrichtung die in § 85 Abs. 2 lit. a und b festgelegten Grenzen übersteigt oder wenn die Anlage eine optische oder elektrische Störwirkung (§ 94) hervorruft.
 (2) Die sich aus anderen gesetzlichen Bestimmungen ergebende Zuständigkeit zur Bauführung bleibt unberührt.
 
+## § 85
+<!-- {"label":"§ 85","id":"NOR12145730","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+V. Teil: Luftfahrthindernisse.
+§ 85. Begriffsbestimmung.
+(1) Innerhalb von Sicherheitszonen (§ 86) sind Luftfahrthindernisse:
+- a) Bauten oberhalb der Erdoberfläche, Anpflanzungen, verspannte Seile und Drähte sowie aus der umgebenden Landschaft herausragende Bodenerhebungen,
+- b) Verkehrswege sowie Gruben, Kanäle und ähnliche Bodenvertiefungen.
+(2) Außerhalb von Sicherheitszonen sind Luftfahrthindernisse die in Abs. 1 lit. a bezeichneten Anlagen, wenn ihre Höhe über der Erdoberfläche
+- a) 100 m übersteigt oder
+- b) 30 m übersteigt und sich die Anlage auf einer natürlichen oder künstlichen Bodenerhebung befindet, die mehr als 100 m aus der umgebenden Landschaft herausragt; in einem Umkreis von 10 km um den Flugplatzbezugspunkt (§ 88 Abs. 2) gilt dabei als Höhe der umgebenden Landschaft die Höhe des Flugplatzbezugspunktes.
+(3) Seil- oder Drahtverspannungen sind weiters außerhalb von Sicherheitszonen Luftfahrthindernisse, wenn die Höhe dieser Anlagen die Erdoberfläche und die sie umgebenden natürlichen oder künstlichen Hindernisse um mindestens 10 m überragt und es sich um Anlagen handelt, die
+- 1. eine Autobahn überqueren oder
+- 2. sich in Schlechtwetterflugwegen befinden oder
+- 3. sich in jenen Gebieten befinden, deren besondere Geländebeschaffenheit für Such- und Rettungsflüge eine Gefährdung darstellen kann.
+(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung durch Verordnung Schlechtwetterflugwege festzulegen.
+(5) Der örtlich zuständige Landeshauptmann hat durch Verordnung die in Abs. 3 Z 3 umschriebenen Gebiete festzulegen.
+(6) Bodeneinrichtungen (§§ 78 und 84) und Flugsicherungsanlagen (§ 122) gelten nicht als Luftfahrthindernisse im Sinne der Abs. 1 und 2.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12145731","since":"1958-01-01"} -->
 
@@ -778,6 +797,57 @@ Die Sicherheitszonen-Verordnung mit Ausnahme des Sicherheitszonenplanes ist in d
 § 90. Ersichtlichmachung im Grundbuch.
 Die zur Erteilung von Ausnahmebewilligungen zuständige Behörde (§ 93) hat die sich aus der Sicherheitszonen-Verordnung ergebenden Beschränkungen dem Grundbuchsgericht bekanntzugeben. Die Beschränkungen sind grundbücherlich ersichtlich zu machen.
 
+## § 91
+<!-- {"label":"§ 91","id":"NOR12145736","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+Luftfahrthindernisse außerhalb von
+Sicherheitszonen
+§ 91. Zur Errichtung oder Erweiterung eines Luftfahrthindernisses außerhalb von Sicherheitszonen gemäß § 85 Abs. 2 und Abs. 3 ist unbeschadet der Bestimmungen des § 91a eine Ausnahmebewilligung erforderlich. Sonstige gesetzliche Vorschriften bleiben unberührt.
+
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR12145737","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+Anzeigepflichten
+§ 91a. (1) Die Errichtung oder Erweiterung eines Luftfahrthindernisses im Sinne des § 85 Abs. 3 ist der zuständigen Luftfahrtbehörde (§ 93 Abs. 2) anzuzeigen.
+(2) Diese Anzeige ist mindestens zwei Monate vor der geplanten Errichtung des Luftfahrthindernisses schriftlich unter Vorlage einer Beschreibung von Art und Beschaffenheit des Projektes einzubringen.
+(3) Der Einschreiter ist verpflichtet, über schriftliche Aufforderung binnen vier Wochen weitere Unterlagen vorzulegen, die zur Beurteilung des Vorhabens erforderlich sind. Wird der Aufforderung nicht fristgerecht entsprochen, ist die Durchführung des Vorhabens zu untersagen.
+(4) Gelangt die Luftfahrtbehörde zur Auffassung, daß das Vorhaben einer Ausnahmebewilligung gemäß § 91 bedarf, muß sie dem Einschreiter mitteilen,
+- 1. daß die Errichtungsanzeige als Antrag auf Erteilung einer Ausnahmebewilligung gemäß § 91 behandelt wird,
+- 2. daß vor Eintritt der Rechtskraft der Ausnahmebewilligung nicht mit der Ausführung des Vorhabens begonnen werden darf und
+- 3. welche Unterlagen der Einschreiter noch nachzureichen hat.
+Diese Mitteilung muß innerhalb von vier Wochen nach Einlangen der Errichtungsanzeige, im Falle einer Aufforderung gemäß Abs. 3 innerhalb von vier Wochen ab Vorlage aller Unterlagen erfolgen.
+(5) Wird die Luftfahrtbehörde innerhalb der in Abs. 4 genannten Frist nicht tätig, dann darf der Einschreiter das Vorhaben ausführen.
+(6) Die Errichtung bzw. Erweiterung einer gemäß Abs. 1 angezeigten Anlage sowie deren Beseitigung ist unverzüglich der zuständigen Behörde mitzuteilen.
+(7) Für die zeitlich befristete Errichtung von Seil- und Drahtverspannungen für land- und forstwirtschaftliche Bringungen sind die Abs. 2 bis 5 nicht anzuwenden. Die Anzeige gemäß Abs. 6 hat, ausgenommen für Anlagen zur raschen Aufarbeitung von Schadholz im Katastrophenfall, mindestens eine Woche vor Errichtung der Anlage zu erfolgen.
+
+## § 91b
+<!-- {"label":"§ 91b","id":"NOR12145738","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 91b. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Luftfahrthindernisse im Sinne des § 85 Abs. 2 und 3, für die keine Bewilligung vorliegt, sind vom Verfügungsberechtigten binnen neun Monaten nach Inkrafttreten dieses Bundesgesetzes bzw. binnen sechs Monaten nach Inkrafttreten einer Verordnung gemäß § 85 Abs. 4 oder 5 der zuständigen Behörde zu melden.
+(2) Bezüglich der gemäß Abs. 1 gemeldeten Hindernisse im Sinne des § 85 Abs. 3 ist das Verfahren nach § 91a einzuleiten. Die im § 91a Abs. 4 genannten Fristen sind dabei nicht anzuwenden.
+
+## § 91c
+<!-- {"label":"§ 91c","id":"NOR12145739","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 91c. Der örtlich zuständige Landeshauptmann hat ein Verzeichnis der Luftfahrthindernisse im Sinne des § 85 Abs. 2 und 3 in geeigneter Form evident zu halten, der Austro Control GmbH und dem Bundesminister für Landesverteidigung zugänglich zu machen und gegen Kostenbeitrag den Teilnehmern am Luftverkehr auf Anforderung zur Verfügung zu stellen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12145740","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 92. Ausnahmebewilligungen.
+(1) Unbeschadet der Bestimmungen des § 91a sind im Antrag auf Erteilung einer Ausnahmebewilligung (§ 86 und § 91) die Lage, die Art und Beschaffenheit sowie der Zweck des Luftfahrthindernisses anzugeben.
+(2) Eine Ausnahmebewilligung ist zu erteilen, wenn durch die Errichtung oder Erweiterung des Luftfahrthindernisses die Sicherheit der Luftfahrt nicht beeinträchtigt wird. Sie ist insoweit bedingt oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt oder zum Schutze der Allgemeinheit erforderlich ist.
+(3) Die Ausnahmebewilligung erlischt, wenn mit der Errichtung des Luftfahrthindernisses nicht binnen zwei Jahren ab Eintritt der Rechtskraft der Ausnahmebewilligung begonnen wird.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12145741","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+| Zuständigkeit |
+§ 93. (1) Zur Erteilung einer Ausnahmebewilligung gemäß § 86 ist zuständig:
+- 1. im Bereich der Sicherheitszone eines Militärflugplatzes der Bundesminister für Landesverteidigung,
+- 2. im Bereich der Sicherheitszone eines Zivilflugplatzes die zur Erteilung der Zivilflugplatzbewilligung zuständige Behörde.
+(2) Zur Erteilung einer Ausnahmebewilligung gemäß § 91 und zur Entgegennahme einer Errichtungsanzeige gemäß § 91a ist der Landeshauptmann zuständig.“
+
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12145742","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
 
@@ -785,6 +855,13 @@ Die zur Erteilung von Ausnahmebewilligungen zuständige Behörde (§ 93) hat die
 Störwirkung.
 (1) Die Errichtung und der Betrieb von Anlagen mit optischer oder elektrischer Störwirkung, durch die eine Verwechslung mit einer Luftfahrtbefeuerung oder eine Betriebsstörung von Flugsicherungseinrichtungen verursacht werden könnte, bedürfen unbeschadet der nach sonstigen Rechtsvorschriften erforderlichen Bewilligungen einer Bewilligung nach diesem Bundesgesetz. Diese ist zu erteilen, wenn die Sicherheit der Luftfahrt dadurch nicht beeinträchtigt wird. Sie ist insoweit bedingt oder mit Auflagen zu erteilen, als dies im Interesse der Sicherheit der Luftfahrt erforderlich ist.
 (2) Über die Erteilung der in Abs. 1 bezeichneten Bewilligungen entscheidet für den Fall, daß sich die Anlage außerhalb der Sicherheitszone befindet, das Bundesamt für Zivilluftfahrt und für den Fall, daß sich die Anlage innerhalb der Sicherheitszone befindet, der Bundesminister für öffentliche Wirtschaft und Verkehr jeweils nach Anhörung des Bundesministers für Landesverteidigung.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12145743","since":"1994-07-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 95. Kennzeichnung von Luftfahrthindernissen.
+(1) Der Eigentümer eines Luftfahrthindernisses ist verpflichtet, dieses auf seine Kosten zu kennzeichnen. Dies gilt auch für die laufende Instandhaltung der Kennzeichnungen.
+(2) Zur Kennzeichnung von Luftfahrthindernissen gemäß Abs. 1 ist innerhalb der Sicherheitszone eines Zivilflugplatzes der Flugplatzhalter von der zur Erteilung der Ausnahmebewilligung zuständigen Behörde durch Bescheid zu verpflichten. Innerhalb der Sicherheitszonen von Militärflugplätzen obliegt die Kennzeichnung von Luftfahrthindernissen dem Bundesminister für Landesverteidigung.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12145744","since":"1958-01-01"} -->
