@@ -30,31 +30,6 @@ ALLGEMEINE BESTIMMUNGEN
 
 § 3. (Anm.: Gilt gem. Art. II Z 3 BVG, BGBl. Nr. 640/1987 als Landesgesetz)
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12149439","since":"1988-01-01"} -->
-
-§ 4. (Anm.: Aufgehoben durch VI. Abschnitt Art. I, BGBl. Nr. 607/1987)
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12149440","since":"1988-01-01"} -->
-
-§ 5. (Anm.: Aufgehoben durch VI. Abschnitt Art. I, BGBl. Nr. 607/1987)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12149441","since":"1988-01-01"} -->
-
-§ 6. (Anm.: Aufgehoben durch VI. Abschnitt Art. I, BGBl. Nr. 607/1987)
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR12149442","since":"1988-01-01"} -->
-
-§ 7. (Anm.: Aufgehoben durch VI. Abschnitt Art. I, BGBl. Nr. 607/1987)
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12149443","since":"1988-01-01"} -->
-
-§ 8. (Anm.: Aufgehoben durch VI. Abschnitt Art. I, BGBl. Nr. 607/1987)
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12149444","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
