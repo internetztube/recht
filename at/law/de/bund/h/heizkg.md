@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Zur rationellen und sparsamen Energieverwendung in Gebäuden mit mindestens vier Nutzungsobjekten, die durch gemeinsame Wärmeversorgungsanlagen mit Wärme versorgt werden, sind die Heiz- und Warmwasserkosten unabhängig von der Rechtsform zum überwiegenden Teil auf der Grundlage des tatsächlichen Verbrauchs abzurechnen, sofern die Wärmeabnehmer Einfluß auf den Verbrauch haben und die erwartete Energieeinsparung die Kosten übersteigt, die sich aus dem Einbau und Betrieb der Vorrichtungen zur Ermittlung der Verbrauchsanteile ergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40008288","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40030018","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -39,19 +39,18 @@ denjenigen, der ein mit Wärme versorgtes Nutzungsobjekt im Sinn der Z 5 entwede
   - b) als einer, der sein Benützungsrecht am Nutzungsobjekt unmittelbar vom Eigentümer oder Fruchtnießer des Gebäudes ableitet, oder
   - c) als Wohnungseigentümer nutzt;
 - 5. Nutzungsobjekte:
-die mit Wärme versorgten Wohnungen oder sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) im Sinn des § 12 Abs. 2 Z 2 des Wohnungseigentumsgesetzes 1975, BGBl. Nr. 417, einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer aus schließlichen Benützung entgegensteht (wie Hobbyraum und Sauna);
+die mit Wärme versorgten Wohnungen, sonstigen selbständigen Räumlichkeiten und Abstellplätze für Kraftfahrzeuge diese jedoch nur, wenn der Verbrauch durch Messung zugeordnet und vom Wärmeabnehmer beeinflusst werden kann im Sinne des § 6 Abs. 1 Z 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70/2002, einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer ausschließlichen Benützung entgegensteht (wie Hobbyraum und Sauna);
 - 6. beheizbare Nutzfläche:
-  - a) jedenfalls die Nutzfläche im Sinn des § 6 des Wohnungseigentumsgesetzes 1975, ausgenommen jener offener Loggien und
-  - b) die Flächen von sonstigen Räumen im Sinn der Z 5 sowie von Keller-, Dachboden- und Hobbyräumen, Garagen und Saunen;
-diese jedoch nur dann, wenn sie von einer gemeinsamen Wärmeversorgungsanlage mit Wärme versorgt werden;
+  - a) jedenfalls die Nutzfläche im Sinne des § 2 Abs. 7 in Verbindung mit § 7 des Wohnungseigentumsgesetzes 2002, ausgenommen jener offener Loggien sowie jener von Abstellplätzen für Kraftfahrzeuge, die nicht von einer gemeinsamen Wärmeversorgungsanlage mit Wärme versorgt werden, und
+  - b) die Flächen von sonstigen Räumen im Sinne der Z 5 sowie von Keller-, Dachboden- und Hobbyräumen und Saunen; diese jedoch nur dann, wenn sie von einer gemeinsamen Wärmeversorgungsanlage mit Wärme versorgt werden;
 - 7. wirtschaftliche Einheit:
-eine Mehrzahl von Nutzungsobjekten in einem oder mehreren Gebäuden oder Gebäudeteilen mit gemeinsamer Wärmeversorgung und -abrechnung, unabhängig davon, ob die Gebäude oder Gebäudeteile auf einer Liegenschaft oder auf mehreren Liegenschaften errichtet sind;
+eine Mehrzahl von Nutzungsobjekten in einem oder mehreren Gebäuden oder Gebäudeteilen mit gemeinsamer Wärmeversorgung und abrechnung, unabhängig davon, ob die Gebäude oder Gebäudeteile auf einer Liegenschaft oder auf mehreren Liegenschaften errichtet sind;
 - 8. Heiz- und Warmwasserkosten:
 die Energiekosten sowie die sonstigen Kosten des Betriebes; im Fall einer Wärmeversorgung nach § 4 Abs. 2 die Kosten der Wärmeversorgung auf Grund der vertraglich in den Wärmelieferungsverträgen vereinbarten oder behördlich festgesetzten Preise;
 - 9. Energiekosten:
 die Kosten jener Energieträger, die zur Umwandlung in Wärme bestimmt sind, wie Kohle, Öl, Gas, Strom, Biomasse oder Abwärme, und die Kosten der sonst für den Betrieb der Wärmeversorgungsanlage erforderlichen Energieträger, wie etwa Stromkosten für die Umwälzpumpe, für den Brenner oder für die Regelung der Aggregate;
 - 10. sonstige Kosten des Betriebes:
-alle übrigen Kosten des Betriebes, zu denen die Kosten für die Betreuung und Wartung einschließlich des Ersatzes von Verschleißteilen - insbesondere von Vorrichtungen zur Erfassung (Messung) der Verbrauchsanteile - und die Kosten der Abrechnung, nicht aber der Aufwand für Erhaltung oder Verbesserung der gemeinsamen Wärmeversorgungsanlage zählen;
+alle übrigen Kosten des Betriebes, zu denen die Kosten für die Betreuung und Wartung einschließlich des Ersatzes von Verschleißteilen insbesondere von Vorrichtungen zur Erfassung (Messung) der Verbrauchsanteile und die Kosten der Abrechnung, nicht aber der Aufwand für Erhaltung oder Verbesserung der gemeinsamen Wärmeversorgungsanlage zählen;
 - 11. Verbrauchsanteile:
 die auf die einzelnen Nutzungsobjekte entfallenden Anteile an der gesamten Heizungs- und Warmwasserversorgung;
 - 12. Stand der Technik:
@@ -309,13 +308,14 @@ festzustellen.
 § 28. (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40023852","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40030019","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
 
 **VIII. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
 § 29. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 26, der mit 30. Dezember 1992 in Kraft tritt, und des § 27 Z 2, dessen Inkrafttreten sich nach seiner Z 3 richtet, mit 1. Oktober 1992 in Kraft.
 (1a) § 2 Z 5 und 6, § 4 Abs. 2, § 6 Abs. 2, § 25 Abs. 3 zweiter Satz und § 29 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 treten mit 1. Jänner 1994 in Kraft.
 (1b) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(1c) § 2 Z 5 und Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2002 sind erst auf jene Abrechnungsperioden anzuwenden, die nach dem 30. Juni 2002 beginnen.
 (2) Auf die Heiz- und Warmwasserkosten, die einer Abrechnungsperiode zugeordnet werden (§ 17), die vor dem 1. Oktober 1992 begonnen hat, findet dieses Bundesgesetz nur Anwendung, wenn die folgenden Absätze dies anordnen.
 (3) Für Abrechnungsperioden, die vor dem 1. Jänner 1994 enden, gelten die in der letzten vor dem 1. Jänner 1993 gelegten Abrechnung angewendeten Aufteilungsgrundsätze als im Sinn des § 13 Abs. 1 vereinbart; gerichtliche Entscheidungen über die Aufteilungsgrundsätze werden aber hievon nicht berührt. Anmerkungen nach § 19 Abs. 3 WEG 1975 bleiben so lange wirksam.
 (4) Mangels einstimmiger anderer Vereinbarung nach § 13 Abs. 1 Z 3 ist für Abrechnungsperioden, die nach dem 31. Dezember 1993 enden, jener Teil der Energiekosten, der nicht nach Verbrauchsanteilen zu tragen ist, nach den beheizbaren Nutzflächen aufzuteilen. Ebenso sind die sonstigen Kosten des Betriebs nach den beheizbaren Nutzflächen aufzuteilen.
