@@ -15,28 +15,26 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40054189","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 363 364 Euro, dem Firmenwortlaut „Brenner Eisenbahn GmbH” - im folgenden als Gesellschaft bezeichnet - und dem Sitz in Innsbruck zu errichten, deren Anteile dem Bund zu mindestens 51% vorbehalten sind.
+§ 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 363 364 Euro, dem Firmenwortlaut „Brenner Eisenbahn GmbH“ – im folgenden als Gesellschaft bezeichnet – und dem Sitz in Innsbruck zu errichten.
 (2) Die Gesellschaft kann sich als Mitglied an einer Europäischen wirtschaftlichen Interessenvereinigung (Verordnung (EWG) Nr. 2137/85 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), ABl. Nr. L 199 vom 31. Juli 1985 S. 1) oder an sonstigen Gesellschaften als Gesellschafter oder Aktionär beteiligen, wenn dies für die Planung oder den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben zweckmäßig ist.
-(3) Die Gesellschaft ist überdies berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung sichergestellt ist.
+(3) Die Gesellschaft ist überdies berechtigt, im Zusammenhang mit der Planung und dem Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben, wenn diese Gegenstand eines Zuschussvertrages gemäß § 3 oder in den Rahmenplan gemäß § 43 Bundesbahngesetz aufgenommen worden sind, ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung durch Dritte sichergestellt ist.
+(4) Die Gesellschaft ist überdies berechtigt, Schieneninfrastruktur für Dritte zu planen und zu bauen, sofern hiefür die Kostentragung durch Dritte sichergestellt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40054191","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 3. (1) Der Bundesminister für Wissenschaft und Verkehr hat nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen der Gesellschaft die Planung und den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben durch Verordnung zu übertragen, wenn
-- 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen geboten ist, und
+**Planung und Bau**
+§ 3. (1) Der Bund fördert die Planung und den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben durch Zuschüsse, die vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und der Gesellschaft vertraglich zu vereinbaren sind, wenn
+- 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen insbesondere den gemeinschaftlichen Leitlinien für den Aufbau eines transeuropäischen Verkehrsnetzes, des Generalverkehrsplanes oder zwischenstaatlichen Vereinbarungen geboten ist, und
 - 2. dies im Interesse insbesondere einer wirtschaftlichen und zügigen Durchführung liegt.
-(2) Vor Erlassung einer Verordnung zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben ist ein Beschluß der Bundesregierung über das gemeinwirtschaftliche Interesse an der vorgesehenen Übertragung zum Bau einzuholen.
-(3) Eine Verordnung nach Abs. 1 bzw. Abs. 2 hat jedenfalls den Umfang der Planungs- bzw. Baumaßnahmen, die der Gesellschaft übertragen werden, festzulegen. Eine Verordnung nach Abs. 2 hat überdies einen Bauzeit- und Kostenrahmen zu enthalten.
-(4) Liegen vor Erlassung einer Verordnung zum Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben die zum Bau erforderlichen behördlichen Genehmigungen noch nicht vor, so kann der Bauzeit- und Kostenrahmen nach Vorliegen dieser Genehmigungen in einer gesonderten Verordnung des Bundesministers für Wissenschaft und Verkehr nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen festgesetzt werden. Von der Gesellschaft ist ein Bauzeit- und Kostenplan einzuholen.
+(2) Die Gesellschaft hat dem Bundesminister für Verkehr, Innovation und Technologie für den Hochleistungsstreckenteil Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben von sich aus oder über Anforderung des Bundesministers für Verkehr, Innovation und Technologie alle für eine Investionsentscheidung erforderlichen Unterlagen, soweit zweckmäßig und zutreffend, insbesondere eine genaue Beschreibung des Projektes, Kapazitätsanalysen und Prognosen über die erwarteten Verkehrszuwächse, ferner einen Zeitplan mit projektsbezogenen Planungs- und Baufortschritten sowie eine Kostenschätzung, eine Kosten-Nutzen-Analyse, ein Betriebsprogramm und eine Darstellung der mit dem Vorhaben erzielbaren Qualität der Schieneninfrastruktur vorzulegen. Der Gegenstand und die Höhe des erforderlichen Zuschusses ist in Einzelverträgen zu vereinbaren.
+(3) In den zwischen dem Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und der Gesellschaft abzuschließenden Vertrag über den Zuschuss zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben ist das Unternehmen als Vertragspartner einzubinden, an das die Gesellschaft die zu bauende Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder zu bauende Teile derselben zum Betrieb und zur Erhaltung zu übergeben hat. Dabei ist auch eine allfällige Kostenbeteiligung eines Dritten (Public-Private-Partnership-Modell) und eine allfällige Kostenersatzpflicht des übernehmenden Unternehmens festzulegen; letzteres gilt auch dann, wenn für dieses Unternehmen ein Zuschuss für die Bereitstellung (einschließlich des Betriebes) zu gewähren ist.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40054193","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 3a. Der Bundesminister für Wissenschaft und Verkehr kann nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen die Gesellschaft zur Planung und zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben für Dritte mit Verordnung ermächtigen, wenn
-- 1. dies nach den vorgegebenen verkehrspolitischen Grundsätzen zweckmäßig ist, und
-- 2. die Durchführung für Dritte im Zusammenhang mit den nach § 3 Abs. 1 übertragenen Aufgaben der Gesellschaft zweckmäßig und wirtschaftlich ist, und
-im Falle der Ermächtigung zum Bau überdies
-- 3. glaubhaft gemacht wird, daß für den Bau die Kostentragung auf rechtsgeschäftlicher Basis mit Dritten sichergestellt ist.
+**Besonderes regionales Interesse**
+§ 3a. Die Gewährung eines Zuschusses für die Bereitstellung oder die Planung und den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben im besonderen regionalen Interesse kann davon abhängig gemacht werden, dass entsprechende Beiträge von Dritten, insbesondere von betroffenen Gebietskörperschaften, zu den Investitions- und Bereitstellungskosten geleistet werden.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40054194","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
@@ -60,8 +58,8 @@ Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat die Einhaltung der von
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40054198","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 6. (1) Die Gesellschaft ist berechtigt, die zur Planung oder zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben benötigten Grundstücke der Eisenbahninfrastruktur gemäß § 2 Bundesbahngesetz 1992 ohne Entrichtung eines Entgeltes zu benützen. Für diese Benützung ist jedoch von der Gesellschaft ein Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zu entrichten, wenn der Hochleistungsstreckenteil Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben nach Abschluß des Baues nicht den Österreichischen Bundesbahnen zur Erhaltung und zum Betrieb übergeben werden. Sonstige zur Planung oder zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben benötigte Grundflächen, die sich im Eigentum der Österreichischen Bundesbahnen oder des Bundes befinden, sind der Gesellschaft gegenEntgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zur Nutzung zu überlassen, es sei denn, sie werden für andere vorrangige Zwecke der abgebenden Bundesstelle benötigt.
-(2) Soweit die Gesellschaft für die ihr nach § 3 übertragene Strecke bzw. übertragenen Streckenteile über die in Abs. 1 genannten hinaus weitere Grundflächen benötigt, hat sie diese in ihrem Namen und auf ihre Kosten zu erwerben.
+**Benützungsrechte**
+§ 6. Die Gesellschaft ist berechtigt, die zur Planung und zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben benötigten Grundstücke der Schieneninfrastruktur der ÖBB-Infrastruktur Bau Aktiengesellschaft gegen Entrichtung eines Entgeltes zu benützen, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 Eisenbahnenteignungsgesetz zu bemessen ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40054199","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
