@@ -1220,53 +1220,43 @@ Z 2 sinngemäß.
 § 88. Ab dem 1. Jänner 1969 dürfen im Anwendungsbereich dieses Bundesgesetzes (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12102159","since":"1986-06-12"} -->
+<!-- {"label":"§ 89","id":"NOR12109547","since":"1994-04-01"} -->
 
-§ 89. (1) Soweit die §§ 90 und 91 nicht anderes anordnen, ist die Reisegebührenvorschrift 1955 auf die Bediensteten der Österreichischen Bundesforste nach Maßgabe der folgenden Absätze anzuwenden. (BGBl. Nr. 573/1985, Art. II Z 17)
+§ 89. (1) Soweit die §§ 90 und 91 nicht anderes anordnen, ist die Reisegebührenvorschrift 1955 auf die Bediensteten der Österreichischen Bundesforste nach Maßgabe der folgenden Absätze anzuwenden.
 (2) Die Bediensteten werden folgenden Gebührenstufen zugewiesen:
 ---------------------------------------------------------------------
-I
-Gebühren- I Bedienstete der Verwendungsgruppe
-stufe I
--------------+-------------------------------------------------------
-I D bis Gehaltsstufe 15 einschließlich
-1 I C bis Gehaltsstufe 10 einschließlich
-I
--------------+-------------------------------------------------------
-I D ab Gehaltsstufe 16
-I C ab Gehaltsstufe 11 bis Gehaltsstufe 15
-2 I einschließlich
-I B bis Gehaltsstufe 9 einschließlich
-I
--------------+-------------------------------------------------------
-I C ab Gehaltsstufe 16
-I C in den Verwendungsstufen C 2 oder C 1
-3 I B ab Gehaltsstufe 10
-I B in der Verwendungsstufe B 2
-I A bis Gehaltsstufe 13 einschließlich
-I
--------------+-------------------------------------------------------
-I B in der Verwendungsstufe B 2 ab Gehaltsstufe 16
-I B in der Verwendungsstufe B 1
-I A ab Gehaltsstufe 14
-4 I A in der Verwendungsstufe A 3 ab Gehaltsstufe 11
-I A in der Verwendungsstufe A 2 bis Gehaltsstufe 13
-I 1. Jahr einschließlich
-I
--------------+-------------------------------------------------------
-I A in der Verwendungsstufe A 2 ab Gehaltsstufe 13
-5 I 2. Jahr einschließlich
-I A in der Verwendungsstufe A 1
-I
-(3) Für Revierförster und Revierjäger gilt als Ausgangs- und Endpunkt der Dienstreisen sowie hinsichtlich sonstiger Ansprüche nach der Reisegebührenvorschrift 1955, die an die Dienststelle oder den Dienstort anknüpfen, die Dienstwohnung oder, wenn eine solche nicht vorhanden ist, der Wohnsitz des Bediensteten. (BGBl. Nr. 573/1985, Art. II Z 18)
-(4) Den Bediensteten des Forsteinrichtungsdienstes und der Bau- und Maschinenhöfe gebührt bei Dienstverrichtungen im Außendienst für die zurückzulegenden Wegstrecken anstelle des Kilometergeldes eine tägliche Bauschvergütung in der Höhe der täglichen Pauschalvergütung gemäß § 64 Abs. 1 der Reisegebührenvorschrift 1955. Die Bauschvergütung gebührt nur für die Tage, an denen Anspruch auf mindestens ein Drittel der Tagesgebühr besteht. (BGBl. Nr. 573/1985, Art. II Z 18)
-(5) Wird einem Bediensteten die Benützung eines eigenen Kraftfahrzeuges im Dienstinteresse bewilligt, so hat er den Anspruch auf eine besondere Entschädigung in der im § 10 Abs. 3 der Reisegebührenvorschrift 1955 vorgesehenen Höhe. Der Anspruch auf diese besondere Entschädigung ist jeweils für einen Zeitraum von mindestens einem Kalendermonat und höchstens drei Kalendermonaten geltend zu machen. (BGBl. Nr. 573/1985, Art. II Z 18)
-(6) Bedienstete, denen die Benützung des eigenen Kraftfahrzeuges für die Dienstverrichtung bewilligt wurde, haben die im dienstlichen Interesse zurückgelegten Fahrtstrecken in einem von der Generaldirektion aufzulegenden Fahrtenbuch zu verzeichnen. Die Generaldirektion hat das Fahrtenbuch so zu gestalten, daß insbesondere für die Eintragung des Tages und des Zweckes der Fahrt sowie der zurückgelegten Wegstrecken in Kilometern vorgesorgt ist. (BGBl. Nr. 573/1985, Art. II Z 18)
+Gebührenstufe Bedienstete der Verwendungsgruppe
+---------------------------------------------------------------------
+D
+1 C bis Gehaltsstufe 15
+B bis Gehaltsstufe 9
+---------------------------------------------------------------------
+C ab Gehaltsstufe 16
+C in den Verwendungsstufen C 2 oder C 1
+2a B ab Gehaltsstufe 10
+B in der Verwendungsstufe B 2
+A bis Gehaltsstufe 13
+---------------------------------------------------------------------
+B in der Verwendungsstufe B 2 ab
+Gehaltsstufe 16
+B in der Verwendungsstufe B 1
+A ab Gehaltsstufe 14
+2b A in der Verwendungsstufe A 3 ab
+Gehaltsstufe 11
+A in der Verwendungsstufe A 2 bis
+Gehaltsstufe 13 1. Jahr
+---------------------------------------------------------------------
+A in der Verwendungsstufe A 2 ab
+3 Gehaltsstufe 13 2. Jahr
+A in der Verwendungsstufe A 1
+(3) Für Revierförster und Revierjäger gilt als Ausgangs- und Endpunkt der Dienstreisen sowie hinsichtlich sonstiger Ansprüche nach der Reisegebührenvorschrift 1955, die an die Dienststelle oder den Dienstort anknüpfen, die Dienstwohnung oder, wenn eine solche nicht vorhanden ist, der Wohnsitz des Bediensteten.
+(4) Den Bediensteten des Forsteinrichtungsdienstes und der Bau- und Maschinenhöfe gebührt bei Dienstverrichtungen im Außendienst für die zurückzulegenden Wegstrecken anstelle des Kilometergeldes eine tägliche Bauschvergütung in der Höhe der täglichen Pauschalvergütung gemäß § 64 Abs. 1 der Reisegebührenvorschrift 1955. Die Bauschvergütung gebührt nur für die Tage, an denen Anspruch auf mindestens ein Drittel der Tagesgebühr besteht.
+(5) Wird einem Bediensteten die Benützung eines eigenen Kraftfahrzeuges im Dienstinteresse bewilligt, so hat er den Anspruch auf eine besondere Entschädigung in der im § 10 Abs. 3 der Reisegebührenvorschrift 1955 vorgesehenen Höhe. Der Anspruch auf diese besondere Entschädigung ist jeweils für einen Zeitraum von mindestens einem Kalendermonat und höchstens drei Kalendermonaten geltend zu machen.
+(6) Bedienstete, denen die Benützung des eigenen Kraftfahrzeuges für die Dienstverrichtung bewilligt wurde, haben die im dienstlichen Interesse zurückgelegten Fahrtstrecken in einem von der Generaldirektion aufzulegenden Fahrtenbuch zu verzeichnen. Die Generaldirektion hat das Fahrtenbuch so zu gestalten, daß insbesondere für die Eintragung des Tages und des Zweckes der Fahrt sowie der zurückgelegten Wegstrecken in Kilometern vorgesorgt ist.
 (7) Der Anspruch auf die besondere Entschädigung nach Abs. 5 erlischt,
 - 1. wenn das Fahrtenbuch nicht bis zum Ende jenes Kalendermonates vorgelegt wird, der dem Verrechnungsquartal folgt,
 - 2. wenn die im dienstlichen Interesse zurückgelegten Fahrtstrecken und deren Summe nicht errechnet sind oder
 - 3. soweit das Vorliegen der dienstlichen Notwendigkeit für die Zurücklegung geltend gemachter Fahrtstrecken aus den vorgelegten Angaben nicht beurteilt werden kann.
-(BGBl. Nr. 573/1985, Art. II Z 18)
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12102160","since":"1986-06-12"} -->
@@ -1280,7 +1270,7 @@ I
 (BGBl. Nr. 573/1985, Art. II Z 19)
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12102161","since":"1986-06-12"} -->
+<!-- {"label":"§ 91","id":"NOR12109548","since":"1994-04-01"} -->
 
 § 91. (1) Für Bedienstete, auf die § 14 Abs. 1 anzuwenden ist und die bei Forstverwaltungen oder diesen im Hinblick auf die Umstände der Außendienstleistung gleichzuhaltenden Dienststellen beschäftigt werden, ist eine monatliche Dienstaufwandsentschädigung als besondere Vergütung festzusetzen. § 90 Abs. 2 bis 6 gilt sinngemäß.
 (2) Mit der Dienstaufwandsentschädigung ist jener Mehraufwand - ausgenommen der Anspruch nach § 89 Abs. 5 - abgegolten, der bei jenen Dienstverrichtungen im Außendienst anfällt, die regelmäßige, mit dem Arbeitsplatz verbundene Dienstpflichten darstellen. Eine vorübergehende Verwendung bei derselben Dienststelle außerhalb des ständigen Arbeitsplatzes ist als Erfüllung der regelmäßigen Dienstpflicht anzusehen.
@@ -1309,8 +1299,7 @@ I Schilling
 (5) Vertritt ein Bediensteter, für den eine Dienstaufwandsentschädigung festgesetzt ist, zusätzlich zur Wahrnehmung der Aufgaben seines ständigen Arbeitsplatzes einen anderen Bediensteten derselben Dienststelle, für den ebenfalls eine Dienstaufwandsentschädigung festgesetzt ist, so gebührt dem Vertreter für die Dauer der Vertretung anstelle seiner bisherigen Dienstaufwandsentschädigung die höhere der gemäß Abs. 4 für die beiden Arbeitsplätze vorgesehenen Dienstaufwandsentschädigungen zuzüglich einer Erhöhung um zwei Stufen, höchstens jedoch die Dienstaufwandsentschädigung der Stufe 10.
 (6) Wird ein Bediensteter, auf den § 14 Abs. 2 anzuwenden ist, zusätzlich zu den Aufgaben seines ständigen Arbeitsplatzes bei derselben Dienststelle zu Tätigkeiten herangezogen, die üblicherweise von Bediensteten ausgeübt werden, für die eine Dienstaufwandsentschädigung festgesetzt ist, so ist auch für diesen Bediensteten für die Dauer dieser Verwendung eine Dienstaufwandsentschädigung unter sinngemäßer Anwendung des Abs. 4 festzusetzen. Übt der Bedienstete diese Tätigkeit als beauftragter Vertreter aus, so gebührt die für den betreffenden Arbeitsplatz vorgesehene Dienstaufwandsentschädigung.
 (7) Die nach den Abs. 1 bis 6 gebührende Dienstaufwandsentschädigung ist um 15 vH zu erhöhen, wenn dem anspruchsberechtigten Bediensteten die regelmäßige Benützung des eigenen Kraftfahrzeuges für die Dienstverrichtung bewilligt wurde und der Bedienstete dieses Kraftfahrzeug überwiegend auf forstlichen Bringungsanlagen zu verwenden hat.
-(8) Die im Abs. 3 genannten Beträge ändern sich um jenen Hundertsatz, um den sich die im § 13 Abs. 1 der Reisegebührenvorschrift 1955 angeführte Tagesgebühr nach Tarif II in der Gebührenstufe 3 ändert. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
-(BGBl. Nr. 573/1985, Art. II Z 19)
+(8) Die im Abs. 3 genannten Beträge ändern sich um jenen Hundertsatz, um den sich die im § 13 Abs. 1 der Reisegebührenvorschrift 1955 angeführte Tagesgebühr nach Tarif II in der Gebührenstufe 2a (diese war bis zum Ablauf des 31. März 1994 als “Gebührenstufe 3“ bezeichnet) ändert. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12102162","since":"1986-06-12"} -->
