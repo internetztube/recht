@@ -69,6 +69,14 @@ Die Aufzeichnungen über die Berathung und Abstimmung des Gerichtes sind in ein 
 **§. 15.**
 Die zur Führung der Protokolle bei Verhandlungen und anderen gerichtlichen Amtshandlungen verwendeten Personen müssen hiezu beeidigt sein.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12020792","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**Gerichtskanzlei.**
+**§. 16.**
+Bei jedem Gerichte besteht eine Gerichtskanzlei. Dieser obliegt die Übernahme der an das Gericht gelangenden Acten, die Ausfertigung der gerichtlichen Entscheidungen und sonstigen Erledigungen, die Bewirkung der Zustellungen und Ladungen und die Verwahrung der gerichtlichen Acten, sowie die Vornahme aller anderen ihr durch Gesetz oder Verordnung zugewiesenen Amtshandlungen.
+(Anm.: Abs. 2 aufgehoben durch Art. I § 1, BGBl. Nr. 222/1929.)
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12020793","since":"1898-01-01"} -->
 

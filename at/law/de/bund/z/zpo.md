@@ -246,6 +246,13 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Par
 (2) Soweit das Maß der Entlohnung des Rechtsanwalts oder sonst die Höhe der Kosten durch Tarife geregelt ist, hat die Feststellung des Kostenbetrages nach diesen Tarifen zu geschehen.
 (3) Die Vorschriften des ersten Absatzes gelten insbesondere auch hinsichtlich der Kosten, welche durch die Zuziehung eines nicht am Sitze des Processgerichtes oder des ersuchten Richters wohnenden Rechtsanwalts entstanden sind. Die Kosten, welche dadurch verursacht wurden, dass für die nämliche Partei mehrere Rechtsanwälte beigezogen wurden, sind jedenfalls nur insoweit zu erstatten, als sie die Kosten der Beiziehung eines Rechtsanwalts nicht übersteigen, oder als in der Person des Rechtsanwalts ein Wechsel eintreten musste.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12020173","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**§. 42.**
+(1) Für ihre persönlichen Bemühungen kann die Partei wie der Nebenintervenient bei Feststellung der Processkosten eine Vergütung nicht ansprechen. Wenn deren persönliches Erscheinen vor Gericht nothwendig war, und insbesondere wenn die Partei in dem Verfahren vor Bezirksgerichten ohne einen Bevollmächtigten erscheint, ist für den durch Zeitversäumnis etwa entstandenen Schaden, sowie für die Reiseauslagen Ersatz zu leisten.
+(2) Wird eine Partei durch Bevollmächtigte vertreten, welche nicht dem Rechtsanwalts- oder Notariatsstande angehören, so ist der unterliegende Gegner nur zum Ersatze der Stempel- und anderen Staatsgebüren und der durch die Processführung verursachten nothwendigen Barauslagen zu verhalten. Diese Bestimmung gilt jedoch nicht für die Kostenersatzansprüche der durch die Finanzprocuratur vertretenen Parteien; hiebei macht es keinen Unterschied, ob die Finanzprokuratur selbst einschreitet oder durch Verwaltungsbehörden oder Ämter vertreten wird.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12020175","since":"1898-01-01"} -->
 
@@ -379,6 +386,12 @@ In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welch
 (1) Wenn über den im Schriftsatze gestellten Antrag mündlich verhandelt werden soll, sind dem Schriftsatze nur Abschriften der Urkunden beizulegen, auf welche im Schriftsatze Bezug genommen wird; falls nur einzelne Theile einer Urkunde in Betracht kommen, genügt die Beifügung eines Auszuges, welcher den Eingang, die zur Sache gehörende Stelle, den Schluss, das Datum und die Unterschriften enthält.
 (2) Sind die Urkunden dem Gegner bereits bekannt oder von bedeutendem Umfange, so ist es ausreichend, wenn im Schriftsatze die Urkunden genau bezeichnet und das Anerbieten gemacht wird, deren Einsicht dem Gegner zu gewähren, oder dieselben dem Gerichte auf Verlangen vorzulegen.
 (3) Befinden sich die Urkunden nicht in den Händen der Partei, so hat sie anzugeben, auf welche Weise die Herbeischaffung dieser Urkunden zu veranlassen sei.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12020212","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**§. 79.**
+Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nach den Bestimmungen über die Schriftsätze einzurichten.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12020213","since":"1914-08-01"} -->
@@ -1157,6 +1170,16 @@ Zwischenantrag auf Feststellung.
 
 **§. 238.**
 Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage in Gemäßheit der Bestimmungen dieses Gesetzes als zurückgenommen zu gelten hat.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR12020374","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+Erste Tagsatzung.
+§. 239.
+(1) Die erste Tagsatzung findet vor dem Vorsitzenden des Senates oder vor einem von diesem beauftragten Mitglied des Senates statt.
+(2) Die erste Tagsatzung ist zur Vornahme eines Vergleichsversuches, zur Anmeldung der Einreden der Unzulässigkeit des Rechtsweges, der Unzuständigkeit des Gerichtes, der Streitanhängigkeit und der rechtskräftig entschiedenen Streitsache, sowie zur Entgegennahme der Erklärung des benannten Auctors bestimmt. Bei der ersten Tagsatzung ist ferner der Antrag auf Sicherheitsleistung für die Processkosten zu stellen; auch kann bei der ersten Tagsatzung die Streitsache auf Grund eines Anerkenntnisses oder Verzichtes oder infolge Versäumnis durch Urtheil erledigt oder vom Kläger der Antrag auf Bewilligung der Änderung der Klage angebracht werden.
+(3) Über den Antrag auf Sicherheitsleistung für die Processkosten oder auf Gestattung der Klagsänderung, sowie über den bei der ersten Tagsatzung von einer Partei wegen der Processunfähigkeit eines der Streittheile oder wegen mangelnder Berechtigung der als Vertreter einschreitenden Person gestellten Antrag auf Zurückweisung der Klage ist sogleich bei der ersten Tagsatzung zu verhandeln und zu entscheiden. Auch von amtswegen kann eine Erörterung über die letzteren Punkte oder über eine durch ausdrückliche Vereinbarung der Parteien nicht zu beseitigende Unzuständigkeit des Gerichtes bei der ersten Tagsatzung eingeleitet und auf Grund dessen ein Beschluss über die Einstellung des Verfahrens gefasst werden.
+(4) Alles andere Anbringen und jede andere Entscheidung ist, unbeschadet der Bestimmungen des § 261 Absatz 6, von der ersten Tagsatzung ausgeschlossen.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12020376","since":"1898-01-01"} -->
@@ -2068,6 +2091,14 @@ Die Verurtheilung zu einer Leistung ist nur zulässig, wenn die Fälligkeit zur 
 (1) Bei Verurtheilung zur Entrichtung einer Geldrente wegen Tödtung, Körperverletzung oder Freiheitsentziehung kann das Gericht, wenn eine Sicherstellung der künftigen Zahlungen offenbar nothwendig erscheint, auf Antrag im Urtheile auch auf Sicherheitsleistung erkennen. Wenngleich im Processe ein solcher Antrag nicht gestellt wurde, kann der Berechtigte nachträglich im Wege der Klage Sicherheitsleistung verlangen, falls die Vermögensverhältnisse des Verpflichteten sich inzwischen erheblich verschlechtert haben.
 (2) Unter derselben Voraussetzung kann der Berechtigte eine Erhöhung der im Urtheile bestimmten Sicherheit mittels Klage begehren.
 
+## § 409
+<!-- {"label":"§ 409","id":"NOR12020546","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**§. 409.**
+(1) Wenn in einem Urtheile die Verbindlichkeit zu einer Leistung auferlegt wird, ist zugleich auch die Frist für diese Leistung zu bestimmen. Diese Frist beträgt, sofern in diesem Gesetze nicht etwas anderes bestimmt ist, vierzehn Tage.
+(2) Wird jedoch die Pflicht zur Verrichtung einer Arbeit oder eines Geschäftes auferlegt, so hat das Gericht zur Erfüllung der Verbindlichkeit mit Berücksichtigung der persönlichen Verhältnisse des Verpflichteten eine angemessene Frist zu bestimmen. Hiebei ist insbesondere auch darauf zu achten, dass der Verpflichtete durch die zu verrichtende Handlung nicht an der rechtzeitigen Vornahme der Saat-, Schnitt- oder Weinlesearbeiten gehindert wird.
+(3) Die Fristen sind, wenn gegen das Urteil innerhalb der Rechtsmittelfrist kein Rechtsmittel eingelegt oder wenn das eingelegte Rechtsmittel vor der Entscheidung der höheren Instanz zurückgenommen (§ 484) wurde, von dem Tage an zu berechnen, mit dem das Urteil gegenüber der zur Leistung verpflichteten Person wirksam geworden ist (§ 416), sonst von dem Tage nach Eintritt der Rechtskraft.
+
 ## § 410
 <!-- {"label":"§ 410","id":"NOR12020547","since":"1898-01-01"} -->
 
@@ -2448,6 +2479,13 @@ Das Berufungsgericht hat auf Antrag noch vor Entscheidung über die Berufung dur
 (2) Es kann jedoch, wenn dies im einzelnen Falle dem Revisionsgerichte behufs Entscheidung über die eingelegte Revision erforderlich erscheint, auch eine mündliche Verhandlung vor dem Revisionsgerichte auf Antrag oder von amtswegen angeordnet werden. In Bezug auf diese Verhandlung haben die für die mündliche Verhandlung vor dem Berufungsgerichte erlassenen Vorschriften zu gelten.
 (3) Erhebungen oder Beweisaufnahmen, welche zur Feststellung der im §. 503, Z 1 und 2, angeführten Revisionsgründe nothwendig sind, haben durch einen ersuchten Richter zu erfolgen, welcher die Acten über die stattgefundenen Erhebungen oder Beweisaufnahmen unmittelbar dem Revisionsgerichte vorzulegen hat. Diesen Erhebungen und Beweisaufnahmen sind stets die Parteien zuzuziehen.
 
+## § 511
+<!-- {"label":"§ 511","id":"NOR12020655","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**§. 511.**
+(1) Das Gericht, an welches die Sache zurückverwiesen wurde, ist bei der weiteren Verhandlung und Entscheidung an die rechtliche Beurtheilung gebunden, welche das Revisionsgericht seinem aufhebenden Beschlusse zugrunde gelegt hat.
+(2) Zum Zwecke der Aufnahme des Verfahrens beim Berufungsgerichte oder beim Gerichte erster Instanz haben diese die Tagsatzung zur mündlichen Verhandlung von amtswegen anzuberaumen.
+
 ## § 513
 <!-- {"label":"§ 513","id":"NOR12020657","since":"1898-01-01"} -->
 
@@ -2459,6 +2497,14 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 
 **§. 515.**
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
+
+## § 524
+<!-- {"label":"§ 524","id":"NOR12020669","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**§. 524.**
+(1) Der Recurs hat in Bezug auf die Ausführung des angefochtenen Beschlusses und den Eintritt der Vollstreckbarkeit desselben keine aufschiebende Wirkung. Eine Ausnahme tritt, soferne nicht das Gesetz etwas anderes bestimmt, bei Strafverfügungen ein, welche im Instanzenzuge anfechtbar sind.
+(2) Wenn jedoch aus der Hemmung des Verfahrens, der Ausführung des angefochtenen Beschlusses oder der auf Grund desselben einzuleitenden Execution der Gegenpartei kein unverhältnismäßiger Nachtheil erwächst, und ohne solche Hemmung der Zweck des Recurses vereitelt würde, so hat das Gericht erster Instanz auf Antrag die einstweilige Hemmung unter gleichzeitiger Anordnung der etwa nothwendigen Sicherungsmaßregeln zu verfügen. Gegen diesen Beschluss findet ein abgesondertes Rechtsmittel nicht statt.
+(3) Gleiche Befugnis steht dem Vorsteher des Gerichtes, dem Vorsitzenden des Senates oder dem beauftragten oder ersuchten Richter zu, wenn der Recurs gegen deren Beschlüsse ergriffen wird.
 
 ## § 525
 <!-- {"label":"§ 525","id":"NOR12020670","since":"1898-01-01"} -->
@@ -2599,6 +2645,13 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 (1) Damit eine gerichtliche Aufkündigung für den nächstfolgenden Termin wirksam sei, muss sie vor Ablauf der im §. 560, Z 1 und 2, bestimmten Fristen bei Gericht angebracht und zugestellt sein. Aufkündigungen, welche erst nach Ablauf dieser Fristen angebracht werden, sind von amtswegen durch Beschluss zurückzuweisen.
 (2) Vor Beginn der vertragsmäßigen oder gesetzlichen Aufkündigungsfrist angebrachte Aufkündigungen dürfen aus diesem Grunde allein nicht zurückgewiesen werden.
 
+## § 564
+<!-- {"label":"§ 564","id":"NOR12020710","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 564.
+(1) Der über die Aufkündigung vom Gerichte an den Gegner der aufkündigenden Partei gemäß §. 562 erlassene Auftrag ist dem Gegner unter Mittheilung eines Exemplares des Schriftsatzes oder einer Protokollsabschrift nach den für die Zustellung von Klagen maßgebenden Vorschriften unverzüglich zuzustellen.
+(2) Erfolgt dennoch die Zustellung in den Fällen des §. 560 Z 1 und 2 erst nach Ablauf der daselbst bestimmten Kündigungsfristen, so ist die Aufkündigung dennoch wirksam, wenn gegen den gerichtlichen Auftrag binnen der dazu anberaumten Frist Einwendungen nicht angebracht werden.
+
 ## § 568
 <!-- {"label":"§ 568","id":"NOR12020714","since":"1898-01-01"} -->
 
@@ -2665,6 +2718,16 @@ Wenn in dem Schiedsvertrage weder die Schiedsrichter benannt, noch eine Bestimmu
 (2) Hat auch die auffordernde Partei einen Schiedsrichter zu bestellen, so hat sie mit ihrer Aufforderung die Anzeige zu verbinden, welche Person sie selbst zum Schiedsrichter bestellt hat.
 (3) Diese gegenseitigen Aufforderungen und Anzeigen können durch die Post oder einen Notar vorgenommen werden.
 (4) Die zur Bestellung eines Schiedsrichters berufene Person ist an die von ihr vorgenommene Bestellung gebunden, sobald der Gegner oder eine der Parteien die Anzeige dieser Bestellung erhalten hat.
+
+## § 583
+<!-- {"label":"§ 583","id":"NOR12020729","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 583.
+(1) Können sich die Parteien über von ihnen gemeinschaftlich zu bestellende Schiedsrichter nicht einigen, so hat das im §. 582 bezeichnete Gericht auf Antrag auszusprechen, dass der Schiedsvertrag außer Kraft trete.
+(2) Gleiches hat dann zu geschehen, wenn:
+- 1. bestimmte Personen in dem Schiedsvertrage zu Schiedsrichtern bestellt sind und einer dieser Schiedsrichter stirbt, infolge Ablehnung oder aus einem anderen Grunde wegfällt, die Übernahme des Schiedsrichteramtes verweigert oder von dem mit ihm deshalb geschlossenen Vertrage zurücktritt, oder wenn
+- 2. ein im Schiedsvertrage ernannter oder auf Grund des Schiedsvertrages von einer Partei oder gemäß §. 582 vom Gericht bestellter Schiedsrichter die Erfüllung seiner durch die Annahme der Bestellung übernommenen Verpflichtung verweigert oder ungebührlich verzögert.
+(3) Wenn der Schiedsvertrag in Ansehung aller aus einem bestimmten Rechtsverhältnisse entstehenden Streitigkeiten geschlossen ist, und der Umstand, wegen dessen das Gericht den Schiedsvertrag für unwirksam erklären soll, so beschaffen ist, daß er die schiedsrichterliche Erledigung der sich in Zukunft aus diesem Rechtsverhältnisse etwa noch ergebenden Streitigkeiten nicht ausschließt, so hat das Gericht seinen Ausspruch dahin zu beschränken, dass der Schiedsvertrag nur für diesen bestimmten Fall unwirksam ist.
 
 ## § 584
 <!-- {"label":"§ 584","id":"NOR12020730","since":"1898-01-01"} -->

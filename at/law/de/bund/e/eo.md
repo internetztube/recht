@@ -24,6 +24,17 @@ Soll aus einem der im § 1 Z. 8 und 10 bis 17, bezeichneten Exekutionstitel, aus
 §. 6.
 Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle des § 18 Z. 3, derjenige, wider den die Exekution geführt werden soll (Verpflichteter), bei mehreren inländischen Bezirksgerichten seinen allgemeinen Gerichtsstand in Streitsachen hat oder wenn wegen der Lage des Vermögens, auf das Exekution geführt werden soll, oder wegen des gleichzeitigen Ansuchens mehrerer Exekutionsarten in verschiedenen Gerichtssprengeln einleitende Exekutionshandlungen vorzunehmen sein würden, so hat der Gläubiger die Wahl, bei welchem der zum Einschreiten als Exekutionsgericht zuständigen Gerichte er um Bewilligung der Exekution ansuchen wolle.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12020928","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 7.
+(1) Die Execution darf nur bewilligt werden, wenn aus dem Executionstitel nebst der Person des Berechtigten und Verpflichteten auch Gegenstand, Art, Umfang und Zeit der geschuldeten Leistung oder Unterlassung zu entnehmen sind.
+(2) Vor Eintritt der Fälligkeit einer Forderung und vor Ablauf der in einem Urtheile oder in einem anderen Executionstitel für die Leistung bestimmten Frist kann die Execution nicht bewilligt werden. Ist der Fälligkeitstag oder das Ende der Leistungsfrist im Executionstitel weder durch Angabe eines Kalendertages, noch durch Angabe eines kalendermäßig feststehenden Anfangspunktes der Frist bestimmt, oder ist im Executionstitel die Vollstreckbarkeit des Anspruches von dem seitens des Berechtigten zu beweisenden Eintritte einer Thatsache, namentlich von einer vorangegangenen Leistung des Berechtigten abhängig gemacht, so muss der Eintritt der hienach für die Fälligkeit oder Vollstreckbarkeit maßgebenden Thatsachen mittels öffentlicher oder öffentlich beglaubigter Urkunden bewiesen werden.
+(3) Die gesetzwidrig oder irrtümlich erteilte Bestätigung der Vollstreckbarkeit ist von dem Gerichte, das sie erteilt hat, von Amts wegen oder auf Antrag eines Beteiligten durch Beschluß aufzuheben. Der Beschluß ist allen Beteiligten zuzustellen.
+(4) Ist die Bestätigung der Vollstreckbarkeit für einen der im § 1 Z. 13, oder im § 3 Absatz 2, des Gesetzes vom 21. Juli 1925, B. G. Bl. Nr. 276, angeführten Exekutionstitel gesetzwidrig oder irrtümlich erteilt worden, so sind Anträge auf Aufhebung der Bestätigung bei jener Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
+(5) Mit dem Antrage auf Aufhebung der Bestätigung kann der Antrag auf Einstellung (§ 39 Z. 9) oder auf Aufschiebung (§ 42 Absatz 2) verbunden werden; diese Anträge sind, wenn sie nicht beim Exekutionsgericht gestellt werden, an dieses zur Erledigung zu leiten.
+(6) Das Recht, die Exekutionsbewilligung auf Grund eines ausländischen Exekutionstitels oder auf Grund von Schiedssprüchen durch Rekurs oder durch die Klage nach § 36 anzufechten, bleibt unberührt.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020930","since":"1898-01-01"} -->
 
@@ -41,6 +52,12 @@ Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüch
 
 **§. 15.**
 Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärte Anstalt kann die Execution zum Zwecke der Hereinbringung von Geldforderungen, falls es sich nicht um die Verwirklichung eines vertragsmäßigen Pfandrechtes handelt, nur in Ansehung solcher Vermögensbestandtheile bewilligt werden, welche ohne Beeinträchtigung der durch die Gemeinde oder jene Anstalt zu wahrenden öffentlichen Interessen zur Befriedigung des Gläubigers verwendet werden können. Zur Abgabe der Erklärung, inwieweit letzteres hinsichtlich bestimmter Vermögensbestandtheile zutrifft, sind die staatlichen Verwaltungsbehörden berufen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12020945","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 23.
+Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem oder einzelnen dieser Gerichte die Ausübung der durch das gegenwärtige Gesetz den Exekutionsgerichten zugewiesenen gerichtlichen Geschäfte für den Ort oder für den Sprengel einzelner, der am Orte befindlichen Gerichte ganz oder zum Teil übertragen werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12020950","since":"1898-01-01"} -->
@@ -142,6 +159,12 @@ Wer sich durch einen Vorgang des Executionsvollzuges, insbesondere durch das vom
 Executionsacten.
 §. 73.
 Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, vom Vorsteher des Executionsgerichtes gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12020998","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 75.
+Wenn ein Executionsverfahren aus einem der in den §§. 35, 36 und 39 Z. 1 und 9 angeführten Gründe eingestellt wird oder dessen Einstellung aus anderen, dem betreibenden Gläubiger bei Stellung des Antrages auf Executionsbewilligung oder bei Beginn des Executionsvollzuges schon bekannten Gründen erfolgen musste, so hat der betreibende Gläubiger auf Ersatz der gesammten bis zur Einstellung aufgelaufenen Executionskosten keinen Anspruch.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12020999","since":"1898-01-01"} -->
@@ -248,6 +271,16 @@ Anwendbarkeit der Zwangsverwaltung.
 
 §. 101.
 Ist die Zwangsverwaltung nach dem Stande des öffentlichen Buches undurchführbar, so hat das Executionsgericht von amtswegen oder auf Anzeige der Buchbehörde nach Beschaffenheit des Falles entweder das Verfahren einzustellen oder dem betreibenden Gläubiger aufzutragen, innerhalb einer nach Ermessen zu bestimmenden Frist die Beseitigung des wahrgenommenen Hindernisses darzuthun. Nach fruchtlosem Ablaufe dieser Frist ist das Verfahren von amtswegen einzustellen.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12021030","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 107.
+(1) Das Gericht kann eine in das amtliche Verzeichnis der Verwalter nicht aufgenommene Person zum Verwalter ernennen:
+- 1. wenn sich unter den im amtlichen Verzeichnisse angeführten Personen keine findet, welche den besonderen Anforderungen entspricht, die im einzelnen Falle an den Verwalter gestellt werden müssen;
+- 2. wenn der gemäß §. 106 ernannte Verwalter die Übernahme der Verwaltung ablehnt und keine der übrigen in das amtliche Verzeichnis aufgenommenen Personen im einzelnen Falle zur Führung der Verwaltung geeignet scheint;
+- 3. wenn es im einzelnen Falle mit Rücksicht auf die hiefür namhaft gemachte Person oder aus anderen wichtigen Gründen im Interesse einer vortheilhaften Verwaltung und einer Verminderung der Verwaltungskosten gelegen ist, eine bestimmte vorgeschlagene Person, die nicht in das amtliche Verzeichnis aufgenommen ist, zum Verwalter zu ernennen.
+(2) Die Erhebungen, die zur Beurteilung der Eignung einer vorgeschlagenen Person oder überhaupt zum Zwecke der richtigen Auswahl des Verwalters nötig erscheinen, hat das Gericht von Amts wegen vorzunehmen.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12021045","since":"1898-01-01"} -->
@@ -456,6 +489,15 @@ Besondere Bestimmungen.
 §. 228.
 Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens bei der letzten Vertheilungstagsatzung nachgewiesen wird, dass das Verfahren zur Rechtfertigung der Vormerkung sich im Zuge befindet, oder wenn zu dieser Zeit die Frist für die Einleitung dieses Verfahrens noch nicht abgelaufen ist.
 
+## § 236
+<!-- {"label":"§ 236","id":"NOR12021159","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+Ausführung des Vertheilungsbeschlusses.
+§. 236.
+(1) Nach Rechtskraft des Vertheilungsbeschlusses sind die den einzelnen Berechtigten zur Barzahlung überwiesenen Beträge, sofern hinsichtlich derselben kein Rechtsstreit anhängig oder die zur Erhebung der Klage anberaumte Frist bereits fruchtlos verstrichen ist, auszufolgen.
+(2) Wegen Bewirkung der angeordneten zinstragenden Anlegung ist in Ermanglung einer anderweitigen Einigung unter den Personen, welchen diese Beträge oder deren Zinsen bestimmt sind, vom Executionsgerichte das Geeignete zu veranlassen (§. 77).
+(3) Soweit der Vertheilungsbeschluss wegen eines anhängigen Rechtsstreites nicht ausgeführt werden kann, bleiben die entsprechenden Beträge bis zur rechtskräftigen Entscheidung in gerichtlicher Verwahrung.
+
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12021161","since":"1898-01-01"} -->
 
@@ -558,6 +600,16 @@ Verwahrung.
 §. 260.
 Sofern der Verwahrer ohne Zustimmung des Verpflichteten und der betreibenden Gläubiger bestellt wurde, sind sie unter Bekanntgabe des Namens des Verwahrers von dessen Ernennung zu verständigen. Unter Darlegung geeigneter Gründe kann von ihnen jederzeit die Ernennung eines anderen Verwahrers beim Executionsgerichte beantragt werden.
 
+## § 261
+<!-- {"label":"§ 261","id":"NOR12021185","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 261.
+(1) Bei der Pfändung vorgefundenes Geld ist vom Vollstreckungsorgane in Verwahrung zu nehmen, und wenn die Pfändung zu Gunsten eines einzigen Gläubigers stattfindet, nach Maßgabe des zu vollstreckenden Anspruches an diesen Gläubiger gegen Quittung abzuliefern. Die Wegnahme des Geldes durch das Vollstreckungsorgan gilt in diesem Falle als Zahlung des Verpflichteten.
+(2) Ist das Vollstreckungsorgan über die Höhe des dem betreibenden Gläubiger gebürenden Betrages oder in Ansehung der dem Gläubiger bei Ausfolgung des Geldes abzufordernden Schuldurkunden oder der auf letzteren vorzunehmenden Abschreibungen im Zweifel, so hat es vor Ausfolgung des Geldes die Weisung des Executionsgerichtes einzuholen.
+(3) Für die Berechnung des Wertes von Münzen und ausländischen Geldzeichen ist der an der nächstgelegenen Börse amtlich notirte Curs des Pfändungstages maßgebend.
+(4) Erfolgt die Pfändung zu Gunsten mehrerer Gläubiger (§. 256 Absatz 3), so ist das vorgefundene Geld vom Vollstreckungsorgane in der Gerichtskanzlei zu erlegen und vom Executionsgerichte, nach Beschaffenheit des Falles, abgesondert oder zugleich mit dem Erlöse der gepfändeten Sachen zu vertheilen. Eine abgesonderte Vertheilung ist nach den für die Vertheilung des Verkaufserlöses geltenden Bestimmungen vorzunehmen.
+(5) Behauptet der Verpflichtete oder sonst eine bei der Pfändung anwesende Person, daß ein Umstand vorliegt, dessen Geltendmachung zur Aufschiebung der Exekution führen kann, so ist das vorgefundene Geld in jedem Falle zunächst gerichtlich zu erlegen und damit nach den vorstehenden Bestimmungen zu verfahren; es darf aber vor Ablauf von acht Tagen nicht ausgefolgt werden. Das Vollstreckungsorgan hat bei Vornahme der Pfändung die Anwesenden auf diese Frist aufmerksam zu machen.
+
 ## § 262
 <!-- {"label":"§ 262","id":"NOR12021186","since":"1898-01-01"} -->
 
@@ -589,12 +641,33 @@ Verkauf.
 (2) Alle Gläubiger, welchen während der Anhängigkeit eines Verkaufsverfahrens der Verkauf derselben, auch zu ihren Gunsten gepfändeten Sachen bewilligt wird, treten damit dem bereits eingeleiteten Verkaufsverfahren bei und müssen dasselbe in der Lage annehmen, in welcher es sich zur Zeit ihres Beitrittes befindet.
 (3) Die beitretenden Gläubiger haben vom Zeitpunkte ihres Beitrittes an dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
 
+## § 269
+<!-- {"label":"§ 269","id":"NOR12021194","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 269.
+Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die in einer öffentlichen Versteigerung zur Veräußerung gebracht wurden, gilt auch in Ansehung des gemäß §. 268 durch einen Handelsmäkler, durch einen zu Versteigerungen befugten Beamten oder durch das Vollstreckungsorgan aus freier Hand vorgenommenen Verkaufes sowie in Ansehung der Übertragung des Eigentums an den betreibenden Gläubiger (§ 280).
+
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12021196","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
 
 §. 271.
 (1) Wenn sich jemand spätestens acht Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Verpflichteten zur Last fallenden Executionskosten ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Gericht diesem Antrage nach Einvernehmung des Verpflichteten stattgeben, wenn der betreibende Gläubiger und diejenigen Personen zustimmen, die ein Pfandrecht an diesen Gegenständen erworben haben, deren Forderungen aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt werden.
 (2) Für das weitere Verfahren, einschließlich der Aufschiebung und Einstellung der Versteigerung, gelten die Vorschriften des §. 204.
+
+## § 272
+<!-- {"label":"§ 272","id":"NOR12021197","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 272.
+(1) Den Versteigerungstermin bestimmt, sofern nicht das Executionsgericht etwas anderes verfügt, das mit dem Vollzuge des Verkaufes betraute Vollstreckungsorgan. Die Bekanntmachung der Versteigerung hat mittels Edictes zu geschehen. Im Edicte sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können.
+(2) Von der Anberaumung des Versteigerungstermines sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edictes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Verpflichteten und den betreibenden Gläubigern der Versteigerungstermin bereits bei der Vornahme der Pfändung bekanntgegeben wurde; die Kenntnisnahme ist zu bestätigen.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR12021202","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 277.
+(1) Anbote, die nicht wenigstens die Hälfte des Ausrufspreises erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden. Auf Antrag des betreibenden Gläubigers kann mit Zustimmung der übrigen vom Versteigerungstermin zu verständigenden Gläubiger (§ 56) vom Exekutionsgerichte vor dem Versteigerungstermin auch ein die Hälfte des Ausrufspreises übersteigender Betrag als geringstes Gebot festgestellt werden.
+(2) Gold- und Silbersachen dürfen nicht unter ihrem Metallwerte zugeschlagen werden.
+(3) Das Vollstreckungsorgan, das die Versteigerung leitet, hat den Ausrufspreis und bei Gold- und Silbersachen überdies den Metallwert bekanntzugeben.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12021204","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -617,6 +690,33 @@ Auf Antrag kann das Executionsgericht gestatten, dass Pfandgegenstände geringer
 (1) In Ansehung des Abstehens von der Exekution sowie der Einstellung und Aufschiebung eines Verkaufsverfahrens haben die Vorschriften der §§ 200 Z. 3 und 4, 203 Absatz 2, und 206 Absatz 1, sinngemäße Anwendung zu finden.
 (2) Im Falle der Fortsetzung des Verkaufsverfahrens gemäß § 206 Absatz 1, sind die Gläubiger, wider welche der Einstellungs- oder Aufschiebungsgrund wirkt, nach Maßgabe des ihnen allenfalls zustehenden Pfandrechtes aus dem Verkaufserlöse zu befriedigen (§ 285 Absatz 3).
 (3) Von der Einstellung oder Aufschiebung des Verkaufsverfahrens sind lediglich der Verpflichtete und die betreibenden Gläubiger zu verständigen.
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR12021209","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+Verwendung des Verkaufserlöses.
+§. 283.
+(1) Aus dem bei der Versteigerung erzielten Erlöse, einschließlich der gemäß §. 271 oder §. 280 verfallenen Sicherheit und des vom säumigen Meistbietenden gemäß §. 278 geleisteten Ersatzes, hat das Vollstreckungsorgan, wenn die Execution nur zu Gunsten desjenigen Gläubigers geführt wird, dem nach Inhalt der Pfändungsacten das alleinige Pfandrecht an den verkauften Gegenständen zusteht, diesem Gläubiger den nach Abzug der Versteigerungs- und Schätzungskosten erübrigenden, zur Befriedigung der vollstreckbaren Forderung sammt Nebengebüren erforderlichen Betrag zu übergeben.
+(2) Bei verzinslichen Forderungen sind die Zinsen, soweit sie nicht verjährt sind, bis zum Versteigerungstermine zu berechnen.
+(3) Die Ausfolgung dieser Beträge an den betreibenden Gläubiger gilt als Zahlung des Verpflichteten.
+(4) Ein etwa verbleibender Rest ist, sofern nicht ein nachfolgender Pfandgläubiger inzwischen darauf gegriffen hat, dem Verpflichteten auszufolgen.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR12021211","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 285.
+(1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsacten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane in der Gerichtskanzlei zu erlegen und vom Executionsgerichte zu vertheilen.
+(2) Wenn der Erlös bis zur Vertheilung fruchtbringend angelegt wurde, sind die Zinsen zur Vertheilungsmasse zu schlagen; desgleichen ist die gemäß §. 271 oder §. 280 verfallene Sicherheit und der vom säumigen Meistbietenden gemäß §. 278 geleistete Ersatz in die Vertheilungsmasse einzubeziehen.
+(3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder beglaubigter Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
+
+## § 286
+<!-- {"label":"§ 286","id":"NOR12021212","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 286.
+(1) Das Executionsgericht hat bei der Vertheilung des Erlöses unter sinngemäßer Anwendung der §§. 212 bis 214, 219 bis 221, 223 Absatz 3, 229, 231 bis 234 und 236 vorzugehen.
+(2) Aus der Vertheilungsmasse sind zunächst die Kosten der Schätzung und der Versteigerung und sodann die rechtzeitig angemeldeten Pfandforderungen sowie die vollstreckbaren Forderungen, zu deren Hereinbringung die Versteigerung bewilligt wurde, zu berichtigen. Der Betrag der Forderungen ist nach der Anmeldung und deren Belegen sowie nach den gerichtlichen Executionsbewilligungen zu berechnen.
+(3) Unbeschadet des Vorranges, den Zölle, Verbrauchs- und andere öffentliche Abgaben und Vermögensstrafen genießen oder der für einzelne Forderungen durch den Bestand eines gesetzlichen oder vertragsmäßigen Pfandrechtes begründet wird, ist für die Bezahlung der oben bezeichneten Forderungen die nach der gerichtlichen Pfändung zu beurtheilende Rangordnung entscheidend.
+(4) In Ansehung der Berichtigung von Zinsen, wiederkehrenden Zahlungen, Process- und Executionskosten sind die in den §§. 216, 217, 218 Absatz 1, und 219 aufgestellten Grundsätze anzuwenden.
 
 ## § 288
 <!-- {"label":"§ 288","id":"NOR12021214","since":"1898-01-01"} -->
@@ -687,6 +787,12 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 **§. 357.**
 Leistet der Verpflichtete gegen die Vornahme einer Handlung, die er nach Inhalt des §. 356 Absatz 1, zu dulden hat, Widerstand, so ist dem betreibenden Gläubiger auf Antrag zum Zwecke der Beseitigung des Widerstandes und zum Schutze der auszuführenden Arbeit ein Vollstreckungsorgan beizugeben.
 
+## § 358
+<!-- {"label":"§ 358","id":"NOR12021309","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+§. 358.
+Vor Erlassung der in den §§ 353 bis 357 angeführten gerichtlichen Entscheidungen und Verfügungen kann, sofern nicht Gefahr am Verzuge ist, der Verpflichtete einvernommen werden.
+
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12021316","since":"1898-01-01"} -->
 
@@ -717,6 +823,21 @@ Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgeri
 (2) Nach Ablauf des Zeitraumes, für dessen Dauer die Sicherung gewährt wurde, sind die vollzogenen Executionshandlungen auf Antrag des Verpflichteten aufzuheben, falls die Vollstreckbarkeit der sichergestellten Geldforderung bis dahin noch nicht eingetreten ist.
 (3) Der Antrag auf Unterlassung des Vollzuges bewilligter Executionshandlungen oder auf Aufhebung oder Einschränkung derselben ist bei dem Gerichte, das gemäß §. 375 zur Bewilligung berufen war, oder bei dem Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Vollzuges der Executionshandlungen (§. 33) gestellt wird. Der Entscheidung über diese Anträge hat eine Einvernehmung des betreibenden Gläubigers vorauszugehen.
 (4) Eine zur Deckung der Schadenersatzansprüche des Verpflichteten von dem betreibenden Gläubiger erlegte Sicherheit (§ 371a) darf diesem erst nach Ablauf von 14 Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, womit dem Antrage auf Unterlassung des Vollzuges bewilligter Exekutionshandlungen oder auf deren Aufhebung aus den im § 376 Abs. 1 Z 1 bis 3, bezeichneten Gründen stattgegeben wurde.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR12021331","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+1. Zur Sicherung von Geldforderungen.
+§. 379.
+(1) Zur Sicherung von Geldforderungen sind einstweilige Verfügungen unstatthaft, soweit die Partei zu gleichem Zwecke die Vornahme von Executionshandlungen auf das Vermögen des Gegners erwirken kann (§. 370 ff.).
+(2) Sonst können zur Sicherung von Geldforderungen einstweilige Verfügungen getroffen werden:
+- 1. wenn wahrscheinlich ist, daß ohne sie der Gegner der gefährdeten Partei durch Beschädigen, Zerstören, Verheimlichen oder Verbringen von Vermögensstücken, durch Veräußerung oder andere Verfügungen über Gegenstände seines Vermögens, insbesondere durch darüber mit dritten Personen getroffene Vereinbarungen die Hereinbringung der Geldforderung vereiteln oder erheblich erschweren würde;
+- 2. wenn das Urteil im Auslande vollstreckt werden müßte.
+(3) Zur Sicherung von Geldforderungen kann angeordnet werden:
+- 1. die Verwahrung und Verwaltung von beweglichen körperlichen Sachen des Gegners der gefährdeten Partei (§. 259 ff.), einschließlich der Hinterlegung von Geld;
+- 2. das gerichtliche Verbot der Veräußerung oder Verpfändung beweglicher körperlicher Sachen mit der Wirkung, dass eine verbotswidrige Veräußerung oder Verpfändung ungiltig ist, dafern nicht der Erwerber infolge sinngemäßer Anwendung der §§. 367 und 456 a. b. G. B. oder durch die Vorschriften der Artikel 306 und 307 des Handelsgesetzbuches geschützt ist;
+- 3. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person eine Geldforderung oder einen Anspruch auf Leistung oder Herausgabe von anderen Sachen zu stellen hat. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über den Anspruch und insbesondere dessen Einziehung untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung das dem Gegner der gefährdeten Partei Geschuldete nicht zu zahlen und die diesem gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung auf die Geldforderung oder auf die geschuldeten oder herauszugebenden Sachen vereiteln oder erheblich erschweren könnte.
+(4) Ein Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften, Liegenschaftsantheilen und bücherlichen Rechten darf zur Sicherung von Geldforderungen nicht erlassen werden; ebensowenig darf zu diesem Zwecke die Verwaltung von Liegenschaften angeordnet werden.
 
 ## § 381
 <!-- {"label":"§ 381","id":"NOR12021333","since":"1898-01-01"} -->
