@@ -385,7 +385,8 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Für den Mehrbetrag nach Abs. 1 haften als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen die Bevollmächtigten und die gesetzlichen Vertreter, die den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Gebühr begründet wird, verfaßt oder überreicht haben.
 (3) Eine Verpflichtung zur Entrichtung des im Abs. 1 angeführten Mehrbetrages entsteht aber nicht, wenn
 - a) die Gerichtsgebühren spätestens am Tag der Überreichung der Eingabe auf das Postscheck(Sonder)konto des Gerichtes eingezahlt werden oder
-- b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird.
+- b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird;
+- c) die Eingabe von einem nach § 64 Abs. 1 Z 3 ZPO beigegebenen Rechtsanwalt verfaßt oder überreicht wird.
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 (5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der Grunderwerbsteuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
@@ -436,6 +437,7 @@ Anmerkungen
 - 6. Die Pauschalgebühr nach Tarifpost 1 ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung erster Instanz das Verfahren fortgesetzt wird.
 - 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 - 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 20 000 S.
+- 9. Für Verfahren erster Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 000 S. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -467,6 +469,7 @@ Anmerkungen
 - 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
 - 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 20 000 S.
+- 6. Für Verfahren zweiter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 640 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -492,10 +495,11 @@ I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2
 ZPO.
-- 2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird. Nur in den Fällen, in denen eine außerordentliche Revision verworfen (zurückgewiesen) wird, weil die Entscheidung nicht von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, ermäßigt sich die Gebühr auf die Hälfte; bereits entrichtete Mehrbeträge sind zurückzuzahlen.
+- 2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
 - 4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 20 000 S.
+- 6. Für Verfahren dritter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 3 960 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 II. Exekutionsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -633,7 +637,7 @@ Tarif- I Gegenstand I Maßstab für die I Höhe der
 post I I Gebührenbemessung I Gebühren
 -------I------------------------------I-------------------I----------
 9 I C. Grundbuchsachen I I
-I a) Eingaben I I 350 S
+I a) Eingaben I I 500 S
 I (Protokollaranträge) um I I
 I Eintragung in das I I
 I Grundbuch (Landtafel, I I
@@ -646,7 +650,7 @@ I 1. Eintragungen I vom Wert des I 1 vH
 I (Einverleibungen) zum I Rechtes I
 I Erwerb des Eigentums I I
 I und des Baurechtes,
-I 2. Vormerkungen zum I I 530 S
+I 2. Vormerkungen zum I I 700 S
 I Erwerb des Eigentums I I
 I und des Baurechtes, I I
 I 3. Anmerkungen der I vom Wert des I 1 vH
@@ -654,11 +658,11 @@ I Rechtfertigung der I Rechtes I
 I Vormerkung zum Erwerb I I
 I des Eigentums und des I I
 I Baurechtes, I I
-I 4. Eintragungen zum I vom Wert des I 1,1 vH
+I 4. Eintragungen zum I vom Wert des I 1,2 vH
 I Erwerb des I Rechtes I
 I Pfandrechtes (Ausnahme I I
 I Z 6), I I
-I 5. Anmerkungen der I vom Wert des I 5 vT
+I 5. Anmerkungen der I vom Wert des I 6 vT
 I Rangordnung der I Rechtes I
 I beabsichtigten I I
 I Verpfändung, I I
@@ -698,7 +702,7 @@ Zu a:
 Zu b:
 - 5. Die Gebühren für bücherliche Eintragungen sind auch dann zu
 entrichten, wenn die Eintragungen im Wege der Grundbuchsberichtigung auf Ansuchen vorgenommen werden.
-- 6. Die Gebühr für die bücherliche Eintragung zum Erwerb des Eigentums ermäßigt sich auf die Hälfte, wenn der Ehegatte, Abkömmlinge des eingetragenen Eigentümers oder Abkömmlinge des eingetragenen Eigentümers gleichzeitig mit ihren Ehegatten eingetragen werden. Als Abkömmlinge gelten die ehelichen Kinder (§ 42 ABGB), die an Kindes Statt angenommenen Personen, die unehelichen Kinder (§ 42 ABGB) beim Erwerb von der Mutter und beim Erwerb vom Vater, der die Vaterschaft anerkannt hat oder dessen Vaterschaft rechtskräftig festgestellt worden ist, sowie die Stiefkinder (jedoch nicht die Nachkommen der Stiefkinder).
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 130/1997)
 - 7. Für die Einverleibung (Vormerkung) einer Simultanhypothek ist
 die Eintragungsgebühr nur einmal zu bezahlen, auch dann, wenn die Eintragung zu verschiedenen Zeiten beantragt wird oder wenn mehrere Grundbuchsgerichte in Frage kommen; die Eintragungsgebühr ist anläßlich der ersten Eintragung zu entrichten.
 - 8. Anmerkung 7 gilt sinngemäß, wenn Pfandrechte für dieselbe
@@ -759,10 +763,10 @@ der Niederlassung 100 S
 5. Einreichung des Jahresabschlusses,
 Konzernabschlusses, Durchführung der
 Revision 100 S
-6. Einbringung 1 500 S
-7. Vermögensübertragung 600 S
+6. Einbringung 900 S
+7. Vermögensübertragung 900 S
 8. Übernahme oder Übertragung von
-Betrieben/Teilbetrieben 600 S
+Betrieben/Teilbetrieben 900 S
 9. Umwandlung einer Kapitalgesellschaft
 gemäß UmwG 3 500 S
 10. Umwandlung einer Kapitalgesellschaft
@@ -801,9 +805,11 @@ Europäischer wirtschaftlicher
 Interessenvereinigung (EWIV) 300 S
 10. Aufsichtsratsmitglied 500 S
 11. Abwickler (Liquidator) 600 S
-12. Revisionsverband und Befreiung von
-der Zugehörigkeit zum
-Revisionsverband 200 S
+12. Zugehörigkeit einer Genossenschaft zu
+einem Revisionsverband oder zu einer
+sonstigen Revisionseinrichtung oder
+Befreiung einer Genossenschaft von
+der Verbandspflicht; 200 S
 13. Sachwalter nach ABGB, gesetzlicher
 Vertreter, Vertreter des ruhenden
 Nachlasses. 100 S
@@ -834,7 +840,7 @@ des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner E
 gebührenfrei.
 Zu Z I lit. b und c:
   - 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
-so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses oder nur die Durchführung der Revision, so ermäßigt sich diese Gebühr auf die Hälfte. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
+so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
   - 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
 Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
   - 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
@@ -855,11 +861,12 @@ für dieselbe Forderung an mehreren Schiffen erworben werden.
 Zu Z III:
   - 17. Für Firmenbuchauszüge, die nur mehr im Wege der
 automationsunterstützten Datenverarbeitung hergestellt werden, ist der Gebührenbemessung das Format DIN A4 zugrunde zu legen. Hiebei ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
-  - 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch
+- 17a. Ausdrucke aus der durch das Bundesministerium für Justiz im Rahmen der Firmenbuchdatenbank geführten Liste der zugelassenen Revisoren gemäß § 13 Abs. 2 GenRevG 1997 unterliegen der Gebühr nach Tarifpost 10 III. Die Anmerkung 17 und die auf Grund dieser Anmerkung erlassene Verordnung gelten auch für diese Ausdrucke.
+- 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch
 hergestellt werden, sind die Vorschriften für Schiffsregisterauszüge sinngemäß anzuwenden.
-  - 19. Ergänzungen, die einem bereits ausgefertigten
+- 19. Ergänzungen, die einem bereits ausgefertigten
 Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
-  - 20. Firmenbuch- oder Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
+- 20. Firmenbuch- oder Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
 ---------------------------------------------------------------------
 Tarif-I Gegenstand I Maßstab für die I Höhe der
 post I I Gebührenbemes- I Gebühren
@@ -930,12 +937,12 @@ I außerstreitigen Verfahrens I I
 I I I
 I Pauschalgebühren für folgende I I
 I Verfahren: I I
-I a) 1. Verfahren über die I I 990 S
+I a) 1. Verfahren über die I I 2 000 S
 I Aufteilung ehelichen I I
 I Gebrauchsvermögens und I I
 I ehelicher Ersparnisse I I
 I (§§ 81 bis 96 Ehegesetz), I I
-I 2. Verfahren über die I I 990 S
+I 2. Verfahren über die I I 2 000 S
 I Scheidung einer Ehe nach I I
 I § 55a Ehegesetz; I I
 I b) 1. Feststellung von I I 550 S
@@ -1008,7 +1015,7 @@ Anmerkungen
 darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird.
   - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 330 S zu entrichten.
   - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
-hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 990 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 2 000 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
   - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
 Eintragungsgebühren nach TP 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
@@ -1057,6 +1064,12 @@ I (§§ 8, 14 SDG), I
 I 5. für Anträge um Eintragung in die Liste der I 530 S
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
+I 6. für Anträge um Eintragung in die Liste der I
+I zugelassenen Revisoren (§ 13 Abs. 2 I
+I GenRevG 1997), I 530 S
+I 7. für die Entscheidung über den Antrag auf I
+I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
+I GenRevG 1997). 10 000 S.
 I I
 Anmerkungen
   - 1. Die in der Tarifpost 14 Z 3 angeführte Amtshandlung wird erst
@@ -1199,21 +1212,12 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160363","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Artikel XII
-Inkrafttreten, Übergangsbestimmungen
-(Anm.: zu den §§ 2, 6b, 22 und 32, BGBl. Nr. 501/1984)
-(1) (Anm.: Inkrafttretensbestimmung)
-(2) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(3) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(4) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(5) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(6) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(7) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(8) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(9) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(10) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(11) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(12) Art. VIII Z 1 bis 5 (Anm.: richtig: Z 1 bis 6) (§ 2 Z 1 lit. f, § 6b Abs. 1 und 4, § 22, Tarifpost 5 und Tarifpost 6 lit. a bis c GGG) und Z 7 (Anm.: richtig: Z 8) (Anmerkung 6a zu Tarifpost 15 GGG) ist auf alle Schriften und Amtshandlungen anzuwenden, bei denen der Anspruch auf die Gebühr nach dem 30. September 1997 begründet wird. Art. VIII Z 6 (Anm.: richtig: Z 7) (Tarifpost 10 GGG) ist anzuwenden, wenn der Antrag auf Vornahme der Amtshandlung nach dem 30. September 1997 beim Firmenbuchgericht eingelangt ist. Rechtsmittel in Firmenbuchsachen unterliegen nicht der Eingabengebühr nach Tarifpost 10 I lit. a GGG in der Fassung des Art. VIII Z 6 (Anm.: richtig: Z 7), wenn die angefochtene Entscheidung auf Grund eines vor dem 1. Oktober 1997 beim Firmenbuchgericht eingebrachten Antrags ergangen ist.
+**Artikel XII**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 114/1997, zu den §§ 2, 6b, 22 und 32, BGBl. Nr. 501/1984)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(Anm.: Abs. 2 bis Abs. 11 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(12) Art. VIII Z 1 bis 6 (§ 2 Z 1 lit. f, § 6b Abs. 1 und 4, § 22, Tarifpost 5 und Tarifpost 6 lit. a bis c GGG) und Z 8 (Anmerkung 6a zu Tarifpost 15 GGG) ist auf alle Schriften und Amtshandlungen anzuwenden, bei denen der Anspruch auf die Gebühr nach dem 30. September 1997 begründet wird. Art. VIII Z 7 (Tarifpost 10 GGG) ist anzuwenden, wenn das Firmenbuchgericht die Eintragung nach dem 31. Dezember 1994 vorgenommen hat; ist zudem die Eingabe vor dem 1. Oktober 1997 beim Firmenbuchgericht eingelangt, so dürfen die Gebühren insgesamt den Betrag nicht übersteigen, der nach Tarifpost 10 GGG in der im Zeitpunkt der Entstehung des Gebührenanspruchs (§ 2 Z 4 GGG) und vor Inkrafttreten des Art. VIII des Bundesgesetzes BGBl. I Nr. 114/1997 maßgebenden Fassung zu entrichten war. Rechtsmittel in Firmenbuchsachen unterliegen nicht der Eingabengebühr nach Tarifpost 10 I lit. a GGG in der Fassung des Art. VIII Z 7, wenn die angefochtene Entscheidung auf Grund eines vor dem 1. Oktober 1997 beim Firmenbuchgericht eingebrachten Antrags ergangen ist.
 (13) § 31a GGG ist für die in Art. VIII zahlenmäßig angeführten Beträge mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühren die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 ist.
 
 ## Art. 23
@@ -1225,6 +1229,20 @@ Inkrafttreten, Übergangsbestimmungen
 (Anm.: Abs. 1 bis Abs. 13 betreffen andere Rechtsvorschriften)
 (14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
 (Anm.: Abs. 15 und Abs. 16 betreffen andere Rechtsvorschriften)
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160364","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 31 und 32, BGBl. Nr. 501/1984 und Artikel XII IRÄG 1997, BGBl. I Nr. 114/1997)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+- 3. (Anm.: Z 3 bis Z 8 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 9. Die Art. VII Z 4 bis 9 und 27 (§§ 63, 64, 68, 71, 73, 85 und 464 ZPO) und XXV (§ 31 GGG) sind anzuwenden, wenn der Antrag auf Bewilligung der Verfahrenshilfe nach dem 31. Dezember 1997 gestellt wird.
+(Anm.: Z 10 bis Z 18 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 19. Der Art. XXV Z 2 (Tarifpost 10 I lit. b Z 6 bis 8 GGG) ist anzuwenden, wenn der Antrag auf Vornahme der Amtshandlung nach dem 31. Dezember 1997 beim Firmenbuchgericht eingelangt ist.
+- 20. Der Art. XXX (Art. XII Abs. 12 IRÄG 1997) ist mit der Maßgabe anzuwenden, daß abweichend von der Regelung des § 30 GGG ein Übermaß an Gebühren, für die der Anspruch des Bundes vor dem 1. Oktober 1997 begründet wurde, nur auf Antrag zurückzuzahlen ist; der Umstand, daß die Gebühren auf Grund eines Zahlungsauftrags entrichtet worden sind, steht einer Rückzahlung nicht entgegen.
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160260","since":"1989-08-01"} -->
