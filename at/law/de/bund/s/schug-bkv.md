@@ -350,19 +350,18 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12128699","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
-**8. ABSCHNITT**
+**8. Abschnitt**
 **Abschließende Prüfungen; Externistenprüfungen**
-**Formen der abschließenden Prüfungen**
+**Abschließende Prüfungen**
 § 33. (1) Abschließende Prüfungen bestehen aus
 - 1. einer Hauptprüfung oder
 - 2. einer Vorprüfung und einer Hauptprüfung.
-(2) Vorprüfungen bestehen aus einer mündlichen, schriftlichen und/oder praktischen Prüfung oder aus einer Fachbereichsarbeit.
+(2) Vorprüfungen bestehen aus mündlichen, schriftlichen, grafischen und/oder praktischen Prüfungen oder aus einer Fachbereichsarbeit.
 (3) Hauptprüfungen bestehen aus
-- 1. einer Klausurprüfung, die schriftliche, graphische und/oder praktische Arbeiten umfaßt, und
+- 1. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Arbeiten umfasst, und
 - 2. einer mündlichen Prüfung.
 Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.
-(4) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat nach den Aufgaben und dem Lehrplan der betreffenden Schularten (Schulformen, Fachrichtungen) durch Verordnung die Prüfungsform der abschließenden Prüfung gemäß Abs. 1 bis 3 festzulegen.
-(5) Wurde eine Vorprüfung in Form einer Fachbereichsarbeit mit „Nicht genügend“ beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsformen eine entsprechende Änderung der gewählten Prüfungsform vorzusehen; der Prüfungskandidat ist zur Ablegung der gesamten Hauptprüfung zum Haupttermin berechtigt.
+(4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplan sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung die Prüfungsform gemäß Abs. 1 bis 3 festzulegen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12128700","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
@@ -400,16 +399,21 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 <!-- {"label":"§ 37","id":"NOR12128704","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
-§ 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) die Prüfungsgebiete und die Dauer von Klausurarbeiten festzulegen.
+§ 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit der Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
 (2) Die Aufgabenstellungen sind wie folgt zu bestimmen:
-- 1. für Semesterprüfungen durch den Prüfer,
-- 2. für die einzelnen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten) durch die Schulbehörde erster Instanz nach Einholung von Vorschlägen der Prüfer,
-- 3. für die einzelnen Prüfungsgebiete der Vorprüfung und der mündlichen Prüfung (mündliche Teilprüfungen) vom Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission und
-- 4. für die Vorprüfung in Form einer Fachbereichsarbeit vom Prüfer im Einvernehmen mit dem Prüfungskandidaten und der Schulbehörde erster Instanz.
-(3) Die Prüfung ist so zu gestalten, daß der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
-(4) Die Vorprüfung in Form einer Fachbereichsarbeit ist als Hausarbeit durchzuführen, während deren Erstellung der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen ist. Auf die Wahrung der Selbständigkeit der Leistungen des Prüfungskandidaten ist zu achten.
-(5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung in nicht mehr als zwei Klausurarbeiten mit „Nicht genügend” beurteilt wurde. In jenen Prüfungsgebieten, hinsichtlich derer die Klausurarbeit mit „Nicht genügend“ beurteilt wurde, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind.
-(6) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
+- 1. für die einzelnen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten), soweit in den nachstehenden Ziffern nicht anderes angeordnet wird, auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz,
+- 2. für die einzelnen Prüfungsgebiete der Vorprüfung und der mündlichen Prüfung (mündliche Teilprüfungen) durch den Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission,
+- 3. für die Fachbereichsarbeit im Rahmen der Vorprüfung sowie für Themen einer Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung durch den Prüfer im Einvernehmen mit dem Prüfungskandidaten und der Schulbehörde erster Instanz,
+- 4. im Falle des Abs. 6 Z 1 auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz oder im Falle der organisatorischen Undurchführbarkeit durch den Schulleiter im Einvernehmen mit dem Prüfer und
+- 5. für Semesterprüfungen durch den Prüfer.
+(3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
+(4) Bei der Fachbereichsarbeit im Rahmen der Vorprüfung sowie der Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung ist in einem gegenüber Abs. 3 erhöhten Ausmaß auf die Selbständigkeit der Leistungen des Prüfungskandidaten zu achten. Während deren Erstellung ist der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen.
+(5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung erfolgreich beendet ist oder nicht mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt wurden; sofern es sich hiebei ausschließlich um schriftliche Klausurarbeiten handelt, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind. Wurden mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt, so ist die Gesamtbeurteilung der abschließenden Prüfung mit „nicht bestanden“ festzusetzen. Bei der Anwendung dieses Absatzes bleiben gemäß § 35 Abs. 4 vorgezogen abgelegte Teilprüfungen außer Betracht.
+(6) Wurden Prüfungsgebiete der Klausurprüfung wegen gerechtfertigter Verhinderung nicht beurteilt, so ist der Prüfungskandidat berechtigt,
+- 1. die betreffenden Klausurarbeiten nach Möglichkeit im selben Prüfungstermin abzulegen, wovon die Schulbehörde erster Instanz in Kenntnis zu setzen ist, und
+- 2. zu allen mündlichen Teilprüfungen, mit Ausnahme derjenigen, die einem nicht beurteilten Prüfungsgebiet der Klausurprüfung entsprechen, anzutreten.
+Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leistungen nicht beurteilt wurde.
+(7) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12128705","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
