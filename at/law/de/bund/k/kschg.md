@@ -337,6 +337,47 @@ Kreditgeschäfte
 (2) Sind Ehegatten oder geschiedene Ehegatten Solidarschuldner (§ 891 ABGB) eines Kredites im Sinn des Abs. 1, so hat der Gläubiger jede Mahnung oder sonstige Erklärung wegen einer Säumigkeit der Schuldner beiden zuzustellen.
 (3) Ist ein Ehegatte oder ein geschiedener Ehegatte Bürge einer Kreditverbindlichkeit des anderen im Sinn des Abs. 1 und wird dieser säumig, so hat der Gläubiger den Bürgen davon in angemessener Frist zu verständigen. Unterläßt er dies, so haftet ihm der Bürge nicht für die Zinsen und Kosten, die ab der Kenntnis des Gläubigers von der Säumigkeit des Hauptschuldners bis zu einem Verzug des Bürgen selbst entstehen.
 
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR12036654","since":"1994-05-01"} -->
+
+**Reiseveranstaltungsvertrag**
+§ 31b. (1) Die folgenden Bestimmungen gelten für Reiseveranstaltungen.
+(2) In diesen Bestimmungen bedeutet:
+- 1. Reiseveranstaltung: eine im voraus festgelegte Verbindung von mindestens zwei der folgenden Dienstleistungen, die zu einem Gesamtentgelt angeboten oder vereinbart wird:
+  - a) Beförderung,
+  - b) Unterbringung,
+  - c) andere touristische Dienstleistungen, die nicht bloß Nebenleistungen der Beförderung sind und die einen beträchtlichen Teil der Gesamtleistung ausmachen;
+diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen derselben Reiseveranstaltung erbracht werden, getrennt berechnet werden;
+- 2. Veranstalter: eine Person, die nicht nur gelegentlich im eigenen Namen vereinbart oder anbietet, von ihr organisierte Reiseleistungen zu erbringen;
+- 3. Reisender: eine Person, die den Vertrag oder einen Vorvertrag über Reiseleistungen schließt, jede weitere Person, in deren Namen jene Person den Vertrag eingeht, und jede Person, der eine dieser Personen ihre Ansprüche abtritt („der Erwerber“).
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR12036655","since":"1994-05-01"} -->
+
+§ 31c. (1) Für die Zeit ab dem zwanzigsten Tag vor dem vereinbarten Abreisetermin darf eine Befugnis des Veranstalters, das im Reisevertrag festgelegte Entgelt zu erhöhen, nicht vereinbart werden. Im übrigen ist – abgesehen von den allgemeinen Grenzen der Zulässigkeit einer solchen Vertragsbestimmung – eine solche Vereinbarung nur zulässig, wenn sie bei Vorliegen der vereinbarten Voraussetzungen für eine Preiserhöhung auch eine Preissenkung vorsieht und genaue Angaben zur Berechnung des neuen Preises enthält, bei der ausschließlich Änderungen der Beförderungskosten, etwa der Treibstoffkosten, der Abgaben für bestimmte Leistungen, wie Landegebühren, Ein- oder Ausschiffungsgebühren in Häfen und entsprechende Gebühren auf Flughäfen, oder der für die betreffende Reiseveranstaltung anzuwendenden Wechselkurse Rechnung getragen werden darf.
+(2) Ändert der Veranstalter – soweit ihm gesetzliche oder vertragliche Bestimmungen dieses Recht geben – vor der Abreise wesentliche Bestandteile des Vertrags, etwa auch den Preis, erheblich, so hat der Reisende die Wahl, die Vertragsänderung anzunehmen oder vom Vertrag zurückzutreten, ohne zur Zahlung einer Vertragsstrafe oder eines Reugeldes verpflichtet zu sein. Der Veranstalter hat dem Reisenden die Vertragsänderung unverzüglich zu erklären und ihn dabei über die bestehende Wahlmöglichkeit zu belehren; der Reisende hat sein Wahlrecht unverzüglich auszuüben.
+(3) Ist der Reisende gehindert, die Reiseveranstaltung anzutreten, so kann er das Vertragsverhältnis auf eine andere Person übertragen, sofern diese alle Bedingungen für die Teilnahme erfüllt und die Übertragung dem Veranstalter binnen einer angemessenen Frist vor dem Abreisetermin mitgeteilt wird. Der Überträger und der Erwerber haften für das noch unbeglichene Entgelt sowie gegebenenfalls für die durch die Übertragung entstehenden Mehrkosten zur ungeteilten Hand.
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR12036656","since":"1994-05-01"} -->
+
+§ 31d. (1) Tritt der Reisende nach § 31c Abs. 2 vom Vertrag zurück oder storniert der Veranstalter die Reiseveranstaltung vor dem vereinbarten Abreisetag aus einem anderen Grund als einem Verschulden des Reisenden, so kann dieser anstelle der Rückabwicklung des Vertrags durch Rückerstattung aller geleisteten Zahlungen dessen Erfüllung durch die Teilnahme an einer gleichwertigen anderen Reiseveranstaltung verlangen, sofern der Veranstalter zur Erbringung dieser Leistung in der Lage ist. Der Veranstalter kann dem Reisenden bei gleichbleibendem Entgelt auch eine höherwertige Reiseveranstaltung anbieten; wählt der Reisende eine geringerwertige Reiseveranstaltung, so hat ihm der Veranstalter den Unterschied zum Entgelt der ursprünglich vereinbarten Leistung zu vergüten.
+(2) Neben dem Anspruch nach Abs. 1 hat der Reisende Anspruch auf Schadenersatz wegen Nichterfüllung des Vertrags, es sei denn,
+- 1. die Stornierung erfolgt, weil die Anzahl der Personen, die die Reiseveranstaltung gebucht haben, nicht die geforderte Mindestteilnehmerzahl erreicht und dem Verbraucher die Stornierung innerhalb der in der Beschreibung der Reiseveranstaltung angegebenen Frist schriftlich mitgeteilt wurde, oder
+- 2. die Stornierung erfolgt auf Grund höherer Gewalt, das heißt auf Grund ungewöhnlicher und unvorhersehbarer Ereignisse, auf die derjenige, der sich auf höhere Gewalt beruft, keinen Einfluß hat und deren Folgen trotz Anwendung der gebotenen Sorgfalt nicht hätten vermieden werden können; hiezu zählt jedoch nicht die Überbuchung.
+
+## § 31e
+<!-- {"label":"§ 31e","id":"NOR12036657","since":"1994-05-01","amended_by":"BGBl. Nr. 247/1993"} -->
+
+§ 31e. (1) Ergibt sich nach der Abreise, daß ein erheblicher Teil der vertraglich vereinbarten Leistungen nicht erbracht wird oder nicht erbracht werden kann, so hat der Veranstalter ohne zusätzliches Entgelt angemessene Vorkehrungen zu treffen, damit die Reiseveranstaltung weiter durchgeführt werden kann. Können solche Vorkehrungen nicht getroffen werden oder werden sie vom Reisenden aus triftigen Gründen nicht akzeptiert, so hat der Veranstalter ohne zusätzliches Entgelt gegebenenfalls für eine gleichwertige Möglichkeit zu sorgen, mit der der Reisende zum Ort der Abreise oder an einen anderen mit ihm vereinbarten Ort befördert wird. Im übrigen ist der Veranstalter verpflichtet, bei Nichterfüllung oder mangelhafter Erfüllung des Vertrags dem Reisenden zur Überwindung von Schwierigkeiten nach Kräften Hilfe zu leisten.
+(2) Der Reisende hat jeden Mangel der Erfüllung des Vertrags, den er während der Reise feststellt, unverzüglich einem Repräsentanten des Veranstalters mitzuteilen, wenn ihm ein solcher bekanntgegeben wurde und dieser an Ort und Stelle ohne nennenswerte Mühe erreichbar ist und wenn ihn der Veranstalter schriftlich auf diese Obliegenheit und darauf hingewiesen hat, daß eine Unterlassung der Mitteilung die Gewährleistungsansprüche des Reisenden nicht berührt, sie ihm allerdings als Mitverschulden angerechnet werden kann (§ 1304 ABGB).
+
+## § 31f
+<!-- {"label":"§ 31f","id":"NOR12036658","since":"1994-05-01","amended_by":"BGBl. Nr. 247/1993"} -->
+
+§ 31f. (1) Die Pflicht des Veranstalters zum Ersatz eines Schadens an der Person kann nicht durch Vereinbarung ausgeschlossen oder beschränkt werden. § 6 Abs. 1 Z 9 - soweit er sich auf andere Schäden bezieht - und § 9 sind auch auf Verträge über Reiseveranstaltungen anzuwenden, die im übrigen dem I. Hauptstück nicht unterliegen.
+(2) Soweit in Vereinbarungen von den §§ 31a bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12031514","since":"1986-01-01","amended_by":"BGBl. Nr. 481/1985"} -->
 
