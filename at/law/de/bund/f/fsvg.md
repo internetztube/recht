@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112661","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40026649","since":"2000-01-01","amended_by":"BGBl. I Nr. 5/2002"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
@@ -112,10 +112,10 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 - 2. des § 117 des Gewerblichen Sozialversicherungsgesetzes ist der Beitragssatz nach § 8 dieses Bundesgesetzes heranzuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12098448","since":"1993-07-01","amended_by":"BGBl. Nr. 338/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12116140","since":"2000-01-01","amended_by":"BGBl. I Nr. 141/1998"} -->
 
 **Ermittlung der Bemessungsgrundlage aus den Beitragsgrundlagen**
-§ 12. (1) Bei Anwendung des § 127 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes ist für die Ermittlung der Bemessungsgrundlage als Beitragsgrundlage für Beitragszeiten nach § 20, sofern sich aus Abs. 2 nichts anderes ergibt, bei Männern der Betrag von 13 450 S, bei Frauen der Betrag von 9 415 S heranzuziehen. Diese Beträge sind mit dem jeweils für das Jahr 1979 festgestellten Aufwertungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) aufzuwerten.
+§ 12. (1) Bei Anwendung des § 127c GSVG ist als Beitragsgrundlage für Beitragszeiten nach § 20, sofern sich aus Abs. 2 nichts anderes ergibt, bei Männern der Betrag von 13 450 S, bei Frauen der Betrag von 9 415 S heranzuziehen. Diese Beträge sind mit dem jeweils für das Jahr 1979 festgestellten Aufwertungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) aufzuwerten.
 (2) Wurden jedoch die monatlichen Beiträge gemäß § 20 Abs. 9 herabgesetzt, gilt als der für die Ermittlung der Bemessungsgrundlage heranzuziehende Betrag nur jener Teil des Betrages nach Abs. 1, der dem Ausmaß des herabgesetzten Beitrages verhältnismäßig entspricht.
 
 ## § 15
