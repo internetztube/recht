@@ -166,6 +166,12 @@ Artikel III
 § 22. (1) Die in den Art. I und II dieses Bundesgesetzes geregelten Bezüge und sonstigen Gebühren sind exekutionsfrei.
 (2) Dies gilt auch für Entschädigungen und sonstige Gebühren von Mitgliedern einer Landesregierung oder des Wiener Stadtsenates, wenn unter sinngemäßer Anwendung der Bestimmunen der Artikel I und II und unter Einbeziehung eines Bezuges gemäß den §§ 3 und 4 sowie einer Entschädigung für das Mitglied eines Landtages (des Wiener Gemeinderates) der Bezug des Landeshauptmannes (Bürgermeisters der Stadt Wien) nicht den Bezug eines Bundesministers, der eines Landeshauptmannstellvertreters (Vizebürgermeisters der Stadt Wien) nicht den Bezug eines Staatssekretärs oder der eines sonstigen Mitgliedes der Landesregierung (des Wiener Stadtsenates) nicht den Betrag von 90 v. H. des Bezuges eines Staatssekretärs überschreitet.
 
+## Art. 3 § 23
+<!-- {"label":"Art. 3 § 23","id":"NOR12007570","since":"1985-01-01","amended_by":"BGBl. Nr. 489/1984"} -->
+
+§ 23. (1) § 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, finden sinngemäß Anwendung.
+(2) Im Falle von Ansprüchen auf Bezüge nach Abschnitt I dieses Bundesgesetzes sowie auf Bezüge von obersten Organen der Vollziehung, Bürgermeistern und Mitgliedern des Stadtsenates von Städten mit eigenem Statut oder Mitgliedern von Organen der Gesetzgebung nach vergleichbaren landesgesetzlichen Regelungen ist § 94 ASVG, § 60 GSVG, § 56 BSVG, § 10 FSVG, § 26 NVG 1972 und § 40a des Pensionsgesetzes 1965 anzuwenden.
+
 ## Art. 4 § 24
 <!-- {"label":"Art. 4 § 24","id":"NOR12007571","since":"1972-07-01"} -->
 
@@ -330,6 +336,16 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 
 § 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
+
+## Art. 6 § 44a
+<!-- {"label":"Art. 6 § 44a","id":"NOR12007593","since":"1985-01-01","amended_by":"BGBl. Nr. 489/1984"} -->
+
+Artikel VIa
+§ 44a. (1) Wird neben einem Ruhebezug nach Art. IV oder VI ein Erwerbseinkommen bezogen, so ist auf den Ruhebezug § 40a des Pensionsgesetzes 1965 anzuwenden. Dies gilt nicht, wenn gleichzeitig Anspruch besteht auf
+- a) einen höheren Ruhebezug nach diesem Bundesgesetz, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
+- b) einen anderen Ruhebezug, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
+- c) einen Ruhebezug nach der Bundesbahn-Pensionsordnung 1966.
+(2) Abs. 1 ist auf Witwenversorgungsbezüge nach diesem Bundesgesetz sinngemäß anzuwenden.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR12007594","since":"1972-07-01"} -->
