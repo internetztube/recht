@@ -219,19 +219,18 @@ language_status: "official"
 (5) Die Hörer- und Sehervertretung kann – zusätzlich zu der vom Österreichischen Rundfunk selbst durchgeführten Meinungsbefragung – verlangen, daß der Österreichische Rundfunk einmal im Jahr eine repräsentative Teilnehmerbefragung zu von der Hörer- und Sehervertretung festzulegenden Themenbereichen durchführen läßt. Die Ergebnisse aller Meinungsbefragungen des Österreichischen Rundfunks sind der Hörer- und Sehervertretung zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12010897","since":"1984-09-29"} -->
+<!-- {"label":"§ 17","id":"NOR12011767","since":"1986-11-21","amended_by":"BGBl. Nr. 612/1986"} -->
 
 **ABSCHNITT III**
 **Stellung der programmgestaltenden Mitarbeiter des Österreichischen Rundfunks**
 § 17. (1) Der Österreichische Rundfunk hat die Unabhängigkeit und Eigenverantwortlichkeit aller programmgestaltenden Mitarbeiter sowie die Freiheit der journalistischen Berufsausübung aller journalistischen Mitarbeiter bei Besorgung aller ihnen übertragenen Aufgaben im Rahmen dieses Bundesgesetzes zu beachten. Die journalistischen Mitarbeiter dürfen in Ausübung ihrer Tätigkeit insbesondere nicht verhalten werden, etwas abzufassen oder zu verantworten, was der Freiheit der journalistischen Berufsausübung widerspricht. Aus einer gerechtfertigten Weigerung darf ihnen kein Nachteil erwachsen.
-(2) Programmgestaltende Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der inhaltlichen Gestaltung von Hörfunk- und Fernsehsendungen mitwirken. (BGBl. Nr. 48/1982, Art. I Z 1)
-(3) Journalistische Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der journalistischen Gestaltung von Programmen im Hörfunk und Fernsehen mitwirken, insbesondere Redakteure, Reporter, Korrespondenten und Gestalter. (BGBl. Nr. 48/1982, Art. I Z 1)
-(4) Programmgestaltende und journalistische Mitarbeiter im Sinne diese Bundesgesetzes sind entweder Arbeitnehmer oder freie Mitarbeiter des Österreichischen Rundfunks. (BGBl. Nr. 48/1982, Art. I Z 2)
+(2) Programmgestaltende Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der inhaltlichen Gestaltung von Hörfunk- und Fernsehsendungen mitwirken.
+(3) Journalistische Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der journalistischen Gestaltung von Programmen im Hörfunk und Fernsehen mitwirken, insbesondere Redakteure, Reporter, Korrespondenten und Gestalter.
+(4) Programmgestaltende und journalistische Mitarbeiter im Sinne dieses Bundesgesetzes sind entweder Arbeitnehmer oder freie Mitarbeiter des Österreichischen Rundfunks.
 (5) Für journalistische und programmgestaltende Mitarbeiter des Österreichischen Rundfunks gelten auch dann, wenn sie in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen, sofern die vereinbarte oder tatsächlich geleistete Arbeitszeit während eines Zeitraumes von sechs Monaten im Monatsdurchschnitt nicht mehr als vier Fünftel des 4,3fachen der durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit beträgt, folgende Bestimmungen:
 - 1. Befristete Arbeitsverhältnisse können ohne zahlenmäßige Begrenzung und auch unmittelbar hintereinander abgeschlossen werden, ohne daß hiedurch ein Arbeitsverhältnis auf unbestimmte Zeit entsteht.
 - 2. Beabsichtigt das Unternehmen, ein weiteres befristetes Arbeitsverhältnis nicht mehr abzuschließen, so ist der Arbeitnehmer von dieser Absicht schriftlich zu verständigen. Die Verständigung hat, wenn ab Beginn des ersten Arbeitsverhältnisses mit oder ohne Unterbrechungen ein Zeitraum von nicht mehr als drei Jahren verstrichen ist, vier Wochen vor Ende des laufenden Arbeitsverhältnisses zu erfolgen. Beträgt dieser Zeitraum ab Beginn des ersten Arbeitsverhältnisses mehr als drei Jahre, so hat die Verständigung acht Wochen, und wenn der Zeitraum mehr als fünf Jahre beträgt, hat die Verständigung zwölf Wochen vor Ablauf des bestehenden Arbeitsverhältnisses zu erfolgen. Erfolgt die Verständigung nicht oder nicht rechtzeitig, so gebührt ein Entschädigungsanspruch. Dieser beträgt bei einer Verständigungsfrist von vier Wochen 8,33 vH, bei einer Verständigungsfrist von acht Wochen 16,66 vH und bei einer Verständigungsfrist von zwölf Wochen 24,99 vH des vom Österreichischen Rundfunk im letzten Jahr bezogenen Entgelts.
-(BGBl. Nr. 48/1982, Art. I Z 2)
-(6) Erstrecken sich befristete Arbeitsverhältnisse im Sinne des Abs. 5 ab Beginn des ersten Arbeitsverhältnisses mit oder ohne Unterbrechungen über einen Zeitraum von fünf Jahren, so gebührt bei einer gemäß Abs. 5 Z 2 vorgenommenen Beendigung des Arbeitsverhältnisses eine Abfertigung. Diese gebührt auch dann, wenn das Unternehmen die Verständigung unterläßt, jedoch kein weiteres befristetes Arbeitsverhältnis abschließt, oder das Arbeitsverhältnis durch berechtigten vorzeitigen Austritt oder unverschuldete Entlassung des Arbeitnehmers endet. Die Abfertigung beträgt bei einer Dauer von mehr als fünf Jahren ab Beginn des ersten Arbeitsverhältnisses ein Zwölftel, bei einer Dauer von mehr als zehn Jahren ein Neuntel, bei mehr als fünfzehn Jahren ein Sechstel, bei mehr als zwanzig Jahren zwei Neuntel und bei mehr als fünfundzwanzig Jahren ein Drittel jenes Entgelts, das der Arbeitnehmer in den letzten drei Jahren vor Beendigung des Arbeitsverhältnisses erhalten hat. Auf diese Abfertigung ist eine nach anderen Bestimmungen allenfalls gebührende Abfertigung anzurechnen. (BGBl. Nr. 48/1982, Art. I Z 2)
+(6) Erstrecken sich befristete Arbeitsverhältnisse im Sinne des Abs. 5 ab Beginn des ersten Arbeitsverhältnisses mit oder ohne Unterbrechungen über einen Zeitraum von fünf Jahren, so gebührt bei einer gemäß Abs. 5 Z 2 vorgenommenen Beendigung des Arbeitsverhältnisses eine Abfertigung. Diese gebührt auch dann, wenn das Unternehmen die Verständigung unterläßt, jedoch kein weiteres befristetes Arbeitsverhältnis abschließt, oder das Arbeitsverhältnis durch berechtigten vorzeitigen Austritt oder unverschuldete Entlassung des Arbeitnehmers endet. Die Abfertigung beträgt bei einer Dauer von mehr als fünf Jahren ab Beginn des ersten Arbeitsverhältnisses ein Zwölftel, bei einer Dauer von mehr als zehn Jahren ein Neuntel, bei mehr als fünfzehn Jahren ein Sechstel, bei mehr als zwanzig Jahren zwei Neuntel und bei mehr als fünfundzwanzig Jahren ein Drittel jenes Entgelts, das der Arbeitnehmer in den letzten drei Jahren vor Beendigung des Arbeitsverhältnisses erhalten hat. Auf diese Abfertigung ist eine nach anderen Bestimmungen allenfalls gebührende Abfertigung anzurechnen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12010898","since":"1984-09-29"} -->
@@ -296,7 +295,7 @@ language_status: "official"
 § 24 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12010905","since":"1984-09-29"} -->
+<!-- {"label":"§ 25","id":"NOR12011768","since":"1986-11-21","amended_by":"BGBl. Nr. 612/1986"} -->
 
 **ABSCHNITT V**
 **Rechtliche und finanzielle Kontrolle**
@@ -308,13 +307,12 @@ language_status: "official"
   - b) je einen Besetzungsvorschlag von den Präsidenten der Oberlandesgerichte Wien, Graz, Linz und Innsbruck,
   - c) einen Besetzungsvorschlag von einer repräsentativen Vereinigung österreichischer Richter,
   - d) zwei Besetzungsvorschläge vom Österreichischen Rechtsanwaltskammertag,
-  - e) einen Besetzungsvorschlag von der Österreichischen Notariatskammer. (BGBl. Nr. 162/1977, Art. II Z 1)
-Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung durch den Präsidenten des Obersten Gerichtshofes für den Obersten Gerichtshof, die Erstattung von Besetzungsvorschlägen gemäß lit. b durch die Oberlandesgerichtspräsidenten für ihren Amtsbereich vorauszugehen. Die Ausschreibung hat durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zu erfolgen. Zur Überreichung der Bewerbungsschreiben ist eine Frist von mindestens zwei Wochen ab der Veröffentlichung zu setzen. Die Besetzungsvorschläge (lit. a bis e) sind ohne Verzug zu erstatten.
+  - e) einen Besetzungsvorschlag von der Österreichischen Notariatskammer.
+Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung durch den Präsidenten des Obersten Gerichtshofes für den Obersten Gerichtshof, der Erstattung von Besetzungsvorschlägen gemäß lit. b durch die Oberlandesgerichtspräsidenten für ihren Amtsbereich vorauszugehen. Die Ausschreibung hat durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zu erfolgen. Zur Überreichung der Bewerbungsschreiben ist eine Frist von mindestens zwei Wochen ab der Veröffentlichung zu setzen. Die Besetzungsvorschläge (lit. a bis e) sind ohne Verzug zu erstatten.
 - 2. Hinsichtlich der übrigen Mitglieder der Kommission ist die Bundesregierung für je vier Mitglieder an Besetzungsvorschläge des Zentralbetriebsrates sowie der Hörer- und Sehervertretung gebunden.
-(BGBl. Nr. 80/1975, Art. I Z 3)
 (4) Der Kommission dürfen nicht angehören:
 - 1. Personen, die nicht zum Nationalrat wählbar sind;
-- 2. Mitglieder des Kuratoriums, der Generalintendant, die Direktoren, die Intendanten und die Landesintendanten sowie Arbeitnehmer des Österreichischen Rundfunks; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 2. Mitglieder des Kuratoriums, der Generalintendant, die Direktoren, die Intendanten und die Landesintendanten sowie Arbeitnehmer des Österreichischen Rundfunks;
 - 3. freie Mitarbeiter des Österreichischen Rundfunks, sofern sie diese Tätigkeit ständig und nicht bloß als wirtschaftlich unbedeutende Nebenbeschäftigung ausüben;
 - 4. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
 - 5. Personen, die bereits zweimal in unmittelbarer Aufeinanderfolge Mitglieder der Kommission waren.
