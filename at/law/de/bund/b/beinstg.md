@@ -491,7 +491,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR12117253","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40018855","since":"2001-06-27","amended_by":"BGBl. I Nr. 60/2001"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -501,6 +501,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (3) § 1 Abs. 3, § 2 Abs. 2 lit. d, § 3, § 4, § 6, § 8, § 8a, § 9a Abs.1, § 10, § 10a Abs. 1 lit. c, g, h und i, § 10a Abs. 2, 2a, 3a und 7, § 11, § 12 Abs. 5, § 13b Abs. 1, § 13f Abs. 4, § 14, § 15 Abs. 1, § 16, § 17a Abs. 2, § 19 Abs. 4, § 22a Abs. 11, 13 und 15, § 27, § 28 und § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/1999 treten mit 1. Jänner 1999 in Kraft.
 (4) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/1999 tritt mit 1. Jänner 2000 in Kraft.
 (5) § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 tritt mit 1. Oktober 1999 in Kraft.
+(6) § 8 Abs. 6 lit. b und § 9 Abs. 2 treten mit 1. Juli 2001 in Kraft; § 9 Abs. 5, § 9a Abs. 2, § 10 Abs. 7, § 10a Abs. 5 und 6 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR12116977","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
@@ -513,13 +514,14 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 - e) hinsichtlich aller übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## Art. 3 § 27
-<!-- {"label":"Art. 3 § 27","id":"NOR12116795","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
+<!-- {"label":"Art. 3 § 27","id":"NOR40018856","since":"2001-06-27","amended_by":"BGBl. I Nr. 60/2001"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Bis zum Inkrafttreten der Verordnung gemäß § 14 Abs. 3 sind für die Einschätzung des Grades der Behinderung die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, mit der Maßgabe sinngemäß anzuwenden, daß Gesundheitsschädigungen mit einem Ausmaß von weniger als 20 vH außer Betracht zu lassen sind, sofern eine solche Gesundheitsschädigung im Zusammenwirken mit einer anderen Gesundheitsschädigung keine wesentliche Funktionsbeeinträchtigung verursacht.
 (2) Nachweise der Begünstigung im Sinne des § 14 Abs. 1 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung, die bis zum 31. Dezember 1998 in Rechtskraft erwachsen sind, werden durch das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 nicht berührt.
 (3) § 8 Abs. 4 ist auf Anträge auf Zustimmung zur Kündigung anzuwenden, die ab dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 eingebracht werden.
 (4) Die Bestimmung des § 8 Abs. 6 lit.b findet auf jene Dienstverhältnisse Anwendung, die nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 neu begründet werden.
+(5) § 8 Abs. 6 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 findet auf jene Dienstverhältnisse Anwendung, die nach dem Inkrafttreten dieses Bundesgesetzes neu begründet werden.
 
 ## Art. 3 § 28
 <!-- {"label":"Art. 3 § 28","id":"NOR12116796","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
