@@ -98,36 +98,36 @@ Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, 
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40015411","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40013628","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Höhe des Beitrags**
 § 6. (1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
   - 1. a) Baurestmassen oder
   - b) Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt, den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1 Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht, aber den Anteil an bodenfremden Bestandteilen von fünf Volumsprozent überschreitet,
-ab 1. Jänner 2001 100 S,
+ab 1. Jänner 2001 7,20 Euro,
 - 2. Erdaushub, welcher im Rahmen von Aushub- oder Abraumtätigkeiten von Boden anfällt und nicht den Kriterien der Baurestmassendeponie der Deponieverordnung (Anlage 1 Tabelle 3 und 4), BGBl. Nr. 164/1996, entspricht,
-ab 1. Jänner 2001 200 S
-ab 1. Jänner 2004 300 S,
+ab 1. Jänner 2001 14,50 Euro
+ab 1. Jänner 2004 21,80 Euro,
 - 3. alle übrigen Abfälle
-ab 1. Jänner 2001 600 S
-ab 1. Jänner 2004 900 S
-ab 1. Jänner 2006 1 200 S.
+ab 1. Jänner 2001 43,60 Euro
+ab 1. Jänner 2004 65,00 Euro
+ab 1. Jänner 2006 87,00 Euro.
 (2) Werden Abfälle auf einer Deponie abgelagert und verfügt die Deponie weder über ein Deponiebasisdichtungssystem noch über eine vertikale Umschließung, erhöht sich der Beitrag je angefangene Tonne für
-- 1. Abfälle gemäß Abs. 1 Z 1 um 30 S,
-- 2. Abfälle gemäß Abs. 1 Z 2 um 200 S,
-- 3. Abfälle gemäß Abs. 1 Z 3 um 400 S.
+- 1. Abfälle gemäß Abs. 1 Z 1 um 2,10 Euro,
+- 2. Abfälle gemäß Abs. 1 Z 2 um 14,50 Euro,
+- 3. Abfälle gemäß Abs. 1 Z 3 um 29,00 Euro.
 Im Falle der Einbringung in geologische Strukturen (Untertagedeponien) ist der Zuschlag nicht abzuführen, wenn das anstehende Gestein einen Wassereintritt dauerhaft verhindert.
-(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 3) zusätzlich um 400 S.
+(3) Wird eine Deponie mit der Bewilligung zur Ablagerung von Hausmüll und hausmüllähnlichen Gewerbeabfällen ohne eine dem Stand der Technik entsprechende Deponiegaserfassung und -behandlung betrieben, erhöht sich der Beitrag je angefangene Tonne für alle übrigen Abfälle (Abs. 1 Z 3) zusätzlich um 29 Euro.
 (4) Werden Abfälle auf einer Deponie abgelagert, die nach dem in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik genehmigt wurde (Neuanlage) oder deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik, mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem, abgeschlossen wurde (Altanlage), beträgt der Altlastenbeitrag je angefangene Tonne für
 - 1. Baurestmassendeponien
-ab 1. Jänner 2001 80 S
-ab 1. Jänner 2004 100 S,
+ab 1. Jänner 2001 5,80 Euro
+ab 1. Jänner 2004 7,20 Euro,
 - 2. Reststoffdeponien
-ab 1. Jänner 2001 150 S
-ab 1. Jänner 2004 200 S,
+ab 1. Jänner 2001 10,90 Euro
+ab 1. Jänner 2004 14,50 Euro,
 - 3. Massenabfalldeponien
-ab 1. Jänner 2001 200 S
-ab 1. Jänner 2004 300 S.
+ab 1. Jänner 2001 14,50 Euro
+ab 1. Jänner 2004 21,80 Euro.
 Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesgesetzes gelten Altanlagen im Sinne des ersten Satzes nur, wenn sie zumindest über ein Deponiebasisdichtungssystem, welches jedenfalls den Anforderungen des § 2 Abs. 8a entspricht, oder über eine vertikale Umschließung, welche jedenfalls den Anforderungen des § 2 Abs. 10 entspricht, verfügen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 (6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 zur Anwendung kommen und dass die Zuschläge gemäß Abs. 2 und 3 nicht zur Anwendung kommen.
@@ -197,7 +197,7 @@ Als Baurestmassen-, Reststoff- oder Massenabfalldeponien im Sinne dieses Bundesg
 - 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019235","since":"2001-01-01","amended_by":"BGBl. I Nr. 63/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40019236","since":"2002-01-01","amended_by":"BGBl. I Nr. 63/2001"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
@@ -292,10 +292,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 21. Sofern nicht anderes bestimmt ist, ist Behörde im Sinne dieses Bundesgesetzes die Bezirksverwaltungsbehörde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40015409","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40013634","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Strafbestimmungen**
-§ 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 3 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S, im Wiederholungsfall mit Geldstrafe bis zu 500 000 S zu bestrafen.
+§ 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 3 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 21 800 Euro, im Wiederholungsfall mit Geldstrafe bis zu 36 300 Euro zu bestrafen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 185/1993)
 
 ## § 23a

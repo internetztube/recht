@@ -1031,7 +1031,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 
 **Begehungen in Arbeitsstätten mit bis zu 50 Arbeitnehmern**
 § 77a. (1) In Arbeitsstätten mit bis zu 50 Arbeitnehmern hat die sicherheitstechnische und arbeitsmedizinische Betreuung in Form von Begehungen durch eine Sicherheitsfachkraft und durch einen Arbeitsmediziner zu erfolgen.
-(2) Regelmäßige Begehungen haben mindestens in den in Z 1 und 2 genannten Zeitabständen sowohl durch eine Sicherheitsfachkraft als auch durch einen Arbeitsmediziner, nach Möglichkeit gemeinsam, zu erfolgen. Diese Begehungen haben sich auf alle Aspekte von Sicherheit und Gesundheitsschutz bei der Arbeit in der Arbeitsstätte, einschließlich aller dazugehöriger Baustellen und auswärtigen Arbeitsstellen, zu beziehen:
+(2) Regelmäßige Begehungen haben mindestens in den in Z 1 und 2 genannten Zeitabständen sowohl durch eine Sicherheitsfachkraft als auch durch einen Arbeitsmediziner, nach Möglichkeit gemeinsam, zu erfolgen. Diese Begehungen haben sich auf die Aufgaben der Präventivfachkräfte gemäß § 76 Abs. 1 und 3 und § 81 Abs. 1 und 3 in der Arbeitsstätte, einschließlich aller dazugehörigen Baustellen und auswärtigen Arbeitsstellen, zu beziehen:
 - 1. in Arbeitsstätten mit 1 bis 10 Arbeitnehmern: mindestens einmal in zwei Kalenderjahren,
 - 2. in Arbeitsstätten mit 11 bis 50 Arbeitnehmern: mindestens einmal im Kalenderjahr.
 (3) Darüber hinaus sind weitere Begehungen je nach Erfordernis zu veranlassen. Bezieht sich eine aus Anlaß der in §§ 76 Abs. 3 und 81 Abs. 3 genannten Fälle veranlaßte Begehung auf alle Aspekte von Sicherheit und Gesundheitsschutz, gilt diese als Begehung nach Abs. 2.
@@ -1443,12 +1443,12 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (2) Über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide des Arbeitsinspektorates entscheidet der Bundesminister für Wirtschaft und Arbeit.
 (3) Soweit in diesem Bundesgesetz auf die „zuständige Behörde” verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
-- 2. bei den in § 93 Abs. 1 Z 2 bis 8 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
+- 2. bei den in § 93 Abs. 1 Z 2 bis 9 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
 - 3. bei Krankenanstalten, deren Errichtung und Betrieb nach den in Ausführung des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 3a. bei Kuranstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschaftsgesetzes, BGBl. Nr. 260/1975, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 6. bei der Post- und Telegraphenverwaltung und den Fernmeldebehörden der Bundesminister für öffentliche Wirtschaft und Verkehr,
+- 6. bei der Telekom Austria AG, der Österreichischen Post AG und den Fernmeldebehörden der Bundesminister für Verkehr, Innovation und Technologie,
 - 7. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
 - 8. in allen übrigen Fällen die Bezirksverwaltungsbehörde.
 (4) Der Instanzenzug richtet sich bei den in § 93 Abs. 1 angeführten Arbeitsstätten nach den jeweiligen für die Arbeitsstätte geltenden Genehmigungsvorschriften. In den in Abs. 3 Z 3 bis 5 genannten Fällen ist Berufungsbehörde der Bundesminister für Arbeit und Soziales, in den Fällen des Abs. 3 Z 8 der Landeshauptmann.

@@ -242,7 +242,7 @@ mit Dieselmotor
 4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
 4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
 (3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Ziviltechnikern, Vereinen und Gewerbetreibenden kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen. Diese Leistungen sind Bestandteil der Herstellungskosten.
-(4) Das Entgelt für den Hersteller wird mit 20 S pro Begutachtungsplakette mit Chromhologramm festgesetzt.
+(4) Das Entgelt für den Hersteller wird mit 1,45 Euro pro Begutachtungsplakette mit Chromhologramm festgesetzt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40017967","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->

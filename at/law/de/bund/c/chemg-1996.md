@@ -879,7 +879,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40022983","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 71","id":"NOR40022826","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
@@ -905,8 +905,8 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 19. den Pflichten des § 62 Abs. 1 zuwiderhandelt,
 - 20. Stoffe, Zubereitungen oder Fertigwaren in Verkehr setzt, über die gemäß § 67 die vorläufige oder gemäß § 69 mit Bescheid die Beschlagnahme verhängt worden ist,
 - 21. einer von der zuständigen Überwachungsbehörde gemäß § 70 angeordneten Maßnahme zuwiderhandelt,
-begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 5 000 S bis zu 200 000 S, im Wiederholungsfall bis zu 400 000 S zu bestrafen. Der Versuch ist strafbar.
-(2) Wer diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, Bescheiden oder sonstigen Anordnungen zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht und nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 70 000 S, im Wiederholungsfall bis zu 140 000 S zu bestrafen. Der Versuch ist strafbar.
+begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 360 Euro bis zu 14 530 Euro, im Wiederholungsfall bis zu 29 070 Euro zu bestrafen. Der Versuch ist strafbar.
+(2) Wer diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, Bescheiden oder sonstigen Anordnungen zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht und nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 090 Euro, im Wiederholungsfall bis zu 10 170 Euro zu bestrafen. Der Versuch ist strafbar.
 (3) Wurde die Tat gemäß Abs. 1 oder 2 durch das Verbringen eines Stoffes, einer Zubereitung oder einer Fertigware in den Geltungsbereich dieses Bundesgesetzes begangen, so gilt als Tatort der Sitz (die Niederlassung) jenes Vertreibers, der den Stoff, die Zubereitung oder die Fertigware in den Geltungsbereich dieses Bundesgesetzes verbracht oder aus dem Ausland bezogen hat.
 
 ## § 72

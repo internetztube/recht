@@ -1528,8 +1528,8 @@ Inhalt des Versteigerungsedikts
 
 Bekanntmachung des Versteigerungstermins
 § 170b. (1) Das Versteigerungsedikt ist öffentlich bekannt zu machen.
-(2) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(2) Nach öffentlicher Bekanntmachung des Versteigerungstermins ist dessen Abberaumung oder Verlegung wie dieser öffentlich bekannt zu machen.
+(3) Bei der Bekanntmachung in der Ediktsdatei ist dem Versteigerungsedikt die vom Sachverständigen übermittelte Kurzfassung des Schätzungsgutachtens samt Lageplan und bei Gebäuden auch ein Grundriss sowie zumindest ein Bild anzuschließen.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40009539","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1552,10 +1552,10 @@ Bekanntmachung des Versteigerungstermins
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40009544","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Kuratorbestellung
+**Kuratorbestellung**
 § 174. (1) Für Personen, an die die Zustellung der Ediktsausfertigung voraussichtlich nicht rechtzeitig bewirkt werden kann oder an die die Zustellung fruchtlos versucht wurde, hat das Gericht einen Kurator zu bestellen, dem die Ausfertigung zuzustellen ist. Die Bestellung ist öffentlich bekannt zu machen.
 (2) Soweit ein Widerstreit der Interessen nicht zu besorgen ist, kann dieselbe Person für mehrere Beteiligte zum Kurator bestellt werden. Das Exekutionsgericht hat den Kurator zu entheben, wenn die Person, für welche er bestellt ist, selbst erscheint oder dem Gericht einen anderen Vertreter namhaft macht oder ihre Interessen eine weitere Vertretung nicht mehr erfordern.
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(3) Die Daten über die Bestellung eines Kurators nach Abs. 1 sind in der Ediktsdatei zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde, der Meistbotsverteilungsbeschluss in Rechtskraft erwachsen ist, oder die Kuratel sonst erloschen ist.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40009545","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1570,7 +1570,7 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 Besichtigung der Liegenschaft
 §. 176.
 (1) Der Verpflichtete hat in der Zeit zwischen der Bekanntmachung und der Vornahme der Versteigerung Kauflustigen die Besichtigung der Liegenschaft und ihres Zubehörs zu gestatten. Auch Dritte haben die Besichtigung zu dulden.
-(2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Sie (Anm.: gemeint: Die Besichtigungszeit) ist dem Verpflichteten und Dritten mitzuteilen; bei Häusern mit mehr als zwei vermieteten Wohnungen kann dies durch Anschlag im Haus geschehen.
+(2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist in die Ediktsdatei aufzunehmen. Sie (Anm.: gemeint: Die Besichtigungszeit) ist dem Verpflichteten und Dritten mitzuteilen; bei Häusern mit mehr als zwei vermieteten Wohnungen kann dies durch Anschlag im Haus geschehen.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40009548","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -1633,28 +1633,28 @@ Widerspruchserhebung
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40009555","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Ertheilung des Zuschlages.
-§. 183.
+**Ertheilung des Zuschlages.**
+**§. 183.**
 (1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermine mittels Beschlusses zu ertheilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermine in schriftlicher Ausfertigung zuzustellen. Bei Superädifikaten ist vom Zuschlag auch der Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu verständigen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so ist der Zuschlag unter Vorbehalt zu erteilen und bei Vorliegen der von dem jeweiligen Grundverkehrsgesetz festgelegten Voraussetzung für rechtswirksam zu erklären.
 (2) In dieser Ausfertigung sind die versteigerte Liegenschaft, das auf den Ersteher übergehende Zubehör, der Ersteher, das Gebot, für welches, und die Bedingungen, unter welchen der Zuschlag ertheilt wurde, zu bezeichnen. Die Angabe des Zubehörs kann durch Bezugnahme auf das Schätzungsgutachten, die Angabe der Bedingungen des Zuschlags durch Bezugnahme auf die Versteigerungsbedingungen geschehen.
-(3) Die Erteilung des Zuschlags ist innerhalb von acht Tagen nach dem Versteigerungstermin öffentlich bekannt zu machen und im Grundbuch anzumerken. In der Bekanntmachung der Zuschlagserteilung ist die Höhe des erzielten Meistbots anzugeben. Ist ein Überbot zulässig, so ist die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbots öffentlich bekannt zu machen.
+(3) Die Erteilung des Zuschlags ist innerhalb von acht Tagen nach dem Versteigerungstermin öffentlich bekannt zu machen und im Grundbuch anzumerken. In der Bekanntmachung der Zuschlagserteilung ist die Höhe des erzielten Meistbots anzugeben. Ist ein Überbot zulässig, so ist die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbots öffentlich bekannt zu machen. §§ 170 und 170b Abs. 3 sind anzuwenden.
 (4) Wer vom Versteigerungstermine zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
 (5) Die Bestimmungen der Absätze 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches ertheilt wird.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40009557","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Widerspruchsgründe
-§. 184.
+**Widerspruchsgründe**
+**§. 184.**
 (1) Ein Widerspruch gegen die Ertheilung des Zuschlages an den Meistbietenden kann nur darauf gestützt werden, dass:
-- 1. die Frist zwischen dem Tage, an welchem der Versteigerungstermin anberaumt wurde, und dem Versteigerungstermine nicht einmal einen Monat betragen hat;
+- 1. die Frist zwischen der Aufnahme des Versteigerungsedikts in die Ediktsdatei und dem Versteigerungstermin nicht einmal einen Monat betragen hat;
 - 2. die Bekanntmachung des Versteigerungstermines nicht den vorgeschriebenen Inhalt hatte oder nicht in der gesetzlich bestimmten Art veröffentlicht wurde;
 - 3. nicht alle vom Versteigerungstermin zu verständigenden Personen verständigt wurden;
 - 4. das Versteigerungsverfahren ohne Rücksicht auf einen etwa gefassten Einstellungsbeschluss fortgesetzt wurde;
 - 5. bei der Versteigerung die Bestimmungen der §§. 180 und 181 nicht beachtet oder ein Bieter mit Unrecht zurückgewiesen wurde;
 - 6. die Bedingungen, unter denen das höchste Anbot abgegeben wurde, von den Versteigerungsbedingungen abweichen, oder das Anbot, für das der Zuschlag verlangt wird, nach diesen Versteigerungsbedingungen nicht zugelassen werden durfte;
 - 7. dem Meistbietenden die Fähigkeit zum Vertragsabschlusse oder zum Erwerbe der zu versteigernden Liegenschaft fehlt oder das höchste Anbot durch einen nicht gehörig ausgewiesenen Vertreter abgegeben wurde.
-- 8. (Anm.: aufgehoben durch BGBl. I Nr. 59/2000)
+(Anm.: Z 8 aufgehoben durch BGBl. I Nr. 59/2000)
 (2) Die für den Widerspruch angeführten Gründe sind von amtswegen festzustellen.
 
 ## § 185
@@ -2015,11 +2015,10 @@ Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens be
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40009599","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Gläubiger unbekannten Aufenthalts
+**Gläubiger unbekannten Aufenthalts**
 § 230. (1) Ist der Gläubiger einer auf der Liegenschaft pfandrechtlich sichergestellten Forderung unbekannten Aufenthalts, so ist für ihn ein Abwesenheitskurator nach § 276 ABGB zu bestellen. Der auf diese Forderung entfallende Betrag kann nicht durch Übernahme der Schuld durch den Ersteher beglichen werden, sondern nur durch Barzahlung. Gibt der Kurator nicht binnen fünf Jahren ab Rechtskraft des Meistbotverteilungsbeschlusses den Gläubiger oder dessen Rechtsnachfolger dem Gericht bekannt, so ist der Betrag in einer Nachtragsverteilung an die Gläubiger zu verteilen.
-(2) Die Bestellung des Kurators obliegt dem Exekutionsgericht. Das Verfahren richtet sich nach den Bestimmungen dieses Bundesgesetzes.
-§ 174 Abs. 1 zweiter Satz und Abs. 2 sind anzuwenden. Die Kosten des Kurators hat zunächst der betreibende Gläubiger zu tragen, unbeschadet seines Ersatzanspruchs nach § 74.
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(2) Die Bestellung des Kurators obliegt dem Exekutionsgericht. Das Verfahren richtet sich nach den Bestimmungen dieses Bundesgesetzes. § 174 Abs. 1 zweiter Satz und Abs. 2 sind anzuwenden. Die Kosten des Kurators hat zunächst der betreibende Gläubiger zu tragen, unbeschadet seines Ersatzanspruchs nach § 74.
+(3) Die Daten über die Bestellung eines Kurators nach Abs. 1 sind in der Ediktsdatei zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde oder der Beschluss über die Nachtragsverteilung in Rechtskraft erwachsen ist oder die Kuratel sonst erloschen ist.
 
 ## § 231
 <!-- {"label":"§ 231","id":"NOR40009600","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
@@ -3613,12 +3612,12 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 ## § 352b
 <!-- {"label":"§ 352b","id":"NOR40009621","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Versteigerung
+**Versteigerung**
 § 352b. Bei der Versteigerung gilt Folgendes:
 - 1. Die Frist des § 169 Abs. 2 gilt nicht.
 - 2. Der Verpflichtete ist vom Bieten nicht ausgeschlossen.
-- 3. (Anm.: tritt mit 1. 1. 2002 in Kraft)
-- 4. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 3. Wird im Versteigerungstermin kein Bietanbot abgegeben, so hat das Gericht eine Frist, die mindestens vier, höchstens jedoch acht Wochen betragen soll, festzulegen, innerhalb der schriftliche Anbote an das Gericht zu richten sind. Dies ist in der Tagsatzung bekannt zu geben und öffentlich bekannt zu machen. §§ 170 und 170b Abs. 3 sind anzuwenden.
+- 4. Die schriftlichen Anbote dürfen den Schätzwert um ein Viertel unterschreiten. Das schriftliche Anbot ist in einem verschlossenen Kuvert abzugeben. Dessen Inhalt ist bis zur Öffnung durch den Richter von der Akteneinsicht ausgenommen. Unverzüglich nach Ablauf der Frist, keinesfalls jedoch vor diesem Zeitpunkt, hat der Richter in einer öffentlichen Tagsatzung eigenhändig sämtliche eingelangte Kuverts zu öffnen und den Bieter mit dem höchsten Anbot zum Erlag des Vadiums binnen 14 Tagen aufzufordern. Bei rechtzeitigem Erlag des Vadiums ist diesem Bieter mit Beschluss der Zuschlag zu erteilen.
 
 ## § 352c
 <!-- {"label":"§ 352c","id":"NOR40009622","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
