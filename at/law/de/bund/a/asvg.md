@@ -8646,6 +8646,12 @@ Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. O
 **Schlussbestimmung zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 2003, BGBl. I Nr. 8/2003**
 § 604. § 293 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2003 tritt mit 1. Jänner 2003 in Kraft.
 
+## § 605
+<!-- {"label":"§ 605","id":"NOR40041186","since":"2003-05-31","amended_by":"BGBl. I Nr. 28/2003"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 28/2003**
+§ 605. Die §§ 53a Abs. 1, 54 Abs. 5 und 447g Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2003 treten mit 1. Juni 2003 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
