@@ -639,22 +639,15 @@ zu erlassen.
 (7) Zur Vermeidung von Gefahren für Menschen und Tiere hat bei Maßnahmen gemäß Abs. 1 lit. b auf Antrag des Waldeigentümers die Behörde, bei Maßnahmen gemäß den Abs. 2 und 3 die danach zuständige Behörde, die erforderlichen Verkehrsbeschränkungen in dem in das Bekämpfungsverfahren einbezogenen Gebiet (Bekämpfungsgebiet) anzuordnen (Sperre). Bei Großbekämpfungen sind die Eigentümer gefährdeter Bienenvölker, die Jagd- und Fischereiausübungsberechtigten sowie die zuständigen Organe von Wasserversorgungseinrichtungen rechtzeitig von der Einleitung der Bekämpfung zu verständigen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12132175","since":"1976-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR12138426","since":"1995-08-11","amended_by":"BGBl. Nr. 532/1995"} -->
 
 **Sonstige Maßnahmen**
 § 45. (1) Es ist verboten, durch Handlungen oder Unterlassungen die Vermehrung von Forstschädlingen zu begünstigen; dies gilt auch für den Fall, daß eine Massenvermehrung nicht unmittelbar droht. Bereits gefälltes Holz, das von Forstschädlingen befallen ist oder als deren Brutstätte dienen kann, ist, wo immer es sich befindet, so rechtzeitig zu behandeln, daß eine Verbreitung von Forstschädlingen unterbunden wird. Diese Verpflichtung trifft den Waldeigentümer oder den jeweiligen Inhaber des Holzes.
 (2) Die näheren Anordnungen hat der Bundesminister für Land- und Forstwirtschaft durch Verordnung zu erlassen. In dieser kann insbesondere vorgesehen werden,
-- a) daß innerhalb einer dem Erfordernis der bestmöglichen Verhinderung der Forstschädlingsvermehrung entsprechenden Frist befallene oder vom Befall bedrohte Stämme gefällt, solche Hölzer raschest aufgearbeitet, aus dem Walde entfernt, entrindet oder sonst für eine Forstschädlingsvermehrung ungeeignet gemacht werden,
-- b) daß der Transport oder die Lagerung solcher Hölzer, auch außerhalb des Waldes, nur gestattet ist, wenn sie bestimmten chemischen oder mechanischen Behandlungsweisen, wie Besprühung oder Entrindung, unterworfen worden sind.
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12132176","since":"1988-01-01"} -->
-
-**Forstpflanzenschutz**
-§ 46. (1) Die Bestimmungen des II. und III. Teiles sowie die §§ 1 und 18 des Pflanzenschutzgesetzes, BGBl. Nr. 124/1948, finden auf forstliche Kulturen nach Maßgabe folgender Bestimmungen Anwendung:
-- a) bei der im II. Teil des Pflanzenschutzgesetzes vorgeschriebenen Beurteilung der Zulässigkeit der Ein-, Durch- und Ausfuhr von Pflanzen, Pflanzenerzeugnissen und sonstigen Gegenständen, die Krankheitsträger sein oder einen Schädling verbreiten können, hat die Bundesanstalt für Pflanzenschutz in den Fällen, die auch für die Waldkultur von Bedeutung sind, in geeigneter Weise das Einvernehmen mit der Forstlichen Bundesversuchsanstalt herzustellen;
-- b) die Forstliche Bundesversuchsanstalt tritt, soweit im III. Teil des Pflanzenschutzgesetzes die Zuständigkeit der Bundesanstalt für Planzenschutz festgelegt ist, an deren Stelle. Die Führung des Registers der zugelassenen Pflanzenschutzmittel obliegt jedoch auch für den forstlichen Bereich der Bundesanstalt für Pflanzenschutz.
-(2) Die Bestimmungen des Bundesgesetzes über Maßnahmen zum Schutze des Waldes anläßlich der Ein- und Durchfuhr von Holz, BGBl. Nr. 115/1962, bleiben unberührt.
+- a) daß innerhalb einer dem Erfordernis der bestmöglichen Verhinderung der Forstschädlingsvermehrung entsprechenden Frist befallene oder vom Befall bedrohte Stämme gefällt, solche Hölzer raschest aufgearbeitet, aus dem Wald entfernt, entrindet oder sonst für eine Forstschädlingsvermehrung ungeeignet gemacht werden,
+- b) daß die Lagerung solcher Hölzer, auch außerhalb des Waldes, nur gestattet ist, wenn sie bestimmten chemischen oder mechanischen Behandlungsweisen, wie Besprühen oder Entrindung, unterworfen worden sind,
+- c) daß bei der Einfuhr von Holz aus Drittländern den jeweils zuständigen Bezirksverwaltungsbehörden alle notwendigen Angaben, wie insbesondere Art, Umfang, Empfänger und Bestimmungsort der Sendung sowie die Art des Transportmittels von den Zollstellen mitzuteilen sind,
+- d) daß für die Überprüfung der Betriebe eine Gebühr zu entrichten ist.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12132177","since":"1976-01-01"} -->
@@ -2407,13 +2400,13 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - 17. Für am 31. Dezember 1987 in Verwendung stehende Wildwintergatter gelten bis 30. Juni 1988 die Benützungsbeschränkungen des § 34 in der bisherigen Fassung.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12132317","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
+<!-- {"label":"§ 185","id":"NOR12138427","since":"1995-08-11","amended_by":"BGBl. Nr. 532/1995"} -->
 
 **Vollziehung**
 § 185. (1) Mit der Vollziehung dieses Bundesgesetzes und der zu einzelnen Bestimmungen erlassenen Ausführungsgesetze der Länder ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft betraut, und zwar im Einvernehmen mit dem
 - 1. Bundeskanzler hinsichtlich des § 46 Abs. 1;
 - 2. Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der §§ 3 Abs. 3 und 5, 46 Abs. 1 und 48;
-- 3. Bundesminister für Finanzen hinsichtlich der §§ 44 Abs. 4, 117 Abs. 1 und 2, 124 Abs.4, 129 Abs. 1 und 2, 132 Abs. 1, 138 Abs. 2, 145 Abs. 1, 147 Abs. 3, 163 Abs. 4 lit. b und Abs. 6, 165 Abs. 1 und 2, 166 Abs. 3 und 8 und 168 Abs. 2;
+- 3. Bundesminister für Finanzen hinsichtlich der §§ 44 Abs. 4, 45 Abs. 2 lit. c und d, 117 Abs. 1 und 2, 124 Abs. 4, 129 Abs. 1 und 2, 132 Abs. 1, 138 Abs. 2, 145 Abs. 1, 147 Abs. 3, 163 Abs. 4 lit. b und Abs. 6, 165 Abs. 1 und 2, 166 Abs. 3 und 8 und 168 Abs. 2;
 - 4. Bundesminister für Inneres hinsichtlich des § 33 Abs. 6 und der §§ 83 Abs. 8 und 84 Abs. 2, soweit sich diese Bestimmungen auf die Organe des öffentlichen Sicherheitsdienstes beziehen;
 - 5. Bundesminister für Landesverteidigung hinsichtlich des § 17 Abs. 5;
 - 6. Bundesminister für Umwelt, Jugend und Familie hinsichtlich des § 48;
