@@ -617,7 +617,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40018057","since":"2001-04-19","amended_by":"BGBl. I Nr. 35/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40023433","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -639,7 +639,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. die Aufstellung von Vorschriften für die Fachprüfungen der Sozialversicherungsbediensteten;
 - 11. der Abschluß von Gesamtverträgen mit den öffentlich-rechtlichen Interessenvertretungen der Ärzte (Zahnärzte), Dentisten, Hebammen und anderer Vertragspartner der Sozialversicherung nach Maßgabe der Bestimmungen des Sechsten Teiles;
 - 12. die Herausgabe eines Heilmittelverzeichnisses unter Bedachtnahme auf § 133 Abs. 2. In diesem Verzeichnis sind jene Arzneispezialitäten anzuführen, die entweder allgemein oder unter bestimmten Voraussetzungen (zB für gewisse Krankheitsgruppen oder Altersstufen von Patienten, in bestimmter Menge oder Darreichungsform) ohne die sonst notwendige chef- oder kontrollärztliche Bewilligung für Rechnung der Sozialversicherungsträger abgegeben werden können. In diesem Verzeichnis sind ferner jene Stoffe für magistrale Zubereitungen anzuführen, die entweder allgemein oder unter bestimmten Voraussetzungen nur mit vorheriger chef- oder kontrollärztlicher Bewilligung für Rechnung der Sozialversicherungsträger abgegeben werden können;
-- 13. die Definition von Kennzahlen betreffend die Kosten der Verwaltung und der eigenen Einrichtungen der Versicherungsträger sowie die jährliche Durchführung und Auswertung von Vergleichen zwischen diesen Kennzahlen auf der Grundlage der Ergebnisse der Kostenrechnung der einzelnen Versicherungsträger; die Ergebnisse dieser Vergleiche sind der Verbandskonferenz vorzulegen und zusammen mit deren Beschluß den Versicherungsträgern und dem Bundesminister für Arbeit und Soziales zur Kenntnis zu bringen;
+- 13. die Definition von Kennzahlen betreffend die Kosten der Verwaltung und der eigenen Einrichtungen der Versicherungsträger sowie die jährliche Durchführung und Auswertung von Vergleichen zwischen diesen Kennzahlen auf der Grundlage der Ergebnisse der Kostenrechnung der einzelnen Versicherungsträger; die Ergebnisse dieser Vergleiche sind dem Verwaltungsrat vorzulegen und zusammen mit dessen Beschluß den Versicherungsträgern und dem Bundesminister für Arbeit und Soziales zur Kenntnis zu bringen;
 - 14. die Definition von Kennzahlen betreffend die einzelnen Leistungspositionen der Krankenversicherung sowie die jährliche Durchführung und Auswertung von Vergleichen zwischen diesen Kennzahlen auf der Grundlage der Ergebnisse der Erfolgsrechnung der einzelnen Krankenversicherungsträger; Z 13 zweiter Halbsatz ist anzuwenden.
 (4) Zu den zentralen Dienstleistungen im Sinne des Abs. 2 Z 2 gehören:
 - 1. die Vergabe von einheitlichen Versicherungsnummern zur Verwaltung personenbezogener Daten im Rahmen der der Sozialversicherung gesetzlich übertragenen Aufgaben;
@@ -722,7 +722,7 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 (5) Zu Fragen der Unvereinbarkeit neuer Verwendungszwecke im Sinne des Abs. 1 sowie zu Fragen der Speicherung sonstiger Daten auf den innerhalb des ELSY zu verwendenden Chipkarten nach Abs. 3 Z 3 ist der Datenschutzrat unter Setzung einer angemessenen Frist jedenfalls anzuhören.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40023436","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 31b","id":"NOR40023435","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Durchführung des ELSY**
 § 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
@@ -760,20 +760,20 @@ Ebenso kann der Verbandsvorstand mit einer Mehrheit von drei Vierteln seiner Mit
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40018059","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 32a","id":"NOR40023438","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **6. Unterabschnitt**
 **Zielvereinbarungen und Controlling in der Sozialversicherung**
 **Zielvereinbarungen**
-§ 32a. (1) Die Verbandskonferenz hat zur Koordinierung des Verwaltungshandelns der Versicherungsträger Zielvereinbarungen zu treffen.
-(2) Die Verbandskonferenz hat spätestens im Dezember eines jeden Jahres auf der Grundlage des Monitorings nach § 32b
+§ 32a. (1) Der Verwaltungsrat hat zur Koordinierung des Verwaltungshandelns der Versicherungsträger Zielvereinbarungen zu treffen.
+(2) Der Verwaltungsrat hat spätestens im Dezember eines jeden Jahres auf der Grundlage des Monitorings nach § 32b
 - 1. die gesundheits- und sozialpolitischen Ziele für das Verwaltungshandeln der Versicherungsträger im folgenden Kalenderjahr und
 - 2. einen Plan der mittelfristigen gesundheits- und sozialpolitischen Ziele
 zu beschließen.
-(3) Das Verbandspräsidium hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit und Generationen abzustimmen.
+(3) Die Geschäftsführung hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit und Generationen abzustimmen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40023439","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 32b","id":"NOR40023440","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Monitoring und Controlling**
 § 32b. (1) Beim Hauptverband ist ein eigener Verwaltungskörper einzurichten, dem das Monitoring und Controlling des Verwaltungshandelns der Versicherungsträger obliegt (Controllinggruppe).
@@ -790,17 +790,17 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 (4) Der Controllinggruppe sind auf ihr Verlangen alle Unterlagen der Versicherungsträger und des Hauptverbandes vorzulegen. Insbesondere sind die für das Reporting nach § 32d erforderlichen Berichte der Versicherungsträger so rechtzeitig an den Hauptverband zu übermitteln, dass eine ordnungsgemäße Prüfung durch die Controllinggruppe möglich ist.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40023441","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 32c","id":"NOR40023442","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Management**
 § 32c. Zur Erfüllung der Aufgaben nach den §§ 32a und 32b ist ein Management einzurichten. Die Verbandskonferenz hat hiefür durch Beschluss zwei qualifizierte Mitarbeiter(innen) des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die bei verschiedenen Versicherungsträgern beschäftigt sind, jeweils für die Dauer von zwei Jahren zu bestellen, wobei eine unmittelbare Wiederbestellung unzulässig ist. Zumindest eine(r) dieser zwei qualifizierten Mitarbeiter(innen) muss der (die) leitende Angestellte eines Versicherungsträgers sein. Die bestellten Personen sind für die Dauer der Ausübung ihres Amtes unter Fortzahlung ihrer Bezüge vom Dienst freizustellen. Die Versicherungsträger (der Hauptverband) sind verpflichtet, die vom Management zur Erfüllung seiner Aufgaben ergehenden Aufträge vorrangig zu erfüllen und überdies bei Bedarf dem Management das zur Erfüllung seiner Aufgaben notwendige Personal sowie die erforderlichen Räumlichkeiten und Mittel vorrangig zur Verfügung zu stellen. Dieses Personal ist in gleicher Weise wie das Management vom Dienst freizustellen. Dienstort ist der Sitz sowohl des Hauptverbandes als auch jenes Versicherungsträgers, dem die jeweils in das Management bestellte Person angehört. Das Management ist hinsichtlich seines aufgabenbezogenen Verhaltens der Controllinggruppe unmittelbar verantwortlich; die Controllinggruppe entscheidet auch über die Erforderlichkeit des zur Verfügung zu stellenden Personals und der zur Verfügung zu stellenden Räumlichkeiten und Mittel. Der Hauptverband hat unter Einhaltung der Bestimmungen des § 588 Abs. 14 den Versicherungsträgern die Kosten des zur Verfügung gestellten Personals und der zur Verfügung gestellten Räumlichkeiten und Mittel zu ersetzen. Aus der Wahrnehmung der vom Management ergehenden Aufträge zur Erfüllung seiner Aufgaben resultiert kein Kostenersatzanspruch an den Hauptverband. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
 
 ## § 32d
-<!-- {"label":"§ 32d","id":"NOR40018062","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 32d","id":"NOR40023444","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Reporting**
 § 32d. (1) Der Hauptverband hat am Ende eines jeden Kalendervierteljahres dem Bundesministerium für soziale Sicherheit und Generationen auf der Grundlage des Berichtes der Controllinggruppe einen Finanzcontrollingbericht (einschließlich Cash Management) sowie am Ende eines jeden Kalenderhalbjahres einen übersichtlichen Kosten- und Leistungsbericht zu übermitteln.
-(2) Der Hauptverband hat am Ende eines jeden Kalenderhalbjahres im Rahmen eines laufenden Controllings ein Entwicklungsreporting im Informationstechnologie-Bereich einschließlich Chipkarte an das Bundesministerium für soziale Sicherheit und Generationen zu erstatten. Dieser Report bedarf der Beschlussfassung durch die Verbandskonferenz.
+(2) Der Hauptverband hat am Ende eines jeden Kalenderhalbjahres im Rahmen eines laufenden Controllings ein Entwicklungsreporting im Informationstechnologie-Bereich einschließlich Chipkarte an das Bundesministerium für soziale Sicherheit und Generationen zu erstatten. Dieser Report bedarf der Zustimmung des Verwaltungsrates.
 (3) Das Nähere über Inhalt und Form der in den Abs. 1 und 2 genannten Berichte wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 32e
@@ -5827,7 +5827,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 (2) Überdies sind Verwaltungskörper bei der Allgemeinen Unfallversicherungsanstalt und der Pensionsversicherungsanstalt der Arbeiter am Sitz der Landesstellen die Landesstellenausschüsse.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR12113116","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 420","id":"NOR40023729","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Versicherungsvertreter**
 § 420. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und Vertretern der Dienstgeber (Versicherungsvertreter). Bei der Allgemeinen Unfallversicherungsanstalt sind die gemäß § 8 Abs. 1 Z 3 lit. a pflichtversicherten selbständig Erwerbstätigen, auch wenn sie pflichtversicherte Dienstnehmer nicht beschäftigen, bei der Entsendung der Versicherungsvertreter den Dienstgebern gleichgestellt.
@@ -5840,13 +5840,13 @@ sein.
 (4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
 (5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Versicherungsträger. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
 - 1. Die Mitglieder der Verwaltungskörper haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten nach Maßgabe von Richtlinien gemäß § 31 Abs. 5 Z 31.
-- 2. Der Präsident und die Vizepräsidenten des Hauptverbandes, die Obmänner und Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlungen und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten des jeweiligen Versicherungsträgers zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
+- 2. Der Präsident, der Vizepräsident und die Mitglieder des Verwaltungsrates, die Obmänner und Obmann-Stellvertreter sowie die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlungen, des Sozial- und Gesundheitsforums Österreich und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten des jeweiligen Versicherungsträgers zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
 - 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes festzusetzen ist.
 § 107 Abs. 4 ist anzuwenden.
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR40016396","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 421","id":"NOR40023732","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 421. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber unter Bedachtnahme auf ihre fachliche Eignung und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Die Interessenvertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ (zB Vollversammlung, Hauptversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 dritt- und vorletzter Satz vorzunehmen; sind die Interessenvertretungen mehrerer Länder oder eine bundesweite Interessenvertretung zur Entsendung berufen, so sind dabei die jeweiligen (bei bundesweiter Zuständigkeit: sämtliche) Landesmandatsergebnisse zusammenzuzählen. Soweit die Wirtschaftskammern zur Entsendung berechtigt sind, hat die Nominierung der Versicherungsvertreter nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen) zu erfolgen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter der Dienstnehmergruppe vom Österreichischen Gewerkschaftsbund, und zwar von der in Betracht kommenden Gewerkschaft, und die Versicherungsvertreter der Dienstgebergruppe vom Landeshauptmann, wenn sich aber der Sprengel des Versicherungsträgers auf mehr als ein Land erstreckt, vom Bundesminister für Arbeit und Soziales, bei der Allgemeinen Unfallversicherungsanstalt vom gleichen Bundesminister auf Vorschlag der Wirtschaftskammer Österreich, zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
@@ -5861,7 +5861,7 @@ sein.
 In den Fällen der Z 1 sind die Versicherungsvertreter von jener Interessenvertretung zu entsenden, die für sich allein die größte Zahl von Dienstnehmern vertritt. Diese hat hiebei das Einvernehmen mit den übrigen für diese Gruppe von Dienstnehmern in Betracht kommenden Interessenvertretungen herzustellen.
 (5) Vor Aufteilung der Zahl der Versicherungsvertreter im Sinne des Abs. 2 ist den in Betracht kommenden öffentlich-rechtlichen Interessenvertretungen und Gewerkschaften, vor Verfügungen im Sinne des Abs. 4 auch den beteiligten Landeshauptmännern Gelegenheit zur Stellungnahme zu geben.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 43/2000)
-(7) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung (Verbandskonferenz) übertragen.
+(7) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen.
 (8) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 7 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 423) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
 
 ## § 422
@@ -6056,7 +6056,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR40011852","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 440","id":"NOR40023746","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT IV**
 **Beiräte**
@@ -6066,12 +6066,12 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers (Hauptverbandes) in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 440a Abs. 1 Z 1 oder 4 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
 (5) Der Vorsitzende des Beirates und sein(e) Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
-- 1. an den Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) mit beratender Stimme teilzunehmen;
+- 1. an den Sitzungen der Generalversammlung (Hauptversammlung) und des Vorstandes (Verwaltungsrates) mit beratender Stimme teilzunehmen;
 - 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 440a Abs. 1 Z 1 oder 4 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 440a
-<!-- {"label":"§ 440a","id":"NOR40011853","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 440a","id":"NOR40023747","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Mitglieder des Beirates**
 § 440a. (1) Die bei den Versicherungsträgern errichteten Beiräte bestehen aus Vertretern von
@@ -6083,12 +6083,12 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Der beim Hauptverband errichtete Beirat setzt sich zusammen
 - 1. aus einem Vorsitzenden und zwei Vorsitzenden-Stellvertretern, die vom Bundesminister für soziale Sicherheit und Generationen auf Vorschlag der drei mitgliederstärksten im Bundesseniorenbeirat vertretenen Seniorenorganisationen (§ 3 des Bundes-Seniorengesetzes, BGBl. I Nr. 84/1998) zu entsenden sind,
 - 2. aus einem weiteren Vorsitzenden-Stellvertreter, der vom Bundesminister für soziale Sicherheit und Generationen auf Vorschlag des Bundesbehindertenbeirates (§§ 8 ff. des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) zu entsenden ist, und
-- 3. aus den Vorsitzenden der Beiräte jener Versicherungsträger, die in der Verbandskonferenz (§ 441 Abs. 2) vertreten sind, wobei der jeweilige Vorsitzende durch ein anderes – aus der Mitte des jeweiligen Beirates zu wählendes – Mitglied vertreten werden kann.
+- 3. aus den Vorsitzenden der Beiräte jener Versicherungsträger, die in der Hauptversammlung vertreten sind, wobei der jeweilige Vorsitzende durch ein anderes – aus der Mitte des jeweiligen Beirates zu wählendes – Mitglied vertreten werden kann.
 Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit deren Entsendung und auf dieselbe Art Stellvertreter zu entsenden.
 (4) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
 (5) § 420 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
 - 1. für die Teilnahme an Sitzungen des Beirates nach § 440 Abs. 2 höchstens viermal im Kalenderjahr,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung (Verbandskonferenz), des Vorstandes (Verbandsvorstandes) und seiner Ausschüsse sowie der Landesstellenausschüsse.
+- 2. für die Teilnahme an Sitzungen der Generalversammlung (Hauptversammlung), des Vorstandes (Verwaltungsrates) und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
 ## § 440b
 <!-- {"label":"§ 440b","id":"NOR12093992","since":"1994-01-01"} -->
@@ -6132,75 +6132,122 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - 2. je einem Sechstel aus Vertretern der im § 440a Abs. 1 Z 3 und 4 bezeichneten Gruppen.
 
 ## § 440f
-<!-- {"label":"§ 440f","id":"NOR40011855","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 440f","id":"NOR40023748","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Vorsitz im Beirat, Sitzungen**
 § 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und 4 genannten Personen und für dessen Amtsdauer gewählte oder nach § 440a Abs. 3 Z 1 entsendete Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art, ausgenommen im Falle des § 440a Abs. 3 Z 1, ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
 (2) Die erstmalige Sitzung des Beirates – mit Ausnahme des beim Hauptverband errichteten Beirates – ist vom Obmann des Versicherungsträgers einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
 (3) Die Sitzungen des Beirates sind nicht öffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlussfähig.
-(4) Der Obmann (Präsident) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(4) Der Obmann (Geschäftsführung) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR40018097","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 441","id":"NOR40023749","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT IVa**
 **Verwaltungskörper des Hauptverbandes**
-**Arten und Zusammensetzung der Verwaltungskörper**
-§ 441. (1) Die Verwaltungskörper des Hauptverbandes sind:
-- 1. die Verbandskonferenz,
-  - 2. a) der Verbandsvorstand,
-  - b) das Verbandspräsidium,
-- 3. die Kontrollversammlung und
-- 4. die Controllinggruppe (§ 32b).
-(2) Die Verbandskonferenz besteht aus den Obmännern der in § 427 Abs. 1 Z 1 bis 6 genannten Versicherungsträger, aus dem Obmann der nach der Versichertenzahl größten Betriebskrankenkasse, dem Obmann der Sozialversicherungsanstalt der gewerblichen Wirtschaft, dem Obmann der Sozialversicherungsanstalt der Bauern und dem Obmann der Versicherungsanstalt öffentlich Bediensteter sowie den Obmann-Stellvertretern der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten, einer Gebietskrankenkasse und der Versicherungsanstalt der österreichischen Eisenbahnen aus der Gruppe der Dienstgeber, dem Obmann-Stellvertreter der Allgemeinen Unfallversicherungsanstalt aus der Gruppe der Dienstnehmer und einem Obmann-Stellvertreter der Sozialversicherungsanstalt der Bauern sowie dem Verbandspräsidium (Abs. 5). Für jeden Obmann bzw. Obmann-Stellvertreter ist vom Vorstand des jeweiligen Versicherungsträgers aus seiner Mitte ein Stellvertreter zu entsenden, der von derselben Gruppe der Versicherungsvertreter im Vorstand wie der zu Vertretende zu wählen ist.
-(3) Gehört ein Mitglied der Verbandskonferenz gleichzeitig auch dem Verbandspräsidium an, so ist an seiner Stelle vom Vorstand des jeweiligen Versicherungsträgers aus seiner Mitte ein Versicherungsvertreter in die Verbandskonferenz zu entsenden, der von derselben Gruppe der Versicherungsvertreter im Vorstand wie das Mitglied des Verbandspräsidiums zu wählen ist. Dies gilt nicht für den Obmann der Allgemeinen Unfallversicherungsanstalt, die Obmann-Stellvertreter der Pensionsversicherungsanstalt der Arbeiter und der Pensionsversicherungsanstalt der Angestellten, sofern sie Mitglieder des Verbandspräsidiums sind. In diesem Fall ist an ihrer Stelle der Obmann-Stellvertreter aus der Gruppe der Dienstgeber einer Gebietskrankenkasse zu entsenden, deren Obmann-Stellvertreter nicht in der Verbandskonferenz vertreten ist.
-(4) Der Verbandsvorstand besteht aus sieben von der Verbandskonferenz aus ihrer Mitte zu wählenden Mitgliedern, von denen vier der Gruppe der Dienstnehmer angehören, und aus dem Präsidenten des Hauptverbandes sowie den beiden Vizepräsidenten. § 421 Abs. 7 zweiter und dritter Satz sind anzuwenden.
-(5) Das Verbandspräsidium besteht aus dem Präsidenten sowie den beiden Vizepräsidenten des Hauptverbandes.
-(6) Die Kontrollversammlung besteht aus elf Versicherungsvertretern, von denen
-- 1. vier aus der Gruppe der Dienstnehmer, und zwar je einer von der nach ihrer Versichertenzahl größten Gebietskrankenkasse, der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten und der Allgemeinen Unfallversicherungsanstalt,
-- 2. sieben aus der Gruppe der Dienstgeber, und zwar je einer von der nach ihrer Versichertenzahl zweitgrößten Gebietskrankenkasse, der Pensionsversicherungsanstalt der Arbeiter, der Pensionsversicherungsanstalt der Angestellten, der Allgemeinen Unfallversicherungsanstalt, der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt öffentlich Bediensteter,
-anzugehören haben.
-(7) Die Versicherungsvertreter in der Kontrollversammlung sind von den Kontrollversammlungen der nach Abs. 6 in Betracht kommenden Versicherungsträger aus ihrer Mitte zu wählen. Für jeden Versicherungsvertreter in der Kontrollversammlung ist gleichzeitig mit dessen Wahl und auf dieselbe Art ein Stellvertreter zu wählen.
+**Arten der Verwaltungskörper**
+§ 441. Die Verwaltungskörper des Hauptverbandes sind:
+- 1. die Hauptversammlung,
+- 2. der Verwaltungsrat,
+- 3. die Geschäftsführung,
+- 4. die Controllinggruppe und
+- 5. das Sozial- und Gesundheitsforum Österreich.
+
+## § 441a
+<!-- {"label":"§ 441a","id":"NOR40023750","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Hauptversammlung**
+§ 441a. (1) Die Hauptversammlung besteht aus den Obmännern und je einem Obmann-Stellvertreter der in § 427 Abs. 1 Z 1 bis 6 genannten Versicherungsträger, aus dem Obmann und je einem Obmann-Stellvertreter der nach der Versichertenzahl größten Betriebskrankenkasse, dem Obmann und je einem Obmann-Stellvertreter der Sozialversicherungsanstalt der gewerblichen Wirtschaft, dem Obmann und je einem Obmann-Stellvertreter der Sozialversicherungsanstalt der Bauern, dem Obmann und je einem Obmann-Stellvertreter der Versicherungsanstalt öffentlich Bediensteter und dem Obmann und je einem Obmann-Stellvertreter der Versicherungsanstalt des österreichischen Notariates. Bei der Zusammensetzung der Hauptversammlung ist darauf zu achten, dass entweder der Obmann oder der Obmann-Stellvertreter eines entsendenden Versicherungsträgers der Dienstnehmerkurie und der zweite Vertreter des entsendenden Versicherungsträgers der Dienstgeberkurie angehört. Für jeden Obmann bzw. Obmann-Stellvertreter ist vom Vorstand des jeweiligen Versicherungsträgers ein Stellvertreter zu entsenden, der von derselben Kurie der Versicherungsvertreter im Vorstand wie der zu Vertretende zu wählen ist.
+(2) Die Hauptversammlung ist beschlussfähig, wenn zumindest die Hälfte ihrer Mitglieder anwesend ist. Ein gültiger Beschluss bedarf der Zustimmung der Mehrheit der abgegebenen gültigen Stimmen.
+(3) Die Hauptversammlung wählt aus ihrer Mitte für eine Funktionsdauer von vier Jahren einen Vorsitzenden und zwei Stellvertreter, denen die Vertretung der Hauptversammlung gegenüber den anderen Verwaltungskörpern des Hauptverbandes, gegenüber den Versicherungsträgern und nach außen obliegt. Eine Wiederwahl ist zulässig. Der Vorsitzende hat insbesondere für die rechtzeitige Einberufung der Hauptversammlung Sorge zu tragen, die Hauptversammlung zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer von der Hauptversammlung zu beschließenden „Geschäftsordnung der Hauptversammlung“ (§ 456a) zu treffen.
+
+## § 441b
+<!-- {"label":"§ 441b","id":"NOR40023751","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Verwaltungsrat**
+§ 441b. (1) Der Verwaltungsrat besteht aus 14 Mitgliedern, die auf vier Jahre entsendet werden. Wiederholte Entsendungen sind zulässig. Je sechs Mitglieder werden von der Wirtschaftskammer Österreich aus dem Kreis der Versicherungsvertreter der Dienstgeber und von der Bundesarbeitskammer aus dem Kreis der Versicherungsvertreter der Dienstnehmer entsendet, wobei neben der fachlichen Eignung der Versicherungsvertreter insbesondere darauf Bedacht zu nehmen ist, dass im Verwaltungsrat ein repräsentativer Querschnitt möglichst aller Dienstnehmer- und Dienstgebergruppen vertreten ist. Je ein Mitglied ist von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und von der Gewerkschaft Öffentlicher Dienst zu entsenden. Für jedes Mitglied ist ein Ersatzmitglied zu entsenden, das derselben Gruppe wie der zu Vertretende anzugehören hat. Die §§ 420 Abs. 4 bis 6, 422, 423 Abs. 1 sowie Abs. 3 bis 8 und 424 gelten sinngemäß. Werden keine Mitglieder entsendet, so hat der Bundesminister für soziale Sicherheit und Generationen das Recht, für die betreffenden Funktionen Versicherungsvertreter zu bestellen, die so lange im Amt bleiben, bis das entsendende Organ sein Entsendungsrecht ausübt.
+(2) Die Wirtschaftskammer Österreich und die Bundesarbeitskammer haben die Bestellung der von ihnen zu entsendenden Mitglieder nach der Summe der Mandate der einzelnen Fraktionen auf Grund der Wahlen zu den Fachgruppen und Fachvertretungen der Wirtschaftskammern bzw. nach der Summe der Mandate der einzelnen Fraktionen auf Grund der Wahlen in die satzungsgebenden Organe der Arbeiterkammern der Länder (Vollversammlungen) auf Vorschlag der jeweils wahlwerbenden Gruppen nach dem System d’Hondt vorzunehmen, wobei jedoch jeweils die drei stimmenstärksten Fraktionen mit zumindest je einem Mitglied im Verwaltungsrat vertreten sein müssen. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere Stellen den gleichen Anspruch auf ein Mitglied im Verwaltungsrat, so entscheidet das Los.
+(3) Der Verwaltungsrat ist beschlussfähig, wenn zumindest die Hälfte seiner Mitglieder anwesend ist. Ein gültiger Beschluss bedarf – sofern gesetzlich nichts anderes bestimmt ist – der Zustimmung der Mehrheit der abgegebenen gültigen Stimmen.
+(4) Der Verwaltungsrat wählt aus seiner Mitte für die Dauer seiner Funktionsperiode mit der Mehrheit der gültig abgegebenen Stimmen ein Präsidium, das aus einem Präsidenten und einem Vizepräsidenten besteht. Bei der Wahl ist darauf Bedacht zu nehmen, dass sowohl die Dienstgeberkurie als auch die Dienstnehmerkurie im Präsidium vertreten ist. Nach Ablauf jeweils eines Jahres folgt der Vizepräsident dem Präsidenten ins Amt nach; der Präsident übernimmt gleichzeitig das Amt des Vizepräsidenten.
+(5) Jene Fraktionen (Abs. 2), die zwar im Verwaltungsrat, nicht aber im Präsidium vertreten sind, dürfen jeweils ein beratendes Mitglied ins Präsidium kooptieren. Diese beratenden Mitglieder haben die gleichen Informations-, Rede- und – mit Ausnahme des Stimmrechtes – Teilnahmerechte wie Präsident und Vizepräsident.
+(6) Dem Präsidenten obliegt die Vertretung des Verwaltungsrates gegenüber den anderen Verwaltungskörpern des Hauptverbandes, gegenüber den Versicherungsträgern und nach außen. Er hat insbesondere für die rechtzeitige Einberufung des Verwaltungsrates Sorge zu tragen, die Sitzungen des Verwaltungsrates zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Verwaltungsrat zu beschließenden „Geschäftsordnung des Verwaltungsrates“ (§ 456a) zu treffen.
+(7) Dem Verwaltungsrat gehören weiters ein Vertreter des Bundesministers für soziale Sicherheit und Generationen sowie ein Vertreter des Bundesministers für Finanzen an. Diese dürfen zwar an den Sitzungen des Verwaltungsrates in beratender Funktion teilnehmen und sind zu hören; bei Abstimmungen kommt ihnen aber kein Stimmrecht zu. Gegen Beschlüsse des Verwaltungsrates kann der Vertreter des Bundesministers für soziale Sicherheit und Generationen wegen Rechtswidrigkeit oder Unzweckmäßigkeit schriftlich Einspruch erheben; gegen Beschlüsse des Verwaltungsrates, welche die finanziellen Interessen des Bundes berühren, kann der Vertreter des Bundesministers für Finanzen schriftlich Einspruch erheben. Langt ein solcher Einspruch innerhalb von längstens fünf Werktagen nach erweislicher Bekanntgabe des Beschlusses gegenüber dem zuständigen Vertreter schriftlich beim Verwaltungsrat ein, so kommt ihm aufschiebende Wirkung zu. Der Verwaltungsrat kann aber beschließen, die Angelegenheit dem Bundesminister für soziale Sicherheit und Generationen zur endgültigen Entscheidung vorzulegen (Vorlagebeschluss). Wurde der Einspruch vom Vertreter des Bundesministers für Finanzen erhoben, so hat der Bundesminister für soziale Sicherheit und Generationen im Falle eines Vorlagebeschlusses des Verwaltungsrates die endgültige Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen. Endgültige Entscheidungen haben durch Bescheid zu erfolgen.
+
+## § 441d
+<!-- {"label":"§ 441d","id":"NOR40023753","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Sozial- und Gesundheitsforum Österreich**
+§ 441d. (1) Zur Beratung der Geschäftsführung, des Verwaltungsrates und des Bundesministers für soziale Sicherheit und Generationen wird das „Sozial- und Gesundheitsforum Österreich“ eingerichtet, dessen Mitglieder vom Bundesminister für soziale Sicherheit und Generationen nach Abs. 2 auf vier Jahre bestellt werden.
+(2) Für je ein Mitglied steht der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Seniorenrat und dem Bundesjugendbeirat das Vorschlagsrecht zu. Dem Österreichischen Gewerkschaftsbund steht das Vorschlagsrecht für zwei Mitglieder zu, von denen eines auf Vorschlag der Gewerkschaft Öffentlicher Dienst zu bestellen ist. Für je ein Mitglied steht der Industriellenvereinigung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Österreichischen Ärztekammer, der Österreichischen Apothekerkammer, der Bundesstrukturkommission für den Bereich der öffentlichen Spitäler, der Österreichischen Arbeitsgemeinschaft für Rehabilitation, der Österreichischen Bischofskonferenz, des Evangelischen Oberkirchenrates A. und H.B., der Patientenanwaltschaft, dem Fonds Gesundes Österreich, dem Österreichischen Zivilinvalidenverband, Kriegsopfer- und Behindertenverband-Österreich, der Pharmig Vereinigung pharmazeutischer Unternehmen, den medizinischen Fakultäten der österreichischen Universitäten und der Akademie der Wissenschaften das Vorschlagsrecht zu. Weiters haben der Bundesminister für Finanzen, jede Landesregierung, der Österreichische Städtebund, der Österreichische Gemeindebund und jede der im Nationalrat vertretenen politischen Parteien je ein Mitglied vorzuschlagen. Schließlich hat der Bundesminister für soziale Sicherheit und Generationen einen Gesundheitsökonomen und drei weitere Mitglieder unter Berücksichtigung ihrer fachlichen Eignung zu bestellen.
+(3) Das Sozial- und Gesundheitsforum Österreich ist beschlussfähig, wenn zumindest die Hälfte seiner Mitglieder anwesend ist. Ein gültiger Beschluss bedarf der Zustimmung der Mehrheit der abgegebenen gültigen Stimmen. Erreicht die überstimmte Minderheit in inhaltlichen Fragen zumindest die Stärke von einem Viertel der Mitglieder des Sozial- und Gesundheitsforums Österreich, so ist die abweichende begründete Meinung dieser Minderheit dem Beschluss der Mehrheit des Sozial- und Gesundheitsforums Österreich anzuschließen.
+(4) Der Bundesminister für soziale Sicherheit und Generationen bestellt auf Vorschlag des Sozial- und Gesundheitsforums Österreich aus dessen Mitte einen Vorsitzenden und einen Stellvertreter. Dem Vorsitzenden obliegt die Vertretung des Sozial- und Gesundheitsforums Österreich gegenüber den anderen Verwaltungskörpern des Hauptverbandes, gegenüber den Versicherungsträgern und nach außen. Insbesondere hat er für die rechtzeitige Einberufung des Sozial- und Gesundheitsforums Österreich Sorge zu tragen, die Sitzungen zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Sozial- und Gesundheitsforum Österreich zu beschließenden „Geschäftsordnung des Sozial- und Gesundheitsforums Österreich“ (§ 456a) zu treffen.
+
+## § 441e
+<!-- {"label":"§ 441e","id":"NOR40023754","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Unvereinbarkeit**
+§ 441e. (1) Für die Dauer der Ausübung einer Funktion im Verwaltungsrat, in der Geschäftsführung oder in der Controllinggruppe des Hauptverbandes ruht eine allfällige Funktion als Versicherungsvertreter in einem Versicherungsträger.
+(2) Die Obmänner und Obmann-Stellvertreter der dem Hauptverband angehörenden Versicherungsträger sind ebenso wie die leitenden Funktionäre kollektivvertragsfähiger Körperschaften und Vereine, auch wenn sie die Kollektivvertragsfähigkeit in fremdem Namen ausüben, von einer Bestellung zum Mitglied des Verwaltungsrates oder zum Mitglied der Geschäftsführung oder zum Mitglied der Controllinggruppe ausgeschlossen.
+(3) Kein Mitglied eines Verwaltungskörpers des Hauptverbandes darf gleichzeitig einem anderen Verwaltungskörper des Hauptverbandes als stimmberechtigtes Mitglied angehören.
+(4) Mitglieder des Nationalrates, des Bundesrates, eines Landtages, der Bundesregierung, einer Landesregierung oder Arbeitnehmer einer politischen Partei dürfen nicht Mitglieder des Verwaltungsrates, der Geschäftsführung oder der Controllinggruppe sein.
+(5) Die Geschäftsführer sind hauptamtlich tätig. In begründeten Ausnahmefällen kann der Verwaltungsrat seine Zustimmung zu nebenberuflichen Tätigkeiten geben.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR12093998","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 442","id":"NOR40023755","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
-**Vorsitz im Hauptverband; Angelobung**
-§ 442. (1) Den Vorsitz in der Verbandskonferenz, im Verbandsvorstand und im Verbandspräsidium hat der Präsident zu führen. Der Präsident und seine Stellvertreter (Vizepräsidenten) sind vom Bundesminister für Arbeit und Soziales für die Amtsdauer der genannten Verwaltungskörper nach Anhörung der Bundesarbeitskammer, der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs zu ernennen. Sie sind zur Ausübung ihrer Funktionen berechtigt, sobald sie die Annahme ihrer Ernennung gegenüber dem Bundesminister für Arbeit und Soziales ausdrücklich erklärt haben. Der Präsident und sein erster Stellvertreter sind der Gruppe der Dienstnehmer, sein zweiter Stellvertreter der Gruppe der Dienstgeber zu entnehmen. Sie haben als Versicherungsvertreter einem der dem Hauptverband angeschlossenen Versicherungsträger anzugehören. Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, gelten die für die Obmänner vorgesehenen Bestimmungen auch für den Präsidenten und die Vizepräsidenten des Hauptverbandes.
-(2) Den Vorsitzenden der Kontrollversammlung hat dieser Verwaltungskörper aus seiner Mitte zu wählen. Gleichzeitig ist ein Stellvertreter des Vorsitzenden zu wählen. § 431 Abs. 3 letzter Satz, Abs. 5 und Abs. 6 sind anzuwenden.
-(3) Der Präsident und die Vizepräsidenten, ferner der Vorsitzende der Kontrollversammlung und dessen Stellvertreter sind vom Bundesminister für Arbeit und Soziales, die übrigen Versicherungsvertreter in den Verwaltungskörpern vom Präsidenten anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 424 hinzuweisen.
+**Aufgaben der Hauptversammlung**
+§ 442. (1) Die Hauptversammlung hat mindestens einmal im Jahr beim Hauptverband oder bei einem nach § 441 Abs. 2 in Betracht kommenden Versicherungsträger zusammenzutreten.
+(2) Der Hauptversammlung obliegt
+- 1. die Genehmigung der Satzung, der Mustersatzung nach § 455 Abs. 2, der Musterkrankenordnung nach § 456 und der Mustergeschäftsordnung nach § 456a und deren Änderungen;
+- 2. die Beschlussfassung eines Leitbildes für den Hauptverband;
+- 3. die Beschlussfassung einer Geschäftsordnung der Hauptversammlung;
+- 4. die Entscheidung über Anträge auf Verfolgung von Ansprüchen, die dem Hauptverband gegen Mitglieder der Verwaltungskörper aus deren Amtsführung erwachsen, und die Bestellung der zur Verfolgung dieser Ansprüche Beauftragten;
+- 5. die Beschlussfassung über den aus dem Rechnungsabschluss und den statistischen Nachweisungen bestehenden Jahresbericht des Hauptverbandes und der bei ihm errichteten Fonds.
 
 ## § 442a
-<!-- {"label":"§ 442a","id":"NOR12093999","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 442a","id":"NOR40023756","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
-**Aufgaben der Verbandskonferenz**
-§ 442a. (1) Die Verbandskonferenz hat mindestens einmal im Vierteljahr beim Hauptverband oder bei einem gemäß § 441 Abs. 2 in Betracht kommenden Versicherungsträger zusammenzutreten.
-(2) Ihr obliegt die Beschlußfassung über
-- 1. die Erstellung von Richtlinien gemäß § 31 Abs. 3 Z 9 und den Abschluß von Gesamtverträgen gemäß § 31 Abs. 3 Z 11;
-- 2. die im § 31 Abs. 5 bezeichneten Angelegenheiten;
-- 3. die Erfüllung der in § 433 Abs. 1 Z 1 und 5 angeführten Aufgaben für den Bereich des Hauptverbandes;
-- 4. den aus dem Rechnungsabschluß und den statistischen Nachweisungen bestehenden Jahresbericht des Hauptverbandes und der bei ihm errichteten Fonds, sowie über die Entlastung des Verbandsvorstandes;
-- 5. die Satzung, die Mustersatzung gemäß § 455 Abs. 2, die Musterkrankenordnung gemäß § 456, die Mustergeschäftsordnung gemäß § 456a und deren Änderungen.
-(3) Die Verbandskonferenz kann ferner beschließen, daß und inwieweit in den in Abs. 2 Z 1 und 2 angeführten Angelegenheiten abweichend von § 442b und c die Geschäftsführung und die Vertretung des Hauptverbandes ihr selbst obliegt.
-(4) Ein gültiger Beschluß über die in Abs. 2 Z 1 und 2 angeführten Gegenstände bedarf der Zustimmung von mindestens 19 Mitgliedern der Verbandskonferenz.
-(5) Die Verbandskonferenz ist zu den in Abs. 2 Z 2 angeführten Gegenständen vom Verbandspräsidium, sonst vom Verbandsvorstand einzuberufen.
-(6) Zur administrativen Unterstützung der Verbandskonferenz ist eine Konferenz der leitenden Angestellten einzurichten. Sie besteht aus den leitenden Angestellten der in der Verbandskonferenz vertretenen Versicherungsträger und des Hauptverbandes sowie der Versicherungsanstalt des österreichischen Notariates. Ihr obliegt die Mitwirkung an der Vorbereitung des Inhalts der Antragstellung gemäß § 442b und die Koordination der Mitwirkung der einzelnen Versicherungsträger und des Hauptverbandes.
+**Aufgaben des Verwaltungsrates**
+§ 442a. (1) Der Verwaltungsrat hat mindestens einmal im Vierteljahr beim Hauptverband zusammenzutreten. Das Präsidium des Verwaltungsrates tagt in Permanenz.
+(2) Dem Verwaltungsrat allein obliegt
+- 1. die Beschlussfassung über den von der Geschäftsführung vorgelegten Jahresvoranschlag (Haushaltsplan einschließlich eines Investitionsplanes); dieser ist dem Bundesminister für soziale Sicherheit und Generationen zur Kenntnis zu bringen;
+- 2. die ständige Überwachung der gesamten Gebarung des Hauptverbandes, insbesondere die Überprüfung der Buch- und Kassenführung und des Rechnungsabschlusses, und die Berichterstattung über die diesbezüglichen Wahrnehmungen gegenüber der Hauptversammlung;
+- 3. die Genehmigung des Rechnungsabschlusses und die Entlastung der Geschäftsführung; diese ist dem Bundesminister für soziale Sicherheit und Generationen zur Kenntnis zu bringen;
+- 4. die Stellung eines Antrags auf Verfolgung von Ansprüchen gegen Mitglieder der Geschäftsführung in der Hauptversammlung;
+- 5. die Stellung eines Antrags auf Genehmigung der Satzung, der Mustersatzung nach § 455 Abs. 2, der Musterkrankenordnung nach § 456 und der Mustergeschäftsordnung nach § 456a und deren Änderungen an die Hauptversammlung;
+- 6. die Beschlussfassung einer Geschäftsordnung des Verwaltungsrates;
+- 7. die Beschlussfassung einer Geschäftsordnung der Geschäftsführung;
+- 8. bei qualifizierter Untätigkeit der Geschäftsführung die Vornahme jener Geschäftsführungstätigkeiten, die vorgenommen werden müssen, um drohende Schäden von Hauptverband, Versicherungsträgern bzw. Versicherten abzuwenden. Solche Beschlüsse sind dem Bundesminister für soziale Sicherheit und Generationen unverzüglich zur Kenntnis zu bringen.
+(3) In folgenden Angelegenheiten bedürfen Beschlüsse der Geschäftsführung zu ihrer Wirksamkeit der Zustimmung des Verwaltungsrates:
+- 1. dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
+- 2. Beschlussfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das Gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung dienen sollen, in eigenen oder fremden Gebäuden; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung des Verwaltungsrates, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
+- 3. Beteiligung an fremden Einrichtungen nach den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2;
+- 4. Beschlussfassung über Angelegenheiten nach § 31 Abs. 3 Z 9 sowie Abs. 5 Z 1, 2 und 13;
+- 5. Beschlussfassung über Angelegenheiten nach § 31 Abs. 3 Z 11;
+- 6. Beschlussfassung über Zuwendungen aus dem Ausgleichsfonds an beitragspflichtige Krankenversicherungsträger nach § 447c;
+- 7. Beschlussfassung betreffend Überschreitungen des Jahresvoranschlages;
+- 8. Übernahme von Haftungen oder Beteiligung an Unternehmen.
+(4) Die Geschäftsführung ist verpflichtet, dem Verwaltungsrat alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die dieser zur Ausübung seiner Tätigkeit benötigt.
+(5) Die Mitglieder des Verwaltungsrates sind berechtigt, an den Sitzungen der Hauptversammlung mit beratender Stimme teilzunehmen. Die Mitglieder des Verwaltungsrates sind deshalb von jeder Sitzung der Hauptversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise sind sie auch mit den den Mitgliedern der Hauptversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu beteilen.
+(6) Auf Begehren der Geschäftsführung hat der Verwaltungsrat seine Anträge samt deren Begründung der Geschäftsführung auch schriftlich ausgefertigt zu übergeben. Der Verwaltungsrat ist berechtigt, seine Ausführungen binnen drei Tagen nach der durch die Geschäftsführung erfolgten Beschlussfassung zu ergänzen. Handelt es sich um Beschlüsse der Geschäftsführung, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat sie dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen des Verwaltungsrates beizuschließen.
+(7) Der Verwaltungsrat kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Hauptversammlung beschließen. Der Vorsitzende der Hauptversammlung ist verpflichtet, einen solchen Beschluss des Verwaltungsrates ohne Verzug zu vollziehen.
+(8) Beschließt die Hauptversammlung ungeachtet eines Antrages des Verwaltungsrates auf Verfolgung von Ansprüchen gegen Mitglieder der Geschäftsführung, von einer Verfolgung abzusehen, so hat der Verwaltungsrat hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag des Verwaltungsrates dessen Präsidenten beauftragen, die Verfolgung namens des Hauptverbandes einzuleiten.
+(9) Der Verwaltungsrat kann abweichend von § 442b Abs. 1 in besonders begründeten Fällen nach vorheriger Befassung des Bundesministers für soziale Sicherheit und Generationen beschließen, dass bestimmte Aufgaben des Hauptverbandes von ihm selbst wahrgenommen werden oder seiner Genehmigung bedürfen.
 
 ## § 442b
-<!-- {"label":"§ 442b","id":"NOR40018098","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 442b","id":"NOR40023757","since":"2001-09-01"} -->
 
 **Aufgaben des Verbandspräsidiums**
 § 442b. Dem Verbandspräsidium obliegt in den im § 442a Abs. 2 Z 2 angeführten Gegenständen die Antragstellung an die Verbandskonferenz gemäß einem Vorschlag durch den Präsidenten, der die Grundsätze und den Zeitrahmen der Ausarbeitung des Antrages zu enthalten hat. Ferner hat das Verbandspräsidium die von der Verbandskonferenz nach § 32a Abs. 2 zu fassenden Beschlüsse vorzubereiten.
 
 ## § 442c
-<!-- {"label":"§ 442c","id":"NOR12094001","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 442c","id":"NOR40023758","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
-**Aufgaben des Verbandsvorstandes**
-§ 442c. (1) Dem Verbandsvorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz anderen Verwaltungskörpern des Hauptverbandes zugewiesen ist, sowie die Vertretung des Hauptverbandes. Er kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten Ausschüssen oder dem Präsidenten und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Hauptverbandes übertragen.
-(2) § 434 Abs. 2 und 3 ist anzuwenden.
+**Aufgaben des Sozial- und Gesundheitsforums Österreich**
+§ 442c. Dem Sozial- und Gesundheitsforum Österreich obliegt die Beratung des Verwaltungsrates, der Geschäftsführung und des Bundesministers für soziale Sicherheit und Generationen in Fragen der allgemeinen sozialpolitischen Entwicklungen. Zu den Aufgaben des Sozial- und Gesundheitsforums Österreich zählt es insbesondere, aktuelle und künftige sozialpolitische Entwicklungen zu verfolgen, zu erforschen bzw. durch Vergabe von Forschungsaufträgen erforschen zu lassen, und auf dieser Grundlage Vorschläge zur Verbesserung der sozialen Leistungen oder zur Kostenminimierung bei den Sozialversicherungsträgern und dem Hauptverband zu erstatten. Die Forschungsergebnisse sind in einem jährlich herauszugebenden „Weißbuch der österreichischen Sozialpolitik“ zu veröffentlichen.
 
 ## § 442d
-<!-- {"label":"§ 442d","id":"NOR12094002","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 442d","id":"NOR40023759","since":"2001-09-01"} -->
 
 **Aufgaben und Zustimmung der Kontrollversammlung**
 § 442d. (1) § 436 ist mit der Maßgabe anzuwenden, daß an die Stelle der Generalversammlung und des Vorstandes die Verbandskonferenz und der Verbandsvorstand des Hauptverbandes treten.
@@ -6214,12 +6261,6 @@ anzugehören haben.
 - 7. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 11, wenn die Gesamtverträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen.
 § 437 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß an die Stelle des Vorstandes der Verbandsvorstand (die Verbandskonferenz) und an die Stelle der Generalversammlung die Verbandskonferenz tritt.
 (3) Wird in den Fällen des § 447c Abs. 4 eine Entscheidung des Verbandsvorstandes mit Stimmenmehrheit getroffen, so hat die Kontrollversammlung hiezu so rechtzeitig Stellung zu nehmen, daß eine fristgerechte Vorlage an den Bundesminister für Arbeit und Soziales möglich ist.
-
-## § 442e
-<!-- {"label":"§ 442e","id":"NOR12094003","since":"1994-01-01"} -->
-
-**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper des Hauptverbandes**
-§ 442e. § 439 ist mit der Maßgabe anzuwenden, daß anstelle der Betriebsvertretung des Versicherungsträgers zwei von den Betriebsvertretungen aller Versicherungsträger namhaft gemachte Betriebsräte an den Sitzungen der Verbandskonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt sind.
 
 ## § 443
 <!-- {"label":"§ 443","id":"NOR12094004","since":"1956-01-01"} -->
@@ -6314,7 +6355,7 @@ anzugehören haben.
 (10) Erreichen die liquiden Mittel nach Abs. 6 bei einem der beitragspflichtigen Krankenversicherungsträger am Ende eines Geschäftsjahres nicht ein Zwölftel der Jahresaufwendungen, so hat dieser Krankenversicherungsträger Anspruch auf einen Zuschuss in der Höhe von 30% der Beiträge nach § 447a Abs. 3.
 
 ## § 447c
-<!-- {"label":"§ 447c","id":"NOR12094013","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 447c","id":"NOR40023762","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Zuwendungen aus dem Ausgleichsfonds**
 § 447c. (1) Aus dem Ausgleichsfonds können Zuwendungen an die beitragspflichtigen Krankenversicherungsträger (§ 447a Abs. 3) unter Bedachtnahme auf ihre Vermögenslage gewährt werden:
@@ -6327,7 +6368,7 @@ anzugehören haben.
 - a) die ungünstige Kassenlage (Abs. 1 lit. c) durch Außerachtlassung der Grundsätze einer wirtschaftlichen Verwaltung (zum Beispiel Errichtung von Verwaltungsgebäuden oder von eigenen Einrichtungen (§ 23 Abs. 6 dieses Bundesgesetzes, § 15 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes) bei ungünstiger Vermögenslage und ohne dringenden Bedarf) vom Versicherungsträger herbeigeführt oder vorwiegend dadurch verursacht wurde, daß Verwaltungsgebäude oder eigene Einrichtungen innerhalb der letzten fünf Jahre vor dem Zeitpunkt der Antragstellung auf Gewährung einer Zuwendung erworben, errichtet oder erweitert wurden oder
 - b) die Vermögenslage des Krankenversicherungsträgers so günstig ist, daß seine finanzielle Leistungsfähigkeit auch ohne Zuwendung gesichert ist.
 (3) Die Zuwendungen nach Abs. 1 sind von den Krankenversicherungsträgern beim Hauptverband unter Vorlage der erforderlichen Nachweise zu beantragen; dem Antrag ist ein Plan über die beabsichtigte Verwendung der beantragten Zuwendung beizuschließen.
-(4) Über den Antrag entscheidet der Verbandsvorstand. Die Entscheidung des Verbandsvorstandes für innerhalb eines Kalenderjahres eingelangte Anträge ist bis spätestens 30. Juni des nachfolgenden Kalenderjahres dem Bundesminister für Arbeit und Soziales zur Genehmigung vorzulegen. Bei mit Stimmenmehrheit zustande gekommenen Entscheidungen des Verbandsvorstandes ist der Beschlußausfertigung die Stellungnahme der Kontrollversammlung des Hauptverbandes anzuschließen.
+(4) Über den Antrag entscheidet die Geschäftsführung mit Zustimmung des Verwaltungsrates (§ 442a Abs. 3). Die Entscheidung der Geschäftsführung für innerhalb eines Kalenderjahres eingelangte Anträge ist bis spätestens 30. Juni des folgenden Kalenderjahres dem Bundesminister für soziale Sicherheit und Generationen zur Genehmigung vorzulegen.
 (5) Auf die Gewährung einer Zuwendung besteht kein Rechtsanspruch.
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 6/1968)
 
@@ -6356,7 +6397,7 @@ anzugehören haben.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40027959","since":"2001-03-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 447f","id":"NOR40027960","since":"2001-09-01","amended_by":"BGBl. I Nr. 1/2002"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Länder (Landesfonds) für die Jahre 2001 bis 2004 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2001 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2000 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2001 gegenüber dem Jahr 2000 gestiegen sind. Die Pauschalbeiträge für die Jahre 2002, 2003 und 2004 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus dem Zusatzbeitrag für Angehörige und aus den Krankenversicherungsbeiträgen von Zusatzpensionsleistungen sowie Einnahmen aus dem Behandlungsbeitrag-Ambulanz sind bei der Berechnung der Steigerungssätze für die Jahre 2001 bis 2004 nicht zu berücksichtigen.
@@ -6500,14 +6541,14 @@ vorzulegen.
 Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR12115948","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 448","id":"NOR40023768","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT VI**
 **Aufsicht des Bundes**
 **Aufsichtsbehörden**
 § 448. (1) Die Versicherungsträger und der Hauptverband samt ihren Anstalten und Einrichtungen unterliegen der Aufsicht des Bundes. Die Aufsicht ist vom Bundesminister für Arbeit und Soziales als oberster Aufsichtsbehörde auszuüben.
 (2) Die unmittelbare Handhabung der Aufsicht über die einzelnen Versicherungsträger obliegt, wenn sich der Sprengel des Versicherungsträgers nicht über mehr als ein Land erstreckt, bei Trägern der Krankenversicherung nur, wenn sie nicht mehr als 400 000 Versicherte aufweisen, dem nach dem Sprengel des Versicherungsträgers zuständigen Landeshauptmann. Gegenüber den sonstigen Versicherungsträgern und gegenüber dem Hauptverband ist der Bundesminister für Arbeit und Soziales zur unmittelbaren Ausübung der Aufsicht berufen.
-(3) Der Bundesminister für Arbeit und Soziales kann bestimmte Bedienstete der obersten Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger (den Hauptverband) betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Landeshauptmann kann bestimmte Bedienstete der unmittelbaren Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der im § 427 Abs. 1 Z 2 bis 5 genannten Versicherungsträger und des Hauptverbandes einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertretern) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 420 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung des beaufsichtigten Versicherungsträgers (Hauptverbandes) entspricht. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
+(3) Der Bundesminister für Arbeit und Soziales kann bestimmte Bedienstete der obersten Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger (den Hauptverband) betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Landeshauptmann kann bestimmte Bedienstete der unmittelbaren Aufsichtsbehörde mit der Aufsicht über die Versicherungsträger betrauen, die seiner unmittelbaren Aufsicht unterstehen; der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der im § 427 Abs. 1 Z 2 bis 5 genannten Versicherungsträger und des Hauptverbandes einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertretern) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 420 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung des beaufsichtigten Versicherungsträgers (des Verwaltungsrates des Hauptverbandes) entspricht. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
 (4) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, welche die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben worden ist, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde, bei einem Einspruch des Vertreters des Bundesministers für Finanzen die Entscheidung des Bundesministers für Arbeit und Soziales, die dieser im Einvernehmen mit dem Bundesminister für Finanzen zu treffen hat, einzuholen.
 (5) Wo in sozialversicherungsrechtlichen Vorschriften von der „Aufsichtsbehörde“ die Rede ist, ist hierunter die unmittelbare Aufsichtsbehörde zu verstehen. Der Bundesminister für Arbeit und Soziales ist jedoch als oberste Aufsichtsbehörde jederzeit berechtigt, eine Aufgabe, die der unmittelbaren Aufsichtsbehörde zukommt, an sich zu ziehen.
 
@@ -6542,7 +6583,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 § 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
 
 ## § 453
-<!-- {"label":"§ 453","id":"NOR40011856","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 453","id":"NOR40023769","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT VII**
 **Satzung, Krankenordnung und Geschäftsordnungen**
@@ -6553,7 +6594,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 - 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte und Dienstgeber einzuladen sind;
 - 4. über die Zahl der Mitglieder der Beiräte und deren Bestellung.
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 43/2000)
-(2) Durch die Satzung des Versicherungsträgers (des Hauptverbandes) kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung (Verbandskonferenz) oder des Vorstandes (Verbandsvorstandes) fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger (dem Hauptverband) drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger (dem Hauptverband) entgehenden Vorteiles vorläufig durch Verfügung des Obmannes (Präsidenten) des Versicherungsträgers (des Hauptverbandes) zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes (Präsidenten) zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann (Präsident) hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
+(2) Durch die Satzung des Versicherungsträgers (des Hauptverbandes) kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung (Hauptversammlung) oder des Vorstandes (Verwaltungsrates) fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger (dem Hauptverband) drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger (dem Hauptverband) entgehenden Vorteiles vorläufig durch Verfügung des Obmannes (Präsidenten) des Versicherungsträgers (des Hauptverbandes) zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes (Präsidenten) zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann (Präsident) hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
 (3) Änderungen der Mustersatzung (§ 455 Abs. 2 und 3), der Satzung des Hauptverbandes (§ 454) oder der Satzungen der Versicherungsträger, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
 ## § 454
@@ -6563,12 +6604,12 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 § 454. Die Satzung des Hauptverbandes hat außer den im § 453 Abs. 1 Einleitung und Abs. 1 Z 2 genannten Bestimmungen auch Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke zu enthalten.
 
 ## § 455
-<!-- {"label":"§ 455","id":"NOR40018100","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 455","id":"NOR40023770","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
 (2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. In der Mustersatzung ist unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz eine für alle Krankenversicherungsträger verbindliche Bandbreite für die über die gesetzlichen Mindestleistungen hinausgehenden Mehrleistungen (§ 121 Abs. 3) festzulegen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales. Abs. 1 ist anzuwenden.
-(3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf den Verbandsvorstand über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß des Verbandsvorstandes mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
+(3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf die Geschäftsführung über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß der Geschäftsführung mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
 
 ## § 456
 <!-- {"label":"§ 456","id":"NOR12094026","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -6579,13 +6620,13 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 (3) Änderungen der Musterkrankenordnung oder der Krankenordnungen, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
 ## § 456a
-<!-- {"label":"§ 456a","id":"NOR12094027","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 456a","id":"NOR40024085","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Geschäftsordnungen der Verwaltungskörper**
-§ 456a. (1) Die einzelnen Verwaltungskörper der Versicherungsträger und des Hauptverbandes haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
+§ 456a. (1) Die einzelnen Verwaltungskörper der Versicherungsträger haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
 (2) Die Geschäftsordnungen der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlußfassung der Aufsichtsbehörde gesondert zur Kenntnis zu bringen.
-(3) Die Geschäftsordnungen der Vorstände sowie des Verbandsvorstandes haben Anhänge zu enthalten, in denen Zeitpunkt und Wortlaut der Beschlüsse dieser Verwaltungskörper anzuführen sind, mit denen diese einzelne ihrer Obliegenheiten Ausschüssen oder dem Obmann (Präsidenten) oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers (Hauptverbandes) übertragen haben. Diese Anhänge sind in ihrer jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie der Aufsichtsbehörde zur Kenntnis zu bringen und außerdem in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
-(4) Der Hauptverband hat für die Generalversammlung, den Vorstand und die Kontrollversammlung gesonderte Mustergeschäftsordnungen aufzustellen, die der Genehmigung durch den Bundesminister für Arbeit und Soziales bedürfen. § 455 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß die Mustergeschäftsordnungen auch für die Träger der Unfallversicherung und die Träger der Pensionsversicherung gelten.
+(3) Die Geschäftsordnungen der Vorstände haben Anhänge zu enthalten, in denen Zeitpunkt und Wortlaut der Beschlüsse dieser Verwaltungskörper anzuführen sind, mit denen diese einzelne ihrer Obliegenheiten Ausschüssen oder dem Obmann (Präsidenten) oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen haben. Diese Anhänge sind in ihrer jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie der Aufsichtsbehörde zur Kenntnis zu bringen und außerdem in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(4) Der Hauptverband hat für die Hauptversammlung, die Geschäftsführung und den Verwaltungsrat gesonderte Mustergeschäftsordnungen aufzustellen, die der Genehmigung durch den Bundesminister für Arbeit und Soziales bedürfen. § 455 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß die Mustergeschäftsordnungen auch für die Träger der Unfallversicherung und die Träger der Pensionsversicherung gelten.
 
 ## § 457
 <!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -6641,15 +6682,15 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40016410","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 460","id":"NOR40023773","since":"2001-09-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
-§ 460. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten der Versicherungsträger (des Hauptverbandes) durch privatrechtliche Verträge unter Beachtung der §§ 460b und 460c zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand (Verbandsvorstand); eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Die Versicherungsträger und der Hauptverband haben unter Rücksichtnahme auf ihre wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für ihren Bereich einen Dienstpostenplan zu erstellen.
+§ 460. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten der Versicherungsträger (des Hauptverbandes) durch privatrechtliche Verträge unter Beachtung der §§ 460b und 460c zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand (Verwaltungsrat); eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Die Versicherungsträger und der Hauptverband haben unter Rücksichtnahme auf ihre wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für ihren Bereich einen Dienstpostenplan zu erstellen.
 (2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
-(3) Die Bediensteten der Versicherungsträger (des Hauptverbandes) unterstehen dienstlich dem Vorstand (Verbandsvorstand). Der Obmann (Präsident) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
+(3) Die Bediensteten der Versicherungsträger (des Hauptverbandes) unterstehen dienstlich dem Vorstand (der Geschäftsführung). Der Obmann (Verwaltungsrat) ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
 (4) Der leitende Angestellte und der leitende Arzt der im § 427 Abs. 1 Z 1 bis 6 genannten Versicherungsträger bzw. des Hauptverbandes dürfen erst nach vorher eingeholter Zustimmung des Bundesministers für Arbeit und Soziales bestellt und entlassen werden.
-(5) Der Bedienstete hat beim Dienstantritt dem Obmann (Präsidenten) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
+(5) Der Bedienstete hat beim Dienstantritt dem Obmann (dem für Personalangelegenheiten zuständigen Geschäftsführer) durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Landesstellen kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
 
 ## § 460a
 <!-- {"label":"§ 460a","id":"NOR12094036","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
