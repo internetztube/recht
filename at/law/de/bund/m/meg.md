@@ -214,10 +214,10 @@ weiterzugeben.
 (4) Auf Nichtselbsttätigen Waagen, die nicht der Eichpflicht unterliegen, müssen zumindest die Höchstlast in der Form „Max ...“ und der Hersteller angegeben sein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40030520","since":"2002-05-25","amended_by":"BGBl. I Nr. 85/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40058975","since":"2004-12-10","amended_by":"BGBl. I Nr. 137/2004"} -->
 
 1. Meßgeräte im amtlichen und im rechtsgeschäftlichen Verkehr
-§ 8. (1) Der Eichpflicht unterliegen die nachstehend genannten Meßgeräte, wenn sie im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet oder bereitgehalten werden:
+§8. (1) Der Eichpflicht unterliegen die nachstehend genannten Meßgeräte, wenn sie im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet oder bereitgehalten werden:
 - 1. Meßgeräte zur Bestimmung der Länge, der Fläche und des Raumes sowie Fahrpreisanzeiger (Taxameter) an Fahrzeugen,
 - 2. Meßgeräte zur Bestimmung der Masse einschließlich der Gewichtsstücke und Zählwaagen,
   - 3. a) Mengenmeßgeräte für Gas,
@@ -235,10 +235,10 @@ weiterzugeben.
 - 8. Meßgeräte zur Bestimmung des Druckes von Flüssigkeiten und Gasen, ausgenommen solche von überwachungspflichtigen Druckgefäßen und Druckbehältern,
 - 9. Meßgeräte zur Bestimmung der Temperatur,
 - 10. Meßgeräte zur Bestimmung von Kennwerten des Schalls einschließlich der zugehörigen Prüfeinrichtungen,
-- 11. Dosimeter für Photonenstrahlung, die im Strahlenschutz verwendet werden (Strahlenschutzdosimeter), sofern sie nicht der meßtechnischen Kontrolle gemäß § 12b unterliegen,
-- 12. Meßgeräte zur Bestimmung der Aktivität von Radionukliden.
-(2) Der Eichpflicht unterliegen die im Abs. 1 angeführten Meßgeräte insbesondere, wenn sie von Organen der Gebietskörperschaften bei Amtshandlungen oder von öffentlich bestellten Überwachungsorganen verwendet werden.
-(3) Der Eichpflicht unterliegen die im Abs. 1 angeführten Meßgeräte ferner auch dann, wenn sie verwendet oder bereitgehalten werden:
+- 11. Dosimeter für Photonenstrahlung, die im Strahlenschutz verwendet werden (Strahlenschutzdosimeter), sofern es sich nicht um Meßanlagen des Strahlenfrühwarnsystems im Sinne des §37 Abs.1 StrSchG handelt oder sie nicht der meßtechnischen Kontrolle gemäß §12b unterliegen,
+- 12. Meßgeräte zur Bestimmung der Aktivität von Radionukliden, sofern es sich nicht um Meßanlagen des Strahlenfrühwarnsystems im Sinne des §37 Abs.1 StrSchG handelt.
+(2) Der Eichpflicht unterliegen die im Abs.1 angeführten Meßgeräte insbesondere, wenn sie von Organen der Gebietskörperschaften bei Amtshandlungen oder von öffentlich bestellten Überwachungsorganen verwendet werden.
+(3) Der Eichpflicht unterliegen die im Abs.1 angeführten Meßgeräte ferner auch dann, wenn sie verwendet oder bereitgehalten werden:
 - 1. auf Grund geltender Rechtsvorschriften oder im Zusammenhang damit ergangener behördlicher Verfügungen,
 - 2. zur Prüfung von Lieferungen für An- oder Verkauf,
 - 3. zur Ermittlung des Arbeitslohnes,
@@ -246,18 +246,18 @@ weiterzugeben.
 - 5. zur Messung von Sachentschädigungen,
 - 6. für Prüfungen, welche von Ziviltechnikern im Rahmen ihrer Befugnis oder von Gewerbetreibenden im Rahmen ihrer Gewerbeberechtigung durchgeführt werden,
 - 7. zur Erstattung von Gutachten für gerichtliche Verfahren oder Schiedsgerichtsverfahren sowie von Gutachten für amtliche Zwecke.
-(4) Der Eichpflicht unterliegen die im Abs. 1 Z 2 angeführten Gewichtsstücke und Waagen auch dann, wenn sie in öffentlichen Wägeanstalten verwendet oder bereitgehalten werden.
-(5) Die im Abs. 1 genannten Messgeräte unterliegen nicht der Eichpflicht, wenn sie ausschließlich zur Herstellung von Fertigpackungen dienen und ein festgelegtes und dokumentiertes Kontrollverfahren angewendet sowie geeichte Kontrollmessgeräte verwendet werden.
+(4) Der Eichpflicht unterliegen die im Abs.1 Z2 angeführten Gewichtsstücke und Waagen auch dann, wenn sie in öffentlichen Wägeanstalten verwendet oder bereitgehalten werden.
+(5) Die im Abs.1 genannten Messgeräte unterliegen nicht der Eichpflicht, wenn sie ausschließlich zur Herstellung von Fertigpackungen dienen und ein festgelegtes und dokumentiertes Kontrollverfahren angewendet sowie geeichte Kontrollmessgeräte verwendet werden.
 (6) Viehwaagen, das sind Waagen zur Bestimmung der Masse von Lebendvieh mit einer Höchstlast bis zu 1 500 kg, die nur für den innerbetrieblichen Gebrauch verwendet werden, unterliegen nicht der Eichpflicht. Diese Waagen müssen deutlich und gut sichtbar die Aufschrift „Nicht zulässig im rechtsgeschäftlichen Verkehr” tragen und sind der Eichbehörde zu melden.
 (7) Nicht der Eichpflicht unterliegen die Messgeräte in folgenden akkreditierten oder berechtigten Stellen:
-- 1. Eichstellen (§ 35),
-- 2. Kalibrierstellen (§ 58),
-- 3. Prüfstellen (Akkreditierungsgesetz - AkkG, BGBl. Nr. 468/1992, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 430/1996),
+- 1. Eichstellen (§35),
+- 2. Kalibrierstellen (§58),
+- 3. Prüfstellen (Akkreditierungsgesetz - AkkG, BGBl. Nr.468/1992, zuletzt geändert durch das Bundesgesetz BGBl. Nr.430/1996),
 - 4. Überwachungsstellen (AkkG),
-- 5. Erstprüfstellen (Kesselgesetz, BGBl. Nr. 211/1992, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 468/1992),
+- 5. Erstprüfstellen (Kesselgesetz, BGBl. Nr.211/1992, zuletzt geändert durch das Bundesgesetz BGBl. Nr.468/1992),
 - 6. Kesselprüfstellen (Kesselgesetz),
 - 7. Werksprüfstellen (Kesselgesetz).
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 85/2002)
+(8) (Anm.: aufgehoben durch BGBl.I Nr.85/2002)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12145306","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
