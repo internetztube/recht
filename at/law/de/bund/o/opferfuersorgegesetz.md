@@ -12,6 +12,14 @@ language_status: "official"
 
 # Opferfürsorgegesetz
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12092768","since":"1980-07-01","amended_by":"BGBl. Nr. 225/1980"} -->
+
+**Anmeldung und Verfahren.**
+§ 3. (1) Der Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises sowie auf orthopädische Versorgung (§ 32 KOVG 1957) und Sterbegeld (§ 12a) ist bei der nach dem Wohnsitz des Antragstellers örtlich zuständigen Bezirksverwaltungsbehörde einzubringen. Von Personen, die ihren dauernden Aufenthalt im Ausland haben, ist der Antrag bei der österreichischen Vertretungsbehörde, in deren Bereich der Antragsteller seinen Aufenthalt hat, oder beim Amt der Wiener Landesregierung einzubringen. Der Antragsteller hat die Voraussetzungen nach § 1 nachzuweisen.
+(2) Über Anträge nach Abs. 1 entscheidet der Landeshauptmann.
+(3) Zugleich mit dem Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises können auch andere Ansprüche nach diesem Bundesgesetz geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Landeshauptmann zusteht.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12092770","since":"1947-09-02"} -->
 
