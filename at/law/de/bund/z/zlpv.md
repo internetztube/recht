@@ -406,6 +406,49 @@ in Flugbüchern.
 (1) Die Richtigkeit der Eintragungen in Flugbüchern ist, soweit in Abs. 2 nichts anderes bestimmt wird, von jenen Flugsicherungsstellen oder jenen in § 120 Abs. 2 des Luftfahrtgesetzes genannten Personen zu bescheinigen, welche die Flugsicherung in dem Bereich wahrzunehmen haben, in dem die einzutragenden Landungen oder Fallschirmabsprünge erfolgt sind.
 (2) Die Richtigkeit von Eintragungen in Flugbüchern darf für Flüge, die ein Pilot im Betrieb eines Luftbeförderungsunternehmens (§ 102 Abs. 1 des Luftfahrtgesetzes) und mit Zivilluftfahrzeugen mit einem Gewicht von mehr als 2000 kg ausgeführt hat, durch das betreffende Luftbeförderungsunternehmen bescheinigt werden.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12146377","since":"1994-01-01","amended_by":"BGBl. Nr. 3/1994"} -->
+
+§ 27. Prüfungstaxen und Prüfervergütungen
+(1) Die Prüfungstaxe beträgt für die Prüfung von
+a) Segelfliegern und
+Fallschirmspringern ......................... 400 S
+b) Privatpiloten, Privat-Hubschrauberpiloten
+und Luftfahrzeugwarten ...................... 600 S
+c) Freiballonfahrern, Bordnavigatoren,
+Bordfunkern, Bordtelephonisten,
+Bordtechnikern, Luftfahrzeugwarten
+I. Klasse und Flugdienstberatern .............. 1 200 S
+d) Berufspiloten, Berufspiloten I. Klasse,
+Linienpiloten, Berufs-Hubschrauberpiloten,
+Luftschiffpiloten, Zivilfluglehrern und
+Lehrern des sonstigen zivilen
+Luftfahrtpersonals .......................... 1 500 S
+e) Sonderpiloten nach Maßgabe der an den
+Bewerber zu stellenden Anforderungen und die
+erforderliche Anzahl von Prüfern ... 400 S bis 1 200 S
+(2) Bei Nachprüfungen und Zusatzprüfungen beträgt die
+Prüfungstaxe die Hälfte der im Abs. 1 bezeichneten Beträge.
+(3) Werden mehrere Prüfungen gemäß § 17 Abs. 7 miteinander
+verbunden, so sind die anfallenden Prüfungstaxen nebeneinander zu
+entrichten.
+(4) Die Prüfervergütung beträgt je Bewerber für die Teilnahme an
+Prüfungen von
+a) Segelfliegern ......................................... 25 S;
+b) Fallschirmspringern, Bordtelephonisten,
+Luftfahrzeugwarten, Luftfahrzeugwarten I. Klasse
+und Flugdienstberatern ................................ 50 S;
+c) Privatpiloten, Privat-Hubschrauberpiloten und
+Lehrern des sonstigen zivilen Luftfahrtpersonals ...... 60 S;
+d) Freiballonfahrern, Bordfunkern und Bordtechnikern ..... 80 S;
+e) Luftschiffpiloten und Bordnavigatoren ................. 90 S;
+f) Berufspiloten, Berufspiloten I. Klasse, Linienpiloten,
+Berufs-Hubschrauberpiloten und Zivilfluglehrern ....... 100 S;
+g) Sonderpiloten nach Maßgabe der gemäß Abs. 1 lit. g
+festzusetzenden Prüfungstaxe und der
+Anzahl der Prüfer ............................ 50 S bis 100 S.
+(5) (Anm.: aufgehoben durch BGBl. Nr. 549/1978)
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12146378","since":"1958-10-16"} -->
 
