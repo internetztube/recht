@@ -41,9 +41,9 @@ pro Kalendermonat zu berücksichtigen. Bei Zusammentreffen mehrerer Krankheiten 
 (2) Bei einem Gehbehinderten mit einer mindestens 50%igen Erwerbsminderung, der über kein eigenes Kraftfahrzeug verfügt, sind die Aufwendungen für Taxifahrten bis zu einem Betrag von monatlich 2 100 S zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054803","since":"1996-06-29"} -->
+<!-- {"label":"§ 4","id":"NOR12056833","since":"1998-03-25","amended_by":"BGBl. II Nr. 91/1998"} -->
 
-§ 4. Nicht regelmäßig anfallende Aufwendungen für Hilfsmittel (zB Rollstuhl, Hörgerät, Blindenhilfsmittel) sind im nachgewiesenen Ausmaß zu berücksichtigen.
+§ 4. Nicht regelmäßig anfallende Aufwendungen für Hilfsmittel (zB Rollstuhl, Hörgerät, Blindenhilfsmittel) sowie Kosten der Heilbehandlung sind im nachgewiesenen Ausmaß zu berücksichtigen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12054804","since":"1996-06-29"} -->
