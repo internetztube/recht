@@ -1619,6 +1619,15 @@ mindestens zwei der drei nachstehenden Merkmale zutreffen:
 (2) Hat sich die Zusammensetzung der in den Konzernabschluß einbezogenen Unternehmen im Laufe des Geschäftsjahrs wesentlich geändert, so sind in den Konzernabschluß Angaben aufzunehmen, die es ermöglichen, die aufeinanderfolgenden Konzernabschlüsse sinnvoll zu vergleichen. Dieser Verpflichtung kann auch dadurch entsprochen werden, daß die entsprechenden Beträge des vorhergehenden Konzernabschlusses an die Änderung angepaßt werden.
 (3) Die Tochterunternehmen haben dem Mutterunternehmen ihre Jahresabschlüsse, Lageberichte, Konzernabschlüsse, Konzernlageberichte und, wenn eine Prüfung des Jahresabschlusses oder des Konzernabschlusses stattgefunden hat, die Prüfungsberichte sowie, wenn ein Zwischenabschluß aufzustellen ist, einen auf den Stichtag des Konzernabschlusses aufgestellten Abschluß unverzüglich einzureichen. Das Mutterunternehmen kann von jedem Tochterunternehmen alle Aufklärungen und Nachweise verlangen, welche die Aufstellung des Konzernabschlusses und des Konzernlageberichts erfordert.
 
+## § 248
+<!-- {"label":"§ 248","id":"NOR12021968","since":"1994-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Verbot der Einbeziehung**
+§ 248. (1) Ein Tochterunternehmen darf in den Konzernabschluß nicht einbezogen werden, wenn sich seine Tätigkeit von der Tätigkeit der anderen einbezogenen Unternehmen derart unterscheidet, daß die Einbeziehung in den Konzernabschluß mit der Verpflichtung, ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns zu vermitteln, unvereinbar ist; § 263 über die Einbeziehung von assoziierten Unternehmen bleibt unberührt.
+(2) Abs. 1 ist nicht allein deshalb anzuwenden, weil die in den Konzernabschluß einbezogenen Unternehmen teils Industrie-, teils Handels- und teils Dienstleistungsunternehmen sind oder weil diese Unternehmen unterschiedliche Erzeugnisse herstellen, mit unterschiedlichen Erzeugnissen Handel treiben oder Dienstleistungen unterschiedlicher Art erbringen.
+(3) Die Anwendung des Abs. 1 ist im Konzernanhang anzugeben und zu begründen.
+(4) Wird der Jahresabschluß oder der Konzernabschluß eines gemäß Abs. 1 nicht einbezogenen Unternehmens im Geltungsbereich dieses Gesetzes nicht offengelegt, so ist er gemeinsam mit dem Konzernabschluß zum Firmenbuch einzureichen; dies gilt nicht für Unternehmen, die gemäß § 263 im Konzernabschluß auszuweisen sind, sowie für Unternehmen, die für ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns von untergeordneter Bedeutung sind.
+
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12021969","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
