@@ -29,6 +29,12 @@ Ehegatte (Lebensgefährte), Kinder (Stiefkinder, Wahlkinder, Pflegekinder), Elte
 
 § 3. Der Bezug der Sonderunterstützung schließt den Bezug einer Leistung aus der Arbeitslosenversicherung aus.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12096594","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Beginn und Dauer des Bezuges**
+§ 4. Die Sonderunterstützung gebührt ab dem Tag der Antragstellung bis zum Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit - ausgenommen die Knappschaftspension - oder der dauernden Erwerbsunfähigkeit bzw. bis zur Erfüllung der Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters - ausgenommen den Knappschaftssold - nach den in Betracht kommenden Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096596","since":"1974-01-01"} -->
 
@@ -69,6 +75,13 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
 § 13. Im übrigen gelten die §§ 1, 8, 9 Abs. 1, 3 und 4, 10 bis 15, 17 Abs. 2, 22 Abs. 1, 24, 25, 44 bis 48, 49 Abs. 2, 50 bis 55, 57 sowie 67 bis 73 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12096604","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+
+**Berücksichtigung der Zeiten des Bezuges von Sonderunterstützung in der gesetzlichen**
+**Pensionsversicherung**
+§ 15. Fällt unmittelbar im Anschluß an den Bezug von Sonderunterstützung eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der dauernden Erwerbsunfähigkeit oder aus einem der Versicherungsfälle des Alters mit Ausnahme des Knappschaftssoldes oder aus dem Versicherungsfall des Todes nach den in Betracht kommenden Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes bzw. des Bauern-Sozialversicherungsgesetzes an, so ist der Wegfall der Sonderunterstützung im Bereich einer gesetzlichen Pensionsversicherung dem Wegfall einer Pension aus der Pensionsversicherung gleichzuhalten; §§ 240, 261 Abs. 5 bzw. 284 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes bzw. §§ 125 und 139 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes bzw. §§ 116 und 130 Abs. 5 des Bauern-Sozialversicherungsgesetzes sind sinngemäß anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096605","since":"1974-01-01"} -->
