@@ -233,6 +233,34 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 
 § 31h. Wer Gutscheine gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12095417","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+
+**ABSCHNITT II**
+**Geburtenbeihilfe**
+§ 32. (1) Aus Anlaß der Geburt eines Kindes wird eine Geburtenbeihilfe gewährt.
+(2) Die Geburtenbeihilfe beträgt für jedes lebend- oder totgeborene Kind 2 000 S. Die Geburtenbeihilfe beträgt jedoch 5 000 S für jedes Kind, wenn sich die Mutter während der Schwangerschaft bestimmten ärztlichen Untersuchungen unterzogen hat und das Kind die erste Lebenswoche vollendet hat und ärztlich untersucht wurde.
+(3) Die Geburtenbeihilfe erhöht sich um 5 000 S, wenn das Kind das erste Lebensjahr, und weiters um 3 000 S, wenn das Kind das zweite Lebensjahr vollendet hat und jeweils bestimmten ärztlichen Untersuchungen unterzogen wurde.
+(4) Aus Anlaß der Vollendung des vierten Lebensjahres des Kindes wird eine Sonderzahlung von 2 000 S gewährt, wenn das Kind bestimmten ärztlichen Untersuchungen unterzogen wurde.
+(5) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz durch Verordnung die Art, den Zeitpunkt und den Umfang der ärztlichen Untersuchungen, die nach den Abs. 2 bis 4 vorgesehen sind, zu bestimmen und einen Mutter-Kind-Paß aufzulegen, in dem diese Untersuchungen festgehalten sind. Bei der Bestimmung der Untersuchungen ist auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit von Mutter und Kind Bedacht zu nehmen, wobei fünf Untersuchungen während der Schwangerschaft und eine Untersuchung des Kindes für den ersten Teil der Geburtenbeihilfe (Abs. 2), vier weitere Untersuchungen des Kindes für den zweiten Teil und eine Untersuchung des Kindes für den dritten Teil der Geburtenbeihilfe (Abs. 3) vorzusehen sind. Für die Erlangung der Sonderzahlung (Abs. 4) sind zwei ärztliche Untersuchungen des Kindes vorzusehen. In der Verordnung sind weitere Untersuchungen der Schwangeren (zB Ultraschalluntersuchungen) und des Kindes vorzusehen, deren Durchführung jedoch keine Voraussetzung für die Erlangung der erhöhten Geburtenbeihilfe ist. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Paß entsprechende Vordrucke zu enthalten.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12095419","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+
+§ 34. (1) Die Geburtenbeihilfe und die Sonderzahlung sind nur auf Antrag zu gewähren, wobei für jeden Teil der Geburtenbeihilfe und für die Sonderzahlung ein eigener Antrag erforderlich ist. Der Antrag für den ersten Teil der Geburtenbeihilfe ist innerhalb einer Frist von zwei Jahren, gerechnet ab der Geburt des Kindes, zu stellen; die Anträge für den zweiten und dritten Teil der Geburtenbeihilfe und für die Sonderzahlung sind innerhalb einer Frist von zwei Jahren, jeweils gerechnet ab dem maßgebenden Stichtag (§ 33 Abs. 4), zu stellen.
+(2) Die Anträge sind beim Wohnsitzfinanzamt (§ 55 Abs. 2 der Bundesabgabenordnung) einzubringen. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist und in den Fällen des Abs. 4 ist ein Bescheid zu erlassen.
+(3) Nachzuweisen sind
+- a) die Geburt des Kindes durch die Geburtsbestätigung (§ 33 Abs. 1 Z 1 der Personenstandsverordnung, BGBl. Nr. 629/1983) oder durch die Geburtsurkunde,
+- b) die Totgeburt durch die Sterbeurkunde,
+- c) die Vornahme der ärztlichen Untersuchungen durch eine ärztliche Bestätigung.
+(4) Die gemäß § 42 von der Leistung des Dienstgeberbeitrages befreiten Dienstgeber sind verpflichtet, ihren Empfängern von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen die Geburtenbeihilfe und die Sonderzahlung auszuzahlen. Über die Auszahlungsverpflichtung entscheidet das nach Abs. 2 zuständige Finanzamt.
+(5) Minderjährige, die das 15. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Geburtenbeihilfe und auf die Sonderzahlung und zur Empfangnahme der Geburtenbeihilfe und der Sonderzahlung nicht der Einwilligung des gesetzlichen Vertreters, solange dem Finanzamt keine gegenteilige Anordnung des gesetzlichen Vertreters bezüglich der Auszahlung vorliegt.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12095427","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+
+§ 36. Zu Unrecht bezogene Geburtenbeihilfe und eine zu Unrecht bezogene Sonderzahlung sind zurückzuzahlen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12095429","since":"1974-01-01","amended_by":"BGBl. Nr. 27/1974"} -->
 
@@ -284,6 +312,13 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 24 S je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
 (2) Die Zahl der im Abs. 1 genannten Einwohner bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
 (3) Das Bundesministerium für Familie, Jugend und Konsumentenschutz hat den Beitrag der Länder durch Verordnung festzustellen. Die Wirksamkeit einer solchen Verordnung ist im Falle einer Volkszählung mit Beginn des Kalenderjahres festzusetzen, in dem die Ergebnisse der Volkszählung vom Statistischen Zentralamt veröffentlicht werden; im Falle der Änderung von Landesgrenzen mit Beginn des der Änderung folgenden Kalenderjahres.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12095446","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+
+§ 46. (1) Der Bund, mit Ausnahme der von ihm verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, hat den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für seine Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen. Der Bund hat ferner den Aufwand an Familienbeihilfen aus eigenen Mitteln zu tragen für die Empfänger von Bezügen aus der Kriegsopferversorgung, aus der Heeresversorgung und aus der Opferfürsorge.
+(2) Die Länder und die Gemeinden, mit Ausnahme der von ihnen verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen und Fonds, haben den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen; die Gemeinden jedoch nur, wenn ihre Einwohnerzahl 2 000 übersteigt. Die Einwohnerzahl der Gemeinden bestimmt sich nach dem Ergebnis der jeweilig letzten Volkszählung. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
+(3) Die gemeinnützigen Krankenanstalten (§ 16 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957) haben den Aufwand an Familienbeihilfen sowie an Geburtenbeihilfen und an Sonderzahlungen für ihre Empfänger von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen aus eigenen Mitteln zu tragen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12095449","since":"1968-01-01"} -->
