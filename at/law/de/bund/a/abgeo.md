@@ -214,13 +214,13 @@ language_status: "official"
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40018906","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40024937","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 **Gebühren und Auslagenersätze.**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
 - a) Die Pfändungsgebühr anläßlich einer Pfändung im Ausmaß von 1% vom einzubringenden Abgabenbetrag; wird jedoch an Stelle einer Pfändung lediglich Bargeld abgenommen, dann nur 1% vom abgenommenen Geldbetrag.
 - b) Die Versteigerungsgebühr anläßlich einer Versteigerung (eines Verkaufes) im Ausmaß von 1½% vom einzubringenden Abgabenbetrag.
-Das Mindestmaß dieser Gebühren beträgt 8 Euro.
+Das Mindestmaß dieser Gebühren beträgt 7,20 Euro.
 (2) Die im Abs. 1 genannten Gebühren sind auch dann zu entrichten, wenn die Amtshandlung erfolglos verlief oder nur deshalb unterblieb, weil der Abgabenschuldner die Schuld erst unmittelbar vor Beginn der Amtshandlung an den Vollstrecker bezahlt hat.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung in einer öffentlichen Versteigerungsanstalt (§ 43 Abs. 2) die dieser Anstalt zukommenden Gebühren und Kostenersätze.
 (4) Bei der Festsetzung der gemäß Abs. 3 zu entrichtenden Gebühren und Barauslagenersätze findet § 204 Abs. 1 BAO nicht Anwendung.
@@ -706,12 +706,12 @@ II. TEIL.
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40018909","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 90a","id":"NOR40024938","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
 (3) Vollstreckungsverfahren, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 457/1992 anhängig sind, sind nach den Vorschriften dieses Bundesgesetzes weiterzuführen.
-(4) § 26 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist anzuwenden, wenn der Anspruch auf die Gebühren nach § 26 Abs. 1 nach dem 31. Dezember 2001 entstanden ist. § 29 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist anzuwenden, wenn Vollstreckungshandlungen nach dem 31. Dezember 2001 gesetzt werden.
+(4) § 26 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 ist anzuwenden, wenn der Anspruch auf die Gebühren nach § 26 Abs. 1 nach dem 31. Dezember 2001 entstanden ist. § 29 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2001 ist anzuwenden, wenn Vollstreckungshandlungen nach dem 31. Dezember 2001 gesetzt werden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
