@@ -520,12 +520,16 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12112659","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 57","id":"NOR12115479","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Inkrafttreten**
 § 57. (1) Dieses Bundesgesetz tritt mit Ausnahme des Abschnittes 6 und des § 50 mit 1. Juli 1997 in Kraft und gilt für Ansprüche auf Karenzgeld, Teilzeitbeihilfe und Zuschüsse zu diesen Leistungen auf Grund von Geburten nach dem 30. Juni 1997.
 (2) Abschnitt 6 dieses Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
 (3) § 2 Abs. 2, § 4 Abs. 1 Z 6 und Abs. 3, § 5 Abs. 2, § 8 Abs. 2 und 3, § 12 Abs. 2, § 15 Abs. 2, § 23 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+(4) (Anm.: Abs. 4 wurde nicht vergeben)
+(5) § 12 Abs. 1 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten rückwirkend mit 1. Juli 1997 in Kraft.
+(6) § 2 Abs. 1, § 40 Abs. 5, § 43 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft.
+(7) § 2 Abs. 2 bis 5 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Zeiträume nach dem 31. Dezember 1997 anzuwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12112660","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -535,3 +539,9 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 1. § 7 Abs. 2,
 - 2. § 25, soweit die Beträge gemäß den §§ 20, 22 und 23 betroffen sind,
 - 3. § 18 des Karenzurlaubszuschußgesetzes, BGBl. Nr. 297/1995, soweit die Beträge gemäß den §§ 6 und 8 betroffen sind.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12115480","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
+
+**Außerkrafttreten**
+§ 59. § 2 Abs. 2 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt mit Ablauf des 31. Dezember 1999 außer Kraft. Damit tritt § 2 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 6/1998 wieder in Kraft.
