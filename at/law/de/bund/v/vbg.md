@@ -19,23 +19,19 @@ ABSCHNITT I
 Allgemeine Bestimmungen
 -----------------------
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5, die §§ 2b bis 2d oder Abschnitt VI etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
+§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 und 4, die §§ 2b bis 2d oder Abschnitt VI etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
-- a) auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- b) auf Personen, die in einem Dienstverhältnis zum Dorotheum stehen;
-- c) auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
-- d) auf Land- und Forstarbeiter;
-- e) auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
-- f) auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 4 und und 5 des Ärztegesetzes 1984, BGBl. Nr. 373);
-- g) auf Schulärzte und Theaterärzte;
-- h) auf das technische Personal der Bundestheater;
-- i) auf Lehrlinge;
-- j) auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen.
-- k) (Anm.: aufgehoben durch BGBl. Nr. 375/1996)
-- l) (Anm.: aufgehoben durch BGBl. Nr. 375/1996)
-(4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
-(5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
+- 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
+- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundesminister für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- 3. auf Land- und Forstarbeiter;
+- 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
+- 5. auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 4 und und 5 des Ärztegesetzes 1984, BGBl. Nr. 373);
+- 6. auf Schulärzte und Theaterärzte;
+- 7. auf das technische Personal der Bundestheater;
+- 8. auf Lehrlinge;
+- 9. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen.
+(4) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12113033","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -707,22 +703,22 @@ Sonderurlaub
 <!-- {"label":"§ 29b","id":"NOR12114658","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Karenzurlaub
-§ 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Auf die Gesamtdauer sind nicht anzurechnen:
-- 1. Karenzurlaube gemäß Abs. 5,
-- 2. Karenzurlaube, auf die ein Rechtsanspruch besteht,
-- 3. Karenzurlaube, die kraft Gesetzes eintreten.
-(5) In den Fällen. des Abs. 4 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub zur Betreuung
-- 1. eines eigenen Kindes oder
-- 2. eines Wahl- oder Pflegekindes oder
-- 3. eines sonstigen Kindes, das dem Haushalt des Vertragsbediensteten angehört und für dessen Unterhalt überwiegend er und (oder) dessen Ehegatte aufkommt,
-bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
-(6) Die Zeit des Karenzurlaubes nach Abs. 5 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
-(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
-(8) Ein Vertragsbediensteter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
-(9) Abs. 8 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten anzuwenden, nicht jedoch auf Beamte und auf Bedienstete, für die die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, gilt.
+§ 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2) Ein Vertragsbediensteter,
+- 1. mit dem ein befristetes Dienstverhältnis zu einem Land oder zur Gemeinde Wien als Mitglied eines unabhängigen Verwaltungssenates begründet wird oder
+- 2. der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
+- 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates für Wien bestellt wird,
+ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten gegen Entfall der Bezüge beurlaubt.
+(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Karenzurlaube nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG.
+(4) Abs. 3 gilt nicht für Karenzurlaube,
+- 1. die zur Betreuung
+  - a) eines eigenen Kindes,
+  - b) eines Wahl- oder Pflegekindes oder
+  - c) eines sonstigen Kindes, das dem Haushalt des Vertragsbediensteten angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommen,
+längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt worden sind,
+- 2. auf die ein Rechtsanspruch besteht oder
+- 3. die kraft Gesetzes eintreten.
+(5) Abs. 2 Z 1 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten, nicht jedoch auf Beamte, anzuwenden.
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR12113046","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -805,6 +801,26 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
 (7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 2a und 11 des Gehaltsgesetzes 1956 anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+
+## § 29h
+<!-- {"label":"§ 29h","id":"NOR12114659","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+Außerdienststellung für bestimmte Gemeindemandatare
+§ 29h. (1) Der Vertragsbedienstete, der
+- 1. Bürgermeister oder
+- 2. Bezirksvorsteher oder
+- 3. Mitglied eines Stadtsenates oder eines Gemeindevorstandes (Stadtrates)
+ist, ist für die Dauer dieser Funktion unter Entfall der Bezüge außer Dienst zu stellen, wenn er dies beantragt; in diesem Fall ist § 29g nicht anzuwenden.
+(2) Auf die Zeit der Außerdienststellung nach Abs. 1 sind § 13 Abs. 9a erster Satz des Gehaltsgesetzes 1956 und § 29c Abs. 1 anzuwenden.
+(3) Die Abs. 1 und 2 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+
+## § 29i
+<!-- {"label":"§ 29i","id":"NOR12114660","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im
+Bundesrat oder in einem Landtag und Außerdienststellung
+§ 29i. (1) Die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 und 9a erster und zweiter Satz des Gehaltsgesetzes 1956 sind auf Vertragsbedienstete anzuwenden.
+(2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1325,18 +1341,18 @@ anzuwenden.
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12114661","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Ferien und Urlaub
+**Ferien und Urlaub**
 § 47. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
-(2) § 29d ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+(2) § 29f ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
 - 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
 - 2. Durch den Verbrauch
-  - a) der Pflegefreistellung nach § 29d Abs. 1 dürfen je Schuljahr nicht mehr als 20 Wochenstunden,
-  - b) der Pflegefreistellung nach § 29d Abs. 4 dürfen je Schuljahr nicht mehr als 20 weitere Wochenstunden
+  - a) der Pflegefreistellung nach § 29f Abs. 1 dürfen je Schuljahr nicht mehr als 20 Wochenstunden,
+  - b) der Pflegefreistellung nach § 29f Abs. 4 dürfen je Schuljahr nicht mehr als 20 weitere Wochenstunden
 im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn der Vertragslehrer nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Lehrverpflichtung aus den im § 61 Abs. 1 des Gehaltsgesetzes 1956 angeführten Gründen überschritten wird.
 - 4. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach den Z 2 und 3 anzurechnen.
-- 5. Bei der Anwendung des § 29d Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 6. § 29d Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
+- 5. Bei der Anwendung des § 29f Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 6. § 29f Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR12113057","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1437,7 +1453,7 @@ Verwendungsdauer
 (3) § 176 Abs. 3 und 4 BDG 1979 ist bezüglich des Nachweises der in Abs. 2 Z 4 genannten Erfordernisse sinngemäß anzuwenden.
 (4) Die im Abs. 1 angeführte Zeit von sechs Jahren verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um folgende zeitlich nach dem Ablauf des Dienstverhältnisses gemäß § 52 liegende Zeiträume:
 - 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG bis zu einem Höchstausmaß von drei Jahren,
-- 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
+- 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
 - 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 
 ## § 52b
@@ -1749,8 +1765,9 @@ Verweisungen auf andere Bundesgesetze
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR12114674","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Berücksichtigung von Karenzurlauben für die Vorrückung
-§ 72a. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+Karenzurlaub
+§ 72a. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+(2) Auf Karenzurlaube, die gemäß § 29b in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 29b in dieser Fassung weiterhin anzuwenden.
 
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR12110799","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
