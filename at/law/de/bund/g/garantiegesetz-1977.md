@@ -134,6 +134,11 @@ Abschnitt II - Ost-West-Fonds
 
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 7 Abs. 3 der Bundesminister für Justiz betraut.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12055253","since":"1996-08-21","amended_by":"BGBl. Nr. 424/1996"} -->
+
+§ 14. § 1 Abs. 1 bis 3, § 1b, § 2 Abs. 1, § 7 Abs. 4, § 8, § 11 und § 12 in der Fassung des Bundesgesetzes BGBl. Nr. 424/1996 treten mit 1. August 1996 in Kraft. § 1a, § 1b Abs. 3 und 4 sowie § 7 Abs. 5 treten mit 1. August 1996 außer Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160529","since":"1981-08-01"} -->
 
