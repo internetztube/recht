@@ -766,12 +766,12 @@ Strafbestimmungen
 § 49. Alle seit April 1945 vom Bundesministerium für soziale Verwaltung erteilten Genehmigungen zur Ausübung der gemeinnützigen oder erwerbsmäßigen Arbeitsvermittlung bleiben unter den erteilten Auflagen aufrecht. Alle sonstigen Berechtigungen zur Ausübung der Arbeitsvermittlung erlöschen drei Monate nach Inkrafttreten dieses Bundesgesetzes.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12108169","since":"1994-01-01","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"§ 51","id":"NOR12108794","since":"1994-04-29"} -->
 
-**Abschnitt VIII**
-**Finanzielle Bestimmungen**
+Abschnitt VIII
+Finanzielle Bestimmungen
 § 51. (1) Der aus diesem Bundesgesetz erwachsende Aufwand einschließlich des Verwaltungsaufwandes ist mit Ausnahme des Aufwandes aus der Inanspruchnahme von Haftungen des Fonds der Arbeitsmarktverwaltung (§ 64 AlVG) vorschußweise vom Bund zu bestreiten.
-(2) Der Verwaltungsaufwand umfaßt die Verwaltungskosten, die den Landesarbeitsämtern und Arbeitsämtern aus der Erfüllung aller ihrer Aufgaben erwachsen, sowie die Vergütung an die Gemeinden und an die Träger der Krankenversicherung für die Mitwirkung bei der Durchführung des Arbeitslosenversicherungsgesetzes 1977.
+(2) Der Verwaltungsaufwand umfaßt die Verwaltungskosten, die den Landesgeschäftsstellen des Arbeitsmarktservice und Arbeitsämtern aus der Erfüllung aller ihrer Aufgaben erwachsen, sowie die Vergütung an die Gemeinden und an die Träger der Krankenversicherung für die Mitwirkung bei der Durchführung des Arbeitslosenversicherungsgesetzes 1977.
 (3) Der Aufwand für die arbeitsmarktpolitischen Förderungsmaßnahmen (Abschnitt IV), für die Rentenbeihilfen (§ 50) sowie für die Vergütungen gemäß Abs. 2 ist aus Mitteln der Arbeitslosenversicherung zu bestreiten.
 (4) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung zum Zwecke von Baumaßnahmen und der Ausstattung für Dienststellen der Arbeitsmarktverwaltung jährlich im Höchstausmaß von 1,5 vH der im Bundesvoranschlag für das jeweilige Jahr veranschlagten Einnahmen an Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) heranzuziehen und dem Bund zu überweisen, wenn es für die Durchführung des Kundendienstes der Arbeitsmarktverwaltung erforderlich ist.
 (5) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik heranzuziehen, wenn er es für die Behebung außergewöhnlicher lokaler oder regionaler Schwierigkeiten auf dem Arbeitsmarkt für erforderlich hält. Im jährlichen Entwurf des Bundesfinanzgesetzes ist eine Ermächtigung des Bundesministers für Finanzen vorzusehen, daß er für diesen Fall die Zustimmung zur Überschreitung der Ausgabenansätze für arbeitsmarktpolitische Maßnahmen nach diesem Bundesgesetz nach Maßgabe der dem Bund vom Fonds der Arbeitsmarktverwaltung überwiesenen Mittel bis 10 vH der im jeweiligen Bundesfinanzgesetz vorgesehenen Ansatzbeträge zu geben hat und darüber hinaus bis weitere 15 vH dieser Ansatzbeträge geben kann.
@@ -806,7 +806,7 @@ S. 903.
 (4) § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit Ablauf des 30. Juni 1995 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12108173","since":"1994-01-12","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"§ 53","id":"NOR12108798","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Inkrafttreten und Vollziehung
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -815,9 +815,21 @@ Inkrafttreten und Vollziehung
 (4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
 (5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
+(7) Die §§ 11 Abs. 2, 13 Abs. 2, 17, 17a, 17b (Anm.: wurde nicht novelliert), 17c, 17d, 17e, 18, 27, 27a, 29 Abs. 1 und 2, 30, 31, 32, 33, 34, 35, 35a, 39, 45a Abs. 1, 5, 6, 7 und 8, 45b Abs. 1, 46 Abs. 1, 47, 47a und 48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 1 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen und regionalen Geschäftsstellen des Arbeitsmarktservice.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12108799","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Außerkrafttreten**
+§ 54. Die Abschnitte I, II und V sowie die §§ 12, 16, 18a bis 26b, 28 bis 28c, 36 bis 38a und 45 treten mit Ablauf des 30. Juni 1994 außer Kraft.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12108800","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 55. Ansprüche auf gemäß § 19 gewährte Beihilfen über den 30. Juni 1994 hinaus werden vom Arbeitsmarktservice ab 1. Juli 1994 übernommen und als Beihilfen des Arbeitsmarktservice befriedigt. Pfändungen, Verpfändungen und Übertragungen sowie Aufrechnungen auf Grund von Ersatzforderungen bei den gemäß § 19 gewährten Beihilfen wirken auf die Beihilfen des Arbeitsmarktservice in gleicher Weise weiter.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161208","since":"1991-12-28"} -->
