@@ -2790,6 +2790,11 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Verwendungsgruppe L 2a 1 gemäß § 59 Abs. 5 Z 1 oder gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR12106734","since":"1992-09-01"} -->
+
+§ 94a. Wenn es für den Lehrer günstiger ist, sind in der Zeit vom 1. September 1992 bis zum 31. Jänner 1993 anstelle des § 58 Abs. 5, des § 59 Abs. 7 bis 13 und des § 60 Abs. 3 in der geltenden Fassung § 58 Abs. 5, § 59 Abs. 7 und 8 und § 60 Abs. 3 in der bis zum Ablauf des 31. August 1992 geltenden Fassung anzuwenden.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12105726","since":"1991-10-01"} -->
 
