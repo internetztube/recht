@@ -22,6 +22,13 @@ language_status: "official"
 
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes gehen das Vermögen und die sonstigen Rechte sowie die Verpflichtungen des Wasserwirtschaftsfonds und des Umweltfonds auf den Fonds als Gesamtrechtsnachfolger über.
 
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12134415","since":"1989-07-01","amended_by":"BGBl. Nr. 299/1989"} -->
+
+§ 7. (1) Der Bundesminister für Umwelt, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Finanzen einen Wirtschaftsplan bis zum 31. Dezember eines jeden Jahres für das jeweils folgende Jahr aufzustellen und zum 31. Dezember eines jeden Jahres einen Rechnungsabschluß nach kaufmännischen Grundsätzen zu erstellen.
+(2) Der Wirtschaftsplan sowie der Rechnungsabschluß sind den in den §§ 21 und 21a des Wasserbautenförderungsgesetzes 1985, in der jeweils geltenden Fassung, und in § 14 des Umweltfondsgesetzes, in der jeweils geltenden Fassung, genannten Kommissionen zur Kenntnis zu bringen.
+(3) Der Bundesminister für Umwelt, Jugend und Familie hat den Wirtschaftsplan und den Rechnungsabschluß sowie einen Tätigkeitsbericht des Fonds über die Förderungstätigkeit nach dem Wasserbautenförderungsgesetz 1985, in der jeweils geltenden Fassung, und dem Umweltfondsgesetz, in der jeweils geltenden Fassung, dem Nationalrat vorzulegen.
+
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12134416","since":"1987-04-01"} -->
 
