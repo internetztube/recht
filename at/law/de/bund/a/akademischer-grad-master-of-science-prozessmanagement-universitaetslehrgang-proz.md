@@ -21,8 +21,3 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40038476","since":"2003-01-01"} -->
 
 § 2. Diese Verordnung tritt mit 1. Jänner 2003 in Kraft.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40038477","since":"2003-01-01"} -->
-
-§ 3. Diese Verordnung tritt mit Ablauf des 31. Dezember 2003 außer Kraft.

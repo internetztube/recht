@@ -26,8 +26,3 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40038470","since":"2003-10-01"} -->
 
 § 3. Die Verordnung des Bundesministers für Wissenschaft und Verkehr über den akademischen Grad „Master of Advanced Studies (Facility Management)“, BGBl. II Nr. 282/1999, tritt mit Ablauf des 30. September 2003 außer Kraft.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40038471","since":"2003-10-01"} -->
-
-§ 4. Diese Verordnung tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
