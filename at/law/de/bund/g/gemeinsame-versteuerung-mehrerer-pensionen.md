@@ -28,10 +28,10 @@ language_status: "official"
 (3) (Anm.: Tritt mit 1. Jänner 2002 in Kraft)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016255","since":"2001-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40024712","since":"2001-11-01","amended_by":"BGBl. II Nr. 384/2001"} -->
 
 § 3. (1) Die gemeinsame Versteuerung hat jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
-(2) Abweichend von Abs. 1 hat bei Vorliegen von Bezügen aus einer gesetzlichen Unfallversorgung die gemeinsame Versteuerung immer von jener Stelle zu erfolgen, die einen Pensionsbezug oder einen Vorteil aus dem früheren Dienstverhältnis auszahlt. Bei mehreren derartigen Bezügen hat die gemeinsame Versteuerung jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
+(2) Abweichend von Abs. 1 hat bei Vorliegen von Bezügen aus einer gesetzlichen Unfallversorgung oder von Bezügen und Vorteilen aus inländischen Pensionskassen die gemeinsame Versteuerung immer von jener Stelle zu erfolgen, die eine Pension oder einen Vorteil aus einem früheren Dienstverhältnis im Sinne des § 2 Abs. 1 oder 2 auszahlt. Bei mehreren derartigen Bezügen hat die gemeinsame Versteuerung jene bezugsauszahlende Stelle vorzunehmen, die den höheren steuerpflichtigen Bezug auszahlt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40016256","since":"2001-01-01"} -->
