@@ -308,7 +308,7 @@ Im Zusammenlegungsgebiet sind die bodenverbessernden, gelände- oder landschafts
 (8) Die Vorschriften, wonach die Gültigkeit von Verträgen und Rechtshandlungen durch die Aufnahme eines Notariatsaktes bedingt ist, bleiben unberührt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40009645","since":"1979-09-08","amended_by":"LGBl. Nr. 55/1979"} -->
+<!-- {"label":"§ 21","id":"LBG40009646","since":"1990-01-04","amended_by":"LGBl. Nr. 1/1990"} -->
 
 **§ 21**
 (1) Für die Bemessung der Grundabfindung und Ermittlung der Geldausgleichung (Abs. 2) ist der Abfindungsanspruch
@@ -320,6 +320,7 @@ Im Zusammenlegungsgebiet sind die bodenverbessernden, gelände- oder landschafts
 - a) Grundstücke mit besonderem Wert (§ 12 Abs. 5);
 - b) Grundstücke, die erheblichen Gefahren ausgesetzt sind;
 - c) Grundstücke gemäß § 2 Abs. 2 lit. b.
+(5) Werden Grundstücke mit besonderem Wert untereinander zusammengelegt, so sind bei der Bemessung der Grundabfindungen die §§ 17, 19, 20 und 21 Abs. 1 bis 3 anzuwenden; § 20 Abs. 1 ist mit der Maßgabe anzuwenden, daß anstelle des Ertragswertes der Verkehrswert gemäß § 12 Abs. 4 heranzuziehen ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12006075","since":"1970-10-22"} -->
