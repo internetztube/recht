@@ -1,0 +1,230 @@
+---
+title: "Eich-Zulassungsverordnung"
+short: "Eich-Zulassungsverordnung"
+type: "verordnungen"
+first_published: "BGBl. Nr. 785/1992"
+source_id: "10012180"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Eich-Zulassungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12153291","since":"1993-01-01"} -->
+
+Abschnitt I
+Definitionen
+§ 1. (1) Unter Meßgeräten im Sinne dieser Verordnung sind sowohl einzelne Geräte oder Maßverkörperungen als auch Vorrichtungen oder Anlagen zur Messung zu verstehen.
+(2) Unter Meßgeräteteilen im Sinne dieser Verordnung sind einzelne, meßtechnisch bedeutsame Teile oder Zusatzeinrichtungen zu verstehen, die bei mehreren Meßgeräten Verwendung finden können.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12153292","since":"1993-01-01"} -->
+
+Abschnitt II
+Arten der Zulassung
+§ 2. (1) Meßgeräte, für die in den Eichvorschriften nach § 39 MEG eine Zulassung durch Bescheid nicht gefordert ist, sind allgemein zur Eichung zugelassen (Allgemeine Zulassung).
+(2) Die Zulassung durch Bescheid (Besondere Zulassung) kann ausgesprochen werden
+- 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen oder
+- 2. für einzelne Meßgeräte oder Meßgeräteteile.
+(3) Die Zulassung durch Bescheid wird als „Ausnahmsweise Zulassung'' bezeichnet, wenn die Voraussetzungen des § 18a Abs. 2 oder des § 40 Z 1 bis Z 3 des MEG gegeben sind.
+(4) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12153293","since":"1993-01-01"} -->
+
+Abschnitt III
+Antrag auf Zulassung
+§ 3. (1) Zulassungen mit Ausnahme der Allgemeinen Zulassung erteilt das Bundesamt für Eich- und Vermessungswesen nur auf Antrag.
+(2) Der Antrag auf Zulassung
+- 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist vom Hersteller einzubringen, wenn der Hersteller seinen Sitz im Inland hat;
+- 2. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist, wenn der Hersteller seinen Sitz im Ausland hat, von seinem Beauftragten mit Sitz im Inland einzubringen, der damit auch Antragsteller ist;
+- 3. einzelner Meßgeräte oder Meßgeräteteile kann von jedem, der seinen Sitz im Inland hat, eingebracht werden.
+(3) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12153294","since":"1993-01-01"} -->
+
+§ 4. (1) Der Antrag hat zu enthalten:
+- 1. Name und Anschrift des Antragstellers;
+- 2. Name und Anschrift des Herstellers;
+- 3. genaue Bezeichnung der Meßgeräte oder Meßgeräteteile, für die die Zulassung beantragt wird: Art des Meßgerätes oder Meßgeräteteiles, Bauart (§ 2 Abs. 2 Z 1) bzw. Fabrikationsnummer(n) (§ 2 Abs. 2 Z 2);
+- 4. vorgesehenen Verwendungszweck, Verwendungsbereich und meßtechnische Merkmale;
+- 5. allenfalls in anderen Staaten bereits erteilte Zulassungen zur Eichung in deutscher Sprache;
+- 6. bei der Bauartzulassung im Falle des Bestehens der gegenseitigen Anerkennung von Zulassungen betreffend die zur Zulassung eingereichte Meßgeräteart oder des Meßgerätebauteiles eine Erklärung, daß der Antrag auf Zulassung in keinem anderen Staat, mit dem die gegenseitige Anerkennung besteht, eingereicht wurde;
+- 7. eine Erklärung des Antragstellers, daß er mit Eingriffen in das Gerät im Rahmen des Erprobungsverfahrens sowie zu Meßzwecken bei Eichungen bei Geräten besonderer Bauweise einverstanden ist;
+- 8. eine Erklärung des Antragstellers, daß er dafür sorgt, daß fehlerhaft gewordene Meßgeräte oder Meßgeräteteile zweckentsprechend und in angemessener Frist instandgesetzt werden können oder eine Erklärung, daß es sich um nicht reparierbare Meßgeräte oder Meßgeräteteile handelt;
+- 9. (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft);
+- 10. eine Erklärung des Antragstellers, ob eine innerstaatliche Zulassung oder eine EWG-Zulassung beantragt wird.
+(2) Hat der Hersteller seinen Sitz im Ausland, so hat der Antrag zusätzlich zu enthalten:
+- 1. eine Vollmacht des ausländischen Herstellers, die dieser einer inländischen physischen Person erteilt (Beauftragter);
+- 2. eine Erklärung des Antragstellers, für sämtliche Kosten des Zulassungsverfahrens aufzukommen.
+(3) Dem Antrag sind Zeichnungen und Beschreibungen, gegebenenfalls eichtechnisch bedeutsame Software samt Quellcode, Kennlinien und Detailschaltpläne der Meßgeräte oder Meßgeräteteile sowie nötigenfalls Bedienungsanweisungen beizufügen. Die Zeichnungen müssen den geltenden Normen entsprechen. Benennungen und Bezeichnungen der einzelnen Teile müssen in Darstellung und Beschreibung übereinstimmen, weiters müssen vollständige Angaben über die Werkstoffe und die auf dem Meßgerät oder Meßgeräteteil angebrachten Bezeichnungen enthalten sein. Wenn erforderlich, sind zur Erläuterung schematische Darstellungen, Lichtbilder oder dergleichen beizufügen. Aus diesen Unterlagen müssen vollständig und deutlich zu erkennen sein:
+- 1. Ausführung und Arbeitsweise;
+- 2. die für die Stempelung vorgesehenen Stellen;
+- 3. gegebenenfalls die Einrichtungen und Verfahren, die zur Justierung und Einstellung von Kenndaten dienen;
+- 4. Sicherheitsvorrichtungen, die die einwandfreie Arbeitsweise gewährleisten sollen.
+(4) Das Bundesamt für Eich- und Vermessungswesen ist befugt, zusätzliche technische Unterlagen bezüglich des zur Zulassung beantragten Meßgerätes oder Meßgeräteteiles anzufordern.
+(5) Das Bundesamt für Eich- und Vermessungswesen kann im Bedarfsfall die Vorlage weiterer Ausfertigungen der Unterlagen nach Abs. 3 und 4 verlangen.
+(6) Werden am Meßgerät oder Meßgeräteteil während des Zulassungsverfahrens von Antragsteller oder Hersteller Änderungen vorgenommen, so ist der Antrag entsprechend Abs. 1 Z 9 und Abs. 3 zu ergänzen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12153295","since":"1993-01-01"} -->
+
+**Abschnitt IV**
+**Zulassungsverfahren**
+§ 5. (1) Ob die Meßgeräte oder Meßgeräteteile zur Eichung zugelassen werden können, wird im Zulassungsverfahren ermittelt; dieses besteht aus dem Prüfverfahren und – falls aus diesem nicht ausreichend beurteilt werden kann, ob die Meßgeräte innerhalb der Nacheichfrist den für die Verkehrsfähigkeit geltenden Anforderungen genügen werden – aus einem anschließenden Erprobungsverfahren.
+(2) Das Bundesamt für Eich- und Vermessungswesen hat im Prüfverfahren die Unterlagen zu prüfen sowie die Berichte und Ergebnisse der durchgeführten eingehenden physikalisch-technischen Untersuchung der zur Zulassung beantragten Meßgeräte oder Meßgeräteteile zu beurteilen.
+(3) Das Erprobungsverfahren besteht aus der Überprüfung einer Anzahl von Meßgeräten, die auf Grund eines das Prüfverfahren abschließenden Bescheides oder von Bescheiden bezüglich der Meßgeräteteile geeicht wurden, hinsichtlich ihres Verhaltens im eichpflichtigen Verkehr. Die Anzahl der Meßgeräte oder Meßgeräteteile, die dem Erprobungsverfahren unterworfen werden, ist nach dem Zweck der Erprobung und nach der Eigenart des Meßgerätes oder Meßgeräteteiles zu bestimmen.
+(4) Für die physikalisch-technische Untersuchung sind die Meßgeräte oder Meßgeräteteile unentgeltlich zur Verfügung zu stellen.
+(5) Sind zur Untersuchung des Meßgerätes oder Meßgeräteteiles besondere Prüfgeräte oder Hilfsmittel erforderlich, so kann deren unentgeltliche Beistellung verlangt werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12153296","since":"1993-01-01"} -->
+
+§ 6. (1) Das Bundesamt für Eich- und Vermessungswesen hat die im Einzelfall anzuwendende Art der physikalisch-technischen Untersuchung sowie die Erprobung der Meßgeräte oder Meßgeräteteile zu bestimmen.
+(2) Das Erprobungsverfahren muß spätestens mit Ablauf der Nacheichfrist des letzten für die Erprobung vorgesehenen Meßgerätes abgeschlossen sein. Bei Meßgeräteteilen gilt dabei die längste Nacheichfrist der Meßgeräte, in die die betreffenden Meßgerätebauteile eingebaut werden dürfen. Bei von der Nacheichung befreiten Meßgeräten darf das Erprobungsverfahren nicht länger als zehn Jahre ab Inkrafttreten der Zulassung dauern.
+(3) Das Bundesamt für Eich- und Vermessungswesen hat die der Erprobung zu unterwerfenden Meßgeräte oder Meßgeräteteile auszuwählen und die zeitliche Aufeinanderfolge der nach § 5 Abs. 3 vorzunehmenden Überprüfungen festzulegen.
+(4) Ein Zulassungsantrag ist mittels Bescheid zurückzuweisen, wenn der Antragsteller im Zulassungsverfahren einer Verfügung des Bundesamtes für Eich- und Vermessungswesen binnen der zu setzenden, angemessenen Frist nicht nachkommt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12153297","since":"1993-01-01"} -->
+
+§ 7. (1) Bei Zulassungen durch Bescheid kann verfügt werden:
+- 1. eine Beschränkung der Zahl der zugelassenen Meßgeräte oder Meßgeräteteile bei Ausnahmsweiser Zulassung, bei Zulassungen mit Erprobungsverfahren sowie bei der Anwendung neuer Techniken;
+- 2. eine Beschränkung der Dauer der Zulassung;
+- 3. die Verpflichtung, dem Bundesamt für Eich- und Vermessungswesen die jeweiligen Aufstellungsorte der Meßgeräte oder Meßgeräteteile mitzuteilen;
+- 4. eine Beschränkung des Anwendungsbereiches;
+- 5. besondere einschränkende Bestimmungen in bezug auf die angewandte Technik;
+- 6. die Bestimmung, daß die erstmalige Eichung der Meßgeräte nur vom Zulassungswerber beantragt werden kann.
+(2) Die in Abs. 1 Z 2 bis 6 vorgesehenen Beschränkungen sind nach Maßgabe der Eigenart der Meßgeräte oder Meßgeräteteile, unter Berücksichtigung der angewandten Technik, des öffentlichen Interesses sowie internationaler Verpflichtungen zu verfügen.
+(3) Eine Verfügung gemäß Abs. 1 Z 6 ist nur dann zulässig, wenn dies im Zulassungsantrag beantragt wird.
+(4) Wird eine Beschränkung der Gültigkeitsdauer der Zulassung gemäß Abs. 1 Z 2 verfügt, so kann die Gültigkeitsdauer der Zulassung auf Antrag desjenigen, der die Zulassung erwirkt hat, verlängert werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12153298","since":"1993-01-01"} -->
+
+§ 8. (1) Der Antragsteller hat dafür zu sorgen, daß während des Erprobungsverfahrens die Überprüfung der Meßgeräte oder Meßgeräteteile ermöglicht wird und sachdienliche Auskünfte erteilt werden.
+(2) Der Antragsteller ist verpflichtet, im Zuge des Erprobungsverfahrens dem Bundesamt für Eich- und Vermessungswesen auf dessen Anforderung eine Liste ausgelieferter Meßgeräte oder Meßgeräteteile mit Angabe der Aufstellungsorte zur Auswahl der zu überprüfenden Meßgeräte oder Meßgeräteteile vorzulegen.
+(3) Beim Wechsel des Aufstellungsortes eines im Erprobungsverfahren zu überprüfenden Meßgerätes oder Meßgeräteteiles hat der Antragsteller der Eichbehörde den neuen Aufstellungsort bekanntzugeben.
+(4) An den im Rahmen des Erprobungsverfahrens zu überprüfenden Meßgeräten oder Meßgeräteteilen dürfen ohne Bewilligung des Bundesamtes für Eich- und Vermessungswesen keine Änderungen vorgenommen werden. Reparaturen an diesen Meßgeräten oder Meßgeräteteilen sind dem Bundesamt für Eich- und Vermessungswesen unverzüglich mitzuteilen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12153299","since":"1993-01-01"} -->
+
+**Abschnitt V**
+**Zulassungsbescheid**
+§ 9. (1) Der Spruch des Bescheides, mit dem einem Antrag auf Zulassung stattgegeben wird, hat die Ergebnisse des Ermittlungsverfahrens wiederzugeben, die übrigen einzuhaltenden Erfordernisse festzulegen und hat unbeschadet der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 zu enthalten:
+- 1. die vom Bundesamt für Eich- und Vermessungswesen festzulegende Zulassungsbezeichnung und eine Verfügung über ihre Anbringung auf den Meßgeräten oder Meßgeräteteilen;
+- 2. bei Zulassung einer Bauart von Meßgeräten oder Meßgeräteteilen die Bezeichnung der Bauart;
+- 3. Name und Anschrift des Herstellers und des Antragstellers;
+- 4. Angaben über die Art der Stempelung;
+- 5. im Falle von Verfügungen gemäß Abs. 2 Z 1 die Verpflichtung des Antragstellers, diese Verfügungen den Benützern der Meßgeräte oder Meßgeräteteile nachweislich zur Kenntnis zu bringen;
+- 6. Verfügungen, die gemäß § 7 getroffen werden;
+- 7. gegebenenfalls den Umfang des Erprobungsverfahrens.
+(2) Der Spruch des Zulassungsbescheides kann nach Maßgabe der Eigenart der Meßgeräte oder Meßgeräteteile enthalten:
+- 1. Verwendungsvorschriften für das Meßgerät oder den Meßgeräteteil;
+- 2. Beschreibung des Meßgerätes oder Meßgeräteteiles und seiner Wirkungsweise, erforderlichenfalls durch bildliche oder zeichnerische Darstellungen;
+- 3. die Verpflichtung zur unentgeltlichen Überlassung von Musterstücken oder Modellen gemäß § 11 Abs. 1;
+- 4. eine Verfügung über die Beistellung besonderer Prüfgeräte oder Hilfsmittel gemäß § 11 Abs. 2;
+- 5. Bestimmungen über die eichtechnische Prüfung;
+- 6. die Zusatzeinrichtungen, die angeschlossen, angefügt oder eingebaut werden dürfen;
+- 7. eine Verfügung über die Kundmachung der Zulassung im „Amtsblatt für das Eichwesen“.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12153300","since":"1993-01-01"} -->
+
+§ 10. (1) Die Zulassung einer Bauart von Meßgeräten oder Meßgeräteteilen ist im „Amtsblatt für das Eichwesen“ kundzumachen.
+(2) Die Zulassung einzelner Meßgeräte oder Meßgeräteteile ist im „Amtsblatt für das Eichwesen“ kundzumachen, wenn dies das Bundesamt für Eich- und Vermessungswesen im Zulassungsbescheid vorschreibt oder auf Antrag zuläßt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12153301","since":"1993-01-01"} -->
+
+**Abschnitt VI**
+**Bestimmungen für die Zeit der Wirksamkeit der Zulassung**
+§ 11. (1) Dem Bundesamt für Eich- und Vermessungswesen sind ein oder mehrere Belegexemplare der zugelassenen Meßgeräte oder Meßgeräteteile auf Anforderung unentgeltlich zu überlassen. Bei umfangreichen oder sehr kostspieligen Ausführungsformen kann das Bundesamt für Eich- und Vermessungswesen gestatten, daß Modelle, Zeichnungen oder meßtechnisch wesentliche Teile an Stelle der Belegexemplare treten.
+(2) Sind zur Eichung eines Meßgerätes besondere Prüfgeräte oder Hilfsmittel erforderlich, so kann das Bundesamt für Eich- und Vermessungswesen deren unentgeltliche Beistellung anordnen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12153302","since":"1993-01-01"} -->
+
+§ 12. (1) Eine gemäß Zulassungsbescheid anzubringende Zulassungsbezeichnung darf nur der Antragsteller anbringen oder anbringen lassen. Die Anbringung der Zulassungsbezeichnung ist nur auf Meßgeräten oder Meßgeräteteilen, die der zugelassenen Ausführung konstruktiv und qualitativ entsprechen, zulässig.
+(2) Werden Änderungen bei bereits zugelassenen Meßgeräten oder Meßgeräteteilen vorgenommen, so ist dies dem Bundesamt für Eich- und Vermessungswesen mitzuteilen. Bei Änderungen, die die Meßergebnisse beeinflussen könnten, ist neuerlich ein Zulassungsverfahren durchzuführen. Der Umfang dieses Zulassungsverfahrens ist im Hinblick auf die vorgenommenen Änderungen vom Bundesamt für Eich- und Vermessungswesen festzulegen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12153303","since":"1993-01-01"} -->
+
+§ 13. Der Antragsteller hat dafür zu sorgen, daß fehlerhaft gewordene Meßgeräte oder Meßgeräteteile zweckentsprechend und in angemessener Frist instandgesetzt werden können, wenn nicht im Zulassungsantrag erklärt wurde, daß es sich um nicht reparierbare Meßgeräte oder Meßgeräteteile handelt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12153304","since":"1993-01-01"} -->
+
+§ 14. Das Bundesamt für Eich- und Vermessungswesen ist berechtigt, sich stichprobenweise von der Einhaltung der im § 12 enthaltenen Vorschriften – erforderlichenfalls auch schon vor dem Zusammenbau der Meßgeräte oder Meßgeräteteile am Herstellungs- oder Instandsetzungsort – zu überzeugen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12153305","since":"1993-01-01"} -->
+
+**Abschnitt VII**
+**Aufhebung und Erlöschen der Zulassung**
+§ 15. (1) Eine Zulassung ist aufzuheben, wenn sich ergibt, daß die im Zulassungsbescheid festgelegten Bedingungen nicht erfüllt werden oder ein Verstoß gegen die Bestimmungen der §§ 12 oder 13 festgestellt wird und die festgestellten Mängel nicht innerhalb einer vom Bundesamt für Eich- und Vermessungswesen festzusetzenden angemessenen Frist behoben werden.
+(2) Im Bescheid, mit dem die Aufhebung der Zulassung verfügt wird, hat das Bundesamt für Eich- und Vermessungswesen jene im öffentlichen Interesse gebotenen Bedingungen festzusetzen, unter denen bereits geeichte Meßgeräte weiterhin geeicht werden dürfen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12153306","since":"1993-01-01"} -->
+
+§ 16. (1) Die Zulassung erlischt, wenn nach Änderung der Eichvorschriften die Meßgeräte oder Meßgeräteteile den neuen Bestimmungen nicht mehr genügen.
+(2) Die Zulassung durch Bescheid erlischt nach Fristablauf gemäß § 7 Abs. 1. Die Gültigkeit einer befristeten Bauartzulassung kann nach Änderung der Eichvorschriften nur dann verlängert werden, wenn die Bauartzulassung auch auf Grund der neuen Eichvorschriften hätte erteilt werden können.
+(3) Die für den Fall eines Erlöschens der Zulassungen nach Abs. 1 und 2 erforderlichen Übergangsregelungen sind in die Eichvorschriften aufzunehmen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12153307","since":"1993-01-01"} -->
+
+§ 17. Die Aufhebung einer Zulassung sowie die damit verbundenen Bestimmungen sind im „Amtsblatt für das Eichwesen“ kundzumachen, wenn die Zulassung dort kundgemacht worden ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12153308","since":"1993-01-01"} -->
+
+**Abschnitt VIII**
+**Innerstaatliche Zulassungsbezeichnungen und Eichstempel**
+§ 18. Die innerstaatlichen Zulassungsbezeichnungen sind vom Bundesamt für Eich- und Vermessungswesen festzulegen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12153309","since":"1993-01-01"} -->
+
+§ 19. (1) Als Eichzeichen ist das Bundeswappen in nachstehender Ausführung anzuwenden:
+/Dokumente/Bundesnormen/NOR12153309/image001.png
+(2) Zusätzlich erhalten
+- 1. das Eichzeichen des Bundesamtes für Eich- und Vermessungswesen zu beiden Seiten des Bundeswappens einen sechsstrahligen Stern:
+/Dokumente/Bundesnormen/NOR12153309/image002.png
+- 2. das Eichzeichen der Eichämter links und rechts vom Bundeswappen die Ordnungszahlen (x, y) des Eichamtes:
+/Dokumente/Bundesnormen/NOR12153309/image003.png
+Das Bundesamt für Eich- und Vermessungswesen hat die Ordnungszahlen festzulegen.
+(3) Aus technischen Gründen können in besonderen Fällen die in Abs. 2 angeführten zusätzlichen Bezeichnungen entfallen.
+(4) Als Jahreszeichen sind die drei letzten Ziffern der Jahreszahl anzuwenden.
+(5) Bei den Meßgeräten, die nach den Eichvorschriften als Präzisionsgeräte gelten, ist dem Eichstempel ein vierstrahliger Stern als Präzisionszeichen in nachstehender Ausführung beizufügen:
+/Dokumente/Bundesnormen/NOR12153309/image004.png
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12153310","since":"1993-01-01"} -->
+
+§ 20. Das nachstehende Entwertungszeichen ist anzuwenden, wenn einem bereits geeichten Meßgerät die Verkehrsfähigkeit entzogen werden soll und die Stempelung nicht ganz beseitigt wird:
+/Dokumente/Bundesnormen/NOR12153310/image001.png
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12153311","since":"1993-01-01"} -->
+
+§ 21. Die Größe der Stempel, die nach dem jeweiligen Verwendungszweck in Frage kommenden Arten ihrer Ausführung sowie die Größe und Form der Ziffern sind vom Bundesamt für Eich- und Vermessungswesen festzusetzen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12153316","since":"1993-01-01"} -->
+
+Abschnitt X
+Übergangs- und Schlußbestimmungen
+§ 26. (1) Die Verordnung tritt - mit Ausnahme der in Abs. 2 genannten Bestimmungen - mit 1. Jänner 1993 in Kraft. Gleichzeitig treten
+- 1. die Verordnung des Bundesministeriums für Handel und Wiederaufbau betreffend die Zulassung von Meßgeräten zur Eichung (Eich-Zulassungsverordnung), BGBl. Nr. 162/1953, und
+- 2. die Verordnung des Bundesministeriums für Handel und Wiederaufbau über die Ausführung der bei der Eichung zu verwendenden Stempel (Eichstempelverordnung), BGBl. Nr. 239/1950, außer Kraft.
+(2) Die Bestimmungen des § 2 Abs. 4, § 3 Abs. 3, § 4 Abs. 1 lit. 9 sowie der Abschnitt IX treten mit dem Übereinkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
