@@ -89,6 +89,25 @@ Betrauung mit Aufgaben der Schulaufsicht
 Pensionsbeitrag
 § 80. Die Bestimmungen des § 22 sind auf die zeitverpflichteten Soldaten nicht anzuwenden.
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR12096240","since":"1971-08-06","amended_by":"BGBl. Nr. 280/1971"} -->
+
+Abfertigung
+§ 81. (1) Dem zeitverpflichteten Soldaten, der wegen Ablaufes der Bestellungsdauer oder infolge Kündigung durch den Bund aus dem Dienstverhältnis ausscheidet, gebührt eine Abfertigung.
+(2) Die Abfertigung beträgt nach einer Dauer des
+Dienstverhältnisses von
+zwei Jahren ................................. das Zweifache,
+drei Jahren .......................... das Zweieinhalbfache,
+vier Jahren ................................. das Vierfache,
+fünf Jahren .......................... das Viereinhalbfache,
+sechs Jahren ................................ das Fünffache,
+sieben Jahren ....................... das Sechseinhalbfache,
+acht Jahren ............................... das Siebenfache,
+neun Jahren .................................. das Achtfache
+des dem zeitverpflichteten Soldaten für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
+(3) Die Abfertigung nach Abs. 2 erhöht sich um 20 vH, wenn das Dienstverhältnis des zeitverpflichteten Soldaten wegen Dienstunfähigkeit gekündigt wird. Sie erhöht sich um 50 vH, wenn das Dienstverhältnis wegen Ablauf der Bestellungsdauer endet.
+(4) Wird ein ehemaliger zeitverpflichteter Soldat, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zuzüglich der Zeit des Präsenzdienstes zusteht. Der Erstattungsbetrag ist durch Abzug von den Bezügen im neuen Dienstverhältnis unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12094260","since":"1956-02-01"} -->
 
@@ -218,6 +237,13 @@ Artikel IV
 Artikel V
 (Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
 Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161224","since":"1971-08-06"} -->
+
+Artikel VI
+(Anm.: Zu BGBl. Nr. 54/1956)
+Bei Beamten, deren Vorrückungsstichtag bereits festgesetzt wurde, ist der Vorrückungsstichtag von Amts wegen neu festzusetzen, wenn sich für sie aus Art. I Z 1 oder Art. III dieses Bundesgesetzes im Zusammenhang mit Art. III Abs. 6 und 7 der 19. Gehaltsgesetz-Novelle in der Fassung der 20. Gehaltsgesetz-Novelle eine günstigere besoldungsrechtliche Stellung ergibt. Art. III Abs. 8 und 9 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161220","since":"1970-08-08"} -->
