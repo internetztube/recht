@@ -1230,11 +1230,12 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 - 2. er weder aus eigenem seine Versetzung in den Ruhestand beantragt noch der Aufforderung nach § 91 Abs. 2 nachkommt.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR12111459","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 89a","id":"NOR12114741","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Wirksamkeit der Versetzung in den zeitlichen oder in den
-dauernden Ruhestand
-§ 89a. Die Versetzung in den zeitlichen oder in den dauernden Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
+Ärztliche Untersuchung und Wirksamkeit der Versetzung in den
+Ruhestand
+§ 89a. (1) Bei der Versetzung in den zeitlichen oder in den dauernden Ruhestand ist - soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen - vom Bundespensionsamt Befund und Gutachten zu erstatten.
+(2) Die Versetzung in den zeitlichen oder in den dauernden Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
