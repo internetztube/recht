@@ -1572,33 +1572,14 @@ Für jedes Mitglied des Ausschusses ist auf dieselbe Art und aus demselben Perso
 (14) Der zur Ausübung der Tätigkeit des Ausschusses erforderliche Aufwand ist von der Gebietskrankenkasse zu tragen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161052","since":"1976-12-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161057","since":"1978-01-01"} -->
 
 **Artikel VIII**
-**Finanzausgleich zwischen der Pensionsversicherungsanstalt der Angestellten und der Pensionsversicherungsanstalt der Arbeiter**
-**(Anm.: aus BGBl. Nr. 704/1976, zu BGBl. Nr. 189/1955)**
-(1) Die Pensionsversicherungsanstalt der Angestellten hat für die Geschäftsjahre 1973 bis 1980 an die Pensionsversicherungsanstalt der Arbeiter einen Hundertsatz der Erträge an Versicherungsbeiträgen für Pflichtversicherte zu überweisen. Dieser Hundertsatz ergibt sich aus dem aliquoten Anteil an den Beiträgen zur Pflichtversicherung bei der Pensionsversicherungsanstalt der Angestellten, und zwar
-im Jahre 1973 für 20 000 Versicherte,
-im Jahre 1974 für 30 000 Versicherte,
-in den Jahren 1975 bis 1978 für je 35 000 Versicherte,
-im Jahre 1979 für 15 000 Versicherte,
-im Jahre 1980 für 5 000 Versicherte.
-Der Hundertsatz ist auf drei Dezimalstellen zu runden.
-(2) Die Überweisung für die Geschäftsjahre 1973 bis 1975 ist bis zum 31. Dezember 1976 vorzunehmen.
-(3) Die Überweisung für das Geschäftsjahr 1976 ist in der Höhe des voraussichtlichen Gesamtbetrages bis zum 31. Dezember 1976 zu bevorschussen. Der Ausgleich ist innerhalb der ersten fünf Monate des Kalenderjahres 1977 vorzunehmen.
-(4) Die Überweisungen für die Geschäftsjahre 1977 bis 1980 sind spätestens bis zum 25. eines jeden Kalendermonates in der Höhe eines Zwölftels des voraussichtlichen Gesamtbetrages zu bevorschussen.
-(5) Für die nach Abs. 4 bevorschußten Beträge ist der Ausgleich innerhalb der ersten fünf Monate des folgenden Kalenderjahres mit der Maßgabe vorzunehmen, daß
-- a) die Überweisungen für ein Geschäftsjahr 50 v. H. des Gebarungsüberschusses nicht übersteigen dürfen, der im Rechnungsabschluß für dieses Geschäftsjahr ohne Berücksichtigung der Überweisung nachzuweisen wäre, und
-- b) der Gebarungsüberschuß infolge der Überweisung nicht unter 1,5 v. H. des für dieses Geschäftsjahr erwachsenden Aufwandes – ausgenommen die Aufwendungen für die Ausgleichszulagen und die Wohnungsbeihilfen – sinkt.
-(6) Bei der Ermittlung des Bundesbeitrages nach § 80 des Allgemeinen Sozialversicherungsgesetzes hat die Pensionsversicherungsanstalt der Angestellten bei den Aufwendungen die Überweisungen nach den Abs. 1 bis 5 außer Betracht zu lassen.
-(7) Bei der Ermittlung des Bundesbeitrages nach § 80 des Allgemeinen Sozialversicherungsgesetzes hat die Pensionsversicherungsanstalt der Arbeiter bei den Erträgen von der Überweisung
-für das Geschäftsjahr 1973 die Hälfte des Betrages,
-für das Geschäftsjahr 1974 ein Drittel des Betrages,
-für die Geschäftsjahre 1975 bis 1978 jeweils zwei Siebentel des Betrages,
-für das Geschäftsjahr 1979 zwei Drittel des Betrages,
-für das Geschäftsjahr 1980 den vollen Betrag
-außer Betracht zu lassen.
-(8) Die nach Abs. 7 außer Betracht zu lassenden Mittel sind unmittelbar nach der Überweisung der Liquiditätsreserve nach § 444a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 33 zuzuführen.
+**(Anm.: aus BGBl. Nr. 648/1977, zu BGBl. Nr. 189/1955)**
+(1) Abweichend von den Bestimmungen des § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, des § 27 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 19 Abs. 2 des Bauern-Pensionsversicherungsgesetzes leistet der Bund in den in Betracht kommenden Pensionsversicherungen für die Geschäftsjahre 1978, 1979 und 1980 einen Beitrag in der Höhe des Betrages, um den 100,5 v. H. der Aufwendungen die Erträge übersteigen.
+(2) Die auf Grund der Bestimmungen des Art. I Z. 8, Art. II Z. 2 und Art. IV Z. 2 gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+(3) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, nach § 178a Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes und nach § 166a Abs. 2 des Bauern-Krankenversicherungsgesetzes für die Jahre, für die Abs. 1 bei ihnen zur Anwendung gelangt, nicht vorzunehmen.
+(4) Bei den für die Jahre 1981 und 1982 gemäß § 447g Abs. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 10 zu erlassenden Verordnungen ist der Finanzausgleich gemäß Art. VIII der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, außer Betracht zu lassen.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161053","since":"1977-01-01"} -->
@@ -1621,7 +1602,7 @@ als letzter Meßbetrag im Sinne des § 108b Abs. 2 des Allgemeinen Sozialversich
 Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume ab 1. Jänner 1977 jeweils auch Erhöhungen dieser Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, zu berücksichtigen.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161039","since":"1973-01-01"} -->
+<!-- {"label":"Art. 11","id":"NOR12161055","since":"1978-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
 **Artikel XI**
 **Schlußbestimmungen**
