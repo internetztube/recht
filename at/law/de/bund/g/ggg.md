@@ -173,18 +173,18 @@ Persönliche Gebührenfreiheit aus anderen Gründen
 § 14. Bemessungsgrundlage ist, soweit nicht im folgenden etwas anderes bestimmt wird, der Wert des Streitgegenstandes nach den Bestimmungen der §§ 54 bis 60 JN.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR40023412","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40047073","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 Besondere Bestimmungen
 § 15. (1) Als Wert einer unbeweglichen Sache ist das Dreifache des Einheitswerts anzusehen. Wird vom Zahlungspflichtigen nachgewiesen, dass der Verkehrswert der Sache geringer ist als das Dreifache des Einheitswerts, so ist der Verkehrswert maßgebend; Gleiches gilt, wenn für die Sache kein Einheitswert festgestellt ist.
 (2) Mehrere in einem zivilgerichtlichen Verfahren von einer einzelnen Partei oder von Streitgenossen geltend gemachte Ansprüche sind zusammenzurechnen; die Summe der geltend gemachten Ansprüche bildet, soweit nicht im folgenden etwas anderes bestimmt wird, eine einheitliche Bemessungsgrundlage für das ganze Verfahren.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil der Gebührenermittlung zugrunde zu legen.
 (4) Bei einstweiligen Verfügungen außerhalb eines Zivilprozesses dient der Wert des zu sichernden Anspruchs als Bemessungsgrundlage.
-(5) Für Klagen auf künftige Leistung von Ehegattenunterhalt (einschließlich des nachehelichen Unterhalts) oder Kindesunterhalt ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen. Wird der Anspruch aber auf eine kürzere Zeit als ein Jahr geltend gemacht, so dient der Gesamtbetrag der beanspruchten Leistungen als Bemessungsgrundlage. Bei gemeinsamer Geltendmachung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach den vorstehenden Regelungen ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit geforderte Betrag zusammenzurechnen.
+(5) Für Klagen auf künftige Leistung von Ehegattenunterhalt (einschließlich des nachehelichen Unterhalts) ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen. Wird der Anspruch aber auf eine kürzere Zeit als ein Jahr geltend gemacht, so dient der Gesamtbetrag der beanspruchten Leistungen als Bemessungsgrundlage. Bei gemeinsamer Geltendmachung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach den vorstehenden Regelungen ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit geforderte Betrag zusammenzurechnen.
 (6) Bei Streitigkeiten über die Aufhebung eines Schiedsspruches (§§ 595 ff. ZPO, Artikel XXIII und XXV EGZPO) ist, mit der aus § 18 Abs. 2 Z 3 sich ergebenden Einschränkung, der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40047074","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40047075","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 Bewertung einzelner Streitigkeiten
 § 16. (1) Die Bemessungsgrundlage beträgt:
@@ -192,9 +192,7 @@ Bewertung einzelner Streitigkeiten
   - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie arbeitsrechtliche Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
   - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
-  - d) Streitigkeiten über die Feststellung der Rechtsunwirksamkeit eines Anerkenntnisses der Vaterschaft auf Grund einer Klage (§ 164a ABGB);
-  - e) Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kinde (§ 164c ABGB);
-  - f) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
+  - d) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
 - 2. 2 120 Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
 (2) Bei den im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten aus dem Ehe- und Elternverhältnis bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
@@ -222,7 +220,7 @@ Bewertung des Streitgegenstandes mangels anderer Grundlagen
 (3) Eine Änderung des Streitwertes für die Pauschalgebühren tritt nicht ein, wenn das Klagebegehren zurückgezogen oder eingeschränkt wird oder wenn ein Teil- oder Zwischenurteil gefällt wird.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR40023415","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40058247","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 b) Im Exekutionsverfahren
 § 19. (1) Im Exekutionsverfahren ist Bemessungsgrundlage der Betrag des durchzusetzenden oder zu sichernden Anspruches.
@@ -265,7 +263,7 @@ Reorganisationsverfahren
 (5) In den Fällen der Tarifpost 6 lit. c ist der Unternehmer, der die Einleitung des Reorganisationsverfahrens beantragt (§ 1 Abs. 1 URG), zur Zahlung der Pauschalgebühr verpflichtet.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40023418","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40058248","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 II. Gebühren für Entscheidungen über Unterhaltsansprüche in
 außerstreitigen Verfahren
@@ -315,7 +313,7 @@ außerstreitigen Verfahren
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR12037060","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40047076","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen
 Verfahrens
@@ -323,19 +321,20 @@ Verfahrens
 - 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
 - 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 96 Ehegesetz) beide Ehegatten;
 - 3. bei Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken der Gläubiger und die Eigentümer der Liegenschaften;
-- 4. bei Schätzungen derjenige, der die Schätzung beantragt hat;
-- 5. bei Ermittlung der Entschädigung in Enteignungsfällen derjenige, zu dessen Gunsten die Enteignung stattfindet;
+- 4. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
+- 5. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
 - 6. bei freiwilligen gerichtlichen Feilbietungen der bisherige Eigentümer und der Ersteher;
-- 6a. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
-- 7. in allen übrigen Fällen die Antragsteller.
+- 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
+- 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit. b Z 2;
+- 9. in allen übrigen Fällen die Antragsteller.
 
 ## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR12033565","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 29","id":"NOR40047077","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-VII. Wertberechnung bei der freiwilligen gerichtlichen Schätzung, der
-Ermittlung der Entschädigung in Enteignungsfällen und der
-freiwilligen gerichtlichen Feilbietung
-§ 29. Die Gebühr für die freiwillige gerichtliche Schätzung und die Ermittlung der Entschädigung in Enteignungsfällen ist vom ermittelten Schätzwert (Entschädigungsbetrag) ohne Abzug der mit der Schätzung oder Ermittlung der Entschädigung verbundenen Kosten zu bemessen; als freiwillige gerichtliche Schätzungen sind solche Schätzungen nicht anzusehen, die im Verfahren außer Streitsachen angeordnet werden, um dem Gericht die zur Durchführung des Verfahrens erforderlichen Wertgrundlagen zu verschaffen, ebenso nicht Schätzungen, die zum Zwecke der Gebührenbemessung vorgenommen wurden. Die Gebühr für freiwillige gerichtliche Feilbietungen ist von dem Feilbietungserlös ohne Abzug der Feilbietungskosten zu bemessen und sofort vom Erlös abzuziehen.
+VII. Wertberechnung bei der Ermittlung der Entschädigung in
+Enteignungs- und enteignungsähnlichen Fällen und des Kostenersatzes
+sowie bei der freiwilligen gerichtlichen Feilbietung
+§ 29. Die Gebühr für die Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen sowie für die Ermittlung des Kostenersatzes nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 ist vom ermittelten Entschädigungs- bzw. Ersatzbetrag ohne Abzug der mit der Ermittlung der Entschädigung bzw. des Ersatzes verbundenen Kosten zu bemessen. Die Gebühr für freiwillige gerichtliche Feilbietungen ist vom Feilbietungserlös ohne Abzug der Feilbietungskosten zu bemessen und sofort vom Erlös abzuziehen.
 
 ## Art. 1 § 29a
 <!-- {"label":"Art. 1 § 29a","id":"NOR12038471","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -377,7 +376,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40053028","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40058774","since":"2005-01-01","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1284,6 +1283,14 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 (Anm.: Abs. 1 bis Abs. 13 betreffen andere Rechtsvorschriften)
 (14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
 (Anm.: Abs. 15 und Abs. 16 betreffen andere Rechtsvorschriften)
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40047085","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 15, 16, 28, 29, 32 und Art. VI, BGBl. Nr. 501/1984)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160364","since":"1998-01-01"} -->
