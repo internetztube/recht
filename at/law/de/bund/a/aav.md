@@ -470,6 +470,13 @@ Ein- und Ausschaltvorrichtungen
 (8) Einschaltvorrichtungen von Maschinen nach den Abs. 5 bis 7 müssen so ausgebildet sein, daß ein Einschalten erst nach Entriegeln der betätigten Notausschaltvorrichtung möglich ist. Das Einschalten und erforderlichenfalls auch das Ausschalten dieser Maschinen muß durch ein akustisches Warnsignal, gegebenenfalls verbunden mit einem optischen Warnsignal, angekündigt werden können.
 (9) Durch das Betätigen von Notausschaltvorrichtungen dürfen Schutzmaßnahmen nicht unwirksam werden und gefahrbringende Werkzeug- und Werkstückbewegungen nicht ausgelöst werden können.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12100231","since":"1990-07-01"} -->
+
+**Schutzmaßnahmen an Maschinen und Geräten**
+§ 37. (1) Maschinen und Geräte müssen mit den in der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung, BGBl. Nr. 219/1983, angeführten allgemeinen Schutzvorrichtungen und Schutzmaßnahmen anderer Art verwendet werden, soweit sich nicht bereits aus der Allgemeinen Arbeitnehmerschutzverordnung eine Verpflichtung hiezu ergibt.
+(2) Abs. 1 gilt auch für Maschinen und Geräte, die der Arbeitgeber zur Herstellung eigener Erzeugnisse oder zur Durchführung von Arbeiten selbst anfertigt.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12100232","since":"1987-12-16"} -->
 
