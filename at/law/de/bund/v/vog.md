@@ -13,7 +13,7 @@ language_status: "official"
 # Verbrechensopfergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096394","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"§ 1","id":"NOR12106166","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
 
 **Auslobung der Hilfeleistungen; Kreis der Anspruchsberechtigten**
 § 1. (1) Der Bundesminister für soziale Verwaltung hat den Bund durch Auslobung (§ 860 des allgemeinen bürgerlichen Gesetzbuches) zu verpflichten, nach diesem Bundesgesetz Opfern von Verbrechen oder deren Hinterbliebenen Hilfe zu leisten. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt zu verlautbaren.
@@ -30,7 +30,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 2. durch die Handlung nach Abs. 2 eine schwere Körperverletzung (§ 84 Abs. 1 StGB, BGBl. Nr. 60/1974) bewirkt wird.
 (5) Hatte die Handlung im Sinne des Abs. 2 den Tod eines Menschen zur Folge, dann ist den Hinterbliebenen, für deren Unterhalt der Getötete nach dem Gesetz zu sorgen hatte, Hilfe zu leisten, wenn sie österreichische Staatsbürger sind und ihnen durch den Tod der Unterhalt entgangen ist.
 (6) Kindern ist Hilfe gemäß Abs. 5 bis zur Vollendung des 18. Lebensjahres zu leisten. Darüber hinaus ist ihnen auch dann Hilfe zu leisten, wenn sie
-- 1. sich wegen wissenschaftlicher oder sonstiger regelmäßiger Schul- oder Berufsausbildung noch nicht selbst erhalten können, bis zur ordnungsmäßigen Beendigung der Ausbildung, längstens jedoch bis zur Vollendung des 25. Lebensjahres. Dieser Zeitraum verlängert sich höchstens bis zur Vollendung des 27. Lebensjahres, wenn die Berufsausbildung über das 25. Lebensjahr hinaus andauert, das Kind ein ordentliches Studium betreibt und eine Studiendauer im Sinne des § 2 Abs. 3 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, ohne wichtige Gründe nicht überschreitet;
+- 1. wegen wissenschaftlicher oder sonstiger regelmäßiger Schul- oder Berufsausbildung sich noch nicht selbst erhalten können, bis zur ordnungsmäßigen Beendigung der Ausbildung, längstens jedoch bis zur Vollendung des 27. Lebensjahres. Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, gebührt die Hilfe nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, betreiben;
 - 2. infolge körperlicher oder geistiger Gebrechen dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, sofern das Gebrechen vor Vollendung des 18. Lebensjahres oder während des in Z 1 bezeichneten Zeitraumes eingetreten ist und solange dieser Zustand dauert.
 
 ## § 2
