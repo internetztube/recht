@@ -3736,6 +3736,12 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 44 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
 (3) § 44 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR40006386","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
+
+**Schlußbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 179/1999**
+§ 271. Die §§ 122b Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12 sowie 134 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
