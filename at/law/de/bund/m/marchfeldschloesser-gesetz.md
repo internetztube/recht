@@ -46,6 +46,15 @@ Aufsichtsrat
 § 5. (1) Der Bundesminister für Wirtschaft und Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen der Gesellschaft ein entgeltliches, erfolgsabhängiges Fruchtgenussrecht an den Liegenschaften EZ 85 und 320, KG 06308 Markthof (Schloss SchloßHof) und EZ 531, KG 06303 Engelhartstetten (Schloss Niederweiden) einzuräumen.
 (2) Der Bundesminister für Wirtschaft und Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen nach Bedarf die Liegenschaften EZ 289 und 319 KG 06308 Markthof, EZ 435, 647 und 648 KG 06303 Engelhartstetten, zur Gänze oder in Teilen für den Bund zu erwerben und danach der Gesellschaft daran ebenfalls ein Fruchtgenussrecht im Sinne des Abs. 1 einzuräumen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40043990","since":"2002-05-25","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Abgeltung des kulturpolitischen Auftrages**
+§ 6. (1) Im Sinne des kulturpolitischen Auftrages gemäß § 1 wird der Bundesminister für Wirtschaft und Arbeit ermächtigt, folgende Zahlungen zu leisten:
+- 1. insgesamt 70 000 Euro an die Schloss Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. sowie an die Schönbrunner Tiergarten-Gesellschaft m.b.H. zur Aufbringung des Stammkapitals der Gesellschaft und
+- 2. bis zu 26 Millionen Euro auf Grundlage eines von der Gesellschaft zu erstellenden Unternehmenskonzeptes und der vom Bundesminister für Wirtschaft und Arbeit genehmigten Jahresvoranschläge, samt Investitions- und Finanzplänen nach Maßgabe der Liquiditätserfordernisse der Gesellschaft, insbesondere zur Durchführung der erforderlichen baulichen Maßnahmen.
+(2) Zusätzlich zu den Zuwendungen gemäß Abs. 1 kann der Bundesminister für Wirtschaft und Arbeit nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel die Erhöhung der Aufwendungen gemäß Abs. 1 lit. b unter der weiteren Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Gesellschaft und wirtschaftlicher Führung der Geschäfte erforderlich ist.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40030409","since":"2002-05-25"} -->
 
