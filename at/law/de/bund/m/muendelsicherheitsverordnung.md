@@ -21,10 +21,10 @@ language_status: "official"
 (4) Mündelgeldspareinlagen sind in den Jahresabschlüssen gesondert auszuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052030","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40040601","since":"2003-05-01","amended_by":"BGBl. II Nr. 219/2003"} -->
 
 § 2. (1) Der Deckungsstock (§ 230a ABGB) ist im Jahresabschluß gesondert auszuweisen.
-(2) Kopien oder Ausfertigungen der Registerblätter zum Bilanzstichtag sind dem Bundesminister für Finanzen spätestens 14 Tage nach Ablauf des Geschäftsjahres zu übermitteln.
+(2) Kopien oder Ausfertigungen der Registerblätter zum Bilanzstichtag sind der FMA spätestens 14 Tage nach Ablauf des Geschäftsjahres zu übermitteln.
 (3) Im Deckungsstock haftende Werte sind nach dem strengen Niederstwertprinzip zu bewerten.
 
 ## § 3
