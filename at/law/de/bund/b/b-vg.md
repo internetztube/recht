@@ -934,11 +934,6 @@ Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch di
 
 Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der Instanzenzug, soweit ein solcher nicht durch Bundesgesetz ausgeschlossen ist, im Lande Wien vom Magistrat als Bezirksverwaltungsbehörde oder, soweit in erster Instanz Bundesbehörden mit der Vollziehung betraut sind (Artikel 102 Absatz 1 zweiter Satz), von diesen an den Bürgermeister als Landeshauptmann; im übrigen gilt Artikel 103 Absatz 4.
 
-## Art. 110
-<!-- {"label":"Art. 110","id":"NOR12010785","since":"1985-01-01"} -->
-
-Artikel 110. (Anm.: Aufgehoben durch BVG, BGBl. Nr. 490/1984.)
-
 ## Art. 111
 <!-- {"label":"Art. 111","id":"NOR12002786","since":"1945-12-19"} -->
 
