@@ -359,8 +359,8 @@ Hindernis des Angehörigenverhältnisses
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107799","since":"1994-07-01"} -->
 
-Hinweis auf ein Angehörigkeitsverhältnis im Bewerbungsgesuch.
-§ 35. Der Bewerber um eine Planstelle hat in seinem Gesuch auf eine die Ernennung hindernde Verwandtschaft, Schwägerschaft oder auf ein solches Ehe- oder Wahlkindschaftsverhältnis hinzuweisen.
+**Hinweis auf ein Angehörigenverhältnis im Bewerbungsgesuch**
+§ 35. Der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach § 34 zu einem Richter des Gerichtes, bei dem die Planstelle zu besetzen ist, hinzuweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12094588","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
