@@ -762,8 +762,16 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
   - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
-(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 7 und 11 des Gehaltsgesetzes 1956, BGBl. Nr. 54, anzuwenden.
+(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 2a und 11 des Gehaltsgesetzes 1956 anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden, nicht jedoch auf Bedienstete, für die die Bundesforste-Dienstordnung 1986 gilt.
+
+## § 29f
+<!-- {"label":"§ 29f","id":"NOR12112010","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im
+Bundesrat oder in einem Landtag und Außerdienststellung
+§ 29f. (1) Die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 und 9a erster und zweiter Satz des Gehaltsgesetzes 1956 sind auf Vertragsbedienstete anzuwenden.
+(2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1778,7 +1786,7 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 2. die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift sowie die Aufhebung des § 38 Abs. 3 mit 1. Jänner 1996,
 - 3. § 24 Abs. 9, § 50 Abs. 1, § 53 Z 1 und § 75a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 (11) Die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 sowie die Aufhebung des § 38 Abs. 3 treten mit Ablauf des 31. August 1997 außer Kraft. Für die Zeit ab 1. September 1997 treten die entsprechenden Bestimmungen in der bis zum Ablauf des 31. Dezember 1995 geltenden Fassung wieder in Kraft. Von diesen außer Kraft tretenden Bestimmungen sind jedoch § 39 Abs. 2 und 3 und § 47b auf Vertragslehrer, die gemäß § 42g in der ab 1. Jänner 1996 geltenden Fassung in das Entlohnungsschema I L eingereiht worden sind, über den 31. August 1997 hinaus so lange weiterhin anzuwenden, bis die in diesen Bestimmungen angeführte Gesamtverwendungsdauer unter - allfälliger Einrechnung nach § 42f in der ab 1. Jänner 1996 geltenden Fassung - abgelaufen ist.
-(13) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
+(12) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
   - 1. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. a,
   - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. a
 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
@@ -1787,6 +1795,14 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
   - 4. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. b,
   - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. b
 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
+(13) Es treten in Kraft:
+- 1. die Aufhebung des § 1 Abs. 3 lit. l durch das Bundesgesetz BGBl. Nr. 375/1996 mit 1. Mai 1996,
+- 2. § 1 Abs. 3 lit. j, § 4a Abs. 1, § 5 Abs. 3 bis 5, § 22a und § 28a Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 sowie die Aufhebung des § 1 Abs. 3 lit. k durch das Bundesgesetz BGBl. Nr. 375/1996 mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 375/1996 folgenden Tag,
+  - 3. a) § 50 Abs. 3, § 51 Abs. 1, Abs. 3 Z 3, Abs. 4 und Abs. 6, § 52 samt Überschrift, § 52a, § 52b samt Überschrift, § 54 samt Überschrift, § 54a Abs. 1 erster Satz und Abs. 3 und 4, § 54b und § 54d in der Fassung,
+  - b) § 54c samt Überschrift in der Fassung des Art. VI Z 17
+des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1996,
+- 4. § 54c samt Überschrift in der Fassung des Art. VI Z 18 des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1997.
+(14) § 29e Abs. 7 und § 29f samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
