@@ -737,12 +737,12 @@ Besteht an einem Leistungsgegenstand ein Eigentumsvorbehalt, so ist auch die Per
 (5) Wird die Klage auf Grund des Bestehens einer Rückersatzpflicht abgewiesen, so ist dem Kläger in dieser Entscheidung der Rückersatz an den Bund aufzuerlegen. Dabei ist eine angemessene Leistungsfrist festzusetzen. Eine Anordnung von Ratenzahlungen ist zulässig. Eine Anfechtung der gerichtlichen Entscheidung hinsichtlich der Leistungsfrist oder der Ratenanordnung ist nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40033190","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 50","id":"NOR40056557","since":"2004-10-07","amended_by":"BGBl. I Nr. 119/2004"} -->
 
 **Entschädigung für eine Inanspruchnahme von Leistungen**
 § 50. (1) Eine Entschädigung nach § 46 ist dem Grunde und der Höhe nach in einer schriftlichen Vereinbarung mit dem Anspruchsberechtigten zu bestimmen. Sofern eine derartige Vereinbarung nicht zustande kommt, ist die Entschädigung gerichtlich festzustellen.
 (2) Der Entschädigungswerber hat das nach § 3 AVG örtlich zuständige Militärkommando schriftlich aufzufordern, mit ihm binnen drei Monaten nach Einlangen dieser Aufforderung eine Vereinbarung über die Entschädigung zu schließen. Nach Ablauf dieser Frist darf er einen Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbringen.
-(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahnenteignungsgesetzes (EisenbEntG 1954), BGBl. Nr. 71/1954„ anzuwenden.
+(3) Auf das gerichtliche Entschädigungsverfahren sind § 24, § 25 Abs. 1 bis 3 und 5, § 28, § 29 Abs. 1 und 3, § 30, § 31 sowie § 44 des Eisenbahnenteignungsgesetzes (EisenbEntG 1954), BGBl. Nr. 71/1954, anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40033192","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
