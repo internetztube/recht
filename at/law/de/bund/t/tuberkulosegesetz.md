@@ -325,25 +325,25 @@ vorweist.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende derartige Verträge gelten als Verträge im Sinne des Abs. 1.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12131314","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+<!-- {"label":"§ 45","id":"NOR40029468","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 45. (1) Die Übernahme der Behandlungskosten ist auf Antrag des Erkrankten oder eines seiner Familienangehörigen oder von Amts wegen zu gewähren. Der Antrag ist bei der zuständigen Bezirksverwaltungsbehörde einzubringen.
 (2) Die Träger der Sozialversicherung, die Krankenfürsorgeanstalten und die gesetzlichen Interessenvertretungen sind zur Erteilung der zur Vollziehung dieses Hauptstückes notwendigen Auskünfte verpflichtet.
-(3) Die Entscheidung auf Übernahme von Behandlungskosten obliegt dem Landeshauptmann. Gegen den Bescheid des Landeshauptmannes ist eine Berufung an den Bundesminister für Gesundheit, Sport und Konsumentenschutz zulässig.
+(3) Die Entscheidung auf Übernahme der Behandlungskosten obliegt der Bezirksverwaltungsbehörde. Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (4) Bescheide, mit denen entgegen diesem Hauptstück Behandlungskosten übernommen wurden, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 AVG).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12131316","since":"1993-05-29","amended_by":"BGBl. Nr. 344/1993"} -->
+<!-- {"label":"§ 47","id":"NOR40029469","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-IV. HAUPTSTÜCK
-Bestreitung der Kosten
+**IV. HAUPTSTÜCK**
+**Bestreitung der Kosten**
 § 47. (1) Vom Bund sind zu tragen:
 - 1. die Kosten der in Bundesstaatlichen Untersuchungsanstalten gemäß den §§ 6, 26 und 27 vorgenommenen Untersuchungen,
 - 2. die Kosten der Schutzimpfungen nach § 32 Abs. 2,
 - 3. die Kosten der Desinfektion gemäß § 33, einschließlich der Entschädigung für die dabei beschädigten oder vernichteten Gegenstände gemäß § 34,
 - 4. die Reisekosten gemäß § 35 und
 - 5. die Behandlungskosten gemäß den §§ 37 bis 45.
-(2) Über Ansprüche, die nach Abs. 1 Z 1, 2, 3 und 5 erhoben werden, entscheidet der Landeshauptmann, über Ansprüche nach Abs. 1 Z 4 entscheidet die Bezirksverwaltungsbehörde.
+(2) Über Ansprüche, die nach Abs. 1 erhoben werden, entscheidet die Bezirksverwaltungsbehörde. Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (3) Die Gemeinden haben für die Kosten der ihnen gemäß § 23 Abs. 3 obliegenden Aufgaben einschließlich der Betriebskosten der für die Reihenuntersuchung benützten Räume aufzukommen.
 
 ## § 48
