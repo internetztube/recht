@@ -506,6 +506,53 @@ Pensionsgesetzes 1965 .................... 3 736,6 Euro.
 Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend ab dem Anfall neu zu bemessen und eine sich daraus ergebende Differenz im Rahmen der für Bundesbeamte geltenden Verjährungsbestimmungen nachzuzahlen.
 (3) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 oder 2 anzuwenden.
 
+## § 18j
+<!-- {"label":"§ 18j","id":"NOR40058664","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 71/2003**
+§ 18j. (1) Abweichend von § 6 Abs. 1 erster Satz sind bei Bundestheaterbediensteten, die am 31. Dezember 2003
+- 1. bei Aufnahme in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft nach dem 30. April 1995 eine für die Bemessung des Ruhegenusses anrechenbare Gesamtdienstzeit (einschließlich der Ruhegenussvordienstzeiten) von 15 Jahren bzw.
+- 2. bei Aufnahme in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft vor dem 1. Mai 1995 und ununterbrochenem Bestand eines oder mehrerer solcher Dienstverhältnisse zu einer österreichischen Gebietskörperschaft bzw. zu einer Gesellschaft im Sinne des § 18 des Bundestheaterorganisationsgesetzes, BGBl. I Nr. 108/1998, bis zum 31. Dezember 2003 eine für die Bemessung des Ruhegenusses anrechenbare Gesamtdienstzeit (einschließlich der Ruhegenussvordienstzeiten) von zehn Jahren aufweisen,
+  - a) die vor dem 1. Jänner 2004 angefallenen Zeiten der für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit mit 2% der Ruhegenussbemessungsgrundlage pro Dienstjahr und 0,167% der Ruhegenussbemessungsgrundlage pro restlichem Dienstmonat (bei Ballettmitgliedern und Solosängern 2,8% pro Dienstjahr und 0,233% pro restlichem Dienstmonat),
+  - b) die nach dem 31. Dezember 2003 anfallenden Zeiten der für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit im Fall der Z 1 mit 1,667% der Ruhegenussbemessungsgrundlage pro Dienstjahr und 0,139% der Ruhegenussbemessungsgrundlage pro restlichem Dienstmonat (bei Ballettmitgliedern und Solosängern 2,333% pro Dienstjahr und 0,194% pro restlichem Dienstmonat) bzw. im Fall der Z 2 mit 1,429% der Ruhegenussbemessungsgrundlage pro Dienstjahr und mit 0,119% der Ruhegenussbemessungsgrundlage pro restlichem Dienstmonat (bei Ballettmitgliedern und Solosängern 2% pro Dienstjahr und 0,167% pro restlichem Dienstmonat) und
+  - c) im Fall der Z 1 die ersten 15 Jahre bzw. im Fall der Z 2 die ersten zehn Jahre der für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit unabhängig von ihrer zeitlichen Lagerung mit 50% der Ruhegenussbemessungsgrundlage
+beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
+(2) Ein unter Anwendung des Abs. 1 bemessener Ruhegenuss darf bei Vorliegen einer ruhegenussfähigen Gesamtdienstzeit von bis zu 45 Jahren 100% der Ruhegenussbemessungsgrundlage nicht übersteigen. Beträgt die ruhegenussfähige Gesamtdienstzeit mit Ausnahme zugerechneter Zeiten mehr als 45 Jahre, so beträgt der Ruhegenuss jenes Prozentausmaß der Ruhegenussbemessungsgrundlage, das sich aus § 6 ergibt.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 142/2004)
+(5) Auf Bundestheaterbedienstete, deren Versetzung in den Ruhestand wegen Dienstunfähigkeit vor dem 1. Jänner 2004 eingeleitet worden ist, sind die §§ 5b Abs. 2, 6 und 18h Abs. 2 in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung weiter anzuwenden. Die Abschläge nach § 5b sowie die Zurechnung nach § 9 des Pensionsgesetzes 1965 sind in diesen Fällen bis zum Ablauf jenes Monats, zu dem der Bundestheaterbedienstete nach der bis 31. Dezember 2003 geltenden Rechtslage frühestens auf seinen Antrag in den Ruhestand hätte versetzt werden können.
+(6) Die Anpassungen für die Jahre 2004 und 2005 haben entsprechend den Verordnungen des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz nach § 607 Abs. 3a ASVG zu erfolgen.
+
+## § 18k
+<!-- {"label":"§ 18k","id":"NOR40058665","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Erhöhung des Ruhebezuges
+§ 18k. (1) Anlässlich der Bemessung des Ruhebezuges ist - allenfalls nach Anwendung der §§ 18d bis 18f - ein weiterer Vergleichsruhebezug unter Anwendung aller am 31. Dezember 2003 geltenden Bemessungsvorschriften zu berechnen. Falls erforderlich ist der Ruhebezug durch einen Erhöhungsbetrag soweit zu erhöhen, dass er 90% des Vergleichsruhebezuges beträgt.
+(1a) (Anm.: Tritt mit 1.1.2005 in Kraft.)
+(1b) An die Stelle des im Abs. 1 zweiter Satz genannten Prozentsatzes von 90% treten für die erstmalige Pensionsbemessung die in der folgenden Tabelle angeführten Prozentsätze, wobei jeweils der für dasjenige Jahr geltende Prozentsatz anzuwenden ist, in dem frühestens ein Pensionsanspruch aufgrund einer Ruhestandsversetzung nach § 2b Abs. 1 (in Verbindung mit § 18g oder § 18h Abs. 1), § 2e oder 2f bestanden hat:
+Jahr Prozentsatz
+__________________________________________
+2004 oder früher 95%
+2005 94,75%
+2006 94,5%
+2007 94,25%
+2008 94%
+2009 93,75%
+2010 93,5%
+2011 93,25%
+2012 93%
+2013 92,75%
+2014 92,5%
+2015 92,25%
+2016 92%
+2017 91,75%
+2018 91,5%
+2019 91,25%
+2020 91%
+2021 90,75%
+2022 90,5%
+2023 90,25%
+(2) Eine allfällige Kürzung nach § 5b und eine allfällige Zurechnung nach § 9 des Pensionsgesetzes 1965 sind im Rahmen der Bemessung des Vergleichsruhebezuges bis zum Ablauf jenes Monates zu berechnen, zu dem der Bundestheaterbedienstete nach der am 31. Dezember 2003 geltenden Rechtslage frühestens auf seinen Antrag in den Ruhestand versetzt werden können hätte.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40048594","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
