@@ -105,6 +105,12 @@ language_status: "official"
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR40006177","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Waisenpension**
+§ 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40006196","since":"1979-01-01"} -->
 
@@ -118,6 +124,12 @@ language_status: "official"
 § 146. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger gemäß § 18 anzuzeigen.
 (2) Der Versicherungsträger hat jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Versicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 144 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Versicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
 (3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekanntgewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger mitzuteilen.
+
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR40006272","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
+§ 170a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40006274","since":"1979-01-01"} -->
@@ -269,6 +281,46 @@ nachzuentrichten sind, sind in den Fällen der lit. a die jeweils nach den Besti
 **Übergangsbestimmungen zum Vierten Teil**
 **Verwaltungskörper**
 § 233. Die am 31. Dezember 1978 im Amt befindlichen Verwaltungskörper haben die Geschäfte so lange weiterzuführen, bis die neuen Verwaltungskörper zusammentreten. Die Zeit der Weiterführung der Geschäfte durch die alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer der neuen Verwaltungskörper.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR40006348","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**ABSCHNITT II**
+**Schlußbestimmungen**
+**Anwendung des Bauern-Sozialversicherungsgesetzes**
+§ 235. Wenn in anderen Gesetzen auf Bestimmungen des Bauern-Pensionsversicherungsgesetzes bzw. des Bauern-Krankenversicherungsgesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 237
+<!-- {"label":"§ 237","id":"NOR40006351","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Rechtsunwirksame Vereinbarungen**
+§ 237. Vereinbarungen, wonach die Anwendung der Bestimmungen dieses Bundesgesetzes zum Nachteil der Versicherten (ihrer Hinterbliebenen) im voraus ausgeschlossen oder beschränkt wird, sind ohne rechtliche Wirkung.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR40006352","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Regelung der Beziehungen des Versicherungsträgers zu den Vertragspartnern**
+§ 238. Die im Zeitpunkt des Inkrafttretens der Bestimmungen dieses Bundesgesetzes in Geltung stehenden Verträge mit den Ärzten und anderen Vertragspartnern zur Erbringung der Leistungen der Krankenversicherung gelten als Verträge im Sinne der Bestimmungen dieses Bundesgesetzes.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR40006353","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Kostenzuschüsse bei Fehlen vertraglicher Regelungen**
+§ 239. Solange vertragliche Regelungen über die Vergütungen der Leistungen der Vertragspartner nicht bestehen, sind die den Versicherten zu gewährenden Kostenzuschüsse unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis in der Satzung festzusetzen.
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR40006354","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Aufhebung bisheriger Vorschriften**
+§ 240. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Bauern-Pensionsversicherung und die Bauern-Krankenversicherung außer Kraft.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40006390","since":"1979-01-01"} -->
+
+**Artikel XII**
+**Übergangsbestimmung zu Art. XI**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 559/1978)**
+Die Bestimmungen des § 119 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. XI Z. 3 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40006391","since":"1978-01-01"} -->
