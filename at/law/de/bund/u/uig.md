@@ -97,11 +97,11 @@ oder
 § 9. Die Organe der Verwaltung können Umweltdaten, über die sie in Wahrnehmung bundesgesetzlich übertragener Aufgaben im Bereich des Umweltschutzes verfügen und an denen die Öffentlichkeit aus Gründen des Umweltschutzes ein Informationsinteresse hat, in geeigneter Weise veröffentlichen, soweit Geheimhaltungspflichten nicht entgegenstehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12136655","since":"1993-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR12136656","since":"1995-01-01"} -->
 
 **Umweltdatenkatalog**
 § 10. (1) Zum Zweck der Information der Öffentlichkeit über das Vorhandensein, die Arten und den Umfang von Umweltdaten, über die Organe der Verwaltung in Wahrnehmung bundesgesetzlich übertragener Aufgaben im Bereich des Umweltschutzes verfügen, hat der Bundesminister für Umwelt, Jugend und Familie einen Umweltdatenkatalog einzurichten. Daten, die einer Geheimhaltungspflicht unterliegen, dürfen nicht in den Umweltdatenkatalog aufgenommen werden.
-(2) (Anm.: tritt mit 1. Jänner 1995 in Kraft)
+(2) Jedermann ist der freie Zugang zum Umweltdatenkatalog zu gewährleisten. Die im Umweltdatenkatalog erfaßten Daten können in geeigneter Weise veröffentlicht werden.
 (3) Zur Gewährleistung der Vollständigkeit und Aktualität des Umweltdatenkataloges haben die Organe der Verwaltung dem Bundesminister für Umwelt, Jugend und Familie in regelmäßigen Zeitabständen Informationen über die bei ihnen vorhandenen Umweltdaten im Sinne des Abs. 1, insbesondere über Art, Umfang, räumlichen und zeitlichen Bezug der Umweltdaten einschließlich der relevanten Informationsstellen bzw. Auskunftspersonen, sowie diesbezügliche Aktualisierungen bekanntzugeben.
 
 ## § 11

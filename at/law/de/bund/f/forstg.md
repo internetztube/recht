@@ -1533,11 +1533,11 @@ nicht übersteigt. In den Fällen der lit. b ist unabhängig von der Höhe des E
 (3) Der ständige Lehrkörper besteht aus dem Direktor und den Lehrern. Für den Lehrforst und die praktischen Übungen ist der Schule Fachpersonal in ausreichender Zahl beizugeben.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12132254","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
+<!-- {"label":"§ 123","id":"NOR12136816","since":"1995-01-01"} -->
 
 **Schülerheim**
 § 123. (1) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden.
-(2) Wenn der Schüler am Sitz der Schule seinen ordentlichen Wohnsitz hat oder sonst vom Erziehungsberechtigten für die Unterbringung des Schülers am Sitz der Schule oder in nächster Umgebung vorgesorgt wurde, kann der Bundesminister für Unterricht, Kunst und Sport ausnahmsweise externen Schulbesuch bewilligen.
+(2) Wenn der Schüler am Sitz der Schule seinen Hauptwohnsitz hat oder sonst vom Erziehungsberechtigten für die Unterbringung des Schülers am Sitz der Schule oder in nächster Umgebung vorgesorgt wurde, kann der Bundesminister für Unterricht, Kunst und Sport ausnahmsweise externen Schulbesuch bewilligen.
 (3) Für die Unterbringung, Verpflegung und Betreuung des Schülers im Schülerheim ist die Einhebung eines höchstens kostendeckenden Beitrages zulässig (Schülerheimbeitrag).
 (4) Der Bundesminister für Land- und Forstwirtschaft hat den Schülerheimbeitrag bei Bedürftigkeit im Einzelfall zu ermäßigen oder nachzulassen.
 
