@@ -58,14 +58,14 @@ language_status: "official"
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12052907","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12054935","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Tarif**
-§ 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 100 Kubikzentimetern beträgt der Steuersatz 0%.
-(2) Der Steuersatz beträgt für andere Kraftfahrzeuge 2% vervielfacht mit dem um 3 Liter (bei Dieselfahrzeugen um 2 Liter) verminderten Kraftstoffverbrauch in Litern, wobei der Durchschnitt zwischen den beiden ECE-Fahrzyklen für 90 km/h und für Stadtverkehr zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als 3 Litern (bei Dieselfahrzeugen von nicht mehr als 2 Litern) beträgt der Steuersatz 0%.
-(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 14% der Bemessungsgrundlage.
-(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des ECE-Verbrauchs, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Durchschnittsverbrauch mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
-(5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen ECE-Werte festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
+§ 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 125 Kubikzentimetern beträgt der Steuersatz 0%.
+(2) Der Steuersatz beträgt für andere Kraftfahrzeuge 2% vervielfacht mit dem um 3 Liter (bei Dieselfahrzeugen um 2 Liter) verminderten Kraftstoffverbrauch in Litern, wobei der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 80/1268 in der Fassung 93/116 zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als 3 Litern (bei Dieselfahrzeugen von nicht mehr als 2 Litern) beträgt der Steuersatz 0%.
+(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 16% der Bemessungsgrundlage.
+(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Durchschnittsverbrauch mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
+(5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 7
@@ -138,12 +138,13 @@ language_status: "official"
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12051123","since":"1991-12-31"} -->
+<!-- {"label":"§ 15","id":"NOR12054936","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
 (2) Für Kraftfahrzeuge, die auf Grund einer Lieferung oder einer Einfuhr einem Umsatzsteuersatz von 32% unterzogen worden sind, ohne daß der Empfänger der Lieferung oder der Importeur einen Vorsteuerabzug in Anspruch nehmen konnte, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig. Für Kraftfahrzeuge, bei denen die gewerbliche Vermietung einem Umsatzsteuersatz von 32% unterliegt, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig.
 (3) Abweichend von § 11 Abs. 1 ist der Fälligkeitstag für den Monat Jänner 1992 der 10. April 1992.
+(4) § 6 Abs. 1 zweiter Satz, § 6 Abs. 2, § 6 Abs. 3 zweiter Satz, § 6 Abs. 4 zweiter Satz und § 6 Abs. 5 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12051124","since":"1991-12-31"} -->
