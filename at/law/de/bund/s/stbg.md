@@ -39,10 +39,9 @@ language_status: "official"
 §4. Soweit dieses Bundesgesetz nicht ausdrücklich etwas anderes bestimmt, kommt für seinen Bereich dem Geschlecht und dem Familienstand keine rechtliche Bedeutung zu.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12061352","since":"1985-07-31"} -->
+<!-- {"label":"§ 5","id":"NOR12064727","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-§5. (1) Der ordentliche Wohnsitz einer Person ist an dem Ort begründet, an dem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, ihn bis auf weiteres zum Mittelpunkt ihrer Lebensbeziehungen zu wählen. Hiebei ist es unerheblich, ob die Absicht darauf gerichtet war, für immer an diesem Ort zu bleiben. (BGBl. Nr.170/1983, Art.I Z1)
-(2) Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als ordentlicher Wohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen ordentlichen Wohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Bundeskammer der gewerblichen Wirtschaft steht und seinen Dienstort im Ausland hat. (BGBl. Nr.170/1983, Art.I Z1; BGBl. Nr.202/1985, Art.I Z1)
+§5. Für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und seinen Dienstort im Ausland hat (Auslandsbeamter), gilt unbeschadet der §§22 Abs.2 und 3, 37 Abs.2 und 41 Abs.2 für Belange dieses Bundesgesetzes Wien als Hauptwohnsitz, sofern er Fremder ist, mit dem Auslandsbeamten in dauernder Haushaltsgemeinschaft lebt und keinen Hauptwohnsitz im Inland hat. Das gleiche gilt sinngemäß für den Ehegatten eines Staatsbürgers, der in einem Dienstverhältnis zur Bundeskammer der gewerblichen Wirtschaft steht und seinen Dienstort im Ausland hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12064224","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
@@ -90,11 +89,11 @@ language_status: "official"
 (3) Abs. 1 gilt auch für Personen, die vor dem 1. September 1983 im Gebiet der Republik aufgefunden worden sind, Abs. 2 auch für Personen, die vor diesem Tag geboren worden sind, wenn ihr ehelicher Vater oder ihre uneheliche Mutter im Gebiet der Republik geboren worden ist. (BGBl. Nr. 170/1983, Art. I Z 6)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12064225","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
+<!-- {"label":"§ 10","id":"NOR12064728","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft kann einem Fremden verliehen werden, wenn
-- 1. er seit mindestens zehn Jahren ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat;
+- 1. er seit mindestens zehn Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat;
 - 2. er durch ein inländisches Gericht
   - a) weder wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe von mehr als sechs Monaten
   - b) noch wegen eines Finanzvergehens zu einer Freiheitsstrafe rechtskräftig verurteilt worden ist;
@@ -111,7 +110,7 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 (2) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
 - a) die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl sie ihm möglich und zumutbar sind und er kein Flüchtling im Sinne der Konvention vom 28. Juli 1951, BGBl. Nr. 55/1955, oder des Protokolls, BGBl. Nr. 78/1974, über die Rechtsstellung der Flüchtlinge ist, oder
 - b) auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
-(3) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden, wenn es sich um einen Minderjährigen handelt oder wenn der Fremde seit mindestens vier Jahren ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat und ein besonders berücksichtigungswürdiger Grund für die Verleihung der Staatsbürgerschaft vorliegt.
+(3) Von der Voraussetzung des Abs. 1 Z 1 kann abgesehen werden, wenn es sich um einen Minderjährigen handelt oder wenn der Fremde seit mindestens vier Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat und ein besonders berücksichtigungswürdiger Grund für die Verleihung der Staatsbürgerschaft vorliegt.
 (4) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 2 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten oder von ihm noch zu erwartenden außerordentlichen Leistungen, insbesondere auf wissenschaftlichen, wirtschaftlichen, künstlerischen oder sportlichen Gebieten, im Interesse der Republik liegt.
 
 ## § 11
@@ -120,24 +119,23 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 §11. Die Behörde hat sich bei der Ausübung des ihr im §10 eingeräumten freien Ermessens von Rücksichten auf das allgemeine Wohl, die öffentlichen Interessen und das Gesamtverhalten der Partei leiten zu lassen. Bei der Verleihung der Staatsbürgerschaft ist gegebenenfalls besonders auf den Umstand Bedacht zu nehmen, daß der Fremde Flüchtling im Sinne der Konvention vom 28.Juli 1951, BGBl. Nr.55/1955, oder des Protokolls, BGBl. Nr.78/1974, über die Rechtsstellung der Flüchtlinge ist. (BGBl. Nr.170/1983, Art.I Z9)
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12061360","since":"1985-07-31"} -->
+<!-- {"label":"§ 11a","id":"NOR12064729","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 §11a. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist,
 - 2. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist,
 - 3. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
-  - 4. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen ordentlichen Wohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
+  - 4. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen Hauptwohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
   - b) die Ehe seit mindestens fünf Jahren aufrecht und sein Ehegatte seit mindestens zehn Jahren ununterbrochen Staatsbürger ist.
-(BGBl. Nr.170/1983, Art.I Z10)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12061361","since":"1985-07-31"} -->
+<!-- {"label":"§ 12","id":"NOR12064730","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 §12. Einem Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 die Staatsbürgerschaft zu verleihen, wenn er
-- a) seit mindestens 30 Jahren ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat und nicht infolge der Entziehung der Staatsbürgerschaft (§§33 oder 34) oder des Verzichtes auf die Staatsbürgerschaft (§37) Fremder ist oder
-- b) durch mindestens zehn Jahre ununterbrochen die Staatsbürgerschaft besessen, diese auf andere Weise als durch Entziehung (§§33 oder 34) oder Verzicht (§37) verloren hat, seither Fremder ist und mindestens ein Jahr ununterbrochen seinen ordentlichen Wohnsitz im Gebiet der Republik hat oder (BGBl. Nr.394/1973, Art.I Z6)
+- a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat und nicht infolge der Entziehung der Staatsbürgerschaft (§§33 oder 34) oder des Verzichtes auf die Staatsbürgerschaft (§37) Fremder ist oder
+- b) durch mindestens zehn Jahre ununterbrochen die Staatsbürgerschaft besessen, diese auf andere Weise als durch Entziehung (§§33 oder 34) oder Verzicht (§37) verloren hat, seither Fremder ist und mindestens ein Jahr ununterbrochen seinen Hauptwohnsitz im Gebiet der Republik hat oder
 - c) die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §33 verloren hat, seither Fremder ist und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
-- d) die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hiefür maßgebende Elternteil (Wahlelternteil) bereits Staatsbürger ist. (BGBl. Nr.170/1983, Art.I Z11)
+- d) die Staatsbürgerschaft nach §17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hiefür maßgebende Elternteil (Wahlelternteil) bereits Staatsbürger ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12061362","since":"1985-07-31"} -->
@@ -153,20 +151,19 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 (BGBl. Nr.170/1983, Art.I Z12)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12061363","since":"1985-07-31"} -->
+<!-- {"label":"§ 14","id":"NOR12064731","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 § 14. (1) Einem Fremden ist die Staatsbürgerschaft ferner zu verleihen, wenn er
 - 1. im Gebiet der Republik geboren und seit seiner Geburt staatenlos ist;
-- 2. insgesamt mindestens zehn Jahre seinen ordentlichen Wohnsitz im Gebiet der Republik hatte, wobei ununterbrochen mindestens fünf Jahre unmittelbar vor der Verleihung der Staatsbürgerschaft liegen müssen;
+- 2. insgesamt mindestens zehn Jahre seinen Hauptwohnsitz im Gebiet der Republik hatte, wobei ununterbrochen mindestens fünf Jahre unmittelbar vor der Verleihung der Staatsbürgerschaft liegen müssen;
 - 3. nicht von einem inländischen Gericht rechtskräftig nach einer der folgenden Gesetzesstellen verurteilt worden ist:
   - a) §§ 103, 124, 242, 244, 246, 248, 252 bis 254, 256, 257 Abs. 2, 258, 259, 260, 269, 274 bis 276, 279 bis 285 und 320 StGB, BGBl. Nr. 60/1974;
   - b) §§ 277 und 278 StGB, soweit die Tat mit Beziehung auf eine nach § 103 StGB strafbare Handlung begangen worden ist;
   - c) § 286 StGB, soweit die Tat mit Beziehung auf die in lit. a angeführten strafbaren Handlungen begangen worden ist;
   - d) §§ 3a und 3b sowie 3d bis 3g des Verbotsgesetzes 1947;
-(BGBl. Nr. 703/1974, Art. I Z 2)
-- 4. weder von einem inländischen noch von einem ausländischen Gericht zu einer Freiheitsstrafe von fünf oder mehr Jahren rechtskräftig verurteilt worden ist, die der Verurteilung durch das ausländische Gericht zugrunde liegenden strafbaren Handlungen auch nach inländischem Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist und (BGBl. Nr. 202/1985, Art. I Z 7)
-- 5. die Verleihung der Staatsbürgerschaft nach Vollendung des 18. Lebensjahres und spätestens zwei Jahre nach dem Eintritt der Volljährigkeit beantragt. (BGBl. Nr. 394/1973, Art. I Z 7)
-(2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren. (BGBl. Nr. 170/1983, Art. I Z 13 lit. b)
+- 4. weder von einem inländischen noch von einem ausländischen Gericht zu einer Freiheitsstrafe von fünf oder mehr Jahren rechtskräftig verurteilt worden ist, die der Verurteilung durch das ausländische Gericht zugrunde liegenden strafbaren Handlungen auch nach inländischem Recht gerichtlich strafbar sind und die Verurteilung in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen ist und
+- 5. die Verleihung der Staatsbürgerschaft nach Vollendung des 18. Lebensjahres und spätestens zwei Jahre nach dem Eintritt der Volljährigkeit beantragt.
+(2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12061364","since":"1985-07-31"} -->
@@ -179,15 +176,14 @@ bei einem inländischen Gericht ein Strafverfahren anhängig ist;
 (BGBl. Nr. 703/1974, Art. I Z 3)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12061365","since":"1985-07-31"} -->
+<!-- {"label":"§ 16","id":"NOR12064732","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 §16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des §10 Abs.1 Z2 bis 8 und Abs.2 auf seinen Ehegatten zu erstrecken, wenn
 - 1. die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist;
 - 2. er nicht infolge der Entziehung der Staatsbürgerschaft nach §33 Fremder ist und
-  - 3. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen ordentlichen Wohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
+  - 3. a) die Ehe seit mindestens einem Jahr aufrecht ist und er seinen Hauptwohnsitz seit mindestens vier Jahren ununterbrochen im Gebiet der Republik hat oder bei einer Ehedauer von mindestens zwei Jahren ein solcher Wohnsitz seit mindestens drei Jahren besteht oder
   - b) die Ehe seit mindestens fünf Jahren aufrecht ist.
 (2) Das Fehlen der Voraussetzungen nach Abs.1 Z3 und §10 Abs.2 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach §10 Abs.4 verliehen wird.
-(BGBl. Nr.170/1983, Art.I Z16)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12061366","since":"1985-07-31"} -->
@@ -232,11 +228,11 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 „Ich gelobe, daß ich der Republik Österreich als getreuer Staatsbürger angehören, ihre Gesetze stets gewissenhaft beachten und alles unterlassen werde, was den Interessen und dem Ansehen der Republik abträglich sein könnte.“
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12061371","since":"1985-07-31"} -->
+<!-- {"label":"§ 22","id":"NOR12064733","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-§22. (1) Hat der Fremde seinen ordentlichen Wohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach §39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen ordentlichen Wohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen.
-(2) Hat der Fremde seinen ordentlichen Wohnsitz im Ausland, so ist das Gelöbnis mündlich vor der österreichischen Vertretungsbehörde abzulegen, die von der nach §39 zuständigen Behörde um die Entgegennahme des Gelöbnisses ersucht worden ist. Dies gilt nicht, wenn es dem Fremden wegen der Entfernung seines Wohnsitzes oder aus anderen wichtigen Gründen nicht zugemutet werden kann, sich zur Ablegung des Gelöbnisses bei der österreichischen Vertretungsbehörde einzufinden.
-(3) Hat der Fremde überhaupt keinen ordentlichen Wohnsitz oder ist auf ihn Abs.2 zweiter Satz anzuwenden, so ist das Gelöbnis schriftlich der nach §39 zuständigen Behörde zu übermitteln, sofern sich der Fremde nicht selbst zur mündlichen Ablegung des Gelöbnisses bei dieser Behörde einfindet.
+§ 22. (1) Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach § 39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen Hauptwohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen.
+(2) Hat der Fremde seinen Hauptwohnsitz im Ausland, so ist das Gelöbnis mündlich vor der österreichischen Vertretungsbehörde abzulegen, die von der nach § 39 zuständigen Behörde um die Entgegennahme des Gelöbnisses ersucht worden ist. Dies gilt nicht, wenn es dem Fremden wegen der Entfernung seines Wohnsitzes oder aus anderen wichtigen Gründen nicht zugemutet werden kann, sich zur Ablegung des Gelöbnisses bei der österreichischen Vertretungsbehörde einzufinden.
+(3) Hat der Fremde überhaupt keinen Hauptwohnsitz oder ist auf ihn Abs. 2 zweiter Satz anzuwenden, so ist das Gelöbnis schriftlich der nach § 39 zuständigen Behörde zu übermitteln, sofern sich der Fremde nicht selbst zur mündlichen Ablegung des Gelöbnisses bei dieser Behörde einfindet.
 (4) Wird das Gelöbnis mündlich abgelegt, so ist hierüber eine Niederschrift aufzunehmen.
 
 ## § 23
@@ -345,20 +341,19 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 §36. Hält sich derjenige, dem die Staatsbürgerschaft entzogen werden soll, im Ausland auf und wurde eine Zustellung an ihn bereits erfolglos versucht, so ist §11 AVG1950, BGBl. Nr.172, auch dann anzuwenden, wenn sein Aufenthalt bekannt ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12061385","since":"1985-07-31"} -->
+<!-- {"label":"§ 37","id":"NOR12064734","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Verzicht**
 §37. (1) Ein Staatsbürger kann auf die Staatsbürgerschaft verzichten, wenn
 - 1. er eine fremde Staatsangehörigkeit besitzt;
-- 2. gegen ihn im Inland wegen einer gerichtlich strafbaren Handlung, die mit mehr als sechs Monaten Freiheitsstrafe bedroht ist, ein Strafverfahren oder eine Strafvollstreckung nicht anhängig ist und (BGBl. Nr.703/1974, Art.I Z4).
+- 2. gegen ihn im Inland wegen einer gerichtlich strafbaren Handlung, die mit mehr als sechs Monaten Freiheitsstrafe bedroht ist, ein Strafverfahren oder eine Strafvollstreckung nicht anhängig ist und
 - 3. sofern männlichen Geschlechtes, er kein Angehöriger des Bundesheeres ist und
   - a) das 16. Lebensjahr noch nicht oder das 36. Lebensjahr bereits vollendet hat,
   - b) den ordentlichen Präsenzdienst oder den ordentlichen Zivildienst geleistet hat,
   - c) von der Stellungskommission als untauglich oder vom zuständigen Amtsarzt als dauernd unfähig zu jedem Zivildienst festgestellt worden ist,
   - d) wegen Geisteskrankheit oder Geistesschwäche von der Einberufung in das Bundesheer ausgeschlossen ist oder
   - e) seine Militärdienstpflicht oder eine an deren Stelle tretende Dienstverpflichtung in einem anderen Staat, dessen Angehöriger er ist, erfüllt hat und deshalb auf Grund eines zwischenstaatlichen Vertrages oder eines internationalen Übereinkommens von der Leistung des ordentlichen Präsenzdienstes oder ordentlichen Zivildienstes befreit ist.
-(BGBl. Nr.170/1983, Art.I Z27)
-(2) Die Voraussetzungen des Abs.1 Z2 und 3 entfallen, wenn der Verzichtende seit mindestens fünf Jahren ununterbrochen seinen ordentlichen Wohnsitz außerhalb des Gebietes der Republik hat. (BGBl. Nr.170/1983, Art.I Z28)
+(2) Die Voraussetzungen des Abs.1 Z2 und 3 entfallen, wenn der Verzichtende seit mindestens fünf Jahren ununterbrochen seinen Hauptwohnsitz außerhalb des Gebietes der Republik hat.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12061386","since":"1985-07-31"} -->
@@ -368,18 +363,18 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (3) Der Bescheid, mit dem der Verlust der Staatsbürgerschaft infolge Verzichtes festgestellt wird, ist schriftlich zu erlassen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12061387","since":"1985-07-31"} -->
+<!-- {"label":"§ 39","id":"NOR12064735","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **ABSCHNITT IV**
 **BEHÖRDEN UND VERFAHREN**
-§39. (1) Zur Erlassung von Bescheiden in Angelegenheiten der Staatsbürgerschaft ist unbeschadet des §41 die Landesregierung zuständig. (BGBl. Nr.202/1985, Art.I Z19)
-(2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren ordentlichen Wohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§49 Abs.2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft. (BGBl. Nr.170/1983, Art.I Z30; BGBl. Nr.202/1985, Art.I Z20)
+§ 39. (1) Zur Erlassung von Bescheiden in Angelegenheiten der Staatsbürgerschaft ist unbeschadet des § 41 die Landesregierung zuständig.
+(2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren Hauptwohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§ 49 Abs. 2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12061389","since":"1985-07-31"} -->
+<!-- {"label":"§ 41","id":"NOR12064737","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-§ 41. (1) Zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge ist jene Gemeinde (Gemeindeverband) zuständig, in deren Bereich die Person, auf die sich die Bestätigung bezieht, ihren ordentlichen Wohnsitz hat. Zur Ausstellung von Bestätigungen für eine verstorbene Person ist die Gemeinde (Gemeindeverband) zuständig, in der diese Person im Zeitpunkt ihres Todes den ordentlichen Wohnsitz hatte. (BGBl. Nr. 394/1973, Art. I Z 12; BGBl. Nr. 703/1974, Art. I Z 6; BGBl. Nr. 170/1983, Art. I Z 31; BGBl. Nr. 202/1985, Art. I Z 21)
-(2) (Verfassungsbestimmung) Ist ein ordentlicher Wohnsitz im Gebiet der Republik nicht gegeben, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich diese Person ihren ordentlichen Wohnsitz hat. Die Vertretungsbehörden haben hiebei das AVG 1950, BGBl. Nr. 172, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung. (BGBl. Nr. 170/1983, Art. I Z 31)
+§ 41. (1) Zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge ist jene Gemeinde (Gemeindeverband) zuständig, in deren Bereich die Person, auf die sich die Bestätigung bezieht, ihren Hauptwohnsitz hat. Zur Ausstellung von Bestätigungen für eine verstorbene Person ist die Gemeinde (Gemeindeverband) zuständig, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
+(2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG 1950, BGBl. Nr. 172, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
 (3) Ergibt sich auch aus Abs. 2 erster Satz keine örtliche Zuständigkeit, so ist die Evidenzstelle (§ 49 Abs. 2) zuständig.
 (Anm.: Abs. 4 entfällt; BGBl. Nr. 170/1983, Art. I Z 32)
 
