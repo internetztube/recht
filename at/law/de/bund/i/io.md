@@ -466,24 +466,6 @@ Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort 
 **Gemeinschaftliche Konkursmasse**
 §50. Soweit das Konkursvermögen nicht zur Befriedigung der Masseforderungen und der Ansprüche der Absonderungsberechtigten verwendet wird, bildet es die gemeinschaftliche Konkursmasse, aus der die Konkursforderungen, unbeschadet der §§56 und 57, nach dem Verhältnis ihrer Beträge zu befriedigen sind.
 
-## § 51
-<!-- {"label":"§ 51","id":"NOR12023292","since":"1983-01-01"} -->
-
-§51.
-(Anm.: Aufgehoben durch Art.II Z14, BGBl. Nr.370/1982.)
-
-## § 52
-<!-- {"label":"§ 52","id":"NOR12023293","since":"1983-01-01"} -->
-
-§52.
-(Anm.: Aufgehoben durch Art.II Z14, BGBl. Nr.370/1982.)
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR12023294","since":"1983-01-01"} -->
-
-§53.
-(Anm.: Aufgehoben durch Art.II Z14, BGBl. Nr.370/1982.)
-
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12023295","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
@@ -1540,11 +1522,6 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 (4) Die gerichtlichen Entscheidungen können, soweit die Konkursordnung nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
 (5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
 (6) Gerichtliche Verfügungen sind vollstreckbar.
-
-## § 173a
-<!-- {"label":"§ 173a","id":"NOR12023426","since":"1983-01-01"} -->
-
-§173a. (Anm.: Aufgehoben durch Art.II Z89, BGBl. Nr.370/1982.)
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12023427","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
