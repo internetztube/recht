@@ -1738,6 +1738,15 @@ Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannte
 (5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 60 vH der Gesamtbemessungsgrundlage.
 (6) Der Steigerungsbetrag gemäß Abs. 1 darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 
+## § 140
+<!-- {"label":"§ 140","id":"NOR12098635","since":"1996-09-01"} -->
+
+**Zurechnungszuschlag zur Erwerbsunfähigkeitspension**
+§ 140. (1) Zur Erwerbsunfähigkeitspension gebührt zum Steigerungsbetrag gemäß § 139 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 113 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
+(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 1,83 vH der Bemessungsgrundlage (§§ 122 Abs. 1 oder 126) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 139 Abs. 1 60 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen darf. § 139 Abs. 2 letzter Satz ist anzuwenden.
+(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 139 Abs. 1 die Bemessungsgrundlage (§§ 122 Abs. 1 oder 126) unterschreitet.
+(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12098636","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
