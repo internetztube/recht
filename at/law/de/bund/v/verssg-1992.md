@@ -110,9 +110,9 @@ Begleitende Bestimmungen
 (3) Die im § 8 Abs. 1 genannten Daten sowie der Inhalt von Meldungen gemäß § 8 Abs. 1 und 3 und § 2 Z 3 sowie das Ergebnis der Erhebungen gemäß Abs. 1 und 2 dürfen nur für Zwecke der Vollziehung dieses Bundesgesetzes verwendet werden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12078114","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40025832","since":"2001-12-22","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-§ 10. (1) Die gemäß § 4 Abs. 3 mit der Durchführung von Lenkungsmaßnahmen betrauten Organe sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+§ 10. (1) Die gemäß § 4 Abs. 3 mit der Durchführung von Lenkungsmaßnahmen betrauten Organe sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, als dies zur Erfüllung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
 (2) Die Ermächtigung des Abs. 1 gilt auch sinngemäß für Maßnahmen gemäß § 8.
 
 ## Art. 2 § 11
