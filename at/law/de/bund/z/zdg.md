@@ -981,10 +981,12 @@ Subsidiaritätsklausel
 (3) Der Zivildienstpflichtige hat die Behörde, die ihm eine waffenrechtliche Urkunde ausgestellt hat, von der Feststellung seiner Zivildienstpflicht in Kenntnis zu setzen. Ausgestellte waffenrechtliche Urkunden hat die Behörde, ausgenommen in den Fällen des Abs. 2, binnen vier Wochen ab Rechtskraft des Bescheides, mit dem die rechtsgültige Abgabe der Erklärung nach § 2 Abs. 1 festgestellt worden ist, zu entziehen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12063533","since":"1991-12-28","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 76","id":"NOR12063585","since":"1992-07-18","amended_by":"BGBl. Nr. 424/1992"} -->
 
 § 76. (1) § 1, § 2, § 3 Abs. 2 und 3, § 4 Abs. 3 Z 2, § 4 Abs. 5, § 4a, § 5, § 5a, § 6, § 6a, § 8a Abs. 1, § 12a Abs. 1 und 2, § 12b, § 31 Abs. 3, § 37 Abs. 1, § 37 Abs. 2, § 37c Abs. 6, § 39 Abs. 3, § 41 Abs. 2, § 43, § 44 Abs. 1, § 45, § 46, § 47, § 49 Abs. 1, § 50, § 51 Abs. 2, § 51 Abs. 3, § 52, § 53, § 54, Abschnitt VIIa, § 57 Abs. 2, § 74, § 75, § 75a, § 75b, § 76b, § 76d, § 77 Abs. 1 Z 1, 2, 5, 5a und 6 sowie die Überschrift zu Abschnitt VII in der Fassung des Bundesgesetzes BGBl. Nr. 675/1991 treten mit 1. Jänner 1992 in Kraft.
+(1a) § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 424/1992 tritt mit 1. Juli 1992 in Kraft.
 (2) § 7, § 8 Abs. 2, § 10, § 12a Abs. 1 und 2, § 18a Abs. 1, § 23a Abs. 1, § 25, § 25a, § 26, § 27, § 28, § 29, § 30, § 31 Abs. 1 Z 4, 6 und 7, § 32 Abs. 2, § 34 Abs. 1, § 34b Abs. 1, § 37b Abs. 1, § 37d Abs. 2, § 37d Abs. 4 Z 1 und § 65 in der Fassung des Bundesgesetzes BGBl. Nr. 675/1991 treten mit 1. Juni 1992 in Kraft.
+(2a) § 25a Abs. 1 und 3, § 31 Abs. 1 Z 4, § 32 Abs. 2 und 5, § 34 und § 34b Abs. 2 treten mit 1. Juli 1992 in Kraft.
 (3) Es treten außer Kraft:
 - 1. § 51 Abs. 4 mit Ablauf des 31. Dezember 1991;
 - 2. § 26a, § 34a und § 34b Abs. 3 mit Ablauf des 31. Mai 1992 und
