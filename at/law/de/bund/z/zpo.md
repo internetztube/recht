@@ -3189,11 +3189,11 @@ Mahnverfahren
 (3) Der § 552 Abs. 4 und 5 ist sinngemäß anzuwenden.
 
 ## § 453
-<!-- {"label":"§ 453","id":"NOR12020593","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+<!-- {"label":"§ 453","id":"NOR12039141","since":"1997-04-01"} -->
 
-§ 453. (1) Das Mahnverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
-(2) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit mit Verordnung diejenigen Gerichte zu bestimmen, bei denen das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchzuführen ist. Diese Verordnung wird für die einzelnen darin angeführten Gerichte mit demjenigen Zeitpunkt wirksam, in dem die technischen und personellen Voraussetzungen bei diesem Gericht erfüllt sind; dieser Zeitpunkt ist vom Gerichtsvorsteher durch Edikt festzustellen; dieses Edikt ist spätestens 14 Tage vorher im Amtsblatt zur Wiener Zeitung zu verlautbaren und der zuständigen Rechtsanwaltskammer zuzustellen.
-(3) Der Bundesminister für Justiz wird ferner ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben an ein Gericht, das das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchführt, zu bedienen hat; diese Formblätter sind so auszugestalten, daß sie der Kläger auch leicht und sicher verwenden kann.
+§ 453. (1) Das Mahnverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden, sobald hiefür die technischen und personellen Voraussetzungen erfüllt sind.
+(2) Der Zeitpunkt, ab dem bei einem Gericht nach der Erfüllung der Voraussetzungen nach dem Abs. 1 das Mahnverfahren automationsunterstützt durchgeführt wird, ist vom Gerichtsvorsteher durch Edikt festzustellen; dieses Edikt ist spätestens 14 Tage vorher im Amtsblatt zur Wiener Zeitung zu verlautbaren und der zuständigen Rechtsanwaltskammer zuzustellen.
+(3) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben an ein Gericht, das das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchführt, zu bedienen hat; diese Formblätter sind so auszugestalten, daß sie der Kläger auch leicht und sicher verwenden kann.
 
 ## § 453a
 <!-- {"label":"§ 453a","id":"NOR12020594","since":"1986-03-01"} -->
