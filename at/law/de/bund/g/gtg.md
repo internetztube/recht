@@ -1270,6 +1270,17 @@ Der Versuch ist strafbar.
 - 18. hinsichtlich des § 107 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten,
 - 19. im übrigen der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161724","since":"1998-05-23"} -->
+
+Artikel II
+(Anm.: Zu den §§ 43, 79a bis 79j, 81, 85, 87, 89,
+101e und 109, BGBl. Nr. 510/1994)
+(1) Die §§ 4, 39a, 41, 43, 58, 60, 81, 85, 87, 89, 101b bis 101e, 105, 107, 109, ausgenommen Abs. 2 Z 3, und 111 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1998 treten mit 1. Juli 1998 in Kraft.
+(2) Die §§ 23, 40, 79a bis 79j, 101a, 109 Abs. 2 Z 3 und 111 Z 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/1998 treten mit 1. Oktober 1998 in Kraft.
+(3) Die §§ 79a bis 79j sind auf Schäden und der § 101a ist auf Umweltbeeinträchtigungen, die vor deren Inkrafttreten verursacht worden sind, nicht anzuwenden.
+(4) Die Funktionsperiode der zum Zeitpunkt des Inkrafttretens gemäß Abs. 1 bestellten Mitglieder der wissenschaftlichen Ausschüsse endet am 31. Oktober 1998.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12137756","since":"1995-01-01"} -->
 
