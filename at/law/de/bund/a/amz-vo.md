@@ -13,10 +13,10 @@ language_status: "official"
 # Arbeitsmedizinische Zentren
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112150","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12115234","since":"1998-12-18","amended_by":"BGBl. II Nr. 441/1998"} -->
 
 **Ärztliche Leitung und weitere Arbeitsmediziner/innen**
-§ 1. (1) Die ärztliche Leitung des arbeitsmedizinischen Zentrums muß einem Arzt/einer Ärztin mit abgeschlossener arbeitsmedizinischer Ausbildung gemäß § 79 Abs. 2 ASchG übertragen sein, der/die eine arbeitsmedizinische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt.
+§ 1. (1) Die ärztliche Leitung des arbeitsmedizinischen Zentrums muß einem Arzt/einer Ärztin mit abgeschlossener arbeitsmedizinischer Ausbildung gemäß § 79 Abs. 2 ASchG übertragen sein, der/die eine arbeitsmedizinische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit, mindestens aber im Ausmaß von regelmäßig 38 Stunden wöchentlich, ausübt.
 (2) Im Zentrum müssen weitere Arbeitsmediziner/innen beschäftigt werden, sodaß das Zentrum eine regelmäßige arbeitsmedizinische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Ärzten/Ärztinnen anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 (3) Zur arbeitsmedizinischen Betreuung im Sinne der Abs. 1 und 2 zählen die Beratung von Arbeitgeber/innen, Arbeitnehmer/innen, Sicherheitsvertrauenspersonen und Belegschaftsorganen auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung, die Unterstützung der Arbeitgeber/innen bei der Erfüllung ihrer Pflichten auf diesen Gebieten sowie die für die fachliche Leitung des Zentrums notwendigen Koordinations- und Leitungstätigkeiten.
 
@@ -37,12 +37,12 @@ language_status: "official"
 (5) Bei der Zusammensetzung des Fachpersonals ist eine Vertretung sowohl des Personenkreises nach Abs. 2 Z 2 und 3 als auch des Personenkreises nach Abs. 2 Z 4 bis 6 anzustreben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112153","since":"1997-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12115235","since":"1998-12-18","amended_by":"BGBl. II Nr. 441/1998"} -->
 
 **Hilfspersonal**
 § 3. (1) Im arbeitsmedizinischen Zentrum muß geeignetes Hilfspersonal im erforderlichen Ausmaß beschäftigt werden.
 (2) Zum Hilfspersonal zählen Personen, die Sekretariatsarbeiten und Tätigkeiten wie Schriftverkehr, Telefondienst oder Ablage verrichten.
-(3) Angehörige des Hilfspersonals sind in dem zur Unterstützung der Arbeitsmediziner/innen und des Fachpersonals notwendigen Ausmaß zu beschäftigen, mindestens aber insgesamt im Ausmaß von regelmäßig 38 Stunden wöchentlich.
+(3) Hilfspersonal ist in dem zur Unterstützung der ArbeitsmedizinerInnen und des Fachpersonals notwendigen Ausmaß zu beschäftigen, mindestens aber insgesamt im Ausmaß von regelmäßig 38 Stunden wöchentlich.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12112154","since":"1997-01-01"} -->
@@ -79,9 +79,10 @@ language_status: "official"
 (3) Arbeitsmedizinische Zentren, die eine eingeschränkte arbeitsmedizinische Betreuung von Bürobetrieben ausüben, müssen dies durch eine entsprechende Bezeichnung des Zentrums oder durch einen entsprechenden Zusatz zur Bezeichnung oder in sonst eindeutig erkennbarer Weise zum Ausdruck bringen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12112157","since":"1997-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12115238","since":"1998-12-18","amended_by":"BGBl. II Nr. 441/1998"} -->
 
 **Schlußbestimmungen**
 § 7. (1) § 2 Abs. 3 tritt mit 1. Jänner 2000 in Kraft.
 (2) Die übrigen Bestimmungen dieser Verordnung treten mit 1. Jänner 1997 in Kraft.
 (3) Arbeitsmedizinische Zentren, die am 1. Jänner 1997 über eine aufrechte Bewilligung gemäß § 80 ASchG oder eine Ermächtigung gemäß § 22c Abs. 2 des Arbeitnehmerschutzgesetzes (ANSchG), BGBl. Nr. 234/1972, verfügen, müssen bis spätestens 31. Dezember 1997 die Anforderungen der §§ 2 bis 6 erfüllen.
+(4) § 4 Abs. 3 und § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 441/1998 treten mit 1. Jänner 1999 in Kraft. § 5 Abs. 3 Z 5 tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
