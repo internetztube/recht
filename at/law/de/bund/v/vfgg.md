@@ -33,12 +33,31 @@ language_status: "official"
 (4) Die Bestimmungen der Abs. 2 und 3 gelten auch, wenn die Stelle des Präsidenten unbesetzt ist.
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Falle des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12004550","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 4. (1) die Mitglieder des Verfassungsgerichtshofes erhalten vom Ersten des ihrer Bestellung nachfolgenden Monats an eine Geldentschädigung in folgender Höhe:
+- 1. Der Präsident im Ausmaß von 166 vH,
+- 2. der Vizepräsident im Ausmaß von 138 vH,
+- 3. die ständigen Referenten im Ausmaß von 138 vH,
+- 4. die übrigen Mitglieder im Ausmaß von 83 vH
+des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wenn es seit der Ernennung zum Mitglied des Verfassungsgerichtshofes dem Nationalrat als Abgeordneter angehören würde. Die Mitglieder des Verfassungsgerichtshofes erhalten ferner für jeden Monat einen Auslagenersatz in der Höhe von 25 vH ihrer monatlichen Geldentschädigung.
+(2) Bekleidet der Vizepräsident auch die Funktion eines ständigen Referenten, so erhält er für diese Funktion keine Entschädigung.
+(3) Ersatzmitglieder des Verfassungsgerichtshofes erhalten für jede Sitzung, an der sie teilgenommen haben, eine Entschädigung, die für jeden Sitzungstag ein Zehntel der für einen Monat entfallenden Entschädigung der im Abs. 1 Z 4 genannten Mitglieder - bemessen nach dem Anfangsbezug - beträgt; ferner erhalten sie für jeden Sitzungstag einen Auslagenersatz in der Höhe von 25 vH ihrer Entschädigung.
+(4) Außer den Entschädigungen erhalten die Mitglieder des Verfassungsgerichtshofes Sonderzahlungen in sinngemäßer Anwendung der Bestimmungen der §§ 3 Abs. 3 und 7 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12004551","since":"1967-07-01"} -->
 
 § 5. (1) Der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes erhalten, wenn sie mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit die ihnen im Monat des Ausscheidens gebührende Geldentschädigung.
 (2) Die Geldentschädigung nach Abs. 1 gebührt nicht, wenn die Amtstätigkeit infolge eines der in § 10 Abs. 1 lit. b oder c genannten Gründe endet.
 (3) (Anm.: Aufgehoben durch BG BGBl. Nr. 200/1967.)
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12004552","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 5a. (1) Den nicht in Wien wohnenden Mitgliedern und Ersatzmitgliedern wird außer den im § 4 bestimmten Entschädigungen für jede Sitzung eine Vergütung der Reisekosten und überdies eine Vergütung der durch den Aufenthalt in Wien verursachten besonderen Kosten gewährt. Das Ausmaß der Reisekosten und der durch den Aufenthalt in Wien verursachten besonderen Kosten wird von der Bundesregierung besonders geregelt.
+(2) Die Geldentschädigungen gemäß den §§ 4 und 5 und des Abs. 1 des vorliegenden Paragraphen sind exekutionsfrei.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR12004553","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
