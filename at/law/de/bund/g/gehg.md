@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116455","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+<!-- {"label":"§ 2","id":"NOR12116456","since":"1999-10-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Besoldungsrechtliche Einteilung der Beamten
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
@@ -237,7 +237,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12114550","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 13","id":"NOR12117384","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -257,7 +257,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (8) Dienstbezüge im Sinne des Abs. 5 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen mit Ausnahme jener Geldleistungen, mit denen zeit- oder mengenmäßige Mehrleistungen abgegolten werden. Geldleistungen für zeit- oder mengenmäßige Mehrleistungen gebühren im Durchrechnungszeitraum nur, wenn der Beamte die volle Wochendienstleistung oder im Fall des Abs. 9 die durchschnittliche Auslastung durch die hauptberufliche Funktion überschreitet.
 (9) Bei der Bemessung der Bezüge gemäß Abs. 5 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 (9a) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst gestellt wurde, entfallen für die Dauer der Außerdienststellung. Abs. 4 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzurlaubes die Außerdienststellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des Abs. 8 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
-(9b) Unbeschadet des Abs. 9a kann ein Universitäts(Hochschul)professor oder ein Universitäts(Hochschul)dozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
+(9b) Unbeschadet des Abs. 9a kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
 (10) Bei einem Beamten,
 - 1. dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist oder
 - 2. der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
@@ -1205,18 +1205,19 @@ Ernennung eines Richters zum Staatsanwalt
 § 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung als Staatsanwalt nach § 42 maßgebend gewesen wäre.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12116874","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 48","id":"NOR12117391","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Abschnitt IV
-Hochschullehrer
-Gehalt der Universitäts(Hochschul)professoren
-§ 48. (1) Das Gehalt der Universitäts(Hochschul)professoren (§ 154 Z 1 lit. a und Z 2 lit. a BDG 1979) beträgt:
+Universitätslehrer
+Gehalt der Universitätsprofessoren
+§ 48. (1) Das Gehalt der Universitätsprofessoren (§ 154 Z 1 lit. a und Z 2 lit. a BDG 1979) beträgt:
 --------------------------------------------------------------------
 für
 ----------------------------------------------------------
 in der Universitäts- Außerordentliche Ordentliche
-Gehalts- professoren Universitäts- Universitäts(Hochschul)-
-(§ 21 UOG 1993) professoren professoren
+Gehalts- professoren Universitäts- Universitäts-
+(§ 21 UOG 1993, professoren professoren
+§ 22 KUOG)
 ----------------------------------------------------------
 Schilling
 --------------------------------------------------------------------
@@ -1236,22 +1237,23 @@ Schilling
 13 70 883 55 950 -
 14 - 59 678 -
 15 - 63 415 -
-(2) Das Gehalt des Universitäts(Hochschul)professors beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
-(3) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993 - UOG 1993) oder zum Ordentlichen Universitäts(Hochschul)professor ein höheres als das nach § 48 Abs. 2 gebührende Gehalt gewähren.
-(4) In der Verwendungsgruppe der Universitätsprofessoren (§ 21 UOG 1993) ist Abs. 3 bezüglich der zweiten besoldungsrechtlichen Kategorie (§ 21 Abs. 4 und § 22 Abs. 1 Z 3 UOG 1993) mit der Maßgabe anzuwenden, daß anläßlich der Ernennung eine Einstufung nur in die Gehaltsstufen 1 bis 5 zulässig ist.
-(5) Die Begünstigungen nach Abs. 3 kann der Bundespräsident auch gewähren, um die Berufung eines Universitätsprofessors (§ 21 UOG 1993) oder eines Ordentlichen Universitäts(Hochschul)professors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
+(2) Das Gehalt des Universitätsprofessors beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
+(3) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993 - UOG 1993, § 22 des Bundesgesetzes über die Organisation der Universitäten der Künste, BGBl. I Nr. 130/1998 - KUOG) oder zum Ordentlichen Universitätsprofessor ein höheres als das nach § 48 Abs. 2 gebührende Gehalt gewähren.
+(4) In der Verwendungsgruppe der Universitätsprofessoren (§ 21 UOG 1993, § 22 KUOG) ist Abs. 3 bezüglich der zweiten besoldungsrechtlichen Kategorie (§ 21 Abs. 4 und § 22 Abs. 1 Z 3 UOG 1993, § 22 Abs. 7 und § 23 Abs. 1 Z 3 KUOG) mit der Maßgabe anzuwenden, daß anläßlich der Ernennung eine Einstufung nur in die Gehaltsstufen 1 bis 5 zulässig ist.
+(5) Die Begünstigungen nach Abs. 3 kann der Bundespräsident auch gewähren, um die Berufung eines Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) oder eines Ordentlichen Universitätsprofessors in das Ausland oder die Annahme einer Stellung außerhalb des Hochschulwesens im In- oder Ausland abzuwehren.
 (6) Die Begünstigung nach Abs. 3 und 5 darf nur gewährt werden, wenn der Wissenschafter oder Künstler sich vor seiner Ernennung oder vor einer Maßnahme nach Abs. 5 schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt oder einer Maßnahme nach Abs. 5 seinen Arbeitsplatz nicht aufzugeben.
-(7) § 12 ist auf Universitätsprofessoren (§ 21 UOG 1993) und auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden.
+(7) § 12 ist auf Universitätsprofessoren (§ 21 UOG 1993, § 22 KUOG) und auf Ordentliche Universitätsprofessoren nicht anzuwenden.
 (8) Wird ein Universitätsassistent zum Außerordentlichen Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem vier Jahre übersteigenden Ausmaß als Außerordentlicher Universitätsprofessor zurückgelegt hätte.
 (9) Bei einer Ernennung zum Außerordentlichen Universitätsprofessor gebühren dem Beamten, der vorher nicht Universitätsassistent war, die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er zum Universitätsassistenten ernannt und zum Außerordentlichen Universitätsprofessor überstellt worden wäre.
-(10) Wird ein Außerordentlicher Universitätsprofessor zum Ordentlichen Universitäts(Hochschul)professor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem zwölf Jahre übersteigenden Ausmaß als Ordentlicher Universitäts(Hochschul)professor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der Außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
-(11) Auf den Ordentlichen und Außerordentlichen Universitätsprofessor ist mit dem Zeitpunkt des vollständigen Wirksamwerdens der Bestimmungen des UOG 1993 an der betreffenden Universität, frühestens jedoch mit 1. März 1998, das Gehalt der Verwendungsgruppe „Universitätsprofessoren (§ 21 UOG 1993)'' anzuwenden. Dem Ordentlichen oder Außerordentlichen Universitätsprofessor gebührt ab diesem Zeitpunkt die Gehaltsstufe, die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltsstufe der bisherigen Verwendungsgruppe entspricht. Der Vorrückungstermin bleibt unverändert. Zeiten, die ein Außerordentlicher Universitätsprofessor in der Gehaltsstufe 15 oder im Bezug der Dienstalterszulage zurückgelegt hat, sind auf das Erreichen der Gehaltsstufen 12 und 13 sowie der Dienstalterszulage in der neuen Verwendungsgruppe anzurechnen. Bezüglich der besoldungsrechtlichen Stellung ist ein Feststellungsbescheid zu erlassen.
+(10) Wird ein Außerordentlicher Universitätsprofessor zum Ordentlichen Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem zwölf Jahre übersteigenden Ausmaß als Ordentlicher Universitätsprofessor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der Außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
+(11) Auf den Ordentlichen und Außerordentlichen Universitätsprofessor ist mit dem Zeitpunkt des vollständigen Wirksamwerdens der Bestimmungen des UOG 1993 an der betreffenden Universität, frühestens jedoch mit 1. März 1998, das Gehalt der Verwendungsgruppe „Universitätsprofessoren (§ 21 UOG 1993, § 22 KUOG)'' anzuwenden. Dem Ordentlichen oder Außerordentlichen Universitätsprofessor gebührt ab diesem Zeitpunkt die Gehaltsstufe, die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltsstufe der bisherigen Verwendungsgruppe entspricht. Der Vorrückungstermin bleibt unverändert. Zeiten, die ein Außerordentlicher Universitätsprofessor in der Gehaltsstufe 15 oder im Bezug der Dienstalterszulage zurückgelegt hat, sind auf das Erreichen der Gehaltsstufen 12 und 13 sowie der Dienstalterszulage in der neuen Verwendungsgruppe anzurechnen. Bezüglich der besoldungsrechtlichen Stellung ist ein Feststellungsbescheid zu erlassen.
+(12) Dem (Ordentlichen) Universitätsprofessor an einer Universität der Künste gebührt ab dem Zeitpunkt des vollständigen Wirksamwerdens der Bestimmungen des KUOG an der betreffenden Universität der Künste das Gehalt der Gehaltsstufe der Verwendungsgruppe „Universitätsprofessoren (§ 21 UOG 1993, § 22 KUOG)'', die betragsmäßig der zu diesem Zeitpunkt gebührenden Gehaltsstufe der Verwendungsgruppe der Ordentlichen Universitätsprofessoren entspricht. Der Vorrückungstermin bleibt unverändert.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR12116875","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 48a","id":"NOR12117392","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Gehalt der Universitäts(Hochschul)dozenten
-§ 48a. (1) Das Gehalt des Universitäts(Hochschul)dozenten (§ 154 Z 1 lit. b und Z 2 lit. b BDG 1979) beträgt:
+Gehalt der Universitätsdozenten
+§ 48a. (1) Das Gehalt des Universitätsdozenten (§ 154 Z 1 lit. b und Z 2 lit. b BDG 1979) beträgt:
 --------------------------------------------------------------------
 in der Gehaltsstufe Schilling
 --------------------------------------------------------------------
@@ -1273,19 +1275,20 @@ in der Gehaltsstufe Schilling
 16 54 844
 17 57 547
 18 60 250
-(2) Das Gehalt des Universitäts(Hochschul)dozenten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 2.
-(3) Bei der Überstellung eines Universitäts(Hochschul)assistenten mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitäts(Hochschul)dozent zurückgelegt hätte.
-(4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitäts(Hochschul)dozent zum Universitäts(Hochschul)dozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitäts(Hochschul)dozenten zunächst zum Universitäts(Hochschul)assistenten ernannt worden wäre.
+(2) Das Gehalt des Universitätsdozenten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 2.
+(3) Bei der Überstellung eines Universitätsassistenten mit der Lehrbefugnis als Universitätsdozent zum Universitätsdozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitätsdozent zurückgelegt hätte.
+(4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitätsdozent zum Universitätsdozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitätsdozenten zunächst zum Universitätsassistenten ernannt worden wäre.
+(5) Bei der Überstellung von Universitätsassistenten an einer Universität der Künste gemäß § 170 Abs. 4 BDG 1979 ist Abs. 3 anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12113283","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 49","id":"NOR12117393","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Gehalt der Universitäts(Hochschul)assistenten
-§ 49. (1) Auf das Gehalt des Universitäts(Hochschul)assistenten sind die Bestimmungen über das Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
-(2) Dem Universitäts(Hochschul)assistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. In diese Frist sind Zeiten einer tatsächlichen Verwendung als vollbeschäftigter Vertragsassistent zur Gänze und Zeiten als teilbeschäftigter Vertragsassistent zu 75% einzurechnen. Die Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
+**Gehalt der Universitätsassistenten**
+§ 49. (1) Auf das Gehalt des Universitätsassistenten sind die Bestimmungen über das Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
+(2) Dem Universitätsassistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitätsassistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. In diese Frist sind Zeiten einer tatsächlichen Verwendung als vollbeschäftigter Vertragsassistent zur Gänze und Zeiten als teilbeschäftigter Vertragsassistent zu 75% einzurechnen. Die Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitätsdozent (in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40020247","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49a","id":"NOR40020248","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Dienstzulage (Forschungszulage)
 § 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -1302,39 +1305,38 @@ Z 1 lit. c und Z 2 lit. c
 BDG 1979 ........................................... 10,91%.
 
 ## § 49b
-<!-- {"label":"§ 49b","id":"NOR12113285","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 49b","id":"NOR12117395","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Aufwandsentschädigung
-§ 49b. Dem Hochschullehrer gebührt eine Aufwandsentschädigung. Sie
-beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der
+§ 49b. Dem Universitätslehrer gebührt eine Aufwandsentschädigung.
+Sie beträgt in Hundertsätzen des Gehaltes der Gehaltsstufe 2 der
 Dienstklasse V der Beamten der Allgemeinen Verwaltung für
-1. Universitäts(Hochschul)professoren gemäß § 154
-Z 1 lit. a und Z 2 lit. a
-BDG 1979 sowie Universitäts(Hochschul)dozenten
-gemäß § 154 Z 1 lit. b und Z 2 lit. b ............ 4,00%,
-2. Universitäts(Hochschul)assistenten gemäß § 154
-Z 1 lit. c und Z 2 lit. c
-BDG 1979 ......................................... 3,50%.
+1. Universitätsprofessoren gemäß § 154 Z 1 lit. a
+und Z 2 lit. a BDG 1979 sowie
+Universitätsdozenten gemäß § 154 Z 1 lit. b
+und Z 2 lit. b ................................... 4,00%,
+2. Universitätsassistenten gemäß § 154
+Z 1 lit. c und Z 2 lit. c BDG 1979 ............... 3,50%.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12116876","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 50","id":"NOR12117396","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Dienstalterszulage
-§ 50. (1) Dem Universitäts(Hochschul)assistenten gebührt eine Dienstalterszulage gemäß § 56 Abs. 1.
-(2) Dem Universitäts(Hochschul)dozenten, dem Universitätsprofessor (§ 21 UOG 1993), dem Außerordentlichen Universitätsprofessor und dem Ordentlichen Universitäts(Hochschul)professor, der in seiner Verwendungsgruppe im Dienststand vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
-(3) Die Dienstalterszulage des Universitäts(Hochschul)dozenten und des Außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen.
-(4) Die Dienstalterszulage des Universitätsprofessors (§ 21 UOG 1993) und des Ordentlichen Universitäts(Hochschul)professors beträgt 7 631 S.
+§ 50. (1) Dem Universitätsassistenten gebührt eine Dienstalterszulage gemäß § 56 Abs. 1.
+(2) Dem Universitätsdozenten, dem Universitätsprofessor (§ 21 UOG 1993, § 22 KUOG), dem Außerordentlichen Universitätsprofessor und dem Ordentlichen Universitätsprofessor, der in seiner Verwendungsgruppe im Dienststand vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
+(3) Die Dienstalterszulage des Universitätsdozenten und des Außerordentlichen Universitätsprofessors gebührt im Ausmaß von eineinhalb Vorrückungsbeträgen.
+(4) Die Dienstalterszulage des Universitätsprofessors (§ 21 UOG 1993, § 22 KUOG) und des Ordentlichen Universitätsprofessors beträgt 7 631 S.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR12113287","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 50a","id":"NOR12117397","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Besondere Dienstalterszulage
-§ 50a. (1) Einem Universitätsprofessor (§ 21 UOG 1993) und einem Ordentlichen Universitäts(Hochschul)professor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten (Hochschulen) aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
+§ 50a. (1) Einem Universitätsprofessor (§ 21 UOG 1993, § 22 KUOG) und einem Ordentlichen Universitätsprofessor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten (Universitäten der Künste) aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
 (2) § 48 Abs. 3 und 5 ist auf die besondere Dienstalterszulage nicht anzuwenden.
 (3) Mit dem Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 in der bis 28. Februar 1998 geltenden Fassung zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12114568","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 51","id":"NOR12117398","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Kollegiengeldabgeltung an Universitäten
 § 51. (1) Universitätsprofessoren (§ 154 Z 1 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 1 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
@@ -1344,51 +1346,58 @@ Kollegiengeldabgeltung an Universitäten
 (5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 UOG 1993) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
 (6) Erfüllt der Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
 (7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
-(8) Alle Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität oder Hochschule künstlerischer Richtung sind in die Berechnung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Hochschule künstlerischer Richtung bestätigt worden ist.
-(9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Hochschule künstlerischer Richtung sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Hochschule künstlerischer Richtung bestätigt worden ist.
-(10) Werden einem Universitätsprofessor oder Universitätsdozenten von einer anderen Fakultät, Universität oder Hochschule künstlerischer Richtung Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitäts(Hochschul)professors bestimmt sind und überdies die gesamte Lehrtätigkeit des Universitätsprofessors über zwölf Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über zehn Semesterstunden hinausgeht.
+(8) Alle Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
+(9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
+(10) Werden einem Universitätsprofessor oder Universitätsdozenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des Universitätsprofessors über zwölf Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über zehn Semesterstunden hinausgeht.
 (11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12114569","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 51a","id":"NOR12117399","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Kollegiengeldabgeltung an Kunsthochschulen und an der
-Akademie der bildenden Künste
-§ 51a. (1) § 51 ist auf Ordentliche Hochschulprofessoren, die mit der Leitung einer Lehrkanzel an Kunsthochschulen oder mit der Leitung eines Institutes an der Akademie der bildenden Künste betraut sind, sowie auf Hochschuldozenten an den genannten Studieneinrichtungen anzuwenden.
-(2) § 51 in der bis zum Ablauf des 30. September 1997 geltenden Fassung ist auf Ordentliche Hochschulprofessoren, die mit der Leitung einer Meisterklasse oder einer Klasse künstlerischer Ausbildung an Kunsthochschulen oder mit der Leitung einer Meisterschule an der Akademie der bildenden Künste betraut sind, sowie auf Hochschuldozenten und Hochschulassistenten an den genannten Studieneinrichtungen mit folgender Maßgabe anzuwenden:
-1. An die Stelle der im § 51 Abs. 2 lit. a bis d angeführten
-Voraussetzungen tritt
----------------------------------------------------------------
-in lit. Die Erteilung des Einzelunterrichtes an ... Hörer
----------------------------------------------------------------
-a 10
-b 12
-c 15
-d 20
-- 2. Bei Mitwirkung eines Hochschulassistenten (§ 52 Abs. 1) vermindert sich die Kollegiengeldabgeltung des Leiters der genannten Studieneinrichtung um 50%.
-- 3. Die Verminderung gemäß § 51 Abs. 5 beträgt für jeden auf zehn fehlenden Hörer 15% des Grundbetrages.
-- 4. Bei Anwendung des § 51 Abs. 9 sind Kunsthochschulen und die Akademie der bildenden Künste in Wien wie Hochschulen ohne Fakultätsgliederung zu behandeln; den im § 51 Abs. 9 angeführten zehn Semesterstunden entspricht an den Klassen künstlerischer Ausbildung, Meisterklassen und Meisterschulen die unter Z 1 lit. d angeführte Zahl von Hörern. Für Lehrveranstaltungen, die von Ordentlichen Hochschulprofessoren außerhalb ihres Nominalfaches abgehalten werden, sind Lehraufträge (§ 22 AOG, BGBl. Nr. 25/1988, und § 9 Abs. 1 Z 4 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) zu erteilen. Diese Lehrveranstaltungen sind bei der Berechnung der Kollegiengeldabgeltung nicht zu berücksichtigen.
-- 5. Wird im Rahmen einer ergänzenden Lehrveranstaltung Ensembleunterricht erteilt, so ist für die Berechnung der Kollegiengeldabgeltung die Zahl der hiefür notwendigen Semesterstunden maßgebend.
-(3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Betrag von 60 741 S nicht überschritten werden.
+Kollegiengeldabgeltung an Universitäten der Künste
+§ 51a. (1) (Ordentlichen) Universitätsprofessoren (§ 154 Z 2 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 2 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach persönlich abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
+(2) Für die nachstehend angeführte tatsächlich geleistete Lehrtätigkeit gebührt folgende Kollegiengeldabgeltung:
+1. für 12 bis 13 Semesterstunden (§ 7 Abs. 3 UniStG) ... 18 029 S,
+2. für 14 bis 15 Semesterstunden ....................... 36 057 S,
+3. für 16 bis 17 Semesterstunden ....................... 43 268 S,
+4. für 18 bis 19 Semesterstunden ....................... 50 480 S,
+5. für 20 bis 21 Semesterstunden ....................... 57 691 S,
+6. für 22 bis 23 Semesterstunden ....................... 64 903 S,
+7. ab 24 Semesterstunden ............................... 72 114 S.
+Diese Beträge erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Studienjahr angestiegen ist.
+(3) Für eine Lehrtätigkeit von weniger als zwölf Semesterstunden gebührt keine Kollegiengeldabgeltung. Abs. 2 Z 7 ist auf Universitätsdozenten nicht anzuwenden.
+(4) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer mit der Lehrbefugnis für das gesamte Fach (§ 20 Abs. 2 Z 1 lit. a bis e KUOG, § 9 Abs. 1 Z 1 und 5 sowie Abs. 3 KH-OG, § 7 Z 1 AOG) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
+(5) Lehrveranstaltungen, die ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent nach seinem künstlerischen Gesamtkonzept gemeinsam mit einem Bundes- oder Vertragslehrer, Universitätsassistenten oder Lehrbeauftragten abhält, sind bei der Berechnung der Kollegiengeldabgeltung für diesen (Ordentlichen) Universitätsprofessor oder Universitätsdozenten nur im halben Stundenausmaß zu berücksichtigen.
+(6) Erfüllt der (Ordentliche) Universitätsprofessor oder der Universitätsdozent die von ihm übernommene bzw. die ihm übertragene Lehrtätigkeit nicht zur Gänze, so ist die Kollegiengeldabgeltung anteilig zu kürzen.
+(7) Bei ungleicher Verteilung der Lehrveranstaltungen auf die beiden Semester eines Studienjahres ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
+(8) Alle Lehrveranstaltungen eines (Ordentlichen) Universitätsprofessors an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Lehrveranstaltungen an einer anderen Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
+(9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität der Künste nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
+(10) Werden einem (Ordentlichen) Universitätsprofessor oder Universitätsdozenten von einer anderen Universität der Künste oder Universität Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des (Ordentlichen) Universitätsprofessors über 25 Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über 23 Semesterstunden hinausgeht.
+(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51a gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
+(12) Auf die Abgeltung der Lehrtätigkeit von (Ordentlichen) Universitätsprofessoren und Universitätsdozenten für Lehrveranstaltungen aus einem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach ist § 51 anzuwenden.
+(13) Hält ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent im Rahmen seiner Lehrbefugnis Lehrveranstaltungen sowohl aus einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach als auch aus einem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach ab, sind diese Lehrveranstaltungen je nach ihrer fachlichen Zugehörigkeit in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 und gemäß § 51 einzubeziehen.
+(14) Lehrveranstaltungen, mit deren Abhaltung ein für ein (Zentrales) künstlerisches Fach ernannter (Ordentlicher) Universitätsprofessor oder Universitätsdozent außerhalb seines Nominalfaches beauftragt wurde, sind je nach der fachlichen Zuordnung dieser Lehrveranstaltungen in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 oder gemäß § 51 einzubeziehen.
+(15) In den Fällen der Abs. 13 und 14 gebührt eine Kollegiengeldabgeltung gemäß Abs. 1 jedoch nur, wenn der Anteil der Lehrveranstaltungen aus dem (Zentralen) künstlerischen Fach mindestens zwölf Semesterstunden beträgt. In diesem Fall ist bezüglich der Abgeltung der Lehrveranstaltungen aus dem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach § 51 Abs. 4 zweiter Satz nicht anzuwenden.
+(16) Die Kollegiengeldabgeltungen gemäß Abs. 1 bis 10 und gemäß § 51 dürfen zusammen den Betrag von 72 114 S je Semester nicht übersteigen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12116877","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 52","id":"NOR12117400","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Abgeltung der Lehrtätigkeit der Universitäts(Hochschul)assistenten
-§ 52. (1) Dem Universitäts(Hochschul)assistenten, der auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5 und 7 BDG 1979 Lehrveranstaltungen im Ausmaß von mindestens zwei Semesterstunden abhält, gebührt für die Dauer dieses Semesters eine ruhegenußfähige Dienstzulage (Lehrzulage) von monatlich 4 100 S. Für den Anspruch auf diese Dienstzulage gelten sechs Monate als ein Semester. Die Ansprüche nach § 49 Abs. 2 werden hiedurch nicht berührt.
+Abgeltung der Lehrtätigkeit der Universitätsassistenten
+§ 52. (1) Dem Universitätsassistenten, der auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5 und 7 BDG 1979 Lehrveranstaltungen im Ausmaß von mindestens zwei Semesterstunden abhält, gebührt für die Dauer dieses Semesters eine ruhegenußfähige Dienstzulage (Lehrzulage) von monatlich 4 100 S. Für den Anspruch auf diese Dienstzulage gelten sechs Monate als ein Semester. Die Ansprüche nach § 49 Abs. 2 werden hiedurch nicht berührt.
 (2) Mit dieser Dienstzulage sind die ersten beiden Semesterstunden der Lehrtätigkeit gemäß § 180b Abs. 3 und 5 BDG 1979 abgegolten.
 (3) Für jede weitere auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5, 7 und 11 BDG 1979 abgehaltenen Semesterstunde gebührt eine Kollegiengeldabgeltung von 8 700 S je Semester.
-(3a) Hat ein Universitäts(Hochschul)assistent die ihm übertragenen Lehrveranstaltungen - allenfalls in Blockform - zur Gänze abgehalten, jedoch nicht während des gesamten diesem Semester zugeordneten Auszahlungszeitraums (Abs. 1) Anspruch auf Monatsbezüge, sind ausfallende Teile der Lehrzulage durch eine entsprechend höhere Kollegiengeldabgeltung gemäß Abs. 3 auszugleichen.
+(3a) Hat ein Universitätsassistent die ihm übertragenen Lehrveranstaltungen - allenfalls in Blockform - zur Gänze abgehalten, jedoch nicht während des gesamten diesem Semester zugeordneten Auszahlungszeitraums (Abs. 1) Anspruch auf Monatsbezüge, sind ausfallende Teile der Lehrzulage durch eine entsprechend höhere Kollegiengeldabgeltung gemäß Abs. 3 auszugleichen.
 (4) Für jede Semesterstunde einer Mitwirkung gemäß § 180b Abs. 2 BDG 1979 gebührt anstelle der Abgeltung gemäß Abs. 1 bis 3 eine Kollegiengeldabgeltung von 4 350 S je Semester.
 (5) Wird die Lehrtätigkeit gemäß § 180b BDG 1979 nicht zur Gänze persönlich ausgeübt, ist die Abgeltung gemäß Abs. 1 bis 4 anteilig zu kürzen.
 (6) Bei ungleicher Verteilung der Lehrtätigkeit auf die beiden Semester eines Studienjahres ist für die Berechnung der Abgeltungen gemäß Abs. 1 bis 4 vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
-(7) Werden einem Universitäts(Hochschul)assistenten von einer anderen Fakultät, Universität oder Hochschule künstlerischer Richtung Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitäts(Hochschul)assistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
+(7) Werden einem Universitätsassistenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitätsassistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12113290","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 53","id":"NOR12117401","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Amtszulagen
-§ 53 (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG an Universitäten sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären an Kunsthochschulen und an der Akademie der bildenden Künste in Wien gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
+§ 53. (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären gemäß KH-OG und AOG gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
 (2) Die Amtszulagengruppe richtet sich nach der Zahl der ordentlichen inskribierten Hörer des vorangegangenen Studienjahres auf Grund der Österreichischen Hochschulstatistik des Österreichischen Statistischen Zentralamtes.
 (3) Es werden zugewiesen
 ------------------------------------------------------------------
@@ -1412,7 +1421,7 @@ für den Rektor 130 000 105 000 85 000 70 000
 ------------------------------------------------------------------
 für den Dekan 70 000 60 000 45 000 30 000
 (5) Dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Stellvertreter des Dekans gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
-(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
+(6) Für Abteilungsleiter (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
 (7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
 (8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
 (9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
@@ -1444,10 +1453,10 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 (6) Personen, die am 1. Jänner 2000 nicht mehr dem Dienststand angehört haben, gebührt für Zeiträume im Kalenderjahr 1999, während derer sie die Anspruchsvoraussetzungen erfüllt haben, die Vergütung nach Abs. 1 nur auf Antrag.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12113294","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 54","id":"NOR12117403","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Abfertigung
-§ 54. (1) Dem Universitäts(Hochschul)assistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
+§ 54. (1) Dem Universitätsassistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
 (2) Die Abfertigung beträgt im Falle des
 1. § 175 BDG 1979 ............................ 6 Monatsbezüge,
 2. § 175 im Zusammenhang mit § 189 BDG 1979
@@ -1459,7 +1468,7 @@ ohne die
 Dienstzulage
 gemäß § 49 Abs. 2,
 3. § 177 BDG 1979 ............................ 10 Monatsbezüge.
-(3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
+(3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12116878","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
@@ -1596,7 +1605,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (12) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12116883","since":"1999-01-09","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 58","id":"NOR12117404","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1614,8 +1623,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 13. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
 - 14. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
 - 15. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
-- 16. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind,
-- 17. den zu Fachvorständen ernannten fachlichen Leitern von Universitätsinstituten.
+- 16. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
 (2) Die Dienstzulage beträgt zwei Drittel der Dienstzulage, die dem Inhaber der im Abs. 1 angeführten Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (3) Die Dienstzulage gemäß Abs. 2 erhöht sich um 12,5 vH
 - 1. für Abteilungsvorstände an Pädagogischen Akademien und Religionspädagogischen Akademien für den Studiengang für das Lehramt an Hauptschulen, die auch mit der Betreuung eines oder mehrerer anderer Studiengänge oder einer Übungsschule betraut sind,
@@ -1644,10 +1652,10 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) Die Dienstzulagen nach den Abs. 2 bis 7 und die Ergänzungszulage nach Abs. 8 sind für die Bemessung des Ruhegenusses anrechenbar. Im Falle des Abs. 7 ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12116886","since":"1999-01-09","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 59","id":"NOR12117406","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter an Kunsthochschulen (Kunsthochschul-Organisationsgesetz) sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 2 688 S.
+(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 2 688 S.
 (3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Unterrichtsgegenständen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
 - 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in Didaktik und Schulpraktischer Ausbildung sowie in ergänzenden Studienveranstaltungen,
@@ -3380,7 +3388,7 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
   - b) der Anspruch auf Fortzahlung gemäß Abs. 2 Z 3 in einer Weise geendet hat, die im Fall des Bezuges einer Ergänzungszulage nach der Abberufung gemäß Abs. 1 zum vorzeitigen Erlöschen der Ergänzungszulage geführt hätte.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12116917","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 114","id":"NOR12117433","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Maßnahmen für ehemals politisch Verfolgte
 § 114. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -3427,12 +3435,12 @@ Schilling
 18 - 19 740 19 193 - -
 19 - 20 418 20 062 16 988 15 838
 20 - - - 17 210 16 009
-3. Universitäts(Hochschul)professoren
+3. Universitätsprofessoren
 --------------------------------------------------------------------
 für
 ---------------------------------------------------
-in der Außerordentliche Ordentliche Universitäts-
-Gehaltsstufe Universitätsprofessoren (Hochschul)professoren
+in der Außerordentliche Ordentliche
+Gehaltsstufe Universitätsprofessoren Universitätsprofessoren
 ---------------------------------------------------
 Schilling
 --------------------------------------------------------------------
