@@ -92,18 +92,19 @@ language_status: "official"
 (2) Grundstücke werden durch Grundbuchsbeschluß oder im Zuge der Neuanlegung des Grundbuches neu gebildet oder gelöscht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12147436","since":"1969-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40050132","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
 **ABSCHNITT II**
 **Der Grenzkataster**
 § 8. Der nach Katastralgemeinden angelegte Grenzkataster ist bestimmt:
-- 1. zum verbindlichen Nachweis der Grenzen der Grundstücke und
-- 2. zur bloßen Ersichtlichmachung der Benützungsarten, Flächenausmaße und sonstiger Angaben zur leichteren Kenntlichmachung der Grundstücke.
+- 1. zum verbindlichen Nachweis der Grenzen der Grundstücke,
+- 2. zur Ersichtlichmachung der Benützungsarten, Flächenausmaße und sonstigen Angaben zur leichteren Kenntlichmachung der Grundstücke und
+- 3. zur Ersichtlichmachung der geocodierten (raumbezogenen) Adressen der Grundstücke und der darauf befindlichen Gebäude.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12147437","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 9","id":"NOR40050133","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
-§ 9. (1) Der Grenzkataster besteht aus dem technischen Operat und dem Grundstücksverzeichnis.
+§ 9. (1) Der Grenzkataster besteht aus dem technischen Operat (Abs. 2), dem Grundstücksverzeichnis (Abs. 3) und dem Adressregister (§ 9a). Er ist, soweit technisch möglich, automationsunterstützt zu führen (Grundstücksdatenbank).
 (2) Das technische Operat umfaßt
 - 1. die technischen Unterlagen zur Lagebestimmung der Festpunkte und der Grenzen der Grundstücke,
 - 2. die technischen Unterlagen für die Ersichtlichmachungen und
@@ -114,18 +115,54 @@ language_status: "official"
 - 3. dessen Gesamtflächenausmaß und das Flächenausmaß der einzelnen Benützungsabschnitte,
 - 4. die sonstigen Angaben zur leichteren Kenntlichmachung und
 - 5. die Eintragungen (§ 11).
-(4) Der Grenzkataster ist mit Hilfe der automationsunterstützten Datenverarbeitung (Grundstücksdatenbank) zu führen. Die näheren Vorschriften über die technische Ausstattung und den Umfang der Grundstücksdatenbank erläßt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung.
+(4) Die näheren Vorschriften über den Umfang und die technische Ausstattung der Grundstücksdatenbank hinsichtlich des technischen Operats und des Grundstücksverzeichnisses erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung. Hinsichtlich des Abs. 6 ist das Einvernehmen mit dem Bundeskanzler herzustellen.
 (5) Mit den Angaben des Grenzkatasters sind die Eintragungen des Grundbuches über die Eigentümer wiederzugeben.
+(6) Im Grenzkataster sind die Zählsprengel entsprechend der Mitteilung der Bundesanstalt Statistik Österreich wiederzugeben.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40050134","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+
+§ 9a. (1) Das Adressregister enthält alle geocodierten (raumbezogenen) Adressen von Grundstücken und Gebäuden, die von der örtlich zuständigen Gemeinde vergeben wurden.
+(2) Eine geocodierte Adresse enthält folgende Angaben:
+- 1. die Bezeichnung der Gemeinde,
+- 2. die Bezeichnung der Ortschaft,
+- 3. die Bezeichnung der angrenzenden Straße, wenn vorhanden,
+- 4. die Orientierungsnummer (Hausnummer, Konskriptionsnummer, ua.),
+- 5. die Katastralgemeinde und die Grundstücksnummer(n), auf die sich die Adresse bezieht,
+- 6. die repräsentative Koordinate im System der Landvermessung als räumliche Referenz der Adresse,
+- 7. die Postleitzahl und etwaige sonstige Bezeichnungen zum leichteren Auffinden der Adresse, wie Vulgo- und Hofnamen,
+- 8. die Eignung für Wohnzwecke,
+- 9. von der Gemeinde allenfalls gemachte sonstige Angaben und
+- 10. den vom Adressregister vergebenen Adresscode.
+(3) Für jedes Gebäude, das sich an einer gemäß Abs. 2 erfassten Adresse befindet, sind im Adressregister weiters folgende Angaben einzutragen:
+- 1. die Adressdaten des Gebäudes in Form einer näheren, insbesondere nummerischen Bezeichnung
+betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
+- 2. die repräsentative Koordinate im System der Landesvermessung als räumliche Referenz des Gebäudes,
+- 3. allfällige weitere Adressen, die von der Gemeinde für dieses Gebäude vergeben wurden,
+- 4. allfällige Eigenschaft als Gebäude im Sinne des § 2 Z 1 GWR-Gesetz, BGBl. I Nr. 9/2004,
+- 5. die Funktion(en) des Gebäudes gemäß der Verordnung des Bundesministers für Wirtschaft und Arbeit nach Abs. 4,
+- 6. allenfalls die Nutzung des Gebäudes nach den Vorgaben der Gemeinde,
+- 7. von der Gemeinde allenfalls gemachte sonstige Angaben, soweit sie nicht unter Z 8 oder 9 fallen,
+- 8. die Eignung für Wohnzwecke,
+- 9. allenfalls weitere Angaben für das Meldewesen und
+- 10. die vom Adressregister für das Gebäude vergebene Adressnummer.
+(4) Die näheren Vorschriften über die technische Ausstattung des Adressregisters und über Inhalt
+und Struktur der Angaben erlässt unter Bedachtnahme auf das Ziel möglichster Vollständigkeit und Richtigkeit der erfassten Adressen und unter Berücksichtigung des Erfordernisses der Wirtschaftlichkeit und des jeweiligen Standes der Wissenschaft und Technik der Bundesminister für Wirtschaft und Arbeit durch
+Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bundeskanzler und hinsichtlich des Abs. 2 Z 8 und Abs. 3 Z 8 und 9 das Einvernehmen mit dem Bundesminister für Inneres herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12147438","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 10","id":"NOR40050135","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
-§ 10. (1) Die Benützungsarten und deren Mindestausmaße sind im Anhang zu diesem Bundesgesetz festgelegt.
-(2) Weist ein Grundstück mehrere Benützungsarten auf, so sind diejenigen in den Grenzkataster einzutragen, deren Flächen das Mindestausmaß übersteigen. Alle übrigen Flächen sind der Benützungsart mit dem größten Flächenausmaß zuzurechnen. Wird auch dadurch das Mindestausmaß nicht erreicht, so ist diese Benützungsart einzutragen.
-(3) Die Änderung einer Benützungsart ist nur einzutragen, wenn
-- 1. das Grundstück nur eine Benützungsart aufweist,
-- 2. sie eine Änderung von Eintragungen nach Abs. 2 zur Folge hat oder
-- 3. der Unterschied zwischen dem bisherigen und dem neuen Flächenausmaß das Mindestausmaß übersteigt.
+§ 10. (1) Im Grenzkataster sind für Grundstücke unter Verwendung der in den Z 1 bis 8 festgelegten Bezeichnungen die Benützungsarten einzutragen:
+- 1. Bauflächen
+- 2. landwirtschaftlich genutzte Grundflächen
+- 3. Gärten
+- 4. Weingärten
+- 5. Alpen
+- 6. Wald
+- 7. Gewässer
+- 8. Sonstige
+(2) Der Bundesminister für Wirtschaft und Arbeit kann mit Verordnung Mindestflächen für auszuweisende Benützungsarten festlegen sowie eine weitere Unterteilung und nähere Beschreibung der in Abs. 1 genannten Benützungsarten vornehmen. Maßgeblich sind hiefür der jeweilige Stand von Wissenschaft und Technik sowie die Erfordernisse der Wirtschaftlichkeit und der Bedürfnisse von Verwaltung und Wirtschaft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12147439","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -148,16 +185,19 @@ language_status: "official"
 (3) Die Vereinigung ist vom Grundbuchsgericht auf Grund der Beurkundung vorzunehmen, wenn die im Abs. 1 Z. 2 angeführte Voraussetzung vorliegt. Bei Beurteilung dieser Frage haben Dienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12 Abs. 2 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39), außer Betracht zu bleiben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12147441","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 13","id":"NOR40050136","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
 § 13. (1) Ergibt sich, daß die Neuanlegung des Grenzkatasters oder eine in diesem enthaltene Einverleibung oder Anmerkung mit ihrer Grundlage nicht im Einklang steht oder fehlerhaft ist, so ist von Amts wegen oder auf Antrag des Eigentümers die Berichtigung mit Bescheid zu verfügen.
 (2) Die Einleitung eines Verfahrens nach Abs. 1 ist im Grenzkataster anzumerken. Die Anmerkung hat zur Folge, daß für die betroffenen Grundstücke die Angaben des Grenzkatasters nicht als verbindlicher Nachweis nach § 8 Z. 1 anzusehen sind und der Schutz des guten Glaubens nach § 49 ausgeschlossen ist.
 (3) Nach Eintritt der Rechtskraft des Bescheides nach Abs. 1 ist die Berichtigung vorzunehmen und die Anmerkung zu löschen.
+(4) Ändert sich das Festpunktfeld durch Anpassung an einen übergeordneten Bezugsrahmen oder ergibt sich im Zuge der Arbeiten gemäß § 1 Z 1 eine Änderung in den Unterlagen für die Festpunkte, so ist dies keine Berichtigung im Sinne des Abs. 1. Die Koordinaten der Grenzpunkte sowie die Geocodierungen der Adressen werden in diesem Fall von Amts wegen mit Verordnung des Bundesamts für Eich- und Vermessungswesen geändert.
+(5) Die Verordnung nach Abs. 4 ist im „Amtsblatt für das Vermessungswesen” kundzumachen.
+Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12158115","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 14","id":"NOR40050137","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
-§ 14. (1) Der Grenzkataster ist nach Maßgabe der Bestimmungen des Bundesgesetzes vom 18. Oktober 1978 über den Schutz personenbezogener Daten (Datenschutzgesetz), BGBl. Nr. 565/1978, öffentlich. Die §§ 11, 12, 25, 32 bis 34 und 47 Abs. 4 zweiter und dritter Satz des Datenschutzgesetzes sind auf den Grenzkataster nicht anzuwenden.
+§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der im § 9a Abs. 2 Z 8 und 9 und § 9a Abs. 3 Z 6, 7 und 8 enthaltenen melderelevanten Angaben.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
 (3) Die Einsicht hinsichtlich der in der Grundstücksdatenbank geführten Bestandteile des Grenzkatasters ist durch die Ausfertigung von Auszügen zu gewähren und erstreckt sich auch auf Angaben des Grenzkatasters, deren Führung anderen Vermessungsämtern obliegt. Auf Verlangen sind kurze Mitteilungen über Angaben des Grenzkatasters mündlich zu erteilen; statt dessen kann auch die Einsicht in Auszüge oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann befugt, in den Grenzkataster mittels automationsunterstützter Datenverarbeitung unmittelbar Einsicht zu nehmen.
@@ -411,7 +451,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke in Katastralgemeinden, in denen das teilweise Neuanlegungsverfahren eingeleitet ist, betroffen, die noch nicht im Grenzkataster enthalten sind, so sind überdies Zustimmungserklärungen der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke anzuschließen. Soweit solche Zustimmungserklärungen nicht zu erlangen waren, hat der Plan eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12147474","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 44","id":"NOR40050138","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
 **ABSCHNITT VI**
 **Mitwirkung der Grundeigentümer und der Behörden**
@@ -420,6 +460,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 2. Änderungen von Grenzen gemäß § 418 des allgemeinen bürgerlichen Gesetzbuches und
 - 3. die Beschädigung oder Zerstörung von Vermessungszeichen.
 (2) Die Gerichte sowie die sonstigen Behörden, Ämter und Dienststellen der Gebietskörperschaften sind verpflichtet, alle Wahrnehmungen oder ihnen zugekommenen Meldungen über Änderungen gemäß Abs. 1 sowie über Änderungen der Benützungsarten und deren Abgrenzungen dem Vermessungsamt mitzuteilen und ihnen zugekommene planliche Unterlagen hierüber zu übermitteln.
+(3) Die Gemeinden haben dem Adressregister die in § 9a Abs. 2 Z 1 bis 8 und die in § 9a Abs. 3 Z 1 bis 5 und 8 genannten Adressdaten zu melden; die in § 9a Abs. 2 Z 9 und in § 9a Abs. 3 Z 6, 7 und 9 bezeichneten Angaben können von den Gemeinden zusätzlich gemacht werden. Die Meldung hat jeweils umgehend nach der Vergabe oder Änderung einer Adresse im Sinne des § 9a Abs. 1 zu erfolgen. Für die Meldung ist die gemäß § 5 GWR-Gesetz unentgeltlich zur Verfügung gestellte Adress-GWR-Online-Applikation, beziehungsweise die darin enthaltene Datenschnittstelle zu verwenden. Durch die Meldung sind alle bundesgesetzlichen Meldepflichten der Gemeinden, die die bloße Zurverfügungsstellung von authentischen Adressdaten im Sinne des § 9a betrifft, erfüllt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12147475","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
@@ -431,22 +472,30 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Dem Grundbuchsgericht ist in angemessenen Zeitabständen eine Kopie der Katastralmappe zur Verwendung als Grundbuchsmappe zu übersenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12147476","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 46","id":"NOR40050139","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
-§ 46. Den Finanzämtern sind Auszüge aus dem Grundstücksverzeichnis im Wege der automationsunterstützten Datenverarbeitung zu übermitteln.
+§ 46. Den Finanzämtern sind Auszüge aus dem Grundstücksverzeichnis im Wege der automationsunterstützten Datenverarbeitung zu übermitteln. Diese Auszüge sind vor Übermittlung mit den wirtschaftlichen Einheiten des Grundbesitzes im Sinne des Bewertungsgesetzes 1955, BGBl. Nr. 148/1955, in der jeweils geltenden Fassung, zu verknüpfen, soweit diese von den Finanzämtern bekannt gegeben werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12147477","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
+<!-- {"label":"§ 47","id":"NOR40050140","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
 
 **ABSCHNITT VIII**
 **Verwaltungsabgaben und Kosten**
-§ 47. (1) Für die Ausstellung der in Abs. 2 Z 1 und 2 angeführten Auszüge, für Amtshandlungen nach Abs. 2 Z 3 und für die unmittelbare Einsicht gemäß § 14 Abs. 4 und 5 sind besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik entsprechend dem dadurch entstehenden Aufwand in Bauschbeträgen durch Verordnung festzusetzen sind. Die Bauschbeträge sind nach der für die Durchführung erforderlichen Zeit, nach der Zahl der erforderlichen Amtsorgane und nach den anfallenden durchschnittlichen Barauslagen und Kosten (Drucksorten, Material, Reisekosten, Postgebühren und Kosten der automationsunterstützten Datenverarbeitung) zu ermitteln. Ändert sich der so ermittelte Aufwand um mehr als 20 vH, ist eine Neufestsetzung der besonderen Verwaltungsabgaben vorzunehmen.
+§ 47. (1) Für die Ausstellung der in Abs. 2 Z 1 und 2 angeführten Auszüge und für Amtshandlungen nach Abs. 2 Z 3 sind besondere Verwaltungsabgaben zu entrichten, die vom Bundesminister für Wirtschaft und Arbeit entsprechend dem dadurch entstehenden Aufwand in Bauschbeträgen durch Verordnung festzusetzen sind. Die Bauschbeträge sind nach der für die Durchführung erforderlichen Zeit, nach der Zahl der erforderlichen Amtsorgane und nach den anfallenden durchschnittlichen Barauslagen und Kosten (Drucksorten, Material, Reisekosten, Postgebühren und Kosten der automationsunterstützten Datenverarbeitung) zu ermitteln. Ändert sich der so ermittelte Aufwand um mehr als 20 vH, ist eine Neufestsetzung der besonderen Verwaltungsabgaben vorzunehmen.
 (2) Auszüge und Amtshandlungen im Sinne des Abs. 1 sind
 - 1. Auszüge aus dem Grundstücksverzeichnis,
 - 2. Auszüge aus dem technischen Operat,
 - 3. Amtshandlungen nach den §§ 12 (auf Antrag des Eigentümers), 34, 38 Abs. 1 Z 1 (auf Antrag des Eigentümers), 39, 40 und 41.
 (3) Soweit das Grundbuch auf automationsunterstützte Datenverarbeitung umgestellt ist, sind auf Antrag auch Abschriften aus dem Hauptbuch und mit Ausnahme des Personenverzeichnisses aus den Hilfsverzeichnissen abzugeben. Hiefür sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik durch Verordnung festzusetzen sind und deren Höhe sich nach den für gleichartige Amtshandlungen der Grundbuchsgerichte festgesetzten Gerichtsgebühren richtet.
 (4) Auszüge gemäß Abs. 2 und Abschriften gemäß Abs. 3 sind nur auf Antrag amtlich zu beglaubigen. Auszüge und Abschriften, die nicht amtlich beglaubigt sind und im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, sind von den Stempelgebühren befreit.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40050144","since":"2004-03-01","amended_by":"BGBl. I Nr. 9/2004"} -->
+
+§ 47a. (Anm.: Abs. 1 tritt mit 1.1.2005 in Kraft)
+(2) Abfragen und Auszüge aus dem Adressregister, die über Abs. 1, erster Satz, hinausgehen, sowie die unmittelbare Einsicht in das technische Operat oder das Grundstücksverzeichnis gemäß § 14 Abs. 4 und 6 unterliegen einem Kostenersatz. Der Kostenersatz ist durch den Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen mit Verordnung entsprechend dem gemeinen Wert gemäß § 305 ABGB in Form von Bauschbeträgen festzulegen. Der Gemeindebund und der Städtebund sind vor Erlassung der Verordnung anzuhören.
+(Anm.: Abs. 3 tritt mit 1.1.2005 in Kraft)
+(4) Die auf Grund des Kostenersatzes nach Abs. 2 für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind nach Abzug des laufenden Aufwandes des Bundes für den Betrieb des Adressregisters den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im nachhinein zu überweisen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12147478","since":"1980-12-01","amended_by":"BGBl. Nr. 480/1980"} -->
@@ -556,22 +605,3 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 3 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs. 6 und 7, 39, 43 Abs. 3, 44 Abs. 2, 45, 47 Abs. 3 und 52 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 14 und 48 Abs. 1 im Einvernehmen mit dem Bundesminister für Landesverteidigung betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12147490","since":"1975-07-01"} -->
-
-**Anhang**
-(1) Benützungsarten gemäß § 10 Abs. 1 sind
-- 1. Bauflächen, das sind baulich genutzte Grundflächen und solche, die in ihrer überwiegenden Nutzung diesen dienen;
-- 2. landwirtschaftlich genutzte Grundflächen, das sind Äcker, Wiesen und Hutweiden;
-- 3. Gärten, das sind Grundflächen, die in gärtnerischer Nutzung stehen oder überwiegend Freizeit- oder Erholungszwecken dienen, soweit sie nicht unter Z. 1 fallen;
-- 4. Weingärten, das sind dem Weinbau dienende Grundflächen;
-- 5. Alpen, das sind Grundflächen, die alpwirtschaftlich genutzt werden;
-- 6. Wald, das sind Grundflächen, die der Waldkultur dienen;
-- 7. Gewässer, das sind Grundflächen, die der Aufnahme von fließendem oder stehendem Wasser dienen, einschließlich der unmittelbar anschließenden Böschungen und Dämme sowie Sümpfe und mit Schilfrohr bewachsene Grundflächen;
-- 8. sonstige.
-(2) Die Mindestausmaße gemäß § 10 Abs. 1 betragen
-- 1. bei Bauflächen 30 m2,
-- 2. bei Gärten gemäß Abs. 1 Z. 3, Weingärten und Gewässern 500 m2,
-- 3. bei landwirtschaftlich genutzten Grundflächen und bei den sonstigen Benützungsarten 1000 m2 und
-- 4. bei Alpen und Wald 2000 m2.
