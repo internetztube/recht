@@ -1799,6 +1799,17 @@ Unzucht mit Unmündigen
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 (3) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als zwei Jahre und ist keine der Folgen des Abs. 2 eingetreten, so ist der Täter nach Abs. 1 nicht zu bestrafen.
 
+## § 207a
+<!-- {"label":"§ 207a","id":"NOR12037728","since":"1994-10-01","amended_by":"BGBl. Nr. 622/1994"} -->
+
+Pornographische Darstellungen mit Unmündigen
+§ 207a. (1) Wer eine bildliche Darstellung einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier, deren Betrachtung nach den Umständen den Eindruck vermittelt, daß es bei ihrer Herstellung zu einer solchen geschlechtlichen Handlung gekommen ist,
+- 1. herstellt oder zum Zweck der Verbreitung einführt, befördert oder ausführt oder
+- 2. einem anderen anbietet, verschafft, überläßt, vorführt oder sonst zugänglich macht,
+ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer sich eine pornographische Darstellung mit Unmündigen (Abs. 1) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Der Täter ist nach Abs. 1 und 2 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12029757","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
