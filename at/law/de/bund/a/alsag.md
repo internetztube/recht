@@ -330,7 +330,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 | statt | 22 000 000,00 Euro | 300 000 000 S. |
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40013636","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 7","id":"NOR40016899","since":"2001-03-31","amended_by":"BGBl. I Nr. 27/2001"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -343,6 +343,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (5) Die §§ 2 Abs. 5 Z 1, 2 Abs. 7 und 2 Abs. 8b in der Fassung BGBl. I Nr. 96/1997 treten mit 1. Juli 1997 in Kraft.
 (6) § 2 Abs. 5 Z 7 und § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/1998 tritt mit 1. Jänner 1999 in Kraft.
 (7) § 2 Abs. 5 Z 1 und 2, § 2 Abs. 8b und 15, § 3 Abs. 1 Z 1 und Abs. 3, § 6 Abs. 1 bis 6, § 8, § 9 Abs. 2a, § 9a Abs. 1, § 10 Abs. 1 Z 3, § 12 Abs. 4, § 22 Abs. 1, § 25 und die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(8)
+- 1. § 2 Abs. 5 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 tritt mit 1. Jänner 2001 in Kraft.
+- 2. §§ 3 Abs. 2 und 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2001 treten mit 1. April 2001 in Kraft.
+- 3. § 2 Abs. 5 Z 4 tritt mit dem Ablauf des 31. Dezember 2006 außer Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
