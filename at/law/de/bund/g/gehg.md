@@ -3451,6 +3451,15 @@ gestellt werden.
 - 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
 
+## § 113a
+<!-- {"label":"§ 113a","id":"NOR12111242","since":"1995-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
+
+Nebengebühren
+(1) (Anm.: tritt mit 1. 6. 1996 in Kraft)
+(2) (Anm.: tritt mit 1. 6. 1996 in Kraft)
+(3) (Anm.: tritt mit 1. 6. 1996 in Kraft)
+(4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12110204","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
