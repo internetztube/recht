@@ -624,6 +624,20 @@ Autonome Geschäftsordnung
 § 88. (1) Zur Überprüfung der Verwaltung und Gebarung des Zentralbetriebsratsfonds hat die Betriebsräteversammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Zentralbetriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung einer Zentralbetriebsratsumlage zu erfolgen.
 (2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Wiederwahl ist zulässig.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR12097061","since":"1990-07-01","amended_by":"BGBl. Nr. 282/1990"} -->
+
+3. HAUPTSTÜCK
+BEFUGNISSE DER ARBEITNEHMERSCHAFT
+Abschnitt 1
+Allgemeine Befugnisse
+Überwachung
+§ 89. Der Betriebsrat hat das Recht, die Einhaltung der die Arbeitnehmer des Betriebes betreffenden Rechtsvorschriften zu überwachen. Insbesondere stehen ihm folgende Befugnisse zu:
+- 1. Der Betriebsrat ist berechtigt, in die vom Betrieb geführten Aufzeichnungen über die Bezüge der Arbeitnehmer und die zur Berechnung dieser Bezüge erforderlichen Unterlagen Einsicht zu nehmen, sie zu überprüfen und die Auszahlung zu kontrollieren. Dies gilt auch für andere die Arbeitnehmer betreffenden Aufzeichnungen, deren Führung durch Rechtsvorschriften vorgesehen ist;
+- 2. der Betriebsrat hat die Einhaltung der für den Betrieb geltenden Kollektivverträge, der Betriebsvereinbarungen und sonstiger arbeitsrechtlicher Vereinbarungen zu überwachen. Er hat darauf zu achten, daß die für den Betrieb geltenden Kollektivverträge im Betrieb aufgelegt (§ 15) und die Betriebsvereinbarungen angeschlagen oder aufgelegt (§ 30 Abs. 1) werden. Das gleiche gilt für Rechtsvorschriften, deren Auflage oder Aushang im Betrieb in anderen Gesetzen vorgeschrieben ist;
+- 3. der Betriebsrat hat die Durchführung und Einhaltung der Vorschriften über den Arbeitnehmerschutz, über die Sozialversicherung, über eine allfällige betriebliche Altersversorgung einschließlich der Wertpapierdeckung für Pensionszusagen (§ 14 Abs. 7 Z 7 EStG 1988) sowie über die Berufsausbildung zu überwachen. Zu diesem Zweck kann der Betriebsrat die betrieblichen Räumlichkeiten, Anlagen und Arbeitsplätze besichtigen. Der Betriebsinhaber hat den Betriebsrat von jedem Arbeitsunfall unverzüglich in Kenntnis zu setzen. Betriebsbesichtigungen im Zuge behördlicher Verfahren, durch die Interessen der Arbeitnehmerschaft (§ 38) des Betriebes (Unternehmens) berührt werden, sowie Betriebsbesichtigungen, die von den zur Überwachung der Arbeitnehmerschutzvorschriften berufenen Organen oder die mit deren Beteiligung durchgeführt werden, ist der Betriebsrat beizuziehen. Der Betriebsinhaber hat den Betriebsrat von einer anberaumten Verhandlung sowie von der Ankunft eines behördlichen Organs in diesen Fällen unverzüglich zu verständigen;
+- 4. werden im Betrieb Personalakten geführt, so ist dem Betriebsrat bei Einverständnis des Arbeitnehmers Einsicht in dessen Personalakten zu gewähren.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12097062","since":"1974-07-01"} -->
 
@@ -633,6 +647,14 @@ Autonome Geschäftsordnung
 - 2. Vorschläge zur Verbesserung der Arbeitsbedingungen, der betrieblichen Ausbildung, zur Verhütung von Unfällen und Berufskrankheiten sowie zur menschengerechten Arbeitsgestaltung zu erstatten;
 - 3. sonstige Maßnahmen zugunsten der Arbeitnehmer des Betriebes zu beantragen.
 (2) Der Betriebsinhaber ist verpflichtet, den Betriebsrat auf dessen Verlangen in allen Angelegenheiten, die die Interessen der Arbeitnehmer des Betriebes berühren, anzuhören.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12097063","since":"1990-07-01","amended_by":"BGBl. Nr. 282/1990"} -->
+
+**Allgemeine Information**
+§ 91. (1) Der Betriebsinhaber ist verpflichtet, dem Betriebsrat über alle Angelegenheiten, welche die wirtschaftlichen, sozialen, gesundheitlichen oder kulturellen Interessen der Arbeitnehmer des Betriebes berühren, Auskunft zu erteilen.
+(2) Der Betriebsinhaber hat dem Betriebsrat Mitteilung zu machen, welche Arten von personenbezogenen Arbeitnehmerdaten er automationsunterstützt aufzeichnet und welche Verarbeitungen und Übermittlungen er vorsieht. Dem Betriebsrat ist auf Verlangen die Überprüfung der Grundlagen für die Verarbeitung und Übermittlung zu ermöglichen. Sofern sich nicht aus § 89 oder anderen Rechtsvorschriften ein unbeschränktes Einsichtsrecht des Betriebsrates ergibt, ist zur Einsicht in die Daten einzelner Arbeitnehmer deren Zustimmung erforderlich.
+(3) Wurde eine Betriebsvereinbarung gemäß § 97 Abs. 1 Z 18a abgeschlossen, so hat der Betriebsinhaber dem Betriebsrat den Prüfbericht oder dessen Kurzfassung (§ 21 Abs. 6 Pensionskassengesetz) und den Rechenschaftsbericht (§ 30 Abs. 5 Pensionskassengesetz) unverzüglich nach Einlagen von der Pensionskasse zu übermitteln.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12097064","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
