@@ -61,7 +61,7 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017987","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40022456","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -74,7 +74,11 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
   - a) sonstige Erwerbstätigkeiten ausüben, oder
   - b) eine Pension nach diesem oder einem anderen Bundesgesetz, einen Ruhe- oder Versorgungsgenuß, Kranken- oder Wochengeld, Karenzgeld nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, oder Geldleistungen nach dem AlVG 1977, BGBl. Nr. 609, beziehen;
 dies gilt nicht für Personen, die eine Erklärung gemäß § 2 Abs. 1 Z 4 zweiter Satz abgegeben haben;
-- 7. auf Antrag Personen gemäß § 2 Abs. 1 Z 1, die glaubhaft machen, daß ihre Umsätze die Umsatzgrenze des § 6 Abs. 1 Z 27 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663, und ihre Einkünfte aus dieser Tätigkeit jährlich das Zwölffache des Betrages nach § 25 Abs. 4 Z 2 lit. b nicht übersteigen. Treffen diese Voraussetzungen nach Ablauf des Kalenderjahres, für das sie glaubhaft gemacht wurden, tatsächlich nicht zu, ist der Wegfall der Ausnahme von der Pflichtversicherung im nachhinein festzustellen. Ein Antrag kann nur von Personen gestellt werden, die innerhalb der letzten 60 Kalendermonate nicht mehr als zwölf Kalendermonate nach diesem Bundesgesetz pflichtversichert waren oder die das 65. Lebensjahr vollendet haben.
+- 7. auf Antrag Personen gemäß § 2 Abs. 1 Z 1 oder § 2 Abs. 2 FSVG, die glaubhaft machen, daß ihre Umsätze die Umsatzgrenze des § 6 Abs. 1 Z 27 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663, und ihre Einkünfte aus dieser Tätigkeit jährlich das Zwölffache des Betrages nach § 25 Abs. 4 Z 2 lit. b nicht übersteigen. Treffen diese Voraussetzungen nach Ablauf des Kalenderjahres, für das sie glaubhaft gemacht wurden, tatsächlich nicht zu, ist der Wegfall der Ausnahme von der Pflichtversicherung im nachhinein festzustellen. Ein Antrag kann nur von einer Person gestellt werden,
+  - a) die innerhalb der letzten 60 Kalendermonate nicht mehr als zwölf Kalendermonate nach diesem Bundesgesetz pflichtversichert war oder
+  - b) die das 65. Lebensjahr vollendet hat oder
+  - c) die das 57. Lebensjahr vollendet und innerhalb der letzten fünf Kalenderjahre vor der Antragstellung die im ersten Satz genannten Voraussetzungen erfüllt hat.
+Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag gestellt und die Voraussetzungen glaubhaft gemacht werden, ein. Wird die Ausnahme im Kalenderjahr rückwirkend geltend gemacht, so beginnt sie mit dem Ersten des Kalendermonates, der auf die Antragstellung folgt, sofern im Kalenderjahr bereits Leistungen aus der Kranken- oder Pensionsversicherung bezogen wurden.
 (2) Von der Pflichtversicherung in der Krankenversicherung sind überdies ausgenommen:
 - 1. Personen, die nach § 2 Abs. 1 Z 4 pflichtversichert sind, für die Dauer einer Selbstversicherung nach § 16 ASVG; diese Ausnahme besteht längstens bis zum Beginn des Leistungsanspruches nach § 54;
 - 2. die Bezieher einer Pension nach diesem Bundesgesetz,
@@ -402,7 +406,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40017988","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40022458","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -412,12 +416,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 13 789 S (Anm. 1). Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 oder § 3 Abs. 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 789 S (Anm. 1) der in Z 2 lit. a genannte Betrag;
+- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 13 789 S (Anm. 1). Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 789 S(Anm. 1) der in Z 2 lit. a genannte Betrag;
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 7 400 S;
   - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 3 830 S (Anm. 2);
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 7 400 S.
-Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
+Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
 (7) Vorläufige Beitragsgrundlagen gemäß § 25a, die gemäß Abs. 6 zum Stichtag (§ 113 Abs. 2) noch nicht nachbemessen sind, gelten als Beitragsgrundlagen gemäß Abs. 2.
@@ -433,14 +437,14 @@ für 2000: 3 977 S
 für 2001: 4 076 S)
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12116018","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 25a","id":"NOR40022460","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Vorläufige Beitragsgrundlage**
 § 25a. (1) Die vorläufige monatliche Beitragsgrundlage ist
 - 1. wenn eine Pflichtversicherung nach diesem Bundesgesetz im drittvorangegangenen Kalenderjahr nicht bestanden hat,
   - a) für die gemäß § 2 Abs. 1 Z 1 bis 3 Pflichtversicherten die monatliche Beitragsgrundlage gemäß § 25 Abs. 4 Z 1; § 25 Abs. 4 Z 1 letzter Satz ist anzuwenden;
   - b) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die im § 25 Abs. 4 Z 2 genannten Beträge;
-bestehen in einem Kalendermonat Pflichtversicherungen gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 und § 2 Abs. 1 Z 4, so ist die Beitragsgrundlage gemäß lit. a anzuwenden;
+bestehen in einem Kalendermonat Pflichtversicherungen gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, so ist die Beitragsgrundlage gemäß lit. a anzuwenden;
 - 2. in allen anderen Fällen die Summe der gemäß § 25 Abs. 2 für das drittvorangegangene Kalenderjahr festgestellten Beitragsgrundlagen, geteilt durch die Zahl der Beitragsmonate der Pflichtversicherung in diesem Kalenderjahr, vervielfacht mit dem Produkt aus der Aufwertungszahl (§ 47) des Kalenderjahres, in das der Beitragsmonat (§ 25 Abs. 10) fällt, und aus den Aufwertungszahlen der beiden vorangegangenen Kalenderjahre. Dieser Betrag ist auf volle Schilling zu runden. Konnte die Beitragsgrundlage gemäß § 25 für das drittvorangegangene Kalenderjahr noch nicht festgestellt werden, weil der für die Beitragsbemessung maßgebende Einkommensteuerbescheid oder Einkommensnachweis noch nicht vorliegt, sind die Beitragsgrundlagen des Kalenderjahres heranzuziehen, in dem die Beitragsbemessung gemäß § 25 Abs. 6 erfolgt ist. Bei der Vervielfachung ist das Produkt der Aufwertungszahlen entsprechend zu ergänzen.
 Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Beträge nicht unter- oder überschreiten.
 (2) Der gemäß Abs. 1 ermittelte Betrag ist zum Zweck der Feststellung der Beiträge um 9,3% zu erhöhen und auf volle Schilling zu runden. Dies gilt insoweit nicht, als dadurch die vorläufige Beitragsgrundlage den in § 25 Abs. 5 genannten Betrag überschreiten würde.
@@ -462,14 +466,13 @@ Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Betr�
 (5) Erreicht in den Fällen des Abs. 3 Z 2 und 3 die Summe aus der Beitragsgrundlage nach diesem Bundesgesetz gemäß § 25 Abs. 2, aus der Beitragsgrundlage nach dem Freiberuflichen Sozialversicherungsgesetz und aus dem Teil der Jahresbeitragsgrundlage für Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz, der auf einen Beitragsmonat der Pflichtversicherung entfällt, nicht den in Betracht kommenden Betrag gemäß § 25 Abs. 4, so sind die Beitragsgrundlage nach diesem Bundesgesetz gemäß § 25 Abs. 2 und die Beitragsgrundlage nach dem Freiberuflichen Sozialversicherungsgesetz verhältnismäßig entsprechend dem Anteil der maßgeblichen Einkünfte aus diesen versicherungspflichtigen Erwerbstätigkeiten soweit zu erhöhen, bis die Summe aller Beitragsgrundlagen den in Betracht kommenden Betrag gemäß § 25 Abs. 4 ergibt. Für die Ermittlung dieser Erhöhung ist der Betrag gemäß § 25 Abs. 4 heranzuziehen, wenn er auch nur in einer der beteiligten Versicherungen anzuwenden war. Beitragsgrundlage nach diesem Bundesgesetz und nach dem Freiberuflichen Sozialversicherungsgesetz ist der anteilsmäßig erhöhte Betrag.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40017989","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40022462","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Beiträge zur Pflichtversicherung**
-§ 27. (1) Die Pflichtversicherten
-- 1. gemäß § 2 Abs. 1 Z 1 bis 4 haben für die Dauer der Pflichtversicherung als Beitrag in der Krankenversicherung 8,4%,
-- 2. gemäß § 2 Abs. 1 haben für die Dauer der Pflichtversicherung als Beitrag in der Pensionsversicherung 15%,
-(Anm.: Z 3 aufgehoben durch VfGH, BGBl. I Nr. 65/2000)
-der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, so ist der Beitragssatz gemäß § 27 Abs. 1 Z 2 anzuwenden. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
+§ 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
+- 1. als Beitrag in der Krankenversicherung 8,4%,
+- 2. als Beitrag in der Pensionsversicherung 15%
+der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
 (3) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
 (4) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
@@ -664,10 +667,11 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 42. Die Bestimmungen über Eintreibung und Sicherung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12098518","since":"1990-07-01","amended_by":"BGBl. Nr. 295/1990"} -->
+<!-- {"label":"§ 43","id":"NOR40022464","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Verwendung der Mittel**
-§ 43. Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+§ 43. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+(2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12098519","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -797,7 +801,7 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden. Ansprüche auf Leistungen aus der Krankenversicherung auf Grund einer Pflichtversicherung gemäß § 2 Abs. 1 Z 4 entstehen frühestens mit der Erstattung der Meldung.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12115464","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 55","id":"NOR40022466","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Anfall der Leistungen**
 § 55. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 54) an.
@@ -805,7 +809,7 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 - 1. Hinterbliebenenpensionen fallen mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, wenn der Antrag binnen sechs Monaten nach Eintritt des Versicherungsfalles gestellt wird. Wird ein Antrag auf Waisenpension nicht fristgerecht gestellt, so fällt die Waisenpension mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, sofern der Antrag längstens bis zum Ablauf von sechs Monaten nach dem Eintritt der Volljährigkeit der Waise gestellt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension erst mit dem Tag der Antragstellung an. Die Antragsfrist verlängert sich bei Waisenpensionsberechtigten um die Dauer eines Verfahrens zur Feststellung der Vaterschaft bzw. zur Bestellung des Vormundes und beginnt bei Waisenpensionsberechtigten, die erst nach dem Eintritt des Versicherungsfalles geboren werden, mit dem Tag der Geburt. Bei nachträglicher amtlicher Feststellung des Todestages beginnt die Antragsfrist erst mit dem Zeitpunkt dieser Feststellung. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenpension nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenpension bzw. Waisenrente nach beiden Elternteilen und gilt für den Versicherungsträger nach diesem Bundesgesetz sowie für alle Träger der gesetzlichen Unfallversicherung oder Pensionsversicherung nach einem anderen Bundesgesetz.
 - 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit ist
   - a) bei einer Erwerbsunfähigkeit gemäß § 133 Abs. 1 zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit,
-  - b) bei einer Erwerbsunfähigkeit gemäß § 133 Abs. 2 zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit, die für die Beurteilung der Erwerbsunfähigkeit maßgeblich war,
+  - b) bei einer Erwerbsunfähigkeit gemäß § 133 Abs. 2 und 3 zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit, die für die Beurteilung der Erwerbsunfähigkeit maßgeblich war,
 erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 gemäß § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (Anm.: Abs. 3 aufgehoben durch Art. I Z 13, BGBl. Nr. 610/1987)
 (4) Entfällt für eine Leistung auf Grund der Bestimmung des § 120 Abs. 2 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
@@ -962,7 +966,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 591/1983)
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12098549","since":"1996-01-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 72","id":"NOR40022468","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Auszahlung der Leistungen**
 § 72. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
@@ -970,6 +974,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (3) Alle Pensionszahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
 (4) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können Pensionen zurückgehalten werden.
 (5) Die Pensionen und das Übergangsgeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
+(6) Der Versicherungsträger kann sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12098550","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1010,7 +1015,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Der Anspruch auf Kostenersatz gemäß § 85 Abs. 2 lit. b und c sowie auf Pflegekostenzuschuß gemäß § 98a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12098555","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 78","id":"NOR40022470","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -1027,7 +1032,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 - 1. Maßnahmen zur Festigung der Gesundheit (§ 100) und
 - 2. Maßnahmen zur Krankheitsverhütung (§ 101)
 gewährt werden.
-(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
@@ -1076,7 +1081,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft und bei Bezug von Teilzeitbeihilfe bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40017994","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 83","id":"NOR40022474","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1095,7 +1100,8 @@ Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Ki
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
-  - b) erwerbslos sind.
+  - b) erwerbslos sind;
+- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
 (6) Eine im Abs. 2 Z 1 sowie Abs. 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
@@ -1104,7 +1110,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(7) Eine im Abs. 2 Z 1 sowie Abs. 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(7) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß eine mit dem (der) Versicherten nicht verwandte bzw. nicht verschwägerte andersgeschlechtliche Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, den im Abs. 2 genannten Angehörigen gleichgestellt wird, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
@@ -1137,7 +1143,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 3. deren Beitragsschuld gemäß § 35 Abs. 7 gestundet ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40017996","since":"2001-04-18","amended_by":"BGBl. I Nr. 35/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40022475","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Kostenbeteiligung**
 § 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20% von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen, skelettierte Metallprothesen und Vollmetallkronen an Klammerzähnen bei Teilprothesen anstelle der 20%igen Kostenbeteiligung höhere Zuzahlungen durch den Versicherten vorsehen.
@@ -1149,7 +1155,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - b) bei anzeigepflichtigen übertragbaren Krankheiten;
 - c) bei Dialysebehandlungen infolge Nierenerkrankungen;
 - d) bei der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit gemäß § 80 Abs. 2;
-- e) bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6.
+- e) bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6, ausgenommen Kieferregulierungen.
 (6) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen,
 - a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 15 S nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vom Hauptverband der österreichischen Sozialversicherungsträger abgeschlossene vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
@@ -1165,12 +1171,12 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 (2) Hat ein Versicherter im Falle der Anstaltspflege Anspruch auf Leistungen gemäß § 96 Abs. 2, so sind diese Leistungen, soweit sie im Falle der Inanspruchnahme eines anderen Krankenversicherungsträgers über das Ausmaß der von diesem Versicherungsträger zu erbringenden Leistung hinausgehen, vom Versicherungsträger zusätzlich zu gewähren.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12098565","since":"1979-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40022478","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **2. Unterabschnitt**
 **Leistungen der Krankenversicherung im besonderen**
 **Jugendlichenuntersuchungen**
-§ 88. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+§ 88. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
@@ -1203,17 +1209,17 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12098569","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 91","id":"NOR40022479","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Ärztliche Hilfe**
-§ 91. (1) Ärztliche Hilfe wird durch freiberuflich tätige Ärzte oder durch Ärzte in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 3c des Ärztegesetzes 1984) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+§ 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
 - 1. eine auf Grund ärztlicher Verschreibung erforderliche
   - a) physiotherapeutische,
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
 - 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat.
 (2) Besondere Untersuchungen, ambulant durchzuführende Operationen und Behandlungen sowie physikalische Heilbehandlung werden auch durch Krankenanstalten, die durch Landesfonds finanziert werden (landesfondsfinanzierte Krankenanstalten) und Kuranstalten gewährt.
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
@@ -1253,13 +1259,13 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (10) Die Leistung bestimmt sich im einzelnen im Rahmen der durch Gesetz und Satzung festgesetzten Höchstbeträge nach Maßgabe der bestehenden Verträge mit den entsprechenden Vertragspartnern oder nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12098572","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 94","id":"NOR40022481","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 94. (1) Pflichtleistungen sind
 - 1. Zahnbehandlung, und zwar chirurgische und konservierende Zahnbehandlung sowie Kieferregulierungen, soweit sie zur Verhütung von Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind;
 - 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten.
-(2) Zahnbehandlung und Zahnersatz sind durch Ärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Dentisten, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
+(2) Zahnbehandlung und Zahnersatz sind durch niedergelassene Ärzte oder Gruppenpraxen, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Dentisten, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
 ## § 95
@@ -2295,16 +2301,15 @@ Anm. 5: für 2001: 5 599 S
 Anm. 6: für 2001: 898 S)
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12098648","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 151","id":"NOR40022488","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 151. (1) Bei Anwendung des § 149 sind Unterhaltsansprüche des Pensionsberechtigten gegen
-- a) den Ehegatten (die Ehegattin), sofern er (sie) mit dem Pensionsberechtigten nicht im gemeinsamen Haushalt lebt,
-- b) den geschiedenen Ehegatten (die geschiedene Ehegattin),
+(Anm.: lit. a und b aufgehoben durch BGBl. I Nr. 100/2001)
 - c) die Eltern, sofern sie mit dem Pensionsberechtigten im gemeinsamen Haushalt leben,
-gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. a 25 vH und in den Fällen der lit. b und c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 150 Abs. 1 lit. b unterschreitet.
+gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 150 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
-(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen in den Fällen des Abs. 1 lit. a und b nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage (§ 48 Abs. 3) beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
+(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage (§ 48 Abs. 3) beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
 (4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 149 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage (§ 48 Abs. 3) anzunehmen.
 (5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens zehn Jahre vor dem Stichtag abgegeben wurde.
 
@@ -2709,13 +2714,13 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12098691","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 193","id":"NOR40022489","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
-§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
-- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten betreffen, insbesondere die abzuschließenden Gesamtverträge, zu beraten hat;
-- 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
+§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
+- 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
 - 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
@@ -2922,7 +2927,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12098708","since":"1994-01-01","amended_by":"BGBl. Nr. 21/1994"} -->
+<!-- {"label":"§ 210","id":"NOR40022490","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 210. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -2932,7 +2937,8 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
 - 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
 - 6. der Abschluß von Verträgen mit den im Dritten Teil dieses Bundesgesetzes bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 44 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds.
+- 7. die Erlassung von Richtlinien gemäß § 44 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds;
+- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, nach § 43 Abs. 2.
 (2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
 (3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
 
@@ -3069,10 +3075,10 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 218a
-<!-- {"label":"§ 218a","id":"NOR12098722","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 218a","id":"NOR40022491","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 43 Abs. 2.
 
 ## § 219
 <!-- {"label":"§ 219","id":"NOR12116073","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -3820,11 +3826,11 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 (28) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40003696","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 274","id":"NOR40022497","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt II des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt II der 22. Novelle)**
 § 274. (1) Die §§ 4 Abs. 2 Z 6, 6 Abs. 1 Z 5, 35b, 36 Abs. 1 und 102 Abs. 5 treten mit 1. Jänner 2000 in Kraft.
-(1a) § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2002 in Kraft.
+(1a) § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2003 in Kraft.
 (2) Der § 4 Abs. 2 Z 1, 3 bis 5, 7 und 8 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (3) Bezieher einer Pension (Übergangspension) nach diesem Bundesgesetz, die am 31. Dezember 1999 gemäß § 4 Abs. 2 Z 1 oder 3 bis 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war. Für die Dauer der Ausnahme ist § 102 Abs. 5 in der am 31. Dezember 1999 geltenden Fassung weiter anzuwenden.
 (4) Versicherte gemäß § 2 Abs. 1, die ab 1. Jänner 2000 durch die Aufhebung des § 4 Abs. 2 Z 1, 3 bis 5, 7 und 8 der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz unterliegen, haben in der Krankenversicherung im Jahre
@@ -3897,26 +3903,12 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) Als Gesamtpensionseinkommen im Sinne des Abs. 1 gilt die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12117251","since":"1999-06-25","amended_by":"BGBl. I Nr. 86/1999"} -->
+<!-- {"label":"§ 279","id":"NOR40022498","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 86/1999**
 § 279. (1) § 5 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/1999 tritt rückwirkend mit 1. Jänner 1998 in Kraft.
 (2) § 273 Abs. 4 tritt rückwirkend mit Ablauf des 31. Dezember 1997 außer Kraft.
-(3) Abweichend von § 27 Abs. 1 Z 3 haben die im § 3 Abs. 3 in der am 31. Dezember 1999 geltenden Fassung genannten Personen, die ab 1. Jänner 2000 gemäß § 2 Abs. 1 Z 4 in der Pensionsversicherung pflichtversichert sind, als Beitrag in den Jahren 2000 bis 2002 14,5%, im Jahr
-2003 14,75%
-2004 15%
-2005 15,5%
-2006 16%
-2007 16,5%
-2008 17%
-2009 17,5%
-2010 18%
-2011 18,5%
-2012 19%
-2013 19,5%
-2014 20% und ab dem Jahr
-2015 20,25%
-der Beitragsgrundlage zu leisten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 100/2001)
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR12117769","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
@@ -3927,13 +3919,13 @@ der Beitragsgrundlage zu leisten.
 (3) § 46 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40003698","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 281","id":"NOR40022499","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 175/1999 (24. Novelle)**
 § 281. (1) Es treten in Kraft:
 - 1. mit 1. Juli 1999 der 5. Unterabschnitt des Abschnittes II des Ersten Teiles und § 229e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
 - 2. mit 1. Jänner 2000 die §§ 26 Überschrift, Abs. 3 und 5, 85 Abs. 3 sowie 86 Abs. 5 lit. d und e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
-- 3. mit 1. Jänner 2002 § 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
+- 3. mit 1. Jänner 2003 § 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
 (2) Für den Fall, daß
 - 1. die Mitglieder einer der im § 3 Abs. 3 Z 1 und Z 3 genannten Berufsgruppen,
 - 2. die Mitglieder einer der im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, genannten Berufsgruppen und
@@ -3944,7 +3936,7 @@ ab dem 1. Jänner 2000 in der Kranken- und Pensionsversicherung nach diesem Bund
 (4a) Die im § 3 Abs. 3 Z 4 in der am 31. Dezember 1999 geltenden Fassung genannten freiberuflich tätigen bildenden Künstler sind bis zum Ablauf des 31. Dezember 2000, unter Anwendung des § 194 Abs. 2 in der am 31. Dezember 1999 geltenden Fassung, nach den für sie jeweils geltenden Bestimmungen dieses Bundesgesetzes pflichtversichert.
 (4b) Personen, die im Jahr 1999 durch mindestens sechs Monate gemäß § 85 Abs. 2 lit. c in Verbindung mit Abs. 3 anstelle von Sachleistungen Anspruch auf die Gewährung von baren Leistungen haben und für die in der Zeit vom 1. Jänner 2000 bis längstens 31. Dezember 2001 auch nach anderen bundesgesetzlichen Vorschriften eine Pflichtversicherung in der Krankenversicherung begründet wird, haben weiterhin Anspruch auf die Gewährung von baren Leistungen, solange keine Änderung des maßgeblichen Sachverhaltes eintritt und unbeschadet der Bestimmungen des § 274 Abs. 4 die vollen Beiträge entrichtet werden. Voraussetzung für einen solchen Anspruch ist die Entrichtung eines Beitrages gemäß § 25a Abs. 4.
 (5) § 259 Abs. 9 ist ab 1. Jänner 2000 mit folgenden Maßgaben anzuwenden:
-- 1. § 130 Abs. 2 in der am 30. Juni 1993 geltenden Fassung ist weiterhin maßgebend, sofern nach dem Stichtag der weggefallenen Leistung kein weiterer Beitragsmonat der Pflichtversicherung erworben worden ist.
+- 1. § 130 Abs. 3 in der am 30. Juni 1993 geltenden Fassung ist weiterhin maßgebend, sofern nach dem Stichtag der weggefallenen Leistung kein weiterer Beitragsmonat der Pflichtversicherung erworben worden ist.
 - 2. Abweichend von § 139 in der am 30. Juni 1993 geltenden Fassung ist der Steigerungsbetrag nach den Z 3 bis 5 zu ermitteln, sofern mindestens ein Beitragsmonat der Pflichtversicherung nach dem Stichtag der weggefallenen Leistung erworben worden ist (§ 130 Abs. 3).
 - 3. Die Summe der Hundertsätze nach § 139 Abs. 2 in der am 30. Juni 1993 geltenden Fassung bzw. nach § 139 Abs. 2 und 3 in der am 31. Dezember 1984 geltenden Fassung der weggefallenen Leistung ist um einen Faktor zu vervielfachen, der sich aus der Teilung der Versicherungsmonate zum Stichtag der neu anfallenden Leistung durch die Versicherungsmonate zum Stichtag der weggefallenen Leistung errechnet. Dabei ist die Zahl der Versicherungsmonate der neu anfallenden Leistung auf Grund der am Stichtag der neu anfallenden Leistung geltenden Rechtslage zu ermitteln.
 - 4. Die für die Ermittlung des Steigerungsbetrages der neu anfallenden Leistung zu berücksichtigende Bemessungsgrundlage ergibt sich aus der Teilung des Steigerungsbetrages der weggefallenen Leistung durch die Summe der für diesen Steigerungsbetrag maßgebenden Hundertsätze unter Anwendung des § 50 Abs. 4. Ist die Bemessungsgrundlage nach § 122 zu der am Stichtag der neu anfallenden Leistung geltenden Rechtslage jedoch höher, so ist für die Berechnung des Steigerungsbetrages ausschließlich diese Bemessungsgrundlage heranzuziehen.
