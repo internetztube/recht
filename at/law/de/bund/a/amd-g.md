@@ -459,12 +459,13 @@ Zugang zu Multiplex-Plattformen
 (2) Die Sendungen dürfen nicht zu Hass auf Grund von Rasse, Geschlecht, Religion, Behinderung und Nationalität aufreizen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40019506","since":"2001-08-01"} -->
+<!-- {"label":"§ 32","id":"NOR40054519","since":"2004-10-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 **Schutz von Minderjährigen**
 §32. (1) Fernsehprogramme dürfen keine Sendungen enthalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen schwer beeinträchtigen können, insbesondere solche, die Pornografie oder grundlos Gewalttätigkeiten zeigen.
 (2) Bei Fernsehsendungen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit oder durch sonstige Maßnahmen sicherzustellen, dass diese Sendungen von Minderjährigen üblicherweise nicht wahrgenommen werden.
 (3) Die unverschlüsselte Ausstrahlung von Sendungen im Sinne des Abs.2 ist durch akustische Zeichen anzukündigen oder durch optische Mittel während der gesamten Sendung kenntlich zu machen. Regelungen über die nähere Ausgestaltung optischer oder akustischer Kennzeichnungen können durch Verordnung der Bundesregierung getroffen werden.
+(4) Im Besonderen bedürfen Fernsehsendungen im Sinne des Abs.2, die sich überwiegend auf die unreflektierte Darstellung sexueller Handlungen beschränken, oder die Sendungsteile beinhalten, die auf die Darstellung derartiger Inhalte reduziert sind, sofern eine Ausstrahlung nicht bereits nach Abs.1 untersagt ist, jedenfalls einer Verschlüsselung.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40019507","since":"2001-08-01"} -->
