@@ -30,6 +30,16 @@ Gegenstand des Rückzahlungsbegünstigungsgesetzes 1987
 (3) Die begünstigte Tilgung kann auch als Teiltilgung für einzelne Mietgegenstände, die Mietzinsbildungsvorschriften unterliegen, vorgenommen werden. Dabei ist der auf den Mietgegenstand entfallende Teil der Förderungsdarlehensrestschuld nach dem Aufteilungsschlüssel zu ermitteln, der in den letzten zwei Kalenderjahren vor der begünstigten Tilgung angewendet wurde.
 (4) Für die begünstigte Voll- oder Teiltilgung bedarf der Darlehensschuldner der Zustimmung des Mieters, sofern dadurch aus öffentlichen Mitteln gewährte oder zu gewährende Zuschüsse oder Beihilfen nach dem Wohnbauförderungsgesetz 1984, BGBl. Nr. 482, oder nach den im § 1 angeführten Bundesgesetzen wegfallen. Die Zustimmungserklärung kann wirksam nur auf einem vom Darlehensgeber aufzulegenden Formblatt abgegeben werden, das eine Belehrung über solche Ansprüche und ihre Voraussetzungen enthält. Der Mieter kann seine Zustimmung daran knüpfen, daß von ihm zur begünstigten Tilgung erbrachte Leistungen den Mietzins entsprechend vermindern.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12150873","since":"1987-11-01","amended_by":"BGBl. Nr. 607/1987"} -->
+
+§ 3. (1) Der Nachlaß beträgt, sofern nicht § 4 Abs. 1 angewandt wird,
+- 1. bei einer Restlaufzeit des Förderungsdarlehens von mindestens 20 Jahren 50 vH,
+- 2. bei einer Restlaufzeit des Förderungsdarlehens von 10 bis unter 20 Jahren 40 vH,
+- 3. sonst 30 vH.
+Die Restlaufzeit ist von der im Schuldschein festgelegten Darlehenslaufzeit, unbeachtlich gesetzlich oder vertraglich bestimmter verstärkter Tilgungen, zu berechnen.
+(2) Dem Darlehensschuldner ist für die begünstigte Voll- oder Teiltilgung durch einen einmaligen Tilgungsbetrag als Begünstigung ein Nachlaß nach Maßgabe des Abs. 1 zu gewähren, der von der noch nicht fälligen Förderungsdarlehensschuld berechnet wird. Die vorzeitige Rückzahlung hat unter Einhaltung einer dreimonatigen Kündigungsfrist zu einem Fälligkeitstermin der Halbjahresannuitäten (Halbjahrestilgungsraten) zu erfolgen. Die Kündigungserklärung ist in den Antrag auf Gewährung des Nachlasses aufzunehmen und gilt nur für den Fall der Erfüllung der Voraussetzungen für den Anspruch auf begünstigte Tilgung.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12150875","since":"1987-07-25"} -->
 
@@ -140,7 +150,8 @@ Gegenstand des Rückzahlungsbegünstigungsgesetzes 1987
 (Anm.: es folgt der Text der Novellierungsanordnung)
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12150889","since":"1987-07-25"} -->
+<!-- {"label":"Art. 2","id":"NOR12161773","since":"1987-11-01"} -->
 
-**Artikel II**
-(Anm: Vollziehungsklausel des Bundesfinanzgesetz 1987)
+Artikel II
+(Anm.: Zu BGBl. Nr. 340/1987)
+Der Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds und der Bundes-Wohn- und Siedlungsfonds sind ermächtigt, mit Banken, Versicherungsunternehmen und Ländern Verhandlungen betreffend die Einlösung der aushaftenden Forderungen zu führen und diesbezügliche Vorverträge abzuschließen. Die Ermächtigung zum Abschluß endgültiger Verträge bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
