@@ -33,6 +33,20 @@ Geltungsbereich
 § 2. (1) Dieses Hauptstück läßt Regelungen unberührt, nach denen die hier vorgesehenen Rechtsfolgen in anderen Fällen eintreten.
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12031485","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
+
+Abschnitt II
+Allgemeine Regeln
+Rücktrittsrecht
+§ 3. (1) Hat der Verbraucher seine Vertragserklärung weder in den vom Unternehmer für seine geschäftlichen Zwecke dauernd benützten Räumen noch bei einem von diesem dafür auf einer Messe oder einem Markt benützten Stand abgegeben, so kann er von seinem Vertragsantrag oder vom Vertrag zurücktreten. Dieser Rücktritt kann bis zum Zustandekommen des Vertrages oder danach binnen einer Woche erklärt werden; die Frist beginnt mit der Ausfolgung einer Urkunde, die zumindest den Namen und die Anschrift des Unternehmers sowie eine Belehrung über das Rücktrittsrecht enthält, an den Verbraucher, frühestens jedoch mit dem Zustandekommen des Vertrages zu laufen. Handelt es sich nicht um ein Abzahlungsgeschäft (§ 16) oder ein Geschäft im Sinn des § 26 und ist dem Verbraucher der Name und die Anschrift des Unternehmers bekanntgegeben worden, so erlischt das Rücktrittsrecht spätestens einen Monat nach dem Zustandekommen des Vertrages.
+(2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
+(3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
+- 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
+- 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
+- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 100 S, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 300 S nicht übersteigt.
+(4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12031486","since":"1979-10-01"} -->
 
@@ -131,6 +145,17 @@ Gerichtsstand
 (2) Die Unzuständigkeit des Gerichtes ist in jeder Lage des Verfahrens auf Antrag oder von Amts wegen wahrzunehmen; die Bestimmungen über die Heilung der Unzuständigkeit (§ 104 Abs. 3 JN) sind jedoch anzuwenden.
 (3) Eine Vereinbarung, mit der für eine Klage des Verbrauchers gegen den Unternehmer ein nach dem Gesetz gegebener Gerichtsstand ausgeschlossen wird, ist dem Verbraucher gegenüber rechtsunwirksam.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12031497","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
+
+**Abschnitt III**
+**Besondere Vertragsarten**
+**Verträge über wiederkehrende Leistungen**
+§ 15. (1) Verträge, durch die sich der Unternehmer zur wiederholten Lieferung beweglicher körperlicher Sachen einschließlich Energie oder zu wiederholten Werkleistungen und der Verbraucher zu wiederholten Geldzahlungen verpflichten und die für eine unbestimmte oder eine ein Jahr übersteigende Zeit geschlossen worden sind, kann der Verbraucher unter Einhaltung einer zweimonatigen Frist zum Ablauf des ersten Jahres, nachher zum Ablauf jeweils eines halben Jahres kündigen.
+(2) Ist die Gesamtheit der zu liefernden Sachen eine nach ihrer Art unteilbare Leistung, deren Umfang und Preis schon bei der Vertragsschließung bestimmt sind, so kann der erste Kündigungstermin bis zum Ablauf des zweiten Jahres hinausgeschoben werden. In solchen Verträgen kann die Kündigungsfrist auf höchstens sechs Monate verlängert werden.
+(3) Erfordert die Erfüllung eines bestimmten, im Abs. 1 genannten Vertrages oder von solchen Verträgen mit einer Gruppe von bereits bestimmten einzelnen Verbrauchern erhebliche Aufwendungen des Unternehmers und hat er dies dem Verbraucher spätestens bei der Vertragsschließung bekanntgegeben, so können den Umständen angemessene, von den Abs. 1 und 2 abweichende Kündigungstermine und Kündigungsfristen vereinbart werden.
+(4) Eine Kündigung des Verbrauchers, die nicht fristgerecht ausgesprochen worden ist, wird zum nächsten nach Ablauf der Kündigungsfrist liegenden Kündigungstermin wirksam.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12031498","since":"1979-10-01"} -->
 
@@ -203,6 +228,40 @@ Ratenbrief
 - 10. im Fall des ersten Satzes des § 3 Abs. 1 den Wortlaut des § 3 (Rücktrittsrecht des Verbrauchers) samt Überschrift, jedoch ohne den letzten Satz des Abs. 1.
 (2) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung des Ratenbriefs durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs. 1 genannten Angaben sind darin deutlich lesbar wiederzugeben.
 (3) Die Rechtswirksamkeit des Abzahlungsgeschäfts ist von der Errichtung des Ratenbriefs unabhängig.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12031507","since":"1985-01-01"} -->
+
+§25. (1) Der §24 gilt für Abzahlungsgeschäfte im Handel mit Druckwerken nur, wenn das Geschäft unter solchen Umständen geschlossen worden ist, unter denen der Verbraucher nach §3 zum Rücktritt berechtigt ist.
+(2) In den Fällen des §18 haben der Unternehmer und der Verbraucher über den Kaufvertrag und der Geldgeber und der Verbraucher über ihr Rechtsgeschäft gesonderte Urkunden zu errichten; diese bilden zusammen den Ratenbrief. Die Urkunde über den Kaufvertrag hat die im §24 Abs.1 Z1 bis 4, 6, 8 und 10 genannten Angaben zu enthalten, die Urkunde über das andere Rechtsgeschäft sinngemäß die im §24 Abs.1 Z1, 3, 7 und 9 genannten Angaben, außerdem das finanzierte Entgelt oder den finanzierten Entgeltrest sowie die Gegenleistung für die Kreditgewährung. Die Pflicht nach §24 Abs.2 trifft den Unternehmer und den Geldgeber nur für die jeweils von ihnen zu errichtenden Urkunden.
+(3) In den Fällen des §19 haben der Unternehmer und der Verbraucher über den Vertrag eine Urkunde zu errichten; sie gilt als Ratenbrief. Die Urkunde hat die im §24 Abs.1 Z1, 2, 8, und 10 genannten Angaben, ferner den Gegenstand des Vertrags, das Entgelt und den der Anzahlung entsprechenden Betrag sowie den Betrag und die Laufzeit des vorgesehenen Darlehens zu enthalten.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12031508","since":"1985-01-01"} -->
+
+**Lieferungen im Handel mit Druckwerken**
+§ 26. (1) Verträge im Handel mit Druckwerken sind schriftlich zu errichten, wenn sie
+- 1. den Verkäufer zu wiederholten Lieferungen und den Käufer zu wiederholten Geldzahlungen verpflichten sowie
+- 2. unter Umständen geschlossen werden, die den Verbraucher nach § 3 zum Rücktritt berechtigen.
+(2) Die Vertragsurkunde hat zu enthalten
+- 1. den Vor- und den Familiennamen (die Firma), den Beruf (Gegenstand des Unternehmens) und den gewöhnlichen Aufenthalt (Sitz) der Vertragsteile;
+- 2. den Tag und den Ort des Vertragsantrags beziehungsweise der Vertragsannahme des Verbrauchers;
+- 3. den Gegenstand des Vertrags;
+- 4. die Höhe und die Fälligkeit der zu leistenden Zahlungen sowie, wenn sie bereits feststeht, deren Zahl;
+- 5. eine Belehrung über das Rücktrittsrecht nach § 3.
+(3) Der Unternehmer hat auf seine Kosten unverzüglich nach der Unterfertigung der Vertragsurkunde durch den Verbraucher diesem eine Abschrift auszufolgen; die im Abs. 2 genannten Angaben sind darin deutlich lesbar wiederzugeben.
+(4) Die Rechtswirksamkeit eines Vertrags über nichtperiodische Druckschriften ist von der Errichtung der Vertragsurkunde unabhängig.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12031400","since":"1985-01-01"} -->
+
+§ 26a. (1) Bei Verträgen über periodische Druckschriften, die unter § 26 fallen, hat überdies der Unternehmer, der die Erfüllung des Vertrages als Vertragspartner übernimmt, dem Verbraucher mit der Post eine Urkunde zu übersenden, die deutlich lesbar die in § 26 Abs. 2 angeführten Angaben enthält. Die Frist für den Rücktritt vom Vertrag nach § 3 beginnt jedenfalls erst zu laufen, sobald dem Verbraucher diese Urkunde zugekommen ist. Der Rücktritt kann auch dem Unternehmer gegenüber wirksam erklärt werden, der diese Urkunde zugesandt hat.
+(2) Der Abs. 1 gilt nicht für periodische Druckschriften, die mindestens sechsmal wöchentlich erscheinen.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR12031401","since":"1985-01-01","amended_by":"BGBl. Nr. 456/1984"} -->
+
+§ 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 150 000 S zahlenmäßig bestimmt ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031509","since":"1979-10-01"} -->
@@ -278,3 +337,12 @@ Anwendung des UWG
 <!-- {"label":"§ 42","id":"NOR12031523","since":"1979-10-01"} -->
 
 § 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 456/1984, zu den §§ 3, 15, 25, 26, 26a, 26b, BGBl. Nr. 140/1979)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 1985 in Kraft.
+- 2. Dieses Bundesgesetz ist auf Verträge, die vor seinem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
+- 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
