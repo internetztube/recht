@@ -1,0 +1,68 @@
+---
+title: "Prämienbegünstigte Zukunftsvorsorge gemäß § 108g EStG 1988"
+short: "Prämienbegünstigte Zukunftsvorsorge gemäß § 108g EStG 1988"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 529/2003"
+source_id: "20003028"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Prämienbegünstigte Zukunftsvorsorge gemäß § 108g EStG 1988
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40046392","since":"2003-11-19"} -->
+
+§ 1. Der Abgabepflichtige hat die Erstattung der Prämie gemäß § 108g EStG 1988 nach dem amtlichen Vordruck (Abgabenerklärung) zu beantragen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40046393","since":"2003-11-19"} -->
+
+§ 2. Als amtlicher Vordruck (Lg.Nr. 108g) gilt die im Anhang zu dieser Verordnung kundgemachte Abgabenerklärung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40046394","since":"2003-11-19"} -->
+
+§ 3. (1) Der Rechtsträger hat einmal jährlich auf Grund der vorgelegten Abgabenerklärung (§ 2) bis Ende Februar des Folgejahres den Antrag auf Prämienerstattung an die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland zu stellen. Eine einmalige Korrekturmeldung hat bis zum 30. Juni des Folgejahres zu erfolgen.
+(2) Bei Erwerb von Anteilen an einen Pensionsinvestmentfonds hat das depotführende Kreditinstitut die Aufgaben des Rechtsträgers wahrzunehmen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40046395","since":"2003-11-19"} -->
+
+§ 4. Beitragsnachzahlungen für Vorjahre sind nicht zulässig. Beitragszahlungen für das Folgejahr sind zulässig, wenn die Zahlungen nach dem 15. Dezember des laufenden Kalenderjahres erfolgen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40046396","since":"2003-11-19"} -->
+
+§ 5. Der Rechtsträger hat im Zuge der Antragstellung auf Prämienerstattung im Wege von FinanzOnline folgende Daten auf Grund der Abgabenerklärung der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland zu übermitteln:
+- - Bezeichnung des Rechtsträgers
+- - Vertragsnummer
+- - Name des Abgabepflichtigen
+- - Sozialversicherungsnummer des Abgabepflichtigen (Wurde für den Abgabepflichtigen eine Versicherungsnummer nicht vergeben, ist das Geburtsdatum anzuführen)
+- - Adresse des Abgabepflichtigen
+- - Bemessungsgrundlage für die Prämienbegünstigung
+- - Höhe der Prämie
+- - Datum der Unterschrift der Abgabenerklärung.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40046397","since":"2003-11-19"} -->
+
+§ 6. Bemessungsgrundlage für die Prämienerstattung ist der eingezahlte Betrag, höchstens jedoch der in der Abgabenerklärung beantragte Betrag. Bei Überschreiten der höchsten prämienbegünstigten Bemessungsgrundlage gemäß § 108g Abs. 2 EStG 1988 im Ausmaß von 1,53% des Sechsunddreißigfachen der monatlichen Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 Abs. 1 ASVG) hat die Erstattung der Prämie nur bis zur höchsten prämienbegünstigten Bemessungsgrundlage zu erfolgen. Werden von einem Antragsteller mehrere Abgabenerklärungen abgegeben, erfolgt die Prämienerstattung vorrangig für die früher abgegebene Abgabenerklärung (Datum der Unterschrift). Bei mehreren Abgabenerklärungen mit demselben Datum der Unterschrift ist eine Aliquotierung nach Maßgabe der Bemessungsgrundlage vorzunehmen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40046398","since":"2003-11-19"} -->
+
+§ 7. Werden beantragte Prämienerstattungen durch die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland gekürzt, hat eine Rückmeldung der Finanzlandesdirektion an den Rechtsträger zu erfolgen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40046399","since":"2003-11-19"} -->
+
+§ 8. Wird eine Erhöhung der Bemessungsgrundlage bei einem Rechtsträger beantragt, hat der Abgabepflichtige eine neue Abgabenerklärung beim Rechtsträger abzugeben, ausgenommen die Erhöhung bezieht sich auf die Höhe der prämienbegünstigten Bemessungsgrundlage oder auf eine Indexanpassung.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40046400","since":"2003-11-19"} -->
+
+**Anhang**
+(Anm.: Anhang ist als PDF dokumentiert.)
