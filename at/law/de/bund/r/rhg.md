@@ -130,6 +130,13 @@ language_status: "official"
 (2) Bei dieser Überprüfung kann der Rechnungshof Sachverständige zuziehen, bei deren Auswahl das zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufene Bundesministerium zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden; für sie gelten die Bestimmungen des §14, Abs. (2).
 (3) Das Ergebnis der Überprüfung ist dem zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufenen Bundesministerium mitzuteilen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12003711","since":"1959-07-31","amended_by":"BGBl. Nr. 179/1959"} -->
+
+IV. Abschnitt.
+Sonstige Bestimmungen.
+§ 21. Der Präsident und der Vizepräsident des Rechnungshofes werden vor Antritt ihres Amtes vom Bundespräsidenten angelobt. Ihre Bestellungsurkunden werden vom Bundespräsidenten mit dem Tage der Angelobung ausgefertigt und vom Bundeskanzler gegengezeichnet. In den Bezügen sind der Präsident des Rechnungshofes den Bundesministern, der Vizepräsident den Staatssekretären gleichgestellt.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12003712","since":"1948-08-14"} -->
 
