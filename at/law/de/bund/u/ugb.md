@@ -5566,7 +5566,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40043964","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 906","id":"NOR40046952","since":"2003-12-17","amended_by":"BGBl. I Nr. 118/2003"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5578,6 +5578,15 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (7) § 352 und die Aufhebung des § 353 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 treten mit 1. August 2002 in Kraft.
 (8) Rückstellungen im Sinne von § 198 Abs. 8 Z 4 lit. d für Verpflichtungen zur Rücknahme und Verwertungen von Altfahrzeugen gemäß § 5 der auf Grund von § 14 Abs. 1 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, erlassenen Altfahrzeugeverordnung vom 6. November 2002, BGBl. II Nr. 407/2002, sind erstmals im Jahresabschluss für das nach dem 5. November 2002 endende Geschäftsjahr zu bilden. Soweit sich diese Verpflichtungen auf Fahrzeuge beziehen, die vor dem 1. Juli 2002 in Verkehr gebracht wurden, darf der Unterschiedsbetrag zwischen der nach § 198 Abs. 8 Z 4 lit. d anzusetzenden Rückstellung und dem Betrag, der sich bei Ansammlung der Rückstellung in gleichmäßig bemessenen Jahresraten ergibt, als gesonderter Aktivposten, der in der Bilanz unter der Bezeichnung “Abgrenzungsposten gemäß § 906 Abs. 8 HGB” vor dem Anlagevermögen auszuweisen ist, in die Bilanz aufgenommen werden. Dabei ist ein Ansammlungszeitraum zugrundezulegen, der mit dem nach dem 5. November 2002 endenden Geschäftsjahr beginnt und mit dem letzten vor dem 1. Jänner 2007 endenden Geschäftsjahr endet. Durch den Ansatz des Aktivpostens darf der ausschüttbare Gewinn nicht erhöht werden.
 (9) § 454 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Investitionen anzuwenden, zu denen der gebundene Unternehmer zur Durchführung des Vertriebsbindungsvertrags nach In-Kraft-Treten dieser Bestimmung verpflichtet wird. Bereits bestehende Ansprüche bleiben unberührt.
+(10) Die §§ 237a, 242 Abs. 2, 243 Abs. 2 Z 5, 266 Z 9 und 10, 267 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2003 treten am 1. Jänner 2004 in Kraft und sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2003 beginnen.
+
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"NOR40046953","since":"2003-12-17"} -->
+
+**Artikel II**
+**Hinweis auf Umsetzung EG**
+**(Anm.: aus BGBl. I Nr. 118/2003, zu den §§ 237a, 242, 243, 266 und 267, dRGBl. S 219/1897)**
+§ 1. Durch dieses Bundesgesetz werden Art. 1 und 2 der Richtlinie 2001/65/EG des Europäischen Parlaments und des Rates vom 27. September 2001 zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG und 86/635/EWG des Rates im Hinblick auf die im Jahresabschluss bzw. im konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen und von Banken und anderen Finanzinstituten zulässigen Wertansätze („Fair Value-Richtlinie“) umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
