@@ -298,11 +298,12 @@ festzustellen.
 § 28. (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12078901","since":"1992-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR12081735","since":"1993-11-27","amended_by":"BGBl. Nr. 800/1993"} -->
 
 **VIII. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
-§ 29. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 26 und § 27 Z 2 mit 1. Oktober 1992 in Kraft.
+§ 29. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 26, der mit 30. Dezember 1992 in Kraft tritt, und des § 27 Z 2, dessen Inkrafttreten sich nach seiner Z 3 richtet, mit 1. Oktober 1992 in Kraft.
+(1a) § 2 Z 5 und 6, § 4 Abs. 2, § 6 Abs. 2, § 25 Abs. 3 zweiter Satz und § 29 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 treten mit 1. Jänner 1994 in Kraft.
 (2) Auf die Heiz- und Warmwasserkosten, die einer Abrechnungsperiode zugeordnet werden (§ 17), die vor dem 1. Oktober 1992 begonnen hat, findet dieses Bundesgesetz nur Anwendung, wenn die folgenden Absätze dies anordnen.
 (3) Für Abrechnungsperioden, die vor dem 1. Jänner 1994 enden, gelten die in der letzten vor dem 1. Jänner 1993 gelegten Abrechnung angewendeten Aufteilungsgrundsätze als im Sinn des § 13 Abs. 1 vereinbart; gerichtliche Entscheidungen über die Aufteilungsgrundsätze werden aber hievon nicht berührt. Anmerkungen nach § 19 Abs. 3 WEG 1975 bleiben so lange wirksam.
 (4) Mangels einstimmiger anderer Vereinbarung nach § 13 Abs. 1 Z 3 ist für Abrechnungsperioden, die nach dem 31. Dezember 1993 enden, jener Teil der Energiekosten, der nicht nach Verbrauchsanteilen zu tragen ist, nach den beheizbaren Nutzflächen aufzuteilen. Ebenso sind die sonstigen Kosten des Betriebs nach den beheizbaren Nutzflächen aufzuteilen.
