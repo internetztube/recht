@@ -20,7 +20,7 @@ language_status: "official"
 (2) Die Brennstoffwärmeleistung (BWL) eines Dampfkessels ergibt sich aus der mit dem Brennstoff zugeführten durchschnittlichen stündlichen Wärmemenge, die zum Erreichen der auslegungsmäßig vorgesehenen Kesselleistung im Dauerbetrieb (Nennlast) erforderlich ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12154422","since":"1993-10-30"} -->
+<!-- {"label":"§ 2","id":"NOR12156906","since":"1996-06-12","amended_by":"BGBl. Nr. 258/1996"} -->
 
 **Praktische Verwendung**
 § 2. (1) Die praktische Verwendung gemäß § 3 Abs. 3 DKBG ist vom Betriebswärterkandidaten in der Regel ohne Unterbrechung zu absolvieren. Sie kann bei besonderen betrieblichen Erfordernissen in zwei Teilabschnitten absolviert werden, wenn der letzte Teilabschnitt nicht länger als ein Jahr zurückliegt.
@@ -28,10 +28,11 @@ language_status: "official"
 - 1. alle Betriebsarten sowie die Hilfseinrichtungen und deren Wirkungsweise kennenlernen und selbständig die Bedienung übernehmen lernen,
 - 2. Unterweisungen über das Verhalten bei kritischen Betriebszuständen und deren Abhilfe erhalten haben und
 - 3. über erforderliche Sicherheitsvorkehrungen unterrichtet worden sein.
-(3) Für Betriebswärter von Dampfkesseln und Wärmekraftmaschinen gemäß § 10 Abs. 1 und 2 DKBG besteht die praktische Verwendung unbeschadet der Bestimmungen des § 12 aus einer Einweisung in den Betrieb durch einen Betriebswärter oder Sachkundigen eines einschlägigen Fachbetriebes. Die praktische Verwendung im Sinne des Abs. 2 ist von demjenigen, der die Einweisung durchgeführt hat, zu bestätigen (firmenmäßige Unterzeichnung).
-(4) Für Betriebswärter von Dampfkesseln und Wärmekraftmaschinen, die nicht unter die Bestimmungen des § 10 Abs. 1 und 2 DKBG fallen, beträgt die erforderliche Dauer der praktischen Verwendung unbeschadet der Bestimmungen des § 12 zwei Monate. Die praktische Verwendung ist unter Aufsicht eines Betriebswärters mit einschlägiger Befugnis durchzuführen. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem aufsichtführenden Betriebswärter zu bestätigen.
-(5) Für Betriebswärter von Dampfkesseln, deren BWL 50 MW übersteigt, beträgt die erforderliche Dauer der praktischen Verwendung vier Monate. Die praktische Verwendung ist unter Aufsicht eines Betriebswärters mit einschlägiger Befugnis durchzuführen. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem aufsichtführenden Betriebswärter zu bestätigen.
-(6) Die Bestätigungen gemäß Abs. 4 und 5 haben dem in Anlage 1 dargestellten Vordruck zu entsprechen.
+(3) Für Betriebswärter von Dampfkesseln und Wärmekraftmaschinen gemäß § 10 Abs. 1 und 2 DKBG besteht die praktische Verwendung unbeschadet den Bestimmungen des § 12 aus einer Einweisung in den Betrieb durch einen Betriebswärter oder Sachkundigen eines einschlägigen Fachbetriebes (zB Hersteller-, Montage- oder Instandsetzungsfirma). Die praktische Verwendung im Sinne des Abs. 2 ist vom Einschulenden, der die Einweisung durchgeführt hat, zu bestätigen (firmenmäßige Unterzeichnung).
+(4) Für Betriebswärter von Dampfkesseln und Wärmekraftmaschinen, die nicht unter die Bestimmungen des § 10 Abs. 1 und 2 DKBG fallen und deren BWL 50 MW nicht übersteigt, beträgt die erforderliche Dauer der praktischen Verwendung unbeschadet der Bestimmungen des Abs. 5 und des § 12 zwei Monate. Die praktische Verwendung ist unter Aufsicht eines Betriebswärters mit einschlägiger Befugnis durchzuführen. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem einschulenden Betriebswärter zu bestätigen.
+(5) Die Einschulung gemäß Abs. 2 ist für Betriebswärter gemäß Abs. 4 unabhängig von ihrer Dauer unter der Leitung eines einschulenden Betriebswärters oder von Personen möglich, die ihre Befähigung zur Einschulung auf andere Weise als durch ein Betriebswärterzeugnis nachgewiesen haben. Als solche Personen können jene angesehen werden, deren Befähigung durch eine von der Hersteller-, Montage- oder Instandsetzungsfirma des Dampfkessels oder der Wärmekraftmaschine ausgestellte Bestätigung nachgewiesen ist. Die Einschulung muß jener des Abs. 4 gleichwertig sein. Die in Abs. 2 Z 1 bis 3 angeführten Tätigkeiten sind in ausreichendem Umfang durchzuführen. Vom Einschulenden ist eine detaillierte schriftliche Aufstellung über die Durchführung und Erfüllung dieser vorgegebenen Mindestanforderungen zu erstellen. Diese Dokumentation und die Bestätigung über die praktische Verwendung ist dem Prüfungskommissär vorzulegen. Der Prüfungskommissär bewertet die vorgelegten Unterlagen und entscheidet danach über die Zulassung zur Prüfung. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem Einschulenden zu bestätigen.
+(6) Für Betriebswärter von Dampfkesseln, deren BWL 50 MW übersteigt, beträgt die erforderliche Dauer der praktischen Verwendung vier Monate. Die praktische Verwendung ist unter Aufsicht eines Betriebswärters mit einschlägiger Befugnis durchzuführen. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem einschulenden Betriebswärter zu bestätigen.
+(7) Die abschließenden Bestätigungen gemäß Abs. 4, 5 oder 6 haben dem in Anlage 1 dargestellten Vordruck zu entsprechen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12154423","since":"1993-10-30"} -->
@@ -41,11 +42,11 @@ language_status: "official"
 (2) Wird ein Fachkurs erst nach der Prüfung (§ 5) erfolgreich absolviert, ist die Einschränkung gemäß § 10 Abs. 3 DKBG auf die zu wartende Anlage vom zuständigen Prüfungskommissär (§ 7 Abs. 2 DKBG) sodann durch einen entsprechenden Vermerk im Zeugnis (§ 6) aufzuheben oder ein neues Zeugnis auszustellen. § 6 Abs. 3 gilt sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12154424","since":"1993-10-30"} -->
+<!-- {"label":"§ 4","id":"NOR12156907","since":"1996-06-12","amended_by":"BGBl. Nr. 258/1996"} -->
 
 **Zulassung zur Betriebswärterprüfung**
 § 4. (1) Die Zulassung zur Prüfung ist spätestens innerhalb eines Jahres nach Absolvierung der theoretischen Ausbildung und praktischen Verwendung zu beantragen.
-(2) Der Antrag auf Zulassung zur Betriebswärterprüfung ist schriftlich an jenen Prüfungskommissär zu richten, in dessen Zuständigkeitsbereich der Prüfungswerber seinen Wohnsitz hat. Dem Antrag sind Nachweise über die praktische Verwendung (Anlage 1) und gegebenenfalls über die theoretische Ausbildung anzuschließen.
+(2) Der schriftliche Antrag auf Zulassung zur Betriebswärterprüfung darf nur an einen Prüfungskommissär gerichtet sein. Dem Antrag sind Nachweise über die praktische Verwendung (Anlage 1) und gegebenenfalls über die theoretische Ausbildung anzuschließen.
 (3) Der Prüfungswerber ist zur Betriebswärterprüfung zuzulassen, wenn seine praktische Verwendung den Anforderungen des § 2 genügt und seine theoretische Ausbildung dem § 3 entspricht. Die Prüfung ist innerhalb der nächsten zwei Monate ab dem Zulassungsdatum von einem Prüfungskommissär abzunehmen.
 (4) Wenn der Prüfungswerber die Prüfung nicht bestanden hat, so ist die Wiederholung erst nach Ablauf von mindestens drei Monaten möglich. Besteht der Prüfungswerber auch die zweite Prüfung nicht, so darf er zu einer weiteren Wiederholung der Prüfung nicht vor Ablauf von sechs weiteren Monaten zugelassen werden. Prüfungswiederholungen sind stets bei demjenigen Prüfungskommissär oder dessen Nachfolger, der die erste Prüfung abgenommen hat, durchzuführen. Eine mehr als zweimalige Wiederholung ist nicht zulässig.
 (5) Personen, denen das Betriebswärterzeugnis rechtskräftig entzogen worden ist, sind nicht nochmals zur Prüfung zuzulassen.
@@ -123,11 +124,11 @@ dem Landeshauptmann nachgewiesen haben, von diesem bestellt werden.
 (2) Hilfspersonen zur Bedienung und Beaufsichtigung von Dampfkesseln gemäß § 2 Abs. 5 müssen eine entsprechende Dampfkesselwärterbefugnis nachweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12154430","since":"1993-10-30"} -->
+<!-- {"label":"§ 10","id":"NOR12156908","since":"1996-06-12","amended_by":"BGBl. Nr. 258/1996"} -->
 
 **Ausübung des Betriebswärterdienstes**
-§ 10. (1) Bei Dampfkesseln und Wärmekraftmaschinen gemäß § 10 Abs. 1 und 2 DKBG ist die ständige Anwesenheit des Betriebswärters dann nicht erforderlich, wenn der Dampfkessel oder die Wärmekraftmaschine mit Sicherheitseinrichtungen ausgerüstet ist, deren Geber von den Gebern der Regelung unabhängig sind und die die Anlage bei gefährlichen Betriebszuständen automatisch und sicher abstellen. Die Abschaltung der Anlage ist optisch oder akustisch anzuzeigen.
-(2) Die ständige Anwesenheit des Betriebswärters bei Dampfkesseln, die nicht unter die Erleichterungen des § 10 Abs. 1 und 2 DKBG fallen, ist nicht erforderlich, wenn der Dampfkessel mit Regel- und Sicherheitseinrichtungen für einen Betrieb mit eingeschränkter Beaufsichtigung gemäß den Bestimmungen des Kesselgesetzes, BGBl. Nr. 211/1992, oder bis zum 1. Jänner 1994 den Bestimmungen der Dampfkesselverordnung – DKV (BGBl. Nr. 510/1986 in der geltenden Fassung), Anlage 1 (BOSB), ausgerüstet wurde.
+§ 10. (1) Bei Wärmekraftmaschinen gemäß § 10 Abs. 1 und 2 DKBG ist die ständige Anwesenheit des Betriebswärters dann nicht erforderlich, wenn die Wärmekraftmaschine mit Sicherheitseinrichtungen ausgerüstet ist, deren Geber von den Gebern der Regelung unabhängig sind und die die Anlage bei gefährlichen Betriebszuständen automatisch und sicher abstellen. Die Abschaltung der Anlage ist optisch oder akustisch anzuzeigen.
+(2) Die ständige Anwesenheit des Betriebswärters bei Dampfkesseln ist nicht erforderlich, wenn der Dampfkessel den Bestimmungen der Verordnung über die Aufstellung und den Betrieb von Dampfkesseln – ABV, BGBl. Nr. 353/1995, entspricht oder elektrisch beheizt ist.
 (3) Verbrennungskraftmaschinen als Kolbenmaschinen fallen unter die Erleichterungen des § 12, wenn sie mit nachstehenden Regel- und Sicherheitseinrichtungen ausgerüstet sind:
 - 1. Die Verbrennungskraftmaschine ist mit einer vollautomatischen Regeleinrichtung, das ist eine Regelung, welche den Betrieb auf Grund der einlangenden Regelsignale selbsttätig regelt, abschaltet und wieder einschaltet, oder einer teilautomatischen Regeleinrichtung, das ist eine Regelung, welche die Maschine auf Grund der einlangenden Regelsignale selbsttätig regelt und abschaltet, wogegen eine Wiedereinschaltung nur von Hand aus erfolgt, zu versehen.
 - 2. Die Temperatur des Kühlwassers sowie des Schmieröles ist mit Temperaturbegrenzer zu begrenzen. Öldruck und Kühlwasser sind mittels Druckbegrenzer abzusichern. Im Falle eines Unter- bzw. Überschreitens der eingestellten Toleranzwerte hat eine automatische Abschaltung der Maschine zu erfolgen.
@@ -135,11 +136,11 @@ dem Landeshauptmann nachgewiesen haben, von diesem bestellt werden.
 - 4. Alle Regel- und Begrenzungseinrichtungen müssen betriebssicher und zuverlässig wirken.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12154431","since":"1993-10-30"} -->
+<!-- {"label":"§ 11","id":"NOR12156909","since":"1996-06-12","amended_by":"BGBl. Nr. 258/1996"} -->
 
 **Warte**
 § 11. (1) Die Bedienung und Beaufsichtigung der Dampfkessel und Wärmekraftmaschinen von einer Warte aus gilt als ständige Anwesenheit des Betriebswärters beim Dampfkessel oder bei der Wärmekraftmaschine.
-(2) In der Warte müssen verläßliche, gut ablesbare Anzeigen für alle für den sicheren Betrieb erforderlichen Betriebsparameter der Dampfkessel oder Wärmekraftmaschinen vorhanden sein. Gegebenenfalls können diese Anzeigen durch akustische Warnvorrichtungen ergänzt werden.
+(2) In der Warte müssen verläßliche, gut ablesbare Anzeigen für alle für den sicheren Betrieb erforderlichen Betriebsparameter der Dampfkessel oder Wärmekraftmaschinen vorhanden sein. Gegebenenfalls können diese Anzeigen durch akustische Warnvorrichtungen ergänzt werden. Für Dampfkessel sind diese Anforderungen jedenfalls erfüllt, wenn die Bestimmungen der ABV, Anlage 2, eingehalten werden.
 (3) Die Bedienung und Beaufsichtigung von Dampfkesseln und Wärmekraftmaschinen von Warten aus darf nur solchen Betriebswärtern übertragen werden, die nachweislich eine entsprechende vom Betreiber zu veranlassende zusätzliche Ausbildung darüber erhalten haben und die mit den besonderen Betriebsverhältnissen nachweislich vertraut gemacht worden sind.
 
 ## § 12
@@ -157,9 +158,9 @@ gelten folgende Bestimmungen:
 (3) Personen zur Bedienung und Beaufsichtigung von in Abs. 1 Z 1 und 2 angeführten Dampfkesseln und Wärmekraftmaschinen unterliegen nicht der Aufsicht der Behörde gemäß § 8 DKBG.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12154433","since":"1993-10-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR12156910","since":"1996-06-12","amended_by":"BGBl. Nr. 258/1996"} -->
 
-/Dokumente/Bundesnormen/NOR12154433/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR12156910/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12154434","since":"1993-10-30"} -->
