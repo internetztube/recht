@@ -38,13 +38,13 @@ language_status: "official"
 (7) Ansprüche, die bereits nach dem Bundesgesetz BGBl. Nr. 294/1969 angemeldet, jedoch durch gerichtliche Entscheidung rechtskräftig abgewiesen worden sind oder auf die der Anmelder im Zuge eines vor Gericht geschlossenen Vergleiches rechtswirksam verzichtet hat oder die er bei Gericht nicht geltend gemacht oder dort zurückgezogen hat, sind von der Anmeldung nach diesem Bundesgesetz ausgeschlossen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12121688","since":"1986-02-01"} -->
+<!-- {"label":"§ 4","id":"NOR12126019","since":"1995-08-05","amended_by":"BGBl. Nr. 515/1995"} -->
 
 § 4. (1) Kommt die Prüfstelle zur Überzeugung, daß ein Herausgabeanspruch besteht, so hat sie den Anmelder nach Ablauf der Anmeldefrist davon in Kenntnis zu setzen, daß sie seinen Anspruch anerkennt und zur Herausgabe des Kunst- und Kulturgutes nach Ablauf von drei Monaten nach Zustellung dieser Mitteilung bereit ist. Gleichzeitig sind dem Anmelder die Bedingungen gemäß Absatz 2 bekanntzugeben, unter denen der Gegenstand herausgegeben wird.
 (2) Sind dem Anspruchsberechtigten oder seinem Rechtsvorgänger im Zuge eines nichtigen, das herauszugebende Kunst- und Kulturgut betreffenden Rechtsgeschäftes Gegenleistungen zugekommen, so darf das Kunst- und Kulturgut nur Zug um Zug gegen Erstattung der Gegenleistung herausgegeben werden.
 (3) Ansprüche aus Schäden, Verlusten und sonstigen Veränderungen am herauszugebenden Kunst- und Kulturgut, die bis zum Zeitpunkt der Herausgabe eingetreten sind, können gegen den Bund nicht geltend gemacht werden.
 (4) Hat die Prüfstelle ihre Bereitschaft zur Herausgabe des Kunst- und Kulturgutes erklärt, so hat der Anspruchsberechtigte innerhalb der Frist gemäß Absatz 1 mitzuteilen, wann und auf welche Weise das beanspruchte Gut ausgefolgt werden soll. Die Ausfolgung kann nur an dem Ort erfolgen, an dem sich das beanspruchte Gut befindet. Sie geht auf Kosten und Gefahr des Anspruchsberechtigten. Kommt der Prüfstelle innerhalb der genannten Frist keine derartige Mitteilung zu oder wird der beanspruchte Gegenstand zu dem vom Anspruchsberechtigten mitgeteilten Zeitpunkt nicht übernommen, so trägt der Anspruchsberechtigte nicht nur die Gefahr des weiteren Gewahrsams, sondern hat auch die notwendigen Barauslagen des Bundes zu ersetzen und eine Vergütung für die Aufbewahrung zu leisten.
-(5) Die Bestimmungen des Denkmalschutzgesetzes, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 167/1978, über die freiwillige Veräußerung von Denkmalen, die sich im alleinigen Eigentum des Bundes befinden, sowie die Bestimmungen des Bundesgesetzes über das Verbot der Ausfuhr von Gegenständen von geschichtlicher, künstlerischer oder kultureller Bedeutung, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 253/1985, finden auf die Herausgabe, Feilbietung und Ausfuhr von Gegenständen nach diesem Bundesgesetz durch den Anspruchsberechtigten auf die Dauer von 25 Jahren nach Inkrafttreten dieses Bundesgesetzes keine Anwendung.
+(5) Die Bestimmungen des Denkmalschutzgesetzes, BGBl. Nr. 533/1923, in der Fassung des Bundesgesetzes BGBl. Nr. 473/1990 über die freiwillige Veräußerung von Denkmalen, die sich im alleinigen Eigentum des Bundes befinden, sowie die Bestimmungen des Bundesgesetzes über das Verbot der Ausfuhr von Gegenständen von geschichtlicher, künstlerischer oder kultureller Bedeutung, StGBl. Nr. 90/1918, in der Fassung des Bundesgesetzes BGBl. Nr. 605/1987 finden auf die Herausgabe, die freiwillige Veräußerung sowie die Ausfuhr von Gegenständen nach diesen Bundesgesetzen durch den Anspruchsberechtigten oder den unmittelbaren Erwerber im Zuge der Verwertung gemäß § 8 auf die Dauer von 25 Jahren nach Inkrafttreten dieses Bundesgesetzes keine Anwendung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12121689","since":"1986-02-01"} -->
@@ -74,62 +74,91 @@ language_status: "official"
 § 7. Die Tage des Postlaufes werden in die Fristen dieses Bundesgesetzes nicht eingerechnet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12121692","since":"1986-02-01"} -->
+<!-- {"label":"§ 8","id":"NOR12126020","since":"1995-08-05","amended_by":"BGBl. Nr. 515/1995"} -->
 
-§ 8. (1) Der Bundesminister für Finanzen wird ermächtigt, über das nach den Bestimmungen dieses Bundesgesetzes im Eigentum des Bundes verbleibende Kunst- und Kulturgut durch freiwillige öffentliche Versteigerung zu verfügen. Diese Verfügung ist an keine Voraussetzung gebunden.
-(2) Der Verwertungserlös zuzüglich allfälliger Gegenleistungen gemäß § 4 Absatz 2 ist nach Abzug sämtlicher Kosten und Spesen, die dem Bund durch die Verwertung entstanden sind, für Zwecke von bedürftigen Personen zu verwenden, die aus rassischen, religiösen oder politischen Gründen durch das NS-Regime verfolgt wurden. Die nähere Regelung über die Verwendung hat die Bundesregierung durch Verordnung zu treffen.
+§ 8. Der Bundesminister für Finanzen wird ermächtigt, dem Bundesverband der Israelitischen Kultusgemeinden Österreichs zum Zwecke der Verwertung und Verteilung des Erlöses an bedürftige Personen, die aus rassischen, religiösen oder politischen Gründen durch das NS-Regime verfolgt worden sind, und deren Nachkommen, jene Kunst- und Kulturgüter unentgeltlich zu übereignen, welche im Zuge der Abwicklung der Verfahren nach diesem Bundesgesetz nicht an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen herausgegeben worden sind. Gegenstand der unentgeltlichen Übereignung sind die Positionsnummern laut Anhang.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12121693","since":"1986-02-01"} -->
+<!-- {"label":"§ 9","id":"NOR12126021","since":"1995-08-05","amended_by":"BGBl. Nr. 515/1995"} -->
 
-§ 9. Die nach diesem Bundesgesetz unmittelbar erforderlichen Schriften, Amtshandlungen und Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren, den Konsulargebühren, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit.
+§ 9. (1) Die nach diesem Bundesgesetz unmittelbar erforderlichen Schriften, Amtshandlungen und Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren, den Konsulargebühren, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit.
+(2) Die durch dieses Bundesgesetz unmittelbar veranlaßten Zuwendungen sind von der Schenkungssteuer befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12121694","since":"1986-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR12126022","since":"1995-08-05","amended_by":"BGBl. Nr. 515/1995"} -->
 
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Feber 1986 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung;
 - 2. soweit die Bestimmungen dieses Bundesgesetzes von den Gerichten anzuwenden sind, der Bundesminister für Justiz;
-- 3. hinsichtlich des § 8 Absatz 2 letzter Satz die Bundesregierung;
+- 3. hinsichtlich des § 8 der Bundesminister für Finanzen;
 - 4. hinsichtlich des § 9 je nach dem sachlichen Wirkungsbereich die Bundesregierung, der Bundesminister für Finanzen, der Bundesminister für Auswärtige Angelegenheiten und der Bundesminister für Justiz;
 - 5. hinsichtlich des § 1 Absatz 3 und des § 3 Absatz 3 erster Satz der Bundesminister für Auswärtige Angelegenheiten;
 - 6. hinsichtlich des § 2 Absatz 1 je nach dem sachlichen Wirkungsbereich der Bundesminister für Finanzen und der Bundesminister für Auswärtige Angelegenheiten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12121695","since":"1986-02-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12126023","since":"1995-08-05","amended_by":"BGBl. Nr. 515/1995"} -->
 
-Anlage
---------
-Verzeichnis
-der im Eigentum des Bundes stehenden, im Gewahrsam des
-Bundesdenkmalamtes, öffentlicher Sammlungen und sonstiger Dienststellen des Bundes befindlichen, ehemals herrenlosen Kunst- und Kulturgegenstände, geordnet nach Art und Stückzahlen:
-Artikel Stück
-Gemälde ................................................ 624
-Miniaturen ............................................. 3
-Aquarelle, Mischtechnik, Tempera, Gouachen ............. 82
-Zeichnungen (Bleistiftzeichnungen)
-Pastelle ........................................... 250
-Druckgraphik ........................................... 52
-Plastiken .............................................. 42
-Möbel .................................................. 32
-Tapisserien ............................................ 9
-Porzellan .............................................. 110
-Keramik ................................................ 23
-Glasgegenstände ........................................ 79
-Silber ................................................. 217
-Bronze ................................................. 4
-Kupfer ................................................. 2
-Messing ................................................ 6
-Waffen ................................................. 63
-Textilien .............................................. 7
-Teppich ................................................ 22
-Münzen, Medaillen ...................................... 3 343
-Schriftstücke .......................................... 28
-10 Kisten Theaterliteratur ............................. 2 972
-Verschiedene Literatur ................................. 69
-Zeitschriften .......................................... 22
-Kataloge ............................................... 6
-Diverses ............................................... 86
---------
-8 153
+**Anlage**
+**Verzeichnis**
+der im Eigentum des Bundes stehenden ehemals herrenlosen Kunst- und Kulturgüter.
+Die Ermächtigung nach § 8 bezieht sich auf folgende Positionsnummern der gemäß § 1 Absatz 2 am 1. Februar 1986 im „Amtsblatt zur Wiener Zeitung“ verlautbarten Liste:
+**Gemälde**
+1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 30, 31, 32, 33, 35, 36, 37, 38, 41, 42, 44, 45, 53, 54, 55, 56, 58, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 76, 79, 80, 81, 82, 83, 84, 85, 87, 88, 89, 91, 92, 93, 94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 126, 127, 128, 129, 131, 132, 133, 134, 135, 137, 138, 139, 143, 144, 145, 146, 147, 150, 151, 152, 153, 154, 155, 156, 157, 158, 160, 161, 162, 164, 165, 166, 167, 168, 169, 173, 174, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 187, 188, 191, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 212, 213, 214, 217, 218, 219, 221, 223, 224, 225, 226, 227, 228, 229, 231, 232, 233, 235, 236, 237, 238, 239, 240, 241, 242, 244, 245, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 263, 264, 265, 266, 267, 268, 269, 271, 272, 274, 276, 277, 278, 279, 281, 282, 283, 284, 285, 286, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 305, 306, 309, 310, 312, 313, 314, 315, 316, 317, 323, 324, 325, 326, 327, 329, 330, 333, 334, 335, 336, 338, 339, 340, 341, 342, 344, 345, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 368, 369, 370, 371, 372, 373, 374, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 409, 410, 411, 412, 414, 416, 417, 418, 419, 420, 421, 422, 425, 426, 427, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 467, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 483, 484, 486, 487, 488, 490, 491, 492, 493, 494, 495, 496, 497, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 516, 517, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 536, 537, 538, 539, 541, 542, 543, 544, 545, 546, 547, 548, 549, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 562, 563, 564, 565, 566, 567, 568, 569, 571, 572, 573, 574, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 603, 604, 605, 606, 607, 608, 609, 610, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623
+**Miniaturen**
+624, 625, 626
+**Aquarelle, Mischtechnik, Tempera, Gouachen**
+627, 628, 629, 635, 636, 639, 643, 645, 646, 647, 651, 652, 653, 656, 658, 662, 667, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 681, 682, 683, 684, 685, 686, 687, 688, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 702, 703, 704, 705, 706
+**Zeichnungen**
+707, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 722, 723, 724, 727, 728 (a 1-a 8, a 9 a-c, a 10-a 174, a 176-a 181, a 183-a 200), 729, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757
+**Druckgraphik (Kupferstiche, Radierungen, Lithos, Holzschnitte)**
+760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786
+**Plastiken**
+787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 809, 811, 812, 813, 816, 817, 819, 820, 821, 823, 824, 825, 826, 827, 828
+**Möbel**
+829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853
+**Tapisserien**
+854, 855, 856, 857, 858, 859, 860, 861
+**Porzellan**
+862, 863, 864, 865, 866, 867, 868, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 883, 884, 885, 887, 888
+**Keramik**
+889, 890, 891, 892, 893, 894, 895, 896, 897
+**Glasgegenstände**
+898, 899, 900, 901, 902, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925
+**Silber**
+927, 928, 929, 930, 932, 933, 934, 935, 936, 937, 938, 939
+**Bronze**
+940, 941, 942, 943
+**Kupfer**
+945
+**Messing**
+946, 947, 948, 949
+**Waffen**
+950, 953, 954, 955, 956, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 980, 981, 982, 983, 984, 985, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997
+**Textilien**
+998, 999, 1000, 1001, 1002, 1003, 1004
+**Teppiche**
+1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1015, 1017, 1018, 1020, 1021, 1022, 1023, 1024, 1025
+**Münzen und Medaillen**
+1027, 1028, 1030, 1031, 1032, 1033, 1034, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046
+**Schriftstücke**
+1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1065, 1066, 1067, 1068, 1069
+**Theaterliteratur**
+1070 (1-30, 32-177, 179-245, 248-342, 344-346, 349-484, 486-528, 530-547, 549-552, 554-578, 580-583, 585-744, 747-750, 752, 753, 755-759, 761-764, 766-768, 770-774, 776-843, 845-861, 863-913, 915-929, 931-946, 948-1023, 1025-1032, 1034-1041, 1043-1069, 1071-1110, 1112-1199, 1201-1209, 1211-1213, 1215-1223, 1225-1228, 1230-1234, 236-1275, 1278-1289, 1291-1382, 1384-1399, 1401-1422, 1424-1566, 1568-1588, 1590-1652, 1654-1661, 1663-1672, 1674-1770, 1778, 1782, 1784, 1792, 1793, 1795-1798, 1800-1939, 1947-2043, 2045-2211, 2217, 2228, 2230, 2232, 2233, 2240-2527, 2529-2543, 2545-2972)
+**Verschiedene Literatur**
+1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120
+**Zeitschriften**
+1121, 1122, 1123, 1124, 1125
+**Kataloge**
+1126, 1127, 1128, 1129, 1130, 1131
+**Diverses**
+1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1149, 1150, 1151, 1152, 1153, 1154, 1155, 1156, 1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166, 1167, 1168, 1169, 1170
+Für die nachfolgenden Positionsnummern der gemäß § 1 Absatz 2 am 1. Februar 1986 im „Amtsblatt zur Wiener Zeitung“ verlautbarten Liste gilt die Ermächtigung gemäß § 8 nur, wenn sie nicht in den noch vor dem Landesgericht für Zivilrechtssachen Wien anhängigen Verfahren an die ursprünglichen Eigentümer oder deren Rechtsnachfolger von Todes wegen herausgegeben werden:
+**Gemälde**
+28, 47, 49, 50, 52, 77, 78, 136, 142, 211, 215, 216, 234, 243, 246, 273, 287, 307, 320, 321, 322, 331, 332, 346, 347, 367, 375, 413, 423, 444, 468, 501, 513, 514, 518, 561, 601
+**Aquarelle, Mischtechnik, Tempera, Gouachen**
+631, 634, 642, 649, 657, 659, 660, 661, 664, 666, 668
+**Druckgraphik (Kupferstiche, Radierungen, Lithos, Holzschnitte)**
+758, 759
+**Münzen und Medaillen**
+1035
