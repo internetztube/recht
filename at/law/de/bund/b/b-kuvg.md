@@ -2463,6 +2463,15 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 - 2. abweichend von § 20 Abs. 2 der Prozentsatz 0,3,
 wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 2004 eingetreten ist und nach §§ 41 Abs. 2 oder 41a Pensionsgesetz 1965 oder inhaltlich entsprechenden Rechtsvorschriften keine Anpassung und dadurch auch keine Erhöhung der Beitragsgrundlage erfolgt ist.
 
+## § 212
+<!-- {"label":"§ 212","id":"NOR40062269","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 179/2004**
+§ 212. (1) Die §§ 63 Abs. 4, 68 Abs. 1, 96 Abs. 4 und 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 (Anm.: richtig: BGBl. I Nr. 179/2004) treten mit 1. Jänner 2005 in Kraft.
+(2) § 198 Abs. 4 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2008 treten § 118a und die in § 184 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme der lit. c des § 68 Z 3 und des § 118a – wieder in Kraft.
+(4) Die landesgesetzlichen Ausführungsbestimmungen zu § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2004 in Kraft zu setzen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
