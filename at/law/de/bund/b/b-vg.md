@@ -79,7 +79,7 @@ Artikel 9. (1) Die allgemein anerkannten Regeln des Völkerrechtes gelten als Be
 (2) Durch Gesetz oder durch einen gemäß Art. 50 Abs. 1 zu genehmigenden Staatsvertrag können einzelne Hoheitsrechte des Bundes auf zwischenstaatliche Einrichtungen und ihre Organe übertragen und kann die Tätigkeit von Organen fremder Staaten im Inland sowie die Tätigkeit österreichischer Organe im Ausland im Rahmen des Völkerrechtes geregelt werden.
 
 ## Art. 9a
-<!-- {"label":"Art. 9a","id":"NOR12008091","since":"1975-07-09","amended_by":"BGBl. Nr. 368/1975"} -->
+<!-- {"label":"Art. 9a","id":"NOR12016979","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre Aufgabe ist es, die Unabhängigkeit nach außen sowie die Unverletzlichkeit und Einheit des Bundesgebietes zu bewahren, insbesondere zur Aufrechterhaltung und Verteidigung der immerwährenden Neutralität. Hiebei sind auch die verfassungsmäßigen Einrichtungen und ihre Handlungsfähigkeit sowie die demokratischen Freiheiten der Einwohner vor gewaltsamen Angriffen von außen zu schützen und zu verteidigen.
 (2) Zur umfassenden Landesverteidigung gehören die militärische, die geistige, die zivile und die wirtschaftliche Landesverteidigung.
@@ -1346,11 +1346,11 @@ Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen ber
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR12012638","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 129","id":"NOR12016146","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
 Sechstes Hauptstück.
 Garantien der Verfassung und Verwaltung.
-Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate in den Ländern und der Verwaltungsgerichtshof in Wien berufen.
+Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate und der Verwaltungsgerichtshof in Wien berufen.
 
 ## Art. 129a
 <!-- {"label":"Art. 129a","id":"NOR12012639","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1374,10 +1374,27 @@ Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitz
 (5) Nach dem das Verfahren vor den unabhängigen Verwaltungssenaten regelnden Bundesgesetz entscheiden diese Behörden durch mehrere oder durch einzelne Mitglieder.
 (6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
-## Art. 130
-<!-- {"label":"Art. 130","id":"NOR12012641","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+## Art. 129c
+<!-- {"label":"Art. 129c","id":"NOR12016147","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-B. Verwaltungsgerichtshof
+B. Unabhängiger Bundesasylsenat
+Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat als oberste Berufungsbehörde in Asylsachen eingerichtet werden (unabhängiger Bundesasylsenat).
+(2) Der unabhängige Bundesasylsenat besteht aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung ist eine solche auf unbestimmte Dauer.
+(3) Die Mitglieder des Senates sind bei Besorgung der ihnen zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind vom unabhängigen Bundesasylsenat als Kollegium auf die Mitglieder jährlich im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
+(4) Ein Mitglied des unabhängigen Bundesasylsenates kann seines Amtes nur durch die Vollversammlung enthoben werden. Ein Mitglied ist zu entheben, wenn es
+- 1. schriftlich darum ansucht,
+- 2. die österreichische Staatsbürgerschaft verliert,
+- 3. infolge seiner körperlichen oder geistigen Verfassung seinen Aufgaben als Mitglied des Senates nicht erfüllen kann (Amtsunfähigkeit) und die Wiedererlangung der Amtsfähigkeit voraussichtlich ausgeschlossen ist,
+- 4. infolge von Krankheit, Unfall oder Gebrechen länger als ein Jahr vom Dienst abwesend war und amtsunfähig ist oder
+- 5. der Bestimmung des Abs. 5 nicht entspricht.
+(5) Die Mitglieder des Senates müssen rechtskundig sein. Sie dürfen während der Ausübung ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
+(6) Art. 89 gilt sinngemäß auch für den unabhängigen Bundesasylsenat.
+(7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der Senat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
+
+## Art. 130
+<!-- {"label":"Art. 130","id":"NOR12016148","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+
+C. Verwaltungsgerichtshof
 Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit
 - a) Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate oder
 - b) Verletzung der Entscheidungspflicht der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate
@@ -1385,14 +1402,14 @@ behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden g
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR12012642","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 131","id":"NOR12016150","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
 - 2. in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 sowie in jenen Angelegenheiten, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluß zugrunde liegt, der zuständige Bundesminister, soweit die Parteien den Bescheid im Instanzenzug nicht mehr anfechten können.
 - 3. in den Angelegenheiten des Artikels 15 Absatz 5 erster Satz die zuständige Landesregierung gegen Bescheide des zuständigen Bundesministers.
 (2) Unter welchen Voraussetzungen auch in anderen als den in Abs. (1) angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
-(3) Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates in einer Verwaltungsstrafsache durch Beschluß ablehnen, wenn nur eine geringe Geldstrafe verhängt wurde und die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
+(3) Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen außerdem nur dann, wenn nur eine geringe Geldstrafe verhängt wurde.
 
 ## Art. 132
 <!-- {"label":"Art. 132","id":"NOR12012643","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1432,9 +1449,9 @@ Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollver
 Art. 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine von der Vollversammlung zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 137
-<!-- {"label":"Art. 137","id":"NOR12012644","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 137","id":"NOR12016149","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-C. Verfassungsgerichtshof
+D. Verfassungsgerichtshof
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
