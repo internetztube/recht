@@ -162,11 +162,12 @@ die Verordnung zur Wahrung von Rechten der Wehrmachtsangehörigen vom 27. August
 (Zu Abs. 2 und 3: BGBl. Nr. 178/1947, § 1.)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12064440","since":"1993-12-29","amended_by":"BGBl. Nr. 901/1993"} -->
+<!-- {"label":"§ 17","id":"NOR12066883","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Übergang.**
 § 17. (1) §§ 1, 2 Abs. 1, §§ 4, 5 Abs. 3 und 4, § 7 Abs. 1 bis 3, § 8 Abs. 1 und 3, § 9 Abs. 1 und 2, § 10 Abs. 2 bis 4, § 11 Abs. 2, §§ 12 und 15 in der Fassung des Bundesgesetzes BGBl. Nr. 901/1993 treten mit 1. Jänner 1994 in Kraft.
 (2) § 9 Abs. 5 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
+(3) Die §§ 1 Abs. 2, 2 Abs. 2 und 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12058526","since":"1950-09-01"} -->
