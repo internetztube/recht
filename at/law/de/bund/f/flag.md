@@ -809,6 +809,23 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (4) Der § 33 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 tritt an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 311/1992 folgenden Tag in Kraft.
 (5) Die §§ 9 bis 9d treten mit Ablauf des 31. Dezember 1992 außer Kraft; sie sind auf Zeiträume vor diesem Stichtag noch anzuwenden.
 
+## § 50d
+<!-- {"label":"§ 50d","id":"NOR12095456","since":"1993-07-31","amended_by":"BGBl. Nr. 531/1993"} -->
+
+§ 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12095457","since":"1993-07-31","amended_by":"BGBl. Nr. 531/1993"} -->
+
+§ 51. (1) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist in Angelegenheiten des Familienlastenausgleiches auch Abgabenbehörde im Sinne des § 49 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Bei der sich hieraus ergebenden Anwendung der Bundesabgabenordnung stehen dem Bundesminister für Familie, Jugend und Konsumentenschutz die dem Bundesminister für Finanzen nach der Bundesabgabenordnung obliegenden Befugnisse zu.
+(2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 12 Abs. 2 und des § 28, soweit es sich um die Befreiung von den Gerichts- und Justizverwaltungsgebühren handelt, der Bundesminister für Justiz,
+- 2. hinsichtlich des § 30g Abs. 1 der Bundesminister für Unterricht und Kunst, hinsichtlich der Universitäten und Hochschulen der Bundesminister für Wissenschaft und Forschung, hinsichtlich der im § 30a Abs. 1 lit. c genannten Schulen der Bundesminister für Gesundheit und Umweltschutz, jeweils im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
+- 3. hinsichtlich des § 31c Abs. 3 der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
+- 4. hinsichtlich der §§ 28, 30i Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
+- 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Landesinvalidenamt handelt, der Bundesminister für Arbeit und Soziales,
+- 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161555","since":"1991-12-31"} -->
 
