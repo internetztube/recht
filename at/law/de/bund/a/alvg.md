@@ -101,7 +101,7 @@ Leistungen
 (2) Die Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sowie 6 und 7 sind krankenversichert.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40044049","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40051210","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 Abschnitt 1
 Arbeitslosengeld
@@ -117,6 +117,7 @@ Voraussetzungen des Anspruches
 - 3. die nicht den Tatbestand des § 34 Abs. 3 Z 2 des Fremdengesetzes 1997 (FrG), BGBl. I Nr. 75, unter Berücksichtigung des § 34 Abs. 4 FrG erfüllt.
 (4) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
 (5) Während des Bezuges von Kinderbetreuungsgeld liegt die Voraussetzung des Abs. 3 Z 1 nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
+(6) Personen, die im Rahmen von Kontingenten gemäß § 5 AuslBG befristet beschäftigt sind, stehen dem Arbeitsmarkt nach Beendigung ihrer Beschäftigung nicht zur Verfügung und erfüllen daher nicht die Voraussetzungen des Abs. 3 Z 2.
 
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12109064","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
