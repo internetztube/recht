@@ -1,0 +1,164 @@
+---
+title: "Preisauszeichnungsgesetz"
+short: "PrAG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 146/1992"
+source_id: "10007216"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Preisauszeichnungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12078387","since":"1992-06-01"} -->
+
+Geltungsbereich
+§ 1. (1) Dieses Bundesgesetz gilt für die Auszeichnung der Preise von Sachgütern und Leistungen, deren Anbieten der Gewerbeordnung 1973 in der jeweils geltenden Fassung unterliegt.
+(2) Dieses Bundesgesetz gilt überdies für das Anbieten anderer Sachgüter als rezeptpflichtiger Arzneimittel in Apotheken sowie für Schieß- und Sprengmittel und für Tabakerzeugnisse.
+(3) Dieses Bundesgesetz gilt nicht
+- 1. für Sachgüter und Leistungen, die ausschließlich Unternehmern angeboten werden,
+- 2. für Sachgüter und Leistungen, für die die Preisauszeichnung in anderen Bundesgesetzen geregelt ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12078388","since":"1992-06-01"} -->
+
+**Pflicht zur Auszeichnung**
+§ 2. (1) Unternehmer haben die Preise für Sachgüter auszuzeichnen, sofern diese
+- 1. sichtbar ausgestellt sind oder
+- 2. in den Geschäftsräumlichkeiten in anderer Weise zum Verkauf bereitgehalten werden.
+(2) Werden an Stelle von Sachgütern Attrappen oder Muster ausgestellt, so sind diese hinsichtlich der Preisauszeichnung wie die Sachgüter selbst zu behandeln.
+(3) Abs. 1 und 2 gelten nicht für Versteigerungen sowie für Kunstgegenstände und Antiquitäten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12078389","since":"1992-06-01"} -->
+
+§ 3. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung anzuordnen, daß bestimmte Unternehmer die Preise ihrer typischen Leistungen auszuzeichnen haben, wenn dies zur Sicherung der Möglichkeit des raschen und einfachen Preisvergleichs oder aus sonstigem Interesse der Verbraucher erforderlich ist. Dies ist insbesondere dann anzunehmen, wenn eine Untersuchung gemäß § 5 des Preisgesetzes 1992 ergibt, daß mehrere Unternehmer eine ungerechtfertigte Preispolitik verfolgen (§ 5 Abs. 5 des Preisgesetzes 1992).
+(2) Erbringen andere als die in einer Verordnung gemäß Abs. 1 genannten Unternehmer Leistungen, deren Preise gemäß dieser Verordnung auszuzeichnen sind, so haben auch diese Unternehmer die Preise dieser Leistungen auszuzeichnen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12078390","since":"1992-06-01"} -->
+
+**Art der Auszeichnung**
+§ 4. (1) Die Preise sichtbar ausgestellter Sachgüter sind so auszuzeichnen, daß ein durchschnittlich aufmerksamer Betrachter sie leicht lesen und zuordnen kann. Dies gilt auch für Sachgüter, die durch Automaten vertrieben werden.
+(2) Die Preise anderer als im Abs. 1 genannter Sachgüter und von Leistungen sind durch Verzeichnisse auszuzeichnen. Die Preisverzeichnisse für Leistungen sind im Geschäftslokal deutlich sichtbar anzubringen. Die Preisverzeichnisse für Sachgüter können auch im Geschäftslokal aufgelegt oder dem Kunden zur Einsicht zur Verfügung gestellt werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12078391","since":"1992-06-01"} -->
+
+§ 5. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß bestimmte Unternehmer die Preise für bestimmte Sachgüter und Leistungen so auszuzeichnen haben, daß sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind, wenn dies zweckmäßig ist, um den Kunden rechtzeitig vor seiner Entscheidung über den Erwerb des Sachgutes oder die Inanspruchnahme der Leistung über den Preis zu informieren.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12078392","since":"1992-06-01"} -->
+
+**Gastgewerbebetriebe**
+§ 6. (1) Gastgewerbetreibende haben Preisverzeichnisse für die angebotenen Speisen und Getränke in ausreichender Anzahl bereitzuhalten und jedem Gast vor der Entgegennahme von Bestellungen und auf Verlangen bei der Abrechnung vorzulegen.
+(2) Für kleinere Betriebe gilt Abs. 1 nicht, soweit die Gäste die Preise aus Preisverzeichnissen ersehen können, die in den Gasträumen an leicht sichtbarer Stelle angebracht sind.
+(3) Soweit Gastgewerbebetriebe als Selbstbedienungsbetriebe geführt werden, sind abweichend von Abs. 1 und 2 die Preise der zur Entnahme durch die Gäste bereitgehaltenen Speisen und Getränke gemäß § 4 Abs. 1 auszuzeichnen, die Preise der übrigen Speisen und Getränke durch Preisverzeichnisse, die an leicht sichtbarer Stelle anzubringen sind.
+(4) Gastgewerbetreibende, die regelmäßig warme Speisen verabreichen oder verkaufen, haben überdies von außen lesbar neben oder in der Nähe der Eingangstür ein Preisverzeichnis anzubringen, in dem die Preise der angebotenen Speisen verzeichnet sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12078393","since":"1992-06-01"} -->
+
+§ 7. Gastgewerbetreibende haben in jedem der Beherbergung dienenden Zimmer den Beherbergungs- und Pensionspreis unter Angabe des Leistungsumfangs durch Anschlag oder Auflegen eines Preisverzeichnisses auszuzeichnen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12078394","since":"1992-06-01"} -->
+
+§ 8. (1) Können in Gastgewerbebetrieben Gäste Telefongespräche von nichtöffentlichen Sprechstellen führen, so ist der Preis für die Telefongespräche auf Grund der Gebührenimpulse zu berechnen. Bei handvermittelten Telefongesprächen ist das Entgelt auf Grund der aufgelaufenen Gebührenimpulse sowie der zusätzlich entstandenen amtlichen Gebühren zu berechnen.
+(2) Gastgewerbetreibende haben bei den für die Gäste bestimmten Sprechstellen den je Gebühreneinheit geforderten Preis auszuzeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß zusätzlich der geforderte Preis für eine Zeiteinheit bestimmter Ferngespräche (Gesprächsverbindungen) auszuzeichnen ist, wenn dies zur ausreichenden Information der Verbraucher erforderlich ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12078395","since":"1992-06-01"} -->
+
+Inhalt der Auszeichnung
+§ 9. (1) Die Preise sind einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge auszuzeichnen (Bruttopreise).
+(2) Die Preise sind in österreichischer Währung auszuzeichnen.
+(3) Werden zusätzlich Teile des Preises oder der Preis in ausländischer Währung angegeben, so ist der gemäß Abs. 1 und 2 auszuzeichnende Preis mindestens in gleicher Schriftgröße und Auffälligkeit zu schreiben.
+(4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12078396","since":"1992-06-01"} -->
+
+§ 10. (1) Die Preise für Sachgüter sind unter Angabe der handelsüblichen Gütebezeichnung und Verkaufseinheit auszuzeichnen. Bei vorverpackten und bei vorportionierten Sachgütern ist der Preis der Packung auszuzeichnen.
+(2) Wird bei Selbstbedienung der Preis nicht auf dem Sachgut oder seiner Umhüllung (Behältnis) ersichtlich gemacht und wird zur Erstellung der Rechnung ein automatisches Ablesesystem verwendet, so ist in der Rechnung beim Preis des jeweiligen Sachgutes auch dessen handelsübliche Bezeichnung oder deren allgemein verständliche Abkürzung anzuführen.
+(3) Unternehmer, die Sachgüter anbieten, für deren Entsorgung sie gesondert Kosten verrechnen, haben auch diese in der in § 4 Abs. 1 bezeichneten Art auszuzeichnen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12078397","since":"1992-06-01"} -->
+
+§ 11. (1) Die Preise für Leistungen sind unter Angabe der Art und des Umfanges der Leistung auszuzeichnen. Wenn dies der Verkehrsübung entspricht, kann statt des Preises für die Gesamtleistung der Preis für eine Leistungseinheit angegeben werden.
+(2) Preise, die für die Fahrt vom oder zum Verbraucher verlangt werden, sind unter der Bezeichnung Wegekosten zusammenzufassen und getrennt auszuzeichnen.
+(3) Wird eine Mindestarbeitszeit, ein Mindestarbeitswert, eine Mindestwegzeit oder eine Mindestwegstrecke verrechnet, so sind auch die Preise hiefür ersichtlich zu machen.
+(4) Wird der Preis einer Leistungsstunde ersichtlich gemacht, so ist vom Unternehmer ein Verzeichnis aufzulegen, aus dem die für die einzelnen Leistungen zur Verrechnung kommenden Arbeitswerte zu ersehen sind.
+(5) Werden für die Arbeit je nach Qualifikation oder Anzahl der zum Einsatz gelangenden Personen (Arbeitspartien) verschieden hohe Preise gefordert, so ist bei den einzelnen ersichtlich gemachten Preisen auch die für die unterschiedliche Preisgestaltung maßgebliche Qualifikation oder Anzahl der Personen anzuführen.
+(6) Für den Fall, daß bei Materialbeistellung durch den Unternehmer andere Preise gelten als bei Materialbeistellung durch den Auftraggeber, sind beide Preise auszuzeichnen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12078398","since":"1992-06-01"} -->
+
+§ 12. (1) Bei Büchern ausländischer Herkunft, die nicht in Schaufenstern oder in Schaukästen außerhalb der Geschäftsräume ausgestellt werden, ist die Angabe des Preises in ausländischer Währung auf dem Sachgut ausreichend, wenn der Umrechnungsschlüssel an gut sichtbarer Stelle deutlich lesbar angeschlagen ist. Bei Reisekatalogen und Reiseprospekten ausländischer Herkunft, die in Österreich in den Verkehr gebracht werden, genügt es, auf oder in dem Katalog oder Prospekt an gut sichtbarer Stelle den für die Umrechnung der in ausländischer Währung angegebenen Preise in österreichische Schilling zur Anwendung kommenden Kurs anzugeben, wenn der ausländische Preis und der Umrechnungskurs in gleicher Schriftgröße ausgezeichnet werden.
+(2) Wer in Österreich bei Letztverbrauchern für den Einkauf im Ausland wirbt, hat darauf hinzuweisen, daß zum angegebenen Preis noch die vom Käufer bei der Verbringung der Ware nach Österreich zu entrichtenden Eingangsabgaben, wie insbesondere Zölle, Ausgleichsabgaben und Einfuhrumsatzsteuer, hinzukommen. Diese sind in unmittelbarer Nähe des angegebenen Preises in ihrer jeweiligen Höhe in gleicher Schriftgröße und Auffälligkeit auszuzeichnen und in einer gemeinsamen Gesamtsumme auszuweisen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12078399","since":"1992-06-01"} -->
+
+§ 13. (1) Die §§ 9 bis 12 gelten auch für freiwillig, insbesondere in der Werbung, in Katalogen oder Prospekten ausgezeichnete Preise.
+(2) Die §§ 9 und 12 Abs. 2 gelten auch für Anbote und Kostenvoranschläge.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12078400","since":"1992-06-01"} -->
+
+Sonderregelungen
+§ 14. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung eine von den §§ 4 und 6 bis 8 abweichende Art oder einen von den §§ 9 bis 13 abweichenden Inhalt der Preisauszeichnung festzulegen, wenn
+- 1. dies zur Ermöglichung eines leichten und sicheren Preisvergleichs erforderlich und nach der Übung des geschäftlichen Verkehrs tunlich ist oder
+- 2. die in den §§ 4 und 6 bis 12 vorgesehene Preisauszeichnung für die Unternehmer eine übermäßige Erschwerung wäre und ein leichter und sicherer Preisvergleich nicht nennenswert beeinträchtigt wird.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung Sachgüter von der Pflicht zur Preisauszeichnung auszunehmen, wenn die Preisauszeichnung für die Verbraucher nur von geringer Bedeutung wäre.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12078401","since":"1992-06-01"} -->
+
+Strafbestimmungen
+§ 15. (1) Wer seine Pflicht zur Preisauszeichnung gemäß den §§ 1, 2, 4 und 6 bis 13 oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht erfüllt oder einen höheren als den ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis 20 000 S zu bestrafen. Ebenso begeht eine Verwaltungsübertretung und ist zu bestrafen, wer bei Selbstbedienung im Falle einer Preisänderung bei einem Sachgut nach dessen Entnahme durch den Kunden einen höheren als den im Zeitpunkt der Entnahme ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt.
+(2) Wurde die Bestellung eines Geschäftsführers gemäß § 39 der Gewerbeordnung 1973 oder nach anderen Verwaltungsvorschriften angezeigt oder genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Geld- und Ersatzfreiheitsstrafen gegen ihn zu verhängen.
+(3) Der Unternehmer ist neben dem Geschäftsführer strafbar, wenn er die Verwaltungsübertretung wissentlich duldet oder wenn er bei der Auswahl des Geschäftsführers es an der erforderlichen Sorgfalt hat fehlen lassen.
+(4) Die Abs. 2 und 3 gelten sinngemäß für den Fall der Anzeige oder Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
+(5) Der Unternehmer haftet für die über den Geschäftsführer oder Filialgeschäftsführer verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12078402","since":"1992-06-01"} -->
+
+§ 16. (1) Die Überwachung der Einhaltung der Preisauszeichnungspflicht und die Durchführung von Verwaltungsstrafverfahren obliegen den Bezirksverwaltungsbehörden.
+(2) Soweit im Bereich der Länder besonders geschulte Organe bestehen, können diese für die Preisüberwachung im betreffenden Bundesland herangezogen werden.
+(3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12078403","since":"1992-06-01"} -->
+
+Inkrafttreten
+§ 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
+
+**Änderung und Aufhebung geltender Vorschriften**
+§ 18. Die §§ 73 Abs. 2 und 3, 202 und 368 Z 9 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 686/1991, werden aufgehoben.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12078405","since":"1992-06-01"} -->
+
+Übergangsbestimmungen
+§ 19. (1) Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitswachen dieser Behörden haben in den ersten sechs Monaten ab Inkrafttreten dieses Bundesgesetzes als Organe der Bezirksverwaltungsbehörde bei der Vollziehung des § 15 Abs. 1 durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
+(2) Auf Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, ist weiterhin das Preisgesetz, BGBl. Nr. 260/1976, zuletzt geändert durch die Preisgesetznovelle 1988, BGBl. Nr. 337, anzuwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12078406","since":"1992-06-01"} -->
+
+**Vollziehung**
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich des § 19 Abs. 1 und 2 je nach ihrem Zuständigkeitsbereich der Bundesminister für Inneres und der Bundesminister für wirtschaftliche Angelegenheiten,
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten
+betraut.
