@@ -146,12 +146,12 @@ mit monatlich unterschiedlichem Beschäftigungsausmaß der Lehrer mit der Maßga
 sind drei gehaltene Unterrichtsstunden als vier Wochenstunden zu werten. Diese Umrechnung gilt nicht für an Samstag-Vormittagen gehaltene Unterrichtsstunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12107148","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 6","id":"NOR40010295","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden (Wochenstunden), sondern
 - 1. nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen oder
 - 2. Fernunterricht
-vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12114702","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -167,7 +167,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12114703","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40010297","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -179,7 +179,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 - 2. die Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
 (4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 bis zu 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
 (5) Lehrpflichtermäßigungen nach Abs. 2 Z 1 sind nur im Gesamtausmaß von höchstens zwei Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 sind nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
-(6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
+(6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
 (7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
 - 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
 - 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
@@ -187,7 +187,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12114704","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40010298","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -198,21 +198,21 @@ Einrechnung von Nebenleistungen
 - d) als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist;
 - e) als eine Wochenstunde der Lehrverpflichtungsgruppe V die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mitleren und höheren Schulen;
 - f) für Lehrer an allgemeinbildenden Übungsschulen abweichend von lit. a und b als eine Wochenstunde der Lehrverpflichtungsgruppe VI die in der Anlage 9 angeführten Nebenleistungen.
-(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
+(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern” eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
 Ausmaß in die Lehrverpflichtung eingerechnet:
 - 1. als sechs Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse I (bis 600
 Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als siebeneinhalb Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
-(2b) Die Betreuung einer nach dem Modell „Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik/Bildungsanstalten für Sozialpädagogik unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik oder Bildungsanstalten für Sozialpädagogik wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
-(2c) Die Betreuung einer nach dem Modell „Schulbibliothek an berufsbildenden mittleren und höheren Schulen'' eingerichteten Schulbibliothek an einer berufsbildenden mittleren oder höheren Schule oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen nur berufsbildende mittlere oder höhere Schulen angehören, wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule (das Schulzentrum) mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
+(2b) Die Betreuung einer nach dem Modell „Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik/Bildungsanstalten für Sozialpädagogik unter Mitarbeit von Schülern” eingerichteten Schulbibliothek an Bildungsanstalten für Kindergartenpädagogik oder Bildungsanstalten für Sozialpädagogik wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
+(2c) Die Betreuung einer nach dem Modell „Schulbibliothek an berufsbildenden mittleren und höheren Schulen” eingerichteten Schulbibliothek an einer berufsbildenden mittleren oder höheren Schule oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen nur berufsbildende mittlere oder höhere Schulen angehören, wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird und die Schule (das Schulzentrum) mehr als 300 Schüler aufweist, nach Abs. 2a Z 1 bis 3 in die Lehrverpflichtung eingerechnet. An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1, 2 oder 3 unzulässig.
 (2d) Das in den Abs. 2b und 2c für die jeweilige Größenklasse festgelegte Einrechnungsausmaß erhöht sich für die Betreuung von Bibliotheken, zu deren Betreuungsbereich neben anderen Schülern zusätzlich Abendschüler (Schüler an mittleren und höheren Schulen für Berufstätige, § 5 des Schulzeitgesetzes 1985) gehören, sodaß neben den Öffnungszeiten der Schulbibliothek tagsüber auch Öffnungszeiten an bestimmten Abenden erforderlich sind, in folgendem Ausmaß:
 - 1. bei bis zu 100 Abendschülern um eine halbe Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: eine Stunde),
 - 2. bei 101 bis 200 Abendschülern um eine Wochenstunde der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: zwei Stunden),
 - 3. bei 201 bis 300 Abendschülern um eineinhalb Wochenstunden der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: drei Stunden),
 - 4. bei 301 und mehr Abendschülern um zwei Wochenstunden der Lehrverpflichtungsgruppe II (zusätzliche wöchentliche Öffnungszeit: vier Stunden).
-(2e) Die Betreuung einer nach dem Modell „Schulbibliothek an Übungshauptschulen'' eingerichteten Bibliothek an Übungshauptschulen wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird, in nachstehendem Ausmaß in die Lehrverpflichtung eingerechnet:
+(2e) Die Betreuung einer nach dem Modell „Schulbibliothek an Übungshauptschulen” eingerichteten Bibliothek an Übungshauptschulen wird, soweit die Betreuung nicht von anderen Bediensteten besorgt wird, in nachstehendem Ausmaß in die Lehrverpflichtung eingerechnet:
 - 1. an Übungshauptschulen bis zu elf Klassen als vier Wochenstunden der Lehrverpflichtungsgruppe III,
 - 2. an Übungshauptschulen ab zwölf Klassen als fünf Wochenstunden der Lehrverpflichtungsgruppe III.
 An Übungshauptschulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. f in Verbindung mit Anlage 9 Abschnitt B Z 4 unzulässig.
@@ -221,7 +221,7 @@ An Übungshauptschulen, an denen einem Lehrer eine Einrechnung nach diesem Absat
 (3) Inwieweit Nebenleistungen, die
 - 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
 - 2. durch die Abs. 1 und 2 nicht erfaßt sind,
-in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Abs. 1 und 2 angeführten Leistungen.
+in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Abs. 1 und 2 angeführten Leistungen.
 (3a) Zusätzlich zu den in Abs. 2 bis 2e sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Einrechnung kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen eine Einrechnung von einer Wochenstunde,
 - 2. mit mindestens 20 Klassen eine Einrechnung von zwei Wochenstunden,
@@ -237,7 +237,7 @@ der Lehrverpflichtungsgruppe II je Schule in die Lehrverpflichtung eines Lehrers
 § 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12107151","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 10","id":"NOR40010300","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Einrechnung von Erziehertätigkeiten und Aufsichtsführung
 in die Lehrverpflichtung
@@ -257,10 +257,10 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb
 - 1. der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und
 - 2. der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen
-erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
+erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117542","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40019888","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Mitverwendung an einer Schule im Ausland
 § 11. (1) Wird der Lehrer mit einem Teil seiner Lehrverpflichtung an einer Schule im Ausland verwendet, sind die Unterrichtsstunden an der Schule im Ausland auf die Lehrverpflichtung anzurechnen.
