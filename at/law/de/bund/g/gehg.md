@@ -619,6 +619,12 @@ als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, w
   - e) Stiefkind
 des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
 
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40088992","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+
+Kaufkraftausgleichszulage
+§ 21b. Dem Beamten gebührt eine Kaufkraftausgleichszulage, wenn die Kaufkraft des Euro am ausländischen Dienst- und Wohnort des Beamten geringer ist als in Wien.
+
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40060315","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
