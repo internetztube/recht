@@ -244,6 +244,13 @@ ABSCHNITT III
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12161235","since":"1972-12-01","amended_by":"BGBl. Nr. 215/1972"} -->
+
+§ 53. (1) bis (3) (Anm.: Gegenstandslos)
+(4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
+(5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12094498","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
 
