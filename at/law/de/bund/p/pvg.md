@@ -619,11 +619,11 @@ Vergütung
 - h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12106114","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 43","id":"NOR12109143","since":"1994-10-01","amended_by":"BGBl. Nr. 523/1994"} -->
 
 ABSCHNITT VI
 Schlußbestimmungen
-§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 50 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1985, BGBl. Nr. 294, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
+§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 50 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095288","since":"1967-04-14"} -->
