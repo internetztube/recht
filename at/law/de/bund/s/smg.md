@@ -267,7 +267,7 @@ anonymisiert, übermitteln an
 § 26. Das Bundesministerium für Arbeit, Gesundheit und Soziales hat die eine bestimmte Person betreffenden Daten gemäß § 24 Abs. 1 Z 1 bis 7 längstens nach Ablauf von fünf Jahren ab Einlangen der Daten zu löschen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40018161","since":"2001-06-01","amended_by":"BGBl. I Nr. 51/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40033879","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **5. Hauptstück**
 **Strafrechtliche Bestimmungen und Verfahrensvorschriften**
@@ -276,16 +276,16 @@ anonymisiert, übermitteln an
 § 27. (1) Wer den bestehenden Vorschriften zuwider ein Suchtgift erwirbt, besitzt, erzeugt, einführt, ausführt oder einem anderen überläßt oder verschafft, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Der Täter ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wenn er
 - 1. durch die im Abs. 1 bezeichnete Tat einem Minderjährigen den Gebrauch eines Suchtgiftes ermöglicht und selbst volljährig und mehr als zwei Jahre älter als der Minderjährige ist oder
-- 2. die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht; wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 1 zu bestrafen.
+- 2. die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer kriminellen Vereinigung begeht; wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 1 zu bestrafen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40018165","since":"2001-06-01","amended_by":"BGBl. I Nr. 51/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40033880","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 § 28. (1) Wer den bestehenden Vorschriften zuwider ein Suchtgift in einer großen Menge (Abs. 6) mit dem Vorsatz erwirbt oder besitzt, daß es in Verkehr gesetzt werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Mit Freiheitsstrafe bis zu fünf Jahren ist zu bestrafen, wer den bestehenden Vorschriften zuwider ein Suchtgift in einer großen Menge (Abs. 6) erzeugt, einführt, ausführt oder in Verkehr setzt.
-(3) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht. Wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 2 zu bestrafen.
+(3) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat gewerbsmäßig oder als Mitglied einer kriminellen Vereinigung begeht. Wer jedoch selbst an ein Suchtmittel gewöhnt ist und die Tat vorwiegend deshalb begeht, um sich für den eigenen Gebrauch ein Suchtmittel oder die Mittel zu dessen Erwerb zu verschaffen, ist, sofern nach den Umständen von einer Gewöhnung ausgegangen werden kann, nur nach Abs. 2 zu bestrafen.
 (4) Mit Freiheitsstrafe von einem bis zu fünfzehn Jahren ist zu bestrafen, wer die im Abs. 2 bezeichnete Tat
-- 1. als Mitglied einer Bande begeht und schon einmal wegen einer im Abs. 2 bezeichneten strafbaren Handlung verurteilt worden ist,
+- 1. als Mitglied einer kriminellen Vereinigung begeht und schon einmal wegen einer im Abs. 2 bezeichneten strafbaren Handlung verurteilt worden ist,
 - 2. als Mitglied einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher strafbarer Handlungen begeht oder
 - 3. mit Beziehung auf ein Suchtgift begeht, dessen Menge zumindest das Fünfundzwanzigfache der Grenzmenge (Abs. 6) ausmacht.
 (5) mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe ist der Täter der im Abs. 2 bezeichneten Tat zu bestrafen, der in einer Verbindung einer größeren Zahl von Menschen zur Begehung solcher strafbarer Handlungen führend tätig ist.
