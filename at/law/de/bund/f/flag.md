@@ -413,18 +413,16 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 § 31h. Wer Schulbuchbelege gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12095417","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+<!-- {"label":"§ 32","id":"NOR12111658","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-**ABSCHNITT II**
-**Geburtenbeihilfe**
-§ 32. (1) Aus Anlaß der Geburt eines Kindes wird eine Geburtenbeihilfe gewährt.
-(2) Die Geburtenbeihilfe beträgt für jedes lebend- oder totgeborene Kind 2 000 S. Die Geburtenbeihilfe beträgt jedoch 5 000 S für jedes Kind, wenn sich die Mutter während der Schwangerschaft bestimmten ärztlichen Untersuchungen unterzogen hat und das Kind die erste Lebenswoche vollendet hat und ärztlich untersucht wurde.
-(3) Die Geburtenbeihilfe erhöht sich um 5 000 S, wenn das Kind das erste Lebensjahr, und weiters um 3 000 S, wenn das Kind das zweite Lebensjahr vollendet hat und jeweils bestimmten ärztlichen Untersuchungen unterzogen wurde.
-(4) Aus Anlaß der Vollendung des vierten Lebensjahres des Kindes wird eine Sonderzahlung von 2 000 S gewährt, wenn das Kind bestimmten ärztlichen Untersuchungen unterzogen wurde.
-(5) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz durch Verordnung die Art, den Zeitpunkt und den Umfang der ärztlichen Untersuchungen, die nach den Abs. 2 bis 4 vorgesehen sind, zu bestimmen und einen Mutter-Kind-Paß aufzulegen, in dem diese Untersuchungen festgehalten sind. Bei der Bestimmung der Untersuchungen ist auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit von Mutter und Kind Bedacht zu nehmen, wobei fünf Untersuchungen während der Schwangerschaft und eine Untersuchung des Kindes für den ersten Teil der Geburtenbeihilfe (Abs. 2), vier weitere Untersuchungen des Kindes für den zweiten Teil und eine Untersuchung des Kindes für den dritten Teil der Geburtenbeihilfe (Abs. 3) vorzusehen sind. Für die Erlangung der Sonderzahlung (Abs. 4) sind zwei ärztliche Untersuchungen des Kindes vorzusehen. In der Verordnung sind weitere Untersuchungen der Schwangeren (zB Ultraschalluntersuchungen) und des Kindes vorzusehen, deren Durchführung jedoch keine Voraussetzung für die Erlangung der erhöhten Geburtenbeihilfe ist. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Paß entsprechende Vordrucke zu enthalten.
+**Abschnitt II**
+**Kleinkindbeihilfe**
+§ 32. (1) Aus Anlaß der Geburt wird eine Kleinkindbeihilfe gewährt.
+(2) Die einer Person zustehende Kleinkindbeihilfe beträgt monatlich 1 000 S. Die Auszahlung erfolgt vierteljährlich jeweils im letzten Monat des Kalendervierteljahres durch das Wohnsitzfinanzamt.
+(3) Die Kleinkindbeihilfe wird für jeden Kalendermonat gewährt, in dem die Voraussetzungen vorliegen, jedoch höchstens für zwölf Monate. Für einen Kalendermonat wird die Kleinkindbeihilfe nur einer Person gewährt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12095418","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+<!-- {"label":"§ 33","id":"NOR12111659","since":"1996-07-01"} -->
 
 § 33. (1) Anspruch auf den ersten Teil der Geburtenbeihilfe (§ 32 Abs. 2) hat die Mutter, wenn sie oder das Kind die österreichische Staatsbürgerschaft besitzt und wenn sie im Bundesgebiet einen Wohnsitz hat oder zu den im § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, genannten Personen gehört. Die österreichische Staatsbürgerschaft der Mutter wird durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor der Geburt des Kindes ersetzt.
 (2) Anspruch auf den zweiten und dritten Teil der Geburtenbeihilfe (§ 32 Abs. 3) sowie auf die Sonderzahlung (§ 32 Abs. 4) haben
@@ -442,7 +440,7 @@ Der Anspruch einer in der obigen Aufzählung genannten Person schließt den Ansp
 Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft der Mutter oder durch einen dreijährigen ständigen Aufenthalt der Mutter im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 4) ersetzt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12095419","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+<!-- {"label":"§ 34","id":"NOR12111660","since":"1996-07-01"} -->
 
 § 34. (1) Die Geburtenbeihilfe und die Sonderzahlung sind nur auf Antrag zu gewähren, wobei für jeden Teil der Geburtenbeihilfe und für die Sonderzahlung ein eigener Antrag erforderlich ist. Der Antrag für den ersten Teil der Geburtenbeihilfe ist innerhalb einer Frist von zwei Jahren, gerechnet ab der Geburt des Kindes, zu stellen; die Anträge für den zweiten und dritten Teil der Geburtenbeihilfe und für die Sonderzahlung sind innerhalb einer Frist von zwei Jahren, jeweils gerechnet ab dem maßgebenden Stichtag (§ 33 Abs. 4), zu stellen.
 (2) Die Anträge sind beim Wohnsitzfinanzamt (§ 55 Abs. 2 der Bundesabgabenordnung) einzubringen. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist und in den Fällen des Abs. 4 ist ein Bescheid zu erlassen.
@@ -454,7 +452,7 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (5) Minderjährige, die das 15. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Geburtenbeihilfe und auf die Sonderzahlung und zur Empfangnahme der Geburtenbeihilfe und der Sonderzahlung nicht der Einwilligung des gesetzlichen Vertreters, solange dem Finanzamt keine gegenteilige Anordnung des gesetzlichen Vertreters bezüglich der Auszahlung vorliegt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12095420","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 35","id":"NOR12111661","since":"1996-07-01"} -->
 
 § 35. (1) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen sind von den Trägern der gesetzlichen Krankenversicherung durchzuführen, und zwar
 - a) bei Personen, die in der gesetzlichen Krankenversicherung pflichtversichert oder freiwillig versichert sind, vom Träger dieser Krankenversicherung, bei mehrfacher Krankenversicherung von dem Versicherungsträger, der zuerst in Anspruch genommen wird;
@@ -466,84 +464,22 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (5) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Drittel vom Bundesminister für Gesundheit, Sport und Konsumentenschutz ersetzt, soweit sie die zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu leistende Kostenersatz kann im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 367/1991)
 
-## § 35a
-<!-- {"label":"§ 35a","id":"NOR12095421","since":"1991-01-01"} -->
-
-§ 35a. (1) Ein Elternteil hat Anspruch auf einen Zuschlag zur Geburtenbeihilfe für die Zeit, in der er ein nach dem 31. Dezember 1990 geborenes Kind in dessen erstem Lebensjahr überwiegend selbst betreut, wenn er in dieser Zeit nicht erwerbstätig ist, und die Mutter oder das Kind Anspruch auf den ersten Teil der Geburtenbeihilfe hat. Eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 lit. a bis c ASVG, in der jeweils geltenden Fassung, steht dem Anspruch auf den Zuschlag nicht entgegen.
-(2) Kein Anspruch auf den Zuschlag zur Geburtenbeihilfe besteht für die Zeit, für die ein Elternteil
-- 1. eine Leistung für die Dauer eines Beschäftigungsverbotes der Mutter nach den §§ 3 und 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder gleichartiger Rechtsvorschriften oder
-- 2. die Betriebshilfe nach § 3 des Betriebshilfegesetzes, BGBl. Nr. 359/1982, in der jeweils geltenden Fassung, oder
-- 3. das nach bundes- oder landesgesetzlichen Regelungen gewährte Karenzurlaubsgeld oder
-- 4. die nach bundes- oder landesgesetzlichen Regelungen gewährte Teilzeitbeihilfe
-bezieht.
-
-## § 35b
-<!-- {"label":"§ 35b","id":"NOR12109673","since":"1994-07-01"} -->
-
-§ 35b. (1) Der Zuschlag zur Geburtenbeihilfe steht nur zu, wenn das monatliche Familieneinkommen den Betrag nicht übersteigt, der der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat entspricht.
-(2) Als monatliches Familieneinkommen gilt der Gesamtbetrag der steuerpflichtigen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, die die das Kind betreuende Person und deren im gemeinsamen Haushalt lebender Ehegatte oder Lebensgefährte monatlich beziehen, zuzüglich folgender Bezüge:
-- 1. Versorgungsleistungen an Kriegsbeschädigte und Hinterbliebene oder diesen gleichgestellte Personen auf Grund der versorgungsrechtlichen Bestimmungen sowie auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964,
-- 2. das versicherungsmäßige Arbeitslosengeld und die Notstandshilfe oder an deren Stelle tretende Ersatzleistungen,
-- 3. die Überbrückungshilfe für Bundesbedienstete nach den besonderen gesetzlichen Regelungen sowie gleichartige Bezüge, die auf Grund besonderer landesgesetzlicher Regelungen gewährt werden,
-- 4. Beihilfen des Arbeitsmarktservice, soweit es sich um eine Beihilfe zur Deckung des Lebensunterhaltes handelt,
-- 5. jene Einkünfte von Auslandsbeamten, die in dem Staat der Besteuerung unterliegen, in dessen Gebiet sie ihren Dienstort haben,
-- 6. Einkünfte, die Arbeitnehmer inländischer Betriebe für eine begünstigte Auslandstätigkeit von ihren Arbeitgebern beziehen, wenn die Auslandstätigkeit jeweils ununterbrochen über den Zeitraum von einem Monat hinausgeht,
-- 7. Einkünfte, die Fachkräfte der Entwicklungshilfe (Entwicklungshelfer oder Experten) als Arbeitnehmer von Entwicklungshilfeorganisationen im Sinne des § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, für ihre Tätigkeit in Entwicklungsländern im Rahmen von Vorhaben beziehen, die dem Entwicklungshilfeprogramm (§ 8 des Entwicklungshilfegesetzes) entsprechen,
-- 8. Bezüge der Wehrpflichtigen nach den Abschnitten II, III und V des Heeresgebührengesetzes 1985, BGBl. Nr. 87,
-- 9. Geldleistungen gemäß § 3 Abs. 2 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
-- 10. Bezüge der Zivildiener nach dem Zivildienstgesetz 1986,
-- 11. die Auslandseinsatzzulage im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Gewährung von Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen entsendet werden, BGBl. Nr. 375/1972.
-(3) Der Ermittlung der Einkünfte aus nichtselbständiger Arbeit ist § 41 Abs. 4 des Einkommensteuergesetzes 1988 zugrunde zu legen.
-(4) Bei Personen, die zur Einkommensteuer veranlagt werden, gilt als monatliches Einkommen ein Zwölftel des sich aus dem letzten Einkommensteuerbescheid ergebenden Gesamtbetrages der Einkünfte, zuzüglich der in Abs. 2 genannten Bezüge. Liegt kein Einkommensteuerbescheid vor oder liegt der letzte Einkommensteuerbescheid weiter als drei Jahre zurück, ist die Höhe des Einkommens glaubhaft zu machen. Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
-
-## § 35c
-<!-- {"label":"§ 35c","id":"NOR12095423","since":"1991-01-01"} -->
-
-§ 35c. Der Zuschlag zur Geburtenbeihilfe wird nur auf Antrag gewährt, der innerhalb einer Frist von zwei Jahren ab der Geburt des Kindes beim Wohnsitzfinanzamt einzubringen ist. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
-
-## § 35d
-<!-- {"label":"§ 35d","id":"NOR12095424","since":"1991-01-01"} -->
-
-§ 35d. (1) Der Zuschlag zur Geburtenbeihilfe wird für jeden Kalendermonat gewährt, in dem die Voraussetzungen vorliegen, jedoch höchstens für zwölf Monate. Für einen Kalendermonat wird der Zuschlag zur Geburtenbeihilfe nur einer Person gewährt.
-(2) Der einer Person zustehende Zuschlag zur Geburtenbeihilfe beträgt monatlich 1 000 S. Die Auszahlung erfolgt vierteljährlich, jeweils im letzten Monat des Kalendervierteljahres, durch das Wohnsitzfinanzamt.
-
-## § 35e
-<!-- {"label":"§ 35e","id":"NOR12095425","since":"1991-01-01"} -->
-
-§ 35e. (1) Personen, denen der Zuschlag zur Geburtenbeihilfe gewährt wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf diesen Zuschlag erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder des Kindes zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, an das Wohnsitzfinanzamt zu erfolgen.
-(2) Auf den Zuschlag zur Geburtenbeihilfe sind die Bestimmungen der §§ 36 und 37 anzuwenden.
-
-## § 35f
-<!-- {"label":"§ 35f","id":"NOR12095426","since":"1991-01-01"} -->
-
-§ 35f. (1) Ein erwerbstätiger Elternteil hat Anspruch auf einen Zuschuß für die Zeit, in der er ein nach dem 31. Dezember 1990 geborenes Kind in dessen erstem Lebensjahr überwiegend betreut, wenn die Mutter oder das Kind Anspruch auf den ersten Teil der Geburtenbeihilfe hat.
-(2) Kein Anspruch auf den Zuschuß besteht für die Zeit, für die ein Elternteil
-- 1. Anspruch auf den Zuschlag zur Geburtenbeihilfe nach § 35a hat oder
-- 2. eine Leistung für die Dauer eines Beschäftigungsverbotes der Mutter nach den §§ 3 und 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder gleichartiger Rechtsvorschriften oder
-- 3. die Betriebshilfe nach § 3 des Betriebshilfegesetzes, BGBl. Nr. 359/1982, in der jeweils geltenden Fassung, oder
-- 4. das nach bundes- oder landesgesetzlichen Regelungen gewährte Karenzurlaubsgeld oder
-- 5. die nach bundes- oder landesgesetzlichen Regelungen gewährte Teilzeitbeihilfe
-bezieht.
-(3) Der Zuschuß wird für jeden Kalendermonat gewährt, in dem die Voraussetzungen vorliegen, jedoch höchstens für zwölf Monate. Für einen Kalendermonat wird der Zuschuß nur einer Person gewährt.
-(4) Der einer Person zustehende Zuschuß beträgt monatlich 1 000 S. Die Auszahlung erfolgt vierteljährlich, jeweils im letzten Monat des Kalendervierteljahres durch das Wohnsitzfinanzamt.
-(5) Die §§ 35b, 35c und 35e sind auf den Zuschuß anzuwenden.
-
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12095427","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
+<!-- {"label":"§ 36","id":"NOR12111662","since":"1996-07-01"} -->
 
 § 36. Zu Unrecht bezogene Geburtenbeihilfe und eine zu Unrecht bezogene Sonderzahlung sind zurückzuzahlen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12095428","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 37","id":"NOR12111663","since":"1996-07-01"} -->
 
 § 37. (1) Der Anspruch auf die Geburtenbeihilfe und der Anspruch auf die Sonderzahlung sind gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
 (2) Die Anträge auf Gewährung der Geburtenbeihilfe und der Sonderzahlung, die für die Erlangung der Geburtenbeihilfe und der Sonderzahlung erforderlichen Geburtsbestätigungen (§ 34 Abs. 3 lit. a) und die Bestätigungen über die ärztlichen Untersuchungen sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12095429","since":"1974-01-01","amended_by":"BGBl. Nr. 27/1974"} -->
+<!-- {"label":"§ 38","id":"NOR12111664","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 38. (1) Wer Geburtenbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5000 S zu bestrafen. Der Versuch ist strafbar.
-(2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+§ 38. (1) Wer eine Kleinkindbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5 000 S zu bestrafen. Der Versuch ist strafbar.
+(2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR12095430","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
@@ -588,7 +524,7 @@ bezieht.
 (8) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschußgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen, Sektion B, zu.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12109674","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 39a","id":"NOR12112142","since":"1996-07-01","amended_by":"BGBl. Nr. 433/1996"} -->
 
 § 39a. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an die Allgemeine Unfallversicherungsanstalt für die gesetzliche Unfallversicherung der Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes) ab dem Jahr 1991 ein jährlicher Beitrag von 60 Millionen Schilling zu zahlen.
 (2) Der Beitrag ist in dem Jahr zu zahlen, für welches er bestimmt ist.
