@@ -59,11 +59,11 @@ language_status: "official"
 (2) Sofern der Schüler nachweist, daß er das im Lehrplan geforderte Bildungsziel des betreffenden Unterrichtsgegenstandes durch einen anderweitigen Unterricht erreicht hat, ist er auf sein Ansuchen von dem betreffenden Unterrichtsgegenstand zu befreien. Über die Befreiung hat der Schulleiter unter Anwendung der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, in der geltenden Fassung, zu entscheiden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12119560","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
+<!-- {"label":"§ 6","id":"NOR12128514","since":"1999-05-12","amended_by":"BGBl. I Nr. 76/1999"} -->
 
 **Leistungsbeurteilung**
 § 6. (1) Am Ende jedes Semesters sind die Leistungen in jedem Unterrichtsgegenstand zu beurteilen. Sofern das Bildungsziel in einem Unterrichtsgegenstand nicht erreicht wurde, ist das Semester zu wiederholen.
-(2) Von der Wiederholung eines Semesters gemäß Abs. 1 kann abgesehen werden, wenn trotz des Mangels in einem Unterrichtsgegenstand erwartet werden kann, daß der Schüler bis zum Ende der Ausbildung das für die Berufsausübung notwendige Wissen und Können erwirbt; hiebei ist insbesondere auf die Erfordernisse bei der Abschlußprüfung Bedacht zu nehmen. Die diesbezügliche Entscheidung auf Grund eines Antrages des Schülers obliegt dem Schulleiter unter Anwendung der Bestimmungen AVG.
+(2) Von der Wiederholung eines Semesters gemäß Abs. 1 kann abgesehen werden, wenn trotz des Mangels in einem Unterrichtsgegenstand erwartet werden kann, daß der Schüler bis zum Ende der Ausbildung das für die Berufsausübung notwendige Wissen und Können erwirbt; hiebei ist insbesondere auf die Erfordernisse bei der Abschlußprüfung Bedacht zu nehmen. Die diesbezügliche Entscheidung auf Grund eines Antrages des Schülers obliegt dem Schulleiter unter Anwendung der Bestimmungen des AVG.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12119561","since":"1998-01-10","amended_by":"BGBl. I Nr. 24/1998"} -->
