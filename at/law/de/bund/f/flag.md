@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116964","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 2","id":"NOR12116965","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -852,6 +852,13 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50k. (1) Die §§ 8 Abs. 2 und 4 erster Satz, 9 erster, zweiter und dritter Satz, 9a, 9b, 9c, 9d sowie 38f in der Fassung des Bundesgesetzes BGBl. I Nr. 79/1998 treten mit 1. Jänner 1999 in Kraft.
 (2) Die §§ 8 Abs. 3 und 4 zweiter Satz und 9 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 79/1998 treten mit 1. Jänner 2000 in Kraft.
 (3) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 31. Dezember 1998 außer Kraft.
+
+## § 50l
+<!-- {"label":"§ 50l","id":"NOR12116970","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
+
+§ 50l. (1) Die §§ 2 Abs. 1 lit. g und 6 Abs. 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1996 in Kraft.
+(2) Die §§ 30j Abs. 3 und 30k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 15. November 1998 in Kraft und mit 31. Dezember 2001 außer Kraft.
+(3) § 2 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 tritt mit dem Sommersemester 1999 in Kraft. Die entsprechende Verordnung kann bereits vor dem Sommersemester 1999 erlassen werden; sie darf jedoch frühestens mit dem Sommersemester 1999 in Kraft gesetzt werden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
