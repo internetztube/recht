@@ -858,6 +858,23 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 (3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind innerhalb einer Woche, gerechnet von dem Tag an, an dem die Ware erworben wurde, vorzunehmen. Eintragungspflichtige Angaben, die zu diesem Zeitpunkt noch nicht bekannt sind, sind am Tag des Bekanntwerdens nachträglich einzutragen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
 (4) Das Finanzamt kann unter Abweichung von den Bestimmungen des §127 und der Abs.1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR12043902","since":"1981-12-31"} -->
+
+§129. (1) Gewerbliche Unternehmer, die an andere gewerbliche Unternehmer Waren zur gewerblichen Weiterveräußerung liefern (Großhändler), sind verpflichtet, für steuerliche Zwecke spätestens bei Lieferung der Ware, wenn eine Sammelrechnung ausgestellt wird, spätestens bei deren Ausstellung den Warenausgang aufzuzeichnen (Abs.2 und 3) und über jeden aufzuzeichnenden Warenposten einen Beleg (Abs.4) zu erteilen.
+(2) Waren, die ein Großhändler an einen anderen gewerblichen Unternehmer zur gewerblichen Weiterveräußerung liefert, müssen - gleichgiltig, (Anm.: richtig: gleichgültig,) ob die Waren beim Erwerber unverändert bleiben, bearbeitet oder verarbeitet werden, ob der Erwerber Eigentümer wird oder nicht, oder ob er die Waren auf eigene oder auf fremde Rechnung erwirbt - dann als Warenausgänge verbucht werden wenn die Lieferung erfolgt:
+- a) auf Ziel, Kredit, Abrechnung oder Gegenrechnung, durch Tausch oder unentgeltlich oder
+- b) gegen Barzahlung, wenn der Großhändler
+  - 1. dem Erwerber einen Preisnachlaß gewährt oder einen Preis festsetzt, der niedriger ist als der Preis für Letztverbraucher, oder
+  - 2. die Ware dem Erwerber in dessen Betrieb überbringt oder übersendet. Der Überbringung oder Übersendung in den Betrieb des Erwerbers ist gleichzuhalten, wenn der Großhändler die Ware aus seinem Betrieb hinausbringt oder hinaussendet und der Erwerber die Ware außerhalb seiner Betriebsstätte vom Großhändler erwirbt.
+(3) Bei der Verbuchung des Warenausganges sind für jeden Posten der im Abs.2 bezeichneten Waren die folgenden Angaben zu machen:
+- a) Tag, an dem der Großhändler den Warenposten an den Erwerber liefert;
+- b) Name (Firma) und Anschrift des Erwerbers;
+- c) handelsübliche Bezeichnung des Warenpostens;
+- d) Preis des Warenpostens.
+(4) Der Großhändler hat über jeden Warenposten, der als Warenausgang zu verbuchen ist, dem Erwerber einen Beleg zu erteilen. Der Beleg muß die im Abs.3 bezeichneten Angaben, den Namen (die Firma) und die Anschrift des Großhändlers enthalten.
+(5) Das Finanzamt kann unter Abweichung von den Abs.1 bis 4 für einzelne Fälle insoweit Erleichterungen bewilligen, als dadurch die leichte Überprüfung des Warenausganges nicht ausgeschlossen wird.
+
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12043903","since":"1962-01-01"} -->
 
@@ -2163,11 +2180,13 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160472","since":"1977-06-23"} -->
+<!-- {"label":"Art. 2","id":"NOR12160479","since":"1981-12-31"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 320/1977, zu § 212, BGBl. Nr. 194/1961)**
-Die Bestimmung des Art. I ist ab 1. Dezember 1977 anzuwenden.
+**(Anm.: aus BGBl. Nr. 620/1981, zu § 132a, BGBl. Nr. 194/1961)**
+Art. I Z 2 ist anzuwenden
+- 1. auf noch nicht abgerechnete Lieferungen und sonstige Leistungen, die auf Grund eines Dauerschuldverhältnisses erbracht werden und in einen Abrechnungszeitraum fallen, der nach dem 31. Dezember 1981 endet,
+- 2. auf alle übrigen Lieferungen und sonstigen Leistungen, die nach dem 31. Dezember 1981 erbracht werden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
