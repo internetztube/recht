@@ -21,6 +21,24 @@ language_status: "official"
 (2) Die in den §§ 2 bis 20 festgelegten Verbote und Beschränkungen gelten nicht für die Verwendung von Stoffen, Zubereitungen und Fertigwaren zu Analyse-, Entwicklungs- und Forschungszwecken, sofern deren Einsatz für diese Zwecke zwingend erforderlich ist und Substitute oder andere Verfahren nach dem Stand der Technik nicht verfügbar sind. Die hierfür erforderlichen Mengen dürfen hergestellt und in Verkehr gesetzt werden.
 (3) Gemäß § 28 BiozidG gelten die in dieser Verordnung festgelegten Verbote und Beschränkungen für die in den §§ 2 bis 20 angeführten Stoffe und Zubereitungen, wenn diese als Biozid-Produkte, Wirkstoffe oder als Grundstoffe in den Geltungsbereich des BiozidG fallen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40045978","since":"2004-01-01"} -->
+
+**II. Abschnitt**
+**Stoffbezogene Regelungen**
+**Asbest**
+§ 2. (1) Asbest sind folgende in der Natur vorkommende Mineralfasern:
+- 1. aus der Serpentingruppe: Chrysotil, CAS-Nr. 12001-29-5;
+- 2. aus der Amphibolgruppe:
+  - a) Aktinolith, CAS-Nr. 77536-66-4,
+  - b) Amosit, CAS-Nr. 12172-73-5,
+  - c) Anthophyllit, CAS-Nr. 77536-67-5,
+  - d) Krokydolith, CAS-Nr. 12001-28-4,
+  - e) Tremolit, CAS-Nr. 77536-68-6.
+(2) Das Inverkehrsetzen und die Verwendung der in Abs. 1 genannten Fasern sind verboten.
+(3) Das Herstellen, das Inverkehrsetzen und die Verwendung von Stoffen, Zubereitungen und Fertigwaren, denen Fasern im Sinne des Abs. 1 absichtlich zugesetzt werden, sind verboten. Sofern solche asbesthaltigen Stoffe, Zubereitungen und Fertigwaren bereits vor dem 1. Jänner 2004 zulässig installiert oder in Betrieb waren, ist ihre Weiterverwendung, soweit dem nicht andere Rechtsvorschriften entgegenstehen, erlaubt.
+(4) Das Inverkehrsetzen und die Verwendung von gebrauchten asbesthaltigen Stoffen, Zubereitungen und Fertigwaren im Sinne des Abs. 3 sind verboten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40045979","since":"2003-08-01"} -->
 
@@ -128,6 +146,13 @@ nicht verwendet werden.
 (3) Das Inverkehrsetzen von Textil- und Ledererzeugnissen, die Abs. 2 nicht entsprechen, ist verboten.
 (4) Für die Prüfung der Einhaltung der im Abs. 2 festgelegten Masseanteile sind die durch eine Richtlinie der Europäischen Kommission zur Richtlinie 2002/61/EG auf Basis des Art. 2a der Richtlinie 76/769/EWG festgelegten Testmethoden ab jenem Zeitpunkt heranzuziehen, ab dem solche als gemeinschaftsrechtlich verbindlich anzuwenden sind. Werden entsprechende Testmethoden in einer solchen Richtlinie als nähere Ausführung zur Richtlinie 2002/61/EG festgelegt, dann gelten diese Ergänzungen (Testmethoden) mit dem gemeinschaftsrechtlichen In-Kraft-Treten der entsprechend im Amtsblatt der Europäischen Gemeinschaft veröffentlichten Richtlinie als Verordnung gemäß ChemG 1996 erlassen und kundgemacht. Diese Ergänzungen (Testmethoden) sind innerstaatlich ab jenem Zeitpunkt verbindlich, ab dem die Richtlinie für die Mitgliedstaaten ihre gemeinschaftliche Anwendung festlegt. Über die Veröffentlichung der Richtlinie im Amtsblatt der Europäischen Gemeinschaft, mit der diese Ergänzungen (Testmethoden) vorgenommen werden, einschließlich des gemeinschaftsrechtlichen In-Kraft-Tretens dieser Richtlinie und dem sich daraus ergebenden innerstaatlichen Zeitpunkt des In-Kraft-Tretens der Ergänzungen (Testmethoden) ergeht eine gesonderte Bekanntmachung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Bundesgesetzblatt.
 (5) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40045988","since":"2004-01-01"} -->
+
+**Kurzkettige Chlorparaffine**
+§ 12. Das Inverkehrsetzen von Alkanen, C10-13-Chlor- (kurzkettige Chlorparaffine) als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer Konzentration von ≥ 0,1 Masseprozent ist dann verboten, wenn diese Stoffe und Zubereitungen zur Verwendung in der Metallver- oder Metallbearbeitung sowie zum Fetten von Leder
+bestimmt sind.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40045989","since":"2003-08-01"} -->
