@@ -318,6 +318,15 @@ außer Betracht zu lassen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 22/1994)
 (6) Der dem Versicherungsträger gemäß Abs. 1, 2, 3 und 4 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40006045","since":"1998-01-01"} -->
+
+§ 31a. (1) Abweichend von § 31 Abs. 3 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich aus dem nach § 31 Abs. 3 zu ermittelnden Betrag vermindert um 100 Millionen Schilling ergibt.
+(2) Abweichend von § 31 Abs. 3 leistet der Bund für das Geschäftsjahr 1993 einen Beitrag, der sich aus dem nach § 31 Abs. 3 zu ermittelnden Betrag, vermindert um 29 Millionen Schilling, ergibt.
+(3) Abweichend von § 31 Abs. 3 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 31c und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+(4) Abweichend von § 31 Abs. 4 leistet der Bund für das Geschäftsjahr 1995 einen Beitrag, der sich aus dem nach § 31 Abs. 4 zu ermittelnden Betrag vermindert um 150 Millionen Schilling ergibt.
+(5) Abweichend von § 31 Abs. 1 leistet der Bund für die Geschäftsjahre 1998 und 1999 jeweils einen Betrag, der sich aus dem nach § 31 Abs. 1 jeweils zu ermittelnden Betrag vermindert um jeweils 35 Millionen Schilling ergibt.
+
 ## § 31e
 <!-- {"label":"§ 31e","id":"NOR40006046","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1054,6 +1063,17 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+
+## § 122c
+<!-- {"label":"§ 122c","id":"NOR40006167","since":"1998-01-01"} -->
+
+**Vorzeitige Alterspension wegen Erwerbsunfähigkeit**
+§ 122c. (1) Anspruch auf vorzeitige Alterspension wegen Erwerbsunfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
+- 1. die Wartezeit erfüllt hat (§ 111),
+- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist und infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die der (die) Versicherte zuletzt durch mindestens 60 Kalendermonate ausgeübt hat und wenn dessen (deren) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war, sofern dieser regelwidrige körperliche oder geistige Zustand bereits seit mindestens 20 Wochen andauert. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 122 Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Als Zeiten einer Erwerbstätigkeit gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
+(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
+(4) Ein Antrag auf vorzeitige Alterspension wegen Erwerbsunfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40006168","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
