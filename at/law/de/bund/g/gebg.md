@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12048940","since":"1987-12-23","amended_by":"BGBl. Nr. 606/1987"} -->
+<!-- {"label":"§ 14","id":"NOR12049839","since":"1988-01-01","amended_by":"BGBl. Nr. 407/1988"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -302,7 +302,8 @@ zwischenstaatlichen Abkommen zur Vermeidung der Doppelbesteuerung vorgesehenen
 Verständigungsverfahrens;
 - 15. Anfragen um Bekanntgabe, welches Organ einer Gebietskörperschaft für eine bestimmte Angelegenheit zuständig ist;
 - 16. Anfragen über Ausbildungsmöglichkeiten;
-- 17. Anträge auf Aussetzung der Einhebung (§ 212a BAO).
+- 17. Anträge auf Aussetzung der Einhebung (§ 212a BAO);
+- 18. Eingaben nach den landesgesetzlichen Vorschriften zur Förderung des Wohnbaues und der Wohnhaussanierung.
 Tarifpost
 7 Protokolle (Niederschriften)
 - 1. Protokolle, die an Stelle einer Eingabe errichtet
@@ -440,8 +441,7 @@ Zuchttiere zu erbringen sind;
 - 17. Zeugnisse der Reisenden in Bergführerbüchern und in Trägerlegitimationen;
 - 18. Ursprungszeugnisse sowie auf Handelsrechnungen angebrachte
 Vidierungsvermerke, die von in- oder ausländischen Einfuhrbehörden bei der Eingangsabfertigung von Waren verlangt werden;
-- 19. Bestätigungen über die Hinterlegung von Bürgschaftserklärungen
-im Rahmen des gemeinschaftlichen Versandverfahrens (Abkommen zwischen der Republik Österreich und der Europäischen Wirtschaftsgemeinschaft zur Anwendung der Bestimmungen über das gemeinschaftliche Versandverfahren, BGBl. Nr. 599/1973);
+- 19. Bestätigungen zum Nachweis, daß im Zollverfahren eine Gesamtsicherheit oder eine Befreiung von der Sicherheitsleistung bewilligt worden ist;
 - 20. An- und Abmeldevermerke, die von den Meldebehörden anläßlich
 der An- oder Abmeldung auf den Meldezetteln angebracht werden;
 - 21. Kursbesuchsbestätigungen, die von juristischen Personen im Sinne des § 4 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, ausgestellt werden.
@@ -648,7 +648,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12048939","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 33","id":"NOR12049842","since":"1988-01-01","amended_by":"BGBl. Nr. 407/1988"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -937,7 +937,8 @@ Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
 - 6. Verträge über Kredite aus Mitteln des ERP-Fonds (Eigenblock, Nationalbankblock);
 - 7. Verträge über Kredite, die nur in ausländischer Währung in Anspruch genommen werden dürfen;
-- 8. Verträge über Kredite von Bausparkassen an ihre Bausparer.
+- 8. Verträge über Kredite von Bausparkassen an ihre Bausparer;
+- 9. Kreditverträge, die nach dem behördlich oder von einem Landeswohnbaufonds genehmigten Finanzierungsplan zur Finanzierung eines nach den landesgesetzlichen Vorschriften über die Förderung des Wohnbaues und der Wohnhaussanierung geförderten Bauvorhabens erforderlich sind, sofern die Nutzfläche im Sinne des Wohnbauförderungsgesetzes 1984, BGBl. Nr. 482, 150 m2 je Wohnung nicht überschreitet; Gebührenpflicht tritt jedoch ein, sobald die Voraussetzungen für die Befreiung nachträglich wegfallen.
 (5) Bei Umschuldungen, wodurch ein Kreditvertrag aufgehoben, die Kreditsumme zurückgezahlt und als Ersatz ein Kreditvertrag mit einem anderen Kreditgeber abgeschlossen wird, gilt der neue Kreditvertrag gebührenrechtlich als Nachtrag (Aufstockung, Prolongation) des ursprünglichen Kreditvertrages, wenn die Urkunde über den neuen Kreditvertrag einen Vermerk über die Umschuldung enthält und Aufhebung sowie Rückzahlung innerhalb eines Monats ab Beurkundung des neuen Kreditvertrages erfolgen. Der Kreditgeber hat auf Verlangen des Kreditnehmers bei Beendigung des Kreditvertrages dem neuen Kreditgeber alle für die gebührenrechtliche Beurteilung der Umschuldung maßgeblichen Umstände schriftlich mitzuteilen.
 Tarifpost
 20 Vergleiche (außergerichtliche)
