@@ -126,7 +126,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
-  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
+  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
   - b) im Lehrberuf
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
     - bb) an der Akademie der bildenden Künste oder
@@ -483,7 +483,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
 (2) Zur Dienstzeit im Sinne des Abs. 1 zählen:
-- 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist, einschließlich der als Richteramtsanwärter zurückgelegten Zeit, die gemäß § 66 Abs. 3 erster Satz des Richterdienstgesetzes für die Vorrückung nicht wirksam ist,
+- 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist, einschließlich der als Richteramtsanwärter zurückgelegten Zeit,
 - 2. die im § 12 Abs. 2 und 2f angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtages berücksichtigt wurden,
 - 3. die in Teilbeschäftigung in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, soweit sie für die Vorrückung wirksam sind,
 - 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
