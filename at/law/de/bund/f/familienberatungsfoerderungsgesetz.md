@@ -66,9 +66,9 @@ language_status: "official"
 (2) Das für die Gewährung der Förderung zuständige Organ des Bundes hat in den im Abs. 1 Z. 2 genannten Fällen die rückzuzahlenden Förderungsmittel von den in Betracht kommenden Rechtsträgern zurückzuverlangen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255138","since":"1974-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40255139","since":"1980-01-01","amended_by":"BGBl. Nr. 555/1979"} -->
 
-§ 6. Dem familienpolitischen Beirat beim Bundeskanzleramt (BGBl. Nr. 112/1967) ist zweimal jährlich ein Bericht über die gemäß diesem Bundesgesetz gewährten Förderungen vorzulegen. Dieser Bericht hat eine Aufstellung über alle Förderungswerber, die gegebenen Förderungszusagen und die Begründung über die Gewährung bzw. Nichtgewährung von Förderungsmitteln zu enthalten.
+§ 6. Dem familienpolitischen Beirat beim Bundesministerium für Finanzen (BGBl. Nr. 112/1967) ist zweimal jährlich ein Bericht über die gemäß diesem Bundesgesetz gewährten Förderungen vorzulegen. Dieser Bericht hat eine Aufstellung über alle Förderungswerber, die gegebenen Förderungszusagen und die Begründung über die Gewährung bzw. Nichtgewährung von Förderungsmitteln zu enthalten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40255141","since":"1974-01-01"} -->
@@ -77,9 +77,9 @@ language_status: "official"
 (2) Die Gewährung von Förderungsmitteln an die im § 3 genannten juristischen Personen unterliegt nicht der Körperschaftsteuer.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40255142","since":"1974-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40255143","since":"1980-01-01","amended_by":"BGBl. Nr. 555/1979"} -->
 
-§ 8. Mit der Vollziehung des § 7 Abs. 2 ist der Bundesminister für Finanzen, mit der Vertretung des Bundes als Träger von Privatrechten ist der Bundeskanzler betraut.
+(Anm.: § 8.) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12097221","since":"1974-01-01"} -->
