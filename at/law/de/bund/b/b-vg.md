@@ -67,6 +67,13 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
+## Art. 9a
+<!-- {"label":"Art. 9a","id":"NOR12008091","since":"1975-07-09","amended_by":"BGBl. Nr. 368/1975"} -->
+
+Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre Aufgabe ist es, die Unabhängigkeit nach außen sowie die Unverletzlichkeit und Einheit des Bundesgebietes zu bewahren, insbesondere zur Aufrechterhaltung und Verteidigung der immerwährenden Neutralität. Hiebei sind auch die verfassungsmäßigen Einrichtungen und ihre Handlungsfähigkeit sowie die demokratischen Freiheiten der Einwohner vor gewaltsamen Angriffen von außen zu schützen und zu verteidigen.
+(2) Zur umfassenden Landesverteidigung gehören die militärische, die geistige, die zivile und die wirtschaftliche Landesverteidigung.
+(3) Jeder männliche österreichische Staatsbürger ist wehrpflichtig. Wer aus Gewissensgründen die Erfüllung der Wehrpflicht verweigert und hievon befreit wird, hat einen Ersatzdienst zu leisten. Das Nähere bestimmen die Gesetze.
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12007815","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
@@ -644,13 +651,19 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (3) Der Staatssekretär ist dem Bundesminister unterstellt und an seine Weisungen gebunden.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"NOR12002753","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 79","id":"NOR12008103","since":"1975-07-09","amended_by":"BGBl. Nr. 368/1975"} -->
 
 **3. Bundesheer.**
-Artikel 79. (1) Dem Bundesheer liegt der Schutz der Grenzen der Republik ob.
-(2) Das Bundesheer ist, soweit die gesetzmäßige bürgerliche Gewalt seine Mitwirkung in Anspruch nimmt, zum Schutz der verfassungsmäßigen Einrichtungen sowie zur Aufrechterhaltung der Ordnung und Sicherheit im Innern überhaupt und zur Hilfeleistung bei Elementarereignissen und Unglücksfällen außergewöhnlichen Umfanges bestimmt.
-(3) Welche Behörden und Organe die Mitwirkung des Bundesheeres zu den im Absatz 2 genannten Zwecken unmittelbar in Anspruch nehmen können, bestimmt das Wehrgesetz.
-(4) Selbständiges militärisches Einschreiten zu den im Absatz 2 genannten Zwecken ist nur zulässig, wenn entweder die zuständigen Behörden durch höhere Gewalt außerstande gesetzt sind, das militärische Einschreiten herbeizuführen, und bei weiterem Zuwarten ein nicht wieder gutzumachender Schaden für die Allgemeinheit eintreten würde, oder wenn es sich um die Zurückweisung eines tätlichen Angriffes oder um die Beseitigung eines gewalttätigen Widerstandes handelt, die gegen eine Abteilung des Bundesheeres gerichtet sind.
+Artikel79. (1) Dem Bundesheer obliegt die militärische Landesverteidigung.
+(2) Das Bundesheer ist, soweit die gesetzmäßige zivile Gewalt seine Mitwirkung in Anspruch nimmt, ferner bestimmt
+- 1. auch über den Bereich der militärischen Landesverteidigung hinaus
+  - a) zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit sowie der demokratischen Freiheiten der Einwohner
+  - b) zur Aufrechterhaltung der Ordnung und Sicherheit im Inneren überhaupt;
+- 2. zur Hilfeleistung bei Elementarereignissen und Unglücksfällen
+außergewöhnlichen Umfanges.
+(3) Weitere Aufgaben des Bundesheeres werden durch Bundesverfassungsgesetz geregelt.
+(4) Welche Behörden und Organe die Mitwirkung des Bundesheeres zu den im Absatz 2 genannten Zwecken unmittelbar in Anspruch nehmen können, bestimmt das Wehrgesetz.
+(5) Selbständiges militärisches Einschreiten zu den im Absatz 2 genannten Zwecken ist nur zulässig, wenn entweder die zuständigen Behörden durch höhere Gewalt außerstande gesetzt sind, das militärische Einschreiten herbeizuführen, und bei weiterem Zuwarten ein nicht wieder gutzumachender Schaden für die Allgemeinheit eintreten würde, oder wenn es sich um die Zurückweisung eines tätlichen Angriffes oder um die Beseitigung eines gewalttätigen Widerstandes handelt, die gegen eine Abteilung des Bundesheeres gerichtet sind.
 
 ## Art. 80
 <!-- {"label":"Art. 80","id":"NOR12002754","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
