@@ -29,22 +29,19 @@ Anwendungsbereich
 § 2. Die Bestimmungen dieser Verordnung über die Qualitätsprüfung der HIV-Diagnostika, die Qualitätssicherungsmaßnahmen für Labors sowie die Durchführung der Tests gelten nur für das diagnostische Vorgehen, insbesondere auch bei Blut- und Plasmaspendern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12143445","since":"1999-05-29","amended_by":"BGBl. II Nr. 169/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40052130","since":"2004-05-25","amended_by":"BGBl. II Nr. 221/2004"} -->
 
-Qualitätsprüfung der HIV-Diagnostika
-§ 3. (1) In der HIV-Diagnostik dürfen nur solche Diagnostika verwendet werden, deren ausreichende Qualität vom Bundesinstitut für Arzneimittel festgestellt wurde. Die Diagnostika sind vom Bundesinstitut für Arzneimittel chargenweise zu prüfen und bei erwiesener Qualität freizugeben.
-(2) Bei der Qualitätsprüfung ist auch die gleichbleibende Qualität der einzelnen Chargen zu beurteilen und es sind Belange der Qualitätssicherung, wie zB Dokumentierbarkeit der Testergebnisse, in die Beurteilung miteinzubeziehen.
-(3) Das Bundesinstitut für Arzneimittel hat im Rahmen der Qualitätsprüfung auch festzustellen, für welchen Zweck das Diagnostikum geeignet ist.
-(4) Der Vertreiber eines HIV-Diagnostikums ist verpflichtet, die Kopie der Freigabebescheinigung des Bundesinstituts für Arzneimittel dem Diagnostikum beizulegen oder den Anwendern beim erstmaligen Bezug aus der Charge zu übermitteln.
+**HIV-Diagnostika**
+§ 3. In der HIV-Diagnostik dürfen nur solche Diagnostika verwendet werden, die den Bestimmungen des Medizinproduktegesetzes, BGBl. Nr. 657/1996, zuletzt geändert durch BGBl. I Nr. 119/2003, und seinen Verordnungen entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12143446","since":"1999-05-29","amended_by":"BGBl. II Nr. 169/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40052131","since":"2004-05-25","amended_by":"BGBl. II Nr. 221/2004"} -->
 
 Qualitätssicherungsmaßnahmen für Labors
 § 4. (1) Labors, die HIV-Screening-Tests oder Schnelltests durchführen, sind verpflichtet, spezifische Maßnahmen zur Qualitätssicherung zu setzen und in diesem Zusammenhang an den vom Klinischen Institut für Virologie an der Universität Wien durchgeführten Ringversuchen regelmäßig und erfolgreich teilzunehmen. Die Labors müssen in den Ringversuchen die gleichen HIV-Diagnostika und die gleichen Geräte wie im Routinebetrieb verwenden.
-(2) Das Klinische Institut für Virologie an der Universität Wien hat dem Bundesministerium für Arbeit, Gesundheit und Soziales die Labors, die an den Ringversuchen teilnehmen, und das Ergebnis der Auswertung bekanntzugeben. Das Bundesministerium für Gesundheit, Sport und Konsumentenschutz veröffentlicht eine Liste der Labors, die erfolgreich an den Ringversuchen teilgenommen haben.
-(3) Labors, die HIV-Screening-Tests durchführen, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales vierteljährlich für das abgelaufene Quartal die Zahl der getesteten Personen und die Zahl der nach einem Bestätigungstest positiv befundeten Personen, unter Wahrung der Anonymität der Getesteten, zu melden.
-(4) Labors, die Bestätigungstests durchführen, sind verpflichtet, spezifische Maßnahmen zur Qualitätssicherung, wie etwa die Teilnahme an internationalen Ringversuchen, zu setzen. Sie haben Aufzeichnungen über die durchgeführten Bestätigungstests zu führen, die im Zusammenhang mit positiv befundenen Personen insbesondere Angaben über Alter, Geschlecht, Wohnort und Daten des ersten und letzten positiven Tests zu enthalten haben. Dem Bundesministerium für Arbeit, Gesundheit und Soziales ist vierteljährlich für das abgelaufene Quartal eine anonymisierte Auswertung dieser Aufzeichnungen zu übermitteln.
+(2) Das Klinische Institut für Virologie an der Universität Wien hat dem Bundesministerium für Gesundheit und Frauen die Labors, die an den Ringversuchen teilnehmen, und das Ergebnis der Auswertung bekanntzugeben. Das Bundesministerium für Gesundheit, Sport und Konsumentenschutz veröffentlicht eine Liste der Labors, die erfolgreich an den Ringversuchen teilgenommen haben.
+(3) Labors, die HIV-Screening-Tests durchführen, haben dem Bundesministerium für Gesundheit und Frauen vierteljährlich für das abgelaufene Quartal die Zahl der getesteten Personen und die Zahl der nach einem Bestätigungstest positiv befundeten Personen, unter Wahrung der Anonymität der Getesteten, zu melden.
+(4) Labors, die Bestätigungstests durchführen, sind verpflichtet, spezifische Maßnahmen zur Qualitätssicherung, wie etwa die Teilnahme an internationalen Ringversuchen, zu setzen. Sie haben Aufzeichnungen über die durchgeführten Bestätigungstests zu führen, die im Zusammenhang mit positiv befundenen Personen insbesondere Angaben über Alter, Geschlecht, Wohnort und Daten des ersten und letzten positiven Tests zu enthalten haben. Dem Bundesministerium für Gesundheit und Frauen ist vierteljährlich für das abgelaufene Quartal eine anonymisierte Auswertung dieser Aufzeichnungen zu übermitteln.
 (5) Die Meldungen nach Abs. 3 und Abs. 4 haben jeweils bis zum 30. April für das erste Quartal, bis zum 31. Juli für das zweite Quartal, bis zum 31. Oktober für das dritte Quartal und bis zum 31. Jänner des Folgejahres für das vierte Quartal eines Kalenderjahres zu erfolgen.
 
 ## § 5
@@ -54,12 +51,12 @@ Qualitätssicherungsmaßnahmen für Labors
 § 5. Ist die Durchführung eines HIV-Tests vom Behandlungsvertrag nicht gedeckt, ist eine gesonderte Zustimmung der betreffenden Person einzuholen. Vor Einholung dieser Zustimmung ist sie eingehend über den Zweck des HIV-Tests und die Tragweite eines positiven Befundes, über die Arten der Infektionsmöglichkeiten mit HIV sowie die Verhaltensregeln zur Vermeidung einer solchen Infektion zu informieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12143447","since":"1999-05-29","amended_by":"BGBl. II Nr. 169/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40052132","since":"2004-05-25","amended_by":"BGBl. II Nr. 221/2004"} -->
 
 § 6. (1) Ergibt ein HIV-Screening-Test ein positives Ergebnis, ist der Test mit dem gleichen Diagnostikum zu wiederholen.
 (2) Ergibt die Wiederholung ein negatives Ergebnis, ist der Test mit dem gleichen Diagnostikum ein zweites Mal zu wiederholen.
-(3) Ergibt die erste Wiederholung nach positivem Erstbefund oder die zweite Wiederholung nach positivem Erst- und negativem Zweitbefund ein positives Ergebnis, hat das Labor einen Bestätigungstest durch ein HIV-Bestätigungslabor vornehmen zu lassen. In diesem Zusammenhang hat das Labor dem Bestätigungslabor bekanntzugeben, mit welchem Diagnostikum der HIV-Screening-Test durchgeführt wurde. Bestätigungslabors sind das Klinische Institut für Virologie an der Universität Wien, das Institut für Hygiene an der Universität Innsbruck, das Hygiene-Institut der Universität Graz, das Bundesinstitut für Arzneimittel und die Serodiagnostische Station der Terminologische Abteilung des Krankenhauses der Stadt Wien Lainz.
-(4) Der Modus der Bestätigungsdiagnostik hat sich nach dem Stand der medizinischen Wissenschaft zu bestimmen. Das Bundesministerium für Arbeit, Gesundheit und Soziales hat diesbezüglich ein Gutachten der AIDS-Kommission des Obersten Sanitätsrates einzuholen.
+(3) Ergibt die erste Wiederholung nach positivem Erstbefund oder die zweite Wiederholung nach positivem Erst- und negativem Zweitbefund ein positives Ergebnis, hat das Labor einen Bestätigungstest durch ein HIV-Bestätigungslabor vornehmen zu lassen. In diesem Zusammenhang hat das Labor dem Bestätigungslabor bekanntzugeben, mit welchem Diagnostikum der HIV-Screening-Test durchgeführt wurde. Bestätigungslabors sind das Klinische Institut für Virologie an der Universität Wien, das Institut für Hygiene an der Universität Innsbruck, das Hygiene-Institut der Universität Graz und die Serodiagnostische Station der Terminologische Abteilung des Krankenhauses der Stadt Wien Lainz.
+(4) Der Modus der Bestätigungsdiagnostik hat sich nach dem Stand der medizinischen Wissenschaft zu bestimmen. Das Bundesministerium für Gesundheit und Frauen hat diesbezüglich ein Gutachten der AIDS-Kommission des Obersten Sanitätsrates einzuholen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12137909","since":"1994-10-01"} -->
@@ -83,8 +80,9 @@ Qualitätssicherungsmaßnahmen für Labors
 (3) Nach Vorliegen des Testergebnisses ist nach § 6 mit der Maßgabe vorzugehen, daß bei einem positiven Ergebnis des Schnelltests (unabhängig vom Ergebnis des Screeningstests) auf jeden Fall ein Bestätigungstest durch ein HIV-Bestätigungslabor vornehmen zu lassen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12143449","since":"1999-05-29","amended_by":"BGBl. II Nr. 169/1999"} -->
+<!-- {"label":"§ 10","id":"NOR40052133","since":"2004-05-25","amended_by":"BGBl. II Nr. 221/2004"} -->
 
-Schluß- und Übergangsbestimmungen
+**Schluß- und Übergangsbestimmungen**
 § 10. (1) Diese Verordnung tritt mit 1. Oktober 1994 in Kraft.
 (2) Die in § 4 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/1999 vorgesehenen Meldungen sind erstmals für das auf das Inkrafttreten folgende Quartal zu erstatten.
+(3) HIV-Diagnostika, deren Qualität vor dem 7. Dezember 2003 vom Bundesinstitut für Arzneimittel festgestellt wurde und die bis zum 7. Dezember 2003 in Östereich in Verkehr gebracht wurden, dürfen bis zum 6. Dezember 2005 in Betrieb genommen werden.
