@@ -65,13 +65,13 @@ language_status: "official"
 (2) Hat der Geschädigte den Rechtsträger zur Anerkennung eines Anspruches nicht oder nicht hinreichend deutlich aufgefordert oder die Klage vor Ablauf der Frist von drei Monaten erhoben oder den Anspruch erst im Laufe des Rechtsstreites geltend gemacht, so steht dem Rechtsträger, soweit er den Ersatzanspruch anerkennt oder erfüllt, für die Dauer von drei Monaten ab Geltendmachung, längstens jedoch bis zum Schluß der mündlichen Streitverhandlung, Kostenersatz nach § 45 ZPO zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12012973","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 9","id":"NOR12014359","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 § 9. (1) Zur Entscheidung über die Klage des Geschädigten gegen den Rechtsträger auf Ersatz ist in erster Instanz das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel die Rechtsverletzung begangen wurde, ausschließlich zuständig.
-(2) Vorbehaltlich des Abs. 3 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichtes auf das Bundesland, in dem sich das Landesgericht befindet.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 91/1993)
 (3) Vorbehaltlich des Abs. 4 ist auf Klagen des Rechtsträgers gegen das schuldtragende Organ auf Rückersatz das Arbeits- und Sozialgerichtsgesetz anzuwenden.
 (4) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofes erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache vom übergeordneten Gericht zu bestimmen.
-(5) Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes, zugefügt hat, gegen das Organ im ordentlichen Rechtsweg nicht geltend machen.
+(5) Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes zugefügt hat, gegen das Organ im ordentlichen Rechtsweg nicht geltend machen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12012974","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
