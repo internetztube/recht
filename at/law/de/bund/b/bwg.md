@@ -1055,7 +1055,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12057970","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40007601","since":"2000-05-17","amended_by":"BGBl. I Nr. 25/2000"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -1079,7 +1079,7 @@ der Zwischengewinn im laufenden Geschäftsjahr ist nur dann den offenen Rücklag
 - 4. bei Sparkassen das eingezahlte Gründungskapital;
 - 5. bei Landes-Hypothekenbanken und der Pfandbriefstelle der österreichischen Landes-Hypothekenbanken das eingezahlte Kapital;
 - 6. bei Zweigniederlassungen ausländischer Kreditinstitute das in frei konvertierbarer Währung zur Verfügung gestellte Dotationskapital;
-- 7. bei der Österreichischen Postsparkasse der allgemeine Reservefonds;
+- 7. (Anm.: aufgehoben durch BGBl. I Nr. 25/2000);
 - 8. bei jedem Kreditinstitut das Partizipationskapital (Abs. 4 und 5) ohne Dividendennachzahlungsverpflichtung.
 (4) Partizipationskapital ist Kapital,
 - 1. das eingezahlt ist und auf Unternehmensdauer unter Verzicht auf die ordentliche und außerordentliche Kündigung zur Verfügung gestellt wird,
@@ -1160,7 +1160,7 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (5) Der Bankprüfer des übergeordneten Kreditinstituts hat die Aufstellung über die Konsolidierung der Eigenmittel in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12057709","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40007602","since":"2000-05-17","amended_by":"BGBl. I Nr. 25/2000"} -->
 
 **Liquidität**
 § 25. (1) Kreditinstitute haben dafür zu sorgen, ihren Zahlungsverpflichtungen jederzeit nachkommen zu können. Sie haben
@@ -1190,12 +1190,12 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 - 3. gemünztes oder ungemünztes Edelmetall;
 - 4. Guthaben bei der Oesterreichischen Nationalbank;
 - 4a. Guthaben bei der Europäischen Zentralbank und bei anderen nationalen Zentralbanken der an der dritten Stufe der Wirtschafts- und Währungsunion teilnehmenden Mitgliedstaaten, soweit diese Guthaben zur Erfüllung der Mindestreservepflicht dienen;
-- 5. Postscheckguthaben in Euro bei der Österreichischen Postsparkasse;
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 25/2000);
 - 6. täglich fällige Euro-Guthaben beim zuständigen Zentralinstitut sowie Euro-Guthaben beim zuständigen Zentralinstitut mit Kündigungsfristen oder Laufzeiten unter 30 Tagen.
 - 7. die von einem Kreditinstitut direkt oder im Wege eines übergeordneten Kreditinstitutes einer Kreditinstitutsgruppe (§ 30) gehaltene Mindestreserve.
 (7) Flüssige Mittel ersten Grades sind im Kalenderdurchschnitt zu halten. Der Durchschnittsbetrag ergibt sich aus dem arithmetischen Mittel der Tagesstände der Verpflichtungen gemäß Z 1 am Letzten des vorletzten Monats sowie am 7., 15. und 23. des Vormonats, gemäß Z 2 am Letzten des Vormonats sowie am 7., 15. und 23. des laufenden Monats oder des letzten, jeweils vorangegangenen Geschäftstages.
 Folgende Hundertsätze sind anzuwenden:
-- 1. 50 vH der Einlagen bei Zentralinstituten und der Österreichischen Postsparkasse, soweit diese Einlagen zur Erfüllung des Liquiditätserfordernisses ersten Grades eines anderen Kreditinstituts notwendig sind; der Bundesminister für Finanzen kann diesen Hundertsatz durch Verordnung im jeweils nach dem zur Wahrung des Gläubigerschutzes erforderlichen Ausmaß ändern;
+- 1. 50 vH der Einlagen bei Zentralinstituten, soweit diese Einlagen zur Erfüllung des Liquiditätserfordernisses ersten Grades eines anderen Kreditinstituts notwendig sind; der Bundesminister für Finanzen kann diesen Hundertsatz durch Verordnung im jeweils nach dem zur Wahrung des Gläubigerschutzes erforderlichen Ausmaß ändern;
 - 2. 10 vH der sonstigen Verpflichtungen gemäß Abs. 4; der Bundesminister für Finanzen kann diesen Hundertsatz innerhalb der Bandbreite von 0 bis 20 vH durch Verordnung im jeweils nach dem zur Wahrung des Gläubigerschutzes und zur Aufrechterhaltung der Zahlungsbereitschaft erforderlichen Ausmaß ändern;
 - 3. bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und auf sektorspezifische Gegebenheiten Bedacht zu nehmen.
 (8) Für die Bemessung der flüssigen Mittel zweiten Grades sind folgende Euro-Verpflichtungen maßgebend:
@@ -1223,9 +1223,9 @@ Folgende Hundertsätze sind anzuwenden:
 - 9. Miteigentumsanteile im Sinne des Investmentfondsgesetzes in der Höhe des Rückgabepreises, wenn
   - a) der Kapitalanlagefonds nur aus flüssigen Mitteln gemäß Abs. 6 und Z 1 bis 8 gebildet wird,
   - b) auf Verlangen des Anteilinhabers diesem gegen Rückgabe des Anteilscheines, der Erträgnisscheine und des Erneuerungsscheines sein Anteil aus dem Kapitalanlagefonds binnen 30 Tagen auszuzahlen ist;
-  - c) die lit. a entsprechende Zusammensetzung des Kapitalanlagefonds und die Rücknahmeverpflichtung des Anteilscheines gemäß lit. b im „Amtsblatt zur Wiener Zeitung“ veröffentlicht und dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank angezeigt wurde und
+  - c) die lit. a entsprechende Zusammensetzung des Kapitalanlagefonds und die Rücknahmeverpflichtung des Anteilscheines gemäß lit. b im „Amtsblatt zur Wiener Zeitung” veröffentlicht und dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank angezeigt wurde und
   - d) eine Veröffentlichung gemäß lit. e nicht erfolgt ist;
-  - e) das beabsichtigte Abgeben von einer der in den lit. a und b genannten Voraussetzungen ist von der Kapitalanlagegesellschaft mindestens sechs Monate vorher dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank anzuzeigen und im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+  - e) das beabsichtigte Abgeben von einer der in den lit. a und b genannten Voraussetzungen ist von der Kapitalanlagegesellschaft mindestens sechs Monate vorher dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank anzuzeigen und im „Amtsblatt zur Wiener Zeitung” zu veröffentlichen.
 (11) In die flüssigen Mittel zweiten Grades gemäß Abs. 10 werden nicht einbezogen:
 - 1. Wertpapiere, die aus eigenen Emissionen stammen;
 - 2. Wertpapiere, die als Deckung oder Ersatzdeckung dienen;
