@@ -127,6 +127,45 @@ Ernennungserfordernisse
 - 1. im Sinne des Art. II des Richterdienstgesetzes Richter ist oder Richter war und wieder zum Richter ernannt werden könnte und
 - 2. am Tag der Wirksamkeit der Ernennung nach den für Richter geltenden besoldungsrechtlichen Bestimmungen zumindest in die Gehaltsstufe 2 einzureihen wäre.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12014810","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+Planstellen und Amtstitel
+§ 13. (1) Die auf Planstellen der Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur ernannten Staatsanwälte führen folgende Amtstitel:
+---------------------------------------------------------------------
+Planstelle ! Amtstitel
+---------------------------------------------------------------------
+Staatsanwalt Staatsanwalt
+---------------------------------------------------------------------
+Erster Stellvertreter des Leiters
+der Staatsanwaltschaft Erster Staatsanwalt
+---------------------------------------------------------------------
+Leiter der Staatsanwaltschaft Leitender Staatsanwalt
+---------------------------------------------------------------------
+Stellvertreter des Leiters der
+Oberstaatsanwaltschaft Oberstaatsanwalt
+---------------------------------------------------------------------
+Erster Stellvertreter des Leiters
+der Oberstaatsanwaltschaft Erster Oberstaatsanwalt
+---------------------------------------------------------------------
+Leiter der Oberstaatsanwaltschaft Leitender Oberstaatsanwalt
+---------------------------------------------------------------------
+Stellvertreter des Leiters der
+Generalprokuratur Generalanwalt
+---------------------------------------------------------------------
+Erster Stellvertreter des Leiters
+der Generalprokuratur Erster Generalanwalt
+---------------------------------------------------------------------
+Leiter der Generalprokuratur Generalprokurator
+(2) Zusätzlich zu den im Abs. 1 vorgesehenen Planstellen können bei den Oberstaatsanwaltschaften auch Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte) ernannt werden. Sie führen den Amtstitel Staatsanwalt. Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
+- 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
+- 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
+- 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
+- 4. Vertretung von suspendierten Staatsanwälten.
+Für einen Sprengelstaatsanwalt darf kein Referat (§ 5) gebildet werden.
+(3) Ein Sprengelstaatsanwalt kann aus den im Abs. 2 angeführten Gründen mit Verfügung des Bundesministers für Justiz bis zu sechs Monate je Kalenderjahr einer Staatsanwaltschaft außerhalb des Oberstaatsanwaltschaftssprengels zur Dienstleistung zugeteilt werden.
+(4) § 38 des Beamten-Dienstrechtsgesetzes 1979 ist auf Staatsanwälte mit der Maßgabe anzuwenden, daß eine Versetzung nur zu einer anderen Staatsanwaltschaft zulässig ist.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12011470","since":"1986-07-01"} -->
 
@@ -186,6 +225,19 @@ Personalkommissionen
 (2) Die Personalkommissionen bei der Generalprokuratur und bei der Oberstaatsanwaltschaft sind auf Dauer einzurichten.
 (3) Die Personalkommission bei der Generalprokuratur ist zur Erstattung des Vorschlages für die Besetzung der Planstellen bei der Generalprokuratur mit Ausnahme der Planstelle des Leiters der Generalprokuratur zuständig.
 (4) Die Personalkommission bei der Oberstaatsanwaltschaft ist zur Erstattung des Vorschlages für die Besetzung der gemäß § 16 Abs. 3 vom Leiter der Oberstaatsanwaltschaft auszuschreibenden Planstellen zuständig.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12014811","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
+
+§ 21. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
+(2) In die Personalkommission beim Bundesministerium für Justiz sind zwei Mitglieder vom Bundesminister für Justiz zu entsenden; eines dieser Mitglieder hat der Bundesminister für Justiz dabei zum Vorsitzenden der Personalkommission zu bestimmen.
+(3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
+(4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen eines Sprengelstaatsanwaltes, des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleichlanger Dienstzeit als Leiter entscheidet die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
+(5) Die Gewerkschaft öffentlicher Dienst hat je einen Staatsanwalt als Mitglied in jede Personalkommission zu entsenden.
+(6) Je ein weiterer Staatsanwalt ist als Mitglied zu entsenden:
+- 1. vom Zentralausschuß beim Bundesministerium für Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
+- 2. von dem bei der Generalprokuratur errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Generalprokuratur und
+- 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12011478","since":"1986-07-01"} -->
@@ -347,50 +399,6 @@ Inkrafttreten
 **Vollziehung**
 § 43. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über die innere Einrichtung und die Geschäftsführung der staatsanwaltschaftlichen Behörden, über die Geschäftsführung der Personalkommissionen sowie über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte, durch Verordnung zu erlassen.
-
-## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12011469","since":"1986-07-01"} -->
-
-Planstellen und Amtstitel
-§ 13. Die auf Planstellen der Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur ernannten Staatsanwälte führen folgende Amtstitel:
----------------------------------------------------------------------
-Planstelle ! Amtstitel
----------------------------------------------------------------------
-Staatsanwalt Staatsanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Staatsanwaltschaft Erster Staatsanwalt
----------------------------------------------------------------------
-Leiter der Staatsanwaltschaft Leitender Staatsanwalt
----------------------------------------------------------------------
-Stellvertreter des Leiters der
-Oberstaatsanwaltschaft Oberstaatsanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Oberstaatsanwaltschaft Erster Oberstaatsanwalt
----------------------------------------------------------------------
-Leiter der Oberstaatsanwaltschaft Leitender Oberstaatsanwalt
----------------------------------------------------------------------
-Stellvertreter des Leiters der
-Generalprokuratur Generalanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Generalprokuratur Erster Generalanwalt
----------------------------------------------------------------------
-Leiter der Generalprokuratur Generalprokurator
-
-## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR12011477","since":"1986-07-01"} -->
-
-§ 21. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
-(2) In die Personalkommission beim Bundesministerium für Justiz sind zwei Mitglieder vom Bundesminister für Justiz zu entsenden; eines dieser Mitglieder hat der Bundesminister für Justiz dabei zum Vorsitzenden der Personalkommission zu bestimmen.
-(3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
-(4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
-(5) Die Gewerkschaft öffentlicher Dienst hat je einen Staatsanwalt als Mitglied in jede Personalkommission zu entsenden.
-(6) Je ein weiterer Staatsanwalt ist als Mitglied zu entsenden:
-- 1. vom Zentralausschuß beim Bundesministerium für Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
-- 2. von dem bei der Generalprokuratur errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Generalprokuratur und
-- 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
 
 ## Art. 1 § 39
 <!-- {"label":"Art. 1 § 39","id":"NOR12011495","since":"1986-07-01"} -->
