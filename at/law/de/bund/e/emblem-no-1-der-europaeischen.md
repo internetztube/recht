@@ -1,0 +1,19 @@
+---
+title: "Emblem No 1 der Europäischen Freihandelsassoziation (EFTA)"
+short: "Emblem No 1 der Europäischen Freihandelsassoziation (EFTA)"
+type: "kundmachungen"
+first_published: "BGBl. Nr. 491/1995"
+source_id: "10003291"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Emblem No 1 der Europäischen Freihandelsassoziation (EFTA)
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12037907","since":"1995-07-29"} -->
+
+Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß das neue Emblem der Europäischen Freihandelsassoziation (EFTA), welches im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen ist.
+Mit dem Wirksamwerden dieser Kundmachung tritt die Kundmachung des Bundesministers für wirtschaftliche Angelegenheiten vom 21. Juli 1992, BGBl. Nr. 429, betreffend „ein Emblem der Europäischen Freihandelsassoziation (EFTA)“ außer Kraft.
