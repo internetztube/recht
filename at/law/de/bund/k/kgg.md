@@ -151,21 +151,6 @@ ASVG;
 - 1. auf österreichische Staatsbürger(innen), die im Ausland beschäftigt und nach dem AlVG arbeitslosenversichert waren, sofern sie sich während des Karenzgeldbezuges im Ausland aufhalten;
 - 2. soweit die Gebietskrankenkasse auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12113733","since":"1997-07-01"} -->
-
-**Beginn des Anspruches**
-§ 10. (1) Das Karenzgeld gebührt der Mutter auf vorherigen Antrag
-- 1. ab dem Beginn des Karenzurlaubes;
-- 2. bei Auflösung des Dienst-(Ausbildungs-, Lehr-)verhältnisses ab dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Wochengeldbezug;
-- 3. bei Adoptiv- und Pflegekindern frühestens ab dem Tag, ab dem das Kind in Pflege genommen wird.
-(2) Das Karenzgeld gebührt dem Vater auf vorherigen Antrag ab dem Tag, ab dem die Mutter auf das Karenzgeld verzichtet, frühestens jedoch
-- 1. im unmittelbaren Anschluß an den Wochengeld- oder Betriebshilfebezug der Mutter;
-- 2. nach Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn kein Anspruch auf Wochengeld oder Betriebshilfe besteht;
-- 3. ab dem Tag, ab dem das Adoptiv- oder Pflegekind in Pflege genommen wird.
-(3) Ist ein Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt dem anderen Elternteil das Karenzgeld ab dem Tag nach dem Eintritt des Ereignisses, jedoch nicht vor dem Ende des Wochengeld- oder Betriebshilfebezuges der Mutter.
-(4) Wird der Antrag erst später gestellt, so gebührt das Karenzgeld rückwirkend bis zum Höchstausmaß von einem Monat.
-
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12113734","since":"1997-07-01"} -->
 
@@ -305,14 +290,15 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (5) Die Abs. 1 bis 4 gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden, die von diesen Körperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen oder Fonds und für Körperschaften des öffentlichen Rechts.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12112658","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 34","id":"NOR12117744","since":"1999-07-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Abschnitt 7**
 **Verfahren**
 **Zuständigkeit**
-§ 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen sind die Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Wiener Gebietskrankenkasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
+§ 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen sind die Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort oder nach dem letzten Beschäftigungsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Wiener Gebietskrankenkasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
 (2) Für den Anspruch auf Zuschuß zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG ist der für die Gewährung dieser Teilzeitbeihilfe zuständige Träger der Krankenversicherung zuständig.
 (3) In Angelegenheiten der Wiedereinstellungsbeihilfe ist die gemäß den §§ 26 und 30 ASVG zuständige Gebietskrankenkasse zuständig.
+(4) Die Gebietskrankenkassen haben die in den Absätzen 1 und 3 genannten Angelegenheiten im übertragenen Wirkungsbereich zu vollziehen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12113758","since":"1997-07-01"} -->
