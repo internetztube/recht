@@ -1,0 +1,515 @@
+---
+title: "Ehegesetz"
+short: "EheG"
+type: "bundesgesetze"
+first_published: "dRGBl. I S 807/1938"
+source_id: "10001871"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Ehegesetz
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
+
+**B. Eheverbote**
+**§ 6**
+**Verwandtschaft**
+Eine Ehe darf nicht geschlossen werden zwischen Blutsverwandten gerader Linie und zwischen voll- oder halbbürtigen Geschwistern, gleichgültig ob die Blutsverwandtschaft auf ehelicher oder unehelicher Geburt beruht.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12024709","since":"1938-08-01"} -->
+
+**§ 8**
+**Doppelehe**
+Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt oder aufgelöst worden ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12024713","since":"1938-08-01"} -->
+
+**§ 10**
+**Annahme an Kindes Statt**
+Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12024727","since":"1938-08-01"} -->
+
+**§ 17**
+**Form der Eheschließung**
+(1) Die Ehe wird dadurch geschlossen, daß die Verlobten vor dem Standesbeamten persönlich und bei gleichzeitiger Anwesenheit erklären, die Ehe miteinander eingehen zu wollen.
+(2) Die Erklärungen können nicht unter einer Bedingung oder einer Zeitbestimmung abgegeben werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12024735","since":"1938-08-01"} -->
+
+**§ 21**
+**Mangel der Form**
+(1) Eine Ehe ist nichtig, wenn die Eheschließung nicht in der durch § 17 vorgeschriebenen Form stattgefunden hat.
+(2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn die Ehegatten nach der Eheschließung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tode, jedoch mindestens drei Jahre, als Ehegatten miteinander gelebt haben, es sei denn, daß bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Ehegatten die Nichtigkeitsklage erhoben ist.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12024737","since":"1938-08-01"} -->
+
+**§ 22**
+**Mangel der Geschäfts- oder Urteilsfähigkeit**
+(1) Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung geschäftsunfähig war oder sich im Zustand der Bewußtlosigkeit oder vorübergehenden Störung der Geistestätigkeit befand.
+(2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn der Ehegatte nach dem Wegfall der Geschäftsunfähigkeit, der Bewußtlosigkeit oder der Störung der Geistestätigkeit zu erkennen gibt, daß er die Ehe fortsetzen will.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12024739","since":"1938-08-01"} -->
+
+**§ 23**
+**Namensehe und Staatsangehörigkeitsehe**
+(1) Eine Ehe ist nichtig, wenn sie ausschließlich oder vorwiegend zu dem Zweck geschlossen ist, der Frau die Führung des Familiennamens des Mannes oder den Erwerb der Staatsangehörigkeit des Mannes zu ermöglichen, ohne daß die eheliche Lebensgemeinschaft begründet werden soll.
+(2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn die Ehegatten nach der Eheschließung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu seinem Tode, jedoch mindestens drei Jahre, als Ehegatten miteinander gelebt haben, es sei denn, daß bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Ehegatten die Nichtigkeitsklage erhoben ist.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12024741","since":"1938-08-01"} -->
+
+**§24**
+Doppelehe
+Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung mit einem Dritten in gültiger Ehe lebte.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12024747","since":"1938-08-01"} -->
+
+**II. Berufung auf die Nichtigkeit**
+**§ 27**
+Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe durch gerichtliches Urteil für nichtig erklärt worden ist.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
+
+**§ 31**
+**Vermögensrechtliche Beziehungen der Ehegatten**
+(1) Hat auch nur einer der Ehegatten die Nichtigkeit der Ehe bei der Eheschließung nicht gekannt, so finden auf das Verhältnis der Ehegatten in vermögensrechtlicher Beziehung die im Falle der Scheidung geltenden Vorschriften entsprechende Anwendung. Dabei ist ein Ehegatte, dem die Nichtigkeit der Ehe bei der Eheschließung bekannt war, wie ein für schuldig erklärter Ehegatte zu behandeln.
+(2) Ein Ehegatte, der die Nichtigkeit der Ehe bei der Eheschließung nicht gekannt hat, kann binnen sechs Monaten, nachdem die Ehe rechtskräftig für nichtig erklärt ist, dem anderen Ehegatten erklären, daß es für ihr Verhältnis in vermögensrechtlicher Beziehung bei den Folgen der Nichtigkeit bewenden solle. Gibt er eine solche Erklärung ab, so findet die Vorschrift des Abs. 1 keine Anwendung.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12024757","since":"1938-08-01"} -->
+
+**§ 32**
+**Schutz gutgläubiger Dritter**
+Einem Dritten gegenüber können aus der Nichtigkeit der Ehe Einwendungen gegen ein zwischen ihm und einem der Ehegatten vorgenommenes Rechtsgeschäft oder gegen ein zwischen ihnen ergangenes rechtskräfiges Urteil nur hergeleitet werden, wenn die Ehe bereits zur Zeit der Vornahme des Rechtsgeschäfts oder zur Zeit des Eintritts der Rechtshängigkeit für nichtig erklärt oder die Nichtigkeit dem Dritten bekannt war.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12024759","since":"1938-08-01"} -->
+
+**E. Aufhebung der Ehe**
+**I. Allgemeine Vorschriften**
+**§ 33**
+§ 33. Die Aufhebung einer Ehe kann nur in den Fällen der §§ 35 bis 39 und 44 dieses Gesetzes begehrt werden.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12024761","since":"1938-08-01"} -->
+
+**§ 34**
+Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft des Urteils aufgelöst.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12024763","since":"1938-08-01"} -->
+
+II. Aufhebungsgründe
+§ 35
+Mangel der Einwilligung des gesetzlichen Vertreters
+(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Zeit der Eheschließung oder im Falle des § 22 Abs. 2 zur Zeit der Bestätigung in der Geschäftsfähigkeit beschränkt war und sein gesetzlicher Vertreter nicht die Einwilligung zur Eheschließung oder zur Bestätigung erteilt hatte. Solange der Ehegatte in der Geschäftsfähigkeit beschränkt ist, kann nur sein gesetzlicher Vertreter die Aufhebung der Ehe begehren.
+(2) Die Aufhebung ist ausgeschlossen, wenn der gesetzliche Vertreter die Ehe genehmigt oder der Ehegatte, nachdem er unbeschränkt geschäftsfähig geworden ist, zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
+(3) Verweigert der gesetzliche Vertreter die Genehmigung ohne triftige Gründe, so kann der Vormundschaftsrichter sie auf Antrag eines Ehegatten ersetzen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12024765","since":"1938-08-01"} -->
+
+**§ 36**
+**Irrtum über die Eheschließung oder über die Person des anderen Ehegatten**
+(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er bei der Eheschließung nicht gewußt hat, daß es sich um eine Eheschließung handelt, oder wenn er dies zwar gewußt hat, aber eine Erklärung, die Ehe eingehen zu wollen, nicht hat abgeben wollen. Das gleiche gilt, wenn der Ehegatte sich in der Person des anderen Ehegatten geirrt hat.
+(2) Die Aufhebung ist ausgeschlossen, wenn der Ehegatte nach Entdeckung des Irrtums zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12024767","since":"1938-08-01"} -->
+
+**§ 37**
+**Irrtum über Umstände, die die Person des anderen Ehegatten betreffen**
+(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er sich bei der Eheschließung über solche die Person des anderen Ehegatten betreffende Umstände geirrt hat, die ihn bei Kenntnis der Sachlage und bei richtiger Würdigung des Wesens der Ehe von der Eingehung der Ehe abgehalten hätten.
+(2) Die Aufhebung ist ausgeschlossen, wenn der Ehegatte nach Entdeckung des Irrtums zu erkennen gegeben hat, daß er die Ehe fortsetzen will, oder wenn sein Verlangen nach Aufhebung der Ehe mit Rücksicht auf die bisherige Gestaltung des ehelichen Lebens der Ehegatten sittlich nicht gerechtfertigt erscheint.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12024769","since":"1938-08-01"} -->
+
+**§ 38**
+**Arglistige Täuschung**
+(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Eingehung der Ehe durch arglistige Täuschung über solche Umstände bestimmt worden ist, die ihn bei Kenntnis der Sachlage und bei richtiger Würdigung des Wesens der Ehe von der Eingehung der Ehe abgehalten hätten.
+(2) Die Aufhebung ist ausgeschlossen, wenn die Täuschung von einem Dritten ohne Wissen des anderen Ehegatten verübt worden ist, oder wenn der Ehegatte nach Entdeckung der Täuschung zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
+(3) Auf Grund einer Täuschung über Vermögensverhältnisse kann die Aufhebung der Ehe nicht begehrt werden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12024771","since":"1938-08-01"} -->
+
+**§ 39**
+**Drohung**
+(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Eingehung der Ehe widerrechtlich durch Drohung bestimmt worden ist.
+(2) Die Aufhebung ist ausgeschlossen, wenn der Ehegatte nach Aufhören der durch die Drohung begründeten Zwangslage zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12024773","since":"1938-08-01"} -->
+
+**III. Erhebung der Aufhebungsklage**
+**§ 40**
+**Klagefrist**
+(1) Die Aufhebungsklage kann nur binnen eines Jahres erhoben werden.
+(2) Die Frist beginnt in den Fällen des § 35 mit dem Zeitpunkt, in welchem die Eingehung oder die Bestätigung der Ehe dem gesetzlichen Vertreter bekannt wird oder der Ehegatte die unbeschränkte Geschäftsfähigkeit erlangt, in den Fällen der §§ 36 bis 38 mit dem Zeitpunkt, in welchem der Ehegatte den Irrtum oder die Täuschung entdeckt, in dem Falle des § 39 mit dem Zeitpunkt, in welchem die Zwangslage aufhört.
+(3) Der Lauf der Frist ist gehemmt, solange der klageberechtigte Ehegatte innerhalb der letzten sechs Monate der Klagefrist durch einen unabwendbaren Zufall an der Erhebung der Aufhebungsklage gehindert ist.
+(4) Hat ein klageberechtigter Ehegatte, der geschäftsunfähig ist, keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an der Ehegatte die Aufhebungsklage selbständig erheben kann oder in dem der Mangel der Vertretung aufhört.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12024775","since":"1938-08-01"} -->
+
+**§ 41**
+**Versäumung der Klagefrist durch den gesetzlichen Vertreter**
+Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebungsklage nicht rechtzeitig erhoben, so kann der Ehegatte selbst innerhalb von sechs Monaten seit dem Wegfall der Geschäftsunfähigkeit die Aufhebungsklage erheben.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12024777","since":"1938-08-01"} -->
+
+**IV. Folgen der Aufhebung**
+**§ 42**
+(1) Die Folgen der Aufhebung einer Ehe bestimmen sich nach den Vorschriften über die Folgen der Scheidung.
+(2) In den Fällen der §§ 35 bis 37 ist der Ehegatte als schuldig anzusehen, der den Aufhebungsgrund bei Eingehung der Ehe kannte, in den Fällen der §§ 38 und 39 der Ehegatte, von dem oder mit dessen Wissen die Täuschung oder die Drohung verübt worden ist.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12024779","since":"1938-08-01"} -->
+
+**F. Wiederverheiratung im Falle der Todeserklärung**
+**§ 43**
+(1) Geht ein Ehegatte, nachdem der andere Ehegatte für tot erklärt worden ist, eine neue Ehe ein, so ist die neue Ehe nicht deshalb nichtig, weil der für tot erklärte Ehegatte noch lebt, es sei denn, daß beide Ehegatten bei der Eheschließung wissen, daß er die Todeserklärung überlebt hat.
+(2) Mit der Schließung der neuen Ehe wird die frühere Ehe aufgelöst. Sie bleibt auch dann aufgelöst, wenn die Todeserklärung aufgehoben wird.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12024781","since":"1938-08-01"} -->
+
+**§ 44**
+(1) Lebt der für tot erklärte Ehegatte noch, so kann sein früherer Ehegatte die Aufhebung der neuen Ehe begehren, es sei denn, daß er bei der Eheschließung wußte, daß der für tot erklärte Ehegatte die Todeserklärung überlebt hat.
+(2) Macht der frühere Ehegatte von dem ihm nach Abs. 1 zustehenden Recht Gebrauch und wird die neue Ehe aufgehoben, so kann er zu Lebzeiten seines Ehegatten aus der früheren Ehe eine neue Ehe nur mit diesem eingehen. Im übrigen bestimmen sich die Folgen der Aufhebung nach § 42.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12024783","since":"1938-08-01"} -->
+
+§ 45
+Ist eine Ehe gemäß § 43 Abs. 2 aufgelöst, so regelt sich das Recht, für die Person eines Kindes aus dieser Ehe zu sorgen, sowie die Verpflichtung eines der Ehegatten, dem anderen einen Beitrag zu dem Unterhalt dieses Kindes zu leisten, in gleicher Weise, wie wenn die Ehe ohne Schuldausspruch geschieden worden wäre.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12024787","since":"1938-08-01"} -->
+
+§ 48
+Verweigerung der Fortpflanzung
+Ein Ehegatte kann Scheidung begehren, wenn der andere sich ohne triftigen Grund beharrlich weigert, Nachkommenschaft zu erzeugen oder zu empfangen, oder wenn er rechtswidrig Mittel zur Verhinderung der Geburt anwendet oder anwenden läßt.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12024788","since":"1938-08-01"} -->
+
+§ 49
+Andere Eheverfehlungen
+Ein Ehegatte kann Scheidung begehren, wenn der andere durch eine sonstige schwere Eheverfehlung oder durch ehrloses oder unsittliches Verhalten die Ehe schuldhaft so tief zerrüttet hat, daß die Wiederherstellung einer ihrem Wesen entsprechenden Lebensgemeinschaft nicht erwartet werden kann. Wer selbst eine Verfehlung begangen hat, kann die Scheidung nicht begehren, wenn nach der Art seiner Verfehlung, insbesondere wegen des Zusammenhangs der Verfehlung des anderen Ehegatten mit seinem eigenen Verschulden sein Scheidungsbegehren bei richtiger Würdigung des Wesens der Ehe sittlich nicht gerechtfertigt ist.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12024789","since":"1938-08-01"} -->
+
+**II. Scheidung aus anderen Gründen**
+**§ 50**
+**Auf geistiger Störung beruhendes Verhalten**
+Ein Ehegatte kann Scheidung begehren, wenn die Ehe infolge eines Verhaltens des anderen Ehegatten, das nicht als Eheverfehlung betrachtet werden kann, weil es auf einer geistigen Störung beruht, so tief zerrüttet ist, daß die Wiederherstellung einer dem Wesen der Ehe entsprechenden Lebensgemeinschaft nicht erwartet werden kann.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12024791","since":"1938-08-01"} -->
+
+**§ 52**
+**Ansteckende oder ekelerregende Krankheit**
+Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und ihre Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12024796","since":"1938-08-01"} -->
+
+**C. Ausschluß des Scheidungsrechts**
+**§ 56**
+**Verzeihung**
+Das Recht auf Scheidung wegen Verschuldens besteht nicht, wenn sich aus dem Verhalten des verletzten Ehegatten ergibt, daß er die Verfehlung des anderen verziehen oder sie als ehezerstörend nicht empfunden hat.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12024799","since":"1938-08-01"} -->
+
+**§ 59**
+**Nachträgliche Geltendmachung von Scheidungsgründen bei Scheidung wegen Verschuldens und wegen Unfruchtbarkeit**
+(1) Nach Ablauf der in den §§ 57 und 58 bezeichneten Fristen kann während eines Scheidungsstreites ein Scheidungsgrund noch geltend gemacht werden, wenn die Frist bei der Klageerhebung noch nicht verstrichen war.
+(2) Eheverfehlungen, auf die eine Scheidungsklage nicht mehr gegründet werden kann, können nach Ablauf der Fristen des § 57 zur Unterstützung einer auf andere Eheverfehlungen gegründeten Scheidungsklage geltend gemacht werden.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12024800","since":"1938-08-01"} -->
+
+D. Schuldausspruch
+§ 60
+Bei Scheidung wegen Verschuldens
+(1) Wird die Ehe wegen Verschuldens des Beklagten geschieden, so ist dies im Urteil auszusprechen.
+(2) Hat der Beklagte Widerklage erhoben und wird die Ehe wegen Verschuldens beider Ehegatten geschieden, so sind beide für schuldig zu erklären. Ist das Verschulden des einen Ehegatten erheblich schwerer als das des anderen, so ist zugleich auszusprechen, daß seine Schuld überwiegt.
+(3) Auch ohne Erhebung einer Widerklage ist auf Antrag des Beklagten die Mitschuld des Klägers auszusprechen, wenn die Ehe wegen einer Verfehlung des Beklagten geschieden wird und dieser zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens hätte klagen können. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. Abs. 2 Satz 2 und § 57 Abs. 3 gelten entsprechend.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12024802","since":"1938-08-01"} -->
+
+**E. Folgen der Scheidung**
+**I. Name der geschiedenen Frau**
+**§ 62**
+**Grundsatz**
+Die geschiedene Frau behält den Familiennamen des Mannes.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12024808","since":"1938-08-01"} -->
+
+§ 68
+Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegende Schuld, so kann dem Ehegatten, der sich nicht selbst unterhalten kann, ein Beitrag zu seinem Unterhalt zugebilligt werden, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse des anderen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Bedürftigen der Billigkeit entspricht. Die Beitragspflicht kann zeitlich beschränkt werden. § 67 Abs. 1 Satz 2 findet entsprechende Anwendung.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12024811","since":"1938-08-01"} -->
+
+**c) Art der Unterhaltsgewährung**
+**§ 70**
+(1) Der Unterhalt ist durch Zahlung einer Geldrente zu gewähren. Die Rente ist monatlich im voraus zu entrichten. Der Verpflichtete hat Sicherheit zu leisten, wenn die Gefahr besteht, daß er sich seiner Unterhaltspflicht zu entziehen sucht. Die Art der Sicherheitsleistung bestimmt sich nach den Umständen.
+(2) Statt der Rente kann der Berechtigte eine Abfindung in Kapital verlangen, wenn ein wichtiger Grund vorliegt und der Verpflichtete dadurch nicht unbillig belastet wird.
+(3) Der Verpflichtete schuldet den vollen Monatsbetrag auch dann, wenn der Berechtigte im Lauf des Monats stirbt.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12024812","since":"1938-08-01"} -->
+
+**§ 71**
+(1) Der unterhaltspflichtige geschiedene Ehegatte haftet vor den Verwandten des Berechtigten. Soweit jedoch der Verpflichtete bei Berücksichtigung seiner sonstigen Verpflichtungen den eigenen angemessenen Unterhalt gefährden würde, haften die Verwandten vor dem geschiedenen Ehegatten. Soweit einem geschiedenen Ehegatten ein Unterhaltsanspruch gegen den anderen Ehegatten nicht zusteht, haben die Verwandten des Berechtigten nach den allgemeinen Vorschriften über die Unterhaltspflicht den Unterhalt zu gewähren.
+(2) Die Verwandten haften auch, wenn die Rechtsverfolgung gegen den unterhaltspflichtigen Ehegatten im Inland ausgeschlossen oder erheblich erschwert ist. In diesem Falle geht der Anspruch gegen den Ehegatten auf den Verwandten über, der den Unterhalt gewährt hat. Der Übergang kann nicht zum Nachteil des Unterhaltsberechtigten geltend gemacht werden.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12024813","since":"1938-08-01"} -->
+
+§ 72
+Für die Vergangenheit kann der Berechtigte Erfüllung oder Schadenersatz wegen Nichterfüllung erst von der Zeit an fordern, in der der Unterhaltspflichtige in Verzug gekommen oder der Unterhaltsanspruch rechthängig geworden ist, für eine länger als ein Jahr vor der Rechtshängigkeit liegende Zeit jedoch nur, soweit anzunehmen ist, daß der Verpflichtete sich der Leistung absichtlich entzogen hat.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12024814","since":"1938-08-01"} -->
+
+**d) Begrenzung und Wegfall des Unterhaltsanspruchs**
+**§ 73**
+**Selbstverschuldete Bedürftigkeit**
+(1) Ein Unterhaltsberechtigter, der infolge sittlichen Verschuldens bedürftig ist, kann nur den notdürftigen Unterhalt verlangen.
+(2) Ein Mehrbedarf, der durch grobes Verschulden des Berechtigten herbeigeführt ist, begründet keinen Anspruch auf erhöhten Unterhalt.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12024815","since":"1938-08-01"} -->
+
+**§ 74**
+**Verwirkung**
+Der Berechtigte verwirkt den Unterhaltsanspruch, wenn er sich nach der Scheidung einer schweren Verfehlung gegen den Verpflichteten schuldig macht oder gegen dessen Willen einen ehrlosen oder unsittlichen Lebenswandel führt.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12024816","since":"1938-08-01"} -->
+
+**§75**
+Wiederverheiratung des Berechtigten
+Die Unterhaltspflicht erlischt mit der Wiederverheiratung des Berechtigten.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12024817","since":"1938-08-01"} -->
+
+**§ 76**
+**Wiederverheiratung des Verpflichteten**
+Bei Wiederverheiratung des Verpflichteten finden die Vorschriften des § 1604 des Bürgerlichen Gesetzbuchs über den Einfluß des Güterstandes auf die Unterhaltspflicht entsprechende Anwendung.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12024818","since":"1938-08-01"} -->
+
+**§ 77**
+**Tod des Berechtigten**
+(1) Der Unterhaltsanspruch erlischt mit dem Tode des Berechtigten. Nur soweit er auf Erfüllung oder Schadenersatz wegen Nichterfüllung für die Vergangenheit gerichtet ist oder sich auf Beträge bezieht, die beim Tode des Berechtigten fällig sind, bleibt er auch nachher bestehen.
+(2) Der Verpflichtete hat die Bestattungskosten zu tragen, soweit dies der Billigkeit entspricht und die Kosten nicht von den Erben zu erlangen sind.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12024819","since":"1938-08-01"} -->
+
+**§ 78**
+**Tod des Verpflichteten**
+(1) Mit dem Tode des Verpflichteten geht die Unterhaltspflicht auf die Erben als Nachlaßverbindlichkeit über.
+(2) Der Erbe haftet ohne die Beschränkungen des § 67. Der Berechtigte muß sich jedoch die Herabseztung der Rente auf einen Betrag gefallen lassen, der bei Berücksichtigung der Verhältnisse des Erben und der Ertragsfähigkeit des Nachlasses der Billigkeit entspricht.
+(3) Eine nach § 68 einem Ehegatten auferlegte Beitragspflicht erlischt mit dem Tode des Verpflichteten.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12024820","since":"1938-08-01"} -->
+
+**e) Beitrag zum Unterhalt der Kinder**
+**§ 79**
+(1) Hat ein geschiedener Ehegatte einem gemeinschaftlichen Kinde Unterhalt zu gewähren, so hat ihm der andere aus den Einkünften seines Vermögens und den Erträgnissen seiner Erwerbstätigkeit einen angemessenen Beitrag zu den Unterhaltskosten zu leisten, soweit diese nicht durch die Nutznießung am Kindesvermögen gedeckt werden. Der Anspruch ist nicht übertragbar.
+(2) Steht dem beitragspflichtigen Ehegatten Sorge für die Person des Kindes zu, so kann er den Beitrag zur eigenen Verwendung für den Unterhalt des Kindes zurückbehalten.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12024821","since":"1938-08-01"} -->
+
+**f) Unterhaltsverträge**
+**§ 80**
+Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidung der Ehe Vereinbarungen treffen. Ist eine Vereinbarung dieser Art vor Rechtskraft des Scheidungsurteils getroffen worden, so ist sie nicht schon deshalb nichtig, weil sie die Scheidung erleichtert oder ermöglicht hat; sie ist jedoch nichtig, wenn die Ehegatten im Zusammenhang mit der Vereinbarung einen nicht oder nicht mehr bestehenden Scheidungsgrund geltend gemacht hatten oder wenn sich anderweitig aus dem Inhalt der Vereinbarung oder aus sonstigen Umständen des Falles ergibt, daß sie den guten Sitten widerspricht.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
+
+**§ 104**
+§ 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12024850","since":"1938-08-01"} -->
+
+**D. Übergangsbestimmungen**
+**I. Trennung der Ehe dem Bande nach**
+**§ 109**
+Die Trennung der Ehe dem Bande nach gemäß den bisherigen Gesetzen gilt als Scheidung der Ehe nach den Vorschriften dieses Gesetzes. Der Trennung der Ehe dem Bande nach steht die richterliche Lösung einer Ehe nach dem bisherigen burgenländischen Eherecht und die vollstreckbar erklärte kirchliche Verfügung über die Nachsicht von einer nicht vollzogenen Ehe gleich.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12024851","since":"1938-08-01"} -->
+
+**§ 110**
+Ein Urteil, das auf Grund des bisherigen Rechts ergangen ist, steht in einem Scheidungsverfahren nach diesem Gesetz der Geltendmachung solcher Tatsachen nicht entgegen, die nach früherem Recht eine Trennung der Ehe dem Bande nach nicht rechtfertigten.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12024852","since":"1938-08-01"} -->
+
+**§ 111**
+(1) Für die Leistung des Unterhalts getrennter Ehegatten gelten, wenn darüber nichts vereinbart worden ist, für die Zukunft die Vorschriften dieses Gesetzes über den Unterhalt geschiedener Ehegatten. Dabei ist der im Trennungsurteil enthaltene Schuldausspruch zugrunde zu legen. Die bezeichneten Vorschriften gelten nicht, wenn beide Ehegatten für schuldig erklärt sind. Sind beide Ehegatten für schuldlos erklärt und wurde das Trennungsverfahren auf Antrag beider Ehegatten eingeleitet, so hat ein Ehegatte dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten der Billigkeit entspricht. § 67 Abs. 1 Satz 2 und Abs. 2 ist entsprechend anzuwenden. Ein vor Inkrafttreten dieses Gesetzes ergangenes Urteil steht einer neuen Regelung des Unterhalts nicht entgegen.
+(2) Die Vorschriften des Abs. 1 gelten auch für vollstreckbar erklärte kirchliche Verfügungen über die Nachsicht von einer nicht vollzogenen Ehe. Ist eine Entscheidung über das Verschulden noch nicht gefällt worden, so steht sie den Gerichten zu, die über vermögensrechtliche Ansprüche zu entscheiden haben.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12024853","since":"1938-08-01"} -->
+
+**§ 112**
+(Anm.: gegenstandslos)
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12024854","since":"1938-08-01"} -->
+
+**§ 113**
+Die Fristen des § 57 enden frühestens sechs Monate, die Fristen des § 58 frühestens ein Jahr nach Inkrafttreten dieses Gesetzes.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12024855","since":"1938-08-01"} -->
+
+**II. Scheidung der Ehe von Tisch und Bett**
+**§ 114**
+Die Wirkung der Scheidung einer Ehe von Tisch und Bett wird durch das Inkrafttreten dieses Gesetzes nicht berührt. Der Scheidung der Ehe von Tisch und Bett steht die Trennung der Ehe von Tisch und Bett nach dem bisherigen burgenländischen Eherecht gleich.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12024856","since":"1938-08-01"} -->
+
+**§ 115**
+(1) Jeder Ehegatte einer von Tisch und Bett geschiedenen Ehe kann den Antrag stellen, daß die Scheidung der Ehe im Sinne dieses Gesetzes ausgesprochen werde. Zuständig ist das Bezirksgericht, in dessen Sprengel einer der Ehegatten seinen allgemeinen Gerichtsstand in Streitsachen im Lande Österreich hat, wenn es an einem solchen fehlt, das Bezirksgericht Innere Stadt in Wien. Eine Klage auf Scheidung der Ehe nach den Vorschriften dieses Gesetzes ist ausgeschlossen.
+(2) Über den Antrag ist nach den Vorschriften des Verfahrens außer Streitsachen zu verhandeln und zu entscheiden. Dem Antrag ist stattzugeben, wenn feststeht, daß die Ehegatten sich nicht wieder vereinigt haben. Eine Prüfung des Verschuldens findet nicht statt. Der stattgebende Beschluß steht einem Scheidungsurteil im Sinne diese Gesetzes gleich. Eine Ausfertigung des Beschlusses ist dem Amte des Reichsstatthalters in Österreich zu übermitteln. Dieses veranlaßt die Anmerkung im Eheregister (Trauungsmatrik).
+(3) In Ansehung der Vermögensverhältnisse bleibt es bei der anläßlich der Scheidung von Tisch und Bett getroffenen Regelung. Jedoch gelten für die Leistung des Unterhalts der nicht einverständlich von Tisch und Bett geschiedenen Ehegatten, wenn darüber nichts vereinbart worden ist, für die Zukunft die Vorschriften dieses Gesetzes. Dabei ist der im Scheidungsurteil enthaltene Schuldausspruch zugrunde zu legen. Ein vor Inkrafttreten dieses Gesetzes ergangenes Urteil steht einer neuen Regelung des Unterhalts nicht entgegen.
+(4) Der nicht aus seinem Verschulden von Tisch und Bett geschiedene Ehegatte behält das gesetzliche Erbrecht. Dem Ehegatten aus einer späteren Ehe steht es nur zu, wenn ein Ehegatte aus der früheren Ehe nicht vorhanden oder wenn er nicht erbberechtigt ist.
+(5) An einem kraft Gesetzes, Satzung oder Vertrags einem Ehegatten zustehenden Anspruch (Anwartschaft) auf einen Versorgunsgenuß wird nichts geändert. Ein Verzicht auf den Versorgungsgenuß ist wirksam, wenn er dem eigenen Ehegatten oder dessen Ehegatten aus der späteren Ehe oder der Stelle gegenüber erklärt worden ist, die zur Anweisung der Dienst- und Ruhebezüge des eigenen Ehegatten berufen ist; einer ausdrücklichen Annahme des Verzichts bedarf es nicht.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12024857","since":"1938-08-01"} -->
+
+**§ 116**
+Die Feststellung eines Ehebruchs in einem Urteil auf Scheidung der Ehe von Tisch und Bett hat die gleiche Wirkung wie nach § 9 die Feststellung eines Ehebruchs in einem Scheidungsurteil.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12024858","since":"1938-08-01"} -->
+
+**§ 117**
+(1) Anhängige Verfahren wegen nicht einverständlicher Scheidung der Ehe von Tisch und Bett sind als Verfahren wegen Scheidung der Ehe nach den Vorschriften dieses Gesetzes fortzusetzen, wenn das Begehren danach geändert wird. Ein neuer Scheidungsgrund im Sinne dieses Gesetzes kann noch geltend gemacht werden. Beides ist auch noch im Rechtsmittelverfahren zulässig. Andernfalls ist die Klage abzuweisen.
+(2) Anhängige Anträge auf einverständliche Scheidung einer Ehe von Tisch und Bett sind abzuweisen.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12024859","since":"1938-08-01"} -->
+
+**III. Ungültigerklärung der Ehe**
+**§ 118**
+(1) Die Gültigkeit einer vor Inkrafttreten dieses Gesetzes geschlossenen Ehe bestimmt sich nach den bisherigen Gesetzen. Für die vor dem 1. Mai 1934 vor einem Priester der katholischen Kirche geschlossenen Ehen gelten ausschließlich die Vorschriften, die vor diesem Tage in Kraft standen. Sie sind auch maßgebend, wenn die Ehegatten einer vor dem staatlichen Trauungsorgan abgeschlossenen Ehe ihre Eheerklärung nach dem 30. April 1934 vor einem katholischen Priester erneuert haben.
+(2) Ist der Ungültigkeitsgrund einem der Gründe gleichartig, die nach diesem Gesetz die Aufhebung der Ehe rechtfertigen, so finden jedoch die Bestimmungen dieses Gesetzes über die Aufhebung der Ehe Anwendung. Die Frist für die Klage auf Aufhebung endet frühestens ein Jahr nach Inkrafttreten dieses Gesetzes.
+(3) Eine nach den bisherigen Gesetzen ungültige Ehe ist als von Anfang an gültig anzusehen, wenn die Ehegatten am 1. April 1938 noch als Ehegatten miteinander gelebt haben und der Grund, auf dem die Ungültigkeit beruht, nach den Vorschriften dieses Gesetzes weder zur Nichtigerklärung noch zur Aufhebung der Ehe führen könnte.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12024860","since":"1938-08-01"} -->
+
+**§ 119**
+Wurde vor Inkrafttreten dieses Gesetzes eine Ehe für ungültig erklärt, wurden ihr die bürgerlichen Rechtswirkungen aberkannt oder wurde eine kirchliche Ungültigkeitsentscheidung für vollstreckbar erklärt, so gilt dies als Nichtigerklärung im Sinne dieses Gesetzes. § 31 ist nicht anzuwenden.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12024861","since":"1938-08-01"} -->
+
+**§ 120**
+(1) Ein anhängiges Ungültigkeitsverfahren (Verfahren zur Aberkennung der bürgerlichen Rechtswirkungen) ist als Verfahren zur Nichtigerklärung oder zur Aufhebung der Ehe nur fortzusetzen, wenn ein am Verfahren bereits Beteiligter, der nach den Vorschriften dieses Gesetzes zur Einleitung eines solchen Verfahrens befugt wäre, dies begehrt. Andernfalls ist das Verfahren einzustellen.
+(2) Eine kirchliche Ungültigkeitsentscheidung kann nicht mehr vollstreckbar erklärt werden.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12024862","since":"1938-08-01"} -->
+
+**IV. Besondere Bestimmungen über die mit Nachsicht vom Ehehindernis des Ehebandes geschlossenen Ehen**
+**§ 121**
+(1) Eine mit Nachsicht vom Ehehindernis des Ehebandes geschlossene und nicht bereits rechtskräftig für ungültig erklärte Ehe gilt als eine von Anfang an gültige Ehe, es sei denn, daß auf Grund eines vor dem 1. Jänner 1939 gestellten Antrags gerichtlich festgestellt wird, daß die Ehegatten am 1. April 1938 nicht mehr als Ehegatten miteinander gelebt haben. In diesem Falle ist die Ehe für nichtig zu erklären. Ist ein Ehegatte vor dem 1. April 1938 gestorben, so tritt an die Stelle dieses Tages der Todestag des Ehegatten. Der Nichtigerklärung steht nicht entgegen, daß die Ehe vor Inkrafttreten dieses Gesetzes von den Gerichten etwa für gültig erklärt worden sein sollte.
+(2) Der Antrag kann von jedem der beiden Ehegatten und von dem Ehegatten der früheren Ehe gestellt werden. Zuständig ist das Bezirksgericht, in dessen Sprengel der letzte gemeinsame Wohnsitz der Ehegatten der späteren Ehe im Lande Österreich gelegen ist, wenn es an einem solchen fehlt, das Bezirksgericht Innere Stadt in Wien. Das Gericht hat nach den Vorschriften des Verfahrens außer Streitsachen zu verhandeln und zu entscheiden.
+(3) Anhängige Verfahren zur Untersuchung der Gültigkeit einer mit Nachsicht vom Ehehindernis des Ehebandes geschlossenen Ehe wegen dieses Ehehindernisses sind einzustellen.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12024863","since":"1938-08-01"} -->
+
+**§ 122**
+(1) Wird in der Frist des § 121 ein Antrag nicht gestellt oder wird er rechtskräftig abgewiesen, so gilt die frühere Ehe, von deren Bande Nachsicht erteilt wurde, mit der Eingehung der späteren Ehe als im Sinne dieses Gesetzes geschieden.
+(2) Ist die frühere Ehe, von deren Bande Nachsicht erteilt worden ist, von Tisch und Bett geschieden, so finden die Vorschriften des § 115 Abs. 3 bis 5 Anwendung. Diese Vorschriften sind sinngemäß in den Fällen anzuwenden, in denen die frühere Ehe, von deren Bande Nachsicht erteilt wurde, nicht von Tisch und Bett geschieden war. Für die Leistung des Unterhalts gelten in diesen Fällen, soweit darüber nichts vereinbart worden ist, für die Zukunft die Vorschriften dieses Gesetzes. Die Entscheidung steht den Gerichten zu, die über vermögensrechtliche Ansprüche zu entscheiden haben, wobei für die Frage des Verschuldens maßgebend ist, welcher der Ehegatten einen Tatbestand gesetzt hat, der als Scheidungsgrund in Betracht käme. Wird die Schuldlosigkeit beider Ehegatten festgestellt, so gilt § 111 Abs. 1 Satz 4 und 5 sinngemäß.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12024864","since":"1938-08-01"} -->
+
+**§ 123**
+(1) Beschlüsse auf Grund von Anträgen nach § 121 sind den antragsberechtigten Personen zuzustellen.
+(2) Eine Ausfertigung der rechtskräftigen Beschlüsse ist dem Amte des Reichsstatthalters in Österreich mitzuteilen. Dieses veranlaßt, daß, wenn dem Antrag stattgegeben wurde, im Eheregister (Trauungsmatrik) die Nichtigerklärung der mit Nachsicht vom Ehehindernis des Ehebandes geschlossenen Ehe, wenn aber der Antrag abgewiesen wurde, die Scheidung der früheren Ehe im Sinne dieses Gesetzes angemerkt wird.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12024865","since":"1938-08-01"} -->
+
+**§ 124**
+(1) Beim Bezirksgericht Innere Stadt in Wien wird eine Sammelstelle für die nach § 121 gestellten Anträge und für die auf Grund dieser Anträge ergangenen Beschlüsse errichtet. Der Sammelstelle ist von jedem Antrag eine Abschrift und von jedem rechtskräftigen Beschluß über einen solchen Antrag eine Ausfertigung zu übermitteln.
+(2) Das Nähere über die Einrichtung der Sammelstelle regelt der Präsident des Oberlandesgerichts Wien.
+(3) In die Sammlung kann jedermann Einsicht nehmen. Auf Antrag ist vom Bezirksgericht Innere Stadt in Wien eine schriftliche Bestätigung darüber auszustellen, daß vor dem 1. Jänner 1939 ein Antrag nicht eingelangt ist, oder daß ein Antrag eingelangt ist und welcher rechtskräftige Beschluß darüber ergangen ist.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12024866","since":"1938-08-01"} -->
+
+**§ 125**
+(1) Wurde vor dem 1. Jänner 1939 in einem Falle des § 121 ein Antrag nicht gestellt, so hat der Ehegatte, der die spätere Ehe mit Nachsicht vom Ehehindernis des Ehebandes geschlossen hat, und wenn er nicht mehr am Leben ist, sein Ehegatte aus der späteren Ehe die Pflicht, ohne Verzug beim Bezirksgericht Innere Stadt in Wien den Antrag zu stellen, die Anmerkung der Scheidung der früheren Ehe gemäß diesem Gesetz im Eheregister (Trauungsmatrik) zu veranlassen. Liegen die Voraussetzungen für diese Eintragung vor, so hat das Bezirksgericht Innere Stadt in Wien den Antrag mit einem dies bestätigenden Vermerk dem Amte des Reichsstatthalters zur weiteren Verfügung zu übermitteln. Zur Antragstellung berechtigt ist auch der Ehegatte aus der früheren Ehe. Dem Antrag sind Trauungsscheine über beide Ehen und der Bescheid über die Nachsicht vom Bande der früheren Ehe anzuschließen oder doch darin genaue Angaben über die Eheschließungen und die Nachsichterteilung zu machen.
+(2) Ein Ehegatte, der schuldhaft der ihm nach Abs. 1 obliegenden Verpflichtung nicht nachkommt, begeht eine Übertretung und wird vom Gerichte an Geld bis zu einhundertfünfzig Reichsmark oder mit Arrest bis zu sechs Wochen bestraft.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12024867","since":"1938-08-01"} -->
+
+**§ 126**
+Eingaben, Protokolle und Beilagen gemäß den §§ 124 und 125 sind gebührenfrei.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12024868","since":"1938-08-01"} -->
+
+**§ 127**
+Ist eine Ehe, die mit Nachsicht vom Ehehindernis des Ehebandes geschlossen worden ist, wegen dieses Hindernisses für nichtig erklärt worden, so sind die Ehegatten, wenn darüber nichts vereinbart worden ist, unter denselben Voraussetzungen zum Unterhalt verpflichtet, wie wenn die Ehe gültig geschlossen und geschieden worden wäre. Für die Zeit vor Inkrafttreten dieses Gesetzes kann auf Grund dieser Vorschrift ein Unterhalt nicht begehrt werden. Das Gericht, das über die vermögensrechtlichen Ansprüche zu entscheiden hat, hat festzustellen, ob sich ein Ehegatte während der Dauer der Ehe eines Verhaltens schuldig gemacht hat, das als Scheidungsgrund anzusehen wäre, wenn die Ehe gültig wäre. § 111 Abs. 1 Satz 4 und 5 gilt sinngemäß.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12024869","since":"1938-08-01"} -->
+
+**V. Aufhebung bisheriger Vorschriften**
+**§ 128**
+Vorschriften des österreichischen Rechts, die Gegenstände betreffen, die in diesem Gesetz geregelt sind, verlieren mit dem Inkrafttreten dieses Gesetzes ihre Wirksamkeit.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12024871","since":"1938-08-01"} -->
+
+**§ 130**
+(1) Wo auf Vorschriften verwiesen wird, die durch dieses Gesetz oder die auf Grund dieses Gesetzes ergangenen Bestimmungen aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden neuen Vorschriften.
+(2) Einer Verweisung steht es gleich, wenn die Anwendbarkeit der im Abs. 1 bezeichneten Vorschriften stillschweigend vorausgesetzt wird.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12024872","since":"1938-08-01"} -->
+
+**§ 131**
+Der Reichsminister der Justiz wird ermächtigt, die Vorschriften des Bürgerlichen Gesetzbuchs und anderer Gesetze, soweit erforderlich, zu ändern und zu ergänzen, um sie mit den Bestimmungen dieses Gesetzes in Einklang zu bringen, sowie Vorschriften zur Durchführung und Ergänzung dieses Gesetzes zu erlassen.
