@@ -39,7 +39,7 @@ Berufsbild
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12139591","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40049884","since":"2002-06-01","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -53,7 +53,7 @@ Berufsberechtigung
 (3) Einem Diplom gemäß Abs. 1 Z 3 ist gleichgehalten:
 - 1. ein Diplom über eine erfolgreich abgeschlossene Ausbildung an einer medizinisch-technischen Schule für den entsprechenden gehobenen medizinisch-technischen Dienst nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961 (in der Folge: Krankenpflegegesetz), oder
 - 2. eine außerhalb Österreichs erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der entsprechenden Fachrichtung des gehobenen medizinisch-technischen Dienstes, die gemäß § 6 oder nach den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als einem österreichischen Diplom gleichwertig anerkannt wurde, nach Erfüllung der im Anerkennungsbescheid vorgeschriebenen Bedingungen, oder
-- 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) in einem anderen EWR-Vertragsstaat erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
+- 3. eine von einem Staatsangehörigen eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft in einem anderen EWR-Vertragsstaat oder in der Schweizerischen Eidgenossenschaft erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in einem gehobenen medizinisch-technischen Dienst, wenn die Zulassung zur Berufsausübung gemäß § 6b erteilt wurde und die allenfalls vorgeschriebenen Bedingungen erfüllt wurden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12135885","since":"1992-09-01"} -->
@@ -100,10 +100,10 @@ Ergänzungsausbildung und -prüfung
 (4) Die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes in Österreich entsteht erst mit der Eintragung gemäß Abs. 3.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR12139595","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 6b","id":"NOR40049895","since":"2002-06-01","amended_by":"BGBl. I Nr. 7/2004"} -->
 
 Zulassung zur Berufsausübung - EWR
-§ 6b. (1) Staatsangehörigen eines EWR-Vertragsstaates, denen ein Diplom im Sinne der
+§ 6b. (1) Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, denen ein Diplom im Sinne der
 - 1. Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), CELEX-Nr.: 389L0048, oder
 - 2. Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG, CELEX-Nr.: 392L0051,
 ausgestellt wurde, mit dem eine Ausbildung in einem gehobenen medizinisch-technischen Dienst mit Erfolg abgeschlossen wurde, ist vom Bundesminister für Gesundheit und Konsumentenschutz die Zulassung zur Berufsausübung in dem entsprechenden gehobenen medizinisch-technischen Dienst zu erteilen.
@@ -174,7 +174,7 @@ Fortbildung bei Ausbildung im Ausland
 zu beschränken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12139601","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40066115","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
 
 Berufsbezeichnung
 § 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
