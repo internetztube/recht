@@ -754,7 +754,7 @@ Bekanntmachung der Eröffnung des Konkurses.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Konkurseröffnung und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12039494","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 75","id":"NOR12041151","since":"1999-07-23","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 §75. (1) Ausfertigungen des Ediktes sind zuzustellen:
 - 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
@@ -764,7 +764,8 @@ Bekanntmachung der Eröffnung des Konkurses.
 - 5. dem nach der Anschrift des Gemeinschuldners und dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Finanzamt mit allgemeinem Aufgabenkreis, wenn jedoch der Gemeinschuldner eine juristische Person ist, die ihren Sitz in Wien hat, dem Finanzamt für Körperschaften in Wien;
 - 6. der nach dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Landesgeschäftsstelle des Arbeitsmarktservice;
 - 7. dem nach §5 Abs.1 Insolvenz-Entgeltsicherungsgesetz zuständigen Bundesamt für Soziales und Behindertenwesen;
-- 8. der Börse, die sich am Ort des Sitzes des Unternehmens (der Niederlassung) des Gemeinschuldners, dessen Firma im Firmenbuch eingetragen ist, befindet oder bei der der Gemeinschuldner Mitglied oder Besucher ist.
+- 8. der Börse, die sich am Ort des Sitzes des Unternehmens (der Niederlassung) des Gemeinschuldners, dessen Firma im Firmenbuch eingetragen ist, befindet oder bei der der Gemeinschuldner Mitglied oder Besucher ist;
+- 9. Der Oesterreichischen Nationalbank unter Angabe der Uhrzeit der Eröffnung, wenn der Konkurs vom Gerichtshof erster Instanz eröffnet wurde, und zwar bei nach dem 9.Dezember 1999 eröffneten Konkursen.
 (2) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
 
 ## § 76
