@@ -180,20 +180,21 @@ Feiertagsruhe
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat der Kollektivvertrag die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12113685","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40042424","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
-Ausnahmen durch Verordnung des Landeshauptmannes
-§ 13. (1) Der Landeshauptmann kann neben den gemäß § 12 Abs. 1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
-- 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß § 12 Abs. 1, für den zu regelnden Bereich besteht und
+**Ausnahmen durch Verordnung des Landeshauptmannes**
+§13. (1) Der Landeshauptmann kann neben den gemäß §12 Abs.1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
+- 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß §12 Abs.1, für den zu regelnden Bereich besteht und
 - 2. ein außergewöhnlicher regionaler Bedarf für Versorgungsleistungen gegeben ist.
-(2) Verordnungen im Sinne des Abs. 1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
-(3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für Arbeit, Gesundheit und Soziales jeweils zur Kenntnis zu bringen.
+(2) Verordnungen im Sinne des Abs.1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs.1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
+(3) Verordnungen gemäß Abs.1 sind dem Bundesminister für Arbeit, Gesundheit und Soziales jeweils zur Kenntnis zu bringen.
+(4) Abs.1 bis 3 gelten nicht für Verkaufstätigkeiten nach dem Öffnungszeitengesetz2003, BGBl.I Nr.48/2003.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12110974","since":"1995-12-01","amended_by":"BGBl. Nr. 804/1995"} -->
+<!-- {"label":"§ 13a","id":"NOR40042425","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
-Sonderregelung für den 8. Dezember
-§ 13a. Die Beschäftigung von Arbeitnehmern am 8. Dezember in Verkaufsstellen gemäß § 1 Abs. 1 und 3 des Öffnungszeitengesetzes, BGBl. Nr. 50/1992, ist zulässig, wenn der 8. Dezember auf einen Werktag fällt. Der Arbeitnehmer hat das Recht, die Beschäftigung am 8. Dezember auch ohne Angabe von Gründen abzulehnen. Kein Arbeitnehmer darf wegen der Weigerung, am 8. Dezember der Beschäftigung nachzugehen, benachteiligt werden.
+**Sonderregelung für den 8. Dezember**
+§ 13a. Die Beschäftigung von Arbeitnehmern am 8. Dezember in Verkaufsstellen gemäß § 1 Abs. 1 und 3 des Öffnungszeitengesetzes 2003 ist zulässig, wenn der 8. Dezember auf einen Werktag fällt. Der Arbeitnehmer hat das Recht, die Beschäftigung am 8. Dezember auch ohne Angabe von Gründen abzulehnen. Kein Arbeitnehmer darf wegen der Weigerung, am 8. Dezember der Beschäftigung nachzugehen, benachteiligt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12100002","since":"1984-07-01"} -->
@@ -242,15 +243,15 @@ notwendig sind. In den Fällen der Z 1, 4 und 5 ist die Beschäftigung von Arbei
 (7) Der auf einer Messe oder messeähnlichen Veranstaltung ausstellende Arbeitgeber hat die Anzahl der bei der Messe oder messeähnlichen Veranstaltung während der Wochenend- und Feiertagsruhe beschäftigten Arbeitnehmer dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der Betrieb seinen Standort hat, vor Beginn der Messe oder messeähnlichen Veranstaltung schriftlich bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12100006","since":"1984-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40042426","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
 Verkaufsstellen in Bahnhöfen und Autobusbahnhöfen, auf Flugplätzen
 und Schiffslandeplätzen, Zollfreiläden
-§ 18. (1) Für den Verkauf von Reiseproviant, Reiseandenken und notwendigem Reisebedarf (insbesondere Reiselektüre, Schreibmaterialien, Blumen, Reise-Toiletteartikel, Filme) und Artikel des Trafiksortiments dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe in Verkaufsstellen unmittelbar in Bahnhöfen und Autobusbahnhöfen, auf Flugplätzen und an Schiffslandeplätzen beschäftigt werden.
+§ 18. (1) Für den Verkauf von Lebensmitteln, Reiseandenken und notwendigem Reisebedarf (Reiselektüre, Schreibmaterialien, Blumen, Reise-Toiletteartikel, Filme und dergleichen) und Artikeln des Trafiksortiments dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe in Verkaufsstellen in Bahnhöfen und Autobusbahnhöfen, auf Flughäfen und an Schiffslandeplätzen beschäftigt werden. Die dem Verkauf dieser Waren gewidmete Fläche darf pro Verkaufsstelle 80 Quadratmeter nicht übersteigen, soweit nicht auf Grund einer Verordnung gemäß § 7 Z 1 des Öffnungszeitengesetzes 2003 oder auf Grund des § 12 Abs. 3 letzter Satz des Öffnungszeitengesetzes 2003 ein größeres Ausmaß zulässig ist. Als Verkaufsstelle im Sinne dieser Bestimmung ist eine Verkaufsstelle nur dann anzusehen, wenn sie ausschließlich durch die betreffende Verkehrseinrichtung zugänglich ist.
 (2) Für den Verkauf des Sortiments von Zollfreiläden auf Flughäfen dürfen Arbeitnehmer auch während der Wochenend- und Feiertagsruhe beschäftigt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022362","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40042427","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
 5. ABSCHNITT
 Sonderbestimmungen
@@ -262,7 +263,7 @@ Sonderbestimmungen für Arbeitnehmer in Verkehrsbetrieben
   - c) Luftfahrtgesetzes,
   - d) Schifffahrtsgesetzes,
   - e) Gelegenheitsverkehrsgesetzes 1996, BGBl. Nr. 112,
-  - f) § 276 GewO 1994 (Schlepplifte), sowie
+  - f) § 156 GewO 1994 (Schlepplifte), sowie
 - 2. in Schlaf-, Liege- und Speisewagenunternehmungen im Rahmen des fahrenden Betriebes der Eisenbahnen
 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden, soweit diese Arbeitnehmer nicht gemäß § 1 Abs. 2 Z 2 und 3 vom Geltungsbereich ausgenommen sind.
 (2)
@@ -298,11 +299,10 @@ kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feier
 (4) In Betrieben von Gebietskörperschaften können dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend regeln, Regelungen im Sinne der Abs. 1 bis 3 treffen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40022363","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40042428","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
-Sonderbestimmungen für Arbeitnehmer in Betrieben des
-Bewachungsgewerbes
-§ 22. (1) Für Arbeitnehmer in Betrieben des Bewachungsgewerbes im Sinne des § 254 GewO 1994 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
+**Sonderbestimmungen für Arbeitnehmer in Betrieben des Bewachungsgewerbes**
+§ 22. (1) Für Arbeitnehmer in Betrieben des Bewachungsgewerbes im Sinne des § 129 Abs. 4 GewO 1994 kann durch Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen abweichend von den §§ 3, 4 und 7 geregelt werden.
 (2)
 - 1. Die wöchentliche Ruhezeit darf in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
 - 2. Die Lage der Ersatzruhe kann abweichend von § 6 festgelegt werden.
@@ -340,34 +340,29 @@ Abweichungen
 - 3. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR12113613","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
+<!-- {"label":"§ 22d","id":"NOR40042429","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
 Abschnitt 5b
-Sonderbestimmungen für Arbeitnehmer in Verkaufsstellen
-§ 22d. (1) Arbeitnehmer in Verkaufsstellen gemäß § 1 Abs. 1 bis 3 des Öffnungszeitengesetzes 1991, BGBl. Nr. 50/1992, dürfen an Samstagen nach 13 Uhr beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften das Offenhalten dieser Verkaufsstellen zulassen.
-(2) Wird ein Arbeitnehmer gemäß Abs. 1 an einem Samstag nach 13 Uhr beschäftigt, hat der folgende Samstag zur Gänze arbeitsfrei zu bleiben, soweit die Abs. 3 bis 5 nicht anderes bestimmen.
-(3) Ein Arbeitnehmer darf am folgenden Samstag beschäftigt werden, wenn er nach 13 Uhr beschäftigt wurde mit
-- 1. Verkaufstätigkeiten, die nach den §§ 17 und 18 oder einer Verordnung gemäß § 12 zulässig sind,
-- 2. Verkaufstätigkeiten an den letzten vier Samstagen vor dem 24. Dezember,
-- 3. der Kundenbedienung nach § 8 des Öffnungszeitengesetzes 1991,
-- 4. Abschlußarbeiten gemäß § 3 Abs. 2.
-(4) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, die schriftliche Einzelvereinbarung kann zulassen, daß innerhalb eines Zeitraumes von vier Wochen die Beschäftigung an zwei Samstagen zulässig ist. In diesem Fall haben die übrigen Samstage dieses Zeitraumes arbeitsfrei zu bleiben.
-(5) Der Kollektivvertrag kann weitere Abweichungen zulassen.
-(6) Abs. 1 bis 5 gelten auch für Tätigkeiten gemäß § 7 des Öffnungszeitengesetzes 1991.
+Sonderbestimmungen für Arbeitnehmer in Verkaufsstellen und
+bestimmten Dienstleistungsbetrieben
+§ 22d. (1) Arbeitnehmer in Verkaufsstellen gemäß § 1 des Öffnungszeitengesetzes 2003 dürfen an Samstagen nach 13 Uhr beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften das Offenhalten dieser Verkaufsstellen zulassen. Mit Arbeiten gemäß § 3 Abs. 2 dürfen Arbeitnehmer höchstens eine weitere Stunde beschäftigt werden.
+(2) Arbeitnehmer in Betriebseinrichtungen von Dienstleistungsbetrieben, die mit Betriebseinrichtungen gemäß § 1 Öffnungszeitengesetz 2003 vergleichbar sind, dürfen an Samstagen bis 18 Uhr, mit Arbeiten gemäß § 3 Abs. 2 bis 19 Uhr beschäftigt werden, soweit nicht durch Verordnung nach §§ 12 oder 13 oder Kollektivvertrag nach § 12a weiter gehende Ausnahmen zugelassen sind.
+(3) Der Kollektivvertrag kann Sonderbestimmungen für die Beschäftigung von Arbeitnehmern nach Abs. 1 und 2 festsetzen.
+(4) Abs. 1 und 3 gelten auch für Tätigkeiten gemäß § 9 des Öffnungszeitengesetzes 2003.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12100011","since":"1984-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40042430","since":"2003-08-01"} -->
 
-6. ABSCHNITT
-Allgemeine Vorschriften
-Auflage des Gesetzes
-§ 23. Der Arbeitgeber hat einen Abdruck dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit sie für den Betrieb in Betracht kommen, sowie eine Abschrift der für den Betrieb allenfalls ergangenen Bescheide an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
+**6. ABSCHNITT**
+**Allgemeine Vorschriften**
+**Auflage des Gesetzes**
+§ 23. Der Arbeitgeber hat einen Abdruck dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit sie für den Betrieb in Betracht kommen, sowie eine Abschrift der für den Betrieb allenfalls ergangenen Bescheide an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12100012","since":"1984-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40042431","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
-Aushang der Ruhezeitenregelung
-§ 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen.
+**Aushang der Ruhezeitenregelung**
+§ 24. Der Arbeitgeber hat an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle einen Aushang über den Beginn und das Ende der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12100013","since":"1984-07-01"} -->
@@ -386,10 +381,10 @@ Aushang der Ruhezeitenregelung
 (4) Anzeigen gemäß §10 Abs.2, §11 Abs.2 und 4 und §12 Abs.3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40022368","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40042432","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22d oder 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22d ,24 und 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
@@ -447,10 +442,11 @@ Strafbestimmungen
 (3) Mit Inkrafttreten der Änderungen durch das Bundesgesetz BGBl. I Nr. 5/1997 tritt Abschnitt XVII Z 1 der Arbeitsruhegesetz-Verordnung, BGBl. Nr. 149/1984, außer Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12100020","since":"1984-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40042433","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
-Weitergelten von Rechtsvorschriften
-§ 32. Verordnungen, die der Landeshauptmann auf Grund des § 1 Artikel VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, in der Fassung der Gesetze RGBl. Nr. 125/1905, StGBl. Nr. 282/1919 und BGBl. II Nr. 421/1934, BGBl. Nr. 548/1935, 194/1947 und 156/1958 erlassen hat und welche die Beschäftigung von Arbeitnehmern während der Wochenend- und Feiertagsruhe zulassen, gelten nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie treten mit Neuerlassung der Verordnung des Landeshauptmannes, spätestens jedoch 18 Monate nach Inkrafttreten dieses Bundesgesetzes außer Kraft.
+**Weitergelten von Rechtsvorschriften**
+§ 32. (1) Verordnungen, die der Landeshauptmann auf Grund des § 1 Artikel VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, in der Fassung der Gesetze RGBl. Nr. 125/1905, StGBl. Nr. 282/1919 und BGBl. II Nr. 421/1934, BGBl. Nr. 548/1935, 194/1947 und 156/1958 erlassen hat und welche die Beschäftigung von Arbeitnehmern während der Wochenend- und Feiertagsruhe zulassen, gelten nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie treten mit Neuerlassung der Verordnung des Landeshauptmannes, spätestens jedoch 18 Monate nach Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(2) Verordnungen, die der Landeshauptmann vor dem In-Kraft-Treten des Öffnungszeitengesetzes 2003 auf Grund des § 13 Abs. 1 erlassen hat und welche die Beschäftigung von Arbeitnehmern an Samstagen nach 18 Uhr, an Sonntagen und an Feiertagen in Verkaufsstellen gemäß § 1 Abs. 1 bis 3 des Öffnungszeitengesetzes 1991, BGBl. Nr. 50/1992, regeln, gelten nach dem In-Kraft-Treten des Öffnungszeitengesetzes 2003 als Verordnungen gemäß § 5 Abs. 2 bis 4 des Öffnungszeitengesetzes 2003.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12113682","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -459,7 +455,7 @@ Weitergelten von Rechtsvorschriften
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40022372","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40042434","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -470,6 +466,7 @@ Inkrafttreten
 (1e) § 3 Abs. 4, § 6a, § 10a, § 12a, § 22a Abs. 1a, § 27 Abs. 1 und § 32a in der Fassung des Bundesgesetzes, BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft.
 (1f) § 21 Abs. 1, 3 und 4 und § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (1g) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(1h) Die §§ 13, 13a, 18 Abs. 1, 19 Abs. 1 lit. f, 22 Abs. 1, 22d, 23, 24, 27 Abs. 1 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2003 treten gleichzeitig mit dem Öffnungszeitengesetz 2003 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
