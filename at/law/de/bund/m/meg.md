@@ -301,25 +301,28 @@ Beglaubigung von Meßgeräten
 - 5. Meßgeräte zur Bestimmung der Aktivität von Radionukliden, wenn sie in der Heilkunde verwendet oder bereitgehalten werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12145309","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 12","id":"NOR12157138","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
 
-§ 12. (1) Die nachstehend angeführten Meßgeräte dürfen nur geeicht angeboten, verkauft oder beruflich verwendet werden:
+§ 12. (1) Für Medizinprodukte mit Meßfunktion im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, die auch den Bestimmungen des Maß- und Eichgesetzes unterliegen, ist die CE-Kennzeichnung im Sinne des Medizinproduktegesetzes der österreichischen Ersteichung gleichwertig.
+(2) Die nachstehend angeführten Meßgeräte dürfen bis zum 14. Juni 1998 nur geeicht angeboten, verkauft oder beruflich verwendet werden:
 - 1. Meßgeräte zur Bestimmung der Temperatur des menschlichen oder des tierischen Körpers (medizinische Thermometer),
 - 2. Blutdruckmeßgeräte für die unblutige Messung,
-- 3. Zellenzählkammern samt den zugehörigen Mischpipetten,
+- 3. Zellenzählkammern samt den dazugehörigen Mischpipetten,
 - 4. Pipetten und Büretten, deren Gesamtinhalt 0,5 ml nicht übersteigt,
-- 5. Augentonometer.
-(2) Unbeschadet der Bestimmungen des § 7 ist der Hersteller der in Abs. 1 angeführten Meßgeräte verpflichtet, die erstmalige Eichung zu veranlassen; bei im Ausland hergestellten Meßgeräten trifft diese Verpflichtung denjenigen, der diese Meßgeräte im Inland als erster vermittelt, abgibt oder erwirbt.
-(3) Abs. 1 gilt nicht für Meßgeräte, die zur Ausfuhr bestimmt sind.
+5. Augentonometer.
+(3) Meßgeräte gemäß § 11 Z 3 und gemäß § 11 Z 5 dürfen nach dem 14. Juni 1998 nur mehr nach den Bestimmungen des Medizinproduktegesetzes erstmalig in den Verkehr gebracht oder in Betrieb genommen werden. Die Nacheichpflicht bleibt davon unberührt.
+(4) Unbeschadet den Bestimmungen des § 7 ist der Hersteller der in Abs. 2 angeführten Meßgeräte verpflichtet, die erstmalige Eichung zu veranlassen; bei im Ausland hergestellten Meßgeräten trifft diese Verpflichtung denjenigen, der diese Meßgeräte im Inland als erster vermittelt, abgibt oder erwirbt.
+(5) Abs. 2 gilt nicht für Meßgeräte, die zur Ausfuhr bestimmt sind.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12153045","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 12a","id":"NOR12157139","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
 
 § 12a. (1) Graduierte medizinische Spritzen dürfen nur in den Handel gebracht werden, wenn die Eichbehörde auf Grund einer meßtechnischen Kontrolle durch Bescheid festgestellt hat, daß die Spritzen den Eichvorschriften entsprechen.
 (2) Die Hersteller graduierter medizinischer Spritzen haben deren meßtechnische Kontrolle bei der Eichbehörde zu beantragen; bei im Ausland hergestellten Spritzen trifft diese Verpflichtung denjenigen, der die Spritzen im Inland als erster abgibt, vermittelt oder erwirbt.
 (3) Die meßtechnische Kontrolle ist auf Antrag von der Eichbehörde durch stichprobenweise Prüfung der in den Handel zu bringenden Spritzen vorzunehmen. Diese Prüfung hat sich auf höchstens 1% aller gleichzeitig vorgelegten Spritzen gleicher Bauart und Maßgröße, mindestens jedoch auf 20 Stück zu erstrecken.
 (4) Die Abs. 1 bis 3 gelten nicht für geeichte Spritzen und für Spritzen, die für die Ausfuhr bestimmt sind.
 (5) Im Ausland durchgeführte meßtechnische Kontrollen von graduierten medizinischen Spritzen sind den inländischen gleichzuhalten, wenn die Gegenseitigkeit und Gleichwertigkeit durch internationale Übereinkommen gesichert ist. Der Bundesminister für wirtschaftliche Angelegenheiten hat das Vorliegen von Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
+(6) Der meßtechnischen Kontrolle graduierter medizinischer Spritzen nach § 12a ist die CE-Kennzeichnung im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, gleichwertig.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR12145311","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
@@ -362,20 +365,20 @@ Beglaubigung von Meßgeräten
 § 14. Die eichpflichtigen Meßgeräte sind innerhalb bestimmter Fristen zur Nacheichung vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12155535","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12157140","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
 
-§ 15. Die Nacheichfrist beträgt:
+§15. Die Nacheichfrist beträgt:
 - 1. ein Jahr
 bei Meßgeräten zur Bestimmung des Wassergehaltes von Getreide,
 - 2. zwei Jahre
-bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine andere Frist festgesetzt ist,
+bei allen Meßgeräten, soweit in den Z1 und 3 bis 9 nicht ausdrücklich eine andere Frist festgesetzt ist,
 - 3. drei Jahre
   - a) bei Transportbehältern aus Holz mit Ausnahme der ausgepichten Transportbehälter,
   - b) bei Verkehrsgeschwindigkeitsmeßgeräten,
   - c) bei Brückenwaagen auf Bauernhöfen,
 - 4. vier Jahre
   - a) bei Längenmaßstäben, Längenmaßbändern, Peilstäben und Peilbändern, wenn ihre Skala nach Längeneinheiten geteilt ist,
-  - b) bei Elektrizitätszählern mit mechanischen Zusatzeinrichtungen mit Ausnahme jener, für die die Nacheichfristen in Z 6 und in Z 9 festgesetzt sind,
+  - b) bei Elektrizitätszählern mit mechanischen Zusatzeinrichtungen mit Ausnahme jener, für die die Nacheichfristen in Z6 und in Z9 festgesetzt sind,
   - c) bei Elektrizitätszählern besser als Genauigkeitsklasse 1,0 gemäß den Österreichischen Bestimmungen für Elektrotechnik, ÖVE P 30/1991,
   - d) bei Härteprüfdiamanten,
 - 5. fünf Jahre
@@ -383,8 +386,8 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
   - b) bei Meßgeräten zur Bestimmung des Flammpunktes brennbarer Flüssigkeiten,
   - c) bei Zustands-Mengenumwertern für Gase,
   - d) bei Transportbehältern mit Ausnahme der Transportbehälter aus Holz und der Milchkannen,
-  - e) bei Flüssigkeitsglasthermometern mit Ausnahme der medizinischen Thermometer und der in Aräometern oder Pyknometern eingebauten Thermometer,
-  - f) bei Meßgeräten zur Bestimmung der Viskosität von Flüssigkeiten, sofern diese Meßgeräte nicht gemäß § 17 Z 1 von der Nacheichung befreit sind,
+  - e) bei Flüssigkeitsglasthermometern mit Ausnahme der in Aräometern oder Pyknometern eingebauten Thermometer.
+  - f) bei Meßgeräten zur Bestimmung der Viskosität von Flüssigkeiten, sofern diese Meßgeräte nicht gemäß §17 Z1 von der Nacheichung befreit sind,
   - g) bei Wärmezählern,
 - 6. acht Jahre
   - a) bei statischen (elektronischen) Elektrizitätszählern, auch mit statischen (elektronischen) Zusatzeinrichtungen,
@@ -392,9 +395,9 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
   - c) bei Induktions-Elektrizitätszählern mit mechanischen Meßeinrichtungen zur Bestimmung der mittleren elektrischen Leistung,
   - d) bei elektrischen Tarifgeräten,
 - 7. 10 Jahre
-  - a) bei Lagerbehältern mit Ausnahme der in § 17 Z 3 und 4 angeführten,
+  - a) bei Lagerbehältern mit Ausnahme der in §17 Z3 und 4 angeführten,
   - b) bei Peilstäben mit einer nach dem Rauminhalt geteilten Skala,
-  - c) (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
+  - c) (Anm.: aufgehoben durch BGBl. Nr.636/1994)
 - 8. zwölf Jahre
   - a) bei Balgengaszählern,
   - b) bei Transportbehältern auf Schiffen,
@@ -402,7 +405,7 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
   - a) ohne Zusatzeinrichtung,
   - b) mit einer vom Zählerläufer berührungslos gesteuerten Impulsgabeeinrichtung, auch mit mechanischem Zweitarifzählwerk,
   - c) mit mechanischem Zweitarifzählwerk.
-- 10. (Anm.: aufgehoben durch BGBl. Nr. 636/1994)
+- 10. (Anm.: aufgehoben durch BGBl. Nr.636/1994)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12145315","since":"1950-11-18"} -->
@@ -410,7 +413,7 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
 § 16. Die Nacheichfrist beginnt mit dem der letzten Eichung folgenden Kalenderjahr.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12155536","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12157141","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
 
 § 17. Von der Nacheichung sind befreit:
 - 1. Meßgeräte, die nur aus Glas, Porzellan oder Steingut bestehen,
@@ -420,13 +423,14 @@ bei allen Meßgeräten, soweit in den Z 1 und 3 bis 9 nicht ausdrücklich eine a
 - 5. Aräometer,
 - 6. Büretten,
 - 7. graduierte medizinische Spritzen,
-- 8. medizinische oder in Aräometern oder Pyknometern eingebaute Flüssigkeitsglasthermometer,
+- 8. in Aräometern oder Pyknometern eingebaute Flüssigkeitsglasthermometer,
 - 9. Bandmaße aus Papier zum einmaligen Einlegen in Stoffballen oder in Kabel,
 - 10. Spirituskontrollmeßapparate und Probenmeßhähne,
 - 11. Fässer aus Edelstahl bis höchstens 50 l,
 - 12. Härtevergleichsplatten,
 - 13. Drehkolbengaszähler und Turbinenradgaszähler,
-- 14. elektrische Meßwandler.
+- 14. elektrische Meßwandler,
+- 15. Meßgeräte nach § 12 Abs. 2.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12155537","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
@@ -868,6 +872,11 @@ Fünfter Teil
 
 4. Waagen im Gesundheitswesen
 §67. Bereits für die in §11 Z2 genannten Zwecke in Verwendung stehende Waagen dürfen bis zum 31.Dezember 2002 ungeeicht weiterverwendet werden.
+
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR12157142","since":"1997-01-01"} -->
+
+§ 67a. § 12a tritt mit 15. Juni 1998 außer Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12155550","since":"1994-08-20","amended_by":"BGBl. Nr. 636/1994"} -->
