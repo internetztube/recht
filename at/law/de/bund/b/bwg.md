@@ -1725,14 +1725,15 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (3) Die Expertenkommission ist vom Vorsitzenden, bis zu dessen Bestellung vom Bundesminister für Finanzen, mindestens viermal im Kalenderjahr einzuberufen. Sie hat auf Vorschlag von zwei Mitgliedern auch kurzfristig zusammenzutreten. Die Einsetzung von Untergruppen für spezielle Sachfragen und Fragen der laufenden Bankenaufsicht ist zulässig.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12055483","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 82","id":"NOR12055928","since":"1997-09-13","amended_by":"BGBl. I Nr. 114/1997"} -->
 
 **XVII. Insolvenzbestimmungen**
 § 82. (1) Über das Vermögen eines Kreditinstitutes kann ein Ausgleichsverfahren oder ein Vorverfahren nicht eröffnet werden. Im Konkurs eines Kreditinstitutes findet ein Zwangsausgleich nicht statt.
-(2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der Finanzprokuratur Parteistellung zu.
+(2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der Finanzprokuratur Parteistellung zu. „
 (3) Der Antrag auf Eröffnung des Konkurses kann nur vom Bundesminister für Finanzen durch die Finanzprokuratur, während aufrechter Geschäftsaufsicht nur von der Aufsichtsperson gestellt werden. Ansonsten ist § 70 KO anzuwenden.
 (4) Als Aufsichtsperson kann auch eine juristische Person bestellt werden.
 (5) Der Bundesminister für Finanzen kann bei Beginn oder im Laufe des Verfahrens beantragen, eine juristische Person als Aufsichtsperson oder Masseverwalter zu bestellen. Die Enthebung kann in diesem Falle nur mit seiner Zustimmung verfügt werden.
+(6) Von der Anordnung der Geschäftsaufsicht und der Konkurseröffnung ist auch die Oesterreichische Nationalbank durch Übersendung eines Edikts unverzüglich zu verständigen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12052452","since":"1994-01-01"} -->
@@ -1751,9 +1752,9 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (5) Die Anordnung der Geschäftsaufsicht und die Aufsichtsperson sind öffentlich bekanntzumachen. Das Gericht hat zu veranlassen, daß die Anordnung der Geschäftsaufsicht und die Aufsichtsperson im Firmenbuch eingetragen werden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12052454","since":"1994-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR12055929","since":"1997-09-13","amended_by":"BGBl. I Nr. 114/1997"} -->
 
-§ 85. Die Wirkungen der Aufsicht treten mit dem Beginn des Tages ein, an dem das Edikt über die Anordnung der Geschäftsaufsicht an der Gerichtstafel angeschlagen worden ist.
+§ 85. Die Wirkungen der Aufsicht treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Edikts über die Anordnung der Geschäftsaufsicht folgt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12055484","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
