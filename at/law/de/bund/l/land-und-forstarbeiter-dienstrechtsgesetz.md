@@ -1006,7 +1006,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40033209","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 93","id":"NOR40048645","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 8. ABSCHNITT
 Inkrafttreten
@@ -1019,7 +1019,8 @@ Inkrafttreten
 (5) § 28 Abs. 4 Z 2 lit. a, b und c und Abs. 4a, § 50 Abs. 5 und § 54 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten mit 1. Jänner 2000 in Kraft.
 (6) § 18 Abs. 2 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (7) § 7a Abs. 9, § 28 Abs. 4 Z 2 lit. a, b und c, § 28 Abs. 4a und 4b, § 50 Abs. 5 und § 54 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Jänner 2002 in Kraft.
-(7) (Anm.: richtig: (8)) § 28 und § 92b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
+(8) § 28 und § 92b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
+(9) § 49 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt am 1. Jänner 2004 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40010363","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
