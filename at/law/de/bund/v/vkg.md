@@ -165,6 +165,12 @@ RDG.
 
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12106566","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+
+**Inkrafttreten**
+§ 14. § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
 
