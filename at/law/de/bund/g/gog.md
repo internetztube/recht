@@ -822,7 +822,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40020407","since":"2001-08-04","amended_by":"BGBl. I Nr. 95/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40033884","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -834,6 +834,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (7) § 79a tritt mit 1. August 1999 in Kraft.
 (8) Die §§ 26 Abs. 7 und 32 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2001 treten mit 1. Juli 2001 in Kraft.
 (9) Die §§ 43 Abs. 1 und 3, 48a, 48b und 78b in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2001 treten mit 1. September 2001 in Kraft.
+(10) § 26 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 tritt mit 1. Oktober 2002 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
@@ -847,6 +848,14 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 
 **(Anm.: aus BGBl. Nr. 20/1991, zu den §§ 48a, 48b, RGBl. Nr. 217/1896)**
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40033885","since":"2002-08-14"} -->
+
+**Artikel X**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 134/2002, zu § 26, RGBl. Nr. 217/1896)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12160069","since":"1991-01-01"} -->
