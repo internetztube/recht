@@ -721,6 +721,13 @@ ein Anspruch auf Wochengeld entstanden ist.
 - 1. Personen, für die im Zeitpunkt der Geltendmachung der Notstandshilfe ein gültiger Befreiungsschein gemäß dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung ausgestellt ist;
 - 2. Personen, die nicht die österreichische Staatsbürgerschaft besitzen, jedoch im Zeitpunkt der Geltendmachung der Notstandshilfe die Voraussetzungen für einen Befreiungsschein erfüllen und für die nur deshalb kein Befreiungsschein ausgestellt wurde, weil ihre Beschäftigung nicht dem Ausländerbeschäftigungsgesetz unterliegt.
 
+## Art. 2 § 35
+<!-- {"label":"Art. 2 § 35","id":"NOR12098201","since":"1993-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
+
+**Dauer und Ausmaß**
+§ 35. (1) Die Notstandshilfe wird jeweils für einen bestimmten, jedoch 52 Wochen nicht übersteigenden Zeitraum gewährt.
+(2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
+
 ## Art. 2 § 36
 <!-- {"label":"Art. 2 § 36","id":"NOR12098202","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
 
