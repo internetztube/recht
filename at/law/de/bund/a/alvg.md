@@ -1153,7 +1153,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40011492","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40011824","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1209,14 +1209,14 @@ Strafbestimmungen
 (53) § 6, § 21 Abs. 1 und 8, § 26 Abs. 5 bis 8, § 27, § 28, § 40 Abs. 1, § 44 Abs. 1 und § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (54) § 16 Abs. 1 und 4, § 42 Abs. 1 und § 43a Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 (55) § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft und gilt auch für Personen, die am 30. Juni 2000 im Bezug von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b stehen oder deren Anspruch auf eine solche Leistung an diesem Tag gemäß § 16 Abs. 1 ruht.
-(56) § 23 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Juli 2000 in Kraft; auf vor diesem Tag zuerkannte oder beantragte Vorschüsse ist § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 weiterhin anzuwenden.
-(57) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Vereinbarungen, deren Laufzeit nach dem 30. September 2000 beginnt. Für die übrigen Fälle gelten die §§ 26 und 27 in der Fassung vor diesem Bundesgesetz.
-(58) Die §§ 16 Abs. 1, 18 Abs. 4, 34 und 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft.
-(59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
-(60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
+(56) § 23 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Juli 2000 in Kraft; auf vor diesem Tag zuerkannte oder beantragte Vorschüsse ist § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 weiterhin anzuwenden.
+(57) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Vereinbarungen, deren Laufzeit nach dem 30. September 2000 beginnt. Für die übrigen Fälle gelten die §§ 26 und 27 in der Fassung vor diesem Bundesgesetz.
+(58) Die §§ 16 Abs. 1, 18 Abs. 4, 34 und 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft.
+(59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
+(60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40011493","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40011825","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1227,8 +1227,8 @@ Strafbestimmungen
 (6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
 (7) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 (8) Die §§ 6, 27, 28, 40 Abs. 1, 44 Abs. 1 Z 3 und 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit Ablauf des 31. Dezember 1999 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden. Für die Bemessung des Grundbetrages des Arbeitslosengeldes nach dem Bezug einer Solidaritätsprämie gilt § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
-(9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
-(10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(9) Die §§ 26a und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
+(10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12117220","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
