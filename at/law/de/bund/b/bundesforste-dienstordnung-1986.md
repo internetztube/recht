@@ -77,15 +77,6 @@ für jeden vollen Punkt;
 (14) Wird eine Tätigkeit, für die ein Zuschlag zur Verwendungszulage gebührt, von einem Bediensteten nur vorübergehend oder vertretungsweise, mindestens aber durch einen Zeitraum von zwei Monaten versehen, so gebührt ihm für die Dauer der Ausübung dieser Tätigkeit, sofern der für diese Tätigkeit vorgesehene Zuschlag zur Verwendungszulage höher ist als jener, der dem Bediensteten zusteht, eine Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Zuschlägen zu den Verwendungszulagen.
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161425","since":"1987-01-01"} -->
-
-Artikel IV
-Die für die Zeiträume nach Ablauf des Jahres 1986
-- 1. an die Vertragsbediensteten ausgezahlten Bezüge und Nebengebühren und
-- 2. an die Bediensteten der Österreichischen Bundesforste ausgezahlten Bezüge
-sind auf die nach diesem Bundesgesetz für dieselben Zeiträume gebührenden Bezüge (Monatsbezüge) und Nebengebühren anzurechnen. Diese Regelung gilt sinngemäß auch für pensionsrechtliche Geldansprüche nach Abschnitt VII der Bundesforste-Dienstordnung 1986.
-
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12161603","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
