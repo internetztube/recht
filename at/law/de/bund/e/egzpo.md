@@ -90,6 +90,19 @@ Der letzte Absatz des §. 6 des genannten Gesetzes tritt außer Wirksamkeit. Fer
 Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut in der Richtung erweitert werden, daß dem Börsenschiedsgerichte auch Streitigkeiten aus anderen als Börsegeschäften, und zwar aus den im Börsenverkehr üblichen Effekten-, Devisen-, Valuten-, Lombard-, Eskompte- und Darlehensgeschäften, unterworfen werden, sofern sie zwischen Mitgliedern oder Besuchern einer Effektenbörse, sei es unmittelbar, sei es durch Vermittlung eines an einer Effektenbörse bestellten Handelsmäklers (Sensals), geschlossen werden und sofern die Parteien nichts anderes schriftlich vereinbart haben.
 Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeiten zwischen den Parteien und dem Handelsmäkler.
 
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR12020087","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Artikel XIV.**
+Die Wirksamkeit der Börsenschiedsgerichte kann in dem Börsenstatut ferner in der Richtung erweitert werden, daß dem Börsenschiedsgericht nach Streitigkeiten aus Warengeschäften, die außerhalb der Börse geschlossen wurden, unterworfen werden, jedoch lediglich unter den nachstehenden Voraussetzungen:
+- 1. Jeder der Streitteile muß entweder ein Organ der öffentlichen Verwaltung, eine Handelsgesellschaft, eine Erwerbs- oder Wirtschaftsgenossenschaft, ein Mitglied oder Besucher einer Börse oder eine Person sein, die sich berufsmäßig mit der Erzeugung, dem Umsatz oder der Verarbeitung derjenigen beweglichen Sachen beschäftigt, die den Gegenstand des Geschäftes bilden oder die solche beweglichen Sachen in ihrem industriellen, gewerblichen oder Handelsbetrieb verwendet;
+- 2. der Börsenverkehr der Börse, deren Schiedsgericht angerufen wird, muß sich nach dem Börsenstatut auf das Geschäft, das Gegenstand des Streites ist, erstrecken dürfen;
+- 3. beide Teile müssen sich in einem dem § 577 Abs. 3 ZPO entsprechenden Schiedsvertrag dem Ausspruch des Schiedsgerichtes unterworfen haben. Der Schiedsvertrag kann auch allgemein für die Geschäfte, die zwischen den beiden Teilen unmittelbar oder durch Vermittlung eines Dritten zustande kommen, geschlossen werden; doch kann die Wirksamkeit derartiger Vereinbarungen jederzeit für weitere zu schließende Geschäfte einseitig schriftlich widerrufen werden.
+Protokollierte Kaufleute und Mitglieder oder Besucher einer Börse werden schon durch die Annahme eines Schlußbriefes, der die Bestimmung enthält, daß Rechtsstreitigkeiten aus dem Geschäfte vom Börsenschiedsgerichte zu entscheiden sind, diesem unterworfen, es sei denn, daß die bezeichnete Bestimmung oder der Schlußbrief im allgemeinen als vertragswidrig beanständet oder der Schlußbrief ohne Bemerkung zurückgestellt wird.
+Als Warengeschäfte im Sinne des Absatzes 1 gelten auch Werkverträge, Verträge zum Zwecke der Vereinigung zu einzelnen Handelsgeschäften über Waren für gemeinschaftliche Rechnung, Vermittlungsgeschäfte über Waren einschließlich der Verträge mit Handelsagenten und die dem Verkehre mit Waren dienenden Hilfsgeschäfte.
+Falls eine der Parteien den landwirtschaftlichen Berufskreisen angehört, hat das Schiedsgericht die erhobene Klage auf Antrag oder von amtswegen als zum schiedsgerichtlichen Verfahren nicht geeignet zurückzuweisen, wenn das Warengeschäft, das den Gegenstand des Streites bildet, in offenbarem Missverhältnisse zum landwirtschaftlichen Betriebe der betreffenden Partei steht.
+Das Börsenstatut kann bestimmen, daß die im Absatz 1, Z 1, und im Absatz 3 enthaltenen Beschränkungen auf Ausländer keine Anwendung finden. Zum Statut kann ferner festgesetzt werden, daß Ausländer, auch wenn sie nicht protokollierte Kaufleute und nicht Mitglieder oder Besucher einer Börse sind, dem Börsenschiedsgericht im Sinne des Absatzes 1, Z 3, schon durch die Annahme eines Schlußbriefes unterworfen werden.
+
 ## Art. 14a
 <!-- {"label":"Art. 14a","id":"NOR12020088","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
 
@@ -122,6 +135,26 @@ Wenn das Schiedsgericht aus Mitgliedern oder Besuchern der Börse und aus Person
 **Artikel XVII.**
 Das Verfahren vor den Schiedsgerichten wird durch das Börsenstatut geregelt. Auf dasselbe haben die §§. 587 bis 599 C. P. O. keine Anwendung; jedoch sind die folgenden Vorschriften den Statuten zugrunde zu legen.
 
+## Art. 17 § 2
+<!-- {"label":"Art. 17 § 2","id":"NOR12160144","since":"1983-05-01"} -->
+
+**(Anm.: Zu den Art. XXI, XXII und XXV des EGZPO, RGBl. Nr. 112/1895.)**
+§ 2. (1) Es sind anzuwenden
+(Anm.: Z 1 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+2. Art: II Z 8 bis 10, Art. III Z 2 und 3, Art. IV Z 3, 49, 52, 53, 56, 57, 59 bis 63 und 64 lit. a sowie Art. V Z 14 auf Vorgänge, die nach dem 30. April 1983 vorzunehmen sind beziehungsweise vorgenommen werden;
+(Anm.: Z 3 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 4 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 5 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 6 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 7 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 8 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 9 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+- 10. Art. III Z 4, Art. IV Z 126 und 128 bis 132, wenn der Schiedsspruch nach dem 30. April 1983 gefällt wird;
+(Anm.: Z 11 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 12 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Z 13 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+(Anm.: Abs. 2 bis 6 Übergangsrecht zu einem Artikel der Sammelnovelle, BGBl. Nr. 135/1983)
+
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12020092","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
 
@@ -141,6 +174,21 @@ Dem Obmanne des Schiedsgerichtes steht die Sitzungspolizei im Umfange der §§. 
 
 **Artikel XX.**
 Die Parteien sind berechtigt, sich bei der Verhandlung vertreten zu lassen. Als Parteivertreter sind vor dem Schiedsgerichte die in die Liste auf Grund des Artikels XVI aufgenommenen Personen, Rechtsanwälte, öffentliche Gesellschafter, Procuristen, Handlungsgehilfen und sonstige Angestellte der Parteien, ferner Mitglieder oder Besucher der Börse und gerichtlich bestellte Curatoren oder Abhandlungspfleger zuzulassen.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR12020095","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Artikel XXI.**
+Der Obmann des Schiedsgerichtes und der Secretär haben für die richtige Ausfertigung des Erkenntnisses Sorge zu tragen. Die Ausfertigung hat die Namen sämmtlicher Schiedsrichter auszuweisen, welche an der Verhandlung theilgenommen haben. Dieselbe ist vom Obmanne und dem Secretär zu unterzeichnen.
+Die vor dem Schiedsgerichte abgeschlossenen Vergleiche sind nur giltig, wenn sie von beiden Parteien unterschrieben sind.
+Auf Verlangen einer Partei ist der Eintritt der Rechtskraft und Vollstreckbarkeit vom Sekretär auf einer Ausfertigung des Erkenntnisses oder des Vergleichs schriftlich zu bestätigen.
+
+## Art. 22
+<!-- {"label":"Art. 22","id":"NOR12020096","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Artikel XXII.**
+Das Schiedsgericht kann Parteien, Zeugen und Sachverständige, auch unter Eid, vernehmen. Auf die eidliche Vernehmung finden die Vorschriften der Zivilprozeßordnung Anwendung. Ist eine Partei, ein Zeuge oder ein Sachverständiger nicht bereit, sich vor dem Schiedsgerichte vernehmen oder beeidigen zu lassen, so ist das Bezirksgericht, in dessen Sprengel die zu vernehmende oder zu beeidigende Person wohnt oder sich aufhält, um die Vornahme zu ersuchen. Das ersuchte Gericht hat dem Sekretär des Schiedsgerichtes auf dessen Verlangen Gelegenheit zu geben, der Beweisaufnahme beizuwohnen und Fragen zu stellen.
+Ein solches Ansuchen kann auch gestellt werden, wenn die Beweisaufnahme außerhalb des Ortes stattfinden soll, wo das Schiedsgericht seinen Sitz hat.
 
 ## Art. 23
 <!-- {"label":"Art. 23","id":"NOR12020097","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
@@ -164,6 +212,13 @@ Durch die Einbringung der Nichtigkeitsbeschwerde gegen den Schiedsspruch wird di
 **Artikel XXIV.**
 Hat sich das Schiedsgericht rechtskräftig für unzuständig erklärt, oder die Klage auf Grund des Artikels XIV, vorletzter Absatz, rechtskräftig zurückgewiesen, so kann das ordentliche Gericht die Verhandlung und Entscheidung dieser Rechtssache nicht ablehnen.
 
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR12020099","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Artikel XXV.**
+Wenn der Schiedsspruch mit den Grundwertungen der österreichischen Rechtsordnung unvereinbar ist oder gegen zwingende Rechtsvorschriften verstößt, deren Anwendung auch bei einem Sachverhalt mit Auslandsberührung nach § 35 IPR-Gesetz durch eine Rechtswahl der Parteien nicht abbedungen werden kann, ferner wenn das Schiedsgericht in Streitigkeiten, die nicht aus Börsengeschäften (§ 12 des Gesetzes vom 1. April 1875, RGBl. Nr. 67) herrühren, über die Einwendung, daß dem eingeklagten Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liege, überhaupt nicht oder unrichtig entschieden hat, kann das schiedsrichterliche Erkenntnis mittels Klage vor dem ordentlichen Gericht als unwirksam angefochten und das kraft des Erkenntnisses Geleistete zurückgefordert werden.
+Diese Klage ist binnen dreißig Tagen nach Zustellung des schiedsgerichtlichen Erkenntnisses beim Gerichtshof erster Instanz (Handelsgericht), in dessen Sprengel das Schiedsgericht seinen Sitz hat, zu erheben. Durch die Erhebung derselben wird die Execution des schiedsgerichtlichen Erkenntnisses nicht gehemmt, jedoch findet die Bestimmung des Artikels XXIII, Absatz 3, auch hier Anwendung.
+
 ## Art. 26
 <!-- {"label":"Art. 26","id":"NOR12020100","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
 
@@ -178,6 +233,12 @@ Durch vorstehende Bestimmungen werden im übrigen die gesetzlichen Vorschriften 
 **Artikel XXVII.**
 Die dermalen in Geltung stehenden Börsenstatuten sind, soweit sie sich auf Schiedsgerichte beziehen, im Sinne der vorstehenden Bestimmungen abzuändern und binnen drei Monaten nach Kundmachung dieses Gesetzes zur Genehmigung vorzulegen.
 Bestimmungen über Schiedsgerichte in neuen Börsenstatuten bedürfen der Genehmigung der im Artikel XXVI, Absatz 1, bezeichneten Ministerien.
+
+## Art. 28
+<!-- {"label":"Art. 28","id":"NOR12020102","since":"1983-05-01"} -->
+
+**Artikel XXVIII.**
+(Anm.: Aufgehoben durch Art. III Z 5 BGBl. Nr. 135/1983.)
 
 ## Art. 29
 <!-- {"label":"Art. 29","id":"NOR12020103","since":"1895-09-23"} -->
