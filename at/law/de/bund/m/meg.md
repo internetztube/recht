@@ -446,16 +446,65 @@ bei Meßwandlern.
 (2) Für die Einhaltung dieser Bestimmungen ist der Hersteller von Schankgefäßen verantwortlich; die gleiche Verantwortung übernimmt, wer im Ausland hergestellte Schankgefäße im Inland als erster vermittelt, abgibt oder erwirbt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12145324","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 24","id":"NOR12153053","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
 
-**2. Flaschen**
-§ 24. (1) Flaschen für flüssige Lebensmittel mit Nenninhalten von 0,1 l bis 2 l, ausgenommen Siphonflaschen, müssen mit einer Bezeichnung des Nenninhaltes nach dem Raummaß und mit einem vom Bundesamt für Eich- und Vermessungswesen zugelassenen Herstellerzeichen versehen sein und der Verordnung gemäß Abs. 3 entsprechen.
-(2) Der Rauminhalt „gestrichen voll“ der Flaschen gemäß Abs. 1 muß größer sein als der auf der Flasche angegebene Nenninhalt.
-(3) Durch Verordnung des Bundesministers für Bauten und Technik im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie sind unter Bedachtnahme auf die Erfordernisse der Verwendung, auf die Wirtschaftlichkeit und auf den Stand der Technik die zulässigen Werkstoffe, die zulässigen Nenninhalte, die zugehörigen Mindest- und Höchstwerte der Rauminhalte „gestrichen voll“, die Ausführungsformen sowie die Art und die Ausführung der Bezeichnungen der Flaschen gemäß Abs. 1 festzulegen.
-(4) Herstellerzeichen für Flaschen gemäß Abs. 1 sind vom Bundesamt für Eich- und Vermessungswesen auf Antrag des Herstellers zuzulassen, wenn keine Gefahr einer Verwechslung mit anderen bereits zugelassenen Herstellerzeichen für solche Flaschen besteht, und im „Amtsblatt für das Eichwesen“ zu veröffentlichen.
-(5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Flaschen,
-- a) die leer oder gefüllt zur Ausfuhr bestimmt sind,
-- b) in denen flüssige Lebensmittel aus dem Ausland eingeführt werden und ohne Umfüllung zum Verkauf gelangen, soweit Gegenseitigkeit mit dem Staat, aus welchem eingeführt wird, besteht und auf der Flasche eine Maßangabe des Nenninhaltes nach dem Raummaß gemäß § 2 Z 3 angebracht ist.
+2. Fertigpackungen
+§ 24. (1) Fertigpackungen im Sinne dieses Bundesgesetzes sind Erzeugnisse in Behältnissen beliebiger Art, die in Abwesenheit des Käufers abgepackt und verschlossen werden, wobei die Menge des darin enthaltenen Erzeugnisses einen vorausbestimmten Wert besitzt und ohne Öffnen oder merkliche Veränderung der Verpackung nicht verändert werden kann. Ausgenommen davon sind Erzeugnisse in Behältnissen, die für den Letztverbraucher im Wege unmittelbarer Verkaufsvorbereitung abgepackt werden.
+(2) Im Sinne dieses Bundesgesetzes ist:
+- 1. Füllmenge die Menge, die eine einzelne Fertigpackung enthält,
+- 2. Nennfüllmenge die auf der Fertigpackung angegebene Menge,
+- 3. Inverkehrbringen das Anbieten, Importieren, Vorrätighalten zum Verkauf oder Feilhalten.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12153054","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
+
+§ 25. (1) Fertigpackungen gleicher Nennfüllmenge dürfen gewerbsmäßig nur so hergestellt werden, daß die Füllmenge zum Zeitpunkt der Herstellung im Mittel die Nennfüllmenge nicht unterschreitet (mittlere Füllmenge) und die nach § 27 festgelegte Minusabweichung nicht überschreitet.
+(2) Fertigpackungen gleicher Nennfüllmenge dürfen gewerbsmäßig nur eingeführt werden, wenn die Füllmenge zum Zeitpunkt der Herstellung im Mittel die Nennfüllmenge nicht unterschreitet und die nach § 27 festgelegte Minusabweichung nicht überschreitet.
+(3) Fertigpackungen gleicher Nennfüllmenge müssen, wenn sie erstmals gewerbsmäßig in den Verkehr gebracht werden, eine Füllmenge enthalten, die zu diesem Zeitpunkt eine nach § 27 festgelegte Minusabweichung nicht überschreitet.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12153055","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
+
+§ 26. (1) Fertigpackungen dürfen gewerbsmäßig nur in den Verkehr gebracht werden, wenn auf ihnen leicht erkennbar und deutlich lesbar die Nennfüllmenge in einer gesetzlichen Maßeinheit oder nach Stückzahl angegeben ist.
+(2) Abs. 1 gilt nicht, soweit andere Rechtsvorschriften Bestimmungen über eine Mengenkennzeichnung enthalten.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12153056","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
+
+§ 27. Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften folgende Anforderungen durch Verordnung festlegen:
+- 1. die bestimmten Füllgütern zugeordneten Nennfüllmengen,
+- 2. die zulässigen Abweichungen und Streuungen der Füllmengen von Fertigpackungen von den Nennfüllmengen,
+- 3. die zulässigen Nennfüllmengen, die zulässigen Volumina oder Abmessungen von Behältnissen,
+- 4. geeignete von den Betrieben durchzuführende Kontrollen und Aufzeichnungen, um die Einhaltung der Vorschriften betreffend Fertigpackungen überprüfen zu können; die Aufzeichnungen sind fünf Jahre aufzubewahren und der Eichbehörde auf Verlangen zur Einsicht vorzulegen,
+- 5. Meßgeräte oder Kontrolleinrichtungen, die vom Abfüller oder Importeur zur Prüfung und Kontrolle von Fertigpackungen bereitzuhalten und zu verwenden sind; die Meßgeräte unterliegen gemäß § 8 Abs. 3 der Eichpflicht,
+- 6. daß Nennfüllmengen von Fertigpackungen mit bestimmten Erzeugnissen nur in bestimmten Maßeinheiten oder Größen anzugeben sind,
+- 7. daß auf Packungen, die aus mehreren einzelnen Fertigpackungen bestehen (Sammelpackungen), die Anzahl dieser Fertigpackungen und die Nennfüllmenge der einzelnen Fertigpackungen anzugeben sind,
+- 8. daß die Bestimmungen betreffend Fertigpackungen auf unverpackte Backwaren gleicher Masse und anderer Verkaufseinheiten ohne Umhüllung sowie auf das Abtropfgewicht von Lebensmitteln anzuwenden sind,
+- 9. Art, Form und Schriftgröße der Aufschriften,
+- 10. die Angabe des Herstellers der Fertigpackung oder desjenigen, der sie in den Verkehr bringt,
+- 11. die Angabe des Volumens von Behältnissen sowie die bei der Herstellung dieser Behältnisse einzuhaltenden Anforderungen an die Volumina sowie die Fehlergrenzen,
+- 12. die Angabe des Volumens, des Randvollvolumens oder der Füllhöhe, die Angabe eines vom Bundesamt für Eich- und Vermessungswesen zugelassenen Herstellerzeichens und sonstiger Kennzeichen auf Behältnissen aus formbeständigen Werkstoffen für Fertigpackungen mit flüssigen Füllgütern (Maßbehältnisse) sowie die bei der Herstellung dieser Behältnisse einzuhaltenden Anforderungen an die Richtigkeit des Volumens,
+- 13. die Temperatur, auf die das Volumen des Erzeugnisses bei der Füllung zu beziehen ist,
+- 14. sonstige für eine einheitliche Bestimmung der Füllmenge erhebliche Bedingungen und Methoden,
+- 15. die Art und den Umfang der Prüfung der Überwachung und Einhaltung der Vorschriften über Fertigpackungen und
+- 16. den Befüllungsgrad von Verpackungen, also das Verhältnis von Nennfüllmenge und Packmittelvolumen für bestimmte Füllgüter.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12153057","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
+
+§28. Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Bedachtnahme auf die Erfordernisse der Meßtechnik und vergleichbare Vorschriften des Auslandes zur Erleichterung des Handels mit Fertigpackungen durch Verordnung festlegen:
+- 1. daß die Vorschriften betreffend Fertigpackungen nicht anzuwenden sind auf
+  - a) Fertigpackungen, die ausgeführt werden,
+  - b) Gratisproben und geeichte Behältnisse,
+  - c) Fertigpackungen, die für die Versorgung von Flugzeugen, Schiffen oder Zügen oder für den Verkauf in Duty-free-Shops bestimmt sind,
+- 2. bestimmte Größenwerte für die Nennfüllmenge von Fertigpackungen oder das Volumen von Packmitteln,
+- 3. daß für Fertigpackungen, die nicht nach Masse, Volumen oder Stückzahl abgegeben werden, anstelle der in §27 vorgeschriebenen Regelung andere Anforderungen an die Richtigkeit der Menge festgelegt werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12153058","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
+
+§ 29. (1) Herstellerzeichen für Maßbehältnisse sind vom Bundesamt für Eich- und Vermessungswesen auf Antrag des Herstellers zuzulassen, wenn keine Gefahr einer Verwechslung mit anderen bereits zugelassenen Herstellerzeichen besteht. Die Herstellerzeichen sind im „Amtsblatt für das Eichwesen'' zu veröffentlichen.
+(2) Im Ausland zugelassene Herstellerzeichen von Maßbehältnissen sowie in anderen Ländern durchgeführte Prüfungen zur Füllmengenkontrolle von Fertigpackungen und zur Kontrolle der Richtigkeit von Maßbehältnissen sind den inländischen gleichzuhalten, wenn die Gegenseitigkeit und Gleichwertigkeit durch internationale Übereinkommen gesichert sind. Der Bundesminister für wirtschaftliche Angelegenheiten hat die Gegenseitigkeit und Gleichwertigkeit durch Verordnung festzustellen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12153059","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
@@ -677,7 +726,7 @@ Zulassung zur Eichung
 (4) Zur Sicherung des Anspruches auf Bezahlung der Verwaltungsabgaben gemäß Abs. 1 steht dem Bund schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den zur Eichung eingereichten Meßgeräten zu.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12145358","since":"1988-12-31","amended_by":"BGBl. Nr. 742/1988"} -->
+<!-- {"label":"§ 58","id":"NOR12153152","since":"1993-01-01","amended_by":"BGBl. Nr. 468/1992"} -->
 
 **Dritter Teil.**
 **Prüfungswesen.**
@@ -687,25 +736,41 @@ Zulassung zur Eichung
 - 3. die Meßtechnik durch wissenschaftliche Arbeiten zu fördern.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12145359","since":"1950-11-18"} -->
+<!-- {"label":"§ 59","id":"NOR12153068","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
 
-§ 59. Das Bundesamt für Eich- und Vermessungswesen erläßt die allgemeinen Prüfungsbestimmungen und die Beglaubigungsvorschriften.
+§59. (1) Durch Verordnung des Bundesministers für wirtschaftliche Angelegenheiten sind unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften durch Verordnung festzulegen:
+- 1. die Rechte und Pflichten der Kalibrierstellen;
+- 2. die Anforderungen an Kalibrierstellen, insbesondere hinsichtlich Personal und Ausstattung;
+- 3. die Überwachung und Kontrolle von Kalibrierstellen;
+- 4. Kalibrierzeichen.
+(2) Die Berechtigung zur Führung einer Kalibrierstelle ist vom Bundesminister für wirtschaftliche Angelegenheiten zu entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind und die Mängel nicht innerhalb einer angemessenen Frist behoben werden können.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12145360","since":"1950-11-18"} -->
+<!-- {"label":"§ 60","id":"NOR12153069","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
 
-§ 60. (1) Die Beglaubigung wird durch das Beglaubigungszeichen und in der Regel durch einen Beglaubigungsschein zum Ausdruck gebracht.
-(2) Das Beglaubigungszeichen wird durch das Bundesamt für Eich- und Vermessungswesen festgelegt.
+Abschnitt B
+Prüfdienst
+§ 60. Dem Bundesamt für Eich- und Vermessungswesen kommt insofern Rechtspersönlichkeit zu, als es berechtigt ist:
+- 1. Verträge über die Durchführung physikalisch-technischer Prüfungen abzuschließen;
+- 2. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben und hievon im eigenen Namen zur Erfüllung des physikalisch-technischen Prüfdienstes Gebrauch zu machen;
+- 3. mit Genehmigung des Bundesministers für wirtschaftliche Angelegenheiten die Mitgliedschaft zu Vereinen, anderen juristischen Personen oder zwischenstaatlichen Organisationen, deren Zweck die Förderung des physikalisch-technischen Prüfdienstes ist, zu erwerben.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12145361","since":"1950-11-18"} -->
+<!-- {"label":"§ 61","id":"NOR12153070","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
 
-§ 61. Das Bundesamt für Eich- und Vermessungswesen ist berechtigt, für Prüfungen, Beglaubigungen und Untersuchungen angemessene Vergütungen einzuheben, die mindestens die aufgelaufenen Selbstkosten decken.
+§ 61. (1) Im physikalisch-technischen Prüfdienst
+- 1. sind Meßgeräte unter Anschluß an die nationalen Etalons zu prüfen;
+- 2. ist die Übereinstimmung von Meßgeräten mit bestehenden Vorschriften oder Normen zu bestätigen;
+- 3. sind physikalisch-technische Untersuchungen durchzuführen;
+- 4. ist die Meßtechnik durch wissenschaftliche Arbeiten zu fördern.
+(2) Die im Rahmen des physikalisch-technischen Prüfdienstes ausgestellten Prüfzeugnisse sind öffentliche Urkunden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12145362","since":"1950-11-18"} -->
+<!-- {"label":"§ 62","id":"NOR12153071","since":"1993-01-01","amended_by":"BGBl. Nr. 213/1992"} -->
 
-§ 62. Prüfung und Beglaubigung eines Meßgerätes berechtigen nicht zu seiner Verwendung im eichpflichtigen Verkehr.
+§ 62. (1) Soweit das Bundesamt für Eich- und Vermessungswesen im Rahmen des § 60 tätig wird, hat es nach den Grundsätzen eines ordentlichen Kaufmannes zu gebaren. Dem Bundesminister für wirtschaftliche Angelegenheiten ist jährlich ein Rechnungsabschluß in der von diesem festzusetzenden Form vorzulegen und ihm jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des § 60 kann gegen Ersatz der Aufwendungen aus dem Vermögen gemäß § 60 auch Verwaltungseinrichtungen übertragen werden.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat das Recht, die Gebarung, die sich aus der Privatrechtsfähigkeit ergibt, auf die Übereinstimmung mit bestehenden Rechtsvorschriften und die ziffernmäßige Richtigkeit zu prüfen. Die Gebarung unterliegt der Kontrolle durch den Rechnungshof.
+(3) Auf Dienstverträge, die im Rahmen des Abs. 1 abgeschlossen werden, ist das Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12153072","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
