@@ -121,13 +121,13 @@ eingetragen sind, aus 21 Mitgliedern, wenn 201 bis 800 Rechtsanwälte eingetrage
 (4) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12040924","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40021400","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Dritter Abschnitt**
 **Disziplinarstrafen**
 § 16. (1) Disziplinarstrafen sind:
 - 1. schriftlicher Verweis;
-- 2. Geldbuße bis zum Betrag von 630 000 S;
+- 2. Geldbuße bis zum Betrag von 45 000 Euro;
 - 3. Untersagung der Ausübung der Rechtsanwaltschaft bis zur Dauer eines Jahres oder bei Rechtsanwaltsanwärtern Verlängerung der Dauer der praktischen Verwendung um höchstens ein Jahr;
 - 4. Streichung von der Liste.
 (2) Die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren ganz oder teilweise bedingt nachgesehen werden, soweit anzunehmen ist, daß ihre Androhung genügen werde, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten.
@@ -599,3 +599,14 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut
 2. hinsichtlich des Art. II Z 3 und 4 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern,
 3. hinsichtlich des Art. II Z 5, 16 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
 4. hinsichtlich des Art. II Z 5, 17 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und mit dem Bundesminister für Finanzen.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021401","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 16, BGBl. Nr. 474/1990)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 11 betrifft andere Rechtsvorschriften)
+- 12. Der Art. 46 (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) ist auf Disziplinarvergehen anzuwenden, die nach dem 31. Dezember 2001 begangen werden.
+(Anm.: Z 13 bis 30 betrifft andere Rechtsvorschriften)
