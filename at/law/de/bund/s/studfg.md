@@ -132,14 +132,13 @@ des Studierenden, seiner Eltern und seines Ehegatten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12125507","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 9","id":"NOR40044365","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
-Hinzurechnungen
-§ 9. Dem Einkommen nach § 2 Abs. 2 EStG 1988 sind die folgenden Beträge hinzuzurechnen:
-- 1. steuerfreie Bezüge gemäß § 3 Abs. 1 Z 1, Z 2, Z 3 lit. a - jedoch mit Ausnahme des Hilflosenzuschusses und der Hilflosenzulage sowie von Pflege- und Blindenzulagen (Pflege- oder Blindengeld, Pflege- oder Blindenbeihilfe) -, Z 4 lit. a, c und e, Z 5, Z 8 bis 12, Z 15, Z 22 bis 24 sowie Z 25, Z 27 und Z 28, wenn es sich dabei um wiederkehrende Leistungen handelt, und § 112 Z 1 EStG 1988;
-- 2. die Beträge nach den §§ 10, 12, 18 Abs. 1 Z 4 sowie Abs. 6 und 7, 24 Abs. 4, 27 Abs. 3, 31 Abs. 3, 36, 41 Abs. 3 sowie 112
-Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden;
-- 3. Sonderunterstützungen nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, und die besondere Schulbeihilfe nach dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455.
+**Hinzurechnungen**
+§ 9. Dem Einkommen nach § 2 Abs. 2 EStG 1988 sind folgende Beträge hinzuzurechnen:
+- 1. steuerfreie Bezüge gemäß § 3 Abs. 1 Z 1, Z 2, Z 3 lit. a – jedoch mit Ausnahme des Pflegegeldes oder einer vergleichbaren Leistung –, Z 4 lit. a, c und e, Z 5 lit. a bis d, Z 8 bis 12, Z 15, Z 22 bis 24 sowie Z 25, Z 27 und Z 28 EStG, wenn es sich dabei um wiederkehrende Leistungen handelt;
+- 2. die Beträge nach § 4 Abs. 4 Z 4, 4a, 8 und 10, § 10, § 18 Abs. 6 und 7, § 24 Abs. 4, § 27 Abs. 3, § 41 Abs. 3 und § 124b Z 31 EStG sowie nach dem Bundesgesetz über steuerliche Sondermaßnahmen zur Förderung des Wohnbaus, BGBl. Nr. 253/1993, soweit sie bei der Ermittlung des Einkommens abgezogen wurden;
+- 3. Prämien nach den §§ 108c, 108e und 108f EStG, Sonderunterstützungen nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, und die besondere Schulbeihilfe nach dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12125508","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -187,7 +186,7 @@ Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezog
 (2) Bei kombinationspflichtigen Studienrichtungen ist für den Bezug von Studienbeihilfe der günstige Studienerfolg aus jeder der beiden kombinierten Studienrichtungen nachzuweisen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40010133","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40044367","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 Vorstudien
 § 15. (1) Vorstudien sind für die Anspruchsdauer des Studiums insoweit zu berücksichtigen, als dem Studierenden Studienzeiten angerechnet oder Prüfungen anerkannt wurden. Bescheide über die Anrechnung von Vorstudienzeiten und Prüfungen sind für die Studienbeihilfenbehörde bindend. Wurden ausschließlich Prüfungen oder Lehrveranstaltungen anerkannt, so hat die Studienbeihilfenbehörde über die Berücksichtigung der Vorstudienzeiten für die Anspruchsdauer des nunmehr betriebenen Studiums zu entscheiden. Dazu ist die Zahl der Semesterstunden der anerkannten Lehrveranstaltungen und Prüfungen den insgesamt im Studienplan vorgesehenen Lehrveranstaltungen und Prüfungen gegenüberzustellen.
@@ -201,6 +200,7 @@ Vorstudien
 - 2. die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums oder des Bakkalaureatsstudiums oder des daran anschließenden Magisterstudiums oder des Fachhochschul-Studienganges um nicht mehr als zwei Semester überschritten hat und
 - 3. nach Abschluss des vorangegangenen Studiums gemäß Z 2 und vor Aufnahme des Doktoratsstudiums kein anderes Studium betrieben hat.
 (5) Wenn für den zweiten oder dritten Studienabschnitt eines Vorstudiums Studienbeihilfe bezogen wurde, besteht außer in den Fällen des § 17 Abs. 2 und 3 kein Anspruch auf Studienbeihilfe.
+(6) In die Fristen gemäß Abs. 3 Z 1 und Abs. 4 Z 1 sind die Zeiten des Präsenz- oder Zivildienstes und Zeiten in der Dauer des Mutterschutzes gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, nicht einzurechnen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12126252","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -376,17 +376,17 @@ Studienerfolg an Akademien
 (2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichung des Ausbildungszieles gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40010142","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 26","id":"NOR40044369","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 5. Abschnitt
 Höchststudienbeihilfen
 Allgemeine Höchststudienbeihilfe
-§ 26. (1) Die Höchststudienbeihilfe beträgt monatlich 424 Euro (jährlich 5 088 Euro), soweit im Folgenden nichts anderes festgelegt ist. Dieser Betrag gilt auch für Studien, die als Fernstudien betrieben werden.
+§ 26. (1) Die Höchststudienbeihilfe beträgt monatlich 424 Euro (jährlich 5 088 Euro), soweit im Folgenden nichts anderes festgelegt ist.
 (2) Die Höchststudienbeihilfe beträgt monatlich 606 Euro (jährlich 7 272 Euro) für
 - 1. Vollwaisen,
 - 2. verheiratete Studierende,
 - 3. Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, und
-- 4. für Studierende, die aus Studiengründen einen Wohnsitz im Gemeindegebiet des Studienortes haben, weil der Wohnsitz der Eltern vom Studienort so weit entfernt ist, dass die tägliche Hin- und Rückfahrt zeitlich nicht zumutbar ist; leben die Eltern nicht im gemeinsamen Haushalt, so ist der Wohnsitz jenes Elternteiles maßgebend, mit dem der Studierende zuletzt im gemeinsamen Haushalt gelebt hat.
+- 4. für Studierende, die aus Studiengründen einen Wohnsitz im Gemeindegebiet des Studienortes haben, weil der Wohnsitz der Eltern vom Studienort so weit entfernt ist, dass die tägliche Hin- und Rückfahrt zeitlich nicht zumutbar ist; leben die Eltern nicht im gemeinsamen Haushalt, so ist der Wohnsitz jenes Elternteiles maßgebend, mit dem der Studierende zuletzt im gemeinsamen Haushalt gelebt hat. Dies gilt nicht für Studierende von Fernstudien.
 (3) Von welchen Gemeinden diese tägliche Hin- und Rückfahrt zeitlich noch zumutbar ist, hat der Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung festzulegen. Eine Fahrzeit von mehr als je einer Stunde zum und vom Studienort unter Benützung der günstigsten öffentlichen Verkehrsmittel ist keinesfalls mehr zumutbar.
 (4) Der Bundesminister für Bildung, Wissenschaft und Kultur hat im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
 
@@ -399,10 +399,10 @@ Höchststudienbeihilfe für Selbsterhalter
 (3) Zeiten des Präsenz- oder Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40010144","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 28","id":"NOR40044371","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 Zuschläge für Studierende mit Kindern
-§ 28. Studierenden, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, gebührt ein Zuschlag von monatlich 44 Euro (jährlich 528 Euro).
+§ 28. Studierenden, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, gebührt ein Zuschlag von monatlich 60 € (jährlich 720 €).
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40010145","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
@@ -444,7 +444,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (4) Die zumutbare Eigenleistung des Studierenden umfasst den 5 814 Euro übersteigenden Betrag seiner Bemessungsgrundlage. Bei Berechnung der Studienbeihilfe ist hinsichtlich der zumutbaren Eigenleistung vorerst von den Angaben des Studierenden gemäß § 12 Abs. 3 auszugehen. Nach Vorliegen sämtlicher Nachweise über das Jahreseinkommen ist eine abschließende Berechnung durchzuführen. Die Differenz der ausbezahlten Studienbeihilfe zu einer sich dabei ergebenden höheren Studienbeihilfe ist von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40044376","since":"2003-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40044377","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 Bemessungsgrundlage
 § 32. (1) Die Bemessungsgrundlage des Studierenden, der Eltern sowie des Ehegatten des Studierenden umfasst das Einkommen gemäß den §§ 8 bis 10 abzüglich der Freibeträge gemäß Abs. 4 und der nachstehenden Absetzbeträge für die Personen, für die entweder der Studierende, einer seiner Elternteile oder sein Ehegatte kraft Gesetzes Unterhalt leistet:
@@ -525,18 +525,18 @@ Senate der Studienbeihilfenbehörde
 (4) Vorsitzender des Senates ist das rechtskundige Mitglied. Diesem gebührt ein Sitzungsgeld, das durch Verordnung des Bundesministers für Bildung, Wissenschaft und Kultur unter Berücksichtigung der zeitlichen Belastung festzulegen ist, und der Ersatz des durch die Sitzungen verursachten Baraufwandes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40010154","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40044382","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 8. Abschnitt
 Verfahren
 Anträge
-§ 39. (1) Studienbeihilfen werden auf Antrag zuerkannt.
+§ 39. (1) Studienbeihilfen werden auf Antrag zuerkannt. Der Antrag gilt für die wiederholte Zuerkennung von Studienbeihilfe während des gesamten weiteren Studiums, sofern seit dem Antrag ununterbrochen Anspruch auf Studienbeihilfe besteht.
 (2) Anträge sind im Wintersemester in der Zeit vom 20. September bis 15. Dezember und im Sommersemester in der Zeit vom 20. Februar bis 15. Mai zu stellen. An medizinisch-technischen Akademien und Hebammenakademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 20. Februar bis 15. Mai, ansonsten in der Zeit vom 20. September bis 15. Dezember zu stellen. Innerhalb der Antragsfrist eingebrachte Anträge bewirken eine Zuerkennung der Studienbeihilfe ab Beginn des Auszahlungszeitraumes des jeweiligen Semesters (des Ausbildungsjahres), außer wenn der Antragsteller die Zuerkennung ab einem späteren Monat beantragt. Nach Ende der Antragsfrist eingebrachte Anträge bewirken die Zuerkennung der Studienbeihilfe erst ab dem der Antragstellung folgenden Monat. Vor Beginn der Antragsfrist eingebrachte Anträge gelten ab dem ersten Tag der Frist eingebracht. Anträge sind auch dann rechtzeitig eingebracht, wenn sie nachweislich spätestens am letzten Tag der Frist zur Post gegeben wurden.
 (3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an Akademien, medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
 (4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen durch Verordnung festzulegen hat. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten. Die Verordnung ist durch Auflegen im Bundesministerium für Bildung, Wissenschaft und Kultur kundzumachen. Die Tatsache des erfolgten Auflegens sowie der Zeitpunkt des Inkrafttretens sind vom Bundesminister für Bildung, Wissenschaft und Kultur gemäß § 2 Abs. 2 des Bundesgesetzes über das Bundesgesetzblatt 1985, BGBl. Nr. 200, im Bundesgesetzblatt kundzumachen.
-(5) Der Studierende hat die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Studienbeihilfenbehörde zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
+(5) Studierende haben für die Erledigung ihres Antrages die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben, sofern diese nicht von der Studienbeihilfenbehörde automationsunterstützt ermittelt werden. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Studienbeihilfenbehörde zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
-(7) Die für Anträge auf Studienbeihilfe geltenden Bestimmungen sind auch auf Anträge auf Erhöhung einer zuerkannten Studienbeihilfe anzuwenden. Die Erhöhung wird mit dem der Antragstellung folgenden Monat wirksam.
+(7) Die für Anträge auf Studienbeihilfe geltenden Bestimmungen sind auch auf Anträge auf Abänderung einer zuerkannten Studienbeihilfe anzuwenden. Die Abänderung wird mit dem Beginn des Zuerkennungszeitraumes wirksam, sofern der Antrag innerhalb der Antragsfrist gestellt wird, sonst mit dem auf den Antrag folgenden Monatsersten.
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 98/1997)
 
 ## § 40
@@ -571,13 +571,15 @@ Anträge
 (9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40010156","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40044385","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 Erledigung des Antrages
 § 41. (1) Die Studienbeihilfe wird unbeschadet der Bestimmungen der §§ 49 und 50 für zwei Semester (ein Ausbildungsjahr) zuerkannt.
 (2) Über Anträge ist von der Studienbeihilfenbehörde ohne unnötigen Aufschub, spätestens aber binnen drei Monaten zu entscheiden. Der Fristenlauf beginnt mit dem Tag, an dem der Antrag bei der zuständigen Stipendienstelle vollständig eingelangt ist.
 (3) Auf Grund des vorgelegten Formularantrages ist ohne weiteres Ermittlungsverfahren unter zweckmäßiger Verwendung moderner technischer Hilfsmittel, insbesondere der automationsunterstützten Datenverarbeitung, mit Bescheid zu entscheiden.
 (4) Unrichtigkeiten in Bescheiden, die durch die unrichtige oder unvollständige Übermittlung von Daten gemäß § 40 Abs. 5 bewirkt wurden, kann die Studienbeihilfenbehörde jederzeit von Amts wegen berichtigen.
+(5) Nach Ablauf des Zuerkennungszeitraumes gemäß Abs. 1 ist auf Grund des letzten Antrages (§ 39 Abs. 1 zweiter Satz) der Anspruch neu zu beurteilen, wenn seit dem letzten Antrag ununterbrochen Anspruch auf Studienbeihilfe bestand; andernfalls ist ein neuer Antrag einzubringen. Der Bescheid ist binnen sechs Wochen ab Vollständigkeit der für die Erledigung erforderlichen Daten zu erlassen. Als maßgeblicher Zeitpunkt im Sinne der §§ 1 Abs. 4, 7 Abs. 2 und 41 Abs. 2 gilt im Wintersemester der 1. Oktober, im Sommersemester der 1. März.
+(6) Die Studienbeihilfenbehörde hat sich beim schriftlichen Verkehr mit den Studierenden nach Möglichkeit moderner Kommunikationstechnologien, insbesondere der automationsunterstützten Datenübertragung zu bedienen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12124003","since":"1992-09-01"} -->
@@ -1019,7 +1021,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40044417","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
+<!-- {"label":"§ 78","id":"NOR40044418","since":"2004-09-01","amended_by":"BGBl. I Nr. 75/2003"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
