@@ -126,6 +126,19 @@ Vervielfältigungsrecht.
 (3) Solchen Schallträgern stehen der wiederholbaren Wiedergabe von Werken dienende Mittel gleich, die ohne Schallaufnahme durch Lochen, Stanzen, Anordnen von Stiften oder auf ähnliche Art hergestellt werden (Drehorgeln, Spieldosen u. dgl.).
 (4) Bei Plänen und Entwürfen zu Werken der bildenden Künste umfaßt das Vervielfältigungsrecht auch das ausschließliche Recht, das Werk danach auszuführen.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12024418","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
+
+**Senderecht.**
+§ 17. (1) Der Urheber hat das ausschließliche Recht, das Werk durch Rundfunk oder auf eine ähnliche Art zu senden.
+(2) Einer Rundfunksendung steht es gleich, wenn ein Werk von einer im In- oder im Ausland gelegenen Stelle aus der Öffentlichkeit im Inland, ähnlich wie durch Rundfunk, aber mit Hilfe von Leitungen wahrnehmbar gemacht wird.
+(3) Die Übermittlung von Rundfunksendungen
+- 1. durch eine Rundfunkvermittlungsanlage und
+- 2. durch eine Gemeinschaftsantennenanlage,
+  - a) wenn sich die Standorte aller Empfangsanlagen nur auf zusammenhängenden Grundstücken befinden, kein Teil der Anlage einen öffentlichen Weg benützt oder kreuzt und die Antenne vom Standort der am nächsten liegenden Empfangsanlage nicht mehr als 500 m entfernt ist oder
+  - b) wenn an die Anlage nicht mehr als 500 Teilnehmer angeschlossen sind,
+gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollständige und unveränderte Übermittlung von Rundfunksendungen des Österreichischen Rundfunks mit Hilfe von Leitungen im Inland als Teil der ursprünglichen Rundfunksendung.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12024419","since":"1936-07-01"} -->
 
@@ -390,6 +403,15 @@ Freie Werknutzungen an Werken der bildenden Künste.
 
 **3. Benutzung von Rundfunksendungen.**
 § 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 des Verwertungsgesellschaftsgesetzes, B. G. Bl. Nr. 112/1936) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von der den allgemeinen Inlandsrundspruchdienst besorgenden öffentlichen Telegraphenanstalt für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR12024462","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
+
+§ 59a. (1) Ausländische Rundfunksendungen von Werken dürfen zur gleichzeitigen, vollständigen und unveränderten Weitersendung mit Hilfe von Leitungen benutzt werden; jedoch gebührt dem Urheber hiefür eine angemessene Vergütung. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
+(2) Bei der Bemessung der Vergütung ist insbesondere Bedacht zu nehmen
+- a) auf die wirtschaftliche Bedeutung, die die Weitersendung für den Urheber hat,
+- b) auf den wirtschaftlichen Nutzen, den sie für den Weitersendenden erbringt, dies auch unter Berücksichtigung der Zahl der in einem Haushalt typischerweise durch Leitung gleichzeitig empfangbaren Rundfunksendungen, und
+- c) auf den Betrag, den Urheber für eine vergleichbare Verwertung in dem Staat erhalten, in dem die ursprüngliche Rundfunksendung ausgestrahlt wird.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12024463","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
