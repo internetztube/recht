@@ -94,10 +94,11 @@ durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwi
 (2) Mit 1. Juli 2001 treten die Verordnungen über die Untersagung der Ausfuhr von Kriegsmaterial sowie von zivilen Waffen und ziviler Munition in die Republik Irak, BGBl. Nr. 545a/1990 in der Fassung BGBl. Nr. 850/1995, in die Demokratische Republik Somalia, BGBl. Nr. 102/1992 in der Fassung BGBl. Nr. 74/1993, in die Republik Armenien sowie in die Republik Aserbeidschan, BGBl. Nr. 233/1992, in die Sozialistische Libysch-Arabische Volks-Dschamahirija, BGBl. Nr. 234/1992, in die Republik Liberia, BGBl. Nr. 73/1993, in die Republik Ruanda, BGBl. Nr. 453/1994, sowie die Verordnung über die Untersagung der Ausfuhr von Kriegsmaterial nach Bosnien und Herzegowina, in die Bundesrepublik Jugoslawien und in die Republik Kroatien, BGBl. Nr. 234/1996, außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40018726","since":"2001-07-01","amended_by":"BGBl. I Nr. 57/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40021123","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
 (2) Die §§ 1 Abs. 1 und 4, 3 Abs. 1, 1a, 1b und 6, 3a Abs. 3 bis 5, 5, 7 Abs. 2 und 3, 9, 10 Abs. 3 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2001 treten mit 1. Juli 2001 in Kraft.
+(2a) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) Verordnungen aufgrund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in diesem Paragraphen bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 11
