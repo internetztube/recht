@@ -649,13 +649,14 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 §§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40023704","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40034316","since":"2002-08-14","amended_by":"BGBl. I Nr. 124/2002"} -->
 
 **Inkrafttreten**
 § 73. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
 (2) § 27 Abs. 1 erster Satz und § 48 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
 (3) § 23 Abs. 1 und § 24 Abs. 2 zweiter Satz treten gleichzeitig mit dem Inkrafttreten des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999, in Kraft.
 (4) Die §§ 24 Abs. 3 und 4, 33a und 74 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
+(5) § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2002 tritt mit 1. Oktober 2002 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40023705","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
