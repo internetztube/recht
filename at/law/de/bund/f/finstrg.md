@@ -26,14 +26,12 @@ Allgemeine Bestimmungen.
 § 1. Finanzvergehen sind die in den §§ 33 bis 52 mit Strafe bedrohten Taten (Handlungen oder Unterlassungen) natürlicher Personen. Finanzvergehen sind auch andere ausdrücklich mit Strafe bedrohte Taten, wenn sie in einem Bundesgesetz als Finanzvergehen oder als Finanzordnungswidrigkeiten bezeichnet sind.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12043033","since":"1976-07-01","amended_by":"BGBl. Nr. 259/1976"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12048887","since":"1988-01-01","amended_by":"BGBl. Nr. 579/1987"} -->
 
 § 2. (1) Abgaben im Sinne dieses Artikels sind:
 - a) die bundesrechtlich geregelten öffentlichen Abgaben sowie die bundesrechtlich geregelten Beiträge an öffentliche Fonds und an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes zu erheben sind;
 - b) die Grundsteuer und die Lohnsummensteuer.
-(2) Nicht unter Abgaben im Sinne des Abs. 1 fallen:
-- a) die Stempel- und Rechtsgebühren, die Konsulargebühren und die Kraftfahrzeugsteuer;
-- b) der Importausgleich nach dem Bundesgesetz vom 27. März 1969, BGBl. Nr. 135.
+(2) Die Stempel- und Rechtsgebühren, die Konsulargebühren und die Kraftfahrzeugsteuer sind keine Abgaben im Sinne des Abs. 1.
 (3) Monopole im Sinne dieses Artikels sind das Branntweinmonopol, das Salzmonopol und das Tabakmonopol.
 
 ## Art. 1 § 3
