@@ -346,7 +346,7 @@ Artikel23d. (1) Der Bund hat die Länder unverzüglich über alle Vorhaben im Ra
 (5) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Rechtsakten im Rahmen der europäischen Integration erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach und wird dies von einem Gericht im Rahmen der Europäischen Union gegenüber Österreich festgestellt, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
 
 ## Art. 23e
-<!-- {"label":"Art. 23e","id":"NOR40024400","since":"1997-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 23e","id":"NOR40024401","since":"1998-01-31","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat und den Bundesrat unverzüglich über alle Vorhaben im Rahmen der Europäischen Union zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben.
 (2) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Nationalrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das durch Bundesgesetz umzusetzen ist oder das auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die bundesgesetzlich zu regeln wären, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen.
@@ -1268,9 +1268,9 @@ Artikel 123a. (1) Der Präsident des Rechnungshofes ist berechtigt, an den Verha
 (2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
 
 ## Art. 124
-<!-- {"label":"Art. 124","id":"NOR12015139","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 124","id":"NOR12016999","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
-Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom rangältesten Beamten des Rechungshofes (Anm.: richtig: Rechnungshofes) vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
+Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Art. 123 Abs. 1.
 
 ## Art. 125
@@ -1663,7 +1663,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017381","since":"1998-01-15","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017382","since":"1998-01-31","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
