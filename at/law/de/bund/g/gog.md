@@ -630,13 +630,12 @@ Amtshilfe der Sozialversicherungsträger
 Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange unterliegenden streitigen oder in einem außerstreitigen Verfahren bei einem Gerichte außerhalb ihres Wohnsitzes oder ständigen Aufenthaltes Anträge zu stellen oder Erklärungen abzugeben hat, sind die Bestimmungen des § 64 Z 4, Z P. O. sinngemäß anzuwenden.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR12014339","since":"1994-01-01","amended_by":"BGBl. Nr. 92/1993"} -->
+<!-- {"label":"§ 90a","id":"NOR12015446","since":"1995-01-01","amended_by":"BGBl. Nr. 349/1995"} -->
 
-Einholung eines Gutachtens des
-EFTA-Gerichtshofs
-§ 90a. (1) Erachtet ein verfassungsgesetzlich hiezu befugtes Gericht die Einholung eines Gutachtens des EFTA-Gerichtshofs über die Auslegung des Abkommens über den Europäischen Wirtschaftsraum für erforderlich, so kann es anordnen, daß das Verfahren bis zum Einlangen des Gutachtens unterbrochen ist.
-(2) Das Gericht kann jederzeit die von ihm angeordnete Unterbrechung auf Antrag oder von Amts wegen wieder aufheben.
-(3) Eine Anordnung, mit der die Unterbrechung des Verfahrens verfügt oder aufrecht erhalten wird, kann nur dann angefochten werden, wenn das Gericht zur Einholung eines solchen Gutachtens nicht befugt ist; die Aufhebung einer Unterbrechungsanordnung ist unanfechtbar.
+Einholung einer Vorabentscheidung des Gerichtshofs der Europäischen
+Gemeinschaften
+§ 90a. (1) Hat ein Gericht beim Gerichtshof der Europäischen Gemeinschaften einen Antrag auf Fällung einer Vorabentscheidung nach Art. 177 EG-Vertrag, Art. 41 EGKS-Vertrag oder Art. 150 EAG-Vertrag gestellt, so darf es bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen oder Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat das Gericht die Bestimmung nicht mehr anzuwenden, die Gegenstand seines Vorabentscheidungsantrags war, so hat es diesen unverzüglich zurückzuziehen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12012887","since":"1990-01-01","amended_by":"BGBl. Nr. 343/1989"} -->
