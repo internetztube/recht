@@ -209,12 +209,14 @@ Zuständigkeit und Verfahren
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12034254","since":"1988-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12039982","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
-(2) Zulassungen zur Gerichtspraxis auf Grund dieses Bundesgesetzes können bereits ab dem Tage der Kundmachung erfolgen. Zulassungen auf Grund der aufgehobenen Rechtsvorschriften bleiben nach Maßgabe dieses Bundesgesetzes weiter wirksam.
+(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 19 samt Überschrift mit Wirksamkeit vom 1. September 1996,
+- 2. § 14 Abs. 3, § 17, § 18 und § 20 mit Wirksamkeit vom 1. Juni 1997.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
