@@ -6196,10 +6196,15 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1159c. Die Kündigungsfrist muß immer für beide Teile gleich sein. Wurden ungleiche Fristen vereinbart, so gilt für beide Teile die längere Frist.
 
 ## § 1160
-<!-- {"label":"§ 1160","id":"NOR12018896","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1160","id":"NOR12036755","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
 
-Aufsuchen einer neuen Stellung.
-§ 1160. Ist der Dienstnehmer in die Hausgemeinschaft des Dienstgebers aufgenommen oder durch das Dienstverhältnis gehindert, eine andere Stellung aufzusuchen, so ist ihm nach der Kündigung zu diesem Behufe ohne Schmälerung des Entgelts auf Verlangen die angemessene Zeit freizugeben.
+Freizeit während der Kündigungsfrist
+§ 1160. (1) Während der Kündigungsfrist sind dem Dienstnehmer auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden ohne Schmälerung des Entgelts freizugeben, bei Kündigung durch den Dienstnehmer mindestens vier Stunden.
+(2) Ansprüche nach Abs. 1 bestehen nicht
+- 1. bei Kündigung durch den Dienstnehmer wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung;
+- 2. bei Kündigung durch den Dienstgeber, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
+(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Pension gemäß § 253c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung.
+(4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 1161
 <!-- {"label":"§ 1161","id":"NOR12018897","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->

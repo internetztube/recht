@@ -3594,6 +3594,11 @@ Hinterbliebenenrenten nach Rentenberechtigten sind, wenn der Tod des Rentenberec
 
 § 550. Die Abs. 1 und 2 des § 293 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 
+## § 552
+<!-- {"label":"§ 552","id":"NOR12094170","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+§ 552. § 122 Abs. 2 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

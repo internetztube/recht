@@ -389,6 +389,18 @@ Unberührt bleiben:
 - 1. Die Bestimmungen des Journalistengesetzes vom 11. Februar 1920, St. G. Bl. Nr. 88, sofern sie für die Redakteure (Schriftleiter) günstiger sind als die Bestimmungen dieses Gesetzes.
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12092421","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+**Artikel X.**
+(1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
+(2) 1. § 1 Abs. 1, § 2 Abs. 1, § 20 Abs. 1 und Art. II dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+- 2. § 16 und § 23a Abs. 1, 1a und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
+- 3. § 6 Abs. 3 und § 40 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
+- 4. § 22 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+______________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12092422","since":"1921-07-01"} -->
 
