@@ -399,6 +399,13 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (3) In den Fällen der Abs.1 und 2 gebührt kein Kilometergeld.
 (4) Im Falle eines Garnisonswechsels haben nur verheiratete Beamte sowie ledige Beamte mit eigenem Haushalt Anspruch auf Übersiedlungsgebühren.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12093329","since":"1971-01-01","amended_by":"BGBl. Nr. 172/1971"} -->
+
+IV. HAUPTSTÜCK
+Übergangs- und Schlußbestimmungen
+§75. (Aufgehoben durch das Bundesgesetz BGBl. Nr.192/1971)
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12093330","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
