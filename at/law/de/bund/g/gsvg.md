@@ -163,6 +163,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Aus der Pensionsversicherung gebühren in den Fällen des Abs. 1 den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen, im Falle der Z. 2 durch rechtskräftiges Strafurteil, festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenpensionen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12098537","since":"1986-01-01"} -->
+
+**Zusammentreffen eines Pensionsanspruches mit einer die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit**
+§ 61. (1) Übt der Pensionsberechtigte eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit aus, so ruht der Pensionsanspruch mit Ausnahme eines Anspruches auf Waisenpension für die Dauer dieser Erwerbstätigkeit.
+(2) Abs. 1 ist auf Witwen(Witwer)pensionen nicht anzuwenden, wenn die die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausschließlich in der Führung eines Betriebes besteht, den der verstorbene Betriebsinhaber im Zeitpunkt seines Todes geführt hatte oder dessen Führung er schon vorher seinem Ehegatten ganz oder teilweise übertragen hat und wenn er in der Folge einen bescheidmäßig zuerkannten Anspruch auf eine Erwerbsunfähigkeitspension nach § 132 gehabt hat. Eine solche Erwerbstätigkeit ist jedoch einer Erwerbstätigkeit im Sinne des § 60 gleichzuhalten.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12098540","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
 
@@ -601,6 +608,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 **Schlußbestimmungen**
 **Anwendung des Gewerblichen Sozialversicherungsgesetzes**
 § 246. Wenn in anderen Gesetzen auf Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des Gewerblichen Selbständigen-Krankenversicherungsgesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 246a
+<!-- {"label":"§ 246a","id":"NOR12098757","since":"1986-01-01"} -->
+
+**Sonderbestimmung für Zollausschlußgebiete**
+§ 246a. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
 
 ## § 248
 <!-- {"label":"§ 248","id":"NOR12098759","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
