@@ -1019,6 +1019,14 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 - a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
 - b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR12105237","since":"1991-01-01"} -->
+
+**Unfreiwillige Versetzung in den zeitlichen Ruhestand wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat**
+§ 89. Der Richter ist vom Dienstgericht in den zeitlichen Ruhestand zu versetzen, wenn
+- 1. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird und
+- 2. er weder aus eigenem seine Versetzung in den Ruhestand beantragt noch der Aufforderung nach § 91 Abs. 2 nachkommt.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
