@@ -176,3 +176,11 @@ Interpretation;
 **6. ABSCHNITT**
 **Verbesserung vorangegangener Leistungsbeurteilungen durch den erfolgreichen Besuch des Polytechnischen Lehrganges**
 § 23. Die im Polytechnischen Lehrgang in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erreichte Beurteilungsstufe (Note) der gleichen oder einer höheren Leistungsgruppe gilt auch für die entsprechenden Pflichtgegenstände einer allgemeinbildenden Pflichtschule auf der 8. Schulstufe, wenn sich daraus eine Verbesserung der Leistungsbeurteilung ergibt; dies ist der Fall, wenn entweder eine höhere Leistungsgruppe oder eine bessere Note erreicht wurde. Dies gilt auch für die 4. Klasse der allgemeinbildenden höheren Schule, sofern die bessere Note in der ersten Leistungsgruppe erreicht wurde.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12119651","since":"1992-08-12","amended_by":"BGBl. Nr. 492/1992"} -->
+
+7. ABSCHNITT
+INKRAFTTRETEN
+§ 24. (1) Diese Verordnung tritt mit 1. September 1974 in Kraft.
+(2) § 3 Abs. 1, 2 und 4, § 4, § 5 Abs. 2, 9 und 11, § 7 Abs. 7 und 9, § 8 Abs. 1 bis 5 und 9 bis 13, § 9, § 10, § 11 Abs. 3a, 4, 9 und 11, § 12 Abs. 1, § 13, § 17, die Überschrift des vierten Abschnittes, § 18 Abs. 1, § 19 und § 22 Abs. 5 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 492/1992 treten mit 1. September 1992 in Kraft.
