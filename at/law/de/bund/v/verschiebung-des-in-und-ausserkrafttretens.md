@@ -18,9 +18,9 @@ language_status: "official"
 § 1. § 6 Z 5, § 30 Abs. 1, Abs. 2 Abs. 8 und § 37 Abs. 4 Z 2 lit. a des Einkommensteuergesetzes 1988, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 sind anzuwenden, wenn die Anschaffung des eingelegten oder veräußerten Wirtschaftsgutes nach dem 30. September 2001 erfolgt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40005415","since":"2000-03-08"} -->
+<!-- {"label":"§ 2","id":"NOR40011943","since":"2000-09-30","amended_by":"BGBl. II Nr. 324/2000"} -->
 
-§ 2. Mit Ablauf des 30. September 2001 treten Teil III (Börsenumsatzsteuer) des Kapitalverkehrsteuergesetzes sowie die Durchführungsbestimmungen zum Kapitalverkehrsteuergesetz vom 17. Dezember 1934, RMBl. S 839, außer Kraft. Diese Vorschriften sind letztmalig auf Anschaffungsgeschäfte anzuwenden, bei denen die Steuerschuld vor dem 1. Oktober 2001 entsteht.
+§ 2. Mit Ablauf des 30. September 2000 treten Teil III (Börsenumsatzsteuer) des Kapitalverkehrsteuergesetzes sowie die Durchführungsbestimmungen zum Kapitalverkehrsteuergesetz vom 17. Dezember 1934, RMBl. S 839, außer Kraft. Diese Vorschriften sind letztmalig auf Anschaffungsgeschäfte anzuwenden, bei denen die Steuerschuld vor dem 1. Oktober 2000 entsteht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40005416","since":"2000-03-08"} -->
