@@ -201,12 +201,14 @@ Besondere Bestimmungen
 § 21. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12124924","since":"1993-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR12127295","since":"1997-06-05","amended_by":"BGBl. II Nr. 142/1997"} -->
 
-6. Abschnitt
-Inkrafttreten und Außerkrafttreten Inkrafttreten und Außerkrafttreten
+**6. Abschnitt**
+**Inkrafttreten und Außerkrafttreten**
+**Inkrafttreten und Außerkrafttreten**
 § 22. (1) Diese Verordnung tritt mit 1. September 1993 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über die Durchführung der Wahl der Schülervertreter, BGBl. Nr. 374/1974, in der Fassung der Verordnungen BGBl. Nr. 440/1977 und 445/1986, außer Kraft.
+(3) Der Entfall des § 1 Abs. 3, § 1a samt Überschrift, § 12 Abs. 8, § 14 Abs. 1 und 2 sowie Anlage 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/1997 treten mit 1. September 1997 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12124925","since":"1993-09-01"} -->
