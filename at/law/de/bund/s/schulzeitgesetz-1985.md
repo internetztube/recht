@@ -21,7 +21,7 @@ Geltungsbereich
 (BGBl. Nr. 142/1978, Art. I Z 1; BGBl. Nr. 369/1982, Art. I Z 1)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125974","since":"1997-02-01","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12127355","since":"1998-02-28","amended_by":"BGBl. I Nr. 45/1998"} -->
 
 Schuljahr
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -31,6 +31,7 @@ Schuljahr
   - b) die Semesterferien in der Dauer einer Woche, welche in den Bundesländern Niederösterreich und Wien am ersten Montag im Februar, in den Bundesländern Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg am zweiten Montag im Februar und in den Bundesländern Oberösterreich und Steiermark am dritten Montag im Februar beginnen;
   - c) das zweite Semester, welches an dem den Semesterferien folgenden Montag beginnt und mit dem Beginn der Hauptferien endet; für die letzte Stufe von Schulen, in welchen Reife-, Diplom-, Befähigungs- oder Abschlußprüfungen vorgesehen sind, endet das zweite Semester mit dem Tag vor dem Beginn der Klausurprüfung.
 - 2. Die Hauptferien beginnen in den Bundesländern Burgenland, Niederösterreich und Wien an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg an dem Samstag, der frühestens auf den 5. Juli und spätestens auf den 11. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
+(2a) Abweichend von Abs. 2 Z 1 lit. b kann der Bundesminister für Unterricht und kulturelle Angelegenheiten, wenn der Landesschulrat und das Land aus fremdenverkehrspolitischen Gründen gleichlautende Anträge stellen, durch Verordnung den Beginn der Semesterferien um eine Woche verlegen, sofern verkehrspolitische Gründe oder überregionale Interessen nicht entgegenstehen. Eine solche Verordnung ist vor Beginn des Kalenderjahres zu erlassen, das den Semesterferien vorangeht.
 (3) Alle Tage des Unterrichtsjahres, die nicht nach den folgenden Bestimmungen schulfrei sind, sind Schultage.
 (4) Schulfrei sind die folgenden Tage des Unterrichtsjahres:
 - 1. die Sonntage und gesetzlichen Feiertage, der Allerseelentag, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird;
@@ -185,7 +186,7 @@ ABSCHNITT IV
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12125984","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 16a","id":"NOR12127356","since":"1998-02-28","amended_by":"BGBl. I Nr. 45/1998"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -196,7 +197,7 @@ ABSCHNITT IV
 - 2. § 2 Abs. 5 und 8, die Überschrift des Unterabschnittes B, § 15 Abs. 3 sowie der Entfall des § 2 Abs. 9 und 10 mit 1. September 1995,
 - 3. § 2 Abs. 7 und 9, § 5 Abs. 1 bis 3, § 6, § 13 Abs. 3, § 15 Abs. 2, der Entfall des § 16a Abs. 3, § 16b und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 4. § 8 Abs. 5, 9 und 10 gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 467/1995)
+(3) § 2 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/1998 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR12125985","since":"1995-07-22","amended_by":"BGBl. Nr. 467/1995"} -->
