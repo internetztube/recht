@@ -160,14 +160,14 @@ d)„Rauchen gefährdet die Gesundheit Ihrer Mitmenschen“.
 (3) In ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffverkehrs sind in ausreichendem Maße Nichtraucherzonen einzurichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12138756","since":"1995-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40021270","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
 - 1. Tabakerzeugnisse entgegen § 2 in Verkehr bringt,
 - 2. gegen die Meldepflicht gemäß § 8 verstößt oder
 - 3. entgegen § 11 Werbung betreibt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Schilling, im Wiederholungsfall bis zu 200 000 Schilling zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
 
