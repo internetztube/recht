@@ -143,3 +143,12 @@ ABSCHNITT III
 Schlußbestimmungen
 § 16. (1) Diese Verordnung tritt mit 1. Jänner 1990 in Kraft.
 (2) Die Verordnung, mit der eine Geschäftsordnung für die nach dem Ausschreibungsgesetz einzurichtenden Kommissionen erlassen wird, BGBl. Nr. 90/1975, tritt mit Ablauf des 31. Dezember 1989 außer Kraft. Auf Ausschreibungsverfahren, die gemäß § 29 Abs. 3 AusG nach den bisherigen Vorschriften zu Ende zu führen sind, ist sie jedoch weiterhin anzuwenden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12105352","since":"1991-08-29","amended_by":"BGBl. Nr. 467/1991"} -->
+
+ABSCHNITT IV
+Schlußbestimmung
+§ 30. Es treten in Kraft:
+- 1. die §§ 1 bis 15 mit 1. Jänner 1990,
+- 2. die §§ 16 bis 29 mit 1. September 1991.
