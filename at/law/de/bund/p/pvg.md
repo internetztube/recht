@@ -32,6 +32,32 @@ Aufgaben der Personalvertretung
 (2) Die Personalvertretung hat sich bei ihrer Tätigkeit von dem Grundsatze leiten zu lassen, den Bediensteten unter Bedachtnahme auf das öffentliche Wohl zu dienen. Sie hat dabei auf die Erfordernisse eines geordneten, zweckmäßigen und wirtschaftlichen Dienstbetriebes Rücksicht zu nehmen.
 (3) Der Aufgabenbereich anderer gesetzlicher und auf freiwilliger Mitgliedschaft beruhender Berufsvereinigungen (zB Gewerkschaft der öffentlich Bediensteten) wird durch dieses Bundesgesetz nicht berührt.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12100058","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Organe der Personalvertretung
+§ 3. (1) Organe der Personalvertretung sind nach Maßgabe der folgenden Bestimmungen:
+- a) die Dienststellenversammlung,
+- b) der Dienststellenausschuß (Vertrauenspersonen),
+- c) der Fachausschuß,
+- d) der Zentralausschuß und
+- e) der Dienststellen(Fach-, Zentral)wahlausschuß.
+(2) Der Wirkungsbereich der Dienststellenversammlung und des Dienststellenausschusses (Vertrauenspersonen) erstreckt sich auf die Bediensteten der Dienststelle im Sinne dieses Gesetzes (§ 4), bei der der Dienststellenausschuß errichtet ist.
+(3) Der Wirkungsbereich des Fachausschusses erstreckt sich auf die Bediensteten jener Dienststelle, bei der der Fachausschuß errichtet ist (§ 11 Abs. 1), sowie jener Dienststellen, die dieser Dienststelle nachgeordnet sind. Ist der Fachausschuß für Bedienstete bestimmter Verwendungen errichtet, so erstreckt sich sein Wirkungsbereich auf jene Bediensteten der Dienststelle, bei der der Fachausschuß errichtet ist, sowie der ihr nachgeordneten Dienststellen, die den Verwendungen angehören, für die der Fachausschuß errichtet ist.
+(4) Der Wirkungsbereich des Zentralausschusses erstreckt sich auf die Bediensteten aller Dienststellen des Ressorts, für die der Zentralausschuß errichtet ist (§ 13 Abs. 1).
+(5) Die Gesamtheit der von einem Zentralausschuß vertretenen Bediensteten besitzt Rechtspersönlichkeit. Die gesetzliche Vertretung obliegt dem Obmann des Zentralausschusses, in Dienststellen, die keinem Ressort angehören (§ 13 Abs. 2), dem Obmann des Dienststellenausschusses.
+(6) Personalvertreter im Sinne dieses Bundesgesetzes sind die Mitglieder der Dienststellenausschüsse, der Fachausschüsse und der Zentralausschüsse sowie die Vertrauenspersonen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12100059","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Personalvertretung bei den Dienststellen
+§ 4. (1) Bei jeder Dienststelle ist eine Personalvertretung zu bilden. Für zwei oder mehrere Dienststellen kann eine gemeinsame Personalvertretung, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen sowie für Dienststellen, in denen Bedienstete verschiedener Besoldungsgruppen oder Verwendungen tätig sind, können mehrere Personalvertretungen gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, daß für Dienststellen mit weniger als fünf Bediensteten gemeinsam mit anderen Dienststellen eine Personalvertretung geschaffen wird. Unter der gleichen Voraussetzung kann auch für Teile mehrerer Dienststellen, denen Bedienstete gleicher Besoldungsgruppen angehören, eine gemeinsame Personalvertretung gebildet werden. Sind in einem Ressort mehrere Zentralausschüsse eingerichtet (§ 13 Abs. 1), so sind in den Dienststellen für jene Bediensteten, für die die Zentralausschüsse errichtet sind, eigene Dienststellenausschüsse zu bilden.
+(2) Für welche Dienststellen oder Dienststellenteile eine gemeinsame und für welche Dienststellen mehrere Personalvertretungen gebildet werden, hat der zuständige Zentralausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit dem für den Zentralausschuß zuständigen Leiter der Zentralstelle zu bestimmen. Hiebei ist der Sitz der gemeinsamen Personalvertretung zu bestimmen.
+(3) Wird für zwei oder mehrere Dienststellen (Dienststellenteile) eine gemeinsame Personalvertretung oder werden für eine Dienststelle mehrere Personalvertretungen gebildet, so gelten die zusammengefaßten beziehungsweise jede der getrennten Dienststellen im Sinne dieses Bundesgesetzes als eine Dienststelle.
+Wer im Sinne dieses Bundesgesetzes als Leiter der zusammengefaßten Dienststelle (Dienststellenteile) gilt, hat der zuständige Zentralausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit dem für den Zentralausschuß zuständigen Leiter der Zentralstelle zu bestimmen.
+(4) Die Zusammenfassung oder Trennung von Dienststellen ist im "Amtsblatt zur Wiener Zeitung" und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12099007","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
 
@@ -67,12 +93,90 @@ Dienststellenausschüsse
 (2) Der Dienststellenausschuß besteht in Dienststellen mit 20 bis 50 Bediensteten aus drei, in Dienststellen mit 51 bis 100 Bediensteten aus vier Mitgliedern. In Dienststellen mit mehr als 100 Bediensteten erhöht sich für je weitere 100 Bedienstete die Zahl der Mitglieder um eins, in Dienststellen mit mehr als 1000 Bediensteten für je weitere 400 Bedienstete um eins. Bruchteile von 100 beziehungsweise 400 werden für voll gerechnet.
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12100060","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+§ 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
+- a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
+- b) bei Anträgen des Dienststellenleiters auf Übernahme von Bediensteten in das öffentlich-rechtliche Dienstverhältnis, auf Ernennungen oder auf Überstellung von Bediensteten;
+- c) bei der Vergabe einer Wohnung durch die Dienstbehörde (Dienstgeber);
+- d) bei der Auswahl der Bediensteten für eine Aus- oder Fortbildung;
+- e) bei Maßnahmen, die im Interesse der Gesundheit der Bediensteten gelegen sind;
+- f) bei der Erstellung von Grundsätzen über die Gewährung von Belohnungen, Vorschüssen und Aushilfen;
+- g) bei der Gewährung von Sonderurlauben in der Dauer von mehr als drei Tagen und Karenzurlauben ohne gesetzlichen Anspruch;
+- h) bei der Anordnung von Überstunden, es sei denn, die Überstunden werden nur für einen Bediensteten für nicht mehr als drei Tage hintereinander angeordnet;
+- i) bei der Auflösung des Dienstverhältnisses durch Entlassung oder Kündigung durch den Dienstgeber und bei der einverständlichen Auflösung des Dienstverhältnisses;
+- j) bei der Erstattung von Vorschlägen für die Auswahl von Bediensteten, die zu Mitgliedern der Dienstprüfungskommissionen bestellt werden sollen;
+- k) bei der Versetzung in den Ruhestand, es sei denn, die Versetzung ist gesetzlich vorgeschrieben;
+- l) bei der Untersagung einer Nebenbeschäftigung;
+- m) bei der Feststellung der Verpflichtung zum Ersatz von Übergenüssen und der Verpflichtung zum Schadenersatz.
+(2) Mit dem Dienststellenausschuß ist im Sinne des § 10 das Einvernehmen herzustellen:
+- a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
+- b) bei der Erstellung und Änderung des Dienstplanes und der Diensteinteilung, soweit sich diese über einen längeren Zeitraum bzw. auf mehrere Bedienstete bezieht;
+- c) bei der Urlaubseinteilung oder deren Abänderung;
+- d) bei der Einführung neuer Arbeitsmethoden.
+(3) Dem Dienststellenausschuß sind schriftlich mitzuteilen:
+- a) die Aufnahme, Dienstzuteilung und Versetzung sowie die Abberufung eines Bediensteten von seiner bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird;
+- b) die Absicht, im Sinne des § 6 Abs. 7 des Hochschulassistentengesetzes 1962, BGBl. Nr. 216, einem Weiterbestellungsantrag eines Universitätsassistenten, Vertragsassistenten oder eines Mitarbeiters im Lehrbetrieb an einer Universität nicht stattzugeben (einen Weiterbestellungsantrag eines Hochschulassistenten, Vertragsassistenten oder einer künstlerischen bzw. wissenschaftlichen Hilfskraft an einer Hochschule künstlerischer Richtung nicht zu befürworten) bzw. einen Antrag eines Universitäts- bzw. Hochschulassistenten auf Überleitung in ein dauerndes Dienstverhältnis gemäß § 10 des Hochschulassistentengesetzes 1962 abzulehnen;
+- c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
+- d) eine Unfallsanzeige;
+- e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
+- f) die gewährten Belohnungen, Vorschüsse und Aushilfen.
+Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vorher, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
+(4) Weiters obliegt es dem Dienststellenausschuß:
+- a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
+- b) sofern dies von einem Bediensteten für seine Person verlangt wird, diesen in Einzelpersonalangelegenheiten, und zwar auch in Fällen, in denen sich der Bedienstete nicht auf ein ihm aus dem Dienstverhältnis zustehendes Recht berufen kann, zu vertreten; die dienstrechtlichen Vorschriften über die Befugnis zur Disziplinarverteidigung bleiben unberührt;
+- c) an der Besichtigung von Dienststellen durch behördliche Organe, sofern diese nicht Kontrollen des Dienstbetriebes dient, teilzunehmen; die Dienststellenausschüsse sind von solchen Besichtigungen rechtzeitig in Kenntnis zu setzen;
+- d) in den Angelegenheiten der §§ 27 und 28 tätig zu werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12100061","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+§ 10. (1) Beabsichtigte Maßnahmen des Dienststellenleiters im Sinne des § 9 Abs. 1 sind dem Dienststellenausschuß spätestens zwei Wochen vor ihrer Durchführung nachweislich zur Kenntnis zu bringen.
+(2) Maßnahmen, hinsichtlich derer mit dem Dienststellenausschuß das Einvernehmen herzustellen ist (§ 9 Abs. 2), sind spätestens zwei Wochen vor ihrer beabsichtigten Durchführung dem Dienststellenausschuß nachweislich zur Kenntnis zu bringen. Das Einvernehmen ist hergestellt, wenn der Dienststellenausschuß zur geplanten Maßnahme die ausdrückliche Zustimmung gibt oder sich innerhalb einer Frist von zwei Wochen nach Mitteilung der geplanten Maßnahme nicht äußert. Der Dienststellenausschuß kann innerhalb der zweiwöchigen Frist Einwendungen erheben und allenfalls Gegenvorschläge machen. Die Einwendungen oder Gegenvorschläge sind zu begründen.
+(3) Die im zweiten und dritten Satz des Abs. 2 genannte Frist kann auf begründeten Antrag des Dienststellenausschusses angemessen verlängert werden. Bei Maßnahmen, die keinen Aufschub erleiden dürfen, kann eine kürzere Äußerungsfrist bestimmt werden. Auf Maßnahmen, die sofort getroffen werden müssen, insbesondere bei drohender Gefahr und in Katastrophenfällen, sowie bei Alarm- und Einsatzübungen sind die Bestimmungen der Abs. 1 und 2 nicht anzuwenden; der Dienststellenausschuß ist jedoch unverzüglich von der getroffenen Maßnahme zu verständigen.
+(4) Der Leiter der Dienststelle hat sich auf Verlangen des Dienststellenausschusses mit diesem über Anträge, Anregungen und Vorschläge dieses Ausschusses zu beraten; einem solchen Verlangen ist binnen zwei Wochen Rechnung zu tragen. Das Beratungsergebnis ist vom Dienststellenleiter in Form einer Niederschrift festzuhalten.
+(5) Kommt eine Verständigung im Sinne des § 9 Abs. 1 oder ein Einvernehmen im Sinne des § 9 Abs. 2 nicht zustande oder entspricht der Leiter der Dienststelle den schriftlichen Einwendungen des Dienststellenausschusses binnen zwei Wochen nicht im vollen Umfang, so hat er dies dem Dienststellenausschuß unter Angabe der Gründe ohne unnötigen Aufschub schriftlich bekanntzugeben. Dasselbe gilt, wenn der Leiter der Dienststelle glaubt, schriftlich eingebrachten Anträgen, Anregungen und Vorschlägen des Dienststellenausschusses (Abs. 4) nicht nachkommen zu können. Wenn es der Dienststellenausschuß in diesen Fällen innerhalb einer Frist von zwei Wochen verlangt, so ist die Angelegenheit im Dienstweg der sachlich zuständigen übergeordneten Dienststelle, bei der ein für die Angelegenheit zuständiger Fachausschuß errichtet ist, wenn eine solche Dienststelle nicht besteht, der Zentralstelle binnen zwei Wochen vorzulegen. Eine schriftliche Äußerung des Dienststellenausschusses ist in diesem Falle dem Vorlageakt anzuschließen. Auf Verlangen des Dienststellenausschusses haben Maßnahmen im Sinne des § 9 Abs. 1, ausgenommen die in lit. h, i, k und l genannten, hinsichtlich der der Dienststellenausschuß Einwendungen oder Gegenvorschläge vorgebracht hat, so lange zu unterbleiben, bis über diese Einwendungen oder Gegenvorschläge endgültig abgesprochen ist.
+(6) Der Leiter der übergeordneten Dienststelle hat, wenn er den Einwendungen oder Anträgen (Anregungen, Vorschlägen) nicht entspricht, binnen zwei Wochen Beratungen mit dem bei seiner Dienststelle gebildeten und für die Angelegenheit zuständigen Fachausschuß aufzunehmen. Das Ergebnis der Beratungen ist vom Leiter der Dienststelle schriftlich festzuhalten; eine Ausfertigung ist dem Fachausschuß ohne unnötigen Aufschub zuzustellen. Haben die Beratungen zu keinem Einvernehmen geführt, so ist die Angelegenheit binnen zwei Wochen der Zentralstelle vorzulegen, wenn dies der Fachausschuß binnen zwei Wochen nach Zustellung der schriftlichen Ausfertigung verlangt.
+(7) Wird zwischen den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstelle und dem zuständigen Zentralausschuß kein Einvernehmen erzielt, so entscheidet der zuständige Leiter der Zentralstelle ohne unnötigen Aufschub nach Beratung der Angelegenheit mit dem Zentralausschuß. Der Leiter der Zentralstelle hat, sofern es der Zentralausschuß verlangt, vor seiner Entscheidung ein Gutachten der Personalvertretungs-Aufsichtskommission (§§ 39 ff.) einzuholen. Langt dieses Gutachten nicht binnen vier Wochen ab dem Zeitpunkt seiner Anforderung beim Leiter der Zentralstelle ein, so ist dieser berechtigt, seine Entscheidung zu treffen, ohne das Gutachten abzuwarten.
+(8) Die Entscheidung des Leiters der Zentralstelle gemäß Abs. 7 hat nach dem Grundsatz zu erfolgen, daß durch die zu treffende Maßnahme soziale sowie dienstrechtliche Härten für die Bediensteten vermieden werden. Kann eine soziale oder dienstrechtliche Härte jedoch nicht gänzlich vermieden werden, ist so vorzugehen, daß nur eine möglichst geringe Zahl von Bediensteten hiedurch betroffen wird.
+(9) Maßnahmen nach § 9 Abs. 1 lit. i, die unter Verletzung der Bestimmungen dieses Bundesgesetzes getroffen wurden, sind aufgrund eines Antrages des betroffenen Bediensteten nach den für sein Dienstverhältnis geltenden Verfahrensvorschriften für rechtsunwirksam zu erklären, wenn der Antrag (die Klage) innerhalb von sechs Wochen gestellt (eingebracht) wird.
+
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12096245","since":"1971-08-06","amended_by":"BGBl. Nr. 284/1971"} -->
 
 Akteneinsicht
 § 10a. (1) Der Leiter der Dienststelle hat den Personalvertretern die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung im § 9 übertragenen Aufgaben erforderlich ist.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt darf nur mit Zustimmung des betroffenen Bediensteten erfolgen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12100313","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Fachausschüsse
+§ 11. (1) Am Sitze folgender Dienststellen sind Fachausschüsse zu errichten:
+- a) bei den Landesgendarmeriekommanden für die Bediensteten der Bundesgendarmerie;
+- b) bei der Bundespolizeidirektion Wien drei, und zwar je einer für die Bediensteten der Sicherheitswache, einer für die Bediensteten des Kriminaldienstes und einer für die sonstigen Bediensteten;
+- c) bei den Oberlandesgerichten für alle Bediensteten, ausgenommen für jene des Justizwachdienstes einschließlich des Dienstes der Jugenderzieher und der übrigen Bediensteten an Justizanstalten;
+- d) bei den Landesschulräten je drei, und zwar je einer für
+  - aa) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher;
+  - bb) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind;
+  - cc) die Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind;
+- e) bei den Landesarbeitsämtern;
+- f) beim Zentralarbeitsinspektorat;
+- g) beim Bundesministerium für Gesundheit und Umweltschutz für die Bediensteten der Untersuchungsanstalten der Bundesstaatlichen Sanitätsverwaltung;
+- h) bei den Finanzlandesdirektionen je zwei, und zwar einer für die Bediensteten des Zollwachdienstes und einer für die sonstigen Bediensteten;
+- i) beim Bundesministerium für Bauten und Technik zwei, und zwar je einer für
+  - aa) die Bediensteten der Bundesgebäudeverwaltung I, der Burghauptmannschaft und der Schloßverwaltungen samt Tiergarten;
+  - bb) die Bediensteten der Bundesgebäudeverwaltung II;
+- j) beim Bundesstrombauamt;
+- k) beim Bundesamt für Eich- und Vermessungswesen;
+- l) bei den Korpskommanden des Bundesheeres, und zwar je ein Fachausschuß für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten;
+- m) beim Kommando der Fliegerdivision;
+- n) beim Heeres-Materialamt;
+- o) beim Militärkommando Wien.
+(2) Der Fachausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuß für einzelne Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmergruppen angehören, für die der Fachausschuß errichtet ist.
+(3) Sind zur Wahl des Fachausschusses weniger als 500 Bedienstete wahlberechtigt, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 wahlberechtigte Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 finden sinngemäße Anwendung.
+(4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12099008","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
@@ -83,6 +187,31 @@ Akteneinsicht
 - c) den Fachwahlausschuß zu bestellen (§ 17 Abs. 2);
 - d) in den Fällen der §§ 27 und 28 mitzuwirken.
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12100062","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Zentralausschüsse
+§ 13. (1) Am Sitze der Zentralstellen sind folgende Zentralausschüsse zu errichten:
+- a) beim Bundeskanzleramt einer;
+- b) beim Bundesministerium für Inneres vier, und zwar je einer für die Bediensteten, die bei einer Dienststelle der Bundesgendarmerie verwendet werden (Bedienstete der Bundesgendarmerie), einer für die Bediensteten der Sicherheitswache, einer für die Bediensteten des Kriminaldienstes und einer für die sonstigen Bediensteten;
+- c) beim Bundesministerium für Justiz drei, und zwar je einer für
+  - aa) die Staatsanwälte
+  - bb) die Bediensteten des Justizwachdienstes einschließlich des Dienstes der Erzieher an Justizanstalten sowie der Bewährungshilfe und der übrigen Bediensteten an Justizanstalten
+  - cc) die sonstigen Bediensteten;
+- d) beim Bundesministerium für Unterricht und Kunst drei, und zwar je einer für
+  - aa) die Bundeslehrer an allgemeinbildenden Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind;
+  - bb) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Akademien und Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind;
+  - cc) die beim Bundesministerium für Unterricht und Kunst und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher;
+- e) beim Bundesministerium für soziale Verwaltung zwei, und zwar einer für die Bediensteten der Arbeitsämter und einer für die sonstigen Bediensteten dieses Ressorts;
+- f) beim Bundesministerium für Finanzen zwei, und zwar einer für die Bediensteten des Zollwachdienstes und einer für die sonstigen Bediensteten;
+- g) beim Bundesministerium für Verkehr zwei, und zwar einer für die Bediensteten des Bundesamtes für Zivilluftfahrt und einer für die sonstigen Bediensteten dieses Ressorts;
+- h) beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar einer für die Hochschullehrer und einer für die sonstigen Bediensteten;
+- i) bei den übrigen Bundesministerien je einer.
+(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
+(3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
+(4) Sind zur Wahl des Zentralausschusses weniger als 2000 Bedienstete wahlberechtigt, so besteht der Zentralausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4000 wahlberechtigten Bediensteten für je 1000 wahlberechtigte Bedienstete und ab 4000 wahlberechtigten Bediensteten für je 2000 wahlberechtigte Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 finden sinngemäße Anwendung.
+(5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12099009","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
@@ -162,6 +291,24 @@ Durchführung der Wahl der Personalvertreter
 (15) Die Dienststellenwahlausschüsse haben den Leitern der Dienststellen, bei denen sie gebildet sind, das Ergebnis der Wahlen in den Dienststellen-, Fach- und Zentralausschuß bekanntzugeben. Die Dienststellenleiter haben die Wahlergebnisse öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen.
 (16) Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung zu erlassen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12100063","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Ruhen und Erlöschen der Mitgliedschaft zum
+Dienststellen(Fach-, Zentral)ausschuß
+§ 21. (1) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß ruht während der Zeit der Ausübung einer der im § 15 Abs. 6 lit. a und b genannten Funktionen sowie während der Zeit einer länger als drei Monate dauernden Zuteilung zu einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem der Bedienstete angehört.
+(2) Während der Dauer einer Dienstenthebung (Suspendierung), eines strafgerichtlichen Verfahrens oder eines Disziplinarverfahrens darf das Mitglied eines Dienststellen(Fach-, Zentral)ausschusses seine Funktion nur dann ausüben, wenn es der Ausschuß, dem das Mitglied angehört, einstimmig beschließt; sonst ruht seine Funktion.
+(3) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß erlischt:
+- a) sofern nicht Abs. 1 Anwendung findet, durch Eintritt oder Bekanntwerden eines Umstandes, der die Wählbarkeit zum Mitglied eines Dienststellen(Fach-, Zentral)ausschusses ausschließt;
+- b) durch Verzicht;
+- c) im Falle des § 22 Abs. 3 dritter Satz;
+- d) durch Ernennung auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem der Bedienstete angehört, sowie durch Versetzung zu einer solchen Dienststelle;
+- e) durch Beendigung des Dienstverhältnisses;
+- f) durch Mandatsaberkennung gemäß § 26 Abs. 4.
+(4) Erlischt die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß, so tritt an die Stelle des ausscheidenden Mitgliedes ein nichtgewählter Kandidat des Wahlvorschlages, der das ausscheidende Mitglied enthielt. Die Auswahl aus der Liste der nichtgewählten Kandidaten (Ersatzmänner) haben die verbleibenden gewählten Kandidaten des gleichen Wahlvorschlages durch Mehrheitsbeschluß zu treffen. Wird innerhalb von zwei Wochen eine solche Auswahl nicht getroffen, so tritt an die Stelle des ausscheidenden Mitgliedes der nach der Reihenfolge nächste nichtberufene Kandidat jenes Wahlvorschlages, der das ausscheidende Mitglied enthielt. Lehnt in diesem Falle ein Ersatzmann die Berufung zum Mitglied des Dienststellen(Fach-, Zentral)ausschusses ab, so bleibt er dennoch in der Reihe auf der Liste der Ersatzmänner.
+(5) Die Bestimmungen des Abs. 4 gelten sinngemäß auch für die Dauer des Ruhens der Mitgliedschaft (Abs. 1 und 2). Fällt der Grund des Ruhens der Mitgliedschaft weg, so tritt der Ersatzmann wieder an seine ursprüngliche Stelle auf der Liste der Ersatzmänner.
+(6) Über das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuß entscheidet im Streitfalle der Zentralwahlausschuß auf Antrag des betroffenen Personalvertreters oder des Ausschusses, dem dieser Personalvertreter angehört. Kommt ein Antrag dieses Ausschusses nicht zustande, so ist jedes Mitglied dieses Ausschusses berechtigt, den Antrag an den Zentralwahlausschuß zu stellen. In dem auf Grund eines solchen Antrages einzuleitenden Verfahren sind die Bestimmungen des AVG 1950 anzuwenden. Die Entscheidung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12097660","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
 
@@ -207,6 +354,16 @@ Dienststellen(Fach-, Zentral)ausschusses
 <!-- {"label":"§ 24b","id":"NOR12099013","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
 
 § 24b. Ist in einer Dienststelle, bei der bisher Vertrauenspersonen gewählt wurden, nunmehr gemäß § 8 Abs. 1 ein Dienststellenausschuß zu wählen, so sind die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle wahrzunehmen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12100064","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+Rechte und Pflichten der Personalvertreter
+§ 25. (1) Die Personalvertreter sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden. Die Leiter der Dienststellen dürfen die Personalvertreter in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Die Personalvertreter dagegen haben ihre Tätigkeit möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben. Der Personalvertreter darf, solange die Dienststelle, der er angehört, insbesondere bei drohender Gefahr oder in Katastrophenfällen, Sofortmaßnahmen durchzuführen hat, seine Funktion nur insoweit ausüben, als er dadurch an der Erfüllung seiner Dienstpflichten nicht beeinträchtigt wird. Das gleiche gilt für Personalvertreter, die einer Dienststelle angehören, die an einer Einsatz- oder Alarmübung des Bundesheeres teilnimmt.
+(2) Die Tätigkeit als Personalvertreter ist ein unbesoldetes Ehrenamt, das, soweit im folgenden nichts anderes bestimmt wird, neben den Berufspflichten auszuüben ist; dabei ist jedoch auf die zusätzliche Belastung aus der Tätigkeit als Personalvertreter Rücksicht zu nehmen. Aus seiner Tätigkeit als Personalvertreter darf einem Bediensteten bei der Leistungsfeststellung und der dienstlichen Laufbahn kein Nachteil erwachsen.
+(3) Die Bestimmungen der Abs. 1 und 2 finden auf die Mitglieder der Wahlausschüsse sinngemäße Anwendung.
+(4) Den Personalvertretern, den Mitgliedern der Wahlausschüsse und den nach § 22 Abs. 6 beigezogenen Bediensteten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Auf Antrag des Zentralausschusses sind von der zuständigen Zentralstelle im Bereich eines jeden Zentralausschusses jedenfalls ein Bediensteter, bei mehr als 700 wahlberechtigten Bediensteten zwei, bei mehr als 3000 wahlberechtigten Bediensteten drei und für je weitere 3000 wahlberechtigte Bedienstete ein weiterer Personalvertreter unter Fortzahlung der laufenden Bezüge, mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren, vom Dienst freizustellen.
+(5) Durch Verordnung kann bestimmt werden, daß über die im Abs. 4 genannten Zahlen hinaus Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme von Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienste freizustellen sind, wenn dies auf Grund des besonderen Arbeitsanfalles und der dadurch entstehenden besonderen Arbeitsbelastung der Personalvertreter notwendig ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12097661","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
@@ -329,6 +486,15 @@ Bedienstete
 (6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundeskanzler namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
 (7) Die Mitglieder der Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12100065","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+§ 40. (1) Zu Mitgliedern der Kommission dürfen Beamte, gegen die ein Disziplinarverfahren anhängig ist, zu nichtrichterlichen Mitgliedern außerdem Bedienstete, die in den Zentralausschuß nicht wählbar sind (§ 15 Abs. 5 und 6 in Verbindung mit § 13 Abs. 5), nicht bestellt werden.
+(2) Die Mitgliedschaft zur Kommission ruht mit der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, der Suspendierung vom Dienst (Enthebung), der Außerdienststellung und der Erteilung eines Urlaubes von mehr als drei Monaten.
+(3) Die Mitgliedschaft zur Kommission endet mit Ablauf der Bestellungsdauer, mit der Beendigung des Dienstverhältnisses, der rechtskräftigen Verhängung einer Disziplinarstrafe, der Versetzung ins Ausland, der Versetzung in den zeitlichen oder dauernden Ruhestand sowie dem Übertritt in den dauernden Ruhestand. Der Richter verliert außerdem seine Mitgliedschaft zur Kommission, wenn er seine Eigenschaft als Richter, das nichtrichterliche Mitglied außerdem, wenn es seine Wählbarkeit zum Zentralausschuß verliert.
+(4) Der Bundespräsident hat ein Mitglied der Kommission zu entheben, wenn es darum ansucht, aus gesundheitlichen Gründen sein Amt nicht mehr ausüben kann oder die ihm auf Grund dieses Bundesgesetzes obliegenden Amtspflichten verletzt.
+(5) Scheiden Mitglieder der Kommission während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Kommissionsmitglieder zu bestellen.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12097666","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
 
@@ -377,6 +543,13 @@ Sonderbestimmungen für Landeslehrer
 - f) die Leiter von Schulen in die Zentralausschüsse, die Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
 - g) Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuß, die Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuß wahlberechtigt sind;
 - h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12100066","since":"1983-03-05","amended_by":"BGBl. Nr. 138/1983"} -->
+
+ABSCHNITT VI
+Schlußbestimmungen
+§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, findet § 47 des Wehrgesetzes 1978, BGBl. Nr. 150, keine Anwendung. Die Mitwirkung im Ordnungsstraf- und Disziplinarverfahren im Sinne des § 7 des Heeresdisziplinargesetzes, BGBl. Nr. 151/1956, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095288","since":"1967-04-14"} -->
