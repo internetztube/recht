@@ -83,14 +83,6 @@ Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebü
 - c) als Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers,
 ist der Bezug des Mitgliedes des Landtages einschließlich einer allfälligen Amtszulage nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis c genannten Beträge hinter jenem Betrag zurückbleibt, der 112,5 v.H. des jeweiligen Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen, entspricht. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen. Werden die in lit. a bis c genannten Beträge für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
 
-## § 9
-<!-- {"label":"§ 9","id":"LBG40012483","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
-
-**§ 9**
-(1) Die Mitglieder der Landesregierung - mit Ausnahme des Landeshauptmannes - haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten. Der monatliche Pensionsbeitrag beträgt 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 verringerten Bezuges und der Sonderzahlungen.
-(2) Auf Antrag eines ehemaligen Mitgliedes der Landesregierung, das keinen Anspruch auf Ruhebezug erlangt hat, hat das Land Burgenland die gemäß Abs. 1 geleisteten Pensionsbeiträge, soferne nicht § 11 Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, Anwendung findet, diesem Mitglied zu überweisen. Den Hinterbliebenen eines ehemaligen Mitgliedes der Landesregierung gebührt auf Antrag und unter sinngemäßer Anwendung des § 42 Abs. 1 und 2 des Pensionsgesetzes 1965 dieser Überweisungsbetrag, wenn dieses Mitglied am Sterbetag Anspruch darauf gehabt hätte.
-(3) Zeiträume der früheren Funktionsausübung als Mitglied der Landesregierung, für die Beiträge gemäß Abs. 2 oder gemäß § 11 Unvereinbarkeitsgesetz 1983 überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied der Landesregierung nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom ehemaligen Mitglied der Landesregierung rückerstattet werden.
-
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12004503","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
 
