@@ -115,13 +115,14 @@ Entfall des Prüfungsteiles Unternehmerprüfung
 (5) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er einen Fachhochschul-Studiengang erfolgreich abgeschlossen hat, in dem Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12081241","since":"1993-07-10"} -->
+<!-- {"label":"§ 9","id":"NOR40025194","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
 Schlußbestimmung
 § 9. (1) § 3 tritt mit 1. August 1994 in Kraft. Bis zum Ablauf des 31. Juli 1994 gilt für die Abwicklung der Unternehmerprüfung und des Prüfungsteiles Unternehmerprüfung § 3 der Allgemeinen Meisterprüfungsordnung, BGBl. Nr. 356/1979. Als Prüfungsstoff des schriftlichen und mündlichen Teils der Unternehmerprüfung und des Prüfungsteiles Unternehmerprüfung gilt der im § 3 der Allgemeinen Meisterprüfungsordnung, BGBl. Nr. 356/1979, festgelegte Prüfungsstoff des kaufmännisch-rechtskundlichen Teils der Meisterprüfung.
 (2) Wiederholungsprüfungen nach einer nicht bestandenen
 Unternehmerprüfung oder nach einem nicht bestandenen Prüfungsteil
 Unternehmerprüfung oder einem nicht bestandenen kaufmännischrechtskundlichen Teil einer Meisterprüfung dürfen bis zum Ablauf des 30. Juni 1995 über den im Abs. 1 genannten Prüfungsstoff abgelegt werden, sofern der nicht bestandenen Prüfung oder dem nicht bestandenen Prüfungsteil der im Abs. 1 genannte Prüfungsstoff zugrunde lag.
+(3) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12081242","since":"1993-07-10"} -->
