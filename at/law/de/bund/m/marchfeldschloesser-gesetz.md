@@ -91,3 +91,9 @@ Aufsichtsrat
 
 **Steuerbefreiungen**
 § 12. Für die im Zusammenhang mit der Errichtung der Gesellschaft stehenden Vorgänge gelten die steuerlichen Sonderregelungen für die Ausgliederung von Aufgaben der Gebietskörperschaften gemäß Art. 34 des Budgetbegleitgesetzes 2001, BGBl. I Nr. 142/2000, in der Fassung BGBl. I Nr. 144/2001.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40043991","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**In-Kraft-Treten**
+§ 13. § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 24. Mai 2002 in Kraft.
