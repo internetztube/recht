@@ -1555,8 +1555,9 @@ und unvollständiges.
 ## § 364
 <!-- {"label":"§ 364","id":"NOR40045307","since":"2004-07-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-§364. (1) Ueberhaupt findet die Ausübung des Eigenthumsrechtes nur in so fern Statt, als dadurch weder in die Rechte eines Dritten ein Eingriff geschieht, noch die in den Gesetzen zur Erhaltung und Beförderung des allgemeinen Wohles vorgeschriebenen Einschränkungen übertreten werden.
+§ 364. (1) Ueberhaupt findet die Ausübung des Eigenthumsrechtes nur in so fern Statt, als dadurch weder in die Rechte eines Dritten ein Eingriff geschieht, noch die in den Gesetzen zur Erhaltung und Beförderung des allgemeinen Wohles vorgeschriebenen Einschränkungen übertreten werden. Im Besonderen haben die Eigentümer benachbarter Grundstücke bei der Ausübung ihrer Rechte aufeinander Rücksicht zu nehmen.
 (2) Der Eigentümer eines Grundstückes kann dem Nachbarn die von dessen Grund ausgehenden Einwirkungen durch Abwässer, Rauch, Gase, Wärme, Geruch, Geräusch, Erschütterung und ähnliche insoweit untersagen, als sie das nach den örtlichen Verhältnissen gewöhnliche Maß überschreiten und die ortsübliche Benutzung des Grundstückes wesentlich beeinträchtigen. Unmittelbare Zuleitung ist ohne besonderen Rechtstitel unter allen Umständen unzulässig.
+(3) Ebenso kann der Grundstückseigentümer einem Nachbarn die von dessen Bäumen oder anderen Pflanzen ausgehenden Einwirkungen durch den Entzug von Licht oder Luft insoweit untersagen, als diese das Maß des Abs. 2 überschreiten und zu einer unzumutbaren Beeinträchtigung der Benutzung des Grundstücks führen. Bundes- und landesgesetzliche Regelungen über den Schutz von oder vor Bäumen und anderen Pflanzen, insbesondere über den Wald-, Flur-, Feld-, Ortsbild-, Natur- und Baumschutz, bleiben unberührt.
 
 ## § 364a
 <!-- {"label":"§ 364a","id":"NOR12018091","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -1906,7 +1907,8 @@ und unvollständiges.
 ## § 422
 <!-- {"label":"§ 422","id":"NOR40045308","since":"2004-07-01","amended_by":"BGBl. I Nr. 91/2003"} -->
 
-§422. Jeder Grundeigenthümer kann die Wurzeln eines fremden Baumes aus seinem Boden reißen, und die über seinem Luftraume hängenden Aeste abschneiden oder sonst benützen.
+§ 422. (1) Jeder Eigentümer kann die in seinen Grund eindringenden Wurzeln eines fremden Baumes oder einer anderen fremden Pflanze aus seinem Boden entfernen und die über seinem Luftraum hängenden Äste abschneiden oder sonst benützen. Dabei hat er aber fachgerecht vorzugehen und die Pflanze möglichst zu schonen. Bundes- und landesgesetzliche Regelungen über den Schutz von oder vor Bäumen und anderen Pflanzen, insbesondere über den Wald-, Flur-, Feld-, Ortsbild-, Natur- und Baumschutz, bleiben unberührt.
+(2) Die für die Entfernung der Wurzeln oder das Abschneiden der Äste notwendigen Kosten hat der beeinträchtigte Grundeigentümer zu tragen. Sofern diesem aber durch die Wurzeln oder Äste ein Schaden entstanden ist oder offenbar droht, hat der Eigentümer des Baumes oder der Pflanze die Hälfte der notwendigen Kosten zu ersetzen.
 
 ## § 423
 <!-- {"label":"§ 423","id":"NOR12018150","since":"1812-01-01"} -->
