@@ -37,7 +37,7 @@ Inhalt und Umfang der Berufsreifeprüfung
 (2) Die Prüfung gemäß Abs. 1 Z 4 entfällt für Personen, die eine Meisterprüfung oder die Abschlußprüfung einer Werkmeisterschule erfolgreich abgelegt haben oder eine mindestens dreijährige Ausbildung an einer Fachakademie, die bei einer Einrichtung einer Körperschaft des öffentlichen Rechts geführt wird, erfolgreich abgeschlossen haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12127300","since":"1997-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12127787","since":"1998-01-01","amended_by":"BGBl. I Nr. 21/1998"} -->
 
 **Zulassung zur Berufsreifeprüfung**
 § 4. (1) Das Ansuchen um Zulassung zur Berufsreifeprüfung ist bei einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schule einzubringen, vor deren Prüfungskommission der Prüfungskandidat die Berufsreifeprüfung abzulegen wünscht. An der Schule müssen die für die abzulegenden Teilprüfungen erforderlichen Fachprüfer zur Verfügung stehen.
@@ -48,7 +48,7 @@ Inhalt und Umfang der Berufsreifeprüfung
 - 4. Angaben zur Teilprüfung aus dem Fachbereich (§ 3 Abs. 1 Z 4),
 - 5. gegebenenfalls den Antrag auf Anerkennung von Prüfungen gemäß § 8 sowie
 - 6. den beabsichtigten Zeitpunkt der Ablegung der Berufsreifeprüfung (der Teilprüfungen).
-(3) Der Prüfungskandidat darf zur ersten Teilprüfung nicht vor Vollendung des 17. Lebensjahres und zur letzten Teilprüfung nicht vor Vollendung des 19. Lebensjahres antreten.
+(3) Der Prüfungskandidat darf zur ersten Teilprüfung nicht vor Vollendung des 17. Lebensjahres und zur letzten Teilprüfung nicht vor Vollendung des 19. Lebensjahres antreten. Abweichend von § 1 Abs. 1 darf zu einer Teilprüfung bereits vor erfolgreichem Abschluß der in § 1 Abs. 1 genannten Ausbildung angetreten werden.
 (4) Über die Zulassung hat der Vorsitzende der Prüfungskommission zu entscheiden.
 
 ## § 5
