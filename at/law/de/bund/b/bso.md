@@ -184,6 +184,12 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 (2) Abs. 1 gilt nicht für Fahrzeuge und schwimmende Anlagen, die sich an einem behördlich zugelassenen Liegeplatz befinden oder die unmittelbar oder mittelbar am Ufer festgemacht sind.
 (3) Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schiffahrt gefährden können, müssen außer dem nach Abs. 1 vorgeschriebenen Licht mindestens 1m unter diesem ein zweites, von allen Seiten sichtbares weißes gewöhnliches Licht führen. Soweit es die Sicherheit der Schiffahrt erfordert, sind außerdem die Verankerungen einzeln mit weißen Lichtern zu kennzeichnen.
 
+## § 309
+<!-- {"label":"§ 309","id":"NOR40057068","since":"1990-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Tagbezeichnung der Vorrangfahrzeuge während der Fahrt**
+§ 3.09. Vorrangfahrzeuge müssen bei Tag einen grünen Ball führen.
+
 ## § 311
 <!-- {"label":"§ 311","id":"NOR40057070","since":"1976-04-01"} -->
 
