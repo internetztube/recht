@@ -13,10 +13,13 @@ language_status: "official"
 # Sperrgebiet Großmittel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12065487","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40005469","since":"2000-05-01","amended_by":"BGBl. II Nr. 91/2000"} -->
 
-§ 1. (1) Der im Bereich der Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf gelegene Übungsplatz Großmittel wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.
-(2) Die Grenzen dieses Sperrgebietes sind in einem Ausschnitt der Österreichischen Karte im Maßstab 1 : 25 000 (ÖK 25 V), Blatt Nr. 76 Wiener Neustadt und Nr. 77 Eisenstadt, sowie in sieben Katasterplänen, Blatt Nr. 1 bis 4 jeweils im Maßstab 1 : 5 000 und Blatt Nr. 5 bis 7 jeweils im Maßstab 1 : 1 000 bzw. 1 : 2 000, durch eine rote Linie gekennzeichnet.
+§1. (1) Der im Bereich der Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf gelegene Übungsplatz Großmittel wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.
+(2) Die Grenzen dieses Sperrgebietes sind durch eine rote Linie gekennzeichnet
+- 1. in einem Ausschnitt der Österreichischen Karte im Maßstab 1 : 25000 (ÖK 25 V), Blatt Nr.76 Wiener Neustadt und Nr.77 Eisenstadt,
+- 2. in sieben Katasterplänen, Blatt Nr.1 bis 4 jeweils im Maßstab 1 : 5000 und Blatt Nr.5 bis 7 jeweils im Maßstab 1 : 1000 bzw. 1 : 2000, und
+- 3. in einem Zusatzblatt (bestehend aus Ausschnitten der Österreichischen Karte im Maßstab 1 : 25000, der Blätter Nr.1 und 4 sowie des Blattes 5, Detail A).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12065488","since":"1997-01-01"} -->
