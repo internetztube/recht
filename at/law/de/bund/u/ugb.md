@@ -249,11 +249,6 @@ Firmenbuch.
 
 § 35. Die Mitglieder des Vorstandes und die Liquidatoren einer juristischen Person haben ihre Unterschrift zur Aufbewahrung bei dem Gerichte zu zeichnen.
 
-## § 36
-<!-- {"label":"§ 36","id":"NOR12021570","since":"1991-01-01"} -->
-
-§ 36. (Anm.: Aufgehoben durch Art. II Z 12 BGBl. Nr. 10/1991)
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12021571","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 

@@ -297,18 +297,6 @@ Allgemeines
 (3) Verpflichtungen aus Vereinbarungen über Sacheinlagen und Sachübernahmen können nicht übernommen werden.
 (4) Anteilsrechte dürfen vor der Eintragung der Gesellschaft nicht übertragen, Aktien oder Zwischenscheine dürfen vorher nicht ausgegeben werden. Die vorher ausgegebenen Aktien oder Zwischenscheine sind nichtig; für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR12027281","since":"1991-01-01"} -->
-
-§ 35. Errichtung einer Zweigniederlassung
-(Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. III Z 4.)
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12027282","since":"1991-01-01"} -->
-
-§ 36. Behandlung bestehender Zweigniederlassungen
-(Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. III Z 4.)
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12027283","since":"1991-01-01"} -->
 
@@ -317,12 +305,6 @@ Allgemeines
 (2) Bei der Anmeldung ist das Bestehen der Aktiengesellschaft als solcher und, wenn der Gegenstand des Unternehmens oder die Ausübung einer Erwerbstätigkeit im Inland der behördlichen Genehmigung bedarf, auch diese nachzuweisen. In die Anmeldung sind die in § 10 Abs. 3 und 4, §§ 17, 18 zweiter Satz vorgesehenen Festsetzungen sowie die Tätigkeit der Zweigniederlassung, das Register der Gesellschaft und die Nummer der Eintragung in dieses Register aufzunehmen. Der Anmeldung ist die für den Sitz der Gesellschaft ergangene gerichtliche Veröffentlichung beizufügen.
 (3) Die Eintragung hat die Angaben nach § 32 sowie den Ort und die für Zustellungen maßgebliche Geschäftsanschrift der Zweigniederlassung zu enthalten; ist der Firma für die Zweigniederlassung ein Zusatz beigefügt, so ist auch dieser einzutragen.
 (4) Im übrigen gelten für die Anmeldungen Zeichnungen und Eintragungen sinngemäß die Vorschriften für Niederlassungen am Sitz der Gesellschaft.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12027284","since":"1991-01-01"} -->
-
-§ 38. Sitzverlegung
-(Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. III Z 6.)
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12027285","since":"1966-01-01"} -->
