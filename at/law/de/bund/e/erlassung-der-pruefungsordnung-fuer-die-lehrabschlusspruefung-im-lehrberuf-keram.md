@@ -73,6 +73,13 @@ Werkzeuge und Spritzapparate.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12071123","since":"1976-07-21","amended_by":"BGBl. Nr. 355/1976"} -->
+
+**Zusatzprüfung**
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Glasmaler oder Porzellanmaler kann eine Zusatzprüfung im Lehrberuf Kerammaler abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
+(2) Für die Zusatzprüfung gilt § 2 sinngemäß.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12069907","since":"1975-01-01"} -->
 

@@ -70,3 +70,17 @@ Kellerwirtschaft.
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12071118","since":"1976-07-21","amended_by":"BGBl. Nr. 355/1976"} -->
+
+**Zusatzprüfung**
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Brauer und Mälzer kann eine Zusatzprüfung im Lehrberuf Destillateur abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
+(2) Für die Zusatzprüfung gilt § 2 sinngemäß.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12071119","since":"1976-07-21","amended_by":"BGBl. Nr. 355/1976"} -->
+
+**Schlußbestimmungen**
+§ 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Destillateur ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
+(2) Diese Verordnung tritt mit 1. Jänner 1975 in Kraft.
