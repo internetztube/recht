@@ -267,6 +267,11 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 § 38. (1) Wer Geburtenbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5000 S zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
+## § 39b
+<!-- {"label":"§ 39b","id":"NOR12095435","since":"1987-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
+
+§ 39b. Der Aufwand für die Förderung der Familienberatungsstellen nach dem Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
 
