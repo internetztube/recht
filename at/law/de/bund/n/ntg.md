@@ -34,13 +34,13 @@ language_status: "official"
 (2) Für Tätigkeiten die der Notar in der Zeit von 18 Uhr bis 8 Uhr oder an Samstagen, Sonntagen oder gesetzlichen Feiertagen aus gerechtfertigten Gründen vornehmen muß oder auf Verlangen der Partei vornimmt, erhöht sich die tarifmäßige Wert- oder Zeitgebühr um die Hälfte.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40220771","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 4","id":"NOR40220772","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Ermäßigung der tarifmäßigen Gebühr**
 § 4. Die tarifmäßige Wertgebühr ermäßigt sich auf die Hälfte, wenn der Notar
 - 1. zur Errichtung eines Notariatsaktes einen ihm von der Partei beigestellten endgültigen schriftlichen Entwurf verwenden kann, der, abgesehen von den durch die Notariatsform bedingten Zusätzen, keine Änderung oder Ergänzung erfordert,
 - 2. eine Privaturkunde über ein unter die §§ 18 bis 20 und 22 fallendes Geschäft nach § 54 Notariatsordnung bekräftigt, auch wenn die Errichtung des Notariatsaktes oder die Bekräftigung der Privaturkunde nur vorgenommen worden ist, um einen Anspruch vollstreckbar zu machen, oder
-- 3. für die Verfassung einer Urkunde ein von einer Gebietskörperschaft oder einer unter öffentlicher Aufsicht stehenden Bank oder Versicherungsunternehmung zur Verfügung gestelltes Formblatt ohne wesentliche Änderung oder Ergänzung verwenden kann.
+- 3. für die Verfassung einer Urkunde ein von einer Gebietskörperschaft oder einer unter öffentlicher Aufsicht stehendem Kreditinstitut oder Versicherungsunternehmung zur Verfügung gestelltes Formblatt ohne wesentliche Änderung oder Ergänzung verwenden kann.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12029171","since":"1974-01-01"} -->
