@@ -18,11 +18,126 @@ language_status: "official"
 Österreichisches Filminstitut
 § 1. Zum Zweck der umfassenden Förderung des österreichischen Filmwesens nach kulturellen und wirtschaftlichen Aspekten sowie zur Weiterentwicklung der Filmkultur in Österreich wird das Österreichische Filminstitut (ehemals Österreichischer Filmförderungsfonds) - im folgenden kurz Filminstitut genannt - eingerichtet. Es ist eine Juristische Person des öffentlichen Rechts und hat seinen Sitz in Wien. Das Geschäftsjahr des Filminstitutes ist das Kalenderjahr.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12120653","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Ziele, Förderungsgegenstand
+§ 2. (1) Ziel der Filmförderung ist es,
+- a) die Herstellung, die Verbreitung und Verwertung österreichischer Filme zu unterstützen, die geeignet sind, entsprechende Publikumsakzeptanz und/oder internationale Anerkennung zu erreichen und dadurch die Wirtschaftlichkeit und die Qualität des österreichischen Filmschaffens zu steigern,
+- b) die kulturellen, wirtschaftlichen und internationalen Belange des österreichischen Filmschaffens zu unterstützen,
+- c) die wirtschaftliche Leistungsfähigkeit des österreichischen Filmschaffens zu stärken,
+- d) die Zusammenarbeit zwischen Film und Fernsehen zu fördern,
+- e) fachlich-organisatorische Hilfestellung zu gewähren,
+- f) an der Harmonisierung von Filmförderungsmaßnahmen von Bund und Ländern mitzuwirken.
+(2) Aufgabe des Filminstitutes ist es, durch geeignete Maßnahmen die in Abs. 1 genannten Ziele nach Maßgabe der vorhandenen Mittel, insbesondere durch die Gewährung von finanziellen Förderungen oder fachlich-organisatorische Hilfestellungen, zu verwirklichen. Zu diesem Zweck fördert das Filminstitut insbesondere die Herstellung von Filmen sowohl nach dem Projektprinzip als auch nach dem Erfolgsprinzip (Referenzfilmförderung). Darüber hinaus kann das Filminstitut auch an filmfördernden Maßnahmen Dritter mitwirken, sofern dafür keine Geldmittel des Filminstitutes verwendet werden.
+(3) Für die Herstellungsförderung nach dem Projektprinzip sind Vorhaben auszuwählen, die einen künstlerischen und/oder wirtschaftlichen Erfolg erwarten lassen oder den Zielsetzungen der Nachwuchsförderung entsprechen. Durch die Nachwuchsförderung soll der Einstieg in das professionelle Filmschaffen erleichtert werden.
+(4) Voraussetzung für die Herstellungsförderung nach dem Erfolgsprinzip (Referenzfilmförderung) ist, daß der Förderungswerber einen künstlerisch und/oder wirtschaftlich erfolgreichen Referenzfilm vorweisen kann. Als künstlerisch erfolgreich gilt ein Film, der von einem in den Förderungsrichtlinien (§ 14) festzulegenden internationalen Filmfestival zur Teilnahme ausgewählt oder ausgezeichnet wurde. Als wirtschaftlich erfolgreich gilt ein Film, der die in den Förderungsrichtlinien (§ 14) festzulegende Besucherzahlen in österreichischen Kinos erreicht hat.
+(5) Gegenstand der Förderung sind insbesondere:
+- a) die Konzept- und Drehbucherstellung;
+- b) die Projektentwicklung;
+- c) in Eigenverantwortung von österreichischen Filmherstellern produzierte österreichische Filme und österreichisch ausländische Gemeinschaftsproduktionen;
+- d) der Verleih und der Vertrieb;
+- e) die berufliche Weiterbildung von im Filmwesen künstlerisch, technisch oder kaufmännisch tätigen Personen;
+- f) Vorhaben zur Strukturverbesserung des österreichischen Filmwesens.
+(6) Das Filminstitut hat seine Aufgaben nach den Grundsätzen der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit zu erfüllen.
+(7) Ein Rechtsanspruch auf Förderung besteht nicht. Das Filminstitut hat die Gewährung von Förderungen von Auflagen und fachlichen Voraussetzungen abhängig zu machen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12120654","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+**Mittel des Filminstituts, Jahresvoranschlag**
+§ 3. (1) Zur Durchführung seiner Aufgaben verfügt das Filminstitut über folgende Mittel:
+- a) Zuwendungen des Bundes nach Maßgabe des jährlichen Bundesfinanzgesetzes;
+- b) Rückflüsse aus den gewährten Förderungsdarlehen und bedingt rückzahlbaren Zuschüssen;
+- c) sonstige Rückzahlungen, Zuwendungen und sonstige Erträge.
+(2) Im Jahresvoranschlag sind Förderungsmittel für die Förderung von Nachwuchsfilmen angemessen vorzusehen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12120655","since":"1993-03-17","amended_by":"BGBl. Nr. 187/1993"} -->
 
 Organe des Filminstitutes
 § 4. Die Organe des Filminstitutes sind das Kuratorium (§ 5), die Auswahlkommission (§ 6) und der Direktor (§ 7).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12120656","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Kuratorium
+§ 5. (1) Das Kuratorium besteht aus
+- a) je einem Vertreter des Bundeskanzleramtes, des Bundesministeriums für wirtschaftliche Angelegenheiten, des Bundesministeriums für Finanzen sowie der Finanzprokuratur,
+- b) je einem Vertreter der Gewerkschaft Kunst, Medien, Freie Berufe und der Wirtschaftskammer Österreich, Fachverband der Audiovisions- und Filmindustrie,
+- c) fünf fachkundigen Vertretern des österreichischen Filmwesens,
+- d) je einem Vertreter jener Rechtsträger, die dem Filminstitut für ein Geschäftsjahr einen Geldbetrag in der Höhe von mindestens 10 vH der Mittel gemäß § 3 Abs. 1 lit. a unbedingt und unwiderruflich für Zwecke der Filmförderung zur Verfügung stellen, sofern diese Rechtsträger einen Vertreter entsenden.
+(2) Die in Abs. 1 lit. a genannten Mitglieder sind vom Bundeskanzler bzw. von den zuständigen Bundesministern zu entsenden. Die in Abs. 1 lit. b und c bezeichneten Vertreter sind vom Bundeskanzler zu ernennen; und zwar die in Abs. 1 lit. b angeführten Vertreter auf Vorschlag der in diesen Bestimmungen genannten Rechtsträger. Vor der Ernennung der Vertreter gemäß Abs. 1 lit. c können die Interessensgemeinschaften des Filmwesens fachkundige Vertreter namhaft machen. Der Bundeskanzler hat rechtzeitig vor Ablauf der Funktionsperiode oder unverzüglich nach Ausscheiden eines Mitgliedes gemäß Abs. 4 zur Ausübung des Entsenderechtes, des Vorschlagsrechtes oder zur Namhaftmachung aufzufordern. Wird binnen zwei Monaten nach Aufforderung durch den Bundeskanzler das Entsenderecht oder das Vorschlagsrecht nicht ausgeübt, so verringert sich auf die Dauer der Nichtausübung dieser Rechte die Mitgliederzahl des Kuratoriums um die Anzahl der nicht entsandten oder nicht zur Ernennung vorgeschlagenen Mitglieder.
+(3) Das vom Bundeskanzler entsendete Mitglied ist Vorsitzender des Kuratoriums, eines der vom Bundesminister für Finanzen entsendeten Mitglieder für den Fall der Verhinderung des Vorsitzenden dessen erster Stellvertreter, das vom Bundesminister für wirtschaftliche Angelegenheiten entsendete Mitglied dessen zweiter Stellvertreter. Der Vorsitzende oder dessen Stellvertreter haben insbesondere die Rechte und Pflichten des Filminstitutes als Arbeitgeber gegenüber dem Direktor wahrzunehmen.
+(4) Die Mitglieder des Kuratoriums gemäß Abs. 1 lit. a bis c werden jeweils für einen Zeitraum von drei Jahren bestellt; Wiederbestellungen sind zulässig. Die Mitglieder gemäß Abs. 1 lit. d können auf die Dauer jener Geschäftsjahre des Filminstituts, für die die in dieser Bestimmung angeführten Mittel zur Verfügung gestellt werden, sowie zu jenen Kuratoriumssitzungen, in denen der Jahresvoranschlag und der Rechnungsabschluß zu genehmigen und der Tätigkeitsbericht gemäß § 7 Abs. 4 lit. g und der jährliche Bericht gemäß § 7 Abs. 4 lit. h zu beschließen sind, entsandt werden. Ein Mitglied des Kuratoriums ist vorzeitig von seiner Funktion zu entheben, wenn
+- a) ein Mitglied gemäß Abs. 1 lit. b bis d dies beantragt,
+- b) das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist,
+- c) das Mitglied sich einer groben Pflichtverletzung schuldig macht oder
+- d) jene Stelle, auf deren Vorschlag das Mitglied bestellt wurde, die Enthebung beantragt.
+Die Enthebung der Mitglieder gemäß Abs. 1 lit. a erfolgt jeweils durch den entsendenden Bundeskanzler bzw. Bundesminister. Die übrigen Mitglieder werden vom Bundeskanzler enthoben, wobei bei den Mitgliedern gemäß Abs. 1 lit. b bis d vor der Enthebung die vorschlagende, die entsendende oder die namhaftmachende Stelle zu hören ist.
+(5) Die Sitzungen des Kuratoriums sind vom Vorsitzenden schriftlich, mittels Telekopie oder auf andere, einen Empfangsnachweis sicherstellende, technische Art mindestens halbjährlich, ferner über Antrag des Direktors oder eines in Abs. 1 lit. a genannten Mitgliedes oder über Antrag von fünf in Abs. 1 lit. b bis d genannten Mitgliedern, unter Bekanntgabe der Tagesordnung nachweislich einzuberufen. Zwischen der Einberufung der Sitzung und dem Tag der Sitzung muß, außer bei Gefahr in Verzug, ein Zeitraum von mindestens zwei Wochen liegen.
+(6) Das Kuratorium ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß einberufen wurden und mehr als die Hälfte der Mitglieder - darunter der Vorsitzende oder einer seiner Stellvertreter - anwesend sind. Das Kuratorium faßt seine Beschlüsse mit einfacher Stimmenmehrheit, wobei das Stimmrecht persönlich auszuüben und Stimmenthaltung unzulässig ist. Bei Stimmengleichheit gibt die Stimme des den Vorsitz Führenden den Ausschlag. Gegen die Mehrheit der in Abs. 1 lit. a genannten Mitglieder sind Beschlußfassungen gemäß Abs. 8 lit. a, b, c, f und g sowie gemäß § 6 Abs. 7 unzulässig.
+(7) Die Funktion eines Kuratoriumsmitgliedes ruht bei Beratungen und Beschlußfassungen über Tagesordnungspunkte,
+- a) die im Zusammenhang mit der Förderung eines Vorhabens stehen, für die das Mitglied selbst oder eine juristische Person, deren Organ oder Mitarbeiter das Mitglied ist, als Förderungswerber auftritt oder
+- b) bei denen wirtschaftliche Interessen des Mitgliedes berührt werden.
+(8) Dem Kuratorium obliegen folgende Aufgaben:
+- a) Die Festlegung der Geschäftsordnung für die Organe des Filminstituts,
+- b) die Festlegung der Richtlinien für die Gewährung von Förderungen,
+- c) die Genehmigung des Jahresvoranschlages, insbesondere der budgetären Gewichtung der einzelnen Förderungsbereiche, einschließlich des Stellenplanes und des Rechnungsabschlusses,
+- d) die Genehmigung der Gewährung von Förderungen, deren Förderungssumme bei Förderungen nach dem Projektprinzip im Einzelfall 10 vH, bei Kumulation von Förderungen nach dem Erfolgsprinzip und dem Projektprinzip im Einzelfall 15 vH der im jeweiligen Jahresvoranschlag ausgewiesenen Förderungsmittel übersteigt,
+- e) die Genehmigung des Widerrufes einer bereits gewährten Förderung,
+- f) die Genehmigung des Abschlusses von Rechtsgeschäften, die eine dauernde oder mehrjährige finanzielle Belastung des Filminstituts zur Folge haben, sowie die Genehmigung einer unbefristeten Vollmacht, für das Filminstitut zu handeln,
+- g) die Genehmigung des Verzichtes auf Forderungen,
+- h) die Genehmigung von Angelegenheiten des Filminstitutspersonals betreffende Rechtshandlungen, soweit sich das Kuratorium diese vorbehalten hat,
+- i) die Erstellung von Vorschlägen zur Bestellung des Direktors,
+- j) die laufende Überwachung und Überprüfung der Tätigkeit des Direktors und der Auswahlkommission,
+- k) die Beschlußfassung über den vom Direktor jährlich gemäß § 7 Abs. 4 lit. g vorzulegenden Tätigkeitsbericht und
+- l) die jährliche Evaluierung der Förderungsziele anhand des Berichts gemäß § 7 Abs. 4 lit. h zum künstlerischen und wirtschaftlichen Erfolg der geförderten Filme.
+(9) In den Fällen des § 5 Abs. 8 lit. d und e hat das Kuratorium dem Förderungswerber eine schriftliche Begründung für die Gewährung bzw. den Widerruf der Gewährung zu geben, die auch im Tätigkeitsbericht aufzunehmen ist.
+(10) Über die Beratungen und Beschlüsse des Kuratoriums ist ein Protokoll zu führen, das vom Vorsitzenden und einem von ihm zu bestellenden Schriftführer zu unterfertigen ist.
+(11) Der Direktor nimmt an den Sitzungen des Kuratoriums mit beratender Stimme teil. Der Vorsitzende entscheidet über die zusätzliche Teilnahme fondsfremder (Anm.: richtig: filminstitutsfremde) Personen (Sachverständige, Auskunftspersonen und dergleichen).
+(12) Den Mitgliedern des Kuratoriums gemäß Abs. 1 lit. b und c stehen für die Teilnahme an den Sitzungen ein Sitzungsgeld zu. Die Höhe des Sitzungsgeldes wird vom Kuratorium in der Geschäftsordnung festgelegt und bedarf der Zustimmung des Bundeskanzlers.
+(13) Zur Erfüllung der Obliegenheiten kann sich das Kuratorium externer Fachleute bedienen. Bei der Genehmigung des Rechnungsabschlusses und bei der Evaluierung gemäß Abs. 8 lit. l hat das Kuratorium zur Beratung externe Fachleute heranzuziehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12120657","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Auswahlkommission, Auswahl der zu fördernden Vorhaben
+§ 6. (1) Die Auswahlkommission besteht aus fünf fachkundigen Mitgliedern aus dem Filmwesen und dem Direktor als Vorsitzendem ohne Stimmrecht. Im Falle der Verhinderung des Direktors führt ein von ihm zu bestimmender Stellvertreter den Vorsitz. Für die fachkundigen Mitglieder sind mindestens fünf Ersatzmitglieder zu bestellen, die im Verhinderungsfall die Mitglieder vertreten. Sowohl bei den fachkundigen Mitgliedern als auch bei den Ersatzmitgliedern sollen jedenfalls die Bereiche Produktion und Regie vertreten sein. Die Bestellung der fachkundigen Mitglieder (Ersatzmitglieder) erfolgt durch den Bundeskanzler nach Anhörung des Kuratoriums und des Direktors für einen Zeitraum von höchstens drei Jahren. Nach Ablauf des Bestellungszeitraumes bleiben jedoch die fachkundigen Mitglieder (Ersatzmitglieder) bis zur Bestellung eines Nachfolgemitglieds, längstens jedoch drei Monate, in der Funktion. Ein fachkundiges Mitglied darf unmittelbar nach Ablauf seiner Funktionsperiode zum Ersatzmitglied, nicht jedoch erneut zum Mitglied bestellt werden.
+(2) Die Mitglieder (Ersatzmitglieder) der Auswahlkommission dürfen nicht gleichzeitig dem Kuratorium oder einer sonstigen mit Angelegenheiten der Filmförderung befaßten Einrichtung einer Gebietskörperschaft angehören. Auf die Mitglieder der Auswahlkommission findet § 5 Abs. 7 mit der Maßgabe Anwendung, daß im Falle des Ruhens der Funktion ein Ersatzmitglied an die Stelle des Mitglieds tritt. Die fachkundigen Mitglieder (Ersatzmitglieder) sind bei Vorliegen einer der Gründe gemäß § 5 Abs. 4 lit. a bis c vom Bundeskanzler von ihrer Funktion vorzeitig zu entheben.
+(3) Der Auswahlkommission obliegt es unter den eingereichten Vorhaben, die diesem Bundesgesetz und den Förderungsrichtlinien (§ 14) entsprechen, diejenigen Vorhaben auszuwählen, die nach dem Projektprinzip förderungswürdig sind. Die Auswahlkommission hat im Zuge der Entscheidungsfindung die Ansuchen der Förderungswerber zu erörtern und den Förderungswerber zu hören, soweit dies zur Erörterung seines Ansuchens erforderlich ist. Die Auswahlkommission hat ihre Entscheidungen schriftlich zu begründen.
+(4) Die Sitzungen der Auswahlkommission sind vom Direktor einzuberufen. § 5 Abs. 5 gilt sinngemäß.
+(5) Die Auswahlkommission ist bei Anwesenheit von mehr als der Hälfte der stimmberechtigten Mitglieder sowie des Direktors oder dessen Stellvertreters gemäß § 6 Abs. 1 beschlußfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefaßt, wobei das Stimmrecht persönlich auszuüben ist. Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gilt ein Antrag als abgelehnt. In begründeten Ausnahmefällen sind Rundlaufbeschlüsse zulässig. Näheres ist in der Geschäftsordnung festzulegen.
+(6) Die Auswahlkommission hat innerhalb von drei Monaten nach ordnungsgemäßer Antragstellung durch den Förderungswerber beim Filminstitut über Förderungsanträge zu entscheiden. Der Förderungswerber ist von der Förderungsentscheidung und von der Begründung der Auswahlkommission vom Direktor unverzüglich schriftlich zu benachrichtigen.
+(7) Den fachkundigen Mitgliedern (Ersatzmitgliedern) der Auswahlkommission stehen für die Teilnahme an den Sitzungen Sitzungsgelder zu, deren Höhe entsprechend des mit der Sitzung verbundenen Aufwandes vom Kuratorium in der Geschäftsordnung festzulegen ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12120658","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Direktor
+§ 7. (1) Der Direktor ist vom Bundeskanzler nach Anhörung des Kuratoriums auf die Dauer von höchstens fünf Jahren zu bestellen. Wiederholte Bestellungen sind zulässig. Die Bestellung kann widerrufen werden, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist insbesondere grobe Pflichtverletzung und Unfähigkeit zur ordnungsgemäßen Geschäftsführung. Spätestens sechs Monate vor Ablauf der Funktionsperiode ist die Funktion des Direktors des Filminstituts öffentlich auszuschreiben.
+(2) Zum Direktor können nur österreichische Staatsbürger bestellt werden, die durch ihre Tätigkeit im Filmwesen über ausreichende künstlerische, wirtschaftliche und technische Kenntnisse einschlägiger Art verfügen.
+(3) Der Direktor ist durch Dienstvertrag anzustellen.
+(4) Der Direktor ist für alle Angelegenheiten des Filminstituts zuständig, sofern im Gesetz nichts besonderes geregelt ist. Er vertritt das Filminstitut - unbeschadet der Bestimmung des § 5 Abs. 3 zweiter Satz - gerichtlich und außergerichtlich. Ihm obliegen insbesondere auch folgende Aufgaben:
+- a) die Prüfung und Vorbereitung der Ansuchen für die Behandlung durch die Auswahlkommission und die Vorlage aller Förderungsansuchen, die nach dem Projektprinzip gefördert werden sollen, an die Auswahlkommission;
+- b) der Abschluß der Förderungsvereinbarungen mit den Förderungswerbern;
+- c) die Vorbereitung der Sitzungen des Kuratoriums;
+- d) die Antragstellung an das Kuratorium in den Angelegenheiten des § 5 Abs. 8 lit. a bis h;
+- e) die Durchführung der Beschlüsse des Kuratoriums und der Auswahlkommission;
+- f) die laufende Überwachung und Überprüfung der widmungsgemäßen Verwendung der gewährten Förderungen;
+- g) die Vorlage des Tätigkeitsberichtes über die Förderungsentscheidungen des abgeschlossenen Geschäftsjahres bis längstens 31. März des folgenden Jahres an das Kuratorium;
+- h) die Vorlage eines jährlichen Berichts über den künstlerischen und wirtschaftlichen Erfolg der geförderten Filme, insbesondere anhand von Besucherzahlen, relevanten Festivalerfolgen und Verwertungsergebnissen, an das Kuratorium zum Zweck der jährlichen Evaluierung der Förderungsziele;
+- i) die Antragstellung an das Kuratorium in allen Fragen der Förderungsrichtlinien;
+- j) die Wahrnehmung der internationalen Beziehungen im Bereich des Filmwesens.
+Der Direktor hat ordnungsgemäß eingebrachte Förderungsansuchen, die in die Zuständigkeit der Auswahlkommission fallen, so rechtzeitig dieser vorzulegen und deren Sitzung einzuberufen, daß innerhalb der Frist gemäß § 6 Abs. 6 entschieden werden kann. Bei der Wahrnehmung der Aufgaben gemäß lit. b. ist der Direktor an die Auswahl der Auswahlkommission der nach dem Projektprinzip zu fördernden Vorhaben gebunden. Ihm obliegt jedoch die Entscheidung über die Höhe der Förderungsmittel für die ausgewählten Vorhaben, die schriftlich zu begründen ist.
+(5) Der Direktor hat die Geschäfte des Filminstitutes hauptberuflich und mit der Sorgfalt eines ordentlichen Kaufmannes zu führen.
+Bei Abschluß des Dienstvertrages hat sich der Bundeskanzler auszubedingen, daß der Direktor
+- a) nicht gleichzeitig in der Filmwirtschaft ein Gewerbe betreibt und ein anderes Gewerbe nur mit Genehmigung des Kuratoriums betreiben darf,
+- b) in der Filmwirtschaft keine Geschäfte für eigene oder fremde Rechnung tätigt,
+- c) an keinem Unternehmen als Gesellschafter beteiligt ist, das auf dem Gebiet der Filmwirtschaft tätig ist,
+- d) keine sonstige Tätigkeit ausübt, die geeignet ist, Mißtrauen gegen seine Unparteilichkeit bei der Erfüllung seiner Aufgaben zu erwecken,
+- e) einschlägige ehrenamtliche Tätigkeiten nur mit Genehmigung des Kuratoriums ausübt.
+(6) Bei längerfristiger Verhinderung des Direktors hat das Kuratorium eines seiner im § 5 Abs. 1 lit. a genannten Mitglieder mit der vorübergehenden Geschäftsführung zu betrauen. In diesem Fall ruht dessen Funktion als Mitglied des Kuratoriums.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12120659","since":"1993-03-17","amended_by":"BGBl. Nr. 187/1993"} -->
@@ -30,12 +145,115 @@ Organe des Filminstitutes
 Verschwiegenheitspflicht
 § 8. Die Mitglieder des Kuratoriums und der Auswahlkommission, der Direktor und die Dienstnehmer des Filminstitutes sind verpflichtet, die ihnen bei der Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheimzuhalten; sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12120660","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+**Aufsicht**
+§9. Das Filminstitut wird bei seiner Tätigkeit und Gebarung vom Bundeskanzler beaufsichtigt. Die Aufsicht umfaßt die Obsorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat die Beschlüsse der Organe des Filminstitutes aufzuheben, wenn sie bestehenden gesetzlichen Bestimmungen widersprechen. Die Organe des Filminstitutes sind in einem solchen Fall verpflichtet, den der Rechtsauffassung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen. Dem Kunstbericht (§10 des Kunstförderungsgesetzes, BGBl. Nr.146/1988) ist ein Bericht des Filminstitutes über die Förderungstätigkeit des entsprechenden Kalenderjahres anzuschließen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12120661","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Förderungen
+§ 10. (1) Als finanzielle Förderung können vom Filminstitut zinsenbegünstigte Darlehen, bedingt rückzahlbare oder nicht rückzahlbare Zuschüsse gewährt werden.
+(2) Das Filminstitut hat sich auszubedingen, daß die Projektwerber nur Unternehmen in Anspruch nehmen, die auf Grund ihrer technischen und personellen Ausstattung die Gewähr bieten, daß Filmprojekte qualitativ einwandfrei hergestellt werden können.
+(3) Das Filmistitut hat in seinen Förderungsrichtlinien auch auf die Sicherung der Bezahlung der in Österreich in Anspruch genommenen Leistungen Bedacht zu nehmen. Er kann sich in besonderen Fällen vorbehalten, Teile der zuerkannten Förderungsmittel für die für die Herstellung des Filmprojektes notwendigen Dienstleistungen (Kopierwerks-, Tonstudio-, Atelierleistungen und gleichartige Dienstleistungen für Außendreharbeiten) direkt an die im Rahmen des Förderungsprojektes in Anspruch genommenen Unternehmen zu überweisen.
+(4) Förderungen sind stets an den Nachweis der widmungsgemäßen und der die Grundsätze sparsamer Wirtschaftsführung beachtenden Verwendung zu binden. Diese Verwendung ist vom Filminstitut laufend zu überprüfen. Hiebei hat sich das Filminstitut auszubedingen, daß die erforderlichen Auskünfte erteilt und die gewünschten Unterlagen vorgelegt werden.
+(5) Im Rahmen der erfolgsabhängigen Filmförderung (Referenzfilmförderung) werden nicht rückzahlbare Zuschüsse (Referenzmittel) gewährt. Vom Förderungsempfänger an das Filminstitut zurückzuzahlende Förderungsmittel im Rahmen der Herstellungsförderung können mit Genehmigung des Kuratoriums in Referenzmittel umgewandelt werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12120662","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Förderungsvoraussetzungen
+§ 11. (1) Förderungen dürfen nur unter folgenden Voraussetzungen gewährt werden:
+- a) Der Förderungswerber muß die österreichische Staatsbürgerschaft besitzen und seinen ständigen Wohnsitz im Inland haben. Ist der Förderungswerber eine juristische Person oder eine Personengesellschaft des Handelsrechts, so muß sie ihren Sitz im Inland haben, ihre Geschäftsführung von österreichischen Staatsbürgern ausgeübt werden und eine Beteiligung österreichischer Gesellschafter am Gesellschaftsvermögen von mindestens 51 vH aufweisen. Ist der Förderungswerber oder der Mithersteller eine juristische Person, so hat das Filminstitut vertraglich sicherzustellen, daß deren geschäftsführende Organe für alle Verpflichtungen des Förderungswerbers persönlich mithaften.
+- b) Das Vorhaben muß ohne die Gewährung einer Förderung undurchführbar oder nur in unzureichendem Umfang durchführbar sein.
+- c) Im Falle der Herstellungsförderung im Sinne des § 2 Abs. 5 lit. c hat der Förderungswerber an den vom Filminstitut anerkannten Herstellungskosten des Filmvorhabens einen Eigenanteil zu tragen, der durch keine vom Filminstitut oder einer österreichischen Gebietskörperschaft oder einer anderen österreichischen Körperschaft öffentlichen Rechts gewährte Förderung finanziert sein darf. Der Eigenanteil hat dem Umfang des Vorhabens und den Möglichkeiten des Förderungswerbers angemessen zu sein. Der Eigenanteil kann durch Eigenmittel des Förderungswerbers, dem Förderungswerber darlehensweise überlassene Mittel oder Erlöse aus der Übertragung von Verwertungsrechten, soweit die daraus erfließenden Mittel zur Herstellung des Vorhabens zur Verfügung stehen und die Übertragung eine angemessene Verwertung gewährleistet, finanziert werden. Im Rahmen des Eigenanteiles sind Eigenleistungen des Förderungswerbers Eigenmitteln gleichgestellt, soweit diese mit dem marktüblichen Leistungsentgelt bewertet werden und mit der Entstehung des Filmes unmittelbar verbunden sind. Bei einer österreichisch-ausländischen Gemeinschaftsproduktion ist der Eigenanteil von dem vom österreichischen Filmhersteller zu finanzierenden Herstellungskostenanteil zu berechnen.
+- d) Das zu fördernde Vorhaben muß einen österreichischen Film oder eine österreichisch-ausländische Gemeinschaftsproduktion betreffen.
+- e) Der Förderungswerber muß sich verpflichten, das Gleichbehandlungsgesetz zu beachten und den Anordnungen der Gleichbehandlungskommission nachzukommen.
+- f) Der Förderungswerber ist zu verpflichten, dem Filminstitut die für die Beurteilung des Erreichens des Förderungszieles im Sinne dieses Gesetzes und für die Berichtslegung gemäß § 7 Abs. 4 lit. h erforderlichen Auskünfte zu erteilen und Unterlagen, insbesondere über die Zahl der Besucher, die Kosten und Erlöse der nach diesem Gesetz geförderten Filme, vorzulegen.
+(2) Ein Film gilt als österreichischer Film im Sinne dieses Bundesgesetzes, wenn
+- a) ein in Abs. 1 lit. a genannter Förderungswerber den Film im eigenen Namen und für eigene Rechnung herstellt und die Verantwortung für die Durchführung des Filmvorhabens trägt,
+- b) die bei der Herstellung des Films oder des österreichischen Anteils des Films künstlerisch oder organisatorisch entscheidungsberechtigten Personen die österreichische Staatsbürgerschaft besitzen und der übrige Mitarbeiterstab überwiegend aus österreichischen Staatsbürgern besteht,
+- c) eine Endfassung des Films in der deutschen Sprache hergestellt wird, abgesehen von Dialog- oder Gesangstellen, für die das Drehbuch handlungsbedingt die Verwendung einer Fremdsprache vorschreibt und
+- d) der Film, abgesehen von thematisch notwendigen Aufnahmen im Ausland, in Österreich gedreht wird.
+(3) Als österreichischer Film im Sinne dieses Bundesgesetzes gilt auch eine österreichisch-ausländische Gemeinschaftsproduktion, wenn
+- a) einer der Partner der Gemeinschaftsproduktion die Voraussetzungen nach Abs. 1 lit. a erfüllt und das Vorhaben den Bestimmungen eines diesbezüglichen zwischenstaatlichen Filmabkommens entspricht. Liegt ein solches Abkommen nicht vor, hat die österreichische finanzielle, künstlerische und technische Beteiligung jeweils mindestens 30 vH zu betragen. Das Filminstitut kann in begründeten Ausnahmefällen eine geringere Beteiligung akzeptieren.
+- b) die Voraussetzungen des Abs. 2 lit. c erfüllt werden und
+- c) hinsichtlich der Voraussetzungen des Abs. 2 lit. b und d die zwischenstaatlichen Filmabkommen eingehalten oder, falls ein solches Abkommen nicht vorliegt, diese Voraussetzungen im Verhältnis der österreichischen und ausländischen finanziellen Beteiligungen erfüllt werden.
+(4) Als österreichischer Film im Sinne dieses Bundesgesetzes gilt auch ein ausländischer Film, bei dem sich der österreichische Beitrag auf eine finanzielle Beteiligung beschränkt, wenn
+- a) dadurch das Filmvorhaben in seiner kulturellen Identität gestärkt wird und das Filmvorhaben eine anerkannte technische und künstlerische Qualität aufweist,
+- b) es sich um eine Minderheitsbeteiligung (mindestens 10 vH der Gesamtherstellungskosten) handelt,
+- c) das Filmvorhaben die Bedingungen für die Erlangung des Ursprungszeugnisses nach der Gesetzgebung jenes Staates, in dem der Mehrheitsproduzent seinen Sitz hat, aufweist,
+- d) der Vertrag zwischen den Gemeinschaftsproduzenten Bestimmungen über die Aufteilung der Verwertungserlöse enthält und
+- e) hinsichtlich der Gewährung von Förderungen die Gegenseitigkeit mit den Staaten verbürgt ist, in denen die anderen am Filmvorhaben beteiligten Filmhersteller ihren Unternehmenssitz haben.
+(5) Bei einer Gemeinschaftsproduktion (Abs. 3 und 4) darf das Filminstitut unter Prüfung des Gesamtvorhabens nur den österreichischen finanziellen Anteil fördern.
+(6) Eine Förderung kann nicht gewährt werden, wenn das Vorhaben gegen die Verfassung oder gegen die Gesetze verstößt.
+(7) Von der Förderung sind ausgenommen
+- a) Kinofilme, für die nicht sichergestellt ist, daß zwischen der ersten gewerblichen öffentlichen Vorführung in Österreich und einer drahtlosen oder drahtgebundenen fernsehmäßigen Nutzung oder einer Verwertung mittels Videokassette, Bildplatte oder anderer Bildträger im deutschsprachigen Verwertungsgebiet ein Zeitraum von mindestens 18 Monaten liegt. Eine Verkürzung dieser Frist auf mindestens 6 Monate kann aus wichtigen Gründen gewährt werden;
+- b) Filme, die im Auftrag hergestellt werden.
+(8) Das Kuratorium kann in künstlerisch und sozial begründeten Ausnahmefällen von den Voraussetzungen des Abs. 2 lit. b Nachsicht erteilen, wenn es sich um Personen mit fremder Staatsangehörigkeit oder Staatenlose, die ihren ständigen Wohnsitz im Inland haben, oder um Flüchtlinge im Sinne der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, handelt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12120663","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Besondere Bestimmungen für einzelne Förderungsbereiche
+§ 12. (1) Förderungen zur Konzepterstellung dürfen nur gewährt werden:
+- a) für die Verfassung von Drehbüchern oder Drehkonzepten (Dokumentarfilm) für Filme mit einer Vorführdauer von mindestens 79 Minuten (programmfüllende Kinofilme) oder von mindestens 59 Minuten (Kinderfilme) oder von 45 Minuten (Nachwuchsfilme) und
+- b) für die Entwicklung von Filmprojekten.
+(2) Förderungen zur Herstellung eines Filmes dürfen nur gewährt werden, wenn
+- a) das Vorhaben unter Berücksichtigung des Drehbuches, des produktionswirtschaftlichen Konzepts sowie der Stab- und Besetzungsliste geeignet erscheint, zur Verbesserung der Qualität des österreichischen Films und zur Hebung der technischen und wirtschaftlichen Lage des österreichischen Filmwesens beizutragen,
+- b) eine prüffähige Kalkulation der voraussichtlichen Gesamtkosten des Filmvorhabens vorgelegt wird,
+- c) für das Filmvorhaben ein prüffähiger Finanzierungs- und Terminplan vorgelegt werden, die auch - sofern dies den aktuellen Marktbedingungen nach erforderlich und angemessen ist - dem Umfang des Vorhabens entsprechende Verleihzusagen nachweisen,
+- d) sichergestellt ist, daß Unternehmen der österreichischen Filmwirtschaft wie Produktions-, Atelier-, Kopier- und Geräteverleihbetriebe, Tonstudios und dergleichen zur Herstellung des geförderten Vorhabens herangezogen werden,
+- e) die Voraussetzungen zur Erlangung eines österreichischen Ursprungszeugnisses gegeben sind,
+- f) der Förderungswerber die unwiderrufliche Erklärung abgibt, dem Bund spätestens ein Jahr nach Fertigstellung des Filmes eine technisch einwandfreie kombinierte Kopie sowie ein Belegexemplar des Drehbuches und der auf diesen Film bezogenen Werbeträger zum Zwecke der Dokumentation des österreichischen Filmwesens unentgeltlich zu übereignen.
+(3) Die fachlichen Voraussetzungen (§ 2 Abs. 7) sind unter Bedachtnahme auf den Umfang und die Art des zu fördernden Vorhabens zu beurteilen.
+(4) Zur Verbreitung eines österreichischen Filmes, insbesondere zur Abdeckung von Vorkosten des Verleihs und des Vertriebs, zur Erprobung und Entwicklung neuer Vertriebsformen, zur Fremdsprachensynchronisation oder Untertitelung sowie zur Teilnahme an internationalen Filmfestivals und Filmmessen können Förderungen gewährt werden (Verwertungsförderung).
+(5) Soweit durch ein entsprechendes zwischenstaatliches Abkommen Gegenseitigkeit verbürgt ist, kann eine Förderung des Verleihs nach Maßgabe der dafür zur Verfügung stehenden Mittel auch Filmen gewährt werden, die in einem anderen Staat hergestellt wurden und keine Gemeinschaftsproduktion mit einem österreichischen Filmhersteller im Rahmen eines zwischenstaatlichen Filmabkommens sind. Die näheren Bedingungen der Förderungsgewährung sind in den Förderungsrichtlinien festzulegen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12120664","since":"1993-03-17","amended_by":"BGBl. Nr. 187/1993"} -->
 
 **Besondere Bestimmungen für die Berufsförderung**
 § 13. (1) Voraussetzungen der Förderung der filmberuflichen Fortbildung von künstlerischen, technischen und kaufmännischen Mitarbeitern im Filmwesen sind der ständige Wohnsitz des Antragstellers im Inland und eine abgeschlossene einschlägige Berufsausbildung oder eine nachzuweisende facheinschlägige Berufserfahrung.
 (2) Die Berufsförderung hat insbesondere auf die Möglichkeit der Gewinnung internationaler Erfahrungswerte durch den Förderungswerber und deren Auswertung im Inland Bedacht zu nehmen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12120665","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Förderungsrichtlinien
+§ 14. (1) Die Voraussetzungen für die Gewährung von Förderungen sind, soweit sie nicht durch dieses Bundesgesetz bestimmt werden, durch vom Kuratorium zu beschließende Förderungsrichtlinien, die in geeigneter Weise öffentlich bekanntzumachen sind, zu regeln.
+(2) In die Förderungsrichtlinien sind insbesondere die Anforderungen an die Antragstellung, die Pflichten des Förderungsempfängers, die Bedingungen der Rückzahlung von Förderungsmitteln, von Förderungsverzichten, der Referenzfilmförderung sowie der Verwertungsförderung, die Grundsätze für den Nachweis der ordnungsgemäßen Verwendung der Förderungsmittel und die Möglichkeiten zur Prüfung dieses Nachweises aufzunehmen.
+(3) Soweit dem Filminstitut zusätzliche Mittel für Vorhaben oder Maßnahmen zweckgebunden zur Verfügung gestellt werden, dürfen diese nicht für andere Förderungsmaßnahmen verwendet werden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12120666","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+**Widerruf einer Förderung**
+§15. (1) Das Filminstitut hat sich auszubedingen, daß die Auszahlung von bereits zuerkannten Förderungen zu unterbleiben hat, wenn
+- a) die ordnungsgemäße Finanzierung des Vorhabens nicht gewährleistet ist,
+- b) bei der Finanzierung oder Durchführung des Vorhabens die Grundsätze sparsamer Wirtschaftsführung verletzt worden sind,
+- c) der Umfang der Förderungen die um den Eigenanteil (§11 Abs.1 lit.c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
+(2) Anläßlich der Gewährung einer Förderung hat sich das Filminstitut auszubedingen, daß ein noch nicht zurückgezahltes Darlehen oder ein bedingt rückzahlbarer Zuschuß nach Kündigung vorzeitig fällig wird oder ein ansonsten nicht rückzahlbarer Zuschuß rückzuerstatten ist, wenn
+- a) das Filminstitut über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist,
+- b) das Vorhaben durch ein Verschulden des Förderungsempfängers nicht oder nicht vollständig oder nicht rechtzeitig durchgeführt worden ist,
+- c) Förderungsmittel ganz oder teilweise widmungswidrig verwendet, vorgesehene Berichte nicht erstattet, Nachweise nicht beigebracht, Prüfungen der Nachweise verhindert oder Auflagen aus Verschulden des Förderungsempfängers nicht eingehalten worden sind, oder
+- d) soweit der Umfang der Förderungsmittel die um den Eigenanteil (§11 Abs.1 lit.c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
+(3) Das Filminstitut hat sich auszubedingen, daß Darlehen oder Zuschüsse die aus dem in Abs.2 lit.a bis c genannten Gründen zurückzuzahlen sind, vom Tag der Auszahlung an vom Förderungsempfänger mit 3 Prozent über dem Diskontsatz der Oesterreichischen Nationalbank pro Jahr zu verzinsen sind.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12120667","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+**Beratung und Vertretung durch die Finanzprokuratur**
+§16. Unbeschadet der Rechte und Pflichten der Organe des Filminstituts ist dieses berechtigt, gegen Entgelt in allen Rechtsangelegenheiten die Beratung und Vertretung durch die Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr.172/1945, in Anspruch zu nehmen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12120668","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+
+Abgabenrechtliche Vorschriften
+§ 17. (1) Die Tätigkeit des Filminstitutes gilt als Betätigung für gemeinnützige Zwecke im Sinne der §§ 34 ff. der Bundesabgabenordnung, BGBl. Nr. 194/1961. Unentgeltliche Zuwendungen an das Filminstitut sind von der Erbschafts-(Schenkungs)Steuer befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Schriften und Amtshandlungen sind von den Stempelgebühren und von den Bundesverwaltungsabgaben befreit.
+(2) Zuschüsse des Filminstitutes zur Förderung der Erstellung von Drehkonzepten und Drehbüchern sowie der beruflichen Weiterbildung im Sinne des § 2 Abs. 5 lit. a und e dieses Bundesgesetzes sind von der Einkommensteuer befreit.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12120669","since":"1998-01-31"} -->
