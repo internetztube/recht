@@ -42,7 +42,7 @@ language_status: "official"
 (2) Der Gesellschaftsvertrag kann die Bindung bestimmter Rechtsgeschäfte an die Zustimmung des Aufsichtsrates vorsehen. Eine solche Zustimmungsbindung ist jedenfalls für Immobilienverkäufe vorzusehen, die nach Wert oder nach dem kulturellen oder sicherheitspolitischen Stellenwert der zu veräußernden Immobilie als bedeutend anzusehen sind; von derartigen beabsichtigten Veräußerungen ist der Eigentümer im Vorhinein zu informieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40014499","since":"2000-12-30"} -->
+<!-- {"label":"§ 4","id":"NOR40044017","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufgaben**
 § 4. (1) Die Bundesimmobiliengesellschaft mbH hat die ihr auf Grund dieses Bundesgesetzes und des Gesellschaftsvertrages zukommenden Aufgaben vorrangig durch eigenes Personal oder durch Personal der von ihr beherrschten Tochtergesellschaften zu erfüllen. Die Bundesimmobiliengesellschaft mbH wird dabei die Immobilienmanagementgesellschaft des Bundes mbH (§ 6) insbesondere bei der Liegenschaftsverwaltung und bautechnischen Betreuung im Rahmen ihrer qualitativen und quantitativen Ressourcen in Abhängigkeit von den jeweiligen Leistungsanforderungen auslasten. Zur Erfüllung der Aufgaben der Bundesimmobiliengesellschaft mbH sind Dritte - soweit es sich nicht um Liefer-, Bau- und Baukonzessionsaufträge handelt - nur nach Maßgabe der Nutzung, Ergänzung oder des Fehlens eigener Ressourcen bzw. der Ressourcen von ihr beherrschter Tochtergesellschaften heranzuziehen.
@@ -52,7 +52,12 @@ language_status: "official"
 - 2. die baulichen Objektausstattungsdaten;
 - 3. die aktuellen Pläne mit Raumnummern, soweit vorhanden auch in CAD, wobei innerhalb von längstens fünf Jahren für den gesamten Objektbestand CAD-Bestandspläne nach den vom Bundesminister für Wirtschaft und Arbeit vorgegebenen CAD-Richtlinien zu erstellen sind.
 Die Gesellschaft hat weiters für die übergeordneten koordinativen Aufgaben des Bundes, zB Optimierung und Beschaffung im Bereich von Energie- und Raummanagement, auf Basis abzuschließender Verträge ihre Einrichtungen und Infrastruktur entgeltlich zur Verfügung zu stellen.
-(4) Die Bundesimmobiliengesellschaft mbH hat gegebenenfalls die Verwertung zur Gänze oder in Teilen, insbesondere von für Bundeszwecke nicht mehr benötigten Objekten gemäß Anlage A, vorzubereiten und durchzuführen. Die Bundesimmobiliengesellschaft mbH oder ihre mit der Verwertung betraute Tochtergesellschaft hat bei der Weitergabe von Objekten bzw. Objektteilen an Dritte, sei es durch Veräußerung oder Inbestandgabe, jeweils zumindest einen angemessenen Preis zu fordern. Wohnungen sind vorrangig an die Mieter zum Verkehrswert zu veräußern. Wohnungsveräußerungen an die Mieter sind jeweils auf Grundlage von Sachverständigengutachten und bei Kaufpreisnachlässen unter Vereinbarung von Verfügungsbeschränkungen zur Verhinderung eines spekulativen Weiterverkaufes durchzuführen. Veräußerungen (ausgenommen Wohnungen an Mieter) haben im Rahmen eines Ausbietungsverfahrens zu erfolgen. Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, in der Fassung BGBl. I Nr. 119/1997 zu beachten.
+(4) Die Bundesimmobiliengesellschaft mbH hat gegebenenfalls die Verwertung zur Gänze oder in Teilen, insbesondere von für Bundeszwecke nicht mehr benötigten Objekten gemäß Anlage A, vorzubereiten und durchzuführen. Die Bundesimmobiliengesellschaft mbH oder ihre mit der Verwertung betraute Tochtergesellschaft hat bei der Weitergabe von Objekten bzw. Objektteilen an Dritte, sei es durch Veräußerung oder Inbestandgabe, jeweils zumindest einen angemessenen Preis zu fordern. Veräußerungen oberhalb einer Bagatellgrenze von 10 000 € haben im Rahmen eines Ausbietungsverfahrens zu erfolgen, es sei denn
+- 1. die Veräußerung erfolgt auf Grund einer behördlichen oder gerichtlichen Verfügung; oder
+- 2. die Veräußerung erfolgt im öffentlichen Interesse an eine Gebietskörperschaft oder an eine von dieser beherrschte Rechtsperson, oder sie betrifft die Verwertung von Wohngebäuden und Wohnungen, und in jedem dieser Fälle bestätigt ein Sachverständigengutachten die Angemessenheit der Gegenleistung (Kaufpreis, Tauschwert); oder
+- 3. das zu veräußernde Objekt wird in eine Projekt- oder Verwertungsgesellschaft, an der die Bundesimmobiliengesellschaft mbH beteiligt ist, eingebracht und eine Bewertung durch ein Sachverständigengutachten sowie die Genehmigung des Aufsichtsrates liegen vor; oder
+- 4. die Veräußerung oder Einbringung erfolgt zum Buchwert an eine Gesellschaft, die im Einbringungszeitpunkt im 100%igen Eigentum der Bundesimmobiliengesellschaft mbH oder des Bundes steht.
+Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, in der Fassung BGBl. I Nr. 119/1997 zu beachten.
 (5) Die Bundesimmobiliengesellschaft mbH hat bis 31. Dezember 2005 die bautechnische Betreuung an den Fremdobjekten gemäß Anlage C (§ 1 Abs. 2) im am 31. Dezember 2000 gegebenen Ausmaß im Namen und auf Rechnung des jeweiligen Nutzerressorts fortzuführen. Für diese Betreuung gebührt ihr der Ersatz aller von ihr aufgewendeten Bauherstellungskosten und Ziviltechnikerhonorare. Ferner gebührt ihr für Baubetreuungsleistungen ein angemessenes Honorar.
 
 ## § 5
@@ -131,10 +136,13 @@ Die Gesellschaft hat weiters für die übergeordneten koordinativen Aufgaben des
 § 15. Wo sich aus den Anmerkungen in der Anlage A hinsichtlich einzelner Liegenschaften ein umfangmäßig begrenzter Eigentumsübergang auf die Bundesimmobiliengesellschaft mbH ergibt, sodass Liegenschaftsteilungen erforderlich sind, hat die Gesellschaft alle notwendigen Veranlassungen zu treffen. Die Bundesimmobiliengesellschaft mbH hat ferner alle aus den Liegenschaftsteilungen erwachsenden Kosten zu tragen, es sei denn, ein bestehendes Verwaltungsübereinkommen, in welches die Gesellschaft eintritt (§ 41), enthält abweichende Regelungen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40014511","since":"2000-12-30"} -->
+<!-- {"label":"§ 16","id":"NOR40044019","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verbücherung**
-§ 16. Der Eigentumsübergang und die Löschung der bestehenden Fruchtgenussrechte gemäß § 13 ist entweder auf Antrag des Bundes oder auf Antrag der Bundesimmobiliengesellschaft mbH grundbücherlich zu vollziehen. Die Superädifikate sind durch Urkundenhinterlegung auf die Bundesimmobiliengesellschaft mbH zu übertragen. Grundlage der Verbücherung bzw. Urkundenhinterlegung sind vom Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister, durch dessen Ressort das jeweilige Objekt genutzt wird, auszustellende Amtsbestätigungen über die übertragenen Eigentumsrechte bzw. über die zu löschenden Fruchtgenussrechte. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955, in der jeweils geltenden Fassung, auf Grund welcher die Einverleibung ob der darin bezeichneten Objekte ohne Vorlage weiterer Urkunden stattfinden kann.
+§ 16. (1) Der Eigentumsübergang und die Löschung der bestehenden Fruchtgenussrechte gemäß § 13 sind entweder auf Antrag des Bundes oder auf Antrag der Bundesimmobiliengesellschaft mbH grundbücherlich zu vollziehen. Die Superädifikate sind durch Urkundenhinterlegung auf die Bundesimmobiliengesellschaft mbH zu übertragen. Bei vom Bundesministerium für Landesverteidigung genutzten Liegenschaften ist Grundlage der jeweiligen Amtsbestätigungen ein mit diesem Ressort zuvor hergestelltes Einvernehmen über die fehlerlose Zitierung der zu verbüchernden Liegenschaftsdaten. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955 in der jeweils geltenden Fassung, auf Grund welcher die Einverleibung ob der darin bezeichneten Objekte ohne Vorlage weiterer Urkunden stattfinden kann. Insbesondere ist § 160 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung nicht anzuwenden.
+(2) Als Eigentümeradresse im Sinne des § 12 Grundbuchsumstellungsgesetz, BGBl. Nr. 550/1980 in der Fassung BGBl. I Nr. 98/2001 kann die Adresse der Immobilienmanagementgesellschaft des Bundes mbH ersichtlich gemacht werden, sofern diese die betreffende Liegenschaft verwaltet.
+(3) Sofern bundes- oder landesgesetzliche Vorschriften eine Anzeigeverpflichtung des neuen Eigentümers einer Liegenschaft vorsehen, hat diese Anzeige durch die Bundesimmobiliengesellschaft mbH spätestens einen Monat nach grundbücherlicher Eintragung des Eigentümerwechsels zu erfolgen. Als Anzeige gilt auch die Übermittlung einer Ausfertigung des diesbezüglichen Grundbuchsbeschlusses durch das Grundbuchsgericht.
+(4) Sofern sich durch das rückwirkende In-Kraft-Treten der berichtigten Anlagen zu diesem Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 die Notwendigkeit ergibt, das bücherliche Eigentum von der Bundesimmobiliengesellschaft mbH an den Bund rückzuübertragen, ist die Gesellschaft verpflichtet, hiefür eine grundbuchsfähige Aufsandungserklärung abzugeben. Die Abgabenbefreiung gemäß § 45 gilt auch für derartige Rückübertragungen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40014512","since":"2000-12-30"} -->
@@ -149,13 +157,12 @@ Die Gesellschaft hat weiters für die übergeordneten koordinativen Aufgaben des
 § 18. Der Bundesminister für Wirtschaft und Arbeit ist bis 31. Dezember 2003 ermächtigt, die Anlagen A und C dieses Bundesgesetzes durch Verordnung insoweit anzupassen, als es den tatsächlichen (Objektbezeichnungen) und rechtlichen (§ 13 Abs. 2) Gegebenheiten zum 1. Jänner 2001 entspricht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40014514","since":"2000-12-30"} -->
+<!-- {"label":"§ 19","id":"NOR40044020","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **5. Abschnitt**
-**Mietverhältnisse des Bundes und seiner ausgegliederten**
-**Verwaltungseinrichtungen**
+**Mietverhältnisse des Bundes und seiner ausgegliederten Verwaltungseinrichtungen**
 **Mietverhältnisse des Bundes**
-§ 19. (1) Der Bundesminister für Wirtschaft und Arbeit ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, für die jeweiligen haushaltsleitenden Organe als Mieter im Ausmaß von deren am 31. Dezember 2000 jeweils gegebenen Nutzung an den Objekten gemäß Anlage A mit der Bundesimmobiliengesellschaft mbH einen Mietvertrag abzuschließen, wobei die weitere vertragliche Ausgestaltung bzw. allfällige Abänderung auf Seite des Bundes den haushaltsleitenden Organen obliegt.
+§ 19. (1) Der Bundesminister für Wirtschaft und Arbeit ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, für die jeweiligen haushaltsleitenden Organe als Mieter im Ausmaß von deren am 31. Dezember 2000 jeweils gegebenen Nutzung an den Objekten gemäß Anlage A mit der Bundesimmobiliengesellschaft mbH einen Mietvertrag abzuschließen, wobei die weitere vertragliche Ausgestaltung bzw. allfällige Abänderung auf Seite des Bundes den haushaltsleitenden Organen obliegt. Insoweit jedoch der Mietvertrag die am 31. Dezember 2000 gegebenen tatsächlichen Nutzungsverhältnisse unrichtig bzw. unvollständig erfasst, ist der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, diesen für die betroffenen haushaltsleitenden Organe als Mieter durch einen mit der Bundesimmobiliengesellschaft mbH abzuschließenden Vertragszusatz mit verrechnungsmäßiger Wirkung per 1. Jänner 2003 zu berichtigen bzw. zu ergänzen.
 (2) Eine Bundesnutzung im Sinne des Abs. 1 ist auch bei Flächen gegeben, die ein haushaltsleitendes Organ als Dienst- oder Naturalwohnung zur Verfügung stellt.
 (3) Mietverhältnisse des Bundes an Objekten gemäß Anlage A.2, die bereits auf Grundlage des BIG-Gesetzes, BGBl. Nr. 419/1992, mit der Bundesimmobiliengesellschaft mbH als fruchtnießender Vermieterin begründet wurden, bleiben unverändert bestehen, können jedoch im Wege rechtsgeschäftlicher Vereinbarung abgeändert werden.
 
@@ -173,12 +180,12 @@ Die Gesellschaft hat weiters für die übergeordneten koordinativen Aufgaben des
 § 21. Auf alle Mietverhältnisse im Sinne der §§ 19 und 20 dieses Bundesgesetzes findet das Mietrechtsgesetz (BGBl. Nr. 520/1981 in der jeweils geltenden Fassung) ohne Einschränkung seines Geltungsbereiches (§ 1 Abs. 4 MRG) Anwendung, soweit in diesem Bundesgesetz und in den gemäß §§ 19 und 20 abzuschließenden Mietverträgen nichts anderes bestimmt wird.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40014517","since":"2000-12-30"} -->
+<!-- {"label":"§ 22","id":"NOR40044021","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **6. Abschnitt**
-**Neuorganisation innerhalb des Bundes - Aufgaben des Bundes**
+**Neuorganisation innerhalb des Bundes – Aufgaben des Bundes**
 **Burghauptmannschaft Österreich**
-§ 22. Die “Burghauptmannschaft Österreich” ist eine nachgeordnete Dienststelle des Bundesministers für Wirtschaft und Arbeit im Sinne des § 2 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981. Sie ist Dienstbehörde erster Instanz, gegen deren Entscheidungen der Rechtszug an den Bundesminister für Wirtschaft und Arbeit offen steht. Der Umfang ihrer Befugnisse richtet sich nach § 1 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981, in der jeweils geltenden Fassung. Der Burghauptmannschaft Österreich obliegt spätestens ab 1. Jänner 2001 die Verwaltung und bautechnische Betreuung aller bundeseigenen Liegenschaften - insbesondere der historischen Objekte gemäß Anlage B (§ 1 Abs. 2) - die in die Zuständigkeit des Bundesministers für Wirtschaft und Arbeit fallen, soweit nicht an ihnen ein Fruchtgenussrecht ausgegliederter Verwaltungseinrichtungen besteht.
+§ 22. Die „Burghauptmannschaft Österreich“ ist eine nachgeordnete Dienststelle des Bundesministers für Wirtschaft und Arbeit im Sinne des § 2 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981. Sie ist Dienstbehörde erster Instanz, gegen deren Entscheidungen der Rechtszug an den Bundesminister für Wirtschaft und Arbeit offen steht. Der Umfang ihrer Befugnisse richtet sich nach § 1 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981, in der jeweils geltenden Fassung. Der Burghauptmannschaft Österreich obliegt spätestens ab 1. Jänner 2001 die Verwaltung und bautechnische Betreuung aller bundeseigenen Liegenschaften – insbesondere der historischen Objekte gemäß Anlage B (§ 1 Abs. 2) – die in die Zuständigkeit des Bundesministers für Wirtschaft und Arbeit fallen, soweit nicht Sonderregelungen getroffen wurden bzw. werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40014518","since":"2000-12-30"} -->
@@ -380,7 +387,7 @@ Zahlungsverpflichtungen des Bundes auf Grund eines Urteiles, Vergleiches oder Be
 betraut.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40014562","since":"2000-12-30"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40044026","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ANLAGE A zu Art. 1**
 **IMMOBILIENVERMÖGEN DES BUNDES, DAS IN DAS EIGENTUM DER**
@@ -399,6 +406,7 @@ B 30003 Eisenstadt 1888 610.037
 B 30003 Eisenstadt 3156 610.006
 B 30003 Eisenstadt 3342 610.083
 B 30003 Eisenstadt 3562 610.092
+B 30003 Eisenstadt 4196 617.005 1
 B 30009 Klingenbach 501 610.048
 B 30009 Klingenbach 628 610.063
 B 30009 Klingenbach 874 610.159
@@ -456,13 +464,15 @@ B 32003 Bruckneudorf 47 617.050 1
 B 32003 Bruckneudorf 113 617.050 1
 B 32003 Bruckneudorf 370 617.050 1
 B 32003 Bruckneudorf 508 617.050 1
+B 32003 Bruckneudorf 1032 617.050
 B 32004 Deutsch Jahrndorf 13 610.098
 B 32009 Halbturn 1595 610.122
 B 32012 Kittsee 124 610.143
 B 32012 Kittsee 126 610.088
 B 32012 Kittsee 1058 610.026
 B 32012 Kittsee 2393 610.290
-B 32013 Kaisersteinbruch 76 617.320
+B 32012 Kittsee 2423 610.313 2
+B 32013 Kaisersteinbruch 76 617.320 1
 B 32016 Neusiedl am See 1439 610.010
 B 32016 Neusiedl am See 1441 610.009
 B 32016 Neusiedl am See 2452 610.023
@@ -501,10 +511,11 @@ B 34057 Oberwart 3594 610.160
 B 34057 Oberwart 3863 610.013
 B 34057 Oberwart 4310 610.011
 B 34057 Oberwart 5745 610.228
+B 34058 Pinkafeld 10 617.900 1
 B 34058 Pinkafeld 1766 610.030
-B 34058 Pinkafeld 2193 610.030
-B 34058 Pinkafeld 2923 610.030
-B 34058 Pinkafeld 3261 610.030
+B 34058 Pinkafeld 2193 610.030 BS
+B 34058 Pinkafeld 2923 610.030 BS
+B 34058 Pinkafeld 3261 610.030 BS
 B 34062 Rechnitz 1681 610.072
 B 34062 Rechnitz 1682 610.120
 B 34071 Schachendorf 392 610.164
@@ -534,7 +545,7 @@ K 72022 Zell im Winkel 101 690.294 S
 K 72106 Ehrenthal 109 620.124
 K 72123 Hörtendorf 125 620.183
 K 72127 Klagenfurt 10096 620.011
-K 72127 Klagenfurt 30001 620.161
+K 72127 Klagenfurt 30001 620.161 WE 843/6715
 K 72127 Klagenfurt 30042 620.172 WE 1056/2400
 K 72127 Klagenfurt 30225 620.315
 K 72127 Klagenfurt 30228 620.073
@@ -576,6 +587,7 @@ K 73121 Steinfeld 454 627.149
 K 73306 Mallnitz 374 620.030
 K 73308 Obervellach 83 620.128
 K 73308 Obervellach 619 620.216 WE 786/10000
+K 73419 Spittal an der Drau 294 620.405
 K 73419 Spittal an der Drau 708 620.044
 K 73419 Spittal an der Drau 713 627.140
 K 73419 Spittal an der Drau 714 627.136
@@ -633,6 +645,7 @@ K 75311 Maria Elend 313 620.157
 K 75314 Schlatten 78 620.043
 K 75318 Velden am
 Wörthersee 861 620.112
+K 75402 Arnoldstein 249 620.290
 K 75402 Arnoldstein 312 620.066
 K 75402 Arnoldstein 430 620.223 WE 1458/10000
 K 75405 Bleiberg 326 620.361 S
@@ -699,7 +712,7 @@ K 76206 Eisenkappel 54 620.078
 K 76212 Koprein-Sonnseite 58 620.076 S
 K 76218 Remschenig 14 620.477 S
 K 76222 Trögern 3 620.294 S
-K 76222 Trögern 6 620.294 S
+K 76222 Trögern 20 620.294 S
 K 76339 Völkermarkt 205 620.119
 K 76339 Völkermarkt 270 620.074
 K 76339 Völkermarkt 301 620.091
@@ -749,7 +762,7 @@ N 04002 Baden 818 630.967
 N 04005 Gainfarn 3273 630.141
 N 04017 Leesdorf 656 630.198
 N 04017 Leesdorf 1410 630.074
-N 04017 Leesdorf 1526 630.074
+N 04017 Leesdorf 1526 630.074 BS
 N 04017 Leesdorf 1604 630.198
 N 04020 Mitterberg 727 630.480
 N 04033 Traiskirchen 2131 630.131
@@ -762,11 +775,8 @@ N 04306 St. Corona 160 630.272
 N 05003 Bruck an der Leitha 2915 630.050
 N 05003 Bruck an der Leitha 3537 630.050
 N 05009 Götzendorf 302 630.504
-N 05012 Mannersdorf am
-Leithagebirge 2323 637.401 1
 N 05019 Sommerein 57 637.401 1
-N 05019 Sommerein 297 637.265
-N 05019 Sommerein 405 637.401 1
+N 05019 Sommerein 405 637.401 BS
 N 05019 Sommerein 411 630.515
 N 05019 Sommerein 1148 637.401 1
 N 05019 Sommerein 1149 637.407 1
@@ -838,7 +848,7 @@ N 10220 Langau 192 630.130
 N 10234 Oberthürnau 74 630.448
 N 11006 Korneuburg 104 630.153
 N 11006 Korneuburg 210 630.120
-N 11006 Korneuburg 320 637.671
+N 11006 Korneuburg 320 637.671 ME 507/600
 N 11006 Korneuburg 1019 637.671
 N 11006 Korneuburg 1447 637.676
 N 11029 Langenzersdorf 2711 630.229
@@ -873,7 +883,7 @@ N 13024 Laa an der Thaya 3663 630.171
 N 13024 Laa an der Thaya 4003 630.192
 N 13024 Laa an der Thaya 4728 630.506
 N 13024 Laa an der Thaya 5027 630.376
-N 13035 Pottenhofen 751 630.500
+N 13035 Pottenhofen 751 630.500 ME 1/3
 N 13044 Staatz-Kautendorf 594 630.420
 N 14038 Mank 41 630.117
 N 14143 Melk 782 638.209
@@ -890,7 +900,6 @@ N 14412 Petzenkirchen 495 630.090
 N 14420 Ybbs 1109 630.516
 N 15028 Mistelbach 62 630.150
 N 15028 Mistelbach 1218 637.816
-N 15028 Mistelbach 1658 637.806
 N 15028 Mistelbach 3523 630.095
 N 15028 Mistelbach 3716 630.930
 N 15028 Mistelbach 3889 630.302
@@ -928,7 +937,7 @@ N 16119 Mödling 3747 630.125
 N 16119 Mödling 3835 637.275
 N 16119 Mödling 3912 630.583
 N 16119 Mödling 3999 630.097
-N 16119 Mödling 4149 630.013
+N 16119 Mödling 4149 630.013 BS
 N 16119 Mödling 4180 630.181
 N 16121 Perchtoldsdorf 3058 637.241 1
 N 16126 Vösendorf 2264 630.882
@@ -960,7 +969,7 @@ N 19544 St. Pölten 4505 637.911
 N 19544 St. Pölten 4614 630.290
 N 19544 St. Pölten 5269 637.916
 N 19552 Pyhra 282 630.219 WE 86/844
-N 19580 Spratzern 731 637.997
+N 19580 Spratzern 731 637.997 1
 N 19580 Spratzern 1050 637.971 1
 N 19580 Spratzern 1211 637.971 1
 N 19580 Spratzern 1463 630.347 BS
@@ -977,6 +986,10 @@ N 20147 Langenlebarn-
 Oberaigen 389 637.711
 N 20147 Langenlebarn-
 Oberaigen 681 637.716
+N 20147 Langenlebarn-
+Oberaigen 728 637.701 1
+N 20148 Langenlebarn-
+Unteraigen 380 637.701 1
 N 20189 Tulln 152 630.127
 N 20189 Tulln 164 630.238
 N 20189 Tulln 2678 630.004
@@ -990,7 +1003,6 @@ N 21038 Raabs an der Thaya 29 630.401
 N 21059 Weikertschlag 266 630.317
 N 21108 Dobersberg 148 630.343
 N 21115 Fratres 143 630.552
-N 21135 Illmau 314 630.328
 N 21175 Riegers 187 630.885
 N 21194 Waidhofen an der
 Thaya 97 630.330
@@ -1015,7 +1027,7 @@ N 22107 Etzerstetten 288 630.057
 N 22132 Scheibbs 171 630.043
 N 22132 Scheibbs 362 630.405
 N 22132 Scheibbs 409 630.107
-N 22142 Weinzierl 64 630.077
+N 22142 Weinzierl 64 630.077 SF
 N 22143 Wieselburg 822 630.512
 N 22143 Wieselburg 1101 630.112
 N 22143 Wieselburg 1136 630.093
@@ -1067,7 +1079,6 @@ N 23443 Wiener Neustadt 20576 630.147
 N 23443 Wiener Neustadt 20584 638.501 1
 N 23443 Wiener Neustadt 20585 638.501 1
 N 23443 Wiener Neustadt 20592 630.242
-N 23443 Wiener Neustadt 20597 638.511 BS
 N 24002 Allentsteig 49 637.001 1
 N 24002 Allentsteig 912 637.001 1
 N 24002 Allentsteig 1037 637.001 1
@@ -1090,6 +1101,7 @@ O 40010 Mining 214 640.246 S
 O 40011 Mitternberg 296 647.046
 O 40013 Osternberg 374 640.467
 O 40014 Ranshofen 1796 640.211
+O 40020 Ueberackern 284 640.211 S
 O 40117 Mattighofen 289 640.168
 O 40117 Mattighofen 1466 640.192
 O 40202 Aspach 21 640.104
@@ -1108,13 +1120,13 @@ O 41006 Hiltschen 132 640.164
 O 41006 Hiltschen 185 640.164
 O 41220 Unterweissenbach 78 640.238
 O 42002 Bad Ischl 39 640.111
-O 42003 Ebensee 879 640.423
 O 42003 Ebensee 1913 647.114
 O 42005 Gosau 921 640.177
 O 42007 Hallstatt 245 647.103
 O 42007 Hallstatt 396 647.103
 O 42007 Hallstatt 487 647.103
 O 42007 Hallstatt 563 647.103
+O 42007 Hallstatt 573 647.103
 O 42009 Kaltenbach 107 640.007
 O 42009 Kaltenbach 490 640.075
 O 42014 Oberlangbath 369 640.258
@@ -1196,6 +1208,9 @@ O 45204 Lustenau 1152 640.065
 O 45204 Lustenau 1358 640.113
 O 45204 Lustenau 1372 640.085
 O 45204 Lustenau 1634 640.138
+O 45204 Lustenau 1911 647.023 SF
+O 45204 Lustenau 1909 647.024
+O 45204 Lustenau 1910 647.025
 O 45209 Ufer 474 647.053
 O 45210 Waldegg 1047 640.163
 O 45210 Waldegg 1049 640.163
@@ -1215,10 +1230,12 @@ O 45214 Katzbach 1447 640.014
 O 45214 Katzbach 1801 640.082
 O 45214 Katzbach 3193 647.002 WE 995/10000
 O 45306 Leonding 3599 640.513
+O 45307 Neubau 427 647.083 1
 O 45307 Neubau 1837 647.079
 O 45310 Schönering 715 647.177
 O 45311 Traun 364 640.141
 O 45311 Traun 642 640.431
+O 45311 Traun 5251 640.834
 O 45316 Fernbach 38 640.054
 O 45331 St. Florian Markt 400 640.054
 O 45332 Samesleiten 138 640.054
@@ -1228,6 +1245,7 @@ O 45420 Weigetschlag 72 640.340 2
 O 45516 Neuhofen an der
 Krems 96 640.281
 O 45618 Oberottensheim 298 640.152 WE 194/1329
+O 46024 Obernberg am Inn 408 640.396 S
 O 46024 Obernberg am Inn 423 640.240
 O 46024 Obernberg am Inn 525 640.009
 O 46149 Ried im Innkreis 639 640.023
@@ -1257,6 +1275,8 @@ O 48127 Raab 1 640.041
 O 48127 Raab 207 640.041
 O 48138 Vormarkt Riedau 255 640.148 WE 4741/10000
 O 48217 Hinding 457 640.229
+O 48233 Sankt Florian 327 640.106 S
+am Inn
 O 48238 Schärding-Vorstadt 128 640.017
 O 48238 Schärding-Vorstadt 823 640.003
 O 48238 Schärding-Vorstadt 1295 640.003
@@ -1279,6 +1299,7 @@ O 49233 Steyr 1752 640.053
 O 49233 Steyr 1925 647.134
 O 49233 Steyr 1992 640.010
 O 49233 Steyr 2599 647.139
+O 49233 Steyr 2681 647.135 BS
 O 50011 St. Georgen im
 Attergau 892 647.131
 O 50105 St. Lorenz 252 640.086
@@ -1337,7 +1358,7 @@ Pongau 304 650.008
 S 55124 St. Johann im
 Pongau 363 657.139
 S 55124 St. Johann im
-Pongau 367 657.139
+Pongau 367 657.139 1
 S 55124 St. Johann im
 Pongau 683 657.137
 S 55124 St. Johann im
@@ -1367,6 +1388,7 @@ S 56501 Aigen I 347 657.034
 S 56501 Aigen I 630 657.004
 S 56501 Aigen I 1118 657.005
 S 56501 Aigen I 1335 657.004
+S 56502 Anif 309 657.119 nur GSt. 820, 837/3
 S 56508 Elsbethen 630 657.104 BS
 S 56508 Elsbethen 631 657.104 BS
 S 56508 Elsbethen 633 657.104 BS
@@ -1374,8 +1396,8 @@ S 56508 Elsbethen 635 657.104 BS
 S 56508 Elsbethen 636 657.104 BS
 S 56508 Elsbethen 648 657.104 BS
 S 56513 Gnigl 54 650.209 WE 2014/27688
-S 56513 Gnigl 262 650.141
-S 56513 Gnigl 640 650.141
+S 56513 Gnigl 262 650.141 BS
+S 56513 Gnigl 640 650.141 BS
 S 56513 Gnigl 813 657.037 WE 1/24
 S 56514 Gois 513 650.193
 S 56514 Gois 525 650.192
@@ -1385,12 +1407,10 @@ S 56517 Großgmain 338 650.065
 S 56524 Itzling 1300 650.002
 S 56528 Liefering II 509 657.020
 S 56528 Liefering II 2651 650.068
-S 56531 Maxglan 1439 657.039 1
-S 56531 Maxglan 1648 657.039 1
 S 56531 Maxglan 1889 657.020
 S 56531 Maxglan 2235 650.058
 S 56532 Morzg 1438 650.214
-S 56532 Morzg 1519 650.088
+S 56532 Morzg 1519 650.088 BS
 S 56532 Morzg 1666 657.052
 S 56532 Morzg 1667 650.213
 S 56532 Morzg 1858 650.014
@@ -1438,7 +1458,7 @@ S 57010 Krimml 185 650.203
 S 57010 Krimml 212 650.086
 S 57012 Mittersill Markt 191 650.076
 S 57027 Uttendorf 572 650.052 WE 132/1875
-S 57027 Uttendorf 656 650.052
+S 57027 Uttendorf 656 650.052 WE 12/72
 S 57106 Farmach 134 657.127 1
 S 57106 Farmach 139 650.030
 S 57106 Farmach 143 657.127 1
@@ -1461,6 +1481,8 @@ S 57319 Zell am See 301 650.082
 S 57319 Zell am See 632 650.034
 S 57319 Zell am See 760 650.001
 S 57319 Zell am See 1199 650.171
+S 58017 Oberweißburg 541 657.120 neuzubildendes
+GSt. 1030/3
 S 58024 St. Michael im
 Lungau 857 650.031 WE 281/1050
 S 58024 St. Michael im
@@ -1480,7 +1502,7 @@ St 60004 Bruck an der Mur 568 660.257
 St 60004 Bruck an der Mur 706 660.235
 St 60004 Bruck an der Mur 1209 660.185
 St 60004 Bruck an der Mur 1327 660.235
-St 60004 Bruck an der Mur 1343 660.099
+St 60004 Bruck an der Mur 1343 660.099 ME 2/12
 St 60005 Deuchendorf 753 660.049 WE 1064/15170
 St 60025 Kapfenberg 99 660.097
 St 60101 Eisenerz 392 660.059
@@ -1628,38 +1650,19 @@ St 63125 Webling 2827 660.244
 St 63128 Wetzelsdorf 1993 660.018
 St 63128 Wetzelsdorf 2106 660.250
 St 63128 Wetzelsdorf 2218 667.014
-St 63206 Bierbaum 108 667.155
-St 63206 Bierbaum 148 667.155
-St 63206 Bierbaum 178 667.155
-St 63206 Bierbaum 187 667.155
 St 63223 Gratwein 822 660.276
-St 63240 Kalsdorf 775 667.155
 St 63243 Kirchenviertel 931 667.106
-St 63248 Lebern 872 667.125
-St 63248 Lebern 875 667.125
-St 63248 Lebern 876 667.125
-St 63248 Lebern 883 667.125
-St 63262 Oberpremstätten 207 667.151 1
 St 63262 Oberpremstätten 508 660.849
 St 63262 Oberpremstätten 534 660.849
 St 63274 St. Marein am
 Pickelbach 591 660.418 WE 64/579
 St 63286 Thalerhof 43 667.155
-St 63286 Thalerhof 151 667.151 1
-St 63286 Thalerhof 170 667.155
-St 63286 Thalerhof 189 667.155
-St 63286 Thalerhof 198 667.155
-St 63286 Thalerhof 200 667.155
-St 63286 Thalerhof 221 667.155
-St 63286 Thalerhof 276 667.155
-St 63286 Thalerhof 312 667.155
-St 63286 Thalerhof 347 667.155
+St 63286 Thalerhof 312 667.155 nur Grst. Nr. 235/6
 St 63286 Thalerhof 357 667.155
-St 63286 Thalerhof 358 667.151 1
 St 63286 Thalerhof 388 667.155
-St 63286 Thalerhof 400 667.155
 St 63286 Thalerhof 436 667.155
 St 63303 Bärnbach 305 660.198 WE 154/1871
+WE 112/3742
 St 63332 Köflach 453 660.176
 St 63332 Köflach 808 660.001
 St 63362 Voitsberg Stadt 103 660.160
@@ -1681,7 +1684,6 @@ St 65001 Aichdorf 125 667.810
 St 65001 Aichdorf 126 667.810
 St 65001 Aichdorf 139 667.810
 St 65001 Aichdorf 145 667.810
-St 65001 Aichdorf 150 667.810 AB
 St 65001 Aichdorf 179 667.810
 St 65001 Aichdorf 186 667.810
 St 65001 Aichdorf 188 667.810
@@ -1721,6 +1723,7 @@ St 65001 Aichdorf 356 667.810
 St 65001 Aichdorf 357 667.810
 St 65001 Aichdorf 358 667.810
 St 65001 Aichdorf 382 667.810
+ST 65001 Aichdorf 400 667.810
 St 65013 Judenburg 199 660.126
 St 65013 Judenburg 383 660.314
 St 65013 Judenburg 775 660.053
@@ -1760,9 +1763,9 @@ St 66138 Leibnitz 1745 660.153
 St 66138 Leibnitz 2477 660.825
 St 66174 Spielfeld 150 660.211
 St 66174 Spielfeld 213 660.233
-St 66181 Sulztal 1 660.375 S
-St 66190 Wielitsch 33 660.371 S
-St 66190 Wielitsch 51 660.372 S
+ST 66181 Sulztal 15 660.375 S
+ST 66190 Wielitsch 51 660.371 S
+ST 66190 Wielitsch 33 660.372 S
 St 66203 Diepersdorf 124 660.219
 St 66208 Gosdorf 610 660.385
 St 66215 Lichendorf 413 660.394
@@ -1776,7 +1779,9 @@ St 66303 Deutsch Haseldorf 26 660.377 S
 St 66318 Klöch 297 660.223
 St 66318 Klöch 492 660.819
 St 66319 Laafeld 418 660.197
+ST 66329 Pölten 17 660.423 S
 St 66329 Pölten 97 660.423
+ST 66330 Pridahof 4 660.370 S
 St 66331 Radkersburg 354 660.224
 St 66331 Radkersburg 373 660.017
 St 66331 Radkersburg 459 660.091
@@ -1787,7 +1792,6 @@ St 66333 Sicheldorf 177 660.035
 St 66333 Sicheldorf 202 660.230
 St 66337 Unterpurkla 220 660.393
 St 66339 Zelting 155 660.163
-St 66340 Klöchberg 93 660.424 S
 St 66431 Wildon 201 660.191
 St 67002 Bad Aussee 462 660.646
 St 67009 Reitern 431 660.009
@@ -1828,18 +1832,13 @@ T 80110 Sölden 618 670.114
 T 80110 Sölden 619 670.102
 T 80110 Sölden 677 670.438
 T 80110 Sölden 907 670.441
-T 81001 Absam 45 677.086
+T 81001 Absam 45 677.086 1
 T 81001 Absam 305 677.089 1
 T 81001 Absam 1696 670.049
 T 81007 Hall 11 670.245
 T 81007 Hall 416 670.204
 T 81007 Hall 1214 670.007
 T 81007 Hall 1699 677.501 1
-T 81019 Wattenberg 66 677.801 1
-T 81019 Wattenberg 79 677.801 1
-T 81019 Wattenberg 93 677.801
-T 81019 Wattenberg 236 677.801
-T 81019 Wattenberg 237 677.801 1
 T 81102 Amras 254 670.253 S
 T 81104 Axams 924 677.082
 T 81107 Fulpmes 789 670.148
@@ -1854,6 +1853,7 @@ T 81111 Hötting 1934 670.087
 T 81111 Hötting 2667 670.225
 T 81111 Hötting 3616 670.032
 T 81111 Hötting 3984 670.088
+T 81111 Hötting 4038 677.060
 T 81111 Hötting 4526 670.041 BS
 T 81112 Igls 421 670.366
 T 81113 Innsbruck 7 670.075
@@ -1874,7 +1874,6 @@ T 81113 Innsbruck 1464 670.276 BS
 T 81113 Innsbruck 1554 670.044
 T 81113 Innsbruck 1562 670.181 WE 674/45035
 T 81113 Innsbruck 1571 670.033 WE 372/6582
-T 81123 Neustift 381 670.432 S
 T 81123 Neustift 507 670.226
 T 81124 Patsch 123 670.233
 T 81124 Patsch 124 670.233
@@ -1883,6 +1882,8 @@ T 81125 Pradl 358 670.486
 T 81125 Pradl 1073 670.083
 T 81125 Pradl 1121 677.027 1
 T 81127 Scharnitz 50 670.063
+T 81127 Scharnitz 280 677.360
+T 81128 Schönberg 290 677.925
 T 81131 Seefeld 863 670.173 WE 2520/7220
 T 81136 Wilten 12 670.037
 T 81136 Wilten 13 670.051
@@ -1915,7 +1916,6 @@ T 81313 Zirl 1645 670.151
 T 82003 Hopfgarten Markt 9 670.101
 T 82003 Hopfgarten Markt 26 670.119
 T 82104 Hochfilzen 205 677.094
-T 82104 Hochfilzen 314 677.093 1
 T 82106 Kirchdorf 604 670.398 WE 109/460
 T 82107 Kitzbühel Land 351 670.391 WE 230/645
 T 82108 Kitzbühel Stadt 273 670.379
@@ -1935,9 +1935,12 @@ T 83008 Kufstein 284 677.209 1
 T 83008 Kufstein 549 670.453
 T 83008 Kufstein 807 670.019
 T 83008 Kufstein 840 670.229
+T 83011 Niederndorf 90 670.442
 T 83011 Niederndorf 159 670.182
 T 83011 Niederndorf 172 670.131
 T 83012 Niederndorferberg 31 670.450
+T 83012 Niederndorferberg 90034 670.405 S
+T 83018 Thiersee 130 670.416 S
 T 83018 Thiersee 308 670.291 WE 84/582
 T 83020 Wörgl-Kufstein 582 677.860 1
 T 83020 Wörgl-Kufstein 1245 677.850
@@ -1946,14 +1949,12 @@ T 83021 Wörgl-Rattenberg 477 670.122
 T 83103 Brandenberg 10 670.403 S
 T 83115 Rattenberg 64 670.154
 T 83121 Voldöpp 749 670.215
-T 84001 Fließ 94 670.413 S
 T 84003 Galtür 85 670.412 S
 T 84003 Galtür 166 670.384
 T 84005 Ischgl 32 670.150
 T 84005 Ischgl 164 670.150 S
-T 84005 Ischgl 169 670.150 S
+T 84005 Ischgl 164 670.419 S
 T 84005 Ischgl 169 670.446 S
-T 84005 Ischgl 384 670.430 S
 T 84006 Kappl 756 670.056
 T 84007 Landeck 351 670.095
 T 84007 Landeck 643 670.105
@@ -1966,6 +1967,7 @@ T 84106 Kaunertal 81 670.411 S
 T 84108 Nauders I 1 670.381
 T 84108 Nauders I 703 670.130
 T 84108 Nauders I 709 670.145
+T 84108 Nauders I 889 670.439
 T 84110 Pfunds 186 670.421 S
 T 84110 Pfunds 186 670.422 S
 T 84110 Pfunds 737 670.160
@@ -1974,6 +1976,7 @@ T 84110 Pfunds 1364 670.167
 T 84112 Ried 380 670.115 WE 280/770
 T 84114 Spiss 242 670.443 S
 T 84114 Spiss 280 670.259
+T 84114 Spiss 315 670.413 S
 T 85020 Lienz 175 670.189
 T 85020 Lienz 797 677.313 1
 T 85020 Lienz 875 670.189
@@ -1996,6 +1999,7 @@ T 85210 Sillianberg 8 670.401 S
 T 86009 Elbigenalp 174 670.445 S
 T 86021 Lechaschau 629 670.048
 T 86031 Reutte 197 670.165
+T 86031 Reutte 256 670.429 S
 T 86031 Reutte 301 670.431 S
 T 86031 Reutte 622 670.149
 T 86031 Reutte 1337 670.149
@@ -2003,7 +2007,6 @@ T 86031 Reutte 1389 670.451
 T 86031 Reutte 1635 670.165
 T 86038 Vils 155 670.137 WE 232/461
 T 87001 Achental 2 670.400
-T 87001 Achental 65 670.408 S
 T 87001 Achental 165 670.399 2
 T 87003 Eben 158 670.199 S
 T 87007 Schwaz 190 670.163
@@ -2012,6 +2015,7 @@ T 87007 Schwaz 1832 670.571
 T 87009 Straß 92 670.067
 T 87104 Finkenberg 218 670.425 S
 T 87113 Mayrhofen 33 670.406 S
+T 87113 Mayrhofen 77 670.409 S
 T 87113 Mayrhofen 100 670.447 S
 T 87113 Mayrhofen 235 670.426 S
 T 87124 Zell am Ziller 1 670.166
@@ -2028,10 +2032,13 @@ V 90013 Nenzing 616 680.181 S
 V 90013 Nenzing 1575 680.008
 V 90013 Nenzing 1789 680.059
 V 90102 Gaschurn 335 680.178 S
+V 90102 Gaschurn 335 680.239 S
+V 90102 Gaschurn 335 680.240 S
 V 90102 Gaschurn 381 680.174 S
 V 90102 Gaschurn 837 680.060
 V 90104 Schruns 1311 680.114 WE 2130/13240
 V 90107 St. Gallenkirch 773 680.184 S
+V 90107 St. Gallenkirch 773 680.241 S
 V 90107 St. Gallenkirch 790 680.187 S
 V 90108 Tschagguns 389 680.186 S
 V 90108 Tschagguns 413 680.185 S
@@ -2040,11 +2047,12 @@ V 90108 Tschagguns 691 680.194
 V 90108 Tschagguns 705 680.050
 V 90109 Vandans 320 680.190 S
 V 90109 Vandans 346 680.188 S
-V 91003 Bezau 34 680.055
+V 91003 Bezau 34 680.055 WE 1702/2910
 V 91007 Egg 2259 680.002
 V 91008 Hittisau 568 680.119
 V 91012 Mittelberg 1012 680.038
 V 91016 Schoppernau 51 680.056
+V 91021 Warth 70 680.061 WE
 V 91021 Warth 86 680.164
 V 91103 Bregenz 105 680.006
 V 91103 Bregenz 145 680.067
@@ -2085,7 +2093,6 @@ V 92004 Hohenems 3116 680.120
 V 92004 Hohenems 6051 680.120
 V 92005 Lustenau 360 680.198
 V 92005 Lustenau 1333 680.091
-V 92005 Lustenau 2282 687.500
 V 92005 Lustenau 2975 680.024
 V 92005 Lustenau 3350 680.197
 V 92005 Lustenau 3982 680.169
@@ -2106,7 +2113,6 @@ V 92105 Feldkirch 551 680.046
 V 92106 Frastanz I 823 680.177 S
 V 92107 Frastanz II, III 199 680.165
 V 92110 Götzis 3668 680.097
-V 92112 Koblach 205 680.162
 V 92112 Koblach 205 680.159
 V 92112 Koblach 1762 680.089
 V 92112 Koblach 2312 680.010
@@ -2179,11 +2185,10 @@ W 01005 Josefstadt 1151 690.948
 W 01006 Landstraße 259 690.722 WE 90/3985
 W 01006 Landstraße 621 690.431
 W 01006 Landstraße 719 690.718
-W 01006 Landstraße 932 697.260 S
 W 01006 Landstraße 982 690.491
 W 01006 Landstraße 983 690.437
-W 01006 Landstraße 1196 690.781 WE 73/1925
-W 01006 Landstraße 1246 690.961
+W 01006 Landstraße 1196 690.781 WE 71/1925
+W 01006 Landstraße 1246 690.961 4
 W 01006 Landstraße 1364 697.290
 W 01006 Landstraße 1844 697.210
 W 01006 Landstraße 1845 697.210
@@ -2205,6 +2210,7 @@ W 01006 Landstraße 2733 690.120
 W 01006 Landstraße 2860 690.224
 W 01006 Landstraße 3032 690.042 6
 W 01006 Landstraße 3063 690.042 6
+W 01006 Landstraße 3404 697.260 S
 W 01006 Landstraße 3962 690.877
 W 01006 Landstraße 4041 697.220 1
 W 01006 Landstraße 4046 697.220 1
@@ -2233,7 +2239,7 @@ W 01010 Neubau 986 690.487
 W 01010 Neubau 1440 690.418
 W 01011 Wieden 151 690.806 WE 108/3142
 W 01011 Wieden 226 690.320
-W 01011 Wieden 663 690.612
+W 01011 Wieden 663 690.612 BS
 W 01011 Wieden 793 690.023
 W 01011 Wieden 864 690.248
 W 01011 Wieden 1069 690.470
@@ -2248,10 +2254,12 @@ W 01102 Inzersdorf Stadt 747 690.324
 W 01102 Inzersdorf Stadt 1390 690.324
 W 01103 Kaiserebersdorf 611 690.727
 W 01103 Kaiserebersdorf 860 698.150
+W 01103 Kaiserebersdorf 862 690.167 S
 W 01103 Kaiserebersdorf 894 698.150
+W 01103 Kaiserebersdorf 1677 690.167 S
 W 01103 Kaiserebersdorf 1780 698.150
-W 01103 Kaiserebersdorf 2594 698.155
-W 01103 Kaiserebersdorf 2595 698.156
+W 01103 Kaiserebersdorf 2594 698.155 BS
+W 01103 Kaiserebersdorf 2595 698.156 BS
 W 01107 Simmering 2754 690.451
 W 01202 Breitensee 559 698.430 Gst 5/14 1
 W 01202 Breitensee 607 698.500 1
@@ -2260,6 +2268,7 @@ W 01202 Breitensee 961 690.733 BS
 W 01202 Breitensee 1098 690.405
 W 01202 Breitensee 1117 698.145 BS
 W 01204 Hadersdorf 218 690.209
+W 01204 Hadersdorf 3073 690.272 S
 W 01205 Hietzing 114 690.309
 W 01205 Hietzing 662 690.519
 W 01205 Hietzing 670 690.519
@@ -2275,7 +2284,9 @@ W 01209 Ober St. Veit 51 690.234
 W 01209 Ober St. Veit 510 690.191
 W 01209 Ober St. Veit 983 690.666
 W 01209 Ober St. Veit 984 690.666
+W 01210 Penzing 586 690.977 9 - AB
 W 01210 Penzing 872 690.782 WE 72/21573
+W 01210 Penzing 1984 690.977 9 - AB
 W 01212 Schönbrunn 8 698.360 1
 W 01213 Speising 544 690.175 1
 W 01213 Speising 582 690.662 WE 67/2043
@@ -2292,6 +2303,7 @@ W 01302 Fünfhaus 1529 690.916
 W 01304 Hetzendorf 1 690.016
 W 01304 Hetzendorf 80 690.628 WE 94/1520
 W 01305 Meidling 1070 698.250 1
+W 01306 Rudolfsheim 1601 690.977 9 - AB
 W 01307 Sechshaus 43 690.199
 W 01307 Sechshaus 350 690.736
 W 01402 Hernals 220 690.295
@@ -2369,7 +2381,6 @@ W 01660 Kagran 870 699.120 Gst 804/2 1
 W 01660 Kagran 1142 690.647
 W 01660 Kagran 1451 690.131 5
 W 01660 Kagran 2651 690.131 5
-W 01660 Kagran 2754 690.647
 W 01660 Kagran 2781 690.647
 W 01660 Kagran 3434 690.051 ME 75/100
 W 01660 Kagran 3576 690.884 BS
@@ -2429,7 +2440,7 @@ W 01806 Mauer 5973 690.242
 W 02001 Eisenbahnbuch 4901 690.146 8 - S
 W 11029 Langenzersdorf 908 690.606
 Anmerkung
-1 soweit nicht militärisch genutzt
+1 soweit nicht militärisch genutzt (0% bis 100%)
 2 soweit nicht Verkehrsfläche oder sonstiger Bestandteil der Bundesstraße
 3 soweit nicht historisches Objekt
 4 ohne jene Teilfläche, an der FG-Recht der BIG bestand (diese s. Anlage A.2.)
@@ -2439,6 +2450,7 @@ Anmerkung
 7 soweit nicht an den Wr. Wirtschaftsförderungsfond verkauft
 8 eingeschränkt auf die Objekte des Universitätszentrums
 Althanstraße I (Objektadressen Althanstraße 14, Augasse 2-6)
+9 soweit vom Fruchtgenussrecht der BIG erfasst
 AB RÖ ist außerbücherliche Eigentümerin
 BB be. Baurechtseinlage (RÖ-Eigentum am Gebäude)
 BS be. Stammeinlage einer Baurechtseinlage (RÖ-Eigentum an der Grundfläche)
@@ -2446,10 +2458,10 @@ FF Fruchtgenussrecht eines Dritten auf be. Liegenschaft
 ME Miteigentum, Anteile angeführt
 S be. Superädifikat
 SF Superädifikat eines Dritten auf be. Liegenschaft
-WE Wohnungseigentum, Anteile angeführt
+WE Wohnungseigentum
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40014565","since":"2000-12-30"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40044044","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Anlage A.1.2
 (Anm.: Anlage nicht darstellbar)
@@ -2737,17 +2749,17 @@ Anmerkung
 1 nur Teilfläche an der FG-Recht der BIG bestand
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40014568","since":"2000-12-30"} -->
+<!-- {"label":"Anl. 2","id":"NOR40044045","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ANLAGE B zu Art. 1**
 **HISTORISCHE OBJEKTE**
 **Anlage B**
-(Anm.: Anlage B als PDF dokumentiert
+(Anm.: Anlage B und Änderung BGBl. I Nr. 71/2003 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40014569","since":"2000-12-30"} -->
+<!-- {"label":"Anl. 3","id":"NOR40044046","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ANLAGE C zu Art. 1**
-BAUTECHNISCH BETREUTE FREMDOBJEKTE
+**BAUTECHNISCH BETREUTE FREMDOBJEKTE**
 **Anlage C**
-(Anm.: Anlage nicht darstellbar)
+(Anm.: Anlage ist als PDF dokumentiert.)
