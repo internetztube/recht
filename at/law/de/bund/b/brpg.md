@@ -105,11 +105,12 @@ Inhalt und Umfang der Berufsreifeprüfung
 (2) Der Prüfungskandidat hat eine Prüfungsgebühr in der Höhe der gemäß Abs. 1 vorgesehenen Prüfungstaxen vor Antritt der Prüfung zu entrichten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127788","since":"1998-01-10","amended_by":"BGBl. I Nr. 21/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40009441","since":"2000-07-12","amended_by":"BGBl. I Nr. 52/2000"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
 (2) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/1998 tritt mit 1. Jänner 1998 in Kraft.
+(3) § 1 Abs. 1, § 3 Abs. 1 Z 4, § 3 Abs. 2, § 4 Abs. 1 erster Satz und Abs. 5, § 6 Abs. 1a, § 8 Abs. 1 und 2, § 9a samt Überschrift, § 10, § 11a, § 13 sowie die Anlagen 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2000 treten mit 1. September 2000 in Kraft; § 4 Abs. 2 Z 2 tritt mit Ablauf des 31. August 2000 außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12127309","since":"1997-09-01"} -->
