@@ -75,6 +75,16 @@ besteht der Betrag nach § 4 Abs. 4 im monatlichen Bezug eines Staatssekretärs,
 - 2. neben einem Ruhebezug nach den bezügerechtlichen Regelungen eines Landes einen weiteren Bezug oder Ruhebezug von einem Rechtsträger (mit Ausnahme auf Grund von bezügerechtlichen Regelungen des Bundes),
 besteht der Betrag nach § 4 Abs. 4 im monatlichen Bezug eines Mitgliedes der Landesregierung (in Wien des amtsführenden Stadtrates) des betreffenden Landes, vermindert um 20%. Werden Bezüge oder Ruhebezüge nach den bezügerechtlichen Regelungen verschiedener Länder bezogen, ist der monatliche Bezug des Mitgliedes der Landesregierung (in Wien amtsführenden Stadtrates) jenes Landes maßgebend, in dem dieser monatliche Bezug höher ist.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40001631","since":"1997-08-01","amended_by":"BGBl. I Nr. 5/2000"} -->
+
+**Versorgungsbezug**
+§ 6. Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen sind die §§ 4 und 5 mit der Maßgabe anzuwenden, dass bei der Vergleichsberechnung
+- 1. beim überlebenden Ehegatten 60 vH,
+- 2. bei einem Vollwaisen 36 vH,
+- 3. bei einem Halbwaisen 24 vH
+des im § 5 Abs. 2 vorgesehenen Betrages zu Grunde zu legen ist.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12016202","since":"1997-08-01"} -->
 
