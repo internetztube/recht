@@ -257,6 +257,11 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 (2) Die Beratung beginnt mit der Antragstellung des Referenten, worauf die Wechselrede eingeleitet wird. Nach Abschluß der Wechselrede erfolgt die Abstimmung.
 (3) Der Vorsitzende stellt fest, in welcher Ordnung über die gestellten Anträge abgestimmt werden soll. Auf Antrag eines Stimmführers ist hierüber vom Gerichtshof ein Beschluß einzuholen. Die Stimmführer haben ihre Stimmen nach dem Lebensalter vom ältesten angefangen, abzugeben.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12004585","since":"1981-08-01","amended_by":"BGBl. Nr. 353/1981"} -->
+
+§ 31. Die Beschlüsse werden mit unbedingter Stimmenmehrheit gefaßt. Der Vorsitzende stimmt nicht mit. Hat aber von mehreren Meinungen wenigstens eine die Hälfte aller Stimmen auf sich vereinigt, ist auch der Vorsitzende verpflichtet, seine Stimme abzugeben. Tritt er in diesem Fall einer Meinung bei, die die Hälfte der Stimmen auf sich vereinigt hat, ist sie zum Beschluß erhoben. Besteht zwischen zwei gleichgeteilten Meinungen der Unterschied nur über Summen, kann der Vorsitzende auch eine mittlere Summe bestimmen. Beschlüsse gemäß § 19 Abs. 3 Z 1 und Abs. 4 Z 1 bedürfen der Einstimmigkeit.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12004586","since":"1953-07-05"} -->
 
@@ -284,6 +289,15 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 <!-- {"label":"§ 36","id":"NOR12004590","since":"1953-07-05"} -->
 
 § 36. Für Exekutionen, die auf Grund des Art. 146 Abs. 1 des Bundes-Verfassungsgesetzes durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR12004540","since":"1981-08-01","amended_by":"BGBl. Nr. 353/1981"} -->
+
+2. Besondere Vorschriften
+A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof oder der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung (Art. 126a und 148f des Bundes-Verfassungsgesetzes).
+§ 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeiten des Rechnungshofes regeln, kann die Bundesregierung oder der Rechnungshof den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
+(2) Der Antrag ist binnen der unerstreckbaren Frist von vier Wochen zu stellen; diese Frist beginnt für die Bundesregierung nach Ablauf des Tages, an dem sie amtlich Kenntnis davon erhält, daß der Rechnungshof seine Zuständigkeit zu einer in Angriff genommenen oder von ihm beabsichtigten Amtshandlung entgegen dem Einspruch der Bundesregierung oder des zuständigen Bundesministers für sich in Anspruch nimmt und auf der Fortsetzung der begonnenen oder auf dem Vollzug der beabsichtigten Amtshandlung besteht oder aber, daß der Rechnungshof eine Gebarungsüberprüfung, um deren Vornahme er gemäß Art. 126b Abs. 4 des Bundes-Verfassungsgesetzes ersucht wurde, als nicht in seinen Wirkungsbereich fallend ablehnt; für den Rechnungshof beginnt die Frist nach Ablauf des Tages, an dem er amtlich Kenntnis von der endgültigen ablehnenden Stellungnahme der Bundesregierung erhält oder an dem er an dem Vollzug der strittigen Amtshandlung mit Kenntnis der Bundesregierung behindert wird.
+(3) Wurde der Antrag von der Bundesregierung eingebracht, so hat ihn diese dem Rechnungshof, wurde er aber vom Rechnungshof eingebracht, so hat ihn dieser der Bundesregierung sofort zur Kenntnis zu bringen.
 
 ## § 36b
 <!-- {"label":"§ 36b","id":"NOR12004541","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
@@ -654,6 +668,20 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 § 83. (1) Eine Ausfertigung der Beschwerde samt Beilagen ist der Behörde, von der der angefochtene Bescheid herrührt oder der der in Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gesetzte Verwaltungsakt zuzurechnen ist, mit der Mitteilung zuzustellen, daß es ihr freisteht, innerhalb einer Frist, die mindestens drei Wochen zu betragen hat, eine Gegenschrift zu erstatten.
 (2) Zur Vorbereitung der Verhandlung kann den Parteien auch die Erstattung weiterer Äußerungen und Gegenäußerungen innerhalb zu bestimmender Fristen freigestellt werden.
 (3) Eine Verlängerung der Fristen kann nur aus erheblichen Gründen bewilligt werden; die Zustimmung der Gegenpartei ist hiezu weder erforderlich noch ausreichend.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12004638","since":"1981-08-01","amended_by":"BGBl. Nr. 353/1981"} -->
+
+§ 84. (1) Nach Einlangen der Gegenschrift und der weiteren etwa verlangten Äußerungen oder nach Ablauf der Fristen und wenn die Behandlung der Beschwerde nicht gemäß § 19 Abs. 3 Z 1 mit Beschluß, der durch eine kurze Angabe der dafür wesentlichen rechtlichen Gesichtspunkte zu begründen und dem Beschwerdeführer und der Behörde (§ 83 Abs. 1) zuzustellen ist, abgelehnt wurde, beraumt der Präsident des Verfassungsgerichtshofes die Verhandlung an.
+(2) Zu dieser Verhandlung sind der Beschwerdeführer, die Behörde (§ 83 Abs. 1) und etwa sonst Beteiligte zu laden.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12004639","since":"1981-08-01","amended_by":"BGBl. Nr. 353/1981"} -->
+
+§ 85. (1) Die Beschwerde hat keine aufschiebende Wirkung.
+(2) Der Verfassungsgerichtshof hat der Beschwerde auf Antrag des Beschwerdeführers mit Beschluß aufschiebende Wirkung zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung durch einen Dritten für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wenn sich die Voraussetzungen, die für die Entscheidung über die aufschiebende Wirkung der Beschwerde maßgebend waren, wesentlich geändert haben, ist auf Antrag des Beschwerdeführers, der Behörde (§ 83 Abs. 1) oder eines etwa sonst Beteiligten neu zu entscheiden.
+(3) Beschlüsse gemäß Abs. 2 sind dem Beschwerdeführer, der Behörde (§ 83 Abs. 1) und etwa sonst Beteiligten zuzustellen. Im Falle der Zuerkennung der aufschiebenden Wirkung hat die Behörde den Vollzug des angefochtenen Verwaltungsaktes aufzuschieben und die hiezu erforderlichen Vorkehrungen zu treffen; der durch den angefochtenen Bescheid Berechtigte darf die Berechtigung nicht ausüben.
+(4) Wenn der Verfassungsgerichtshof nicht versammelt ist, so sind Beschlüsse gemäß Abs. 2 auf Antrag des Referenten vom Präsidenten des Verfassungsgerichtshofes zu fassen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12004640","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
