@@ -45,10 +45,10 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 § 4. Den Personen, die als Mitglieder in die gemäß § 15 Abs. 2 des Schulunterrichtsgesetzes eingerichteten Gutachterkommissionen als Sachverständige berufen werden, gebührt für ihre Tätigkeit in der Gutachterkommission eine Entschädigung nach Maßgabe der Anlage II.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12120053","since":"1976-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40026603","since":"2002-01-01","amended_by":"BGBl. I Nr. 13/2002"} -->
 
 § 5. (1) Die in den Anlagen I und II angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
-(2) Die sich nach Abs. 1 ergebenden Beträge sind in der Weise auf volle Schillingbeträge zu runden, daß Restbeträge unter 50 Groschen vernachlässigt und Restbeträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag aufgefüllt werden. Der Berechnung einer allfälligen weiteren Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
+(2) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 1 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zu Grunde zu legen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128715","since":"1999-06-26","amended_by":"BGBl. I Nr. 100/1999"} -->
@@ -68,7 +68,7 @@ Z 1, Z 3, Z 4, Z 5, Z 6, Z 7, Z 8, Abschnitt V lit. d sublit. aa Z 1, Z 2, subli
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40026648","since":"2001-09-01","amended_by":"BGBl. I Nr. 13/2002"} -->
+<!-- {"label":"Anl. 1","id":"NOR40026606","since":"2002-01-01","amended_by":"BGBl. I Nr. 13/2002"} -->
 
 Anlage I
 ---------
@@ -578,17 +578,17 @@ Prüfer (je Prüfungsteil) ........................ 43.-
 ein Vertreter des Sports ........................ 14,-
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12120057","since":"1976-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40026647","since":"2002-01-01","amended_by":"BGBl. I Nr. 13/2002"} -->
 
 **Anlage II**
 ----------
 I. Gutachterkommissionen gemäß § 2 der Verordnung über die Gutachterkommissionen zur Eignungserklärung von Unterrichtsmitteln, BGBl. Nr. 370/1974:
-Schilling
-1. Mitglieder je Sitzungsstunde ................... 174,-
+Euro
+1. Mitglieder je Sitzungsstunde ................... 12,7
 2. Vorsitzender
-zusätzlich zu Z 1 je Geschäftsfall ............. 116,-
+zusätzlich zu Z 1 je Geschäftsfall ............. 8,4
 3. Schriftführer je Sitzungsstunde
-zusätzlich zu Z 1 .............................. 43,-
+zusätzlich zu Z 1 .............................. 3,1
 4. Berichterstatter
 zusätzlich zu Z 1
 a) für die Begutachtung von Manuskripten
@@ -597,15 +597,15 @@ a) für die Begutachtung von Manuskripten
 Zeilen; besonders abweichende Manuskripte
 sind entsprechend diesem Schlüssel
 umzurechnen)
-aa) je begonnene 10 Seiten .................. 43,-
+aa) je begonnene 10 Seiten .................. 3,1
 bb) sofern es sich um Originaltexte
 (Lesestücke, Quellen oder mathematische
 Tabellen) handelt
-je begonnene 10 Seiten .................. 14,-
+je begonnene 10 Seiten .................. 1,0
 und
 b) für das Gutachten
-je Seite ................................... 217,-
-höchstens jedoch .................. 2 171,-
+je Seite ................................... 15,8
+höchstens jedoch .................. 157,8
 je Gutachten.
 5. Zusätzlich gebühren den in den Z 1 bis 4
 genannten Personen die Reisegebühren im Sinne
@@ -616,5 +616,5 @@ II. Gutachterkommissionen gemäß § 3 der Verordnung
 über die Gutachterkommissionen zur
 Eignungserklärung von Unterrichtsmitteln,
 BGBl. Nr. 370/1974:
-1. Mitglieder je Arbeitsstunde ................... 174,-
+1. Mitglieder je Arbeitsstunde ................... 12,7
 - 2. Zusätzlich gebühren den in der Z 1 genannten Personen die Reisegebühren im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Soweit jedoch auf diese Personen die Reisegebührenvorschrift 1955 keine Anwendung findet, gebührt ihnen der Ersatz des Mehraufwandes nach der Gebührenstufe 3 gemäß § 3 der Reisegebührenvorschrift 1955.
