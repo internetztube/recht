@@ -289,10 +289,11 @@ language_status: "official"
 § 41. Der ärztliche Leiter einer Krankenanstalt, für die die Bestimmungen dieses Bundesgesetzes gelten (§ 2), hat dies dem Vorsteher des Bezirksgerichts, in dessen Sprengel die Anstalt liegt, unverzüglich bekanntzugeben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12035220","since":"1991-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12039337","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 **Schluß- und Übergangsbestimmungen**
-§ 42. Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
+§ 42. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
+(2) Die §§ 39a, 39b, 44 und 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/1997 treten mit 1. Juli 1997 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12035221","since":"1991-01-01"} -->
@@ -308,12 +309,6 @@ language_status: "official"
 § 44. Folgende Vorschriften treten außer Kraft:
 - 1. die Entmündigungsordnung vom 28. Juni 1916, RGBl. Nr. 207, soweit sie noch gilt;
 - 2. die Verordnung des Justizministers vom 22. August 1916, RGBl. Nr. 269, über die Anzeige der Aufnahme von Personen in psychiatrische Universitätskliniken und Beobachtungsabteilungen von Krankenanstalten.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12035223","since":"1991-01-01"} -->
-
-§ 45. (1) Beschlüsse, mit denen vor dem Inkrafttreten dieses Bundesgesetzes die Anhaltung nach § 22 der Entmündigungsordnung für zulässig erklärt worden ist, gelten als Entscheidungen nach § 26 dieses Bundesgesetzes. Solche Beschlüsse treten spätestens mit 30. Juni 1991 außer Kraft.
-(2) Gründen sich die Anhaltung einer Person in einem geschlossenen Bereich oder die Beschränkung ihrer Bewegungsfreiheit in einer Anstalt zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht auf den Beschluß eines Gerichtes nach § 22 der Entmündigungsordnung, so ist die Zulässigkeit der Unterbringung spätestens ab dem 1. April 1991 nach diesem Bundesgesetz zu beurteilen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12035224","since":"1991-01-01"} -->
