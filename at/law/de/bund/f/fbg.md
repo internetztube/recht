@@ -62,7 +62,7 @@ language_status: "official"
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12036747","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12038601","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Besondere Eintragungen**
 § 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
@@ -72,16 +72,17 @@ language_status: "official"
 bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem:
 - 4. der Tag ihres Beginns;
 - 5. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
-- 6. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen.
+- 6. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen;
+- 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12036748","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12038602","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals sowie dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse;
-- 3. der Tag der Einreichung des Jahres- und Konzernabschlusses nach den §§ 277, 279 und 280 HGB;
-- 4. die Verschmelzung in den Fällen der §§ 219 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung, die Vermögensübertragung in den Fällen der §§ 235 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung, die Umwandlung in den Fällen der §§ 239 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung und nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, die Fusion nach § 96 GmbHG in der jeweils geltenden Fassung sowie die Spaltung nach dem SpaltG in der jeweils geltenden Fassung;
+- 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB) sowie deren Abschlußstichtag;
+- 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG sowie die Spaltung nach dem SpaltG;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
 bei Gesellschaften mit beschränkter Haftung außerdem:
 - 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
@@ -114,11 +115,12 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 § 9. Bei allen Rechtsträgern mit Ausnahme der Einzelkaufleute sind die Auflösung und Fortsetzung, bei Personengesellschaften des Handelsrechts und eingetragenen Erwerbsgesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12035636","since":"1991-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12038603","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Änderungen (Löschungen)**
 § 10. (1) Änderungen eingetragener Tatsachen sind, unbeschadet sonstiger gesetzlicher Vorschriften, beim Gericht unverzüglich anzumelden; das Gericht hat die Eintragungen entsprechend zu ändern, im Fall ihrer Unzulässigkeit zu löschen.
 (2) Ist oder wird eine Eintragung in das Firmenbuch wegen Mangels einer wesentlichen Voraussetzung unzulässig, so kann sie das Gericht von Amts wegen löschen.
+(3) Liegen bei einer Aktiengesellschaft die Voraussetzungen des § 216 Abs. 1 AktG vor, so hat das Gericht die Nichtigkeit der Gesellschaft einzutragen. Dies gilt sinngemäß auch für Gesellschaften mit beschränkter Haftung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12035637","since":"1991-01-01"} -->
@@ -133,7 +135,7 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 § 12. Urkunden, auf Grund deren eine Eintragung im Hauptbuch vorgenommen wird oder für die die Aufbewahrung bei Gericht angeordnet ist, sind in die Urkundensammlung aufzunehmen. Dies gilt auch für die Anmeldung, wenn diese selbst Grundlage der Eintragung ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12035639","since":"1991-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12039259","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
 
 **Mitteilungspflichten**
 § 13. (1) Die Gerichte und Verwaltungsbehörden, die Staatsanwaltschaften, die zuständigen gesetzlichen Interessenvertretungen, sowie die Notare als Gerichtskommissäre in Verlassenschaftssachen haben die zu ihrer Kenntnis gelangenden Fälle einer unrichtigen, unvollständigen oder unterlassenen Anmeldung oder Eintragung dem Gericht unverzüglich mitzuteilen.
@@ -157,7 +159,7 @@ Allgemeines
 (2) Rechtsträger, die ihre Rechtspersönlichkeit erst durch die Eintragung in das Firmenbuch erlangen, sind im Verfahren über die erste Eintragung parteifähig und von den vorgesehenen Organen zu vertreten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035642","since":"1991-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12039260","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
 
 **Eintragungsbegehren**
 § 16. Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
@@ -199,7 +201,7 @@ Allgemeines
 bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12035648","since":"1991-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12039261","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen.
@@ -273,7 +275,7 @@ bleiben unberührt.
 (2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12035659","since":"1991-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR12039262","since":"1996-07-01","amended_by":"BGBl. I Nr. 10/1997"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
 § 33. (1) Die Einsicht in das Hauptbuch (§ 9 HGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
@@ -293,6 +295,13 @@ bleiben unberührt.
 
 **Einsicht bei Notaren**
 § 35. Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen für die Firmenbuchabfrage mittels automationsunterstützter Datenübermittlung zu schaffen und jedermann Einsicht in das Firmenbuch zu gewähren (§ 9 HGB).
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12038604","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Anmeldung bei Rechtsanwälten und Notaren**
+§ 35a. (1) Rechtsanwälte haben über die technischen Voraussetzungen für die elektronische Anbringung von Anmeldungen zur Eintragung in das Firmenbuch zu verfügen (§ 9 Abs. 1a RAO).
+(2) Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen zur elektronischen Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch zu schaffen und sind gegenüber jedermann zur Entgegennahme schriftlicher Anmeldungen an Stelle des Gerichts und zur Weiterleitung der Anmeldungen verpflichtet. Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf die technischen Möglichkeiten des Firmenbuchs und die technischen Möglichkeiten der notariellen Amtsstellen sowie die Erfordernisse einer geordneten Rechtspflege mit Verordnung den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch geschaffen werden müssen, sowie die näheren Umstände der Entgegennahme und Weiterleitung zu regeln.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12035662","since":"1991-01-01"} -->
