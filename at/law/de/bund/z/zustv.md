@@ -68,13 +68,13 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40030765","since":"2002-05-25","amended_by":"BGBl. II Nr. 200/2002"} -->
+<!-- {"label":"§ 7a","id":"NOR40062214","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
 
 **Antragstellung**
-§ 7a. (1) Vorzulegende Unterlagen sind grundsätzlich im Original beizubringen. Leasing- bzw. Kammerbestätigungen, die vom Aussteller per Fax- oder Mailübermittlung direkt an die Zulassungsstelle übersendet werden sowie Meldenachweise, die von der Meldebehörde direkt übermittelt werden, gelten ebenfalls als Originaldokument.
+§ 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines oder des Auszuges aus dem Gewerberegister als ausreichend anerkannt wird. Leasing- oder Kammerbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, sowie Meldenachweise, die von der Meldebehörde direkt übermittelt werden, gelten ebenfalls als Originaldokumente.
 (2) Folgendes ist bei der Antragstellung zu beachten:
 - 1. Nachweis der Identität: Sofern der Antragsteller bzw. eine bevollmächtigte Person der den Zulassungsfall bearbeitenden Person nicht persönlich namentlich bekannt ist, haben der Antragsteller bzw. eine bevollmächtigte Person ihre Identität mittels eines amtlichen Lichtbildausweises nachzuweisen.
-- 2. Vollmacht: Sollte der Antragsteller nicht persönlich erscheinen, hat der Bevollmächtigte eine auf seinen Namen lautende schriftliche Vollmacht vorzulegen. Berufsmäßige Parteienvertreter können jedoch unter Berufung auf die ihnen erteilte Vollmacht tätig werden.
+- 2. Vollmacht: Sollte der Antragsteller nicht persönlich erscheinen, hat der Bevollmächtigte eine auf seinen Namen lautende schriftliche Vollmacht vorzulegen. Eine Vollmacht ist nicht erforderlich bei der Abmeldung des Fahrzeuges bei Besitzwechsel, sowie bei der Bestellung von Kennzeichentafeln. Berufsmäßige Parteienvertreter können jedoch unter Berufung auf die ihnen erteilte Vollmacht tätig werden.
 Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Vollmacht zum Akt zu nehmen. Eine Vollmacht muss zumindest den Namen und die Unterschrift des Vollmachtgebers enthalten.
 - 3. Besitznachweis: Als Antragslegitimation gemäß § 37 Abs. 2 KFG 1967 und § 46 KFG 1967 gilt alternativ:
   - a) Eintrag des Eigentümers im Typenschein bei Neufahrzeug,
@@ -97,10 +97,11 @@ Bedient sich der Antragsteller eines Vertreters, so ist eine Ablichtung der Voll
   - c) Bestätigung durch ÖAMTC oder ARBÖ,
   - d) Vermittlungsstampiglie eines KFZ-Händlers.
 - 5. Nachweis der örtlichen Zuständigkeit bei:
-5.1. Natürlichen Personen
+5.1 Natürlichen Personen
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
-  - a) gültiger Meldezettel mit Hauptwohnsitz,
-  - b) Meldebestätigung.
+  - a) gültiger Meldezettel mit Hauptwohnsitz
+  - b) sonstige Bestätigung einer Meldebehörde zum Nachweis des Hauptwohnsitzes
+  - c) Abfrage beim Zentralen Melderegister
 5.2. Personen mit Legitimationskarten des Bundesministeriums für auswärtige Angelegenheiten, die nicht österreichische Staatsbürger sind
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Adresse laut Angabe des Antragstellers.
@@ -108,17 +109,17 @@ Adresse laut Angabe des Antragstellers.
 Die Zulassung eines Fahrzeuges auf eine Büro-, Ordinations- oder Geschäftsadresse einer natürlichen Person ist möglich, wenn der Standort durch eine Bestätigung der jeweiligen Kammer bzw. durch ein Konzessionsdekret nachgewiesen wird.
 5.4. Juristischen Personen (zB AG, GmbH) für den Sitz
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
-  - a) Gewerbeschein,
-  - b) Auszug aus dem Firmenbuch.
+    - a) Gewerbeschein oder Auszug aus dem Gewerberegister
+    - b) Auszug aus dem Firmenbuch.
 5.5. Sonstigen als juristische Person anzumeldenden Antragstellern
-  - a) Personengesellschaften (zB OHG, KG), protokollierte Einzelkaufleute
+    - a) Personengesellschaften (zB OHG, KG), protokollierte Einzelkaufleute
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gelten alternativ:
-    - aa) Gewerbeschein,
-    - bb) Auszug aus dem Firmenbuch.
-  - b) Gebietskörperschaften, öffentlich-rechtliche Körperschaften
+      - aa) Gewerbeschein oder Auszug aus dem Gewerberegister
+      - bb) Auszug aus dem Firmenbuch.
+    - b) Gebietskörperschaften, öffentlich-rechtliche Körperschaften
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Bestätigung des vertretungsbefugten Organs.
-  - c) Vereine
+    - c) Vereine
 Als Nachweis für die örtliche Zuständigkeit bei der Zulassung eines Fahrzeuges gilt:
 Eine inhaltlich aktuelle Amtsbescheinigung der Vereinsbehörde im Original oder Kopie über den Wortlaut, die Vertretung und den Sitz des Vereins.
 - 6. Als Nachweis, dass im Bundesgebiet kein Hauptwohnsitz besteht, gilt: Feststellung gemäß § 40a Abs. 5 Z 4 KFG 1967.
@@ -139,7 +140,7 @@ Bei Fehlen eines Nachweises gemäß § 37 Abs. 2 lit. a KFG 1967 ist ein Prüfgu
 Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Teils 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40030766","since":"2002-05-25","amended_by":"BGBl. II Nr. 200/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40062216","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
 
 **Aktenführung**
 § 8. (1) Über die übertragenen Tätigkeiten haben die Zulassungsstellen Akten anzulegen und den Vorgang zu dokumentieren. Für die ersten drei Monate muss der Akt jedenfalls in Papierform in der Zulassungsstelle vorhanden sein. Danach kann die Aktenführung sowohl elektronisch als auch in Papierform erfolgen. Dabei ist es nicht erforderlich, dass die Archivierung in der Zulassungsstelle selbst erfolgt. Es ist jedoch sicherzustellen, dass ein Akt bei Bedarf binnen drei Arbeitstagen in Papierform vor Ort rekonstruiert werden kann. Bei elektronisch gespeicherten Akten dürfen die Papierunterlagen sofort vernichtet werden.
@@ -151,7 +152,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 - 5. Meldezettel, Meldebestätigung (grundsätzlich in Kopie).
 (2) Im Falle einer befristeten Zulassung gemäß § 37 Abs. 4 KFG 1967 sind die Interimsbescheinigung oder der positive Prüfbefund in Kopie zum Akt zu nehmen. Die erfolgte Zulassung ist auf dem Originaldokument zu bestätigen.
 (3) Bei der Zuweisung eines Kennzeichens nach Diebstahl oder Verlust der Kennzeichentafel bzw. bei Ausfertigung eines Duplikats der Zulassungsbescheinigung ist die diesbezügliche Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes einzuziehen und zum Akt zu nehmen. Bei Vorlage einer Verlustbestätigung oder einer Diebstahlsanzeigenbestätigung, welche sich auf mehrere Dokumente (wie zB Führerschein, Pass, Zulassungsschein ...) bezieht, ist auf der Originalbestätigung der Vermerk “Duplikat-Zulassungsbescheinigung ausgestellt am xx. xx. xxxx”, mit dem Zulassungsstellenstempel zu bestätigen und dem Antragsteller wieder auszufolgen. Eine Kopie dieser Verlustbestätigung bzw. Diebstahlsanzeigenbestätigung ist zum Akt zu nehmen.
-(4) Andere als in den Absätzen 1 bis 3 genannte Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu fünf Jahre nach der Abmeldung des Fahrzeuges möglich sein.
+(4) Andere als in den Absätzen 1 bis 3 genannte Unterlagen sind nicht zum Akt zu nehmen. Die Rekonstruktion eines Aktes in Papierform muss jedenfalls bis zu sieben Jahre nach der Abmeldung des Fahrzeuges möglich sein.
 (5) Die Ausgabe der Kennzeichentafeln mit Probefahrtkennzeichen ist unter Angabe der Anzahl der ausgefolgten Kennzeichentafeln ebenso auf der Probefahrtbewilligung zu vermerken wie alle weiteren Vorgänge im Rahmen einer Probefahrtbewilligung und mit Zulassungsstellenstempel und Unterschrift zu bestätigen.
 
 ## § 9
@@ -200,6 +201,12 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 (4) Der Name der Behörde ist durch die Zulassungsstelle auf der Vorderseite der Zulassungsbescheinigung mittels Stampiglie aufzubringen. Zulassungsbescheinigungen weisen eine fortlaufende Nummer auf. Im Feld A 1 der Zulassungsbescheinigung kann entweder der Name der Versicherung oder die Zulassungsstellennummer angegeben sein. Die Zulassungsstelle hat über verdruckte, beschädigte oder sonst unbrauchbar gewordene Zulassungsbescheinigungsformulare genaue Aufzeichnungen (Eintragung in eine Liste) zu führen.
 (5) Zulassungsbescheinigungen können nach Beendigung des Probebetriebes und Start des Echtbetriebes auch von Behörden, die auf das automationsunterstützte Zulassungssystem der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer zugreifen, anstelle eines Zulassungsscheines ausgestellt werden. Für den Probebetrieb bestimmte Behörden können auch schon während des Probebetriebes Zulassungsbescheinigungen ausstellen.
 (6) Bei Abmeldung, bei Änderung, Berichtigungen und Ergänzungen der Daten in der Zulassungsbescheinigung, bei Ein- bzw. Ausschluss eines Fahrzeuges zu einem Wechselkennzeichen, bei Zuweisung eines Ersatzkennzeichens nach Diebstahl oder Verlust, bei Zuweisung eines Wunschkennzeichens bei bereits aufrechter Zulassung und bei Neuausgabe von beschädigten Zulassungsbescheinigungen sind grundsätzlich beide Teile der Zulassungsbescheinigung abzuliefern. Kann allerdings lediglich Teil 2 nicht vorgelegt werden, reicht eine Erklärung des Zulassungsbesitzers über den Grund darüber aus.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40062217","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
+
+**In-Kraft-Treten**
+§ 14. § 7a Abs. 2 Z 6, § 7a Abs. 2 Z 7 lit. c, § 8 Abs. 1 Z 6 und die Anlage 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 33/2005, treten mit 1. März 2005 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159186","since":"1998-12-31"} -->
