@@ -44,6 +44,32 @@ Kollektivverträge
 § 2. (1) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung von der Anwendung dieses Bundesgesetzes ausgenommen, so bleiben die Bestimmungen dieses Bundesgesetzes oder der im § 1 Abs. 4 bezeichneten Dienstordnungen bis zu dem Tage rechtsverbindlich, an dem für sie ein Kollektivvertrag oder eine Satzung im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, rechtswirksam wird.
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12098118","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+Stellenplan und Planstellen
+§ 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die zulässige Anzahl der Bundesbediensteten für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach Bereichen der Personalverwaltung (Planstellenbereichen) und innerhalb dieser nach dienstrechtlichen Merkmalen zu gliedern.
+(2) Im Stellenplan dürfen Planstellen für Vertragsbedienstete nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben des Bundes zwingend notwendig sind.
+(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundeskanzlers an der Besetzung einer Planstelle bzw. die Antragstellung hiefür sind auf Vertragsbedienstete sinngemäß anzuwenden.
+(4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+(5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12098119","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+Aufnahme
+§ 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
+- 1. die österreichische Staatsbürgerschaft,
+- 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
+- 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
+- 4. ein Lebensalter von mindestens 18 Jahren.
+(2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
+- 1. von der Voraussetzung des Abs. 1 Z 1 vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler,
+- 2. von der Voraussetzung des Abs. 1 Z 4 vom zuständigen Bundesminister,
+- 3. von den Voraussetzungen des Abs. 1 Z 3 von der Bundesregierung
+in begründeten Ausnahmefällen abgesehen werden. Bei der Aufnahme von Personen, die die Voraussetzung des Abs. 1 Z 1 nicht erbringen, in die Entlohnungsgruppe e des Entlohnungsschemas I und in die Entlohnungsgruppen p 4 und p 5 des Entlohnungsschemas II ist die Herstellung des Einvernehmens mit dem Bundeskanzler nicht erforderlich. Bei einer Überstellung dieser Personen in eine in diesem Absatz nicht angeführte Entlohnungsgruppe ist jedoch Z 1 anzuwenden.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094511","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
 
@@ -100,6 +126,45 @@ Entlohnungsgruppe e = Hilfsdienst.
 <!-- {"label":"§ 12","id":"NOR12094482","since":"1956-01-03","amended_by":"BGBl. Nr. 174/1959"} -->
 
 § 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12098120","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+Überstellung
+§ 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
+(2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
+- 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5 , l 2b und l 3;
+- 2. Entlohnungsgruppen l 2a;
+- 3. Entlohnungsgruppen a, l pa und l 1.
+(3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
+(4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
+---------------------+-------------------------------+-------------
+Überstellung I I Zeitraum
+---------+-----------I I
+von der I in die I Ausbildung im Sinne der für I-------------
+---------+-----------I Beamte geltenden I
+Entlohnungsgruppe I Ernennungserfordernisse I
+gemäß Abs. 2 Z I I Jahre
+---------------------+-------------------------------+-------------
+1 2 2
+1 3 mit abgeschlossenem 4
+Hochschulstudium
+1 3 in den übrigen Fällen 6
+---------------------+-------------------------------+-------------
+Überstellung I I Zeitraum
+---------+-----------I I
+von der I in die I Ausbildung im Sinne der für I-------------
+---------+-----------I Beamte geltenden I
+Entlohnungsgruppe I Ernennungserfordernisse I
+gemäß Abs. 2 Z I I Jahre
+---------------------+-------------------------------+-------------
+2 3 mit abgeschlossenem 2
+Hochschulstudium
+2 3 in den übrigen Fällen 4
+(5) Erfüllt ein Vertragsbediensteter das im Abs. 4 angeführte Erfordernis des abgeschlossenen Hochschulstudiums erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Entlohnungsgruppen, sind seine Entlohnungsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
+(6) Wird ein Vertragsbediensteter in eine niedrigere Entlohnungsgruppe überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben hätten, wenn er die Zeit, die für die Vorrückung in der bisherigen Entlohnungsgruppe maßgebend war, als Vertragsbediensteter der niedrigeren Entlohnungsgruppe zurückgelegt hätte.
+(7) Ist ein Vertragsbediensteter in eine höhere Entlohnungsgruppe überstellt worden und wird er nachher in eine niedrigere Entlohnungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Entlohnungsgruppe in der Entlohnungsgruppe geblieben wäre, aus der er in die höhere Entlohnungsgruppe überstellt worden ist.
+(8) Ist das jeweilige Monatsentgelt in der neuen Entlohnungsgruppe niedriger als das Monatsentgelt, das dem Vertragsbediensteten jeweils in seiner bisherigen Entlohnungsgruppe zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt. Ist jedoch das Monatsentgelt, das der Vertragsbedienstete bei einer Überstellung in ein anderes Entlohnungsschema oder in eine niedrigere Entlohnungsgruppe erhält, niedriger als das bisherige Monatsentgelt, so gebührt dem Vertragsbediensteten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Monatsentgeltes einzuziehende Ergänzungszulage auf das bisherige Monatsentgelt. Dienstzulagen sind, soweit sie nur für die Dauer einer bestimmten Verwendung gebühren, bei der Ermittlung der Ergänzungszulage dem jeweiligen Monatsentgelt nicht zuzurechnen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092802","since":"1948-07-01"} -->
@@ -327,6 +392,22 @@ weniger als 6 Monaten ........................... 1 Woche,
 Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
 (2) Während der Kündigungsfrist sind dem Vertragsbediensteten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden zum Aufsuchen eines neuen Dienstpostens ohne Schmälerung des Entgeltes freizugeben.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12098122","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+Vorzeitige Auflösung des Dienstverhältnisses
+§ 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
+(2) Ein wichtiger Grund, der den Dienstgeber zur vorzeitigen Auflösung des Dienstverhältnisses (Entlassung) berechtigt, liegt insbesondere vor,
+- a) wenn sich nachträglich herausstellt, daß der Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die seine Aufnahme nach den Bestimmungen dieses Gesetzes oder anderer Vorschriften ausgeschlossen hätten;
+- b) wenn der Vertragsbedienstete sich einer besonders schweren Verletzung der Dienstpflichten oder einer Handlung oder einer Unterlassung schuldig macht, die ihn des Vertrauens des Dienstgebers unwürdig erscheinen läßt, insbesondere wenn er sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen Vorgesetzte oder Mitbedienstete zuschulden kommen läßt oder wenn er sich in seiner dienstlichen Tätigkeit oder im Zusammenhang damit von dritten Personen Vorteile zuwenden läßt;
+- c) wenn der Vertragsbedienstete seinen Dienst in wesentlichen Belangen erheblich vernachlässigt oder ohne einen wichtigen Hinderungsgrund während einer den Umständen nach erheblichen Zeit die Dienstleistung unterläßt;
+- d) wenn der Vertragsbedienstete sich weigert, seine Dienstverrichtungen ordnungsgemäß zu versehen oder sich dienstlichen Anordnungen seiner Vorgesetzten zu fügen;
+- e) wenn der Vertragsbedienstete eine Nebenbeschäftigung betreibt, die dem Anstand widerstreitet oder die ihn an der vollständigen oder genauen Erfüllung seiner Dienstpflichten hindert und er diese Beschäftigung trotz Aufforderung nicht aufgibt;
+- f) wenn der Vertragsbedienstete sich eine im § 27g Abs. 2 angeführte Bescheinigung arglistig beschafft oder mißbräuchlich verwendet.
+(3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
+(4) Das gleiche gilt für den Fall des Verlustes der Staatsbürgerschaft, wenn nicht vor dem Verlust die Nachsicht nach § 3 Abs. 2 erteilt wurde.
+(5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12095275","since":"1966-07-13","amended_by":"BGBl. Nr. 110/1966"} -->
 
@@ -465,3 +546,23 @@ Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind d
 **(Anm.: aus BGBl. Nr. 165/1961, zu § 22, BGBl. Nr. 86/1948)**
 (1) Die Bestimmungen der auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der bisher geltenden Fassung erlassenen Reisegebührenvorschrift 1955, BGBl. Nr. 113, bleiben als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund des § 22 des Vertragsbedienstetengesetzes 1948 in der Fassung des Artikels I Z 15 dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
 (2) (Anm.: Gegenstandslos)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12098121","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+
+Anlage
+zu § 26 Abs. 2 Z 8 des Vertragsbedienstetengesetzes 1948
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 26 Abs. 2 des Vertragsbedienstetengesetzes 1948 beträgt:
+- a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
+- b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
+- c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
+- d) fünf Jahre für die Studienrichtungen Theologie, Psychologie, Tierheilkunde, Feuerungs- und Gastechnik, Papier- und Zellstofftechnik, Vermessungswesen und Forstwirtschaft;
+- e) viereinhalb Jahre für alle übrigen Studienrichtungen.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12098123","since":"1978-01-01"} -->
+
+Anlage
+zu § 40 Abs. 3 des Vertragsbedienstetengesetzes 1948
+In Ergänzung zu den durch § 40 Abs. 3 festgelegten Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas I L sind Vertragslehrer wie folgt in die Entlohnungsgruppe l 2b 1 einzureihen, sofern eine Einreihung nach der angeführten Bestimmung nicht günstiger ist: Vertragslehrer an Berufsschulen und für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen und höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen.
+Personen, welche die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch die Aufnahmeerfordernisse gemäß § 113 Abs. 1 und 3 des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 323/1975 sowie die für diese Fälle in der Verordnung BGBl. Nr. 541/1976 in der geltenden Fassung vorgeschriebene Mindestdauer der Berufspraxis nachweisen.
