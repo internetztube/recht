@@ -252,6 +252,12 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 - 2. in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, eine zuständige freiwillige Berufsvereinigung oder die gesetzliche Interessenvertretung der Arbeitnehmer, wenn die nach Z 1 zur Einberufung Berechtigten trotz Aufforderung die Einberufung innerhalb von zwei Wochen nicht vornehmen.
 (3) Die Einberufung der Betriebs(Gruppen-, Betriebshaupt)versammlung hat unter gleichzeitiger Bekanntgabe der Tagesordnung zu erfolgen.
 
+## § 46
+<!-- {"label":"§ 46","id":"NOR12097014","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Vorsitz**
+§ 46. Die Vorsitzführung obliegt dem Vorsitzenden des Betriebsrates (Betriebsausschusses), in den Fällen des § 45 Abs. 2 dem Einberufer; dieser kann die Vorsitzführung einem Stellvertreter aus dem Kreise der stimmberechtigten Arbeitnehmer übertragen.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12097015","since":"1974-07-01"} -->
 
@@ -319,6 +325,14 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 (2) Ersatzmitglieder sind die auf einem Wahlvorschlag den gewählten Mitgliedern des Betriebsrates folgenden Wahlwerber. Die Reihenfolge des Nachrückens der Ersatzmitglieder wird durch die Reihung auf dem Wahlvorschlag bestimmt. Verzichtet ein Ersatzmitglied auf das Nachrücken, so verbleibt es weiterhin als Ersatzmitglied auf dem Wahlvorschlag in der ursprünglichen Reihung.
 (3) Wurde der Betriebsrat ohne Erstellung von Wahlvorschlägen mit einfacher Mehrheit der abgegebenen Stimmen gewählt (§ 58 Z 3), so tritt das Ersatzmitglied mit der höchsten Stimmenzahl an die Stelle des ausgeschiedenen oder verhinderten Mitgliedes. Bei gleicher Stimmenzahl entscheidet das Los.
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR12097039","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Beschlußfassung**
+§68. (1) Der Betriebsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
+(2) Die Beschlüsse werden, soweit in diesem Bundesgesetz oder in der Geschäftsordnung (§70) keine strengeren Erfordernisse festgesetzt sind, mit Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat. Beschlüsse über die Zustimmung des Betriebsrates zur Kündigung oder Entlassung eines Arbeitnehmers bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Besteht ein Betriebsrat nur aus zwei Mitgliedern, kommt ein Beschluß nur bei Übereinstimmung beider Mitglieder zustande.
+(3) Der Beschluß über den Rücktritt des Betriebsrates bedarf der Mehrheit der Stimmen aller Betriebsratsmitglieder.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12097041","since":"1974-07-01"} -->
 
@@ -329,11 +343,58 @@ Autonome Geschäftsordnung
 - 3. die Festlegung von Art und Umfang der Vertretungsmacht der Vorsitzenden von geschäftsführenden Ausschüssen;
 - 4. die Zahl der Stellvertreter des Betriebsratsobmann und die Reihenfolge der Stellvertretung.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12097042","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Vertretung nach außen**
+§ 71. Vertreter des Betriebsrates gegenüber dem Betriebsinhaber und nach außen ist der Vorsitzende, bei dessen Verhinderung der Stellvertreter. Der Betriebsrat kann in Einzelfällen auch andere seiner Mitglieder und in Angelegenheiten, zu deren Behandlung ein geschäftsführender Ausschuß (§ 69 Abs. 4) errichtet wurde, den Vorsitzenden dieses Ausschusses mit der Vertretung nach außen beauftragen. Die Reihenfolge der Stellvertretungen und eine besondere Regelung der Vertretungsbefugnisse sind dem Betriebsinhaber umgehend mitzuteilen und erlangen erst mit der Verständigung Rechtswirksamkeit.
+
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12097043","since":"1974-07-01"} -->
 
 **Beistellung von Sacherfordernissen**
 § 72. Dem Betriebsrat und dem Wahlvorstand sind zur ordnungsgemäßen Erfüllung ihrer Aufgaben Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse in einem der Größe des Betriebes und den Bedürfnissen des Betriebsrates (Wahlvorstandes) angemessenen Ausmaß vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räume und Gegenstände zu sorgen.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12097046","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Rechnungsprüfer**
+§ 75. (1) Zur Überprüfung der Verwaltung und Gebarung des Betriebsratsfonds hat die Betriebs(Gruppen)versammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen, einen in Betrieben (Arbeitnehmergruppen) mit mehr als 20 Arbeitnehmern zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Betriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung eine Betriebsratsumlage zu erfolgen.
+(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre, es sei denn, die Wahl gemäß Abs. 3 und 4 findet vor ihrem Ablauf statt. Die Wiederwahl ist zulässig.
+(3) In Betrieben (Arbeitnehmergruppen), in denen mehr als zwei Betriebsratsmitglieder zu wählen sind, kann die Betriebs(Gruppen)versammlung anläßlich der Wahl des Wahlvorstandes (§ 54) beschließen, die Wahl der Rechnungsprüfer zugleich mit der Wahl des Betriebsrates durchzuführen.
+(4) Liegt ein Beschluß im Sinne des Abs. 3 vor, so hat der Wahlvorstand auch die Wahl der Rechnungsprüfer vorzubereiten und durchzuführen. Die Wahlkundmachung (§ 55 Abs. 2) hat auch die Ausschreibung der Wahl der Rechnungsprüfer zu enthalten. Auf die Vorschläge für die Wahl der Rechnungsprüfer ist § 55 Abs. 4 sinngemäß anzuwenden. Die Wahl des Betriebsrates und der Rechnungsprüfer kann mittels gemeinsamen Stimmzettels erfolgen. § 58 Z 4 ist sinngemäß anzuwenden.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12097047","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Abschnitt 4**
+**Betriebsausschuß**
+**Voraussetzung und Errichtung**
+§ 76. (1) In Betrieben, in denen getrennte Betriebsräte für die Gruppen der Arbeiter und der Angestellten bestehen, bildet die Gesamtheit der Mitglieder beider Betriebsräte zur Wahrnehmung gemeinsamer Angelegenheiten den Betriebsausschuß.
+(2) Die Sitzung zur Wahl des Vorsitzenden des Betriebsausschusses und dessen Stellvertreters ist von den Vorsitzenden der Betriebsräte gemeinsam einzuberufen. Kommt es innerhalb von zwei Wochen zu keiner Einigung, kann ein Vorsitzender allein die Einberufung vornehmen. Für die Wahl ist die Anwesenheit von mindestens der Hälfte der Mitglieder jedes Betriebsrates erforderlich.
+(3) Bis zur Wahl des Vorsitzenden des Betriebsausschusses führt jener Betriebsratsvorsitzende den Vorsitz, der die größere Arbeitnehmergruppe repräsentiert. Der Vorsitzende des Betriebsausschusses und dessen Stellvertreter werden aus der Mitte der Mitglieder beider Betriebsräte mit Mehrheit der abgegebenen Stimmen gewählt. Der Stellvertreter ist aus der Mitte der Mitglieder jenes Betriebsrates zu wählen, dem der Vorsitzende als Mitglied nicht angehört. § 58 Z 4 ist sinngemäß anzuwenden.
+(4) In Betrieben, in denen für jede Gruppe nur je ein Betriebsratsmitglied zu wählen ist, gilt mangels Einigung jener als Vorsitzender des Betriebsausschusses, der die größere Arbeitnehmergruppe repräsentiert. Bei gleicher Gruppenstärke entscheidet das Los.
+(5) Der Vorsitzende des Betriebsausschusses und dessen Stellvertreter sind neu zu wählen, sobald einer der beiden Betriebsräte sich nach Neuwahl konstituiert hat.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12097048","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Geschäftsführung**
+§ 77. (1) Auf die Geschäftsführung des Betriebsausschusses sind, soweit im folgenden nichts anderes bestimmt wird, die §§ 67 Abs. 1, 3 und 4, 68, 69 Abs. 1, 2 und 3, 70 Z 1 und 4, 71 und 72 sinngemäß anzuwenden.
+(2) Der Vorsitzende hat den Betriebsausschuß binnen zwei Wochen einzuberufen, wenn mehr als ein Drittel der Betriebsratsmitglieder des Betriebes oder ein Betriebsrat dies verlangt.
+(3) Werden bei einer Abstimmung sämtliche anwesenden Betriebsratsmitglieder einer Gruppe überstimmt, bedarf es in einer zweiten Abstimmung der Mehrheit von zwei Drittel der abgegebenen Stimmen. Ist für jede Gruppe nur ein Betriebsratsmitglied zu wählen, bedarf es für das Zustandekommen eines Beschlusses der Übereinstimmung beider Betriebsratsmitglieder.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12097049","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Abschnitt 5**
+**Betriebsräteversammlung**
+**Zusammensetzung und Geschäftsführung**
+§ 78. (1) Die Gesamtheit der Mitglieder der im Unternehmen bestellten Betriebsräte bildet die Betriebsräteversammlung. Die Betriebsräteversammlung ist mindestens einmal in jedem Kalenderjahr vom Zentralbetriebsrat einzuberufen. Den Vorsitz führt der Vorsitzende des Zentralbetriebsrates, bei dessen Verhinderung sein Stellvertreter.
+(2) Zur Beschlußfassung über die Fortsetzung der Tätigkeitsdauer (§ 82 Abs. 4) und über die Enthebung des Zentralbetriebsrates (Abs. 4) kann die Betriebsräteversammlung von jedem Betriebsrat einberufen werden. In diesem Falle führt der Vorsitzende des einberufenden Betriebsrates den Vorsitz.
+(3) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte aller Betriebsratsmitglieder des Unternehmens erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt.
+(4) Für eine Beschlußfassung über die Enthebung des Zentralbetriebsrates ist die Anwesenheit von drei Viertel aller Betriebsratsmitglieder des Unternehmens und eine Mehrheit von zwei Drittel der abgegebenen Stimmen erforderlich. Jedem Betriebsratsmitglied kommen so viele Stimmen zu, als der Zahl der bei der letzten Betriebsratswahl wahlberechtigten Arbeitnehmer, geteilt durch die Anzahl der Gewählten, entspricht. Die Abstimmung über die Enthebung hat mittels Stimmzettels und geheim zu erfolgen.
+(5) Sind bei Beginn der Betriebsräteversammlung weniger als die Hälfte der Betriebsratsmitglieder des Unternehmens anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsräteversammlung ohne Rücksicht auf die Zahl der anwesenden Betriebsratsmitglieder beschlußfähig. Diese Bestimmung gilt nicht im Falle der Enthebung des Zentralbetriebsrates. Im übrigen sind die Bestimmungen der §§ 47 Abs. 2 und 48 sinngemäß anzuwenden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12097050","since":"1974-07-01"} -->
@@ -371,6 +432,13 @@ Autonome Geschäftsordnung
 **Verwaltung und Auflösung des Zentralbetriebsratsfonds**
 § 87. Der Zentralbetriebsratsfonds ist aufzulösen, wenn die Voraussetzungen für die Errichtung eines Zentralbetriebsrates dauernd weggefallen sind. In diesem Fall ist das Vermögen auf jene Betriebsratsfonds des Unternehmens, aus deren Betriebsratsumlage Beiträge zum Zentralbetriebsratsfonds geleistet wurden, aufzuteilen. Die Aufteilung erfolgt nach dem Verhältnis der Zahlen der zu den einzelnen Betriebsratsfonds beitragspflichtigen Arbeitnehmer. § 74 Abs. 2, 4 bis 6 und 12 sind sinngemäß anzuwenden.
 
+## § 88
+<!-- {"label":"§ 88","id":"NOR12097058","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Rechnungsprüfer für den Zentralbetriebsratsfonds**
+§ 88. (1) Zur Überprüfung der Verwaltung und Gebarung des Zentralbetriebsratsfonds hat die Betriebsräteversammlung aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen zwei Rechnungsprüfer (Stellvertreter) zu wählen. Diese dürfen dem Zentralbetriebsrat nicht angehören. § 58 Z 4 ist sinngemäß anzuwenden. Die erstmalige Wahl der Rechnungsprüfer hat anläßlich der Beschlußfassung über die Einhebung einer Zentralbetriebsratsumlage zu erfolgen.
+(2) Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Wiederwahl ist zulässig.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12097062","since":"1974-07-01"} -->
 
@@ -380,6 +448,13 @@ Autonome Geschäftsordnung
 - 2. Vorschläge zur Verbesserung der Arbeitsbedingungen, der betrieblichen Ausbildung, zur Verhütung von Unfällen und Berufskrankheiten sowie zur menschengerechten Arbeitsgestaltung zu erstatten;
 - 3. sonstige Maßnahmen zugunsten der Arbeitnehmer des Betriebes zu beantragen.
 (2) Der Betriebsinhaber ist verpflichtet, den Betriebsrat auf dessen Verlangen in allen Angelegenheiten, die die Interessen der Arbeitnehmer des Betriebes berühren, anzuhören.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12097064","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Beratung**
+§ 92. (1) Der Betriebsinhaber ist verpflichtet, mit dem Betriebsrat mindestens vierteljährlich und auf Verlangen des Betriebsrates monatlich gemeinsame Beratungen über laufende Angelegenheiten, allgemeine Grundsätze der Betriebsführung in sozialer, personeller, wirtschaftlicher und technischer Hinsicht sowie über die Gestaltung der Arbeitsbeziehungen abzuhalten und ihn dabei über wichtige Angelegenheiten zu informieren. Dem Betriebsrat sind auf Verlangen die zur Beratung erforderlichen Unterlagen auszuhändigen.
+(2) Betriebsrat und Betriebsinhaber sind berechtigt, an ihre zuständigen kollektivvertragsfähigen Körperschaften das Ersuchen zu richten, einen Vertreter zur Teilnahme an diesen Beratungen zu entsenden, sofern über Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkung auf die Arbeitnehmer des Betriebes haben, beraten werden soll. Betriebsinhaber und Betriebsrat haben einander gegenseitig rechtzeitig Mitteilung zu machen, um dem anderen Teil die Beiziehung seiner Interessenvertretung zu ermöglichen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12097065","since":"1974-07-01"} -->
@@ -397,6 +472,16 @@ Autonome Geschäftsordnung
 - 3. die Einführung von Kontrollmaßnahmen und technischen Systemen zur Kontrolle der Arbeitnehmer, sofern diese Maßnahmen (Systeme) die Menschenwürde berühren;
 - 4. insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht besteht, die Einführung und die Regelung von Akkord-, Stück- und Gedinglöhnen, akkordähnlichen und sonstigen leistungsbezogenen Prämien und Entgelten - mit Ausnahme der Heimarbeitsentgelte -, die auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruhen, sowie der maßgeblichen Grundsätze (Systeme und Methoden) für die Ermittlung und Berechnung dieser Löhne bzw. Entgelte.
 (2) Betriebsvereinbarungen in den Angelegenheiten des Abs.1 können, soweit sie keine Vorschriften über ihre Geltungsdauer enthalten, von jedem der Vertragspartner jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden. §32 Abs.3 zweiter Satz ist nicht anzuwenden.
+
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR12097069","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Ersetzbare Zustimmung**
+§ 96a. (1) Folgende Maßnahmen des Betriebsinhabers bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des Betriebsrates:
+- 1. Die Einführung von Systemen zur automationsunterstützten Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten des Arbeitnehmers, die über die Ermittlung von allgemeinen Angaben zur Person und fachlichen Voraussetzungen hinausgehen. Eine Zustimmung ist nicht erforderlich, soweit die tatsächliche oder vorgesehene Verwendung dieser Daten über die Erfüllung von Verpflichtungen nicht hinausgeht, die sich aus Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag ergeben;
+- 2. die Einführung von Systemen zur Beurteilung von Arbeitnehmern des Betriebes, sofern mit diesen Daten erhoben werden, die nicht durch die betriebliche Verwendung gerechtfertigt sind.
+(2) Die Zustimmung des Betriebsrates gemäß Abs. 1 kann durch Entscheidung der Schlichtungsstelle ersetzt werden. Im übrigen gelten §§ 32 Abs. 2 und 97 Abs. 2 sinngemäß.
+(3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12097071","since":"1974-07-01"} -->
@@ -419,6 +504,12 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 **Mitwirkung bei der Festsetzung von Leistungsentgelten im Einzelfall**
 § 100. Entgelte der in § 96 Abs. 1 Z 4 bezeichneten Art für einzelne Arbeitnehmer oder einzelne Arbeiten, die generell nicht vereinbart werden können, bedürfen, wenn zwischen Betriebsinhaber und Arbeitnehmer eine Einigung nicht zustandekommt, zu ihrer rechtswirksamen Festsetzung der Zustimmung des Betriebsrates.
 
+## § 101
+<!-- {"label":"§ 101","id":"NOR12097075","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Mitwirkung bei Versetzungen**
+§ 101. Die dauernde Einreihung eines Arbeitnehmers auf einen anderen Arbeitsplatz ist dem Betriebsrat unverzüglich mitzuteilen; auf Verlangen ist darüber zu beraten. Eine dauernde Einreihung liegt nicht vor, wenn sie für einen Zeitraum von voraussichtlich weniger als 13 Wochen erfolgt. Ist mit der Einreihung auf einen anderen Arbeitsplatz eine Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden, so bedarf sie zu ihrer Rechtswirksamkeit der Zustimmung des Betriebsrates. Erteilt der Betriebsrat die Zustimmung nicht, so kann sie durch Urteil des Gerichts ersetzt werden. Das Gericht hat die Zustimmung zu erteilen, wenn die Versetzung sachlich gerechtfertigt ist.
+
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12097076","since":"1974-07-01"} -->
 
@@ -437,6 +528,13 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 **Mitwirkung bei Beförderungen**
 § 104. (1) Der Betriebsinhaber hat die beabsichtigte Beförderung eines Arbeitnehmers dem Betriebsrat ehestmöglich mitzuteilen und über Verlangen des Betriebsrates mit diesem zu beraten. Während dieser Beratung ist eine ihrem Zweck angemessene Vertraulichkeit zu wahren.
 (2) Unter Beförderung im Sinne des Abs. 1 ist jede Anhebung der Verwendung im Betrieb zu verstehen, die mit einer Höherreihung im Entlohnungsschema oder ansonsten mit einer Erhöhung des Entgeltes verbunden ist.
+
+## § 104a
+<!-- {"label":"§ 104a","id":"NOR12097079","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Mitwirkung bei einvernehmlichen Lösungen**
+§ 104a. (1) Verlangt der Arbeitnehmer vor der Vereinbarung einer einvernehmlichen Auflösung des Arbeitsverhältnisses gegenüber dem Betriebsinhaber nachweislich, sich mit dem Betriebsrat zu beraten, so kann innerhalb von zwei Arbeitstagen nach diesem Verlangen eine einvernehmliche Lösung rechtswirksam nicht vereinbart werden.
+(2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12097086","since":"1974-07-01"} -->
@@ -462,6 +560,17 @@ Staatliche Wirtschaftskommission
 (3) Kommt eine Einigung nicht zustande, hat der Betriebsinhaber der Staatlichen Wirtschaftskommission alle zur Behandlung des Einspruchs notwendigen und die ihm bezeichneten Unterlagen zu übermitteln. Die Staatliche Wirtschaftskommission hat in Form eines Gutachtens festzustellen, ob der Einspruch berechtigt ist.
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Bundeskammer der gewerblichen Wirtschaft und vom Österreichischen Arbeiterkammertag entsendet.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR12097090","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**4. HAUPTSTÜCK**
+**RECHTSSTELLUNG DER MITGLIEDER DES BETRIEBSRATES**
+**Grundsätze der Mandatsausübung, Verschwiegenheitspflicht**
+§115. (1) Das Mandat des Betriebsratsmitgliedes ist ein Ehrenamt, das, soweit im folgenden nicht anderes bestimmt wird, neben den Berufspflichten auszuüben ist. Für erwachsene Barauslagen gebührt den Mitgliedern des Betriebsrates Ersatz aus dem Betriebsratsfonds.
+(2) Die Mitglieder des Betriebsrates sind bei Ausübung ihrer Tätigkeit an keinerlei Weisungen gebunden. Sie sind nur der Betriebs(Gruppen)versammlung verantwortlich.
+(3) Die Mitglieder des Betriebsrates dürfen in der Ausübung ihrer Tätigkeit nicht beschränkt und wegen dieser, insbesondere hinsichtlich des Entgelts und der Aufstiegsmöglichkeiten, nicht benachteiligt werden. Das Beschränkungs- und Benachteiligungsverbot gilt auch hinsichtlich der Versetzung eines Betriebsratsmitgliedes.
+(4) Die Mitglieder und Ersatzmitglieder des Betriebsrates sind verpflichtet, über alle in Ausübung ihres Amtes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes Verschwiegenheit zu bewahren. Werden im Zuge der Mitwirkung in personellen Angelegenheiten Mitgliedern des Betriebsrates persönliche Verhältnisse oder Angelegenheiten der Arbeitnehmer bekannt, die ihrer Bedeutung oder ihrem Inhalt nach einer vertraulichen Behandlung bedürfen, so haben sie hierüber Verschwiegenheit zu bewahren.
+
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12097091","since":"1974-07-01"} -->
 
@@ -476,6 +585,17 @@ Staatliche Wirtschaftskommission
 (2) In Dienstjahren, in die Zeiten einer Bildungsfreistellung gemäß Abs. 1 fallen, gebühren der Urlaub im vollen Ausmaß, das Urlaubsentgelt jedoch in dem Ausmaß, das dem um die Dauer einer Bildungsfreistellung verkürzten Dienstjahr entspricht.
 (3) Der Arbeitnehmer behält in Kalenderjahren, in die Zeiten einer Bildungsfreistellung gemäß Abs. 1 fallen, den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1972, BGBl. Nr. 440/1972, in dem Ausmaß, das dem um die Dauer der Bildungsfreistellung verkürzten Kalenderjahr entspricht.
 (4) Soweit sich Ansprüche eines Arbeitnehmers nach der Dauer der Dienstzeit richten, sind Zeiten einer Bildungsfreistellung gemäß Abs. 1, während der das Arbeitsverhältnis bestanden hat, auf die Dauer der Dienstzeit anzurechnen.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12097103","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Geschäftsführung des Jugendvertrauensrates**
+§ 128. (1) Auf die Geschäftsführung des Jugendvertrauensrates sind, sofern dieser aus mindestens drei Mitgliedern besteht, die Bestimmungen der §§ 66 Abs. 1, 2, 3 erster und dritter Satz, 4 bis 6 und 8, 67 Abs. 1, 2 und 4, 68 Abs. 1, 2 erster und zweiter Satz und Abs. 3, 70 erster Satz sowie 72 sinngemäß anzuwenden.
+(2) Besteht der Jugendvertrauensrat aus zwei Mitgliedern, so haben sie, soweit sie nicht die Geschäfte untereinander aufteilen, ihre Aufgaben gemeinsam durchzuführen. §§ 66 Abs. 7 und 68 Abs. 2 vierter Satz sind sinngemäß anzuwenden.
+(3) Vertreter des Jugendvertrauensrates gegenüber dem Betriebsinhaber und nach außen ist der Vorsitzende, bei dessen Verhinderung der Stellvertreter, es sei denn, der Jugendvertrauensrat beschließt im Einzelfall etwas anderes.
+(4) Zu den Sitzungen des Jugendvertrauensrates ist jeder im Betrieb bestehende Betriebsrat einzuladen. Der Betriebsrat ist berechtigt, an den Sitzungen des Jugendvertrauensrates durch einen Vertreter mit beratender Stimme teilzunehmen. Zu den Sitzungen jedes im Betrieb bestehenden Betriebsrates und des Betriebsausschusses ist der Jugendvertrauensrat einzuladen. Der Jugendvertrauensrat ist berechtigt, an den Sitzungen des Betriebsrates und des Betriebsausschusses durch einen Vertreter mit beratender Stimme teilzunehmen.
+(5) Die Beschlüsse des Jugendvertrauensrates sind jedem im Betrieb bestehenden Betriebsrat zur Kenntnis zu bringen. Der Betriebsrat hat über Beschlüsse des Jugendvertrauensrates und über Angelegenheiten der jugendlichen Arbeitnehmer in Anwesenheit des Jugendvertrauensrates oder von diesem entsendeter Mitglieder zu beraten.
+(6) In Betrieben, in denen getrennte Betriebsräte bestehen, und die Mitglieder des Jugendvertrauensrates gemäß § 125 Abs. 2 getrennt gewählt wurden, ist bei der Entsendung von Mitgliedern zu den Beratungen eines Betriebsrates gemäß Abs. 4 oder 5 auf die Gruppenzugehörigkeit dieser Mitglieder Bedacht zu nehmen.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR12097104","since":"1975-07-01","amended_by":"BGBl. Nr. 360/1975"} -->
@@ -497,6 +617,58 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 
 **Rechtsausübung durch Minderjährige**
 § 131. Die Ausübung von Rechten und die Übernahme von Pflichten nach den Bestimmungen dieses Hauptstückes bedürfen zu ihrer Rechtsgültigkeit nicht der Einwilligung des gesetzlichen Vertreters.
+
+## § 131a
+<!-- {"label":"§ 131a","id":"NOR12097107","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Abschnitt 3**
+**Jugendvertrauensräteversammlung**
+**Zusammensetzung, Geschäftsführung und Aufgaben**
+§ 131a. (1) Die Gesamtheit der Mitglieder der im Unternehmen bestellten Jugendvertrauensräte bildet die Jugendvertrauensräteversammlung. Sie ist mindestens einmal in jedem Kalenderjahr vom Zentraljugendvertrauensrat einzuberufen. Den Vorsitz führt der Vorsitzende des Zentraljugendvertrauensrates, bei dessen Verhinderung sein Stellvertreter.
+(2) Besteht kein Zentraljugendvertrauensrat oder ist er vorübergehend funktionsunfähig, so sind zur Einberufung berechtigt:
+- 1. Das an Lebensjahren älteste Jugendvertrauensratsmitglied;
+- 2. der Zentralbetriebsrat.
+(3) Auf die Geschäftsführung ist § 78 Abs. 2 bis 5 sinngemäß anzuwenden. Jeder im Unternehmen bestehende Betriebsrat ist berechtigt, durch mindestens einen Vertreter mit beratender Stimme an der Jugendvertrauensräteversammlung teilzunehmen.
+(4) Der Jugendvertrauensräteversammlung obliegt die Behandlung von Berichten des Zentraljugendvertrauensrates und die Beschlußfassung über seine Enthebung.
+
+## § 131c
+<!-- {"label":"§ 131c","id":"NOR12097109","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Tätigkeitsdauer**
+§ 131c. Die Tätigkeitsdauer des Zentraljugendvertrauensrates beträgt zwei Jahre. Im übrigen findet § 82 sinngemäß Anwendung.
+
+## § 131d
+<!-- {"label":"§ 131d","id":"NOR12097110","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Aufgaben und Befugnisse**
+§ 131d. (1) Der Zentraljugendvertrauensrat ist berufen, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der jugendlichen Arbeitnehmer wahrzunehmen. Besteht im Unternehmen ein Zentralbetriebsrat, so hat der Zentraljugendvertrauensrat, sofern nicht anders bestimmt, seine Aufgaben im Einvernehmen mit dem Zentralbetriebsrat wahrzunehmen.
+§ 39 ist sinngemäß anzuwenden.
+(2) In Erfüllung der Aufgaben nach Abs. 1 hat der Zentraljugendvertrauensrat den Zentralbetriebsrat zu beraten und zu unterstützen, der seinerseits verpflichtet ist, dem Zentraljugendvertrauensrat bei der Wahrnehmung der besonderen Belange der jugendlichen Arbeitnehmer beizustehen.
+(3) In Wahrnehmung der Interessen der jugendlichen Arbeitnehmer ist der Zentraljugendvertrauensrat berufen,
+- 1. bei allen Angelegenheiten, die die gemeinsamen Interessen der jugendlichen Arbeitnehmer des Unternehmens betreffen, beim Zentralbetriebsrat und, sofern ein solcher nicht besteht, bei der Unternehmensführung entsprechende Maßnahmen zu beantragen und auf die Beseitigung von Mängeln hinzuwirken;
+- 2. Vorschläge in Fragen der Berufsausbildung und der beruflichen Weiterbildung jugendlicher Arbeitnehmer zu erstatten, soweit solche Maßnahmen mehr als einen Betrieb betreffen;
+- 3. an den Sitzungen des Zentralbetriebsrates mit beratender Stimme teilzunehmen.
+(4) Der Zentralbetriebsrat und die Unternehmensführung sind verpflichtet, dem Zentraljugendvertrauensrat die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
+
+## § 131e
+<!-- {"label":"§ 131e","id":"NOR12097111","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Geschäftsführung**
+§ 131e. (1) Vertreter des Zentraljugendvertrauensrates gegenüber der Unternehmensführung und nach außen ist der Vorsitzende, bei dessen Verhinderung dessen Stellvertreter, es sei denn, der Zentraljugendvertrauensrat beschließt im Einzelfall etwas anderes.
+(2) Zu den Sitzungen des Zentraljugendvertrauensrates ist der Zentralbetriebsrat einzuladen. Der Zentralbetriebsrat ist berechtigt, an den Sitzungen des Zentraljugendvertrauensrates durch einen Vertreter mit beratender Stimme teilzunehmen. Zu den Sitzungen des Zentralbetriebsrates ist der Zentraljugendvertrauensrat einzuladen. Der Zentraljugendvertrauensrat ist berechtigt, an den Sitzungen des Zentralbetriebsrates durch einen Vertreten mit beratender Stimme teilzunehmen.
+(3) Die Beschlüsse des Zentraljugendvertrauensrates sind dem Zentralbetriebsrat zur Kenntnis zu bringen. Der Zentralbetriebsrat hat über Beschlüsse des Zentraljugendvertrauensrates und über Angelegenheiten der jugendlichen Arbeitnehmer in Anwesenheit des Zentraljugendvertrauensrates oder von diesem entsendeter Mitglieder zu beraten.
+(4) Im übrigen finden die §§ 83 und 84 sinngemäß Anwendung.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12097114","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+
+**Theaterunternehmen**
+§133. (1) Auf Theaterunternehmen im Sinne des §1 Abs.2 des Schauspielergesetzes, BGBl. Nr.441/1922, sind die Bestimmungen des II. Teiles anzuwenden, soweit sich im folgenden nicht anderes ergibt.
+(2) Beschäftigt ein Theaterunternehmen mehr als 50 dem Schauspielergesetz unterliegende Arbeitnehmer, so sind für diese Personen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals zu wählen, wenn jede dieser Gruppen mindestens 20 Arbeitnehmer umfaßt. Innerhalb dieser Gruppen sind die Bestimmungen über getrennte Betriebsräte der Arbeiter und Angestellten nicht anzuwenden. In Betrieben, in denen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals bestehen, bilden diese mit den sonst im Betrieb bestehenden Betriebsräten den Betriebsausschuß; die §§76 und 77 sind sinngemäß anzuwenden.
+(3) In Betrieben, in denen berufsüblich Arbeitsverhältnisse mit künstlerischem Personal jeweils nur auf bestimmte Dauer abgeschlossen werden, endet das Arbeitsverhältnis eines Betriebsratsmitgliedes, wenn es dem künstlerischen Personal angehört, ohne seine Zustimmung nicht vor Ablauf der Spielzeit, innerhalb der die Tätigkeitsdauer des Betriebsrates endet. Die Bestimmungen der §§62, 64 sowie 120 bis 122 bleiben unberührt.
+(4) Werden Bühnendienstverträge im Sinne des §32 Schauspielergesetzes, BGBl. Nr.441/1922, nicht verlängert, so ist der Betriebsrat hievon spätestens drei Tage vor Absendung der Benachrichtigung von der Nichtverlängerung zu verständigen.
+(5) §99 Abs.2 und 3 sind auf die Einstellung von am Theater solistisch tätigen Mitgliedern sowie auf die Einstellung von Arbeitnehmern, die vorübergehend zu dem Zweck eingestellt werden, um den Ausfall einer Vorstellung zu verhindern, bezüglich der vorherigen Information und Beratung nicht anzuwenden.
+(6) Im übrigen sind in Theaterunternehmen die Bestimmungen der §§40 Abs.4, 78 bis 88 und 110 bis 112 nicht anzuwenden. §109 Abs.3 zweiter Satz ist nur insoweit anzuwenden, als es sich um Betriebsänderungen im Sinne des §109 Abs.1 Z5 und 6 handelt und hiedurch künstlerische Belange nicht betroffen werden.
 
 ## § 133a
 <!-- {"label":"§ 133a","id":"NOR12097115","since":"1982-02-01","amended_by":"BGBl. Nr. 48/1982"} -->
@@ -606,3 +778,11 @@ Trennung gemeinsamer Betriebsratsfonds
 
 Fristenberechnung
 § 169. Für die Berechnung und den Lauf der in diesem Bundesgesetz festgesetzten Fristen gelten die Bestimmungen der §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes, BGBl. Nr. 172/1950.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161246","since":"1987-01-01"} -->
+
+**Artikel II**
+**Ersetzung eines Begriffs**
+**(Anm.: aus BGBl. Nr. 394/1986, zu BGBl. Nr. 22/1974)**
+In den §§ 46, 66, 67, 68, 71, 74, 76, 77, 78, 128, 131a und 131e des Arbeitsverfassungsgesetzes wird der Begriff „Obmann“„ durch den Begriff „Vorsitzender“ ersetzt. Wird eine Frau in diese Funktion gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
