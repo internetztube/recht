@@ -120,11 +120,6 @@ Klagebefugnis
 **III. Folgen der Nichtigkeit**
 § 29. (Anm.: aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12024753","since":"1978-01-01"} -->
-
-§ 30. (Anm.: Aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
 
@@ -475,11 +470,6 @@ Bei Wiederverheiratung des Verpflichteten finden die Vorschriften des § 1604 de
 **f) Unterhaltsverträge**
 **§ 80**
 Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidung der Ehe Vereinbarungen treffen. Ist eine Vereinbarung dieser Art vor Rechtskraft des Scheidungsurteils getroffen worden, so ist sie nicht schon deshalb nichtig, weil sie die Scheidung erleichtert oder ermöglicht hat; sie ist jedoch nichtig, wenn die Ehegatten im Zusammenhang mit der Vereinbarung einen nicht oder nicht mehr bestehenden Scheidungsgrund geltend gemacht hatten oder wenn sich anderweitig aus dem Inhalt der Vereinbarung oder aus sonstigen Umständen des Falles ergibt, daß sie den guten Sitten widerspricht.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR12024844","since":"1978-01-01"} -->
-
-§ 103. (Anm.: Aufgehoben durch Art. II, Z 4, BGBl. Nr. 403/1977.)
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
