@@ -205,15 +205,15 @@ language_status: "official"
 § 25. Die Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse des Bewerbers betreffende staatliche Prüfung, mit der seine Fähigkeit, den Beruf eines Rechtsanwalts in Österreich auszuüben, beurteilt werden soll. Die Eignungsprüfung muß dem Umstand Rechnung tragen, dass der Bewerber in einem Staat, der Mitglied der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, über eine berufliche Qualifikation zur Ausübung eines Anwaltsberufs verfügt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40045487","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 26","id":"NOR40052464","since":"2004-05-01","amended_by":"BGBl. I Nr. 59/2004"} -->
 
 **Prüfungskommission**
 § 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes - RAPG, BGBl. Nr. 556/1985) abzulegen.
 (2) Die Zuständigkeit der Rechtsanwaltsprüfungskommission richtet sich nach dem Herkunftsstaat des Bewerbers. Danach sind zuständig:
-- 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Island, aus dem Königreich Norwegen und aus dem Königreich Schweden;
-- 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus dem Königreich Spanien, aus der Italienischen Republik und der Portugiesischen Republik;
-- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Französischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
-- 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
+- 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Polen, aus dem Königreich Schweden, aus der Republik Ungarn, aus der Republik Island und aus dem Königreich Norwegen;
+- 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus der Italienischen Republik, aus der Republik Malta, aus der Portugiesischen Republik, aus der Republik Slowenien, aus dem Königreich Spanien und aus der Republik Zypern;
+- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus der Slowakischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
+- 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, der Tschechischen Republik, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40007644","since":"2000-05-24"} -->
@@ -328,24 +328,34 @@ language_status: "official"
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40021396","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40052545","since":"2004-05-01","amended_by":"BGBl. I Nr. 59/2004"} -->
 
 **Anlage zu § 1**
-**Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum**
+**Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft**
 | – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 | – in Dänemark: | Advokat |
 | – in Deutschland: | Rechtsanwalt |
+| – in Estland: | Vandeadvokaat |
 | – in Finnland: | Asianajaja/Advokat |
 | – in Frankreich: | Avocat |
-| – in Griechenland: | Dikigoros |
+| – in Griechenland: | Dikigóros |
 | – in Großbritannien: | Advocate/Barrister/Solicitor |
 | – in Irland: | Barrister/Solicitor |
 | – in Italien: | Avvocato |
+| – in Lettland: | Zverinats advokats |
+| – in Litauen: | Advokatas |
 | – in Luxemburg: | Avocat |
+| – in Malta: | Avukat/Prokuratur Legali |
 | – in den Niederlanden: | Advocaat |
+| – in Polen: | Adwokat/Radca prawny |
 | – in Portugal: | Advogado |
 | – in Schweden: | Advokat |
-| – in Spanien: | Abogado/Advocat/Avogado/Abokatu |
+| – in der Slowakei: | Advokát/Komercný právnik |
+| – in Slowenien: | Odvetnik/Odvetnica |
+| – in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
+| – in der Tschechischen Republik: | Advokát |
+| – in Ungarn: | Ügyvéd |
+| – in Zypern: | Dikigóros |
 | – in Island: | Lögmaur |
 | – in Liechtenstein: | Rechtsanwalt |
 | – in Norwegen: | Advokat |
