@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Abfindungsmenge ist die Alkoholmenge, die bei der Herstellung von Alkohol unter Abfindung der Alkoholsteuer unterliegt. Die Abfindungsmenge ist nach den Alkoholausbeuten für 100 Liter zur Destillation der in den §§ 2 und 3 genannten aufbereiteten alkoholbildenden Stoffe oder 100 kg des in § 4 genannten Getreides zu ermitteln. Von der in einer Abfindungsanmeldung insgesamt ermittelten Alkoholausbeute sind Mengen, die gemäß § 4 Abs. 2 Z 5 in Verbindung mit § 70 Abs. 1 des Alkohol – Steuer und Monopolgesetzes 1995, dem Abfindungsberechtigten als Hausbrand steuerfrei zustehen, vor Berechnung der Steuer abzuziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054883","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12057091","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
 
 § 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkohol – Steuer und Monopolgesetzes 1995, BGBl. Nr. 703/1994, und in § 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe und Obstweine folgende Ausbeuten:
 l A
@@ -40,6 +40,7 @@ l A
 - 15. Treber und Trester 2,5
 - 16. Meisterwurz, Enzianwurzeln 2
 - 17. Halmrüben 2
+- 18. nicht selbstgewonnene Äpfel, Birnen und nicht selbstgewonnenes sonstiges Kernobst 3,6 l A.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054884","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
@@ -47,9 +48,9 @@ l A
 § 3. Abweichend von § 2 Z 11 und 12 gilt für 100 Liter Obstwein als Alkoholausbeute der durch eine Untersuchungsanstalt nachweislich festgestellte Alkoholgehalt (Volumenkonzentration in Prozent) einer repräsentativen Probe des zur Destillation bestimmten Stoffes, vermindert, soweit dadurch die Ausbeute nach § 2 für den maßgeblichen alkoholbildenden Stoff nicht unterschritten wird, höchstens um zwei.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054885","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12057092","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
 
-§ 4. Für 100 kg Getreide gilt eine Ausbeute von 21 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
+§ 4. Für 100 kg Getreide gilt eine Ausbeute von 24 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12054309","since":"1995-01-01"} -->
@@ -98,11 +99,12 @@ bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Te
 § 11. Für die Abfindungsanmeldung ist der beim zuständigen Zollamt aufliegende Vordruck zu verwenden. Wird der dem Vordruck angeschlossene Zahlschein zur Entrichtung der Steuerschuld verwendet, so gilt die Zahlung an das Hauptzollamt als Zahlung an das zuständige Zollamt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12056161","since":"1997-03-22","amended_by":"BGBl. II Nr. 77/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12057093","since":"1998-07-01","amended_by":"BGBl. II Nr. 172/1998"} -->
 
 § 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
 (2) § 2, § 3, § 4, die Anlage zu § 6 und § 12 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 115/1996 treten mit 1. Mai 1996 in Kraft.
 (3) § 6 Abs. 3 und die Anlage zu § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 77/1997 treten mit 1. Mai 1997 in Kraft.
+(4) § 2 Z 18, § 4 erster Satz und § 12 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1998 treten mit 1. Juli 1998 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12056160","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
