@@ -2849,6 +2849,13 @@ der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pe
 **Schlußbestimmung zu Art. 10 des Gesetzes über die Ausbildung von Frauen im Bundesheer, BGBl. I Nr. 30/1998**
 § 264. § 2a Abs. 2 Z 5, § 4 Z 2, § 8 Abs. 1 lit. c, § 9 Abs. 4 lit. c, § 25 samt Überschrift, § 51 Abs. 4, § 55 samt Überschrift, § 107 Abs. 1 Z 3 und § 111 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
+## § 266
+<!-- {"label":"§ 266","id":"NOR40006381","since":"1998-08-19","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Schlußbestimmungen zum Abschnitt II des Bundesgesetzes BGBl. I Nr. 140/1998 (Abschnitt II der 22. Novelle)**
+§ 266. (1) Die §§ 3 Abs. 1 Z 2, 13 Abs. 2, 50 samt Überschrift, 51 Abs. 3, 4 und 5, 53 Abs. 1 und 2, 54 Abs. 1 Z 1 und Z 3 sowie Abs. 2, 3 und 5, 59 samt Überschrift, 60 samt Überschrift, 64 Abs. 1 lit. b, 66 Abs. 3, 67 Abs. 2 und 3, 68 samt Überschrift, 69 samt Überschrift, 71 Abs. 2 und 3, 73 Abs. 2, 75a, 103 Abs. 2, 107 Abs. 1 Z 5, 112 Z 4 lit. b sowie die §§ 148 bis 148z, 149 bis 149s jeweils samt Überschrift, 150, 150a, 153 Abs. 2 Z 1, 154 Abs. 1, 156 Abs. 6, 169a, 169b und 169c jeweils samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 140/1998 treten mit 1. Jänner 1999 in Kraft.
+(2) Für Versicherungsfälle, die vor dem 1. Jänner 1999 eingetreten sind (§ 174 ASVG), ist § 148 in der am 31. Dezember 1998 geltenden Fassung weiterhin anzuwenden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
