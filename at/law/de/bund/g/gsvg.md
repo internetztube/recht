@@ -3827,6 +3827,23 @@ der Beiträge gemäß den §§ 27 Abs. 1 Z 1 und 27a zu entrichten.
 (17) § 145 Abs. 1 in der am 31. Dezember 1999 geltenden Fassung gilt weiterhin für die Ermittlung von Witwen(Witwer)pensionen mit Stichtag vor dem 1. Jänner 2001.
 (18) Abweichend von § 29 Abs. 2 betragen die Prozentsätze der Überweisungen in den Jahren 2001 bis 2003 jeweils 220.
 
+## § 277
+<!-- {"label":"§ 277","id":"NOR12117014","since":"1999-01-13","amended_by":"BGBl. I Nr. 16/1999"} -->
+
+**Zusätzliche Ausgleichszulage 1999**
+§ 277. (1) Personen, die im Jänner 1999 Anspruch haben auf
+- 1. eine Ausgleichszulage gemäß § 150 Abs. 1 lit. a sublit. aa oder
+- 2. eine Ausgleichszulage gemäß § 150 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
+gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt für Personen gemäß Z 1 900 S und für Personen gemäß Z 2 600 S. Bei der Ermittlung des Nettoeinkommens (§ 149 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
+(2) Wenn beide Ehegatten Anspruch auf eine Ausgleichszulage haben und im gemeinsamen Haushalt leben, gebührt die zusätzliche Ausgleichszulage zur jeweils höheren Pension. Die zusätzliche Ausgleichszulage gebührt jedoch nicht, wenn im gleichen Haushalt eine andere Person Anspruch auf die zusätzliche Ausgleichszulage zu einer Witwen(Witwer)pension hat.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12117015","since":"1999-01-13","amended_by":"BGBl. I Nr. 16/1999"} -->
+
+**Besondere Pensionszulage 1999**
+§ 278. (1) Personen, die im Juni 1999 Anspruch auf eine oder mehrere Pensionen haben, gebührt zu der (höchsten) für Juni 1999 auszuzahlenden Pension eine besondere Pensionszulage; diese beträgt bei Anspruch auf eine Ausgleichszulage 300 S, sonst 3,5% des Gesamtpensionseinkommens, höchstens jedoch 300 S.
+(2) Als Gesamtpensionseinkommen im Sinne des Abs. 1 gilt die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
