@@ -31,6 +31,11 @@ language_status: "official"
 - a) die Benützung des Grenzüberganges ausschließlich im Rahmen des Übereinkommens BGBl. Nr. 253/1951 zugelassen ist, oder
 - b) die Festsetzung der Öffnungszeiten des Grenzüberganges außerhalb des Anwendungsbereiches des Übereinkommens BGBl. Nr. 253/1951 gemäß § 4 Abs. 6 des Grenzkontrollgesetzes 1969 der Behörde I. Instanz übertragen ist.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12063772","since":"1992-06-17","amended_by":"BGBl. Nr. 280/1992"} -->
+
+§ 2b. Die Zuständigkeit zur Errichtung von Touristenzonen gemäß Artikel 9 und Wanderwegen gemäß Artikel 10 des Abkommens zwischen der Regierung der Republik Österreich und der Regierung der Bundesrepublik Deutschland über den Kleinen Grenzverkehr und den Ausflugsverkehr, BGBl. Nr. 167/1988, wird, soweit diese Zuständigkeit gemäß § 16 Abs. 3 des Grenzkontrollgesetzes 1969 dem Bundesminister für Inneres zukommt, der Sicherheitsdirektion übertragen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12059593","since":"1970-04-01"} -->
 
