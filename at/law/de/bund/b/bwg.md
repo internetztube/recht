@@ -217,7 +217,7 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
   - e) anerkannte Börsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056755","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 3","id":"NOR12057969","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -245,7 +245,7 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
 - 3. Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind;
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
-- 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b und Lokale Firmen, die Geschäfte gemäß Art. 2 Nummer 20 der Richtlinie 93/6/EWG betreiben, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfaßten Geschäfte beschränken;
+- 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte gemäß Art. 2 Nummer 20 der Richtlinie 93/6/EWG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 4 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfaßten Geschäfte beschränken;
 dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Diese Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten.
 (5) Wer
@@ -1054,7 +1054,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12056762","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 23","id":"NOR12057970","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -1082,7 +1082,7 @@ der Zwischengewinn im laufenden Geschäftsjahr ist nur dann den offenen Rücklag
 - 8. bei jedem Kreditinstitut das Partizipationskapital (Abs. 4 und 5) ohne Dividendennachzahlungsverpflichtung.
 (4) Partizipationskapital ist Kapital,
 - 1. das eingezahlt ist und auf Unternehmensdauer unter Verzicht auf die ordentliche und außerordentliche Kündigung zur Verfügung gestellt wird,
-- 2. das nur unter analoger Anwendung der aktienrechtlichen Kapitalherabsetzungsvorschriften zurückgezahlt werden kann,
+- 2. das nur unter analoger Anwendung der aktienrechtlichen Kapitalherabsetzungsvorschriften herabgesetzt oder gemäß den Bestimmungen des § 102a eingezogen werden kann,
 - 3. dessen Erträge gewinnabhängig sind, wobei als Gewinn das Ergebnis des Geschäftsjahres (Jahresgewinn) nach Rücklagenbewegung anzusehen ist,
 - 4. das wie Aktienkapital bis zur vollen Höhe am Verlust teilnimmt,
 - 5. das mit dem Recht auf Beteiligung am Liquidationserlös verbunden ist und erst nach Befriedigung oder Sicherstellung aller anderen Gläubiger zurückgezahlt werden darf.
@@ -1451,7 +1451,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Werden die in den Abs. 1 und 2 festgelegten Grenzen überschritten, so sind in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen anrechenbare Eigenmittel zu halten. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12055632","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 30","id":"NOR12057971","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1474,7 +1474,7 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 3. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG.
 (5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat.
 (6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
-(7) Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in bezug auf indirekte Beteiligungen erforderlich sind.
+(7) Die Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Sie haben einander außerdem alle erforderlich erscheinenden Informationen zu geben, um auch für die Kreditinstitutsgruppe eine angemessene Risikobegrenzung im Sinne des § 39 sicherzustellen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in bezug auf indirekte Beteiligungen erforderlich sind.
 (8) Das übergeordnete Kreditinstitut hat die Informationsübermittlung und Auskunftserteilung durch die nachgeordneten Institute und eine übergeordnete Finanz-Holdinggesellschaft sicherzustellen. Kommt die übergeordnete Finanz-Holdinggesellschaft ihrer Informationspflicht gemäß Abs. 7 nicht nach, so hat das übergeordnete Kreditinstitut dies dem Bundesminister für Finanzen anzuzeigen. Ist bei Erwerb einer konsolidierungspflichtigen Beteiligung die Übermittlung der erforderlichen Auskünfte nicht sichergestellt, so darf das übergeordnete Institut diese Beteiligung nicht erwerben.
 (9) Tochterunternehmen mit Sitz im Inland, die einer Konsolidierungspflicht gegenüber Finanz-Holdinggesellschaften, Kreditinstituten, Wertpapierfirmen, Finanzinstituten oder gemischten Unternehmen als Mutterunternehmen mit Sitz im Ausland unterliegen, haben dem Mutterunternehmen alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen.
 (10) Unterlagen und Auskünfte gemäß Abs. 7 und 9 umfassen folgende Bereiche der Konsolidierung:
@@ -2292,15 +2292,15 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (3) Die Expertenkommission ist vom Vorsitzenden, bis zu dessen Bestellung vom Bundesminister für Finanzen, mindestens viermal im Kalenderjahr einzuberufen. Sie hat auf Vorschlag von zwei Mitgliedern auch kurzfristig zusammenzutreten. Die Einsetzung von Untergruppen für spezielle Sachfragen und Fragen der laufenden Bankenaufsicht ist zulässig.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12055928","since":"1997-09-13","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 82","id":"NOR12057972","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 **XVII. Insolvenzbestimmungen**
-§ 82. (1) Über das Vermögen eines Kreditinstitutes kann ein Ausgleichsverfahren oder ein Vorverfahren nicht eröffnet werden. Im Konkurs eines Kreditinstitutes findet ein Zwangsausgleich nicht statt.
-(2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der Finanzprokuratur Parteistellung zu. „
+§ 82. (1) Über das Vermögen eines Kreditinstitutes kann ein Ausgleichsverfahren nicht eröffnet werden. Im Konkurs eines Kreditinstitutes findet ein Zwangsausgleich nicht statt.
+(2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der Finanzprokuratur Parteistellung zu.
 (3) Der Antrag auf Eröffnung des Konkurses kann nur vom Bundesminister für Finanzen durch die Finanzprokuratur, während aufrechter Geschäftsaufsicht nur von der Aufsichtsperson gestellt werden. Ansonsten ist § 70 KO anzuwenden.
 (4) Als Aufsichtsperson kann auch eine juristische Person bestellt werden.
 (5) Der Bundesminister für Finanzen kann bei Beginn oder im Laufe des Verfahrens beantragen, eine juristische Person als Aufsichtsperson oder Masseverwalter zu bestellen. Die Enthebung kann in diesem Falle nur mit seiner Zustimmung verfügt werden.
-(6) Von der Anordnung der Geschäftsaufsicht und der Konkurseröffnung ist auch die Oesterreichische Nationalbank durch Übersendung eines Edikts unverzüglich zu verständigen.
+(6) Von der Anordnung der Geschäftsaufsicht ist auch die Oesterreichische Nationalbank durch Übersendung eines Edikts unverzüglich zu verständigen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12052452","since":"1994-01-01"} -->
@@ -2617,6 +2617,19 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Auf gemäß Abs. 1 und 2 umgewandeltes Partizipationskapital findet § 23 Abs. 4 Z 1 und 2 keine Anwendung. Das gemäß den vorstehenden Bestimmungen eingeräumte Umtauschrecht gilt als angemessener Ausgleich für Berechtigte aus Partizipationskapital gemäß § 23 Abs. 5 erster Satz.
 (5) Hinsichtlich der Prospektpflicht für die Umtauschaktien sind § 3 Abs. 1 Z 7 und 8 und Abs. 2 KMG sowie § 75 Abs. 2 Z 2 BörseG anzuwenden.
 (6) Bereits gefaßte Umwandlungsbeschlüsse der Hauptversammlung behalten auch nach Umstellung auf nennwertlose Stücke ihre Gültigkeit, wenn sich das Umtauschverhältnis nicht ändert.
+
+## § 102a
+<!-- {"label":"§ 102a","id":"NOR12057973","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
+
+**Einziehung von Partizipationskapital**
+§ 102a. (1) Partizipationskapital kann durch das Kreditinstitut nach Maßgabe der folgenden Absätze eingezogen werden. Die Einziehung hat das gesamte Partizipationskapital zu umfassen, wobei Partizipationskapital gemäß § 23 Abs. 1 Z 5 von dem gemäß § 23 Abs. 3 Z 8 getrennt behandelt werden kann.
+(2) Der Beschluß über die Einziehung ist beim Kreditinstitut von den für die Hereinnahme von Partizipationskapital zuständigen Organen mit den Mehrheiten, die für die Hereinnahme von Partizipationskapital erforderlich sind, zu fassen.
+(3) Handelt es sich bei dem Kreditinstitut um eine Aktiengesellschaft mit börsenotierten Aktien und Partizipationsscheinen, so hat der Einziehung ein Angebot auf Umtausch in Aktien (§ 102) innerhalb von sechs Monaten vor der Bekanntmachung der Einziehung voranzugehen. Die Bekanntmachung über das Umtauschangebot hat einen Hinweis auf die beabsichtigte Einziehung zu enthalten. Bei diesem Umtauschangebot darf eine allfällige Zuzahlung nicht höher festgesetzt werden als die Differenz zwischen dem durchschnittlichen Börsekurs der betreffenden Aktie zum durchschnittlichen Börsekurs der Partizipationsscheine an den der Beschlußfassung über das Umtauschangebot vorausgehenden zwanzig Börsetagen.
+(4) Das Kreditinstitut hat bei der Einziehung das Partizipationskapital bar abzufinden. Die Abfindung von Partizipationskapital, sofern es nicht vom Kreditinstitut selbst gehalten wird, hat zum durchschnittlichen Börsekurs der Partizipationsscheine an den der Beschlußfassung über die Einziehung vorausgehenden zwanzig Börsetagen - aufgerundet auf 0,1 Euro - zu erfolgen. Ist das Partizipationskapital nicht börsenotiert, so ist dem Berechtigten aus Partizipationskapital eine angemessene Barabfindung zu gewähren. In diesem Fall ist § 2 Abs. 3 UmwG hinsichtlich der zu erstellenden Berichte, der Prüfungen und der Rechtsbehelfe der Abfindungsberechtigten sinngemäß anzuwenden, wobei anstelle des Umwandlungsplanes der Einziehungsplan tritt.
+(5) Mit der Bekanntmachung des Beschlusses gemäß Abs. 2 ist das Partizipationskapital eingezogen. Damit steht dem Berechtigten aus Partizipationskapital ausschließlich das Recht auf Barabfindung gemäß Abs. 4 zu. In der Bekanntmachung sind die Berechtigten aus Partizipationskapital auf ihre mit der Abfindung verbundenen Rechte hinzuweisen. Über Partizipationskapital ausgestellte Urkunden sind vom Kreditinstitut einzubehalten.
+(6) Kann der Abfindungsbetrag für das Partizipationskapital nicht einem Konto gutgebracht werden oder disponiert der Berechtigte aus Partizipationskapital nicht über den Abfindungsbetrag, ist dieser einem Treuhänder zu überantworten, der im Beschluß über die Einziehung zu bestellen ist. Dem Treuhänder obliegt die weitere Abwicklung. Er kann sich dabei der Unterstützung des Kreditinstitutes bedienen.
+(7) Das Partizipationskapital ist zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinnes oder einer freien Rücklage einzuziehen. Das Partizipationskapital gemäß § 23 Abs. 4 und die gebundene Rücklage aus dem Aufgeld aus der Begebung von Partizipationskapital sind je nach Rechtsform des Kreditinstituts in die gesetzliche Rücklage, die Sicherheitsrücklage beziehungsweise in die satzungsmäßige Rücklage einzustellen.
+(8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12057725","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
