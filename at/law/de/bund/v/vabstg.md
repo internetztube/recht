@@ -39,20 +39,21 @@ language_status: "official"
 § 4. Zur Durchführung der Volksabstimmung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) jeweils im Amt sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12014494","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40045231","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Stichtage (§ 2 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
+§ 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Tag der Abstimmung das Wahlrecht zum Nationalrat besitzen.
 (2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten (§ 6) nur einmal eingetragen sein.
 (3) Für die Teilnahme an der Volksabstimmung und die Ausübung des Stimmrechtes mittels Stimmkarte sind unbeschadet der Bestimmungen über die Stimmenabgabe im Ausland im übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12014495","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 6","id":"NOR40045232","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 § 6. (1) Nach Anordnung der Volksabstimmung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
 (2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 1) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Einsprüche sind nicht mehr zu berücksichtigen.
 (3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
-- a) die am Stichtag in der Wählerevidenz der Gemeinde als wahl- und stimmberechtigt eingetragen waren;
-- b) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs(Berufungs)verfahrens festgestellt wurde.
+- a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
+- b) die spätestens mit Ablauf des Tages der Abstimmung das 18. Lebensjahr vollendet haben;
+- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs(Berufungs)verfahrens festgestellt wurde.
 (4) Die Stimmlisten müssen spätestens am einundzwanzigsten Tage nach dem Stichtage fertiggestellt sein.
 (5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
 

@@ -84,10 +84,10 @@ language_status: "official"
 (5) Der Gebührenaufwand für die Mitglieder der Wahlbehörden ist von der Gebietskörperschaft zu tragen, die für den Aufwand des Amts aufzukommen hat, dem gemäß § 5 Abs. 2 die Zuweisung der für die Wahlbehörden notwendigen Hilfskräfte und Hilfsmittel obliegt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12015664","since":"1996-03-15"} -->
+<!-- {"label":"§ 10","id":"NOR40045295","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **Aktives Wahlrecht**
-§ 10. Wahlberechtigt sind alle Männer und Frauen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes - EuWEG, BGBl. Nr. 118/1996) erfüllen.
+§ 10. Wahlberechtigt sind alle Männer und Frauen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes - EuWEG, BGBl. Nr. 118/1996) erfüllen und spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12015665","since":"1996-03-15"} -->
@@ -211,7 +211,7 @@ language_status: "official"
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 59 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12015681","since":"1996-03-15"} -->
+<!-- {"label":"§ 27","id":"NOR40047599","since":"2004-01-01","amended_by":"BGBl. I Nr. 132/2003"} -->
 
 **Ausstellung der Wahlkarte**
 § 27. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung bis spätestens am dritten Tag vor dem Wahltag mündlich oder schriftlich zu beantragen; im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität auch auf andere Weise glaubhaft gemacht werden. Im Fall des § 26 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 59 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, sowie bei Personen, die sich in öffentlichem Gewahrsam befinden, eine behördliche Bestätigung über die Unterbringung zu enthalten.
@@ -220,7 +220,7 @@ language_status: "official"
 (4) Duplikate für abhanden gekommene oder unbrauchbar gewordene Wahlkarten oder weitere amtliche Stimmzettel dürfen von der Gemeinde nicht ausgefolgt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12015682","since":"1996-03-15"} -->
+<!-- {"label":"§ 28","id":"NOR40047600","since":"2004-01-01","amended_by":"BGBl. I Nr. 132/2003"} -->
 
 **Vorgang nach Ausstellung der Wahlkarte**
 § 28. (1) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise (zum Beispiel mittels Farbstiftes) zu vermerken.
@@ -229,18 +229,18 @@ language_status: "official"
 (4) In welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 43, 58 und 59 angeordnet. Über die Ausübung des Wahlrechts durch Wahlkartenwähler enthalten die §§ 46, 54 und 56 die näheren Vorschriften.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12015683","since":"1996-03-15"} -->
+<!-- {"label":"§ 29","id":"NOR40045296","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **Wählbarkeit**
-§ 29. Wählbar sind alle Wahlberechtigten, die vor dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
+§ 29. Wählbar sind alle Wahlberechtigten, die spätestens mit Ablauf des Tages der Wahl das 19. Lebensjahr vollendet haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12015684","since":"1996-03-15"} -->
+<!-- {"label":"§ 30","id":"NOR40045297","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge
 § 30. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag spätestens am siebenunddreißigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorzulegen. Der Bundeswahlleiter hat nach sofortiger Überprüfung des Wahlvorschlags auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Bundeswahlleiter an einem rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat der Bundeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
-(2) Der Wahlvorschlag muß von wenigstens drei Abgeordneten zum Nationalrat oder von einem von Österreich entsandten Abgeordneten zum Europäischen Parlament unterschrieben oder von 2 600 Personen, die am Stichtag in der Europa-Wählerevidenz eingetragen waren, unterstützt sein; hat ein Abgeordneter mehrere Wahlvorschläge unterschrieben, so ist nur jene Unterschrift gültig, die sich auf dem ersteingebrachten Antrag befindet. Dem Wahlvorschlag sind die nach Muster Anlage 3 ausgefüllten und gemäß Abs. 3 eigenhändig unterschriebenen Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse, sowie die Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
+(2) Der Wahlvorschlag muss von wenigstens drei Abgeordneten zum Nationalrat oder von einem von Österreich entsandten Abgeordneten zum Europäischen Parlament unterschrieben oder von 2 600 Personen, die am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) waren, unterstützt sein; hat ein Abgeordneter mehrere Wahlvorschläge unterschrieben, so ist nur jene Unterschrift gültig, die sich auf dem ersteingebrachten Antrag befindet. Dem Wahlvorschlag sind die nach Muster Anlage 3 (Anm.: Anlage nicht darstellbar) ausgefüllten und gemäß Abs. 3 eigenhändig unterschriebenen Unterstützungserklärungen anzuschließen.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie die Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen.
 (5) Eine Bestätigung gemäß Abs. 3 darf für eine Person nur einmal ausgestellt werden.
 
@@ -313,7 +313,7 @@ Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge
 § 38. Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 31 Abs. 5) zurückzuerstatten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12017116","since":"1999-01-01","amended_by":"BGBl. I Nr. 162/1998"} -->
+<!-- {"label":"§ 39","id":"NOR40045298","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats der Stadt Wien, Wahlzeit
 § 39. (1) Jede Gemeinde ist Wahlort.
@@ -321,7 +321,7 @@ Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats
 (3) Die Wahlzeit ist unter Beachtung des Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle Wähler gesichert ist.
 (4) Die getroffenen Verfügungen sind spätestens am fünften Tag vor dem Wahltag von der Gemeinde ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 45 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, daß Übertretungen dieser Verbote bestraft werden.
 (5) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 59 eingerichtet werden. Diese Verfügung ist sogleich ortsüblich kundzumachen.
-(6) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperberhinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+(6) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
 (7) Die von der Gemeindewahlbehörde getroffenen Verfügungen sind der Bezirkswahlbehörde unverzüglich mitzuteilen.
 
 ## § 40
@@ -476,12 +476,12 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 (4) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 27 und 28 sowie 54 und 56 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12015713","since":"1996-03-15"} -->
+<!-- {"label":"§ 59","id":"NOR40045299","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **Ausübung des Wahlrechts durch bettlägerige oder in ihrer Freiheit**
 **beschränkte Wahlkartenwähler**
 § 59. (1) Um Wahlberechtigten, die auf Grund eines Antrages gemäß § 26 Abs. 2 eine Wahlkarte besitzen, die Ausübung des Wahlrechts zu erleichtern, haben die Gemeindewahlbehörden, in Wien der Magistrat, spätestens am zweiten Tag vor dem Wahltag besondere Wahlbehörden einzurichten, die diese Personen während der festgesetzten Wahlzeit aufsuchen. Die §§ 39 bis 41 sind zu beachten.
-(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden ist § 58 Abs. 3 und 5 anzuwenden.
+(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden ist § 58 Abs. 3 und 4 anzuwenden.
 (3) Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfaßt nur die im § 66 Abs. 4 bestimmte Feststellung. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 67 Abs. 2 Z 1 bis 8, Abs. 3 Z 1 bis 4 und 7 sowie Abs. 4 anzuwenden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben unter Bedachtnahme auf die Wahrung des Wahlgeheimnisses jene Wahlbehörde zu bestimmen, welche das Wahlergebnis der besonderen Wahlbehörden festzustellen hat. Diese Wahlbehörde hat sodann die ungeöffnet übernommenen Wahlkuverts der bettlägerigen oder in ihrer Freiheit beschränkten Wähler in die Feststellung ihres eigenen Wahlergebnisses ununterscheidbar einzubeziehen. Die Wahlakten einschließlich der Niederschriften der besonderen Wahlbehörden sind von diesen der feststellenden Wahlbehörde unverzüglich zu überbringen und bilden einen Teil deren Wahlaktes.
 
@@ -492,14 +492,14 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 § 60. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten (§ 58) zu beachten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40021138","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 61","id":"NOR40045300","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **Amtlicher Stimmzettel**
 § 61. (1) Zur Stimmabgabe darf nur der amtliche Stimmzettel übergeben werden.
-(2) Der amtliche Stimmzettel hat für jede wahlwerbende Partei eine gleich große Zeile vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der Kurzbezeichnung sowie einen freien Raum zur Eintragung des Namens eines Bewerbers der gewählten Parteiliste, im übrigen aber unter Berücksichtigung der gemäß § 36 erfolgten Veröffentlichung die aus dem Muster Anlage 5 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
+(2) Der amtliche Stimmzettel hat für jede wahlwerbende Partei eine gleich große Zeile vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der Kurzbezeichnung sowie einen freien Raum zur Eintragung des Namens eines Bewerbers der gewählten Parteiliste, im übrigen aber unter Berücksichtigung der gemäß § 36 erfolgten Veröffentlichung die aus dem Muster Anlage 5 ersichtlichen Angaben zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
 (3) Die Größe des amtlichen Stimmzettels hat sich nach der Anzahl der zu berücksichtigenden Listennummern zu richten. Das Ausmaß hat zumindest dem Format DIN A4 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste” ist klein zu drucken. Für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden.
 (4) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaft und die Gemeinde, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde zuzüglich einer Reserve von 15 Prozent zu übermitteln. Eine weitere Reserve von 5 Prozent ist der Bezirksverwaltungsbehörde für den allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine in zweifacher Ausfertigung herzustellende Empfangsbestätigung auszufolgen. Hierbei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
-(5) Wer unbefugt amtliche Stimmzettel oder wer den amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hierbei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die einem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+(5) Wer unbefugt amtliche Stimmzettel oder wer den amtlichen Stimmzetteln gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hierbei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die einem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (6) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 62
@@ -787,10 +787,10 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 (7) Der Wahltag für die erste Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament wird auf den 13. Oktober 1996 festgesetzt.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40042617","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
+<!-- {"label":"§ 90","id":"NOR40045301","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **Vollziehung**
-§ 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres und hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 86 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres und hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40054259","since":"2003-12-31","amended_by":"BGBl. I Nr. 89/2004"} -->
@@ -813,10 +813,9 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 /Dokumente/Bundesnormen/NOR12017120/hauptdokument.img2is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12015747","since":"1996-03-15"} -->
+<!-- {"label":"Anl. 3","id":"NOR40045303","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-**Anlage 3**
-/Dokumente/Bundesnormen/NOR12015747/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40045303/hauptdokument.img1is.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40188680","since":"1996-03-15"} -->

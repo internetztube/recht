@@ -38,9 +38,9 @@ language_status: "official"
 § 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, (NRWO) im Amt sind. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12014972","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 5","id":"NOR40045228","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 5. Stimmberechtigt ist, wer am Stichtag das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat.
+§ 5. Stimmberechtigt ist, wer am Tag der Befragung das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12014511","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -49,13 +49,14 @@ language_status: "official"
 (2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechtes mittels Stimmkarte sind im übrigen die Bestimmungen der §§ 36 bis 39 Abs. 1, 2 und 4 sowie 40 NRWO sinngemäß mit den Maßgaben anzuwenden, daß eine Stimmenabgabe im Ausland nicht erfolgen kann und die Stimmkarten nicht als Briefumschlag herzustellen, sondern auf einfachem Papier zu drucken sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12014973","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 6","id":"NOR40045229","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 § 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) (Anm.: Anlage nicht darstellbar) herzustellen.
 (2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
-(3) In die Stimmliste sind sodann die Daten aller Personen aufzunehmen,
-- a) die am Stichtag in der Wählerevidenz der Gemeinde als wahl- und stimmberechtigt eingetragen waren und dort ihren Hauptwohnsitz haben;
-- b) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs- (Berufungs)verfahrens festgestellt wurde.
+(3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
+- a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren und dort ihren Hauptwohnsitz haben;
+- b) die spätestens mit Ablauf des Tages der Befragung das 18. Lebensjahr vollendet haben;
+- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs(Berufungs)verfahrens festgestellt wurde.
 (4) Die Stimmlisten müssen spätestens am 21. Tag nach dem Stichtag fertiggestellt sein.
 (5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
 
