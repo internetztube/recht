@@ -3743,6 +3743,11 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 2008 neun Zehntel
 der Beiträge gemäß den §§ 27 Abs. 1 Z 1 und 27a zu entrichten.
 
+## § 275
+<!-- {"label":"§ 275","id":"NOR12115469","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 275. Die §§ 4 Abs. 2 Z 8 und Abs. 3 Z 4, 8 Abs. 1 lit. c, 12 Abs. 4 lit. c, 28 samt Überschrift, 55 Abs. 4, 59 samt Überschrift, 116 Abs. 1 Z 3 sowie 120 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
