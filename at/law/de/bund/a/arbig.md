@@ -13,13 +13,13 @@ language_status: "official"
 # Arbeitsinspektionsgesetz 1993
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106823","since":"1993-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR12116982","since":"1999-01-20","amended_by":"BGBl. I Nr. 38/1999"} -->
 
 **Geltungsbereich**
 § 1. (1) Der Wirkungsbereich der Arbeitsinspektion erstreckt sich auf Betriebsstätten und Arbeitsstellen aller Art.
 (2) Vom Wirkungsbereich der Arbeitsinspektion sind ausgenommen:
 - 1. die der Aufsicht der Land- und Forstwirtschaftsinspektionen unterstehenden Betriebsstätten und Arbeitsstellen,
-- 2. die der Aufsicht der Bergbehörden unterstehenden Tätigkeiten, soweit sie nicht unter § 200a des Berggesetzes 1975, BGBl. Nr. 259, in der jeweils geltenden Fassung fallen,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 38/1999)
 - 3. die der Aufsicht der Verkehrs-Arbeitsinspektion unterstehenden Betriebsstätten und Arbeitsstellen,
 - 4. die öffentlichen Unterrichts- und Erziehungsanstalten,
 - 5. die Kultusanstalten der gesetzlich anerkannten Kirchen und Religionsgesellschaften und
