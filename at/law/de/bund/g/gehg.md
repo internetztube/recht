@@ -4525,7 +4525,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12113920","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 161","id":"NOR12113088","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4659,7 +4659,7 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 (19) § 57 Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 329/1996 tritt mit 1. Juni 1996 in Kraft.
 (20) § 57 Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 376/1996 tritt mit 1. September 1996 in Kraft.
 (21) § 13 Abs. 2a und 5 bis 9b, § 22 und § 113c samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
-(22) (Anm.: Abs. 22 wurde nicht vergeben)
+(22) § 13 Abs. 8a und § 22 Abs. 7 und 8 sowie der Entfall des letzten Satzes des § 13 Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten am 1. August 1997 in Kraft.
 (23) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
 - 1. § 12 Abs. 2 Z 6 und § 103 Abs. 1 mit 1. Mai 1996,
 - 2. § 105 Abs. 1a mit 1. Juni 1996,
