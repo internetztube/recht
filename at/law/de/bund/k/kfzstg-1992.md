@@ -13,23 +13,24 @@ language_status: "official"
 # Kraftfahrzeugsteuergesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12051640","since":"1992-07-31"} -->
+<!-- {"label":"§ 1","id":"NOR12053087","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 1. TEIL
 Bundesgesetz über die Erhebung einer
 Kraftfahrzeugsteuer
 (Kraftfahrzeugsteuergesetz 1992 - KfzStG 1992)
 Gegenstand der Steuer
-§ 1. Der Kraftfahrzeugsteuer unterliegen
+§ 1. (1) Der Kraftfahrzeugsteuer unterliegen
 - 1. in einem inländischen Zulassungsverfahren zum Verkehr zugelassene Kraftfahrzeuge, ausgenommen Krafträder, Personenkraftwagen sowie Kombinationskraftwagen, wenn und solange für diese eine Kraftfahrzeug Haftpflichtversicherung, auf die § 6 Abs. 3 Versicherungssteuergesetz 1953 anzuwenden ist, besteht;
 - 2. in einem ausländischen Zulassungsverfahren zum Verkehr zugelassene Kraftfahrzeuge, die auf Straßen mit öffentlichem Verkehr im Inland verwendet werden;
 - 3. Kraftfahrzeuge, die auf Straßen mit öffentlichem Verkehr im Inland ohne die kraftfahrrechtlich erforderliche Zulassung verwendet werden (widerrechtliche Verwendung);
 - 4. Kraftfahrzeuge, für die ein Wechselkennzeichen zugewiesen ist und
   - a) wenigstens eines davon ein anderer Kraftwagen als ein Personenkraftwagen oder Kombinationskraftwagen ist, oder
   - b) die Steuer gemäß § 6 Abs. 3 Versicherungssteuergesetz 1953 von einem steuerbefreiten Kraftfahrzeug (§ 4 Abs. 3 Versicherungssteuergesetz 1953) zu erheben wäre.
+(2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052320","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12053088","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 Steuerbefreiungen
 § 2. (1) Von der Steuer sind befreit:
@@ -39,8 +40,8 @@ Steuerbefreiungen
 - 4. Omnibusse sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen oder Taxigewerbe verwendet werden;
 - 5. Invalidenkraftfahrzeuge;
 - 6. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
-- 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden;
-- 8. selbstfahrende Arbeitsmaschinen;
+- 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
+- 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden;
 - 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
@@ -51,8 +52,12 @@ Steuerbefreiungen
     - - eine Feststellung im Sinne des § 36 Abs. 2 Z 3 des Bundesbehindertengesetzes 1990 oder
     - - die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder der Blindheit im Behindertenpaß (§ 42 Abs. 1 des Bundesbehindertengesetzes 1990);
   - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Körperbehinderten und für Fahrten, die Zwecken des Körperbehinderten und seiner Haushaltsführung dienen;
-  - d) die Steuerbefreiung steht - von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen - nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt.
+  - d) die Steuerbefreiung steht - von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen - nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt;
+- 13. Anhänger, die für die Beförderung von Schienenfahrzeugen auf der Straße eingerichtet sind und ausschließlich dafür verwendet werden;
+- 14. in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen in dem Kalendermonat, in welchem diese ausschließlich im Vor- und Nachlaufverkehr zum kombinierten Verkehr Straße/Schiene für die Zustellung und Abholung von Containern von mindestens 20 Fuß Länge, von auswechselbaren Aufbauten oder von bahnbeförderten Anhängern verwendet werden. Ein Vor- oder Nachlaufverkehr liegt nur dann vor, wenn von der Be- oder Entladestelle der nächstgelegene technisch geeignete inländische Ver- oder Entladebahnhof benützt wird.
 (2) Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt, so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen.
+(3) 1. Wird ein in einem inländischen Zulassungsverfahren zugelassenes Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen leer oder beladen im Huckepackverkehr im Inland mit der Eisenbahn befördert, so ermäßigt sich die Steuer für dieses Fahrzeug auf Antrag für jede Bahnbeförderung um 15% der monatlich für dieses Fahrzeug zu entrichtenden Steuer, höchstens jedoch um den Betrag, der für das Fahrzeug im Kalenderjahr an Steuer zu entrichten ist.
+2. Der Nachweis, daß die Voraussetzungen für die Ermäßigung der Steuer erfüllt sind, ist für jedes Fahrzeug durch fortlaufend geführte Aufzeichnungen über die Bahnbeförderung und die vom Eisenbahnunternehmen darüber ausgestellte Rechnung zu erbringen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051642","since":"1992-07-31"} -->
@@ -74,7 +79,7 @@ Steuerbefreiungen
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052321","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12053089","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 Steuersatz
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -97,12 +102,14 @@ vorgeschriebenen Schadstoffgrenzwerte
 einhält;
 3. allen anderen Kraftfahrzeugen
 a) mit einem höchsten zulässigen Gesamtgewicht
-bis 3 500 Kilogramm je Kilowatt der um
-24 Kilowatt verringerten Motorleistung ... 5,50 S,
-mindestens aber 55 S;
+bis 3,5 Tonnen je Kilowatt der um 24 Kilowatt
+verringerten Motorleistung .................. 5,50 S,
+mindestens 55 S, höchstens 600 S;
 b) mit einem höchsten zulässigen Gesamtgewicht
-von mehr als 3 500 Kilogramm ............. 450 S.
-(2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von mehr als 3 500 Kilogramm anzusetzen.
+von mehr als 3,5 Tonnen für jede angefangene
+Tonne höchstes zulässiges Gesamtgewicht ..... 80 S,
+mindestens 600 S, höchstens 3 040 S, bei Anhängern höchstens 2 400 S. Die für einen Anhänger errechnete Monatssteuer ist jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
+(2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
 1. Krafträder ..................................... 10 S;
@@ -111,23 +118,23 @@ von mehr als 3 500 Kilogramm ............. 450 S.
 (5) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 4 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12052913","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12053090","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
-Anzeige-, Aufzeichnungs- und Erklärungspflicht,
-Entrichtung der Steuer
+**Anzeige-, Aufzeichnungs- und Erklärungspflicht,**
+**Entrichtung der Steuer**
 § 6. (1) Der Steuerschuldner hat dem Finanzamt (§ 7) die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
 (2) Aus im Inland vom Steuerschuldner fortlaufend zu führenden Aufzeichnungen muß sich für nach diesem Bundesgesetz steuerpflichtige Kraftfahrzeuge deren Art und Kennzeichen, die Dauer der Steuerpflicht und die Steuerbemessungsgrundlage ergeben.
 (3) Der Steuerschuldner hat jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten.
 (4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im Abs. 3 genannten Fälligkeitstag`
-(5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug ist die Steuer vom Grenzzollamt nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat die zollamtliche Bestätigung (§ 59 des Zollgesetzes 1988, BGBl. Nr. 644/1988) über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollwache oder der Abgabenbehörden sowie dem Austrittszollamt auf Verlangen zur Überprüfung vorzuweisen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
+(5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt, wenn ein Zollamt nicht vorhanden ist, innerhalb von 24 Stunden nach Grenzübertritt einem anderen Zollamt bekanntzugeben. Das Zollamt hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollbehörde oder der Abgabenbehörde sowie dem Austrittszollamt auf Verlangen zur Überprüfung auszuhändigen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12051646","since":"1992-07-31"} -->
+<!-- {"label":"§ 7","id":"NOR12053091","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
-Zuständigkeit zur Erhebung
-§ 7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Finanzamt örtlich zuständig, dem die Erhebung der Umsatzsteuer des Steuerschuldners obliegt. Fehlt ein derartiges Finanzamt, so hat das Wohnsitzfinanzamt beziehungsweise das Finanzamt, in dessen Bereich der Steuerschuldner seinen Sitz hat, in den Fällen des § 55 Abs. 4 BAO das für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständige Finanzamt die Steuer zu erheben.
-(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Z 3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt.
-(3) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen sind die Grenzzollämter für die Erhebung der Steuer zuständig.
+**Zuständigkeit zur Erhebung**
+§7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Finanzamt örtlich zuständig, dem die Erhebung der Umsatzsteuer des Steuerschuldners obliegt. Fehlt ein derartiges Finanzamt, so hat das Wohnsitzfinanzamt beziehungsweise das Finanzamt, in dessen Bereich der Steuerschuldner seinen Sitz hat, in den Fällen des §55 Abs.4 BAO das für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständige Finanzamt die Steuer zu erheben.
+(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§1 Z3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt.
+(3) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen ist das Zollamt zuständig, das als erstes befaßt wird oder als erstes einschreitet.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12051647","since":"1992-07-31"} -->
@@ -153,10 +160,11 @@ Zuständigkeit zur Erhebung
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052323","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12053092","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 Inkrafttreten und Vollziehung
-§ 11. (1) Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
+§ 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
+2. Die §§ 1 Abs. 2; 2 Abs. 1 Z 7, 8 und 13; 2 Abs. 3; 5 Abs. 1 Z 3; 5 Abs. 2; 6 Abs. 5 und 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 629/1994 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1994 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
