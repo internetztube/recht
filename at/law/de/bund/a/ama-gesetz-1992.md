@@ -17,6 +17,39 @@ language_status: "official"
 
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12078575","since":"1993-07-01"} -->
+
+**Rechtsform, Name, Sitz**
+§ 2. (1) Unter der Bezeichnung „Agrarmarkt Austria“ (AMA) wird eine juristische Person des öffentlichen Rechts eingerichtet. Die AMA tritt an die Stelle des Milchwirtschaftsfonds, des Getreidewirtschaftsfonds, des Mühlenfonds und der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft einschließlich der Unterkommission.
+(2) Die AMA hat ihren Sitz in Wien. Sie ist berechtigt, das Bundeswappen zu führen. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(3) Die AMA ist berechtigt, soweit dies die Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit der Durchführung von Aufgaben erfordert, Außenstellen in anderen Gemeinden des Bundesgebietes zu errichten.
+(4) Die behördliche Zuständigkeit der AMA beginnt – soweit in diesem Bundesgesetz nicht anderes verfügt wird – mit 1. Juli 1993.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12078576","since":"1993-07-01"} -->
+
+Aufgaben
+§ 3. (1) Die AMA hat im eigenen Wirkungsbereich folgende Aufgaben zu vollziehen:
+- 1. Zentrale Markt- und Preisberichterstattung über in- und ausländische Märkte betreffend agrarische Produkte, daraus hergestellte Verarbeitungserzeugnisse und landwirtschaftliche Produktionsmittel,
+- 2. Maßnahmen zur Qualitätssteigerung, wie insbesondere Entwicklung und Anwendung von Qualitätsrichtlinien für agrarische Produkte und daraus hergestellte Verarbeitungserzeugnisse,
+- 3. Förderung des Agrarmarketings.
+(2) Die AMA hat im übertragenen Wirkungsbereich folgende Aufgaben zu vollziehen:
+- 1. Alle Aufgaben, die vom Milchwirtschaftsfonds und vom Getreidewirtschaftsfonds im Rahmen des Marktordnungsgesetzes 1985, vom Mühlenfonds im Rahmen des Mühlengesetzes 1981 und von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder deren Unterkommission im Rahmen des Viehwirtschaftsgesetzes 1983 zu vollziehen sind,
+- 2. sonstige Aufgaben, die auf Grund anderer Bundesgesetze oder auf Grund von Verordnungen der AMA zur Vollziehung übertragen werden,
+- 3. Abwicklung der Förderungsverwaltung bezüglich agrarischer Produkte einschließlich daraus hergestellter Verarbeitungserzeugnisse, soweit sie vom Bundesminister für Land- und Forstwirtschaft der AMA übertragen wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12078577","since":"1993-07-01"} -->
+
+Organe
+§ 4. (1) Organe der AMA sind
+- 1. der Vorstand,
+- 2. der Verwaltungsrat,
+- 3. die Fachausschüsse und
+- 4. der Kontrollausschuß.
+(2) Die Mitglieder der Organe müssen zum Nationalrat wählbar sein.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12078578","since":"1992-07-01"} -->
 
@@ -121,6 +154,43 @@ Entschädigung des Verwaltungsrats
 (3) Der Verwaltungsrat faßt gültige Beschlüsse mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen.
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12078588","since":"1993-07-01"} -->
+
+Fachausschüsse
+§ 15. (1) Der Verwaltungsrat setzt für die warenbezogenen Fachbereiche Fachausschüsse ein. Die Fachausschüsse haben ihre behördliche Tätigkeit mit 1. Juli 1993 aufzunehmen.
+(2) Für folgende Geschäftsbereiche sind Fachausschüsse einzurichten:
+- 1. Milch und Milchprodukte,
+- 2. Getreide und daraus hergestellte Erzeugnisse sowie Pflanzen aus Alternativkulturen des Getreidebaus
+- 3. Mühlen (Vermahlung von Weizen, Roggen und Triticale zu Mahlprodukten in Mühlen) und
+- 4. Vieh und Fleisch.
+(3) Die Fachausschüsse bestehen aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 bis 6 anzuwenden.
+(4) An den Sitzungen der Fachausschüsse hat das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied mit beratender Stimme teilzunehmen. Weiter kann der Vorstandsvorsitzende mit beratender Stimme teilnehmen.
+(5) Den Vorsitz in den Fachausschüssen gemäß Abs. 2 Z 1, 2 und 4 führt jeweils ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und im Fachausschuß gemäß Abs. 2 Z 3 ein von der Bundeskammer der gewerblichen Wirtschaft namhaft gemachtes Mitglied. Hinsichtlich des Vorsitzenden-Stellvertreters legt die Geschäftsordnung jeweils eine weitere gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der ein Mitglied für diese Funktion namhaft zu machen ist.
+(6) Die Mitglieder (Ersatzmitglieder) sind ehrenamtlich tätig. § 13 Abs. 2 ist anzuwenden.
+(7) Die Fachausschüsse sind beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen zu fassen. Beschlüsse der Fachausschüsse sind jeweils vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
+(8) Jede der in § 11 Abs. 1 genannten Stellen ist berechtigt, zu den Sitzungen der Fachausschüsse Sachverständige heranzuziehen. Den Sachverständigen gebühren für ihre Tätigkeit weder Sitzungsgelder noch Reise- und Aufenthaltsgebühren.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12078590","since":"1993-07-01"} -->
+
+Kontrollausschuß
+§ 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle des Bundesministers für Land- und Forstwirtschaft der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
+(2) Den Vorsitz im Kontrollausschuß führt jeweils ein von der Bundesarbeitskammer namhaft gemachtes Mitglied. Hinsichtlich dessen Stellvertreter legt die Geschäftsordnung die gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der dieser Stellvertreter namhaft zu machen ist.
+(3) Die Ersatzmitglieder sind wahlweise zur Vertretung der Mitglieder berufen. Im Falle der Verhinderung des Vorsitzenden oder dessen Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
+(4) Die Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die Mitglieder und Ersatzmitglieder anzuwenden.
+(5) Der Kontrollausschuß ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einfacher Stimmenmehrheit zu fassen. Mitglieder des Kontrollausschusses, deren Anträge nicht die erforderliche Mehrheit erreicht haben, können die Aufnahme eines Minderheitsberichts in den Bericht gemäß Abs. 6 verlangen.
+(6) Der Kontrollausschuß hat die Gebarung und den Jahresabschluß zu prüfen und darüber dem Verwaltungsrat einen Bericht zu erstatten.
+(7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands, des Verwaltungsrats oder eines Fachausschusses sein.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12078591","since":"1993-07-01"} -->
+
+Einschaltung von Wirtschaftsprüfern und
+Auskunftspflicht des Vorstands
+§ 18. (1) Zusätzlich zur Prüfung durch den Kontrollausschuß hat sich der Verwaltungsrat zur Prüfung der Gebarung sowie des Jahresabschlusses der AMA auch eines beeideten Wirtschaftsprüfers und Steuerberaters oder einer Wirtschaftsprüfer und Steuerberatungsgesellschaft zu bedienen.
+(2) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und ob der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand und dem Verwaltungsrat vorzulegen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12078592","since":"1992-07-01"} -->
 
@@ -206,6 +276,14 @@ Einspruch
 Weisung
 § 27. Soweit dies zur gesetzesgemäßen Erfüllung der Aufgaben der AMA erforderlich ist, haben der Bundesminister für Land- und Forstwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen der Bundesminister für wirtschaftliche Angelegenheiten der AMA Weisungen zu erteilen.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12078602","since":"1993-07-01"} -->
+
+Förderungsverwaltung durch die AMA
+§ 28. (1) Der Bundesminister für Land- und Forstwirtschaft ist ermächtigt, die AMA unter Bedachtnahme auf ihren Wirkungsbereich mit der Abwicklung von Förderungsmaßnahmen und absatzfördernden Maßnahmen zu beauftragen.
+(2) Diese Maßnahmen sind von der AMA auf der Grundlage der näheren Bestimmungen über deren Abwicklung, die der Bundesminister für Land- und Forstwirtschaft nach Maßgabe der haushaltsrechtlichen Vorschriften zu erlassen hat, durchzuführen.
+(3) Zinsen, die bei der Abwicklung von Maßnahmen gemäß Abs. 1 bei der AMA anfallen, sind von dieser monatlich in dem auf den Anfall der Zinsen folgenden Monat an den Bund abzuführen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12078603","since":"1992-07-01"} -->
 
@@ -213,6 +291,12 @@ Verwaltungsvorschriften
 § 29. (1) Die AMA hat bei der Durchführung von Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz anzuwenden, soweit nicht ausdrücklich anderes angeordnet ist.
 (2) Das Recht, Beiträge und Zuschüsse festzusetzen oder zu beanspruchen oder zu Unrecht geleistete Beiträge und Zuschüsse zurückzufordern, unterliegt der Verjährung. Die Verjährungsfrist beträgt fünf Jahre, bei Vorliegen einer gerichtlich strafbaren Handlung zehn Jahre. Die Verjährungsfrist beginnt mit Ablauf des Kalenderjahres, für das die Leistungspflicht oder der Leistungsanspruch entstanden ist oder für das zu Unrecht Leistungen erbracht wurden. Hinsichtlich der Unterbrechung der Verjährung ist § 209 Abs. 1 und § 238 BAO anzuwenden.
 (3) Soweit auf Grund des Marktordnungsgesetzes 1985, des Mühlengesetzes 1981 oder des Viehwirtschaftsgesetzes 1983 Berufungen zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Berufung an den Bundesminister für Land- und Forstwirtschaft und hinsichtlich des Geschäftsbereichs Mühlen jedoch an den Bundesminister für wirtschaftliche Angelegenheiten erhoben werden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12078604","since":"1993-07-01"} -->
+
+**Amtshilfe**
+§ 30. Die AMA ist berechtigt, in den von ihr durchzuführenden behördlichen Verfahren die Bezirksverwaltungsbehörden um Beweisaufnahmen und Erhebungen zu ersuchen (§ 55 AVG).
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12078605","since":"1992-07-01"} -->
@@ -236,6 +320,36 @@ Aufbewahrungspflicht
 - 1. bei Dauerrechtsverhältnissen das Rechtsverhältnis geendet hat,
 - 2. in den übrigen Fällen die AMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
 Die AMA ist verpflichtet, alle Unterlagen und Aufzeichnungen, die ihr vom Milchwirtschaftsfonds, vom Getreidewirtschaftsfonds, vom Mühlenfonds, von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder von den Bundesministern für Land- und Forstwirtschaft und für wirtschaftliche Angelegenheiten übermittelt wurden, nach den gleichen Grundsätzen wie ihre eigenen Unterlagen aufzubewahren.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12078608","since":"1993-07-01"} -->
+
+Übergang von Rechten und Pflichten
+§ 34. (1) Das am 30. Juni 1993 bestehende Vermögen der in § 2 genannten Fonds einschließlich aller Liegenschaften, Rechte, Forderungen und Verpflichtungen geht im Wege der Gesamtrechtsnachfolge mit Wirkung vom 1. Juli 1993 auf die AMA über.
+(2) Die Vorgänge gemäß Abs. 1 sind von allen bundesgesetzlich geregelten Abgaben befreit. Sie gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1972.
+(3) Wenn für den Fall und auf den Zeitpunkt der Auflösung eines in § 2 genannten Fonds beziehungsweise des Ablaufes des Marktordnungsgesetzes 1985 oder des Mühlengesetzes 1981 die in diesem Zeitpunkt vorhandene Pensionsrücklage treuhändig an eine Organisation übertragen wurde, damit diese die Weiterzahlung von Zusatzpensionen vornimmt, so gehen die diesbezüglichen Verpflichtungen des Fonds und die am 1. Juli 1993 vorhandene Pensionsrücklage auf die AMA über. Die Rechte und Pflichten aus der treuhändigen Übertragung bleiben für den Fall einer allfälligen späteren Auflösung der AMA aufrecht. Die AMA hat die Pensionsrücklage getrennt vom übrigen Vermögen zu verwalten und zu veranlagen und ausschließlich für die Zahlung von Zusatzpensionen an ehemalige Dienstnehmer der in Betracht kommenden Fonds zu verwenden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12078609","since":"1993-07-01"} -->
+
+**Übernahme von Dienstnehmern**
+§ 35. Die AMA setzt die Rechte und Pflichten des Milchwirtschaftsfonds, des Getreidewirtschaftsfonds und des Mühlenfonds gegenüber den aktiven Dienstnehmern und den Empfängern von Zusatzpensionen ab 1. Juli 1993 fort. Die Funktionen in den Fonds, die die Dienstnehmer bisher ausgeübt haben, erlöschen am 30. Juni 1993. Die AMA hat vor dem 1. Juli 1993 die notwendigen Vorkehrungen für die Besetzung der erforderlichen Funktionen zu treffen. Die AMA ist befugt, bereits vor dem 1. Juli 1993 Personal von den oben genannten Fonds zu übernehmen und, soweit dies insbesondere zur Abwicklung der vorübergehenden Geschäftsführung der AMA erforderlich ist, Personal aufzunehmen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12078610","since":"1993-07-01"} -->
+
+**Überleitungsbestimmungen**
+§ 36. (1) Soweit das Marktordnungsgesetz 1985 die Regionalkommission mit Vollziehungsaufgaben betraut, geht diese Zuständigkeit ab dem 1. Juli 1993 auf geeignete Bedienstete der AMA oder auf von der AMA hiefür beauftragte Sachverständige über.
+(2) Soweit Abschnitt D des Marktordnungsgesetzes 1985 dem Geschäftsführer des Milchwirtschaftsfonds besondere Aufgaben – insbesondere die Vorlage bestimmter Unterlagen – zuweist, sind diese ab 1. Juli 1993 von dem für den Geschäftsbereich Milch und Milchprodukte nach der Geschäftsordnung zuständigen Vorstandsmitglied der AMA wahrzunehmen.
+(3) Soweit das Viehwirtschaftsgesetz 1983 die Kommission zur Beauftragung von Sachverständigen ermächtigt, tritt die AMA in die Rechte und Pflichten bestehender diesbezüglicher Verträge ab dem 1. Juli 1993 ein.
+(4) Die AMA hat ab dem 1. Juli 1993 dem Milchwirtschaftsfonds, dem Getreidewirtschaftsfonds und dem Mühlenfonds für die Erstellung der Schlußbilanzen sowie für die Abwicklung der erforderlichen Sitzungen und für die Betreuung sonstiger Angelegenheiten geeignete Dienstnehmer ihres Büros zur Verfügung zu stellen.
+(5) Die Fachausschüsse, der Vorstand oder einzelne Vorstandsmitglieder haben nach Maßgabe ihrer Zuständigkeit nach der Geschäftsordnung auch über jene Fälle zu entscheiden, die vor dem 1. Juli 1993 beim Milchwirtschaftsfonds, beim Getreidewirtschaftsfonds, beim Mühlenfonds und bei der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder deren Unterkommission anhängig gemacht, jedoch noch nicht entschieden worden sind.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12078611","since":"1993-07-01"} -->
+
+**Eröffnungsbilanz**
+§ 37. Die AMA hat unter Zugrundelegung der Schlußbilanzen des Milchwirtschaftsfonds, des Getreidewirtschaftsfonds und des Mühlenfonds bis 30. April 1994 zum Stichtag 1. Juli 1993 eine Eröffnungsbilanz aufzustellen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12078612","since":"1992-07-01"} -->
@@ -265,6 +379,14 @@ Verwaltungsaufwand
 zu bedecken.
 (2) Soweit das Marktordnungsgesetz 1985 und das Mühlengesetz 1981 Einnahmen der Fonds vorsehen, gelten diese Einnahmen ab 1. Juli 1993 als Einnahmen der AMA.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12078614","since":"1993-07-01"} -->
+
+Datenverkehr
+§ 40. (1) Der Bundesminister für Land- und Forstwirtschaft kann der AMA konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend den Außenhandel mit Waren sowie Daten betreffend absatzfördernde Maßnahmen für solche Waren übermitteln, soweit diese Daten zur Vollziehung der der AMA gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
+(2) Die AMA hat über Aufforderung dem Bundesminister für Land- und Forstwirtschaft konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend die Erzeugung, die Anlieferung, die Qualität, die Lagerung und die Vermarktung von Waren sowie den Außenhandel mit Waren zu übermitteln, soweit diese Daten der AMA auf Grund der ihr gesetzlich übertragenen Aufgaben zur Verfügung stehen.
+(3) Die AMA kann personenbezogene Daten gemäß den Abs. 1 und 2 auch den Bearbeitungs- und Verarbeitungsbetrieben übermitteln, soweit dies zur Vollziehung dieses Bundesgesetzes oder auf Grund anderer Bundesgesetze diesen Betrieben übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12078615","since":"1992-07-01"} -->
 
@@ -276,3 +398,13 @@ zu bedecken.
 
 **Verweisungen**
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12078618","since":"1993-07-01"} -->
+
+**Vollziehung**
+§ 44. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 ist die Bundesregierung betraut.
+(2) Soweit in den übrigen Bestimmungen dieses Bundesgesetzes nicht ausdrücklich anderes bestimmt ist, ist mit deren Vollziehung der Bundesminister für Land- und Forstwirtschaft, in Angelegenheiten jedoch,
+- 1. die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister,
+- 2. die den Wirkungsbereich der Bundesregierung betreffen, die Bundesregierung
+betraut.
