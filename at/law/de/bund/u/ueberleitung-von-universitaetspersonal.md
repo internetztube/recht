@@ -126,11 +126,12 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 (2) Das Konkordat zwischen dem Heiligen Stuhl und der Republik Österreich, BGBl. II Nr. 2/1934, wird durch dieses Bundesgesetz nicht berührt.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12103378","since":"1988-10-01"} -->
+<!-- {"label":"Art. 13","id":"NOR12113345","since":"1997-08-20","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-Artikel XIII
-Inkrafttreten und Vollziehung
+**Artikel XIII**
+**Inkrafttreten und Vollziehung**
 (1) Dieses Bundesgesetz tritt mit 1. Oktober 1988 in Kraft.
 (2) Abweichend von Abs. 1 tritt Art. IV mit dem Ablauf der Funktionsperiode der im Jahr 1987 gewählten Organe der Personalvertretung in Kraft. Auf die Vorbereitung der Wahl für die folgende Funktionsperiode ist jedoch diese Bestimmung anzuwenden.
 (3) Die in den Übergangsbestimmungen dieses Bundesgesetzes vorgesehenen Anträge können schon vor dem 1. Oktober 1988, frühestens jedoch ab dem Tage der Verlautbarung dieses Bundesgesetzes im Bundesgesetzblatt gestellt werden.
+(3a) Art. VI Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 tritt mit 1. Oktober 1997 in Kraft.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
