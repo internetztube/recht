@@ -32,18 +32,18 @@ Vom Verbot des § 1 sind ausgenommen:
 - 5. die bei Ausübung der Berufsfischerei und der Jagd verwendeten Fahrzeuge.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010352","since":"1988-12-02"} -->
+<!-- {"label":"§ 3","id":"LBG40002711","since":"1992-04-01","amended_by":"LGBl. Nr. 29/1992"} -->
 
 **§ 3**
-Zuwiderhandlungen gegen das Verbot des § 1 werden gemäß § 36 des Schiffahrtspolizeigesetzes als Verwaltungsübertretungen bestraft.
+Zuwiderhandlungen gegen das Verbot des § 1 werden gemäß § 40 des Schiffahrtspolizeigesetzes 1990 als Verwaltungsübertretungen bestraft.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40010353","since":"1988-12-02"} -->
+<!-- {"label":"§ 4","id":"LBG40002714","since":"1992-04-01","amended_by":"LGBl. Nr. 29/1992"} -->
 
 **§ 4**
-Die Verordnung ist durch das Schiffahrtszeichen nach A.1. der Anlage 2 der Seen- und Fluß-Verkehrsordnung, BGBl. Nr. 169/1979, i. d.F. des Bundesgesetzes BGBl. Nr. 6/1984, kundzumachen und tritt mit deren Anbringung in Kraft.
+Die Verordnung ist durch die Schiffahrtszeichen A.1. und F. die Anlage 2 der Seen- und Fluß-Verkehrsordnung, BGBl. Nr. 42/1990, in der Fassung der Verordnung BGBl. Nr. 531/1991, kundzumachen und tritt mit deren Anbringung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40010351","since":"1988-12-02"} -->
+<!-- {"label":"Anl. 1","id":"LBG40002712","since":"1989-03-15","amended_by":"LGBl. Nr. 22/1989"} -->
 
 **Anlage**
