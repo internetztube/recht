@@ -126,6 +126,14 @@ Registrierung, Umschreibung und Löschung der Marken
 (4) Die Marke ist nach ihrer Registrierung zu veröffentlichen. Der dazu gegebenenfalls benützte Druckstock (§ 16 Abs. 2) ist dem Markeninhaber zurückzustellen.
 (5) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12028538","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+
+§ 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 800 S und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 200 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 260 S.
+(2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 1 800 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 4) zu zahlen. Die Höhe des Druckkostenbeitrages hat sich nach dem Umfang der Veröffentlichung zu richten und ist durch Verordnung festzusetzen (§ 70 Abs. 1).
+(3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
+(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, in der jeweils geltenden Fassung ist neben der an das Internationale Büro zu entrichtenden Gebühr eine Inlandsgebühr von 1 100 S zu zahlen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028539","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
 
@@ -294,6 +302,12 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (3) Die Bestimmung des § 75 Abs. 2 des Patentgesetzes 1970 findet Anwendung.
 (BGBl. Nr. 226/1965, Art. I Z. 1)
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR12028562","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+
+§ 40. (1) Für die Beschwerde ist eine Gebühr von 800 S für jede angemeldete oder registrierte Marke, derentwegen Beschwerde erhoben wird, zu entrichten. Für jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag (§ 37) ist eine Gebühr von 2 600 S, für die Berufung (§ 39) eine Gebühr von 4 000 S für jede Marke, auf die sich der Antrag (die Berufung) bezieht, zu entrichten.
+(2) Die Beschwerdegebühr (Abs. 1) ist zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Die Gebühr für die vor der Nichtigkeitsabteilung zu verhandelnden Anträge oder für die Berufung ist zur Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabeitlung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zur mündlichen Verhandlung gekommen ist.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12028563","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
 
@@ -449,6 +463,14 @@ Verbot der Winkelschreiberei
 § 69. (1) Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde oder in Orten, für die eine Bundespolizeibehörde besteht, von dieser mit Geld bis zu 1000 S oder mit Arrest bis zu zwei Wochen zu bestrafen, wer auf dem Gebiet des Markenschutzes, ohne zur berufsmäßigen Parteienvertretung in Angelegenheiten der in Betracht kommenden Art befugt zu sein, gewerbsmäßig für das Verfahren vor inländischen oder ausländischen Behörden schriftliche Anbringen oder Urkunden verfaßt, einschlägige Auskünfte erteilt, bei inländischen Behörden als Bevollmächtigter von Parteien einschreitet oder sich zu einer dieser Tätigkeiten in schriftlichen oder mündlichen Kundgebungen anbietet (Winkelschreiber).
 (2) Die besonderen Vorschriften über die Behandlung der Winkelschreiber bei den ordentlichen Gerichten bleiben unberührt.
 
+## § 70
+<!-- {"label":"§ 70","id":"NOR12028592","since":"1988-01-01","amended_by":"BGBl. Nr. 653/1987"} -->
+
+**VIII. ABSCHNITT**
+**Besondere Gebühren**
+§ 70. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen, für Registerauszüge und für schriftliche Auskünfte aus amtlichen Unterlagen festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 100 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Gebühren von der Zahl der Seiten abhängig sind, ist für die Berechnung § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(2) Sind durch eine Verordnung gemäß Abs. 1 Gebühren festgesetzt, so dürfen amtliche Ausfertigung erst nach Entrichtung der hierauf entfallenden Gebühren angefertigt und ausgefolgt werden. Anträge auf amtliche Veröffentlichungen und solche Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht entrichtet werden.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12028593","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
 
@@ -471,8 +493,10 @@ Vollziehung
 (3) Ab dem Inkrafttreten kann der Umstand, daß eine Marke nicht übergegangen ist, obwohl sie im Markenregister umgeschrieben worden ist, nicht mehr unter Berufung auf § 11 Abs. 1 des Markenschutzgesetzes 1970, BGBl. Nr. 260, geltend gemacht werden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160217","since":"1977-08-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12160218","since":"1988-01-01"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 350/1977, zu den §§ 18 Abs. 3, 22, 28 u. 63, BGBl. Nr. 260/1970)**
-Die Gebührenbestimmungen dieses Bundesgesetzes sind auf alle Zahlungen anzuwenden, die nach dem Inkrafttreten geleistet werden oder für Anträge bestimmt sind, die nach dem Inkrafttreten überreicht werden.
+**(Anm.: aus BGBl. Nr. 653/1987, zu den §§ 18 Abs. 1, 2 u. 4 und den §§ 40 Abs. 1 u. 70 Abs. 1, BGBl. Nr. 260/1970)**
+(1) Die in diesem Bundesgesetz über das Ausmaß der Gebühren getroffenen Bestimmungen finden nach Maßgabe der Abs. 2 und 3 auf alle Zahlungen Anwendung, die nach dem Inkrafttreten dieses Bundesgesetzes geleistet werden, oder vor dem Inkrafttreten dieses Bundesgesetzes geleistet werden, aber für Anträge bestimmt sind, die nach dem Inkrafttreten dieses Bundesgesetzes überreicht werden.
+(2) Die erste Jahresgebühr und die Jahresgebühr für Zusatzpatente sind in der Höhe zu entrichten, die in den jeweiligen Beschlüssen gemäß § 101 Abs. 1 des Patentgesetzes 1970 angegeben ist.
+(3) Gestundete Gebühren sind in dem zur Zeit der Stundungsbewilligung in Geltung gestandenen Ausmaß zu entrichten.
