@@ -891,7 +891,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40043833","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40048236","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -909,7 +909,8 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 (1m) § 3 Abs. 4 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
 (1n) § 6a Abs. 2, § 8 Abs. 1 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 treten mit 1. April 2002 in Kraft.
 (1o) § 2 Abs. 2, 3 und 4, die Überschrift vor § 7, § 7 Abs. 1, 1a und 4 bis 7, § 20 Abs. 2 Z 7, § 35 Abs. 2 und die Anlage 1 zu Art. I, § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen.
-(1n) (Anm.: richtig: (1p)) § 23 Abs. 1 Z 4a und § 25 Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
+(1p) § 23 Abs. 1 Z 4a und § 25 Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
+(1q) § 25 Abs. 5 Z 1 lit. b und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2003 tritt mit 13. Februar 2004 in Kraft.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 12
