@@ -34,7 +34,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 2. infolge körperlicher oder geistiger Gebrechen dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, sofern das Gebrechen vor Vollendung des 18. Lebensjahres oder während des in Z 1 bezeichneten Zeitraumes eingetreten ist und solange dieser Zustand dauert.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12096395","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
+<!-- {"label":"§ 2","id":"NOR12105940","since":"1992-03-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
 **Hilfeleistungen**
 § 2. Als Hilfeleistungen sind vorgesehen:
@@ -47,9 +47,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
   - e) Zahnbehandlung,
   - f) Maßnahmen zur Festigung der Gesundheit (§ 155 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955);
 - 3. orthopädische Versorgung
-  - a) Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln,
-  - b) deren Wiederherstellung und Erneuerung,
-  - c) notwendige Reise- und Transportkosten;
+  - a) Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln, deren Wiederherstellung und Erneuerung,
+  - b) Kostenersatz für Änderungen an Gebrauchsgegenständen sowie für die Installation behinderungsgerechter Sanitärausstattung,
+  - c) Zuschüsse zu den Kosten für die behinderungsgerechte Ausstattung von mehrspurigen Kraftfahrzeugen,
+  - d) Beihilfen zur Anschaffung von mehrspurigen Kraftfahrzeugen,
+  - e) notwendige Reise- und Transportkosten;
 - 4. medizinische Rehabilitation
   - a) Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen,
   - b) ärztliche Hilfe, Heilmittel und Heilbehelfe, wenn diese Leistungen unmittelbar im Anschluß oder im Zusammenhang mit der unter lit. a angeführten Maßnahme erforderlich sind,
@@ -83,11 +85,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (4) Haben Beschädigte oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12096398","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"§ 5","id":"NOR12105941","since":"1992-03-01","amended_by":"BGBl. Nr. 687/1991"} -->
 
 **Orthopädische Versorgung**
 § 5. (1) Hilfe nach § 2 Z. 3 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 2 zu leisten. Beschädigte, die infolge einer Handlung im Sinne des § 1 Abs. 2 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 5) erhalten orthopädische Versorgung bei jedem Körperschaden.
-(2) Art und Umfang der Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln sowie deren Gebrauchsdauer richten sich nach der Anlage zu § 32 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152.
+(2) Hilfe nach § 2 Z 3 lit. a bis d ist nach Maßgabe des § 32 Abs. 3 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu gewähren.
 (3) Beschafft sich ein Beschädigter oder ein Hinterbliebener ein Körperersatzstück, ein orthopädisches oder anderes Hilfsmittel selbst, so sind ihm die Kosten zu ersetzen, die dem Bund erwachsen wären, wenn die orthopädische Versorgung auf Grund dieses Bundesgesetzes durch diesen erfolgt wäre.
 (4) Die unvermeidlichen Reisekosten (§ 9a), die einem Beschädigten oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
 
