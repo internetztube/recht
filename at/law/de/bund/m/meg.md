@@ -889,6 +889,11 @@ Fünfter Teil
 § 70. (1) Die Verordnung über die Neufassung der Eichordnung vom 24. Jänner 1942, Reichsgesetzblatt I, Seite 63, sowie die Eichordnung vom 24. Jänner 1942 (Amtsblatt der Physikalisch-Technischen Reichsanstalt, 15. Reihe, Beilage zu Nr. 10) treten, soweit sie noch in Geltung stehen, außer Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich der §§ 27 und 28 im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich des § 57 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR40023540","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+
+§ 71. § 63 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161730","since":"1988-12-31"} -->
 
