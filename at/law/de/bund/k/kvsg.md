@@ -105,13 +105,13 @@ Sachschäden infolge Wegnahme, Verlust oder Zerstörung von Gegenständen des Ha
 § 12. Für die Härteregelung gemäß § 11 hat das Bundesministerium für Finanzen in den Bundesvoranschlägen der Jahre 1959–1963 Beträge bis höchstens je 30,000.000 S, zusammen bis höchstens 150,000.000 S vorzusehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40255527","since":"1958-07-05","amended_by":"BGBl. Nr. 99/1959"} -->
+<!-- {"label":"§ 13","id":"NOR12005717","since":"1959-12-31","amended_by":"BGBl. Nr. 305/1959"} -->
 
 **Abschnitt V.**
 **Verfahren.**
-§ 13. (1) Ansprüche auf Entschädigung (§§ 5 und 9) erlöschen, wenn sie nicht bis 31. Dezember 1959 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, verlorene oder zerstörte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
+§ 13. (1) Ansprüche auf Entschädigung (§§ 5 und 9) erlöschen, wenn sie nicht bis 31. Dezember 1960 bei der Finanzlandesdirektion angemeldet werden, in deren Amtsbereich sich die weggenommene, verlorene oder zerstörte Sache im Zeitpunkt des Schadenseintrittes befunden hat.
 (2) Anmeldungen, die nach dem 1. April 1954 auf dem amtlich aufgelegten Formblatt, betreffend einen Antrag auf Entschädigung für Besatzungsschäden bei der zuständigen Finanzlandesdirektion oder beim Amt der Landesregierung des Landes, in dessen Gebiet sich die weggenommenen, verlorenen, zerstörten oder beschädigten Sachen im Zeitpunkt des Schadenseintrittes befunden haben, vor Inkrafttreten dieses Bundesgesetzes eingebracht worden sind, gelten als Anmeldungen im Sinne des Abs. 1, insoweit die Anmeldung sich auf Gegenstände des Hausrates oder von zur Berufsausübung erforderliche Gegenstände bezieht, für deren Wegnahme, Verlust, Zerstörung oder Beschädigung ein Entschädigungsanspruch nach diesem Bundesgesetz (§§ 5 und 9) gegeben ist.
-(3) Ansuchen wegen Gewährung eines Härteausgleiches gemäß § 11 müssen bei sonstigem Ausschluß bis 31. Dezember 1959 bei der Finanzlandesdirektion, in deren Amtsbereich sich die weggenommene, verlorene oder zerstörte Sache im Zeitpunkt des Schadenseintrittes befunden hat, eingebracht werden.
+(3) Ansuchen wegen Gewährung eines Härteausgleiches gemäß § 11 müssen bei sonstigem Ausschluß bis 31. Dezember 1960 bei der Finanzlandesdirektion, in deren Amtsbereich sich die weggenommene, verlorene oder zerstörte Sache im Zeitpunkt des Schadenseintrittes befunden hat, eingebracht werden.
 (4) Für die Anmeldung (das Ansuchen) sind die amtlich aufzulegenden Formblätter zu verwenden.
 
 ## § 14
@@ -141,7 +141,7 @@ Sachschäden infolge Wegnahme, Verlust oder Zerstörung von Gegenständen des Ha
 (3) Der Vorsitzende der Bundesentschädigungskommission hat bei voller Wahrung der Unabhängigkeit der Mitglieder der Bundesentschädigungskommission Vorsorge zu treffen, daß bei Entscheidungen gemäß § 11 Abs. 2 einheitlich vorgegangen wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40255533","since":"1958-07-05"} -->
+<!-- {"label":"§ 18","id":"NOR12005722","since":"1959-12-31","amended_by":"BGBl. Nr. 305/1959"} -->
 
 § 18. (1) Ansuchen wegen Gewährung eines Härteausgleiches gemäß § 11 sind, sofern sie bis 30. Juni 1959 bei der Finanzlandesdirektion einlangen, bis 30. September 1959 der Bundesentschädigungskommission vorzulegen; bis 31. Dezember 1959 eingelangte Ansuchen sind der Bundesentschädigungskommission bis 31. März 1960 vorzulegen; die nach dem 31. Dezember 1959 eingelangten Ansuchen sind der Bundesentschädigungskommission jeweils binnen drei Monaten vorzulegen. Dabei hat die Finanzlandesdirektion die Ansuchen tunlichst nach dem Grad der wirtschaftlichen Not und nach den persönlichen Verhältnissen der Geschädigten in Gruppen zusammenzufassen.
 (2) Die Bundesentschädigungskommisson hat aus den vorgelegten Ansuchen jene Fälle auszuwählen, die im Hinblick auf die für die Härteregelung in dem betreffenden Finanzjahr vorgesehenen Mittel, in diesem Finanzjahr zu behandeln sind. Diese Auswahl trifft die Bundesentschädigungskommission durch den Vorsitzenden und je zwei Beisitzer der ersten und zweiten Gruppe (§ 21 Abs. 2 des Besatzungsschädengesetzes, BGBl. Nr. 126/1958).
