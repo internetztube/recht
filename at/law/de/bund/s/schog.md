@@ -304,46 +304,6 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 § 85. Bundesakademien für Sozialarbeit
 Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für Sozialarbeit“ zu bezeichnen.
 
-## § 86
-<!-- {"label":"§ 86","id":"NOR12118497","since":"1987-09-01"} -->
-
-§ 86. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 87
-<!-- {"label":"§ 87","id":"NOR12118498","since":"1987-09-01"} -->
-
-§ 87. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 88
-<!-- {"label":"§ 88","id":"NOR12118499","since":"1987-09-01"} -->
-
-§ 88. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR12118500","since":"1987-09-01"} -->
-
-§ 89. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR12118501","since":"1987-09-01"} -->
-
-§ 90. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR12118502","since":"1987-09-01"} -->
-
-§ 91. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR12118503","since":"1987-09-01"} -->
-
-§ 92. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR12118504","since":"1987-09-01"} -->
-
-§ 93. (Anm.: aufgehoben durch Art. I Z 50, BGBl. Nr. 365/1982)
-
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12118505","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
 
