@@ -249,7 +249,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Kein Anspruch auf Schulfahrtbeihilfe besteht für den Besuch von Lehrveranstaltungen, die nur fallweise stattfinden.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR12111649","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30c","id":"NOR40013669","since":"2001-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 30c. (1) Die Schulfahrtbeihilfe beträgt, wenn der Schulweg nicht länger als 10 km ist und
 - a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 60 S,
@@ -259,7 +259,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 - a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 90 S,
 - b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 180 S,
 - c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 270 S.
-(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat aufgelaufenen, notwendigen tarifmäßigen Kosten abzüglich eines Selbstbehaltes von 270 S für jedes Schuljahr, wobei geleistete Eigenanteile des Schülers für das jeweilige Schuljahr auf diesen Selbstbehalt anzurechnen sind. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
+(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat tarifmäßig, aber höchstens im Ausmaß des für den maßgeblichen Schulweg geltenden Verrechnungstarifes (§ 29 ÖPNRV-G 1999 in der Fassung BGBl. I Nr. 204/1999) notwendig aufgelaufenen Kosten, abzüglich eines Selbstbehaltes von 270 S für jedes Schuljahr. Geleistete Eigenanteile des Schülers für das jeweilige Schuljahr sind auf diesen Selbstbehalt anzurechnen. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 297/1995)
 
 ## § 30d
