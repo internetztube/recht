@@ -65,7 +65,21 @@ gegebenenfalls Wartungspläne für Arbeitsmittel;
 § 4. Aus dem Sicherheits- und Gesundheitsschutzdokument muß sich ergeben, welche Personen innerbetrieblich für Fragen der Sicherheit und des Gesundheitsschutzes zuständig sind, oder welche innerbetriebliche Stelle nähere Auskünfte über Personen und Dienste mit besonderen Aufgaben auf diesem Gebiet erteilt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112165","since":"1996-09-11"} -->
+<!-- {"label":"§ 5","id":"NOR12113658","since":"1997-02-21","amended_by":"BGBl. II Nr. 53/1997"} -->
 
-Inkrafttreten
-§ 5. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+**Inkrafttreten**
+§ 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 2a in der Fassung der Verordnung BGBl. II Nr. 53 tritt mit 1. Jänner 1997 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12113659","since":"1997-02-21","amended_by":"BGBl. II Nr. 53/1997"} -->
+
+**Anlage**
+**Sicherheits- und Gesundheitsschutzdokument**
+**für Arbeitsstätten mit bis zu zehn Arbeitnehmern, in denen bei der Gefahrenermittlung und -beurteilung keine Gefährdungen von Arbeitnehmern festgestellt wurden, für die Schutzmaßnahmen festzulegen sind**
+| Bezeichnung der Arbeitsstätte: |
+| Adresse: |
+| Zahl der im Zeitpunkt der Gefahrenermittlung und –beurteilung beschäftigten AN: |
+Bei der Gefahrenermittlung und -beurteilung (§ 4 ASchG) wurden keine Gefährdungen von Arbeitnehmern festgestellt, für die Schutzmaßnahmen festzulegen wären.
+| Ermittlung durchgeführt von: |
+| Datum, Unterschrift: |
