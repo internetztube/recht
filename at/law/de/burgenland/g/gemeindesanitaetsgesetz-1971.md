@@ -143,11 +143,11 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 (4) Der Gemeindearzt ist insbesondere verpflichtet, auf Anordnung des Bürgermeisters (des Obmannes des Sanitätsausschusses) die Vertretung für einen benachbarten Gemeindearzt (Kreisarzt) zu übernehmen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"LBG12007433","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 12a","id":"LBG40000026","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **§ 12a**
 **Besondere Pflichten**
-Die §§ 43, 44, 46, 47, 52, 53, 58 und 59 BDG 1979 sind sinngemäß anzuwenden.
+Die §§ 45, 46, 48, 49, 66, 67, 72 und 73 LBDG 1997 sind sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12001669","since":"1972-01-01"} -->
@@ -217,7 +217,7 @@ Die §§ 43, 44, 46, 47, 52, 53, 58 und 59 BDG 1979 sind sinngemäß anzuwenden.
 (9) Unterläßt es der Bürgermeister, die in den Abs. 1 bis 4 festgelegten Verpflichtungen zu erfüllen, so kann die Aufsichtsbehörde (§ 40) die erforderlichen Maßnahmen an Stelle der Gemeinde (des Sanitätskreises) selbst treffen. Die durch diese Maßnahmen verursachten Kosten hat in den Fällen der Abs. 1 und 2 die Gemeinde (der Sanitätskreis), im Falle der Abs. 3 und 4 der vertretene Gemeindearzt (Kreisarzt) zu tragen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40010199","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 19","id":"LBG40000027","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **§ 19**
 **Vorrückungsstichtag**
@@ -225,7 +225,7 @@ Die §§ 43, 44, 46, 47, 52, 53, 58 und 59 BDG 1979 sind sinngemäß anzuwenden.
 - a) die in einer öffentlichen Krankenanstalt in einem Dienstverhältnis als Arzt zurückgelegten Dienstzeiten;
 - b) Dienstzeiten, die in einem Dienstverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband im Sanitätsdienst als Arzt zugebracht wurden;
 - c) Zeiten, während der ein Arzt gemäß § 5 Abs. 1 mit der Versehung des gemeinde- oder kreisärztlichen Dienstes betraut war;
-- d) die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986.
+- d) die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986.
 (2) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung ist möglichst gleichzeitig mit der Ernennung des Gemeindearztes vorzunehmen.
 
 ## § 20
@@ -279,13 +279,13 @@ Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Z 7 angeführten G
 Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und hinsichtlich der Verjährung des Anspruches auf rückständige Leistungen und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen finden die Bestimmungen der §§ 13 a und 13 b des Gehaltsgesetzes 1956 sinngemäß Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010204","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 25","id":"LBG40000028","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **4. Abschnitt**
 **Pensionsansprüche**
 **§ 25**
 **Anwendung besonderer Bestimmungen**
-(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965 sowie die §§ 13, 14 Abs. 1 und 3 bis 7, 16 Abs. 1 Z 1, Abs. 2 und Abs. 3 BDG 1979 sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
+(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965 sowie § 14, § 15 Abs. 1, 3 und 4 und § 17 Abs. 1 Z 1, Abs. 2 und 3 LBDG 1997 sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen. Die Bestimmung des § 6 Abs. 3 des Pensionsgesetzes 1965 findet auf die Berechnung dieser Dienstzeit keine Anwendung.
 
 ## § 26
@@ -407,7 +407,7 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 (3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG12006103","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 39","id":"LBG40000030","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **7. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -423,10 +423,10 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 (kreisärztlichen) Aufgaben bei Erledigung der Gemeindearztstelle (Kreisarztstelle) gemäß § 5 Abs. 1,
 - 5. Bewilligung der Weiterbenützung der Naturalwohnung gemäß § 15 Abs. 4 und 5,
 - 6. dienstrechtliche Maßnahmen, die für den Fall des Übertrittes oder der Versetzung in den Ruhestand den Anspruch auf höhere Pension bewirken,
-- 7. Versetzung in den zeitlichen oder dauernden Ruhestand,
+- 7. Versetzung in den Ruhestand,
 - 8. Stellung eines Antrages auf Einleitung eines Disziplinarverfahrens gem. § 32.
 (4) Hinsichtlich der Kreisärzte übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Sanitätsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Sanitätsausschuß aus.
-(5) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
+(5) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5), die Erlassung von Verordnungen über die Feststellung der Aufwertungsfaktoren nach dem Pensionsgesetz 1965 (§ 4 Abs. 1 Z 2) sowie die Erlassung von Verordnungen über die Festsetzung des Anpassungsfaktors nach dem Pensionsgesetz 1965 (§ 41 Abs. 3 und § 62 h Abs. 5) obliegt der Landesregierung.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG12006104","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
@@ -517,18 +517,17 @@ des nach Abzug des gesetzlichen Krankenversicherungsbeitrages, des Wohnbauförde
 Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG12007435","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 49","id":"LBG40000031","since":"1999-04-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **§ 49**
 **Verweisungen auf andere Gesetze**
 Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
 - 1. Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der
 jeweils geltenden Fassung;
-- 2. Beamten-Dienstrechtsgesetz 1979 - BDG 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung;
-- 3. Gehaltsgesetz 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung;
+- 2. Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung;
 - 4. Pensionsgesetz 1965, BGBl Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung;
 - 5. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung;
-- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgeetz BGBl. Nr. 895/1995;
+- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgeetz BGBl. I Nr. 30/1998;
 - 7. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991;
-- 8. Wehrgesetz 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 43/1995;
-- 9. Zivildienstgesetz 1986, BGBl. Nr. 679, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 187/1994.
+- 8. Wehrgesetz 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 30/1998;
+- 9. Zivildienstgesetz 1986, BGBl. Nr. 679, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 30/1998.
