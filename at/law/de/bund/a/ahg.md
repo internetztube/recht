@@ -27,6 +27,13 @@ Haftpflicht.
 (2) Der Ersatzanspruch besteht nicht, wenn der Geschädigte den Schaden durch Rechtsmittel oder durch Beschwerde an den Verwaltungsgerichtshof hätte abwenden können.
 (3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes und des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12003784","since":"1984-12-29","amended_by":"BGBl. Nr. 537/1984"} -->
+
+§ 3. (1) Hat der Rechtsträger dem Geschädigten auf Grund dieses Bundesgesetzes den Schaden ersetzt, so kann er von den Personen, die als seine Organe gehandelt und die Rechtsverletzung vorsätzlich oder grobfahrlässig verübt oder verursacht haben, Rückersatz begehren.
+(2) Hat das Organ die Rechtsverletzung grobfahrlässig verübt oder verursacht, so kann das Gericht aus Gründen der Billigkeit den Rückersatz mäßigen. Dabei hat das Gericht insbesondere auf die in § 2 Abs. 2 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 169/1983, angeführten Umstände sinngemäß Bedacht zu nehmen.
+(3) Für die von einem Kollegialorgan beschlossenen Entscheidungen und Verfügungen haften nur die Stimmführer, die für sie gestimmt haben. Beruht jedoch die Entscheidung oder Verfügung auf einer unvollständigen oder unrichtigen Darstellung des Sachverhaltes durch den Berichterstatter, so haften auch die Stimmführer, die dafür gestimmt haben, nicht, es sei denn, daß sie die pflichtmäßige Sorgfalt grobfahrlässig außer acht gelassen haben.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12003785","since":"1949-02-01"} -->
 
@@ -118,3 +125,10 @@ die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. 
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 204/1982, zu § 7, BGBl. Nr. 20/1949)**
 § 7. des Amtshaftungsgesetzes in der Fassung dieses Bundesgesetzes findet auf Schäden, die vor dessen Inkrafttreten entstanden sind, keine Anwendung.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12159998","since":"1984-12-29"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 537/1984, zu § 3, BGBl. Nr. 20/1949)**
+Auf Schadensfälle, die vor dem Inkrafttreten dieses Bundesgesetzes eingetreten sind, sind die bisherigen Bestimmungen anzuwenden.
