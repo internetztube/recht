@@ -37,6 +37,12 @@ Haftpflicht.
 
 § 5. Das Organ kann dem Anspruch auf Rückersatz alle Einwendungen entgegensetzen, die der Rechtsträger nicht ausgeführt hat, und sich dadurch von dem Rückersatz in dem Maße befreien, als diese Einwendungen, wenn von ihnen gehörig Gebrauch gemacht worden wäre, eine andere Entscheidung über das Schadenersatzbegehren veranlaßt haben würden.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12003787","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 6. (1) Ersatzansprüche nach § 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Geschädigten der Schaden nicht bekanntgeworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens. Die Verjährung wird durch die Aufforderung gemäß § 8 für die dort bestimmte Frist oder, wenn die Aufforderung innerhalb dieser Frist beantwortet wird, bis zur Zustellung dieser Antwort an den Geschädigten gehemmt.
+(2) Rückersatzansprüche nach § 3 verjähren in sechs Monaten nach Ablauf des Tages, an dem der Rechtsträger den Ersatzanspruch dem Geschädigten gegenüber anerkannt hat oder rechtskräftig zu Ersatz verurteilt worden ist.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12003789","since":"1949-02-01"} -->
 

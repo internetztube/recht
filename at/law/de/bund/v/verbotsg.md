@@ -54,10 +54,46 @@ language_status: "official"
 **(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
 § 3. Personen, auf die die Bestimmungen des § 2 Abs. 1 und 2 Anwendung finden, sind bei Handhabung der in den §§ 5 und 6 genannten Sonderbestimmungen so zu behandeln, wie wenn sie dem Personenkreis des § 4 Abs. 1 oder § 13 des Verbotsgesetzes 1947 angehören würden.
 
+## Art. 1 § 3a
+<!-- {"label":"Art. 1 § 3a","id":"NOR12003472","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3a. Eines Verbrechens macht sich schuldig und wird mit lebenslanger Freiheitsstrafe bestraft:
+- 1. wer versucht, eine gesetzlich aufgelöste nationalsozialistische Organisation aufrechtzuerhalten oder wiederherzustellen oder mit einer solchen Organisation oder einer in ihrem Namen handelnden Person in Verbindung zu treten; als nationalsozialistische Organisationen (§ 1) gelten: die NSDAP, die SS, die SA, das NSKK, das NSFK, der NS-Soldatenring, der NS-Offiziersbund, alle sonstigen Gliederungen der NSDAP und die ihr angeschlossenen Verbände sowie jede andere nationalsozialistische Organisation;
+- 2. wer eine Verbindung gründet, deren Zweck es ist, durch Betätigung ihrer Mitglieder im nationalsozialistischen Sinn die Selbständigkeit und Unabhängigkeit der Republik Österreich zu untergraben oder die öffentliche Ruhe und den Wiederaufbau Österreichs zu stören, oder wer sich in einer Verbindung dieser Art führend betätigt;
+- 3. wer den Ausbau einer der in der Z 1 und der Z 2 bezeichneten Organisationen und Verbindungen durch Anwerbung von Mitgliedern, Bereitstellung von Geldmitteln oder in ähnlicher Weise fördert, die Mitglieder einer solchen Organisation oder Verbindung mit Kampfmitteln, Verkehrsmitteln oder Einrichtungen zur Nachrichtenübermittlung ausrüstet oder in ähnlicher Weise die Tätigkeit einer solchen Organisation oder Verbindung ermöglicht oder unterstützt;
+- 4. wer für eine solche Organisation oder Verbindung Kampfmittel, Verkehrsmittel oder Einrichtungen zur Nachrichtenübermittlung herstellt, sich verschafft oder bereithält.
+
+## Art. 1 § 3b
+<!-- {"label":"Art. 1 § 3b","id":"NOR12003473","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3b. Wer an einer Organisation oder Verbindung der in § 3a bezeichneten Art teilnimmt oder sie durch Geldzuwendungen oder in anderer Weise unterstützt, wird, wenn die Handlung nicht nach § 3a strafbar ist, wegen Verbrechens mit Freiheitsstrafe von 10 bis zu 20 Jahren bestraft.
+
 ## Art. 1 § 3c
 <!-- {"label":"Art. 1 § 3c","id":"NOR12003474","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
 
 § 3c. Die Strafbarkeit der in den §§ 3a und 3b bezeichneten Handlungen erlischt, wenn der Schuldige aus eigenem Antrieb, ehe die Behörde sein Verschulden erfährt, alles, was ihm von der Organisation oder Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim war und ein Schaden verhütet werden konnte, der Behörde entdeckt.
+
+## Art. 1 § 3d
+<!-- {"label":"Art. 1 § 3d","id":"NOR12003475","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3d. Wer öffentlich oder vor mehreren Leuten, in Druckwerken, verbreiteten Schriften oder bildlichen Darstellungen zu einer der nach § 1 oder § 3 verbotenen Handlungen auffordert, aneifert oder zu verleiten sucht, insbesondere zu diesem Zweck die Ziele der NSDAP, ihre Einrichtungen oder Maßnahmen verherrlicht oder anpreist, wird, sofern sich darin nicht ein schwerer verpöntes Verbrechen darstellt, mit Freiheitsstrafe von 10 bis zu 20 Jahren bestraft.
+
+## Art. 1 § 3e
+<!-- {"label":"Art. 1 § 3e","id":"NOR12003476","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3e. (1) Wer die Begehung eines Mordes, eines Raubes, einer Brandlegung, eines Verbrechens nach §§ 85, 87 oder 89 des Strafgesetzes oder eines Verbrechens nach § 4 des Sprengstoffgesetzes als Mittel der Betätigung im nationalsozialistischen Sinn mit einem anderen verabredet, wird mit lebenslanger Freiheitsstrafe bestraft.
+(2) Nach Abs. (1) wird nicht bestraft, wer sich in eine Verabredung der dort bezeichneten Art eingelassen hat, in der Folge aber aus eigenem Antrieb, ehe die Behörde sein Verschulden erfährt, alles, was ihm von der Verabredung bekannt ist, der Behörde zu einer Zeit entdeckt, da es noch geheim war und das beabsichtigte Verbrechen verhütet werden konnte.
+
+## Art. 1 § 3f
+<!-- {"label":"Art. 1 § 3f","id":"NOR12003477","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3f. Wer einen Mord, einen Raub, eine Brandlegung, ein Verbrechen nach §§ 85, 87 oder 89 des Strafgesetzes oder ein Verbrechen nach § 4 des Sprengstoffgesetzes als Mittel der Betätigung im nationalsozialistischen Sinn versucht oder vollbringt, wird mit lebenslanger Freiheitsstrafe bestraft.
+
+## Art. 1 § 3g
+<!-- {"label":"Art. 1 § 3g","id":"NOR12003478","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3g. (1) Wer sich auf andere als die in den §§ 3a bis 3f bezeichnete Weise im nationalsozialistischen Sinn betätigt, wird, sofern die Tat nicht nach einer anderen Bestimmung strenger strafbar ist, mit Freiheitsstrafe von 5 bis zu 10 Jahren, bei besonderer Gefährlichkeit des Täters oder der Betätigung bis zu 20 Jahren bestraft.
+(2) Wer von einem Unternehmen der in §§ 3a, 3b, 3d oder 3e bezeichneten Art oder von einer Person, die sich in ein solches Unternehmen eingelassen hat, zu einer Zeit, in der ein Schaden verhütet werden konnte, glaubhafte Kenntnis erhält und es vorsätzlich unterläßt, der Behörde Anzeige zu erstatten, obgleich er sie machen konnte, ohne sich, seine Angehörigen (§ 216 St. G.) oder unter seinem gesetzlichen Schutze stehende Personen einer Gefahr auszusetzen, wird mit Freiheitsstrafe von 5 bis zu 10 Jahren bestraft.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12159977","since":"1957-03-30"} -->
@@ -122,11 +158,9 @@ Desgleichen werden verzeichnet
 (2) Sind die in Abs. 1 genannten Personen vor dem Inkrafttreten dieses Bundesverfassungsgesetzes bereits verstorben, so gelten die in § 18 lit. b Verbotsgesetz 1947 enthaltenen Sühnefolgen als am Tag vor dem Ableben beendet. Eine Nachzahlung von Bezugsvorschüssen im Sinne des § 3 Abs. 2 Beamten-Überleitungsgesetz, StGBl. Nr. 134/1945, oder von Bezügen findet nicht statt.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12159981","since":"1957-03-30"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR12003483","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
-**(Anm.: aus BGBl. Nr. 82/1957, zu den §§ 13 und 17, StGBl. Nr. 13/1945)**
-§ 8. (1) Die Wirkungen von Sühnefolgen und Rechtsnachteilen, die vor dem Inkrafttreten dieses Bundesverfassungsgesetzes kraft Gesetzes oder durch rechtswirksame Maßnahmen eingetreten sind, bleiben unberührt, sofern in den folgenden Bestimmungen dieses Bundesverfassungsgesetzes nichts anderes bestimmt wird.
-(2) Anhängige Verfahren über den Eintritt von Sühnefolgen und Rechtsnachteilen sind nach den bisher geltenden Bestimmungen durchzuführen.
+§ 8. Wer die Anmeldung unterläßt oder über wesentliche Umstände unvollständige oder unrichtige Angaben macht oder etwas unternimmt, um die Aufnahme eines Registrierpflichtigen in die Liste oder die Vornahme eines Vermerkes zu vereiteln oder die Aufnahme eines Nichtregistrierpflichtigen oder eines unrichtigen Vermerkes zu erwirken, macht sich des Verbrechens des Betruges schuldig und ist hiefür mit Freiheitsstrafe von einem bis zu fünf Jahren zu bestrafen.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12159982","since":"1957-03-30"} -->
@@ -166,6 +200,19 @@ Desgleichen werden verzeichnet
 (3) Überprüfungen nach dem Überprüfungsgesetz, BGBl. Nr. 4/1946, können bis zum 31. Dezember 1956 angeordnet werden.
 (4) Hebt der Oberste Gerichtshof nach dem Inkrafttreten dieses Bundesgesetzes ein Volksgerichtsurteil nach § 3 des Überprüfungsgesetzes auf, so verweist er die Sache an den örtlich zuständigen, oder wenn er dies für zweckdienlich erachtet, an einen anderen Gerichtshof erster Instanz (Geschwornengericht).
 (5) Ein Verfahren wegen der im § 2 angeführten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947), das nach den Bestimmungen der §§ 292 und 352 bis 362 StPO. neu durchzuführen ist, steht dem nach den §§ 51, 52, 54 StPO. örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
+
+## Art. 3 § 10
+<!-- {"label":"Art. 3 § 10","id":"NOR12003485","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**Artikel III: Strafrechtliche Sonderbestimmungen.**
+§ 10. (1) Wer in der Zeit zwischen dem 1. Juli 1933 und dem 13. März 1938 nach Vollendung des 18. Lebensjahres jemals der NSDAP angehört hat und während dieser Zeit oder später sich für die nationalsozialistische Bewegung betätigt hat oder Angehöriger eines der Wehrverbände der NSDAP (SS, SA, NSKK, NSFK) oder des NS-Soldatenringes oder des NS-Offiziersbundes gewesen ist oder wer von der NSDAP als “Altparteigenosse” oder “Alter Kämpfer” anerkannt worden ist, hat sich des Verbrechens des Hochverrates im Sinne des § 58 des St. G. schuldig gemacht und ist wegen dieses Verbrechens mit Freiheitsstrafe in der Dauer von fünf bis zu zehn Jahren zu bestrafen.
+(2) Die Verfolgung auf Grund dieser Bestimmung findet statt, wenn nach Ansicht der Bundesregierung hochverräterische Umtriebe zunehmen oder wenn nach dem Inkrafttreten dieses Verfassungsgesetzes in seiner ursprünglichen Fassung der Täter sich für die NSDAP, für eine ihrer Gliederungen oder einen ihrer Verbände irgendwie betätigt hat, sich eines Verbrechens oder eines gegen die öffentliche Ruhe und Ordnung verstoßenden Vergehens oder einer solchen Übertretung schuldig gemacht oder sonst eine strafbare Handlung aus habsüchtigen oder anderen verwerflichen Beweggründen begangen hat.
+
+## Art. 3 § 11
+<!-- {"label":"Art. 3 § 11","id":"NOR12003486","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 11. (1) Ist eine der im § 10, Abs. (1), genannten Personen politischer Leiter vom Ortsgruppenleiter oder Gleichgestellten aufwärts gewesen oder hat sie einem der Wehrverbände oder einer anderen Gliederung mit dem Rang vom Untersturmführer oder Gleichgestellten aufwärts angehört oder ist sie Blutordensträger oder Träger einer sonstigen Parteiauszeichnung gewesen oder hat sie in Verbindung mit ihrer Betätigung für die NSDAP, für einen ihrer Wehrverbände oder für den NS-Soldatenring oder den NS-Offiziersbund Handlungen aus besonders verwerflicher Gesinnung, besonders schimpfliche Handlungen oder Handlungen, die den Gesetzen der Menschlichkeit gröblich widersprechen, begangen, so wird sie mit Freiheitsstrafe von 10 bis zu 20 Jahren bestraft, wenn die Tat nicht nach einer anderen Bestimmung strenger strafbar ist.
+(2) Durch Verordnung kann bestimmt werden, welche Auszeichnungen als Parteiauszeichnungen zu gelten haben.
 
 ## Art. 3 § 12
 <!-- {"label":"Art. 3 § 12","id":"NOR12159985","since":"1957-03-30"} -->
