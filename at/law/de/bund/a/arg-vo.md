@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40010425","since":"2000-08-03","amended_by":"BGBl. II Nr. 245/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40015254","since":"2001-01-06","amended_by":"BGBl. II Nr. 11/2001"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -528,6 +528,8 @@ Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
 - 56. Herstellung von Waschmitteln und Waschmittelkonzentraten im Dampftrocknungsverfahren
 Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
+- 57. Herstellung von Additiven für Reibbeläge
+Bedienen und Überwachen von Anlagen zum Aufschwefeln (Sulfidieren) und Schmelzen von Reaktionsgemischen, einschließlich diesen Verfahren vor- und nachgeschalteten und unbedingt notwendigen Prozessen, wie Kühlen, Trocknen, Mahlen, Mischen und Verpacken.
 X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen
 - 1. Anlagen zur Erzeugung, Fortleitung oder Verteilung von elektrischer Energie,
 von Stadt-, Spalt-, Erd- und Heizgas,
@@ -543,10 +545,10 @@ Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen der Kanalsyst
 XI. Verkehr
   - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes 1957:
 Haupt- und Nebenbahnen, Straßenbahnen sowie Haupt- und Kleinseilbahnen
-  - b) Unternehmungen im Sinne des Binnenschiffahrts-Konzessionsgesetzes und des Schiffahrtsanlagengesetzes
-  - c) Unternehmungen im Sinne des Luftfahrtgesetzes
-  - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes 1952
-  - e) Schlepplifte im Sinne des § 179 GewO 1973
+  - b) Unternehmungen im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62
+  - c) Unternehmungen im Sinne des Luftfahrtgesetzes 1957, BGBl. Nr. 253, und des Flughafen-Bodenabfertigungsgesetzes, BGBl. I Nr. 97/1998
+  - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999
+  - e) Schlepplifte im Sinne des § 276 GewO 1994, BGBl. Nr. 194
   - f) Schlaf-(Liege)Wagen- und Speisewagenbetriebe
   - g) Ausflugswagen-(Stadtrundfahrten)Gewerbe, Mietwagengewerbe mit Omnibussen
   - h) Mietwagengewerbe mit Pkw, Taxi-, Hotelwagen-, Fiakergewerbe, Kraftfahrzeugverleih sowie Funkzentralen der Taxigewerbe.
@@ -580,7 +582,7 @@ Unbedingt erforderliche Tätigkeiten zur Aufrechterhaltung des Straßenbetriebes
   - c) speditionelle Transitabfertigung, wenn in der Güterbeförderung Verzögerungen im Sinne der Z 4 lit. b eingetreten sind und diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen.
 - 6. Kraftfahrschulen
 Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
-- 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne der Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, in der Fassung des Bundesgesetzes BGBl. Nr. 535/1978 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1. April bis 30. September bis 12 Uhr.
+- 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1. April bis 30. September bis 12 Uhr.
 - 8. Privatkraftwagenführer im Sinne des Privatkraftwagenführergesetzes, BGBl. Nr. 359/1928 Alle vertragsmäßig vereinbarten Tätigkeiten, soweit sie während der Sonn- und Feiertagsruhe erforderlich sind.
 - 9. Zustelldienste der Mineralölwirtschaft
   - a) Vor Feiertagen, die auf einen Montag fallen, darf am vorhergehenden Samstag eine zweite Schicht gefahren werden, die spätestens um 22 Uhr zu enden hat;
