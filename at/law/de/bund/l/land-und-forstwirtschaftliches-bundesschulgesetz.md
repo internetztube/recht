@@ -189,12 +189,14 @@ Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land-
 (2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126156","since":"1997-04-01","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12128338","since":"2000-04-01","amended_by":"BGBl. I Nr. 171/1999"} -->
 
-Aufnahmsvoraussetzungen
+**Aufnahmsvoraussetzungen**
 § 12. Voraussetzung für die Aufnahme in eine höhere land- und forstwirtschaftliche Lehranstalt ist - soweit für Sonderformen nicht anderes bestimmt ist -
-- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut'' enthält, oder
-- 2. der erfolgreiche Abschluß der 4. oder einer höheren Klasse der allgemeinbildenden höheren Schule.
+- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ enthält; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren land- und forstwirtschaftlichen Lehranstalt genügen wird, oder
+- 2. der erfolgreiche Abschluß der Polytechnischen Schule auf der 9. Schulstufe oder
+- 3. der erfolgreiche Abschluß der 1. Klasse einer mittleren Schule oder
+- 4. der erfolgreiche Abschluß der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule.
 Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
 
 ## § 13
