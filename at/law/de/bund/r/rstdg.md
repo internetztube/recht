@@ -687,33 +687,33 @@ Gehalt des Richteramtsanwärters
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
---------------------------------------------------------------------
+---------------------------------------------------------------------
 in der Gehaltsgruppe
-in der -----------------------------------------------------
-Gehalts- I II III
-stufe -----------------------------------------------------
+in der -------------------------------------------------------
+Gehaltsstufe I II III
+-------------------------------------------------------
 Schilling
---------------------------------------------------------------------
-1 20 805 - -
-2 23 251 - -
-3 25 700 - -
-4 28 148 - -
-5 30 595 - -
-6 33 043 - -
-7 35 494 - -
-8 37 940 38 143 -
-9 40 388 40 594 43 614
-10 42 835 43 040 46 062
-11 45 285 45 489 50 959
-12 47 733 47 938 58 304
-13 50 179 52 832 60 751
-14 52 628 57 728 63 200
-15 55 074 62 622 65 646
-16 57 524 65 072 68 095
+---------------------------------------------------------------------
+1 21 627 - -
+2 24 169 - -
+3 26 715 - -
+4 29 260 - -
+5 31 804 - -
+6 34 348 - -
+7 36 896 - -
+8 39 439 42 197 -
+9 41 983 44 740 45 337
+10 44 527 47 286 47 881
+11 47 074 49 832 52 972
+12 49 618 52 376 60 607
+13 52 161 54 919 63 151
+14 54 707 60 008 65 696
+15 57 249 65 096 68 239
+16 59 796 67 642 70 785
 Ein festes Gehalt gebührt dem
-- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 74 559 S,
-- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 74 559 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 82 888 S.
+- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 77 504 S,
+- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 77 504 S und
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 86 162 S.
 (3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 (5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -765,9 +765,10 @@ satz
 1. Richteramtsanwärter ohne Prüfung ....................... 6,1
 2. Richteramtsanwärter mit Prüfung ........................ 9,2
 3. Richter, soweit sie nicht unter Z 4 bis 8 angeführt sind 31,0
-4. a) Vorsteher des Bezirksgerichtes Innere Stadt Wien,
-b) Richter der Gehaltsgruppe II ab dem zweiten Jahr nach
-dem Anfall der Gehaltsstufe 13 ...................... 47,5
+4. a) Vorsteher des Bezirksgerichtes Innere
+Stadt Wien,
+b) Richter der Gehaltsgruppe II ab der
+Gehaltsstufe 13 ..................................... 47,50
 5. a) Präsidenten eines Gerichtshofes erster Instanz,
 soweit sie nicht unter Z 6 angeführt sind,
 b) Vizepräsidenten eines Oberlandesgerichtes,
@@ -782,6 +783,25 @@ b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 8. Präsident des Obersten Gerichtshofes ................... 91,3
 (2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 11 vH des Gehaltes eines Richters der Gehaltsgruppe III, Gehaltsstufe 13.
 (3) Richtern, die auf eine Planstelle eines Gerichtshofs erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 10,03 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 1 oder gemäß den Abs. 1 und Abs. 3 in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundertsatz
+1. Vorsteher eines Bezirksgerichtes, bei dem
+zumindest drei ganze Richterplanstellen
+systemisiert sind .......................... 10,03
+2. a) Vorsteher eines Bezirksgerichtes, bei dem
+zumindest zehn ganze Richterplanstellen
+systemisiert sind,
+b) Vizepräsidenten eines Gerichtshofes
+erster Instanz, die dauernd im
+erheblichen Ausmaß
+Justizverwaltungsaufgaben wahrnehmen ..... 13,26
+3. a) Vorsteher eines Bezirksgerichtes, bei dem
+zumindest 20 ganze Richterplanstellen
+systemisiert sind, ausgenommen der
+Vorsteher des Bezirksgerichtes Innere Stadt
+Wien,
+b) Präsidenten eines Gerichtshofes erster
+Instanz ................................... 16,50.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12104315","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
@@ -1731,7 +1751,8 @@ Fristen.
 
 § 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
 (2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
-(3) Die Abs. 1 und 2 gelten für Hinterbliebene nach solchen Richtern für die Bemessung des Versorgungsgenusses.
+(3) Bei Richtern, die vor dem 1. Jänner 1993 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 4 in der Fassung des Art. VII Z 7 des Bundesgesetzes BGBl. Nr. 518/1993 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
+(4) Die Abs. 1 bis 3 gelten für Hinterbliebene nach solchen Richtern für die Bemessung des Versorgungsgenusses.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12094733","since":"1962-05-01"} -->
