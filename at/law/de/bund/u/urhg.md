@@ -636,19 +636,17 @@ Schutz geistiger Interessen bei freien Werknutzungen.
 § 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 des Verwertungsgesellschaftsgesetzes, B. G. Bl. Nr. 112/1936) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von der den allgemeinen Inlandsrundspruchdienst besorgenden öffentlichen Telegraphenanstalt für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12024462","since":"1980-07-23","amended_by":"BGBl. Nr. 321/1980"} -->
+<!-- {"label":"§ 59a","id":"NOR12038410","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
 
-§ 59a. (1) Ausländische Rundfunksendungen von Werken dürfen zur gleichzeitigen, vollständigen und unveränderten Weitersendung mit Hilfe von Leitungen benutzt werden; jedoch gebührt dem Urheber hiefür eine angemessene Vergütung. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
-(2) Bei der Bemessung der Vergütung ist insbesondere Bedacht zu nehmen
-- a) auf die wirtschaftliche Bedeutung, die die Weitersendung für den Urheber hat,
-- b) auf den wirtschaftlichen Nutzen, den sie für den Weitersendenden erbringt, dies auch unter Berücksichtigung der Zahl der in einem Haushalt typischerweise durch Leitung gleichzeitig empfangbaren Rundfunksendungen, und
-- c) auf den Betrag, den Urheber für eine vergleichbare Verwertung in dem Staat erhalten, in dem die ursprüngliche Rundfunksendung ausgestrahlt wird.
+§ 59a. (1) Das Recht, Rundfunksendungen von Werken einschließlich solcher über Satellit zur gleichzeitigen, vollständigen und unveränderten Weitersendung mit Hilfe von Leitungen zu benutzen, kann nur von Verwertungsgesellschaften geltend gemacht werden; dies gilt jedoch nicht für das Recht, Verletzungen des Urheberrechtes gerichtlich zu verfolgen.
+(2) Rundfunksendungen dürfen zu einer Weitersendung im Sinn des Abs. 1 benutzt werden, wenn der weitersendende Rundfunkunternehmer die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 VerwGesG, BGBl. Nr. 112/1936) erhalten hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
+(3) Die Abs. 1 und 2 gelten jedoch nicht, soweit das Recht zur Weitersendung im Sinn des Abs. 1 dem Rundfunkunternehmer, dessen Sendung weitergesendet wird, zusteht.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12024525","since":"1990-01-01","amended_by":"BGBl. Nr. 612/1989"} -->
+<!-- {"label":"§ 59b","id":"NOR12038411","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
 
-4. Übernahme von Satellitenprogrammen
-§ 59b. Sofern ein über Satelliten nicht vom Inland aus ausgestrahltes Programm gleichzeitig, vollständig und unverändert übernommen wird, dürfen Werke mit Zustimmung des Programmveranstalters auf die im § 17 Abs. 2 bezeichnete Art gesendet werden; jedoch gebührt dem Urheber hiefür eine angemessene Vergütung. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden. Für die Bemessung der Vergütung gilt § 59a Abs. 2.
+§ 59b. (1) Kommt ein Vertrag über die Bewilligung der Weitersendung im Sinn des § 59a nicht zustande, so kann jeder der Beteiligten bei der Schiedsstelle (Art. III UrhGNov. 1980) Vertragshilfe beantragen. Die Schiedsstelle kann den Parteien Vorschläge unterbreiten. Ein solcher Vorschlag gilt als von den Parteien angenommen, wenn keine der Parteien binnen drei Monaten Einwände erhebt.
+(2) Kommt ein Vertrag über die Bewilligung einer Weitersendung im Sinn des § 59a Abs. 1 nur deshalb nicht zustande, weil die Verwertungsgesellschaft oder der berechtigte Rundfunkunternehmer (§ 59a Abs. 3) die Verhandlungen darüber nicht nach Treu und Glauben aufgenommen oder sie ohne triftigen Grund be- oder verhindert hat, dann hat der weitersendende Rundfunkunternehmer einen Anspruch auf Erteilung der Bewilligung zu angemessenen Bedingungen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12024463","since":"1972-12-31","amended_by":"BGBl. Nr. 492/1972"} -->
@@ -723,7 +721,7 @@ und der bildenden Künste.
 (7) Den Abs. 1 und 5 zuwider hergestellte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe des Vortrages oder der Aufführung nicht benutzt werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12038415","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 67","id":"NOR12038416","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
 
 Verwertungsrechte.
 § 67. (1) Die Verwertungsrechte der im § 66 Abs. 1 und 5 bezeichneten Personen erlöschen fünfzig Jahre nach dem Vortrag oder der Aufführung, wenn aber vor dem Ablauf dieser Frist ein Bild- oder Schallträger, auf dem der Vortrag oder die Aufführung festgehalten worden ist, veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
@@ -746,10 +744,10 @@ Ausnahmen.
 (3) § 56 Abs. 1 und 3 und § 56a gelten entsprechend.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12024476","since":"1982-07-01","amended_by":"BGBl. Nr. 295/1982"} -->
+<!-- {"label":"§ 70","id":"NOR12038418","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
 
-2. Verwertung im Rundfunk.
-§ 70. (1) Der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst darf nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, durch Rundfunk gesendet werden (§ 17); § 33 Abs. 1 und § 66 Abs. 6 gelten entsprechend.
+**2. Verwertung im Rundfunk.**
+§ 70. (1) Der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst darf nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, durch Rundfunk gesendet werden (§ 17); § 33 Abs. 1, § 66 Abs. 6, §§ 59a und 59b gelten entsprechend.
 (2) Die nach Abs. 1 erforderliche Einwilligung ist für eine Rundfunksendung mit Hilfe von Bild- oder Schallträgern nicht erforderlich, er sei denn, daß diese nach § 66 Abs. 7 oder § 69 Abs. 2 zu einer Rundfunksendung nicht benutzt werden dürfen.
 
 ## § 71
@@ -909,7 +907,7 @@ Beseitigungsanspruch.
 (4) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12038424","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 86","id":"NOR12040042","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
 
 Anspruch auf angemessenes Entgelt.
 § 86. (1) Wer unbefugt
@@ -1159,7 +1157,7 @@ Beschlagnahme.
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160286","since":"1993-03-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160366","since":"1998-01-01"} -->
 
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 93/1993, zu den §§ 16a, 40b, 40c, 45, 51, 54, 67, 74, 76 und 76a, BGBl. Nr. 111/1936)**
