@@ -208,38 +208,38 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12106222","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 21","id":"NOR12106594","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 (2) Das Gehalt beträgt:
---------------------------------------------------------------------
+---------------------------------------------------------------------
 in der Verwendungsgruppe
-in der -------------------------------------------------------------
-Ge- A B C D
-halts- -------------------------------------------------------------
-stufe Schilling
---------------------------------------------------------------------
-1 19 492 14 910 13 235 11 903
-2 19 936 15 206 13 448 12 097
-3 20 375 15 509 13 662 12 287
-4 20 818 15 832 13 875 12 481
-5 21 263 16 153 14 087 12 675
-6 21 905 16 829 14 545 13 059
-7 22 551 17 502 14 811 13 284
-8 23 188 18 177 15 074 13 505
-9 23 833 18 849 15 340 13 733
-10 24 473 19 524 15 619 13 954
-11 25 294 20 196 15 908 14 190
-12 26 114 20 723 16 194 14 429
-13 26 931 21 248 16 491 14 671
-14 27 750 21 773 16 796 14 913
-15 28 571 22 296 17 093 15 156
-16 29 391 22 822 17 397 15 402
-17 30 210 23 348 17 697 15 663
-18 31 031 23 873 17 996 15 921
-19 32 641 25 106 18 789 16 542
-20 34 255 26 341 19 580 17 177
+in der ----------------------------------------------------
+Gehalts- A B C D
+stufe ----------------------------------------------------
+Schilling
+---------------------------------------------------------------------
+1 20 262 15 499 13 758 12 373
+2 20 723 15 807 13 979 12 575
+3 21 180 16 122 14 202 12 772
+4 21 640 16 457 14 423 12 974
+5 22 103 16 791 14 643 13 176
+6 22 770 17 494 15 120 13 575
+7 23 442 18 193 15 396 13 809
+8 24 104 18 895 15 669 14 038
+9 24 774 19 594 15 946 14 275
+10 25 440 20 295 16 236 14 505
+11 26 293 20 994 16 536 14 751
+12 27 146 21 542 16 834 14 999
+13 27 995 22 087 17 142 15 251
+14 28 846 22 633 17 459 15 502
+15 29 700 23 177 17 768 15 755
+16 30 552 23 723 18 084 16 010
+17 31 403 24 270 18 396 16 282
+18 32 257 24 816 18 707 16 550
+19 33 930 26 098 19 531 17 195
+20 35 608 27 381 20 353 17 855
 (3) Das Gehalt beginnt, soweit im folgenden nicht anderes bestimmt ist, mit der Gehaltsstufe 1.
 (4) Abweichend von den Bestimmungen der Abs. 2 und 3 ist das Gehalt eines Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 2 und 1 zu bemessen.
 
@@ -263,14 +263,14 @@ stufe Schilling
 (BGBl. Nr. 384/1977, Art. I Z 2)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12106223","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 24","id":"NOR12106595","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Dienstalterszulage
 § 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
-(2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 765 S, in der Verwendungsgruppe B 1 524 S, in der Verwendungsgruppe C 1 043 S und in der Verwendungsgruppe D 880 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
+(2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 835 S, in der Verwendungsgruppe B 1 584 S, in der Verwendungsgruppe C 1 084 S und in der Verwendungsgruppe D 915 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12106224","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 25","id":"NOR12106596","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Verwendungszulagen
 § 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
@@ -298,31 +298,32 @@ B 5;
 - 4. in der Verwendungsgruppe D:
 Bedienstete des Forstbetriebs- und Forstschutzdienstes, des Jagd- und Jagdschutzdienstes und des Fischereidienstes frühestens mit Erreichen der Gehaltsstufe 2, 2. Jahr, sowie sonstige Bedienstete, die mit einem besonders verantwortungsvollen Arbeitsplatz betraut werden, in die Verwendungsstufe D 1.
 (4) Die Verwendungszulage beträgt
---------+------------------------------------------------------------
-I in der Zulagenstufe
-in der I----------+------------+------------------------------------
-Verwen- I 1 I frühestens I 2 3 4 5 6
-dungs- I----------I mit Errei- I------------------------------------
-stufe ISchilling I chen der I Schilling
-I IGehaltsstufeI
---------+----------+------------+------------------------------------
-A1 12 392 12 16 370 20 666 24 965 29 256 31 403
-A2 8 853 10,
-2. Jahr 12 058 15 501 18 945 22 388 25 833
-A3 3 573 10 4 606 5 744 6 891 8 031 9 172
 ---------------------------------------------------------------------
-B1 7 274 13 11 813 16 160 20 700 - -
-B2 5 425 13 6 527 7 532 8 643 9 752 10 307
-B3 3 026 13 3 862 4 635 5 475 6 307 -
-B4 1 817 10 2 110 2 397 2 590 - -
-B5 1 498 10 1 747 1 997 2 243 2 490 -
+in der Zulagenstufe
+in ---------------------------------------------------------------
+der 1 frühestens 2 3 4 5 6
+Ver- ------------ mit --------------------------------------
+wen- Schilling Erreichen Schilling
+dungs- der
+stufe Gehalts-
+stufe
 ---------------------------------------------------------------------
-C1 2 336 13 2 748 3 317 3 878 4 442 5 005
-C2 2 063 15 2 576 3 222 3 862 4 183 -
-C3 1 239 13 1 740 2 300 2 864 3 427 -
-C4 481 13 722 963 1 205 1 444 -
+A 1 12 881 12 17 017 21 482 25 951 30 412 32 643
+A 2 9 203 10, 2. Jahr 12 534 16 113 19 693 23 272 26 853
+A 3 3 714 10 4 788 5 971 7 163 8 348 9 534
 ---------------------------------------------------------------------
-D1 612 10 883 1 161 1 434 1 706 -
+B 1 7 561 13 12 280 16 798 21 518 - -
+B 2 5 639 13 6 785 7 830 8 984 10 137 10 714
+B 3 3 146 13 4 015 4 818 5 691 6 556 -
+B 4 1 889 10 2 193 2 492 2 692 - -
+B 5 1 557 10 1 816 2 076 2 332 2 588 -
+---------------------------------------------------------------------
+C 1 2 428 13 2 857 3 448 4 031 4 617 5 203
+C 2 2 144 15 2 678 3 349 4 015 4 348 -
+C 3 1 288 13 1 809 2 391 2 977 3 562 -
+C 4 500 13 751 1 001 1 253 1 501 -
+---------------------------------------------------------------------
+D 1 636 10 918 1 207 1 491 1 773 -
 (5) Die Verwendungszulage der Bediensteten der Verwendungsstufe D 1
 - 1. des Dienstzweiges „Forstbetriebs- und Forstschutzdienst'' und
 - 2. des Mittleren Dienstes, die geschäftsplanmäßig mit der Lohnverrechnung betraut sind,
@@ -350,7 +351,7 @@ erhöht sich um 50 vH.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12106225","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 28","id":"NOR12106597","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -383,36 +384,37 @@ erhöht sich um 50 vH.
 (11) Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 30 beträgt. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 6 beträgt.
 (12) Der Zuschlag zur Verwendungszulage beträgt
 - 1. für Oberforstmeister
-  - a) bis einschließlich des 950. Punktes 22,50 S,
-  - b) ab dem 951. Punkt 4,50 S
+  - a) bis einschließlich des 950. Punktes 23,40 S,
+  - b) ab dem 951. Punkt 4,70 S
 für jeden vollen Punkt;
-- 2. für Bedienstete der Verwendungsstufe A3
-  - a) bis einschließlich des 50. Punktes 120,50 S,
-  - b) vom 51. bis einschließlich 65. Punkt 176,50 S,
-  - c) vom 66. bis einschließlich 80. Punkt 272,70 S,
-  - d) vom 81. bis einschließlich 95. Punkt 136,40 S und
-  - e) ab dem 96. Punkt 80,20 S
+- 2. für Bedienstete der Verwendungsstufe A 3
+  - a) bis einschließlich des 50. Punktes 125,30 S,
+  - b) vom 51. bis einschließlich 65. Punkt 183,50 S,
+  - c) vom 66. bis einschließlich 80. Punkt 283,50 S,
+  - d) vom 81. Punkt bis einschließlich 95. Punkt 141,80 S und
+  - e) ab dem 96. Punkt 83,40 S
 für jeden vollen Punkt;
 - 3. für Bedienstete des gehobenen Forstdienstes und Bedienstete, die mit der Leitung eines Sägewerkes betraut sind,
-  - a) bis einschließlich des 6. Punktes 128,50 S,
-  - b) für den 7. Punkt 256,80 S,
-  - c) vom 8. bis einschließlich 10. Punkt 513,20 S,
-  - d) vom 11. bis einschließlich 13. Punkt 770,20 S,
-  - e) für den 14. und 15. Punkt 577,30 S,
-  - f) vom 16. bis einschließlich 20. Punkt 385,00 S und
-  - g) ab dem 21. Punkt 256,80 S
+  - a) bis einschließlich des 6. Punktes 133,60 S,
+  - b) für den 7. Punkt 266,90 S,
+  - c) vom 8. bis einschließlich 10. Punkt 533,50 S,
+  - d) vom 11. bis einschließlich 13. Punkt 800,60 S,
+  - e) für den 14. und 15. Punkt 600,10 S,
+  - f) vom 16. bis einschließlich 20. Punkt 400,20 S und
+  - g) ab dem 21. Punkt 266,90 S
 für jeden vollen Punkt;
-- 4. für Bedienstete der Verwendungsstufe D1 148,40 S für jeden vollen Punkt.
+- 4. für Bedienstete der Verwendungsstufe D 1
+154,30 S für jeden vollen Punkt.
 (13) Bei einer Änderung der Verwendung oder der Grundlagen für die Zuschlagsermittlung, die eine Änderung oder den Wegfall der für die Ermittlung des Zuschlages maßgebenden Punktezahl bewirkt, ist der Zuschlag zur Verwendungszulage ab dem auf die Änderung folgenden Monatsersten neu zu bemessen beziehungsweise einzustellen.
 (14) Wird eine Tätigkeit, für die ein Zuschlag zur Verwendungszulage gebührt, von einem Bediensteten nur vorübergehend oder vertretungsweise, mindestens aber durch einen Zeitraum von zwei Monaten versehen, so gebührt ihm für die Dauer der Ausübung dieser Tätigkeit, sofern der für diese Tätigkeit vorgesehene Zuschlag zur Verwendungszulage höher ist als jener, der dem Bediensteten zusteht, eine Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Zuschlägen zu den Verwendungszulagen.
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12106226","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 29","id":"NOR12106598","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
-(2) Der Grundbetrag der Dienstzulage beträgt 2 407 S; er erhöht sich um den Betrag von 12,80 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
+(2) Der Grundbetrag der Dienstzulage beträgt 2 502 S; er erhöht sich um den Betrag von 13,30 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
 (3) Auf die Einstellung der Dienstzulage ist § 28 Abs. 1 anzuwenden.
 (4) Ist das jeweilige Gehalt (einschließlich der in Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Bediensteten, der sich in der Gehaltsstufe 6 oder in einer höheren Gehaltsstufe befindet, niedriger als das Gehalt (einschließlich der in Z 2 angeführten Zulagen und erhöht um die im Abs. 5 angeführten Beträge), das einem Bediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der Verwendungsstufe B 3 zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt (einschließlich der in Z 2 angeführten Zulagen).
 Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
@@ -428,9 +430,9 @@ IX
 im § 30 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12106227","since":"1992-07-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 29a","id":"NOR12106599","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-§ 29a. Für die Zeit ab 1. Juli 1992 gebührt den Oberforstmeistern, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ab der Gehaltsstufe 14 eine Dienstzulage im Ausmaß von 3 314 S. Auf die Einstellung der Dienstzulage ist § 28 Abs. 13 anzuwenden.
+§ 29a. Für die Zeit ab 1. Juli 1992 gebührt den Oberforstmeistern, deren Inspektionsbereiche territorial gegliederte Dienststellen umfassen, ab der Gehaltsstufe 14 eine Dienstzulage im Ausmaß von 3 445 S. Auf die Einstellung der Dienstzulage ist § 28 Abs. 13 anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12102100","since":"1986-06-12"} -->
@@ -648,13 +650,12 @@ Erkrankung während des Erholungsurlaubes
 § 50. Der Anspruch auf Erholungsurlaub verfällt, wenn der Bedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Bedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d des Mutterschutzgesetzes 1979, BGBl. Nr. 221 (MSchG), oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989 (EKUG), in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12102121","since":"1986-06-12"} -->
+<!-- {"label":"§ 51","id":"NOR12106600","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Unterbrechung des Erholungsurlaubes und Verhinderung des
 Urlaubsantrittes
 § 51. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes (§ 47) schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
-(2) Für die durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachten Reisen sind die Reisekosten nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in Verbindung mit § 89 dieses Bundesgesetzes zu vergüten.
-(BGBl. Nr. 384/1977, Art. I Z 3)
+(2) Konnte ein Bediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Bedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 57 Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Bediensteten nicht zumutbar ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12104655","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -736,12 +737,42 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werd
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12105030","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 57","id":"NOR12106601","since":"1993-01-01"} -->
 
-Pflegefreistellung
-§ 57. (1) Der Bedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat - unbeschadet des § 55 - Anspruch auf Pflegefreistellung. Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Bediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Bedienstete in Lebensgemeinschaft lebt.
-(2) Die Pflegefreistellung kann tageweise oder halbtageweise in Anspruch genommen werden. Verrichtet der Bedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen. Diese Pflegefreistellung darf im Kalenderjahr das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit nicht übersteigen. Das Ausmaß vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist. Ist auf den Bediensteten § 14 Abs. 1 anzuwenden, darf die Pflegefreistellung im Kalenderjahr das Ausmaß von 40 Stunden nicht übersteigen.
-(3) Ändert sich das Beschäftigungsausmaß des Bediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
+**Pflegefreistellung**
+§ 57. (1) Der Bedienstete hat - unbeschadet des § 55 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+(2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Bediensteten in gerader Linie verwandt sind, ferner Geschwister Stief-, Wahl- und Pflegekinder sowie die Person mit der der Bedienstete in Lebensgemeinschaft lebt.
+(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit des Bediensteten nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist. Ist auf den Bediensteten § 14 Abs. 1 anzuwenden, darf die Pflegefreistellung nach Abs. 1 im Kalenderjahr das Ausmaß von 40 Stunden nicht übersteigen.
+(4) Darüber hinaus besteht - unbeschadet des § 55 Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Bedienstete
+- 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+(5) Die Pflegefreistellung kann tageweise oder halbtageweise in Anspruch genommen werden. Verrichtet der Bedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
+(6) Ändert sich das Beschäftigungsausmaß des Bediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
+(7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR12106602","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+
+Dienstfreistellung für Gemeindemandatare
+§ 57a. (1) Dem vollbeschäftigten Bediensteten, der
+- 1. Bürgermeister oder
+- 2. Bezirksvorsteher oder
+- 3. Bezirksvorsteher-Stellvertreter oder
+- 4. Mitglied eines Gemeindevorstandes oder eines Stadtsenates oder eines Gemeinderates oder einer Bezirksvertretung
+ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfreistellung zu gewähren, wenn dem Bund von der Gebietskörperschaft, für die der Bedienstete tätig wird, Ersatz nach den Abs. 6 und 7 geleistet wird.
+(2) Die Dienstfreistellung ist nur dann zu gewähren, wenn
+- 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
+- 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von acht Stunden je Kalendermonat, bei Bürgermeistern bis zum Höchstausmaß von 16 Stunden je Kalendermonat
+nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
+(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Bedienstete eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+(4) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen.
+(5) Die Dienstfreistellung kann bis zum Ausmaß von zehn Stunden je Woche und nur in vollen Stunden gewährt werden. Der Zeitraum der Inanspruchnahme ist unter Berücksichtigung der Erfordernisse eines geordneten Dienstbetriebes und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume im vorhinein datums- und uhrzeitmäßig von der Generaldirektion festzulegen.
+(6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
+- 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Bediensteten und
+- 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden Bezüge, von denen der Bedienstete einen Pensionsbeitrag gemäß § 81 Abs. 2 zu leisten hat.
+(7) Hat der Bedienstete keine Anwartschaft auf zusätzliche Pensionsleistungen nach Abschnitt VII, so tritt an die Stelle des Zuschlages nach Abs. 6 Z 2 ein Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden Bezüge, von denen ein Bediensteter mit Anwartschaft auf zusätzliche Pensionsleistungen nach Abschnitt VII einen Pensionsbeitrag gemäß § 81 Abs. 2 zu leisten hätte.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12102128","since":"1986-06-12"} -->
@@ -1250,12 +1281,11 @@ I Schilling
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12106228","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 93a","id":"NOR12106603","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener vollbeschäftigten Bediensteten, mit denen vor dem 1. Jänner 1992 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1992 um 4,3%, mindestens aber um 630 S, erhöht.
-(2) Bei teilbeschäftigten Bediensteten, mit denen vor dem 1. Jänner 1992 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 1992 als neues Sonderentgelt des teilbeschäftigten Bediensteten.
-(3) Ergeben sich bei Anwendung der Abs. 1 und 2 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 und 2 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
-(4) Eine Erhöhung nach den Abs. 1 bis 3 ist jedoch nur dann vorzunehmen, wenn
+§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1993 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1993 um 3,95% erhöht.
+(2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 
