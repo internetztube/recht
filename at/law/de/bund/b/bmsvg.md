@@ -280,13 +280,13 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (5) Der jeweils zuständige Träger der Krankenversicherung kann für die Einhebung und Weiterleitung der Beiträge eine Vergütung von höchstens 0,3 vH der eingehobenen Beiträge von der jeweiligen MV-Kasse einheben. Die MV-Kasse kann diese Vergütung als Barauslagen gemäß Abs. 3 Z 1 verrechnen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40036160","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40048237","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 **Kooperation**
 § 27. (1) Die MV-Kasse ist verpflichtet, mit zumindest einem Versicherungsunternehmen, das zum Betrieb der Lebensversicherung berechtigt ist, und/oder zumindest einer Kapitalanlagegesellschaft, die zumindest einen Pensionsinvestmentfonds verwaltet, einen Dienstleistungsvertrag abzuschließen. Zweck dieses Dienstleistungsvertrages ist es, die Anwartschaftsberechtigten im Wege der MV-Kasse über die Möglichkeit der Überweisung der Abfertigung an ein Versicherungsunternehmen und/oder ein Kreditinstitut zum ausschließlichen Zwecke des Erwerbs von Anteilen an einem Pensionsinvestmentfonds gemäß § 17 Abs. 1 Z 4 oder gleichartigen österreichischen Rechtsvorschriften zu informieren. Weiters sind die MV-Kassen verpflichtet, auf die Möglichkeit der Überweisung der Abfertigung auf eine Pensionskasse in den Fällen einer bestehenden Anwartschaft im Rahmen eines Pensionskassenvertrages hinzuweisen.
 (2) Wenn ein Leistungsfall gemäß § 17 Abs. 1 Z 4 zu erwarten ist, ist die MV-Kasse berechtigt, dem Versicherungsunternehmen und/oder der Kapitalanlagegesellschaft gemäß Abs. 1 jene Daten in indirekt personenbezogener Form zur Verfügung zu stellen, die für eine ausreichend konkrete Information erforderlich sind. Die vom Versicherungsunternehmen und/oder der Kapitalanlagegesellschaft gemäß Abs. 1 erstellte Information ist von der MV-Kasse an den Anwartschaftsberechtigten rechtzeitig vor Auszahlung der Abfertigung zu übermitteln, wobei auch das informationserstellende Unternehmen zu bezeichnen ist.
 (3) Der Anwartschaftsberechtigte ist hinsichtlich der Verwendung der Information gemäß Abs. 2 völlig frei.
-(4) Die Sozialversicherungsträger sind verpflichtet, die Fälle der Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung durch Anwartschaftsberechtigte sowie die Todesmeldungen, Stammdaten der Anwartschaftsberechtigten (Sozialversicherungsnummer, Name, Anschrift, Geburtsdatum, Geschlecht), Stammdaten des Arbeitgebers (DGNR, Firma, Anschrift), Beginn, Ende und Beendigungsgrund jedes Arbeitsverhältnisses eines Anwartschaftsberechtigten, MVK-Leitzahl pro Arbeitgeber (DGNR) in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen.
+(4) Die Sozialversicherungsträger sind verpflichtet, die Fälle der Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung durch Anwartschaftsberechtigte sowie die Todesmeldungen, Stammdaten der Anwartschaftsberechtigten (Sozialversicherungsnummer, Name, Anschrift, Geburtsdatum, Geschlecht), Stammdaten des Arbeitgebers (DGNR, Firma, Anschrift), Beginn, Ende und Beendigungsgrund jedes Arbeitsverhältnisses eines Anwartschaftsberechtigten, MVK-Leitzahl pro Arbeitgeber (DGNR) in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen. Die Identität eines Anwartschaftsberechtigten kann abweichend von § 40 Abs. 1 BWG und mit Ausnahme jener Fälle, in denen der Anwartschaftsberechtigte in eine direkte Geschäftsbeziehung mit der MV-Kasse tritt, mittels der im Wege des Hauptverbandes der Sozialversicherungsträger der MV-Kasse gemeldeten Stammdaten des Anwartschaftsberechtigten festgestellt werden.
 (5) Die Sozialversicherungsträger sind verpflichtet, die jährlichen Beitragsgrundlagennachweise in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen zur Verfügung zu stellen. Bei unterjähriger Beendigung eines Arbeitsverhältnisses ist ein gesonderter Beitragsgrundlagennachweis von den Sozialversicherungsträgern in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten den jeweils betroffenen MV-Kassen unverzüglich zur Verfügung zu stellen.
 (6) MV-Kassen dürfen die in Abs. 4 und 5 genannten Daten auch aus eigenem ausschließlich für Zwecke der Verwaltung der Anwartschaften sowie der Klärung und Abwicklung von Auszahlungstatbeständen von den Sozialversicherungsträgern im Wege des Hauptverbandes der Sozialversicherungsträger ermitteln. Für diese Zwecke darf von den Sozialversicherungsträgern ein Online-Zugriff eingeräumt werden.
 (7) Die MV-Kassen sind verpflichtet, dem Hauptverband auf automationsunterstütztem Wege unverzüglich den beitretenden Arbeitgeber und seine dazugehörenden Dienstgeberkontonummern sowie die Übertragung oder Auszahlung der Abfertigung für einen Arbeitnehmer zu melden.
@@ -310,7 +310,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Für jede Veranlagungsgemeinschaft sind Veranlagungsbestimmungen (§ 29) zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40033045","since":"2002-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40048238","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 **Veranlagungsbestimmungen**
 § 29. (1) Die MV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur MV-Kasse sowie zur Depotbank regeln. Nach Zustimmung des Aufsichtsrates der MV-Kasse sind sie der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
@@ -320,6 +320,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 3. ob und bejahendenfalls in welcher Höhe ein Mindestanteil des der Veranlagungsgemeinschaft zugeordneten Vermögens in Bankguthaben zu halten ist;
 - 4. welche Vergütung die Depotbank bei Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens erhält;
 - 5. die Höhe der Verwaltungskosten (§ 26).
+(3) Legt die MV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40043504","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
@@ -385,11 +386,11 @@ zum Vertrieb berechtigt sind;
 (4) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben die Bestimmungen dieses Bundesgesetzes und die Veranlagungsbestimmungen und die Interessen der Begünstigten zu beachten. Die Depotbank haftet gegenüber der MV-Kasse und den Begünstigten für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40033049","since":"2002-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40048239","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 **Ergebniszuweisung**
 § 33. (1) Die Zuweisung der Veranlagungsergebnisse auf die Konten der Anwartschaftsberechtigten hat jährlich zum letzten Bilanzstichtag zu erfolgen. Bei unterjähriger Beendigung des Arbeitsverhältnisses des Anwartschaftsberechtigten, für das Beiträge an die MV-Kasse geleistet wurden, hat eine gesonderte Zuweisung der Veranlagungsergebnisse zum Ende jenes Monats zu erfolgen, zu dem ein Anspruch gemäß § 16 oder gleichartiger österreichischer Rechtsvorschriften fällig geworden ist.
-(2) Die Veranlagungsergebnisse sind auf die Anwartschaftsberechtigten in jenem Ausmaß zuzuteilen, das sich aus dem Verhältnis der Abfertigungsanwartschaft zum Jahresanfang zuzüglich der Abfertigungsbeiträge bis zum Stichtag der Ergebniszuweisung jedes Anwartschaftsberechtigten zur Gesamtsumme der so ermittelten Abfertigungsanwartschaften aller Anwartschaftsberechtigten ergibt.
+(2) Die Veranlagungsergebnisse sind auf die Anwartschaftsberechtigten in jenem Ausmaß zuzuteilen, das sich aus dem Verhältnis der Abfertigungsanwartschaft zum Jahresanfang zuzüglich der Abfertigungsbeiträge bis zum Stichtag der Ergebniszuweisung jedes Anwartschaftsberechtigten zur Gesamtsumme der so ermittelten Abfertigungsanwartschaften aller Anwartschaftsberechtigten ergibt. Die MV-Kasse kann Bedingungen für eine genauere Zuweisung der Erträgnisse in den Veranlagungsbestimmungen (§ 29 Abs. 3) festlegen. Dabei ist insbesondere auf den Zeitpunkt des Zahlungseinganges sowie auf die Höhe der Abfertigungsbeiträge, der übertragenen Abfertigungsanwartschaften und der übertragenen Altabfertigungsanwartschaften abzustellen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033050","since":"2002-07-01"} -->
@@ -558,7 +559,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40043507","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40048240","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 Anlage 1
 zu § 40
@@ -598,7 +599,6 @@ V. Rücklage für die Erfüllung der Zinsgarantie
 VI. Bilanzgewinn/Bilanzverlust
 B. Unversteuerte Rücklagen 1)
 C. Rückstellungen
-I. Andere Rückstellungen 1)
 D. Verbindlichkeiten 1)
 E. Rechnungsabgrenzungsposten
 F. Passiva der Veranlagungsgemeinschaften
