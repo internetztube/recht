@@ -495,11 +495,12 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (3) § 12 Abs. 6 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Rentenumwandlung, die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder der Anspruchsübergang bereits vor dem 1. Mai 1996 erfolgt sind.
 (4) Ist in den in Vollziehung der im § 3 genannten Normen eine Vorschußzahlung zur Pension (Rente) gesetzlich angeordnet, so ist Personen, die im Dezember 1996 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, auch ein Vorschuß an Pflegegeld zu leisten. Dieser Vorschuß gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschußzahlung ist in der Höhe des für Dezember 1996 ausgezahlten Pflegegeldes spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR12111489","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## § 49
+<!-- {"label":"§ 49","id":"NOR12114995","since":"1998-08-15","amended_by":"BGBl. I Nr. 111/1998"} -->
 
 **Inkrafttreten**
-§ 48. § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
+§ 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
+(2) § 3 Abs. 1 Z 4 und 8, § 3 Abs. 2 bis 6, § 4 Abs. 2 bis 4, § 4a samt Überschrift, § 6 Abs. 2 Z 5, § 7 zweiter Satz, § 9, § 11 Abs. 3, § 12, § 18 Abs. 2 bis 4, § 20 Abs. 1, § 22 Abs. 1 Z 3, 5 bis 9, § 24, § 25, § 25a samt Überschrift, § 27 Abs. 4 und 5, § 33 Abs. 4 und § 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1998 treten mit 1. Jänner 1999 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
