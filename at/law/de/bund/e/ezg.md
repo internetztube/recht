@@ -13,30 +13,32 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12064898","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40017090","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Anspruch auf Einsatzzulage
-§ 1. (1) Eine Einsatzzulage gebührt folgenden Personen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet und nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 1990 (WG), BGBl. Nr. 305, eingesetzt sind, für die Dauer ihres Einsatzes oder der unmittelbaren Vorbereitung eines Einsatzes:
-- 1. Beamten des Militärischen Dienstes (Berufsmilitärpersonen und Militärpersonen auf Zeit),
-- 2. Berufsoffizieren,
-- 3. Beamten und Vertragsbediensteten, die nach § 11 WG zur Ausübung einer Unteroffiziersfunktion herangezogen werden,
-- 4. Militärpiloten auf Zeit.
+§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 1990 (WG), BGBl. Nr. 305, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
 (2) Die Einsatzzulage tritt während des Einsatzes oder der unmittelbaren Vorbereitung eines Einsatzes an die Stelle
-- 1. der Nebengebühren nach den §§ 16, 17, 17a, 17b, 18, 19a, 19b und 20 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
+- 1. der Nebengebühren nach den §§ 16, 17 bis 18, 19a, 19b und 20 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
-- 3. des Freizeitausgleiches gemäß § 49 Abs. 2 bis 8 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86).
+- 3. des Freizeitausgleiches gemäß § 49 BDG 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948).
 (3) Durch die Einsatzzulage werden bestehende Ansprüche auf monatlich pauschalierte Nebengebühren nach den §§ 18, 19a, 19b und 20 des Gehaltsgesetzes 1956 nicht berührt, sofern die jeweils anspruchsbegründende Tätigkeit auch im Einsatz oder bei der unmittelbaren Vorbereitung eines Einsatzes weiter ausgeübt wird.
 (4) Bei Bediensteten, die der Anwendung des Nebengebührenzulagengesetzes, BGBl. Nr. 485/ 1971, unterliegen, sind auf 75 vH der Einsatzzulage die für die nebengebührenzulagenrechtliche Behandlung der anspruchsbegründenden Nebengebühren maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12065185","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 2","id":"NOR40017092","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Höhe der Einsatzzulage
 § 2. (1) Die Einsatzzulage beträgt für einen Beamten
-- 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG das 2,8fache,
-- 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b oder c WG das Zweieinhalbfache
-des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
-(2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, daß an die Stelle des Monatsbezuges mit Ausnahme der Kinderzulage das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 mit Ausnahme der Kinderzulage tritt.
+- 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG das 3fache,
+- 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b und c WG das 2fache, des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, dass an die Stelle des Monatsbezuges das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 tritt.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40017095","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+
+Gefahrenzuschlag
+§ 2a. (1) Ein Gefahrenzuschlag gebührt im Falle eines Einsatzes nach § 2 Abs. 1 lit. b und c WG, wenn auf Grund der für den jeweiligen Einsatzzweck typischen Umstände eine außergewöhnliche Gefährdung für Leib und Leben der im Einsatz verwendeten Personen zu erwarten ist.
+(2) Der Gefahrenzuschlag beträgt 40% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12063833","since":"1992-07-01"} -->
@@ -46,18 +48,19 @@ des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der 
 (2) Als Beginn der unmittelbaren Vorbereitung eines Einsatzes gilt die Alarmierung zur sofortigen Herstellung der Bereitschaft der Truppe zum Einsatz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12063834","since":"1992-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40017097","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Auszahlung
-§ 4. (1) Die Einsatzzulage ist monatlich im nachhinein auszuzahlen.
+§ 4. (1) Geldleistungen nach diesem Bundesgesetz sind monatlich im Nachhinein auszuzahlen.
 (2) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12063835","since":"1992-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40017100","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Beginn und Enden des Anspruches
 § 5. (1) Der Anspruch auf die Einsatzzulage entsteht mit dem Tag der Verfügung des Einsatzes und besteht für die Dauer des Einsatzes.
-(2) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, ein Dreißigstel des Monatsbetrages abzuziehen.
+(2) Der Anspruch auf den Gefahrenzuschlag besteht nur für die Dauer der außergewöhnlichen Gefährdung gemäß § 2a Abs. 1.
+(3) Sind die Voraussetzungen für den Anspruch auf die Einsatzzulage oder den Gefahrenzuschlag nicht für den Zeitraum eines vollen Kalendermonats gegeben, so ist für jeden Kalendertag, an dem kein Anspruch besteht, ein Dreißigstel des Monatsbetrages abzuziehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12063836","since":"1992-07-01"} -->
@@ -70,6 +73,13 @@ Beginn und Enden des Anspruches
 
 **Verweisungen auf andere Bundesgesetze**
 § 7. Soweit in den §§ 1 bis 6 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40017102","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+
+**Übergangsbestimmung**
+§ 8. (1) Auf Personen, deren Einsatz oder deren unmittelbare Vorbereitung eines Einsatzes vor dem 1. April 2001 begonnen hat, ist bis zum Ablauf dieses Einsatzes das Einsatzzulagengesetz in der bis zum Ablauf des 31. März 2001 geltenden Fassung anzuwenden.
+(2) Einsätze, die nach dem Ablauf des 31. März 2001 verlängert werden, gelten mit dem Tag als abgelaufen, an dem der Einsatz ohne diese Verlängerung abgelaufen wäre.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40017119","since":"2001-03-31","amended_by":"BGBl. I Nr. 30/2001"} -->
