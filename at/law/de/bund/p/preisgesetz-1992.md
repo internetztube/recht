@@ -23,18 +23,17 @@ language_status: "official"
 (4) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12090636","since":"1999-02-19","amended_by":"BGBl. I Nr. 143/1998"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40013093","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
 
-Artikel II
-Geltungsbereich
-§ 1. Die Preise für Sachgüter und Leistungen, ausgenommen für die Lieferung elektrischer Energie, unterliegen diesem Bundesgesetz. Es gilt aber nur insoweit, als nicht besondere bundesgesetzliche Vorschriften bestehen.
+**Artikel II**
+**Geltungsbereich**
+§ 1. Die Preise für Sachgüter und Leistungen, ausgenommen für die Lieferung elektrischer Energie und Erdgas, unterliegen diesem Bundesgesetz. Es gilt aber nur insoweit, als nicht besondere bundesgesetzliche Vorschriften bestehen.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12090637","since":"1999-02-19","amended_by":"BGBl. I Nr. 143/1998"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40013094","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
 
-Bestimmung von Preisen für Sachgüter und
-Leistungen
-§ 2. (1) Für Sachgüter, für die Lenkungs- oder Bewirtschaftungsmaßnahmen gemäß den jeweils geltenden bundesgesetzlichen Vorschriften getroffen werden, ausgenommen für die Lieferung elektrischer Energie, kann die Behörde für die Dauer dieser Maßnahmen volkswirtschaftlich gerechtfertigte Preise bestimmen. Dies gilt auch für mit solchen Sachgütern zusammenhängende Nebenleistungen.
+**Bestimmung von Preisen für Sachgüter und Leistungen**
+§ 2. (1) Für Sachgüter, für die Lenkungs- oder Bewirtschaftungsmaßnahmen gemäß den jeweils geltenden bundesgesetzlichen Vorschriften getroffen werden, ausgenommen für die Lieferung elektrischer Energie und Erdgas, kann die Behörde für die Dauer dieser Maßnahmen volkswirtschaftlich gerechtfertigte Preise bestimmen. Dies gilt auch für mit solchen Sachgütern zusammenhängende Nebenleistungen.
 (2) Für Sachgüter und Leistungen, die keinen gesetzlichen Lenkungs- oder Bewirtschaftungsvorschriften unterliegen und bei denen eine Störung der Versorgung unmittelbar droht oder bereits eingetreten ist, können volkswirtschaftlich gerechtfertigte Preise bestimmt werden, sofern diese Störung
 - 1. keine saisonale Verknappungserscheinung darstellt und
 - 2. durch marktkonforme Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln abgewendet oder behoben werden kann.
@@ -43,19 +42,19 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 (4) Bei Gefahr im Verzug kann die Behörde anordnen, daß die bei Einleitung des Preisbestimmungsverfahrens geforderten Preise bis zum Abschluß des Verfahrens, höchstens jedoch für die Dauer von sechs Wochen, nicht erhöht werden dürfen (Preisstopp). Abs. 3 gilt sinngemäß.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR12090638","since":"1999-02-19","amended_by":"BGBl. I Nr. 143/1998"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40013095","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 § 3. (1) Für die nachstehenden Arzneimittel im Sinne des Arzneimittelgesetzes, BGBl. Nr. 185/1983, in der jeweils geltenden Fassung können, ausgenommen für die Abgabe in Apotheken, volkswirtschaftlich gerechtfertigte Preise bestimmt werden, auch wenn die Voraussetzungen des § 2 nicht vorliegen:
 - 1. Stoffe und Zubereitungen aus Stoffen, die dazu bestimmt sind, für die Herstellung von Arzneimitteln verwendet zu werden,
 - 2. Arzneispezialitäten, mit Ausnahme der homöopathischen, der apothekeneigenen und der radioaktiven Arzneispezialitäten sowie mit Ausnahme jener Arzneispezialitäten, die Fütterungsarzneimittel oder Fütterungsarzneimittel-Vormischungen sind,
 - 3. Arzneimittel im Sinne des § 26 des Arzneimittelgesetzes.
-(2) Für die Lieferung von Gas und Fernwärme sowie für die damit zusammenhängenden Nebenleistungen kann die Behörde volkswirtschaftlich gerechtfertigte Preise auch dann bestimmen, wenn die Voraussetzungen des § 2 nicht vorliegen. § 2 ist auf diese Sachgüter nicht anzuwenden.
-(3) Der Bundesminister für wirtschaftliche Angelegenheiten kann zur Sicherstellung einer volkswirtschaftlich erforderlichen, kostenorientierten und auf eine bestmögliche Kapazitätsauslastung gerichteten Tätigkeit der Gas- und Fernwärmeversorgungsunternehmen durch Verordnung Tarifgrundsätze und Tarifstrukturen festlegen. Dabei ist die wirtschaftliche Nutzung der vorhandenen Energiequellen und ein gesamtwirtschaftlich optimaler Energieeinsatz anzustreben.
+(2) Für die Lieferung von Fernwärme sowie für die damit zusammenhängenden Nebenleistungen kann die Behörde volkswirtschaftlich gerechtfertigte Preise auch dann bestimmen, wenn die Voraussetzungen des § 2 nicht vorliegen. § 2 ist auf diese Sachgüter nicht anzuwenden.
+(3) Der Bundesminister für Wirtschaft und Arbeit kann zur Sicherstellung einer volkswirtschaftlich erforderlichen, kostenorientierten und auf eine bestmögliche Kapazitätsauslastung gerichteten Tätigkeit der Fernwärmeversorgungsunternehmen durch Verordnung Tarifgrundsätze und Tarifstrukturen festlegen. Dabei ist die wirtschaftliche Nutzung der vorhandenen Energiequellen und ein gesamtwirtschaftlich optimaler Energieeinsatz anzustreben.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR12090639","since":"1999-02-19","amended_by":"BGBl. I Nr. 143/1998"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40013096","since":"2000-08-10","amended_by":"BGBl. I Nr. 121/2000"} -->
 
-§ 4. Werden für im § 3 Abs. 2 genannte Sachgüter keine Preise bestimmt, so kann der Bundesminister für wirtschaftliche Angelegenheiten Gas- und Fernwärmeversorgungsunternehmen durch Verordnung oder Bescheid verpflichten, dem Bundesministerium für wirtschaftliche Angelegenheiten regelmäßig jene betriebswirtschaftlichen Daten zu melden, die zur Überprüfung der volkswirtschaftlichen Rechtfertigung der jeweils geforderten Preise erforderlich sind.
+§ 4. Werden für im § 3 Abs. 2 genannte Sachgüter keine Preise bestimmt, so kann der Bundesminister für Wirtschaft und Arbeit Fernwärmeversorgungsunternehmen durch Verordnung oder Bescheid verpflichten, dem Bundesministerium für Wirtschaft und Arbeit regelmäßig jene betriebswirtschaftlichen Daten zu melden, die zur Überprüfung der volkswirtschaftlichen Rechtfertigung der jeweils geforderten Preise erforderlich sind.
 
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12078369","since":"1992-06-01"} -->
