@@ -247,7 +247,7 @@ Verwendung nach bestandener Richteramtsprüfung.
 § 24. Nach bestandener Richteramtsprüfung hat der Präsident des Oberlandesgerichtes die Verwendung des Richteramtsanwärters so zu bestimmen, daß dieser zu möglichst selbständiger Tätigkeit herangezogen wird; eine Verwendung bei der Finanzprokuratur, beim Rechtsanwalt oder beim Notar ist nicht mehr zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12094577","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 25","id":"NOR12105229","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 III. ABSCHNITT.
 Ernennung zum Richter.
@@ -258,7 +258,7 @@ Erste und spätere Planstelle.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 90 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12103652","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12105334","since":"1991-01-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 Ernennungserfordernisse.
 § 26. (1) Zum Richter kann nur ernannt werden, wer die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt, die Richteramtsprüfung bestanden und eine insgesamt vierjährige Rechtspraxis im richterlichen Vorbereitungsdienst oder in einer der im § 15 genannten Verwendungen zurückgelegt hat. Bei der Berechnung der Dauer der Rechtspraxis in einer der im § 15 genannten Verwendungen ist § 13 sinngemäß anzuwenden.
@@ -661,13 +661,13 @@ Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12104867","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
+<!-- {"label":"§ 65a","id":"NOR12105218","since":"1991-01-01","amended_by":"BGBl. Nr. 22/1991"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Der Gehalt des Richteramtsanwärters beträgt 17 482 S.
+§ 65a. Der Gehalt des Richteramtsanwärters beträgt 18 513 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12104883","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+<!-- {"label":"§ 66","id":"NOR12105230","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -721,7 +721,7 @@ Ein festes Gehalt gebührt dem
 (13) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12104314","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 67","id":"NOR12105231","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Dienstalterszulage
 § 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 382 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
@@ -777,7 +777,7 @@ b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 (2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
 
 ## § 68d
-<!-- {"label":"§ 68d","id":"NOR12104316","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 68d","id":"NOR12105232","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 § 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 075 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
@@ -841,7 +841,7 @@ Urlaubsanspruch.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12094630","since":"1986-01-01","amended_by":"BGBl. Nr. 574/1985"} -->
+<!-- {"label":"§ 72","id":"NOR12105233","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Urlaubsausmaß.
 § 72. (1) Hat das Dienstverhältnis ununterbrochen sechs Monate gedauert, so beträgt der Erholungsurlaub in jedem Kalenderjahr
@@ -967,7 +967,7 @@ Anspruch auf Versetzung in den zeitlichen Ruhestand.
 (2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 BDG 1979 angeführten Funktionen innehat.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12094645","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 84","id":"NOR12105234","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Versetzung in den zeitlichen Ruhestand von Amts wegen.
 § 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn er
@@ -977,7 +977,7 @@ sofern nicht die Voraussetzungen für die Versetzung in den dauernden Ruhestand 
 (2) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst ist eine dazwischenliegende, im Urlaubsverhältnis zugebrachte Zeit nicht als Unterbrechung anzusehen. Eine dazwischenliegende aktive Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen durch Krankheit verursachten Abwesenheit vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer dazwischenliegenden Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Krankheitsdauer die einzelnen Krankheitszeiten zusammenzurechnen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12094646","since":"1979-01-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 85","id":"NOR12105235","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Prüfung des Fortbestandes der Dienstunfähigkeit.
 Reaktivierung.
@@ -993,7 +993,7 @@ Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12094648","since":"1962-05-01"} -->
+<!-- {"label":"§ 87","id":"NOR12105236","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Anspruch auf Versetzung in den dauernden Ruhestand.
 § 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 in den zeitlichen Ruhestand versetzt ist.
@@ -1007,7 +1007,7 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 - b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12094651","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Zuständigkeit zur Beschlußfassung über die unfreiwillige Versetzung
 des Richters auf eine andere Planstelle und über die unfreiwillige
@@ -1017,7 +1017,7 @@ Versetzung in den zeitlichen oder dauernden Ruhestand
 - 2. dem Obersten Gerichtshof hinsichtlich aller übrigen Richter.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
+<!-- {"label":"§ 91","id":"NOR12105239","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Verfahren bei der unfreiwilligen Versetzung in den zeitlichen oder
 dauernden Ruhestand.
@@ -1025,13 +1025,13 @@ dauernden Ruhestand.
 (2) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12094653","since":"1962-05-01"} -->
+<!-- {"label":"§ 92","id":"NOR12105240","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Unterlassung des Ansuchens um Versetzung in den Ruhestand.
 § 92. Hat der Richter binnen einem Monat nach Zustellung der Aufforderung um Versetzung in den Ruhestand nicht angesucht, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12094654","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 93","id":"NOR12105241","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Besetzung des Dienstgerichtes und Verfahren vor dem Dienstgericht.
 Rechtsmittel.
@@ -1047,7 +1047,7 @@ Kurator.
 (3) Ein Richter darf seine Bestellung zum Kurator nur aus wichtigen Gründen binnen zwei Wochen ablehnen. Ob ein Grund als wichtig anzusehen ist, entscheidet das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht. Im übrigen sind auf den Kurator die Vorschriften des § 120 Abs. 3 zweiter Satz und Abs. 4 sinngemäß anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12104318","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 95","id":"NOR12105242","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Enthebung des Richters vor der unfreiwilligen Versetzung auf eine
 andere Planstelle oder in den Ruhestand.
@@ -1055,7 +1055,7 @@ andere Planstelle oder in den Ruhestand.
 (2) Die Enthebung vom Dienst hat keine Änderung der Bezüge zur Folge. Die Zeit der Enthebung ist für die Vorrückung und die Bemessung des Ruhegenusses zu berücksichtigen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12094657","since":"1962-05-01"} -->
+<!-- {"label":"§ 96","id":"NOR12105243","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Einstweilige Enthebung.
 § 96. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Enthebung verfügen; sie sind verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Oberlandesgericht (Obersten Gerichtshof) als Dienstgericht zu verweisen, das ohne Verzug nach Anhörung des Oberstaatsanwaltes (Generalprokurators) über die Enthebung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Enthebung außer Kraft.
@@ -1067,7 +1067,7 @@ Aufhebung der Enthebung.
 § 97. Die Enthebung ist aufzuheben, sobald ihre Gründe weggefallen sind. Sie endet spätestens mit rechtskräftigem Abschluß des Versetzungsverfahrens.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12094659","since":"1962-05-01"} -->
+<!-- {"label":"§ 98","id":"NOR12105244","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Rechtsmittel gegen den Beschluß über die Enthebung.
 § 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, der Oberstaatsanwalt Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
@@ -1079,7 +1079,7 @@ Altersgrenze; Übertritt in den dauernden Ruhestand.
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12094661","since":"1962-05-01"} -->
+<!-- {"label":"§ 100","id":"NOR12105245","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Auflösung des Dienstverhältnisses.
 § 100. (1) Der Richter ist berechtigt, seinen Austritt aus dem Dienstverhältnis zu erklären. Diese Erklärung ist schriftlich im Dienstweg einzubringen.
@@ -1156,7 +1156,7 @@ Ausschluß von der Ernennung in eine höhere Gehaltsgruppe
 § 107. Wurde auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung in eine höhere Gehaltsgruppe nicht ernannt werden.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12094669","since":"1962-05-01"} -->
+<!-- {"label":"§ 108","id":"NOR12105246","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Dauer der Versetzung in den Ruhestand mit gemindertem Ruhegenuß.
 Ausmaß der Minderung.
@@ -1670,7 +1670,7 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 (3) Übt der Richter im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Nebentätigkeit aus, so hat er um die Zustimmung der Dienstbehörde binnen drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes anzusuchen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12104312","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"Art. 3","id":"NOR12105228","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 ARTIKEL III.
 Richteramtsanwärter.
