@@ -339,7 +339,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40044072","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40047882","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -356,21 +356,21 @@ Für Personen nach
 - 5. § 3 Abs. 1 Z 4 lit. a und i im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter, sowie im Bereich der Österreichischen Postbus Aktiengesellschaft das gemäß § 17 Abs. 2 PTSG eingerichtete Personalamt;
 - 6. § 3 Abs. 1 Z 4 lit. e der Präsident des Verfassungsgerichtshofes;
 - 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8 das Bundesamt für Soziales und Behindertenwesen;
-- 7a. § 3 Abs. 1 Z 4 lit. j und l die Österreichischen Bundesbahnen;
+- 7a. § 3 Abs. 1 Z 4 lit. j und l die ÖBB-Dienstleistungs Gesellschaft mbH;
 - 8. § 3 Abs. 1 Z 5 lit. c sowie Z 6 lit. c der Landeshauptmann;
 - 9. § 3 Abs. 1 Z 4 lit. b und c der Landeshauptmann; im Bereich des Landes Oberösterreich für Personen nach § 3 Abs. 1 Z 4 lit. b der Landesschulrat.
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12110287","since":"1995-01-01","amended_by":"BGBl. Nr. 131/1995"} -->
+<!-- {"label":"§ 23","id":"NOR40047884","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **5. ABSCHNITT**
 **Kostenersatz**
 § 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Dabei sind Ersätze für Leistungsaufwendungen sowie sonstige Erträge in Abzug zu bringen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Der Bund hat den Trägern der gesetzlichen Unfallversicherung den Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld und den entsprechenden Anteil an den Verwaltungsaufwendungen hiefür zu ersetzen, wobei Ersätze für das auf Grund akausaler Behinderungen geleistete Pflegegeld in Abzug zu bringen sind. Im übrigen ist Abs. 1 dritter und vierter Satz anzuwenden.
-(3) Der Bund hat den Österreichischen Bundesbahnen die in der Erfolgsrechnung analog den für die Sozialversicherungsträger geltenden Bestimmungen nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für Versicherte gemäß § 472a ASVG, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
-(4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und den Österreichischen Bundesbahnen den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
+(3) Der Bund hat der ÖBB-Dienstleistungs Gesellschaft mbH die in der Erfolgsrechnung analog den für die Sozialversicherungsträger geltenden Bestimmungen nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für Versicherte gemäß § 472a ASVG, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
+(4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und der ÖBB-Dienstleistungs Gesellschaft mbH den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12114986","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
@@ -494,12 +494,12 @@ Solche Projekte sind insbesondere:
 (3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12107355","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+<!-- {"label":"§ 34","id":"NOR40047885","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **7. ABSCHNITT**
 **Aufsicht des Bundes**
 § 34. (1) Die Bestimmungen der im § 3 dieses Bundesgesetzes genannten Sozialversicherungsgesetze betreffend die Aufsicht des Bundes über die Versicherungsträger und den Hauptverband samt ihren Anstalten und Einrichtungen sind anzuwenden.
-(2) In Angelegenheiten nach diesem Bundesgesetz obliegt die Aufsicht über die Österreichischen Bundesbahnen dem Bundesminister für Finanzen. Dabei sind die in den Sozialversicherungsgesetzen festgelegten Grundsätze für die Aufsicht des Bundes zu beachten.
+(2) In Angelegenheiten nach diesem Bundesgesetz obliegt die Aufsicht über die ÖBB-Dienstleistungs Gesellschaft mbH dem Bundesminister für Finanzen. Dabei sind die in den Sozialversicherungsgesetzen festgelegten Grundsätze für die Aufsicht des Bundes zu beachten.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107030","since":"1993-07-01"} -->
