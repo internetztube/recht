@@ -229,6 +229,12 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 (4) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung des unrechtmäßigen Bezuges abzusehen, wenn die Rückforderung unbillig wäre.
 (5) Im Falle der Rückforderung von Familienbeihilfe, die auf dem Abgabenkonto gutgeschrieben wurde (§ 24), ist § 213 Abs. 1 der Bundesabgabenordnung nicht anzuwenden.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12095392","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 27. (1) Die Familienbeihilfen sind von der Einkommensteuer befreit und gehören auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
+(2) Der Anspruch auf Familienbeihilfe ist gemäß § 290 Abs. 1 Z 9 der Exekutionsordnung nicht pfändbar.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12095393","since":"1968-01-01"} -->
 
@@ -336,6 +342,12 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
 (4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+
+## § 30i
+<!-- {"label":"§ 30i","id":"NOR12095404","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 30i. (1) Der Anspruch auf die Schulfahrtbeihilfe ist gemäß § 290 Abs. 1 Z 9 der Exekutionsordnung nicht pfändbar.
+(2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12095408","since":"1987-01-01","amended_by":"BGBl. Nr. 652/1989"} -->
@@ -504,6 +516,12 @@ bezieht.
 <!-- {"label":"§ 36","id":"NOR12095427","since":"1987-01-01","amended_by":"BGBl. Nr. 556/1986"} -->
 
 § 36. Zu Unrecht bezogene Geburtenbeihilfe und eine zu Unrecht bezogene Sonderzahlung sind zurückzuzahlen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12095428","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§ 37. (1) Der Anspruch auf die Geburtenbeihilfe und der Anspruch auf die Sonderzahlung sind gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
+(2) Die Anträge auf Gewährung der Geburtenbeihilfe und der Sonderzahlung, die für die Erlangung der Geburtenbeihilfe und der Sonderzahlung erforderlichen Geburtsbestätigungen (§ 34 Abs. 3 lit. a) und die Bestätigungen über die ärztlichen Untersuchungen sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12095429","since":"1974-01-01","amended_by":"BGBl. Nr. 27/1974"} -->
