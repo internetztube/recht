@@ -62,10 +62,10 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (4) Als Sitz der Gesellschaft kann nur ein Ort im Inlande bestimmt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12022991","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 6","id":"NOR12040497","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 6.
-(1) Stammkapital und Stammeinlage müssen auf einen in Schillingwährung bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 500 000 S erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 1 000 S betragen muß.
+(1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 35 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
 (2) Der Betrag der Stammeinlage kann für die einzelnen Gesellschafter verschieden bestimmt werden.
 (3) Kein Gesellschafter darf bei Errichtung der Gesellschaft mehrere Stammeinlagen übernehmen.
 (4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
@@ -106,10 +106,10 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12037440","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12040498","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 10.
-(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 1 000 S eingezahlt sein; soweit auf eine Stammeinlage weniger als 1 000 S bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 250 000 S eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
+(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 17 500 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
 (2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einem Kreditinstitut im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Kreditinstitute und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
 (3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem aus der Liste ersichtlichen Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
 (4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
@@ -274,12 +274,12 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12023016","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 29","id":"NOR12040499","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 2. Titel.
 **Der Aufsichtsrat.**
 § 29. (1) Ein Aufsichtrat muß bestellt werden, wenn
-- 1. das Stammkapital 1 000 000 S und die Anzahl der Gesellschafter fünfzig übersteigen, oder
+- 1. das Stammkapital 70 000 Euro und die Anzahl der Gesellschafter fünfzig übersteigen, oder
 - 2. die Anzahl der Arbeitnehmer im Durchschnitt dreihundert übersteigt, oder
 - 3. die Gesellschaft Aktiengesellschaften, aufsichtsratspflichtige Gesellschaften mit beschränkter Haftung oder Gesellschaften mit beschränkter Haftung im Sinn des Abs. 2 Z 1 einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmittelbaren Beteiligung von mehr als 50 Prozent beherrscht und in beiden Fällen die Anzahl der Arbeitnehmer jener Gesellschaft und dieser Gesellschaften zusammen im Durchschnitt dreihundert übersteigt, oder
 - 4. die Gesellschaft persönlich haftender Gesellschafter einer Kommanditgesellschaft ist und die Anzahl der Arbeitnehmer in ihrem Unternehmen und im Unternehmen der Kommanditgesellschaft im Durchschnitt zusammen dreihundert übersteigt.
@@ -468,11 +468,11 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (7) Im Falle der Beschlußunfähigkeit einer Versammlung ist unter Hinweis auf deren Beschlußunfähigkeit eine zweite Versammlung zu berufen, die auf die Verhandlung der Gegenstände der früheren Versammlung beschränkt und, wenn der Gesellschaftsvertrag nichts anderes bestimmt, ohne Rücksicht auf die Höhe des vertretenen Stammkapitals beschlußfähig ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12023038","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 39","id":"NOR12040500","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§ 39.
+**§ 39.**
 (1) Die Beschlußfassung der Gesellschafter erfolgt, soweit das Gesetz oder der Gesellschaftsvertrag nichts anderes bestimmt, durch einfache Mehrheit der abgegebenen Stimmen.
-(2) Je einhundert Schilling einer übernommenen Stammeinlage gewähren eine Stimme, wobei Bruchteile unter einhundert Schilling nicht gezählt werden. Im Gesellschaftsvertrage können andere Bestimmungen getroffen werden; jedem Gesellschafter muß aber mindestens eine Stimme zustehen.
+(2) Je zehn Euro einer übernommenen Stammeinlage gewähren eine Stimme, wobei Bruchteile unter zehn Euro nicht gezählt werden. Im Gesellschaftsvertrage können andere Bestimmungen getroffen werden; jedem Gesellschafter muß aber mindestens eine Stimme zustehen.
 (3) Die Ausübung des Stimmrechtes durch einen Bevollmächtigten ist zulässig. Doch bedarf es hiezu einer schriftlichen, auf die Ausübung dieses Rechtes lautenden Vollmacht. Die gesetzlichen und statutarischen Vertreter nicht handlungsfähiger und juristischer Personen müssen zur Ausübung des Stimmrechtes zugelassen werden und bedürfen hiezu keiner Vollmacht.
 (4) Wer durch die Beschlußfassung von einer Verpflichtung befreit, oder wem ein Vorteil zugewendet werden soll, hat hiebei weder im eigenen noch im fremden Namen das Stimmrecht. Das Gleiche gilt von der Beschlußfassung, welche die Vornahme eines Rechtsgeschäftes mit einem Gesellschafter oder die Einleitung oder Erledigung eines Rechtsstreites zwischen ihm und der Gesellschaft betrifft.
 (5) Wenn ein Gesellschafter selbst zum Geschäftsführer oder Aufsichtsrat oder Liquidator bestellt oder als solcher abberufen werden soll, so ist er bei der Beschlußfassung in der Ausübung seines Stimmrechtes nicht beschränkt.
@@ -514,12 +514,12 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Hatte der Beschluß eine Abänderung des Gesellschaftsvertrages zum Inhalt, so ist mit dem Urteil der vollständige Wortlaut des Gesellschaftsvertrags, wie er sich unter Berücksichtigung des Urteils und aller bisherigen Gesellschaftsvertragsänderungen ergibt, mit der Beurkundung eines Notars über diese Tatsache zum Firmenbuch einzureichen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12023044","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 45","id":"NOR12040501","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-4. Titel.
-Minderheitsrechte.
-§ 45.
-(1) Ist durch Beschluß der Gesellschafter ein Antrag auf Bestellung von sachverständigen Revisoren zur Prüfung des letzten Jahresabschlusses abgelehnt worden, so kann auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen, das Handelsgericht des Sitzes der Gesellschaft einen oder mehrere Revisoren bestellen. Dem Antrage ist nur stattzugeben, wenn glaubhaft gemacht wird, daß Unredlichkeiten oder grobe Verletzungen des Gesetzes oder des Gesellschaftsvertrages stattgefunden haben.
+**4. Titel.**
+**Minderheitsrechte.**
+**§ 45.**
+(1) Ist durch Beschluß der Gesellschafter ein Antrag auf Bestellung von sachverständigen Revisoren zur Prüfung des letzten Jahresabschlusses abgelehnt worden, so kann auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von 700 000 Euro erreichen, das Handelsgericht des Sitzes der Gesellschaft einen oder mehrere Revisoren bestellen. Dem Antrage ist nur stattzugeben, wenn glaubhaft gemacht wird, daß Unredlichkeiten oder grobe Verletzungen des Gesetzes oder des Gesellschaftsvertrages stattgefunden haben.
 (2) Die betreffenden Gesellschafter können während der Dauer der Revision ihre Geschäftsanteile ohne Zustimmung der Gesellschaft nicht veräußern.
 (3) Das in Absatz 1 erwähnte Gericht hat je nach Lage des Falles einen oder mehrere Revisoren zu bestellen. Sie sind aus Listen zu wählen, deren Feststellung dem Verordnungswege vorbehalten bleibt.
 (4) Die Geschäftsführer und der Aufsichtsrat sind vor der Bestellung der Revisoren zu hören.
@@ -544,11 +544,10 @@ Minderheitsrechte.
 (5) Erweist sich der Antrag auf Revision nach dem Ergebnisse der Revision als unbegründet, so sind die Antragsteller, denen eine böse Absicht oder grobe Fahrlässigkeit zur Last fällt, für den der Gesellschaft durch den Antrag entstandenen Schaden persönlich zur ungeteilten Hand verhaftet.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12039472","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 48","id":"NOR12040502","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-48.
-(Anm.: Richtig: § 48.)
-(1) Die der Gesellschaft gegen die Gesellschafter, Geschäftsführer und Mitglieder des Aufsichtsrats zustehenden Ansprüche können auch von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling oder den im Gesellschaftsvertrag festgesetzten geringeren Betrag erreichen, geltend gemacht werden, wenn die Verfolgung dieser Ansprüche für die Gesellschaft durch Beschluß der Gesellschafter abgelehnt oder wenn ein darauf abzielender Antrag, obwohl er rechtzeitig (§ 38 Abs. 3) bei den Geschäftsführern angemeldet war, nicht zur Beschlußfassung gebracht worden ist.
+**48. (Anm.: Richtig: § 48.)**
+(1) Die der Gesellschaft gegen die Gesellschafter, Geschäftsführer und Mitglieder des Aufsichtsrats zustehenden Ansprüche können auch von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von 700 000 Euro oder den im Gesellschaftsvertrag festgesetzten geringeren Betrag erreichen, geltend gemacht werden, wenn die Verfolgung dieser Ansprüche für die Gesellschaft durch Beschluß der Gesellschafter abgelehnt oder wenn ein darauf abzielender Antrag, obwohl er rechtzeitig (§ 38 Abs. 3) bei den Geschäftsführern angemeldet war, nicht zur Beschlußfassung gebracht worden ist.
 (2) Die Klage muß binnen eines Jahres von dem Tag der erfolgten oder vereitelten Beschlußfassung erhoben werden.
 (3) Während der Dauer des Rechtsstreites ist eine Veräußerung der den Klägern gehörigen Geschäftsanteile ohne Zustimmung der Gesellschaft unstatthaft.
 (4) Dem Beklagten ist auf Antrag wegen der ihm drohenden Nachteile von den Klägern eine nach freiem Ermessen des Gerichtes zu bestimmende Sicherheit zu leisten (§ 42, Absatz 3).
@@ -606,14 +605,14 @@ Erhöhung des Stammkapitals.
 - 2. eine von den Anmeldenden unterschriebene Liste der Übernehmer der neuen Stammeinlagen, worin der Betrag der von jedem übernommenen Stammeinlage und der darauf geleisteten Einzahlung, ferner bei Übernahme einer neuen Stammeinlage durch einen bisherigen Gesellschafter überdies der gegenwärtige Gesamtbetrag der von demselben übernommenen Stammeinlage anzugeben ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12039474","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 54","id":"NOR12040503","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 3. Titel.
 Herabsetzung des Stammkapitals.
 § 54.
 (1) Die Herabsetzung des Stammkapitals kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrages und nach Durchführung des in diesem Gesetze bestimmten Aufgebotsverfahrens erfolgen. Der Beschluß muß den Umfang und den Zweck der Herabsetzung des Stammkapitals bestimmt bezeichnen und die Art der Durchführung festsetzen.
 (2) Als Herabsetzung des Stammkapitals gilt jede Verminderung der im Gesellschaftsvertrage bestimmten Höhe des Stammkapitals, mag diese durch eine Rückzahlung von Stammeinlagen an die Gesellschafter, durch eine Herabsetzung des Nennbetrages der Stammeinlagen oder durch die gänzliche oder teilweise Befreiung der Gesellschafter und ihrer haftungspflichtigen Vormänner von der Verpflichtung zur Volleinzahlung der Stammeinlagen erfolgen.
-(3) Eine Herabsetzung des Stammkapitals unter 500 000 S ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 1 000 S herabgesetzt werden.
+(3) Eine Herabsetzung des Stammkapitals unter 35 000 Euro ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 70 Euro herabgesetzt werden.
 (4) Das Stammkapital kann jedoch unter den nach § 6 Abs. 1 zulässigen Mindestnennbetrag herabgesetzt werden, wenn dieser durch eine zugleich mit der Herabsetzung des Stammkapitals beschlossene Erhöhung des Stammkapitals, bei der Sacheinlagen nicht bedungen sind, wieder erreicht wird. § 181 Abs. 2 AktG gilt sinngemäß.
 
 ## § 55
@@ -644,10 +643,10 @@ Herabsetzung des Stammkapitals.
 (2) In dem gleichen Zeitpunkte erlangt auch eine durch die Herabsetzung bezweckte Befreiung von der Verpflichtung zur Leistung der Einzahlungen auf nicht voll eingezahlte Stammeinlagen Wirksamkeit.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12023057","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
+<!-- {"label":"§ 58","id":"NOR12040504","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§ 58.
-Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb naturgemäß ganz oder größtenteils aufgezehrt werden muß, oder bei denen das Vermögen aus zeitlich beschränkten Rechten besteht, kann die Zurückzahlung von Stammeinlagen im ganzen oder in Teilbeträgen ohne Durchführung des Aufgebotsverfahrens und ohne Rücksicht auf die Höhe des übrig bleibenden Stammkapitals im Gesellschaftsvertrage vorbehalten werden, wenn diese Zurückzahlung nach vollständiger Einzahlung der Stammeinlage und nur aus dem im jeweiligen Bilanzjahre erzielten oder den in den Vorjahren reservierten Reinerträgnissen erfolgt. Ein den zurückgezahlten Stammeinlagen gleichkommender Betrag muß in der Bilanz als Passivpost aufgeführt werden. Art und Voraussetzungen der Zurückzahlung müssen im Gesellschaftsvertrage genau bestimmt werden. Im Fall einer teilweisen Zurückzahlung darf eine Stammeinlage nicht unter 1 000 S herabgesetzt werden.
+**§ 58.**
+Bei Gesellschaften, bei denen die Vermögenssubstanz durch den Geschäftsbetrieb naturgemäß ganz oder größtenteils aufgezehrt werden muß, oder bei denen das Vermögen aus zeitlich beschränkten Rechten besteht, kann die Zurückzahlung von Stammeinlagen im ganzen oder in Teilbeträgen ohne Durchführung des Aufgebotsverfahrens und ohne Rücksicht auf die Höhe des übrig bleibenden Stammkapitals im Gesellschaftsvertrage vorbehalten werden, wenn diese Zurückzahlung nach vollständiger Einzahlung der Stammeinlage und nur aus dem im jeweiligen Bilanzjahre erzielten oder den in den Vorjahren reservierten Reinerträgnissen erfolgt. Ein den zurückgezahlten Stammeinlagen gleichkommender Betrag muß in der Bilanz als Passivpost aufgeführt werden. Art und Voraussetzungen der Zurückzahlung müssen im Gesellschaftsvertrage genau bestimmt werden. Im Fall einer teilweisen Zurückzahlung darf eine Stammeinlage nicht unter 70 Euro herabgesetzt werden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12160328","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -787,13 +786,13 @@ Die in den § 67 und 70 bezeichneten Verpflichtungen können weder ganz noch tei
 (4) Die Ausstellung von Dividendenscheinen, von deren Einlieferung die Auszahlung des jährlichen Gewinnes abhängig gemacht wird, ist verboten und wirkungslos.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12023075","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 76","id":"NOR12040505","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§ 76.
+**§ 76.**
 (1) Die Geschäftsanteile sind übertragbar und vererblich.
 (2) Zur Übertragung von Geschäftsanteilen mittels Rechtsgeschäftes unter Lebenden bedarf es eines Notariatsaktes. Der gleichen Form bedürfen Vereinbarungen über die Verpflichtung eines Gesellschafters zur künftigen Abtretung eines Geschäftsanteiles. Im Gesellschaftsvertrag kann die Übertragung von weiteren Voraussetzungen, insbesondere von der Zustimmung der Gesellschaft abhängig gemacht werden.
 (3) Die Übertragungsbefugnis schließt auch die Befugnis zur vertragsmäßigen Verpfändung in sich. Zu letzterer ist ein Notariatsakt nicht erforderlich.
-(4) Wenn ein Geschäftsanteil, der nur mit Zustimmung der Gesellschaft übertragbar ist, im Exekutionsverfahren verkauft werden soll, hat das Exekutionsgericht den Schätzungswert des Geschäftsanteiles festzustellen und von der Bewilligung des Verkaufes auch die Gesellschaft sowie alle Gläubiger, die bis dahin die gerichtliche Pfändung des Geschäftsanteiles erwirkt haben, unter Bekanntgabe des festgestellten Schätzungswertes zu benachrichtigen. Die Schätzung kann unterbleiben, wenn zwischen dem betreibenden Gläubiger, dem Verpflichteten und der Gesellschaft eine Einigung über den Übernahmspreis zu stande kommt. Wird der Geschäftsanteil nicht innerhalb vierzehn Tagen nach Benachrichtigung der Gesellschaft durch einen von der Gesellschaft zugelassenen Käufer gegen Bezahlung eines den Schätzungswert (Übernahmspreis) erreichenden Kaufschillings übernommen, so geschieht der Verkauf nach den Bestimmungen der Exekutionsordnung, ohne daß zu dieser Übertragung des Geschäftsanteiles die Zustimmung der Gesellschaft erforderlich ist.
+(4) Wenn ein Geschäftsanteil, der nur mit Zustimmung der Gesellschaft übertragbar ist, im Exekutionsverfahren verkauft werden soll, hat das Exekutionsgericht den Schätzungswert des Geschäftsanteiles festzustellen und von der Bewilligung des Verkaufes auch die Gesellschaft sowie alle Gläubiger, die bis dahin die gerichtliche Pfändung des Geschäftsanteiles erwirkt haben, unter Bekanntgabe des festgestellten Schätzungswertes zu benachrichtigen. Die Schätzung kann unterbleiben, wenn zwischen dem betreibenden Gläubiger, dem Verpflichteten und der Gesellschaft eine Einigung über den Übernahmspreis zu stande kommt. Wird der Geschäftsanteil nicht innerhalb vierzehn Tagen nach Benachrichtigung der Gesellschaft durch einen von der Gesellschaft zugelassenen Käufer gegen Bezahlung eines den Schätzungswert (Übernahmspreis) erreichenden Kaufpreises übernommen, so geschieht der Verkauf nach den Bestimmungen der Exekutionsordnung, ohne daß zu dieser Übertragung des Geschäftsanteiles die Zustimmung der Gesellschaft erforderlich ist.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12023076","since":"1906-06-15"} -->
@@ -891,13 +890,13 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (3) Kommen die Geschäftsführer einer an sie ergangenen Aufforderung des Gerichtes zur Erstattung der ihnen obliegenden Anmeldung der Auflösung nicht nach, so ist die Aufforderung unter Bestimmung einer Frist mit dem Beisatze zu wiederholen, daß nach Ablauf der Frist die Auflösung unter gleichzeitiger Ernennung der Liquidatoren durch das Gericht von Amts wegen eingetragen würde. Vor Eintragung der Auflösung und Ernennung der Liquidatoren hat das Gericht die Geschäftsführer und nach Ermessen auch einen oder mehrere der mit der Geschäftsführung nicht betrauten Gesellschafter zu vernehmen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12023087","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 89","id":"NOR12040506","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 Zweiter Abschnitt.
 Liquidation.
 § 89.
 (1) Der Auflösung der Gesellschaft hat, wenn das Gesetz nichts anderes bestimmt, die Liquidation zu folgen.
-(2) Als Liquidatoren treten die Geschaftsführer ein, wenn nicht durch den Gesellschaftsvertrag oder einen Beschluß der Gesellschafter eine oder mehrere andere Personen dazu bestellt werden. Doch kann das Handelsgericht auch außer dem Falle des § 88 Abs. 3 auf Antrag des Aufsichtsrates oder auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von zehn Millionen Schilling oder eine im Gesellschaftsvertrag festgelegte geringere Höhe erreichen, aus wichtigen Gründen neben diesen oder an deren Stelle andere Liquidatoren ernennen.
+(2) Als Liquidatoren treten die Geschaftsführer ein, wenn nicht durch den Gesellschaftsvertrag oder einen Beschluß der Gesellschafter eine oder mehrere andere Personen dazu bestellt werden. Doch kann das Handelsgericht auch außer dem Falle des § 88 Abs. 3 auf Antrag des Aufsichtsrates oder auf Antrag von Gesellschaftern, deren Stammeinlagen den zehnten Teil des Stammkapitals oder den Nennbetrag von 700 000 Euro oder eine im Gesellschaftsvertrag festgelegte geringere Höhe erreichen, aus wichtigen Gründen neben diesen oder an deren Stelle andere Liquidatoren ernennen.
 (3) Gerichtlich ernannte Liquidatoren können aus wichtigen Gründen durch das Gericht, Liquidatoren, die nicht von dem Gerichte ernannt sind, durch Beschluß der Gesellschafter und unter den Voraussetzungen des Absatzes 2 auch durch das Gericht jederzeit abberufen werden.
 (4) Die ersten Liquidatoren sowie ihre Vertretungsbefugnis sind durch die Geschäftsführer, jeder Wechsel der Liquidatoren und jede Änderung ihrer Vertretungsbefugnis sind durch die Liquidatoren zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind die Urkunden über die Bestellung oder Abberufung sowie über die Vertretungsbefugnis in Urschrift oder öffentlich beglaubigter Abschrift für das Gericht des Sitzes der Gesellschaft beizufügen. Die Eintragung der gerichtlichen Ernennung oder Abberufung von Liquidatoren in das Firmenbuch erfolgt von Amts wegen.
 (5) Das in § 24 für die Geschäftsführer ausgesprochene Verbot findet auf die Liquidatoren keine Anwendung.
@@ -1224,6 +1223,30 @@ Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen
 (12) Sind bei der erstmaligen Anwendung des § 226 Abs. 1 HGB über die Darstellung der Entwicklung des Anlagevermögens die Anschaffungs- oder Herstellungskosten eines Vermögensgegenstands des Anlagevermögens nicht ohne unverhältnismäßige Kosten oder Verzögerungen feststellbar, so dürfen die Buchwerte dieser Vermögensgegenstände aus dem Jahresabschluß des vorhergehenden Geschäftsjahrs als ursprüngliche Anschaffungs- oder Herstellungskosten übernommen und fortgeführt werden. Der erste Satz darf entsprechend auf die Darstellung des Postens „Aufwendungen für das Ingangsetzen Erweitern und Umstellen eines Betriebes“ angewendet werden. Kapitalgesellschaften müssen die Anwendung des ersten und zweiten Satzes im Anhang angeben.
 (13) Der bisherige Wertansatz darf für die am Übergangsstichtag bestehenden Vermögensgegenstände und Schulden beibehalten werden.
 (14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
+
+## Art. 10 § 5
+<!-- {"label":"Art. 10 § 5","id":"NOR40161197","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 6, 10, 29, 39, 45, 54, 58 und 89, RGBl. Nr. 58/1906)**
+§ 5. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Das Stammkapital und die Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Betrag lauten.
+- 2. Die in den §§ 6, 10, 29, 39, 45, 54, 58 und 89 GmbHG sowie die in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur Anpassung des Gesellschaftsvertrags an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Stammkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn der Gesellschaftsvertrag an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird (Art. I § 13 dieses Bundesgesetzes).
+
+## Art. 10 § 6
+<!-- {"label":"Art. 10 § 6","id":"NOR40161200","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 6, 10, 39, 45, 54, 58 und 89, RGBl. Nr. 58/1906)**
+§ 6. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Stammkapital und Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die §§ 6, 10, 39, 45, 54, 58 und 89 GmbHG sowie die §§ 242, 244, 245, 270 und 271 HGB in der Fassung dieses Bundesgesetzes sind mit der Maßgabe anzuwenden, daß die dort angeführten Beträge mit dem vom Rat der Europäischen Union gemäß Artikel 109 l Abs. 4 Satz 1 des EGVertrages unwiderruflich festgelegten Umrechnungskurs in Schilling umzurechnen sind.
+- 3. Eine Änderung des Gesellschaftsvertrags ist nach dem 31. Dezember 2001 nur dann in das Firmenbuch einzutragen, wenn die im Gesellschaftsvertrag enthaltenen, auf Schilling lautenden Beträge durch auf Euro lautende Beträge ersetzt wurden oder gleichzeitig ersetzt werden, wobei die Rückrechnung der Schilling-Beträge auf Euro-Beträge auf jenen Euro-Betrag, von dem nach Z 2 ausgegangen worden ist, erfolgt.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12160176","since":"1990-08-01"} -->

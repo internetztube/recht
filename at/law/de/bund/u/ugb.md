@@ -109,9 +109,9 @@ Firmenbuch.
 (2) Das Gericht der neuen Hauptniederlassung oder des neuen Sitzes hat zu prüfen, ob die Hauptniederlassung oder der Sitz ordnungsgemäß verlegt und § 30 beachtet ist. Ist dies der Fall, so hat es die Verlegung sowie allenfalls mit der Anmeldung der Sitzverlegung verbundene weitere Anmeldungen einzutragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12021547","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 14","id":"NOR12040481","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§ 14. (1) Der Vorstand (Geschäftsführer) oder die Abwickler (Liquidatoren) einer Kapitalgesellschaft haben auf allen Geschäftsbriefen und Bestellscheinen, die an einen bestimmten Empfänger gerichtet sind, die Rechtsform, den Sitz und die Firmenbuchnummer der Gesellschaft, gegebenenfalls, daß sich die Gesellschaft in Liquidation befindet, sowie das Firmenbuchgericht anzugeben. Werden Angaben über das Kapital der Gesellschaft gemacht, so müssen in jedem Fall das Grund- und Stammkapital sowie bei der Aktiengesellschaft, wenn auf die Aktien der Nennbetrag oder der höhere Ausgabebetrag nicht vollständig, bei der Gesellschaft mit beschränkter Haftung, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen angegeben werden.
+§ 14. (1) Der Vorstand (Geschäftsführer) oder die Abwickler (Liquidatoren) einer Kapitalgesellschaft haben auf allen Geschäftsbriefen und Bestellscheinen, die an einen bestimmten Empfänger gerichtet sind, die Rechtsform, den Sitz und die Firmenbuchnummer der Gesellschaft, gegebenenfalls, daß sich die Gesellschaft in Liquidation befindet, sowie das Firmenbuchgericht anzugeben. Werden Angaben über das Kapital der Gesellschaft gemacht, so müssen in jedem Fall das Grund- und Stammkapital sowie bei der Aktiengesellschaft, wenn auf die Aktien der Ausgabebetrag nicht vollständig, bei der Gesellschaft mit beschränkter Haftung, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen angegeben werden.
 (2) Auf Geschäftsbriefen und Bestellscheinen, die von einer inländischen Zweigniederlassung einer Kapitalgesellschaft mit ausländischer Hauptniederlassung oder mit ausländischem Sitz benützt werden, sind außer den Angaben nach Abs. 1 die Firmenbuchnummer der Zweigniederlassung und das Firmenbuchgericht anzugeben.
 (3) Der Angaben nach Abs. 1 bedarf es nicht bei Mitteilungen oder Berichten, die im Rahmen einer bestehenden Geschäftsverbindung ergehen und für die üblicherweise Vordrucke verwendet werden, in denen lediglich die im Einzelfall erforderlichen besonderen Angaben eingefügt zu werden brauchen.
 (4) Für Bestellscheine ist Abs. 3 nicht anzuwenden.
@@ -129,7 +129,7 @@ Firmenbuch.
 (2) Ist durch eine rechtskräftige oder vollstreckbare Entscheidung des Prozeßgerichts die Vornahme einer Eintragung für unzulässig erklärt, so darf die Eintragung nicht gegen den Widerspruch desjenigen erfolgen, welcher die Entscheidung erwirkt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12021550","since":"1939-03-01"} -->
+<!-- {"label":"§ 17","id":"NOR12040143","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Dritter Abschnitt.**
 **Handelsfirma.**
@@ -918,7 +918,7 @@ Sechster Titel.
 (4) Bei der Inventur darf der Bestand von Vermögensgegenständen nach Art, Menge und Wert auch mit Hilfe anerkannter mathematischstatistischer Methoden auf Grund von Stichproben ermittelt werden. Das Verfahren muß den Grundsätzen ordnungsmäßiger Buchführung entsprechen. Der Aussagewert des auf diese Weise aufgestellten Inventars muß dem Aussagewert eines auf Grund einer körperlichen Bestandsaufnahme aufgestellten Inventars gleichkommen.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12021918","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 193","id":"NOR12040482","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ZWEITER TITEL**
 **Eröffnungsbilanz, Jahresabschluß**
@@ -926,7 +926,7 @@ Sechster Titel.
 § 193. (1) Der Kaufmann hat zu Beginn seines Handelsgewerbes eine Eröffnungsbilanz nach den Grundsätzen ordnungsmäßiger Buchführung aufzustellen.
 (2) Er hat sodann für den Schluß eines jeden Geschäftsjahrs in den ersten neun Monaten des Geschäftsjahrs für das vorangegangene Geschäftsjahr einen Jahresabschluß aufzustellen.
 (3) Die Dauer des Geschäftsjahrs darf zwölf Monate nicht überschreiten.
-(4) Der Jahresabschluß besteht aus der Bilanz und der Gewinn- und Verlustrechnung; er ist in Schillingwährung und in deutscher Sprache unbeschadet der volksgruppenrechtlichen Bestimmungen in der jeweils geltenden Fassung aufzustellen.
+(4) Der Jahresabschluß besteht aus der Bilanz und der Gewinn- und Verlustrechnung; er ist in Euro und in deutscher Sprache unbeschadet der volksgruppenrechtlichen Bestimmungen in der jeweils geltenden Fassung aufzustellen.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR12021919","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1008,13 +1008,13 @@ Sechster Titel.
 Ein Abweichen von diesen Grundsätzen ist nur bei Vorliegen besonderer Umstände zulässig.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR12036729","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
+<!-- {"label":"§ 202","id":"NOR12040483","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Bewertung von Einlagen und Zuwendungen sowie Entnahmen**
 § 202. (1) Einlagen und Zuwendungen sowie Entnahmen sind mit dem Wert anzusetzen, der ihnen im Zeitpunkt ihrer Leistung beizulegen ist, soweit sich nicht aus der Nutzungsmöglichkeit im Unternehmen ein geringerer Wert ergibt. Werden Betriebe oder Teilbetriebe eingelegt oder zugewendet, so gilt § 203 Abs. 5 sinngemäß.
 (2) Bei Umgründungen (Verschmelzungen, Umwandlungen, Einbringungen, Zusammenschlüssen, Realteilungen und Spaltungen) gilt folgendes:
 - 1. Abweichend von Abs. 1 dürfen die Buchwerte aus dem letzten Jahresabschluß oder einer Zwischenbilanz, die nach den auf den letzten Jahresabschluß angewandten Bilanzierungs- und Bewertungsmethoden zu erstellen ist, fortgeführt werden. Der Stichtag der zugrundegelegten Bilanz darf höchstens neun Monate vor der Anmeldung zum Firmenbuch liegen; ist eine Anmeldung zum Firmenbuch nicht vorgesehen, so ist der Tag des Abschlusses der zugrundeliegenden Vereinbarung maßgeblich. War der Rechtsvorgänger (der Übertragende) zur Führung von Büchern nicht verpflichtet, dürfen die steuerrechtlichen Werte angesetzt werden.
-- 2. Übersteigt der Gesamtbetrag der Gegenleistung die fortgeführten Werte nach Z 1, so darf der Unterschiedsbetrag unter die Posten des Anlagevermögens aufgenommen werden; der Gesamtbetrag der Gegenleistung ergibt sich aus dem Gesamtnennbetrag oder dem höheren Gesamtausgabebetrag der neuen Anteile, dem Buchwert eigener oder untergehender Anteile und den baren Zuzahlungen.
+- 2. Übersteigt der Gesamtbetrag der Gegenleistung die fortgeführten Werte nach Z 1, so darf der Unterschiedsbetrag unter die Posten des Anlagevermögens aufgenommen werden; der Gesamtbetrag der Gegenleistung ergibt sich aus dem Gesamtausgabebetrag der neuen Anteile, dem Buchwert eigener oder untergehender Anteile und den baren Zuzahlungen.
 - 3. Jener Teil des Unterschiedsbetrags, der den Aktiven und Passiven des übertragenen Vermögens zugeordnet werden kann, ist als Umgründungsmehrwert gesondert auszuweisen; auf diesen Wert sind die für Vermögensgegenstände und Schulden geltenden Bestimmungen anzuwenden. Ein danach verbleibender Restbetrag darf als Firmenwert angesetzt werden.
 
 ## § 203
@@ -1157,11 +1157,11 @@ Umschreibung
 (2) Der Jahresabschluß hat ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens zu vermitteln. Wenn dies aus besonderen Umständen nicht gelingt, sind im Anhang die erforderlichen zusätzlichen Angaben zu machen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12038632","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 223","id":"NOR12040484","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Allgemeine Grundsätze für die Gliederung**
 § 223. (1) Die einmal gewählte Form der Darstellung, insbesondere die Gliederung der aufeinanderfolgenden Bilanzen und Gewinn- und Verlustrechnungen, ist beizubehalten. Ein Abweichen von diesem Grundsatz ist nur unter Beachtung der im § 222 Abs. 2 umschriebenen Zielsetzung zulässig. Die Abweichungen sind im Anhang anzugeben und zu begründen.
-(2) Im Jahresabschluß ist zu jedem Posten der entsprechende Betrag des vorangegangenen Geschäftsjahrs zumindest in vollen 1 000 S anzugeben; dies gilt auch für die gesondert anzumerkenden Posten. Sind die Beträge nicht vergleichbar, so ist dies im Anhang anzugeben und zu erläutern. Wird der Vorjahresbetrag angepaßt, so ist auch dies im Anhang anzugeben und zu erläutern.
+(2) Im Jahresabschluß ist zu jedem Posten der entsprechende Betrag des vorangegangenen Geschäftsjahrs zumindest in vollen 100 Euro anzugeben; dies gilt auch für die gesondert anzumerkenden Posten. Sind die Beträge nicht vergleichbar, so ist dies im Anhang anzugeben und zu erläutern. Wird der Vorjahresbetrag angepaßt, so ist auch dies im Anhang anzugeben und zu erläutern.
 (3) Betreibt eine Gesellschaft mehrere Geschäftszweige und bedingt dies die Gliederung des Jahresabschlusses nach verschiedenen Gliederungsvorschriften, so hat die Gesellschaft den Jahresabschluß nach der für den wirtschaftlich bedeutendsten Geschäftszweig vorgeschriebenen Gliederung aufzustellen und nach der für seine anderen Geschäftszweige jeweils vorgeschriebenen Gliederung zu ergänzen; dies ist zu begründen. Die Abweichung ist im Anhang anzugeben und zu begründen.
 (4) Eine weitere Untergliederung der Posten ist zulässig; dabei ist jedoch die vorgeschriebene Gliederung zu beachten. Zusätzliche Posten dürfen hinzugefügt werden, wenn ihr Inhalt nicht von einem vorgeschriebenen Posten gedeckt wird. Die Aufnahme weiterer zusätzlicher Posten ist geboten, soweit es zur Erreichung der im § 222 Abs. 2 umschriebenen Zielsetzung erforderlich ist. Die Postenbezeichnungen sind auf die tatsächlichen Inhalte zu verkürzen.
 (5) Fällt ein Vermögensgegenstand oder eine Verbindlichkeit unter mehrere Posten der Bilanz, so ist die Zugehörigkeit auch zu anderen Posten bei dem Posten, unter dem der Ausweis erfolgt ist, zu vermerken oder im Anhang anzugeben, wenn dies zur Aufstellung eines klaren und übersichtlichen Jahresabschlusses erforderlich ist.
@@ -1275,20 +1275,20 @@ E. Rechnungsabgrenzungsposten.
 § 227. Forderungen mit einer Laufzeit von mindestens fünf Jahren sind jedenfalls als Ausleihungen auszuweisen. Ausleihungen mit einer Restlaufzeit bis zu einem Jahr sind im Anhang anzugeben.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12038636","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 228","id":"NOR12040485","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Beteiligungen, verbundene Unternehmen**
-§ 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, deren Nennbeträge insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
+§ 228. (1) Beteiligungen sind Anteile an anderen Unternehmen, die bestimmt sind, dem eigenen Geschäftsbetrieb durch eine dauernde Verbindung zu diesen Unternehmen zu dienen. Dabei ist es unerheblich, ob die Anteile in Wertpapieren verbrieft sind oder nicht. Als Beteiligungen gelten im Zweifel Anteile an einer Kapitalgesellschaft oder an einer Genossenschaft, die insgesamt den fünften Teil des Nennkapitals dieser Gesellschaft erreichen.
 (2) Die Beteiligung als persönlich haftender Gesellschafter an einer Personengesellschaft des Handelsrechts gilt stets als Beteiligung; für andere Beteiligungen an Personengesellschaften des Handelsrechts gilt Abs. 1 sinngemäß.
 (3) Verbundene Unternehmen im Sinne dieser Vorschriften sind solche Unternehmen, die nach den Vorschriften über die vollständige Zusammenfassung der Jahresabschlüsse verbundener Unternehmen (Vollkonsolidierung) in den Konzernabschluß eines Mutterunternehmens gemäß § 244 einzubeziehen sind, das als oberstes Mutterunternehmen den am weitestgehenden Konzernabschluß gemäß §§ 244 bis 267 aufzustellen hat, auch wenn die Aufstellung unterbleibt. Dies gilt sinngemäß, wenn das oberste Mutterunternehmen seinen Sitz im Ausland hat. Tochterunternehmen, die gemäß §§ 248 oder 249 nicht einbezogen werden, sind ebenfalls verbundene Unternehmen.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12039459","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 229","id":"NOR12040486","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Eigenkapital**
-§ 229. (1) Das Nennkapital ist auf der Passivseite mit dem Nennbetrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen.
+§ 229. (1) Das Nennkapital ist auf der Passivseite mit dem Betrag der übernommenen Einlagen anzusetzen. Die nicht eingeforderten ausstehenden Einlagen sind von diesem Posten offen abzusetzen. Der eingeforderte, aber noch nicht eingezahlte Betrag ist unter den Forderungen gesondert auszuweisen und entsprechend zu bezeichnen.
 (2) Als Kapitalrücklage sind auszuweisen:
-- 1. der Betrag, der bei der ersten oder einer späteren Ausgabe von Anteilen für einen höheren Betrag als den Nennbetrag über diesen hinaus erzielt wird;
+- 1. der Betrag, der bei der ersten oder einer späteren Ausgabe von Anteilen für einen höheren Betrag als den Nennbetrag oder den dem anteiligen Betrag des Grundkapitals entsprechenden Betrag über diesen hinaus erzielt wird;
 - 2. der Betrag, der bei der Ausgabe von Schuldverschreibungen für Wandlungsrechte und Optionsrechte zum Erwerb von Anteilen erzielt wird;
 - 3. der Betrag von Zuzahlungen, die Gesellschafter gegen Gewährung eines Vorzugs für ihre Anteile leisten;
 - 4. die Beträge, die bei der Kapitalherabsetzung gemäß den §§ 185, 192 Abs. 5 AktG und § 59 GmbHG zu binden sind;
@@ -1444,7 +1444,7 @@ Insbesondere sind anzugeben:
 - 4. bei Inanspruchnahme von § 206 Abs. 3 der im Geschäftsjahr und der insgesamt über die Herstellungskosten hinaus angesetzte Betrag.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12038643","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 237","id":"NOR12040487","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Ergänzende Angaben zur Erläuterung der Bilanz**
 **und der Gewinn- und Verlustrechnung**
@@ -1454,7 +1454,7 @@ Insbesondere sind anzugeben:
   - b) der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr,
   - c) der Gesamtbetrag der Verbindlichkeiten, für die dingliche Sicherheiten bestellt sind, unter Angabe von Art und Form der Sicherheiten;
 die in lit. a bis c verlangten Angaben sind jeweils für jeden Posten der Verbindlichkeiten nach dem vorgeschriebenen Gliederungsschema zu machen, sofern sich diese Angaben nicht aus der Bilanz ergeben;
-- 2. die Grundlagen für die Umrechnung in Schilling, sofern der Jahresabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung gelautet haben;
+- 2. die Grundlagen für die Umrechnung in Euro, sofern der Jahresabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung gelautet haben;
 - 3. die gemäß § 199 ausgewiesenen Haftungsverhältnisse unter Angabe der Pfandrechte und sonstigen dinglichen Sicherheiten;
 diese Haftungsverhältnisse sind aufzugliedern und zu erläutern; Haftungen gegenüber verbundenen Unternehmen sind jeweils gesondert anzugeben;
 - 4. bei Anwendung des Umsatzkostenverfahrens (§ 231 Abs. 3)
@@ -1499,13 +1499,13 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 (2) Im Anhang sind alle im Geschäftsjahr tätigen Mitglieder des Vorstands und des Aufsichtsrats, auch wenn sie im Geschäftsjahr oder später ausgeschieden sind, mit dem Familiennamen und mindestens einem ausgeschriebenen Vornamen anzugeben. Der Vorsitzende des Aufsichtsrats, seine Stellvertreter und ein etwaiger Vorsitzender des Vorstands sind als solche zu bezeichnen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12038645","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 240","id":"NOR12040488","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Pflichtangaben bei Aktiengesellschaften**
 § 240. Im Anhang sind von Aktiengesellschaften auch Angaben zu machen über
-- 1. die Gesamtnennbeträge der Aktien jeder Gattung, die Nennbeträge und die Zahl der Aktien jeden Nennbetrages sowie, wenn mehrere Gattungen bestehen, die Zahl der Aktien jeden Nennbetrages jeder Gattung;
+- 1. den auf jede Aktiengattung entfallenden Betrag des Grundkapitals, bei Nennbetragsaktien die Nennbeträge und die Zahl der Aktien jeden Nennbetrags, bei Stückaktien deren Zahl sowie, wenn mehrere Gattungen bestehen, die Zahl der Aktien jeder Gattung;
 - 2. den Bestand und den Zugang an Aktien, die ein Aktionär für Rechnung der Gesellschaft oder eines abhängigen oder eines Mehrheitsbesitz der Gesellschaft stehenden Unternehmens oder ein abhängiges oder im Mehrheitsbesitz der Gesellschaft stehendes Unternehmen als Gründer oder Zeichner oder in Ausübung eines bei einer bedingten Kapitalerhöhung eingeräumten Umtausch- oder Bezugsrechts übernommen hat; sind solche Aktien im Geschäftsjahr verwertet worden, so ist auch über die Verwertung unter angabe des Erlöses und der Verwendung des Erlöses zu berichten.
-- 3. den Bestand an eigenen Aktien der Gesellschaft, die sie, ein abhängiges oder im Mehrheitsbesitz der Gesellschaft stehendes Unternehmen oder eine andere Person für Rechnung der Gesellschaft oder eines abhängigen oder eines im Mehrheitsbesitz der Gesellschaft stehenden Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl und der Nennbetrag dieser Aktien sowie deren Anteil am Nennkapital, für erworbene Aktien ferner der Zeitpunkt des Erwerbs und die Gründe für den Erwerb anzugeben. Sind solche Aktien im Geschäftsjahr erworben oder veräußert worden, so ist auch über den Erwerb oder die Veräußerung unter Angabe der Zahl und des Nennbetrags dieser Aktien, des Anteils am Nennkapital und des Erwerbs- oder Veräußerungspreises sowie über die Verwendung des Erlöses zu berichten;
+- 3. den Bestand an eigenen Aktien der Gesellschaft, die sie, ein abhängiges oder im Mehrheitsbesitz der Gesellschaft stehendes Unternehmen oder eine andere Person für Rechnung der Gesellschaft oder eines abhängigen oder eines im Mehrheitsbesitz der Gesellschaft stehenden Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Aktien, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital für erworbene Aktien ferner der Zeitpunkt des Erwerbs und die Gründe für den Erwerb anzugeben. Sind solche Aktien im Geschäftsjahr erworben oder veräußert worden, so ist auch über den Erwerb oder die Veräußerung unter Angabe der Zahl dieser Aktien, des auf sie entfallenden Betrags des Grundkapitals, des Anteils am Grundkapital und des Erwerbs- oder Veräußerungspreises sowie über die Verwendung des Erlöses zu berichten;
 - 4. Aktien, die aus einer bedingten Kapitalerhöhung oder einem genehmigten Kapital im Geschäftsjahr gezeichnet wurden;
 - 5. das genehmigte Kapital;
 - 6. die Zahl der Wandelschuldverschreibungen und vergleichbaren Wertpapiere unter Angabe der Rechte, die sie verbriefen;
@@ -1526,11 +1526,11 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12038646","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 242","id":"NOR12040489","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Größenabhängige Erleichterung**
 § 242. (1) § 237 Z 9 braucht von kleinen Aktiengesellschaften (§ 221 Abs. 1) und mittelgroßen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) nicht angewendet zu werden.
-(2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihren Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefaßt für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muß vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
+(2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihren Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefaßt für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muß vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12038647","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1545,7 +1545,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (3) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12038648","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 244","id":"NOR12040490","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **DRITTER ABSCHNITT**
 **Konzernabschluß und Konzernlagebericht**
@@ -1566,13 +1566,13 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (6) Beteiligungen im Sinn des Abs. 1 müssen bei Kapitalgesellschaften und Genossenschaften den fünften Teil des Nennkapitals erreichen.
 (7) Bei Meinungsverschiedenheiten über das Vorliegen einer Verpflichtung zur Aufstellung des Konzernabschlusses und des Konzernlageberichts entscheidet der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt:
-jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften des Handelsrechts.
+jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften des Handelsrechts.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR12021965","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 245","id":"NOR12040491","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Befreiende Konzernabschlüsse und Konzernlageberichte**
-§ 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von zehn Millionen Schilling verfügen, das Verlangen stellen.
+§ 245. (1) Tochterunternehmen, die in Österreich ihren Sitz haben und in einen Konzernabschluß samt Konzernlagebericht einbezogen sind, der nach österreichischen oder diesen gleichwertigen ausländischen Vorschriften aufgestellt und geprüft worden ist, haben nur dann einen Teilkonzernabschluß aufzustellen, wenn dies spätestens sechs Monate vor Ablauf des Konzerngeschäftsjahres vom Aufsichtsrat oder von einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, verlangt wird; ist eine inländische Tochtergesellschaft nur in einen ausländischen Konzernabschluß einbezogen, so können Anteilsberechtigte, die über den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von anteiligen Betrag von 700 000 Euro verfügen, das Verlangen stellen.
 (2) Ist nach ausländischem Recht ein Zwischenabschluß im Sinne des § 252 Abs. 2 nicht aufzustellen, so ist dennoch der ausländische Konzernabschluß gleichwertig, wenn der Abschlußstichtag um höchstens drei Monate vor dem Stichtag des Konzernabschlusses liegt.
 (3) Bei Wegfall der Befreiung gemäß Abs. 1 gilt § 246 Abs. 2 sinngemäß.
 (4) Der Bundesminister für Justiz wird ermächtigt, durch Verordnung festzustellen, ob die in einem anderen Staat geltenden Vorschriften für die Konzernabschlüsse und Konzernlageberichte gleichwertig sind, welche Voraussetzungen im Ausland aufgestellte Konzernabschlüsse und Konzernlageberichte erfüllen müssen und wie die Befähigung von Abschlußprüfern beschaffen sein muß, damit der Konzernabschluß nach Abs. 1 gleichwertig ist. Erforderlichenfalls sind zusätzliche Angaben und Erläuterungen zum Konzernabschluß vorzuschreiben, um die Gleichwertigkeit dieser Konzernabschlüsse und Konzernlageberichte mit solchen nach diesem Gesetz herzustellen.
@@ -1767,7 +1767,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (6) Es ist jeweils der letzte Jahresabschluß des angeschlossenen (assoziierten) Unternehmens zu Grunde zu legen. Stellt das angeschlossene (assoziierte) Unternehmen einen Konzernabschluß auf, so ist von diesem und nicht vom Jahresabschluß des angeschlossenen (assoziierten) Unternehmens auszugehen.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR12038654","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 265","id":"NOR12040492","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ACHTER TITEL**
 **Konzernanhang**
@@ -1775,7 +1775,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 **und Verlustrechnung, Angaben zum Beteiligungsbesitz**
 § 265. (1) Im Konzernanhang sind die Konzernbilanz und die Konzern-Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage des Konzerns vermittelt wird. Insbesondere sind anzugeben:
 - 1. die auf die Posten der Konzernbilanz und der Konzern-Gewinn- und Verlustrechnung angewandten Bilanzierungs- und Bewertungsmethoden;
-- 2. die Grundlagen für die Umrechnung in Schilling, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
+- 2. die Grundlagen für die Umrechnung in Euro, sofern der Konzernabschluß Posten enthält, denen Beträge zugrunde liegen, die auf fremde Währung lauten oder ursprünglich auf fremde Währung lauteten;
 - 3. Änderungen der Bilanzierungs-, Bewertungs- und Zusammenfassungs(Konsolidierungs)methoden; diese sind zu begründen und ihr Einfluß auf die Vermögens-, Finanz- und Ertragslage des Konzerns ist gesondert darzustellen.
 (2) Im Konzernanhang sind ferner anzugeben:
 - 1. Name und Sitz der in den Konzernabschluß einbezogenen Unternehmen, der Anteil am Kapital der Tochterunternehmen, der dem Mutterunternehmen und den in den Konzernabschluß einbezogenen Tochterunternehmen gehört oder für Rechnung dieser Unternehmen von einer anderen Person gehalten wird, sowie der zur Einbeziehung in den Konzernabschluß verpflichtende Sachverhalt, sofern die Einbeziehung nicht auf einer der Kapitalbeteiligung entsprechenden Mehrheit der Stimmrechte beruht. Diese Angaben sind auch für Tochterunternehmen zu machen, die gemäß den §§ 248 ff. nicht einbezogen worden sind;
@@ -1786,7 +1786,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12038655","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 266","id":"NOR12040493","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Weitere Angaben**
 § 266. Im Konzernanhang sind ferner anzugeben:
@@ -1806,7 +1806,7 @@ die in lit. a bis c verlangten Angaben sind jeweils für jeden Posten der Verbin
   - a) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochter unternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt,sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluß angegeben worden sind;
   - b) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; lit. a ist entsprechend anzuwenden.
 Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterbleiben.
-- 8. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl und der Nennbetrag dieser Anteile sowie deren Anteil am Kapital anzugeben.
+- 8. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Anteile, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital anzugeben.
 
 ## § 267
 <!-- {"label":"§ 267","id":"NOR12021987","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1842,24 +1842,24 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (2) Der Abschlußprüfer des Konzernabschlusses hat auch die im Konzernabschluß zusammengefaßten Jahresabschlüsse daraufhin zu prüfen, ob sie den Grundsätzen ordnungsmäßiger Buchführung entsprechen und ob die für die Übernahme in den Konzernabschluß maßgeblichen Vorschriften beachtet worden sind. Dies gilt nicht für die Jahresabschlüsse, die auf Grund gesetzlicher Vorschriften nach diesem Abschnitt oder die ohne gesetzliche Verpflichtung nach den Grundsätzen dieses Abschnitts geprüft worden sind. Dies ist entsprechend auf die Jahresabschlüsse von den in den Konzernabschluß einbezogenen Tochterunternehmen mit Sitz im Ausland anzuwenden, wenn der Jahresabschluß in einer den Anforderungen dieses Abschnitts entsprechenden Weise geprüft worden ist und der Abschlußprüfer eine den Anforderungen des österreichischen Rechts gleichwertige Befähigung hat.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12039460","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 270","id":"NOR12040494","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Bestellung und Abberufung des Abschlußprüfers**
 § 270. (1) Der Abschlußprüfer des Jahresabschlusses wird von den Gesellschaftern gewählt; den Abschlußprüfer des Konzernabschlusses wählen die Gesellschafter des Mutterunternehmens. Wenn ein Aufsichtsrat besteht, so hat dieser einen Vorschlag für die Wahl des Abschlußprüfers zu erstatten. Die Aufsichtsratsmitglieder sind zur Teilnahme an der Hauptversammlung (Generalversammlung), die über die Bestellung des Abschlußprüfers zu entscheiden hat, einzuladen. Der Abschlußprüfer soll jeweils vor Ablauf des Geschäftsjahrs gewählt werden, auf das sich seine Prüfungstätigkeit erstreckt. Der Aufsichtsrat hat unverzüglich nach der Wahl den Prüfungsauftrag zu erteilen. Falls kein Aufsichtsrat besteht, erteilt den Prüfungsauftrag der Vorstand. Der Prüfungsauftrag kann nur widerrufen werden, wenn gemäß Abs. 3 ein anderer Prüfer bestellt worden ist.
 (2) Als Abschlußprüfer des Konzernabschlusses gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des in den Konzernabschluß einbezogenen Jahresabschlusses des Mutterunternehmens bestellt worden ist, wenn er die Voraussetzungen gemäß § 271 Abs. 1 erfüllt. Erfolgt die Einbeziehung auf Grund eines Zwischenabschlusses, so gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des letzten vor dem Konzernabschlußstichtag aufgestellten Jahresabschlusses des Mutterunternehmens bestellt worden ist.
-(3) Auf Antrag der gesetzlichen Vertreter, des Aufsichtsrats oder von Gesellschaftern, deren Anteile zusammen den zehnten Teil des Nennkapitals oder den Nennbetrag von zehn Millionen Schilling erreichen, hat der zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen nach Anhörung der Beteiligten und des gewählten Prüfers einen anderen Abschlußprüfer zu bestellen, wenn dies aus einem in der Person des gewählten Prüfers liegenden wichtigen Grund geboten erscheint, insbesondere wenn Besorgnis der Befangenheit besteht. Der Antrag ist binnen einem Monat seit dem Tage der Wahl des Abschlußprüfers zu stellen; Gesellschafter können den Antrag nur stellen, wenn sie gegen die Wahl des Abschlußprüfers bei der Beschlußfassung Widerspruch erklärt haben. Stellen Aktionäre den Antrag, so haben sie glaubhaft zu machen, daß sie seit mindestens drei Monaten vor dem Tage der Hauptversammlung Inhaber der Aktien sind. Zur Glaubhaftmachung genügt eine eidesstättige Erklärung vor einem Notar. Unterliegt die Gesellschaft einer staatlichen Aufsicht, so kann auch die Aufsichtsbehörde den Antrag stellen.
+(3) Auf Antrag der gesetzlichen Vertreter, des Aufsichtsrats oder von Gesellschaftern, deren Anteile zusammen den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen, hat der zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen nach Anhörung der Beteiligten und des gewählten Prüfers einen anderen Abschlußprüfer zu bestellen, wenn dies aus einem in der Person des gewählten Prüfers liegenden wichtigen Grund geboten erscheint, insbesondere wenn Besorgnis der Befangenheit besteht. Der Antrag ist binnen einem Monat seit dem Tage der Wahl des Abschlußprüfers zu stellen; Gesellschafter können den Antrag nur stellen, wenn sie gegen die Wahl des Abschlußprüfers bei der Beschlußfassung Widerspruch erklärt haben. Stellen Aktionäre den Antrag, so haben sie glaubhaft zu machen, daß sie seit mindestens drei Monaten vor dem Tage der Hauptversammlung Inhaber der Aktien sind. Zur Glaubhaftmachung genügt eine eidesstättige Erklärung vor einem Notar. Unterliegt die Gesellschaft einer staatlichen Aufsicht, so kann auch die Aufsichtsbehörde den Antrag stellen.
 (4) Ist der Abschlußprüfer bis zum Ablauf des Geschäftsjahrs nicht gewählt worden, so hat der für den Sitz des Mutterunternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen auf Antrag der gesetzlichen Vertreter, mindestens zweier Mitglieder des Aufsichtsrats oder eines Gesellschafters den Abschlußprüfer zu bestellen. Gleiches gilt, wenn ein gewählter Abschlußprüfer die Annahme des Prüfungsauftrags abgelehnt hat, weggefallen ist oder am rechtzeitigen Abschluß der Prüfung verhindert ist und ein anderer Abschlußprüfer nicht gewählt worden ist. Die gesetzlichen Vertreter sind verpflichtet, den Antrag zu stellen. Die Bestellung des Abschlußprüfers ist unanfechtbar.
 (5) Der vom Gericht bestellte Abschlußprüfer hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese Beträge bestimmt das Gericht unter Bedachtnahme auf die Honorarordnung (§ 17 Abs. 2 des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948).
 (6) Der Abschlußprüfer kann einen angenommenen Prüfungsauftrag nur aus wichtigem Grund kündigen. Als wichtiger Grund ist es nicht anzusehen, wenn Meinungsverschiedenheiten zwischen Gesellschaft und Abschlußprüfer bestehen. Die Kündigung bedarf der Schriftform und ist zu begründen. Der Abschlußprüfer hat über das Ergebnis seiner bisherigen Prüfung zu berichten. § 273 ist entsprechend anzuwenden.
 (7) Kündigt der Abschlußprüfer den Prüfungsauftrag gemäß Abs. 6, so ist ein Abschlußprüfer von den Gesellschaftern unverzüglich zu wählen. Der bisherige Abschlußprüfer hat seinen Bericht unverzüglich dem Vorstand und den Mitgliedern des Aufsichtsrats vorzulegen.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12038657","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 271","id":"NOR12040495","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Auswahl der Abschlußprüfer**
 § 271. (1) Als Abschlußprüfer des Jahresabschlusses von Aktiengesellschaften und des Konzernabschlusses dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften, für Gesellschaften mit beschränkter Haftung sowie für Konzernabschlüsse, in welche keine Aktiengesellschaften einbezogen sind, auch Beeidete Buchprüfer und Steuerberater oder Buchprüfungs- und Steuerberatungsgesellschaften gewählt oder bestellt werden.
 (2) Abschlußprüfer darf nicht sein, wer
-- 1. Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von einer Million Schilling erreichen;
+- 1. Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 70 000 Euro erreichen;
 - 2. gesetzlicher Vertreter oder Mitglied des Aufsichtsrats oder Arbeitnehmer der zu prüfenden Gesellschaft ist oder in den letzten drei Jahren vor seiner Bestellung war;
 - 3. gesetzlicher Vertreter oder Mitglied des Aufsichtsrats einer juristischen Person, Gesellschafter einer Personengesellschaft oder Inhaber eines Unternehmens ist, sofern die juristische Person, die Personengesellschaft oder das Einzelunternehmen mit der zu prüfenden Gesellschaft verbunden ist oder von dieser mindestens 20 von Hundert der Anteile besitzt;
 - 4. Arbeitnehmer eines Unternehmens ist, das mit der zu prüfenden Gesellschaft verbunden ist oder an dieser mindestens 20 von Hundert der Anteile besitzt, oder Arbeitnehmer einer natürlichen Person ist, die an der zu prüfenden Gesellschaft mindestens 20 von Hundert der Anteile besitzt;
@@ -1869,7 +1869,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 - 8. in den letzten fünf Jahren jeweils mindestens 30 von Hundert der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung der zu prüfenden Gesellschaft und von Unternehmen, an denen die zu prüfende Gesellschaft mindestens 20 von Hundert der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist.
 (3) Abschlußprüfer darf ferner nicht sein, wer seinen Beruf zusammen mit einer gemäß Abs. 2 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzungen der Z 1 oder Z 8 des Abs. 2 erfüllt.
 (4) Eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sowie Buchprüfungs- und Steuerberatungsgesellschaft darf nicht Abschlußprüfer sein, wenn
-- 1. sie Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von einer Million Schilling erreichen, oder mit dieser verbunden ist oder wenn ein mit ihr verbundenes Unternehmen an der zu prüfenden Gesellschaft mindestens 10 vom Hundert der Anteile besitzt oder mit dieser verbunden ist;
+- 1. sie Anteile an der zu prüfenden Gesellschaft besitzt, die den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 70 000 Euro erreichen, oder mit dieser verbunden ist oder wenn ein mit ihr verbundenes Unternehmen an der zu prüfenden Gesellschaft mindestens 10 vom Hundert der Anteile besitzt oder mit dieser verbunden ist;
 - 2. sie gemäß Abs. 2 Z 6 als Gesellschafter einer juristischen Person oder einer Personengesellschaft oder gemäß Abs. 2 Z 5,7 oder 8 nicht Abschlußprüfer sein darf;
 - 3. bei einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sowie Buchprüfungs- und Steuerberatungsgesellschaft, die juristische Person ist, ein gesetzlicher Vertreter oder ein Gesellschafter, der mindestens 20 von Hundert der den Gesellschaftern zustehenden Stimmrechte besitzt, oder bei anderen Wirtschaftsprüfungsgesellschaften oder Steuerberatungsgesellschaften ein Gesellschafter, der gemäß Abs. 2 Z 1 bis 4 nicht Abschlußprüfer sein darf;
 - 4. einer ihrer gesetzlichen Vertreter oder einer ihrer Gesellschafter gemäß Abs. 2 Z 5 oder 6 nicht Abschlußprüfer sein darf oder
@@ -1918,7 +1918,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12038659","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 277","id":"NOR12040496","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung,**
@@ -1926,7 +1926,7 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 **Offenlegung**
 § 277. (1) Die gesetzlichen Vertreter von Kapitalgesellschaften haben den Jahresabschluß und den Lagebericht nach seiner Behandlung in der Hauptversammlung (Generalversammlung), jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung beim Firmenbuchgericht des Sitzes der Kapitalgesellschaft einzureichen; innerhalb derselben Frist sind der Bericht des Aufsichtsrats, der Vorschlag über die Verwendung des Ergebnisses und der Beschluß über dessen Verwendung einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluß und der Lagebericht ohne die anderen Unterlagen eingereicht, so sind der Bericht und der Vorschlag nach ihrem Vorliegen, die Beschlüsse nach der Beschlußfassung und der Vermerk nach der Erteilung unverzüglich einzureichen. Wird der Jahresabschluß bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen.
 (2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
-(3) In der Veröffentlichung können alle Posten in vollen 1000 Schilling angegeben werden.
+(3) In der Veröffentlichung können alle Posten in vollen 100 Euro angegeben werden.
 (4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben zusammen mit den Einreichungen gemäß Abs. 1 und 2 die Merkmale bekanntzugeben, die für die Einordnung gemäß § 221 erforderlich sind. Der Bundesminister für Justiz kann hiefür durch Verordnung ein Formblatt festlegen.
 (5) Bei der Einreichung der Unterlagen gemäß Abs. 1 beim Firmenbuchgericht sind drei weitere Ausfertigungen des Jahresabschlusses anzuschließen. Das Firmenbuchgericht hat unverzüglich ein Stück des Jahresabschlusses der nach dem Sitz der Gesellschaft zuständigen Wirtschaftskammer sowie zwei Stück des Jahresabschlusses der Österreichischen Bundesarbeitskammer zu senden. Diese Bestimmung gilt nicht für die Jahresabschlüsse kleiner Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1).
 (6) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
@@ -5579,6 +5579,59 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (12) Sind bei der erstmaligen Anwendung des § 226 Abs. 1 HGB über die Darstellung der Entwicklung des Anlagevermögens die Anschaffungs- oder Herstellungskosten eines Vermögensgegenstands des Anlagevermögens nicht ohne unverhältnismäßige Kosten oder Verzögerungen feststellbar, so dürfen die Buchwerte dieser Vermögensgegenstände aus dem Jahresabschluß des vorhergehenden Geschäftsjahrs als ursprüngliche Anschaffungs- oder Herstellungskosten übernommen und fortgeführt werden. Der erste Satz darf entsprechend auf die Darstellung des Postens „Aufwendungen für das Ingangsetzen Erweitern und Umstellen eines Betriebes“ angewendet werden. Kapitalgesellschaften müssen die Anwendung des ersten und zweiten Satzes im Anhang angeben.
 (13) Der bisherige Wertansatz darf für die am Übergangsstichtag bestehenden Vermögensgegenstände und Schulden beibehalten werden.
 (14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
+
+## Art. 10 § 3
+<!-- {"label":"Art. 10 § 3","id":"NOR40161189","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Aktiengesellschaften**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 242, 244, 245, 270 und 271, dRGBl. S 219/1897)**
+§ 3. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Aktiengesellschaften gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+- 4. Werden bis 31. Dezember 2000 die Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge angepaßt oder die Nennbetragsaktien auf Stückaktien umgestellt und ergibt sich daraus eine Veränderung der gesetzlich zulässigen Zahl der Aufsichtsratsmitglieder, so kann die Zahl der Aufsichtsratsmitglieder bis längstens 31. Dezember 2001 beibehalten werden.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR40161194","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Aktiengesellschaften mit Nennbetragsaktien**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 242, 244, 245, 270 und 271, dRGBl. S 219/1897)**
+§ 4. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Aktiengesellschaften, deren Grundkapital in Nennbetragsaktien zerlegt ist, gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Die Satzung ist bis spätestens 31. Dezember 2002 an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen anzupassen. Nach Ablauf dieser Frist sind Eintragungen auf Grund von Anmeldungen in das Firmenbuch nur dann vom Gericht vorzunehmen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind bereits nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+
+## Art. 10 § 5
+<!-- {"label":"Art. 10 § 5","id":"NOR40161195","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 242, 244, 245, 270 und 271, dRGBl. S 219/1897)**
+§ 5. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Das Stammkapital und die Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Betrag lauten.
+- 2. Die in den §§ 6, 10, 29, 39, 45, 54, 58 und 89 GmbHG sowie die in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur Anpassung des Gesellschaftsvertrags an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Stammkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn der Gesellschaftsvertrag an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird (Art. I § 13 dieses Bundesgesetzes).
+
+## Art. 10 § 6
+<!-- {"label":"Art. 10 § 6","id":"NOR40161198","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 242, 244, 245, 270 und 271, dRGBl. S 219/1897)**
+§ 6. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Stammkapital und Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die §§ 6, 10, 39, 45, 54, 58 und 89 GmbHG sowie die §§ 242, 244, 245, 270 und 271 HGB in der Fassung dieses Bundesgesetzes sind mit der Maßgabe anzuwenden, daß die dort angeführten Beträge mit dem vom Rat der Europäischen Union gemäß Artikel 109 l Abs. 4 Satz 1 des EGVertrages unwiderruflich festgelegten Umrechnungskurs in Schilling umzurechnen sind.
+- 3. Eine Änderung des Gesellschaftsvertrags ist nach dem 31. Dezember 2001 nur dann in das Firmenbuch einzutragen, wenn die im Gesellschaftsvertrag enthaltenen, auf Schilling lautenden Beträge durch auf Euro lautende Beträge ersetzt wurden oder gleichzeitig ersetzt werden, wobei die Rückrechnung der Schilling-Beträge auf Euro-Beträge auf jenen Euro-Betrag, von dem nach Z 2 ausgegangen worden ist, erfolgt.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12160318","since":"1996-07-01"} -->

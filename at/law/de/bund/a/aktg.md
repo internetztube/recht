@@ -47,41 +47,42 @@ Die Aktiengesellschaft gilt als Handelsgesellschaft, auch wenn der Gegenstand de
 Als Sitz der Aktiengesellschaft ist der Ort, wo die Gesellschaft einen Betrieb hat, oder der Ort zu bestimmen, wo sich die Geschäftsleitung befindet oder die Verwaltung geführt wird. Von dieser Vorschrift darf aus wichtigem Grund abgewichen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12027252","since":"1966-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12040508","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§ 6. Grundkapital
-(1) Das Grundkapital wird in Aktien zerlegt.
-(2) Das Grundkapital und die Aktien müssen auf einen in der geltenden Währung bestimmten Nennbetrag lauten.
+**Grundkapital**
+§ 6. Das Grundkapital wird in Aktien zerlegt. Es hat auf einen in Euro bestimmten Nennbetrag zu lauten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12027253","since":"1966-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12040509","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§. 7. Mindestnennbetrag des Grundkapitals
-Der Mindestnennbetrag des Grundkapitals ist 1,000.000 S.
+**Mindestnennbetrag des Grundkapitals**
+§ 7. Der Mindestnennbetrag des Grundkapitals ist 70 000 Euro.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12027254","since":"1966-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12040510","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-§. 8. Nennbetrag der Aktien
-(1) Der Nennbetrag der Aktien hat auf 100, 500, 1000 oder ein Vielfaches von 1000 S zu lauten.
-(2) Aktien über einen anderen Nennbetrag sind nichtig. Für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
-(3) Die Aktien sind unteilbar.
-(4) Diese Vorschriften gelten auch für Anteilscheine, die den Aktionären vor der Ausgabe der Aktien erteilt werden (Zwischenscheine).
+**Art und Mindestbeträge der Aktien**
+§ 8. (1) Aktien können entweder als Nennbetragsaktien oder als Stückaktien begründet werden. Beide Aktienarten dürfen in der Gesellschaft nicht nebeneinander bestehen.
+(2) Nennbetragsaktien müssen auf mindestens einen Euro oder auf ein Vielfaches davon lauten. Der Anteil am Grundkapital bestimmt sich nach dem Verhältnis des Nennbetrags zum Grundkapital.
+(3) Stückaktien haben keinen Nennbetrag. Jede Stückaktie ist am Grundkapital in gleichem Umfang beteiligt. Der Anteil bestimmt sich nach der Zahl der ausgegebenen Aktien. Der auf eine einzelne Aktie entfallende anteilige Betrag des Grundkapitals muß mindestens einen Euro betragen.
+(4) Nennbetragsaktien über einen anderen Nennbetrag (Abs. 2) und Stückaktien über einen geringeren anteiligen Betrag (Abs. 3) sind nichtig. Für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
+(5) Die Aktien sind unteilbar.
+(6) Diese Vorschriften gelten auch für Anteilsscheine, die den Aktionären vor der Ausgabe der Aktien erteilt werden (Zwischenscheine).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12027255","since":"1966-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12040511","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 9. Ausgabebetrag der Aktien
-(1) Für einen geringeren Betrag als den Nennbetrag dürfen Aktien nicht ausgegeben werden.
+(1) Für einen geringeren Betrag als den Nennbetrag oder den auf die einzelne Stückaktie entfallenden anteiligen Betrag des Grundkapitals dürfen Aktien nicht ausgegeben werden.
 (2) Für einen höheren Betrag ist die Ausgabe zulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12038667","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12040512","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 10. Inhaber- und Namensaktien.
 Zwischenscheine
 (1) Die Aktien können auf den Inhaber oder auf Namen lauten.
-(2) Sie müssen auf Namen lauten, wenn sie vor der vollen Leistung des Nennbetrags oder des höheren Ausgabebetrags ausgegeben werden; der Betrag der Teilleistungen ist in der Aktie anzugeben.
+(2) Sie müssen auf Namen lauten, wenn sie vor der vollen Leistung des Ausgabebetrags ausgegeben werden; der Betrag der Teilleistungen ist in der Aktie anzugeben.
 (3) Die Satzung kann bestimmen, daß auf Verlangen eines Aktionärs seine Namensaktie in eine Inhaberaktie oder seine Inhaberaktie in eine Namensaktie umzuwandeln ist.
 (4) Zwischenscheine müssen auf Namen lauten.
 (5) Zwischenscheine auf den Inhaber sind nichtig. Für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
@@ -120,23 +121,23 @@ Zur Unterzeichnung von Aktien und Zwischenscheinen genügt eine vervielfältigte
 (2) Steht ein rechtlich selbständiges Unternehmen auf Grund von Beteiligungen oder sonst unmittelbar oder mittelbar unter dem beherrschenden Einfluß eines anderen Unternehmens, so gelten das herrschende und das abhängige Unternehmen zusammen als Konzern und einzeln als Konzernunternehmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12038668","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 16","id":"NOR12040513","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ZWEITER Teil**
 **Gründung der Gesellschaft**
 § 16. Feststellung der Satzung
 (1) Die Satzung muß durch notarielle Beurkundung festgestellt werden. Bevollmächtigte bedürfen einer öffentlich beglaubigten Vollmacht.
-(2) In der Urkunde sind die Namen der Gründer, der Nennbetrag, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der Aktien anzugeben, die jeder Beteiligte übernimmt.
+(2) In der Urkunde sind die Namen der Gründer, bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der Aktien anzugeben, die jeder Beteiligte übernimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12038669","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 17","id":"NOR12040514","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 17. Inhalt der Satzung
 Die Satzung muß bestimmen:
 - 1. die Firma und den Sitz der Gesellschaft;
 - 2. den Gegenstand des Unternehmens;
 - 3. die Höhe des Grundkapitals, weiters ob Inhaber- oder Namensaktien ausgestellt werden;
-- 4. die Nennbeträge der einzelnen Aktien und, wenn mehrere Gattungen bestehen, die Gattung der einzelnen Aktien;
+- 4. ob das Grundkapital in Nennbetragsaktien oder Stückaktien zerlegt ist, bei Nennbetragsaktien die Nennbeträge der einzelnen Aktien, bei Stückaktien deren Zahl und, wenn mehrere Gattungen bestehen, die Gattung der einzelnen Aktien;
 - 5. die Art der Zusammensetzung des Vorstands (Zahl der Vorstandsmitglieder);
 - 6. die Form der Veröffentlichungen der Gesellschaft.
 
@@ -155,12 +156,12 @@ Bestimmt das Gesetz oder die Satzung, daß eine Veröffentlichung der Gesellscha
 (3) Ohne diese Festsetzung sind solche Abkommen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Nach Eintragung der Gesellschaft in das Firmenbuch kann die Unwirksamkeit nicht durch Satzungsänderung geheilt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12038671","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 20","id":"NOR12040515","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 20. Sacheinlagen. Sachübernahmen
-(1) Sollen Aktionäre Einlagen machen, die nicht durch Einzahlung des Nennbetrags oder des höheren Ausgabebetrags der Aktien zu leisten sind (Sacheinlagen), oder soll die Gesellschaft vorhandene oder herzustellende Anlagen oder sonstige Vermögensgegenstände übernehmen (Sachübernahmen), so müssen in der Satzung festgesetzt werden der Gegenstand der Sacheinlage oder der Sachübernahme, die Person, von der die Gesellschaft den Gegenstand erwirbt, und der Nennbetrag der bei der Sacheinlage zu gewährenden Aktien oder die bei der Sachübernahme zu gewährende Vergütung.
+(1) Sollen Aktionäre Einlagen machen, die nicht durch Einzahlung des Ausgabebetrags der Aktien zu leisten sind (Sacheinlagen), oder soll die Gesellschaft vorhandene oder herzustellende Anlagen oder sonstige Vermögensgegenstände übernehmen (Sachübernahmen), so müssen in der Satzung festgesetzt werden der Gegenstand der Sacheinlage oder der Sachübernahme, die Person, von der die Gesellschaft den Gegenstand erwirbt, und bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl der bei der Sacheinlage zu gewährenden Aktien oder die bei der Sachübernahme zu gewährende Vergütung.
 (2) Sacheinlagen oder Sachübernahmen können nur Vermögensgegenstände sein, deren wirtschaftlicher Wert feststellbar ist. Verpflichtungen zu Dienstleistungen können nicht Sacheinlagen oder Sachübernahmen sein.
-(3) Ohne eine Festsetzung gemäß Abs. 1 sind Vereinbarungen über Sacheinlagen und Sachübernahmen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Ist die Gesellschaft eingetragen, so wird die Gültigkeit der Satzung durch diese Unwirksamkeit nicht berührt. Bei unwirksamer Vereinbarung einer Sacheinlage bleibt der Aktionär verpflichtet, den Nennbetrag oder den höheren Ausgabebetrag der Aktie einzuzahlen. Nach Eintragung der Gesellschaft in das Firmenbuch kann die Unwirksamkeit nicht durch Satzungsänderung geheilt werden.
+(3) Ohne eine Festsetzung gemäß Abs. 1 sind Vereinbarungen über Sacheinlagen und Sachübernahmen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Ist die Gesellschaft eingetragen, so wird die Gültigkeit der Satzung durch diese Unwirksamkeit nicht berührt. Bei unwirksamer Vereinbarung einer Sacheinlage bleibt der Aktionär verpflichtet, den Ausgabebetrag der Aktie einzuzahlen. Nach Eintragung der Gesellschaft in das Firmenbuch kann die Unwirksamkeit nicht durch Satzungsänderung geheilt werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12027267","since":"1966-01-01"} -->
@@ -169,10 +170,10 @@ Bestimmt das Gesetz oder die Satzung, daß eine Veröffentlichung der Gesellscha
 Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichtet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12027268","since":"1966-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12040516","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 22. Nachträgliche Aktienübernahme durch die Gründer
-Übernehmen die Gründer Aktien, die sie bei der Feststellung der Satzung noch nicht übernommen haben, so bedarf es notarieller Beurkundung. In der Urkunde sind der Nennbetrag, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der von jedem Beteiligten übernommenen Aktien anzugeben.
+Übernehmen die Gründer Aktien, die sie bei der Feststellung der Satzung noch nicht übernommen haben, so bedarf es notarieller Beurkundung. In der Urkunde sind bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl, der Ausgabebetrag und, wenn mehrere Gattungen bestehen, die Gattung der von jedem Beteiligten übernommenen Aktien anzugeben.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12027269","since":"1966-01-01"} -->
@@ -231,10 +232,10 @@ Allgemeines
 - 2. Vermögensgegenstände, die nach der Satzung als Sacheinlagen zu leisten sind, zur freien Verfügung des Vorstands stehen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12038674","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 28a","id":"NOR12040517","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Leistung der Einlagen**
-§ 28a. (1) Der eingeforderte Betrag muß mindestens ein Viertel des Nennbetrags und bei Ausgabe der Aktien für einen höheren als den Nennbetrag auch den Mehrbetrag umfassen.
+§ 28a. (1) Der eingeforderte Betrag muß mindestens ein Viertel des geringsten Ausgabebetrags und bei Ausgabe der Aktien für einen höheren als diesen auch den Mehrbetrag umfassen.
 (2) Sacheinlagen müssen sofort in vollem Umfang bewirkt werden. Der Wert muß den Ausgabebetrag der Aktien erreichen.
 
 ## § 29
@@ -252,13 +253,13 @@ Allgemeines
 (4) Die eingereichten Schriftstücke werden beim Gericht in Urschrift, Ausfertigung oder öffentlich beglaubigter Abschrift aufbewahrt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12038676","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 30","id":"NOR12040518","since":"1999-01-01"} -->
 
 § 30. Stufengründung
 (1) Übernehmen die Aktionäre, die die Satzung festgestellt haben, nicht alle Aktien, so sind die folgenden besonderen Vorschriften einzuhalten.
-(2) Vor Erstattung des Gründungsberichts sind die nicht übernommenen Aktien zu zeichnen. Die Zeichnung geschieht durch eine schriftliche Erklärung (Zeichnungsschein), aus der die Beteiligung des Zeichners nach der Zahl, dem Nennbetrag und, wenn mehrere Gattungen bestehen, der Gattung der Aktien hervorgehen muß. Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
+(2) Vor Erstattung des Gründungsberichts sind die nicht übernommenen Aktien zu zeichnen. Die Zeichnung geschieht durch eine schriftliche Erklärung (Zeichnungsschein), aus der die Beteiligung des Zeichners nach der Zahl, bei Nennbetragsaktien auch dem Nennbetrag und, wenn mehrere Gattungen bestehen, der Gattung der Aktien hervorgehen muß. Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 - 1. den Tag der Feststellung der Satzung;
-- 2. die im § 17 und in den §§ 19 und 20 vorgesehenen Festsetzungen und, wenn mehrere Gattungen bestehen, den Gesamtnennbetrag einer jeden Aktiengattung;
+- 2. die im § 17 und in den §§ 19 und 20 vorgesehenen Festsetzungen und, wenn mehrere Gattungen bestehen, den auf jede Aktiengattung entfallenden Betrag des Grundkapitals;
 - 3. den Namen, die Beschäftigung und den Wohnort der Gründer;
 - 4. den Ausgabebetrag der Aktien und den Betrag der festgesetzten Einzahlungen sowie den Umfang von Nebenverpflichtungen;
 - 5. den Zeitpunkt, in dem die Zeichnung unverbindlich wird, wenn nicht bis dahin die Errichtung der Gesellschaft beschlossen ist.
@@ -392,11 +393,11 @@ Für die Nachgründung gelten die §§ 39, 40, 42 bis 44 über die Ersatzansprü
 Für die Verbindlichkeiten der Aktiengesellschaft haftet den Gläubigern nur das Gesellschaftsvermögen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12038683","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 49","id":"NOR12040519","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 49. Hauptverpflichtung der Aktionäre
-(1) Die Verpflichtung der Aktionäre zur Leistung der Einlagen wird durch den Nennbetrag oder den höheren Ausgabebetrag der Aktien begrenzt.
-(2) Soweit nicht in der Satzung Sacheinlagen bedungen sind, haben die Aktionäre den Nennbetrag oder den höheren Ausgabebetrag der Aktien einzuzahlen.
+(1) Die Verpflichtung der Aktionäre zur Leistung der Einlagen wird durch den Ausgabebetrag der Aktien begrenzt.
+(2) Soweit nicht in der Satzung Sacheinlagen bedungen sind, haben die Aktionäre den Ausgabebetrag der Aktien einzuzahlen.
 (3) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag (§ 28 Abs. 2 Z 1 und § 28a Abs. 1) kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift auf ein Bankkonto im Inland oder Postscheckkonto der Gesellschaft oder des Vorstands zu seiner freien Verfügung eingezahlt werden. Forderungen des Vorstands aus diesen Einzahlungen gegen Kreditinstitute oder das Österreichische Postsparkassenamt gelten als Forderungen der Gesellschaft.
 
 ## § 50
@@ -421,10 +422,10 @@ Für die Verbindlichkeiten der Aktiengesellschaft haftet den Gläubigern nur das
 Den Aktionären dürfen die Einlagen nicht zurückgewährt werden; sie haben, solange die Gesellschaft besteht, nur Anspruch auf den Bilanzgewinn, der sich aus der Jahresbilanz ergibt, soweit er nicht nach Gesetz oder Satzung von der Verteilung ausgeschlossen ist. Als Rückgewähr von Einlagen gilt nicht die Zahlung des Erwerbspreises beim zulässigen Erwerb eigener Aktien (§§ 65, 66).
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12027299","since":"1966-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR12040520","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 53. Gewinnbeteiligung der Aktionäre
-(1) Die Anteile am Gewinn bestimmen sich nach dem Verhältnis der Aktiennennbeträge.
+(1) Die Anteile der Aktionäre am Gewinn bestimmen sich nach ihren Anteilen am Grundkapital.
 (2) Sind die Einlagen auf das Grundkapital nicht auf alle Aktien in demselben Verhältnis geleistet, so erhalten die Aktionäre aus dem verteilbaren Gewinn vorweg einen Betrag von vier vom Hundert der geleisteten Einlagen; reicht der Gewinn dazu nicht aus, so bestimmt sich der Betrag nach einem entsprechend niedrigeren Satz. Einlagen, die im Lauf des Geschäftsjahres geleistet wurden, werden nach dem Verhältnis der Zeit berücksichtigt, die seit der Leistung verstrichen ist.
 (3) Die Satzung kann eine andere Art der Gewinnverteilung bestimmen.
 
@@ -520,7 +521,7 @@ Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den
 Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12038689","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 65","id":"NOR12040521","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Erwerb eigener Aktien**
 § 65. (1) Die Gesellschaft darf eigene Aktien nur erwerben,
@@ -532,31 +533,31 @@ Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär 
 - 6. zur Entschädigung von Minderheitsaktionären, soweit dies gesetzlich vorgesehen ist;
 - 7. auf Grund eines Beschlusses der Hauptversammlung zur Einziehung nach den Vorschriften über die Herabsetzung des Grundkapitals;
 - 8. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten.
-(2) Der Gesamtnennbetrag der von der Gesellschaft gemäß Abs. 1 Z 1, 4, 5 und 8 erworbenen Aktien darf zusammen mit dem Betrag anderer eigener Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 6 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 6 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Nennbetrag oder der höhere Ausgabebetrag voll geleistet ist.
-(3) Im Fall des Abs. 1 Z 1 hat der Vorstand die nächste Hauptversammlung über die Gründe und den Zweck des Erwerbs, über die Zahl und den Nennbetrag der erworbenen Aktien, über deren Anteil am Grundkapital sowie über den Gegenwert der Aktien zu unterrichten.
+(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 5 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 6 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 6 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
+(3) Im Fall des Abs. 1 Z 1 hat der Vorstand die nächste Hauptversammlung über die Gründe und den Zweck des Erwerbs, über die Zahl der erworbenen Aktien, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien zu unterrichten.
 (4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1 oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1 oder 2 verstößt.
 (5) Aus eigenen Aktien stehen der Gesellschaft keine Rechte zu. Ein Tochterunternehmen (§ 228 Abs. 3 HGB) oder ein anderer, dem Aktien für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 228 Abs. 3 HGB) gehören, kann aus diesen Aktien das Stimmrecht und das Bezugsrecht nicht ausüben.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12038690","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 65a","id":"NOR12040522","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Veräußerung und Einziehung eigener Aktien**
 § 65a. (1) Hat die Gesellschaft eigene Aktien entgegen § 65 Abs. 1 oder 2 erworben, so müssen sie innerhalb eines Jahres nach ihrem Erwerb veräußert werden. Aktien, die die Gesellschaft nach § 65 Abs. 1 Z 4 erworben und nicht binnen eines Jahres an die Arbeitnehmer ausgegeben hat, müssen innerhalb eines weiteren Jahres veräußert werden.
-(2) Übersteigt der Gesamtnennbetrag der zulässigerweise erworbenen Aktien zehn von Hundert des Grundkapitals, so ist der übersteigende Anteil innerhalb von drei Jahren nach dem Erwerb zu veräußern.
+(2) Entfallen auf die zulässigerweise erworbenen Aktien mehr als zehn von Hundert des Grundkapitals, so ist der übersteigende Anteil innerhalb von drei Jahren nach dem Erwerb zu veräußern.
 (3) Sind eigene Aktien innerhalb der in Abs. 1 und 2 vorgesehenen Fristen nicht veräußert worden, so sind sie gemäß § 192 einzuziehen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR12038691","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 65b","id":"NOR12040523","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Inpfandnahme eigener Aktien**
-§ 65b. (1) Dem Erwerb eigener Aktien steht es gleich, wenn eigene Aktien als Pfand genommen werden. Jedoch darf ein Kreditinstitut im Rahmen des gewöhnlichen Betriebs eigene Aktien bis zu dem in § 65 Abs. 2 erster Satz bestimmten Gesamtnennbetrag als Pfand nehmen.
+§ 65b. (1) Dem Erwerb eigener Aktien steht es gleich, wenn eigene Aktien als Pfand genommen werden. Jedoch darf ein Kreditinstitut im Rahmen des gewöhnlichen Betriebs eigene Aktien bis zu dem in § 65 Abs. 2 erster Satz bestimmten Anteil am Grundkapital als Pfand nehmen.
 (2) Ein Verstoß gegen Abs. 1 macht die Verpfändung eigener Aktien nicht rechtsunwirksam. Das schuldrechtliche Geschäft über die Verpfändung ist rechtsunwirksam, soweit die Verpfändung gegen Abs. 1 verstößt.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12038692","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 66","id":"NOR12040524","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Erwerb eigener Aktien durch Dritte**
-§ 66. (1) Ein Tochterunternehmen (§ 228 Abs. 3 HGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Gesamtnennbetrags gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
+§ 66. (1) Ein Tochterunternehmen (§ 228 Abs. 3 HGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Anteils am Grundkapital gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
 (2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 HGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1 oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
 
 ## § 66a
@@ -693,7 +694,7 @@ Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß 
 Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist anzunehmen, daß ein Verlust in der Höhe des halben Grundkapitals besteht, so hat der Vorstand unverzüglich die Hauptversammlung einzuberufen und dieser davon Anzeige zu machen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12027329","since":"1966-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR12040525","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 84. Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder
 (1) Die Vorstandsmitglieder haben bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
@@ -702,7 +703,7 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 - 1. Einlagen an die Aktionäre zurückgewährt,
 - 2. den Aktionären Zinsen oder Gewinnanteile gezahlt,
 - 3. eigene Aktien der Gesellschaft oder einer anderen Gesellschaft gezeichnet, erworben, als Pfand genommen oder eingezogen werden,
-- 4. Aktien vor der vollen Leistung des Nennbetrags oder des höheren Ausgabebetrags ausgegeben werden,
+- 4. Aktien vor der vollen Leistung des Ausgabebetrags ausgegeben werden,
 - 5. Gesellschaftsvermögen verteilt wird,
 - 6. Zahlungen geleistet werden, nachdem die Zahlungsunfähigkeit der Gesellschaft eingetreten ist oder sich ihre Überschuldung ergeben hat; dies gilt nicht von Zahlungen, die auch nach diesem Zeitpunkt mit der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters vereinbar sind,
 - 7. Kredit gewährt wird,
@@ -718,7 +719,7 @@ Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist 
 Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12039577","since":"1998-07-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 86","id":"NOR12040526","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
@@ -727,9 +728,9 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 kann eine höhere Zahl festsetzen. Die Höchstzahl der
 Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem
 Grundkapital
-bis zu ........... 5,000.000 S .... sieben,
-von mehr als ..... 5,000.000 S .... zwölf,
-von mehr als .... 50,000.000 S .... zwanzig.
+bis zu ........... 350 000 Euro ... sieben,
+von mehr als ..... 350 000 Euro ... zwölf,
+von mehr als .... 3 500 000 Euro ... zwanzig.
 (2) Eine juristische Person oder eine Personengesellschaft (Offene Handelsgesellschaft, Kommanditgesellschaft) kann nicht Aufsichtsratsmitglied sein. Mitglied kann ferner nicht sein, wer bereits in zehn Aktiengesellschaften und Gesellschaften mit beschränkter Haftung Aufsichtsratsmitglied ist. Weiters kann nicht Vorsitzender oder Stellvertreter des Vorsitzenden sein, wer eine solche Position bereits in fünf Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung innehat. Sitze einer Person in mehreren Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines mit der Gesellschaft konzernmäßig verbundenen Wirtschaftsunternehmens oder eines Kreditinstituts, das mit der Gesellschaft in dauernder bankmäßiger Verbindung steht, zu wahren, werden nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat. Sitze, die dieselbe Person in den Aufsichtsräten von Aktiengesellschaften und von Gesellschaften mit beschränkter Haftung innehat, sind zusammenzurechnen.
 (3) Ein Vorstandsmitglied einer Gesellschaft, die der Kontrolle des Rechnungshofes unterliegt, kann nicht mehr als fünf Sitze in Aufsichtsräten von Unternehmen innehaben, die mit der Gesellschaft konzernmäßig verbunden sind.
 (4) Hat eine Person bereits so viel oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
@@ -974,10 +975,10 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (2) Für Wahlen kann die Satzung andere Bestimmungen treffen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12038695","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 114","id":"NOR12040527","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 114. Ausübung des Stimmrechts
-(1) Jede Aktie gewährt das Stimmrecht. Das Stimmrecht wird nach dem Verhältnis der Aktiennennbeträge ausgeübt. Für den Fall, daß ein Aktionär mehrere Aktien besitzt, kann die Satzung das Stimmrecht durch Festsetzung eines Höchstbetrages oder von Abstufungen beschränken.
+(1) Jede Aktie gewährt das Stimmrecht. Das Stimmrecht wird nach dem Verhältnis der Aktiennennbeträge, bei Stückaktien nach deren Zahl ausgeübt. Für den Fall, daß ein Aktionär mehrere Aktien besitzt, kann die Satzung das Stimmrecht durch Festsetzung eines Höchstbetrages oder von Abstufungen beschränken.
 (2) Das Stimmrecht beginnt mit der vollständigen Leistung der Einlage. Die Satzung kann bestimmen, daß das Stimmrecht beginnt, wenn auf die Aktie die gesetzliche oder höhere satzungsmäßige Mindesteinlage geleistet ist. In diesem Fall gewährt die Leistung der Mindesteinlage eine Stimme, bei höheren Einlagen richtet sich das Stimmenverhältnis nach der Höhe der geleisteten Einlagen. Bestimmt die Satzung nicht, daß das Stimmrecht vor der vollständigen Leistung der Einlage beginnt, und ist noch auf keine Aktie die volle Leistung der Einlage geleistet, so richtet sich das Stimmenverhältnis nach der Höhe der geleisteten Einlagen; dabei gewährt, wenn die Satzung nichts anderes bestimmt, die Leistung der gesetzlichen Mindesteinlage eine Stimme. Bruchteile von Stimmen werden in diesen Fällen nur berücksichtigt, soweit ihre Zusammenzählung für den stimmberechtigten Aktionär volle Stimmen ergibt. Die Satzung kann Bestimmungen nach diesem Absatz nicht für einzelne Aktiengattungen treffen.
 (3) Das Stimmrecht kann durch einen Bevollmächtigten ausgeübt werden. Für die Vollmacht ist die schriftliche Form erforderlich und genügend; die Vollmacht bleibt in der Verwahrung der Gesellschaft.
 (4) Kreditinstitute dürfen das Stimmrecht für Aktien, die ihnen nicht gehören, nur ausüben, wenn sie zur Ausübung des Stimmrechts schriftlich ermächtigt sind. Die Ermächtigung muß einem bestimmten Kreditinstitut erteilt werden. Sie muß bei der Ermächtigung vollständig ausgefüllt sein und darf nicht mit anderen Erklärungen verbunden werden. Sie kann nur für einen Zeitraum von längstens fünfzehn Monaten erteilt werden und ist jederzeit widerruflich.
@@ -986,13 +987,13 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (7) Im übrigen richten sich die Bedingungen und die Form der Ausübung des Stimmrechts nach der Satzung.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12027360","since":"1966-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR12040528","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Fünfter Unterabschnitt**
 **Vorzugsaktien ohne Stimmrecht**
 § 115. Wesen
 (1) Für Aktien, die mit einem nachzuzahlenden Vorzug bei der Verteilung des Gewinnes ausgestattet sind, kann das Stimmrecht ausgeschlossen werden (Vorzugsaktien ohne Stimmrecht).
-(2) Vorzugsaktien ohne Stimmrecht dürfen nur bis zu einem Gesamtnennbetrag in der Höhe des halben Gesamtnennbetrags der anderen Aktien ausgegeben werden.
+(2) Vorzugsaktien ohne Stimmrecht dürfen nur bis zu einem Drittel des Grundkapitals ausgegeben werden.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12027361","since":"1966-01-01"} -->
@@ -1144,24 +1145,24 @@ Ein Beschluß, der Aktionären Nebenverpflichtungen (§ 50) auferlegt, bedarf zu
 (3) Die Änderung hat keine Wirkung, bevor sie in das Firmenbuch des Sitzes der Gesellschaft eingetragen worden ist.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12027394","since":"1966-01-01"} -->
+<!-- {"label":"§ 149","id":"NOR12040529","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ZWEITER ABSCHNITT**
 **Maßnahmen der Kapitalbeschaffung**
 **Erster Unterabschnitt**
 **Kapitalerhöhung**
 § 149. Voraussetzungen
-(1) Eine Erhöhung des Grundkapitals durch Ausgabe neuer Aktien kann nur mit einer Mehrheit beschlossen werden, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine andere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
+(1) Eine Erhöhung des Grundkapitals durch Ausgabe neuer Aktien kann nur mit einer Mehrheit beschlossen werden, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine andere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen. Bei Gesellschaften mit Stückaktien muß sich die Gesamtzahl der Aktien im Verhältnis des Erhöhungsbetrags zum bisherigen Grundkapital vergrößern.
 (2) Sind mehrere Gattungen von Aktien (§ 11) vorhanden, so bedarf der Beschluß der Hauptversammlung zu seiner Wirksamkeit eines in gesonderter Abstimmung gefaßten Beschlusses der Aktionäre jeder Gattung; für diesen gilt Abs. 1. Der Beschluß kann nur gefaßt werden, wenn die gesonderte Abstimmung ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
-(3) Sollen die neuen Aktien für einen höheren Betrag als den Nennbetrag ausgegeben werden, so ist der Mindestbetrag, unter dem sie nicht ausgegeben werden sollen, im Beschluß über die Erhöhung des Grundkapitals festzusetzen.
+(3) Sollen die neuen Aktien für einen höheren Betrag als den geringsten Ausgabebetrag ausgegeben werden, so ist der Mindestbetrag, unter dem sie nicht ausgegeben werden sollen, im Beschluß über die Erhöhung des Grundkapitals festzusetzen.
 (4) Das Grundkapital darf nicht erhöht werden, solange noch ausstehende Einlagen auf das bisherige Grundkapital geleistet werden können. Für Versicherungsgesellschaften kann die Satzung etwas anderes bestimmen. Stehen Einlagen in verhältnismäßig unerheblichem Umfang aus, so hindert dies die Erhöhung des Grundkapitals nicht.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12038701","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 150","id":"NOR12040530","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 150. Kapitalerhöhung mit Sacheinlagen
-(1) Wird eine Sacheinlage (§ 20 Abs. 2) gemacht, so müssen ihr Gegenstand, die Person, von der die Gesellschaft den Gegenstand erwirbt, sowie der Nennbetrag und der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien im Beschluß über die Erhöhung des Grundkapitals festgesetzt werden. Der Beschluß kann nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
-(2) Ohne diese Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Ist die Durchführung der Erhöhung des Grundkapitals eingetragen, so wird ihre Gültigkeit durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Nennbetrag oder den höheren Ausgabebetrag der Aktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Durchführung der Erhöhung des Grundkapitals in das Firmenbuch eingetragen worden ist.
+(1) Wird eine Sacheinlage (§ 20 Abs. 2) gemacht, so müssen ihr Gegenstand, die Person, von der die Gesellschaft den Gegenstand erwirbt, sowie bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl und der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien im Beschluß über die Erhöhung des Grundkapitals festgesetzt werden. Der Beschluß kann nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
+(2) Ohne diese Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Ist die Durchführung der Erhöhung des Grundkapitals eingetragen, so wird ihre Gültigkeit durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Ausgabebetrag der Aktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Durchführung der Erhöhung des Grundkapitals in das Firmenbuch eingetragen worden ist.
 (3) Bei Kapitalerhöhungen mit Sacheinlagen hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß.
 
 ## § 151
@@ -1173,13 +1174,14 @@ Ein Beschluß, der Aktionären Nebenverpflichtungen (§ 50) auferlegt, bedarf zu
 (3) Das Gericht hat die Eintragung abzulehnen, wenn die Prüfer erklären oder wenn es offensichtlich ist, daß der Wert der Sacheinlagen nicht unwesentlich hinter dem Ausgabebetrag der dafür zu gewährenden Aktien zurückbleibt. Das Gericht hat den Beteiligten vorher Gelegenheit zu geben, den Beanstandungen abzuhelfen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12027397","since":"1966-01-01"} -->
+<!-- {"label":"§ 152","id":"NOR12040531","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 152. Zeichnung der neuen Aktien
-(1) Die Zeichnung der neuen Aktien geschieht durch schriftliche Erklärung (Zeichnungsschein), aus der die Beteiligung nach der Zahl, dem Nennbetrag und, wenn mehrere Gattungen ausgegeben werden, der Gattung der Aktien hervorgehen muß. Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
+(1) Die Zeichnung der neuen Aktien geschieht durch schriftliche Erklärung (Zeichnungsschein), aus der die Beteiligung nach der Zahl und bei Nennbetragsaktien dem Nennbetrag sowie, wenn mehrere Gattungen ausgegeben werden, der Gattung der Aktien hervorgehen muß.
+Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 - 1. den Tag, an dem die Erhöhung des Grundkapitals beschlossen ist;
 - 2. den Ausgabebetrag der Aktien, den Betrag der festgesetzten Einzahlungen sowie den Umfang von Nebenverpflichtungen;
-- 3. die im Fall der Kapitalerhöhung mit Sacheinlagen vorgesehenen Festsetzungen und, wenn mehrere Gattungen ausgegeben werden, den Gesamtnennbetrag einer jeden Aktiengattung;
+- 3. die im Fall der Kapitalerhöhung mit Sacheinlagen vorgesehenen Festsetzungen und, wenn mehrere Gattungen ausgegeben werden, den auf jede Aktiengattung entfallenden Betrag des Grundkapitals;
 - 4. den Zeitpunkt, an dem die Zeichnung unverbindlich wird, wenn nicht bis dahin die Durchführung der Erhöhung des Grundkapitals eingetragen worden ist.
 (2) Zeichnungsscheine, die diese Angaben nicht vollständig oder die außer dem Vorbehalt im Abs. 1 Z 4 Beschränkungen der Verpflichtung des Zeichners enthalten, sind nichtig.
 (3) Ist die Durchführung der Erhöhung des Grundkapitals eingetragen, so kann sich der Zeichner auf die Nichtigkeit oder Unverbindlichkeit des Zeichnungsscheins nicht berufen, wenn er auf Grund des Zeichnungsscheins als Aktionär Rechte ausgeübt oder Verpflichtungen erfüllt hat.
@@ -1236,14 +1238,14 @@ Mit der Eintragung der Durchführung der Erhöhung des Grundkapitals ist das Gru
 Die neuen Anteilscheine können vor Eintragung der Durchführung der Erhöhung des Grundkapitals nicht übertragen, neue Aktien und Zwischenscheine können vorher nicht ausgegeben werden. Die vorher ausgegebenen neuen Aktien und Zwischenscheine sind nichtig; für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12027404","since":"1966-01-01"} -->
+<!-- {"label":"§ 159","id":"NOR12040532","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 Zweiter Unterabschnitt
 **Bedingte Kapitalerhöhung**
 § 159. Voraussetzungen
 (1) Die Hauptversammlung kann eine Erhöhung des Grundkapitals beschließen, die nur so weit durchgeführt werden soll, als von einem unentziehbaren Umtausch- oder Bezugsrecht Gebrauch gemacht wird, das die Gesellschaft auf die neuen Aktien (Bezugsaktien) einräumt (bedingte Kapitalerhöhung).
 (2) Die bedingte Kapitalerhöhung darf nur zum Zweck der Gewährung von Umtausch- oder Bezugsrechten an Gläubiger von Wandelschuldverschreibungen oder zur Vorbereitung des Zusammenschlusses mehrerer Unternehmungen beschlossen werden.
-(3) Der Nennbetrag des bedingten Kapitals darf nicht höher sein als die Hälfte des zur Zeit des Beschlusses über die bedingte Kapitalerhöhung vorhandenen Grundkapitals.
+(3) Der Nennbetrag des bedingten Kapitals darf nicht höher sein als die Hälfte des zur Zeit des Beschlusses über die bedingte Kapitalerhöhung vorhandenen Grundkapitals. Bei Gesellschaften mit Stückaktien muß sich die Gesamtzahl der Aktien im Verhältnis des Erhöhungsbetrags zum bisherigen Grundkapital vergrößern.
 (4) Ein dem Beschluß über die bedingte Kapitalerhöhung entgegenstehender Beschluß der Hauptversammlung ist nichtig.
 (5) Die folgenden Vorschriften über das Bezugsrecht gelten sinngemäß für das Umtauschrecht.
 
@@ -1258,11 +1260,11 @@ Zweiter Unterabschnitt
 - 3. der Ausgabebetrag oder die Grundlagen, wonach dieser Betrag errechnet wird.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12038706","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 161","id":"NOR12040533","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 161. Bedingte Kapitalerhöhung mit Sacheinlagen
-(1) Wird eine Sacheinlage (§ 20 Abs. 2) gemacht, so müssen ihr Gegenstand, die Person, von der die Gesellschaft den Gegenstand erwirbt sowie der Nennbetrag und der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien im Beschluß über die Erhöhung des Grundkapitals festgesetzt werden. Als Sacheinlage gilt nicht die Hingabe von Schuldverschreibungen im Umtausch gegen Bezugsaktien. Der Beschluß kann nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
-(2) Ohne diese Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Sind die Bezugsaktien ausgegeben, so wird die Gültigkeit der bedingten Kapitalerhöhung durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Nennbetrag oder den höheren Ausgabebetrag der Bezugsaktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Bezugsaktien ausgegeben worden sind.
+(1) Wird eine Sacheinlage (§ 20 Abs. 2) gemacht, so müssen ihr Gegenstand, die Person, von der die Gesellschaft den Gegenstand erwirbt sowie bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl und jeweils der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien im Beschluß über die Erhöhung des Grundkapitals festgesetzt werden. Als Sacheinlage gilt nicht die Hingabe von Schuldverschreibungen im Umtausch gegen Bezugsaktien. Der Beschluß kann nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
+(2) Ohne diese Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Sind die Bezugsaktien ausgegeben, so wird die Gültigkeit der bedingten Kapitalerhöhung durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Ausgabebetrag der Bezugsaktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Bezugsaktien ausgegeben worden sind.
 (3) Bei Kapitalerhöhungen mit Sacheinlagen hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5 sowie §§ 26, 27, 42 und 44 gelten sinngemäß.
 
 ## § 162
@@ -1290,20 +1292,20 @@ Zweiter Unterabschnitt
 Die Bezugsaktien dürfen nicht vor Eintragung des Beschlusses über die bedingte Kapitalerhöhung ausgegeben werden. Ein Anspruch des Bezugsberechtigten entsteht vor diesem Zeitpunkt nicht. Die vorher ausgegebenen Bezugsaktien sind nichtig; für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12027410","since":"1966-01-01"} -->
+<!-- {"label":"§ 165","id":"NOR12040534","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 165. Bezugserklärung
-(1) Das Bezugsrecht wird durch schriftliche Erklärung ausgeübt. Die Erklärung (Bezugserklärung) ist doppelt auszustellen; sie hat die Beteiligung nach der Zahl, dem Nennbetrag und, wenn mehrere Gattungen ausgegeben werden, der Gattung der Aktien sowie die Feststellungen nach § 160 Abs. 2, § 161 und den Tag anzugeben, an dem der Beschluß über die bedingte Kapitalerhöhung gefaßt ist.
+(1) Das Bezugsrecht wird durch schriftliche Erklärung ausgeübt. Die Erklärung (Bezugserklärung) ist doppelt auszustellen; sie hat die Beteiligung nach der Zahl und bei Nennbetragsaktien auch dem Nennbetrag und, wenn mehrere Gattungen ausgegeben werden, der Gattung der Aktien sowie die Feststellungen nach § 160 Abs. 2, § 161 und den Tag anzugeben, an dem der Beschluß über die bedingte Kapitalerhöhung gefaßt ist.
 (2) Die Bezugserklärung hat die gleiche Wirkung wie die Abgabe einer Zeichnungserklärung. Bezugserklärungen, deren Inhalt nicht dem Abs. 1 entspricht oder die Beschränkungen der Verpflichtung des Erklärenden enthalten, sind nichtig.
 (3) Werden Bezugsaktien ungeachtet der Nichtigkeit einer Bezugserklärung ausgegeben, so kann sich der Erklärende auf die Nichtigkeit nicht berufen, wenn er auf Grund der Bezugserklärung als Aktionär Rechte ausgeübt oder Verpflichtungen erfüllt hat.
 (4) Jede nicht in der Bezugserklärung enthaltene Beschränkung ist der Gesellschaft gegenüber unwirksam.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12038709","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 166","id":"NOR12040535","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 166. Ausgabe der Bezugsaktien
 (1) Der Vorstand darf die Bezugsaktien nur in Erfüllung des im Beschluß über die bedingte Kapitalerhöhung festgesetzten Zwecks und nicht vor der vollen Leistung des Gegenwerts ausgeben, der sich aus dem Beschluß ergibt.
-(2) Die Ausgabe gegen Wandelschuldverschreibungen darf nur geschehen, wenn der Unterschied zwischen dem Ausgabebetrag der zum Umtausch eingereichten Schuldverschreibungen und dem höheren Nennbetrag der für sie zu gewährenden Bezugsaktien gedeckt ist aus dem Bilanzgewinn, einer freien Rücklage oder durch Zuzahlung des Umtauschberechtigten. Dies gilt nicht, wenn der Gesamtbetrag, zu dem die Schuldverschreibungen ausgegeben sind, den Gesamtnennbetrag der Bezugsaktien erreicht oder übersteigt.
+(2) Die Ausgabe gegen Wandelschuldverschreibungen darf nur geschehen, wenn der Unterschied zwischen dem Ausgabebetrag der zum Umtausch eingereichten Schuldverschreibungen und dem höheren geringsten Ausgabebetrag der für sie zu gewährenden Bezugsaktien gedeckt ist aus dem Bilanzgewinn, einer freien Rücklage oder durch Zuzahlung des Umtauschberechtigten. Dies gilt nicht, wenn der Gesamtbetrag, zu dem die Schuldverschreibungen ausgegeben sind, den geringsten Ausgabebetrag der Bezugsaktien insgesamt erreicht oder übersteigt.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12027412","since":"1966-01-01"} -->
@@ -1321,14 +1323,14 @@ Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 (4) Die eingereichten Schriftstücke werden beim Gericht in Urschrift, Ausfertigung oder öffentlich beglaubigter Abschrift aufbewahrt.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12027414","since":"1966-01-01"} -->
+<!-- {"label":"§ 169","id":"NOR12040536","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Dritter Unterabschnitt**
 **Genehmigtes Kapital**
 § 169. Voraussetzungen
 (1) Die Satzung kann den Vorstand für höchstens fünf Jahre nach Eintragung der Gesellschaft ermächtigen, das Grundkapital bis zu einem bestimmten Nennbetrag durch Ausgabe neuer Aktien gegen Einlagen zu erhöhen (genehmigtes Kapital).
 (2) Die Ermächtigung kann auch durch Satzungsänderung für höchstens fünf Jahre nach Eintragung der Satzungsänderung erteilt werden. Der Beschluß der Hauptversammlung bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen. § 149 Abs. 2 gilt sinngemäß.
-(3) Der Nennbetrag des genehmigten Kapitals darf nicht höher sein als die Hälfte des zur Zeit der Ermächtigung vorhandenen Grundkapitals. Die neuen Aktien dürfen nur mit Zustimmung des Aufsichtsrats ausgegeben werden.
+(3) Der Nennbetrag des genehmigten Kapitals darf nicht höher sein als die Hälfte des zur Zeit der Ermächtigung vorhandenen Grundkapitals. Die neuen Aktien dürfen nur mit Zustimmung des Aufsichtsrats ausgegeben werden. Bei Gesellschaften mit Stückaktien muß sich die Gesamtzahl der Aktien im Verhältnis des Erhöhungsbetrags zum bisherigen Grundkapital vergrößern.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12038710","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1346,13 +1348,13 @@ Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 (2) Sind Vorzugsaktien ohne Stimmrecht vorhanden, so können Aktien mit vorhergehenden oder gleichstehenden Rechten nur ausgegeben werden, wenn die Ermächtigung dies vorsieht.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12038712","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 172","id":"NOR12040537","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 172. Ausgabe gegen Sacheinlagen
 (1) Gegen Sacheinlagen (§ 20 Abs. 2) dürfen Aktien nur ausgegeben werden, wenn die Ermächtigung dies vorsieht.
-(2) Der Gegenstand der Sacheinlage, die Person, von der die Gesellschaft den Gegenstand erwirbt, sowie der Nennbetrag und der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien sind, wenn sie nicht in der Ermächtigung festgesetzt sind, vom Vorstand festzusetzen und in den Zeichnungsschein aufzunehmen. Der Vorstand darf die Entscheidung nur mit Zustimmung des Aufsichtsrats treffen.
+(2) Der Gegenstand der Sacheinlage, die Person, von der die Gesellschaft den Gegenstand erwirbt, sowie bei Nennbetragsaktien der Nennbetrag, bei Stückaktien die Zahl und jeweils der Ausgabebetrag der bei der Sacheinlage zu gewährenden Aktien sind, wenn sie nicht in der Ermächtigung festgesetzt sind, vom Vorstand festzusetzen und in den Zeichnungsschein aufzunehmen. Der Vorstand darf die Entscheidung nur mit Zustimmung des Aufsichtsrats treffen.
 (3) Bei Kapitalerhöhungen mit Sacheinlagen hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß. Das Gericht hat die Eintragung abzulehnen, wenn die Prüfer erklären oder wenn es offensichtlich ist, daß der Wert der Sacheinlagen nicht unwesentlich hinter dem Ausgabebetrag der dafür zu gewährenden Aktien zurückbleibt. Das Gericht hat den Beteiligten vorher Gelegenheit zu geben, den Beanstandungen abzuhelfen.
-(4) Ohne die vorgeschriebene Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Gleiches gilt, wenn die Festsetzung des Vorstands nicht in den Zeichnungsschein aufgenommen ist. Ist die Durchführung der Erhöhung des Grundkapitals eingetragen, so wird ihre Gültigkeit durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Nennbetrag oder den höheren Ausgabebetrag der Aktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Durchführung der Erhöhung des Grundkapitals in das Firmenbuch eingetragen worden ist.
+(4) Ohne die vorgeschriebene Festsetzung sind Vereinbarungen über Sacheinlagen und die Rechtshandlungen zu ihrer Ausführung der Gesellschaft gegenüber unwirksam. Gleiches gilt, wenn die Festsetzung des Vorstands nicht in den Zeichnungsschein aufgenommen ist. Ist die Durchführung der Erhöhung des Grundkapitals eingetragen, so wird ihre Gültigkeit durch diese Unwirksamkeit nicht berührt. Der Aktionär bleibt verpflichtet, den Ausgabebetrag der Aktien einzuzahlen. Die Unwirksamkeit kann durch Satzungsänderung nicht geheilt werden, nachdem die Durchführung der Erhöhung des Grundkapitals in das Firmenbuch eingetragen worden ist.
 
 ## § 173
 <!-- {"label":"§ 173","id":"NOR12038713","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1371,7 +1373,7 @@ Sind vor Eintragung der Gesellschaft Vereinbarungen getroffen worden, wonach auf
 (4) Auf Wandelschuldverschreibungen, Gewinnschuldverschreibungen und Genußrechte haben die Aktionäre ein Bezugsrecht; § 153 gilt sinngemäß.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12027420","since":"1966-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR12040538","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **DRITTER ABSCHNITT**
 **Maßnahmen der Kapitalherabsetzung**
@@ -1381,9 +1383,7 @@ Sind vor Eintragung der Gesellschaft Vereinbarungen getroffen worden, wonach auf
 (1) Eine Herabsetzung des Grundkapitals kann nur mit einer Mehrheit beschlossen werden, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
 (2) Sind mehrer Gattungen von Aktien (§ 11) vorhanden, so bedarf der Beschluß der Hauptversammlung zu seiner Wirksamkeit eines in gesonderter Abstimmung gefaßten Beschlusses der Aktionäre jeder Gattung; für diesen gilt Abs. 1. Der Beschluß kann nur gefaßt werden, wenn die gesonderte Abstimmung ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist.
 (3) In dem Beschluß ist festzusetzen, zu welchem Zweck die Herabsetzung stattfindet, namentlich ob Teile des Grundkapitals zurückgezahlt werden sollen.
-(4) Das Grundkapital kann herabgesetzt werden:
-- 1. durch Herabsetzung des Nennbetrags der Aktien,
-- 2. durch Zusammenlegung der Aktien; diese ist nur zulässig, soweit der Mindestnennbetrag für Aktien nicht eingehalten werden kann. Der Beschluß muß die Art der Herabsetzung angeben.
+(4) Die Herabsetzung des Grundkapitals erfordert bei Gesellschaften mit Nennbetragsaktien die Herabsetzung des Nennbetrags der Aktien. Soweit der auf die einzelne Aktie entfallende anteilige Betrag des herabgesetzten Grundkapitals den Mindestbetrag nach § 8 Abs. 2 oder Abs. 3 unterschreiten würde, erfolgt die Herabsetzung durch Zusammenlegung der Aktien. Der Beschluß muß die Art der Herabsetzung angeben.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12027421","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1496,25 +1496,25 @@ Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetz
 Die Veröffentlichung des Jahresabschlusses nach § 277 HGB darf im Fall des § 188 erst nach Eintragung des Beschlusses über die Kapitalherabsetzung, im Fall des § 189 erst ergehen, nachdem die Beschlüsse über die Kapitalherabsetzung und Kapitalerhöhung und die Durchführung der Kapitalerhöhung eingetragen worden sind.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12038716","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 192","id":"NOR12040539","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Dritter Unterabschnitt**
 **Kapitalherabsetzung durch Einziehung von Aktien**
 § 192. Voraussetzungen
 (1) Aktien können zwangsweise oder nach Erwerb durch die Gesellschaft eingezogen werden. Eine Zwangseinziehung ist nur zulässig, wenn sie in der ursprünglichen Satzung oder durch eine Satzungsänderung vor Übernahme oder Zeichnung der Aktien angeordnet oder gestattet war.
 (2) Bei der Einziehung sind die Vorschriften über die ordentliche Kapitalherabsetzung zu befolgen. In der Satzung oder in dem Beschluß der Hauptversammlung sind die Voraussetzungen für eine Zwangseinziehung und die Einzelheiten ihrer Durchführung festzulegen. Für die Zahlung des Entgelts, das Aktionären bei einer Zwangseinziehung oder bei einem Erwerb von Aktien zum Zweck der Einziehung gewährt wird, und für die Befreiung dieser Aktionäre von der Verpflichtung zur Leistung von Einlagen gilt § 178 Abs. 2 sinngemäß.
-(3) Die Vorschriften über die ordentliche Kapitalherabsetzung brauchen nicht befolgt werden, wenn Aktien, auf die der Nennbetrag oder der höhere Ausgabebetrag voll geleistet ist,
+(3) Die Vorschriften über die ordentliche Kapitalherabsetzung brauchen nicht befolgt werden, wenn Aktien, auf die der Ausgabebetrag voll geleistet ist,
 - 1. der Gesellschaft unentgeltlich zur Verfügung gestellt oder
 - 2. zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinns oder einer freien Rücklage eingezogen werden.
 (4) Auch in den Fällen des Abs. 3 Z 1 und 2 kann die Kapitalherabsetzung durch Einziehung nur von der Hauptversammlung beschlossen werden. Für den Beschluß genügt die einfache Stimmenmehrheit; die Satzung kann diese Mehrheit durch eine größere ersetzen und noch andere Erfordernisse aufstellen. Im Beschluß ist der Zweck der Kapitalherabsetzung festzusetzen. Der Vorstand und der Vorsitzende des Aufsichtsrats oder dessen Stellvertreter haben den Beschluß zur Eintragung in das Firmenbuch anzumelden.
-(5) In den Fällen des Abs. 3 Z 1 und 2 ist in die gebundenen Rücklagen ein Betrag einzustellen, der dem Gesamtnennbetrag der eingezogenen Aktien gleichkommt.
+(5) In den Fällen des Abs. 3 Z 1 und 2 ist in die gebundenen Rücklagen ein Betrag einzustellen, der dem auf die eingezogenen Aktien entfallenden Betrag entspricht.
 (6) Soweit es sich um eine durch die Satzung angeordnete Zwangseinziehung handelt, bedarf es eines Beschlusses der Hauptversammlung nicht. In diesem Fall tritt für die Anwendung der Vorschriften über die ordentliche Kapitalherabsetzung an die Stelle des Hauptversammlungsbeschlusses die Entscheidung des Vorstands über die Einziehung.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12027438","since":"1966-01-01"} -->
+<!-- {"label":"§ 193","id":"NOR12040540","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 193. Wirksamwerden der Einziehung
-Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der Einziehung ist das Grundkapital um den Gesamtnennbetrag der eingezogenen Aktien herabgesetzt. Handelt es sich um eine durch die Satzung angeordnete Zwangseinziehung, so ist, wenn die Hauptversammlung nicht über die Kapitalherabsetzung beschließt, das Grundkapital mit der Zwangseinziehung herabgesetzt. Zur Einziehung bedarf es einer auf Vernichtung der Rechte aus bestimmten Aktien gerichteten Handlung der Gesellschaft.
+Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der Einziehung ist das Grundkapital um den auf die eingezogenen Aktien entfallenden Betrag herabgesetzt. Handelt es sich um eine durch die Satzung angeordnete Zwangseinziehung, so ist, wenn die Hauptversammlung nicht über die Kapitalherabsetzung beschließt, das Grundkapital mit der Zwangseinziehung herabgesetzt. Zur Einziehung bedarf es einer auf Vernichtung der Rechte aus bestimmten Aktien gerichteten Handlung der Gesellschaft.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR12027439","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1680,22 +1680,22 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 (5) Prokuristen können nicht bestellt werden. Bestehende Prokuren erlöschen und gelten als Handlungsvollmachten. Das Erlöschen der Prokuren ist zum Firmenbuch anzumelden.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12038718","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 211","id":"NOR12040541","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 211. Eröffnungsbilanz, Jahresabschluß und Lagebericht
 (1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Lagebericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
 (2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 125 Abs. 1, 3 bis 6 und § 127 dieses Bundesgesetzes und die §§ 222, 236, 237, 277 und 281 HGB.
-(3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des HGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals oder den Nennbetrag von fünf Millionen Schilling erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 HGB sinngemäß.
+(3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des HGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals oder den anteiligen Betrag von 350 000 Euro erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 HGB sinngemäß.
 (4) Die Vorschriften des Handelsgesetzbuches über die Handelsbücher sind anzuwenden.
 (5) Die Vorschriften für den Jahresabschluß gelten sinngemäß für die Eröffnungsbilanz.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12027457","since":"1966-01-01"} -->
+<!-- {"label":"§ 212","id":"NOR12040542","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 212. Verteilung des Vermögens
 (1) Das nach der Berichtigung der Schulden verbleibende Vermögen der Gesellschaft wird unter die Aktionäre verteilt.
-(2) Die Verteilung geschieht nach dem Verhältnis der Aktiennennbeträge, wenn nicht mehrere Gattungen von Aktien mit verschiedenen Rechten bei der Verteilung des Gesellschaftsvermögens vorhanden sind.
-(3) Sind die Einlagen nicht auf alle Aktien in demselben Verhältnis geleistet, so werden die auf Grundkapital geleisteten Einlagen erstattet und ein Überschuß nach dem Verhältnis der Aktiennennbeträge verteilt. Reicht das Vermögen zur Erstattung der Einlagen nicht aus, so haben die Aktionäre den Verlust nach dem Verhältnis der Aktiennennbeträge zu tragen; die noch ausstehenden Einlagen sind, soweit nötig, einzuziehen.
+(2) Die Verteilung geschieht nach den Anteilen am Grundkapital, wenn nicht mehrere Gattungen von Aktien mit verschiedenen Rechten bei der Verteilung des Gesellschaftsvermögens vorhanden sind.
+(3) Sind die Einlagen nicht auf alle Aktien in demselben Verhältnis geleistet, so werden die auf Grundkapital geleisteten Einlagen erstattet und ein Überschuß nach den Anteilen am Grundkapital verteilt. Reicht das Vermögen zur Erstattung der Einlagen nicht aus, so haben die Aktionäre den Verlust nach ihren Anteilen am Grundkapital zu tragen; die noch ausstehenden Einlagen sind, soweit nötig, einzuziehen.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12027458","since":"1966-01-01"} -->
@@ -1839,14 +1839,14 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 § 222. Der Verschmelzungsvertrag bedarf der notariellen Beurkundung.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12038729","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 223","id":"NOR12040543","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Erhöhung des Grundkapitals zur Durchführung der Verschmelzung**
 § 223. (1) Erhöht die übernehmende Gesellschaft zur Durchführung der Verschmelzung das Grundkapital, so sind § 149 Abs. 4, § 151 Abs. 2, §§ 152, 153, § 154 Abs. 1 sowie § 155 Abs. 2 und Abs. 3 Z 1 nicht anzuwenden; dies gilt auch dann, wenn das Grundkapital durch Ausgabe neuer Aktien auf Grund der Ermächtigung gemäß § 169 erhöht wird. In diesem Fall ist außerdem § 170 Abs. 3 nicht anzuwenden.
-(2) Werden bei der übernehmenden Gesellschaft im Zug einer Kapitalerhöhung die Buchwerte aus der Schlußbilanz der übertragenden Gesellschaft nicht fortgeführt oder sind die fortgeführten Buchwerte niedriger als der Nennbetrag der hiefür gewährten neuen Aktien zuzüglich allfälliger barer Zuzahlungen, so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden; § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß. Der Prüfer kann gleichzeitig Verschmelzungsprüfer sein.
+(2) Werden bei der übernehmenden Gesellschaft im Zug einer Kapitalerhöhung die Buchwerte aus der Schlußbilanz der übertragenden Gesellschaft nicht fortgeführt oder sind die fortgeführten Buchwerte niedriger als der geringste Ausgabebetrag der hiefür gewährten neuen Aktien zuzüglich allfälliger barer Zuzahlungen, so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden; § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß. Der Prüfer kann gleichzeitig Verschmelzungsprüfer sein.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12038730","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 224","id":"NOR12040544","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Unterbleiben der Gewährung von Aktien**
 § 224. (1) Die übernehmende Gesellschaft darf keine Aktien gewähren, soweit
@@ -1857,7 +1857,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 - 2. Gesellschafter der übertragenden Gesellschaft auf die Gewährung von Aktien verzichten.
 (3) Sofern die übertragende Gesellschaft Aktien an der übernehmenden Gesellschaft besitzt, sind diese, soweit erforderlich, zur Abfindung der Gesellschafter der übertragenden Gesellschaft zu verwenden.
 (4) Dem Besitz durch eine Gesellschaft steht der Besitz durch einen im eigenen Namen, jedoch für Rechnung dieser Gesellschaft handelnden Dritten gleich.
-(5) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese den zehnten Teil des Gesamtnennbetrags der gewährten Aktien der übernehmenden Gesellschaft nicht übersteigen.
+(5) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese den zehnten Teil des auf die gewährten Aktien der übernehmenden Gesellschaft entfallenden anteiligen Betrages ihres Grundkapitals nicht übersteigen.
 
 ## § 225
 <!-- {"label":"§ 225","id":"NOR12038731","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1894,19 +1894,18 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 § 225b. Die Anfechtung des Beschlusses, durch den die Hauptversammlung einer beteiligten Gesellschaft dem Verschmelzungsvertrag zugestimmt hat, kann nicht darauf gestützt werden, daß das Umtauschverhältnis oder die allfälligen baren Zuzahlungen nicht angemessen festgelegt sind oder daß die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen den gesetzlichen Bestimmungen nicht entsprechen.
 
 ## § 225c
-<!-- {"label":"§ 225c","id":"NOR12038734","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225c","id":"NOR12040545","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
-**Gerichtliche Überprüfung des Umtauschverhältnisses,**
-**Antragsberechtigte**
-§ 225c. (1) Ist das Umtauschverhältnis oder sind die allfälligen baren Zuzahlungen nicht angemessen festgelegt, so hat jeder Aktionär einer der beteiligten Gesellschaften einen Anspruch gegen die übernehmende Gesellschaft auf Ausgleich durch bare Zuzahlungen.
-(2) Im Fall des Abs. 1 kann ein Antrag bei Gericht gestellt werden, daß das Umtauschverhältnis überprüft wird und die übernehmende Gesellschaft einen Ausgleich durch bare Zuzahlungen zu leisten hat.
+**Gerichtliche Überprüfung des Umtauschverhältnisses, Antragsberechtigte**
+§225c. (1) Ist das Umtauschverhältnis oder sind die allfälligen baren Zuzahlungen nicht angemessen festgelegt, so hat jeder Aktionär einer der beteiligten Gesellschaften einen Anspruch gegen die übernehmende Gesellschaft auf Ausgleich durch bare Zuzahlungen.
+(2) Im Fall des Abs.1 kann ein Antrag bei Gericht gestellt werden, daß das Umtauschverhältnis überprüft wird und die übernehmende Gesellschaft einen Ausgleich durch bare Zuzahlungen zu leisten hat.
 (3) Antragsberechtigt sind nur Aktionäre, die
   - 1. a) vom Zeitpunkt der Beschlußfassung der Hauptversammlung der übertragenden Gesellschaft bis zur Antragstellung Aktionäre waren und
-  - b) nicht auf Zuzahlungen und zusätzliche Aktien gemäß § 225d verzichtet haben, und
+  - b) nicht auf Zuzahlungen und zusätzliche Aktien gemäß §225d verzichtet haben, und
 - 2. entweder
-  - a) bei einer der beteiligten Gesellschaften, sei es auch nur gemeinsam, insgesamt jeweils über mindestens den hundertsten Teil des Grundkapitals oder über Aktien im Nennbetrag von mindestens einer Million Schilling oder
-  - b) gemeinsam über alle Aktien verfügen, für die die Voraussetzungen gemäß Z 1 erfüllt sind.
-(4) Die Voraussetzung gemäß Abs. 3 Z 1 lit. a ist glaubhaft zu machen.
+  - a) bei einer der beteiligten Gesellschaften, sei es auch nur gemeinsam, insgesamt jeweils über mindestens den hundertsten Teil des Grundkapitals oder über Aktien im anteiligen Betrag von mindestens 70000Euro oder
+  - b) gemeinsam über alle Aktien verfügen, für die die Voraussetzungen gemäß Z1 erfüllt sind.
+(4) Die Voraussetzung gemäß Abs.3 Z1 lit.a ist glaubhaft zu machen.
 
 ## § 225d
 <!-- {"label":"§ 225d","id":"NOR12038735","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -1961,13 +1960,11 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (2) Der Abs. 1 gilt nicht für Aktionäre, die auf diese Ansprüche verzichtet haben.
 
 ## § 225j
-<!-- {"label":"§ 225j","id":"NOR12038741","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225j","id":"NOR12040546","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Verzinsung barer Zuzahlungen, Ausgabe zusätzlicher Aktien**
 § 225j. (1) Zugesprochene oder auf Grund eines Vergleichs zustehende bare Zuzahlungen sind ab dem der Eintragung der Verschmelzung folgenden Tag mit jährlich zwei von Hundert über dem zu diesem Zeitpunkt geltenden Diskontsatz der Oesterreichischen Nationalbank zu verzinsen.
-(2) Ist die übernehmende Gesellschaft gemäß § 225e Abs. 3 ermächtigt worden, an Stelle von baren Zuzahlungen zusätzliche Aktien zu leisten, so sind hiefür vorhandene eigene Aktien zu verwenden. Reichen diese nicht aus, so kann die Gesellschaft neue Aktien ausgeben; diese Aktien stehen ausschließlich den nach der gerichtlichen Entscheidung anspruchsberechtigten Aktionären zu; die Leistung von Einlagen entfällt. Die Ausgabe der neuen Aktien ist nur zulässig, soweit deren Nennbetrag in freien Rücklagen oder einem Gewinnvortrag Deckung findet oder das erhöhte Grundkapital und die gebundenen Rücklagen durch den Wert des Nettoaktivvermögens gedeckt sind. Im letzteren Fall hat eine Prüfung in sinngemäßer Anwendung von
-§ 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 stattzufinden. Im übrigen ist
-§ 223 Abs. 1 sinngemäß anzuwenden.
+(2) Ist die übernehmende Gesellschaft gemäß § 225e Abs. 3 ermächtigt worden, an Stelle von baren Zuzahlungen zusätzliche Aktien zu leisten, so sind hiefür vorhandene eigene Aktien zu verwenden. Reichen diese nicht aus, so kann die Gesellschaft neue Aktien ausgeben; diese Aktien stehen ausschließlich den nach der gerichtlichen Entscheidung anspruchsberechtigten Aktionären zu; die Leistung von Einlagen entfällt. Die Ausgabe der neuen Aktien ist nur zulässig, soweit deren geringster Ausgabebetrag in freien Rücklagen oder einem Gewinnvortrag Deckung findet oder das erhöhte Grundkapital und die gebundenen Rücklagen durch den Wert des Nettoaktivvermögens gedeckt sind. Im letzteren Fall hat eine Prüfung in sinngemäßer Anwendung von § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 stattzufinden. Im übrigen ist § 223 Abs. 1 sinngemäß anzuwenden.
 
 ## § 225k
 <!-- {"label":"§ 225k","id":"NOR12038742","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -2041,12 +2038,12 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (2) Mängel der Verschmelzung lassen die Wirkungen der Eintragung gemäß § 225a Abs. 3 unberührt. Das auf Anfechtung oder Feststellung der Nichtigkeit eines Verschmelzungsbeschlusses gerichtete Begehren kann ohne Vorliegen der Voraussetzungen des § 235 ZPO auf den Ersatz des Schadens, der dem Kläger aus der auf dem Beschluß beruhenden Eintragung der Verschmelzung im Firmenbuch entstanden ist, abgeändert oder auf Ersatz der Prozeßkosten eingeschränkt werden.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR12038750","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 231","id":"NOR12040547","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Vereinfachte Verschmelzung**
 § 231. (1) Die Zustimmung der Hauptversammlung der übernehmenden Gesellschaft (§ 221) zur Aufnahme der übertragenden Gesellschaft ist nicht erforderlich,
 - 1. wenn sich wenigstens neun Zehntel des Grundkapitals der übertragenden Gesellschaft in der Hand der übernehmenden Gesellschaft befinden, wobei eigene Aktien der übertragenden Gesellschaft oder andere Aktien, die einem anderen für Rechnung der Gesellschaft gehören, vom Grundkapital abzusetzen sind oder
-- 2. wenn der Gesamtnennbetrag der zu gewährenden Aktien den zehnten Teil des Grundkapitals der übernehmenden Gesellschaft nicht übersteigt; wird zur Durchführung der Verschmelzung das Grundkapital der übernehmenden Gesellschaft erhöht, so ist der Berechnung das erhöhte Grundkapital zugrunde zu legen.
+- 2. wenn die zu gewährenden Aktien den zehnten Teil des Grundkapitals der übernehmenden Gesellschaft nicht übersteigen; wird zur Durchführung der Verschmelzung das Grundkapital der übernehmenden Gesellschaft erhöht, so ist der Berechnung das erhöhte Grundkapital zugrunde zu legen.
 (2) Verzichtet der Vorstand der übernehmenden Gesellschaft gemäß Abs. 1 auf die Einholung der Zustimmung der Hauptversammlung, so ist für die gemäß § 221a Abs. 1 und 2 bei der übernehmenden Gesellschaft erforderlichen Offenlegungen der Tag maßgebend, für den die Hauptversammlung der übertragenden Gesellschaft einberufen wird.
 (3) Aktionäre der übernehmenden Gesellschaft, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals dieser Gesellschaft erreichen, können bis zum Ablauf eines Monats nach der Beschlußfassung der Hauptversammlung der übertragenden Gesellschaft die Einberufung einer Hauptversammlung verlangen, in der über die Zustimmung zu der Verschmelzung beschlossen wird. Die Satzung kann das Recht, die Einberufung der Hauptversammlung zu verlangen, an den Besitz eines geringeren Anteils am Grundkapital knüpfen. In der Veröffentlichung gemäß § 221a Abs. 1 sind die Aktionäre auf dieses Recht hinzuweisen.
 
@@ -2058,13 +2055,13 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (2) Die §§ 220a, 220b und § 221a Abs. 1 bis 3 sind nicht anzuwenden, wenn sämtliche Aktionäre aller beteiligten Gesellschaften schriftlich oder in der Niederschrift zur Hauptversammlung auf die Einhaltung dieser Bestimmungen verzichten.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12038752","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 233","id":"NOR12040548","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **Zweiter Unterabschnitt**
 **Verschmelzung durch Neugründung**
 § 233. (1) Bei der Verschmelzung von Aktiengesellschaften durch Gründung einer neuen Aktiengesellschaft gelten sinngemäß §§ 220 bis 222, 224 Abs. 1 Z 2, Abs. 2, 4 und 5 sowie §§ 225 bis 228 und 230. Jede der sich vereinigenden Gesellschaften gilt als übertragende und die neue Gesellschaft als übernehmende.
 (2) Die Satzung der neuen Gesellschaft ist Bestandteil des Verschmelzungsvertrags. Die Bestellung des ersten Aufsichtsrats und des Abschlußprüfers für den ersten Jahresabschluß der neuen Gesellschaft bedarf der Zustimmung der Hauptversammlungen der sich vereinigenden Gesellschaften.
-(3) Für die Gründung der neuen Gesellschaft gelten die Gründungsvorschriften der §§ 17, 21 bis 23, 32 und § 34 Abs. 1 sinngemäß. Den Gründern stehen die übertragenden Gesellschaften gleich. Festsetzungen über Sondervorteile, Gründungsaufwand, Sacheinlagen und Sachübernahmen, die in den Satzungen der sich vereinigenden Gesellschaften enthalten waren, sind in die Satzung der neuen Gesellschaft zu übernehmen; § 145 Abs. 3 über die Änderung dieser Festsetzungen bleibt unberührt. Werden bei der neuen Gesellschaft die Buchwerte aus den Schlußbilanzen der übertragenden Gesellschaften nicht fortgeführt oder sind die fortgeführten Buchwerte niedriger als der Nennbetrag der hiefür gewährten neuen Aktien zuzüglich allfälliger barer Zuzahlungen (§ 202 Abs. 1 HGB), so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß.
+(3) Für die Gründung der neuen Gesellschaft gelten die Gründungsvorschriften der §§ 17, 21 bis 23, 32 und § 34 Abs. 1 sinngemäß. Den Gründern stehen die übertragenden Gesellschaften gleich. Festsetzungen über Sondervorteile, Gründungsaufwand, Sacheinlagen und Sachübernahmen, die in den Satzungen der sich vereinigenden Gesellschaften enthalten waren, sind in die Satzung der neuen Gesellschaft zu übernehmen; § 145 Abs. 3 über die Änderung dieser Festsetzungen bleibt unberührt. Werden bei der neuen Gesellschaft die Buchwerte aus den Schlußbilanzen der übertragenden Gesellschaften nicht fortgeführt oder sind die fortgeführten Buchwerte niedriger als der geringste Ausgabebetrag der hiefür gewährten neuen Aktien zuzüglich allfälliger barer Zuzahlungen (§ 202 Abs. 1 HGB), so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 gelten sinngemäß.
 (4) Der Vorstand jeder Gesellschaft hat die Verschmelzung zur Eintragung beim Gericht, in dessen Sprengel seine Gesellschaft ihren Sitz hat, anzumelden. Die neue Gesellschaft ist vom neuen Vorstand bei dem Gericht, in dessen Sprengel diese ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind neben den in § 225 Abs. 1 bezeichneten die für die Anmeldung bei der Gründung erforderlichen Unterlagen, soweit sich aus diesem Abschnitt nichts anderes ergibt, beizuschließen.
 (5) Zugleich mit der Verschmelzung ist die neue Gesellschaft einzutragen.
 (6) In die Veröffentlichung der Eintragung der neuen Gesellschaft sind außer deren Inhalt (§ 33 Abs. 1) die Bestimmungen des Verschmelzungsvertrags über die Zahl und, wenn mehrere Gattungen bestehen, die Gattung der Aktien, die die neue Gesellschaft den Aktionären der übertragenden Gesellschaft gewährt, und über die Art und den Zeitraum der Zuteilung dieser Aktien aufzunehmen.
@@ -2119,7 +2116,7 @@ Gegenseitigkeit
 (3) Die Beschlüsse bedürfen einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12027484","since":"1966-01-01"} -->
+<!-- {"label":"§ 239","id":"NOR12040549","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **ELFTER TEIL**
 **Umwandlung**
@@ -2129,7 +2126,7 @@ Gegenseitigkeit
 (1) Eine Aktiengesellschaft kann durch Beschluß der Hauptversammlung in eine Gesellschaft mit beschränkter Haftung umgewandelt werden.
 (2) Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
 (3) Im Beschluß sind die Firma und die weiteren zur Durchführung der Umwandlung nötigen Satzungsänderungen festzusetzen.
-(4) Der Nennbetrag der Geschäftsanteile kann abweichend von dem Nennbetrag der Aktien festgesetzt werden; der abweichenden Festsetzung muß jeder Aktionär zustimmen, der durch sie gehindert wird, dem Gesamtnennbetrag seiner Aktien entsprechend sich zu beteiligen.
+(4) Der Nennbetrag der Geschäftsanteile kann abweichend von dem Betrag festgesetzt werden, der auf die Aktien als anteiliger Betrag des Grundkapitals entfällt. Der abweichenden Festsetzung muß jeder Aktionär zustimmen, der durch sie gehindert wird, sich mit seinem gesamten Anteil zu beteiligen.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12038756","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -2266,7 +2263,7 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 38, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12027504","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 259","id":"NOR12040550","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 **VIERZEHNTER TEIL**
 **Sonderbestimmungen für öffentliche Verkehrsunternehmungen,**
@@ -2276,8 +2273,8 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 (2) Bei Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört, kann, wenn dieser Geschäftszweig den Hauptbetrieb darstellt, die Hauptversammlung beschließen, daß die aktienrechtliche Abschlußprüfung durch die aufsichtsbehördliche Prüfung des Jahresabschlusses ersetzt wird. Ein solcher Beschluß setzt voraus, daß die eisenbahnrechtliche Aufsichtsbehörde einer solchen Übernahme der aktienrechtlichen Abschlußprüfung jeweils zugestimmt hat. Die Prüfung durch die Aufsichtsbehörde hat sinngemäß nach Maßgabe der §§ 269, 272, 273 und 274 HGB zu erfolgen. Diese Bestimmungen sind auch auf Aktiengesellschaften, für die das Bundesministerium für öffentliche Wirtschaft und Verkehr hinsichtlich des Post- und Fernmeldewesens Aufsichtsbehörde ist, anzuwenden.
 (3) An den Versammlungen und Sitzungen der Organe von im Abs. 1 genannten Aktiengesellschaften können Vertreter der Aufsichtsbehörde teilnehmen. Sie überwachen die Einhaltung der Rechtsvorschriften und der sich aus den Genehmigungen und der Satzung ergebenden Verpflichtungen. Für die im Abs. 2 genannten Aktiengesellschaften gilt § 13 des Eisenbahngesetzes 1957.
 (4) Die im Abs. 2 genannten Aktiengesellschaften, die dem Heimfallsrecht unterliegen und deren Aktienkapital satzungsgemäß innerhalb der Konzessionsdauer zu tilgen ist, haben in die Satzung alle für die Einziehung der Aktien maßgebenden Bestimmungen aufzunehmen. Hiebei sind folgende Vorschriften zu beachten:
-- 1. die Einziehung der Aktien hat nach den Vorschriften über die Kapitalherabsetzung zu erfolgen, wobei das Grundkapital nicht unter 100.000 S herabgesetzt werden darf;
-- 2. die Einzahlung der Aktien darf nur gegen Gewährung des Nennbetrags der Aktien geschehen;
+- 1. die Einziehung der Aktien hat nach den Vorschriften über die Kapitalherabsetzung zu erfolgen, wobei das Grundkapital nicht unter 7 000 Euro herabgesetzt werden darf;
+- 2. die Einzahlung der Aktien darf nur gegen Gewährung des Nennbetrags der Aktien oder des auf die Aktien entfallenden anteiligen Betrags des Grundkapitals geschehen;
 - 3. in die Satzung sind der Zeitpunkt des Beginns der Einziehung und die Art und Weise, wie die einzuziehenden Aktien bestimmt werden, aufzunehmen;
 - 4. die Satzung kann bestimmen, daß zur Durchführung der Einziehung alljährlich ein bestimmter Betrag einem besonderen Vermögensstock zuzuweisen ist. Diese Zuweisungen dürfen nur aus dem Gewinn oder aus freien Rücklagen der Gesellschaft oder aus solchen Mitteln geschehen, die der Gesellschaft zu diesem Zweck von anderer Seite zur Verfügung gestellt werden. Die dem Vermögensstock zugewiesenen Beträge sind von dem sonstigen Betriebsvermögen abzusondern und in einer ihrem Zweck entsprechenden Weise anzulegen. Die Einziehung von Aktien aus den Mitteln des Vermögensstockes steht einer Einziehung nach § 192 Abs. 3 Z 2 gleich;
 - 5. die Satzung kann ferner bestimmen, daß den Inhabern der einzuziehenden Aktien ein Anspruch auf weitere Teilnahme am Gewinn der Gesellschaft und im Falle ihrer Auflösung ein Anteil an dem nach der Rückgewähr des Aktienkapitals verbleibenden Vermögen der Gesellschaft zu gewähren ist.
@@ -2419,6 +2416,45 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (Anm.: Abs. 1 bis 10 ÜR zum RLG, BGBl. Nr. 475/1990)
 (11) Die neuen Vorschriften können auch schon auf ein früheres Geschäftsjahr angewendet werden, jedoch nur insgesamt.
 (Anm.: Abs. 12 bis 14 ÜR zum RLG, BGBl. Nr. 475/1990)
+
+## Art. 10 § 3
+<!-- {"label":"Art. 10 § 3","id":"NOR40161190","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Aktiengesellschaften**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 7, 8, 86, 211 und 225c, BGBl. Nr. 98/1965)**
+§ 3. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Aktiengesellschaften gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+- 4. Werden bis 31. Dezember 2000 die Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge angepaßt oder die Nennbetragsaktien auf Stückaktien umgestellt und ergibt sich daraus eine Veränderung der gesetzlich zulässigen Zahl der Aufsichtsratsmitglieder, so kann die Zahl der Aufsichtsratsmitglieder bis längstens 31. Dezember 2001 beibehalten werden.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR40161193","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Aktiengesellschaften mit Nennbetragsaktien**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu den §§ 7, 8, 86, 211 und 225c, BGBl. Nr. 98/1965)**
+§ 4. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Aktiengesellschaften, deren Grundkapital in Nennbetragsaktien zerlegt ist, gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Die Satzung ist bis spätestens 31. Dezember 2002 an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen anzupassen. Nach Ablauf dieser Frist sind Eintragungen auf Grund von Anmeldungen in das Firmenbuch nur dann vom Gericht vorzunehmen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind bereits nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+
+## Art. 10 § 8
+<!-- {"label":"Art. 10 § 8","id":"NOR40161204","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Eintragung der Art der Aktien und Anpassung der Satzung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 17, BGBl. Nr. 98/1965)**
+§ 8. (1) Der Vorstand hat bei bereits bestehenden Aktiengesellschaften die nach § 5 Z 2 FBG geforderten Angaben mit der nächsten Anmeldung zum Firmenbuch nachzuholen. Die Eintragung dieser Angaben ist von den Gerichtsgebühren befreit.
+(2) Behalten Aktiengesellschaften die Zerlegung des Grundkapitals in Nennbetragsaktien bei, so ist eine Anpassung der Satzung an § 17 AktG in der Fassung dieses Bundesgesetzes nicht erforderlich.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12160208","since":"1990-08-01"} -->
