@@ -18,6 +18,20 @@ language_status: "official"
 **§ 1. Geltungsbereich.**
 Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit Ausnahme der land- und forstwirtschaftlichen Schulen – sowie die Verleihung des Öffentlichkeitsrechtes und die Gewährung von Subventionen an solche Privatschulen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12118582","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+**§ 2. Begriffsbestimmungen.**
+(1) Schulen im Sinne dieses Bundesgesetzes sind Einrichtungen, in denen eine Mehrzahl von Schülern gemeinsam nach einem festen Lehrplan unterrichtet wird, wenn im Zusammenhang mit der Vermittlung von allgemeinbildenden oder berufsbildenden Kenntnissen und Fertigkeiten ein erzieherisches Ziel angestrebt wird.
+(2) Ein erzieherisches Ziel ist gegeben, wenn außer den mit der Erwerbung von Kenntnissen und Fertigkeiten an sich verbundenen Erziehungszielen die Festigung der charakterlichen Anlagen der Schüler in sittlicher Hinsicht bezweckt wird.
+(3) Privatschulen sind Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden (Artikel 14 Abs. 6 und 7 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215).
+(4) Eine Lehrbefähigung im Sinne dieses Bundesgesetzes liegt bei Erfüllung der für ein öffentlich-rechtliches oder ein privatrechtliches Dienstverhältnis erforderlichen besonderen Ernennungs- bzw. Anstellungserfordernisse vor.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12118583","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+§ 2a. Österreichischen Staatsbürgern und inländischen juristischen Personen sind Staatsangehörige und juristische Personen eines Landes, dessen Angehörigen und juristischen Personen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern und inländischen juristischen Personen, gleichgestellt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12118584","since":"1962-11-01"} -->
 
@@ -26,6 +40,35 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 **§ 3. Voraussetzungen für die Errichtung.**
 (1) Die Errichtung von Privatschulen ist im Sinne des Artikels 17 Abs. 2 des Staatsgrundgesetzes vom 21. Dezember 1867, RGBl. Nr. 142, über die allgemeinen Rechte der Staatsbürger, und – soweit es sich um Schulen von gesetzlich anerkannten Kirchen oder Religionsgesellschaften handelt – auch im Sinne des § 4 des Gesetzes vom 25. Mai 1868, RGBl. Nr. 48, wodurch grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche erlassen werden, bei Erfüllung der in diesem Bundesgesetz enthaltenen näheren Vorschriften gewährleistet.
 (2) Die Errichtung von Privatschulen setzt voraus, daß die Bedingungen hinsichtlich des Schulerhalters (§ 4), der Leiter und Lehrer (§ 5) und der Schulräume und Lehrmittel (§ 6) erfüllt werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12118585","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+**§ 4. Schulerhalter.**
+(1) Eine Privatschule zu errichten, ist als Schulerhalter – bei Erfüllung der sonstigen in diesem Abschnitt festgesetzten Voraussetzungen – berechtigt
+- a) jeder österreichische Staatsbürger, der voll handlungsfähig ist, der in sittlicher Hinsicht verläßlich ist und in dessen Person keine Umstände vorliegen, die nachteilige Auswirkungen auf das österreichische Schulwesen erwarten lassen;
+- b) jede Gebietskörperschaft, gesetzlich anerkannte Kirche oder Religionsgesellschaft und sonstige Körperschaft des öffentlichen Rechts;
+- c) jede sonstige inländische juristische Person, deren vertretungsbefugte Organe die Voraussetzungen nach lit. a erfüllen.
+(2) Andere als österreichische Staatsbürger und andere als inländische juristische Personen können als Schulerhalter – bei Erfüllung der sonstigen in diesem Abschnitt festgesetzten Voraussetzungen – Privatschulen errichten, wenn sie beziehungsweise ihre vertretungsbefugten Organe in sittlicher Hinsicht verläßlich und keine nachteiligen Auswirkungen auf das österreichische Schulwesen zu erwarten sind. Sofern die vertretungsbefugten Organe nicht die österreichische Staatsbürgerschaft besitzen und ihren Wohnsitz nicht in Österreich haben, ist von ausländischen juristischen Personen ein Zustellungsbevollmächtigter zu bestellen, der die österreichische Staatsbürgerschaft besitzt und seinen Wohnsitz in Österreich hat. Durch Staatsverträge (Kulturabkommen) begründete Rechte werden hiedurch nicht berührt.
+(3) Aufgabe des Schulerhalters ist die finanzielle, personelle und räumliche Vorsorge für die Führung der Schule.
+(4) Der Schulerhalter hat außer den ihm nach diesem Bundesgesetz sonst obliegenden Anzeigen jede nach den Bestimmungen dieses Bundesgesetzes maßgebende Veränderung in seiner Person beziehungsweise in der Person seiner vertretungsbefugten Organe und in der Organisation der Schule sowie die Einstellung der Schulführung und die Auflassung der Schule der zuständigen Schulbehörde unverzüglich anzuzeigen und ihr auf Verlangen alle zur Wahrnehmung der Aufsicht (§ 22) erforderlichen Auskünfte über die Schule zu geben. Er darf den Organen der zuständigen Schulbehörden den Zutritt zu den Schulliegenschaften, die Beobachtung des Unterrichtes und die Einsicht in die Schulakten nicht verweigern.
+(5) Der Schulerhalter hat sich der Einflußnahme auf die nach den schulrechtlichen Vorschriften dem Leiter der Schule – sofern er nicht selbst Leiter der Schule ist (§ 5 Abs. 2) – und den Lehrern zukommenden Aufgaben zu enthalten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12118586","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+**§ 5. Leiter und Lehrer.**
+(1) Für die pädagogische und schuladministrative Leitung der Privatschule ist ein Leiter zu bestellen,
+- a) der die österreichische Staatsbürgerschaft besitzt,
+- b) der die Eignung zum Lehrer in sittlicher und gesundheitlicher Hinsicht aufweist,
+- c) der die Lehrbefähigung für die betreffende oder eine verwandte Schulart oder eine sonstige geeignete Befähigung nachweist und
+- d) in dessen Person keine Umstände vorliegen, die nachteilige Auswirkungen auf das österreichische Schulwesen erwarten lassen.
+(2) Schulerhalter, welche die im Abs. 1 lit. a bis c genannten Bedingungen erfüllen, können die Leitung der Privatschule auch selbst ausüben.
+(3) Der Leiter ist für die unmittelbare Leitung und Überwachung des Unterrichtes an der Privatschule verantwortlich. Er ist an die in Ausübung der Aufsicht (§ 22) erteilten Weisungen der zuständigen Schulbehörden gebunden.
+(4) Die an der Schule verwendeten Lehrer haben ebenfalls die im Abs. 1 lit. a bis d genannten Bedingungen zu erfüllen.
+(5) Die zuständige Schulbehörde kann von dem Erfordernis der österreichischen Staatsbürgerschaft (Abs. 1 lit. a und Abs. 4) Nachsicht erteilen, wenn die Verwendung im Interesse der Schule gelegen ist und öffentliche Interessen der Nachsichterteilung nicht entgegenstehen.
+(6) Die Bestellung des Leiters und der Lehrer sowie jede nach den Bestimmungen dieses Bundesgesetzes maßgebende Veränderung in deren Person ist vom Schulerhalter der zuständigen Schulbehörde unverzüglich anzuzeigen, welche die Verwendung des Leiters oder Lehrers innerhalb eines Monats ab dem Einlangen der Anzeige zu untersagen hat, wenn die Bedingungen der vorstehenden Absätze nicht erfüllt sind. Darüber hinaus hat die zuständige Schulbehörde die Verwendung eines Leiters oder Lehrers zu untersagen, wenn die in den vorstehenden Absätzen genannten Bedingungen später wegfallen, sowie hinsichtlich des Leiters auch dann, wenn er die ihm nach Abs. 3 obliegenden Aufgaben nicht ausreichend erfüllt.
+(7) Die Bestimmungen des Abs. 6 gelten sinngemäß auch für den Schulerhalter in seiner Eigenschaft als Leiter der Schule (Abs. 2).
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12118587","since":"1962-11-01"} -->
@@ -97,6 +140,19 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 - a) an der Schule können die für die betreffende Schulart vorgesehenen Prüfungen abgehalten werden;
 - b) der Schule können Lehramtsanwärter, die sich damit einverstanden erklären, zur Einführung in die Praxis des Lehramtes mit Zustimmung des Schulerhalters zugewiesen werden;
 - c) auf die Schule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen. Bei der Anwendung von landesgesetzlichen Vorschriften betreffend die äußere Organisation der öffentlichen Pflichtschulen treten an die Stelle der dort vorgesehenen Behördenzuständigkeiten jene des § 23.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12118595","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+§ 14. Verleihung des Öffentlichkeitsrechtes.
+(1) Privatschulen, die gemäß § 11 eine gesetzlich geregelte Schulartbezeichnung führen, ist das Öffentlichkeitsrecht zu verleihen, wenn
+- a) der Schulerhalter (bei juristischen Personen dessen vertretungsbefugte Organe), der Leiter und die Lehrer Gewähr für einen ordnungsgemäßen und den Aufgaben des österreichischen Schulwesens gerecht werdenden Unterricht bieten und
+- b) der Unterrichtserfolg jenem an einer gleichartigen öffentlichen Schule entspricht.
+(2) Privatschulen, die keiner öffentlichen Schulart entsprechen, ist das Öffentlichkeitsrecht zu verleihen, wenn
+- a) die Voraussetzungen nach Abs. 1 lit. a vorliegen,
+- b) die Organisation, der Lehrplan und die Ausstattung der Schule sowie die Lehrbefähigung des Leiters und der Lehrer mit einem vom Bundesminister für Unterricht und Kunst erlassenen oder genehmigten Organisationsstatut übereinstimmen und
+- c) die Privatschule sich hinsichtlich ihrer Unterrichtserfolge bewährt hat.
+(3) Bei Gebietskörperschaften, gesetzlich anerkannten Kirchen und Religionsgesellschaften und sonstigen Körperschaften des öffentlichen Rechts wird die Erfüllung der Voraussetzungen des Abs. 1 lit. a und des Abs. 2 lit. a von Gesetzes wegen angenommen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12118596","since":"1962-11-01"} -->
@@ -176,6 +232,20 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (1) Die Aufsicht über die Privatschulen erstreckt sich auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes I, bei Privatschulen, die zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind, auch auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes II und bei Privatschulen mit Öffentlichkeitsrecht überdies auf die Überwachung der Erfüllung der Bestimmungen des Abschnittes III.
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12118604","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+§ 23. Behördenzuständigkeit.
+(1) Zuständige Schulbehörde erster Instanz im Sinne dieses Bundesgesetzes ist der örtlich zuständige Landesschulrat, soweit im folgenden nicht anderes bestimmt ist.
+(2) Der Bundesminister für Unterricht und Kunst ist in erster Instanz zuständig
+- a) für die Angelegenheiten der privaten Pädagogischen Akademien sowie für die Angelegenheiten der privaten Schülerheime, soweit sie ausschließlich oder vorwiegend von Studierenden öffentlicher oder privater Pädagogischer Akademien besucht werden,
+- b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
+- c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
+(3) Bei privaten Volks-, Haupt- und Sonderschulen und Polytechnischen Lehrgängen sowie bei privaten Schülerheimen, soweit sie ausschließlich oder vorwiegend von Schülern derartiger öffentlicher oder privater Schulen besucht werden, sind die nach diesem Bundesgesetz in Betracht kommenden Anzeigen und Ansuchen (ausgenommen in Angelegenheiten der Subventionierung von konfessionellen Privatschulen) beim örtlich zuständigen Bezirksschulrat einzubringen, welcher sie mit seiner Stellungnahme dem Landesschulrat vorzulegen hat. Für diese Schulen ist der örtlich zuständige Bezirksschulrat zuständige Schulbehörde im Sinne des § 16 Abs. 2 zweiter Satz.
+(4) Ansuchen um Verleihung des Öffentlichkeitsrechtes sind beim örtlich zuständigen Landesschulrat einzubringen, soweit es sich nicht um Schulen nach Abs. 2 lit. a handelt oder Abs. 3 anzuwenden ist. Der Landesschulrat hat derartige bei ihm eingebrachte oder ihm gemäß Abs. 3 vom Bezirksschulrat vorgelegte Ansuchen mit seiner Stellungnahme dem Bundesminister für Unterricht und Kunst vorzulegen. Ansuchen dieser Art für die im Abs. 2 lit. a genannten Schulen sind unmittelbar beim Bundesminister für Unterricht und Kunst einzubringen.
+(5) Die Zuständigkeit für die im Rahmen der gewährten Subventionen zum Personalaufwand zu erfolgende Zuweisung der einzelnen Lehrer (§ 19 Abs. 1) richtet sich nach den für die Zuweisung von Lehrern an gleichartigen öffentlichen Schulen geltenden Zuständigkeitsbestimmungen.
+(6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12118605","since":"1962-11-01"} -->
 
@@ -227,3 +297,9 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - a) das Provisorische Gesetz über den Privatunterricht vom 27. Juni 1850, RGBl. Nr. 309,
 - b) die §§ 68 bis 73 des Gesetzes vom 14. Mai 1869, RGBl. Nr. 62 (Reichsvolksschulgesetz), und
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12118611","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+
+§ 30.
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst betraut.
