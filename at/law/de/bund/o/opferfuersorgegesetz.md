@@ -24,6 +24,16 @@ language_status: "official"
 **Begünstigungen durch Nachlaß und Ermäßigungen von Studien- und Prüfungsgeldern.**
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12092782","since":"1957-07-01","amended_by":"BGBl. Nr. 77/1957"} -->
+
+**Kinderfürsorge.**
+§ 13. An Inhaber von Amtsbescheinigungen sind als Fürsorgemaßnahmen für ihre minderjährigen Kinder zu gewähren:
+- 1. Besondere Berücksichtigung für die Aufnahme in öffentliche Kinderheime,
+- 2. Bevorzugung bei Erholungs- beziehungsweise Studienaufenthalten im In- und Auslande,
+- 3. Bevorzugung bei Studienstipendien und Befreiung vom Schul- und Unterrichtsgeld in allen öffentlichen Schulen,
+- 4. bevorzugte Behandlung bei Berufsberatung und Zuweisung von Lehrstellen.
+
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR12092783","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
 
