@@ -766,28 +766,8 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 - 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Bildung, Wissenschaft und Kultur oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten des Forschungsförderungsfonds für die gewerbliche Wirtschaft, des Fonds zur Förderung der wissenschaftlichen Forschung und des Innovations- und Technologiefonds.
 - 14. Angelegenheiten des gewerblichen Rechtsschutzes, insbesondere des Patent- und Gebrauchsmusterwesens, einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung und des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.
 
-## Anl. 2g
-<!-- {"label":"Anl. 2g","id":"NOR40005114","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
-
-Anlage zu § 2
--------------
-G. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
-Militärische Angelegenheiten.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Besorgung der verfassungsgesetzlich
-festgelegten Aufgaben des Bundesheeres.
-Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
-Angelegenheiten der Militärluftfahrt.
-Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
-Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
-Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
-Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
-Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
-Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
-Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
-
-## Anl. 2l
-<!-- {"label":"Anl. 2l","id":"NOR40005092","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
+## Anl. 2L
+<!-- {"label":"Anl. 2L","id":"NOR40014582","since":"2001-01-01","amended_by":"BGBl. I Nr. 141/2000"} -->
 
 **Anlage zu § 2**
 **L. Bundesministerium für Wirtschaft und Arbeit**
@@ -833,7 +813,10 @@ Soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen,
   - c) Erarbeitung technischer und technisch-wirtschaftlicher Leitlinien;
   - d) Koordinierte Begutachtung von Projekten zur Wahrung bundeseinheitlicher Standards der Raumerfordernisse, der Umweltgerechtigkeit (Schadstoffbelastung, Energieeinsparung) sowie der architektonischen und funktionellen Gestaltung; dies im Rahmen des jeweiligen Termin- und Kostenplanes;
   - e) Sammlung und Auswertung von Raum- und Objektdaten der von Bundeseinrichtungen genutzten oder von Gesellschaften des Bundes genutzten Liegenschaften;
-  - f) Angelegenheiten des Abschlusses von für die Bundesverwaltung verbindlichen Rahmenverträgen auf dem Gebiet der Beschaffung von Energielieferungen.
+  - f) Angelegenheiten des Abschlusses von für die Bundesverwaltung verbindlichen Rahmenverträgen auf dem Gebiet der Beschaffung von Energielieferungen;
+  - g) die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen;
+  - h) die Erarbeitung eines Bedarfsplanes für die gesamte Raumnutzung des Bundes unter Zugrundelegung der Planungen der Fachressorts als Grundlage für die Mietenbudgetierung;
+  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
 Die Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H., der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergartengesellschaft m.b.H., solange der Bund Gesellschafter ist.
 - 22. Baukoordinierung.
 - 23. Bundesmobilienverwaltung.
@@ -875,3 +858,23 @@ Recht der Gesamtarbeitsverträge und der Festsetzung von
 Lohntarifen.
 - 35. Angelegenheiten des Arbeitsmarktes;
 Arbeitslosenversicherung.
+
+## Anl. 2g
+<!-- {"label":"Anl. 2g","id":"NOR40005114","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
+
+Anlage zu § 2
+-------------
+G. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+Militärische Angelegenheiten.
+Dazu gehören insbesondere auch:
+Angelegenheiten der Besorgung der verfassungsgesetzlich
+festgelegten Aufgaben des Bundesheeres.
+Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
+Angelegenheiten der Militärluftfahrt.
+Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
+Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
+Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
+Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
+Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
+Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
+Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
