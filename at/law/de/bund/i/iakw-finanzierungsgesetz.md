@@ -80,6 +80,13 @@ language_status: "official"
 § 6. (1) Der Bund hat mit 1. Juli 1985 die Planung, Errichtung, Erhaltung, Verwaltung, den Betrieb sowie unter Bedachtnahme auf § 1 Abs. 2 die Finanzierung des Österreichischen Konferenzzentrums an eine gesonderte Aktiengesellschaft mit dem Firmenwortlaut Österreichisches Konferenzzentrum Wien, Aktiengesellschaft zu übertragen.
 (2) Die Aktiengesellschaft ist berechtigt, sich zur Erfüllung ihrer Aufgaben nach Abs. 1 der Aktiengesellschaft gemäß § 1 zu bedienen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12016141","since":"1997-05-24","amended_by":"BGBl. I Nr. 54/1997"} -->
+
+§ 6a. (1) Der Bund hat Planung, Errichtung, Erhaltung, Verwaltung, Betrieb und Finanzierung einer Ausstellungshalle im Bereich des Österreichischen Konferenzzentrums mit Herstellungskosten von höchstens 100 Millionen Schilling der Aktiengesellschaft gemäß § 1 gegen Kostenersatz, soweit diese Kosten nicht durch eigene Einnahmen abgedeckt werden können, zu übertragen.
+(2) Die Übertragung gemäß Abs. 1 hat zur Voraussetzung, daß die Stadt Wien sich gegenüber dem Bund verpflichtet, zu den Kosten der Planung und Errichtung der Ausstellungshalle nach Maßgabe des Baufortschrittes einen Beitrag von 35 vom Hundert zu leisten.
+(3) § 5 Abs. 1 gilt auch für die in Abs. 1 bezeichneten Aufgaben.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12007539","since":"1985-07-01","amended_by":"BGBl. Nr. 223/1985"} -->
 
