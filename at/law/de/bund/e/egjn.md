@@ -53,6 +53,18 @@ Die gemäß §. 17 der Ministerialverordnung vom 31. März 1855, R. G. Bl. Nr. 5
 **Artikel V.**
 Die einzelnen Gesellschaften, Anstalten und Vereinen auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Statuten in Bezug auf die gerichtliche Zuständigkeit und das gerichtliche Verfahren als ausnahmsweise Begünstigungen eingeräumten Rechte bleiben unberührt.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12020757","since":"1949-02-01","amended_by":"BGBl. Nr. 20/1949"} -->
+
+**Artikel VI.**
+Unberührt bleiben:
+- 1. Die Vorschriften über den Wirkungskreis des Reichsgerichtes und über die Entscheidung von Competenzconflicten zwischen dem Verwaltungsgerichtshofe und den ordentlichen Gerichten;
+- 2. die Vorschriften des §. 3 des Gesetzes vom 5. März 1869, R. G. Bl. Nr. 27, betreffend die Haftung der Eisenbahnunternehmungen für die durch Ereignungen auf Eisenbahnen herbeigeführten körperlichen Verletzungen oder Tödtungen von Menschen;
+- 3. die Vorschriften über die Gerichtsbarkeit in Elbeschiffahrtsangelegenheiten und insbesondere die Vorschriften des Hofkammerpräsidial-Decretes vom 2. December 1845, I. G. S. Nr. 912, und des mit Kundmachung des Oberlandesgerichtes in Böhmen vom 31. August 1868, Z 26694 (L. G. Bl. für Böhmen 1868, Nr. 24) verlautbarten Justizministerialerlasses vom 9. August 1868, Z 9132;
+(Anm.: Z 4 aufgehoben durch § 15, BGBl Nr. 20/1949)
+- 5. die Vorschrift des Artikels 315 des Handelsgesetzbuches über den Gerichtsstand für Klagen auf Verkauf zurückgehaltener Gegenstände;
+- 6. die Vorschriften des Justizministerialerlasses vom 21. August 1856, R. G. Bl. Nr. 150, über den Gerichtsstand der unehelichen und Findelkinder nach ihrem Austritte aus der Versorgung durch eine öffentliche Anstalt. Für Kinder, welche im Auslande wohnenden Personen in Pflege übergeben werden, bleibt jedoch das Gericht, in dessen Sprengel die Findelanstalt gelegen ist, zur Bestellung des Vormundes und zur Besorgung aller Geschäfte der Vormundschaftsbehörde zuständig.
+
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12020758","since":"1895-09-23"} -->
 
@@ -70,6 +82,13 @@ Als Inland im Sinne der Jurisdictionsnorm gilt das Gebiet der im Reichsrathe ver
 
 **Artikel XI.**
 Der Oberste Gerichtshof hat bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über seinen Wirkungskreis, über die Bildung der Senate und über die innere Geschäftsbehandlung die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht in der Jurisdictionsnorm, in der Civilprocessordnung und in der Executionsordnung etwas anderes angeordnet ist, nach den Vorschriften des kaiserlichen Patentes vom 7. August 1850, R. G. Bl. Nr. 325, auszuüben.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12020763","since":"1949-02-01"} -->
+
+**Artikel XII.**
+**(Anm.: Abs. 1 aufgehoben durch § 15, BGBl. Nr. 20/1949.)**
+Die zur Einführung der Vollstreckungsbeamten, zur Regelung ihrer Bezüge und zur Einrichtung ihres Dienstes erforderlichen Vorschriften sind im Verordnungswege zu erlassen.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12020764","since":"1898-01-01"} -->
