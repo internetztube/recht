@@ -173,7 +173,7 @@ Akteneinsicht
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12108283","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12108769","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -191,20 +191,20 @@ Fachausschüsse
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
   - b) die Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-- 6. bei den Landesarbeitsämtern,
-- 7. beim Zentralarbeitsinspektorat,
-- 8. bei den Finanzlandesdirektionen je zwei, und zwar je einer für
+- 6. beim Zentralarbeitsinspektorat,
+- 7. bei den Finanzlandesdirektionen je zwei, und zwar je einer für
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
-- 9. beim Bundesministerium für wirtschaftliche Angelegenheiten zwei, und zwar je einer für
+- 8. beim Bundesministerium für wirtschaftliche Angelegenheiten zwei, und zwar je einer für
   - a) die Bediensteten der Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland, der Burghauptmannschaft und Schloßverwaltungen samt Tiergarten und
   - b) die Bediensteten der Bundesgebäudeverwaltungen II,
-- 10. bei der Wasserstraßendirektion,
-- 11. beim Bundesamt für Eich- und Vermessungswesen,
-- 12. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
-- 13. beim Kommando der Fliegerdivision,
-- 14. beim Heeres-Materialamt,
-- 15. beim Militärkommando Wien,
+- 9. bei der Wasserstraßendirektion,
+- 10. beim Bundesamt für Eich- und Vermessungswesen,
+- 11. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
+- 12. beim Kommando der Fliegerdivision,
+- 13. beim Heeres-Materialamt,
+- 14. beim Militärkommando Wien,
+- 15. (Anm.: Z 15 wurde nicht vergeben)
 - 16. beim Bundesasylamt.
 (2) Der Fachausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuß für einzelne Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmergruppen angehören, für die der Fachausschuß errichtet ist.
 (3) Gehören am Tag der Ausschreibung der Wahl des Fachausschusses dem Fachausschußbereich weniger als 500 Bedienstete an, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
@@ -221,7 +221,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12106106","since":"1992-01-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 13","id":"NOR12108770","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -238,19 +238,16 @@ Zentralausschüsse
   - a) die Bundeslehrer an allgemeinbildenden Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Akademien und Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die beim Bundesministerium für Unterricht und Kunst und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
-- 4. beim Bundesministerium für Arbeit und Soziales zwei, und zwar je einer für
-  - a) die Bediensteten der Verwaltung (mit Ausnahme der Bediensteten der Arbeitsämter) und
-  - b) die Bediensteten der Arbeitsämter,
-- 5. beim Bundesministerium für Finanzen zwei, und zwar je einer für
+- 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
-- 6. beim Bundesministerium für öffentliche Wirtschaft und Verkehr zwei, und zwar je einer für
+- 5. beim Bundesministerium für öffentliche Wirtschaft und Verkehr zwei, und zwar je einer für
   - a) die Bediensteten der Verwaltung (mit Ausnahme der Bediensteten des Bundesamtes für Zivilluftfahrt) und
   - b) die Bediensteten des Bundesamtes für Zivilluftfahrt,
-- 7. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
+- 6. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
   - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten) und
   - b) die Bediensteten mit Ausnahme der Hochschullehrer,
-- 8. bei den übrigen Bundesministerien je einer.
+- 7. bei den übrigen Bundesministerien je einer.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
 (4) Gehören am Tag der Ausschreibung der Wahl des Zentralausschusses dem Zentralausschußbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 ist sinngemäß anzuwenden.
