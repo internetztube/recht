@@ -219,8 +219,8 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12127396","since":"1999-09-01","amended_by":"BGBl. I Nr. 132/1998"} -->
 
-Lehrplan der Volksschule
-§ 10. (1) Im Lehrplan (§ 6) der Vorschulstufe sind als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch musikalische Erziehung, Spiel, Werkerziehung, Leibesübungen.
+**Lehrplan der Volksschule**
+§ 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Leibesübungen.
 (2) Im Lehrplan (§ 6) der 1. bis 4. Schulstufe sind vorzusehen:
 - a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Leibesübungen;
 - b) als verbindliche Übungen: Verkehrserziehung und eine lebende Fremdsprache; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen.
