@@ -898,6 +898,46 @@ stufe Schilling
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Haushaltszulage.
 (4) Die Vergütungen für Schul- und Unterrichtspraktika gebühren nach den §§ 62 bis 63 des Gehaltsgesetzes 1956.
+(5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
+  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder eine Reife- und Befähigungsprüfung für Erzieher aufweisen und
+- 2. als
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Erzieher oder
+  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder Erzieher an Übungs(schüler)heimen oder Übungshorten oder
+  - c) Sonderkindergärtnerinnen mit Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach den Abs. 6 und 7. Abs. 2 ist nicht anzuwenden.
+(6) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. a oder b
+- 1. im Fall des Abs. 5 Z 1 lit. a
+  - a) 350% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
+  - b) 200% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der lit. a nicht erfüllt werden;
+- 2. im Fall des Abs. 5 Z 1 lit. b 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
+(7) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. c 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
+(8) Erziehern der Entlohnungsgruppe l 2b 1, die
+- 1. eine Befähigungsprüfung für Erzieher aufweisen und
+- 2. als Sondererzieher mit Befähigungsprüfung für Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausmaß von 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind anzuwenden. Abs. 2 ist nicht anzuwenden.
+(9) Kindergärtnerinnen der Entlohnungsgruppe l 2a 1, die
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen,
+- 2. eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung abgelegt haben und
+  - 3. a) als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
+  - b) als Lehrer im Lehrgang für Sonderkindergartenpädagogik
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs. 10. Abs. 2 ist nicht anzuwenden.
+(10) Die Dienstzulage nach Abs. 9 beträgt
+- 1. 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
+- 2. 100% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der Z 1 nicht erfüllt werden,
+wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Entlohnungsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Entlohnungsstufe 11 treten.
+(11) Erziehern der Entlohnungsgruppe l 2a 1, die
+  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reifeprüfung an einer höheren Schule oder
+  - b) eine Reife- und Befähigungsprüfung für Erzieher aufweisen,
+- 2. eine Befähigungsprüfung für Sondererzieher abgelegt haben,
+  - 3. a) als Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher oder
+  - b) als Lehrer im Lehrgang für die Ausbildung von Erziehern zu Sondererziehern
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderhorten oder Sonderheimen, zurückgelegt haben. Die Dienstzulage beträgt 50% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei an die Stelle der Gehaltsstufen 1 bis 5 die Entlohnungsstufen 1 bis 4, an die Stelle der Gehaltsstufen 6 bis 11 die Entlohnungsstufen 5 bis 10 und an die Stelle der Gehaltsstufe 12 die Entlohnungsstufe 11 treten. Abs. 2 ist nicht anzuwenden.
+(12) Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind auf die Dienstzulagen nach den Abs. 5 bis 11 anzuwenden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12098104","since":"1977-06-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -955,8 +995,7 @@ l 3 7 872
 - 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Lehrgängen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
 - 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen, Polytechnischen Lehrgängen oder hauswirtschaftlichen Berufsschulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
-- 5. Sonderkindergärtnerinnen.
+- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs.1 Z3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
 in der Entlohnungsgruppe l 3 ..................... 572,40S,
 in der Entlohnungsgruppe l 2b 1 .................. 171,90S.
@@ -967,7 +1006,10 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 - 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 383,10S jährlich;
 - 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Lehrgängen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 701,60S jährlich;
 - 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Lehrgängen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 315,00S jährlich.
-(5) Vertragslehrern (Kindergärtnerinnen) der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3, 4 oder 5 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, sowie Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden, gebührt für jede Jahreswochenstunde eine Dienstzulage von 250,70S jährlich; sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Vertragslehrern um 207,80S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 75,30S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 62,30S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
+(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 250,70S jährlich:
+- 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
+- 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden;
+die Dienstzulage erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Vertragslehrern um 207,80S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 75,30S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 62,30S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 426,40S jährlich.
 (7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 90,70S jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
@@ -1410,6 +1452,11 @@ Entlohnungsstufe Schilling
 (7) Überschreitet die dauernde Unterrichtserteilung des in Abs. 5 angeführten Vertragslehrers 24 Wochenstunden, so ist die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' als letzte zu zählen. Die Stunden der Unterrichtserteilung in diesem Gegenstand sind, soweit mit ihnen die Lehrverpflichtung von 24 Wochenstunden überschritten wird, nicht durch eine Dienstzulage nach den Abs. 5 oder 6, sondern durch Vergütung für Mehrdienstleistung nach § 61 des Gehaltsgesetzes 1956 abzugelten.
 (8) Bei der Zählung nach Abs. 7 sind auf die Lehrverpflichtung von 24 Wochenstunden Stunden der dauernden Unterrichtserteilung (ausgenommen Stunden der dauernden Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'') nicht anzurechnen, für die auch dann eine Vergütung für Mehrdienstleistung nach § 61 des Gehaltsgesetzes 1956 gebührt, wenn der Vertragslehrer die Gesamtlehrverpflichtung von 24 Stunden nicht überschreitet oder überschreiten würde.
 (9) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 5 angeführten Vertragslehrer unter den Voraussetzungen des § 61 Abs. 5 des Gehaltsgesetzes 1956 eine Vergütung in der Höhe von 25% des in Abs. 5 oder 6 angeführten Betrages. Treffen jedoch auf diese Unterrichtsstunde auch die Voraussetzungen des Abs. 7 (allenfalls in Verbindung mit Abs. 8) zu, so gebührt anstelle dieser Vergütung eine Vergütung für Mehrdienstleistung nach § 61 Abs. 5 des Gehaltsgesetzes 1956.
+
+## § 73c
+<!-- {"label":"§ 73c","id":"NOR12106650","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
+
+§ 73c. Wenn es für den Vertragslehrer günstiger ist, sind in der Zeit vom 1. September 1992 bis zum 31. Jänner 1993 anstelle des § 41 Abs. 5 bis 12 und des § 44a Abs. 1 und 5 in der geltenden Fassung § 41 und § 44a Abs. 1 und 5 in der bis zum Ablauf des 31. August 1992 geltenden Fassung anzuwenden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12105585","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
