@@ -210,6 +210,17 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (4) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
 (5) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Leibesübungen können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
 
+## § 18
+<!-- {"label":"§ 18","id":"LBG40000015","since":"2001-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
+
+**C Sonderschulen**
+**§ 18**
+**Aufbau**
+(1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung der Polytechnischen Schule oder eines Berufsvorbereitungsjahres neun Schulstufen.
+(2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
+(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule geführt werden, finden die Vorschriften über den Aufbau der Volksschule (§ 10), der Hauptschule (§ 14) und der Polytechnischen Schule (§ 22) insoweit Anwendung, als dies die Aufgabe der Sonderschule zuläßt.
+(4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40000016","since":"1999-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
 
