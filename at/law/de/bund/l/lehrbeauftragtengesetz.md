@@ -60,6 +60,17 @@ mehr Schülern .................................... 2,9 €.
 (7) Die in den Abs. 4 bis 6 angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
 (8) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 7 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden ("kaufmännische Rundung"). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40054743","since":"2004-09-01","amended_by":"BGBl. I Nr. 103/2004"} -->
+
+§ 1a. (1) Werden
+- 1. an Schulen für Berufstätige nach § 4 Ziffer 4 des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997,
+- 2. an Akademien nach § 7 Abs. 5 des Akademien-Studiengesetzes, BGBl. I Nr. 94/1999, oder
+- 3. in der Ausschreibung einer Fortbildungsveranstaltung an den Pädagogischen Instituten
+Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- oder Studienplan oder die in der Ausschreibung von Lehrveranstaltungen festgelegten Zeiträume der Individualphase des Fernunterrichts bzw. Fernstudiums (Abs. 2 letzter Satz) für Lehrbeauftragte im vollen Ausmaß gemäß § 1 Abs. 4 Z 1 bis 3 zu vergüten.
+(2) Fernunterricht oder Fernstudium im Sinne dieses Gesetzes liegt vor, wenn die Ausbildung nach einem feststehenden Curriculum, einem Aus- und Weiterbildungsplan (oder die Fortbildung auf Grund einer Ausschreibung), in einer Sozial- und in einer Individualphase so durchgeführt wird, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Dabei darf die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der dafür vom Lehrbeauftragten bereitzustellenden Materialien in Form des Selbststudiums zu dienen, wobei die Studierenden auch während der Individualphase nachweislich fachlich vom Lehrbeauftragten zu betreuen sind und eine interaktive Kommunikation zu ermöglichen ist. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+(3) Durch die Vergütung nach Abs. 1 sind sämtliche für den Fernunterricht bzw. das Fernstudium notwendigen Aufwendungen des Lehrbeauftragten in zeitlicher und sonstiger Hinsicht (Erstellung bzw. Bereitstellung von Materialien für den Fernunterricht bzw. das Fernstudium) abgegolten.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12122162","since":"1988-01-01"} -->
 
