@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Reinigung von Abluft und wässrigen Kondensaten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009271","since":"2001-07-18"} -->
+<!-- {"label":"§ 1","id":"NOR40062693","since":"2005-03-05","amended_by":"BGBl. II Nr. 62/2005"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Abluft: Bei einem technischen oder chemischen Prozess (ausgenommen einem Verbrennungsprozess) entstehendes, feste, flüssige oder dampfförmige Bestandteile enthaltendes Gas oder bei der Entlüftung von Räumen oder technischen Anlagen anfallende, feste, flüssige oder dampfförmige Bestandteile enthaltende Luft.
@@ -22,6 +22,7 @@ language_status: "official"
 - 4. Luft: Die Erde umhüllendes Gasgemisch (Atmosphäre).
 - 5. Abluftreinigung: Physikalische, physikalisch-chemische, chemische oder biologische Verfahren oder Kombination derartiger Verfahren zur Entfernung von Verunreinigungen aus Abluft, bei deren Einsatz Abwasser anfällt.
 - 6. Wässriges Kondensat: Wasser gemäß § 1 Abs. 3 Z 25 AAEV.
+- 7. Brennstoffwärmeleistung: Mit dem Brennstoff (den Brennstoffen) einer Verbrennungsanlage zugeführte durchschnittliche stündliche Wärmemenge, die zum Erreichen der auslegungsmäßig vorgesehenen Kesselleistung im Dauerbetrieb (Nennlast) erforderlich ist (§ 1 Abs. 4 Luftreinhaltegesetz für Kesselanlagen, BGBl. Nr. 380/1988, zuletzt geändert durch BGBl. I Nr. 65/2002).
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von
 - 1. Abwasser aus der Reinigung von Abluft und des dabei anfallenden wässrigen Kondensates;
 - 2. Abwasser aus der Reinigung eines Gemisches von Verbrennungsgas und Abluft, wenn dieses Gemisch in seiner Beschaffenheit mehr als geringfügig von der Beschaffenheit des Verbrennungsgases abweicht, einschließlich des dabei anfallenden wässrigen Kondensates;
@@ -60,7 +61,7 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 8
 § 3. Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Inhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009274","since":"2001-07-18"} -->
+<!-- {"label":"§ 4","id":"NOR40062695","since":"2005-03-05","amended_by":"BGBl. II Nr. 62/2005"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -72,12 +73,24 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 8
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 32 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die “4 von 5”-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Bei einer Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas (Brennwertfeuerungsanlage oder Brennwertgerät gemäß § 1 Abs. 2 Z 3) in eine öffentliche Kanalisation gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn
-- 1. der wasserrechtlichen Bewilligung der Verbrennungsanlage eine Nennwärmeleistung von nicht größer als 350 kW zugrunde liegt und
-- 2. die Verbrennungsanlage ausschließlich mit Erdgas oder Flüssiggas befeuert wird und
-- 3. die Verbrennungsgaskanäle, der Wärmetauscher und die Kondensatableitung aus korrosionsbeständigem Werkstoff bestehen und
-- 4. Bauart und Installierung der Verbrennungsanlage den Anforderungen der ÖNORMen M 7443-3 Mai 1989 und M 7446 Mai 1992 entsprechen und
-- 5. die wiederkehrende Überprüfung der Verbrennungsanlage entsprechend den bezughabenden landesgesetzlichen Rechtsvorschriften, bei Fehlen derartiger Vorschriften entsprechend den in Z 4 genannten ÖNORMen in zweijährlichen Intervallen, durchgeführt wird und
-- 6. die Ergebnisse der gemäß Z 5 durchzuführenden Überprüfung dokumentiert und zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden.
+- 1. der wasserrechtlichen Bewilligung der Verbrennungsanlage eine Brennstoffwärmeleistung von nicht mehr als 400 Kilowatt zu Grunde liegt und
+- 2. die Verbrennungsanlage ausschließlich mit
+  - a) Erdgas oder Flüssiggas oder
+  - b) Heizöl extra leicht schwefelarm (HEL schwefelarm mit einem Schwefelgehalt von nicht mehr als 50 Milligramm pro Kilogramm) gemäß ÖNORM C 1109 „Flüssige Brennstoffe, Heizöl extra leicht, Gasöl zu Heizzwecken, Anforderungen“ vom Juli 2003, oder
+  - c) Pellets aus naturbelassenem Holz gemäß ÖNORM M 7135 „Presslinge aus naturbelassenem Holz oder naturbelassener Rinde, Pellets und Briketts, Anforderungen und Prüfbestimmungen“ vom November 2000
+befeuert wird und
+- 3. für die Verbrennungsanlage der Nachweis einer Einzelprüfung oder einer Typenprüfung nach Art. 5 Abs. 2 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über die Einsparung von Energie, BGBl. Nr. 388/1995, vorliegt und
+- 4. für die nach Z 3 überprüfte Brennwertfeuerungsanlage oder die typengeprüfte Bauart und Baureihengröße, der die Brennwertfeuerungsanlage angehört, durch eine befugte Fachperson oder Fachanstalt die Einhaltung der Emissionsbegrenzungen für die Parameter Blei (Nr. 7), Cadmium (Nr. 8), Chrom – Gesamt (Nr. 9), Kupfer (Nr. 11), Nickel (Nr. 12), Zink (Nr. 14) und Zinn (Nr. 15) nach Anlage A im anfallenden wässrigen Kondensat unter folgenden Bedingungen nachgewiesen wurde:
+  - a) Installierung, Betrieb und Wartung der Verbrennungsanlage nachweislich entsprechend den der Einzelprüfung oder Typenprüfung nach Z 3 zu Grunde liegenden Angaben des Herstellers,
+  - b) Beaufschlagung der Verbrennungsanlage mit maximaler Brennstoffwärmeleistung,
+  - c) Temperatur des zu prüfenden Kondensates größer als 30°C,
+  - d) Probenahme frühestens zwei Stunden nach Beginn der Prüfung,
+  - e) Probenahmen als Stichproben, wobei verteilt über den Prüfzeitraum zumindest zwei Stichproben zu ziehen sind,
+  - f) Anwendung der Analysenmethoden nach Anlage C der AAEV an der unfiltrierten Originalprobe (Bestimmung der Gesamtgehalte),
+  - g) kein Messwert für einen der genannten Parameter ist größer als die zugehörige Emissionsbegrenzung nach Anlage A und
+- 5. die Verbrennungsgaskanäle, der Wärmetauscher und die Kondensatableitung aus korrosionsbeständigem Werkstoff bestehen und
+- 6. Installierung, Betrieb und Wartung der Verbrennungsanlage nachweislich entsprechend den der Einzelprüfung oder Typenprüfung nach Z 3 zu Grunde liegenden Angaben des Herstellers erfolgen und die Anlage zumindest alle zwei Jahre entsprechend den landesgesetzlichen Rechtsvorschriften über die wiederkehrende Überprüfung von Verbrennungsanlagen geprüft wird und
+- 7. die Ergebnisse der gemäß Z 6 durchzuführenden Überprüfungen dokumentiert und zur jederzeitigen Einsichtnahme durch die Behörde bereitgehalten werden.
 (5) Bei einer Einleitung von wässrigem Kondensat aus der Verdichtung von Luft (§ 1 Abs. 2 Z 4) ist die Überwachung der Beschaffenheit des wässrigen Kondensates lediglich an Hand des Parameters Summe der Kohlenwasserstoffe (Nr. 29 der Anlage A) zulässig. Bei einer derartigen Einleitung gilt die Emissionsbegrenzung für den Parameter Nr. 29 der Anlage A im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn
 - 1. bei der Luftverdichtung VDL-Verdichteröl (bei einem Kolbenverdichter) oder Turbinenöl (bei einem Schraubenverdichter) eingesetzt wird und
 - 2. in die Kondensatableitung vor der Vereinigung mit sonstigem (Ab)Wasser eine Kondensatreinigungsanlage bestehend aus einem Puffertank und einer Membrananlage eingebaut ist und
@@ -88,10 +101,11 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 (6) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009275","since":"2001-07-18"} -->
+<!-- {"label":"§ 5","id":"NOR40062697","since":"2005-03-05","amended_by":"BGBl. II Nr. 62/2005"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) Wenn eine am Tag des In-Kraft-Tretens der Verordnung BGBl. II Nr. 62/2005 rechtmäßig bestehende Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas in eine öffentliche Kanalisation den Anforderungen nach § 4 Abs. 4 AEV Abluftreinigung, BGBl. II Nr. 218/2000, entspricht, so gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung als eingehalten (§ 4 Abs. 4).
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40009276","since":"2001-07-18"} -->
