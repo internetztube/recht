@@ -398,7 +398,7 @@ Zurücknahme der Berufsberechtigung
 (8) Die Funktionen gemäß Abs. 6 und 7 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Akademie, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12137402","since":"1994-04-29"} -->
+<!-- {"label":"§ 29","id":"NOR12137403","since":"1997-01-01"} -->
 
 Aufnahme in eine Hebammenakademie
 § 29. (1) Personen, die sich um die Aufnahme in eine Hebammenakademie bewerben, haben nachzuweisen:
@@ -409,10 +409,7 @@ Aufnahme in eine Hebammenakademie
 - 5. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
 - 6. ein Diplom im Krankenpflegefachdienst gemäß dem Krankenpflegegesetz, oder
 - 7. die Studienberechtigungsprüfung für das Studium der Medizin.
-(2) Bis zum 31. Dezember 1996 können in eine Hebammenakademie auch Personen aufgenommen werden, die
-- 1. die Voraussetzungen des Abs. 1 Z 2 und 3 erfüllen,
-- 2. die erfolgreiche Absolvierung der allgemeinen Schulpflicht gemäß Schulpflichtgesetz, BGBl. Nr. 76/1985, in der jeweils geltenden Fassung, nachweisen und
-- 3. das 17. Lebensjahr vollendet haben.
+(2) (Anm.: tritt mit 31. 12. 1996 außer Kraft)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12137404","since":"1994-04-29"} -->
