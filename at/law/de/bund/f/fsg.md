@@ -32,7 +32,7 @@ language_status: "official"
 - 3. der Lenker eines Invalidenkraftfahrzeuges mit einer Bauartgeschwindigkeit von mehr als 10 km/h das 16. Lebensjahr vollendet hat und bis zum vollendeten 24. Lebensjahr einen Mopedausweis (§ 31) besitzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12159915","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40017079","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **Umfang der Lenkberechtigung**
 § 2. (1) Die Lenkberechtigung darf nur für folgende Klassen und Unterklassen von Kraftfahrzeugen gemäß § 2 KFG 1967 erteilt werden:
@@ -51,9 +51,9 @@ Vorstufe A beschränkt die Lenkberechtigung für die Klasse A auf das Lenken von
 3.1. Klasse C:
 - a) Kraftwagen mit nicht mehr als acht Plätzen für beförderte Personen außer dem Lenkerplatz und mit einer höchsten zulässigen Gesamtmasse von mehr als 3 500 kg,
 - b) Sonderkraftfahrzeuge,
-- c) unbesetzte Fahrzeuge der Klasse D innerhalb Österreichs, wenn dem Lenker die Lenkerberechtigung für die Gruppe C gemäß § 65 KFG 1967 erteilt wurde, oder wenn
-  - aa) der Lenker das 21. Lebensjahr vollendet hat und seit mindestens zwei Jahren im Besitz einer Lenkberechtigung für die Klasse C ist und
-  - bb) die Fahrt auf Grund außergewöhnlicher Umstände stattfindet.
+- c) Fahrzeuge der Klasse D - sofern keine Fahrgäste befördert werden - innerhalb Österreichs, wenn dem Lenker die Lenkerberechtigung für die Gruppe C gemäß § 65 KFG 1967 erteilt wurde oder wenn der Lenker das 21. Lebensjahr vollendet hat und seit mindestens zwei Jahren im Besitz einer Lenkberechtigung für die Klasse C ist und
+  - aa) es sich entweder um Überprüfungs- oder Begutachtungsfahrten zur Feststellung des technischen Zustandes des Fahrzeuges handelt oder
+  - bb) zum Entfernen eines Busses aus der Gefahrenzone dient.
 3.2. Unterklasse C1: Kraftwagen der Klasse C mit einer höchsten zulässigen Gesamtmasse von nicht mehr als 7 500 kg.
 - 4. Klasse D:
   - a) Kraftwagen mit mehr als acht Plätzen für beförderte Personen außer dem Lenkerplatz,
@@ -64,7 +64,7 @@ Vorstufe A beschränkt die Lenkberechtigung für die Klasse A auf das Lenken von
   - b) Motorkarren,
   - c) selbstfahrende Arbeitsmaschinen,
   - d) landwirtschaftliche selbstfahrende Arbeitsmaschinen,
-jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 40 km/h sowie
+jeweils mit einer Bauartgeschwindigkeit von nicht mehr als 50 km/h sowie
   - e) Einachszugmaschinen, die mit einem anderen Fahrzeug oder Gerät so verbunden sind, daß sie mit diesem ein einziges Kraftfahrzeug bilden, das nach seiner Eigenmasse und seiner Bauartgeschwindigkeit einer Zugmaschine mit einer Bauartgeschwindigkeit von nicht mehr als 25 km/h entspricht.
 - 7. Klasse G:
   - a) selbstfahrende Arbeitsmaschinen mit einer Bauartgeschwindigkeit von nicht mehr als 40 km/h und
@@ -437,13 +437,13 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6 erster Satz, so ist er
 - 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12159917","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40017080","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
-**Lenkberechtigung für die Klasse C**
+**Lenkberechtigung für die Klasse C und die Unterklasse C1**
 § 20. (1) Eine Lenkberechtigung für die Klasse C oder die Unterklasse C1 darf nur erteilt werden, wenn der Antragsteller im Besitz einer Lenkberechtigung für die Klasse B ist. Wird gleichzeitig eine Lenkberechtigung für die Klasse B und die Klasse C oder die Unterklasse C1 beantragt, muß der Antragsteller die theoretische und praktische Fahrprüfung für die Klasse B bestanden haben, um zur praktischen Fahrprüfung für die Klasse C oder die Unterklasse C1 zugelassen zu werden.
 (2) Eine Lenkberechtigung für die Klasse C darf außerdem nur erteilt werden, wenn der Antragsteller
 - 1. entweder das 21. Lebensjahr vollendet hat oder
-- 2. das 18. Lebensjahr vollendet und den Lehrberuf „Berufskraftfahrer“ gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 902/1995, erfolgreich abgeschlossen hat.
+- 2. das 18. Lebensjahr vollendet und den Lehrberuf „Berufskraftfahrer” gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 902/1995, erfolgreich abgeschlossen hat.
 (3) Personen, die die Voraussetzungen des Abs. 2 Z 1 oder 2 nicht erfüllen, ist die Lenkberechtigung für die Klasse C unbeschadet der Bestimmungen des § 4 Abs. 4 bis zur Vollendung des 21. Lebensjahres auf das Lenken von Fahrzeugen der Unterklasse C1 einzuschränken.
 Diese Einschränkung gilt nicht für das Lenken von:
 - 1. Fahrzeugen, die von den Streitkräften, dem Zivilschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften selbst oder unter deren Aufsicht verwendet werden;
@@ -452,7 +452,7 @@ Diese Einschränkung gilt nicht für das Lenken von:
 - 4. Fahrzeugen, die im Zirkus- oder Schaustellergewerbe verwendet werden;
 - 5. Fahrzeugen, mit denen zum Zweck der technischen Entwicklung oder bei Reparatur- und Wartungsarbeiten Probefahrten auf der Straße gemacht werden, und neuen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
 - 6. Fahrzeugen, die zum Abholen von Milch bei landwirtschaftlichen Betrieben und zur Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke an diese Betriebe verwendet werden.
-(4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
+(4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Die Lenkberechtigung für die Unterklasse C1 darf nur für zehn Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für fünf Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit.
 (5) Fahrzeuge der Klasse C, deren höchste zulässige Gesamtmasse mehr als 7,5 t beträgt, dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Die Gültigkeit der Lenkberechtigung für die Klasse C endet zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
@@ -581,7 +581,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 (3) Betrifft das Verfahren gemäß Abs. 1 den Besitzer einer in einem EWR-Staat erteilten Lenkberechtigung, der seinen Hauptwohnsitz nach Österreich verlegt hat, so hat die Behörde eine Entziehung auszusprechen und den Führerschein des Betroffenen einzuziehen und der Ausstellungsbehörde zurückzustellen. Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung und Ausfolgung eines österreichischen Führerscheines gemäß § 15 Abs. 3 zu stellen, oder, falls die Entziehungsdauer 18 Monate oder mehr war, auf Erteilung einer österreichischen Lenkberechtigung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12157952","since":"1997-11-01"} -->
+<!-- {"label":"§ 31","id":"NOR40017498","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **6. Abschnitt**
 **Andere Dokumente**
@@ -595,12 +595,12 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 (4) Ein Antrag auf Ausstellung eines Mopedausweises darf nur gestellt werden, wenn der Antragsteller nicht bereits einen solchen besitzt oder die Voraussetzungen des § 15 Abs. 2 vorliegen.
 (5) Besitzer eines Mopedausweises, die das 20. Lebensjahr noch nicht vollendet haben, dürfen ein Kraftfahrzeug nur in Betrieb nehmen und lenken, wenn der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Der Bundesminister für Wissenschaft und Verkehr hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
-- 1. den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1,
+- 1. den Inhalt, den Umfang, die Art und den Nachweis der Kenntnisse gemäß Abs. 1 und Abs. 3a,
 - 2. die fachlichen und räumlichen Voraussetzungen, unter denen eine Ermächtigung gemäß § 36 Abs. 1 zu erteilen ist und
 - 3. die Form und den Inhalt des Ausweises.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12157953","since":"1997-11-01"} -->
+<!-- {"label":"§ 32","id":"NOR40017082","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **Verbot des Lenkens von Motorfahrrädern, vierrädrigen**
 **Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen**
@@ -609,7 +609,7 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen.
 - 2. nur zu gestatten, wenn vorgeschriebene Bedingungen eingehalten werden, oder
 - 3. nur für eine bestimmte Zeit oder nur unter zeitlichen, örtlichen oder sachlichen Beschränkungen zu gestatten.
 Das Lenken eines Motorfahrrades, vierrädrigen Leichtkraftfahrzeuges oder Invalidenkraftfahrzeuges entgegen einer behördlichen Verfügung nach Z 1, 2 oder 3 ist unzulässig. Eine solche Verfügung ist aufzuheben, wenn der Grund für ihre Erlassung nicht mehr gegeben ist.
-(2) Besitzer eines Mopedausweises haben diesen für die Dauer der Maßnahmen gemäß Abs. 1 Z 1 oder für Eintragungen gemäß Abs. 1 Z 2 und 3 bei ihrer Wohnsitzbehörde abzuliefern.
+(2) Besitzer eines Mopedausweises haben diesen für die Dauer der Maßnahmen gemäß Abs. 1 Z 1, für Eintragungen gemäß Abs. 1 Z 2 und 3 oder während der Dauer des Lenkverbotes gemäß § 24 Abs. 1 letzter Satz bei ihrer Wohnsitzbehörde abzuliefern.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR12159051","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
@@ -675,13 +675,13 @@ zu bestellen. Die Sachverständigen müssen für diese Begutachtung besonders ge
 Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12157957","since":"1997-11-01"} -->
+<!-- {"label":"§ 36","id":"NOR40017083","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **Sonstige Zuständigkeiten**
 § 36. (1) Der Landeshauptmann ist zuständig für:
 - 1. die Erteilung von Ermächtigungen:
   - a) an Fahrschulen zur Abhaltung von theoretischen Fahrprüfungen gemäß § 11 (Prüfungsstellen),
-  - b) an geeignete Einrichtungen zur Ausstellung des Mopedausweises (§ 31);
+  - b) an geeignete Einrichtungen zur Ausstellung des Mopedausweises (§ 31) sowie eines Mopedausweises mit dem Vermerk “vierrädriges Leichtkraftfahrzeug” (§ 31a).
 - 2. die Bestellung von Sachverständigen (§ 34).
 (2) Der Bundesminister für Wissenschaft und Verkehr ist zuständig für die Erteilung von Ermächtigungen
 - 1. an geeignete Einrichtungen zur Durchführung von Nachschulungen von Probeführerscheinbesitzern (§ 4) und von Nachschulungen, Einstellungs- und Verhaltenstrainings- sowie Driver-Improvement-Kursen, Trainingsfahrten oder Aufbauseminaren gemäß § 24 Abs. 3,
@@ -741,13 +741,13 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (5) Das Lenken von Kraftfahrzeugen, für die der Besitz einer Lenkberechtigung vorgeschrieben ist, vor der Wiederausfolgung des vorläufig abgenommenen Führerscheines ist unzulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12159053","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 40","id":"NOR40017085","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **9. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
 **Bisher erworbene Rechte und Umtausch von Führerscheinen in**
 **Führerscheine nach diesem Bundesgesetz**
-§ 40. (1) Lenkerberechtigungen, die auf Grund der vor dem Inkrafttreten dieses Bundesgesetzes in Geltung gewesenen Bestimmungen erteilt worden sind und die hierüber ausgestellten Bestätigungen (Führerscheine) bleiben, sofern nichts anderes bestimmt ist, unberührt. Bestimmungen dieses Bundesgesetzes, die sich auf Fahrzeugklassen beziehen, sind auf die entsprechenden Fahrzeuggruppen dieser Lenkerberechtigungen anzuwenden. Wird ein Führerschein gemäß Abs. 2 umgetauscht, so gilt die im neuen Führerschein bezeichnete Lenkberechtigung als erteilt.
+§ 40. (1) Lenkerberechtigungen, die auf Grund der vor dem Inkrafttreten dieses Bundesgesetzes in Geltung gewesenen Bestimmungen erteilt worden sind und die hierüber ausgestellten Bestätigungen (Führerscheine) bleiben, sofern nichts anderes bestimmt ist, unberührt. Bestimmungen dieses Bundesgesetzes, die sich auf Fahrzeugklassen beziehen, sind auf die entsprechenden Fahrzeuggruppen dieser Lenkerberechtigungen anzuwenden. Wird ein Führerschein gemäß Abs. 2 umgetauscht, so gilt die im neuen Führerschein bezeichnete Lenkberechtigung als erteilt. Eine Lenkberechtigung für die Unterklasse C1, die vor dem xx.xx.xxxx (Inkrafttreten der Novelle) erteilt wurde und nicht ab der Vollendung des 21. Lebensjahres zur Klasse C wird, gilt als bis zum xx.xx.xxxx (zehn Jahre nach Inkrafttreten der Novelle), hat der Betreffende in der Zwischenzeit das 60. Lebensjahr vollendet, bis zum xx.xx.xxxx (fünf Jahre nach Inkrafttreten der Novelle) befristet. Für eine Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich.
 (2) Führerscheine, die vor Inkrafttreten dieses Bundesgesetzes in Österreich ausgestellt wurden, können auf Antrag gegen Führerscheine nach diesem Bundesgesetz im gleichen Berechtigungsumfang umgetauscht werden. Dabei ist
 1.1. für die Untergruppe AL eine Lenkberechtigung für die Vorstufe der Klasse A,
 1.2. eine uneingeschränkte Lenkberechtigung für die Klasse A entweder
@@ -756,9 +756,9 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 - 2. für die Untergruppe DL eine Lenkberechtigung für die Klasse D, wenn der Besitzer der Lenkerberechtigung für die Untergruppe DL nachweist, daß er drei Jahre Omnibusse im Ortslinienverkehr gelenkt hat,
 zu erteilen.
 In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen Befristungen, Beschränkungen, Auflagen und dergleichen einzutragen, wobei auf Grund eines neuerlichen ärztlichen Gutachtens eine Auflage gegebenenfalls als Bedingung einzutragen ist.
-(3) Bei einem Umtausch einer Lenkerberechtigung für die Gruppe AK ist in der Rubrik für die Vorstufe der Klasse A der Zahlencode „79 (≤ 50 ccm)“ einzutragen. Ein solcher Führerschein ist auch jenen Personen auszustellen, die innerhalb eines Monates nach Inkrafttreten dieses Bundesgesetzes die Fahrprüfung zur Lenkerberechtigung für die Gruppe AK erfolgreich abgelegt haben, wenn sie die Ausbildung vor Inkrafttreten dieses Bundesgesetzes begonnen haben.
+(3) Bei einem Umtausch einer Lenkerberechtigung für die Gruppe AK ist in der Rubrik für die Vorstufe der Klasse A der Zahlencode „79 (≤ 50 ccm)” einzutragen. Ein solcher Führerschein ist auch jenen Personen auszustellen, die innerhalb eines Monates nach Inkrafttreten dieses Bundesgesetzes die Fahrprüfung zur Lenkerberechtigung für die Gruppe AK erfolgreich abgelegt haben, wenn sie die Ausbildung vor Inkrafttreten dieses Bundesgesetzes begonnen haben.
 (4) Führerscheine, die vor Inkrafttreten dieses Bundesgesetzes ausgestellt wurden, dürfen weder ergänzt noch verlängert werden, sondern sind anläßlich einer Ergänzung oder Verlängerung gegen Führerscheine nach diesem Bundesgesetz umzutauschen. Im Falle des Abhandenkommens eines solchen Führerscheines ist ein Führerschein gemäß § 15 auszustellen.
-(5) Besitzer einer Lenkerberechtigung für die Gruppe C haben sich innerhalb von 36 Monaten nach Vollendung des 45. Lebensjahres einer ärztlichen Untersuchung gemäß § 20 Abs. 4 zu unterziehen. Besitzer einer Lenkerberechtigung für die Gruppe C, die bei Inkrafttreten dieses Bundesgesetzes das 45. Lebensjahr bereits überschritten haben, müssen sich innerhalb von 36 Monaten nach Inkrafttreten dieses Bundesgesetzes dieser ärztlichen Untersuchung unterziehen. Nach Ablauf dieser Frist gilt eine derartige Lenkerberechtigung als Lenkberechtigung für die Unterklasse C1. Lenkerberechtigungen für die Gruppe D gelten längstens bis zum 1. November 2002.
+(5) Besitzer einer Lenkerberechtigung für die Gruppe C haben sich innerhalb von 36 Monaten nach Vollendung des 45. Lebensjahres einer ärztlichen Untersuchung gemäß § 20 Abs. 4 zu unterziehen. Besitzer einer Lenkerberechtigung für die Gruppe C, die bei Inkrafttreten dieses Bundesgesetzes das 45. Lebensjahr bereits überschritten haben, müssen sich innerhalb von 36 Monaten nach Inkrafttreten dieses Bundesgesetzes dieser ärztlichen Untersuchung unterziehen. Nach Ablauf dieser Frist gilt eine derartige Lenkberechtigung für weitere fünf Jahre als Lenkberechtigung für die Unterklasse C1. Wird innerhalb dieser Frist das Bestehen der gesundheitlichen Eignung nachgewiesen, kann die Lenkberechtigung für die Unterklasse C1 für die in § 20 Abs. 4 zweiter Satz genannte Dauer erteilt werden. Die Lenkberechtigung für die Klasse C kann diesfalls nach Maßgabe des § 10 Abs. 4 für die in § 20 Abs. 4 erster Satz genannte Dauer wiedererteilt werden. Lenkerberechtigungen für die Gruppe D gelten längstens bis zum 1. November 2002.
 (6) Wird der Umtausch eines Führerscheines, der auf Grund der Kraftfahrverordnung 1947, BGBl. Nr. 83, ausgestellt wurde, beantragt, so richtet sich der Berechtigungsumfang der zu erteilenden Lenkberechtigung nach den Bestimmungen des § 133 Abs. 2 und 3 KFG 1967 in Verbindung mit Abs. 1 und 2.
 (7) Durch Verordnung kann die für den Umtausch zuständige Behörde in ihrem örtlichen Wirkungsbereich nähere Vorschriften über die Vorgangsweise beim Führerscheinumtausch festsetzen.
 
@@ -781,7 +781,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12159055","since":"1998-07-22","amended_by":"BGBl. I Nr. 94/1998"} -->
+<!-- {"label":"§ 43","id":"NOR40017087","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -792,6 +792,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
 (7) § 4 Abs. 8, § 26 Abs. 1 bis 3 und § 26 Abs. 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/1998 treten mit 1. November 1997 in Kraft.
 (8) § 41 Abs. 7 tritt mit 1. November 1997 in Kraft.
+(9) § 1 Abs. 6, § 24 Abs. 1, § 31 Abs. 3a, § 38 Abs. 1 und § 40 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2001 treten mit 1. Juli 2001 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12159920","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
