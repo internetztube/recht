@@ -164,9 +164,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12095377","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
+<!-- {"label":"§ 12a","id":"NOR40035448","since":"2002-09-13","amended_by":"BGBl. I Nr. 152/2002"} -->
 
-§ 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes und mindert nicht dessen Unterhaltsanspruch.
+§ 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12111645","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
