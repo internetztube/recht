@@ -2353,6 +2353,29 @@ Unternehmens
 Geschenkannahme durch Sachverständige
 § 306. Ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger, der für die Erstattung eines unrichtigen Befundes oder Gutachtens von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
+## § 306a
+<!-- {"label":"§ 306a","id":"NOR12029856","since":"1988-07-29","amended_by":"BGBl. Nr. 398/1988"} -->
+
+Geschenkannahme durch Mitarbeiter und sachverständige Berater
+§ 306a. (1) Wer als Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens die Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen regelmäßig beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer als gegen Entgelt tätiger sachverständiger Berater einen Beamten oder einen leitenden Angestellten eines öffentlichen Unternehmens bei der Führung der Amtsgeschäfte oder bei der Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen maßgebend beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes durch den Beamten oder einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt.
+
+## § 307
+<!-- {"label":"§ 307","id":"NOR12029857","since":"1988-07-29","amended_by":"BGBl. Nr. 398/1988"} -->
+
+Bestechung
+§ 307. (1) Wer
+- 1. einem Beamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 1),
+- 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 1),
+- 3. einem Sachverständigen für die Erstattung eines unrichtigen Befundes oder Gutachtens (§ 306),
+- 4. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1) oder
+- 5. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2)
+für ihn oder einen Dritten einen Vermögensvorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer
+- 1. einem Beamten für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 2) oder
+- 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtgemäße Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 2)
+für ihn oder einen Dritten einen nicht bloß geringfügigen Vermögensvorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß dem Täter daraus, daß er diesen Vermögensvorteil angeboten, versprochen oder gewährt hat, nach den Umständen kein Vorwurf gemacht werden kann.
+
 ## § 308
 <!-- {"label":"§ 308","id":"NOR12029858","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
