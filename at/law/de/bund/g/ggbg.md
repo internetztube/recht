@@ -41,20 +41,20 @@ language_status: "official"
 (5) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40030687","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40043006","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **Anzuwendende Vorschriften**
 § 2. Für die Beförderung gefährlicher Güter gemäß § 1 Abs. 1 gelten folgende Vorschriften:
 - 1. für die Beförderung gemäß § 1 Abs. 1 Z 1
   - a) innerhalb Österreichs sowie mit einem in einem Mitgliedstaat des Europäischen Wirtschaftsraums registrierten oder zum Verkehr zugelassenen Fahrzeug von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-die Anlagen A und B des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung BGBl. III Nr. 96/2001, wobei das Wort “Vertragspartei” durch das Wort “Mitgliedstaat” ersetzt wird;
+die Anlagen A und B des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung BGBl. III Nr. 265/2002, wobei das Wort “Vertragspartei” durch das Wort “Mitgliedstaat” ersetzt wird;
   - b) in allen übrigen Fällen:
-das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 96/2001;
+das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 265/2002;
 - 2. für die Beförderung gemäß § 1 Abs. 1 Z 2
   - a) innerhalb Österreichs sowie von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-die Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 97/2001, wobei die Ausdrücke “Vertragspartei” und “Staaten oder Eisenbahnen” durch das Wort “Mitgliedstaat” ersetzt werden;
+die Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 181/2002, wobei die Ausdrücke “Vertragspartei” und “Staaten oder Eisenbahnen” durch das Wort “Mitgliedstaat” ersetzt werden;
   - b) in allen übrigen Fällen:
-das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 97/2001;
+das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 181/2002;
   - c) Beförderungen von oder nach den Republiken der ehemaligen Sowjetunion, die nicht Vertragsparteien des COTIF sind, mit Eisenbahnwagen, die zum Eisenbahnverkehr in einem Staat zugelassen sind, der nicht Vertragspartei des COTIF ist, dürfen auf österreichischem Gebiet auch auf Grund der Regelungen eines Sondertarifs durchgeführt werden. Eisenbahnunternehmen, die Beförderungen gemäß diesen Regelungen durchzuführen beabsichtigen, haben um Bewilligung durch den Bundesminister für Verkehr, Innovation und Technologie anzusuchen. Diese ist zu erteilen, wenn durch geeignete Maßnahmen und Auflagen sichergestellt ist, dass ein der Regelung in lit. b gleichwertiger Sicherheitsstandard gewahrt bleibt;
 - 3. für die Beförderung gemäß § 1 Abs. 1 Z 3:
 die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schiffahrtsgesetzes, BGBl. I Nr. 62/1997 in der Fassung BGBl. I Nr. 32/2002, und die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 295/1997 in der jeweils geltenden Fassung;
@@ -68,10 +68,10 @@ Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/19
   - f) Code for Existing Ships Carrying Liquified Gases in Bulk und
 - 5. für die Beförderung gemäß § 1 Abs. 1 Z 5:
 Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949, mit nachstehenden technischen Anweisungen:
-International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2001-2002.
+International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 2003-2004.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40030689","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40043007","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **Begriffsbestimmungen**
 § 3. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
@@ -101,7 +101,7 @@ Die vorliegende Definition schließt auch das zeitweilige Abstellen gefährliche
   - a) jede natürliche oder juristische Person mit oder ohne Erwerbszweck,
   - b) jede Vereinigung oder jeder Zusammenschluss von Personen ohne Rechtspersönlichkeit, mit oder ohne Erwerbszweck sowie
   - c) jede staatliche Einrichtung, unabhängig davon, ob sie über eine eigene Rechtspersönlichkeit verfügt oder von einer Behörde mit Rechtspersönlichkeit abhängt,
-die gefährliche Güter befördert, lädt, entlädt oder befördern läßt, sowie eine solche, die gefährliche Güter im Rahmen einer Beförderungstätigkeit sammelt, verpackt, in Empfang nimmt oder zeitweilig lagert, wenn sie ihren Sitz im Europäischen Wirtschaftsraum hat.
+die gefährliche Güter befördert, lädt, entlädt oder befördern läßt, sowie eine solche, die gefährliche Güter im Rahmen einer Beförderungstätigkeit sammelt, verpackt, in Empfang nimmt oder zeitweilig lagert.
 - 11. Streitkräfte sind das Bundesheer sowie ausländische Streitkräfte, die sich mit Zustimmung der Republik Österreich im Bundesgebiet befinden.
 
 ## § 4
@@ -298,7 +298,7 @@ Anerkennung ...................................... 145 Euro.
 - 2. die Maßnahmen gemäß Z 1 der Europäischen Kommission mitgeteilt und von dieser genehmigt worden sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40030702","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40043008","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **4. Abschnitt**
 Besondere Bestimmungen über die Beförderung gefährlicher Güter auf
@@ -313,14 +313,16 @@ der Straße
 - 3. sich durch eine Sichtprüfung zu vergewissern, dass die Fahrzeuge und die Ladung keine offensichtlichen Mängel, keine Undichtheiten oder Risse aufweisen, dass keine Ausrüstungsteile fehlen usw.;
 - 4. sich zu vergewissern, dass bei Tankfahrzeugen, Batterie-Fahrzeugen, festverbundenen Tanks, Aufsetztanks, ortsbeweglichen Tanks, Tankcontainern und Gascontainern mit mehreren Elementen (MEGC) das Datum der nächsten Prüfung nicht überschritten ist;
 - 5. zu prüfen, dass die Fahrzeuge nicht überladen sind;
-- 6. sich zu vergewissern, dass die für die Fahrzeuge vorgeschriebenen Großzettel (Placards) und Kennzeichnungen angebracht sind, und
-- 7. sich zu vergewissern, dass die in den schriftlichen Weisungen für den Lenker vorgeschriebene Ausstattung im Fahrzeug mitgeführt wird.
+- 6. sich zu vergewissern, dass die für die Fahrzeuge vorgeschriebenen Großzettel (Placards) und Kennzeichnungen angebracht sind;
+- 7. sich zu vergewissern, dass die in den schriftlichen Weisungen für den Lenker vorgeschriebene Ausstattung im Fahrzeug mitgeführt wird, und
+- 8. sich zu vergewissern, dass das zuständige bei der Beförderung tätige Personal entsprechend den gemäß § 2 Z 1 in Betracht kommenden Vorschriften über seine Pflichten und über die Besonderheiten der Beförderung und über das Verhalten bei Unfällen oder Zwischenfällen ausreichend in Kenntnis gesetzt und unterwiesen worden ist.
 Dies ist gegebenenfalls anhand der Beförderungsdokumente und der Begleitpapiere durch eine Sichtprüfung des Fahrzeugs oder des Containers und gegebenenfalls der Ladung durchzuführen. Der Beförderer kann jedoch in den Fällen der Z 1, 2, 5 und 6 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
 (2) Der Lenker darf eine Beförderungseinheit, mit der gefährliche Güter befördert werden, nur in Betrieb nehmen oder lenken, wenn
 - 1. er über seine Pflichten und die Besonderheiten der Beförderung unterwiesen ist,
 - 2. er die Voraussetzungen des § 14 erfüllt und
 - 3. er sich, soweit dies zumutbar ist, davon überzeugt hat, dass die Beförderungseinheit, mit der gefährliche Güter befördert werden, sowie die Ladung den hiefür in Betracht kommenden Vorschriften entsprechen und die Aufschriften, Gefahrzettel, Großzettel (Placards), Tafeln und sonstigen Informationen über die gefährlichen Güter und über das Fahrzeug vorschriftsmäßig angebracht sind.
-(3) Der Lenker hat bei der Beförderung die im § 7 Abs. 2 Z 7 angeführten Begleitpapiere und Ausstattungsgegenstände mitzuführen. Im Falle der Anzeige des Verlustes eines oder mehrerer Begleitpapiere hat die Behörde oder die nächste Dienststelle des öffentlichen Sicherheitsdienstes, bei welcher der Besitzer des in Verlust geratenen Begleitpapiers dies beantragt, diesem eine Bestätigung über die Verlustanzeige auszustellen. Die Bestätigung über die Verlustanzeige ersetzt das jeweilige Begleitpapier bis zur Ausstellung des neuen Begleitpapiers, jedoch nicht länger als vier Wochen, gerechnet vom Tage des Verlustes.
+Der Lenker kann jedoch im Fall der Z 3 auf die ihm von anderen Beteiligten zur Verfügung gestellten Informationen und Daten vertrauen.
+(3) Der Lenker hat bei der Beförderung die in den gemäß § 2 Z 1 in Betracht kommenden Vorschriften vorgeschriebenen Begleitpapiere und Ausstattungsgegenstände mitzuführen. Im Falle der Anzeige des Verlustes eines oder mehrerer Begleitpapiere hat die Behörde oder die nächste Dienststelle des öffentlichen Sicherheitsdienstes, bei welcher der Besitzer des in Verlust geratenen Begleitpapiers dies beantragt, diesem eine Bestätigung über die Verlustanzeige auszustellen. Die Bestätigung über die Verlustanzeige ersetzt das jeweilige Begleitpapier bis zur Ausstellung des neuen Begleitpapiers, jedoch nicht länger als vier Wochen, gerechnet vom Tage des Verlustes.
 (4) Beträgt im Falle von Beförderungen, bei denen auf Grund der gemäß § 2 Z 1 in Betracht kommenden Vorschriften eine besondere Ausbildung der Lenker (§ 14) erforderlich ist, beim Lenker der Alkoholgehalt
 - 1. des Blutes mehr als 0,1 g/l (0,1 Promille) oder
 - 2. der Atemluft mehr als 0,05 mg/l,
@@ -346,7 +348,7 @@ so ist es ihm verboten, die Beförderungseinheit, mit der gefährliche Güter be
 Anerkennung ...................................... 72 Euro.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40030705","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40043009","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **Kontrollen auf der Straße**
 § 15. (1) Die Behörde, in deren örtlichem Wirkungsbereich sich ein Fahrzeug, mit dem gefährliche Güter auf der Straße befördert werden, befindet, und die ihr zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes können jederzeit an Ort und Stelle prüfen, ob die Zulässigkeit der Beförderung im Sinne dieses Bundesgesetzes gegeben ist. Zu dieser Kontrolle können auch Sachverständige herangezogen werden.
@@ -354,7 +356,7 @@ Anerkennung ...................................... 72 Euro.
 (3) Die Kontrollen sind im Stichprobenverfahren durchzuführen und haben soweit möglich einen ausgedehnten Teil des Straßennetzes zu erfassen.
 (4) Die Kontrollen sind anhand der Prüfliste des Anhangs I der Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, geändert durch die Richtlinie 2001/26/EG des Europäischen Parlaments und des Rates vom 7. Mai 2001, ABl. Nr. L 168 vom 23. Juni 2001, S 23, durchzuführen und dürfen für einen Gefahrguttransport nicht länger als 90 Minuten dauern.
 (5) Lenker von Beförderungseinheiten, mit denen gefährliche Güter befördert werden, haben die Fahrzeuge auf Verlangen eines Organs des öffentlichen Sicherheitsdienstes an Ort und Stelle oder an einem von diesem Organ bezeichneten vom Weg zum Fahrtziel nicht mehr als 10 km entfernten geeigneten Platz kontrollieren zu lassen. Als geeignet gilt ein Platz, an dem Fahrzeuge, bei denen Verstöße festgestellt wurden, in einen vorschriftsmäßigen Zustand versetzt oder stillgelegt werden können, ohne daß dadurch ein Sicherheitsrisiko entsteht.
-(6) Der Lenker hat auf Verlangen der Behörde oder Organe gemäß Abs. 1 diesen die in § 7 Abs. 2 Z 7 angeführten Begleitpapiere und Ausstattungsgegenstände zur Überprüfung auszuhändigen und, wenn dies zur Prüfung im Sinne des Abs. 1 erforderlich ist, Teile und Ausrüstungsgegenstände des Kraftfahrzeuges oder Anhängers auf dem einfachsten Weg ohne Gefährdung von Personen zugänglich zu machen, insoweit ihm dies ohne Verwendung besonderer Werkzeuge und ohne besondere Fähigkeiten und Kenntnisse möglich und zumutbar ist. Wenn dies für eine Prüfung im Sinne des Abs. 1 erforderlich, ohne Gefährdung von Personen, Sachen oder der Umwelt möglich und nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zulässig ist, sind auf Verlangen der Behörde gemäß Abs. 1 die hiefür notwendigen Mengen oder Teile beförderter Stoffe ohne Anspruch auf Entschädigung zur Verfügung zu stellen.
+(6) Der Lenker hat auf Verlangen der Behörde oder Organe gemäß Abs. 1 diesen die in den gemäß § 2 Z 1 in Betracht kommenden Vorschriften vorgeschriebenen Begleitpapiere und Ausstattungsgegenstände zur Überprüfung auszuhändigen und, wenn dies zur Prüfung im Sinne des Abs. 1 erforderlich ist, Teile und Ausrüstungsgegenstände des Kraftfahrzeuges oder Anhängers auf dem einfachsten Weg ohne Gefährdung von Personen zugänglich zu machen, insoweit ihm dies ohne Verwendung besonderer Werkzeuge und ohne besondere Fähigkeiten und Kenntnisse möglich und zumutbar ist. Wenn dies für eine Prüfung im Sinne des Abs. 1 erforderlich, ohne Gefährdung von Personen, Sachen oder der Umwelt möglich und nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften zulässig ist, sind auf Verlangen der Behörde gemäß Abs. 1 die hiefür notwendigen Mengen oder Teile beförderter Stoffe ohne Anspruch auf Entschädigung zur Verfügung zu stellen.
 (7) Eine Ausfertigung der Prüfliste gemäß Abs. 4 ist dem Lenker vom Organ des öffentlichen Sicherheitsdienstes nach durchgeführter Kontrolle auszuhändigen. Diese Ausfertigung ist vom Lenker während der weiteren Beförderung bis zum Ende der Beförderung mitzuführen und bei weiteren Kontrollen im Zuge dieser Beförderung auf Verlangen vorzuweisen.
 (8) Sobald feststeht, daß eine Kontrolle eines Gefahrguttransportes auf dem Gebiet des Europäischen Wirtschaftsraums bereits stattgefunden hat, dürfen weitere Kontrollen nur dann erfolgen, wenn für das Organ des öffentlichen Sicherheitsdienstes Grund zur Annahme besteht, daß seit der letzten Kontrolle eine wesentliche Änderung des zu überprüfenden Sachverhalts eingetreten ist. Bei Schwerpunktkontrollen von Gefahrguttransporten darf in jedem Fall neuerlich kontrolliert werden.
 
@@ -411,14 +413,14 @@ der Entziehung und Einschränkung der Beförderungsgenehmigung
 Über diese Untersagungen oder Maßnahmen ist auf Verlangen eine Bestätigung auszufertigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12159137","since":"1998-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40043010","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **Amtshilfe**
-§ 21. (1) Die Behörden gewähren Amtshilfe bei der Durchführung der Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. 10. 1995, S 35.
+§ 21. (1) Die Behörden gewähren Amtshilfe bei der Durchführung der Richtlinie 95/50/EG über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße, ABl. Nr. L 249 vom 17. Oktober 1995, S 35, in der Fassung der Richtlinie 2001/26/EG, ABl. Nr. L 168 vom 23. Juni 2001, S 23.
 (2) Schwerwiegende oder wiederholte Verstöße gegen die gemäß § 2 Z 1 in Betracht kommenden Vorschriften bei Beförderungen mit Fahrzeugen, die in einem Mitgliedstaat des Europäischen Wirtschaftsraums zugelassen sind, hat die Behörde an den Bundesminister für Inneres zwecks Weiterleitung an die zuständigen Behörden des Mitgliedstaats des Europäischen Wirtschaftsraums zu melden, in dem das Fahrzeug zugelassen ist oder das Unternehmen seinen Sitz hat. Verlangt die Behörde eines Mitgliedstaats des Europäischen Wirtschaftsraums Maßnahmen gegenüber dem Zulassungsbesitzer eines österreichischen Fahrzeugs, mit dem in einem Mitgliedstaat des Europäischen Wirtschaftsraums Übertretungen nach den gemäß § 2 Z 1 in Betracht kommenden Vorschriften gesetzt wurden, oder gegenüber einem Unternehmen mit Sitz in Österreich, so ist diesem Verlangen nach Maßgabe dieses Bundesgesetzes vom Bundesminister für Inneres nachzukommen. Den ersuchenden Behörden sind die getroffenen Maßnahmen vom Bundesminister für Inneres mitzuteilen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12159138","since":"1998-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40043011","since":"2003-08-13","amended_by":"BGBl. I Nr. 61/2003"} -->
 
 **Kontrollberichte**
 § 22. (1) Jede Behörde, in deren Zuständigkeitsbereich
@@ -431,7 +433,7 @@ durchgeführt worden sind, hat dem Bundesminister für Inneres für jedes Kalend
 - 3. Anzahl der kontrollierten Fahrzeuge, aufgeschlüsselt nach der Zulassung (in Österreich, in anderen Mitgliedstaaten des Europäischen Wirtschaftsraums oder in Drittländern),
 - 4. Anzahl der festgestellten Verstöße und Art der Verstöße,
 - 5. Anzahl und Art der verhängten Sanktionen.
-(3) Der Bundesminister für Inneres hat aus diesen Berichten einen gesamtösterreichischen Bericht zu erstellen, diesen gemäß Artikel 9 Abs. 1 der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße der Europäischen Kommission zu übermitteln und dem Bundesministerium für Wissenschaft und Verkehr, dem Bundesministerium für Finanzen sowie allen Landeshauptmännern zur Verfügung zu stellen.
+(3) Der Bundesminister für Inneres hat aus diesen Berichten einen gesamtösterreichischen Bericht zu erstellen, diesen gemäß Artikel 9 Abs. 1 der Richtlinie 95/50/EG des Rates über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Straße der Europäischen Kommission zu übermitteln und dem Bundesministerium für Verkehr, Innovation und Technologie, dem Bundesministerium für Finanzen sowie allen Landeshauptmännern zur Verfügung zu stellen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40030708","since":"2002-05-25","amended_by":"BGBl. I Nr. 86/2002"} -->
@@ -614,20 +616,22 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 3. in allen übrigen Fällen der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12162015","since":"1999-07-15"} -->
+<!-- {"label":"Art. 2","id":"NOR40043012","since":"2003-08-13"} -->
 
-**Artikel II**
+**Artikel 2**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-**(Anm.: aus BGBl. I Nr. 108/1999, zu den §§ 2 und 4, BGBl. I Nr. 145/1998)**
-Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 99/131/A notifiziert.
+**(Anm.: aus BGBl. I Nr. 63/2003, zu den §§ 2, 3, 13, 15, 21 und 22, BGBl. I Nr. 145/1998)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. Juli 1998, S 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, unter der Notifikationsnummer 2002/350/A notifiziert.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40030717","since":"2002-05-25"} -->
+<!-- {"label":"Art. 3","id":"NOR40043013","since":"2003-08-13"} -->
 
 **Artikel 3**
-**Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-**(Anm.: aus BGBl. I Nr. 86/2002, zu den §§ 1 bis 16, 23 bis 27 und 30, BGBl. I Nr. 145/1998)**
-Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2001/120/A notifiziert.
+**Bezugnahme auf Richtlinien**
+**(Anm.: aus BGBl. I Nr. 63/2003, zu § 2 Z 1 und 2, BGBl. I Nr. 145/1998)**
+Es werden in österreichisches Recht umgesetzt:
+- 1. durch Artikel 1 Z 1 dieses Bundesgesetzes die Richtlinie 2003/28/EG zur vierten Anpassung der Richtlinie 94/55/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Strasse an den technischen Fortschritt, ABl. Nr. L 90 vom 8. April 2003, S 45 und
+- 2. durch Artikel 1 Z 2 dieses Bundesgesetzes die Richtlinie 2003/29/EG zur vierten Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt, ABl. Nr. L 90 vom 8. April 2003, S 47.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40030718","since":"2002-05-25"} -->
