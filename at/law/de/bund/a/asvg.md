@@ -305,25 +305,6 @@ language_status: "official"
 § 90a. (1) Trifft der Bezug von Krankengeld mit einem Anspruch auf Versehrtenrente aus der Unfallversicherung zusammen, so ruht, wenn die Arbeitsunfähigkeit Folge des Arbeitsunfalles oder der Berufskrankheit ist, die Versehrtenrente für die weitere Dauer des Krankengeldbezuges mit dem Betrag des Krankengeldes; hiebei sind der Bezug von Versehrtengeld dem Anspruch auf Versehrtenrente und die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie ein ruhender Anspruch auf Krankengeld dem Bezug des Krankengeldes gleichzuhalten.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
-## § 94
-<!-- {"label":"§ 94","id":"NOR12093557","since":"1990-01-01"} -->
-
-**Zusammentreffen eines Pensionsanspruches aus der Pensionsversicherung mit Erwerbseinkommen**
-§ 94. (1) Wird neben einem Pensionsanspruch aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Knappschaftspension und Knappschaftssold sowie Waisenpension noch Erwerbseinkommen (Abs. 3 und 4) aus einer gleichzeitig ausgeübten Erwerbstätigkeit erzielt, so ruhen unbeschadet des Abs. 2 40 vH der Pension mit dem Betrag, um den das im Monat gebührende Erwerbseinkommen 8 000 S übersteigt, höchstens jedoch mit 50 vH des Betrages, um den die Summe aus Pension zuzüglich Hilflosenzuschuß und Erwerbseinkommen im Monat den Betrag von 14 000 S übersteigt. An die Stelle der Beträge von 8 000 S und 14 000 S treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1991, die unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
-(2) Ist Abs. 1 auf einen Anspruch auf Witwen(Witwer)pension anzuwenden, so ruhen 40 vH der Witwen(Witwer)pension mit 25 vH des Betrages, um den die Summe aus Pension zuzüglich Hilflosenzuschuß und Erwerbseinkommen im Monat den Betrag von 14 000 S übersteigt, höchstens jedoch mit dem Betrag des Erwerbseinkommens. An die Stelle des Betrages von 14 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1991, der unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-(3) Als Erwerbseinkommen im Sinne des Abs. 1 gilt bei einer gleichzeitig ausgeübten
-- a) unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
-- b) selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Erwerbstätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
-Als Erwerbseinkommen im Sinne des Abs. 1 gelten auch die im § 23 Abs. 2 des Bezügegesetzes, BGBl. Nr. 273/1972, bezeichneten Bezüge.
-(4) Hat der Pensionsberechtigte Anspruch auf eine Beihilfe nach den besonderen Vorschriften über den Familienlastenausgleich, sind vom Erwerbseinkommen für jedes Kind, für das Anspruch auf eine Beihilfe besteht, 1 585 S im voraus abzusetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-(5) Gebührt im Anschluß an einen Entgeltbezug Krankengeld aus der Krankenversicherung oder wird aus dieser Versicherung Anstaltspflege gewährt, so ruht für die Dauer des Anspruches auf Krankengeld oder der Gewährung von Anstaltspflege der Pensionsanspruch in der bisherigen Höhe weiter; hiebei ist die Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142 Abs. 1) des Krankengeldanspruches dem Krankengeldanspruch gleichzuhalten. Der Gewährung von Anstaltspflege ist die Unterbringung des Versicherten in einem Genesungs-, Erholungs- oder Kurheim oder einer Sonderkrankenanstalt und der Ersatz der Verpflegskosten gemäß § 131 oder § 150 gleichzustellen.
-(6) Waren die Voraussetzungen für die Anwendung der Abs. 1 bzw. 2 nicht während eines ganzen Kalenderjahres gegeben, weil
-- a) der Pensionsberechtigte nicht während des ganzen Jahres Anspruch auf Pension hatte oder
-- b) er nicht ständig erwerbstätig war oder
-- c) der Pensionsberechtigte während der Zeit, in der er Anspruch auf Pension hatte, ein Erwerbseinkommen (Abs. 3) erzielte, das in den einzelnen Kalendermonaten nicht gleich hoch war,
-kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres beantragen, daß die Bestimmungen der Abs. 1 bzw. 2 für das vorangegangene Kalenderjahr oder den Teil desselben, für den ein Pensionsanspruch bestand, neuerlich angewendet werden, in den Fällen der lit. b und c, sofern das erzielte Erwerbseinkommen während des ganzen Kalenderjahres das Zwölffache des nach § 5 Abs. 2 lit. c jeweils in Betracht kommenden Monatseinkommens im vorangegangenen Kalenderjahr nicht überschritten hat; als monatlich erzieltes Erwerbseinkommen ist dabei das im Durchschnitt auf die Monate, in denen Pensionsanspruch bestand, entfallende Erwerbseinkommen anzunehmen. Eine solche neuerliche Feststellung kann jederzeit auch von Amts wegen erfolgen. Ergibt sich daraus ein Mehrbetrag gegenüber dem zur Auszahlung gelangten monatlichen Pensionsbetrag, ist der Mehrbetrag dem Pensionsberechtigten zu erstatten.
-(7) Wird neben mehreren Pensionsansprüchen Erwerbseinkommen aus einer gleichzeitig ausgeübten Erwerbstätigkeit erzielt, ist zunächst Abs. 1 auf Pensionsansprüche aus eigener Pensionsversicherung anzuwenden. Dabei sind diese Pensionsansprüche zu einer Einheit zusammenzufassen. Der Ruhensbetrag ist auf diese Pensionsansprüche nach deren Höhe aufzuteilen. Besteht auch Anspruch auf Witwen(Witwer)pension, sind alle Pensionsansprüche zu einer Einheit zusammenzufassen und um den Ruhensbetrag nach Abs. 1 zu vermindern. Danach ist Abs. 2 anzuwenden.
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12093559","since":"1984-01-01","amended_by":"BGBl. Nr. 590/1983"} -->
 
@@ -2217,7 +2198,7 @@ beträgt.
 (14) Die Bestimmungen des § 181 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 28 sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 1. Jänner 1985 bereits bestehen. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Jänner 1985, wenn der Antrag bis 31. Dezember 1985 bei der Sozialversicherungsanstalt der Bauern gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161096","since":"1987-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161112","since":"1991-04-01"} -->
 
 **Artikel V**
 **Schlußbestimmungen**
@@ -2228,7 +2209,7 @@ beträgt.
 „Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161107","since":"1990-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161113","since":"1991-04-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
