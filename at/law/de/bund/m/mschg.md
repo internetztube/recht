@@ -342,21 +342,11 @@ RDG.
 
 § 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. § 15 (Karenzurlaub) gilt unter der Voraussetzung, daß für die Dauer des Karenzurlaubes die Hausgemeinschaft aufgelöst wird.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR12099237","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
-
-§ 26. (Anm.: aufgehoben durch Art. I Z 26, BGBl. Nr. 833/1992).
-
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12099238","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
 Kündigungsschutz
 § 27. § 10 Abs. 1 und 2 gilt für Hausangestellte und Hausgehilfinnen für die Zeit nach Ablauf des fünften Monats der Schwangerschaft bis zur Entbindung nicht. Während der Dauer des Kündigungsschutzes kann rechtswirksam gekündigt werden, wenn vorher die Zustimmung des Gerichts eingeholt worden ist. Die Zustimmung zur Kündigung ist nur dann zu erteilen, wenn der Dienstgeber wegen Änderung seiner wirtschaftlichen Verhältnisse nicht in der Lage ist, eine Arbeitskraft im Haushalt zu beschäftigen, oder der Grund, der für ihre Beschäftigung maßgebend war, weggefallen ist, oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Eine entgegen diesen Vorschriften ausgesprochene Kündigung ist rechtsunwirksam.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12099239","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
-
-§ 28. (Anm.: aufgehoben durch Art. I Z 28, BGBl. Nr. 833/1992).
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12099240","since":"1993-01-01"} -->
