@@ -153,6 +153,14 @@ Sonderbestimmungen für Heimarbeiterinnen
 
 § 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR12099244","since":"1992-03-01"} -->
+
+**Abschnitt VI**
+**Gemeinsame Vorschriften und Schlußbestimmungen**
+**Übertragung, Pfändung und Verpfändung von Leistungen**
+§ 33. Die Exekutionsordnung regelt, inwieweit Leistungen nach § 29 übertragen, verpfändet oder gepfändet werden können.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12099245","since":"1979-06-01"} -->
 
