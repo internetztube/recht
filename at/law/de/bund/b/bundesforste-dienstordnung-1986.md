@@ -210,7 +210,7 @@ Verwendungsgruppe D = mittlerer Dienst
 (2) Die Voraussetzungen für die Einreihung in die Verwendungsgruppen und die den einzelnen Verwendungsgruppen zugewiesenen Dienstzweige sind in der Anlage A bestimmt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12102090","since":"1986-06-12"} -->
+<!-- {"label":"§ 20","id":"NOR12110488","since":"1995-05-01"} -->
 
 Bezüge
 § 20. (1) Dem Bediensteten gebühren Monatsbezüge.
@@ -456,7 +456,7 @@ im § 120 Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Betrag.
 (BGBl. Nr. 321/1973, Art. I Z 3)
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12102101","since":"1986-06-12"} -->
+<!-- {"label":"§ 31","id":"NOR12110489","since":"1995-05-01"} -->
 
 Haushaltszulage
 § 31. Dem Bediensteten gebührt eine Haushaltszulage, soweit er nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses Anspruch auf gleichartige Zulagen hat. Der Anspruch auf die Haushaltszulage sowie deren Ausmaß, Anfall und Einstellung richten sich, sofern sich aus § 33 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden gesetzlichen Bestimmungen.
@@ -707,7 +707,7 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12105398","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 56","id":"NOR12110491","since":"1995-05-01"} -->
 
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -1040,7 +1040,7 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 (4) Dem früheren Ehegatten eines Bediensteten, dessen Anwartschaft auf Leistungen nach diesem Abschnitt nicht erloschen ist, gebührt ein Zuschuß, wenn er im Sinne der für Bundesbeamte geltenden pensionsrechtlichen Vorschriften versorgungsberechtigt ist.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12110700","since":"1990-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 75","id":"NOR12110701","since":"1995-05-01"} -->
 
 Ausmaß der Zuschüsse
 § 75. (1) Der Zuschuß für den Bediensteten gebührt in der Höhe jenes Betrages, um den die Pension aus der gesetzlichen Pensionsversicherung abzüglich eines allfälligen Ruhensbetrages und zuzüglich allfälliger Kinderzuschüsse hinter dem nach § 76 ermittelten Vergleichsruhegenuß zuzüglich einer allfälligen Haushaltszulage, einer allfälligen nach § 77 ermittelten Nebengebührenzulage zum Vergleichsruhegenuß und einer allfälligen Teuerungszulage zurückbleibt.
@@ -1049,7 +1049,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110706","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110707","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
@@ -1070,7 +1070,7 @@ Vergleichsruhe(Versorgungs)genuß
 (4) § 9 Abs. 2 und § 17 Abs. 3 und 10 des Nebengebührenzulagengesetzes sind nicht anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12102148","since":"1986-06-12"} -->
+<!-- {"label":"§ 78","id":"NOR12110492","since":"1995-05-01"} -->
 
 Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 § 78. (1) Stirbt ein ehemaliger Bediensteter, der am Sterbetag Anspruch auf einen Zuschuß gehabt hat, so richtet sich der Anspruch auf Todesfallbeitrag (Bestattungskostenbeitrag) oder die Gewährung eines Pflegekostenbeitrages nach den für die Bundesbeamten geltenden gesetzlichen Bestimmungen.
@@ -1092,14 +1092,14 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12109546","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 81","id":"NOR12110493","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
 (2) Die Beitragsgrundlage bildet das Gehalt zuzüglich Dienstalterszulage, Verwendungszulage mit allfälligem Zuschlag, Dienstzulage, Leistungszulage, Ergänzungszulage, Teuerungszulage und allfällige im Sinne des Nebengebührenzulagengesetzes anspruchsbegründende Nebengebühren.
 (3) Der monatliche Beitrag beträgt
-- 1. bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung 0,41% der Beitragsgrundlage nach Abs. 2 und
-- 2. für den diese Höchstbeitragsgrundlage übersteigenden Teil der Beitragsgrundlage 10,25%.
+- 1. bis zur Höhe der jeweiligen Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung 1,5% der Beitragsgrundlage nach Abs. 2 und
+- 2. für den diese Höchstbeitragsgrundlage übersteigenden Teil der Beitragsgrundlage 11,75%.
 Der Beitrag von der Sonderzahlung beträgt die Hälfte des sich unter Außerachtlassung der Nebengebühren ergebenden monatlichen Beitrages.
 (4) Eine Minderung auf Grund des § 40 und eine dem Bediensteten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 57a Abs. 1 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
 (5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
@@ -1192,7 +1192,7 @@ I I
 (2) Für eine über den Rahmen des Abs. 1 hinausgehende Berücksichtigung von Vordienstzeiten gilt § 76.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12102156","since":"1986-06-12"} -->
+<!-- {"label":"§ 86","id":"NOR12110494","since":"1995-05-01"} -->
 
 Überleitungsbestimmungen für Empfänger von zusätzlichen Leistungen
 § 86. (1) Personen, die am 1. Jänner 1969 auf Grund von Verträgen mit den Österreichischen Bundesforsten Anspruch auf zusätzliche Leistungen zu den Pensionen aus der gesetzlichen Pensionsversicherung gehabt haben, gebühren zusätzliche Leistungen nach Abschnitt VII. Für diese Personen gelten aber folgende besondere Bestimmungen:
@@ -1317,7 +1317,7 @@ I Schilling
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12110099","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 93a","id":"NOR12104645","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 § 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
@@ -1326,12 +1326,12 @@ I Schilling
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12102164","since":"1986-06-12"} -->
+<!-- {"label":"§ 94","id":"NOR12110708","since":"1995-05-01"} -->
 
 § 94. Verordnungen auf Grund dieses Bundesgesetzes können mit Wirksamkeit vom 1. Jänner 1969 erlassen werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12102165","since":"1986-06-12"} -->
+<!-- {"label":"§ 95","id":"NOR12110496","since":"1995-05-01"} -->
 
 § 95. Rechtsvorschriften über die Betriebsvertretung werden durch dieses Bundesgesetz nicht berührt.
 
@@ -1347,7 +1347,7 @@ I Schilling
 § 95b. Für die Zeit ab 1. Juli 1992 gebührt Oberforstmeistern, die diese Funktion bereits in der Zeit davor ausgeübt haben, wenn es für sie günstiger ist, anstelle des Zuschlages zur Verwendungszulage nach § 28 Abs. 7 Z 2 und der Dienstzulage nach § 29a weiterhin der Zuschlag zur Verwendungszulage nach der gemäß § 28 Abs. 7 Z 1 zuletzt maßgebend gewesenen Punktezahl, höchstens jedoch bis zum Ausmaß von 950 Punkten.
 
 ## § 95c
-<!-- {"label":"§ 95c","id":"NOR12104665","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 95c","id":"NOR12104275","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Übergangsbestimmung zu § 67
 § 95c. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
@@ -1376,7 +1376,7 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 (9) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 76 Abs. 4, § 77 Abs. 1 und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
+<!-- {"label":"§ 96","id":"NOR12110497","since":"1995-05-01"} -->
 
 § 96. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
