@@ -148,19 +148,18 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (BGBl. Nr. 81/1983, Art. IV)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12103089","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12112094","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
 
 **ARTIKEL I**
 **Abschnitt 1**
 **Geltungsbereich**
 §1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Kindern mit Arbeiten jeder Art und von Jugendlichen, die in einem Dienstverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis stehen.
-(BGBl. Nr.113/1962, Art.I Z1)
-(2) Dieses Bundesgesetz ist, unbeschadet des Abs.3 Z1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind. (BGBl. Nr.113/1962, Art.I Z1)
+(2) Dieses Bundesgesetz ist, unbeschadet des Abs.3 Z1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind.
 (3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
 - 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz1984, BGBl. Nr.287, gilt;
 (Art.VI Abs.1 der Kundmachung)
 - 2. Jugendlichen in privaten Haushalten.
-(BGBl. Nr.229/1982, Art.I Z1)
+(4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz1996 (BäckAG1996), BGBl. Nr.410/1996, gilt, sind die §§11 Abs.1 bis 3, 15, 17 Abs.2 und 27 Abs.2 nicht anzuwenden.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12103090","since":"1987-12-19"} -->
@@ -286,23 +285,21 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 §16. Nach Beendigung der täglichen Arbeitszeit ist den Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12103107","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12112095","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
 
 **Nachtruhe**
 §17. (1) Jugendliche dürfen in der Nachtzeit von 20 bis sechs Uhr nicht beschäftigt werden.
-(2) Im Gastgewerbe dürfen Jugendliche über 16 Jahre bis 22 Uhr beschäftigt werden. (BGBl. Nr.229/1982, Art.I Z7)
+(2) Im Gastgewerbe dürfen Jugendliche über 16 Jahre bis 22 Uhr beschäftigt werden.
 (3) In mehrschichtigen Betrieben dürfen Jugendliche über 16 Jahre im wöchentlichen Wechsel bis 22 Uhr beschäftigt werden.
 (4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Filmaufnahmen dürfen Jugendliche, soweit diese Arbeiten nach §23 erlaubt sind, bis 23 Uhr beschäftigt werden. Wenn es sich um erwerbsmäßige Aufführungen handelt, ist die Bewilligung des Arbeitsinspektorates vorher einzuholen; das Arbeitsinspektorat hat vor Erteilung der Bewilligung das Einvernehmen mit der nach dem Ort der Beschäftigung zuständigen Bezirksverwaltungsbehörde herzustellen. Das Arbeitsinspektorat kann die Beschäftigung Jugendlicher unter 16 Jahren nach 20 Uhr untersagen oder von Bedingungen abhängig machen.
-(BGBl. Nr.110/1979, Art.I Z2)
-(5) In Backwaren-Erzeugungsbetrieben (§1 des Bäckereiarbeitergesetzes, BGBl. Nr.69/1955) dürfen Jugendliche ab dem vollendeten 15. Lebensjahr mit Arbeiten, die der Berufsausbildung dienen, ab vier Uhr beschäftigt werden. (BGBl. Nr.70/1955, §1)
+(5) (Anm.: aufgehoben durch BGBl. Nr.410/1996)
 (6) Jugendliche, die im Krankenpflegefachdienst nach dem Bundesgesetz vom 22.März 1961, BGBl. Nr.102, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
 - 1. die Höchstzahl der Nachtdienste darf im Ausbildungsjahr nicht mehr als 30 betragen;
 - 2. die Höchstzahl der Nachtdienste darf pro Monat nicht mehr als fünf betragen;
 - 3. die Leistung aufeinanderfolgender Nachtdienste ist nicht zulässig;
 - 4. Nachtdienst darf nur unter Aufsicht einer diplomierten Krankenschwester geleistet werden;
 - 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
-(BGBl. Nr.229/1982, Art.I Z8)
-(7) Abs.6 gilt für die Ausbildung im Rahmen des Hebammengesetzes1963, BGBl. Nr.3/1964, sinngemäß. (BGBl. Nr.229/1982, Art.I Z8)
+(7) Abs.6 gilt für die Ausbildung im Rahmen des Hebammengesetzes1963, BGBl. Nr.3/1964, sinngemäß.
 
 ## Art. 1 § 19
 <!-- {"label":"Art. 1 § 19","id":"NOR12103109","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
