@@ -205,6 +205,12 @@ wie sie verloren werde.
 
 § 42. Unter den Nahmen Aeltern werden in der Regel ohne Unterschied des Grades alle Verwandte in der aufsteigenden; und unter dem Nahmen Kinder, alle Verwandte in der absteigenden Linie begriffen.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12017733","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**VIII. Schutz des Namens**
+§ 43. Wird jemandem das Recht zur Führung seines Namens bestritten oder wird er durch unbefugten Gebrauch seines Namens (Decknamens) beeinträchtigt, so kann er auf Unterlassung und bei Verschulden auf Schadenersatz klagen.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12017734","since":"1812-01-01"} -->
 
@@ -503,6 +509,12 @@ an einem Geschäfte;
 
 **und bey Gebäuden.**
 § 297. Eben so gehören zu den unbeweglichen Sachen diejenigen, welche auf Grund und Boden in der Absicht aufgeführt werden, daß sie stets darauf bleiben sollen, als: Häuser und andere Gebäude mit dem in senkrechter Linie darüber befindlichen Luftraume; ferner: nicht nur Alles, was erd- mauer- niet- und nagelfest ist, als: Braupfannen, Branntweinkessel und eingezimmerte Schränke, sondern auch diejenigen Dinge, die zum anhaltenden Gebrauche eines Ganzen bestimmt sind: z. B. Brunneneimer, Seile, Ketten, Löschgeräthe und dergleichen.
+
+## § 297a
+<!-- {"label":"§ 297a","id":"NOR12018023","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Maschinen.**
+§297a. Werden mit einer unbeweglichen Sache Maschinen in Verbindung gebracht, so gelten sie nicht als Zugehör, wenn mit Zustimmung des Eigentümers der Liegenschaft im öffentlichen Buch angemerkt wird, daß die Maschinen Eigentum eines anderen sind. Werden sie als Ersatz an Stelle solcher Maschinen angebracht, die als Zugehör anzusehen waren, so ist zu dieser Anmerkung auch die Zustimmung der früher eingetragenen bücherlich Berechtigten erforderlich. Die Anmerkung verliert mit Ablauf von fünf Jahren nach der Eintragung ihre Wirkung; durch das Konkurs- oder Zwangsversteigerungsverfahren wird der Ablauf der Frist gehemmt.
 
 ## § 298
 <!-- {"label":"§ 298","id":"NOR12018024","since":"1812-01-01"} -->
@@ -887,6 +899,27 @@ und unvollständiges.
 **Beschränkungen derselben.**
 § 363. Eben diese Rechte genießen auch unvollständige, sowohl Ober- als Nutzungseigenthümer; nur darf der Eine nichts vornehmen, was mit dem Rechte des Andern im Widerspruche steht.
 
+## § 364
+<!-- {"label":"§ 364","id":"NOR12018090","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§364. (1) Ueberhaupt findet die Ausübung des Eigenthumsrechtes nur in so fern Statt, als dadurch weder in die Rechte eines Dritten ein Eingriff geschieht, noch die in den Gesetzen zur Erhaltung und Beförderung des allgemeinen Wohles vorgeschriebenen Einschränkungen übertreten werden.
+(2) Der Eigentümer eines Grundstückes kann dem Nachbarn die von dessen Grund ausgehenden Einwirkungen durch Abwässer, Rauch, Gase, Wärme, Geruch, Geräusch, Erschütterung und ähnliche insoweit untersagen, als sie das nach den örtlichen Verhältnissen gewöhnliche Maß überschreiten und die ortsübliche Benutzung des Grundstückes wesentlich beeinträchtigen. Unmittelbare Zuleitung ist ohne besonderen Rechtstitel unter allen Umständen unzulässig.
+
+## § 364a
+<!-- {"label":"§ 364a","id":"NOR12018091","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 364a. Wird jedoch die Beeinträchtigung durch eine Bergwerksanlage oder eine behördlich genehmigte Anlage auf dem nachbarlichen Grund in einer dieses Maß überschreitenden Weise verursacht, so ist der Grundbesitzer nur berechtigt, den Ersatz des zugefügten Schadens gerichtlich zu verlangen, auch wenn der Schaden durch Umstände verursacht wird, auf die bei der behördlichen Verhandlung keine Rücksicht genommen wurde.
+
+## § 364b
+<!-- {"label":"§ 364b","id":"NOR12019256","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 364b. Ein Grundstück darf nicht in der Weise vertieft werden, daß der Boden oder das Gebäude des Nachbars die erforderliche Stütze verliert, es sei denn, daß der Besitzer des Grundstückes für eine genügende anderweitige Befestigung Vorsorge trifft.
+
+## § 364c
+<!-- {"label":"§ 364c","id":"NOR12018092","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§364c. Ein vertragsmäßiges oder letztwilliges Veräußerungs- oder Belastungsverbot hinsichtlich einer Sache oder eines dinglichen Rechtes verpflichtet nur den ersten Eigenthümer, nicht aber seine Erben oder sonstigen Rechtsnachfolger. Gegen Dritte wirkt es dann, wenn es zwischen Ehegatten, Eltern und Kindern, Wahl- oder Pflegekindern oder deren Ehegatten begründet und im öffentlichen Buche eingetragen wurde.
+
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12018093","since":"1812-01-01"} -->
 
@@ -1250,6 +1283,24 @@ Vorschriften über das Finden:
 **oder, an Mehrere veräußerten Sachen.**
 § 430. Hat ein Eigenthümer eben dieselbe bewegliche Sache an zwey verschiedene Personen, an Eine mit, an die Andere ohne Uebergabe veräußert; so gebührt sie derjenigen, welcher sie zuerst übergeben worden ist; doch hat der Eigenthümer dem verletzten Theile zu haften.
 
+## § 431
+<!-- {"label":"§ 431","id":"NOR12018158","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**2. Bei unbeweglichen Sachen und Bauwerken.**
+§ 431. Zur Uebertragung des Eigenthumes unbeweglicher Sachen muß das Erwerbungsgeschäft in die dazu bestimmten öffentlichen Bücher eingetragen werden. Diese Eintragung nennt man Einverleibung (Intabulation).
+
+## § 432
+<!-- {"label":"§ 432","id":"NOR12018159","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Insbesondere bei Erwerbung**
+**a) durch Vertrag**
+§ 432. Zu diesem Zwecke muß über das Erwerbungsgeschäft eine beglaubigte Urkunde in der zur Gültigkeit des Geschäftes vorgeschriebenen Form oder eine öffentliche Urkunde ausgefertigt werden.
+
+## § 433
+<!-- {"label":"§ 433","id":"NOR12018160","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 433. Die Urkunde muß die genaue Angabe der Personen, die das Eigentum übergeben und übernehmen; der Liegenschaft, die übergeben werden soll, mit ihren Bestandteilen; des Rechtsgrundes der Übergabe; ferner des Ortes und der Zeit des Vertragsschlusses enthalten; und es muß von dem Übergeber in dieser oder in einer besonderen Urkunde die ausdrückliche Erklärung abgegeben werden, daß er in die Einverleibung einwillige.
+
 ## § 434
 <!-- {"label":"§ 434","id":"NOR12018161","since":"1916-04-15","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -1259,6 +1310,18 @@ Vorschriften über das Finden:
 <!-- {"label":"§ 435","id":"NOR12018162","since":"1916-04-15","amended_by":"RGBl. Nr. 69/1916"} -->
 
 § 435. Dasselbe gilt auch für die Übertragung des Eigentums an Bauwerken, die auf fremdem Grund in der Absicht aufgeführt sind, daß sie nicht stets darauf bleiben sollen, soferne sie nicht Zugehör eines Baurechtes sind.
+
+## § 436
+<!-- {"label":"§ 436","id":"NOR12018163","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**b) durch Urtheil und andere gerichtliche Urkunden;**
+§ 436. Wenn das Eigentum unbeweglicher Sachen oder eines Bauwerkes zufolge rechtskräftigen Urteils, gerichtlicher Teilung oder Einantwortung einer Erbschaft übertragen werden soll, ist ebenfalls die Einverleibung (§§ 431 bis 433) oder die Hinterlegung der Urkunde (§§ 434, 435) erforderlich.
+
+## § 437
+<!-- {"label":"§ 437","id":"NOR12018164","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**oder c) durch Vermächtnis.**
+§ 437. Ebenso ist es, um das Eigentum eines vermachten unbeweglichen Gutes oder eines Bauwerkes zu erwerben, notwendig, daß die Sache dem Vermächtnisnehmer gemäß §§ 431 bis 435 übergeben werde.
 
 ## § 438
 <!-- {"label":"§ 438","id":"NOR12018165","since":"1812-01-01"} -->
@@ -1443,6 +1506,28 @@ Vorschriften über das Finden:
 
 § 468. Das Pfandrecht erlischt ferner mit der Zeit, auf welche es eingeschränkt war, folglich auch mit dem zeitlichen Rechte des Pfandgebers auf die verpfändete Sache, wenn anders dieser Umstand dem Gläubiger bekannt war, oder aus den öffentlichen Büchern bekannt seyn konnte.
 
+## § 469
+<!-- {"label":"§ 469","id":"NOR12018197","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 469. Durch Tilgung der Schuld hört das Pfandrecht auf. Der Pfandgeber ist aber die Schuld nur gegen dem zu tilgen verbunden, daß ihm das Pfand zugleich zurückgestellt werde. Zur Aufhebung einer Hypothek ist die Tilgung der Schuld allein nicht hinreichend. Ein Hypothekargut bleibt so lange verhaftet, bis die Schuld aus den öffentlichen Büchern gelöscht ist. Bis dahin kann der Eigentümer des Gutes auf Grund einer Quittung oder einer anderen, das Erlöschen der Pfandschuld dartuenden Urkunde das Pfandrecht auf eine neue Forderung übertragen, die den Betrag der eingetragenen Pfandforderung nicht übersteigt.
+
+## § 469a
+<!-- {"label":"§ 469a","id":"NOR12018196","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§469a. Bei Bestellung des Pfandrechtes kann auf dieses Verfügungsrecht nicht verzichtet werden. Verpflichtet sich der Eigentümer einem andern gegenüber, eine bestimmte Hypothek löschen zu lassen, so kann er über die Hypothek nicht verfügen, wenn diese Verpflichtung im öffentlichen Buch bei der Hypothek angemerkt ist.
+
+## § 470
+<!-- {"label":"§ 470","id":"NOR12018198","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 470. Wird nach Tilgung der Schuld (§ 469) oder eingetretener Vereinigung (§ 1446), bevor das Pfandrecht bücherlich gelöscht oder die Liegenschaft oder das Pfandrecht übertragen worden ist, das Hypothekargut zwangsweise versteigert oder dessen Zwangsverwaltung bewilligt, so ist bei Verteilung des Erlöses auf dieses Pfandrecht keine Rücksicht zu nehmen. Nur insoweit die durch das Pfandrecht gesicherte Forderung gegen einen Dritten noch fortbesteht oder dem Eigentümer der Ersatz für deren Tilgung gebührt (§ 1358), wird der darauf entfallende Teil dem Eigentümer zugewiesen.
+
+## § 471
+<!-- {"label":"§ 471","id":"NOR12018199","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Von dem Retentions-Rechte.**
+§ 471. (1) Wer zur Herausgabe einer Sache verpflichtet ist, kann sie zur Sicherung seiner fälligen Forderungen wegen des für die Sache gemachten Aufwandes oder des durch die Sache ihm verursachten Schadens mit der Wirkung zurückbehalten, daß er zur Herausgabe nur gegen die Zug um Zug zu bewirkende Gegenleistung verurteilt werden kann.
+(2) Die Ausübung des Zurückbehaltungsrechtes kann durch Sicherheitsleistung abgewendet werden; Sicherheitsleistung durch Bürgen ist ausgeschlossen.
+
 ## § 472
 <!-- {"label":"§ 472","id":"NOR12018200","since":"1812-01-01"} -->
 
@@ -1518,6 +1603,13 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 **Erwerbung des Rechtes der Dienstbarkeit. Titel zur Erwerbung.**
 § 480. Der Titel zu einer Servitut ist auf einem Vertrage; auf einer letzten Willenserklärung; auf einem bey der Theilung gemeinschaftlicher Grundstücke erfolgten Rechtsspruche; oder endlich, auf Verjährung gegründet.
 
+## § 481
+<!-- {"label":"§ 481","id":"NOR12018209","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Erwerbungsart.**
+§ 481. (1) Das dingliche Recht der Dienstbarkeit kann an Gegenständen, die in den öffentlichen Büchern eingetragen sind, nur durch die Eintragung in diese erworben werden.
+(2) An bücherlich nicht eingetragenen Liegenschaften (§ 434) oder an Bauwerken (§ 435) wird das dingliche Recht durch die gerichtliche Hinterlegung einer über die Einräumung der Dienstbarkeit errichteten beglaubigten Urkunde; auf andere Sachen aber durch die oben (§§ 426 bis 428) angegebenen Arten der Übergabe erworben.
+
 ## § 482
 <!-- {"label":"§ 482","id":"NOR12018210","since":"1812-01-01"} -->
 
@@ -1534,6 +1626,11 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 <!-- {"label":"§ 484","id":"NOR12018212","since":"1812-01-01"} -->
 
 § 484. Der Besitzer des herrschenden Gutes kann zwar sein Recht auf die ihm gefällige Art ausüben; doch dürfen Servituten nicht erweitert, sie müssen vielmehr, in so weit es ihre Natur und der Zweck der Bestellung gestattet, eingeschränkt werden.
+
+## § 485
+<!-- {"label":"§ 485","id":"NOR12018213","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 485. Keine Servitut läßt sich eigenmächtig von der dienstbaren Sache absondern, noch auf eine andere Sache oder Person übertragen. Auch wird jede Servitut insofern für unteilbar gehalten, als das auf dem Grundstücke haftende Recht durch Vergrößerung, Verkleinerung oder Zerstücklung desselben, abgesehen von dem im § 847 bezeichneten Falle, weder verändert noch geteilt werden kann.
 
 ## § 486
 <!-- {"label":"§ 486","id":"NOR12018214","since":"1812-01-01"} -->
@@ -1854,6 +1951,11 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 
 § 539. In wie fern geistliche Gemeinden, oder deren Glieder erbfähig sind, bestimmen die politischen Vorschriften.
 
+## § 541
+<!-- {"label":"§ 541","id":"NOR12018268","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 541. Bei gesetzlicher Erbfolge sind die Nachkommen desjenigen, welcher sich des Erbrechtes unwürdig gemacht hat, an dessen Stelle zur Erbfolge berufen, wenngleich er den Erblasser überlebt hat.
+
 ## § 542
 <!-- {"label":"§ 542","id":"NOR12018269","since":"1812-01-01"} -->
 
@@ -1900,6 +2002,12 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 <!-- {"label":"§ 550","id":"NOR12018277","since":"1812-01-01"} -->
 
 § 550. Mehrere Erben werden in Ansehung ihres gemeinschaftlichen Erbrechtes für Eine Person angesehen. Sie stehen in dieser Eigenschaft vor der gerichtlichen Uebergabe (Einantwortung) der Erbschaft alle für Einen und Einer für Alle. In wie fern sie nach der erfolgten Uebergabe zu haften haben, wird in dem Hauptstücke von der Besitznehmung der Erbschaft bestimmt.
+
+## § 551
+<!-- {"label":"§ 551","id":"NOR12018278","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Verzicht auf das Erbrecht.**
+§ 551. Wer über sein Erbrecht gültig verfügen kann, ist auch befugt, durch Vertrag mit dem Erblasser im voraus darauf Verzicht zu tun. Der Vertrag bedarf zu seiner Gültigkeit der Aufnahme eines Notariatsaktes oder der Beurkundung durch gerichtliches Protokoll. Eine solche Verzichtleistung wirkt, wenn nichts anderes vereinbart ist, auch auf die Nachkommen.
 
 ## § 552
 <!-- {"label":"§ 552","id":"NOR12018279","since":"1812-01-01"} -->
@@ -2041,10 +2149,20 @@ Ursachen der Unfähigkeit zu testiren:
 **1) der außergerichtlichen schriftlichen;**
 § 578. Wer schriftlich, und ohne Zeugen testiren will, der muß das Testament oder Codicill eigenhändig schreiben, und eigenhändig mit seinem Nahmen unterfertigen. Die Beysetzung des Tages, des Jahres, und des Ortes, wo der letzte Wille errichtet wird, ist zwar nicht nothwendig, aber zur Vermeidung der Streitigkeiten räthlich.
 
+## § 579
+<!-- {"label":"§ 579","id":"NOR12018305","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 579. Einen letzten Willen, welchen der Erblasser von einer anderen Person niederschreiben ließ, muß er eigenhändig unterfertigen. Er muß ferner vor drei fähigen Zeugen, wovon wenigstens zwei zugleich gegenwärtig sein müssen, ausdrücklich erklären, daß der Aufsatz seinen letzten Willen enthalte. Endlich müssen sich auch die Zeugen, entweder inwendig oder von außen, immer aber auf der Urkunde selbst, und nicht etwa auf einem Umschlag, mit einem auf ihre Eigenschaft als Zeugen hinweisenden Zusatz unterschreiben. Den Inhalt des Testaments hat der Zeuge zu wissen nicht nötig.
+
 ## § 580
 <!-- {"label":"§ 580","id":"NOR12018306","since":"1812-01-01"} -->
 
 § 580. Ein Erblasser, welcher nicht schreiben kann, muß nebst Beobachtung der in dem vorigen § vorgeschriebenen Förmlichkeiten, anstatt der Unterschrift sein Handzeichen, und zwar in Gegenwart aller drey Zeugen, eigenhändig beysetzen. Zur Erleichterung eines bleibenden Beweises, wer der Erblasser sey, ist es auch vorsichtig, daß Einer der Zeugen den Nahmen des Erblassers als Nahmensunterfertiger beysetze.
+
+## § 581
+<!-- {"label":"§ 581","id":"NOR12018307","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 581. Wenn der Erblasser nicht lesen kann, so muß er den Aufsatz von einem Zeugen in Gegenwart der anderen zwei Zeugen, die den Inhalt eingesehen haben, sich vorlesen lassen und bekräftigen, daß derselbe seinem Willen gemäß sei. Der Schreiber des letzten Willens kann in allen Fällen zugleich Zeuge sein, ist aber, wenn der Erblasser nicht lesen kann, von der Vorlesung des Aufsatzes ausgeschlossen.
 
 ## § 582
 <!-- {"label":"§ 582","id":"NOR12018308","since":"1812-01-01"} -->
@@ -2217,6 +2335,13 @@ Von den begünstigten letzten Anordnungen.
 
 **Auslegung der Substitutionen.**
 § 614. Ist eine Substitution zweifelhaft ausgedrückt so ist sie auf eine solche Art auszulegen, wodurch die Freyheit des Erben, über das Eigenthum zu verfügen, am mindesten eingeschränkt wird.
+
+## § 615
+<!-- {"label":"§ 615","id":"NOR12018341","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Erlöschungsarten der gemeinsamen und gemeinen fideicommissarischen Substitution.**
+§ 615. (1) Die gemeine Substitution erlischt, sobald der eingesetzte Erbe die Erbschaft angetreten hat; die fideikommissarische, wenn keiner von den berufenen Nacherben mehr übrig ist; oder wenn der Fall, für den sie errichtet worden, aufhört.
+(2) Sofern nicht ein anderer Wille des Erblassers anzunehmen ist, geht das Recht des fideikommissarischen Erben auch dann auf dessen Erben über (§ 537), wenn er den Eintritt des Substitutionsfalles nicht erlebt.
 
 ## § 616
 <!-- {"label":"§ 616","id":"NOR12018342","since":"1812-01-01"} -->
@@ -2610,6 +2735,13 @@ Von den begünstigten letzten Anordnungen.
 
 § 715. Kann man nicht entscheiden, welches Testament oder Codicill das spätere sey; so gelten, in so fern sie neben einander bestehen können, beyde, und es kommen die im Hauptstücke von der Gemeinschaft des Eigenthumes aufgestellten Vorschriften zur Anwendung.
 
+## § 716
+<!-- {"label":"§ 716","id":"NOR12018441","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**ungeachtet der früher erklärten Unabänderlichkeit.**
+§ 716. Der in einem Testament oder Kodizill angehängte Beisatz:
+daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmten Merkmale bezeichnet ist, null und nichtig sein solle, ist als nicht beigesetzt anzusehen.
+
 ## § 717
 <!-- {"label":"§ 717","id":"NOR12018442","since":"1812-01-01"} -->
 
@@ -2632,6 +2764,11 @@ Von den begünstigten letzten Anordnungen.
 
 **b) stillschweigenden;**
 § 721. Wer in seinem Testamente oder Codicille die Unterschrift durchschneidet; sie durchstreicht; oder, den ganzen Inhalt auslöscht, vertilgt es. Wenn von mehreren gleichlautenden Urkunden nur Eine vertilgt worden; so kann man daraus auf keinen Widerruf schließen.
+
+## § 722
+<!-- {"label":"§ 722","id":"NOR12018447","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 722. Sind die gedachten Verletzungen der Urkunde nur zufällig geschehen; oder, ist die Urkunde in Verlust geraten; so verliert der letzte Wille seine Wirkung nicht; wenn anders der Zufall und der Inhalt der Urkunde erwiesen wird.
 
 ## § 723
 <!-- {"label":"§ 723","id":"NOR12018448","since":"1812-01-01"} -->
@@ -2804,15 +2941,33 @@ Von den begünstigten letzten Anordnungen.
 
 § 778. Hat der Erblasser einen einzigen Notherben, und er übergeht ihn aus oben gedachtem Irrthume mit Stillschweigen; oder erhält ein kinderloser Erblasser erst nach Erklärung seines letzten Willens einen Notherben, für den keine Vorsehung getroffen ist; so werden nur die zu öffentlichen Anstalten, zur Belohnung geleisteter Dienste, oder zu frommen Absichten bestimmten Vermächtnisse in einem, den vierten Theil der reinen Verlassenschaft nicht übersteigenden, Betrage verhältnißmäßig entrichtet, alle übrigen Anordnungen des letzten Willens aber gänzlich entkräftet. Sie erlangen jedoch, wenn der Notherbe vor dem Erblasser verstorben ist, wieder ihre Kraft.
 
+## § 780
+<!-- {"label":"§ 780","id":"NOR12018505","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 780. Die Abstämmlinge eines enterbten Kindes sind bloß befugt, den Pflichttheil zu verlangen, dies aber auch, wenn der Enterbte den Erblasser überlebt hat.
+
 ## § 782
 <!-- {"label":"§ 782","id":"NOR12018507","since":"1812-01-01"} -->
 
 § 782. Wenn der Erbe beweisen kann, daß ein mit Stillschweigen übergangener Notherbe sich einer der in den §§ 768. – 770 angeführten Enterbungsursachen schuldig gemacht hat; so wird die Uebergehung als eine stillschweigende rechtliche Enterbung angesehen.
 
+## § 784
+<!-- {"label":"§ 784","id":"NOR12018509","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Art der Ausmessung und Berechnung des Pflichttheiles;**
+§ 784. Um den Pflichtteil richtig ausmessen zu können, werden alle zur Verlassenschaft gehörigen beweglichen und unbeweglichen Sachen, alle Rechte und Forderungen, welche der Erblasser auf seine Nachfolger frei zu vererben befugt war, selbst alles, was ein Erbe oder Legatar in die Masse schuldig ist, genau beschrieben und geschätzt. Den Noterben steht frei, der Schätzung beizuwohnen und ihre Erinnerungen dabei zu machen. Auf eine Feilbietung der Verlassenschaftsstücke zur Erhebung des wahren Wertes kann von ihnen nicht gedrungen werden. Schulden und andere Lasten, welche schon bei Lebzeiten des Erblassers auf dem Vermögen hafteten, werden von der Masse abgerechnet.
+
 ## § 786
 <!-- {"label":"§ 786","id":"NOR12018511","since":"1812-01-01"} -->
 
 § 786. Der Pflichttheil wird ohne Rücksicht auf Vermächtnisse, und andere aus dem letzten Willen entspringenden Lasten berechnet. Bis zur wirklichen Zutheilung ist die Verlassenschaft, in Ansehung des Gewinnes und der Nachtheile, als ein zwischen den Haupt- und Notherben verhältnismäßig gemeinschaftliches Gut zu betrachten.
+
+## § 787
+<!-- {"label":"§ 787","id":"NOR12018512","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Anrechnung zum Pflichttheile;**
+§ 787. (1) Alles, was die Notherben durch Legate oder andere Verfügungen des Erblassers wirklich aus der Verlassenschaft erhalten, wird bey Bestimmung ihres Pflichttheiles in Rechnung gebracht.
+(2) Wenn bei Bestimmung des Pflichtteiles Schenkungen in Anschlag zu bringen sind, muß sich jeder Noterbe auf die dadurch bewirkte Erhöhung seines Pflichtteiles die nach § 785 zum Nachlasse hinzuzurechnenden Geschenke anrechnen lassen, die er selbst vom Erblasser erhalten hat.
 
 ## § 790
 <!-- {"label":"§ 790","id":"NOR12018515","since":"1812-01-01"} -->
@@ -2985,6 +3140,12 @@ Wann die Erbschaft einzuantworten.
 
 § 821. Haben die gemeinschaftlichen Erben von der rechtlichen Wohlthat des Inventariums Gebrauch gemacht; so sind sie vor der Einantwortung den Erbschaftsgläubigern und Legataren nach dem §. 550 zu haften verbunden. Nach der erfolgten Einantwortung haftet jeder Einzelne selbst für die, die Erbschafts-Masse nicht übersteigenden, Lasten nur nach Verhältniß seines Erbtheiles.
 
+## § 822
+<!-- {"label":"§ 822","id":"NOR12018546","since":"1917-01-01"} -->
+
+**Sicherheitsmittel der Gläubiger des Erben.**
+§ 822. Vor der Einantwortung können Gläubiger des Erben nur auf die einzelnen Bestandteile des Nachlasses Exekution führen, über welche dem Erben vom Nachlaßgerichte die freie Verfügung überlassen worden ist.
+
 ## § 823
 <!-- {"label":"§ 823","id":"NOR12018547","since":"1812-01-01"} -->
 
@@ -3101,10 +3262,30 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 843. Kann eine gemeinschaftliche Sache entweder gar nicht, oder nicht ohne beträchtliche Verminderung des Werthes getheilt werden; so ist sie, und zwar wenn auch nur Ein Theilgenosse es verlangt, vermittelst gerichtlicher Feilbiethung zu verkaufen, und der Kaufschilling unter die Theilhaber zu vertheilen.
 
+## § 844
+<!-- {"label":"§ 844","id":"NOR12018567","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 844. Servituten, Grenzzeichen und die zum gemeinschaftlichen Gebrauche nötigen Urkunden sind keiner Teilung fähig. Die Urkunden werden, wenn sonst nichts im Wege steht, bei dem ältesten Teilhaber niedergelegt. Die übrigen erhalten auf ihre Kosten beglaubigte Abschriften. Die Grunddienstbarkeiten bestehen mangels Vereinbarung zugunsten aller Teile fort; jedoch darf die Dienstbarkeit dadurch nicht erweitert oder für das dienstbare Gut beschwerlicher werden. Kommt die Ausübung der Dienstbarkeit nur einzelnen Teilen zugute, so erlischt das Recht hinsichtlich der übrigen Teile.
+
 ## § 846
 <!-- {"label":"§ 846","id":"NOR12018569","since":"1812-01-01"} -->
 
 § 846. Ueber die gemachte Theilung sind Urkunden zu errichten. Ein Theilhaber einer unbeweglichen Sache erhält auch erst dadurch ein dingliches Recht auf seinen Antheil, daß die darüber errichtete Urkunde den öffentlichen Büchern einverleibt wird. (§. 436)
+
+## § 847
+<!-- {"label":"§ 847","id":"NOR12018570","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 847. Die bloße Teilung was immer für eines gemeinschaftlichen Gutes kann einem Dritten nicht zum Nachteile gereichen; alle ihm zustehenden Pfand-, Servituts- und anderen dinglichen Rechte werden nach wie vor der Teilung ausgeübt. Trifft jedoch die Ausübung einer Grunddienstbarkeit nur ein Teilstück, so erlischt das Recht hinsichtlich der übrigen Teile.
+
+## § 848
+<!-- {"label":"§ 848","id":"NOR12018571","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 848. Auch persönliche Rechte, die einem Dritten gegen eine Gemeinschaft zustehen, haben ungeachtet des erfolgten Austrittes ihre vorige Kraft. Ebenso kann derjenige, welcher an eine Gemeinschaft schuldig ist, die Zahlung nicht an einzelne Teilnehmer entrichten. Solche Schulden müssen an die ganze Gemeinschaft oder an jenen, der sie ordentlich vorstellt, abgetragen werden.
+
+## § 848a
+<!-- {"label":"§ 848a","id":"NOR12018572","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 848a. Gewährt eine Dienstbarkeit oder eine andere dingliche Last einen Anspruch auf Nutzungen, so kann bei Teilung des herrschenden Grundstückes jeder Berechtigte und bei Teilung des belasteten Grundstückes jeder Belastete eine gerichtliche Regelung der Ausübung begehren. Die Ausübung ist mit Rücksicht auf die Natur und Zweckbestimmung des Rechtes sowie auf das Größenverhältnis und die wirtschaftliche Besonderheit der einzelnen Liegenschaftsteile ohne Erschwerung der Last so zu regeln, wie es allen Interessen billigerweise entspricht.
 
 ## § 849
 <!-- {"label":"§ 849","id":"NOR12018573","since":"1812-01-01"} -->
@@ -3154,6 +3335,60 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 858. In der Regel ist der ausschließende Besitzer nicht schuldig, seine verfallene Mauer oder Planke neu aufzuführen; nur dann muß er sie in gutem Stande erhalten, wenn durch die Oeffnung für den Gränznachbar Schaden zu befürchten stünde. Es ist aber jeder Eigenthümer verbunden, auf der rechten Seite seines Haupteinganges für die nöthige Einschließung seines Raumes, und für die Abtheilung von dem fremden Raume zu sorgen.
 
+## § 859
+<!-- {"label":"§ 859","id":"NOR12018579","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Zweyter Theil.**
+**Zweyte Abtheilung.**
+**Von den persönlichen Sachenrechten.**
+**Siebzehntes Hauptstück.**
+**Von Verträgen und Rechtsgeschäften überhaupt.**
+**Grund der persönlichen Sachenrechte.**
+§ 859. Die persönlichen Sachenrechte, vermöge welcher eine Person einer andern zu einer Leistung verbunden ist, gründen sich unmittelbar auf ein Gesetz; oder auf ein Rechtsgeschäft; oder auf eine erlittene Beschädigung.
+
+## § 860
+<!-- {"label":"§ 860","id":"NOR12018580","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Auslobung**
+§ 860. Die nicht an bestimmte Personen gerichtete Zusage einer Belohnung für eine Leistung oder einen Erfolg (Auslobung) wird durch die öffentliche Bekanntmachung verbindlich. Eine Auslobung, die eine Preisbewerbung zum Gegenstande hat, ist nur gültig, wenn in der Bekanntmachung eine Frist für die Bewerbung bestimmt ist.
+
+## § 860a
+<!-- {"label":"§ 860a","id":"NOR12018581","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 860a. Bis zur Vollendung der Leistung kann die Auslobung in derselben Form, in welcher sie bekannt gemacht war, oder einer gleich wirksamen Form, oder durch besondere Mitteilung widerrufen werden, wenn anders darauf in der Bekanntmachung nicht ausdrücklich oder durch Bestimmung einer Frist verzichtet ist. Der Widerruf ist aber unwirksam gegenüber demjenigen, der die Leistung im Hinblick auf die Auslobung vollbracht hat, wenn er dartut, daß der Widerruf ihm zu dieser Zeit ohne sein Verschulden nicht bekannt geworden war.
+
+## § 860b
+<!-- {"label":"§ 860b","id":"NOR12018582","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 860b. Ist die Leistung von mehreren Personen vollbracht worden, so gebührt, falls nicht aus der Auslobung ein anderer Wille hervorgeht, die Belohnung demjenigen, der die Leistung zuerst vollbracht hat, und bei gleichzeitiger Vollendung allen zu gleichen Theilen.
+
+## § 861
+<!-- {"label":"§ 861","id":"NOR12018583","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Abschließung des Vertrages.**
+§ 861. Wer sich erkläret, daß er jemanden sein Recht übertragen, das heißt, daß er ihm etwas gestatten, etwas geben, daß er für ihn etwas thun, oder seinetwegen etwas unterlassen wolle, macht ein Versprechen; nimmt aber der Andere das Versprechen gültig an, so kommt durch den übereinstimmenden Willen beyder Theile ein Vertrag zu Stande. So lange die Unterhandlungen dauern, und das Versprechen noch nicht gemacht, oder weder zum voraus, noch nachher angenommen ist, entsteht kein Vertrag.
+
+## § 862
+<!-- {"label":"§ 862","id":"NOR12018584","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 862. Das Versprechen (Antrag) muß innerhalb der vom Antragsteller bestimmten Frist angenommen werden. In Ermanglung einer solchen muß der einem Anwesenden oder mittels Fernsprechers von Person zu Person gemachte Antrag sogleich, der sonst einem Abwesenden gemachte Antrag längstens bis zu dem Zeitpunkte angenommen werden, in welchem der Antragsteller unter der Voraussetzung, daß sein Antrag rechtzeitig angekommen sei, bei rechtzeitiger und ordnungsmäßiger Absendung der Antwort deren Eintreffen erwarten darf; widrigenfalls ist der Antrag erloschen. Vor Ablauf der Annahmefrist kann der Antrag nicht zurückgenommen werden. Er erlischt auch nicht, wenn ein Teil während der Annahmefrist stirbt oder handlungsunfähig wird, sofern nicht ein anderer Wille des Antragstellers aus den Umständen hervorgeht.
+
+## § 862a
+<!-- {"label":"§ 862a","id":"NOR12019269","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 862a. Als rechtzeitig gilt die Annahme, wenn die Erklärung innerhalb der Annahmefrist dem Antragsteller zugekommen ist. Trotz ihrer Verspätung kommt jedoch der Vertrag zustande, wenn der Antragsteller erkennen mußte, daß die Annahmeerklärung rechtzeitig abgesendet wurde, und gleichwohl seinen Rücktritt dem andern nicht unverzüglich anzeigt.
+
+## § 863
+<!-- {"label":"§ 863","id":"NOR12018585","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 863. (1) Man kann seinen Willen nicht nur ausdrücklich durch Worte und allgemein angenommene Zeichen; sondern auch stillschweigend durch solche Handlungen erklären, welche mit Überlegung aller Umstände keinen vernünftigen Grund, daran zu zweifeln, übrig lassen.
+(2) In bezug auf die Bedeutung und Wirkung von Handlungen und Unterlassungen ist auf die im redlichen Verkehr geltenden Gewohnheiten und Gebräuche Rücksicht zu nehmen.
+
+## § 864
+<!-- {"label":"§ 864","id":"NOR12018586","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 864. Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
+
 ## § 867
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
 
@@ -3165,6 +3400,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 **2) Wahre Einwilligung.**
 § 869. Die Einwilligung in einen Vertrag muß frey, ernstlich, bestimmt und verständlich erkläret werden. Ist die Erklärung unverständlich; ganz unbestimmt; oder erfolgt die Annahme unter andern Bestimmungen, als unter welchen das Versprechen geschehen ist; so entsteht kein Vertrag. Wer sich, um einen Andern zu bevortheilen, undeutlicher Ausdrücke bedient, oder eine Scheinhandlung unternimmt, leistet Genugthuung.
 
+## § 870
+<!-- {"label":"§ 870","id":"NOR12018593","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 870. Wer von dem anderen Teile durch List oder durch ungerechte und gegründete Furcht (§ 55) zu einem Vertrage veranlaßt worden, ist ihn zu halten nicht verbunden.
+
 ## § 872
 <!-- {"label":"§ 872","id":"NOR12018595","since":"1812-01-01"} -->
 
@@ -3175,21 +3415,76 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 874. In jedem Falle muß derjenige, welcher einen Vertrag durch List oder ungerechte Furcht bewirket hat, für die nachtheiligen Folgen Genugthuung leisten.
 
+## § 875
+<!-- {"label":"§ 875","id":"NOR12018598","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 875. Ist einer der Vertragschließenden von einem Dritten durch List oder durch ungerechte und gegründete Furcht zu einem Vertrage bewogen; oder zu einer irrtümlichen Erklärung veranlaßt worden; so ist der Vertrag gültig. Nur in dem Falle, daß der andere Teil an der Handlung des Dritten teilnahm oder von derselben offenbar wissen mußte, kommen die §§ 870 bis 874 zur Anwendung.
+
+## § 876
+<!-- {"label":"§ 876","id":"NOR12018599","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 876. Die vorstehenden Bestimmungen (§§ 869 bis 875) finden entsprechende Anwendung auf sonstige Willenserklärungen, welche einer anderen Person gegenüber abzugeben sind.
+
 ## § 877
 <!-- {"label":"§ 877","id":"NOR12018600","since":"1812-01-01"} -->
 
 § 877. Wer die Aufhebung eines Vertrages aus Mangel der Einwilligung verlangt, muß dagegen auch alles zurückstellen, was er aus einem solchen Vertrage zu seinem Vortheile erhalten hat.
+
+## § 878
+<!-- {"label":"§ 878","id":"NOR12018601","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**3. Möglichkeit und Erlaubtheit**
+§ 878. Was geradezu unmöglich ist, kann nicht Gegenstand eines gültigen Vertrages werden. Ist Mögliches und Unmögliches zugleich bedungen, so bleibt der Vertrag in ersterem Teile gültig, wenn anders aus dem Vertrage nicht hervorgeht, daß kein Punkt von dem anderen abgesondert werden könne. Wer bei Abschließung des Vertrages die Unmöglichkeit kannte oder kennen mußte, hat dem anderen Teile, falls von diesem nicht dasselbe gilt, den Schaden zu ersetzen, den er durch das Vertrauen auf die Gültigkeit des Vertrages erlitten hat.
 
 ## § 880
 <!-- {"label":"§ 880","id":"NOR12018603","since":"1812-01-01"} -->
 
 § 880. Wird der Gegenstand, worüber ein Vertrag geschlossen worden, vor dessen Uebergabe dem Verkehre entzogen; so ist es eben so viel, als wenn man den Vertrag nicht geschlossen hätte.
 
+## § 880a
+<!-- {"label":"§ 880a","id":"NOR12018604","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 880a. Hat jemand einem andern eine Leistung eines Dritten versprochen, so gilt dies als Zusage seiner Verwendung bei dem Dritten; ist er aber für den Erfolg eingestanden, so haftet er für volle Genugtuung, wenn die Leistung des Dritten ausbleibt.
+
+## § 881
+<!-- {"label":"§ 881","id":"NOR12018605","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Verträge zugunsten Dritter**
+§ 881. (1) Hat sich jemand eine Leistung an einen Dritten versprechen lassen, so kann er fordern, daß an den Dritten geleistet werde.
+(2) Ob und in welchem Zeitpunkt auch der Dritte unmittelbar das Recht erwirbt, vom Versprechenden Erfüllung zu fordern, ist aus der Vereinbarung und der Natur und dem Zwecke des Vertrages zu beurteilen. Im Zweifel erwirbt der Dritte dieses Recht, wenn die Leistung hauptsächlich ihm zum Vorteile gereichen soll.
+(3) Das Recht auf die bei einer Gutsabtretung vom Übernehmer zugunsten eines Dritten versprochenen Leistungen gilt mangels anderer Vereinbarung dem Dritten als mit der Übergabe des Gutes erworben.
+
+## § 882
+<!-- {"label":"§ 882","id":"NOR12018606","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 882. (1) Weist der Dritte das aus dem Vertrag erworbene Recht zurück, so gilt das Recht als nicht erworben.
+(2) Einwendungen aus dem Vertrage stehen dem Versprechenden auch gegen den Dritten zu.
+
 ## § 883
 <!-- {"label":"§ 883","id":"NOR12018607","since":"1812-01-01"} -->
 
 **Form der Verträge.**
 § 883. Ein Vertrag kann mündlich oder schriftlich; vor Gerichte oder außerhalb desselben; mit oder ohne Zeugen errichtet werden. Diese Verschiedenheit der Form macht, außer den im Gesetze bestimmten Fällen, in Ansehung der Verbindlichkeit keinen Unterschied.
+
+## § 884
+<!-- {"label":"§ 884","id":"NOR12018608","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 884. Haben die Parteien für einen Vertrag die Anwendung einer bestimmten Form vorbehalten, so wird vermutet, daß sie vor Erfüllung dieser Form nicht gebunden sein wollen.
+
+## § 885
+<!-- {"label":"§ 885","id":"NOR12018609","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 885. Ist zwar noch nicht die förmliche Urkunde, aber doch ein Aufsatz über die Hauptpunkte errichtet und von den Parteien unterfertigt worden (Punktation), so gründet auch schon ein solcher Aufsatz diejenigen Rechte und Verbindlichkeiten, welche darin ausgedrückt sind.
+
+## § 886
+<!-- {"label":"§ 886","id":"NOR12018610","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 886. Ein Vertrag, für den Gesetz oder Parteiwille Schriftlichkeit bestimmt, kommt durch die Unterschrift der Parteien oder, falls sie des Schreibens unkundig oder wegen Gebrechens unfähig sind, durch Beisetzung ihres gerichtlich oder notariell beglaubigten Handzeichens oder Beisetzung des Handzeichens vor zwei Zeugen, deren einer den Namen der Partei unterfertigt, zustande. Der schriftliche Abschluß des Vertrages wird durch gerichtliche oder notarielle Beurkundung ersetzt. Eine Nachbildung der eigenhändigen Unterschrift auf mechanischem Wege ist nur da genügend, wo sie im Geschäftsverkehr üblich ist.
+
+## § 887
+<!-- {"label":"§ 887","id":"NOR12018611","since":"1917-01-01"} -->
+
+§ 887. (Anm.: Aufgehoben durch Art. I, § 95, RGBl. Nr. 69/1916)
 
 ## § 888
 <!-- {"label":"§ 888","id":"NOR12018612","since":"1812-01-01"} -->
@@ -3266,10 +3561,29 @@ Gemeinschaftliche Rechte der Theilhaber.
 **2) Bewegungsgrund;**
 § 901. Haben die Parteyen den Bewegungsgrund, oder den Endzweck ihrer Einwilligung ausdrücklich zur Bedingung gemacht; so wird der Bewegungsgrund oder Endzweck wie eine andere Bedingung angesehen. Außer dem haben dergleichen Aeußerungen auf die Gültigkeit entgeldlicher Verträge keinen Einfluß. Bey den unentgeldlichen aber sind die bey den letzten Anordnungen gegebenen Vorschriften anzuwenden.
 
+## § 902
+<!-- {"label":"§ 902","id":"NOR12018626","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**3) Zeit, Ort und Art der Erfüllung;**
+§ 902. (1) Eine durch Vertrag oder Gesetz bestimmte Frist ist vorbehaltlich anderer Festsetzung so zu berechnen, daß bei einer nach Tagen bestimmten Frist der Tag nicht mitgezählt wird, in welchen das Ereignis fällt, von dem der Fristenlauf beginnt.
+(2) Das Ende einer nach Wochen, Monaten oder Jahren bestimmten Frist fällt auf denjenigen Tag der letzten Woche oder des letzten Monats, welcher nach seiner Benennung oder Zahl dem Tage des Ereignisses entspricht, mit dem der Lauf der Frist beginnt, wenn aber dieser Tag in dem letzten Monat fehlt, auf den letzten Tag dieses Monats.
+(3) Unter einem halben Monate sind fünfzehn Tage zu verstehen, unter die Mitte eines Monats der fünfzehnte dieses Monats.
+
+## § 903
+<!-- {"label":"§ 903","id":"NOR12018627","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 903. Ein Recht, dessen Erwerbung an einen bestimmten Tag gebunden ist, wird mit dem Anfang dieses Tages erworben. Die Rechtsfolgen der Nichterfüllung einer Verbindlichkeit oder eines Versäumnisses treten erst mit dem Ablauf des letzten Tages der Frist ein. Fällt der für die Abgabe einer Erklärung oder für eine Leistung bestimmte letzte Tag auf einen Sonntag oder anerkannten Feiertag, so tritt an dessen Stelle, vorbehaltlich gegenteiliger Vereinbarung, der nächstfolgende Werktag.
+
 ## § 904
 <!-- {"label":"§ 904","id":"NOR12018628","since":"1812-01-01"} -->
 
 § 904. Ist keine gewisse Zeit für die Erfüllung des Vertrages bestimmt worden; so kann sie sogleich, nähmlich ohne unnöthigen Aufschub, gefordert werden. Hat der Verpflichtete die Erfüllungszeit seiner Willkühr vorbehalten; so muß man entweder seinen Tod abwarten, und sich an die Erben halten; oder, wenn es um eine bloß persönliche, nicht vererbliche, Pflicht zu thun ist, die Erfüllungszeit von dem Richter nach Billigkeit festsetzen lassen. Letzteres findet auch dann Statt, wenn der Verpflichtete die Erfüllung, nach Möglichkeit, oder Thunlichkeit versprochen hat. Uebrigens müssen die Vorschriften, welche oben (§§ 704 – 706) in Rücksicht der den letzten Anordnungen beygerückten Zeitbestimmung gegeben werden, auch hier angewendet werden.
+
+## § 905
+<!-- {"label":"§ 905","id":"NOR12018629","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 905. (1) Kann der Erfüllungsort weder aus der Verabredung noch aus der Natur oder dem Zwecke des Geschäftes bestimmt werden, so ist an dem Orte zu leisten, wo der Schuldner zur Zeit des Vertragsabschlusses seinen Wohnsitz hatte, oder, wenn die Verbindlichkeit im Betriebe des gewerblichen oder geschäftlichen Unternehmens des Schuldners entstand, am Orte der Niederlassung. In Ansehung des Maßes, des Gewichtes und der Geldsorten ist auf den Ort der Erfüllung zu sehen.
+(2) Geldzahlungen hat der Schuldner im Zweifel auf seine Gefahr und Kosten dem Gläubiger an dessen Wohnsitz (Niederlassung) zu übermachen. Hat sich dieser nach der Entstehung der Forderung geändert, so trägt der Gläubiger die dadurch bewirkte Erhöhung der Gefahr und der Kosten.
 
 ## § 906
 <!-- {"label":"§ 906","id":"NOR12018630","since":"1812-01-01"} -->
@@ -3314,10 +3628,49 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 913. In wie weit mit einem dinglichen Rechte das Recht auf den Zuwachs, oder auf die Früchte verbunden sey, ist in dem ersten und vierten Hauptstücke des zweyten Theiles bestimmet worden. Wegen eines bloß persönlichen Rechtes hat der Berechtigte noch keinen Anspruch auf Nebengebühren. In wie weit dem Gläubiger ein Recht auf diese zukomme, ist theils aus den besondern Arten und Bestimmungen der Verträge; theils aus dem Hauptstücke, von dem Rechte des Schadenersatzes und der Genugthuung, zu entnehmen.
 
+## § 914
+<!-- {"label":"§ 914","id":"NOR12018638","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Auslegungsregeln bey Verträgen.**
+§ 914. Bei Auslegung von Verträgen ist nicht an dem buchstäblichen Sinne des Ausdrucks zu haften, sondern die Absicht der Parteien zu erforschen und der Vertrag so zu verstehen, wie es der Übung des redlichen Verkehrs entspricht.
+
 ## § 915
 <!-- {"label":"§ 915","id":"NOR12018639","since":"1812-01-01"} -->
 
 § 915. Bey einseitig verbindlichen Verträgen wird im Zweifel angenommen, daß sich der Verpflichtete eher die geringere als die schwerere Last auflegen wollte; bey zweyseitig verbindlichen wird eine undeutliche Aeußerung zum Nachtheile desjenigen erkläret, der sich derselben bedienet hat (§. 869).
+
+## § 916
+<!-- {"label":"§ 916","id":"NOR12018640","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 916. (1) Eine Willenserklärung, die einem anderen gegenüber mit dessen Einverständnis zum Schein abgegeben wird, ist nichtig. Soll dadurch ein anderes Geschäft verborgen werden, so ist dieses nach seiner wahren Beschaffenheit zu beurteilen.
+(2) Einem Dritten, der im Vertrauen auf die Erklärung Rechte erworben hat, kann die Einrede des Scheingeschäftes nicht entgegengesetzt werden.
+
+## § 917
+<!-- {"label":"§ 917","id":"NOR12018641","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Allgemeine Bestimmungen über entgeltliche Verträge und Geschäfte**
+§ 917. Bei einem entgeltlichen Vertrage werden entweder Sachen mit Sachen, oder Handlungen, worunter auch die Unterlassungen gehören, mit Handlungen, oder endlich Sachen mit Handlungen und Handlungen mit Sachen vergolten.
+
+## § 918
+<!-- {"label":"§ 918","id":"NOR12018643","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 918. (1) Wenn ein entgeltlicher Vertrag von einem Teil entweder nicht zur gehörigen Zeit, am gehörigen Ort oder auf die bedungene Weise erfüllt wird, kann der andere entweder Erfüllung und Schadenersatz wegen der Verspätung begehren oder unter Festsetzung einer angemessenen Frist zur Nachholung den Rücktritt vom Vertrag erklären.
+(2) Ist die Erfüllung für beide Seiten teilbar, so kann wegen Verzögerung einer Teilleistung der Rücktritt nur hinsichtlich der einzelnen oder auch aller noch ausstehenden Teilleistungen erklärt werden.
+
+## § 919
+<!-- {"label":"§ 919","id":"NOR12018644","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 919. Ist die Erfüllung zu einer festbestimmten Zeit oder binnen einer festbestimmten Frist bei sonstigem Rücktritt bedungen, so muß der Rücktrittsberechtigte, wenn er auf der Erfüllung bestehen will, das nach Ablauf der Zeit dem andern ohne Verzug anzeigen; unterläßt er dies, so kann er später nicht mehr auf der Erfüllung bestehen. Dasselbe gilt, wenn die Natur des Geschäftes oder der dem Verpflichteten bekannte Zweck der Leistung entnehmen läßt, daß die verspätete Leistung oder, im Falle der Verspätung einer Teilleistung, die noch übrigen Leistungen für den Empfänger kein Interesse haben.
+
+## § 920
+<!-- {"label":"§ 920","id":"NOR12018645","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 920. Wird die Erfüllung durch Verschulden des Verpflichteten oder einen von ihm zu vertretenden Zufall vereitelt, so kann der andere Teil entweder Schadenersatz wegen Nichterfüllung fordern oder vom Vertrage zurücktreten. Bei teilweiser Vereitlung steht ihm der Rücktritt zu, falls die Natur des Geschäftes oder der dem Verpflichteten bekannte Zweck der Leistung entnehmen läßt, daß die teilweise Erfüllung für ihn kein Interesse hat.
+
+## § 921
+<!-- {"label":"§ 921","id":"NOR12018646","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 921. Der Rücktritt vom Vertrage läßt den Anspruch auf Ersatz des durch verschuldete Nichterfüllung verursachten Schadens unberührt. Das bereits empfangene Entgelt ist auf solche Art zurückzustellen oder zu vergüten, daß kein Teil aus dem Schaden des anderen Gewinn zieht.
 
 ## § 922
 <!-- {"label":"§ 922","id":"NOR12018647","since":"1812-01-01"} -->
@@ -3331,6 +3684,31 @@ Gewährleistung.
 **Fälle der Gewährleistung.**
 § 923. Wer also der Sache Eigenschaften beylegt, die sie nicht hat, und die ausdrücklich oder vermöge der Natur des Geschäftes stillschweigend bedungen worden sind; wer ungewöhnliche Mängel, oder Lasten derselben verschweigt; wer eine nicht mehr vorhandene, oder eine fremde Sache als die seinige veräußert; wer fälschlich vorgibt, daß die Sache zu einem bestimmten Gebrauche tauglich; oder daß sie auch von den gewöhnlichen Mängeln und Lasten frey sey; der hat, wenn das Widerspiel hervorkommt, dafür zu haften.
 
+## § 924
+<!-- {"label":"§ 924","id":"NOR12018649","since":"1917-01-01"} -->
+
+§ 924. (Anm.: Aufgehoben durch Art. I, § 117, RGBl. Nr. 69/1916.)
+
+## § 925
+<!-- {"label":"§ 925","id":"NOR12018650","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 925. Durch Verordnung wird bestimmt, inwiefern die Vermutung eintritt, daß ein Tier schon vor der Übergabe krank gewesen ist, wenn innerhalb bestimmter Fristen gewisse Krankheiten und Mängel hervorkommen.
+
+## § 926
+<!-- {"label":"§ 926","id":"NOR12018651","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 926. Von der rechtlichen Vermutung, daß der Mangel schon vor der Übergabe des Tieres vorhanden war, kann aber der Übernehmer nur dann Gebrauch machen, wenn dem Übergeber oder in dessen Abwesenheit dem Gemeindevorsteher sogleich von dem bemerkten Fehler Nachricht gibt oder das Tier durch einen Sachverständigen untersuchen läßt oder die gerichtliche Beweisaufnahme zur Sicherung des Beweises beantragt.
+
+## § 927
+<!-- {"label":"§ 927","id":"NOR12018652","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 927. Vernachlässigt der Übernehmer diese Vorsicht, so liegt ihm der Beweis ob, daß das Tier schon vor der Übergabe mangelhaft war. Immer steht aber auch dem Übergeber der Beweis offen, daß der gerügte Mangel erst nach der Übergabe eingetreten sei.
+
+## § 928
+<!-- {"label":"§ 928","id":"NOR12018653","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 928. Fallen die Mängel einer Sache in die Augen oder sind die auf der Sache haftenden Lasten aus den öffentlichen Büchern zu ersehen, so findet außer dem Falle arglistigen Verschweigens des Mangels oder einer ausdrücklichen Zusage, daß die Sache von allen Fehlern und Lasten frei sei, keine Gewährleistung statt (§ 443). Schulden und Rückstände, welche auf der Sache haften, müssen stets vertreten werden.
+
 ## § 929
 <!-- {"label":"§ 929","id":"NOR12018654","since":"1812-01-01"} -->
 
@@ -3340,6 +3718,31 @@ Gewährleistung.
 <!-- {"label":"§ 930","id":"NOR12018655","since":"1812-01-01"} -->
 
 § 930. Werden Sachen in Pausch und Bogen, nähmlich so, wie sie stehen und liegen, ohne Zahl, Maß und Gewicht übergeben; so ist der Uebergeber, außer dem Falle, daß eine von ihm fälschlich vorgegebene, oder von dem Empfänger bedungene Beschaffenheit mangelt, für die daran entdeckten Fehler nicht verantwortlich.
+
+## § 931
+<!-- {"label":"§ 931","id":"NOR12018656","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Bedingung der Gewährleistung.**
+§ 931. Wenn der Übernehmer wegen eines von einem Dritten auf die Sache erhobenen Anspruches von der Gewährleistung Gebrauch machen will, so muß er seinem Vormann den Streit verkündigen. Unterläßt er dies, so verliert er zwar noch nicht das Recht der Schadloshaltung, aber sein Vormann kann ihm alle wider den Dritten unausgeführt gebliebenen Einwendungen entgegensetzen und sich dadurch von der Entschädigung in dem Maße befreien, als erkannt wird, daß diese Einwendungen, wenn von ihnen der gehörige Gebrauch gemacht worden wäre, eine andere Entscheidung gegen den Dritten veranlaßt haben würden.
+
+## § 932
+<!-- {"label":"§ 932","id":"NOR12018657","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Wirkung.
+§ 932. (1) Ist der die Gewährleistung begründende Mangel von der Art, daß er nicht behoben werden kann und daß er den ordentlichen Gebrauch der Sache verhindert, so kann der Übernehmer die gänzliche Aufhebung des Vertrages, wenn hingegen der Mangel den ordentlichen Gebrauch nicht verhindert oder wenn er behoben werden kann, entweder eine angemessene Minderung des Entgelts oder die Verbesserung oder den Nachtrag des Fehlenden fordern. In allen Fällen haftet der Übergeber für den verschuldeten Schaden.
+(2) Eine unerhebliche Minderung des Wertes kommt nicht in Betracht.
+
+## § 932a
+<!-- {"label":"§ 932a","id":"NOR12018658","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 932a. Während des Rechtsstreites über die Aufhebung des Vertrages wegen eines Viehmangels hat das Gericht auf Antrag einer der Parteien, sobald die Besichtigung nicht mehr erforderlich ist, durch einstweilige Verfügung den gerichtlichen Verkauf des Tieres und die gerichtliche Hinterlegung des Erlöses anzuordnen.
+
+## § 933
+<!-- {"label":"§ 933","id":"NOR12018659","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Erlöschung des Rechtes der Gewährleistung.
+§ 933. (1) Wer die Gewährleistung fordern will, muß sein Recht, wenn es unbewegliche Sachen betrifft, binnen drei Jahren, wenn es bewegliche Sachen betrifft, binnen sechs Monaten und, wenn es sich um Viehmängel handelt, binnen sechs Wochen gerichtlich geltend machen, sonst ist die Klage erloschen. Die Frist beginnt von dem Tage der Ablieferung der Sache; für die Gewährleistung wegen solcher Viehmängel, bezüglich deren eine Vermutungsfrist besteht, von dem Tage, an dem diese endet; für die Gewährleistung wegen eines von einem Dritten auf die Sache erhobenen Anspruches aber von dem Tage, an welchem dieser dem Erwerber bekannt wurde.
+(2) Die Geltendmachung durch Einrede bleibt dem Erwerber vorbehalten, wenn er innerhalb der Frist dem Übergeber den Mangel angezeigt hat.
 
 ## § 934
 <!-- {"label":"§ 934","id":"NOR12018660","since":"1812-01-01"} -->
@@ -3437,6 +3840,14 @@ Gewährleistung.
 
 **3) Verkürzung des schuldigen Unterhalts;**
 § 950. Wer jemanden den Unterhalt zu reichen schuldig ist, kann dessen Recht durch Beschenkung eines Dritten nicht verletzen. Der auf solche Art Verkürzte ist befugt, den Beschenkten um die Ergänzung desjenigen zu belangen, was ihm der Schenkende nun nicht mehr zu leisten vermag. Bey mehrern Geschenknehmern ist die obige (§. 947) Vorschrift anzuwenden.
+
+## § 951
+<!-- {"label":"§ 951","id":"NOR12018677","since":"1917-01-01"} -->
+
+**4) des Pflichttheiles;**
+§ 951. (1) Wenn bei Bestimmung des Pflichtteiles Schenkungen in Anschlag gebracht werden (§ 785), der Nachlaß aber zu dessen Deckung nicht ausreicht, kann der verkürzte Noterbe vom Beschenkten die Herausgabe des Geschenkes zur Deckung des Fehlbetrages verlangen. Der Beschenkte kann die Herausgabe durch Zahlung des Fehlbetrages abwenden.
+(2) Ist der Beschenkte selbst pflichtteilsberechtigt, so haftet er dem andern nur so weit, als er infolge der Schenkung mehr als den ihm bei Einrechnung der Schenkungen gebührenden Pflichtteil erhalten würde.
+(3) Unter mehreren Beschenkten haftet der früher Beschenkte nur in dem Maße, als der später Beschenkte zur Herausgabe nicht verpflichtet oder nicht imstande ist. Gleichzeitig Beschenkte haften verhältnismäßig.
 
 ## § 952
 <!-- {"label":"§ 952","id":"NOR12018678","since":"1812-01-01"} -->
@@ -3540,6 +3951,24 @@ Gewährleistung.
 
 **Ob dem Verwahrer ein Lohn gebühre.**
 § 969. Ein Lohn kann für die Aufbewahrung nur dann gefordert werden, wenn er ausdrücklich, oder nach dem Stande des Aufbewahrers stillschweigend bedungen worden ist.
+
+## § 970
+<!-- {"label":"§ 970","id":"NOR12018696","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Gastaufnahme**
+§ 970. (1) Gastwirte, die Fremde beherbergen, haften als Verwahrer für die von den aufgenommenen Gästen eingebrachten Sachen, sofern sie nicht beweisen, daß der Schaden weder durch sie oder einen ihrer Leute verschuldet noch durch fremde, in dem Hause aus- und eingehende Personen verursacht ist. Hat bei der Entstehung des Schadens ein Verschulden des Beschädigten mitgewirkt, so hat der Richter nach den Umständen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
+(2) Als eingebracht gelten die Sachen, die dem Wirte oder einem seiner Leute übergeben oder an einen von diesen angewiesenen oder hierzu bestimmten Orte gebracht sind. Ebenso haften Unternehmer, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrzeuge und die auf diesen befindlichen Sachen.
+(3) Den Wirten werden gleichgehalten die Besitzer von Badeanstalten in Rücksicht auf die üblicherweise eingebrachten Sachen der Badegäste.
+
+## § 970b
+<!-- {"label":"§ 970b","id":"NOR12018698","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 970b. Der Ersatzanspruch aus der Gastaufnahme erlischt, wenn der Beschädigte nach erlangter Kenntnis von dem Schaden nicht ohne Verzug dem Wirte die Anzeige macht. Dies gilt jedoch nicht, wenn die Sachen vom Wirte zur Aufbewahrung übernommen waren.
+
+## § 970c
+<!-- {"label":"§ 970c","id":"NOR12018699","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 970c. Den im § 970 bezeichneten Personen steht das Recht zu, zur Sicherung ihrer Forderungen aus der Beherbergung und Verpflegung sowie ihrer Auslagen für die Gäste die eingebrachten Sachen zurückzuhalten.
 
 ## § 971
 <!-- {"label":"§ 971","id":"NOR12018700","since":"1812-01-01"} -->
@@ -3774,6 +4203,11 @@ Von dem Darleihensvertrage.
 
 § 1018. Auch in dem Falle, daß der Gewaltgeber einen solchen Gewalthaber, der sich selbst zu verbinden unfähig ist, aufgestellt hat, sind die innerhalb der Gränzen der Vollmacht geschlossenen Geschäfte sowohl für den Gewaltgeber, als für den Dritten verbindlich.
 
+## § 1019
+<!-- {"label":"§ 1019","id":"NOR12018748","since":"1917-01-01"} -->
+
+§1019. (Anm.: Aufgehoben durch Art I, §108, RGBl. Nr.69/1916.)
+
 ## § 1020
 <!-- {"label":"§ 1020","id":"NOR12018749","since":"1812-01-01"} -->
 
@@ -3918,6 +4352,12 @@ Von dem Darleihensvertrage.
 
 § 1046. Das Geld ist kein Gegenstand des Tauschvertrages; doch lassen sich Gold und Silber als eine Waare, und selbst als Münz-Sorten in so weit vertauschen; als sie nur gegen andere Münz-Sorten, goldene nähmlich gegen silberne, kleinere gegen größere Stücke verwechselt werden sollen.
 
+## § 1047
+<!-- {"label":"§ 1047","id":"NOR12018776","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Rechte und Pflichten der Tauschenden;**
+§ 1047. Tauschende sind vermöge des Vertrages verpflichtet, die vertauschten Sachen der Verabredung gemäß mit ihren Bestandteilen und mit allem Zugehör zu rechter Zeit, am gehörigen Ort und in eben dem Zustande, in welchem sie sich bei Schließung des Vertrages befunden haben, zum freien Besitze zu übergeben und zu übernehmen.
+
 ## § 1048
 <!-- {"label":"§ 1048","id":"NOR12018777","since":"1812-01-01"} -->
 
@@ -3939,6 +4379,11 @@ Von dem Darleihensvertrage.
 <!-- {"label":"§ 1051","id":"NOR12018780","since":"1812-01-01"} -->
 
 § 1051. Ist keine Zeit zur Uebergabe der bestimmten Sache bedungen, und fällt keinem Theile ein Versehen zur Last; so sind die obigen Vorschriften wegen Gefahr und Nutzungen (§§. 1048 – 1050) auf den Zeitpunct der Uebergabe selbst anzuwenden; in so fern die Parteyen nicht etwas Anderes festgesetzt haben.
+
+## § 1052
+<!-- {"label":"§ 1052","id":"NOR12018781","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1052. Wer auf die Übergabe dringen will, muß seine Verbindlichkeit erfüllt haben oder sie zu erfüllen bereit sein. Auch der zur Vorausleistung Verpflichtete kann seine Leistung bis zur Bewirkung oder Sicherstellung der Gegenleistung verweigern, wenn diese durch schlechte Vermögensverhältnisse des anderen Teiles gefährdet ist, die ihm zur Zeit des Vertragsabschlusses nicht bekannt sein mußten.
 
 ## § 1053
 <!-- {"label":"§ 1053","id":"NOR12018782","since":"1812-01-01"} -->
@@ -4034,6 +4479,11 @@ Von dem Darleihensvertrage.
 
 § 1069. Hat der Käufer das Kaufstück aus dem Seinigen verbessert; oder zu dessen Erhaltung außerordentliche Kosten verwendet, so gebührt ihm gleich einem redlichen Besitzer der Ersatz; er haftet aber auch dafür, wenn durch sein Verschulden der Werth verändert, oder die Zurückgabe vereitelt worden ist.
 
+## § 1070
+<!-- {"label":"§ 1070","id":"NOR12018799","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1070. Der Vorbehalt des Wiederkaufes findet nur bei unbeweglichen Sachen statt und gebührt dem Verkäufer nur für seine Lebenszeit. Er kann sein Recht weder auf die Erben noch auf einen anderen übertragen. Ist das Recht in die öffentlichen Bücher einverleibt, so kann die Sache auch einem Dritten abgefordert werden und dieser wird nach Beschaffenheit seines redlichen oder unredlichen Besitzes behandelt.
+
 ## § 1071
 <!-- {"label":"§ 1071","id":"NOR12018800","since":"1812-01-01"} -->
 
@@ -4080,6 +4530,17 @@ Von dem Darleihensvertrage.
 <!-- {"label":"§ 1079","id":"NOR12018808","since":"1812-01-01"} -->
 
 § 1079. Hat der Besitzer dem Berechtigten die Einlösung nicht angebothen, so muß er ihm für allen Schaden haften. Im Falle eines dinglichen Vorkaufsrechtes kann die veräußerte Sache dem Dritten abgefordert werden, und dieser wird nach Beschaffenheit seines redlichen oder unredlichen Besitzes behandelt.
+
+## § 1080
+<!-- {"label":"§ 1080","id":"NOR12018809","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Kauf auf die Probe.**
+§ 1080. Der Kauf auf Probe ist unter der im Belieben des Käufers stehenden Bedingung geschlossen, daß er die Ware genehmige. Die Bedingung ist im Zweifel eine aufschiebende; der Käufer ist vor der Genehmigung an den Kauf nicht gebunden, der Verkäufer hört auf, gebunden zu sein, wenn der Käufer bis zum Ablaufe der Probezeit nicht genehmigt.
+
+## § 1081
+<!-- {"label":"§ 1081","id":"NOR12018810","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1081. Ist die Sache zum Zwecke der Besichtigung oder Probe bereits übergeben, so gilt Stillschweigen des Käufers bis nach Ablauf der Probezeit als Genehmigung.
 
 ## § 1082
 <!-- {"label":"§ 1082","id":"NOR12018811","since":"1812-01-01"} -->
@@ -4159,11 +4620,47 @@ Von dem Darleihensvertrage.
 
 § 1095. Wenn ein Bestandvertrag in die öffentlichen Bücher eingetragen ist; so ist das Recht des Bestandnehmers als ein dingliches Recht zu betrachten, welches sich auch der nachfolgende Besitzer auf die noch übrige Zeit gefallen lassen muß.
 
+## § 1096
+<!-- {"label":"§ 1096","id":"NOR12018825","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Wechselseitige Rechte:**
+**1) In Hinsicht auf Ueberlassung; Erhaltung; Benützung.**
+§ 1096. (1) Vermieter und Verpächter sind verpflichtet, das Bestandstück auf eigene Kosten in brauchbarem Stande zu übergeben und zu erhalten und die Bestandinhaber in dem bedungenen Gebrauche oder Genusse nicht zu stören. Ist das Bestandstück bei der Übergabe derart mangelhaft oder wird es während der Bestandzeit ohne Schuld des Bestandnehmers derart mangelhaft, daß es zu dem bedungenen Gebrauche nicht taugt, so ist der Bestandnehmer für die Dauer und in dem Maße der Unbrauchbarkeit von der Entrichtung des Zinses befreit. Auf diese Befreiung kann bei der Miete unbeweglicher Sachen im voraus nicht verzichtet werden.
+(2) Der Pächter hat die gewöhnlichen Ausbesserungen der Wirtschaftsgebäude nur insoweit selbst zu tragen, als sie mit den Materialien des Gutes und den Diensten, die er nach der Beschaffenheit des Gutes zu fordern berechtigt ist, bestritten werden können.
+
+## § 1097
+<!-- {"label":"§ 1097","id":"NOR12018826","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1097. Werden Ausbesserungen nötig, welche dem Bestandgeber obliegen, so ist der Bestandnehmer bei sonstigem Schadenersatz verpflichtet, dem Bestandgeber ohne Verzug Anzeige zu machen. Der Bestandnehmer wird als ein Geschäftsführer ohne Auftrag betrachtet, wenn er auf das Bestandstück einen dem Bestandgeber obliegenden Aufwand (§ 1036) oder einen nützlichen Aufwand (§ 1037) gemacht hat; er muß aber den Ersatz längstens binnen sechs Monaten nach Zurückstellung des Bestandstückes gerichtlich fordern, sonst ist die Klage erloschen.
+
+## § 1098
+<!-- {"label":"§ 1098","id":"NOR12018827","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1098. Mieter und Pächter sind berechtiget, die Miet- und Pachtstücke dem Vertrage gemäß durch die bestimmte Zeit zu gebrauchen und zu benützen, oder auch in Afterbestand zu geben, wenn es ohne Nachteil des Eigentümers geschehen kann und im Vertrage nicht ausdrücklich untersagt worden ist.
+
 ## § 1099
 <!-- {"label":"§ 1099","id":"NOR12018828","since":"1812-01-01"} -->
 
 **2) Lasten;**
 § 1099. Bey Vermiethungen trägt alle Lasten und Abgaben der Vermiether. Bey eigentlichen Pachtungen, wenn sie in Pausch und Bogen geschehen, übernimmt der Pächter mit Ausschluß der eingetragenen Hypothecar-Lasten, alle übrige; wird aber die Pachtung nach einem Anschlage geschlossen, so trägt er jene Lasten, welche von dem Ertrage abgezogen worden sind, oder bloß von den Früchten, und nicht von dem Grunde selbst entrichtet werden müssen.
+
+## § 1100
+<!-- {"label":"§ 1100","id":"NOR12018829","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**3) Zins.**
+§ 1100. Ist nichts anderes vereinbart oder ortsüblich, so ist der Zins, wenn eine Sache auf ein oder mehrere Jahre in Bestand genommen wird, halbjährlich, bei einer kürzeren Bestandzeit hingegen nach Verlauf derselben zu entrichten.
+
+## § 1101
+<!-- {"label":"§ 1101","id":"NOR12018830","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1101. (1) Zur Sicherstellung des Bestandzinses hat der Vermieter einer unbeweglichen Sache das Pfandrecht an den eingebrachten, dem Mieter oder seinen mit ihm in gemeinschaftlichem Haushalte lebenden Familienmitgliedern gehörigen Einrichtungsstücken und Fahrnissen, soweit sie nicht der Pfändung entzogen sind. Das Pfandrecht erlischt, wenn die Gegenstände vor ihrer pfandweisen Beschreibung entfernt werden, es sei denn, daß dies infolge einer gerichtlichen Verfügung geschieht und der Vermieter binnen drei Tagen nach dem Vollzuge sein Recht bei Gericht anmeldet.
+(2) Zieht der Mieter aus oder werden Sachen verschleppt, ohne daß der Zins entrichtet oder sichergestellt ist, so kann der Vermieter die Sachen auf eigene Gefahr zurückbehalten, doch muß er binnen drei Tagen um die pfandweise Beschreibung ansuchen oder die Sachen herausgeben.
+(3) Dem Verpächter eines Grundstückes steht in gleichem Umfange und mit gleicher Wirkung das Pfandrecht an dem auf dem Pachtgute vorhandenen Vieh und den Wirtschaftsgerätschaften und den darauf noch befindlichen Früchten zu.
+
+## § 1102
+<!-- {"label":"§ 1102","id":"NOR12018831","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1102. Der Bestandgeber kann sich zwar die Vorausbezahlung des Bestandzinses bedingen. Hat aber der Bestandnehmer mehr als eine Fristzahlung voraus geleistet, so kann er dieselbe einem später eingetragenen Gläubiger oder neuen Eigentümer nur dann entgegensetzen, wenn sie in dem öffentlichen Buch ersichtlich gemacht ist.
 
 ## § 1103
 <!-- {"label":"§ 1103","id":"NOR12018832","since":"1812-01-01"} -->
@@ -4171,15 +4668,37 @@ Von dem Darleihensvertrage.
 **Zins in Früchten.**
 § 1103. Wenn der Eigenthümer sein Gut mit der Bedingung überläßt, daß der Uebernehmer die Wirthschaft betreiben, und dem Uebergeber einen auf die ganze Nutzung sich beziehenden Theil, z. B. ein Drittheil oder die Hälfte der Früchte geben solle; so entsteht kein Pacht-, sondern ein Gesellschaftsvertrag, welcher nach den darüber aufgestellten Regeln beurtheilet wird.
 
+## § 1104
+<!-- {"label":"§ 1104","id":"NOR12018833","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Fälle und Bedingungen einer Erlassung des Zinses.**
+§ 1104. Wenn die in Bestand genommene Sache wegen außerordentlicher Zufälle, als Feuer, Krieg oder Seuche, großer Überschwemmungen, Wetterschläge, oder wegen gänzlichen Mißwachses gar nicht gebraucht oder benutzt werden kann, so ist der Bestandgeber zur Wiederherstellung nicht verpflichtet, doch ist auch kein Miet- oder Pachtzins zu entrichten.
+
+## § 1105
+<!-- {"label":"§ 1105","id":"NOR12018834","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1105. Behält der Mieter trotz eines solchen Zufalls einen beschränkten Gebrauch des Mietstückes, so wird ihm auch ein verhältnismäßiger Teil des Mietzinses erlassen. Dem Pächter gebührt ein Erlaß an dem Pachtzinse, wenn durch außerordentliche Zufälle die Nutzungen des nur auf ein Jahr gepachteten Gutes um mehr als die Hälfte des gewöhnlichen Ertrages gefallen sind. Der Verpächter ist so viel zu erlassen schuldig, als durch diesen Abfall an dem Pachtzinse mangelt.
+
 ## § 1106
 <!-- {"label":"§ 1106","id":"NOR12018835","since":"1812-01-01"} -->
 
 § 1106. Hat der Bestandnehmer unbestimmt alle Gefahren auf sich genommen; so werden darunter nur die Feuer-, und Wasserschäden und Wetterschläge verstanden. Andere außerordentliche Unglücksfälle kommen nicht auf seine Gefahr. Verbindet er sich aber ausdrücklich, auch alle andere außerordentliche Unglücksfälle zu tragen; so wird deßwegen noch nicht vermuthet, daß er auch für den zufälligen Untergang des ganzen Pachtstückes haften wolle.
 
+## § 1107
+<!-- {"label":"§ 1107","id":"NOR12018836","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1107. Wird der Gebrauch oder Genuß des Bestandstückes nicht wegen dessen Beschädigung oder sonst entstandener Unbrauchbarkeit, sondern aus einem dem Bestandnehmer zugestoßenen Hindernisse oder Unglücksfalle vereitelt, oder waren zur Zeit der Beschädigung die Früchte von dem Grunde schon abgesondert, so fällt die widrige Ereignung dem Bestandnehmer allein zur Last. Er muß den Zins doch entrichten. Der Bestandgeber muß sich aber den ersparten Aufwand und die Vorteile, die er durch anderweitige Verwertung des Bestandstückes erlangt, anrechnen.
+
 ## § 1108
 <!-- {"label":"§ 1108","id":"NOR12018837","since":"1812-01-01"} -->
 
 § 1108. Behauptet der Pächter den Erlaß des ganzen Pachtzinses oder eines Theiles davon entweder aus dem Vertrage oder aus dem Gesetze; so muß er dem Verpächter ohne Zeitverlust den geschehenen Unglücksfall anzeigen, und die Begebenheit, wenn sie nicht landkündig ist, gerichtlich, oder wenigstens durch zwey sachkündige Männer erheben lassen; ohne diese Vorsicht wird er nicht angehört.
+
+## § 1109
+<!-- {"label":"§ 1109","id":"NOR12018838","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**4) Zurückstellung;**
+§ 1109. Nach geendigtem Bestandvertrage muß der Bestandnehmer die Sache dem etwa errichteten Inventarium gemäß oder doch in dem Zustand, in welchem er sie übernommen hat, gepachtete Grundstücke aber mit Rücksicht auf die Jahreszeit, in welcher der Pacht geendigt worden ist, in gewöhnlicher wirtschaftlicher Kultur zurückstellen. Weder ein Zurückbehaltungsrecht oder die Einwendung der Kompensation noch selbst des früheren Eigentumsrechtes kann ihn vor der Zurückstellung schützen.
 
 ## § 1110
 <!-- {"label":"§ 1110","id":"NOR12018839","since":"1812-01-01"} -->
@@ -4221,6 +4740,16 @@ Von dem Darleihensvertrage.
 **c) Aufkündigung;**
 § 1116. In so fern die Dauer eines Bestandvertrages weder ausdrücklich, noch stillschweigend, noch durch besondere Vorschriften bestimmt ist, muß derjenige, welcher den Vertrag aufheben will, dem Andern die Pachtung sechs Monathe; die Miethung einer unbeweglichen Sache vierzehn Tage; und einer beweglichen vier und zwanzig Stunden vorher aufkündigen, als die Abtretung erfolgen soll.
 
+## § 1116a
+<!-- {"label":"§ 1116a","id":"NOR12018846","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1116a. Durch den Tod eines der vertragschließenden Teile wird der Bestandvertrag nicht aufgehoben. Wohnungsmieten können jedoch, wenn der Mieter stirbt, ohne Rücksicht auf die vereinbarte Dauer sowohl von den Erben des Mieters wie von dem Vermieter unter Einhaltung der gesetzlichen Kündigungsfrist gelöst werden.
+
+## § 1117
+<!-- {"label":"§ 1117","id":"NOR12018847","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1117. Der Bestandnehmer ist berechtigt, auch vor Verlauf der bedungenen Zeit von dem Vertrag ohne Kündigung abzustehen, wenn das Bestandstück in einem Zustand übergeben oder ohne seine Schuld in einen Zustand geraten ist, der es zu dem bedungenen Gebrauch untauglich macht, oder wenn ein beträchtlicher Teil durch Zufall auf eine längere Zeit entzogen oder unbrauchbar wird. Aus dem Grunde der Gesundheitsschädlichkeit gemieteter Wohnräume steht dieses Recht dem Mieter auch dann zu, wenn er im Vertrage darauf verzichtet oder die Beschaffenheit der Räume beim Vertragsabschluß gekannt hat.
+
 ## § 1118
 <!-- {"label":"§ 1118","id":"NOR12018848","since":"1812-01-01"} -->
 
@@ -4236,6 +4765,11 @@ Von dem Darleihensvertrage.
 
 **d) Veräußerung der Sache;**
 § 1120. Hat der Eigenthümer das Bestandstück an einen Andern veräußert, und ihm bereits übergeben; so muß der Bestandinhaber, wenn sein Recht nicht in die öffentlichen Bücher eingetragen ist (§. 1095), nach der gehörigen Aufkündigung dem neuen Besitzer weichen. Er ist aber berechtiget, von dem Bestandgeber in Rücksicht auf den erlittenen Schaden, und entgangenen Nutzen eine vollkommene Genugthuung zu fordern.
+
+## § 1121
+<!-- {"label":"§ 1121","id":"NOR12018850","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1121. Bei einer zwangsweisen gerichtlichen Veräußerung ist das Bestandrecht, wenn es in die öffentlichen Bücher eingetragen ist, gleich einer Dienstbarkeit zu behandeln. Hat der Ersteher das Bestandrecht nicht zu übernehmen, so muß ihm der Bestandnehmer nach gehöriger Aufkündigung weichen.
 
 ## § 1122
 <!-- {"label":"§ 1122","id":"NOR12018851","since":"1812-01-01"} -->
@@ -4401,6 +4935,221 @@ Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
 <!-- {"label":"§ 1150","id":"NOR12018879","since":"1812-01-01"} -->
 
 §1150. Durch Zerstörung der Pflanzen, Bäume und Gebäude geht das Nutzungseigenthum der Oberfläche nicht verloren. So lange noch ein Theil des Grundes bleibt, kann ihn der Besitzer, wenn er anders seinen Zins abführt, mit neuen Pflanzen, Bäumen und Gebäuden besetzen.
+
+## § 1151
+<!-- {"label":"§ 1151","id":"NOR12018880","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Sechs u. zwanzigstes Hauptstück.**
+**Von Verträgen über Dienstleistungen**
+**Dienst- und Werkvertrag.**
+§ 1151. (1) Wenn jemand sich auf eine gewisse Zeit zur Dienstleistung für einen anderen verpflichtet, so entsteht ein Dienstvertrag; wenn jemand die Herstellung eines Werkes gegen Entgelt übernimmt, ein Werkvertrag.
+(2) Insoweit damit eine Geschäftsbesorgung (§ 1002) verbunden ist, müssen auch die Vorschriften über den Bevollmächtigungsvertrag beobachtet werden.
+
+## § 1152
+<!-- {"label":"§ 1152","id":"NOR12018881","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1152. Ist im Vertrage kein Entgelt bestimmt und auch nicht Unentgeltlichkeit vereinbart, so gilt ein angemessenes Entgelt als bedungen.
+
+## § 1153
+<!-- {"label":"§ 1153","id":"NOR12018882","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**1. Dienstvertrag.**
+§ 1153. Wenn sich aus dem Dienstvertrage oder aus den Umständen nichts anderes ergibt, hat der Dienstnehmer die Dienste in eigener Person zu leisten und ist der Anspruch auf die Dienste nicht übertragbar. Soweit über Art und Umfang der Dienste nichts vereinbart ist, sind die den Umständen nach angemessenen Dienste zu leisten.
+
+## § 1154
+<!-- {"label":"§ 1154","id":"NOR12018883","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Anspruch auf das Entgelt.**
+§ 1154. (1) Wenn nichts anderes vereinbart oder bei Diensten der betreffenden Art üblich ist, ist das Entgelt nach Leistung der Dienste zu entrichten.
+(2) Ist das Entgelt nach Monaten oder kürzeren Zeiträumen bemessen, so ist es am Schlusse des einzelnen Zeitraumes; ist es nach längeren Zeiträumen bemessen, am Schlusse eines jeden Kalendermonats zu entrichten. Ein nach Stunden, nach Stück oder Einzelleistungen bemessenes Entgelt ist für die schon vollendeten Leistungen am Schlusse einer jeden Kalenderwoche, wenn es sich jedoch um Dienste höherer Art handelt, am Schlusse eines jeden Kalendermonats zu entrichten.
+(3) In jedem Falle wird das bereits verdiente Entgelt mit der Beendigung des Dienstverhältnisses fällig.
+
+## § 1154a
+<!-- {"label":"§ 1154a","id":"NOR12018884","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1154a. Der nach Stück oder Einzelleistungen entlohnte Dienstnehmer kann einen den geleisteten Diensten und seinen Auslagen entsprechenden Vorschuß vor Fälligkeit des Entgelts verlangen.
+
+## § 1154b
+<!-- {"label":"§ 1154b","id":"NOR12018885","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1154b. (1) Der Dienstnehmer behält seinen Anspruch auf das Entgelt, wenn er nach mindestens vierzehntägiger Dienstleistung durch Krankheit oder Unglücksfall für eine verhältnismäßig kurze, jedoch eine Woche nicht übersteigende Zeit an der Dienstleistung verhindert wird, ohne dies vorsätzlich oder durch grobe Fahrlässigkeit verschuldet zu haben. Dasselbe gilt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert wird.
+(2) Beträge, die der Dienstnehmer für die Zeit der Verhinderung auf Grund einer öffentlichen Versicherung bezieht, kann der Dienstgeber mit jenem Teile in Abzug bringen, der dem Verhältnisse seiner tatsächlichen Beitragsleistung zu dem Gesamtversicherungsbeitrag entspricht.
+
+## § 1155
+<!-- {"label":"§ 1155","id":"NOR12018886","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1155. (1) Auch für Dienstleistungen, die nicht zustande gekommen sind, gebührt dem Dienstnehmer das Entgelt, wenn er zur Leistung bereit war und durch Umstände, die auf Seite des Dienstgebers liegen, daran verhindert worden ist; er muß sich jedoch anrechnen, was er infolge Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
+(2) Wurde er infolge solcher Umstände durch Zeitverlust bei der Dienstleistung verkürzt, so gebührt ihm angemessene Entschädigung.
+
+## § 1156
+<!-- {"label":"§ 1156","id":"NOR12018887","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Pflichten des Dienstgebers im Falle der
+Erkrankung.
+§ 1156. (1) Ist der Dienstnehmer bei einem Dienstverhältnisse, das seine Erwerbstätigkeit hauptsächlich in Anspruch nimmt, in die Hausgemeinschaft des Dienstgebers aufgenommen, so hat ihm dieser im Falle einer weder vorsätzlich noch durch grobe Fahrlässigkeit herbeigeführten Erkrankung nebst den Geldbezügen die erforderliche Verpflegung und ärztliche Behandlung und die nothwendigen Heilmittel bis zu vierzehn Tagen zu gewähren, wenn das Dienstverhältnis schon vierzehn Tage, und bis zu vier Wochen, wenn es schon ein halbes Jahr gedauert hat.
+(2) Die Verpflegung und Behandlung, kann auch durch Aufnahme in eine Krankenanstalt oder mit Zustimmung des Dienstnehmers bei dritten Personen gewährt werden. Sofern die Natur der Krankheit dies notwendig macht, kann der Dienstnehmer Pflege in einer Krankenanstalt fordern.
+(3) Die nach diesen Bestimmungen dem Dienstgeber obliegenden Verpflichtungen treten nicht ein, wenn das Dienstverhältnis nur für die Zeit eines vorübergehenden Bedarfes eingegangen wurde und noch nicht einen Monat gedauert hat.
+
+## § 1156a
+<!-- {"label":"§ 1156a","id":"NOR12018888","since":"1917-01-01"} -->
+
+§ 1156a. (1) Barauslagen für die ärztliche Behandlung und die Beschaffung der notwendigen Heilmittel sowie die Kosten der Pflege in einer Krankenanstalt oder bei dritten Personen können auf die für die Zeit der Erkrankung entfallenden Geldbezüge des Dienstnehmers angerechnet werden.
+(2) Auf die Geldbezüge dürfen Beträge, die der Dienstnehmer für die Zeit der Erkrankung auf Grund einer öffentlichen Versicherung bezieht, mit jenem Teile angerechnet werden, der dem Verhältnisse der tatsächlichen Beitragsleistung des Dienstgebers zu dem Gesamtversicherungsbeitrage entspricht. Die übrigen im § 1156 bezeichneten Verpflichtungen des Dienstgebers entfallen insoweit, als dem Dienstnehmer auf Grund einer Versicherung die gleichen Leistungen gewährt werden.
+
+## § 1156b
+<!-- {"label":"§ 1156b","id":"NOR12018889","since":"1917-01-01"} -->
+
+Erlöschen der Ansprüche.
+§ 1156b. Die dem Dienstgeber nach den §§ 1154b und 1156 obliegenden Verpflichtungen erlöschen, wenn das Dienstverhältnis infolge Ablaufes der Zeit, für die es eingegangen wurde, oder infolge einer früheren Kündigung oder einer Entlassung endet, die nicht durch die Erkrankung oder sonstige die Person des Dienstnehmers betreffende wichtige Gründe im Sinne des § 1154b verursacht ist. Wird der Dienstnehmer wegen der Verhinderung entlassen oder wird ihm während der Verhinderung gekündigt, so bleibt die dadurch herbeigeführte Beendigung des Dienstverhältnisses in Ansehung der bezeichneten Ansprüche außer Betracht.
+
+## § 1157
+<!-- {"label":"§ 1157","id":"NOR12018890","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Fürsorgepflicht des Dienstgebers.**
+§ 1157. (1) Der Dienstgeber hat die Dienstleistungen so zu regeln und bezüglich der von ihm beizustellenden oder beigestellten Räume und Gerätschaften auf seine Kosten dafür zu sorgen, daß Leben und Gesundheit des Dienstnehmers, soweit es nach der Natur der Dienstleistung möglich ist, geschützt werden.
+(2) Ist der Dienstnehmer in die Hausgemeinschaft des Dienstgebers aufgenommen, so hat dieser in Ansehung des Wohn- und Schlafraumes, der Verpflegung sowie der Arbeits- und Erholungszeit die mit Rücksicht auf Gesundheit, Sittlichkeit und Religion des Dienstnehmers erforderlichen Anordnungen zu treffen.
+
+## § 1158
+<!-- {"label":"§ 1158","id":"NOR12018891","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Endigung des Dienstverhältnisses.**
+§ 1158. (1) Das Dienstverhältnis endet mit dem Ablaufe der Zeit, für die es eingegangen wurde.
+(2) Ein auf Probe oder nur für die Zeit eines vorübergehenden Bedarfes vereinbartes Dienstverhältnis kann während des ersten Monates von beiden Teilen jederzeit gelöst werden.
+(3) Ein für die Lebenszeit einer Person oder für länger als fünf Jahre vereinbartes Dienstverhältnis kann von dem Dienstnehmer nach Ablauf von fünf Jahren unter Einhaltung einer Kündigungsfrist von sechs Monaten gelöst werden.
+(4) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
+
+## § 1159
+<!-- {"label":"§ 1159","id":"NOR12018892","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Kündigungsfristen.**
+§ 1159. Die Kündigung ist zulässig:
+wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstande hat, das Entgelt nach Stunden oder Tagen, nach Stück oder Einzelleistungen bemessen ist, jederzeit für den folgenden Tag; wenn ein solches Dienstverhältnis die Erwerbstätigkeit des Dienstnehmers hauptsächlich in Anspruch nimmt und schon drei Monate gedauert hat oder wenn das Entgelt nach Wochen bemessen ist, spätestens am ersten Werktage für den Schluß der Kalenderwoche. Die Wirkung der Kündigung tritt im Falle der Entlohnung nach Stück oder Einzelleistungen keinesfalls vor Vollendung der zur Zeit der Kündigung in Ausführung begriffenen Leistungen ein.
+
+## § 1159a
+<!-- {"label":"§ 1159a","id":"NOR12018893","since":"1917-01-01"} -->
+
+§ 1159a. (1) Wenn ein Dienstverhältnis, das Dienste höherer Art zum Gegenstande hat, die Erwerbstätigkeit des Dienstnehmers hauptsächlich in Anspruch nimmt und schon drei Monate gedauert hat, so ist ohne Rücksicht auf die Art der Bemessung des Entgelts eine mindestens vierwöchentliche Kündigungsfrist einzuhalten.
+(2) Dasselbe gilt überhaupt, wenn das Entgelt nach Jahren bemessen ist.
+
+## § 1159b
+<!-- {"label":"§ 1159b","id":"NOR12018894","since":"1917-01-01"} -->
+
+§ 1159b. In allen anderen Fällen kann das Dienstverhältnis unter Einhaltung einer mindestens vierzehntägigen Kündigungsfrist gelöst werden.
+
+## § 1159c
+<!-- {"label":"§ 1159c","id":"NOR12018895","since":"1917-01-01"} -->
+
+§ 1159c. Die Kündigungsfrist muß immer für beide Teile gleich sein. Wurden ungleiche Fristen vereinbart, so gilt für beide Teile die längere Frist.
+
+## § 1160
+<!-- {"label":"§ 1160","id":"NOR12018896","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Aufsuchen einer neuen Stellung.
+§ 1160. Ist der Dienstnehmer in die Hausgemeinschaft des Dienstgebers aufgenommen oder durch das Dienstverhältnis gehindert, eine andere Stellung aufzusuchen, so ist ihm nach der Kündigung zu diesem Behufe ohne Schmälerung des Entgelts auf Verlangen die angemessene Zeit freizugeben.
+
+## § 1161
+<!-- {"label":"§ 1161","id":"NOR12018897","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Konkurs.**
+§1161. Welche Wirkungen die Eröffnung des Konkurses über das Vermögen des Dienstgebers auf das Dienstverhältnis hat, bestimmt die Konkursordnung.
+
+## § 1162
+<!-- {"label":"§ 1162","id":"NOR12018898","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Vorzeitige Auflösung.**
+§ 1162. Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde, vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teile aus wichtigen Gründen gelöst werden.
+
+## § 1162a
+<!-- {"label":"§ 1162a","id":"NOR12018899","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1162a. Wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, kann der Dienstgeber entweder dessen Wiedereintritt zur Dienstleistung nebst Schadenersatz oder Schadenersatz wegen Nichterfüllung des Vertrages verlangen. Wird der Dienstnehmer wegen eines Verschuldens vorzeitig entlassen, so hat er Schadenersatz wegen Nichterfüllung des Vertrages zu leisten. Für die schon bewirkten Leistungen, deren Entgelt noch nicht fällig ist, steht dem Dienstnehmer ein Anspruch auf den entsprechenden Teil des Entgelts nur insoweit zu, als sie nicht durch die vorzeitige Auflösung des Dienstverhältnisses für den Dienstgeber ihren Wert ganz oder zum größten Teil eingebüßt haben.
+
+## § 1162b
+<!-- {"label":"§ 1162b","id":"NOR12018900","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1162b. Wenn der Dienstgeber den Dienstnehmer ohne wichtigen Grund vorzeitig entläßt oder wenn ihn ein Verschulden an dem vorzeitigen Austritte des Dienstnehmers trifft, behält dieser, unbeschadet weitergehenden Schadenersatzes, seine vertragsgemäßen Ansprüche auf das Entgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der Vertragszeit oder durch ordnungsmäßige Kündigung hätte verstreichen müssen, unter Anrechnung dessen, was er infolge des Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat. Soweit jedoch der oben genannte Zeitraum drei Monate nicht übersteigt, kann der Dienstnehmer das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort fordern.
+
+## § 1162c
+<!-- {"label":"§ 1162c","id":"NOR12018901","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1162c. Trifft beide Teile ein Verschulden an der vorzeitigen Lösung des Dienstverhältnisses, so hat der Richter nach freiem Ermessen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
+
+## § 1162d
+<!-- {"label":"§ 1162d","id":"NOR12018902","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1162d. Ansprüche wegen vorzeitigen Austrittes oder vorzeitiger Entlassung im Sinne der §§ 1162a und 1162b müssen bei sonstigem Ausschlusse binnen sechs Monaten nach Ablauf des Tages, an dem sie erhoben werden konnten, gerichtlich geltend gemacht werden.
+
+## § 1163
+<!-- {"label":"§ 1163","id":"NOR12018903","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Zeugnis.**
+§ 1163. (1) Bei Beendigung des Dienstverhältnisses ist dem Dienstnehmer auf sein Verlangen ein schriftliches Zeugnis über die Dauer und Art der Dienstleistung auszustellen. Verlangt der Dienstnehmer während der Dauer des Dienstverhältnisses ein Zeugnis, so ist ihm ein solches auf seine Kosten auszustellen. Eintragungen und Anmerkungen im Zeugnisse, durch die dem Dienstnehmer die Erlangung einer neuen Stellung erschwert wird, sind unzulässig.
+(2) Zeugnisse des Dienstnehmers, die sich in Verwahrung des Dienstgebers befinden, sind dem Dienstnehmer auf Verlangen jederzeit auszufolgen.
+
+## § 1165
+<!-- {"label":"§ 1165","id":"NOR12018905","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**2. Werkvertrag.**
+§ 1165. Der Unternehmer ist verpflichtet, das Werk persönlich oder unter seiner persönlichen Verantwortung ausführen zu lassen.
+
+## § 1166
+<!-- {"label":"§ 1166","id":"NOR12018906","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1166. Hat derjenige, der die Verfertigung einer Sache übernommen hat, den Stoff dazu zu liefern, so ist der Vertrag im Zweifel als Kaufvertrag; liefert aber der Besteller den Stoff, im Zweifel als Werkvertrag zu betrachten.
+
+## § 1167
+<!-- {"label":"§ 1167","id":"NOR12018907","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Gewährleistung für Mängel.
+§ 1167. Bei wesentlichen Mängeln, welche das Werk unbrauchbar machen oder der ausdrücklichen Bedingung zuwiderlaufen, kann der Besteller vom Vertrage abgehen. Will er das nicht oder sind die Mängel weder wesentlich noch gegen die ausdrückliche Bedingung, so kann er die Verbesserung, falls diese nicht einen unverhältnismäßigen Aufwand erfordern würde, oder eine angemessene Minderung des Entgelts fordern. Zur Verbesserung muß er dem Unternehmer eine angemessene Frist setzen, mit der Erklärung, daß er nach deren Ablauf die Verbesserung ablehne. Im übrigen kommen die für die Gewährleistung bei entgeltlichen Verträgen überhaupt gegebenen Vorschriften zur Anwendung.
+
+## § 1168
+<!-- {"label":"§ 1168","id":"NOR12018908","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Vereitlung der Ausführung.**
+§ 1168. (1) Unterbleibt die Ausführung des Werkes, so gebührt dem Unternehmer gleichwohl das vereinbarte Entgelt, wenn er zur Leistung bereit war und durch Umstände, die auf Seite des Bestellers liegen daran verhindert worden ist; er muß sich jedoch anrechnen, was er infolge Unterbleibens der Arbeit erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat. Wurde er infolge solcher Umstände durch Zeitverlust bei der Ausführung des Werkes verkürzt, so gebührt ihm angemessene Entschädigung.
+(2) Unterbleibt eine zur Ausführung des Werkes erforderliche Mitwirkung des Bestellers, so ist der Unternehmer auch berechtigt, ihm zu Nachholung eine angemessenen Frist zu setzen mit der Erklärung, daß nach fruchtlosem Verstreichen der Frist der Vertrag als aufgehoben gelte.
+
+## § 1168a
+<!-- {"label":"§ 1168a","id":"NOR12018909","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1168a. Geht das Werk vor seiner Übernahme durch einen bloßen Zufall zugrunde, so kann der Unternehmer kein Entgelt verlangen. Der Verlust des Stoffes trifft denjenigen Teil, der ihn beigestellt hat. Mißlingt aber das Werk infolge offenbarer Untauglichkeit des vom Besteller gegebenen Stoffes oder offenbar unrichtiger Anweisungen des Bestellers, so ist der Unternehmer für den Schaden verantwortlich, wenn er den Besteller nicht gewarnt hat.
+
+## § 1169
+<!-- {"label":"§ 1169","id":"NOR12018910","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Fürsorgepflicht.**
+§ 1169. Die Bestimmungen des § 1157, mit Ausnahme der die Regelung der Dienstleistungen und die Arbeits- und Erholungszeit betreffenden, finden auf den Werkvertrag sinngemäße Anwendung.
+
+## § 1170
+<!-- {"label":"§ 1170","id":"NOR12018911","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Entrichtung des Entgelts.**
+§ 1170. In der Regel ist das Entgelt nach vollendetem Werk zu entrichten. Wird aber das Werk in gewissen Abteilungen verrichtet oder sind Auslagen damit verbunden, die der Unternehmer nicht auf sich genommen hat, so ist dieser befugt, einen verhältnismäßigen Teil des Entgelts und den Ersatz der gemachten Auslagen schon vorher zu fordern.
+
+## § 1170a
+<!-- {"label":"§ 1170a","id":"NOR12018912","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1170a. (1) Ist dem Vertrage ein Kostenvoranschlag unter ausdrücklicher Gewährleistung für seine Richtigkeit zugrunde gelegt, so kann der Unternehmer auch bei unvorhergesehener Größe oder Kostspieligkeit der veranschlagten Arbeiten keine Erhöhung des Entgelts fordern.
+(2) Ist ein Voranschlag ohne Gewährleistung zugrunde gelegt und erweist sich eine beträchtliche Überschreitung als unvermeidlich, so kann der Besteller unter angemessener Vergütung der vom Unternehmer geleisteten Arbeit vom Vertrage zurücktreten. Sobald sich eine solche Überschreitung als unvermeidlich herausstellt, hat der Unternehmer dies dem Besteller unverzüglich anzuzeigen, widrigenfalls er jeden Anspruch wegen der Mehrarbeiten verliert.
+
+## § 1171
+<!-- {"label":"§ 1171","id":"NOR12018913","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Erlöschen durch Tod.**
+§ 1171. Ein Werkvertrag über Arbeiten, bei denen es auf die besonderen persönlichen Eigenschaften des Unternehmers ankommt, erlischt durch dessen Tod und seine Erben können nur den Preis für den zubereiteten brauchbaren Stoff und einen dem Werte der geleisteten Arbeit angemessenen Teil des Entgelts fordern. Stirbt der Besteller, so bleiben die Erben an den Vertrag gebunden.
+
+## § 1173
+<!-- {"label":"§ 1173","id":"NOR12018915","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1173. Wurde über die Anzahl der Auflagen nichts bestimmt, so ist der Verleger nur zu einer Auflage berechtigt. Vor dem Absatze der Auflage darf der Urheber über das Werk nur dann anderweitig verfügen, wenn er dem Verleger eine angemessene Schadloshaltung leistet.
+
+## § 1174
+<!-- {"label":"§ 1174","id":"NOR12018916","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**4. Leistung zu unerlaubtem Zweck.**
+§ 1174. (1) Was jemand wissentlich zur Bewirkung einer unmöglichen oder unerlaubten Handlung gegeben hat, kann er nicht wieder zurückfordern. Inwiefern es der Fiskus einzuziehen berechtigt sei, bestimmen die politischen Verordnungen. Ist aber etwas zu Verhinderung einer unerlaubten Handlung demjenigen der diese Handlung begehen wollte, gegeben worden, so findet die Zurückforderung statt.
+(2) Ein zum Zweck eines verbotenen Spieles gegebenes Darlehen kann nicht zurückgefordert werden.
 
 ## § 1175
 <!-- {"label":"§ 1175","id":"NOR12018917","since":"1812-01-01"} -->
@@ -4921,6 +5670,13 @@ Absonderung des Vermögens in dem Falle:
 **insbesondere eines Kuxes;**
 § 1277. Der Antheil an einem Bergwerke heißt Kux. Der Kauf eines Kuxes gehört zu den gewagten Verträgen. Der Verkäufer haftet nur für die Richtigkeit des Kuxes, und der Käufer hat sich nach den Gesetzen über den Bergbau zu benehmen.
 
+## § 1278
+<!-- {"label":"§ 1278","id":"NOR12019020","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**oder einer Erbschaft;**
+§ 1278. (1) Der Käufer einer von dem Verkäufer angetretenen, oder ihm wenigstens angefallenen Erbschaft tritt nicht allein in die Rechte; sondern auch in die Verbindlichkeiten des Verkäufers als Erben ein, in so weit diese nicht bloß persönlich sind. Wenn also bey dem Kaufe kein Inventarium zum Grunde gelegt wird, ist auch der Erbschaftskauf ein gewagtes Geschäft.
+(2) Der Erbschaftskauf bedarf zu seiner Gültigkeit der Aufnahme eines Notariatsaktes oder der Beurkundung durch gerichtliches Protokoll.
+
 ## § 1279
 <!-- {"label":"§ 1279","id":"NOR12019021","since":"1812-01-01"} -->
 
@@ -5009,6 +5765,14 @@ Absonderung des Vermögens in dem Falle:
 **Quellen der Beschädigung.**
 § 1294. Der Schade entspringt entweder aus einer widerrechtlichen Handlung, oder Unterlassung eines Anderen; oder aus einem Zufalle. Die widerrechtliche Beschädigung wird entweder willkührlich, oder unwillkührlich zugefügt. Die willkührliche Beschädigung aber gründet sich theils in einer bösen Absicht, wenn der Schade mit Wissen und Willen; theils in einem Versehen, wenn er aus schuldbarer Unwissenheit, oder aus Mangel der gehörigen Aufmerksamkeit, oder des gehörigen Fleißes verursachet worden ist. Beydes wird ein Verschulden genannt.
 
+## § 1295
+<!-- {"label":"§ 1295","id":"NOR12019037","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Von der Verbindlichkeit zum Schadenersatze:**
+**1) von dem Schaden aus Verschulden;**
+§ 1295. (1) Jedermann ist berechtigt, von dem Beschädiger den Ersatz des Schadens, welchen dieser ihm aus Verschulden zugefügt hat, zu fordern; der Schaden mag durch Übertretung einer Vertragspflicht oder ohne Beziehung auf einen Vertrag verursacht worden sein.
+(2) Auch wer in einer gegen die guten Sitten verstoßenden Weise absichtlich Schaden zufügt, ist dafür verantwortlich, jedoch falls dies in Ausübung eines Rechtes geschah, nur dann, wenn die Ausübung des Rechtes offenbar den Zweck hatte, den anderen zu schädigen.
+
 ## § 1296
 <!-- {"label":"§ 1296","id":"NOR12019038","since":"1812-01-01"} -->
 
@@ -5056,11 +5820,32 @@ Absonderung des Vermögens in dem Falle:
 
 § 1304. Wenn bey einer Beschädigung zugleich ein Verschulden von Seite des Beschädigten eintritt; so trägt er mit dem Beschädiger den Schaden verhältnißmäßig; und, wenn sich das Verhältniß nicht bestimmen läßt, zu gleichen Theilen.
 
+## § 1305
+<!-- {"label":"§ 1305","id":"NOR12019046","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**2) aus dem Gebrauche des Rechtes;**
+§ 1305. Wer von seinem Rechte innerhalb der rechtlichen Schranken (§ 1295, Absatz 2) Gebrauch macht, hat den für einen anderen daraus entspringenden Nachteil nicht zu verantworten.
+
 ## § 1306
 <!-- {"label":"§ 1306","id":"NOR12019047","since":"1812-01-01"} -->
 
 **3. aus einer schuldlosen oder unwillkührlichen Handlung;**
 § 1306. Den Schaden, welchen jemand ohne Verschulden oder durch eine unwillkührliche Handlung verursachet hat, ist er in der Regel zu ersetzen nicht schuldig.
+
+## § 1306a
+<!-- {"label":"§ 1306a","id":"NOR12019048","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1306a. Wenn jemand im Notstand einen Schaden verursacht, um eine unmittelbar drohende Gefahr von sich oder anderen abzuwenden, hat der Richter unter Erwägung, ob der Beschädigte die Abwehr aus Rücksicht auf die dem anderen drohende Gefahr unterlassen hat, sowie des Verhältnisses der Größe der Beschädigung zu dieser Gefahr oder endlich des Vermögens des Beschädigers und des Beschädigten zu erkennen, ob und in welchem Umfange der Schaden zu ersetzen ist.
+
+## § 1307
+<!-- {"label":"§ 1307","id":"NOR12019049","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1307. Wenn sich jemand aus eigenem Verschulden in einen Zustand der Sinnesverwirrung oder in einen Notstand versetzt hat, so ist auch der in demselben verursachte Schade seinem Verschulden zuzuschreiben. Eben dieses gilt auch von einem Dritten, der durch sein Verschulden diese Lage bei dem Beschädiger veranlaßt hat.
+
+## § 1308
+<!-- {"label":"§ 1308","id":"NOR12019050","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§1308. Wenn Wahn- oder Blödsinnige oder Unmündige jemanden beschädigen, der durch irgendein Verschulden hierzu selbst Veranlassung gegeben hat, so kann er keinen Ersatz ansprechen.
 
 ## § 1309
 <!-- {"label":"§ 1309","id":"NOR12019051","since":"1812-01-01"} -->
@@ -5089,6 +5874,21 @@ Absonderung des Vermögens in dem Falle:
 **5) durch fremde Handlungen;**
 § 1313. Für fremde, widerrechtliche Handlungen, woran jemand keinen Theil genommen hat, ist er in der Regel auch nicht verantwortlich. Selbst in den Fällen, wo die Gesetze das Gegentheil anordnen, bleibt ihm der Rückersatz gegen den Schuldtragenden vorbehalten.
 
+## § 1313a
+<!-- {"label":"§ 1313a","id":"NOR12019056","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1313a. Wer einem andern zu einer Leistung verpflichtet ist, haftet ihm für das Verschulden seines gesetzlichen Vertreters sowie der Personen, deren er sich zur Erfüllung bedient, wie für sein eigenes.
+
+## § 1314
+<!-- {"label":"§ 1314","id":"NOR12019057","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1314. Wer eine Dienstperson ohne Zeugnis aufnimmt oder wissentlich eine durch ihre Leibes- oder Gemütsbeschaffenheit gefährliche Person im Dienste behält oder ihr Aufenthalt gibt, haftet dem Hausherrn und den Hausgenossen für den Ersatz des durch die gefährliche Beschaffenheit dieser Personen verursachten Schadens.
+
+## § 1315
+<!-- {"label":"§ 1315","id":"NOR12019058","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1315. Überhaupt haftet derjenige, welcher sich einer untüchtigen oder wissentlich einer gefährlichen Person zur Besorgung seiner Angelegenheiten bedient, für den Schaden, den sie in dieser Eigenschaft einem Dritten zufügt.
+
 ## § 1317
 <!-- {"label":"§ 1317","id":"NOR12019060","since":"1812-01-01"} -->
 
@@ -5098,6 +5898,18 @@ Absonderung des Vermögens in dem Falle:
 <!-- {"label":"§ 1318","id":"NOR12019061","since":"1812-01-01"} -->
 
 § 1318. Wird jemand durch das Herabfallen einer gefährlich aufgehängten oder gestellten Sache, oder durch Herauswerfen oder Herausgießen aus einer Wohnung beschädiget; so haftet derjenige, aus dessen Wohnung geworfen oder gegossen worden, oder die Sache herabgefallen ist, für den Schaden.
+
+## § 1319
+<!-- {"label":"§ 1319","id":"NOR12019062","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**6. Durch ein Bauwerk**
+§ 1319. Wird durch Einsturz oder Ablösung von Teilen eines Gebäudes oder eines anderen auf einem Grundstück aufgeführten Werkes jemand verletzt oder sonst ein Schaden verursacht, so ist der Besitzer des Gebäudes oder Werkes zum Ersatze verpflichtet, wenn die Ereignung die Folge der mangelhaften Beschaffenheit des Werkes ist und er nicht beweist, daß er alle zur Abwendung der Gefahr erforderliche Sorgfalt angewendet habe.
+
+## § 1320
+<!-- {"label":"§ 1320","id":"NOR12019064","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**7. Durch ein Tier**
+§ 1320. Wird jemand durch ein Tier beschädigt, so ist derjenige dafür verantwortlich, der es dazu angetrieben, gereizt oder zu verwahren vernachlässigt hat. Derjenige, der das Tier hält, ist verantwortlich, wenn er nicht beweist, daß er für die erforderliche Verwahrung oder Beaufsichtigung gesorgt hatte.
 
 ## § 1321
 <!-- {"label":"§ 1321","id":"NOR12019065","since":"1812-01-01"} -->
@@ -5132,6 +5944,29 @@ Absonderung des Vermögens in dem Falle:
 
 § 1326. Ist die verletzte Person durch die Mißhandlung verunstaltet worden; so muß, zumahl wenn sie weiblichen Geschlechtes ist, in so fern auf diesen Umstand Rücksicht genommen werden, als ihr besseres Fortkommen dadurch verhindert werden kann.
 
+## § 1327
+<!-- {"label":"§ 1327","id":"NOR12019071","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1327. Erfolgt aus einer körperlichen Verletzung der Tod, so müssen nicht nur alle Kosten, sondern auch den Hinterbliebenen, für deren Unterhalt der Getötete nach dem Gesetze zu sorgen hatte, das, was ihnen dadurch entgangen ist, ersetzt werden.
+
+## § 1328
+<!-- {"label":"§ 1328","id":"NOR12019072","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§1328. Wer eine Frauensperson durch eine strafbare Handlung oder sonst durch Hinterlist, Drohungen oder Mißbrauch eines Abhängigkeitsverhältnisses zur Gestattung der außerehelichen Beiwohnung bestimmt, hat ihr den erlittenen Schaden und entgangenen Gewinn zu ersetzen.
+
+## § 1329
+<!-- {"label":"§ 1329","id":"NOR12019073","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**2) an der persönlichen Freyheit;**
+§ 1329. Wer jemanden durch gewaltsame Entführung, durch Privatgefangennehmung oder vorsätzlich durch einen widerrechtlichen Arrest seiner Freiheit beraubt, ist verpflichtet, dem Verletzten die vorige Freiheit zu verschaffen und volle Genugtuung zu leisten. Kann er ihm die Freiheit nicht mehr verschaffen, so muß er den Hinterbliebenen, wie bei der Tötung, Ersatz leisten.
+
+## § 1330
+<!-- {"label":"§ 1330","id":"NOR12019074","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**3) an der Ehre;**
+§ 1330. (1) Wenn jemandem durch Ehrenbeleidigung ein wirklicher Schade oder Entgang des Gewinnes verursacht worden ist, so ist er berechtigt, den Ersatz zu fordern.
+(2) Dies gilt auch, wenn jemand Tatsachen verbreitet, die den Kredit, den Erwerb oder das Fortkommen eines anderen gefährden und deren Unwahrheit er kannte oder kennen mußte. In diesem Falle kann auch der Widerruf und die Veröffentlichung desselben verlangt werden. Für eine nicht öffentlich vorgebrachte Mitteilung, deren Unwahrheit der Mitteilende nicht kennt, haftet er nicht, wenn er oder der Empfänger der Mitteilung an ihr ein berechtigtes Interesse hatte.
+
 ## § 1331
 <!-- {"label":"§ 1331","id":"NOR12019075","since":"1812-01-01"} -->
 
@@ -5159,6 +5994,13 @@ Insonderheit durch Verzögerung der Zahlung.
 <!-- {"label":"§ 1335","id":"NOR12019080","since":"1812-01-01"} -->
 
 §1335. Hat der Gläubiger ohne gerichtliche Einmahnung die Zinsen bis auf den Betrag der Hauptschuld steigen lassen; so erlischt das Recht, von dem Capitale weitere Zinsen zu fordern. Von dem Tage der erhobenen Klage können jedoch neuerdings Zinsen verlangt werden.
+
+## § 1336
+<!-- {"label":"§ 1336","id":"NOR12019081","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Bedingung des Vergütungsvertrages (Conventional-Strafe).**
+§1336. (1) Die vertragschließenden Teile können eine besondere Übereinkunft treffen, daß auf den Fall des entweder gar nicht oder nicht auf gehörige Art oder zu spät erfüllten Versprechens anstatt des zu vergütenden Nachteiles ein bestimmter Geld- oder anderer Betrag entrichtet werden solle (§912). Der Schuldner erlangt mangels besonderer Vereinbarung nicht das Recht, sich durch Bezahlung des Vergütungsbetrages von der Erfüllung zu befreien. Wurde die Konventionalstrafe für die Nichteinhaltung der Erfüllungszeit oder des Erfüllungsortes versprochen, so kann sie neben der Erfüllung gefordert werden.
+(2) In allen Fällen ist der Vergütungsbetrag, wenn er vom Schuldner als übermäßig erwiesen wird, von dem Richter, allenfalls nach Einvernehmung von Sachverständigen, zu mäßigen.
 
 ## § 1337
 <!-- {"label":"§ 1337","id":"NOR12019082","since":"1812-01-01"} -->
@@ -5210,6 +6052,13 @@ Insonderheit durch Verzögerung der Zahlung.
 <!-- {"label":"§ 1345","id":"NOR12019090","since":"1812-01-01"} -->
 
 § 1345. Wenn jemand mit Einwilligung des Gläubigers die ganze Schuld eines Andern übernimmt; so geschieht keine Befestigung, sondern eine Umänderung der Verbindlichkeit, wovon in dem folgenden Hauptstücke gehandelt wird.
+
+## § 1346
+<!-- {"label":"§ 1346","id":"NOR12019091","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**a) Als Bürge;**
+§ 1346. (1) Wer sich zur Befriedigung des Gläubigers auf den Fall verpflichtet, daß der erste Schuldner die Verbindlichkeit nicht erfülle, wird ein Bürge, und das zwischen ihm und dem Gläubiger getroffene Uebereinkommen ein Bürgschaftsvertrag genannt. Hier bleibt der erste Schuldner noch immer der Hauptschuldner, und der Bürge kommt nur als Nachschuldner hinzu.
+(2) Zur Gültigkeit des Bürgschaftsvertrages ist erforderlich, daß die Verpflichtungserklärung des Bürgen schriftlich abgegeben wird.
 
 ## § 1347
 <!-- {"label":"§ 1347","id":"NOR12019092","since":"1812-01-01"} -->
@@ -5271,6 +6120,11 @@ Insonderheit durch Verzögerung der Zahlung.
 <!-- {"label":"§ 1357","id":"NOR12019102","since":"1812-01-01"} -->
 
 § 1357. Wer sich als Bürge und Zahler verpflichtet hat, haftet als ungetheilter Mitschuldner für die ganze Schuld; es hängt von der Willkühr des Gläubigers ab, ob er zuerst den Hauptschuldner, oder den Bürgen oder beyde zugleich belangen wolle (§. 891).
+
+## § 1358
+<!-- {"label":"§ 1358","id":"NOR12019103","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1358. Wer eine fremde Schuld bezahlt, für die er persönlich oder mit bestimmten Vermögensstücken haftet, tritt in die Rechte des Gläubigers und ist befugt, von dem Schuldner den Ersatz der bezahlten Schuld zu fordern. Zu diesem Ende ist der befriedigte Gläubiger verbunden, dem Zahler alle vorhandenen Rechtsbehelfe und Sicherungsmittel auszuliefern.
 
 ## § 1359
 <!-- {"label":"§ 1359","id":"NOR12019104","since":"1812-01-01"} -->
@@ -5495,6 +6349,63 @@ Insonderheit durch Verzögerung der Zahlung.
 
 § 1399. Ein Versehen dieser Art begeht der Uebernehmer, wenn er die Forderung zur Zeit, als sie aufgekündiget werden kann, nicht aufkündiget, oder nach verfallener Zahlungsfrist nicht eintreibt; wenn er dem Schuldner nachsieht; wenn er die noch mögliche Sicherheit zu rechter Zeit sich zu verschaffen versäumt, oder die gerichtliche Execution zu betreiben unterläßt.
 
+## § 1400
+<!-- {"label":"§ 1400","id":"NOR12019145","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**4) Anweisung (Assignation).**
+§ 1400. Durch die Anweisung auf eine Leistung eines Dritten wird der Empfänger der Anweisung (Assignatar) zur Einhebung der Leistung bei dem Angewiesenen (Assignat) und der letztere zur Leistung an ersteren für Rechnung des Anweisenden (Assignant) ermächtigt. Einen unmittelbaren Anspruch erlangt der Anweisungsempfänger gegen den Angewiesenen erst, wenn die Erklärung des Angewiesenen über die Annahme der Anweisung ihm zugekommen ist.
+
+## § 1401
+<!-- {"label":"§ 1401","id":"NOR12019146","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1401. (1) Insoweit der Angewiesene das zu Leistende dem Anweisenden bereits schuldet, ist er diesem gegenüber verpflichtet, der Anweisung Folge zu leisten. Wenn durch die Anweisung eine Schuld des Anweisenden bei dem Empfänger, der die Anweisung angenommen hat, getilgt werden soll, ist der Empfänger verpflichtet, den Angewiesenen zur Leistung aufzufordern.
+(2) Will der Empfänger von der Anweisung keinen Gebrauch machen oder verweigert der Angewiesene die Annahme oder die Leistung, so hat der Empfänger dies dem Anweisenden ohne Verzug anzuzeigen.
+(3) Die Tilgung der Schuld erfolgt, wenn nichts anderes vereinbart ist, erst durch die Leistung.
+
+## § 1402
+<!-- {"label":"§ 1402","id":"NOR12019147","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1402. Hat der Angewiesene die Anweisung dem Empfänger gegenüber angenommen, so kann er diesem nur solche Einwendungen entgegensetzen, welche die Gültigkeit der Annahme betreffen oder sich aus dem Inhalte der Anweisung oder aus seinen persönlichen Beziehungen zum Empfänger ergeben.
+
+## § 1403
+<!-- {"label":"§ 1403","id":"NOR12019148","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1403. (1) Solange der Angewiesene die Anweisung noch nicht dem Empfänger gegenüber angenommen hat, kann sie der Anweisende widerrufen. Besteht zwischen dem Anweisenden und dem Angewiesenen kein anderer Rechtsgrund, so gelten für das Rechtsverhältnis zwischen beiden die Vorschriften über den Bevollmächtigungsvertrag; die Anweisung erlischt jedoch nicht durch den Tod des Anweisenden oder Angewiesenen. Inwiefern die Aufhebung der Anweisung auch gegenüber dem Empfänger rechtswirksam ist, bestimmt sich nach dem zwischen diesem und dem Anweisenden obwaltenden Rechtsverhältnis.
+(2) Der Anspruch des Empfängers gegen den Angewiesenen verjährt in drei Jahren.
+
+## § 1404
+<!-- {"label":"§ 1404","id":"NOR12019149","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**5. Schuldübernahme**
+§ 1404. Wer einem Schuldner verspricht, die Leistung an dessen Gläubiger zu bewirken (Erfüllungsübernahme), haftet dem Schuldner dafür, daß der Gläubiger ihn nicht in Anspruch nehme. Dem Gläubiger erwächst daraus unmittelbar kein Recht.
+
+## § 1405
+<!-- {"label":"§ 1405","id":"NOR12019150","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1405. Wer einem Schuldner erklärt, seine Schuld zu übernehmen (Schuldübernahme), tritt als Schuldner an dessen Stelle, wenn der Gläubiger einwilligt. Bis diese Einwilligung erfolgt oder falls sie verweigert wird, haftet er wie bei Erfüllungsübernahme (§ 1404). Die Einwilligung des Gläubigers kann entweder dem Schuldner oder dem Übernehmer erklärt werden.
+
+## § 1406
+<!-- {"label":"§ 1406","id":"NOR12019151","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1406. (1) Auch ohne Vereinbarung mit dem Schuldner kann ein Dritter durch Vertrag mit dem Gläubiger die Schuld übernehmen.
+(2) Im Zweifel ist aber die dem Gläubiger erklärte Übernahme als Haftung neben dem bisherigen Schuldner, nicht an dessen Stelle zu verstehen.
+
+## § 1407
+<!-- {"label":"§ 1407","id":"NOR12019152","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1407. (1) Die Verbindlichkeiten des Übernehmers sind mit den Verbindlichkeiten des bisherigen Schuldners in Rücksicht auf die übernommene Schuld ebendieselben. Der Übernehmer kann dem Gläubiger die aus dem Rechtsverhältnis zwischen diesem und dem bisherigen Schuldner entspringenden Einwendungen entgegensetzen.
+(2) Die Nebenrechte der Forderung werden durch den Schuldnerwechsel nicht berührt. Bürgen und von dritten Personen bestellte Pfänder haften jedoch nur dann fort, wenn der Bürge oder Verpfänder dem Schuldnerwechsel zugestimmt hat.
+
+## § 1408
+<!-- {"label":"§ 1408","id":"NOR12019153","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1408. Übernimmt bei Veräußerung einer Liegenschaft der Erwerber ein auf ihr haftendes Pfandrecht, so ist dies im Zweifel als Schuldübernahme zu verstehen. Der Veräußerer kann, nach vollzogener Übertragung des Eigentums, den Gläubiger zur Annahme des neuen Schuldners an seiner Stelle schriftlich mit der Wirkung auffordern, daß die Einwilligung als erteilt gilt, wenn sie nicht binnen sechs Monaten versagt wird. Auf diese Wirkung muß in der Aufforderung ausdrücklich hingewiesen sein.
+
+## § 1410
+<!-- {"label":"§ 1410","id":"NOR12019156","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1410. Wird der Eintritt des neuen Schuldners an Stelle des bisherigen Schuldners in der Weise verabredet, daß an die Stelle des aufgehobenen Schuldverhältnisses eine Verpflichtung des neuen Schuldners aus selbständigem Rechtsgrunde oder unter Änderung des Hauptgegenstandes der Forderung gesetzt wird, so treten nicht die Wirkungen der Schuldübernahme, sondern eines Neuerungsvertrages (§§ 1377, 1378) ein.
+
 ## § 1411
 <!-- {"label":"§ 1411","id":"NOR12019157","since":"1812-01-01"} -->
 
@@ -5546,11 +6457,26 @@ Insonderheit durch Verzögerung der Zahlung.
 
 § 1419. Hat der Gläubiger gezögert, die Zahlung anzunehmen; so fallen die widrigen Folgen auf ihn.
 
+## § 1420
+<!-- {"label":"§ 1420","id":"NOR12019166","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905) aufgestellten Vorschriften angewendet werden.
+
 ## § 1421
 <!-- {"label":"§ 1421","id":"NOR12019167","since":"1812-01-01"} -->
 
 **von wem;**
 §1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen; so ist ihr Vormund oder Curator berechtiget, das Bezahlte zurück zu fordern.
+
+## § 1422
+<!-- {"label":"§ 1422","id":"NOR12019168","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1422. Wer die Schuld eines anderen, für die er nicht haftet (§ 1358), bezahlt, kann vor oder bei der Zahlung vom Gläubiger die Abtretung seiner Rechte verlangen; hat er dies getan, so wirkt die Zahlung als Einlösung der Forderung.
+
+## § 1423
+<!-- {"label":"§ 1423","id":"NOR12019169","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1423. Wird die Einlösung mit Einverständnis des Schuldners angeboten, so muß der Gläubiger die Zahlung annehmen; doch hat er außer dem Falle des Betruges für die Einbringlichkeit und Richtigkeit der Forderung nicht zu haften. Ohne Einwilligung des Schuldners kann dem Gläubiger von einem Dritten in der Regel (§ 462) die Zahlung nicht aufgedrängt werden.
 
 ## § 1424
 <!-- {"label":"§ 1424","id":"NOR12019170","since":"1812-01-01"} -->
@@ -5563,6 +6489,12 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **Gerichtliche Hinterlegung der Schuld.**
 § 1425. Kann eine Schuld aus dem Grunde, weil der Gläubiger unbekannt, abwesend, oder mit dem Angebothenen unzufrieden ist, oder aus andern wichtigen Gründen nicht bezahlet werden; so steht dem Schuldner bevor, die abzutragende Sache bey dem Gerichte zu hinterlegen; oder, wenn sie dazu nicht geeignet ist, die gerichtliche Einleitung zu deren Verwahrung anzusuchen. Jede dieser Handlungen; wenn sie rechtmäßig geschehen und dem Gläubiger bekannt gemacht worden ist, befreyt den Schuldner von seiner Verbindlichkeit, und wälzt die Gefahr der geleisteten Sache auf den Gläubiger.
+
+## § 1426
+<!-- {"label":"§ 1426","id":"NOR12019172","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Quittungen.**
+§ 1426. Der Zahler ist in allen Fällen berechtiget, von dem Befriedigten eine Quittung, nähmlich ein schriftliches Zeugniß der erfüllten Verbindlichkeit, zu verlangen. In der Quittung muß der Nahme des Schuldners und des Gläubigers, so wie der Ort, die Zeit und der Gegenstand der getilgten Schuld ausgedrückt, und sie muß von dem Gläubiger, oder dessen Machthaber unterschrieben werden. Die Kosten der Quittung hat, wenn nichts anderes vereinbart ist, der Gläubiger zu tragen.
 
 ## § 1427
 <!-- {"label":"§ 1427","id":"NOR12019173","since":"1812-01-01"} -->
@@ -5631,6 +6563,11 @@ Insonderheit durch Verzögerung der Zahlung.
 
 §1439. Zwischen einer richtigen und nicht richtigen, so wie zwischen einer fälligen und noch nicht fälligen Forderung findet die Compensation nicht Statt. In wie fern gegen eine Concurs-Masse die Compensation Statt finde, wird in der Gerichtsordnung bestimmt.
 
+## § 1440
+<!-- {"label":"§ 1440","id":"NOR12019186","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1440. Ebenso lassen sich Forderungen, welche ungleichartige oder bestimmte und unbestimmte Sachen zum Gegenstande haben, gegeneinander nicht aufheben. Eigenmächtig oder listig entzogene, entlehnte, in Verwahrung oder in Bestand genommene Stücke sind überhaupt kein Gegenstand der Zurückbehaltung oder der Kompensation.
+
 ## § 1441
 <!-- {"label":"§ 1441","id":"NOR12019187","since":"1812-01-01"} -->
 
@@ -5657,6 +6594,11 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **4) Vereinigung.**
 § 1445. So oft auf was immer für eine Art das Recht mit der Verbindlichkeit in Einer Person vereiniget wird, erlöschen beyde; außer, wenn es dem Gläubiger noch frey steht, eine Absonderung seiner Rechte zu verlangen, (§§. 802 und 812), oder wenn Verhältnisse von ganz verschiedener Art eintreten. Daher wird durch die Nachfolge des Schuldners in die Verlassenschaft seines Gläubigers in den Rechten der Erbschaftsgläubiger, der Miterben oder Legatare, und durch die Beerbung des Schuldners und Bürgen in den Rechten des Gläubigers nichts geändert.
+
+## § 1446
+<!-- {"label":"§ 1446","id":"NOR12019192","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1446. Rechte und Verbindlichkeiten, welche den öffentlichen Büchern einverleibt sind, werden durch die Vereinigung nicht aufgehoben, bis die Löschung aus den öffentlichen Büchern erfolgt ist (§ 526). Bis dahin kann das eingetragene Pfandrecht vom Eigentümer oder im Wege der Zwangsvollstreckung auf einen Dritten übertragen werden (§§ 469 bis 470).
 
 ## § 1447
 <!-- {"label":"§ 1447","id":"NOR12019193","since":"1812-01-01"} -->
@@ -5771,10 +6713,20 @@ Insonderheit durch Verzögerung der Zahlung.
 **Ersitzungszeit. Ordentliche;**
 § 1466. Das Eigenthumsrecht, dessen Gegenstand eine bewegliche Sache ist, wird durch einen dreyjährigen rechtlichen Besitz ersessen.
 
+## § 1467
+<!-- {"label":"§ 1467","id":"NOR12019213","since":"1917-01-01"} -->
+
+§1467. (Anm.: Aufgehoben durch Art.I §201, RGBl. Nr.69/1916.)
+
 ## § 1468
 <!-- {"label":"§ 1468","id":"NOR12019214","since":"1812-01-01"} -->
 
 § 1468. Wo noch keine ordentlichen öffentlichen Bücher eingeführt sind, und die Erwerbung unbeweglicher Sachen aus den Gerichts-Acten und andern Urkunden zu erweisen ist, oder wenn die Sache auf den Nahmen desjenigen, der die Besitzrechte darüber ausübet, nicht eingetragen ist; wird die Ersitzung erst nach dreyßig Jahren vollendet.
+
+## § 1469
+<!-- {"label":"§ 1469","id":"NOR12019215","since":"1917-01-01"} -->
+
+§1469. (Anm.: Aufgehoben durch Art.I §201, RGBl. Nr.69/1916.)
 
 ## § 1470
 <!-- {"label":"§ 1470","id":"NOR12019216","since":"1812-01-01"} -->

@@ -426,6 +426,14 @@ Die Vertheilungsmasse bilden:
 - 3. das Vadium des säumigen Erstehers und die von diesem erlegten Meistbotsraten, soweit sie nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen in die Vertheilungsmasse fallen, sowie die vom Ersteher geleisteten sonstigen Ersätze sammt Zinsen (§. 155);
 - 4. die vom Ersteher gemäß §. 157 geleisteten Rückerstattungen und alle übrigen nach den Vorschriften dieses Gesetzes in die Vertheilungsmasse fließenden Beträge.
 
+## § 218
+<!-- {"label":"§ 218","id":"NOR12021141","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+Besondere Bestimmungen.
+§. 218.
+(1) Bei Unzulänglichkeit der Vertheilungsmasse sind die eine gleiche Rangordnung genießenden Ansprüche sammt Nebengebüren nach Verhältnis ihrer Gesammtbeträge zu berichtigen.
+(2) Forderungen, zu deren Hereinbringung vor Einleitung des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft angeordnet wurde, gelangen in der gemäß §. 104 dem Befriedigungsrechte des Gläubigers zukommenden Rangordnung aus der Vertheilungsmasse zum Zuge, wenngleich dieser Gläubiger auf der Liegenschaft weder pfandrechtlich sichergestellt, noch dem Versteigerungsverfahren beigetreten ist.
+
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12021151","since":"1898-01-01"} -->
 
