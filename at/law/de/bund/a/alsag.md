@@ -314,7 +314,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (5) Mit der Vollziehung des § 20 hinsichtlich gewerblicher Betriebsanlagen und Bergbauanlagen ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12141259","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"Art. 7","id":"NOR12142504","since":"1998-08-21","amended_by":"BGBl. I Nr. 151/1998"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -325,6 +325,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 - 2. § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1997 in Kraft.
 - 3. § 12 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
 (5) Die §§ 2 Abs. 5 Z 1, 2 Abs. 7 und 2 Abs. 8b in der Fassung BGBl. I Nr. 96/1997 treten mit 1. Juli 1997 in Kraft.
+(6) § 2 Abs. 5 Z 7 und § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/1998 tritt mit 1. Jänner 1999 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
