@@ -103,13 +103,13 @@ Vorstand
 (2) Nach der Bestellung eines Bewerbers zu einem Vorstandsmitglied hat der Verwaltungsrat alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12078584","since":"1992-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12086587","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Verwaltungsrat
 § 11. (1) Mitglieder des Verwaltungsrats sind:
 - 1. vier Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, darunter der Vorsitzende,
 - 2. vier Vertreter der Bundesarbeitskammer, darunter der erste Stellvertreter des Vorsitzenden,
-- 3. vier Vertreter der Bundeskammer der gewerblichen Wirtschaft, darunter der zweite Stellvertreter des Vorsitzenden und
+- 3. vier Vertreter der Wirtschaftskammer Österreich, darunter der zweite Stellvertreter des Vorsitzenden und
 - 4. vier Vertreter des Österreichischen Gewerkschaftsbunds, darunter der dritte Stellvertreter des Vorsitzenden.
 (2) An den Sitzungen des Verwaltungsrats nehmen die Mitglieder des Vorstands mit beratender Stimme teil.
 (3) Die in Abs. 1 genannten Mitglieder werden vom Bundesminister für Land- und Forstwirtschaft auf Vorschlag der jeweils entsendungsberechtigten Stelle bestellt. Ist ein vorgeschlagenes Mitglied nicht zum Nationalrat wählbar, hat der Bundesminister für Land- und Forstwirtschaft mit Bescheid dessen Bestellung abzulehnen. In diesem Verfahren ist jene entsendungsberechtigte Stelle Partei, die diese Person namhaft gemacht hat.
@@ -123,7 +123,7 @@ Verwaltungsrat
 (6) In gleicher Weise wie die Mitglieder ist eine der Mitgliederzahl entsprechende Zahl von Ersatzmitgliedern zu bestellen, die wahlweise zur Vertretung berufen sind. Bezüglich der Ersatzmitglieder sind die Abs. 3 bis 5 anzuwenden. Im Falle der Verhinderung des Vorsitzenden oder eines Vorsitzenden-Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12078585","since":"1992-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR12086588","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Rechte und Aufgaben des Verwaltungsrats
 § 12. Der Verwaltungsrat
@@ -137,14 +137,16 @@ Rechte und Aufgaben des Verwaltungsrats
 - 8. setzt einen Kontrollausschuß zur Prüfung der Gebarung der AMA und des Jahresabschlusses ein, bestellt dessen Mitglieder sowie dessen Vorsitzenden und dessen Stellvertreter und beruft sie ab,
 - 9. unterbreitet dem Bundesminister für Land- und Forstwirtschaft Vorschläge in Angelegenheiten der landwirtschaftlichen Märkte,
 - 10. vollzieht die Aufgaben des eigenen Wirkungsbereichs, soweit hiefür nicht der Vorstand zuständig ist,
-- 11. kann in Angelegenheiten, in denen ein Fachausschuß zur Entscheidung zuständig ist, die Zuständigkeit an sich ziehen, wenn der jeweilige Fachausschuß innerhalb von drei Monaten keinen gültigen Beschluß faßt oder ein Viertel der Mitglieder des jeweiligen Fachausschusses den Übergang der Zuständigkeit zur Entscheidung an den Verwaltungsrat verlangt.
+- 11. kann in Angelegenheiten, in denen ein Fachausschuß zur Entscheidung zuständig ist, die Zuständigkeit an sich ziehen, wenn der jeweilige Fachausschuß innerhalb von drei Monaten keinen gültigen Beschluß faßt oder ein Viertel der Mitglieder des jeweiligen Fachausschusses den Übergang der Zuständigkeit zur Entscheidung an den Verwaltungsrat verlangt,
+- 12. kann durch Verordnung nähere Vorschriften erlassen, die für die Markt- und Preisberichterstattung gemäß § 3 Abs. 1 zur Wahrnehmung der durch Gesetz oder Verordnungen übertragenen Aufgaben notwendig sind und soweit keine Verordnungen gemäß § 113 Marktordnungsgesetz zu erlassen sind,
+- 13. kann Fachbeiräte einsetzen, wobei diese Fachbeiräte aus mindestens je einem Vertreter der in § 11 Abs. 1 genannten Stellen bestehen und den Vorsitz ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs namhaft gemachtes Mitglied führt. Die näheren Bestimmungen sind in der Geschäftsordnung festzulegen. Für die Teilnahme an den Sitzungen ist hinsichtlich der Reise- und Aufenthaltsgebühren § 13 Abs. 2 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12078586","since":"1992-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12086589","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Entschädigung des Verwaltungsrats
-§ 13. (1) Die Mitglieder des Verwaltungsrats haben Anspruch auf eine angemessene Entschädigung. Ihre Höhe wird im Einzelfall vom Bundesminister für Land- und Forstwirtschaft festgesetzt.
-(2) Die Ersatzmitglieder sind ehrenamtlich tätig und haben Anspruch auf Reise- und Aufenthaltsgebühren sowie allfällige Sitzungsgelder, die durch die Geschäftsordnung festzusetzen sind.
+§ 13. (1) Die Mitglieder des Verwaltungsrats haben Anspruch auf eine angemessene Entschädigung, die aus eigenen Mitteln der AMA zu bedecken ist. Ihre Höhe wird im Einzelfall vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen festgesetzt.
+(2) Die Ersatzmitglieder sind ehrenamtlich tätig und haben Anspruch auf Reise- und Aufenthaltsgebühren sowie allfällige Sitzungsgelder, die durch die Geschäftsordnung festzulegen sind, wobei für Reise- und Aufenthaltsgebühren höchstens die für die Gebührenstufe 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung vorgesehenen Sätze festgelegt werden können.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12078587","since":"1992-07-01"} -->
@@ -156,7 +158,7 @@ Entschädigung des Verwaltungsrats
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12078588","since":"1993-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12086590","since":"1995-05-05"} -->
 
 Fachausschüsse
 § 15. (1) Der Verwaltungsrat setzt für die warenbezogenen Fachbereiche Fachausschüsse ein. Die Fachausschüsse haben ihre behördliche Tätigkeit mit 1. Juli 1993 aufzunehmen.
@@ -167,7 +169,7 @@ Fachausschüsse
 - 4. Vieh und Fleisch.
 (3) Die Fachausschüsse bestehen aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 bis 6 anzuwenden.
 (4) An den Sitzungen der Fachausschüsse hat das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied mit beratender Stimme teilzunehmen. Weiter kann der Vorstandsvorsitzende mit beratender Stimme teilnehmen.
-(5) Den Vorsitz in den Fachausschüssen gemäß Abs. 2 Z 1, 2 und 4 führt jeweils ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und im Fachausschuß gemäß Abs. 2 Z 3 ein von der Bundeskammer der gewerblichen Wirtschaft namhaft gemachtes Mitglied. Hinsichtlich des Vorsitzenden-Stellvertreters legt die Geschäftsordnung jeweils eine weitere gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der ein Mitglied für diese Funktion namhaft zu machen ist.
+(5) Den Vorsitz in den Fachausschüssen gemäß Abs. 2 Z 1, 2 und 4 führt jeweils ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und im Fachausschuß gemäß Abs. 2 Z 3 ein von der Wirtschaftskammer Österreich namhaft gemachtes Mitglied. Hinsichtlich des Vorsitzenden-Stellvertreters legt die Geschäftsordnung jeweils eine weitere gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der ein Mitglied für diese Funktion namhaft zu machen ist.
 (6) Die Mitglieder (Ersatzmitglieder) sind ehrenamtlich tätig. § 13 Abs. 2 ist anzuwenden.
 (7) Die Fachausschüsse sind beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen zu fassen. Beschlüsse der Fachausschüsse sind jeweils vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 (8) Jede der in § 11 Abs. 1 genannten Stellen ist berechtigt, zu den Sitzungen der Fachausschüsse Sachverständige heranzuziehen. Den Sachverständigen gebühren für ihre Tätigkeit weder Sitzungsgelder noch Reise- und Aufenthaltsgebühren.
@@ -196,33 +198,32 @@ Kontrollausschuß
 (7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands, des Verwaltungsrats oder eines Fachausschusses sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12083536","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 18","id":"NOR12086591","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
-Einschaltung von Wirtschaftsprüfern und
-Auskunftspflicht des Vorstands
-§ 18. (1) Zusätzlich zur Prüfung durch den Kontrollausschuß hat sich der Verwaltungsrat zur Prüfung des Jahresabschlusses der AMA auch eines beeideten Wirtschaftsprüfers und Steuerberaters oder einer Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu bedienen.
-(2) Der Bundesminister für Land- und Forstwirtschaft, der Verwaltungsrat oder der Vorstand können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Aktualität oder des Arbeitsumfanges notwendig erscheint.
-(3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und ob der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand und dem Verwaltungsrat vorzulegen.
+Einschaltung von Wirtschaftsprüfern und Auskunftspflicht
+des Vorstands
+§ 18. (1) Der Jahresabschluß der AMA ist durch einen beeideten Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu prüfen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Finanzen, der Vorstand oder der Verwaltungsrat können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Überprüfung der Sparsamkeit und Effizienz der Verwendung von Mitteln und des Arbeitsumfanges notwendig erscheint.
+(3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand, dem Verwaltungsrat und den Bundesministern für Land- und Forstwirtschaft und für Finanzen vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12083537","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 19","id":"NOR12086592","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Finanzplan
-§ 19. (1) Der Vorstand hat für jedes Geschäftsjahr (= Kalenderjahr) einen Finanzplan (einschließlich des Personalplans) aufzustellen und dem Verwaltungsrat zeitgerecht zur Beschlußfassung vorzulegen.
-(2) Der Finanzplan hat alle voraussichtlichen Geld- und Kreditvorgänge des folgenden Geschäftsjahres zu enthalten. Der Finanzplan hat die Ausgaben getrennt nach eigenem und übertragenem Wirkungsbereich und gegliedert nach Personal- und Sachausgaben auszuweisen. Darin sind auch jene Kosten, die bei der Abwicklung von Förderungsmaßnahmen und absatzfördernden Maßnahmen gemäß § 68a MOG der AMA entstehen, zu berücksichtigen. Die Einnahmen sind getrennt nach eigenen Einnahmen der AMA auf Grund gesonderter Umlagen oder Beiträge im eigenen Wirkungsbereich und sonstigen Einnahmen aufzugliedern.
-(3) Änderungen des Finanzplans während des Geschäftsjahres unterliegen gleichfalls der Beschlußfassung durch den Verwaltungsrat.
-(4) Der Finanzplan (einschließlich des Personalplans) sowie dessen Änderungen bedürfen vor ihrem Wirksamwerden der Zustimmung des Bundesministers für Land- und Forstwirtschaft. Die Zustimmung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses versagt wird.
-(5) Reichen die der AMA zur Abwicklung von Maßnahmen im übertragenen Wirkungsbereich zur Verfügung stehenden Mittel nicht aus, so ist sie ermächtigt, mit Zustimmung des Bundesministers für Land- und Forstwirtschaft Kredite im erforderlichen Umfang aufzunehmen. Die Zustimmung gilt als erteilt, wenn sie nicht binnen einer Woche nach Einlangen des schriftlichen Beschlusses versagt wird. Die Rückzahlung dieser Kredite durch die AMA ist ehestmöglich sicherzustellen.
-(6) Mit Wirksamwerden des Beitritts Österreichs zur Europäischen Union wird die AMA ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß Abschnitt F des Marktordnungsgesetzes 1985 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft und des Bundesministers für Finanzen erforderlich.
+§ 19. (1) Der Vorstand hat für jedes Geschäftsjahr (= Kalenderjahr) einen Finanzplan (einschließlich des Personalplans) aufzustellen.
+(2) Der Finanzplan hat alle voraussichtlichen Geld- und Kreditvorgänge des folgenden Geschäftsjahres zu enthalten. Der Finanzplan hat die Ausgaben getrennt nach Maßnahmen im Bereich des Agrarmarketings und nach sonstigen Ausgaben sowie jeweils nach Personal- und Sachausgaben gegliedert samt Erläuterungen auszuweisen. Die Einnahmen sind getrennt nach eigenen Einnahmen der AMA gemäß § 21j und nach sonstigen Einnahmen aufzugliedern.
+(3) Der Finanzplan sowie dessen Änderungen sind dem Verwaltungsrat zeitgerecht zur Beschlußfassung vorzulegen.
+(4) Der Finanzplan (einschließlich des Personalplans) sowie dessen Änderungen bedürfen vor ihrem Wirksamwerden der Zustimmung der Bundesminister für Land- und Forstwirtschaft und für Finanzen. Die Zustimmung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses bei den Bundesministern (Datum der Eingangsstempel) versagt wird.
+(5) Mit Wirksamwerden des Beitritts Österreichs zur Europäischen Union wird die AMA ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß Abschnitt F des Marktordnungsgesetzes 1985 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft und des Bundesministers für Finanzen erforderlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12078593","since":"1992-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12086593","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Jahresabschluß
-§ 20. (1) Der Vorstand hat in den ersten neun Monaten des Geschäftsjahres für das vergangene Geschäftsjahr den Jahresabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung aufzustellen und dem Verwaltungsrat zur Genehmigung vorzulegen. Diese Unterlagen sind gleichzeitig an den Bundesminister für Land- und Forstwirtschaft zu übermitteln.
-(2) Mit dem Jahresabschluß hat der Vorstand einen Geschäftsbericht aufzustellen und diesen gemeinsam mit dem Jahresabschluß dem Verwaltungsrat vorzulegen und an den Bundesminister für Land- und Forstwirtschaft sowie an den Rechnungshof zu übermitteln. Im Geschäftsbericht sind der Geschäftsverlauf und die wirtschaftliche Lage der AMA darzulegen und der Jahresabschluß zu erläutern. Dabei sind wesentliche Abweichungen vom letzten Jahresabschluß zu erklären. Der Bericht hat sich auch auf Vorgänge von besonderer Bedeutung zu erstrecken, die sich nach Ablauf des Geschäftsjahres ereignet haben.
+§ 20. (1) Der Vorstand hat in den ersten neun Monaten des Geschäftsjahres für das vergangene Geschäftsjahr den Jahresabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung aufzustellen und dem Verwaltungsrat zur Genehmigung vorzulegen. Diese Unterlagen sind gleichzeitig an die Bundesminister für Land- und Forstwirtschaft und für Finanzen zu übermitteln.
+(2) Mit dem Jahresabschluß hat der Vorstand einen Geschäftsbericht aufzustellen und diesen gemeinsam mit dem Jahresabschluß dem Verwaltungsrat vorzulegen und an die Bundesminister für Land- und Forstwirtschaft und für Finanzen sowie an den Rechnungshof zu übermitteln. Im Geschäftsbericht sind der Geschäftsverlauf und die wirtschaftliche Lage der AMA darzulegen und der Jahresabschluß zu erläutern. Dabei sind wesentliche Abweichungen vom letzten Jahresabschluß zu erklären. Der Bericht hat sich auch auf Vorgänge von besonderer Bedeutung zu erstrecken, die sich nach Ablauf des Geschäftsjahres ereignet haben.
 (3) Vor Beschlußfassung über den Jahresabschluß hat der Kontrollausschuß dem Verwaltungsrat über das Ergebnis seiner Prüfung des Jahresabschlusses sowie über das Ergebnis der Buchprüfung durch Wirtschaftsprüfer zu berichten.
-(4) Bei ordnungsgemäßer Geschäftsführung hat der Verwaltungsrat den Vorstand zu entlasten. Die Entlastung wird nur wirksam, wenn sie vom Bundesminister für Land- und Forstwirtschaft bestätigt worden ist. Die Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses versagt wird.
+(4) Bei ordnungsgemäßer Geschäftsführung hat der Verwaltungsrat den Vorstand zu entlasten. Die Entlastung wird nur wirksam, wenn sie von den Bundesministern für Land- und Forstwirtschaft und für Finanzen bestätigt worden ist. Die Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses bei den Bundesministern versagt wird.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12078594","since":"1992-07-01"} -->
@@ -432,17 +433,28 @@ Strafbestimmung
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsstrafbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieses Abschnitts anhängigen Strafverfahren zu verständigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12083550","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12086597","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 3. Abschnitt
 Personal
 § 22. (1) Der Vorstand ist berechtigt, im Rahmen des geltenden Personalplans Angestellte in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Dienstnehmer ist das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Dienstnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden.
 (2) Die Arbeitsverhältnisse der Dienstnehmer der AMA können einheitlich in einem Kollektivvertrag im Sinne des Arbeitsverfassungsgesetzes geregelt werden.
-(3) Wenn kein Kollektivvertrag gilt, hat der Verwaltungsrat der AMA Richtlinien für die Gestaltung der Arbeitsverhältnisse neu aufgenommener Arbeitnehmer zu erlassen.
-(4) Der Verwaltungsrat der AMA ist auf Arbeitgeberseite für die Regelung der Arbeitsverhältnisse der Dienstnehmer der AMA kollektivvertragsfähig.
+(3) Dienstverträge von Dienstnehmern der AMA, welche ab 1. April 1995 abgeschlossen werden, haben sich möglichst weitgehend an den für vergleichbare Bundesbedienstete gemäß Gehaltsgesetz 1956, BGBl. Nr. 54, bzw. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, beide jeweils in der geltenden Fassung, geltenden Bestimmungen zu orientieren. Die näheren Bestimmungen hat der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 298/1995)
 (5) Ist eine Pensionszusage Teil des Arbeitsvertrags, so ist im Falle eines Kollektivvertrags festzulegen, in welchem Ausmaß die Dienstnehmer einen Pensionsbeitrag zu leisten haben und wie für die eingeräumten Ansprüche die erforderlichen Vorsorgen zu treffen sind. Pensionszusagen, die bei Übernahme von Dienstnehmern des Milchwirtschaftsfonds, des Getreidewirtschaftsfonds und des Mühlenfonds bestehen, bleiben aufrecht.
 (6) Die Dienstnehmer der AMA sind über alle ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund anderer gesetzlicher Bestimmungen über solche Tatsachen Auskunft zu erteilen ist. Diese Pflicht besteht auch nach Beendigung des Dienstverhältnisses.
 (7) Die AMA wird ermächtigt, sofern es die dienstlichen Erfordernisse erlauben, Dienstnehmer über deren Ersuchen Unternehmen für Zwecke der Beratung, insbesondere in technischen Angelegenheiten, gegen angemessene Entschädigung an die AMA für einen Zeitraum von höchstens 25 Arbeitstagen pro Jahr und Dienstnehmer zur Verfügung zu stellen.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12086598","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+
+Amt der AMA
+§ 22a. (1) Die Besorgung der von der AMA gemäß § 96 Abs. 1 Marktordnungsgesetz 1985 zu vollziehenden Aufgaben kann durch Bundesbeamte und Vertragsbedienstete des Bundes erfolgen, wenn
+- 1. es sich bei den von der AMA zu vollziehenden Aufgaben um solche Aufgaben handelt, die vor dem Beitritt zur Europäischen Union durch das Bundesministerium für Land- und Forstwirtschaft betreut wurden oder die die bisher durch das Bundesministerium für Land- und Forstwirtschaft betreuten Aufgaben ersetzen und
+- 2. die Aufgaben gemäß § 96 Abs. 1 Marktordnungsgesetz 1985 der AMA zur Vollziehung übertragen worden sind und
+- 3. die Aufgaben mit der im geltenden Personalplan der AMA vorgesehenen Anzahl an Angestellten nicht oder nicht in ausreichendem Umfang durchgeführt werden können.
+(2) Die Dienststelle der bei der AMA tätigen Bundesbeamten oder Vertragsbediensteten des Bundes ist das Amt der AMA, das dem Bundesminister für Land- und Forstwirtschaft untersteht.
+(3) Der Vorstandsvorsitzende, in seinem Verhinderungsfall der nach der Geschäftsordnung zuständige Stellvertreter, übt gegenüber den Bediensteten des Amts der AMA die Obliegenheiten eines Leiters einer Dienststelle aus.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12078597","since":"1992-07-01"} -->
@@ -451,7 +463,7 @@ Personal
 § 23. Der Vorstand kann nach Zustimmung des Verwaltungsrats Sachverständige mit der Durchführung von Erhebungen oder Kontrollen beauftragen, soweit diese Aufgaben nicht oder nur mit unverhältnismäßigem Aufwand von Bediensteten der AMA erfüllt werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12078598","since":"1992-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12086599","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Geschäftsordnung und innere Organisation
 § 24. (1) Die Geschäftsordnung bestimmt die Aufgaben und Befugnisse der Organe. Die Geschäftsordnung bedarf der Genehmigung durch den Bundesminister für Land- und Forstwirtschaft.
@@ -461,8 +473,9 @@ Geschäftsordnung und innere Organisation
 - 2. die fachkundige Beratung und Unterstützung der Organe sowie
 - 3. die Erteilung von Auskünften im Rahmen des Wirkungsbereichs der AMA.
 (4) Innerhalb eines Geschäftsbereichs können Angelegenheiten zur selbständigen Behandlung auf einzelne Abteilungen und Referate durch das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied übertragen werden, soweit dies für eine rasche und zweckmäßige Geschäftsbehandlung erforderlich ist. Dabei ist auf die Bedeutung der einzelnen Angelegenheiten gebührend Bedacht zu nehmen.
-(5) Angelegenheiten, zu deren selbständiger Behandlung ein Abteilungs- oder Referatsleiter betraut wurde, sind im Namen des Vorstands oder des jeweils zuständigen Mitglieds des Vorstands zu unterfertigen.
+(5) Angelegenheiten, zu deren selbständiger Behandlung ein Abteilungs- oder Referatsleiter betraut wurde, sind im Namen des Vorstands oder des jeweils zuständigen Mitglieds des Vorstands mit der Klausel „für den Vorstand'' bzw. „für das Vorstands-Mitglied'' zu unterfertigen.
 (6) Das Weisungsrecht vorgesetzter Organe wird durch die Ermächtigung zur selbständigen Erledigung bestimmter Gruppen von Angelegenheiten nicht berührt. Jedes Vorstandsmitglied ist im Rahmen seines Geschäftsbereichs berechtigt, jede Angelegenheit, zu deren selbständiger Behandlung ein Abteilungs- oder Referatsleiter ermächtigt wurde, an sich zu ziehen oder sich die Genehmigung der Entscheidung vorzubehalten. Das gleiche Recht steht für bestimmte Angelegenheiten dem Abteilungsleiter gegenüber dem ihm unterstellten Referatsleiter zu.
+(7) Zusätzlich zu der gemäß Abs. 5 möglichen Übertragung von Angelegenheiten auf einzelne Abteilungen und Referate können innerhalb eines Geschäftsbereichs Angelegenheiten der Vollziehung von Maßnahmen zur selbständigen Behandlung auf einzelne Bedienstete durch das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied übertragen werden, soweit dies für eine rasche und zweckmäßige Geschäftsbehandlung erforderlich ist und die sachliche und rechtliche Ordnungsgemäßheit der Geschäftsbehandlung gewährleistet ist. Die Abs. 5 und 6 sind anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12078599","since":"1992-07-01"} -->
@@ -494,6 +507,12 @@ Förderungsverwaltung durch die AMA
 (2) Diese Maßnahmen sind von der AMA auf der Grundlage der näheren Bestimmungen über deren Abwicklung, die der Bundesminister für Land- und Forstwirtschaft nach Maßgabe der haushaltsrechtlichen Vorschriften zu erlassen hat, durchzuführen.
 (3) Zinsen, die bei der Abwicklung von Maßnahmen gemäß Abs. 1 bei der AMA anfallen, sind von dieser monatlich in dem auf den Anfall der Zinsen folgenden Monat an den Bund abzuführen.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12086600","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+
+**Gemeinschaftlich finanzierte Maßnahmen**
+§ 28a. Die AMA kann, soweit von den Ländern für gemeinschaftlich finanzierte Maßnahmen Geldmittel bereitzustellen sind, auf Ersuchen der Länder bei gemeinschaftlich finanzierten Förderungsmaßnahmen die Auszahlung von Landesmitteln gemeinsam mit den Bundesmitteln abwickeln.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12078603","since":"1992-07-01"} -->
 
@@ -509,17 +528,24 @@ Verwaltungsvorschriften
 § 30. Die AMA ist berechtigt, in den von ihr durchzuführenden behördlichen Verfahren die Bezirksverwaltungsbehörden um Beweisaufnahmen und Erhebungen zu ersuchen (§ 55 AVG).
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12078605","since":"1992-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR12086601","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Gebühren- und Abgabenbefreiung
 § 31. (1) Die AMA ist von den Stempel- und Rechtsgebühren, den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsgebühren befreit.
 (2) Zuschüsse, die von der AMA geleistet werden, sind beim Empfänger keine Entgelte im Sinne der umsatzsteuerrechtlichen Vorschriften.
+(3) Eingaben und Amtshandlungen im Rahmen der Vollziehung des gemeinschaftlichen Marktordnungsrechts im Sinne des § 94 Marktordnungsgesetz 1985 sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12086602","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+
+**Vertretung durch die Finanzprokuratur**
+§ 31a. Die AMA kann sich nach Maßgabe des Prokuraturgesetzes, StGBl. Nr. 172/1945, durch die Finanzprokuratur rechtlich beraten und vertreten lassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12078606","since":"1992-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12086603","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Verlautbarungen
-§ 32. (1) Die AMA hat Verordnungen in den von ihr herauszugebenden Verlautbarungsblättern kundzumachen. Die AMA kann für die Abgabe der Verlautbarungsblätter den Ersatz der Versandkosten sowie einen Druckkostenbeitrag verlangen.
+§ 32. (1) Die AMA hat Verordnungen, Formblätter und sonstige Bekanntmachungen in den von ihr herauszugebenden Verlautbarungsblättern kundzumachen. Die AMA hat für die Abgabe der Verlautbarungsblätter den Ersatz der Versandkosten sowie einen kostendeckenden Druckkostenbetrag zu verlangen.
 (2) Verordnungen gemäß Abs. 1 treten am Tag nach ihrer Kundmachung in Wirksamkeit, sofern nicht darin ein anderer Wirksamkeitsbeginn festgesetzt ist.
 
 ## § 33
@@ -579,15 +605,22 @@ Die AMA ist verpflichtet, alle Unterlagen und Aufzeichnungen, die ihr vom Milchw
 (4) Ab 1. Juli 1993 ist der Verwaltungsrat für die in § 12 genannten Aufgaben zuständig.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12078613","since":"1992-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR12086604","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
-Verwaltungsaufwand
+**Verwaltungsaufwand**
 § 39. (1) Der im Finanzplan festgelegte Verwaltungsaufwand der AMA ist
 - 1. aus Einnahmen gemäß § 20 Viehwirtschaftsgesetz 1983,
 - 2. aus Einnahmen von Beiträgen gemäß den §§ 60 und 61 in Verbindung mit § 61a Marktordnungsgesetz 1985 und
 - 3. aus Einnahmen gemäß § 13 Mühlengesetz 1981
 zu bedecken.
 (2) Soweit das Marktordnungsgesetz 1985 und das Mühlengesetz 1981 Einnahmen der Fonds vorsehen, gelten diese Einnahmen ab 1. Juli 1993 als Einnahmen der AMA.
+(3) Ab dem Jahr 1995 ist abweichend von Abs. 1 der nicht aus anderen Mitteln finanzierte Verwaltungsaufwand der AMA durch Mittel des Bundes nach Maßgabe des Finanzplans zu bedecken. § 21j bleibt unberührt.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12086605","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+
+Errichtung von Gesellschaften
+§ 39a. Die AMA kann für die Durchführung der Aufgaben des Agrarmarketings eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung errichten.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12078614","since":"1993-07-01"} -->
@@ -610,14 +643,17 @@ Datenverkehr
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12083552","since":"1994-08-24","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 43","id":"NOR12086606","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
 - 1. hinsichtlich der §§ 5 bis 14, 19 bis 21, 22 bis 27, 29, 31 bis 33, 38, 39, 41 und 42 mit 1. Juli 1992,
 - 2. (Verfassungsbestimmung) hinsichtlich des § 1 mit 1. Juli 1993,
 - 3. hinsichtlich der §§ 2 bis 4, 15 bis 18, 28, 30, 34 bis 37, 40 und 44 und hinsichtlich § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 664/1994 mit 1. Juli 1993 und
-- 4. hinsichtlich §§ 5 Abs. 4, 17 Abs. 4, 18 und 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 664/1994 und der Einfügung der Abschnittsbezeichnungen und der §§ 21a bis 21l mit 1. November 1994
+- 4. hinsichtlich §§ 5 Abs. 4, 17 Abs. 4, 18 und 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 664/1994 und der Einfügung der Abschnittsbezeichnungen und der §§ 21a bis 21l mit 1. November 1994 und
+- 5. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995,
+- 6. hinsichtlich des § 11 Abs. 1 Z 3, § 12 Z 12 und 13, § 13, § 15 Abs. 5, § 18, § 19, § 20, § 22 Abs. 3 und des Entfalls von § 22 Abs. 4, § 22a, § 24 Abs. 5 und 7, § 28a, § 31 Abs. 3, § 31a, § 32 Abs. 1, § 39 Abs. 3 und § 39a in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit Ablauf des Tages der Kundmachung,
+- 7. hinsichtlich des § 21b Z 15, § 21e Abs. 1 Z 3, 4, 6, 7 und 9, § 21e Abs. 2, § 21f Abs. 3 und § 21j Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 298/1995 mit 1. Jänner 1995
 in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
