@@ -416,6 +416,21 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 §46. (1) Die Form der gemäß §23 Abs.1, §25 Abs.3, §28 Abs.4, §30 Abs.1, §38 Abs.3, §44 und §58c Abs.2 auszufertigenden Urkunden wird durch Verordnung des Bundesministers für Inneres bestimmt. Hiebei ist darauf Bedacht zu nehmen, daß diese Urkunden ein zweckentsprechendes Ausmaß und ein ihrer Bedeutung angemessenes Aussehen erhalten und daß ihre Nachmachung oder Verfälschung nach Möglichkeit verhindert wird. (BGBl. Nr.170/1983, Art.I Z37)
 (2) Der Bundesminister für Inneres kann im Interesse der einheitlichen Ausgestaltung der im Abs.1 genannten Urkunden und zur Verhinderung ihrer Nachmachung oder Verfälschung anordnen, daß für die Ausfertigung dieser Urkunden nur solche Vordrucke verwendet werden dürfen, die in den vom Bundesminister für Inneres bestimmten Druckereien hergestellt worden sind. (BGBl. Nr.170/1983, Art.I Z38)
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12061395","since":"1987-01-01","amended_by":"BGBl. Nr. 386/1986"} -->
+
+§ 47. (1) Gemeinden, die zu einem Standesamtsverband vereinigt sind (§ 60 des Personenstandsgesetzes), bilden kraft Gesetzes zur Durchführung der in den §§ 41, 49 bis 52 und 53 Z 5 genannten Aufgaben einen Gemeindeverband.
+(2) Sitz des Gemeindeverbandes ist jene Gemeinde, in der der Standesamtsverband seinen Sitz hat.
+(3) Der Gemeindeverband führt die Bezeichnung „Staatsbürgerschaftsverband“; ihr ist jener Zusatz beizufügen, mit dem auch der Standesamtsverband näher bezeichnet wird.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12061396","since":"1987-01-01","amended_by":"BGBl. Nr. 386/1986"} -->
+
+§ 48. (1) Die Gemeinden (Gemeindeverbände) haben die Kosten, die ihnen aus der Durchführung der ihnen nach diesem Bundesgesetz obliegenden Aufgaben erwachsen, selbst zu tragen. Das Land hat jedoch den Gemeinden (Gemeindeverbänden) jene Kosten zu ersetzen, die ihnen aus der Führung der Staatsbürgerschaftsevidenz (§ 49) erwachsen.
+(2) Der Kostenersatz nach Abs. 1 hat jährlich in Bauschbeträgen zu erfolgen. Diese sind durch Verordnung der Landesregierung für jedes begonnene Hundert der in der Staatsbürgerschaftsevidenz verzeichneten Personen festzusetzen. Für die Berechnung des Kostenersatzes ist die Anzahl der Personen maßgebend, die am Ende des jeweiligen Rechnungsjahres in der Staatsbürgerschaftsevidenz verzeichnet waren.
+(3) Die Gemeinden (Gemeindeverbände) haben den Anspruch auf Ersatz der Kosten binnen drei Monaten nach Ablauf des Rechnungsjahres bei sonstigem Verlust bei der Landesregierung geltend zu machen.
+(4) Über Streitigkeiten, die sich auf Ersatzansprüche nach Abs. 1 beziehen, entscheidet die Landesregierung.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12061397","since":"1985-07-31"} -->
 
