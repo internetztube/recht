@@ -222,15 +222,16 @@ language_status: "official"
 (3) Durch die Bestimmungen dieses Bundesgesetzes werden Rechtsvorschriften, auf Grund deren Auszüge von Entscheidungen laufend einer Stelle abgegeben werden, nicht berührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12006883","since":"1969-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40020385","since":"2001-08-04","amended_by":"BGBl. I Nr. 95/2001"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1969 in Kraft.
 (2) Durchführungsverordnungen können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit diesem Bundesgesetz in Kraft.
 (3) Der Personalsenat des Obersten Gerichtshofes hat bei der Beschlußfassung über die ab 1. Jänner 1969 wirksame Geschäftsverteilung auf die Bestimmungen dieses Bundesgesetzes Bedacht zu nehmen.
+(4) Die §§ 1, 3, 5 bis 15a, 16 Abs. 2 lit. f, 18 Abs. 2 und 3, 19, 21 zweiter Satz, 22 Abs. 2 sowie 23 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2001 treten mit 1. September 2001 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilung betreffen, sind sie erstmals auf die Geschäftsverteilung für das Jahr 2002 anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12006884","since":"1969-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40020386","since":"2001-08-04","amended_by":"BGBl. I Nr. 95/2001"} -->
 
 **Vollziehung**
-§ 25. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz betraut.
+§ 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
