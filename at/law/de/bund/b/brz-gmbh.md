@@ -359,7 +359,7 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 (Anm.: es folgt die Novellierungsanordnung)
 
 ## Art. 3 § 38
-<!-- {"label":"Art. 3 § 38","id":"NOR12016101","since":"1997-01-01"} -->
+<!-- {"label":"Art. 3 § 38","id":"NOR40018123","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Inkrafttreten**
-§ 38. Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
+§ 38. Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft. § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 tritt mit 1. Jänner 2001 in Kraft.
