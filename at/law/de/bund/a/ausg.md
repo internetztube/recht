@@ -35,7 +35,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 und § 4 Abs. 6 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12106605","since":"1992-08-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 3","id":"NOR12107435","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -110,7 +110,7 @@ Generalsekretariat des Österreichischen Bundestheaterverbandes;
   - h) Geologische Bundesanstalt,
   - i) Archäologisches Institut;
 - 14. im Bereich sämtlicher Ressorts:
-Leitung einer in Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 20 bestehen. Dies gilt nicht für
+Leitung einer in Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für
   - a) den Wirtschaftskörper „Österreichische Bundesbahnen'' und
   - b) die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
