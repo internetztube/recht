@@ -13,22 +13,22 @@ language_status: "official"
 # Pauschalierung einer Aufwandsentschädigung für Betriebsprüfer-Zoll und für Hausbeschauen außerhalb der vorgeschriebenen Dienstzeit sowie für Bedienstete im Bereich der Kontrolle der illegalen Ausländerbeschäftigung (KIAB)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12103927","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40025532","since":"2002-01-01","amended_by":"BGBl. II Nr. 464/2001"} -->
 
 **Artikel I**
 § 1. Eine Aufwandsentschädigung gebührt:
 - 1. den Betriebsprüfern – Zoll und
-- 2. den Beamten der Allgemeinen Verwaltung und den Vertragsbediensteten für jede angeordnete Überstunde, die sie zur Durchführung von Hausbeschauen (§ 49 des Zollgesetzes 1988, BGBl. Nr. 644) geleistet haben (Hausbeschauorgane). Dies gilt nicht für die Zeit, die die Hausbeschauorgane zur Überprüfung der Anmeldungen bzw. zur Ausfertigung der zollamtlichen Bestätigungen benötigen.
+- 2. den Beamten der Allgemeinen Verwaltung und den Vertragsbediensteten für jede angeordnete Überstunde, die sie zur Durchführung von Hausbeschauen (§ 11 Abs. 6 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) geleistet haben (Hausbeschauorgane). Dies gilt nicht für die Zeit, die die Hausbeschauorgane zur Überprüfung der Anmeldungen bzw. zur Ausfertigung der Mitteilungen, einen bestimmten Zollbetrag zu entrichten, benötigen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12103928","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40025533","since":"2002-01-01","amended_by":"BGBl. II Nr. 464/2001"} -->
 
-§ 2. Das Pauschale für Betriebsprüfer – Zoll wird mit 450 S im Kalendermonat festgesetzt. Mit diesem Pauschale sind auch jene Aufwendungen abgegolten, die den Betriebsprüfern – Zoll aus einer Verwendung als Hausbeschau- bzw. Hausbeschau-Kontrollorgan außerhalb der vorgeschriebenen Dienstzeit entstehen.
+§ 2. Das Pauschale für Betriebsprüfer – Zoll wird mit 32,8 € im Kalendermonat festgesetzt. Mit diesem Pauschale sind auch jene Aufwendungen abgegolten, die den Betriebsprüfern – Zoll aus einer Verwendung als Hausbeschau- bzw. Hausbeschau-Kontrollorgan außerhalb der vorgeschriebenen Dienstzeit entstehen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12103929","since":"1989-07-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40025534","since":"2002-01-01","amended_by":"BGBl. II Nr. 464/2001"} -->
 
-§ 3. Das Pauschale für die Hausbeschauorgane beträgt 8 S für jede Stunde der Beschautätigkeit und der damit im Zusammenhang stehenden Leistungen, höchstens jedoch 450 S im Kalendermonat.
+§ 3. Das Pauschale für die Hausbeschauorgane beträgt 0,58 € für jede Stunde der Beschautätigkeit und der damit im Zusammenhang stehenden Leistungen, höchstens jedoch 32,8 € im Kalendermonat.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12103930","since":"1989-07-01"} -->
