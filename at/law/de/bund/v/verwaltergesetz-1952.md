@@ -19,20 +19,12 @@ language_status: "official"
 § 1. (1) Das gemäß dem Bundesgesetze vom 16. Dezember 1949, BGBl. Nr. 24/1950, über die Auflösung von Bundesministerien und die Neuordnung des Wirkungsbereiches einiger Bundesministerien, im gegebenen Falle zuständige Bundesministerium, kann im Einvernehmen mit den beteiligten Bundesministerien nach Maßgabe der Bestimmungen dieses Bundesgesetzes für Unternehmungen öffentliche Verwalter bestellen (BGBl. Nr. 24/1950).
 (2) Die Bestimmungen dieses Bundesgesetzes finden auf Unternehmungen Anwendung, die im Inland ihren Sitz, eine Zweigniederlassung oder eine Betriebsstätte haben, sowie sinngemäß auf sonstige Vermögenschaften und Vermögensrechte, gleichgültig, ob sie zu einem Unternehmen gehören oder nicht.
 
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR12007843","since":"1953-08-08"} -->
-
-§ 2a. (1) Die Bundesregierung hat für Vermögenschaften (Vermögensrechte), die auf Grund des Ersten, des Zweiten oder des Dritten Rückstellungsgesetzes rückgestellt wurden oder deren Rückstellung verfügt wurde, öffentliche Verwalter zu bestellen, wenn die Verfügungsberechtigten oder die geschädigten Eigentümer im Verdacht stehen, etwas gegen den Bestand der freien, unabhängigen, selbständigen und demokratischen Republik Österreich unmittelbar oder mittelbar zu unternehmen oder unternommen zu haben.
-(2) Ein Verdacht im Sinne des Abs. 1 liegt insbesondere vor, wenn der Staatsanwalt gegen diese Person die Einleitung der Voruntersuchung wegen Verdachtes des Verbrechens des Hochverrates nach nach § 58 StG. beantragt hat, oder wenn die im Abs. 1 näher bezeichneten Handlungen offenkundig sind oder wenn angenommen werden kann, daß diese Vermögenschaften (Vermögensrechte) wieder für die in Abs. 1 bezeichneten Unternehmungen verwendet werden könnten oder endlich dann, wenn sich die Verfügungsberechtigten oder die geschädigten Eigentümer bei ihren in Abs. 1 genannten Unternehmungen in führender oder doch einflußreicher Stellung befinden oder befunden haben.
-(3) Die Bundesregierung hat die öffentliche Verwaltung aufzuheben, wenn die Voraussetzungen nach Abs. 1 nicht mehr vorliegen.
-(BGBl. Nr. 54/1952, Art. I Z. 1.)
-
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12004670","since":"1953-08-08"} -->
+<!-- {"label":"§ 3","id":"NOR40252916","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
 
 § 3. (1) Die Bestimmungen des § 2 dieses Bundesgesetzes finden auf Personengemeinschaften und juristische Personen Anwendung, wenn daran maßgebend Personen wirtschaftlich beteiligt sind, die unter § 2 dieses Bundesgesetzes fallen. (BGBl. Nr. 163/1949, § 1 Z. 3.)
 (2) Gleiches gilt, wenn eine derartige Personengemeinschaft oder juristische Person unter maßgebendem Einfluß von Personen steht, auf die die Bestimmungen des § 2 dieses Bundesgesetzes anwendbar sind.
-(3) Ein öffentlicher Verwalter ist auch für Vermögenschaften (Vermögensrechte) von Personengemeinschaften und juristischen Personen zu bestellen, an denen maßgebend Personen wirtschaftlich beteiligt sind, die unter § 2a dieses Bundesgesetzes fallen oder die unter maßgebendem Einfluß solcher Personen stehen. (BGBl. Nr. 54/1952, Art. I Z. 2.)
+(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. Nr. 209/1954)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12004671","since":"1953-08-08"} -->
@@ -40,9 +32,9 @@ language_status: "official"
 § 4. Das zuständige Bundesministerium (§ 1 Abs. 1) kann durch Verordnung Bestimmungen über die Auflösung der unter öffentlicher Verwaltung stehenden Unternehmungen treffen. (BGBl. Nr. 24/1950.)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12004672","since":"1953-08-08"} -->
+<!-- {"label":"§ 5","id":"NOR40252920","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
 
-§ 5. (1) Während der Dauer der öffentlichen Verwaltung ruhen die Befugnisse des bisher Verfügungsberechtigten und bei juristischen Personen die Befugnisse ihrer Organe und deren Mitglieder, soweit sie nicht mit Genehmigung des zuständigen Bundesministeriums (§ 1 Abs. 1) zum Zweck eines der Ausschaltung der in § 2 lit. b bis e und im § 2a bezeichneten Personen dienenden Umbaues zusammentreten und entsprechende Beschlüsse fassen. Die Rechte dieser Personen sind hiebei durch die für sie zu bestellenden öffentlichen Verwalter (§ 1) zu vertreten. (BGBl. Nr. 163/1949, P. 1 Z. 1 lit. a, BGBl. Nr. 24/1950 und BGBl. Nr. 54/1952, Art. I Z. 3.)
+§ 5. (1) Während der Dauer der öffentlichen Verwaltung ruhen die Befugnisse des bisher Verfügungsberechtigten und bei juristischen Personen die Befugnisse ihrer Organe und deren Mitglieder, soweit sie nicht mit Genehmigung des zuständigen Bundesministeriums (§ 1 Abs. 1) zum Zweck eines der Ausschaltung der in § 2, lit. a bis e bezeichneten Personen dienenden Umbaues zusammentreten und entsprechende Beschlüsse fassen. Die Rechte dieser Personen sind hiebei durch die für sie zu bestellenden öffentlichen Verwalter (§ 1) zu vertreten. (BGBl. Nr. 163/1949, P. 1 Z. 1 lit. a, BGBl. Nr. 24/1950 und BGBl. Nr. 54/1952, Art. I Z. 3.)
 (2) Die Befugnisse von Prokuristen und Handlungsbevollmächtigten bleiben bestehen, wenn nicht die öffentlichen Verwalter anders verfügen.
 (3) Ist das Unternehmen in das Handels- oder Genossenschaftsregister eingetragen, so ist die Eintragung der Bestellung und Enthebung eines öffentlichen Verwalters in das Register durch Übersendung einer Ausfertigung des Bescheides (§ 24) zu veranlassen.
 (4) Gehören zum Unternehmen Liegenschaften oder bücherliche Rechte, so ist eine Ausfertigung des Bescheides auch dem Grundbuchgericht zu übersenden, das die Bestellung des öffentlichen Verwalters im Grundbuch anzumerken hat. Desgleichen ist dem Grundbuchgericht eine Ausfertigung des Bescheides über die Enthebung des öffentlichen Verwalters zu übersenden, das die Anmerkung zu löschen hat.
@@ -136,20 +128,12 @@ language_status: "official"
 - a) für den Fall der Verwalterbestellung nach § 2 lit. d, wenn die Rückstellung des entzogenen Vermögens bereits vollzogen oder ein Vergleich zwischen den an der Vermögensentziehung Beteiligten geschlossen worden ist oder die Beteiligten einvernehmlich die Aufhebung der öffentlichen Verwaltung beantragt haben,
 - b) für Fälle nach § 2 lit. c, wenn das Unternehmen oder die Vermögenschaft vor dem 13. März 1938 gänzlich oder überwiegend im Eigentum des Bundes, der Bundesländer, der Bezirke und Gemeinden oder ihrer Betriebe oder von öffentlich-rechtlichen Körperschaften oder von Institutionen der sozialen Betreuung der Dienstnehmer derselben (Stiftungen, gemeinnützige Bau-, Wohn- und Siedlungsgesellschaften oder Genossenschaften, Wohltätigkeitsvereine usw.) stand und die Aufhebung der öffentlichen Verwaltung von der nach dem Behörden-Überleitungsgesetz zur Betreuung des betreffenden Vermögens berufenen Behörde beantragt wird. (BGBl. Nr. 163/1949, § 1 Z. 5.)
 
-## § 18a
-<!-- {"label":"§ 18a","id":"NOR12004695","since":"1953-08-08"} -->
-
-**Sonderbestimmungen für öffentliche Verwaltungen gemäß § 2a.**
-§ 18a. (1) Befugnisse, die nach den übrigen Bestimmungen dieses Bundesgesetzes dem Bundesministerium für Finanzen zustehen, kommen bei öffentlichen Verwaltungen gemäß § 2a der Bundesregierung zu.
-(2) Eine Anhörung der im § 14 genannten Berufsvertretungen durch die Bundesregierung unterbleibt.
-(BGBl. Nr. 54/1952, Art. I Z. 4.)
-
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12004685","since":"1953-08-08"} -->
+<!-- {"label":"§ 19","id":"NOR40252918","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
 
 **Stellung der bisher Verfügungsberechtigten.**
 § 19. (1) Während der Dauer der öffentlichen Verwaltung haben die bisher Verfügungsberechtigten bis zur endgültigen Entscheidung über die Eigentums- oder sonstigen Rechtsverhältnisse nach Maßgabe der Erträgnisse Anspruch auf den fehlenden notwendigen Unterhalt für sich und ihre unterhaltsberechtigten Angehörigen, wenn sie nicht in der Lage sind, diesen auf andere Weise zu beschaffen.
-(2) Gesellschaftern oder sonstigen Teilhabern, die nicht unter die Bestimmungen der §§ 2 oder 2a dieses Bundesgesetzes fallen, bleiben die ihnen gegen das Unternehmen zustehenden Rechte gewahrt. (BGBl. Nr. 54/1952, Art. I Z. 5.)
+(2) Gesellschaftern oder sonstigen Teilhabern, die nicht unter die Bestimmungen des § 2 dieses Bundesgesetzes fallen, bleiben die ihnen gegen das Unternehmen zustehenden Rechte gewahrt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12004686","since":"1953-08-08"} -->
@@ -210,14 +194,7 @@ language_status: "official"
 § 29. (1) Dieses Bundesgesetz ist in seiner ursprünglichen Fassung am 14. September 1946 in Kraft getreten. Die durch die Verwaltergesetznovelle, BGBl. Nr. 163/1949, eingetretenen Abänderungen dieses Bundesgesetzes sind am 14. August 1949, die durch das Bundesgesetz vom 16. Dezember 1949, BGBl. Nr. 24/1950, über die Auflösung von Bundesministerien und die Neuordnung des Wirkungsbereiches einiger Bundesministerien, eingetretenen Kompetenzänderungen sind am 1. Feber 1950, die durch die 2. Verwaltergesetznovelle, BGBl. Nr. 54/1952, eingetretenen Abänderungen und Ergänzungen am 12. April 1952 und die hinsichtlich der im § 28 enthaltenen Vorschrift über die Höhe der Verwaltungsstrafen eingetretenen Abänderungen am 14. September 1952 in Wirksamkeit getreten. (BGBl. Nr. 163/1949, BGBl. Nr. 24/1950 und BGBl. Nr. 54/1952.)
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes in seiner ursprünglichen Fassung ist das Bundesgesetz vom 1. Feber 1946, BGBl. Nr. 75, außer Kraft getreten.
 
-## § 29a
-<!-- {"label":"§ 29a","id":"NOR12004696","since":"1953-08-08"} -->
-
-§ 29a. Eine in der Zeit vom 1. Jänner 1952 bis zum Ablauf des 12. Juni 1952 getroffene Verfügung über die im § 2a genannten Vermögenschaften (Vermögensrechte) steht der Bestellung eines öffentlichen Verwalters gemäß § 2a dieses Bundesgesetzes nicht entgegen.
-(BGBl. Nr. 54/1952, Art. II.)
-
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12004694","since":"1953-08-08"} -->
+<!-- {"label":"§ 30","id":"NOR40252919","since":"1954-09-01","amended_by":"BGBl. Nr. 209/1954"} -->
 
-§ 30. Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe der Bestimmungen des Bundesgesetzes vom 16. Dezember 1949, BGBl. Nr. 24/1950, über die Auflösung von Bundesministerien und die Neuordnung des Wirkungsbereiches einiger Bundesministerien, das Bundesministerium für Finanzen und das Bundesministerium für Verkehr und verstaatlichte Betriebe betraut.
-(BGBl. Nr. 54/1952, Art. I Z. 6.)
+§ 30. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung im Einvernehmen mit den beteiligten Bundesministerien betraut.
