@@ -26,6 +26,13 @@ Errichtung einer Autobahnen- und
 Schnellstraßen-Finanzierungs-Aktiengesellschaft
 § 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft'' mit dem Sitz in Wien und einem Grundkapital von mindestens 100 Millionen Schilling, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
 
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR12149195","since":"1982-11-01"} -->
+
+§ 3. (Anm.: Art. II) (1) Die bis zum 31. Dezember 1982 von den in § 2 Abs. 3 angeführten Gesellschaften eingegangenen Verpflichtungen, resultierend aus Kreditoperationen im In- und Ausland, sind ab 1. Jänner 1983 von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu erfüllen.
+(2) Soweit der Bund für die in Abs. 1 genannten Verpflichtungen der in § 2 Abs. 3 angeführten Gesellschaften Haftungen übernommen hat, bleiben diese Haftungen des Bundes im bisherigen Ausmaß bestehen.
+(3) Diese bisher übernommenen Haftungen des Bundes sind mit dem Betrag, mit dem sie zum 31. Dezember 1982 aushaften, auf den in § 6 Abs. 2 lit. a festgesetzten Haftungsrahmen anzurechnen.
+
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12149197","since":"1982-11-01"} -->
 
@@ -34,6 +41,11 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 (3) Daneben können auch allenfalls erforderliche Umschuldungen und Prolongationen von Kreditoperationen vorgenommen werden.
 (4) Kreditoperationen gemäß Abs. 2 und Abs. 3 dürfen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 6 vorbereitet und abgeschlossen werden.
 (5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12149203","since":"1982-11-01"} -->
+
+§ 11. (Anm.: Art. II) Die Forderung der Autobahnen- und Schnellstraßen-Finanzierungs- Aktiengesellschaft gegen den Bund auf Kostenersatz gemäß § 10 ist höchstens mit jenem Betrag in die Jahresabschlüsse der Gesellschaft einzusetzen, den sie für die Finanzierung der in § 2 genannten Vorhaben und zur Deckung ihrer Kosten aufgewendet hat.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR12149204","since":"1982-11-01","amended_by":"BGBl. Nr. 288/1984"} -->
@@ -60,3 +72,15 @@ Artikel III
 Bundesstraßen B; Anlagen'' mit 165 300 000 Schilling, 1/64313 „Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen S;
 Anlagen'' mit 329 300 000 Schilling und 1/64333 Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen A;
 Anlagen'' mit 1 005 400 000 Schilling genehmigten Überschreitungen heranzuziehen. Demgemäß vermindert sich die im § 2 lit. b des Bundesgesetzes BGBl. Nr. 167/1982 angeführte Bedeckung um den Betrag von 1 500 000 000 Schilling.
+
+## Art. 5 § 1
+<!-- {"label":"Art. 5 § 1","id":"NOR12149217","since":"1982-11-01"} -->
+
+Artikel V
+Änderung und Neufassung von Rechtsvorschriften
+§ 1. Mit 1. Jänner 1983 werden die Finanzierungsbestimmungen der in Artikel II § 2 Abs. 3 angeführten Bundesgesetze durch die Bestimmungen dieses Bundesgesetzes abgeändert.
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR12149218","since":"1982-11-01"} -->
+
+§ 2. (Anm.: Art. V) Die in Artikel II § 2 Abs. 3 angeführten Rechtsvorschriften werden unter Berücksichtigung der Bestimmungen dieses Bundesgesetzes durch ein besonderes Bundesgesetz neu geregelt.
