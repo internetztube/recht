@@ -13,187 +13,35 @@ language_status: "official"
 # Studienstandortverordnung Universität Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40042026","since":"2003-06-28","amended_by":"BGBl. II Nr. 310/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40045166","since":"2003-10-01","amended_by":"BGBl. II Nr. 451/2003"} -->
 
-§1. An der Universität Graz werden eingerichtet:
+§ 1. An der Universität Graz werden eingerichtet:
 (1) An der Naturwissenschaftlichen Fakultät:
-____________________________________________________________________
-Studien- Studien-
-richtung Art des Studiums dauer in akademischer Grad
-Semestern
-____________________________________________________________________
-Biologie Bakkalaureatsstudium 6 für alle
-Biodiversität und Bakkalaureats-
-Ökologie; studien:
-Bakkalaureatsstudium 6 “Bakkalaurea der
-Pflanzliche Funktion, Biologie” bzw.
-Bioindikation und “Bakkalaureus der
-Umweltmonitoring; Biologie”,
-Bakkalaureatsstudium 6 abgekürzt
-Molekularbiologie; jeweils “Bakk.
-Bakkalaureatsstudium 6 Biol.”
-Verhalten.
-________________________________________________________
-Magisterstudium Botanik; 4 für alle
-Magisterstudium 4 Magisterstudien:
-Molekulare Mikrobiologie; “Magistra der
-Magisterstudium Zoologie. 4 Biologie” bzw.
-“Magister der
-Biologie”,
-abgekürzt jeweils
-“Mag. Biol.”
-____________________________________________________________________
-Erdwissen- Bakkalaureats- 6 “Bakkalaurea der
-schaften studium Naturwissen-
-Erdwissenschaften schaften” bzw.
-“Bakkalaureus der
-Naturwissen-
-schaften”,
-abgekürzt jeweils
-“Bakk. rer. nat.”
-________________________________________________________
-Magisterstudium 4 “Magistra der
-Erdwissenschaften Naturwissen-
-schaften” bzw.
-“Magister der
-Naturwissen-
-schaften”,
-abgekürzt jeweils
-“Mag. rer. nat.”
-____________________________________________________________________
-Umweltsystem- Bakkalaureatsstudium “Bakkalaurea der
-wissenschaften Umweltsystemwissen- Naturwissen-
-(gemeinsam mit schaften 6 schaften” bzw.
-der Sozial- und “Bakkalaureus der
-Wirtschaftswissen- Naturwissen-
-schaftlichen schaften”,
-Fakultät) abgekürzt jeweils
-“Bakk. rer. nat.”
-__________________________________________________
-Magisterstudium “Magistra der
-Umweltsystemwissen- Naturwissen-
-schaften 4 schaften” bzw.
-“Magister der
-Naturwissen-
-schaften”,
-abgekürzt jeweils
-“Mag. rer. nat.”
-____________________________________________________________________
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
+| Biologie | Bakkalaureatsstudium Biodiversität und Ökologie; Bakkalaureatsstudium Pflanzliche Funktion, Bioindikation und Umweltmonitoring; Bakkalaureatsstudium Molekularbiologie; Bakkalaureatsstudium Verhalten. | 6 6 6 6 | für alle Bakkalaureatsstudien: „Bakkalaurea der Biologie“ bzw. „Bakkalaureus der Biologie“, abgekürzt jeweils „Bakk. Biol.“ |
+| Magisterstudium Botanik; Magisterstudium Molekulare Mikrobiologie; Magisterstudium Zoologie. | 4 4 4 | für alle Magisterstudien: „Magistra der Biologie“ bzw. „Magister der Biologie“, abgekürzt jeweils „Mag. Biol.“ |
+| Erdwissenschaften | Bakkalaureatsstudium Erdwissenschaften | 6 | „Bakkalaurea der Naturwissenschaften“ bzw. „Bakkalaureus der Naturwissenschaften“, abgekürzt jeweils „Bakk. rer. nat.“ |
+| Magisterstudium Erdwissenschaften | 4 | „Magistra der Naturwissenschaften“ bzw. „Magister der Naturwissenschaften“, abgekürzt jeweils „Mag. rer. nat.“ |
+| Umweltsystemwissenschaften (gemeinsam mit der Sozial- und Wirtschaftswissenschaftlichen Fakultät) | Bakkalaureatsstudium Umweltsystemwissenschaften | 6 | „Bakkalaurea der Naturwissenschaften“ bzw. „Bakkalaureus der Naturwissenschaften“, abgekürzt jeweils „Bakk. rer. nat.“ |
+| Magisterstudium Umweltsystemwissenschaften | 4 | „Magistra der Naturwissenschaften“ bzw. „Magister der Naturwissenschaften“, abgekürzt jeweils „Mag. rer. nat.“ |
 (2) An der Geisteswissenschaftlichen Fakultät:
-____________________________________________________________________
-Studien-
-Studienrichtung Art des Studiums dauer in akademischer Grad
-Semestern
-____________________________________________________________________
-Deutsche Bakkalaureats- 6 “Bakkalaurea der
-Philologie studium Philosophie” bzw.
-“Germanistik” “Bakkalaureus der
-Philosophie”,
-abgekürzt jeweils
-“Bakk. phil.”
-____________________________________________________________________
-Magisterstudium 4 “Magistra der
-“Germanistik” Philosophie” bzw.
-“Magister der
-Philosophie”,
-abgekürzt jeweils
-“Mag. phil.”
-____________________________________________________________________
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
+| Deutsche Philologie | Bakkalaureatsstudium „Germanistik“ | 6 | „Bakkalaurea der Philosophie“ bzw. „Bakkalaureus der Philosophie“, abgekürzt jeweils „Bakk. phil.“ |
+| Magisterstudium „Germanistik“ | 4 | „Magistra der Philosophie“ bzw. „Magister der Philosophie“, abgekürzt jeweils „Mag. phil.“ |
+| Pädagogik | Bakkalaureatsstudium Pädagogik | 6 | „Bakkalaurea der Philosophie“ bzw. „Bakkalaureus der Philosophie“, abgekürzt jeweils „Bakk. phil.“ |
+| Magisterstudium Heil- und Integrationspädagogik Magisterstudium Sozialpädagogik Magisterstudium Weiterbildung (Lebensbegleitende Bildung) | 4 4 4 | für alle Magisterstudien: „Magistra der Philosophie“ bzw. „Magister der Philosophie“, abgekürzt jeweils „Mag. phil.“ |
+| Romanistik | Bakkalaureatsstudium Romanistik/Französisch Bakkalaureatsstudium Romanistik/Italienisch Bakkalaureatsstudium Romanistik/Spanisch | 6 6 6 | für alle Bakkalaureatsstudien: „Bakkalaurea der Philosophie“ bzw. „Bakkalaureus der Philosophie“, abgekürzt jeweils „Bakk. phil.“ |
+| Magisterstudium Romanistik | 4 | „Magistra der Philosophie“ bzw. „Magister der Philosophie“, abgekürzt jeweils „Mag. phil.“ |
 (3) An der Sozial- und Wirtschaftswissenschaftlichen Fakultät:
-___________________________________________________________________
-Studien-
-Studienrichtung Art des Studiums dauer in akademischer Grad
-Semestern
-____________________________________________________________________
-Betriebswirt- Bakkalaureats- 6 “Bakkalaurea der
-schaft studium Sozial- und
-Betriebswirtschaft Wirtschaftswissen-
-schaften” bzw.
-“Bakkalaureus der
-Sozial- und
-Wirtschaftswissen-
-schaften”,
-abgekürzt “Bakk.
-rer. soc. oec.”
-______________________________________________________
-Magisterstudium 3 “Magistra der
-Financial Management Sozial- und
-Magisterstudium 3 Wirtschafts-
-International wissenschaften”
-Business bzw. “Magister
-der Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt “Mag.
-rer. soc. oec.”
-____________________________________________________________________
-Umweltsystem- Bakkalaureatsstudium “Bakkalaurea der
-wissenschaften Umweltsystemwissen- Naturwissen-
-(gemeinsam mit schaften 6 schaften” bzw.
-der Naturwissen- “Bakkalaureus der
-schaftlichen Naturwissen-
-Fakultät) schaften”,
-abgekürzt jeweils
-“Bakk. rer. nat.”
-__________________________________________________
-Magisterstudium “Magistra der
-Umweltsystemwissen- Naturwissen-
-schaften 4 schaften” bzw.
-“Magister der
-Naturwissen-
-schaften”,
-abgekürzt jeweils
-“Mag. rer. nat.”
-____________________________________________________________________
-Volkswirtschaft Bakkalaureats- 6 “Bakkalaurea der
-studium Sozial- und
-Volkswirtschaft Wirtschafts-
-wissenschaften”
-bzw.
-“Bakkalaureus der
-Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt jeweils
-“Bakk. rer. soc.
-oec.”
-______________________________________________________
-Magisterstudium 3 “Magistra der
-Volkswirtschaft Sozial- und
-Wirtschafts-
-wissenschaften”
-bzw. “Magister der
-Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt jeweils
-“Mag. rer. soc.
-oec.”
-____________________________________________________________________
-Soziologie Bakkalaureatsstudium 6 “Bakkalaurea der
-(gemäß Soziologie Sozial- und
-Anlage 1 Wirtschaftswissen-
-Z6.10 UniStG) schaften” bzw.
-“Bakkalaureus der
-Sozial- und
-Wirtschaftswissen-
-schaften”,
-abgekürzt jeweils
-“Bakk. rer. soc.
-oec.”
-__________________________________________________
-Magisterstudium 3 “Magistra der
-Soziologie Sozial- und
-Wirtschaftswissen-
-schaften” bzw.
-“Magister der
-Sozial- und
-Wirtschaftswissen-
-schaften”,
-abgekürzt jeweils
-“Mag. rer. soc.
-oec.”
-__________________________________________________________________
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
+| Betriebswirtschaft | Bakkalaureatsstudium Betriebswirtschaft | 6 | „Bakkalaurea der Sozial- und Wirtschaftswissenschaften“ bzw. „Bakkalaureus der Sozial- und Wirtschaftswissenschaften“, abgekürzt „Bakk. rer. soc. oec.“ |
+| Magisterstudium Financial Management Magisterstudium International Business | 3 3 | „Magistra der Sozial- und Wirtschaftswissenschaften“ bzw. „Magister der Sozial- und Wirtschaftswissenschaften“, abgekürzt „Mag. rer. soc. oec.“ |
+| Umweltsystem-wissenschaften (gemeinsam mit der Naturwissenschaftlichen Fakultät) | Bakkalaureatsstudium Umweltsystemwissenschaften | 6 | „Bakkalaurea der Naturwissenschaften“ bzw. „Bakkalaureus der Naturwissenschaften“, abgekürzt jeweils „Bakk. rer. nat.“ |
+| Magisterstudium Umweltsystemwissenschaften | 4 | „Magistra der Naturwissenschaften“ bzw. „Magister der Naturwissenschaften“, abgekürzt jeweils „Mag. rer. nat.“ |
+| Volkswirtschaft | Bakkalaureatsstudium Volkswirtschaft | 6 | „Bakkalaurea der Sozial- und Wirtschaftswissenschaften“ bzw. „Bakkalaureus der Sozial- und Wirtschaftswissenschaften“, abgekürzt jeweils „Bakk. rer. soc. oec.“ |
+| Magisterstudium Volkswirtschaft | 3 | „Magistra der Sozial- und Wirtschaftswissenschaften“ bzw. „Magister der Sozial- und Wirtschaftswissenschaften“, abgekürzt jeweils „Mag. rer. soc. oec.“ |
+| Soziologie (gemäß Anlage 1 Z 6.10 UniStG) | Bakkalaureatsstudium Soziologie | 6 | „Bakkalaurea der Sozial- und Wirtschaftswissenschaften“ bzw. „Bakkalaureus der Sozial- und Wirtschaftswissenschaften“, abgekürzt jeweils „Bakk. rer. soc. oec.“ |
+| Magisterstudium Soziologie | 3 | „Magistra der Sozial- und Wirtschaftswissenschaften“ bzw. „Magister der Sozial- und Wirtschaftswissenschaften“, abgekürzt jeweils „Mag. rer. soc. oec.“ |
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40021782","since":"2001-09-01"} -->
