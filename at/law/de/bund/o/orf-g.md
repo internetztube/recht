@@ -12,6 +12,16 @@ language_status: "official"
 
 # ORF-Gesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12011430","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
+
+**ABSCHNITT I**
+**Aufgaben und Einrichtung des Österreichischen Rundfunks**
+§ 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit.
+(2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
+(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer, von der Gewerbesteuer und Bundesgewerbesteuer nach dem Gewerbeertrag und nach dem Gewerbekapital sowie von der Lohnsummensteuer befreit.
+(4) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12010882","since":"1984-09-29"} -->
 
@@ -40,12 +50,12 @@ language_status: "official"
 § 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst auf Kurzwelle zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12010885","since":"1984-09-29"} -->
+<!-- {"label":"§ 5","id":"NOR12011431","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
 
-§ 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und an Interessenverbände zu vergeben. Dieser Teil darf je Programm 1 vH der Sendezeit nicht überschreiten und ist auf die Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Der Österreichische Rundfunk hat die Veröffentlichung einer Belangsendung im Hörfunk oder im Fernsehen davon abhängig zu machen, daß ihm ein Bevollmächtigter genannt wird. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 1)
+§ 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und an Interessenverbände zu vergeben. Dieser Teil darf je Programm 1 vH der Sendezeit nicht überschreiten und ist auf die Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Der Österreichische Rundfunk hat die Veröffentlichung einer Belangsendung im Hörfunk oder im Fernsehen davon abhängig zu machen, daß ihm ein Bevollmächtigter genannt wird.
 (2) Der Österreichische Rundfunk hat Bundes- und Landesbehörden für Aufrufe in Krisen- und Katastrophenfällen und andere wichtige Meldungen an die Allgemeinheit zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
 (3) Der Österreichische Rundfunk kann im Rahmen seiner Hörfunk- und Fernsehprogramme Sendezeiten gegen Bezahlung für kommerzielle Werbung vergeben.
-(4) Eines der Programme des Hörfunks hat von Werbesendungen frei zu bleiben; den Umfang der Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) in den übrigen Programmen setzt auf Vorschlag des Generalintendanten das Kuratorium fest, jedoch dürfen die Werbesendungen im Wochendurchschnitt im Fernsehen in beiden Programmen die tägliche Dauer von insgesamt 20 Minuten und im Hörfunk insgesamt die tägliche Dauer von 120 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Sendezeiten für kommerzielle Werbung an Sonntagen, gesetzlichen Feiertagen, am Aschermittwoch, Gründonnerstag, Karfreitag und 2. November dürfen überhaupt nicht, am 24. und 31. Dezember nur vor 13.00 Uhr vergeben werden. Werden dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen. Ferner sind Werbesendungen, die in Lokalprogrammen des Hörfunks gesendet werden, nur einmal zu zählen. Werbesendungen für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbesendungen sind unzulässig. Das Kuratorium kann auf Vorschlag des Bundesministers für Gesundheit und Umweltschutz weitere im Interesse der Volksgesundheit notwendige Beschränkungen hinsichtlich der kommerziellen Werbung festlegen.
+(4) Eines der Programme des Hörfunks hat von Werbesendungen frei zu bleiben; den Umfang der Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) in den übrigen Programmen setzt auf Vorschlag des Generalintendanten das Kuratorium fest, jedoch dürfen die Werbesendungen im Wochendurchschnitt im Fernsehen in beiden Programmen die tägliche Dauer von insgesamt 20 Minuten und im Hörfunk insgesamt die tägliche Dauer von 120 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Sendezeiten für kommerzielle Werbung dürfen am Aschermittwoch, Gründonnerstag, Karfreitag, am 1. und 2. November sowie am 24. Dezember nicht vergeben werden. Werden dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen. Ferner sind Werbesendungen, die in Lokalprogrammen des Hörfunks gesendet werden, nur einmal zu zählen. Werbesendungen für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbesendungen sind unzulässig. Das Kuratorium kann auf Vorschlag des Bundesministers für Gesundheit und Umweltschutz weitere im Interesse der Volksgesundheit notwendige Beschränkungen hinsichtlich der kommerziellen Werbung festlegen.
 (5) Sendungen nach den Abs. 1 und 3 sind in der An- und Absage entsprechend zu kennzeichnen.
 (6) Abs. 4 ist auf Patronanzsendungen nicht anzuwenden, soweit es sich dabei nicht um gestaltete An- und Absagen handelt. Weiters ist Abs. 4 auch auf Sendungen nicht anzuwenden, die von einem Gericht oder von der Kommission (§ 29) angeordnet werden.
 
@@ -370,29 +380,14 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (BGBl. Nr. 352/1981, Art. I Z 3)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12010912","since":"1984-09-29"} -->
+<!-- {"label":"§ 32","id":"NOR12011432","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
 
-§ 32. (Entfällt; Abschnitt A Art. III Abs. 1 und Abs. 2 Z 2 der Kundmachung, BGBl. Nr. 379/1984)
+**ABSCHNITT VI**
+**Übergangs- und Schlußbestimmungen**
+§ 32. Die Umwandlung der „Österreichischer Rundfunk Gesellschaft m. b. H.“ in den im § 1 Abs. 1 bezeichneten eigenen Wirtschaftskörper ist von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12010913","since":"1984-09-29"} -->
+<!-- {"label":"§ 33","id":"NOR12011433","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
 
-§ 33. (Entfällt; Abschnitt A Art. III Abs. 1 und Abs. 2 Z 2 der Kundmachung, BGBl. Nr. 379/1984)
-
-## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12010928","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
-
-**Artikel I**
-**ABSCHNITT I**
-**Aufgaben und Einrichtung des Österreichischen Rundfunks**
-§ 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit. (BGBl. Nr. 80/1975, Art. I Z 1)
-(2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
-(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer, von der Gewerbesteuer und Bundesgewerbesteuer nach dem Gewerbeertrag und nach dem Gewerbekapital sowie von der Lohnsummensteuer befreit.
-(4) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
-
-## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12011185","since":"1984-09-29"} -->
-
-**Artikel II**
-§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973, BGBl. Nr. 389, der Bundeskanzler, der Bundesminister für Justiz, der Bundesminister für Finanzen, der Bundesminister für Verkehr und der Bundesminister für soziale Verwaltung betraut.
+§ 33. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973 der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für soziale Verwaltung und der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 (2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
