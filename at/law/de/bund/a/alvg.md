@@ -313,6 +313,15 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 § 72. (1) Gegen Bezieher von Leistungen der Arbeitslosenversicherung, die eine ihnen nach diesem Bundesgesetz obliegende Anzeige unterlassen oder unwahre Angaben machen, kann das Arbeitsamt, unbeschadet der Bestimmungen des § 71 Abs. 2, eine Geldstrafe bis zu 200 S verhängen. (BGBl. Nr. 261/1967, Art. I Z. 14)
 (2) Gemäß Abs. 1 verhängte Geldstrafen können auch durch Abzüge vom Arbeitslosengeld und von der Notstandshilfe eingebracht werden. (BGBl. Nr. 92/1959, Art. 6 lit. f)
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161261","since":"1990-01-01"} -->
+
+**Artikel VII**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 642/1989, zu § 64, BGBl. Nr. 609/1977)**
+(Anm.: Abs. 1 und 2 betreffen das Allgemeine Sozialversicherungsgesetz)
+(3) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 364/1989, hat an den Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des § 64 Abs. 4 AlVG 2 Milliarden Schilling am 20. April 1990, 2 Milliarden Schilling am 20. September 1990 und 900 Millionen Schilling am 28. Dezember 1990 zu überweisen.
+
 ## Art. 7 § 74
 <!-- {"label":"Art. 7 § 74","id":"NOR12098242","since":"1977-12-22"} -->
 
