@@ -125,10 +125,9 @@ language_status: "official"
 § 14. Vermittelt der Immobilienmakler einen Vertrag, mit dem einem Auftraggeber das zeitlich befristete Recht eingeräumt wird, durch einseitige Erklärung das betreffende Geschäft zustande zu bringen (Optionsvertrag), so darf die mit diesem Auftraggeber vereinbarte Provision oder sonstige Vergütung die Hälfte des für das im Maklervertrag genannte Geschäft festgelegten Höchstbetrages nicht übersteigen. Macht der Auftraggeber von seinem Optionsrecht Gebrauch, so darf die für diesen Fall vereinbarte Provision oder sonstige Vergütung die Differenz zwischen dem für das betreffende Geschäft festgelegten Höchstbetrag und der für die Vermittlung des Optionsvertrages zu bezahlenden Provision oder sonstigen Vergütung nicht übersteigen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12087142","since":"1996-06-29"} -->
+<!-- {"label":"§ 15","id":"NOR40025244","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Vermittlung von Kauf- und Tauschgeschäften über Immobilien und
-Unternehmen
+**Vermittlung von Kauf- und Tauschgeschäften über Immobilien und Unternehmen**
 § 15. (1) Die Provision oder sonstige Vergütung für die Vermittlung
 - 1. des Kaufes, Verkaufes oder Tausches einer Liegenschaft oder eines Liegenschaftsanteiles oder
 - 2. des Kaufes, Verkaufes oder Tausches eines Liegenschaftsteiles, an dem Wohnungseigentum besteht oder vereinbarungsgemäß begründet wird oder
@@ -137,8 +136,8 @@ Unternehmen
 - 5. einer Abgeltung für ein Superädifikat auf einem zu verpachtenden oder zu vermietenden Grundstück
 darf den im Abs. 2 jeweils angeführten Höchstbetrag nicht übersteigen.
 (2) Als Höchstbetrag wird in Prozenten des Wertes (§ 16) festgelegt:
-1. bei einem Wert bis 500 000 S ......................... 4 Prozent
-2. bei einem Wert von mehr als 500 000 S ................ 3 Prozent
+- 1. bei einem Wert bis 36 336,42 Euro 4 Prozent
+- 2. bei einem Wert von mehr als 36 336,42 Euro 3 Prozent
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12087143","since":"1996-06-29"} -->
