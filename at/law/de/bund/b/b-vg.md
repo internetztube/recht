@@ -54,11 +54,12 @@ Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbü
 (3) Der Hauptwohnsitz einer Person ist dort begründet, wo sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, hier den Mittelpunkt ihrer Lebensbeziehungen zu schaffen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen einer Person auf mehrere Wohnsitze zu, so hat sie jenen als Hauptwohnsitz zu bezeichnen, zu dem sie das überwiegende Naheverhältnis hat.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12016143","since":"1997-08-14","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 7","id":"NOR12017005","since":"1998-05-16","amended_by":"BGBl. I Nr. 68/1998"} -->
 
 Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen. Niemand darf wegen seiner Behinderung benachteiligt werden. Die Republik (Bund, Länder und Gemeinden) bekennt sich dazu, die Gleichbehandlung von behinderten und nichtbehinderten Menschen in allen Bereichen des täglichen Lebens zu gewährleisten.
-(2) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
-(3) Amtsbezeichnungen können in der Form verwendet werden, die das Geschlecht des Amtsinhabers oder der Amtsinhaberin zum Ausdruck bringen. Gleiches gilt für Titel.
+(2) Bund, Länder und Gemeinden bekennen sich zur tatsächlichen Gleichstellung von Mann und Frau. Maßnahmen zur Förderung der faktischen Gleichstellung von Frauen und Männern insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten sind zulässig.
+(3) Amtsbezeichnungen können in der Form verwendet werden, die das Geschlecht des Amtsinhabers oder der Amtsinhaberin zum Ausdruck bringt. Gleiches gilt für Titel, akademische Grade und Berufsbezeichnungen.
+(4) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12002682","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
