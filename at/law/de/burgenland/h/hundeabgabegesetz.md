@@ -34,23 +34,24 @@ language_status: "official"
 (5) In der Abgabe ist der Betrag für die Hundemarke nicht enthalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010227","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
+<!-- {"label":"§ 3","id":"LBG40003994","since":"2004-02-24","amended_by":"LGBl. Nr. 25/2004"} -->
 
 **§ 3**
 **Befreiungen**
 Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 - 1. Hunde unter 6 Wochen,
 - 2. Hunde, die nachweislich zur Führung Blinder und zum Schutz hilfloser Personen (Invalider) verwendet werden,
-- 3. Diensthunde der Polizei, Gendarmerie, Zollwache und des Bundesheeres.
+- 3. Diensthunde der Polizei, Gendarmerie, Zollwache und des Bundesheeres,
+- 4. Nutzhunde, die zur tiergestützten Therapie von Menschen verwendet werden und hiefür ausgebildet sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12000347","since":"1950-06-21"} -->
+<!-- {"label":"§ 4","id":"LBG40003995","since":"2004-02-24","amended_by":"LGBl. Nr. 25/2004"} -->
 
 **§ 4**
 **Abgabenschuldner**
 (1) Abgabenschuldner ist jeder, der einen nicht von der Abgabe befreiten (§ 3) Hund hält. Der Nachweis, daß ein Befreiungsgrund nach § 3 vorliegt, obliegt dem Halter des Hundes.
 (2) Als Halter aller in einem Haushalt oder in einem Betrieb gehaltenen Hunde gilt der Haushaltsvorstand oder Betriebsinhaber.
-(3) Wer einen Hund in Pflege oder auf Probe hält, hat die Hundeabgabe zu entrichten, wenn er nicht nachweist, daß für den Hund bereits in einer anderen Gemeinde Österreichs eine Hundeabgabe entrichtet wird.
+(3) Wer einen Hund in Pflege oder auf Probe hält, hat die Hundeabgabe zu entrichten, wenn er nicht nachweist, daß für den Hund bereits in einer anderen Gemeinde Österreichs oder in einem anderen Mitgliedsstaat der Europäischen Union eine Hundeabgabe entrichtet wird.
 (4) Halten mehrere Personen gemeinschaftlich einen Hund, so haften sie als Gesamtschuldner für die Abgabe. Gesellschaften, Vereine oder Genossenschaften, die einen Hund halten, haben ein Mitglied zu bestimmen, das für die Entrichtung der Abgabe verantwortlich ist.
 
 ## § 5
