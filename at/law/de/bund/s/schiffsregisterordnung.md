@@ -272,23 +272,11 @@ Für den Eintragungsantrag sowie für die Vollmacht zur Stellung einer solchen g
 **§ 39**
 Erklärungen, durch die ein Eintragungsantrag zurückgenommen oder eine zur Stellung des Eintragungsantrages erteilte Vollmacht widerrufen wird, bedürfen der im § 37 Abs. 1 Satz 1 vorgeschriebenen Form; § 26 Abs. 3 der Reichsnotarordnung vom 13. Februar 1937 (Reichsgesetzbl. I S. 191) bleibt unberührt.
 
-## § 40
-<!-- {"label":"§ 40","id":"NOR12144810","since":"1941-01-01"} -->
-
-§ 40
-(Anm.: Aufgehoben durch RGBl. Nr. 1609/1940.)
-
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12144811","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
 
 **§ 41**
 Für Eintragungen in Ansehung eines zu einer Verlassenschaft gehörenden eingetragenen Schiffs oder eines Rechts hieran gelten die Vorschriften der §§ 177, 178 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen sinngemäß.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12144812","since":"1941-01-01"} -->
-
-§ 42
-(Anm.: Aufgehoben durch dRGBl. I S 1609/1940.)
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12144813","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
@@ -368,12 +356,6 @@ Bei der Eintragung einer Schiffshypothek für Teilschuldverschreibungen, die auf
 
 **§ 54**
 Bei der Eintragung eines Vorerben ist zugleich das Recht des Nacherben und, soweit der Vorerbe von den Beschränkungen seines Verfügungsrechts befreit ist, auch die Befreiung von Amts wegen einzutragen.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12144825","since":"1941-01-01"} -->
-
-§ 55
-(Anm.: Aufgehoben durch dRGBl. I S 1609/1940.)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12144826","since":"1941-01-01"} -->
