@@ -74,6 +74,30 @@ language_status: "official"
 § 8. (1) Faustfeuerwaffen, die Staatsoberhäuptern oder Regierungsmitgliedern eines Mitgliedstaates der Europäischen Union als Dienstwaffen zur Verfügung stehen, oder die vergleichbaren Persönlichkeiten oder den Begleitpersonen all dieser Menschen auf Grund ihres Amtes oder Dienstes für einen Mitgliedstaat der Europäischen Union zur Verfügung stehen, dürfen, soweit es sich dabei nicht um Kriegsmaterial handelt, vom Berechtigten im Rahmen seines Amtes oder Dienstes ohne weiteres nach Österreich mitgebracht und hier geführt werden.
 (2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine genehmigungspflichtige Schußwaffe als Dienstwaffe zugeteilt worden ist, haben - sofern Gegenseitigkeit besteht - ein Gutachten gemäß § 8 Abs. 7 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40045205","since":"2003-10-01","amended_by":"BGBl. II Nr. 459/2003"} -->
+
+Ausnahmebestimmungen für Organe ausländischer Sicherheitsbehörden
+§ 8a. (1) Die Einfuhr, der Besitz und das Führen von Schusswaffen, die nicht Kriegsmaterial sind, ist Organen ausländischer Sicherheitsbehörden (§ 2 Abs. 3 PolKG, BGBl. I Nr. 104/1997), unbeschadet der Bestimmungen des § 47 Abs. 1 Z 2 lit. c WaffG im Falle
+- 1. der Teilnahme an Übungen und Ausbildungsmaßnahmen;
+- 2. der Teilnahme an wissenschaftlichen oder sportlichen Veranstaltungen;
+- 3. von Hospitationen;
+- 4. von gemischten Streifen;
+- 5. der Begleitung von Verwaltungs-, Untersuchungshäftlingen oder Strafgefangenen;
+- 6. der Begleitung im Rahmen von Zeugenschutzprogrammen;
+- 7. des Personenschutzes für Personen aus einem EU-Staat, soweit nicht § 8 Abs. 1 zur Anwendung gelangt;
+- 8. der Durchführung von Aufgaben zum Schutz von Zivilluftfahrzeugen ihres Heimatstaates;
+- 9. der Durchführung von Such-, Rettungs- und Katastrophenhilfsmaßnahmen;
+- 10. der Durchführung notwendiger Maßnahmen im Vor- und Umfeld von Maßnahmen gemäß Z 1 bis 9;
+- 11. der Durchführung eines Beschlusses des Sicherheitsrates der Vereinten Nationen;
+- 12. der Durchführung eines Beschlusses auf Grund des Titels V des Vertrages über die Europäische Union;
+- 13. der Durchführung eines Beschlusses im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE);
+- 14. der Teilnahme an sonstigen Friedensoperationen im Rahmen einer internationalen Organisation entsprechend den Grundsätzen der Satzung der Vereinten Nationen, wie etwa an Maßnahmen zur Abwendung einer humanitären Katastrophe oder zur Unterbindung schwerer und systematischer Menschenrechtsverletzungen oder
+- 15. der Zusammenarbeit zwischen inländischen und ausländischen Organen der Sicherheitsbehörden
+gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde glaubhaft gemacht wird, dass deren Organe diese Schusswaffen im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen. Die Berechtigung zum Führen der Schusswaffen erstreckt sich nur auf den für die Dienstverrichtung unbedingt nötigen Zeitraum. § 8 Abs. 1 bleibt unberührt.
+(2) Die Glaubhaftmachung hat bei der Bezirksverwaltungsbehörde, in Orten, für die eine Bundespolizeidirektion besteht, bei dieser zu erfolgen. Die örtliche Zuständigkeit richtet sich nach dem Einsatz- oder Veranstaltungsort, in Ermangelung eines solchen, sowie in den übrigen Fällen, nach dem im Amtssprengel der Waffenbehörde gelegenen Ort der Grenzübertrittsstelle.
+(3) Der ausländischen Sicherheitsbehörde ist von der nach Abs. 2 zuständigen Waffenbehörde die Glaubhaftmachung der Voraussetzungen nach Abs. 1 Z 1 bis 15 zu bestätigen. Die Organe der ausländischen Sicherheitsbehörde haben diese Bestätigung bei Einfuhr, Besitz und Führen der Schusswaffen bei sich zu führen und den Organen des öffentlichen Sicherheitsdienstes auf Verlangen auszuhändigen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12066108","since":"1997-06-21"} -->
 
@@ -87,7 +111,8 @@ language_status: "official"
 § 10. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres vom 29. Mai 1981, mit der die Einfuhr und die entgeltliche Überlassung bestimmter Munitionsarten verboten werden, BGBl. Nr. 275/1981, außer Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40024980","since":"2001-11-22","amended_by":"BGBl. II Nr. 400/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40045206","since":"2003-10-01","amended_by":"BGBl. II Nr. 459/2003"} -->
 
-In-Kraft-Treten
-§ 11. § 4 in der Fassung der Verordnung BGBl. II Nr. 400/2001 tritt mti 1. Jänner 2002 in Kraft.
+**In-Kraft-Treten**
+§ 11. (1) § 4 in der Fassung der Verordnung BGBl. II Nr. 400/2001 tritt mti 1. Jänner 2002 in Kraft.
+(2) § 8a in der Fassung der Verordnung BGBl. II Nr. 459/2003 tritt mit 1. Oktober 2003 in Kraft.
