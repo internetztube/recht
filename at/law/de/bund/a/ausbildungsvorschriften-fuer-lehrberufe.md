@@ -101,201 +101,67 @@ Die Bestimmungen der ArtikelI bis XV (Anm.: jeder Artikel der Sammelnovelle BGBl
 Die Bestimmungen der ArtikelI bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr.291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß §6 Abs.2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12072658","since":"1980-07-01","amended_by":"BGBl. Nr. 277/1980"} -->
+<!-- {"label":"Anl. 1","id":"NOR40065267","since":"2005-04-01"} -->
 
-Anlage 1
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Bonbon- und Konfektmacher
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der !Handhaben und Instandhalten der zu
-zu verwendenden Werkzeuge, !verwendenden Werkzeuge, Maschinen,
-Geräte und Arbeitsbehelfe !Geräte und Arbeitsbehelfe
----------------------------------!----------------------------------
-Grundkenntnisse über die Funktion! -
-der im Betrieb verwendeten !
-Maschinen !
----------------------------------!----------------------------------
-Kenntnis der Roh- und ! -
-Hilfsstoffe, ihrer Eigenschaften !
-Lagerungs- und Verwendungs- !
-möglichkeiten !
----------------------------------!----------------------------------
-Lagern und Behandeln aller Roh- !Beurteilen, Lagern und Behandeln
-und Hilfsstoffe für die Her- !aller Roh- und Hilfsstoffe für die
-stellung von Bonbon- und !Herstellung von Bonbon- und
-Konfektmassen !Konfektmassen
---------------------------------------------------------------------
-Herstellen und Weiterverarbeiten dieser Massen von Hand oder
-maschinell bis zum Endprokukt
---------------------------------------------------------------------
-Herstellen von Füllungen !Herstellen von Füllungen
----------------------------------!----------------------------------
-- !Ausfertigen der Produkte, wie
-!Glasieren, Tunken, Dekorieren,
-!Doublieren
----------------------------------!----------------------------------
-- !Lagern der Fertigprodukte unter
-!Berücksichtigung der
-!Haltbarkeitsgrenzen
----------------------------------!----------------------------------
-Kenntnis der Herstellung von ! -
-Schokoladen und Tunkmassen !
----------------------------------!----------------------------------
-- !Erzeugen von Creme-Schokoladen,
-!Behandeln der Tunkmassen, Gießen
-!von Hohl- und Vollware
----------------------------------!----------------------------------
-- !Herstellen von Konfekt, gefüllt
-!und ungefüllt
---------------------------------------------------------------------
-Herstellen von Bonbons, gefüllt und ungefüllt
---------------------------------------------------------------------
-Herstellen von Marzipan, ! -
-Grillage, Nougat und Trüffel- !
-massen !
----------------------------------!----------------------------------
-- !Kenntnis der Drageeherstellung
----------------------------------!----------------------------------
-- !Kenntnis der Verpackung (einzeln
-!oder sortiert) der Endprodukte in
-!verschiedenen Verpackungs-
-!materialien
---------------------------------------------------------------------
-Kenntnis der einschlägigen Hygienevorschriften
---------------------------------------------------------------------
-- !Kenntnis der einschlägigen
-!Bestimmungen des Lebensmittel-
-!gesetzes und des Codex
-!alimentarius austriacus
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 1**
+| Ausbildungsvorschriften für den Lehrberuf Bonbon- und Konfektmacher |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Geräte und Arbeitsbehelfe | Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Geräte und Arbeitsbehelfe |
+| Grundkenntnisse über die Funktion der im Betrieb verwendeten Maschinen | - |
+| Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften, Lagerungs- und Verwendungsmöglichkeiten | - |
+| Lagern und Behandeln aller Rohund Hilfsstoffe für die Herstellung von Bonbon- und Konfektmassen | Beurteilen, Lagern und Behandeln aller Roh- und Hilfsstoffe für die Herstellung von Bonbon- und Konfektmassen |
+| Herstellen und Weiterverarbeiten dieser Massen von Hand oder maschinell bis zum Endprokukt |
+| Herstellen von Füllungen | Herstellen von Füllungen |
+| - | Ausfertigen der Produkte, wie Glasieren, Tunken, Dekorieren, Doublieren |
+| - | Lagern der Fertigprodukte unter Berücksichtigung der Haltbarkeitsgrenzen |
+| Kenntnis der Herstellung von Schokoladen und Tunkmassen | - |
+| - | Erzeugen von Creme-Schokoladen, Behandeln der Tunkmassen, Gießen von Hohl- und Vollware |
+| - | Herstellen von Konfekt, gefüllt und ungefüllt |
+| Herstellen von Bonbons, gefüllt und ungefüllt |
+| Herstellen von Marzipan, Grillage, Nougat und Trüffelmassen | - |
+| - | Kenntnis der Drageeherstellung |
+| - | Kenntnis der Verpackung (einzeln oder sortiert) der Endprodukte in verschiedenen Verpackungsmaterialien |
+| Kenntnis der einschlägigen Hygienevorschriften |
+| - | Kenntnis der einschlägigen Bestimmungen des Lebensmittelgesetzes und des Codex alimentarius austriacus |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1- 2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
-3- 7 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-8-13 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-14-15 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-ab der 16.
-fachlich einschlägig ausgebildeten Person
-auf je 5 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12073669","since":"1983-09-01","amended_by":"BGBl. Nr. 435/1983"} -->
+<!-- {"label":"Anl. 2","id":"NOR40065268","since":"2005-04-01","amended_by":"BGBl. II Nr. 177/2005"} -->
 
-Anlage 2
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Destillateur
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Apparate und Geräte
---------------------------------------------------------------------
-Kenntnis der Rohwaren, Hilfs- und Zusatzstoffe, ihrer Eigenschaften,
-Verarbeitungsmöglichkeiten und Lagerung
---------------------------------------------------------------------
-- ! Mazerieren
-----------------------!---------------------------------------------
-- ! Digerieren
-----------------------!---------------------------------------------
-- ! Perkolieren
---------------------------------------------------------------------
-Destillieren
---------------------------------------------------------------------
-- !Herstellen von Spritwassergemischen mit
-!vorgeschriebenem Alkoholgehalt
---------------------------------------------------------------------
-Ermitteln des Alkoholgehaltes nach Volums- ! -
-und Gewichtsprozenten !
---------------------------------------------------------------------
-- !Erhöhen und Herabsetzen des Alkoholgehaltes
-!auf eine vorgeschriebene Stärke unter Be-
-!rücksichtigung der Kontraktion
-----------------------!---------------------------------------------
-- !Feststellen grober Geruchs- und Geschmacks-
-!fehler der zu verarbeitenden Rohstoffe und
-!Fertigprodukte
---------------------------------------------------------------------
-Herstellen und Spindeln von Zuckerlösungen ! -
---------------------------------------------------------------------
-Zusammenstellen nach ! Zusammenstellen nach Rezepturen
-einfachen Rezepturen !
-----------------------!---------------------------------------------
-- ! Filtern, Klären und Schönen
-----------------------!---------------------------------------------
-Umfüllen !Umfüllen und Mischen ! -
-----------------------!----------------------!----------------------
-Kenntnis des Ab- ! - ! -
-füllens, des Ver- ! !
-schließens und ! !
-Etikettierens ! !
----------------------------------------------!----------------------
-Behandeln der Lager- und Transportgefäße ! -
----------------------------------------------------------------------
-- !Kenntnis der Herstellung von Destillaten und
-!Likören verschiedener Art
-----------------------!----------------------------------------------
-Grundkenntnisse ver- !Kenntnis verschiedener Auszüge und Typagen
-schiedener Auszüge !
-und Typagen !
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 2**
+| Ausbildungsvorschriften für den Lehrberuf Destillateur |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Apparate und Geräte |
+| Kenntnis der Rohwaren, Hilfs- und Zusatzstoffe, ihrer Eigenschaften, Verarbeitungsmöglichkeiten und Lagerung |
+| - | Mazerieren |
+| - | Digerieren |
+| - | Perkolieren |
+| Destillieren |
+| - | Herstellen von Spritwassergemischen mit vorgeschriebenem Alkoholgehalt |
+| Ermitteln des Alkoholgehaltes nach Volums- und Gewichtsprozenten | - |
+| - | Erhöhen und Herabsetzen des Alkoholgehaltes auf eine vorgeschriebene Stärke unter Berücksichtigung der Kontraktion |
+| - | Feststellen grober Geruchs- und Geschmacksfehler der zu verarbeitenden Rohstoffe und Fertigprodukte |
+| Herstellen und Spindeln von Zuckerlösungen | - |
+| Zusammenstellen nach einfachen Rezepturen | Zusammenstellen nach Rezepturen |
+| - | Filtern, Klären und Schönen |
+| Umfüllen | Umfüllen und Mischen | - |
+| Kenntnis des Abfüllens, des Verschließens und Etikettierens | - | - |
+| Behandeln der Lager- und Transportgefäße | - |
+| - | Kenntnis der Herstellung von Destillaten und Likören verschiedener Art |
+| Grundkenntnisse verschiedener Auszüge und Typagen | Kenntnis verschiedener Auszüge und Typagen |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1- 3 fachlich einschlägig ausgebildete Personen 1 Lehrling
-4- 7 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
-8-10 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-11-15 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-16-20 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-ab der 21.
-fachlich einschlägig ausgebildeten Person
-auf je 10 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12072858","since":"1981-02-07"} -->
@@ -414,113 +280,40 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12073670","since":"1983-05-01","amended_by":"BGBl. Nr. 253/1983"} -->
+<!-- {"label":"Anl. 7","id":"NOR40065269","since":"2005-04-01","amended_by":"BGBl. II Nr. 177/2005"} -->
 
-Anlage 7
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Kartonagewarenerzeuger
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Vorrichtungen, Einrichtungen und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis einfacher, mechanischer, pneumatischer, hydraulischer und
-elektrischer Vorgänge an Maschinen und Geräten
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verarbeitungs- und Verwendungsmöglichkeiten
---------------------------------------------------------------------
-Kenntnis der wichtig- ! - ! -
-sten Erzeugnisse der ! !
-Kartonagewarener- ! !
-zeugung ! !
-----------------------!---------------------------------------------
-- !Kenntnis komplizierter Verpackungsgrundrisse
-!von aus mehreren Materialien zusammen-
-!gesetzten Erzeugnissen
-----------------------!---------------------------------------------
-Messen, Schneiden, ! - ! -
-Rillen, Ritzen, Biegen! !
-und Schlitzen ! !
-----------------------!----------------------!----------------------
-- !Einstellen und Ein- !Stanzen
-!richten von Stanz- !
-!maschinen !
-----------------------!---------------------------------------------
-- !Zuschneiden einschlägiger Materialien
-----------------------!---------------------------------------------
-Anfertigen von Skizzen! - ! -
-----------------------!----------------------!----------------------
-Anfertigen von Mustern!Anfertigen von Ver- ! -
-einfacher Verpackungen!packungsmustern !
-von Hand ! !
-----------------------!----------------------!------------------
-- !Einteilen (Flächenein-! -
-!teilung) einschließ- !
-!lich Flächen- und !
-!Nutzenberechnung !
-----------------------!----------------------!----------------------
-- ! - !Herstellen von neuen
-! !Schachtelformen und
-! !Darstellung des
-! !Produktionsablaufes
-----------------------!----------------------!----------------------
-- !Kenntnis über die ! -
-!Druckverfahren !
-----------------------!---------------------------------------------
-- !Kenntnis anderer Verpackungsmaterialien und
-! deren Verarbeitung
-----------------------!---------------------------------------------
-Kleben mit ver- ! - ! -
-schiedenen Klebstoffen! !
-----------------------!---------------------------------------------
-- !Bogenkaschierungen, Kaschierungen von Werk-
-!stücken sowie Überziehen derselben
-----------------------!---------------------------------------------
-Heften von Schachteln !Heften ! -
-----------------------!----------------------!----------------------
-Kenntnis über ! - ! -
-Schmiermittel ! !
-----------------------!---------------------------------------------
-- ! Kenntnis der Funktion der verwendeten
-! Maschinen
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 7**
+| Ausbildungsvorschriften für den Lehrberuf Kartonagewarenerzeuger |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Vorrichtungen, Einrichtungen und Arbeitsbehelfe |
+| Kenntnis einfacher, mechanischer, pneumatischer, hydraulischer und elektrischer Vorgänge an Maschinen und Geräten |
+| Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verarbeitungs- und Verwendungsmöglichkeiten |
+| Kenntnis der wichtigsten Erzeugnisse der Kartonagewarenerzeugung | - | - |
+| - | Kenntnis komplizierter Verpackungsgrundrisse von aus mehreren Materialien zusammengesetzten Erzeugnissen |
+| Messen, Schneiden, Rillen, Ritzen, Biegen und Schlitzen | - | - |
+| - | Einstellen und Einrichten von Stanzmaschinen | Stanzen |
+| - | Zuschneiden einschlägiger Materialien |
+| Anfertigen von Skizzen | - | - |
+| Anfertigen von Mustern einfacher Verpackungen von Hand | Anfertigen von Verpackungsmustern | - |
+| - | Einteilen (Flächeneinteilung) einschließlich Flächen- und Nutzenberechnung | - |
+| - | - | Herstellen von neuen Schachtelformen und Darstellung des Produktionsablaufes |
+| - | Kenntnis über die Druckverfahren | - |
+| - | Kenntnis anderer Verpackungsmaterialien und deren Verarbeitung |
+| Kleben mit verschiedenen Klebstoffen | - | - |
+| - | Bogenkaschierungen, Kaschierungen von Werkstücken sowie Überziehen derselben |
+| Heften von Schachteln | Heften | - |
+| Kenntnis über Schmiermittel | - | - |
+| - | Kenntnis der Funktion der verwendeten Maschinen |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 1 Lehrling
-2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
-3- 4 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-5- 6 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-7- 8 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-9-10 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-auf je weitere 2 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 12 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12072859","since":"1981-02-07","amended_by":"BGBl. Nr. 37/1981"} -->
+<!-- {"label":"Anl. 8","id":"NOR40065270","since":"2005-04-01"} -->
 
 Anlage 8
 ------------
@@ -589,7 +382,7 @@ Kantenabziehen, Auswischen, Reifeln ! -
 ! !Ziernähte
 --------------------------------------------------------------------
 Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+Verpflichtungen (§§9 und 10 Berufsausbildungsgesetz)
 --------------------------------------------------------------------
 Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
 sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
@@ -600,33 +393,7 @@ Vorschriften
 --------------------------------------------------------------------
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person
-auf jede fachlich einschlägig
-ausgebildete Person 1 weiterer Lehrling
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person
-auf je 3 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-ab der 103.
-fachlich einschlägig ausgebildeten Person
-auf je 5 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl.II Nr.177/2005)**
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12069980","since":"1975-01-01"} -->
@@ -700,621 +467,212 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR12073671","since":"1983-05-01","amended_by":"BGBl. Nr. 253/1983"} -->
+<!-- {"label":"Anl. 13","id":"NOR40065271","since":"2005-04-01"} -->
 
-Anlage 13
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Präparator
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge und
-Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften und
-Verwendungsmöglichkeiten sowie ihrer Bearbeitungsmöglichkeiten
---------------------------------------------------------------------
-Grundkenntnisse der facheinschlägigen Zoologie
---------------------------------------------------------------------
-Grundkenntnisse der Anatomie der Tierkörper
---------------------------------------------------------------------
-Kenntnis der häufigsten zur Verarbeitung gelangenden europäischen
-und außereuropäischen Tierarten
---------------------------------------------------------------------
-Kenntnis über die ! - ! -
-Anwendung von Chemi- ! !
-kalien, insbesondere ! !
-von gifthältigen ! !
-Stoffen ! !
-----------------------!---------------------------------------------
-- ! Vorkonservieren
---------------------------------------------------------------------
-Abbalgen
---------------------------------------------------------------------
-Abnehmen der Körpermaße
---------------------------------------------------------------------
-Waschen, Reinigen, Entfetten
---------------------------------------------------------------------
-Trocknen der ! - ! -
-bearbeiteten Bälge ! !
-----------------------!---------------------------------------------
-- !Ansetzen und Verwenden von Konservierungs-
-!flüssigkeiten und Trockenchemikalien
-----------------------!---------------------------------------------
-- ! - !Skelettieren und
-! !Bleichen
-----------------------!---------------------------------------------
-- !Imprägnieren der Tierbälge gegen Schädlings-
-!befall
-----------------------!---------------------------------------------
-- !Herstellen dermoplastischer Modelle
-----------------------!---------------------------------------------
-Auswählen der Draht- ! - ! -
-stärke ! !
-----------------------!---------------------------------------------
-- !Überziehen der Modelle mit der imprägnierten
-! Haut
-----------------------!---------------------------------------------
-- ! Zunähen der Haut
-----------------------!---------------------------------------------
-- ! Korrektur der Präparate auf naturgetreue
-! Stellung
-----------------------!---------------------------------------------
-- ! - !Feinmodellieren
-! !spezifisch
-! !anatomischer Merkmale
-----------------------!----------------------!----------------------
-Auswählen naturge- ! - ! -
-treuer Augen ! !
---------------------------------------------------------------------
-Ausfertigen der Präparate
---------------------------------------------------------------------
-- ! - !Grundkenntnisse der
-! !Flüssigkeits-
-! !präparation
-----------------------!----------------------!----------------------
-- ! - !Grundkenntnisse der
-! !Einbettungsmethoden
-----------------------!---------------------------------------------
-- ! Präparation und Montieren von Geweihen und
-! Gehörnen
-----------------------!---------------------------------------------
-- ! - !Fisch- und Trocken-
-! !präparation
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften, insbesondere
-jener über die Verwahrung von gifthältigen Stoffen sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 13**
+| Ausbildungsvorschriften für den Lehrberuf Präparator |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge und Arbeitsbehelfe |
+| Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften und Verwendungsmöglichkeiten sowie ihrer Bearbeitungsmöglichkeiten |
+| Grundkenntnisse der facheinschlägigen Zoologie |
+| Grundkenntnisse der Anatomie der Tierkörper |
+| Kenntnis der häufigsten zur Verarbeitung gelangenden europäischen und außereuropäischen Tierarten |
+| Kenntnis über die Anwendung von Chemikalien, insbesondere von gifthältigen Stoffen | - | - |
+| - | Vorkonservieren |
+| Abbalgen |
+| Abnehmen der Körpermaße |
+| Waschen, Reinigen, Entfetten |
+| Trocknen der bearbeiteten Bälge | - | - |
+| - | Ansetzen und Verwenden von Konservierungsflüssigkeiten und Trockenchemikalien |
+| - | - | Skelettieren und Bleichen |
+| - | Imprägnieren der Tierbälge gegen Schädlingsbefall |
+| - | Herstellen dermoplastischer Modelle |
+| Auswählen der Drahtstärke | - | - |
+| - | Überziehen der Modelle mit der imprägnierten Haut |
+| - | Zunähen der Haut |
+| - | Korrektur der Präparate auf naturgetreue Stellung |
+| - | - | Feinmodellieren spezifisch anatomischer Merkmale |
+| Auswählen naturgetreuer Augen | - | - |
+| Ausfertigen der Präparate |
+| - | - | Grundkenntnisse der Flüssigkeitspräparation |
+| - | - | Grundkenntnisse der Einbettungsmethoden |
+| - | Präparation und Montieren von Geweihen und Gehörnen |
+| - | - | Fisch- und Trockenpräparation |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften, insbesondere jener über die Verwahrung von gifthältigen Stoffen sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-auf jede weitere fachlich einschlägig
-ausgebildete Person 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 3 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 10 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR12072424","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
+<!-- {"label":"Anl. 15","id":"NOR40065272","since":"2005-04-01"} -->
 
-Anlage 15
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Lederbekleidungserzeuger (Säckler)
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Geräte und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verarbeitungs- und Verwendungsmöglichkeiten
---------------------------------------------------------------------
-Kenntnis der Fellmerkmale nach Tiergattung, örtlicher Herkunft,
-Gerbungsart und Färbung sowie Auswirkungen dieser Merkmale auf die
-weitere Verarbeitung
---------------------------------------------------------------------
-Kenntnis der Leder- !Kenntnis der Leder- !Kenntnis der Leder-
-fehler !fehler !fehler
---------------------------------------------------------------------
-Fachgerechtes Beheben von Lederfehlern
---------------------------------------------------------------------
-- !Grundkenntnisse des ! -
-!Maßnehmens !
-----------------------!----------------------!----------------------
-- ! - !Maßnehmen
-----------------------!----------------------!----------------------
-- ! - !Anfertigen von
-! !Grundschnitten
-----------------------!----------------------!----------------------
-- ! - !Berechnen des
-! !Materials
-----------------------!----------------------!----------------------
-- ! - !Sortieren und Vor-
-! !bereiten des Materials
-----------------------!----------------------!----------------------
-- ! - !Zuschneiden der Teile
-! !und des Zubehörs unter
-! !Berücksichtigung der
-! !Struktur des Leders
-----------------------!----------------------!----------------------
-Besetzen der Teile !Besetzen der Teile ! -
-----------------------!---------------------------------------------
-- !Einrichten und Schneiden des Futters
-----------------------!---------------------------------------------
-Pappen ! - ! -
-----------------------!----------------------!----------------------
-Kleben ! - ! -
-----------------------!----------------------!----------------------
-Klopfen ! - ! -
-----------------------!----------------------!----------------------
-Bügeln von Leder, !Bügeln von Teilen !Fasson und Fertig-
-Futter und Zubehör ! !bügeln
-----------------------!----------------------!----------------------
-Maschinnähen !Maschinnähen !Maschinnähen (Zu-
-! !sammenstellen)
-----------------------!----------------------!----------------------
-Aufreihen ! - ! -
-----------------------!----------------------!----------------------
-Verheften ! - ! -
-----------------------!----------------------!----------------------
-Überwendeln ! - ! -
-----------------------!----------------------!----------------------
-- !Kreuzeln ! -
-----------------------!----------------------!----------------------
-- !Kedern ! -
-----------------------!----------------------!----------------------
-- !Stoßen ! -
-----------------------!----------------------!----------------------
-- ! - !Renterieren
-----------------------!----------------------!----------------------
-- ! - !Auszieren des Leders
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 15**
+| Ausbildungsvorschriften für den Lehrberuf Lederbekleidungserzeuger (Säckler) |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Geräte und Arbeitsbehelfe |
+| Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verarbeitungs- und Verwendungsmöglichkeiten |
+| Kenntnis der Fellmerkmale nach Tiergattung, örtlicher Herkunft, Gerbungsart und Färbung sowie Auswirkungen dieser Merkmale auf die weitere Verarbeitung |
+| Kenntnis der Lederfehler | Kenntnis der Lederfehler | Kenntnis der Lederfehler |
+| Fachgerechtes Beheben von Lederfehlern |
+| - | Grundkenntnisse des Maßnehmens | - |
+| - | - | Maßnehmen |
+| - | - | Anfertigen von Grundschnitten |
+| - | - | Berechnen des Materials |
+| - | - | Sortieren und Vorbereiten des Materials |
+| - | - | Zuschneiden der Teile und des Zubehörs unter Berücksichtigung der Struktur des Leders |
+| Besetzen der Teile | Besetzen der Teile | - |
+| - | Einrichten und Schneiden des Futters |
+| Pappen | - | - |
+| Kleben | - | - |
+| Klopfen | - | - |
+| Bügeln von Leder, Futter und Zubehör | Bügeln von Teilen | Fasson und Fertigbügeln |
+| Maschinnähen | Maschinnähen | Maschinnähen (Zusammenstellen) |
+| Aufreihen | - | - |
+| Verheften | - | - |
+| Überwendeln | - | - |
+| - | Kreuzeln | - |
+| - | Kedern | - |
+| - | Stoßen | - |
+| - | - | Renterieren |
+| - | - | Auszieren des Leders |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person
-auf jede fachlich einschlägig
-ausgebildete Person 1 weiterer Lehrling
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person
-auf je 3 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-ab der 103.
-fachlich einschlägig ausgebildeten Person
-auf je 5 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR12072861","since":"1981-07-01","amended_by":"BGBl. Nr. 305/1981"} -->
+<!-- {"label":"Anl. 17","id":"NOR40065273","since":"2005-04-01"} -->
 
-Anlage 17
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Leichtflugzeugbauer
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instand-!Handhaben und Instandhalten der zu
-halten der zu ver- !verwendenden Werkzeuge, Maschinen,
-wendenden Werkzeuge, !Vorrichtungen, Einrichtungen und
-Vorrichtungen und !Arbeitsbehelfe
-Arbeitsbehelfe !
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verwendungs- und Bearbeitungsmöglichkeiten
---------------------------------------------------------------------
-Messen !Messen ! -
-----------------------!----------------------!----------------------
-Anreißen !Anreißen und Aufreißen! -
-----------------------!----------------------!----------------------
-Feilen ! - ! -
-----------------------!----------------------!----------------------
-Sägen !Sägen von Holz ! -
-----------------------!----------------------!----------------------
-Scharfschleifen !Schleifen ! -
-----------------------!----------------------!----------------------
-Schaben ! - ! -
-----------------------!----------------------!----------------------
-Bohren !Bohren ! -
-----------------------!----------------------!----------------------
-- !Senken ! -
-----------------------!----------------------!----------------------
-Gewindeschneiden von !Gewindeschneiden auch ! -
-Hand !mit Leitspindel !
-----------------------!----------------------!----------------------
-- !Reiben ! -
-----------------------!----------------------!----------------------
-- !Passen ! -
-----------------------!----------------------!----------------------
-Richten und Biegen !Richten und Biegen ! -
-----------------------!----------------------!----------------------
-Zuschneiden !Zuschneiden ! -
-----------------------!----------------------!----------------------
-- !Stemmen ! -
-----------------------!----------------------!----------------------
-- !Trennen ! -
-----------------------!----------------------!----------------------
-- !Raspeln ! -
-----------------------!----------------------!----------------------
-- !Straaken !Straaken
-----------------------!----------------------!----------------------
-- !Schäften ! -
-----------------------!----------------------!----------------------
-Hobeln von Hand !Hobeln ! -
-----------------------!----------------------!----------------------
-- !Leimen und Pressen ! -
-----------------------!----------------------!----------------------
-Weichlöten !Hartlöten ! -
-----------------------!----------------------!----------------------
-Warmbehandeln ! - ! -
-----------------------!----------------------!----------------------
-- !Einfaches Gasschmelz- !Gasschmelzschweißen
-!schweißen !
-----------------------!----------------------!----------------------
-- !Einfaches Längs- und ! -
-!Plandrehen !
-----------------------!----------------------!----------------------
-- !Einfaches Fräsen ! -
-----------------------!----------------------!----------------------
-- !Kleben !Kleben
-----------------------!----------------------!----------------------
-- !Herstellen von Seil- ! -
-!verbindungen !
-----------------------!----------------------!----------------------
-- ! - !Montieren von
-! !Beschlägen
-----------------------!---------------------------------------------
-- !Verarbeiten von Kunstharzen unter Verwendung
-!von Fasermaterial
-----------------------!---------------------------------------------
-- !Bespannen !Bespannen
-----------------------!----------------------!----------------------
-- !Cellonieren !Cellonieren
-----------------------!----------------------!----------------------
-- !Grundieren !Grundieren
-----------------------!----------------------!----------------------
-- !Spachteln und !Spachteln und
-!Schleifen !Schleifen
-----------------------!----------------------!----------------------
-- !Lackieren !Lackieren
-----------------------!----------------------!----------------------
-- !Einfaches Messen und !Messen und Justieren
-!Justieren am Flugzeug !am Flugzeug
-----------------------!----------------------!----------------------
-- ! - !Montieren der Einzel-
-! !teile am Flugwerk und
-! !am Triebwerk,
-! !Montieren und Bord-
-! !ausrüstung
-----------------------!---------------------------------------------
-Lesen von einfachen !Lesen von Werkzeichnungen, Wartungsvor-
-Werkzeichnungen !schriften, Überhol- und Reparaturanweisungen
-!(auch in Englisch)
---------------------------------------------------------------------
-Anfertigen einfacher Skizzen !
---------------------------------------------------------------------
-Kenntnis einfacher aerodynamischer und flugmechanischer Vorgänge
---------------------------------------------------------------------
-- !Grundkenntnisse der Bauvorschriften von
-!Leichtflugzeugen
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 17**
+| Ausbildungsvorschriften für den Lehrberuf Leichtflugzeugbauer |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Vorrichtungen und Arbeitsbehelfe | Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Vorrichtungen, Einrichtungen und Arbeitsbehelfe |
+| Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verwendungs- und Bearbeitungsmöglichkeiten |
+| Messen | Messen | - |
+| Anreißen | Anreißen und Aufreißen | - |
+| Feilen | - | - |
+| Sägen | Sägen von Holz | - |
+| Scharfschleifen | Schleifen | - |
+| Schaben | - | - |
+| Bohren | Bohren | - |
+| - | Senken | - |
+| Gewindeschneiden von Hand | Gewindeschneiden auch mit Leitspindel | - |
+| - | Reiben | - |
+| - | Passen | - |
+| Richten und Biegen | Richten und Biegen | - |
+| Zuschneiden | Zuschneiden | - |
+| - | Stemmen | - |
+| - | Trennen | - |
+| - | Raspeln | - |
+| - | Straaken | Straaken |
+| - | Schäften | - |
+| Hobeln von Hand | Hobeln | - |
+| - | Leimen und Pressen | - |
+| Weichlöten | Hartlöten | - |
+| Warmbehandeln | - | - |
+| - | Einfaches Gasschmelzschweißen | Gasschmelzschweißen |
+| - | Einfaches Längs- und Plandrehen | - |
+| - | Einfaches Fräsen | - |
+| - | Kleben | Kleben |
+| - | !Herstellen von Seilverbindungen | - |
+| - | - | Montieren von Beschlägen |
+| - | Verarbeiten von Kunstharzen unter Verwendung von Fasermaterial |
+| - | Bespannen | Bespannen |
+| - | Cellonieren | Cellonieren |
+| - | Grundieren | Grundieren |
+| - | Spachteln und Schleifen | Spachteln und Schleifen |
+| - | Lackieren | Lackieren |
+| - | Einfaches Messen und Justieren am Flugzeug | Messen und Justieren am Flugzeug |
+| - | - | Montieren der Einzelteile am Flugwerk und am Triebwerk, Montieren und Bordausrüstung |
+| Lesen von einfachen Werkzeichnungen | Lesen von Werkzeichnungen, Wartungsvorschriften, Überhol- und Reparaturanweisungen (auch in Englisch) |
+| Anfertigen einfacher Skizzen | - |
+| Kenntnis einfacher aerodynamischer und flugmechanischer Vorgänge |
+| - | Grundkenntnisse der Bauvorschriften von Leichtflugzeugen |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-von der 2. bis 50.
-fachlich einschlägig ausgebildeten Person
-auf jede fachlich einschlägig
-ausgebildete Person 1 weiterer Lehrling
-von der 51. bis 103.
-fachlich einschlägig ausgebildeten Person
-auf je 4 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-ab der 104.
-fachlich einschlägig ausgebildeten Person
-auf je 6 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 16 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR12073672","since":"1983-09-01","amended_by":"BGBl. Nr. 435/1983"} -->
+<!-- {"label":"Anl. 18","id":"NOR40065274","since":"2005-04-01"} -->
 
-Anlage 18
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Stoffdrucker
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instand-!Handhaben, Einstellen, Überwachen und
-halten der zu ver- !Instandhalten der Maschinen und Ein-
-wendenden Werkzeuge, !richtungen
-Einrichtungen und !
-Arbeitsbehelfe !
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verwendungs- und Bearbeitungsmöglichkeiten
---------------------------------------------------------------------
-- !Grundkenntnisse der ! -
-!Gravur und der !
-!Schablonenherstellung !
-----------------------!----------------------!----------------------
-- ! - !Grundkenntnisse der
-! !Warenvorbehandlung
-! !(Bleicherei, Färberei)
-! !und der Druckereivor-
-! !bereitung
---------------------------------------------------------------------
-Erkennen und Beseitigen von Fehlern
---------------------------------------------------------------------
-- !Kenntnis der Wirkungsweise und Anwendung der
-!einschlägigen Farbstoffe, Chemikalien und
-!Verdickungsmittel, ihrer Handhabung und
-!Lagerung
-----------------------!---------------------------------------------
-- !Drucknachbehandlung (Dämpfen, Waschen,
-!Trocknen)
-----------------------!---------------------------------------------
-- !Kenntnis textiler Flächengebilde und ihrer
-!drucktechnischen Eigenschaften
-----------------------!---------------------------------------------
-- ! - !Kenntnis der Farb-
-! !stoffklassen
-----------------------!----------------------!----------------------
-- !Anwenden von Direkt- ! -
-!druck- und Ätzver- !
-!fahren einschließlich !
-!Fixierung !
-----------------------!----------------------!----------------------
-- !Drucken einfacher !Drucken hochfarbiger
-!niedrigfarbiger !Dessins
-!Dessins !
-----------------------!----------------------!----------------------
-- ! - !Zubereiten von Ver-
-! !dickungen und Druck-
-! !farben nach vorhan-
-! !dener Rezeptur
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 18**
+| Ausbildungsvorschriften für den Lehrberuf Stoffdrucker |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Einrichtungen und Arbeitsbehelfe | Handhaben, Einstellen, Überwachen und Instandhalten der Maschinen und Einrichtungen |
+| Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verwendungs- und Bearbeitungsmöglichkeiten |
+| - | Grundkenntnisse der Gravur und der Schablonenherstellung |
+| - | - | Grundkenntnisse der Warenvorbehandlung (Bleicherei, Färberei) und der Druckereivorbereitung |
+| Erkennen und Beseitigen von Fehlern |
+| - | Kenntnis der Wirkungsweise und Anwendung der einschlägigen Farbstoffe, Chemikalien und !Verdickungsmittel, ihrer Handhabung und Lagerung |
+| - | Drucknachbehandlung (Dämpfen, Waschen, Trocknen) |
+| - | Kenntnis textiler Flächengebilde und ihrer drucktechnischen Eigenschaften |
+| - | - | Kenntnis der Farbstoffklassen |
+| - | Anwenden von Direktdruck- und Ätzverfahren einschließlich Fixierung | - |
+| - | Drucken einfacher niedrigfarbiger Dessins | Drucken hochfarbiger Dessins |
+| - | - | Zubereiten von Verdickungen und Druckfarben nach vorhandener Rezeptur |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1- 5 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-6- 10 fachlich einschlägig ausgebildete Personen 4-6 Lehrlinge
-11- 20 fachlich einschlägig ausgebildete Personen
-auf je 2 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-21- 40 fachlich einschlägig ausgebildete Personen
-auf je 3 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-41-100 fachlich einschlägig ausgebildete Personen
-auf je 4 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-ab der 101. fachlich einschlägig ausgebildeten Person
-auf je 5 weitere fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschriften die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 19
-<!-- {"label":"Anl. 19","id":"NOR12072662","since":"1980-07-01","amended_by":"BGBl. Nr. 277/1980"} -->
+<!-- {"label":"Anl. 19","id":"NOR40065275","since":"2005-04-01","amended_by":"BGBl. II Nr. 177/2005"} -->
 
-Anlage 19
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Waagenhersteller
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Vorrichtungen, Einrichtungen und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verwendungs- und Bearbeitungsmöglichkeiten
---------------------------------------------------------------------
-Messen !Messen ! -
-----------------------!----------------------!----------------------
-Anreißen !Anreißen ! -
-----------------------!----------------------!----------------------
-Stempeln ! - ! -
-----------------------!----------------------!----------------------
-Feilen !Feilen ! -
-----------------------!----------------------!----------------------
-Sägen ! - ! -
-----------------------!----------------------!----------------------
-Bohren !Bohren ! -
-----------------------!----------------------!----------------------
-Senken !Senken ! -
-----------------------!----------------------!----------------------
-- !Reiben ! -
-----------------------!----------------------!----------------------
-Schaben ! - ! -
-----------------------!----------------------!----------------------
-Gewindeschneiden von ! - ! -
-Hand ! !
----------------------------------------------!----------------------
-Richten und Biegen ! -
----------------------------------------------!----------------------
-- !Tuschieren !Läppen
-----------------------!----------------------!----------------------
-Einfaches Warmbe- !Härten !Härten und Anlassen
-handeln ! !von Schneiden, Pfannen
-! !und Berührungsteilen
-----------------------!----------------------!----------------------
-Scharfschleifen !Schleifen !Präzisionsschleifen
-----------------------!----------------------!----------------------
-Weichlöten !Hartlöten ! -
-----------------------!----------------------!----------------------
-Nieten ! - ! -
-----------------------!----------------------!----------------------
-- !Einfaches Längs- und !Drehen
-!Plandrehen !
-----------------------!----------------------!----------------------
-- !Einfaches Fräsen !Fräsen
-----------------------!----------------------!----------------------
-- !Einfaches Gasschmelz- ! -
-!schweißen !
-----------------------!----------------------!----------------------
-- !Einfaches Elektro- ! -
-!schweißen !
-----------------------!----------------------!----------------------
-Kenntnis des Hebel- !Hebelherstellen nach ! -
-gesetzes !dem Hebelgesetz !
-----------------------!----------------------!----------------------
-- !Vorjustieren, Schwer- !Montieren und
-!punktbestimmen !Justieren der Waagen
-! !bis zur Eichfähigkeit
-----------------------!----------------------!----------------------
-- ! - !Einteilen, Signieren
-! !und Kerben der Skalen
-----------------------!---------------------------------------------
-- !Herstellen von reibungsarmen Lagerungen
-----------------------!---------------------------------------------
-- !Erkennen und Beseitigen von Gewichts- und
-!Wechselfehlern
-----------------------!---------------------------------------------
-- ! - !Montieren und Ein-
-! !stellen der
-! !Steuerungselemente von
-! !Waagen
-----------------------!---------------------------------------------
-- !Messen mit elektrischen und optischen
-!Geräten
-----------------------!---------------------------------------------
-- !Herstellen und Justieren eichfähiger
-!Gewichtsstücke
-----------------------!---------------------------------------------
-Lesen von einfachen !Lesen von Fertigungszeichnungen
-Fertigungszeichnungen !
-----------------------!---------------------------------------------
-- !Skizzieren !Skizzieren
----------------------------------------------!----------------------
-Kenntnis der Schneidenlinie und der ein- ! -
-schlägigen Schwerkraftlehre !
---------------------------------------------------------------------
-- !Kenntnis der einschlägigen Bestimmungen für
-!Maß und Gewichte
-----------------------!---------------------------------------------
-- !Kenntnis einschlägiger Steuerungen,
-!Gewichtsermittlungen und Auszeichnungen
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen, arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 19**
+| Ausbildungsvorschriften für den Lehrberuf Waagenhersteller |
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Vorrichtungen, Einrichtungen und Arbeitsbehelfe |
+| Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verwendungs- und Bearbeitungsmöglichkeiten |
+| Messen | Messen | - |
+| Anreißen | Anreißen | - |
+| Stempeln | - | - |
+| Feilen | Feilen | - |
+| Sägen | - | - |
+| Bohren | Bohren | - |
+| Senken | Senken | - |
+| - | Reiben | - |
+| Schaben | - | - |
+| Gewindeschneiden von Hand | - | - |
+| Richten und Biegen | - |
+| - | Tuschieren | Läppen |
+| Einfaches Warmbehandeln | Härten | Härten und Anlassen von Schneiden, Pfannen und Berührungsteilen |
+| Scharfschleifen | Schleifen | Präzisionsschleifen |
+| Weichlöten | Hartlöten | - |
+| Nieten | - | - |
+| - | Einfaches Längs- und Plandrehen | Drehen |
+| - | Einfaches Fräsen | Fräsen |
+| - | Einfaches Gasschmelzschweißen | - |
+| - | Einfaches Elektroschweißen | - |
+| Kenntnis des Hebelgesetzes | Hebelherstellen nach dem Hebelgesetz | - |
+| - | Vorjustieren, Schwerpunktbestimmen | Montieren und Justieren der Waagen bis zur Eichfähigkeit |
+| - | - | Einteilen, Signieren und Kerben der Skalen |
+| - | Herstellen von reibungsarmen Lagerungen |
+| - | Erkennen und Beseitigen von Gewichts- und Wechselfehlern |
+| - | - | Montieren und Einstellen der Steuerungselemente von Waagen |
+| - | Messen mit elektrischen und optischen Geräten |
+| - | Herstellen und Justieren eichfähiger Gewichtsstücke |
+| Lesen von einfachen Fertigungszeichnungen | Lesen von Fertigungszeichnungen |
+| - | Skizzieren | Skizzieren |
+| Kenntnis der Schneidenlinie und der einschlägigen Schwerkraftlehre | - |
+| - | Kenntnis der einschlägigen Bestimmungen für Maß und Gewichte |
+| - | Kenntnis einschlägiger Steuerungen, Gewichtsermittlungen und Auszeichnungen |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen, arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person
-auf jede Person 1 weiterer Lehrling
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person
-auf je 3 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-ab der 103.
-fachlich einschlägig ausgebildeten Person
-auf je 5 fachlich einschlägig
-ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
