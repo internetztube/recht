@@ -305,10 +305,11 @@ herangezogen werden.
 (6) Die Regulierungsbehörde erstellt mit Unterstützung der “Digitalen Plattform Austria” und in Zusammenarbeit mit dem Bundeskanzler jährlich einen Bericht über den Fortgang der Arbeiten. Dieser Bericht wird vom Bundeskanzler dem Nationalrat vorgelegt. Im Bericht kann die “Digitale Plattform Austria” Empfehlungen zur weiteren Vorgangsweise zur Einführung von digitalem Rundfunk aussprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40019496","since":"2001-08-01"} -->
+<!-- {"label":"§ 22","id":"NOR40042679","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Versuchsweise Nutzung digitaler Übertragungskapazitäten**
-§22. Die Zulassung zur Veranstaltung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz berechtigt auch zur versuchsweisen Verbreitung des in der Zulassung genehmigten Programms zum Zweck der Erprobung digitaler Übertragungstechniken im von der Zulassung erfassten Versorgungsgebiet nach fernmelderechtlicher Bewilligung durch die Regulierungsbehörde. Die fernmelderechtliche Bewilligung ist von der Regulierungsbehörde auf höchstens ein Jahr zu befristen und kann auf Antrag jeweils um ein Jahr verlängert werden.
+**Versuchsweise Nutzung digitaler terrestrischer Übertragungskapazitäten**
+§22. (1) Die Zulassung zur Veranstaltung von analogem terrestrischen Fernsehen nach diesem Bundesgesetz berechtigt auch zur versuchsweisen Verbreitung des in der Zulassung genehmigten Programms zum Zweck der Erprobung digitaler Übertragungstechniken im von der Zulassung erfassten Versorgungsgebiet nach fernmelderechtlicher Bewilligung durch die Regulierungsbehörde. Die fernmelderechtliche Bewilligung ist von der Regulierungsbehörde auf höchstens ein Jahr zu befristen und kann auf Antrag jeweils um ein Jahr verlängert werden.
+(2) Die Regulierungsbehörde hat dem Österreichischen Rundfunk und Fernsehveranstaltern im Sinne dieses Bundesgesetzes zur Erprobung digitaler Übertragungstechniken und programmlicher Entwicklungen (Pilotversuche) nach Maßgabe zur Verfügung stehender Übertragungskapazitäten Bewilligungen zu erteilen. Die Bewilligung ist von der Regulierungsbehörde auf höchstens ein Jahr zu befristen und kann auf Antrag jeweils um ein Jahr verlängert werden. Für die dabei verbreiteten Programme gelten die inhaltlichen Anforderungen und Werberegelungen nach dem 2. und 3. Abschnitt des ORF-Gesetzes, für private Fernsehveranstalter die inhaltlichen Anforderungen und Werberegelungen des 7. Abschnittes des PrTV-G.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40019497","since":"2001-08-01"} -->
