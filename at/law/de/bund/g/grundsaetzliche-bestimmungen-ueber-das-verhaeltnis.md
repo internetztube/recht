@@ -1,0 +1,58 @@
+---
+title: "Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche"
+short: "Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 48/1868"
+source_id: "10009170"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12117833","since":"1868-05-26"} -->
+
+§. 1. Die oberste Leitung und Aufsicht über das gesammte Unterrichts- und Erziehungswesen steht dem Staate zu und wird durch die hiezu gesetzlich berufenen Organe ausgeübt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12117834","since":"1868-05-26"} -->
+
+§. 2. Unbeschadet dieses Aufsichtsrechtes bleibt die Besorgung, Leitung und unmittelbare Beaufsichtigung des Religionsunterrichtes und der Religionsübungen für die verschiedenen Glaubensgenossen in den Volks- und Mittelschulen der betreffenden Kirche oder Religionsgesellschaft überlassen.
+Der Unterricht in den übrigen Lehrgegenständen in diesen Schulen ist unabhängig von dem Einflusse jeder Kirche oder Religionsgesellschaft.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12117835","since":"1868-05-26"} -->
+
+§. 3. Die vom Staate, von einem Lande oder von Gemeinden ganz oder theilweise gegründeten oder erhaltenen Schulen und Erziehungsanstalten sind allen Staatsbürgern ohne Unterschied des Glaubensbekenntnisses zugänglich.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12117836","since":"1868-05-26"} -->
+
+§. 4. Es steht jeder Kirche oder Religionsgesellschaft frei, aus ihren Mitteln Schulen für den Unterricht der Jugend von bestimmten Glaubensbekenntnissen zu errichten und zu erhalten.
+Dieselben sind jedoch den Gesetzen für das Unterrichtswesen unterworfen und können die Zuerkennung der Rechte einer öffentlichen Lehranstalt nur dann in Anspruch nehmen, wenn allen gesetzlichen Bedingungen für die Erwerbung dieser Rechte entsprochen wird.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12117837","since":"1868-05-26"} -->
+
+§. 5. Die Benützung von Schulen und Erziehungsanstalten für bestimmte Glaubensgenossen ist Mitgliedern einer anderen Religionsgesellschaft durch das Gesetz nicht untersagt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12117838","since":"1868-05-26"} -->
+
+§. 6. Die Lehrämter an den im §. 3 bezeichneten Schulen und Erziehungsanstalten sind für alle Staatsbürger gleichmäßig zugänglich, welche ihre Befähigung hiezu in gesetzlicher Weise nachgewiesen haben.
+Als Religionslehrer dürfen nur diejenigen angestellt werden, welche die betreffende confessionelle Oberbehörde als hiezu befähigt erklärt hat.
+Bei anderen Schulen und Erziehungsanstalten (§. 4), ist dießfalls das Errichtungsstatut maßgebend.
+Die Wahl der Erzieher und Lehrer für den Privatunterricht ist durch keine Rücksicht auf das Religionsbekenntniß beschränkt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12117840","since":"1868-05-26"} -->
+
+§. 8. Das Einkommen der Normalschulfonde, des Studienfondes und sonstiger Stiftungen für Unterrichtszwecke ist ohne Rücksicht auf das Glaubensbekenntniß zu verwenden, in soweit es nicht nachweisbar für gewisse Glaubensgenossen gewidmet ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12117841","since":"1868-05-26"} -->
+
+§. 9. Der Staat übt die oberste Leitung und Aufsicht über das gesammte Unterrichts- und Erziehungswesen durch das Unterrichtsministerium aus.
