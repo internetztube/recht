@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12110236","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 3","id":"NOR12111941","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -71,7 +71,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - cc) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 bis Gehaltsstufe 17,
     - dd) der Verwendungsgruppen M BUO 1 und M ZUO 1 bis Gehaltsstufe 12,
     - ee) der Verwendungsgruppen M BO 2 und M ZO 2 bis Gehaltsstufe 7,
-  - e) Beamte der Post- und Telegraphenverwaltung
+  - e) Beamte des Post- und Fernmeldewesens
     - aa) der Verwendungsgruppen PT 9, PT 8 und PT 7,
     - bb) der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 12,
     - cc) der Verwendungsgruppen PT 4, PT 3 und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
@@ -115,7 +115,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - cc) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
     - dd) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 9 in den Gehaltsstufen 8 bis 15,
     - ee) der Verwendungsgruppen M BO 1 und M ZO 1 bis Gehaltsstufe 10,
-  - i) Beamte der Post- und Telegraphenverwaltung
+  - i) Beamte des Post- und Fernmeldewesens
     - aa) der Verwendungsgruppen PT 6 und PT 5 ab der Gehaltsstufe 13,
     - bb) der Verwendungsgruppe PT 4 ab der Gehaltsstufe 8,
     - cc) der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr),
@@ -165,7 +165,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
   - h) Militärpersonen
     - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
     - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 7 in den Gehaltsstufen 11 und 12,
-  - i) Beamte der Post- und Telegraphenverwaltung
+  - i) Beamte des Post- und Fernmeldewesens
     - aa) der Verwendungsgruppe PT 3 ab der Gehaltsstufe 17 (drittes Jahr),
     - bb) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
     - cc) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in den Gehaltsstufen 11 und 12,
@@ -197,7 +197,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - aa) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
     - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
     - cc) der Verwendungsgruppen M BO 1 und M ZO 1 der Funktionsgruppen 2 bis 7 ab der Gehaltsstufe 13 und der Funktionsgruppen 8 und 9,
-  - h) Beamte der Post- und Telegraphenverwaltung
+  - h) Beamte des Post- und Fernmeldewesens
     - aa) der Verwendungsgruppe PT 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr)
     - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 ab der Gehaltsstufe 13,
   - i) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
@@ -924,10 +924,11 @@ Straßenbaudienst
 (2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12110239","since":"1993-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 68","id":"NOR12111942","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-**Post- und Telegraphenverwaltung und Fernmeldehoheitsverwaltung**
-§68. (1) Inwieweit für Dienstverrichtungen im Bereich der Post- und Telegraphenverwaltung und in der Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+**PTA-Bereich und Fernmeldehoheitsverwaltung**
+§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen.
+(1a) Soweit mit der Anwendung des Abs.1 auf Beamte des PTA-Bereiches keine Belastungen des Bundeshaushaltes verbunden sind, entfällt das Einvernehmen mit dem Bundeskanzler.
 (2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
