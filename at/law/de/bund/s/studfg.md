@@ -346,7 +346,7 @@ Allgemeine Höchststudienbeihilfe
 (4) Der Bundesminister für Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister für Unterricht und Kunst und dem Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung jene Gemeinden zu bezeichnen, die wegen ihrer verkehrsgünstigen Lage zum Studienort diesem gleichgesetzt werden können.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12125516","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 27","id":"NOR12126011","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 Höchststudienbeihilfe für Selbsterhalter
 § 27. (1) Die Höchststudienbeihilfe beträgt monatlich 8 800 S für Studierende, die sich vor der ersten Zuerkennung von Studienbeihilfe durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben und weder mit einem eigenen Elternteil noch mit einem Elternteil des Ehegatten eine gemeinsame Unterkunft haben, die zugleich den Mittelpunkt ihrer Lebensbeziehungen darstellt (Hauptwohnsitz).
@@ -354,10 +354,10 @@ Höchststudienbeihilfe für Selbsterhalter
 (3) Zeiten des Präsenz- oder Zivildienstes sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12125517","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12126012","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 Höchststudienbeihilfe für verheiratete Studierende
-§ 28. Die Höchststudienbeihilfe beträgt monatlich 9 400 S für verheiratete Studierende und für Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, wenn diese Studierenden weder mit einem eigenen Elternteil noch mit einem Elternteil des Ehegatten eine gemeinsame Unterkunft haben, die zugleich den Mittelpunkt ihrer Lebensbeziehungen darstellt (Hauptwohnsitz).
+§ 28. Die Höchststudienbeihilfe beträgt monatlich 9 400 S für verheiratete Studierende und für Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12123990","since":"1992-09-01"} -->
@@ -494,7 +494,7 @@ Zusammensetzung der Senate
 (6) Vorsitzender des Senates ist das rechtskundige Mitglied.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12125523","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 39","id":"NOR12126013","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 8. Abschnitt
 Verfahren
@@ -502,14 +502,14 @@ Anträge
 § 39. (1) Studienbeihilfen werden auf Antrag zuerkannt.
 (2) Anträge sind im Wintersemester in der Zeit vom 15. September bis 21. Dezember und im Sommersemester in der Zeit vom 15. Februar bis 31. Mai zu stellen. An Fachhochschul-Studiengängen sind Anträge auf Studienbeihilfe in der Zeit vom 15. September bis 21. Dezember zu stellen. An medizinisch-technischen Akademien und Hebammenakademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 15. Februar bis 31. Mai, ansonsten in der Zeit vom 15. September bis 21. Dezember zu stellen. Verspätete Anträge sind zurückzuweisen.
 (3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an Akademien, medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
-(4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst und dem Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung festzulegen hat.
+(4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Wissenschaft, Forschung und Kunst im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten und dem Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen hat. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten. Die Verordnung ist durch Auflegen im Bundesministerium für Wissenschaft, Forschung und Kunst kundzumachen. Die Tatsache des erfolgten Auflegens sowie der Zeitpunkt des Inkrafttretens sind vom Bundesminister für Wissenschaft, Forschung und Kunst gemäß § 2 Abs. 2 des Bundesgesetzes über das Bundesgesetzblatt 1985, BGBl. Nr. 200, im Bundesgesetzblatt kundzumachen.
 (5) Angaben über die Familien-, Vermögens- und Einkommensverhältnisse sind vom Studierenden, von seinen Eltern (einem Elternteil) und seinem Ehegatten zu unterfertigen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
 (7) Die für Anträge auf Studienbeihilfe geltenden Bestimmungen sind auch auf Anträge auf Erhöhung einer zuerkannten Studienbeihilfe anzuwenden. Anträge auf Erhöhung können jedoch jederzeit eingebracht werden. Allfällige Erhöhungen werden mit Ablauf des Monats wirksam, in dem das zur Erhöhung führende Ereignis eingetreten ist. Wird der Antrag auf Erhöhung erst mehr als zwei Monate nach Eintritt des zur Erhöhung führenden Ereignisses gestellt, wird die Erhöhung erst mit dem der Antragstellung folgenden Monatsersten wirksam.
 (8) Ein Antrag auf Studienbeihilfe kann bereits einen Monat vor der Antragsfrist gemäß Abs. 2 gestellt werden, wenn der Studierende für denselben Zeitraum auch Beihilfe für ein Auslandsstudium beantragt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12126014","since":"1995-08-05","amended_by":"BGBl. Nr. 513/1995"} -->
+<!-- {"label":"§ 40","id":"NOR12126015","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 Nachweispflichten
 § 40. (1) Personen, deren Einkommen und Vermögen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, haben dem Beihilfenwerber die erforderlichen Nachweise zur Verfügung zu stellen oder auf Verlangen der im Studienbeihilfenverfahren tätigen Behörden die für den Anspruch auf Studienbeihilfe bedeutsamen Umstände bekanntzugeben. Ist dem Studierenden die Beibringung der notwendigen Unterlagen nicht möglich oder nicht zumutbar, sind sie auf seinen Antrag von der Studienbeihilfenbehörde beizuschaffen. Die Träger der Sozialversicherung (deren Hauptverband) haben über Ersuchen der im Studienbeihilfenverfahren tätigen Behörden im Einzelfall die Arbeitgeber von Personen, deren Einkommen und Vermögen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen sind, bekanntzugeben.
@@ -641,15 +641,17 @@ Rückzahlung
 (6) Mit der Bestätigung der Vollstreckbarkeit versehene Rückzahlungsbescheide sind Exekutionstitel. Im Exekutionsverfahren wegen der im vorigen Satz genannten Titel wird der Bund von der Finanzprokuratur vertreten, die die Eintreibung unmittelbar beim zuständigen Gericht beantragen kann.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12124900","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
+<!-- {"label":"§ 52","id":"NOR12126016","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 **III. HAUPTSTÜCK**
 **SONSTIGE STUDIENFÖRDERUNGSMASSNAHMEN**
 **1. Abschnitt**
 **Fahrtkostenbeihilfe**
-§ 52. (1) Studienbeihilfenbezieher haben ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester (Ausbildungsjahr) Anspruch auf eine Fahrtkostenbeihilfe von monatlich 300 S. Die Fahrtkostenbeihilfe wird jährlich für höchstens zehn Monate zuerkannt.
-(2) Ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester (Ausbildungsjahr) wird die Fahrtkostenbeihilfe gemeinsam mit der Studienbeihilfe ausbezahlt, ohne daß es eines eigenen Antrages bedarf.
-(3) Für die Rückzahlung der Fahrtkostenbeihilfe ist § 51 sinngemäß anzuwenden.
+§ 52. (1) Studienbeihilfenbezieher haben ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester (Ausbildungsjahr) Anspruch auf eine Fahrtkostenbeihilfe von monatlich 300 S.
+(2) Studienbeihilfenbezieher gemäß § 26 Abs. 2, deren soziale Lage unter Berücksichtigung des elterlichen Einkommens zu beurteilen ist, haben bis zu dem Monat, in dem sie das 27. Lebensjahr vollenden, Anspruch auf eine Fahrtkostenbeihilfe von monatlich 100 S, sofern die Entfernung zwischen der Gemeinde, in der sich der Wohnsitz der Eltern befindet, und der Gemeinde des Studienortes 200 km übersteigt. Bei einer Entfernung von mehr als 300 km beträgt die Fahrtkostenbeihilfe monatlich 180 S und bei einer Entfernung von mehr als 500 km 300 S monatlich. Leben die Eltern nicht im gemeinsamen Haushalt, so ist der Wohnsitz jenes Elternteils maßgebend, mit dem der Studierende zuletzt im gemeinsamen Haushalt gelebt hat. Maßgeblich ist die kürzeste Wegstrecke mit öffentlichen Verkehrsmitteln. Verkehrt kein öffentliches Verkehrsmittel, so ist die kürzeste Straßenverbindung maßgeblich.
+(3) Fahrtkostenbeihilfen werden jährlich für höchstens zehn Monate zuerkannt und gemeinsam mit der Studienbeihilfe ausbezahlt, ohne daß es eines eigenen Antrages bedarf.
+(4) Der zuständige Bundesminister hat durch Verordnung festzulegen, für welche Gemeinden die Voraussetzungen des Abs. 2 zutreffen.
+(5) Für die Rückzahlung von Fahrtkostenbeihilfe ist § 51 sinngemäß anzuwenden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12125530","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -916,7 +918,7 @@ Außerkrafttreten
 § 77. Das Studienförderungsgesetz 1983 tritt mit Ablauf des 31. August 1992 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12125542","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
+<!-- {"label":"§ 78","id":"NOR12126018","since":"1995-09-01","amended_by":"BGBl. Nr. 513/1995"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -924,3 +926,4 @@ Außerkrafttreten
 (3) Der § 3 Abs. 1 Z 9 und Abs. 5, der § 5 Abs. 2 und 3, der § 18 Abs. 1, der § 22a, der § 37 Abs. 3 bis 7, der § 38 Abs. 2 bis 7, der § 38 Abs. 5, der § 39 Abs. 2, der § 45 Abs. 2, der § 46 Abs. 1 Z 1, der § 47 Abs. 1 Z 4, der § 50 Abs. 2 und 3, der § 52, der § 76 Abs. 1 Z 1 und der § 78 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 343/1993 tritt mit 1. Oktober 1993 in Kraft.
 (4) Der § 3 Abs. 1 Z 8, der § 25, der § 37 Abs. 3 und Abs. 5, der § 38 Abs. 2, 4 und 7, der § 39 Abs. 2 und 3, der § 46 Abs. 1 Z 4, der § 47 Abs. 1 Z 3, der § 48 Abs. 1, der § 50 Abs. 4, der § 74 Abs. 7 und der § 76 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 29/1994 treten mit 1. Oktober 1993 in Kraft.
 (5) Der § 3 Abs. 1, der § 5 Abs. 1, der § 6, der § 7 Abs. 1 und 2, der § 8 Abs. 1, 2 und 4, der § 9, der § 10, der § 11, der § 12, der § 14, der § 19 Abs. 6, der § 20 Abs. 1, der § 25a, der § 26 Abs. 1 und 2, der § 27 Abs. 1, der § 28, der § 30 Abs. 3, der § 31 Abs. 1 und 3, der § 32 Abs. 1, 2 und 4, der § 37 Abs. 1 und 3, der § 38, der § 39 Abs. 2 und 8, der § 46 Abs. 1, der § 47 Abs. 1, der § 48, der § 49, der § 50 Abs. 2 und 5, der § 51 Abs. 1 und 3, der § 53 Abs. 1, der § 53a, der § 54, der § 55, der § 56, der § 56a, der § 63, der § 66, der § 67 Abs. 3, der § 68a, der § 75 Abs. 1 und 7, der § 76 Abs. 1 und der § 78 Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 619/1994 treten mit 1. September 1994 mit der Maßgabe in Kraft, daß die höheren Beträge für die Höchststudienbeihilfen (§ 26 Abs. 1 und 2, § 27 Abs. 1, § 28) erst ab 1. September 1995 zur Berechnung der Studienbeihilfe heranzuziehen sind. Für Studienbeihilfenbezieher, die auf Grund eines Antrages im Sommersemester 1994 auch im Wintersemester 1994/95 Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ohne weiteres Ermittlungsverfahren unter Berücksichtigung der erhöhten Bemessungsgrundlagen (§ 31 Abs. 1 und 3) und Absetzbeträge (§ 32 Abs. 1 und 2) für das Wintersemester 1994/95 neu zu berechnen.
+(6) Der § 27 Abs. 1, der § 28, der § 39 Abs. 4, der § 40 Abs. 1, 5, 6 und 7, der § 52 und der § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 513/1995 treten mit 1. September 1995 in Kraft.
