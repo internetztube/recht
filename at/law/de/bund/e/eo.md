@@ -3750,6 +3750,12 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (3) Die Frist für den Rekurs und dessen Beantwortung beträgt vierzehn Tage.
 (4) Im übrigen sind die Bestimmungen über das Exekutionsverfahren sinngemäß anzuwenden, sofern nicht in diesem Teil etwas anderes bestimmt ist.
 
+## § 403
+<!-- {"label":"§ 403","id":"NOR12037590","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+Inkrafttreten
+§ 403. Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->
 
