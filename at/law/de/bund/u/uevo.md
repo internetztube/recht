@@ -19,16 +19,16 @@ language_status: "official"
 § 1. Diese Verordnung regelt die Gestaltung der technischen Einrichtungen zur Gewährleistung der Überwachung eines Fernmeldeverkehrs nach den Bestimmungen der StPO.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40025339","since":"2001-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40047916","since":"2003-12-11","amended_by":"BGBl. II Nr. 559/2003"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet
-- 1. "Betreiber" derjenige, der einen konzessionspflichtigen Dienst gemäß § 14 TKG erbringt und in dessen Netz physikalische Teilnehmeranschlüsse vorhanden sind;
-- 2. "Teilnehmeranschluss" die technische Einrichtung, die Ursprung oder Ziel der Telekommunikation ist und durch eine Adresse eindeutig gekennzeichnet ist (physikalischer Anschluss), oder die Adresse, die der Teilnehmer einem physikalischen Anschluss fallweise zuordnen kann;
-- 3. "Adresse" die Gesamtheit aller Adressierungselemente, die zur Festlegung des Zieles einer Kommunikationsverbindung dienen;
-- 4. "Funkzelle" der kleinste durch seine geografische Lage bestimmbare funktechnische Versorgungsbereich in einem Mobilfunknetz;
-- 5. "Übernahmeschnittstelle" die Schnittstelle bei einem Betreiber, an die die zu überwachende Telekommunikation vom Betreiber an die überwachende Stelle übermittelt wird, wobei die Übernahmeschnittstelle als Wähl- oder als Festverbindung ausgestaltet sein kann;
-- 6. "Schnittstelle" der Übergabepunkt bei einem Betreiber, an dem die zu überwachende Telekommunikation in einem festgelegten technischen Format vom Betreiber bereitgestellt wird.
+- 1. „Betreiber“ derjenige, der einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 erbringt und in dessen Netz physikalische Teilnehmeranschlüsse vorhanden sind;
+- 2. „Teilnehmeranschluss“ die technische Einrichtung, die Ursprung oder Ziel der Telekommunikation ist und durch eine Adresse eindeutig gekennzeichnet ist (physikalischer Anschluss), oder die Adresse, die der Teilnehmer einem physikalischen Anschluss fallweise zuordnen kann;
+- 3. „Adresse“ die Gesamtheit aller Adressierungselemente, die zur Festlegung des Zieles einer Kommunikationsverbindung dienen;
+- 4. „Funkzelle“ der kleinste durch seine geografische Lage bestimmbare funktechnische Versorgungsbereich in einem Mobilfunknetz;
+- 5. „Übernahmeschnittstelle“ die Schnittstelle bei einem Betreiber, an die die zu überwachende Telekommunikation vom Betreiber an die überwachende Stelle übermittelt wird, wobei die Übernahmeschnittstelle als Wähl- oder als Festverbindung ausgestaltet sein kann;
+- 6. „Schnittstelle“ der Übergabepunkt bei einem Betreiber, an dem die zu überwachende Telekommunikation in einem festgelegten technischen Format vom Betreiber bereitgestellt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40025340","since":"2001-12-01"} -->
