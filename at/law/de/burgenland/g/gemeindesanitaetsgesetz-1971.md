@@ -90,13 +90,13 @@ Der Gemeindearzt antwortet unter Leistung eines Handschlages:
 (4) Vor Bildung, Änderung oder Auflösung von Gemeindeverbänden sind die Gemeinderäte der zu einem Gemeindeverband zusammenzuschließenden bzw. zusammengeschlossenen Gemeinden und, wenn hiebei eine Gemeinde einem Sanitätskreis angehört, die Gemeinderäte sämtlicher diesem Sanitätskreis angehörigen Gemeinden sowie die Ärztekammer für Burgenland zu hören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40010196","since":"1972-07-08","amended_by":"LGBl. Nr. 25/1972"} -->
+<!-- {"label":"§ 8","id":"LBG40010197","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 8**
 **Organe des Sanitätskreise**
 (1) Die Organe des Sanitätskreises sind der Sanitätsausschuß und der Obmann (Obmannstellvertreter) des Sanitätsausschusses.
 (2) Der Sanitätsausschuß faßt seine Beschlüsse in Sitzungen, die, soferne dieser nicht anderes bestimmt, in der Sitzgemeinde des Sanitätskreises (§ 7 Abs. 2) abzuhalten sind; er tritt hiezu nach Bedarf, mindestens aber einmal im Jahr zusammen.
-(3) Auf die Sitzungen und Beschlüsse des Sanitätsausschusses sind die Bestimmungen der §§ 36 bis 42 und 44 Abs. 1 bis 6 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Sanitätsausschuß und an die Stelle des Bürgermeisters der Obmann des Sanitätsausschusses.
+(3) Auf die Sitzungen und Beschlüsse des Sanitätsausschusses sind die Bestimmungen der §§ 36 bis 42 und 44 Abs. 1 bis 6 der Burgenländischen Gemeindeordnung sinngemäß anzuwenden; hiebei tritt an die Stelle des Gemeinderates der Sanitätsausschuß und an die Stelle des Bürgermeisters der Obmann des Sanitätsausschusses.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12001630","since":"1972-01-01"} -->
@@ -142,6 +142,13 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 (3) Der Gemeindearzt (Kreisarzt) ist verpflichtet, jedermann in der Gemeinde bzw. im Sanitätskreis die notwendige ärztliche Hilfe zu leisten, soferne der Kranke nicht in Behandlung eines anderen Arztes steht oder der Arzt, der den Kranken bereits behandelt hat, nicht erreichbar ist. An Sonntagen und an gesetzlichen Feiertagen ist der Gemeindearzt (Kreisarzt) zur Hilfeleistung nur in dringlichen Fällen verpflichtet. Der Anspruch auf Honorar bleibt unberührt.
 (4) Der Gemeindearzt ist insbesondere verpflichtet, auf Anordnung des Bürgermeisters (des Obmannes des Sanitätsausschusses) die Vertretung für einen benachbarten Gemeindearzt (Kreisarzt) zu übernehmen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"LBG12007433","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+
+**§ 12a**
+**Besondere Pflichten**
+Die §§ 43, 44, 46, 47, 52, 53, 58 und 59 BDG 1979 sind sinngemäß anzuwenden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12001669","since":"1972-01-01"} -->
 
@@ -176,12 +183,12 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 (6) Der Gemeindearzt (Kreisarzt) hat Anspruch auf das Wohnungsgeld von monatlich S 500,-, wenn ihm die Gemeinde (der Sanitätskreis) eine geeignete Naturalwohnung und geeignete Ordinationsräume nicht zur Verfügung stellen kann oder der Gemeindearzt (Kreisarzt) auf die Überlassung dieser Räumlichkeiten verzichtet. Der Anspruch auf das Wohnungsgeld beginnt, wenn der Verzicht bei Dienstantritt erklärt worden ist, zugleich mit dem Anspruch auf das monatliche Entgelt (§ 14 Abs. 1). Wird der Verzicht erst nach diesem Zeitpunkt erklärt, so entsteht der Anspruch auf das Wohnungsgeld, soferne zwischen der Gemeinde (dem Sanitätskreis) und dem Gemeindearzt (Kreisarzt) nichts anderes vereinbart wird, nach dem Ablauf von sechs Monaten nach dem auf die Verzichtserklärung folgenden Monatsersten. Der Anspruch auf das Wohnungsgeld besteht jedenfalls solange nicht, als die Naturalwohnung und die Ordinationsräume nicht geräumt und in ordnungsgemäßem Zustände übergeben worden sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12006093","since":"1972-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40010198","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 16**
 **Reisekosten**
 (1) Für Reisen, die zur Durchführung der dem Gemeindearzt (Kreisarzt) obliegenden Aufgaben erforderlich sind (Dienstreisen), gebührt dem Gemeindearzt (Kreisarzt) eine Reisekostenvergütung, wenn deren Ziel (Dienstverrichtungsstelle) mehr als zwei Kilometer von seiner Ordination entfernt ist.
-(2) Die Höhe der Reisekostenvergütung bestimmt sich, sofern die Dienstreise mit einem Kraftfahrzeug durchgeführt wird, nach den für die Landesbeamten unter sinngemäßer Anwendung des § 10 Abs. 2 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, für die Benützung eigener Kraftfahrzeuge jeweils festgelegten Vergütungssätzen. Wird die Dienstreise nicht mit einem Kraftfahrzeug durchgeführt, so gebührt der Ersatz des Fahrpreises des billigsten jeweils in Betracht kommenden Massenbeförderungsmittels.
+(2) Die Höhe der Reisekostenvergütung bestimmt sich, sofern die Dienstreise mit einem Kraftfahrzeug durchgeführt wird, nach § 10 Abs. 2 der Reisegebührenvorschrift 1955. Wird die Dienstreise nicht mit einem Kraftfahrzeug durchgeführt, so gebührt der Ersatz des Fahrpreises des billigsten jeweils in Betracht kommenden Massenbeförderungsmittels.
 (3) Der Anspruch auf Reisekostenvergütung ist für jedes Kalenderhalbjahr binnen eines Monates nach seinem Ablauf mittels Reiserechnung geltend zu machen.
 (4) Die Reisekosten des Kreisarztes sind von der Gemeinde zu tragen, in deren Gebiet die Dienstverrichtung vorgenommen wurde. Werden im Zuge einer Dienstreise in mehreren Gemeinden Dienstverrichtungen ausgeführt, so sind die Reisekosten auf diese im Verhältnis ihrer Entfernung, vom Berufssitz aufzuteilen.
 (5) Mit Einverständnis des Gemeindearztes (Kreisarztes) kann der Gemeinderat (Sanitätsausschuß) an Stelle der Vergütung gemäß Abs. 1 ein Reisepauschale festzusetzen.
@@ -210,7 +217,7 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 (9) Unterläßt es der Bürgermeister, die in den Abs. 1 bis 4 festgelegten Verpflichtungen zu erfüllen, so kann die Aufsichtsbehörde (§ 40) die erforderlichen Maßnahmen an Stelle der Gemeinde (des Sanitätskreises) selbst treffen. Die durch diese Maßnahmen verursachten Kosten hat in den Fällen der Abs. 1 und 2 die Gemeinde (der Sanitätskreis), im Falle der Abs. 3 und 4 der vertretene Gemeindearzt (Kreisarzt) zu tragen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12006094","since":"1972-01-01"} -->
+<!-- {"label":"§ 19","id":"LBG40010199","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 19**
 **Vorrückungsstichtag**
@@ -218,7 +225,7 @@ Der Sanitätsausschuß hat mit der Führung der Kanzleigeschäfte des Sanitätsk
 - a) die in einer öffentlichen Krankenanstalt in einem Dienstverhältnis als Arzt zurückgelegten Dienstzeiten;
 - b) Dienstzeiten, die in einem Dienstverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband im Sanitätsdienst als Arzt zugebracht wurden;
 - c) Zeiten, während der ein Arzt gemäß § 5 Abs. 1 mit der Versehung des gemeinde- oder kreisärztlichen Dienstes betraut war;
-- d) die Zeit der Ableistung des Präsenzdienstes auf Grund des Wehrgesetzes, BGBl. Nr. 18/1955.
+- d) die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990 und des Zivildienstes nach dem Zivildienstgesetz 1986.
 (2) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung ist möglichst gleichzeitig mit der Ernennung des Gemeindearztes vorzunehmen.
 
 ## § 20
@@ -248,11 +255,11 @@ gesetzlichen Vorschriften den Amtsverlust zur Folge hat,
 (3) Durch das Erlöschen des Dienstverhältnisses gemäß Abs. 1 Ziff. 1 bis 5 verliert der Gemeindearzt alle daraus fließenden Befugnisse, Rechte und Ansprüche für sich und seine Angehörigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12006095","since":"1972-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40010200","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 22**
 **Abfertigung**
-Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Ziff. 7 angeführten Grund ohne Anspruch auf Ruhegenuß aus dem Dienststand aus, gebührt ihm eine Abfertigung in der Höhe der einem Bundesbeamten gemäß § 27 Abs. 1 Ziff. 2 lit. a des Gehaltsgesetzes 1956, BGBl. Nr. 54, gebührenden Abfertigung. Als Monatsbezug im Sinne dieser Bestimmung gilt der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
+Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Z 7 angeführten Grund ohne Anspruch auf Ruhegenuß aus dem Dienststand aus, gebührt ihm eine Abfertigung in der sich aus § 27 Abs. 1 Z 2 lit. a Gehaltsgesetz 1956 ergebenden Höhe. Als Monatsbezug im Sinne dieser Bestimmung gilt der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40010201","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
@@ -265,39 +272,38 @@ Scheidet ein definitiver Gemeindearzt aus dem im § 21 Abs. 1 Ziff. 7 angeführt
 (4) Auf die Anstellung eines Gemeinde- oder Kreisarztes gemäß Abs. 3 finden die §§ 4 Abs. 2 lit. c und 5 Abs. 1 erster Satz und Abs. 3 keine Anwendung.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12006096","since":"1972-01-01"} -->
+<!-- {"label":"§ 24","id":"LBG40010202","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 24**
 **Ersatz zu Unrecht empfangener Leistungen, Verjährung**
-Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und hinsichtlich der Verjährung des Anspruches auf rückständige Leistungen und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen finden die Bestimmungen der §§ 13 a und 13 b des Gehaltsgesetzes 1956 in der Fassung der 15. Geheltsgesetz-Novelle, BGBl. Nr. 109/1966, sinngemäß Anwendung.
+Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und hinsichtlich der Verjährung des Anspruches auf rückständige Leistungen und des Rechtes auf Rückforderung zu Unrecht entrichteter Leistungen finden die Bestimmungen der §§ 13 a und 13 b des Gehaltsgesetzes 1956 sinngemäß Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010203","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
+<!-- {"label":"§ 25","id":"LBG40010204","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **4. Abschnitt**
 **Pensionsansprüche**
 **§ 25**
 **Anwendung besonderer Bestimmungen**
-(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, sowie die §§ 13, 14 Abs. 1 und 3 bis 6, 16 Abs. 1 Z 1, Abs. 2 und 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, in der jeweils für Landesbeamte geltenden Fassung sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
+(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Pensionsgesetzes 1965 sowie die §§ 13, 14 Abs. 1 und 3 bis 7, 16 Abs. 1 Z 1, Abs. 2 und Abs. 3 BDG 1979 sinngemäß anzuwenden. Die in diesen Bestimmungen enthaltenen Vorschriften über die Zuständigkeit von Bundesorganen sind nicht anzuwenden.
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen. Die Bestimmung des § 6 Abs. 3 des Pensionsgesetzes 1965 findet auf die Berechnung dieser Dienstzeit keine Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006098","since":"1972-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40010205","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 26**
-**Bemessungsgrundlage der Ruhe- und Versorgungsbezüge, der Abfertigung der Witwe und Waise, Ausmaß des Todesfallbeitrages**
+**Bemessungsgrundlage der Ruhe- und Versorgungsbezüge, der Abfertigung der Witwe und Waise**
 (1) Für die Bemessung der Ruhe- und Versorgungsbezüge gilt als ruhegenußfähiger Monatsbezug im Sinne des § 5 des Pensionsgesetzes 1965 der jeweilige Gehalt eines Landesbeamten der Dienstklasse VII, Gehaltsstufe 1, einschließlich allfälliger Teuerungszulagen.
-(2) Der Todesfallbeitrag nach einem Gemeindearzt des Dienststandes beträgt das Dreifache des jeweiligen Gehaltes eines Landesbeamten der Dienstklasse VII, Gehaltsstufe 1, einschließlich allfälliger Teuerungszulagen.
-(3) Die Bemessungsgrundlage der Abfertigung der Witwe und der Waise gemäß § 24 Abs. 4 des Pensionsgesetzes 1965 bildet der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
+(2) Die Bemessungsgrundlage der Abfertigung der Witwe und der Waise gemäß § 24 Abs. 4 des Pensionsgesetzes 1965 bildet der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12006099","since":"1972-01-01"} -->
+<!-- {"label":"§ 27","id":"LBG40010206","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 27**
 **Ruhegenußvordienstzeiten**
 (1) Zeiten, während der der Gemeindearzt mit den Aufgaben eines Gemeinde- bzw. Kreisarztes anläßlich der Erledigung der Gemeindearztstelle bis zu deren Wiederbesetzung betraut war, sind in vollem Ausmaße als Ruhegenußvordienstzeiten anzurechnen.
 (2) Die Zeit einer selbständigen Ausübung des ärztlichen Berufes ist dem Gemeindearzt zur Hälfte als Ruhegenußvordienstzeit anzurechnen. Zeiten der Ausübung einer anderen selbständigen Erwerbstätigkeit sind von einer Anrechnung ausgeschlossen.
-(3) Im übrigen gelten die Bestimmungen der §§ 53 ff Pensionsgesetz 1965, BGBl. Nr. 340, in der für Landesbeamte jeweils geltenden Fassung.
+(3) Im übrigen gelten die Bestimmungen der §§ 53 ff Pensionsgesetz 1965.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG12001677","since":"1972-01-01"} -->
@@ -318,21 +324,21 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (3) Das Land hat der Gemeinde die bei Ausscheiden eines Gemeindearztes aus dem Dienstverhältnis zu leistenden Überweisungsbeträge (§ 311 ASVG) zu ersetzen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12006100","since":"1972-01-01"} -->
+<!-- {"label":"§ 30","id":"LBG40010207","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 30**
 **Reaktivierung**
 (1) Im Falle einer neuerlichen Anstellung als Gemeinde- bzw. Kreisarzt nach den Bestimmungen dieses Gesetzes endet das Ruhestandsverhältnis.
-(2) Scheidet ein im Sinne des Abs. 1 neuerlich angestellter Gemeindearzt aus dem Dienststand aus, so sind ihm die im Ruhestand verbrachten Zeiten auf Antrag als Ruhegenußvordienstzeiten voll anzurechnen. Im übrigen bleiben die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für Landesbeamte jeweils geltenden Fassung, unberührt.
+(2) Scheidet ein im Sinne des Abs. 1 neuerlich angestellter Gemeindearzt aus dem Dienststand aus, so sind ihm die im Ruhestand verbrachten Zeiten auf Antrag als Ruhegenußvordienstzeiten voll anzurechnen. Im übrigen bleiben die Bestimmungen des Pensionsgesetzes 1965 unberührt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40010215","since":"1980-07-01","amended_by":"LGBl. Nr. 28/1980"} -->
+<!-- {"label":"§ 31","id":"LBG12006101","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **5. Abschnitt**
 **Ahndung von Pflichtverletzungen**
 **§ 31**
 **Disziplinarverfahren**
-Auf das Disziplinarverfahren gegen Gemeindeärzte finden, soweit in diesem Gesetz nicht anderes bestimmt wird, die Bestimmungen des 9. Abschnittes des Allgemeinen Teiles des Beamten-Dienstrechtsgesetzes 1979, in der für Landesbeamte jeweils geltenden Fassung sinngemäße Anwendung.
+Auf das Disziplinarverfahren gegen Gemeindeärzte finden, soweit in diesem Gesetz nicht anderes bestimmt wird, die Bestimmungen des 9. Abschnittes des Allgemeinen Teiles des Beamten-Dienstrechtsgesetzes 1979 sinngemäße Anwendung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12001679","since":"1972-01-01"} -->
@@ -381,7 +387,7 @@ der Beschuldigte seinen Berufssitz hat,
 Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die Disziplinarkommission und die Disziplinaroberkommission je einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40010209","since":"1972-01-01"} -->
+<!-- {"label":"§ 37","id":"LBG12006102","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **6. Abschnitt**
 **Kostentragung**
@@ -389,19 +395,19 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 **Aufwandersatz des Landes**
 (1) Das Land hat den Gemeinden den Aufwand zu ersetzen, der durch die Anwendung der §§ 22, 25, 26, 27 und 30 auf die Gemeinde- bzw. Kreisärzte erwächst. Die Gemeinden und Sanitätskreise haben dem Land einen Beitrag zu leisten; dieser ist mit dem Betrage zu bemessen, der sich durch die Aufteilung der Hälfte des gesamten Pensionsaufwandes auf die einzelnen Gemeinden und Sanitätskreise nach Maßgabe ihrer Einwohnerzahl ergibt. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend.
 (2) Der Pensionsaufwand gemäß Abs. 1 vermindert sich um die im § 29 Abs. 2 angeführten Einnahmen und erhöht sich um die im § 29 Abs. 3 angeführten Ausgaben des Landes.
-(3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
+(3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40010210","since":"1972-01-01"} -->
+<!-- {"label":"§ 38","id":"LBG12006106","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 38**
 **Aufbringung der Mittel durch die Gemeinden (die Sanitätskreise)**
 (1) Neben dem nach Maßgabe des § 37 Abs. 1 zu ersetzenden Aufwand haben die Gemeinden (Sanitätskreise) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 (2) Vom Gesamtaufwand der Sanitätskreise (einschließlich des Beitrages zum Pensionsaufwand), der sich um die in den §§ 28 und 46 angeführten Einnahmen vermindert, haben die Hälfte vorweg die Gemeinden zu tragen, in welchen sich die Berufssitze der Kreisärzte befinden. Die andere Hälfte tragen alle Gemeinden der Sanitätskreise nach Maßgabe ihrer Einwohnerzahl. Der Aufwand für Kreisärzte, deren Berufssitz außerhalb des Sanitätskreises liegt, ist ausschließlich nach Maßgabe der Einwohnerzahl auf die Gemeinden aufzuteilen. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend.
-(3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
+(3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40010211","since":"1972-01-01"} -->
+<!-- {"label":"§ 39","id":"LBG12006103","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **7. Abschnitt**
 **Behörden und deren Wirkungsbereich**
@@ -420,13 +426,14 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 - 7. Versetzung in den zeitlichen oder dauernden Ruhestand,
 - 8. Stellung eines Antrages auf Einleitung eines Disziplinarverfahrens gem. § 32.
 (4) Hinsichtlich der Kreisärzte übt die dem Bürgermeister zugewiesenen Zuständigkeiten der Obmann des Sanitätsausschusses und die dem Gemeinderat zugewiesenen Zuständigkeiten der Sanitätsausschuß aus.
+(5) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40010212","since":"1972-01-01"} -->
+<!-- {"label":"§ 40","id":"LBG12006104","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 40**
 **Aufsichtsbehörde**
-In Dienstrechtsangelegenheiten der Gemeinde- und Kreisärzte ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung LGBl. Nr. 37/1965, in der Fassung des Landesgesetzes LGBl. Nr. 47/1970.
+In Dienstrechtsangelegenheiten der Gemeinde- und Kreisärzte ist die Landesregierung Aufsichtsbehörde im Sinne des VI. Hauptstückes der Bgld. Gemeindeordnung.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG12001684","since":"1972-01-01"} -->
@@ -443,12 +450,12 @@ Die in den Angelegenheiten des § 39 Abs. 3 Ziff. 2, 6 und 7 gefaßten Beschlüs
 Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angelegenheiten des eigenen Wirkungsbereiches (§ 2) geht an den Sanitätsausschuß. Der Sanitätsausschuß übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG12006105","since":"1972-01-01"} -->
+<!-- {"label":"§ 43","id":"LBG40010213","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
 
 **§ 43**
 **Vorstellung**
 (1) Wer durch den Bescheid des Sanitätsausschusses in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung bei der Aufsichtsbehörde erheben.
-(2) Die Bestimmungen der Absätze 2 bis 6 des § 77 der Bgld. Gemeindeordnung, LGBl. Nr. 37/1965, in der Fassung des Landesgesetzes LGBl. Nr. 47/1970, gelten sinngemäß.
+(2) Die Bestimmungen der Absätze 2 bis 6 des § 77 der Bgld. Gemeindeordnung gelten sinngemäß.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG12001686","since":"1972-01-01"} -->
@@ -501,3 +508,27 @@ des nach Abzug des gesetzlichen Krankenversicherungsbeitrages, des Wohnbauförde
 **Inkrafttreten des Gesetzes und Aufhebung älteren Rechtes**
 (1) Dieses Gesetz tritt am 1. Jänner 1972 in Kraft. Mit dem Inkrafttreten dieses Gesetzes wird das Gemeindesanitätsgesetz 1955, LGBl. Nr. 17, in der Fassung der Gesetze, LGBl. Nr. 16/1956, LGBl. Nr. 4/1961 und LGBl. Nr. 24/1965, aufgehoben.
 (2) (Verfassungsbestimmung) Mit dem Inkrafttreten dieses Gesetzes wird § 3 Abs. 2 des Gemeindesanitätsgesetzes 1955, LGBl. Nr. 17, aufgehoben.
+
+## § 48
+<!-- {"label":"§ 48","id":"LBG12007434","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+
+**§ 48**
+**Sprachliche Gleichbehandlung**
+Soweit in diesem Gesetz personenbezogene Ausdrücke in geschlechtsspezifischer Form verwendet werden, gelten sie auch für Personen des jeweils anderen Geschlechts. Sie können, soweit dies sprachlich möglich ist, von Frauen in weiblicher Form geführt werden.
+
+## § 49
+<!-- {"label":"§ 49","id":"LBG12007435","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+
+**§ 49**
+**Verweisungen auf andere Gesetze**
+Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Gesetze in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Burgenländische Gemeindeordnung, LGBl. Nr. 37/1965, in der
+jeweils geltenden Fassung;
+- 2. Beamten-Dienstrechtsgesetz 1979 - BDG 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung;
+- 3. Gehaltsgesetz 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung;
+- 4. Pensionsgesetz 1965, BGBl Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung;
+- 5. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung;
+- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgeetz BGBl. Nr. 895/1995;
+- 7. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991;
+- 8. Wehrgesetz 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 43/1995;
+- 9. Zivildienstgesetz 1986, BGBl. Nr. 679, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 187/1994.
