@@ -1,0 +1,103 @@
+---
+title: "Publizistikförderungsgesetz 1984"
+short: "PubFG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 369/1984"
+source_id: "10000784"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Publizistikförderungsgesetz 1984
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12010872","since":"1984-09-21"} -->
+
+§ 3. (1) Die Feststellung, ob ein Rechtsträger die im § 1 Abs. 1 aufgezählten Voraussetzungen der Förderungswürdigkeit erfüllt und somit einen Förderungsanspruch hat, sowie die Festsetzung der Höhe der Zusatzbeträge gemäß § 2 Abs. 2 obliegt der Bundesregierung. Die Feststellung der Förderungswürdigkeit setzt einen Antrag der in Betracht kommenden politischen Partei (des Rechtsträgers) voraus. Die Feststellung ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind. Die Förderung darf jeweils nur für ein Finanzjahr bewilligt werden.
+(2) Beim Bundeskanzleramt ist ein Beirat mit beratender Funktion einzurichten. Den Vorsitz führt der Bundeskanzler oder ein von ihm bestellter Vertreter. Dem Beirat gehören ferner je ein Vertreter des Bundesministeriums für Unterricht, Kunst und Sport, des Bundesministeriums für Wissenschaft und Forschung und des Bundesministeriums für Finanzen sowie je zwei Vertreter der im Nationalrat vertretenen politischen Parteien an.
+(3) Vor der Beschlußfassung der Bundesregierung über die Festsetzung des Zusatzbetrages und vor einem Widerruf der Feststellung der Förderungswürdigkeit gemäß Abs. 1 ist dem Beirat Gelegenheit zur Stellungnahme zu geben.
+(4) Dem Beirat obliegt auch die Erstellung von Richtlinien für die Beurteilung der widmungsgemäßen Verwendung der Förderungsmittel durch die Rechtsträger im Sinne der im § 1 Abs. 1 Z 2 niedergelegten Ziele. Der Beirat gibt weiters auf Antrag eines Rechtsträgers oder des Vorsitzenden Gutachten darüber ab, ob eine bestimmte Tätigkeit des Rechtsträgers den genannten Zielen entspricht. Der Beirat hat solche Gutachten mit Zweidrittelmehrheit zu beschließen.
+(5) Der Beirat wird zu seinen Sitzungen vom Bundeskanzler einberufen. Das nähere Verfahren ist in einer Geschäftsordnung zu regeln, die mit einer Mehrheit von zwei Dritteln seiner Mitglieder beschlossen wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12010873","since":"1984-09-21"} -->
+
+§ 4. (1) Der Bund darf förderungswürdige Rechtsträger nur dann fördern, wenn sich diese anläßlich der Feststellung der Förderungswürdigkeit (§ 3 Abs. 1) verpflichten, bis spätestens 31. März jeden Jahres dem Rechnungshof einen Bericht über die Verwendung der im vergangenen Jahr auf Grund dieses Bundesgesetzes erhaltenen Förderungsmittel vorzulegen. Abschriften des Berichtes an den Rechnungshof sind der Bundesregierung und dem Beirat vorzulegen.
+(2) Verfügt ein förderungswürdiger Rechtsträger neben den Zuwendungen nach diesem Bundesgesetz über Zuwendungen von dritter Seite oder über sonstige Einnahmen, so sind Leistungen auf Grund dieses Bundesgesetzes davon abhängig zu machen, daß der Rechtsträger über die Verwendung der sonstigen Mittel eine gesonderte Verrechnung führt; auf diese Mittel sind die für Stiftungen bzw. Vereine geltenden Rechtsvorschriften anzuwenden.
+(3) Der Bund hat satzungswidrig oder gesetzwidrig verwendete Förderungsmittel von dem in Betracht kommenden Rechtsträger zurückzuverlangen. Vorher ist dem Rechtsträger Gelegenheit zur Stellungnahme zu geben. Die Gewährung von Förderungsmitteln ist von der Bedingung abhängig zu machen, daß sich der in Betracht kommende Rechtsträger verpflichtet, satzungswidrig oder gesetzwidrig verwendete Förderungsmittel auf Verlangen des Bundes jederzeit, mit 2 vH über der Bankrate vom Tag der Auszahlung an verzinst, zurückzuzahlen. Das Recht, satzungswidrig oder gesetzwidrig verwendete Förderungsmittel zurückzuverlangen, verjährt in fünf Jahren. Die Verjährung beginnt mit Ablauf des Jahres, in dem eine Förderungsleistung gewährt worden ist. Auf die Unterbrechung und Hemmung der Verjährung ist § 209 BAO sinngemäß anzuwenden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12010874","since":"1984-09-21"} -->
+
+§ 5. Für Rechtsstreitigkeiten über den Anspruch auf Förderung (§ 3 Abs. 1), den Widerruf der Förderungswürdigkeit (§ 3 Abs. 1) sowie die Rückforderung von Förderungsmitteln (§ 4 Abs. 3) sind die ordentlichen Gerichte zuständig.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12010875","since":"1984-09-21"} -->
+
+**ABSCHNITT II**
+**Förderung der Publizistik, die der staatsbürgerlichen Bildung dient**
+§ 6. Dem Bund obliegt ferner nach folgenden Bestimmungen die Förderung periodischer Druckschriften im Hinblick auf die Erhaltung ihrer Vielfalt und Vielzahl.
+(BGBl. Nr. 357/1982, Art. I Z 1)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12010876","since":"1984-09-21"} -->
+
+§ 7. (1) Förderungsmittel nach diesem Bundesgesetz können Verlegern periodischer Druckschriften gewährt werden, sofern diese Druckschriften
+- 1. mindestens viermal jährlich und höchstens vierzigmal jährlich zum Verkauf erscheinen und nicht mehr als 50 vH der Auflage gratis abgeben; (BGBl. Nr. 357/1982, Art. I Z 2)
+- 2. in Österreich verlegt und hergestellt werden und an denen wenigstens ein österreichischer Herausgeber beteiligt ist;
+- 3. ausschließlich oder vorwiegend Fragen der Politik, der Kultur oder der Weltanschauung (Religion) oder der damit zusammenhängenden wissenschaftlichen Disziplinen auf hohem Niveau abhandeln und dadurch der staatsbürgerlichen Bildung dienen;
+- 4. nicht nur von lokalem Interesse sind und in mehr als einem Bundesland in einem zur Gesamtauflage angemessenen Umfang verbreitet sind; (BGBl. Nr. 357/1982, Art. I Z 3)
+- 5. für Vereins- oder Organisationsmitteilungen nicht mehr als 20 vH des redaktionellen Umfanges verwenden; (BGBl. Nr. 357/1982, Art. I Z 4)
+- 6. im Zeitpunkt der Einbringung eines Ansuchens auf Zuteilung von Förderungsmitteln mindestens seit einem Jahr regelmäßig erschienen sind und (BGBl. Nr. 357/1982, Art. I Z 4)
+- 7. die Förderung im Hinblick auf die wirtschaftliche Lage der periodischen Druckschrift erforderlich ist. (BGBl. Nr. 357/1982, Art. I Z 4)
+(2) Den Verlegern periodischer Druckschriften, die zum Zeitpunkt der Einbringung eines Ansuchens um Zuteilung von Förderungsmitteln noch nicht seit einem Jahr regelmäßig erschienen (Abs. 1 Z 6) oder erst in Gründung begriffen sind, können Förderungsmittel (§ 10 Abs. 2) gewährt werden, wenn der Verleger ein dem Abs. 1 Z 1 bis 5 entsprechendes verlegerisches und redaktionelles Konzept sowie einen Finanzierungsplan vorlegt. (BGBl. Nr. 357/1982, Art. I Z 5)
+(3) Förderungsmittel dürfen nur gewährt werden, wenn sich Eigentümer, Herausgeber und Verleger der zu fördernden periodischen Druckschrift verpflichten, diese ausschließlich zur Deckung von Aufwendungen für die geförderte periodische Druckschrift zu verwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12010877","since":"1984-09-21"} -->
+
+§ 8. (1) Ansuchen um Zuteilung von Förderungsmitteln für periodische Druckschriften sind innerhalb der ersten drei Monate eines jeden Kalenderjahres bei dem im § 9 genannten Beirat einzubringen. Einem solchen Ansuchen ist die im § 7 Abs. 2 (Anm.:
+richtig: bis 31. 12. 1997: § 7 Abs. 3, ab 1. 1. 1998: § 7 Abs. 4) genannte Verpflichtungserklärung und ein vollständiges und überprüfbares Verzeichnis aller Kosten und Erträge anzuschließen, die der Druckschrift im letzten Kalenderjahr entstanden sind.
+(2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der Bundesregierung; diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12010878","since":"1984-09-21"} -->
+
+§ 9. (1) Beim Bundeskanzleramt ist ein weiterer Beirat einzurichten.
+Ihm gehören an:
+- 1. je ein Vertreter der im Hauptausschuß des Nationalrates vertretenen politischen Parteien;
+- 2. je ein Vertreter des Österreichischen Gewerkschaftsbundes und der für die journalistischen Mitarbeiter von Zeitschriften zuständigen Gewerkschaft; (BGBl. Nr. 357/1982, Art. I Z 6)
+- 3. ein Vertreter der publizistischen Wissenschaften an den österreichischen Universitäten;
+- 4. ein Vertreter der im § 7 Abs. 1 Z 3 genannten wissenschaftlichen Disziplinen;
+- 5. ein Vertreter aus dem Bereich der Volksbildung;
+- 6. ein Vertreter der gesetzlich anerkannten Kirchen und Religionsgesellschaften;
+- 7. je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Unterricht, Kunst und Sport und des Bundesministeriums für Wissenschaft und Forschung;
+- 8. je ein Vertreter repräsentativer Vereinigungen österreichischer Zeitschriftenherausgeber, österreichischer Zeitschriftenverleger und freier Journalisten.
+(2) Die Mitglieder gemäß Abs. 1 Z 1 werden dem Bundeskanzler von den dort genannten Parteien, die Mitglieder gemäß Abs. 1 Z 2 werden dem Bundeskanzler von den dort genannten Rechtsträgern vorgeschlagen. Das Mitglied gemäß Abs. 1 Z 3 wird dem Bundeskanzler von einer gemeinsamen Konferenz aller Institute für Publizistikwissenschaften an den österreichischen Universitäten vorgeschlagen, in der alle an diesen Instituten Habilitierten sowie je ein Assistentenvertreter und ein Vertreter der Studierenden der publizistischen Wissenschaften, der von der Österreichischen Hochschülerschaft bestellt wird, stimmberechtigt sind. Der im Abs. 1 Z 4 genannte Vertreter wird von der Österreichischen Rektorenkonferenz einvernehmlich mit der Akademie der Wissenschaften vorgeschlagen. Der im Abs. 1 Z 5 genannte Vertreter wird dem Bundeskanzler von einer gemeinsamen Konferenz der mit Fragen der Volksbildung befaßten Einrichtungen Österreichs vorgeschlagen. Der im Abs. 1 Z 6 genannte Vertreter ist dem Bundeskanzler von den gesetzlich anerkannten Kirchen und Religionsgesellschaften einvernehmlich vorzuschlagen. Die Mitglieder gemäß Abs. 1 Z 8 werden dem Bundeskanzler von den dort genannten Vereinigungen vorgeschlagen. (BGBl. Nr. 357/1982, Art. I Z 7)
+(3) Alle Mitglieder des Beirates werden von der Bundesregierung für eine Funktionsperiode von drei Kalenderjahren bestellt. Sie üben ihre Funktion ehrenamtlich aus. In unmittelbarer Aufeinanderfolge darf ein Mitglied dem Beirat nur während zwei Funktionsperioden angehören. Die Mitglieder sind zur Verschwiegenheit über Tatsachen, die ihnen gemäß § 8 Abs. 1 bekannt werden, verpflichtet.
+(4) Der Beirat hat einen Vorsitzenden und einen Stellvertreter aus dem Kreis seiner Mitglieder zu wählen. Er ist beschlußfähig, wenn der Vorsitzende oder sein Stellvertreter und mindestens die Hälfte der Mitglieder anwesend sind; er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Die erstmalige Einberufung des Beirates und der Vorsitz bis zur Wahl eines Vorsitzenden obliegen dem Bundeskanzler.
+(5) Der Beirat hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von zwei Dritteln der Stimmen der Mitglieder bedarf.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12010879","since":"1984-09-21"} -->
+
+§ 10. (1) Verlegern periodischer Druckschriften, deren Förderung unter Bedachtnahme auf ein Gutachten des Beirates (§ 9) von der Bundesregierung beschlossen wird, gebühren nach Maßgabe der im jährlichen Bundsfinanzgesetz hiefür vorgesehenen Mittel - unbeschadet der Abs. 4 und 5 - Förderungsbeträge. Die Förderung wird jeweils nur für ein Finanzjahr bewilligt. (BGBl. Nr. 357/1982, Art. I Z 8)
+(2) Die Förderung beträgt mindestens 4 vT, höchstens jedoch 4 vH der im Bundesfinanzgesetz hiefür vorgesehenen Mittel. Sie ist im Einzelfall unter Bedachtnahme auf ein Gutachten des Beirates unter Berücksichtigung des Umfanges, der Auflage, der Ausstattung und der wirtschaftlichen Lage einer periodischen Druckschrift festzusetzen, wobei auf die Erhaltung der Vielfalt und Vielzahl zu achten ist. (BGBl. Nr. 357/1982, Art. I Z 9)
+(3) (Entfällt; BGBl. Nr. 357/1982, Art. I Z 10)
+(4) Sollte der Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen an die als förderungswürdig festgestellten Verleger die Höhe der vorgesehenen Mittel überschreiten, so sind die gemäß Abs. 2 zu gewährenden Förderungsbeträge anteilsmäßig zu kürzen. (BGBl. Nr. 357/1982, Art. I Z 11)
+(5) Sollten die zur Förderung periodischer Druckschriften vorgesehenen Mittel den Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen übersteigen, so können die Förderungsbeträge entsprechend erhöht werden. (BGBl. Nr. 357/1982, Art. I Z 12)
+(6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12010880","since":"1984-09-21"} -->
+
+§ 11. Die Bundesregierung hat dem Nationalrat alljährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12010881","since":"1984-09-21"} -->
+
+**ABSCHNITT III**
+§ 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
+(2) Mit der Vollziehung dieses Bundesgesetzes und mit der Vertretung des Bundes als Träger von Privatrechten ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
