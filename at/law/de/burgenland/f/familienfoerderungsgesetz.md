@@ -13,7 +13,7 @@ language_status: "official"
 # Bgld. Familienförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004218","since":"1992-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40002749","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Verantwortung von Familie und Gesellschaft füreinander soll gestärkt werden. Jene Bevölkerungsgruppen im Burgenland, die Sorgepflichten für unversorgte Kinder zu tragen haben, sollen bei der Pflege und Erziehung ihrer Kinder unterstützt und gefördert werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12004219","since":"1992-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40002750","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 2**
 **Gegenstand**
@@ -52,7 +52,7 @@ Im Sinne dieses Gesetzes gelten:
 Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses Gesetzes sind von den durch landesrechtliche Vorschriften vorgesehenen Gebühren und Verwaltungsabgaben befreit (Gebühren- und Abgabenbefreiung).
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12004222","since":"1992-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40002751","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 5**
 **Förderungsgrundsätze**
@@ -61,7 +61,7 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (3) Über die Förderung nach diesem Gesetz kann weder durch Abtretung, Anweisung oder Verpfändung, noch auf irgendeine andere Weise unter Lebenden verfügt werden. Die Förderung darf von Dritten nicht gepfändet und nicht in das pfändbare Einkommen eingerechnet werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12004223","since":"1992-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40002752","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 6**
 **Förderungswerber**
@@ -71,7 +71,7 @@ Förderungen nach diesem Gesetz können gewährt werden:
 sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz, BGBl. Nr. 367/1991, haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12004563","since":"1994-01-01","amended_by":"LGBl. Nr. 16/1993"} -->
+<!-- {"label":"§ 7","id":"LBG40002753","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen über die Förderung**
@@ -86,7 +86,7 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40002037","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 8","id":"LBG40002755","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 8**
 **Familienzuschuß**
@@ -100,7 +100,7 @@ Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nac
 (7) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge nach Abs. 4 und Abs. 5 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12004564","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
+<!-- {"label":"§ 9","id":"LBG40002757","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 9**
 **Anrechenbares Familieneinkommen**
@@ -121,7 +121,7 @@ Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten de
 | für Alleinerzieher/Innen | 1,2. |
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12004224","since":"1992-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40002758","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 11**
 **Anträge**
@@ -200,8 +200,17 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (1) Dieses Gesetz tritt mit 1. Jänner 1992 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40002760","since":"2002-06-18"} -->
+
+**Artikel II**
+(1) Art. I Z 7 tritt hinsichtlich des § 8b mit 1. Jänner 2002 in Kraft.
+(2) Art. I Z 7 tritt hinsichtlich des § 8a mit 1. September 2002 in Kraft.
+(3) Im Übrigen tritt dieses Gesetz mit dem auf seine Verlautbarung folgenden Tag in Kraft.
+(4) Förderungswerber, die vor dem Inkrafttretenstermin gemäß Abs. 3 einen Familienzuschuss im Sinne des § 8 in der Fassung vor diesem Zeitpunkt bezogen haben, erhalten diesen für den festgelegten Zeitraum weiter.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40002038","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"Anl. 1","id":"LBG40002759","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **Anlage zu § 8**
 **Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
