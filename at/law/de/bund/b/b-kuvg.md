@@ -142,6 +142,13 @@ der Beitragsgrundlage.
 **Verwendung der Mittel**
 § 27. Die Mittel der Kranken- und Unfallversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsanstalt auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12095498","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Unterstützungsfonds**
+§ 28. (1) Die Versicherungsanstalt kann einen Unterstützungsfonds anlegen.
+(2) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien verwendet werden.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12095499","since":"1975-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -434,6 +441,14 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 
 **Erweiterte Heilbehandlung**
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
+
+## § 70b
+<!-- {"label":"§ 70b","id":"NOR12095550","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Maßnahmen der erweiterten Rehabilitation**
+§ 70b. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Zieles der Rehabilitation gemäß § 87 Abs. 2 und nach Maßgabe des § 70 in der Krankenversicherung Versicherten, die an einer körperlichen, geistigen oder psychischen Behinderung leiden, ausgenommen die im § 1 Abs. 1 Z 7, 12 und 14 lit. b bezeichneten Personen, nach Maßgabe der §§ 87 Abs. 2 und 99a bis 99d berufliche und soziale Maßnahmen gewähren.
+(2) Die Maßnahmen gemäß Abs. 1 umfassen auch die Übernahme der Reise- und Transportkosten gemäß § 83 Abs. 5.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 23/1994)
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12095551","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -900,6 +915,250 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 **Verfahren**
 § 129. Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gelten die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung öffentlich Bediensteter – ausgenommen eine Leistung nach § 88 Z. 1 lit. b – jedenfalls ein Bescheid zu erlassen ist.
 
+## § 130
+<!-- {"label":"§ 130","id":"NOR12095617","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**VIERTER TEIL**
+**Aufbau der Verwaltung**
+**ABSCHNITT I**
+**Verwaltung der Versicherungsanstalt öffentlich Bediensteter**
+**Verwaltungskörper**
+§ 130. Die Verwaltung der Versicherungsanstalt öffentlich Bediensteter obliegt den Verwaltungskörpern. Die Verwaltungskörper sind:
+- 1. der Vorstand,
+- 2. die Generalversammlung,
+- 3. die Kontrollversammlung und
+- 4. die Landesstellenausschüsse am Sitz der Landesstellen.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12095618","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Hauptstelle und Landesstellen**
+§ 131. (1) Die Verwaltungskörper haben sich zur Durchführung ihrer Aufgaben der Hauptstelle und der Landesstellen zu bedienen.
+(2) Die Hauptstelle ist am Sitz der Versicherungsanstalt zu errichten.
+(3) Landesstellen sind für die Länder Wien, Niederösterreich und Burgenland mit dem Sitz in Wien, für das Land Steiermark mit dem Sitz in Graz, für das Land Oberösterreich mit dem Sitz in Linz, für das Land Kärnten mit dem Sitz in Klagenfurt, für das Land Tirol mit dem Sitz in Innsbruck, für das Land Salzburg mit dem Sitz in Salzburg und für das Land Vorarlberg mit dem Sitz in Bregenz zu errichten.
+(4) Auftraggeber im Sinne des § 3 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12095621","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Ablehnung des Amtes und Recht zur Amtsausübung**
+§ 134. (1) Das Amt eines Versicherungsvertreters (Stellvertreters) darf nur aus wichtigen Gründen abgelehnt werden. Nach mindestens zweijähriger Amtsführung kann eine Wiederentsendung für die nächste Amtsdauer abgelehnt werden.
+(2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Entsendung (§ 133) die Versicherungsanstalt nachweislich in Kenntnis zu setzen und ist unbeschadet des § 137 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung bei der Versicherungsanstalt zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er entsandt ist, berechtigt.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12095622","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Enthebung von Versicherungsvertretern (Stellvertretern)**
+§ 135. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
+- 1. wenn Tatsachen bekannt werden, die seine Entsendung ausschließen würden;
+- 2. wenn der Versicherungsvertreter (Stellvertreter) seine Pflichten verletzt;
+- 3. wenn er seit mehr als drei Monaten nicht mehr der Gruppe der Dienstnehmer angehört, für die er entsendet wurde oder wenn er sich seit dieser Zeit im Ruhestand befindet;
+- 4. wenn der Versicherungsvertreter (Stellvertreter) seine Enthebung unter Berufung auf einen in seinen persönlichen Verhältnissen liegenden Grund beantragt;
+- 5. wenn einer der im § 132 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
+Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder 5 ist, sofern nicht der Bundesminister für Arbeit und Soziales zur Entsendung berechtigt war, die zur Entsendung berufene Stelle anzuhören.
+(2) Die Enthebung des Obmannes, der Vorsitzenden der Kontrollversammlung und der Landesstellenausschüsse sowie deren Stellvertreter steht der Aufsichtsbehörde, die der sonstigen Mitglieder (Stellvertreter) der Kontrollversammlung dem Vorsitzenden dieser Versammlung, die der sonstigen Versicherungsvertreter (Stellvertreter) dem Obmann zu.
+(3) Die Aufsichtsbehörde kann Versicherungsvertreter (Stellvertreter) auf begründeten Antrag der zur Entsendung berufenen Stelle ihres Amtes entheben.
+(4) Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) nach Abs. 1 Z 1 bis 3, Abs. 2 und 3 ist diesem Gelegenheit zur Äußerung zu geben und gleichzeitig die entsendeberechtigte Stelle (§ 133) zu verständigen. Dem vom Obmann oder vom Vorsitzenden der Kontrollversammlung Enthobenen steht das Recht der Beschwerde zu. Sie ist binnen zwei Wochen nach Zustellung des Beschlusses über die Enthebung bei der Aufsichtsbehörde einzubringen. Diese entscheidet endgültig.
+(5) Ist das Mitglied eines Verwaltungskörpers gleichzeitig auch Mitglied eines anderen Verwaltungskörpers bei der Versicherungsanstalt (§ 139 Abs. 2), so erstreckt sich die Enthebung auch auf das Amt in anderen Verwaltungskörpern.
+(6) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
+(7) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12095624","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Amtsdauer**
+§ 137. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungkörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12095625","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Zusammensetzung der Verwaltungskörper**
+§ 138. (1) Die Generalversammlung, der Vorstand und die Landesstellenausschüsse bestehen zu drei Vierteln aus Vertretern der Dienstnehmer und zu einem Viertel aus Vertretern der Dienstgeber.
+(2) Die Kontrollversammlung besteht zu einem Viertel aus Vertretern der Dienstnehmer und zu drei Vierteln aus Vertretern der Dienstgeber.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12095626","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Generalversammlung**
+§ 139. (1) Die Zahl der Versicherungsvertreter in der Generalversammlung beträgt 60.
+(2) Die Mitglieder des Vorstandes und der Landesstellenausschüsse gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Versicherungsvertreter in der Generalversammlung in der Gruppe anzurechnen, der sie im Vorstand und in den Landesstellenausschüssen angehören.
+
+## § 139a
+<!-- {"label":"§ 139a","id":"NOR12095627","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Vorstand**
+§ 139a. Die Zahl der Versicherungsvertreter im Vorstand beträgt 16.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12095628","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Kontrollversammlung**
+§ 140. Die Zahl der Versicherungsvertreter in der Kontrollversammlung beträgt 12.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12095629","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Landesstellenausschüsse**
+§ 141. Die Zahl der Versicherungsvertreter beträgt
+- 1. im Landesstellenausschuß für Wien, Niederösterreich und Burgenland 8,
+- 2. in den übrigen Landesstellenausschüssen je 4.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12095630","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Vorsitz in den Verwaltungskörpern**
+§ 142. (1) Den Vorsitz im Vorstand und in der Generalversammlung hat der vom Vorstand auf dessen Amtsdauer gewählte Obmann zu führen. Der Obmann ist aus der Mitte des Vorstandes zu wählen. Er muß der Gruppe der Dienstnehmer angehören. Für die Wahl ist die einfache Mehrheit sowohl aller Versicherungsvertreter im Vorstand als auch der Gruppe der Dienstnehmer erforderlich; bei Stimmengleichheit in der Gruppe der Dienstnehmer entscheidet die einfache Mehrheit aller Versicherungsvertreter im Vorstand.
+(2) Im Anschluß an die Wahl des Obmannes sind für diesen aus der Mitte des Vorstandes drei Stellvertreter zu wählen, und zwar in getrennten Wahlgängen der Versicherungsvertreter aus der Gruppe der Dienstnehmer und der Versicherungsvertreter aus der Gruppe der Dienstgeber. Hiebei ist der erste Obmann-Stellvertreter der Gruppe der Dienstgeber zu entnehmen und der zweite und dritte Obmann-Stellvertreter der Gruppe der Dienstnehmer.
+(3) Den Vorsitzenden der Kontrollversammlung hat die Versammlung aus ihrer Mitte zu wählen. Im Anschluß daran ist ein Stellvertreter des Vorsitzenden zu wählen. Er ist jener Gruppe zu entnehmen, welcher der Vorsitzende nicht angehört.
+(4) Den Vorsitzenden des Landesstellenausschusses hat dieser aus seiner Mitte zu wählen. Im Anschluß daran ist ein Stellvertreter des Vorsitzenden zu wählen. Abs. 3 letzter Satz ist anzuwenden.
+(5) Der gewählte Obmann und die sonstigen Vorsitzenden von Verwaltungskörpern sowie ihre Stellvertreter sind, wenn sie die Annahme der Wahl dem zur Wahl berufenen Verwaltungskörper ausdrücklich erklärt haben, sofort oder ab einem anläßlich der Wahl vom Verwaltungskörper festgelegten Zeitpunkt zur Ausübung ihrer Funktion berechtigt.
+(6) Scheidet ein Vorsitzender (Stellvertreter) eines Verwaltungskörpers infolge einer Enthebung von seinem Amt als Versicherungsvertreter (§ 135) aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers und es ist neuerlich eine entsprechende Wahl durchzuführen.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12095631","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Angelobung der Versicherungsvertreter**
+§ 143. Der Obmann der Versicherungsanstalt und die sonstigen Vorsitzenden der Verwaltungskörper sowie ihre Stellvertreter sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter vom Obmann bzw. vom vorläufigen Verwalter anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 136 hinzuweisen.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12095632","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT II**
+**Aufgaben der Verwaltungskörper**
+**Aufgaben der Generalversammlung**
+§ 144. (1) Die Generalversammlung der Versicherungsanstalt hat jährlich mindestens einmal zusammenzutreten. Sie ist vom Vorstand einzuberufen. Ihr ist vorbehalten:
+- 1. die Beschlußfassung über den Jahresvoranschlag (Haushaltsplan);
+- 2. die Beschlußfassung über den aus dem Rechnungsabschluß und den Statistischen Nachweisungen bestehenden Jahresbericht des Vorstandes und über dessen Entlastung;
+- 3. die Beschlußfassung über allfällige Zuweisungen an den Unterstützungsfonds;
+- 4. die Beschlußfassung über die Satzung und deren Änderung;
+- 5. die Entscheidung über die Verfolgung von Ansprüchen, die die Versicherungsanstalt gegen Mitglieder der Verwaltungskörper aus deren Amtsführung erwachsen, und die Bestellung der zur Verfolgung dieser Ansprüche Beauftragten;
+- 6. die Beschlußfassung über die Zahl der Mitglieder des Beirates und deren Bestellung.
+(2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12095633","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Aufgaben des Vorstandes und Vertretung der Versicherungsanstalt**
+§ 145. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch das Gesetz der Generalversammlung oder einem Landesstellenausschuß zugewiesen ist, sowie die Vertretung der Versicherungsanstalt. Er kann unbeschadet seiner eigenen Verantwortlichkeit Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen sowie einem Landesstellenausschuß einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann bzw. dem Vorsitzenden eines Landesstellenausschusses und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Versicherungsanstalt übertragen.
+(2) In jenen Fällen, in denen der Vorstand die Vertretung der Versicherungsanstalt übertragen hat, genügt zum Nachweis der Vertretungsbefugnis eine Bescheinigung der Aufsichtsbehörde.
+(3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12095635","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Aufgaben der Kontrollversammlung**
+§ 147. (1) Die Kontrollversammlung ist berufen, die gesamte Gebarung der Versicherungsanstalt ständig zu überwachen, zu diesem Zweck insbesondere die Buch- und Kassenführung und den Rechnungsabschluß zu überprüfen, über ihre Wahrnehmungen Bericht zu erstatten und die entsprechenden Anträge zu stellen. Insbesondere hat sie den Antrag auf Genehmigung des Rechnungsabschlusses und Entlastung des Vorstandes in der Generalversammlung zu stellen.
+(2) Der Vorstand und der leitende Angestellte der Versicherungsanstalt sind verpflichtet, der Kontrollversammlung alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die sie zur Ausübung ihrer Tätigkeit benötigt. Der Kontrollversammlung ist vor der Beschlußfassung über den Jahresvoranschlag Gelegenheit zur Stellungnahme zu geben.
+(3) Die Kontrollversammlung ist berechtigt, an den Sitzungen der Generalversammlung und des Vorstandes durch je drei Vertreter mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung der Generalversammlung oder des Vorstandes ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist sie auch mit den den Mitgliedern der Generalversammlung und des Vorstandes etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
+(4) Auf Begehren des Vorstandes hat die Kontrollversammlung ihre Anträge samt deren Begründung dem Vorstand auch schriftlich ausgefertigt zu übergeben. Die Kontrollversammlung ist berechtigt, ihre Ausführungen binnen drei Tagen nach der durch den Vorstand erfolgten Beschlußfassung zu ergänzen. Handelt es sich um Beschlüsse des Vorstandes, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat er dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen der Kontrollversammlung beizuschließen.
+(5) Die Kontrollversammlung kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Generalversammlung beschließen. Der Obmann ist verpflichtet, einen solchen Beschluß der Kontrollversammlung ohne Verzug zu vollziehen.
+(6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Falle auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens der Versicherungsanstalt einzuleiten.
+
+## § 147a
+<!-- {"label":"§ 147a","id":"NOR12095636","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Zustimmung der Kontrollversammlung**
+§ 147a. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
+- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
+- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung, der Krankenbehandlung, der Zahnbehandlung, der Anstaltspflege, der Jugendlichen- und Vorsorge(Gesunden)untersuchungen, der Unfallheilbehandlung, der erweiterten Heilbehandlung, der Rehabilitation, der Krankheitsverhütung oder der Gesundheitsvorsorge dienen sollen, in eigenen oder fremden Gebäuden, sowie für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
+- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3;
+- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
+- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
+- 6. der Abschluß von Verträgen mit den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung der Versicherungsanstalt herbeiführen;
+- 7. die Erlassung von Richtlinien gemäß § 28 Abs. 2 über die Verwendung der Mittel des Unterstützungsfonds.
+(2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
+(3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12095637","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Sitzungen**
+§ 148. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der leitende Angestellte und seine Stellvertreter sind berechtigt, an den Sitzungen der Verwaltungskörper und ihrer Ausschüsse mit beratender Stimme teilzunehmen. Der Obmann kann die Teilnahme von Bediensteten der Versicherungsanstalt verfügen.
+(2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit eines Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter beschlußfähig. Der Vorsitzende zählt hiebei auf die erforderliche Mindestzahl von anwesenden Versicherungsvertretern.
+(3) In den Sitzungen der Verwaltungskörper hat auch der Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine Stimme den Ausschlag, sofern dieses Bundesgesetz nichts anderes bestimmt.
+(4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung der Versicherungsanstalt, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12095638","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper der Versicherungsanstalt**
+§ 149. (1) An den Sitzungen der Generalversammlung, des Vorstandes und der Landesstellenausschüsse und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 145 Abs. 1) ist die Betriebsvertretung der Versicherungsanstalt mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
+(2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann der Versicherungsanstalt die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
+
+## § 149a
+<!-- {"label":"§ 149a","id":"NOR12095639","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT IIa**
+**Beirat**
+**Aufgaben des Beirates**
+§ 149a. (1) Die Versicherungsanstalt hat zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 149b) an ihrem Sitz einen Beirat zu errichten.
+(2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
+(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben der Versicherungsanstalt in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
+
+## § 149b
+<!-- {"label":"§ 149b","id":"NOR12095640","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Mitglieder des Beirates**
+§ 149b. (1) Der bei der Versicherungsanstalt errichtete Beirat besteht aus Vertretern von
+- 1. Beziehern eines Ruhe(Versorgungs)genusses bzw. einer Pension oder einer Rente, sofern sie auf Dauer aus dem Erwerbsleben ausgeschieden sind,
+- 2. nach diesem Bundesgesetz pflichtversicherten Dienstnehmern,
+- 3. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für einen Ruhegenuß bzw. eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
+(2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohn- oder Beschäftigungs(Dienst)ort im Bundesgebiet haben und zu diesem Zeitpunkt der Versicherungsanstalt als Leistungsberechtigte oder als pflichtversicherte Dienstnehmer angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 149d Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
+(3) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sind von der Bestellung als Beiratsmitglied ausgeschlossen.
+(4) § 132 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
+- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 149a Abs. 2,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung und des Vorstandes (§ 158)
+gebühren.
+
+## § 149c
+<!-- {"label":"§ 149c","id":"NOR12095641","since":"1994-01-12"} -->
+
+**Pflichten der Beiratsmitglieder**
+§ 149c. (1) Den Mitgliedern des Beirates obliegt es,
+- 1. zum Zwecke der Information und Vertretung im kranken- und unfallversicherungsrechtlichen Bereich Verbindung zu möglichst vielen Mitgliedern jenes Personenkreises aufzunehmen, als dessen Vertreter sie bestellt worden sind, und
+- 2. an den Sitzungen des Beirates teilzunehmen und dabei unter Bedachtnahme auf die Aufgaben der Versicherungsanstalt die kranken- und unfallversicherungsrechtlichen Interessen des von ihnen zu vertretenden Personenkreises durch die Anregung von und die Teilnahme an darauf abzielenden Erörterungen sowie die Einbringung entsprechender Anträge an den Beirat wahrzunehmen.
+(2) § 136 erster und zweiter Satz ist anzuwenden.
+
+## § 149d
+<!-- {"label":"§ 149d","id":"NOR12095642","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Bestellung der Beiratsmitglieder**
+§ 149d. (1) Die Mitglieder des bei der Versicherungsanstalt errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung der Versicherungsanstalt für die Amtsdauer der Verwaltungskörper (§ 137) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
+(2) Das Vorschlagsrecht steht Vereinen zu, die sich bei der Versicherungsanstalt angemeldet haben und der Generalversammlung glaubhaft machen, daß sie durch die Zahl ihrer Mitglieder und durch die Qualität ihrer Vereinstätigkeit die Interessen des von ihnen vertretenen Personenkreises wirksam vertreten können. Sofern sie diese Voraussetzungen erfüllen, stehen Vorschlagsrechte insbesondere folgenden Vereinen zu:
+- 1. Hinsichtlich der Vertreter von Pensions(Renten)beziehern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen von Pensions(Renten)beziehern gehört,
+- 2. hinsichtlich der Vertreter von bei der Versicherungsanstalt pflichtversicherten Dienstnehmern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstnehmer gehört,
+- 3. hinsichtlich der Vertreter der im § 149b Abs. 1 Z 3 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
+(3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 bei der Versicherungsanstalt einzubringen.
+
+## § 149e
+<!-- {"label":"§ 149e","id":"NOR12095643","since":"1994-01-12"} -->
+
+**Enthebung von Beiratsmitgliedern (Stellvertretern)**
+§ 149e. (1) Ein Mitglied des Beirates (Stellvertreter) ist von seinem Amt zu entheben:
+- 1. wenn die im § 149b Abs. 2 genannten Bedingungen nicht mehr zutreffen;
+- 2. wenn einer der im § 149b Abs. 3 bezeichneten Ausschließungsgründe nach der Bestellung eingetreten ist.
+Überdies findet § 135 Abs. 1 Z 1 bis 4 Anwendung.
+(2) Die Enthebung des Vorsitzenden des Beirates steht der Generalversammlung, die Enthebung der sonstigen Mitglieder (Stellvertreter) des Beirates dem Vorstand zu.
+
+## § 149f
+<!-- {"label":"§ 149f","id":"NOR12095644","since":"1994-01-12"} -->
+
+**Zusammensetzung des Beirates**
+§ 149f. (1) Die Generalversammlung hat unter Berücksichtigung des sachlichen und örtlichen Wirkungskreises der Versicherungsanstalt die Zahl der Mitglieder des Beirates festzusetzen; sie muß durch sechs teilbar sein und darf 18 nicht übersteigen.
+(2) Die Mitglieder des Beirates setzen sich zusammen zu
+- 1. zwei Sechsteln aus Vertretern der im § 149b Abs. 1 Z 1 bezeichneten Gruppe,
+- 2. drei Sechsteln aus Vertretern der im § 149b Abs. 1 Z 2 bezeichneten Gruppe,
+- 3. einem Sechstel aus Vertretern der im § 149b Abs. 1 Z 3 bezeichneten Gruppe.
+
+## § 149g
+<!-- {"label":"§ 149g","id":"NOR12095645","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Vorsitz im Beirat, Sitzungen**
+§ 149g. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 149b Abs. 1 Z 1 und 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
+(2) Die erstmalige Sitzung des Beirates ist vom Obmann einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
+(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens zwei Drittel seiner Mitglieder beschlußfähig.
+
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12095646","since":"1967-07-01"} -->
 
@@ -909,11 +1168,49 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
 
+## § 152
+<!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Vermögensanlage**
+§ 152. (1) Die zur Anlage verfügbaren Mittel der Versicherungsanstalt sind zinsbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
+- 1. in mündelsicheren inländischen Wertpapieren;
+- 2. in Darlehen, die nach den Bestimmungen des § 230c ABGB zur Anlegung von Mündelgeld geeignet sind;
+- 3. in inländischen Liegenschaften, wenn deren Erwerb nach den Bestimmungen des § 230d ABGB zur Anlegung von Mündelgeld geeignet ist;
+- 4. in Einlagen bei Kreditunternehmen, die nach Art und Umfang ihres Geschäftsbetriebes, dem Verhältnis ihrer Eigenmittel zu den Gesamtverbindlichkeiten oder zufolge einer bestehenden besonderen Haftung ausreichende Sicherheit bieten.
+(2) Die Versicherungsanstalt hat die zur Anlage nach Abs. 1 bestimmten Mittel auf die einzelnen Länder entsprechend verteilt anzulegen.
+(3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12095649","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Genehmigung der Veränderungen von Vermögensbeständen**
+§ 153. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes der österreichischen Sozialversicherungsträger gemäß § 31 Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
+
 ## § 153a
 <!-- {"label":"§ 153a","id":"NOR12095650","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
 § 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12095651","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT IV**
+**Aufsicht des Bundes**
+**Aufsichtsbehörde**
+§ 154. (1) Die Versicherungsanstalt öffentlich Bediensteter samt ihren Anstalten und Einrichtungen unterliegt der Aufsicht des Bundes. Die Aufsicht ist vom Bundesminister für soziale Verwaltung auszuüben.
+(2) Der Bundesminister für Arbeit und Soziales kann bestimmte Bedienstete des Bundesministeriums für Arbeit und Soziales oder des nach dem Sitz des jeweiligen Landesstellenausschusses in Betracht kommenden Amtes der Landesregierung mit der Aufsicht über die Versicherungsanstalt betrauen. Der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der Versicherungsanstalt einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertreter) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 132 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung der Versicherungsanstalt entspricht. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
+(3) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung des Bundesministers für Arbeit und Soziales als Aufsichtsbehörde, bei einem Einspruch des Vertreters des Bundesministers für Finanzen die Entscheidung des Bundesministers für Arbeit und Soziales, die dieser im Einvernehmen mit dem Bundesminister für Finanzen zu treffen hat, einzuholen.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12095652","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**Aufgaben der Aufsicht**
+§ 155. (1) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde hat die Gebarung der Versicherungsanstalt zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Er kann seine Aufsicht auf Fragen der Zweckmäßigkeit erstrecken; er soll sich in diesem Falle auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsanstalt nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
+(2) Dem Bundesminister für soziale Verwaltung als Aufsichtsbehörde und dem Bundesminister für Finanzen sind auf Verlangen alle Bücher, Rechnungen, Belege, Urkunden, Wertpapiere, Schriften und sonstige Bestände vorzulegen und alle zur Ausübung des Aufsichtsrechtes erforderlichen Mitteilungen zu machen; alle Verlautbarungen sind den Bundesministern für soziale Verwaltung und für Finanzen unverzüglich zur Kenntnis zu bringen. Der Bundesminister für soziale Verwaltung kann die Satzung und Krankenordnung jederzeit überprüfen und Änderungen solcher Bestimmungen verlangen, die mit dem Gesetz in Widerspruch stehen oder dem Zwecke der Versicherung zuwiderlaufen. Wird diesem Verlangen nicht binnen drei Monaten entsprochen, so kann er die erforderlichen Verfügungen von Amts wegen treffen.
+(3) Der Bundesminister für soziale Verwaltung als Aufsichtsbehörde kann verlangen, daß die Verwaltungskörper mit einer bestimmten Tagesordnung zu Sitzungen einberufen werden. Wird dem nicht entsprochen, so kann er die Sitzungen selbst anberaumen und die Verhandlungen leiten. Er kann zu allen Sitzungen Vertreter entsenden, denen beratende Stimme zukommt. Der Bundesminister für soziale Verwaltung, der mit der Aufsicht betraute Bedienstete der Aufsichtsbehörde und der Vertreter des Bundesministers für Finanzen sind von jeder Sitzung der Verwaltungskörper ebenso in Kenntnis zu setzen wie die Mitglieder dieser Verwaltungskörper; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
+(4) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde ist berechtigt, die Versicherungsanstalt amtlichen Untersuchungen zu unterziehen, wobei er sich dabei der Mitwirkung des Hauptverbandes der österreichischen Sozialversicherungsträger sowie geeigneter Sachverständiger bedienen kann. Der Bundesminister für Finanzen ist berechtigt, an der amtlichen Untersuchung der Versicherungsanstalt durch seine Vertreter mitzuwirken. Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde hat eine solche amtliche Untersuchung anzuordnen, wenn der Bundesminister für Finanzen dies zur Wahrung der finanziellen Interessen des Bundes verlangt.
+(5) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde hat unbeschadet der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden.
 
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12095653","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -928,6 +1225,20 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 
 **Kosten der Aufsicht**
 § 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12095655","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT V**
+**Satzung, Krankenordnung und Geschäftsordnungen**
+§ 158. Hinsichtlich der Satzung, Krankenordnung und Geschäftsordnungen der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes VII des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12095656","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT VI**
+**Bedienstete**
+§ 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß § 460 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes auch auf den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt anzuwenden ist.
 
 ## § 159c
 <!-- {"label":"§ 159c","id":"NOR12095659","since":"1986-01-01"} -->
@@ -947,6 +1258,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
+## § 159e
+<!-- {"label":"§ 159e","id":"NOR12095661","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+**ABSCHNITT X**
+**Sprachliche Gleichbehandlung**
+§ 159e. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12095663","since":"1967-07-01"} -->
@@ -1083,6 +1401,21 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 § 175. (1) § 22 Abs. 3 tritt rückwirkend mit 1. Jänner 1992 in Kraft.
 (2) Die §§ 63 Abs. 1 Z 1 und 71 Abs. 2 treten mit 1. Juli 1993 in Kraft.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12095679","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+
+§ 176. (1) Es treten in Kraft:
+- 1. die §§ 28 Abs. 2, 70b Abs. 3, die Abschnitte I und II des Vierten Teiles (§§ 130 bis 139, 139a, 140 bis 147, 147a bis 149), der Abschnitt IIa des Vierten Teiles (§§ 149a bis 149g), die §§ 151 Abs. 5, 152 Abs. 1 und 3, 153, 154 Abs. 2 und 3, 155 Abs. 1, 4 und 5, 158, 159, der Abschnitt X des Vierten Teiles (§ 159e) und § 176 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. Nr. 23/1994;
+- 2. rückwirkend mit 1. Juli 1993 die §§ 19 Abs. 1 Z 4 und Abs. 5, 64 Abs. 3 und 65 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 23/1994.
+(2) Die Amtsdauer der am 31. Dezember 1993 bestehenden Verwaltungskörper verlängert sich bis zum Zusammentreten der Verwaltungskörper nach den am 1. Jänner 1994 geltenden Vorschriften; die alten Verwaltungskörper haben die Geschäfte nach den am 31. Dezember 1993 geltenden Bestimmungen zu führen. Die Entsendung der Versicherungsvertreter in die neuen Verwaltungskörper hat bis 31. März 1994 zu erfolgen.
+(3) Obmann, Obmann-Stellvertreter sowie Vorsitzende und Vorsitzenden-Stellvertreter des Überwachungsausschusses und der Landesvorstände, die nach dem 31. Dezember 1993 weiterhin eine solche Funktion ausüben, haben weiterhin Anspruch auf Anwartschaften (Pension) nach den Bestimmungen des § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung.
+(4) Den in Abs. 3 genannten Personen, deren Anwartschaften zum 31. Dezember 1993 nach den Bestimmungen des § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der zu diesem Zeitpunkt in Geltung gestandenen Fassung erfüllt sind, bleibt der Anspruch auf Anwartschaften (Pension) nach diesen Bestimmungen gewahrt.
+(5) Die Stellvertreter der Vorsitzenden der Landesvorstände, soweit sie nicht unter Abs. 3 oder 4 fallen, haben weiterhin Anspruch auf Anwartschaften (Pension) nach den Bestimmungen des § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung, wenn sie
+- 1. nach dem 31. Dezember 1993 weiterhin Versicherungsvertreter sind und
+- 2. vor dem Beginn der neuen Amtsdauer mindestens während einer vollen Amtsdauer die Funktion eines Stellvertreters des Vorsitzenden eines Landesvorstandes ausgeübt haben.
+Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung festgesetzte Mindestausmaß nicht übersteigen.
+(6) Die Bestimmungen des § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung und die darauf beruhenden Rechtsvorschriften sind, soweit sie sich auf Entschädigungsleistungen an ausgeschiedene Funktionäre und deren Hinterbliebene beziehen, auf die im Abs. 3 angeführten, aber aus ihrer Funktion bis spätestens zum Ende der Amtsdauer der alten Verwaltungskörper ausgeschiedenen Personen sowie deren Hinterbliebene weiterhin anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
