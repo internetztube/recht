@@ -715,16 +715,6 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 **G. Zustellungen.**
 §98. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr.200/1982, vorzunehmen.
 
-## § 99
-<!-- {"label":"§ 99","id":"NOR12043872","since":"1983-03-01"} -->
-
-§99. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
-
-## § 100
-<!-- {"label":"§ 100","id":"NOR12043873","since":"1983-03-01"} -->
-
-§100. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
-
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12043874","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
 
@@ -751,20 +741,10 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 
 § 104. Abgabenbehörden erster Instanz gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
 
-## § 105
-<!-- {"label":"§ 105","id":"NOR12043878","since":"1983-03-01"} -->
-
-§105. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
-
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12043879","since":"1983-03-01"} -->
 
 §106. Zustellungen im Ausland, die nicht gemäß §11 Zustellgesetz bewirkt werden können, sind mittels eingeschriebenen Briefes gegen Rückschein zu bewirken. Ist in dem betreffenden Staat ein Rückschein bei eingeschriebenen Briefen nicht zulässig, so gilt die Zustellung als vollzogen, sobald nach dem Tag der Aufgabe zur Post die doppelte Zeit des regelmäßigen Postenlaufes verstrichen ist.
-
-## § 107
-<!-- {"label":"§ 107","id":"NOR12043880","since":"1983-03-01"} -->
-
-§107. (Anm.: Aufgehoben durch Art.V Z3 BG, BGBl. Nr.201/1982).
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12043881","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->

@@ -490,23 +490,11 @@ Zweiter Titel.
 **§. 89.**
 Die Bestimmung der Zustellungsart obliegt dem Gerichte, dessen Urtheile, Beschlüsse oder Ladungen zugestellt werden sollen oder bei welchem der zuzustellende Schriftsatz überreicht oder das Protokoll aufgenommen worden ist. Dieses Gericht hat auch die wegen der Zustellung nöthigen Verfügungen zu treffen.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR12020223","since":"1983-03-01"} -->
-
-§. 90.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12020224","since":"1898-01-01"} -->
 
 **§. 91.**
 Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Personen (Zustellungsorgane) zur Beschwerde Anlass gibt, so hat der Vorsitzende des Senates, der mit der Aufsicht über die Gerichtskanzlei betraute Richter oder der Gerichtsvorsteher, sobald er hievon Kenntnis erlangt, das Geeignete zu veranlassen, um Abhilfe zu gewähren. Der Beschwerdegrund kann mündlich angezeigt werden.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR12020225","since":"1983-03-01"} -->
-
-§. 92.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12020226","since":"1898-01-01"} -->
@@ -514,24 +502,6 @@ Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Per
 §. 93.
 (1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
 (2) In Rechtssachen, die sich auf den Betrieb des Handelsgewerbes einer Person beziehen, kann die Zustellung für den Principal an den Procuristen geschehen.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR12020227","since":"1983-03-01"} -->
-
-§. 94.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR12020228","since":"1983-03-01"} -->
-
-§. 95.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR12020229","since":"1983-03-01"} -->
-
-§. 96.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12020230","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -541,12 +511,6 @@ Zustellungsbevollmächtigter
 (2) Wird dieser Auftrag nicht befolgt, so hat das Gericht ihnen auf Antrag des Gegners oder von Amts wegen auf ihre Gefahr und Kosten einen gemeinschaftlichen Zustellungsbevollmächtigten zu bestellen.
 (3) Das Gericht hat eine solche Anordnung dann zu treffen, wenn zu erwarten ist, daß dadurch das Verfahren vereinfacht oder beschleunigt wird. Es hat sie zu unterlassen, zu ändern oder aufzuheben, wenn erkennbar ist oder diese Personen glaubhaft machen, daß sie ein rechtliches Interesse daran haben, nicht gemeinsam vertreten zu werden.
 (4) Der § 9 Abs. 3 des Zustellgesetzes gilt nicht.
-
-## § 98
-<!-- {"label":"§ 98","id":"NOR12020231","since":"1983-03-01"} -->
-
-§. 98.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12020232","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -561,77 +525,17 @@ Zustellungsbevollmächtigter
 (2) Der Beschluss, durch welchen die Erlaubnis ertheilt oder verweigert wird, kann durch ein Rechtsmittel nicht angefochten werden.
 (3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Zustellung zur Nachtzeit bewirkt werden soll.
 
-## § 101
-<!-- {"label":"§ 101","id":"NOR12020234","since":"1983-03-01"} -->
-
-§. 101.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR12020235","since":"1983-03-01"} -->
-
-§. 102.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12020236","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
 
 **Ersatzzustellung**
 § 103. Die Ersatzzustellung an eine im § 16 Abs. 2 des Zustellgesetzes genannte Person darf nicht erfolgen, wenn sie an dem Rechtsstreit als Gegner des Empfängers beteiligt ist.
 
-## § 104
-<!-- {"label":"§ 104","id":"NOR12020237","since":"1983-03-01"} -->
-
-§. 104.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 105
-<!-- {"label":"§ 105","id":"NOR12020238","since":"1983-03-01"} -->
-
-§. 105.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12020239","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
 
 Zustellung von Klagen
 § 106. Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
-
-## § 107
-<!-- {"label":"§ 107","id":"NOR12020240","since":"1983-03-01"} -->
-
-§. 107.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 108
-<!-- {"label":"§ 108","id":"NOR12020241","since":"1983-03-01"} -->
-
-§. 108.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 108a
-<!-- {"label":"§ 108a","id":"NOR12020921","since":"1983-03-01"} -->
-
-§. 108a.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 109
-<!-- {"label":"§ 109","id":"NOR12020242","since":"1983-03-01"} -->
-
-§. 109.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12020243","since":"1983-03-01"} -->
-
-§. 110.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 111
-<!-- {"label":"§ 111","id":"NOR12020244","since":"1983-03-01"} -->
-
-§. 111.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12020245","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -644,12 +548,6 @@ Zustellung von Klagen
 §. 113.
 (1) So lange sich ein Rechtsanwalt nicht mit Zustimmung des gegnerischen Rechtsanwalts zur Besorgung der Zustellung bei Gericht bereit erklärt hat, sind die in der betreffenden Streitsache vorkommenden Zustellungen von amtswegen zu vollziehen.
 (2) Die durch Zustellung zwischen Rechtsanwälten im Vergleiche zur sonstigen Zustellung von amtswegen etwa erwachsenden Mehrkosten hat die Partei, deren Rechtsanwalt sich zur Besorgung der Zustellung erboten hat, und zwar ohne Anspruch auf Rückersatz zu tragen.
-
-## § 114
-<!-- {"label":"§ 114","id":"NOR12020247","since":"1983-03-01"} -->
-
-§. 114.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12020248","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -671,30 +569,12 @@ Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur
 (1) Die Zustellung gilt mit Vornahme des Anschlages und der ihr nachfolgenden Einhändigung des zuzustellenden Schriftstückes an den Curator als vollzogen.
 (2) Die Kosten der Bekanntmachung und der Curatorsbestellung sind unbeschadet eines Anspruches auf Ersatz von der Partei zu bestreiten, durch deren Processhandlung beides veranlasst wurde.
 
-## § 119
-<!-- {"label":"§ 119","id":"NOR12020252","since":"1983-03-01"} -->
-
-§. 119.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
-## § 120
-<!-- {"label":"§ 120","id":"NOR12020253","since":"1983-03-01"} -->
-
-§. 120.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
-
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12020254","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
 
 Zustellung im Ausland
 § 121. (1) Für Zustellungen an Personen im Ausland, die nicht zu den im § 11 Abs. 2 und 3 des Zustellgesetzes aufgezählten Empfängern gehören, kann der Bundesminister für Justiz im Einvernehmen mit dem Bundeskanzler durch Verordnung die Zustellung durch die Post unter Benützung der im Weltpostverkehr üblichen Rückscheine nach denjenigen Staaten zulassen, in denen die Zustellung nach § 11 Abs. 1 des Zustellgesetzes nicht möglich oder mit Schwierigkeiten verbunden ist.
 (2) Wenn die Bestätigung über die erfolgte Zustellung an eine im Ausland befindliche Person binnen einer angemessenen Zeit nicht einlangt, kann die betreibende Partei je nach Lage der Sache die Zustellung durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) oder eine Kuratorbestellung nach § 116 beantragen. Gleiches gilt auch für den Fall, daß eine Zustellung im Ausland vergeblich versucht worden ist oder das Ersuchen wegen offenkundiger Verweigerung der Rechtshilfe durch die ausländische Behörde keinen Erfolg verspricht.
-
-## § 122
-<!-- {"label":"§ 122","id":"NOR12020255","since":"1983-03-01"} -->
-
-§. 122.
-(Anm.: Aufgehoben durch Art. II Z 10, BGBl. Nr. 201/1982)
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12020256","since":"1898-01-01"} -->
