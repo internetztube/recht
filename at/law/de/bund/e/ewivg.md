@@ -74,10 +74,10 @@ Firma
 (3) Die Ansprüche nach Abs. 2 verjähren in fünf Jahren.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12086706","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR12087767","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 Pflicht zur Aufstellung des Jahresabschlusses
-§ 7. Die Geschäftsführer haben für die ordnungsmäßige Buchführung der Vereinigung zu sorgen und den Jahresabschluß aufzustellen. § 221 Abs. 3 HGB ist nicht anzuwenden.
+§ 7. Die Geschäftsführer haben für die ordnungsmäßige Buchführung der Vereinigung zu sorgen und den Jahresabschluß aufzustellen. § 221 Abs. 5 HGB ist nicht anzuwenden.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12086707","since":"1995-10-01"} -->
