@@ -44,9 +44,6 @@ language_status: "official"
 § 5. Die Gesellschaft kann sich von der Finanzprokuratur unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40028182","since":"2002-01-01","amended_by":"BGBl. Nr. 252/1993"} -->
+<!-- {"label":"§ 6","id":"NOR40027267","since":"2002-01-09","amended_by":"BGBl. I Nr. 14/2002"} -->
 
-§ 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-- 1. des § 2 Abs. 2 der Bundesminister für Finanzen,
-- 2. im übrigen der Bundesminister für Wissenschaft und Forschung (Anm.: richtig: Bundesminister für Bildung, Wissenschaft und Kultur) im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten (Anm.: richtig: Bundesministern für Wirtschaft und Arbeit) und für Finanzen
-betraut.
+§ 6. § 1 Abs. 1, § 2, § 3 Abs. 1 und § 5 in der Fassung BGBl. I Nr. 14/2002 treten mit 1. Jänner 2002 in Kraft.
