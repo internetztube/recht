@@ -2225,7 +2225,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist §56 Abs.2 bis 4 des Verwaltungsstrafgesetzes1991, BGBl. Nr.52, anzuwenden.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40043997","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 208","id":"NOR40047755","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 VI. Teil
 Wirksamkeitsbeginn und Vollziehung
@@ -2256,6 +2256,7 @@ Wirksamkeitsbeginn und Vollziehung
 (12) § 160 Abs. 1 und § 207 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (13) § 97 Abs. 1 Z 1b und Z 26 sowie § 113 Abs. 4 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (14) § 105 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Arbeitnehmer, die nach dem 31. Dezember 2003 eingestellt wurden.
+(15) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 tritt mit 1. Jänner 2004 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen
