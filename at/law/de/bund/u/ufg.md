@@ -628,7 +628,7 @@ VII. Abschnitt:
 § 52. Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40043884","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 53","id":"NOR40058519","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -639,4 +639,8 @@ VII. Abschnitt:
 (6) § 11 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (7) § 11 Abs. 2 zweiter Satz und Abs. 11 tritt mit In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 96/1997 außer Kraft.
 (8) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 tritt mit 1. Jänner 2002 in Kraft.
-(9) § 1 Einleitung und Z 3, § 5, § 6 Abs. 1, 1a, 2b (Anm.: richtig: 2d) und Abs. 3, § 7, § 10 Abs. 1, § 12 Abs. 8, § 13 Abs. 5 und 6, § 14 Abs. 1, § 24 Z 6 lit. b, § 25 Abs. 4, § 32 Z 4, § 35 bis § 49 sowie § 52 und 53, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, treten mit dem Tag nach der Kundmachung in Kraft.
+(9) § 1 Einleitung und Z 3, § 5, § 6 Abs. 1, 1a, 2d und 3, § 7, § 10 Abs. 1, § 12 Abs. 8, § 13 Abs. 5 und 6, § 14 Abs. 1, § 24 Z 6 lit. b, § 25 Abs. 4, § 32 Z 4, § 35 bis § 49 sowie § 52 und 53, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, treten mit dem Tag nach der Kundmachung in Kraft.
+(10) Für die durch das Bundesgesetz BGBl. I Nr. 136/2004 neu gefassten, eingefügten oder aufgehobenen Bestimmungen gilt folgendes:
+- 1. § 6 Abs. 2, § 6 Abs. 2a letzter Satz, § 17 Abs. 1 Z 2a, § 35, § 39 Abs. 1, 3 bis 5, § 42 Abs. 1, § 43 Abs. 1 und 3, § 46 Abs. 3, § 51 Abs. 5f sowie § 52 treten mit 1. Jänner 2005 in Kraft.
+- 2. § 11 Abs. 3 Z 5 tritt mit 27. März 2002 in Kraft. Zugleich tritt § 11 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2002 außer Kraft.
+- 3. § 13 Abs. 4 bis 6, § 43 Abs. 3 und § 46 Abs. 3 treten mit 21. August 2003 in Kraft.
