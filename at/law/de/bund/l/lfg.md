@@ -918,12 +918,13 @@ Das Eigentum und andere dingliche Rechte an Grundstücken, die Zwecken dienen, f
 besitzen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12157710","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 102","id":"NOR12159875","since":"1999-07-10","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 Genehmigungen
 § 102. (1) Unternehmen, die im gewerblichen Luftverkehr Fluggäste, Post und/oder Fracht mit Luftfahrzeugen ohne Motorantrieb oder mit ultraleichten Motorflugzeugen befördern oder ausschließlich Rundflüge, mit denen keine Beförderung zwischen verschiedenen Flugplätzen verbunden ist, durchführen wollen, haben beim Bundesminister für Wissenschaft und Verkehr eine Beförderungsbewilligung gemäß den §§ 104 ff. und eine Betriebsaufnahmebewilligung gemäß § 108 zu beantragen.
 (2) Alle anderen Unternehmen, die gewerblichen Luftverkehr betreiben wollen, haben beim Bundesminister für Wissenschaft und Verkehr eine Betriebsgenehmigung gemäß der Verordnung (EWG) Nr. 2407/92 zu beantragen.
 (3) Die Abs. 1 und 2 gelten auch für Änderungen des Betriebsumfanges eines bewilligten Unternehmens sowie für wesentliche Änderungen der Organisationsstruktur oder der Eigentumsverhältnisse des Unternehmens.
+(4) Flüge gegen Ersatz der Selbstkosten mit Luftfahrzeugen, die für höchstens vier Personen im Fluge verwendet werden dürfen und Flüge zum Absetzen von Fallschirmspringern dürfen ohne die Bewilligungen gemäß den Abs. 1 und 2 durchgeführt werden. Den Fluggästen ist vom Beförderer eine Bestätigung über die Bezahlung des Entgeltes auszustellen, deren Abschnitt vom Beförderer zwei Jahre lang aufzubewahren ist.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12157711","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
@@ -1596,7 +1597,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 § 172. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12157756","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 173","id":"NOR12159884","since":"1999-07-10","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 In- und Außerkrafttreten
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1605,6 +1606,9 @@ In- und Außerkrafttreten
 (4) Die §§ 3 samt Überschrift, 5 Abs. 6, 8 Abs. 2, 9 Abs. 2, 10 Abs. 2, 12 Abs. 1 lit. a und b, 13 Abs. 1, 15 Abs. 2 und 4, 16 samt Überschrift, 18, 19 samt Überschrift, 20, 23, 26, 28, 30 Abs. 2, 33, 34 Abs. 1, 35, 36 Abs. 2, 39 Abs. 1 und 2, 40 Abs. 1, 42, 44 Abs. 1, 45 Abs. 1 und 2, 46, 47 Abs. 1, 50, 51, 62 Abs. 4, 85 Abs. 4, 92 Abs. 3, 94, 95 Abs. 1, 96, 98 lit. a und c, die Überschriften zum VII. Teil, 101 bis 103 samt Überschriften, 104 bis 106, 107 Abs. 2, 115, 120, 121a samt Überschrift, 122 Abs. 1, 1a, 4 und 5, 123 samt Überschrift, 125 Abs. 2, 126 Abs. 4, 128 samt Überschrift, 131 Abs. 2, 132 Abs. 1 und 3, 135 Abs. 1, 136, 140 Abs. 3, 140b Abs. 1 Z 2, Abs. 2 und 5, 140c, 141 Abs. 1 bis 3, 145 Abs. 1, die Überschriften zum XI und XII. Teil, 169 bis 172, 173 Abs. 1 bis 3, 174 und 175 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/1997 treten mit 1. September 1997 in Kraft.
 (5) Die Überschrift zum X. Teil und die §§ 146 bis 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/1997 treten mit 1. Jänner 1998 in Kraft. Diese Bestimmungen sind auf Schäden, die vor dem 1. Jänner 1998 eingetreten sind, nicht anzuwenden.
 (6) Die §§ 41, 111 bis 114 und 146 bis 153 in der Fassung vor dem BGBl. I Nr. 102/1997 treten mit Ablauf des 31. August 1997 außer Kraft.
+(7) Die §§ 7 Abs. 2, 12 samt Überschrift, 13 samt Überschrift, 16 Abs. 2 und 3, 18 samt Überschrift, 19 samt Überschrift, 20 Abs. 1, 132 Abs. 1, 137 samt Überschrift, 138 samt Überschrift, 140 Abs. 4, 140b Abs. 1, 141 Abs. 1a, 149 Abs. 1 und 169 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/1999 treten mit 1. Oktober 1999 in Kraft.
+(8) § 14 tritt mit Ablauf des 30. September 1999 außer Kraft.
+(9) Die gemäß der vor Ablauf des 30. September 1999 geltenden Rechtslage ausgestellten Zulassungsscheine verlieren mit Ablauf des 30. September 1999 ihre Gültigkeit und sind der Behörde, die sie ausgestellt hat, bis 30. November 1999 zurückzustellen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12157757","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
