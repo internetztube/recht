@@ -65,7 +65,7 @@ außer Kraft.
 Die in den Anlagen I bis III jeweils unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR12112042","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR12115207","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 Anlage I
 --------
@@ -130,7 +130,7 @@ Abweichungen von der Stundentafel können durch schulautonome Lehrplanbestimmung
 - 4. die in der Stundentafel vorgesehene Gesamtwochenstundenzahl aller Pflichtgegenstände und verbindlichen Übungen der fünfjährigen Ausbildung darf nicht überschritten werden,
 - 5. die Gesamtwochenstundenzahl der von der Autonomieregelung betroffenen Pflichtgegenstände und verbindlichen Übungen darf auf nicht weniger als vier Wochenstunden reduziert werden und
 - 6. die Summe der Wochenstunden der Pflichtgegenstände und verbindlichen Übungen pro Klasse darf 39 Wochenstunden nicht überschreiten.
-Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu zwei Wochenstunden pro Klasse vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu zwei Wochenstunden pro Klasse vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
 Durch schulautonome Lehrplanbestimmungen kann die Praxis darüber hinaus unter Berücksichtigung der regionalen Gegebenheiten und der zur Verfügung stehenden Praxis- und Besuchsstätten zum Teil geblockt werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Der Förderunterricht kann in allen Pflichtgegenständen auch geblockt angeboten werden.
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
@@ -178,7 +178,7 @@ Zur Sicherung des Lernertrags eignen sich auch mündliche und schriftliche nachb
 Die Lernkontrolle und die Beobachtung der Schülerleistungen geben den Lehrenden Hinweise auf die Wirksamkeit ihrer Unterrichtsarbeit und auf Maßnahmen zu deren Verbesserung. Die Kontrolle des Unterrichtsertrags dient aber auch der Motivation der Schüler und informiert diese und deren Erziehungsberechtigte über den Leistungsstand und über Lernfortschritte. Mit den Erziehungsberechtigten hat der Lehrer auch in dieser Hinsicht die erforderlichen Kontakte zu pflegen.
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR12112043","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 1/04","id":"NOR12115209","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 IV. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
@@ -216,8 +216,10 @@ Biologie und Umweltkunde ......... 2 2 1 1 1 7 III
 Gesundheitslehre ................. - - - 1 - 1 (III)
 Musikerziehung ................... 2 2 1 2 2 9 (Iva)
 Instrumentalunterricht
-Gitarre *3) ...................... 2 1 1 0/1 - 4/5 IV
-Flöte/Akkordeon *2) *3) .......... - 1 1 1/0 - 3/2 IV
+1. Instrument *3)
+(Gitarre/Klavier) *2) ......... 2 1 1 0/1 - 4/5 IV
+2. Instrument *3)
+(Flöte/Akkordeon/Violine) *2) . - 1 1 1/0 - 3/2 IV
 Rhythmisch-musikalische
 Erziehung ........................ - 1 1 - - 2 IV
 Bildnerische Erziehung *3) ....... 2 2 2 2 0/2 8/10 (Iva)
@@ -249,8 +251,8 @@ Instrumentenbau *4) *5) ... (2) (2) (2) - - 2 (V)
 Rhythmisch-musikalische
 Erziehung *3) - - - 1 1 2 IV
 Instrumentalunterricht
-Gitarre ................. - - - - 1 1 IV
-Flöte/Akkordeon ......... - - - - 1 1 IV
+Gitarre/Flöte/
+Akkordeon/Violine ....... - - - - 1 1 IV
 Klavier ................. 1 1 1 1 1 5 IV
 Französisch ............... 2 2 2 2 2 10 (I)
 Italienisch ............... 2 2 2 2 2 10 (I)
@@ -285,14 +287,16 @@ Lebende Fremdsprache ...... 2 2 2 2 2 10 (I)
 Musikerziehung ............ 2 2 - - - 4 (IVa)
 ---------------------------------------------------------------------
 *1) Praxiswochen: Acht Wochen, auf die einzelnen Klassen laut Lehrplan verteilt. Dazu drei Wochen Ferialpraktikum in der 3. Klasse und drei Wochen Ferialpraktikum in der 4.Klasse.
-*2) Alternativ.
-*3) In der 4. Klasse Gitarre oder Flöte/Akkordeon (entsprechend der Wahl in der 2. Klasse) und Bildnerische Erziehung oder Werkerziehung nach Wahl der Schüler
+*2) Der Schulleiter hat eines der in Klammer vorgesehenen Instrumente festzulegen.
+*3) In der 4. Klasse das „1. Instrument“ oder das
+- „2. Instrument“ und in der 5. Klasse Bildnerische Erziehung oder
+Werkerziehung nach Wahl der Schüler.
 *4) Kann auch als Mehrklassenkurs geführt werden. *5) Kann nur einmal im Rahmen der Ausbildung besucht werden. *6) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe
 Abschnitt I Z 4.
 *7) Als Klassen- oder Mehrklassenkurs durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf in jedem der in dieser Rubrik angeführten Unterrichtsgegenstände je Unterrichtsjahr und Klasse höchstens insgesamt dreimal für eine Kursdauer von jeweils höchstens 8 Wochen eingerichtet werden. Ein Schüler darf je Unterrichtsjahr höchstens insgesamt vier Kurse besuchen.
 
 ## Anl. 1/06
-<!-- {"label":"Anl. 1/06","id":"NOR12112044","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 1/06","id":"NOR12115211","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN (KLASSEN),
@@ -418,7 +422,7 @@ Suchtgiftproblematik; Frage der strafrechtlichen Verantwortlichkeit jugendlicher
 Kenntnis der wichtigsten heilpädagogischen Institutionen in Österreich und deren Aufgabenbereich.
 Didaktische Grundsätze:
 Zu den Unterrichtsgegenständen Pädagogik, Didaktik, Hort- und Heimpraxis, Biologie und Umweltkunde sowie Gesundheitslehre sind Querverbindungen herzustellen, um den Schülern die meist nur graduellen und nicht prinzipiellen Unterschiede zwischen normaler und auffälliger Entwicklung bewußt zu machen. Dadurch soll auch die Gefahr vermieden werden, daß das einschlägige Fachwissen zu vorschnellen, eigenmächtigen Diagnosestellungen verleitet und Vorurteile hervorruft.
-Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen“ geübt und gefestigt werden.
+Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen” geübt und gefestigt werden.
 Für manche Schüler kann der Unterricht in Heil- und Sonderpädagogik Entscheidungshilfe bieten und Motivation sein für eine weitere Ausbildung zum Sondererzieher.
 **DIDAKTIK**
 (insbesondere Didaktik der Hort- und Heimerziehung)
@@ -426,7 +430,7 @@ Bildungs- und Lehraufgabe:
 Der Unterricht soll die künftigen Erzieher dazu befähigen, die Erziehungs- und Bildungsarbeit in Horten und Heimen für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit auf Grund ihres Wissens um die Ziele, Einflußfaktoren und konkreten Realisierungsmöglichkeiten eigenverantwortlich zu planen, geeignete Methoden zu entwickeln und diese auf ihre Wirksamkeit zu reflektieren. Dazu gehören unter anderem:
 - - Überblick über das gesamte sozialpädagogische Berufsfeld unter besonderer Berücksichtigung der institutionellen Pädagogik;
 - - Wissen um die Möglichkeiten bzw. Grenzen und aktuellen Probleme institutioneller Pädagogik;
-- - Einsicht in die Komplexität des Lebensraumes „Heim“ als einem vernetzten System;
+- - Einsicht in die Komplexität des Lebensraumes „Heim” als einem vernetzten System;
 - - Befähigung zur Umsetzung humanwissenschaftlicher Erkenntnisse in berufspraktisches Handeln; Verringerung des Theorie-Praxis-Gefälles;
 - - Befähigung zur Planung der Erziehungs- und Bildungsarbeit, zur Motivation von Kindern und Jugendlichen zur Auslösung und Begleitung von Lernprozessen, zur Persönlichkeitsbildung in allen ihren Teilbereichen, zur Entwicklung spezieller Stütz- und Fördermaßnahmen ua.;
 - - Befähigung zur Arbeit in einem Team, zur Steuerung von Gruppenprozessen, zur Gesprächsführung und Kontaktlösung;
@@ -537,7 +541,7 @@ oder ähnlichen sozialpädagogischen Institutionen.
 Kennenlernen ausgewählter sozialpädagogischer Arbeitsbereiche; fallweises Hospitieren mit dem Ziel einer vertieften Einsicht und Zusammenschau hinsichtlich methodisch-didaktischer Aspekte einerseits und des Ablaufes von Gruppenprozessen andererseits.
 Weitgehend selbständiges Praktizieren bei Kindern und Jugendlichen in verschiedenen sozialpädagogischen Institutionen insbesondere Horten und Heimen, praktische Erprobung der erworbenen theoretischen und methodisch-didaktischen Kenntnisse anhand ausgewählter berufspraktischer Aufgabenstellungen und Problemsituationen. Vertiefe Auseinandersetzung mit verschiedenen Formen der schriftlichen Planung und deren Realisierung; Durchführung und Auswertung von komplexeren Gruppenunternehmungen und Freizeitprojekten.
 Durchführung eigenständiger, planmäßiger Beobachtung und pädagogisch wertvoller, zweckmäßiger Aufzeichnungen für die Reflexion; spezielle Kasuistik; Befähigung zur gezielten kompensatorischen Förderung bzw. zur Integration einzelner Kinder insbesondere verhaltensauffälliger oder leicht behinderter Kinder, Kinder mit Entwicklungsrückständen oder mit Spezialbegabungen in die Gruppe.
-Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams“; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
+Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams”; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
 Zwei Praxiswochen im 1. Semester mit dem Ziel selbständiger Arbeitsplanung und Arbeitsgestaltung.
 Didaktische Grundsätze:
 Der Unterricht in Hort- und Heimpraxis soll von den individuellen Beobachtungen und Erfahrungen der Schüler ausgehen. Regelmäßige und kritische Analysen der Beobachtung vorbildlich gestalteter Gruppenarbeit in Horten und Heimen und des eigenen Tuns stellen eine wesentliche Lernvoraussetzung dar.
@@ -784,14 +788,14 @@ Die Schüler sollen den Wortschatz und die Kenntnis idiomatischer Wendungen im U
 Zum Hör- und Leseverstehen:
 Zur Unterstützung des Hörverstehens sollten entsprechende Methoden
 berücksichtigt werden:
-- 1. In der Vorentlastungsphase: Bildimpuls; „brainstorming“;
-„advance organizers“ (Leitfragen) - „pre-questions“;
-„key-words“ mit deren Hilfe eine Geschichte vor dem Hören oder Lesen erraten werden soll.
-- 2. Während des Hörens: „multiple-choice“ - Fragen (auch nach dem Hören möglich); „gap-textes“ - Lückentexte (zB Lieder); „note-taking“.
-- 3. Nach dem Hören: (mündlich oder schriftlich möglich): zB bei „open-ended texts“ einen Schluß finden; einen anderen Schluß finden als den, der vorgegeben ist; „summary“.
+- 1. In der Vorentlastungsphase: Bildimpuls; „brainstorming”;
+„advance organizers” (Leitfragen) - „pre-questions”;
+„key-words” mit deren Hilfe eine Geschichte vor dem Hören oder Lesen erraten werden soll.
+- 2. Während des Hörens: „multiple-choice” - Fragen (auch nach dem Hören möglich); „gap-textes” - Lückentexte (zB Lieder); „note-taking”.
+- 3. Nach dem Hören: (mündlich oder schriftlich möglich): zB bei „open-ended texts” einen Schluß finden; einen anderen Schluß finden als den, der vorgegeben ist; „summary”.
 Ausgehend von Zielvorstellungen, wonach erworbene Sprachkenntnisse für den zukünftigen Benützer der Fremdsprache von praktischem Nutzen sein soll, werden gezielte Übungen zur Entwicklung des selbständigen Hör- und Leseverstehens einen festen Platz in der Unterrichtsplanung finden müssen.
 Hiezu bieten sich auch vom Lehrbuch unabhängige kürzere humorvolle oder spannende Texte an, deren Inhalte geeignet sind die Aufmerksamkeit der Schüler zu erregen zB vereinfachte Werke, Kinder- und Jugendbücher, Märchen. Ziel der Übungen zum Hör- und Leseverstehen ist es, die Schüler zu befähigen, sich selbständig mit der fremden Sprache zu beschäftigen, Theateraufführungen zu besuchen, Filme anzuschauen, Bücher zu lesen und fremdsprachige Sendungen zu hören. Dieser selbständige Spracherwerb ist gelegentlich in den Unterricht einzubeziehen bzw. zu überprüfen.
-Übungen zum Erfassen wesentlicher Tatsachen „intensive reading“ oder überfliegendes Lesen (zB skimming, scanning) oder Informationen durch wiederholtes Lesen bzw. Hören eines der Lernstufe in Länge und Schwierigkeitsgrad angemessenen Textes; herausfinden des Handlungsfadens durch Notieren bzw. Unterstreichen der für die Handlung wichtigen Wörter bzw. Wortgruppen als Vorbereitung für Wiedergaben und Interpretationen; Hinlenken der Aufmerksamkeit auf ein bestimmtes Detail zum Üben selektiven Hörens und Lesens; Ausfüllen von Diagrammen anhand gehörter oder gelesener Texte; alle Arten von Zuordnungs-, Einsetz- und Ergänzungsübungen.
+Übungen zum Erfassen wesentlicher Tatsachen „intensive reading” oder überfliegendes Lesen (zB skimming, scanning) oder Informationen durch wiederholtes Lesen bzw. Hören eines der Lernstufe in Länge und Schwierigkeitsgrad angemessenen Textes; herausfinden des Handlungsfadens durch Notieren bzw. Unterstreichen der für die Handlung wichtigen Wörter bzw. Wortgruppen als Vorbereitung für Wiedergaben und Interpretationen; Hinlenken der Aufmerksamkeit auf ein bestimmtes Detail zum Üben selektiven Hörens und Lesens; Ausfüllen von Diagrammen anhand gehörter oder gelesener Texte; alle Arten von Zuordnungs-, Einsetz- und Ergänzungsübungen.
 Zur Grammatik:
 Auch im Bereich Sprachlehre hat der praktische Aspekt der Spracherlernung Vorrang. Obwohl grammatische Korrektheit im Ausdruck auch eines der Ziele im Fremdsprachunterricht ist, darf der Erwerb von Grammatikkenntnissen nicht zum Hauptanliegen werden. Daher werden auch grammatische Erscheinungen in solchen Lebensnahen Situationen dargeboten und geübt, die diese Formen tatsächlich verlangen. Nur in den Phasen des Erklärens, der Regelfindung und in bestimmten Übungsphasen wird die zu erlernende Struktur aus dem Kontakt herausgehoben. Beginnend mit stärker gelenkten, über weniger gesteuerte bis hin zu freien Übungen sollen die Schüler zur praktischen Sprachanwendung gelangen. Geeignete Übungsformen, wie Analogieübungen, Einsetzübungen, Ergänzungsübungen, Zuordnungsübungen, Umformungsübungen ua., sowie das Erarbeiten von Gesetzmäßigkeiten werden zunächst durch visuelle Lernhilfen, wie Skizzen, Zeichnungen, Bilder, Folien, Schriftkarten, Diagramme, Schemata, Symbole, Signale, übersichtliche Tafelbilder ua. unterstützt. Beim Umformen ist darauf zu achten, daß die umgeformten Sätze sprachlich und inhaltlich genauso stimmen, dh. kontextualisierbar sind, wie die vorgegebenen. Je geübter die Schüler werden, desto mehr können die Einsichtnahme rein verbal und das Üben unter Rücknahme der Hilfestellung erfolgen. Auch die Gegenüberstellung deutscher und englischer Strukturen wird dort notwendig sein, wo es zu Interferenzerscheinungen zwischen Muttersprache und Fremdsprache kommt.
 Zu den schriftlichen Übungen:
@@ -799,8 +803,8 @@ Die schriftlichen Übungen sollen organisch aus dem Unterrichtsgeschehen erwachs
 Als schriftliche Übungsformen eignen sich: Nacherzählungen deren Schluß der Phantasie der Schüler überlassen wird; das Umwandeln dramatischer Texte in eine oder mehrere Erzählungen in der Form, daß einzelne handelnde Personen herausgegriffen werden und über die betreffenden Sachverhalte berichten oder dazu Stellung nehmen; das Dramatisieren von Erzähltexten, wo die entsprechenden idiomatischen Voraussetzungen bereits vorhanden sind. Die meisten dieser Übungen sind auch in Briefform möglich, wie ja Berichten und Briefschreiben überhaupt ein fester Bestandteil der schriftlichen Übungen sein sollte. Schriftliche Übungen sollen auch die Grundlage für Schularbeiten bilden. Übersetzungsübungen dürfen bei Schularbeiten nicht gefordert werden.
 Von den angeführten didaktischen Möglichkeiten ist in angemessener Form und Intensität Gebrauch zu machen. Jegliche einseitige Behandlung von Lehrstoffen ist zu vermeiden, eine Integration verschiedener Lehraufgaben und methodischer Prinzipien ist anzustreben. Die Lehrer sollen dadurch zur Methodenvielfalt angehalten werden.
 Zur Lernhilfe:
-Die künftigen Erzieher sollen im eigenen Unterricht didaktisch-methodisch gezielten Fremdsprachenunterricht erleben und „Lernhilfe“ zunächst als Partnerarbeit in der eigenen Klasse üben. Weiters sind sie während aller Klassen in schulorientierte Verhaltensweisen, wie Gespräche mit dem Kind über seine Lernprobleme, Ausschöpfen aller Möglichkeiten zur Gruppen- und Partnerarbeit, Ausnützen aller Hilfsmittel zur Erklärung und Rücksichtnahme auf besondere Lernbedürfnisse des einzelnen Schülers als unentbehrliche Voraussetzung für erfolgreiches Lernen einzuführen.
-Geeignete Übungsformen (auf der Grundlage die Lehrpläne „Englisch“ in den Schulen im Pflichtschulalter) sind ua:
+Die künftigen Erzieher sollen im eigenen Unterricht didaktisch-methodisch gezielten Fremdsprachenunterricht erleben und „Lernhilfe” zunächst als Partnerarbeit in der eigenen Klasse üben. Weiters sind sie während aller Klassen in schulorientierte Verhaltensweisen, wie Gespräche mit dem Kind über seine Lernprobleme, Ausschöpfen aller Möglichkeiten zur Gruppen- und Partnerarbeit, Ausnützen aller Hilfsmittel zur Erklärung und Rücksichtnahme auf besondere Lernbedürfnisse des einzelnen Schülers als unentbehrliche Voraussetzung für erfolgreiches Lernen einzuführen.
+Geeignete Übungsformen (auf der Grundlage die Lehrpläne „Englisch” in den Schulen im Pflichtschulalter) sind ua:
 Übungen im Erkennen und Korrigieren von Aussprachefehlern;
 Übungen im Herstellen von einfachen Skizzen, Symbolen, Tabellen;
 Übersichten ua. als Grundlage zur Erklärung grammatischer Erscheinungen und Strukturen oder zum Ableiten von Regeln;
@@ -989,7 +993,7 @@ Die Themenkreise in den einzelnen Klassen sind in Lernziele und Lerninhalte gegl
 Audiovisuelle Unterrichtsmittel, Quellenlektüre und Quellenauswertung, Referate und Diskussionen sind zur Verlebendigung des Unterrichts in geeigneter Weise einzusetzen. Exkursionen zu historischen Stätten sowie der Besuch von Ausstellungen und Museen dienen darüber hinaus einem vertieften Verständnis einzelner historischer Epochen. Wiederholungen in Längs- und Querschnitten sollen zu einem umfassenden Unterrichtserfolg beitragen.
 GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Bildungs- und Lehraufgabe:
-Das Ziel einer ganzheitlichen geographisch/wirtschaftskundlichen Erziehung ist der Erwerb von Haltungen, Fähigkeiten und Kenntnissen. „Haltungen“ meint: verantwortungsvolles, sachgemäßes und solidarisches Verhalten zum künftigen Wohle von Natur und Mensch. „Fähigkeiten“ bedeutet: geographische/wirtschaftskundliche Informationen finden, interpretieren und für die Lösung von Fragen anwenden können. „Kenntnisse“ umfaßt: das Wissen um räumliche Muster, raumwirksame und wirtschaftliche Prozesse zur Bewältigung des zukünftigen Lebens.
+Das Ziel einer ganzheitlichen geographisch/wirtschaftskundlichen Erziehung ist der Erwerb von Haltungen, Fähigkeiten und Kenntnissen. „Haltungen” meint: verantwortungsvolles, sachgemäßes und solidarisches Verhalten zum künftigen Wohle von Natur und Mensch. „Fähigkeiten” bedeutet: geographische/wirtschaftskundliche Informationen finden, interpretieren und für die Lösung von Fragen anwenden können. „Kenntnisse” umfaßt: das Wissen um räumliche Muster, raumwirksame und wirtschaftliche Prozesse zur Bewältigung des zukünftigen Lebens.
 Der Unterricht in Geographie und Wirtschaftskunde soll zum erreichen folgender Ziele beitragen, die sowohl fachspezifische als auch fächerübergreifende Aspekte enthalten:
 Entwicklung der Fähigkeit, erworbenes Wissen und gewonnene Einsichten im privaten, beruflichen und öffentlichen Leben bei räumlichen, wirtschaftlichen und politischen Entscheidungen anzuwenden.
 Einsicht in das Wirkungsgefüge und die Dynamik des Raumes, der Wirtschaft und der Gesellschaft vermitteln.
@@ -1667,7 +1671,7 @@ Die einzelnen Teilgebiete der Musikerziehung sind im Unterricht nie streng vonei
 Im Hinblick auf das künftige Berufsfeld der Schüler in Horten, Heimen sowie in der außerschulischen Jugenderziehung sollte ausgehend von methodisch-didaktischen Prinzipien der Hort- und Heimpädagogik exemplarisch aufgezeigt werden, wie vom Ganzheitlichen zur Differenzierung gefunden wird. Auch sind die Lernprozesse sowie die Gesichtspunkte des didaktischen Aufbaues den Schülern so durchschaubar zu machen, daß sie mit austauschbaren Inhalten auf andere Altersstufen übertragen werden können. Durch beispielhaftes Erarbeiten von Lied- und Spielgut für Hort, Heim und außerschulische Jugendarbeit sind Auswahl- und Beurteilungskriterien bewußt zu machen. In diesem Sinne ist auch mit den Lehrern der Didaktik sowie der Hort- und Heimpraxis in geeigneter Weise zusammenzuarbeiten, um die Übertragung der Methoden zu sichern.
 Beim Singen-Musizieren-Gestalten sind drei Ebenen zu beachten:
 - 1. Singen von Liedern. Die Liedauswahl nach Inhalt und musikalischer Gestaltung soll den Bedürfnissen der Schüler unter Berücksichtigung der Altersgemäßheit angepaßt sein.
-- 2. Funktionales Singen (Singen zur Stimmbildung oder zur Erarbeitung musikkundlicher Grundbegriffe). Entsprechend dem ganzheitlichen Prinzip wäre in der Stimmbildung vom Experiment, der Erprobung der eigenen Möglichkeiten ausgehend zum Singen nach Gehör und Noten überzugehen. Singen darf jedoch nicht nur als Mittel zur Stimmbildung und Musikkunde eingesetzt werden, vielmehr soll die Freude am Singen (das zweckfreie Singen) vor jeder Verschulung des Singens stehen und Singen im geselligen Kreis so oft als möglich gepflegt werden. Es sollte eine bewußte Trennung zwischen „Singen an sich“ und der „Arbeit am Lied“ erfolgen. Mutanten sollten vom Singen nicht ausgeschlossen werden, doch darf ihnen nur der Tonraum zugemutet werden, den sie mühelos bewältigen können (wo immer möglich, sind sie zum Instrumentalmusizieren heranzuziehen).
+- 2. Funktionales Singen (Singen zur Stimmbildung oder zur Erarbeitung musikkundlicher Grundbegriffe). Entsprechend dem ganzheitlichen Prinzip wäre in der Stimmbildung vom Experiment, der Erprobung der eigenen Möglichkeiten ausgehend zum Singen nach Gehör und Noten überzugehen. Singen darf jedoch nicht nur als Mittel zur Stimmbildung und Musikkunde eingesetzt werden, vielmehr soll die Freude am Singen (das zweckfreie Singen) vor jeder Verschulung des Singens stehen und Singen im geselligen Kreis so oft als möglich gepflegt werden. Es sollte eine bewußte Trennung zwischen „Singen an sich” und der „Arbeit am Lied” erfolgen. Mutanten sollten vom Singen nicht ausgeschlossen werden, doch darf ihnen nur der Tonraum zugemutet werden, den sie mühelos bewältigen können (wo immer möglich, sind sie zum Instrumentalmusizieren heranzuziehen).
 - 3. Singen als Vorführung. Die Arbeit am Lied erfolgt mit dem Ziel einer besonderen musikalischen Leistung, zB in der Fest- und Feiergestaltung.
 Auch für das instrumentale Musizieren ist das Prinzip der drei Ebenen anwendbar:
 - 1. Erfahrung sammeln. Freies spontanes Gestalten sowohl mit Geräuschen und Klängen als auch mit vorgegebenen musikalischen Strukturen.
@@ -1773,8 +1777,42 @@ Transponieren.
 Gestalten von Vor-, Zwischen- und Nachspielen.
 Improvisation und kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern.
 Solistischer Einsatz des Instrumentes in der außerschulischen Kinder- und Jugendarbeit.
+Klavier
+Lehrstoff:
+- 1. Klasse:
+Körperhaltung, Hand- und Fingerhaltung. Anleitung zu einer effizienten Spieltechnik. Fingerübungen (Tonleitern, Akkorde). Anschlagtechnik. Erziehung zur Selbständigkeit beider Hände. Artikulation und Phrasierung.
+Anleitungen zum selbständigen Üben und zum Erstellen von Fingersätzen.
+Einfache homophone und polyphone Klavierliteratur aus verschiedenen Stilepochen.
+Einfache Kadenzen und ihre Anwendung: Liedbegleitung (auch des eigenen Gesanges) nach Gehör und nach Noten.
+Improvisationsübungen, wie Erfinden einfacher Melodien, Motivergänzung, Vor-, Zwischen- und Nachspiele.
+Gegebenenfalls auch Einbeziehung des Keyboards (ohne Verwendung der Begleitautomatik).
+Erstellen einer praxisbezogenen Liedsammlung.
+- 2. Klasse:
+Fortsetzung der elementartechnischen Übungen.
+Klavierliteratur aus verschiedenen Stilepochen in Verbindung mit formaler Betrachtung und stilistischen Eigenheiten der jeweiligen Epochen.
+Blattspielübungen, vor allem im Bereich der Kinderlieder.
+Liedbegleitung, insbesondere für den Einsatz in der Praxis. Einfache Transpositionsübungen im Zusammenhang mit Liedbegleitung.
+Anleitungen für Vor- und Zwischenspiele.
+Improvisations- und Gestaltungsübungen unter Berücksichtigung formaler Gestaltungsprinzipien (Motiv, Wiederholung, Sequenz, Fortspinnung, Kontrast, Veränderung ...).
+Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung.
+- 3. Klasse:
+Fortsetzung der technischen Übungen mit gesteigerten Anforderungen.
+Klavierliteratur aus verschiedenen Stilepochen unter Berücksichtigung von Spielstücken, die auch in der beruflichen Praxis verwendbar sind (zB Tanzsätze).
+Anleitungen zum selbständigen Erarbeiten einer Liedbegleitung sowie von Vor- und Zwischenspielen (gegebenenfalls auch unter Einbeziehung einfacher Rhythmusinstrumente).
+Transpositionsübungen.
+Improvisations- und Gestaltungsübungen. Klanggeschichten.
+Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung, Flöte und Didaktik/Kindergartenpraxis.
+- 4. Klasse:
+Erweiterung und Festigung der bisher erworbenen Kenntnisse und Fertigkeiten.
+Anleitungen zum selbständigen Erarbeiten von Klavierstücken (Fingersatz, Artikulation, Phrasierung, Dynamik, Agogik).
+Das Klavier als Solo-, Kammermusik- und Begleitinstrument im Rahmen von Fest- und Feiergestaltung.
+Gelegentlich Hörbeispiele ausgewählter Werke für Klavier, die in
+der beruflichen Praxis verwendbar sind.
+Improvisationsübungen. Klanggeschichten.
+Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung
+und Didaktik.
 **Flöte**
-**(Blockflöte oder Bambusflöte)**
+**(Blockflöte oder Bambusflöte oder Querflöte)**
 A. Blockflöte
 Lehrstoff:
 - 2. Klasse:
@@ -1883,6 +1921,54 @@ Ensemblespiel auch in chorischer Besetzung und mit anderen Instrumenten.
 Didaktische Aspekte des Instrumentalspieles für die berufliche Praxis:
 Variieren und Transponieren von Liedern für Kinder und Jugendliche, auch aus dem Popularmusikbereich, anhand der Liedsammlung. Improvisation und kreatives Gestalten.
 Solistischer Einsatz des Instrumentes in der außerschulischen Kinder- und Jugendarbeit.
+C. Querflöte
+Lehrstoff:
+- 2. Klasse:
+Übungen zur Haltung, Atmung, Tonbildung und Artikulation. Erarbeiten sämtlicher spielbarer Töne (Tonbereich drei Oktaven c1-c4).
+Intonationsübungen.
+Übung im zwei- und mehrstimmigen Zusammenspiel innerhalb der Gruppe.
+Rhythmische und melodische Improvisationsübungen, auch unter
+Zuhilfenahme von Körper- und Rhythmusinstrumenten.
+Gestaltungsversuche mit Klängen und Geräuschen.
+Improvisation im Bereich der Pentatonik.
+Transponieren nach Gehör und nach Noten.
+Blattspielübungen.
+Solo- und Ensemblespiel einfacher Literatur, auch mit anderen
+Instrumenten.
+Anleitung zum zielführenden Üben.
+Praktische Umsetzung musikkundlicher Inhalte.
+Didaktische Aspekte des Instrumentalspiels für die berufliche
+Praxis.
+Erstellen einer praxisbezogenen Liedsammlung in Zusammenarbeit mit Musikerziehung, Gitarre, Didaktik und Praxis.
+Spielen und Singen von Liedern für Kinder nach Gehör und nach Noten.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen Erziehung.
+- 3. Klasse:
+Übungen zur Haltung, Atmung, Tonbildung, Artikulation und Phrasierung. Erarbeiten sämtlicher spielbarer Töne.
+Intonationsübungen.
+Tonleitern und Akkordzerlegungen.
+Improvisation und kreatives Gestalten.
+Spiel nach Gehör und nach Noten.
+Blattspielübungen.
+Sololiteratur (Originalliteratur und Bearbeitungen) in zunehmendem
+Schwierigkeitsgrad aus verschiedenen Epochen und Stilbereichen, auch
+zur praktischen Umsetzung musikkundlicher Inhalte.
+Ensemblespiel, auch mit anderen Instrumenten.
+Didaktische Aspekte des Instrumentalspiels für die berufliche
+Praxis.
+Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung, Gitarre, Didaktik und Praxis.
+Spielen und Transponieren nach Gehör und nach Noten. Gestalten von Vor-, Zwischen- und Nachspielen.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen
+Erziehung.
+Improvisation und kreatives Gestalten.
+Solistischer Einsatz des Instruments im Berufsfeld.
+- 4. Klasse:
+Technische Übungen zur Atmung, Tonbildung, Intonation und Artikulation, zu Verzierungen und Griffverbindungen.
+Improvisation und kreatives Gestalten.
+Erweiterung des Repertoires von Sololiteratur aus verschiedenen Epochen und Stilbereichen, auch zur praktischen Umsetzung musikkundlicher Inhalte. Ensemblespiel, auch in chorischer Besetzung und mit anderen Instrumenten.
+Didaktische Aspekte des Instrumentalspiels für die berufliche Praxis.
+Variieren und Transponieren von Liedern für Kinder und Jugendliche, auch aus dem Popularmusikbereich anhand der Liedsammlung.
+Improvisation und kreatives Gestalten.
+Solistischer Einsatz des Instruments im Berufsfeld.
 Akkordeon
 Lehrstoff:
 - 2. Klasse:
@@ -1990,6 +2076,25 @@ Theoretische Grundlagen
   - - Überblick über die Orginalliteratur (Anm.: richtig: Originalliteratur)
   - - Aufbau eines Akkordeonensembles, -Orchesters
   - - Zusatzinstrumente und ihre Einsatzmöglichkeiten im Akkordeonorchester/Ensemble
+Violine
+Lehrstoff:
+- 2. Klasse (aufbauend auf Vorkenntnissen):
+Kinder- und Tanzlieder in den ersten 3 Lagen (auswendig). Unterhaltungsliteratur.
+Austerzen von Liedern, Bassstimme dazu spielen.
+  - 1. Stimme einfacher Lieder singen, 2. Stimme spielen (Terz, Bass oder zusammen).
+Kammermusik und ihre Interpretation aus Musikepochen, im Zusammenwirken mit Musikerziehung.
+Erarbeiten eines Repertoires für die berufliche Praxis. Technische Übungen.
+Übungen für Tongebung (Bogen), Vibrato, Geläufigkeit. Tonleitern und Zerlegungen über 3 Oktaven, Flageolettspiel. Einfaches Doppelgriffspiel.
+- 3. Klasse:
+Tanzmusikrepertoire: Kindertanzlieder, Standardtänze, Volkstänze, Transpositionsübungen anhand von Liedern.
+Sonaten: Konzerte unterschiedlicher Epochen, die auf den Unterricht in Musikerziehung abgestimmt sind.
+Kammermusik (auch mit anderen Instrumenten).
+Tänze und rhythmische Übungen unter Zuhilfenahme der Violine. Ausbau des Repertoires für die berufliche Praxis. Fortsetzung der technischen Übungen.
+- 4. Klasse:
+Festigung und Erweiterung des Repertoires, insbesondere für die berufliche Praxis.
+Werke (Solo- und Kammermusik aus Musikepochen), die im Unterricht
+in Musikerziehung durchgenommen werden.
+Fortsetzung der technischen Übungen.
 Didaktische Grundsätze:
 Der Gruppenunterricht stellt den Instrumentallehrer vor Aufgaben, die besondere didaktische Vorbereitungen erfordern, damit alle Schüler der Gruppe ständig am Unterrichtsgeschehen aktiv Anteil nehmen können. Grundsätzlich ist zu vermeiden, daß der Gruppenunterricht als eine verkürzte Form des Einzelunterrichts verstanden wird.
 Da das Leistungsniveau bei den einzelnen Schülern einer Gruppe nach Maßgabe der Musikalität, der manuellen Geschicklichkeit und der Übungsmöglichkeit meist sehr unterschiedlich ist, sollten möglichst Schüler annähernd gleicher Leistungsstufen in einer Gruppe zusammengefaßt werden. Von Anfang an sind kreatives Gestalten, Improvisation, Gehörbildung, rhythmisches Empfinden und notationsfreies Spiel in Verbindung mit Atmen, Singen und Bewegen zu pflegen.
@@ -2023,7 +2128,7 @@ Fortführung der Körperbildung, Haltungsschulung und Korrektur der Körperaufri
 Improvisation mit Musikinstrumenten, Sprache, Stimme unter Einbeziehung von Spielmaterialien und Bewegung. Bedeutung der Singstimme für die Arbeit mit Kindern und Jugendlichen. Einfache musikalische Formmodelle wie Liedformen, Rondo, Kanon, Variation.
 Anwendung und Auswertung der verschiedenen Materialien unter neuen Aspekten (wie Spiel, Kommunikation, sensomotorisches Training, Gestaltung).
 Vertiefte Einsicht in die Auswirkung von Musik und Bewegung auf die sozialen Beziehungen; Umsetzung dieser Erfahrungen auf das soziale Lernen, insbesondere auch bei Kindern und Jugendlichen. Gemeinschaftsfördernde Übungen mit Hilfe von Musik und Bewegung (Singen, Tanzen, Musizieren; Gestalten von Liedern, Sprüchen, Tanzstücken, szenischem Spiel).
-Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung“.
+Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung”.
 Erweiterte Einsicht in die Bedeutung von Musik und Bewegung als Erziehungshilfe, Hinführen zu deren Einsatz in der eigenen pädagogischen Arbeit. (Ausarbeiten von Themen für die Übernahme von Übungseinheiten in der Kleingruppe). Vermitteln der methodisch-didaktischen Grundsätze der Rhythmisch-musikalischen Erziehung. Rhythmisch-musikalische Erziehung als Lernhilfe (Mengenlehre, Sprachförderung, Schreibförderung, logisches Denken ua.). Kenntnis der einschlägigen Fachliteratur. Nachbesprechung und Analyse von selbständig durchgeführten Übungsabläufen mit Kindern und Jugendlichen verschiedener Altersstufen im Rahmen der Hort- und Heimpraxis.
 Didaktische Grundsätze:
 Im Hinblick auf die allgemeine Bildungs- und Lehraufgabe wird die individuell angemessene Entwicklung der körperlichen, geistigen und emotionalen Kräfte angestrebt. Das Erfahren und Erkennen ihrer Wechselbeziehung im Sinne einer ganzheitlichen Erziehung und Bildung soll auch den Sozialbezug miteinschließen. Erkenntnisse und Haltungen, die durch den Unterricht in Rhythmisch-musikalischer Erziehung erworben werden, müssen auf Eigenerfahrungen aufbauen und durch Analyse sowie Reflexion bewußt gemacht werden. Einschlägige Literatur dient als Anregung und Vertiefung des Verständnisses. Die Zusammenarbeit mit Didaktik sowie Hort- und Heimpraxis ist wahrzunehmen.
@@ -2109,7 +2214,7 @@ Die Schüler sollen:
 - - durch Einblicke in die Entwicklungsstufen der bildnerischen Gestaltungsweisen der Kinder und Jugendlichen, bildnerische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
 - - erkennen, daß bildnerisches Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern mit unterschiedlichen Verhaltensweisen und Begabungen von wesentlicher Bedeutung ist,
 - - befähigt werden, für ihre Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeitsgrad) zu erstellen,
-- - ihre in „Kunstbetrachtung“ erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für ihre Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- - ihre in „Kunstbetrachtung” erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für ihre Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 Lerninhalte:
 - - Erläutern der Verwendung von Materialien, Bildgründen und Arbeitsverfahren, die für das Bildnerische Gestalten mit Kindern und Jugendlichen geeignet sind. Erörten (Anm.: richtig: Erörtern) von motivierenden Aufgabenstellungen für Hortkinder und Jugendliche.
 - - Auseinandersetzung mit Drucktechniken und Malverfahren, die für den Hort und die außerschulische Jugendarbeit geeignet und mit einfachen Mitteln durchführbar sind.
@@ -2294,7 +2399,7 @@ Bekleidungsgeschichte, erläutert an wenigen exemplarischen Beispielen.
 Mode und Modetrends.
 Kritisches Konsumverhalten.
 Lerninhalte (5. Klasse):
-Exemplarische Auseinandersetzung mit Werken aus den Bereichen „Körperhaftes und räumliches Gestalten“, „Produktgestaltung“, „Textiles Gestalten“ unter Berücksichtigung der europäischen Kunst, einschließlich Volkskunst und Brauchtum, allenfalls auch außereuropäischer Kulturkreise.
+Exemplarische Auseinandersetzung mit Werken aus den Bereichen „Körperhaftes und räumliches Gestalten”, „Produktgestaltung”, „Textiles Gestalten” unter Berücksichtigung der europäischen Kunst, einschließlich Volkskunst und Brauchtum, allenfalls auch außereuropäischer Kulturkreise.
 Zusammenhang von Material, Form, Funktion und Ausdruck.
 Stilprobleme.
 Didaktik
@@ -2306,7 +2411,7 @@ Die Schüler sollen:
 - - durch Einblicke in die Entwicklungsstufen und Gestaltungsweisen von Kindern und Jugendlichen, gestalterische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
 - - erkennen, daß Werken und Textiles Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern und Jugendlichen mit unterschiedlichen Verhaltensweisen, Begabungen und Behinderungen von wesentlicher Bedeutung ist,
 - - befähigt werden, für die Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeiten und Materialien) zu erstellen,
-- - die in „Werkbetrachtung“ erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- - die in „Werkbetrachtung” erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 Lerninhalte (1. und 2. Klasse):
 Werken/Textiles Gestalten:
 Organisation von Arbeitsschritten,
@@ -2347,7 +2452,7 @@ LEIBESERZIEHUNG
 Der Unterrichtsgegenstand Leibeserziehung an den Bildungsanstalten für Erzieher hat
 - - einerseits die Fähigkeit der Schüler zum Bewegen, Spielen, Leisten und zu gesunder Lebensführung durch entsprechende Zielsetzungen weiterzuentwickeln und festzulegen,
 - - andererseits ist im didaktisch-methodischen Bereich die berufsspezifische Ausbildung für die sportliche Freizeitgestaltung in Horten, Heimen und Tagesheimstätten für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit zu berücksichtigen.
-Für den ersten Bereich ist der „Lehrplan für Leibesübungen an Polytechnischen Lehrgängen, allgemeinbildenden höheren Schulen, berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten“ (BGBl. Nr. 37/1989 in der jeweils geltenden Fassung) vollinhaltlich heranzuziehen.
+Für den ersten Bereich ist der „Lehrplan für Leibesübungen an Polytechnischen Lehrgängen, allgemeinbildenden höheren Schulen, berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten” (BGBl. Nr. 37/1989 in der jeweils geltenden Fassung) vollinhaltlich heranzuziehen.
 Die didaktisch-methodische Ausbildung, umfaßt eine Ergänzung und Erweiterung des schon genannten Lehrplanes für Leibesübungen. Sie ist in allen Klassen in engem Zusammenhang mit der praktischen Ausbildung zu vermitteln.
 Didaktisch-methodische Ausbildung
 Die didaktisch-methodische Ausbildung ist in allen Klassen anknüpfend an Gelegenheiten, die sich in der praktischen Ausbildung ergeben, in verstärktem Ausmaß in der 3. bis 5. Klasse zu berücksichtigen. Im folgenden sind auch die für die berufsspezifische Ausbildung wichtigen Zielsetzungen der allgemeinen und speziellen Methodik der Leibesübungen, der Bewegungslehre, Sortpsychologie (Anm: richtig: Sportpsychologie), Sportsoziologie und Sportbiologie exemplarisch enthalten. Einzelne Bereiche der didaktisch-methodischen Ausbildung sind ab der 4. Klasse nach Möglichkeit im Rahmen der Hort- und Heimpraxis zu erarbeiten.
@@ -2407,7 +2512,7 @@ Die Schüler sind von Anfang an zur Mitgestaltung der Übungsstunden (zB Üben, 
 Durch Arbeitsaufträge (zB schriftliche Vorbereitungen zur Durchführung von Bewegungsangeboten, Übungsheinheiten (Anm.: richtig: Übungseinheiten) sind Selbständigkeit und Eigenverantwortung bei der Planung und Organisation der Sporterziehung von Kindern und Jugendlichen zu fördern.
 
 ## Anl. 1/08
-<!-- {"label":"Anl. 1/08","id":"NOR12107642","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Anl. 1/08","id":"NOR12115259","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 **C. FREIGEGENSTÄNDE**
 STENOTYPIE
@@ -2534,6 +2639,17 @@ Erweitern der in den Vorjahren erworbenen Kenntnisse und Fertigkeiten.
 Anspruchsvollere Spielliteratur nach Begabung des Schülers. Improvisations- und Gestaltungsübungen.
 Anleitung zu selbständigem Erarbeiten von Spielliteratur.
 Einsatzmöglichkeiten des Klaviers im Zusammenspiel mit anderen Instrumenten in Hort und Heim sowie in der außerschulischen Jugendarbeit.
+Violine
+Lehrstoff:
+- 5. Klasse:
+Festigung des im Pflichtgegenstand angeführten Lehrstoffes.
+Technische Übungen im Hinblick auf die Solo- und Ensembleliteratur.
+Sololiteratur aus verschiedenen Stilrichtungen.
+Zusammenspiel mit anderen Instrumenten.
+Repertoireerweiterung im Hinblick auf den Einsatz im künftigen
+Berufsfeld.
+Förderung des selbständigen kreativen Gestaltens.
+Anleitung zu selbsttätigem Musizieren und eigenständiger Arbeit auf dem Instrument.
 Didaktische Grundsätze:
 (siehe Pflichtgegenstand Instrumentalunterricht)
 Im Freigegenstand Klavier ist der Schüler aufgrund des Gutachtens eines Fachlehrers seinem Können entsprechend in ein bestimmtes Kursjahr einzureihen. Während der Studienzeit ist eine Versetzung in ein anderes Kursjahr möglich.
@@ -2959,7 +3075,7 @@ Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes in der jeweiligen Klassen durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR12112045","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR12115213","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 Anlage II
 -----------
@@ -3031,7 +3147,7 @@ Abweichungen von der Stundentafel können durch schulautonome Lehrplanbestimmung
 Darüber hinaus kann die Ausbildungsdauer von Kollegs für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An den Kollegs für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
 An Kollegs für Berufstätige kann durch schulautonome Lehrplanbestimmungen im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
 Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
-Im Rahmen der obgenannten Freiräume kann durch schulautonome Lehrplanbestimmungen beim Instrumentalunterricht anstelle des Pflichtgegenstandes „Gitarre“ alternativ „Akkordeon“ oder „Klavier“ oder „Keyboard“ oder „Flöte“ vorgesehen werden. Ferner können auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu einer Wochenstunde pro Semester vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte sowie seminaristische Unterrichtsformen und Blockungen vorgesehen werden.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu dem vom Schulleiter festgelegten Instrument als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu einer Wochenstunde pro Semester vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte sowie seminaristische Unterrichtsformen und Blockungen vorgesehen werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Kollegs für Sozialpädagogik, besondere einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden.
 In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
@@ -3082,7 +3198,7 @@ Der Lernende soll laufend Auskunft über seinen jeweils momentanen Wissensstand 
 Die Erfolgskontrolle kann mündlich, schriftlich (auch in Form von Hausarbeiten) bzw. anonym als Selbstkontrolle der Lernenden, als Beobachtung zB bei Fertigkeiten in neuen Situationen oder in der Gruppenarbeit und/oder am Gegenstand selbst, bei der Herstellung eines Werkstückes erfolgen.
 
 ## Anl. 2/04
-<!-- {"label":"Anl. 2/04","id":"NOR12112048","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 2/04","id":"NOR12115215","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 **IV. STUNDENTAFEL**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen**
@@ -3094,44 +3210,46 @@ A. Pflichtgegenstände *1) Summe pflich-
 Klasse tungs-
 1. 2. 3. 4. gruppe
 ---------------------------------------------------------------------
-Religion ........... 2 2 2 2 8 (III)
+Religion ............. 2 2 2 2 8 (III)
 Pädagogik
 (einschließlich
 Pädagogische
 Psychiologie,
 Pädagogische
 Soziologie,
-Philosophie) *2) .... 4(+2) 4(+2) 4 4 16(+4) II *2)
+Philosophie) *2) ..... 4(+2) 4(+2) 4 4 16(+4) II *2)
 *2) *2) *2)
 Heil- und
-Sonderpädagogik ..... 1 1 2 2 6 II
-Didaktik ............ 5 5 6 6 22 II
+Sonderpädagogik ...... 1 1 2 2 6 II
+Didaktik ............. 5 5 6 6 22 II
 Hort- und
-Heimpraxis *3) ...... 6 6 6 6 24 III
+Heimpraxis *3) ....... 6 6 6 6 24 III
 Deutsch (Lernhilfe,
 Sprecherziehung,
 Kinder- und
-Jugendliteratur) .... 3 3 2 2 10 I
+Jugendliteratur) ..... 3 3 2 2 10 I
 Lebende Fremdsprache
-(Lernhilfe) ......... 1 1 1 1 4 (I)
+(Lernhilfe) .......... 1 1 1 1 4 (I)
 Rechtskunde und
-Politische Bildung .. - - 2 2 4 III
+Politische Bildung ... - - 2 2 4 III
 Mathematik
-(Lernhilfe) ......... 1 1 1 1 4 (II)
+(Lernhilfe) .......... 1 1 1 1 4 (II)
 Biologie und
-Umweltkunde *2) ..... (2) (2) (2) (2) (8) III
+Umweltkunde *2) ...... (2) (2) (2) (2) (8) III
 *2) *2) *2) *2) *2)
-Gesundheitslehre .... - 1 1 1 3 (III)
-Musikerziehung ...... 2 2 2 2 8 (Iva)
-Instrumental-
-unterricht/Gitarre .. 2 2 1 1 6
+Gesundheitslehre ..... - 1 1 1 3 (III)
+Musikerziehung ....... 2 2 2 2 8 (Iva)
+Instrumentalunterricht
+(Gitarre/Klavier/
+Akkordeon/Flöte/
+Violine) *3a) ........ 2 2 1 1 6 IV
 IVRhythmisch-
 musikalische
-Erziehung ........... 1 1 1 1 4 IV
+Erziehung ............ 1 1 1 1 4 IV
 Bildnerische
-Erziehung ........... 2 2 2 2 8 (Iva)
-Werkerziehung ....... 5 4 2 2 13 (IV)
-Leibeserziehung ..... 2 2 2 2 8 (Iva)
+Erziehung ............ 2 2 2 2 8 (Iva)
+Werkerziehung ........ 5 4 2 2 13 (IV)
+Leibeserziehung ...... 2 2 2 2 8 (Iva)
 ---------------------------------------------------------------------
 B. Verbindliche
 Übungen *1)
@@ -3143,17 +3261,17 @@ veranstaltungen
 Hauswirt-
 schaftlich-
 gesundheitlicher
-Bereich ........... 2 - - - 2 V
+Bereich ............ 2 - - - 2 V
 Kommunikations-
 techniken und
 Gruppendynamik/
 Verkehrserziehung
-*9) ............... - 1 - - 1 III/IV
-Buchführung ....... - - 1 - 1 II
+*9) ................ - 1 - - 1 III/IV
+Buchführung ........ - - 1 - 1 II
 Spezielle
 fächerüber-
 greifende
-Aspekte ........... - - - 1 1 IV
+Aspekte ............ - - - 1 1 IV
 ---------------------------------------------------------------------
 Gesamtwochenstunden-
 zahl *2) 39(+4) 38(+4) 38(+2) 38(+2) 153(+12)
@@ -3164,47 +3282,48 @@ C. Freigegenstände *1)
 Stenotypie
 und
 Textverarbeitung
-*4) *5) ............. (2) (2) (2) (2) 4 IVb
+*4) *5) .............. (2) (2) (2) (2) 4 IVb
 Instrumentenbau
-*4) *5) ............. (2) (2) (2) (2) 4 (V)
-Instrumental-
-unterricht/Flöte/
-Akkordeon *6) *5) ... 1 1 1 1 4 V
+*4) *5) .............. (2) (2) (2) (2) 4 (V)
+Instrumentalunterricht
+(Flöte/Akkordeon)
+*6) *5) ............ 1 1 1 1 4 IV
 ---------------------------------------------------------------------
 D. Unverbindliche Übungen *1)
 ---------------------------------------------------------------------
-Chorgesang *5) ...... 1 1 1 1 4 (V)
-Spielmusik *5) ...... 1 1 1 1 4 V
+Chorgesang *5) ....... 1 1 1 1 4 (V)
+Spielmusik *5) ....... 1 1 1 1 4 V
 Interkulturelle
-Erziehung *5) ....... - - 1 1 2 III
+Erziehung *5) ........ - - 1 1 2 III
 Darstellendes
-Spiel *5) ........... 2 2 2 2 8 V
+Spiel *5) ............ 2 2 2 2 8 V
 Fest- und
 Feiergestaltung,
 Brauchtumspflege
 sowie
-Volkstanzen *5) ..... - - 2 2 4 V
-Informatik *7) ...... - (2) (2) (2) 2 II
-Fototechnik ......... 2 2 - - 4 V
-Medienkunde ......... - - 2 2 4 III
-Leibeserziehung ..... 2 2 2 2 8 (IVa)
+Volkstanzen *5) ...... - - 2 2 4 V
+Informatik *7) ....... - (2) (2) (2) 2 II
+Fototechnik .......... 2 2 - - 4 V
+Medienkunde .......... - - 2 2 4 III
+Leibeserziehung ...... 2 2 2 2 8 (IVa)
 Selbsterfahrungs-
-seminar ............. 2 2 2 2 8 V
+seminar .............. 2 2 2 2 8 V
 Vertiefungsgebiet
-Lernhilfe ........... 1 1 1 1 4 III
+Lernhilfe ............ 1 1 1 1 4 III
 Einführung in die
 Praxis des
 wissenschaftlichen
-Arbeitens *5) ....... - - 2 2 4 III
+Arbeitens *5) ........ - - 2 2 4 III
 ---------------------------------------------------------------------
 E. Förderunterricht *1)
 ---------------------------------------------------------------------
-Musikerziehung *8) .. 2 2 - - 4 (IVa)
-Lernhilfe *8) ....... 1 1 1 1 4 III
+Musikerziehung *8) ... 2 2 - - 4 (IVa)
+Lernhilfe *8) ........ 1 1 1 1 4 III
 ---------------------------------------------------------------------
 *1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4. *2) Falls der Unterrichtsgegenstand bzw. der Lehrstoff nicht
 bereits in dem vor dem Kolleg zurückgelegten Bildungsgang vorgesehen war (Philosophie: LVG III).
 *3) Praxiswochen: Sieben Wochen, auf die einzelnen Semester laut Lehrplan verteilt, dazu drei Wochen Ferialpraxis.
+*3a) Der Schulleiter hat eines der in Klammer vorgesehenen Instrumente festzulegen.
 *4) Kann nur einmal im Rahmen der Ausbildung im 1. und 2. oder 3. und 4. Semester besucht werden.
 *5) Kann auch als Mehrklassenkurs geführt werden. *6) Alternativ.
 *7) Kann nur einmal im Rahmen der Ausbildung im 2. oder 3. oder 4. Semester besucht werden.
@@ -3291,7 +3410,7 @@ zu H. - Das Bedrängende als Herausforderung und Aufgabe des Glaubens
 Wird gesondert bekanntgemacht.
 
 ## Anl. 2/06
-<!-- {"label":"Anl. 2/06","id":"NOR12112050","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 2/06","id":"NOR12115217","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 **VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN**
 **UNTERRICHTSGEGENSTÄNDE**
@@ -3394,12 +3513,12 @@ Frage der strafrechtlichen Verantwortlichkeit jugendlicher Rechtsbrecher.
 Kenntnis der wichtigsten heilpädagogischen Institutionen in Österreich und deren Aufgabenbereich.
 Didaktische Grundsätze:
 Zu den Unterrichtsgegenständen Pädagogik, Didaktik, Hort- und Heimpraxis, Biologie und Umweltkunde sowie Gesundheitslehre sind Querverbindungen herzustellen, um den Schülern die meist nur graduellen und nicht prinzipiellen Unterschiede zwischen normaler und auffälliger Entwicklung bewußt zu machen. Dadurch soll auch die Gefahr vermieden werden, daß das einschlägige Fachwissen zu vorschnellen, eigenmächtigen Diagnosestellungen verleitet und Vorurteile hervorruft.
-Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Fallbesprechungen und Aufarbeitung von Fällen sollen auch im Rahmen von Gruppenarbeiten als Vorbereitung zur Teamarbeit dienen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen“ geübt und gefestigt werden.
+Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Fallbesprechungen und Aufarbeitung von Fällen sollen auch im Rahmen von Gruppenarbeiten als Vorbereitung zur Teamarbeit dienen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen” geübt und gefestigt werden.
 Anregungen zur Aus-, Fort- und Weiterbildung können für manche Schüler Entscheidungshilfe bieten und Motivation sein für eine weitere Ausbildung zum Sondererzieher.
 DIDAKTIK
 Bildungs- und Lehraufgabe:
 Der Unterricht soll die künftigen Sozialpädagogen dazu befähigen, die Erziehungs- und Bildungsarbeit sowie Entwicklungs- und Integrationsaufgaben in sozialpädagogischen Institutionen, (wie Horte, Heime, außerschulische Jugendarbeit usw.) auf Grund ihres Wissens um die Ziele, Einflußfaktoren und konkreten Realisierungsmöglichkeiten eigenverantwortlich zu planen, geeignete Methoden zu entwickeln und diese auf ihre Wirksamkeit zu reflektieren. Dazu gehören unter anderem:
-- - Überlick (Anm.: richtig: Überblick)über das gesamte sozialpädagogische Berufsfeld unter besonderer Berücksichtigung der institutionellen Pädagogik;
+- - Überlick (Anm.: richtig: Überblick) über das gesamte sozialpädagogische Berufsfeld unter besonderer Berücksichtigung der institutionellen Pädagogik;
 - - Wissen um die Möglichkeiten bzw. Grenzen und aktuellen Probleme der Sozialpädagogik;
 - - Einsicht in die Komplexität sozialpädagogischer Lebensräume;
 - - Befähigung zum Transfer humanwissenschaftlicher und systemtheoretischer Erkenntnisse in berufspraktisches Handeln;
@@ -3484,7 +3603,7 @@ Kennenlernen von und Praktizieren in sonderpädagogischen und freizeitpädagogis
 Praktische Erprobung der erworbenen theoretischen und methodisch-didaktischen Kenntnisse anhand ausgewählter berufspraktischer Aufgabenstellungen und Problemsituationen. Vertiefe Auseinandersetzung mit verschiedenen Formen der schriftlichen Planung und deren Realisierung; Durchführung und Auswertung von komplexeren Gruppenunternehmungen und Freizeitprojekten; spezielle Kasuistik;
 Befähigung zur gezielten kompensatorischen Förderung bzw. zur Integration Einzelner.
 Übungen zur Gesprächsführung; Sensibilisierungstraining;
-Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams“; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
+Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams”; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
 Insgesamt vier Praxiswochen im Verlauf des 3. und 4. Semesters mit dem Ziel selbständiger Arbeitsplanung und Arbeitsgestaltung.
 Didaktische Grundsätze:
 Die praktische Ausbildung soll von den individuellen Beobachtungen und Erfahrungen der Schüler ausgehen. Regelmäßige und kritische Analysen der Beobachtung vorbildlich gestalteter Gruppenarbeit im sozialpädagogischen Berufsfeld und des eigenen Tuns stellen eine wesentliche Lernvoraussetzung dar.
@@ -3768,6 +3887,167 @@ Selbständiges Finden von Liedbegleitungen mit verschiedenen Anschlagsarten, Wec
 Gestalten von Vor-, Zwischen- und Nachspielen.
 Improvisation und kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern.
 Leichte Sololiteratur für die außerschulische Kinder- und Jugendarbeit.
+Klavier
+Lehrstoff:
+- 1. und 2. Semester:
+Körperhaltung, Hand- und Fingerhaltung. Anleitung zu einer effizienten Spieltechnik. Fingerübungen (Tonleitern, Akkorde). Anschlagtechnik. Erziehung zur Selbständigkeit beider Hände. Artikulation und Phrasierung.
+Anleitungen zum selbständigen Üben und zum Erstellen von Fingersätzen.
+Leichte Sololiteratur aus verschiedenen Stilepochen, die sich auch
+an der Berufspraxis orientiert.
+Praktische Umsetzung musiktheoretischer Inhalte.
+Liedbegleitung (auch des eigenen Gesanges) nach Gehör und nach
+Noten auf der Basis einfacher Kadenzen.
+Improvisationsübungen, wie Erfinden einfacher Melodien, Motivergänzung, Vor-, Zwischen- und Nachspiele zu Liedern.
+Erstellen einer praxisbezogenen Liedsammlung in Zusammenarbeit mit Musikerziehung, Didaktik und Praxis.
+Gegebenenfalls auch Einbeziehung des Keyboards (ohne Verwendung der Begleitautomatik).
+- 3. und 4. Semester:
+Fortsetzung der technischen Übungen mit gesteigerten Anforderungen.
+Sololiteratur aus verschiedenen Epochen und Stilbereichen, auch
+zur praktischen Umsetzung musikkundlicher Inhalte.
+Einfache Blattspiel- und Transpositionsübungen.
+Liedbegleitung, Vor- und Zwischen- und Nachspiele.
+Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung, Didaktik und Praxis.
+Improvisationsübungen. Klanggeschichten (kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern).
+Leichte Sololiteratur für Fest- und Feiergestaltung Anleitungen zum selbständigen Erarbeiten einer Liedbegleitung
+sowie von Vor- und Zwischenspielen (gegebenenfalls auch unter Einbeziehung einfacher Rhythmusinstrumente).
+Akkordeon
+Lehrstoff:
+- 1. bis 4. Semester:
+Einführung
+Haltung, Balgführung.
+Spiel im Fünftonraum auf der Diskantseite.
+Grundlagen des Bassspiels mit Treffübungen auf der Grundbassreihe und der Verbindung von Grundbass und Durakkord in geraden und ungeraden Taktarten (I-V-I / I-IV-V-I).
+Beidhändiges Spiel mit verschiedenen Notenwerten in
+unterschiedlichen Taktarten.
+Darauf aufbauend
+Erweiterung des Tonraumes vorerst bis zur Oktave, später darüber hinaus (Übergreifen, Untersetzen, Spreizen der Finger, Fingerwechsel, Stummer Fingerwechsel).
+Bassbegleitung auch mit Moll- und Septakkorden, Wechselbass mit Dur-, Moll- und Septakkorden, Erarbeiten gängiger Bassfiguren, Einführung des Terzbasses, Kadenzen in Dur- und Molltonarten.
+Artikulation und Phrasierung sowie Übungen zur Dynamik. Spiel in verschiedenen Tonarten (Einführung der Vorzeichen # und
+- b)
+Mehrstimmiges Spiel und Akkordspiel im Diskant (Kadenzen). Begleitungen des eigenen Gesangs.
+Anwendung der verschiedenen Registrierungsmöglichkeiten.
+Einführung in instrumentenspezifische Techniken, wie zum Beispiel „Bellow shake”.
+Ergänzend dazu Hörproben, die die vielfältigen Einsatzmöglichkeiten des Instruments dokumentieren.
+Literatur
+Etüden.
+Österreichische und internationale Folklore.
+Spielstücke für geselliges Beisammensein verschiedener
+Altersgruppen.
+Einführung in die Popularmusik.
+Einführung in die konzertante Originalliteratur.
+Duo- und Ensemblespiel.
+Für die berufliche Praxis
+Erarbeiten eines Repertoires für das künftige Berufsfeld (Kinder- und Volkslieder, Liedgut für den Jahresfestkreis, Tänze aus der
+österreichischen und internationalen Folklore).
+Selbständiges Finden richtiger Bassbegleitungen.
+Transponierübungen.
+Liedbegleitung.
+Finden von Vor- und Zwischenspielen und Improvisationsübungen (Experimentieren mit Klängen und Geräuschen des Instruments, Vertonen von Reimen, Gestalten von Klanggeschichten).
+Musizieren im Ensemble, auch zusammen mit anderen Instrumenten mit Schwerpunkt auf die Fest- und Feiergestaltung.
+Theoretisches Fachwissen über den Aufbau des Instruments und seine
+Geschichte.
+Einführung in die Reparaturkunde.
+**Flöte**
+**(Blockflöte oder Bambusflöte oder Querflöte)**
+A. Blockflöte
+Lehrstoff:
+- 1. bis 4. Semester:
+Übungen zu Haltung, Atmung, Tonbildung, Artikulation und Phrasierung.
+Erarbeiten sämtlicher spielbarer Töne auf der Sopran- oder Altflöte, allenfalls einschließlich der Überblastöne.
+Intonationsübungen.
+Übung im zwei- und mehrstimmigen Zusammenspiel innerhalb der Gruppe.
+Solo- und Ensemblespiel auch mit anderen Instrumenten.
+Rhythmische und melodische Improvisationsübungen auch unter Zuhilfenahme von Körper- und Rhythmusinstrumenten.
+Gestaltungsversuche mit Klängen und Geräuschen.
+Improvisation und kreatives Gestalten.
+Spielen und Transponieren nach Gehör und nach Noten.
+Blattspielübungen.
+Anleitung zum zielführenden Üben.
+Praktische Umsetzung musikkundlicher Inhalte.
+Tonleitern und Akkordzerlegungen.
+Spiel nach Gehör und nach Noten.
+Blattspielübungen.
+Einfache Sololiteratur (Originalliteratur und Bearbeitungen) aus verschiedenen Epochen und Stilbereichen, auch zur praktischen Umsetzung musikkundlicher Inhalte.
+Didaktik des Instrumentalspieles für die berufliche Praxis.
+Erstellen einer praxisbezogenen Liedsammlung in Zusammenarbeit mit Musikerziehung, Didaktik und Praxis.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen
+Erziehung.
+Gestalten von Vor-, Zwischen- und Nachspielen.
+Solistischer Einsatz des Instruments im Berufsfeld.
+Ensemblespiel auch in chorischer Besetzung und mit anderen Instrumenten.
+Variieren und Transponieren von Liedern für Kinder, auch aus dem Popularmusikbereich anhand der Liedsammlung.
+B. Bambusflöte
+Lehrstoff:
+- 1. bis 4. Semester:
+Bau einer Sopran- oder Altbambusflöte.
+Allenfalls Bauen und Erlernen einer 2. Bambusflöte (Quintabstand).
+Kenntnisse und Fertigkeiten im Flötenbau und im Beheben von kleinen Schäden.
+Erarbeiten sämtlicher spielbarer Töne auf der Sopran- oder Altflöte, gemäß dem Bauvorgang, allenfalls einschließlich der Überblastöne.
+Übungen zu Haltung, Atmung, Tonbildung, Artikulation und Phrasierung.
+Intonationsübungen und kreatives Gestalten.
+Tonleitern und Akkordzerlegungen.
+Übung im zwei- und mehrstimmigen Zusammenspiel in der Gruppe.
+Rhythmische und melodische Improvisationsübungen auch unter
+Verwendung von Körper- und Rhythmusinstrumenten.
+Gestaltungsversuche mit Klängen und Geräuschen.
+Improvisation im Bereich der Pentatonik.
+Transponieren nach Gehör und nach Noten.
+Praxisorientiertes Spiel nach Gehör und nach Noten.
+Blattspielübungen.
+Praktische Umsetzung musikkundlicher Inhalte.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen
+Erziehung.
+Ensemblespiel auch mit anderen Instrumenten.
+Einfache Sololiteratur aus verschiedenen Epochen und Stilbereichen (Originalliteratur und Bearbeitungen), auch zur praktischen Umsetzung musikkundlicher Inhalte.
+Didaktik des Instrumentalspieles für die berufliche Praxis.
+Erstellen einer praxisbezogenen Liedsammlung in Zusammenarbeit mit Musikerziehung, Didaktik und Praxis.
+Einsatz des Instruments im Berufsfeld.
+Spielen und Transponieren nach Gehör und nach Noten.
+Gestalten von Vor-, Zwischen- und Nachspielen.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen
+Erziehung.
+Improvisation und kreatives Gestalten.
+Solistischer Einsatz des Instruments im Berufsfeld.
+Variieren und Transponieren von Liedern für Kinder, auch aus dem Popularmusikbereich anhand der Liedsammlung.
+Ensemblespiel auch in chorischer Besetzung und mit anderen Instrumenten.
+C. Querflöte
+Lehrstoff:
+- 1. bis 4. Semester:
+Übungen zur Haltung, Atmung, Tonbildung und Artikulation.
+Erarbeiten sämtlicher spielbarer Töne (Tonbereich drei Oktaven c1-c4).
+Intonationsübungen.
+Übung im zwei- und mehrstimmigen Zusammenspiel innerhalb der Gruppe.
+Rhythmische und melodische Improvisationsübungen, auch unter
+Zuhilfenahme von Körper- und Rhythmusinstrumenten.
+Gestaltungsversuche mit Klängen und Geräuschen.
+Improvisation im Bereich der Pentatonik.
+Spielen und Transponieren nach Gehör und nach Noten.
+Blattspielübungen.
+Solo- und Ensemblespiel einfacher Literatur, auch mit anderen
+Instrumenten und chorischer Besetzung.
+Anleitung zum zielführenden Üben.
+Ensemblespiel, auch mit anderen Instrumenten.
+Praktische Umsetzung musikkundlicher Inhalte.
+Didaktische Aspekte des Instrumentalspiels für die berufliche
+Praxis.
+Erstellen einer praxisbezogenen Liedsammlung in Zusammenarbeit mit Musikerziehung, Gitarre, Didaktik sowie Praxis.
+Spielen und Singen von Liedern für Kinder verschiedener Altersstufen nach Gehör und nach Noten.
+Bewegungsbegleitung in Verbindung zur Rhythmisch-musikalischen
+Erziehung.
+Gestalten von Vor-, Zwischen- und Nachspielen.
+Improvisation und kreatives Gestalten.
+Violine
+Lehrstoff:
+- 1. bis 4. Semester (aufbauend auf Vorkenntnissen):
+Kinder- und Tanzlieder in den ersten 3 Lagen (auswendig). Unterhaltungsliteratur.
+Austerzen von Liedern, Bassstimme dazu spielen.
+  - 1. Stimme einfacher Lieder singen, 2. Stimme spielen (Terz, Bass oder zusammen).
+Entwicklung von Klangfarben, Geschichte mit Klangimprovisationen. Erarbeiten eines Repertoires für die berufliche Praxis.
+Tanzmusikrepertoire: Kindertanzlieder, Standardtänze, Volkstänze, Transpositionsübungen anhand von Liedern.
+Kammermusik (auch mit anderen Instrumenten).
+Tänze und rhythmische Übungen unter Zuhilfenahme der Violine.
+Technische Übungen.
+Übungen für Tongebung (Bogen), Vibrato, Geläufigkeit. Tonleitern und Zerlegungen über 3 Oktaven, Flageolettspiel. Einfaches Doppelgriffspiel.
 Didaktische Grundsätze:
 Der Gruppenunterricht stellt den Instrumentallehrer vor Aufgaben, die besondere didaktische Vorbereitungen erfordern, damit alle Schüler der Gruppe ständig am Unterrichtsgeschehen aktiv Anteil nehmen können. Grundsätzlich ist zu vermeiden, daß der Gruppenunterricht als eine verkürzte Form des Einzelunterrichts verstanden wird.
 Da das Leistungsniveau bei den einzelnen Schülern einer Gruppe nach Maßgabe der Musikalität, der manuellen Geschicklichkeit und der Übungsmöglichkeit meist sehr unterschiedlich ist, sollten möglichst Schüler annähernd gleicher Leistungsstufen in einer Gruppe zusammengefaßt werden. Von Anfang an sind kreatives Gestalten, Improvisation, Gehörbildung, rhythmisches Empfinden und notationsfreies Spiel in Verbindung mit Atmen, Singen und Bewegen zu pflegen. Körper-Rhythmus und andere Instrumente können zur Erarbeitung, Ergänzung und Vertiefung eingesetzt werden. Musikkundliche Kenntnisse sind in der instrumentalen Praxis anzuwenden. Den Schülern sind die notwendigen technischen Anleitungen zum eigenständigen Erarbeiten von Spielstücken und Liedbegleitungen, zum improvisatorischen Einsatz des Instrumentes sowie Methoden des selbständigen Übens zu vermitteln.
@@ -3793,7 +4073,7 @@ Entwicklung von Körperbewußtsein. Erfahrung des Wechselspiels von körperliche
 Einsatz von Musik zur Differenzierung des Hörvermögens sowie zur Steigerung des musikalischen Bewegungsausdrucks. Musikalische Improvisation zur Bewegung mit Körperinstrumenten, Sprache, Stimme, auf Stabspielen, Flöten und selbst gebautem Instrumentarium. Erarbeiten von Bewegungsabläufen frei improvisierten und gebunden Tanzformen unter Einbeziehung von Liedern, Texten und Spielen, mit instrumentaler Illustration und Begleitung im Hinblick auf die Arbeit mit Kindern. Tänzerische Gestaltung von Musikstücken. Einsicht in die charakteristischen Merkmale und Elemente von Musik und deren Auswirkungen auf den Bewegungsausdruck und auf soziale Beziehungen.
 Förderung der sensiblen Wahrnehmungsfähigkeit für gruppendynamische Vorgänge. Bewußtmachen nonverbaler Kommunikationsformen in Einzel-, Partner- und Gruppenaufgaben. Entwicklung von Selbständigkeit, Verantwortungsbewußtsein, Einfühlungsvermögen, Anpassung, Toleranz, Fairneß sowie der Fähigkeit zur Kooperation und zum Lösen von Konflikten. Umsetzen der Eigenerfahrung im Bereich des sozialen Lernens bei der Arbeit im sozialpädagogischen Berufsfeld.
 Entwicklung und Förderung von Phantasie und Kreativität in Bewegung und Musik mit Materialien und Objekten. Intensivieren der Erlebnisfähigkeit. Didaktische Auswertung und Anwendung von rhythmisch-musikalischen Spielformen unter Berücksichtigung von Kombinationsmöglichkeiten mit sensomotorischem Training und freiem Gestalten.
-Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung“.
+Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung”.
 Einführung in die praktische Arbeit mit Kindern, Jugendlichen und allenfalls Erwachsenen. Elemente der Rhythmisch-musikalischen Erziehung als Erziehungsansatz in allen Bereichen des sozialpädagogischen Berufsfeldes. Methodischer Aufbau von Übungseinheiten. Didaktische Analyse von Modellen Rhythmisch-musikalischer Erziehung in sozialpädagogischen Einrichtungen. Hinweise auf entwicklungsspezifisches Arbeiten mit Kindern und Jugendlichen und auf gruppendynamische Vorgänge. Hinführen zum eigenen Arbeiten in der Gruppe.
 Didaktische Grundsätze:
 Im Hinblick auf die allgemeine Bildungs- und Lehraufgabe wird die individuell angemessene Entwicklung der körperlichen, geistigen und emotionalen Kräfte angestrebt. Das Erfahren und Erkennen ihrer Wechselbeziehung im Sinne einer ganzheitlichen Erziehung und Bildung soll auch den Sozialbezug mit einschließen. Erkenntnisse und Haltungen, die durch den Unterricht in Rhythmisch-musikalischer Erziehung erworben werden, müssen auf Eigenerfahrungen aufbauen und durch Analyse sowie Reflexion bewußt gemacht werden. Einschlägige Literatur dient als Anregung und Vertiefung des Verständnisses. Die Zusammenarbeit mit Didaktik sowie Hort- und Heimpraxis ist wahrzunehmen.
@@ -3869,7 +4149,7 @@ Es soll/en
 - - das im Unterricht erworbene Bildungsgut nicht nur für sich selbst, sondern unter Beachtung fächerübergreifender Aspekte und in Hinblick auf spätere Berufstätigkeit sinnvoll genutzt und gezielt eingesetzt werden können,
 - - erkannt werden, daß bildnerisches Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern mit unterschiedlichen Verhaltensweisen und Begabungen von wesentlicher Bedeutung ist,
 - - befähigt werden, für die Tätigkeit in sozialpädagogischen Arbeitsfeldern unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeitsgrad) zu erstellen,
-- - die in „Kunstbetrachtung“ erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden können, um in Hinblick auf die zukünftige Arbeit mit Kindern und Jugendlichen eine entsprechende, sinnvolle Auswahl treffen zu können.
+- - die in „Kunstbetrachtung” erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden können, um in Hinblick auf die zukünftige Arbeit mit Kindern und Jugendlichen eine entsprechende, sinnvolle Auswahl treffen zu können.
 Lerninhalte:
 - - Erläutern der Verwendung von Materialien, Bildgründen und Arbeitsverfahren, die für das Bildnerische Gestalten mit Kindern und Jugendlichen geeignet sind. Erörtern von motivierenden Aufgabenstellungen.
 - - Auseinandersetzung mit Drucktechniken und Malverfahren, die für die spätere Berufstätigkeit geeignet und mit einfachen Mitteln durchführbar sind.
@@ -4033,7 +4313,7 @@ Es soll/en
 - - durch Einblicke in die Entwicklungsstufen und Gestaltungsweisen von Kindern und Jugendlichen, gestalterische Tätigkeiten angeregt und entsprechende Materialien, Verfahrensweisen, Medien ua. ausgewählt werden können,
 - - erkannt werden, daß Werken und Textiles Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern und Jugendlichen mit unterschiedlichen Verhaltensweisen, Begabungen und Behinderungen von wesentlicher Bedeutung ist,
 - - dazu befähigt werden, für die Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeiten und Materialien) zu erstellen,
-- - die in „Werkbetrachtung“ erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- - die in „Werkbetrachtung” erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 Lerninhalte (1. und 2. Semester):
 Werken/Textiles Gestalten:
 Organisation von Arbeitsschritten.
