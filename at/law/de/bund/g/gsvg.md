@@ -90,6 +90,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Meldungen der freiwillig Versicherten**
 § 19. Die gemäß den §§ 8, 9 und 12 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen der im § 18 Abs. 1 genannten Frist zu melden. Für die in der Krankenversicherung mitversicherten Familienangehörigen (§ 10) obliegt die gleiche Meldepflicht demjenigen, der die Anmeldung vorgenommen hat.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12098488","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Form der Meldungen, Meldebestätigungen**
+§ 21. (1) Die Meldungen gemäß § 18 sind mit den vom Versicherungsträger aufzulegenden Vordrucken zu erstatten; auch ohne Vordruck schriftlich oder mittels elektronischer Datenträger erstattete Meldungen gelten als ordnungsgemäß erstattet, wenn sie alle wesentlichen Angaben enthalten, die für die Durchführung der Versicherung notwendig sind.
+(2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Versicherten zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Versicherten ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12098490","since":"1979-01-01"} -->
 
@@ -103,6 +110,27 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Aufbringung der Mittel**
 **Arten der Aufbringung der Mittel**
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12098498","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
+§ 27b. Der Versicherungsträger hat die in einem Kalendervierteljahr bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des dem jeweiligen Kalendervierteljahr folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12098501","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Beiträge zur Weiterversicherung in der Krankenversicherung**
+§ 30. (1) Beitragsgrundlage für Weiterversicherte in der Krankenversicherung ist die Höchstbeitragsgrundlage (§ 25 Abs. 6).
+(2) Die Weiterversicherung ist
+- 1. auf Antrag des Versicherten,
+- 2. in den Fällen, in denen das auf Scheidung lautende Urteil den Ausspruch im Sinne des § 61 Abs. 3 Ehegesetz enthält, auch auf Antrag des Ehegatten, der die Ehescheidungsklage eingebracht hat,
+soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in den Fällen der Z. 2 nach den wirtschaftlichen Verhältnissen des Ehegatten, der die Ehescheidungsklage eingebracht hat, gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter der Mindestbeitragsgrundlage (§ 25 Abs. 5) zuzulassen. Die Herabsetzung der Beitragsgrundlage wirkt, wenn der Antrag zugleich mit dem Antrag auf Weiterversicherung oder innerhalb der sechsmonatigen Frist des § 8 Abs. 2 bzw. Abs. 3 bzw. Abs. 5 gestellt wird, ab dem Beginn der Weiterversicherung, sonst ab dem auf die Antragstellung folgenden Monatsersten; die Herabsetzung gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der nach Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger ohne Rücksicht auf die Geltungsdauer der Herabsetzung bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag oder von Amts wegen eine Erhöhung der Beitragsgrundlage bis auf das nach Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(3) Bei Prüfung der wirtschaftlichen Verhältnisse gemäß Abs. 2 sind auch Unterhaltsverpflichtungen von Ehegatten, auch geschiedenen Ehegatten, gegenüber dem Versicherten zu berücksichtigen. Als monatliche Unterhaltsverpflichtungen gelten, gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, während des Bestandes der Ehe 25 vH, nach Scheidung der Ehe 12,5 vH, des nachgewiesenen monatlichen Nettoeinkommens des Unterhaltspflichtigen. Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist
+- a) während des Bestandes der Ehe anzunehmen, daß eine Herabsetzung in den wirtschaftlichen Verhältnissen des Versicherten nicht gerechtfertigt erscheint,
+- b) nach Scheidung der Ehe anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der monatlichen Höchstbeitragsgrundlage gemäß § 25 Abs. 6 beträgt.
+Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
+(4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12098512","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
@@ -125,6 +153,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Sicherung der Beiträge**
 § 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12098515","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Verjährung der Beiträge**
+§ 40. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Versicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
+(2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung), unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
+(3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12098517","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1981"} -->
@@ -253,6 +289,28 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Zur Eintreibung der Forderung des Versicherungsträgers auf Grund der Rückforderungsbescheide ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 77 Abs. 1 bezeichneten Leistungen bezogen haben.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR12098555","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**ABSCHNITT II**
+**Leistungen der Krankenversicherung**
+**1. Unterabschnitt**
+**Allgemeine Bestimmungen**
+**Aufgaben**
+§ 78. (1) Die Krankenversicherung trifft Vorsorge
+- 1. für die Früherkennung von Krankheiten und die Erhaltung der Volksgesundheit;
+- 2. für die Versicherungsfälle der Krankheit und der Mutterschaft;
+- 3. für Zahnbehandlung und Zahnersatz;
+- 4. für medizinische Maßnahmen der Rehabilitation;
+- 5. für die Gesundheitsförderung.
+(2) Überdies können aus Mitteln der Krankenversicherung
+- 1. Maßnahmen zur Festigung der Gesundheit (§ 100) und
+- 2. Maßnahmen zur Krankheitsverhütung (§ 101)
+gewährt werden.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12098557","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
@@ -321,11 +379,62 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 89a. (1) Der Versicherungsträger hat unbeschadet seiner anderweitigen gesetzlichen Aufgaben sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt, soweit im folgenden nichts anderes bestimmt wird, entsprechend.
 (2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 103 Abs. 6 zu ersetzen.
 
+## § 90
+<!-- {"label":"§ 90","id":"NOR12098568","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Leistungen aus dem Versicherungsfall der Krankheit**
+§ 90. (1) Der Versicherungsfall der Krankheit umfaßt:
+- a) Krankenbehandlung, das ist ärztliche Hilfe, Versorgung mit Heilmitteln und Heilbehelfen sowie Hilfe bei körperlichen Gebrechen (§§ 91 bis 93);
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 677/1991)
+- c) erforderlichenfalls Anstaltspflege (§§ 95 bis 98) an Stelle der ärztlichen Hilfe, der Versorgung mit Heilmitteln und jener Heilbehelfe, die nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind;
+- d) medizinische Hauskrankenpflege (§ 99).
+(2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden.
+(3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
+(4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12098572","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Zahnbehandlung und Zahnersatz**
+§ 94. (1) Pflichtleistungen sind
+- 1. Zahnbehandlung, und zwar chirurgische und konservierende Zahnbehandlung sowie Kieferregulierungen, soweit sie zur Verhütung von Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind;
+- 2. Zahnersatz, der notwendig ist, um eine Gesundheitsstörung oder eine wesentliche Störung der Berufsfähigkeit hintanzuhalten.
+(2) Zahnbehandlung und Zahnersatz sind durch Ärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Dentisten, in eigenen hiefür ausgestatteten Einrichtungen des Versicherungsträgers oder in Vertragseinrichtungen nach Maßgabe der Bestimmungen der Satzung zu gewähren. § 90 Abs. 2 gilt entsprechend.
+(3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12098573","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Umfang und Dauer der Anstaltspflege oder der medizinischen Hauskrankenpflege**
+§ 95. (1) Anstaltspflege in Krankenanstalten im Sinne des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, ist als Pflichtleistung ohne zeitliche Begrenzung zu gewähren, wenn und solange es die Krankheit erfordert. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 99). Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
+(2) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
+
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR12098575","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
 **Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
 § 96a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Versicherungsträger unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
+
+## § 99b
+<!-- {"label":"§ 99b","id":"NOR12098581","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Gesundheitsförderung**
+§ 99b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12098583","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Krankheitsverhütung**
+§ 101. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
+- 1. Gesundheitsfürsorge, wie Gesunden- und Schwangerenfürsorge, Säuglings- und Kinderfürsorge, Fürsorge für gesundheitsgefährdete Jugendliche;
+- 2. Maßnahmen zur Bekämpfung der Volkskrankheiten und der Zahnfäule;
+- 3. gesundheitliche Aufklärung der Versicherten und ihrer Familienangehörigen;
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+(2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
+(3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12098584","since":"1990-01-01","amended_by":"BGBl. Nr. 643/1989"} -->
@@ -366,6 +475,20 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Taggeld**
 § 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
 (2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12098597","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Beitragszeiten**
+§ 115. (1) Als Beitragszeiten sind anzusehen:
+- 1. Zeiten der Beitragspflicht nach diesem Bundesgesetz oder nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, wenn die Beiträge innerhalb von fünf Jahren nach Ablauf des Kalendermonates, für den sie gelten sollen, die Beiträge gemäß § 35 Abs. 2, 3 oder 4 innerhalb von fünf Jahren nach Feststellung der endgültigen Beitragsgrundlage wirksam (§ 118) entrichtet worden sind;
+- 2. Zeiten, für die Beiträge nach dem Handelskammer-Altersunterstützungsgesetz, BGBl. Nr. 115/1953, in der Fassung der Handelskammer-Altersunterstützungsgesetz-Novelle, BGBl. Nr. 188/1955, bis 31. Dezember 1959 entrichtet worden sind;
+- 3. Zeiten einer Weiterversicherung gemäß § 12, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Kalendermonates, für den sie gelten sollen, wirksam entrichtet worden sind;
+- 4. Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge gemäß § 175 dieses Bundesgesetzes bzw. gemäß § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 167 des Bauern-Sozialversicherungsgesetzes bzw. gemäß § 99d des Bauern-Pensionsversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten in dem Überweisungsbetrag bzw. bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
+(2) Die im Abs. 1 für die Entrichtung von Beiträgen gesetzten Fristen verlängern sich um die Zeit eines Verfahrens, das zur Entscheidung über die Versicherungspflicht oder über die Berechtigung zur Weiterversicherung für den Zeitraum, für den die Beiträge entrichtet werden, eingeleitet worden ist.
+(3) In Fällen besonderer Härte kann der Bundesminister für soziale Verwaltung auch Beiträge als wirksam entrichtet anerkennen, die für Zeiten gemäß Abs. 1 Z. 1 nach Ablauf des dort bezeichneten Zeitraumes entrichtet werden. Ein Fall besonderer Härte ist insbesondere dann anzunehmen, wenn dem Versicherten ansonst ein Nachteil in seinen versicherungsrechtlichen Verhältnissen erwächst, der unter Berücksichtigung seiner Familien- und Einkommensverhältnisse von wesentlicher Bedeutung ist, und der Versicherte seine Anmeldung zur Versicherung nicht vorsätzlich unterlassen hat, oder wenn die rechtzeitige Beitragsentrichtung infolge unverschuldet eingetretener ungünstiger wirtschaftlicher Verhältnisse des Versicherten unterblieben ist.
+(4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortführen, können für die Dauer des Verlassenschaftsverfahrens wirksam Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 25a entsprechend anzuwenden.
+(5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 117a
 <!-- {"label":"§ 117a","id":"NOR12098602","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
@@ -568,6 +691,19 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Verjährung der Ersatzansprüche**
 § 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
+## § 193
+<!-- {"label":"§ 193","id":"NOR12098691","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**ABSCHNITT IV**
+**Beziehungen zu den Vertragspartnern**
+§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten betreffen, insbesondere die abzuschließenden Gesamtverträge, zu beraten hat;
+- 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
+- 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
+- 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 88, 89 und 89a anzuwenden sind;
+- 5. die für jedes Land gemäß den §§ 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
+- 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
+
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12098718","since":"1979-01-01"} -->
 
@@ -577,6 +713,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 215. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
 
+## § 218a
+<!-- {"label":"§ 218a","id":"NOR12098722","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Genehmigung der Beteiligung an fremden Einrichtungen**
+§ 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12098733","since":"1979-01-01"} -->
 
@@ -585,6 +727,20 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Führung der Versicherungsunterlagen**
 § 228. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
+
+## § 229a
+<!-- {"label":"§ 229a","id":"NOR12098735","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes**
+§ 229a. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten von land(forst)wirtschaftlichem Vermögen (§ 29 des Bewertungsgesetzes) zu übermitteln:
+- 1. Ordnungsbegriff und Lagebeschreibung der wirtschaftlichen Einheit,
+- 2. Name (Familienname und Vorname) des Eigentümers der wirtschaftlichen Einheit mit Geburtsdatum und Anschrift sowie dessen Eigentumsanteil an der wirtschaftlichen Einheit,
+- 3. Ausmaß des Einheitswertes und die im Bescheid ausgewiesenen Berechnungsgrundlagen,
+- 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
+- 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten,
+- 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 231a
 <!-- {"label":"§ 231a","id":"NOR12098740","since":"1990-07-01","amended_by":"BGBl. Nr. 295/1990"} -->
@@ -779,6 +935,11 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Aufhebung bisheriger Vorschriften**
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
+
+## § 253a
+<!-- {"label":"§ 253a","id":"NOR12098765","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+
+§ 253a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR12098767","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
