@@ -918,9 +918,10 @@ Wechsel
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12055825","since":"1997-08-14","amended_by":"BGBl. I Nr. 88/1997"} -->
+<!-- {"label":"§ 37","id":"NOR12056059","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 37. § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
+§ 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
+(2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 15a (Anm.: richtig: § 14 Tarifpost 6 Abs. 5 Z 22) tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
