@@ -131,13 +131,13 @@ language_status: "official"
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12017113","since":"1999-01-01","amended_by":"BGBl. I Nr. 162/1998"} -->
+<!-- {"label":"§ 16","id":"NOR40021131","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Einspruch**
 § 16. (1) Innerhalb des Einsichtszeitraums kann jeder Unionsbürger unter Angabe seines Namens und seiner Wohnadresse gegen das Wählerverzeichnis schriftlich oder mündlich Einspruch erheben; hierzu hat er die Eintragung eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines Nicht-Wahlberechtigten aus diesem zu verlangen.
 (2) Die Einsprüche sind bei der Amtsstelle gemäß § 13 Abs. 2 einzubringen und müssen dort vor Ablauf des Einsichtszeitraums einlangen.
 (3) Der Einspruch ist, falls er schriftlich eingebracht wird, für jeden Einspruchsfall gesondert zu überreichen. Hat der Einspruch die Eintragung eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Einspruchs notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen Staatsbürger mit Hauptwohnsitz im Ausland handelt, ausgefülltes Europa-Wähleranlageblatt (Muster siehe Anlage 1 EuWEG) (Anm.: Anlage nicht darstellbar) anzuschließen. Wird im Einspruch die Streichung eines Nicht-Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Einspruch von mehreren Einspruchswerbern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle unterzeichnete als zustellungsbevollmächtigt.
-(4) Wer offensichtlich mutwillige Einsprüche erhebt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(4) Wer offensichtlich mutwillige Einsprüche erhebt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12015671","since":"1996-03-15"} -->
@@ -245,7 +245,7 @@ Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge
 (5) Eine Bestätigung gemäß Abs. 3 darf für eine Person nur einmal ausgestellt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12015685","since":"1996-03-15"} -->
+<!-- {"label":"§ 31","id":"NOR40021132","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inhalt der Wahlvorschläge**
 § 31. (1) Der Wahlvorschlag hat zu enthalten:
@@ -255,8 +255,8 @@ Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge
 (2) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hierzu seine Zustimmung schriftlich erklärt hat. Die Erklärung hat die Bezeichnung der Parteiliste zu enthalten, auf der der Bewerber aufscheint, und ist dem Wahlvorschlag anzuschließen.
 (3) Ein Unionsbürger mit Hauptwohnsitz im Inland, der nicht die österreichische Staatsbürgerschaft besitzt, hat als Bewerber überdies bekanntzugeben, wo er seinen Hauptwohnsitz hat, welche Staatsangehörigkeit er besitzt und in welchem Wählerverzeichnis seines Herkunftsstaates er gegebenenfalls eingetragen gewesen ist; außerdem hat er eine förmliche Erklärung darüber abzugeben, daß er nicht gleichzeitig im Herkunftsstaat bei den Wahlen zum Europäischen Parlament kandidiert.
 (4) Ein Unionsbürger, der nicht die österreichische Staatsbürgerschaft besitzt, hat als Bewerber schließlich eine Bescheinigung der nach der nationalen Rechtsordnung des Herkunftsstaates für den Informationsaustausch zuständigen Behörde vorzulegen. Aus der Bescheinigung hat hervorzugehen, daß der Unionsbürger seines passiven Wahlrechts nicht verlustig gegangen ist oder daß der Behörde ein solcher Verlust nicht bekannt ist.
-(5) Die wahlwerbenden Parteien haben an den Bund einen Beitrag für die Kosten der Herstellung der amtlichen Stimmzettel in der Höhe von 50 000 S zu leisten. Der Betrag ist gleichzeitig mit der Vorlage des Wahlvorschlags (Abs. 1) bei der Bundeswahlbehörde bar zu erlegen. Anstelle des Barerlags kann auch die Vorlage eines Zahlungsbelegs treten, aus der die Einzahlung des Kostenbeitrags auf ein Konto des Bundesministeriums für Inneres hervorgeht. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
-(6) Wer bei der Erklärung gemäß Abs. 3 wissentlich unwahre Angaben macht, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(5) Die wahlwerbenden Parteien haben an den Bund einen Beitrag für die Kosten der Herstellung der amtlichen Stimmzettel in der Höhe von 3 600 Euro zu leisten. Der Betrag ist gleichzeitig mit der Vorlage des Wahlvorschlags (Abs. 1) bei der Bundeswahlbehörde bar zu erlegen. Anstelle des Barerlags kann auch die Vorlage eines Zahlungsbelegs treten, aus der die Einzahlung des Kostenbeitrags auf ein Konto des Bundesministeriums für Inneres hervorgeht. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
+(6) Wer bei der Erklärung gemäß Abs. 3 wissentlich unwahre Angaben macht, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12015686","since":"1996-03-15"} -->
@@ -361,12 +361,12 @@ Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats
 (5) Es ist auch dafür Sorge zu tragen, daß die Wahlzelle während der Wahlzeit ausreichend beleuchtet ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12015699","since":"1996-03-15"} -->
+<!-- {"label":"§ 45","id":"NOR40021133","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Verbotszonen**
 § 45. (1) Im Gebäude des Wahllokals und in einem von der Gemeindewahlbehörde, in Wien vom Magistrat, zu bestimmenden Umkreis (Verbotszone) ist am Wahltag jede Art der Wahlwerbung, insbesondere auch durch Ansprachen an die Wähler, durch Anschlag oder Verteilen von Wahlaufrufen oder von Kandidatenlisten, ferner jede Ansammlung sowie das Tragen von Waffen jeder Art verboten.
 (2) Das Verbot des Tragens von Waffen bezieht sich nicht auf jene Waffen, die am Wahltag von im Dienst befindlichen Organen des öffentlichen Sicherheitsdienstes und Justizwachebeamten nach ihren dienstlichen Vorschriften getragen werden müssen.
-(3) Übertretungen der im Abs. 1 ausgesprochenen Verbote sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(3) Übertretungen der im Abs. 1 ausgesprochenen Verbote sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12017117","since":"1999-01-01","amended_by":"BGBl. I Nr. 162/1998"} -->
@@ -387,12 +387,12 @@ Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats
 (2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Parteien zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12015702","since":"1996-03-15"} -->
+<!-- {"label":"§ 48","id":"NOR40021134","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Leitung der Wahl, Ordnungsgewalt des Wahlleiters**
 § 48. (1) Die Leitung der Wahl steht unbeschadet des § 46 der Gemeindewahlbehörde, in Gemeinden, die in Wahlsprengel eingeteilt sind, den Sprengelwahlbehörden zu.
 (2) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung der Bestimmungen dieses Bundesgesetzes Sorge zu tragen. Überschreitungen des Wirkungskreises der Wahlbehörde hat er nicht zuzulassen.
-(3) Den Anordnungen des Wahlleiters ist von jedermann unbedingt Folge zu leisten. Die Nichtbefolgung der Anordnungen ist eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(3) Den Anordnungen des Wahlleiters ist von jedermann unbedingt Folge zu leisten. Die Nichtbefolgung der Anordnungen ist eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12015703","since":"1996-03-15"} -->
@@ -403,11 +403,11 @@ Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats
 (3) Die Stimmabgabe beginnt damit, daß die Mitglieder der Wahlbehörde, ihre etwaigen Hilfskräfte, die Vertrauenspersonen und die Wahlzeugen ihre Stimme abgeben. Soweit sie im Wählerverzeichnis eines anderen Wahlsprengels eingetragen sind, können sie ihr Wahlrecht vor der Wahlbehörde, bei der sie Dienst verrichten, nur auf Grund einer Wahlkarte ausüben. Im übrigen gelten für die Ausübung des Wahlrechts durch Wahlkartenwähler die §§ 54 und 56.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12015704","since":"1996-03-15"} -->
+<!-- {"label":"§ 50","id":"NOR40021136","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Wahlkuverts**
 § 50. (1) Für die Wähler sind undurchsichtige Wahlkuverts zu verwenden.
-(2) Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten. Die Übertretung dieses Verbotes ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(2) Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten. Die Übertretung dieses Verbotes ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12015705","since":"1996-03-15"} -->
@@ -417,13 +417,13 @@ Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats
 (2) Sofern es zur ungestörten Durchführung der Wahl erforderlich erscheint, kann der Wahlleiter verfügen, daß die Wähler nur einzeln in das Wahllokal eingelassen werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12017118","since":"1999-01-01","amended_by":"BGBl. I Nr. 162/1998"} -->
+<!-- {"label":"§ 52","id":"NOR40021137","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Persönliche Ausübung des Wahlrechts**
 § 52. (1) Das Wahlrecht ist persönlich auszuüben; blinden oder schwer sehbehinderten Wählern sind seitens der Wahlbehörde geeignete Hilfsmittel zur Ermöglichung der selbständigen Wahlausübung zur Verfügung zu stellen. Körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
 (2) Als körper- oder sinnesbehindert gelten Personen, denen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
 (3) Über die Zulässigkeit der Inanspruchnahme einer Begleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Begleitperson ist in der Niederschrift festzuhalten.
-(4) Wer sich fälschlich als blind, schwer sehbehindert oder gebrechlich ausgibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(4) Wer sich fälschlich als blind, schwer sehbehindert oder gebrechlich ausgibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (5) Über die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten enthält der § 58 die näheren Bestimmungen.
 
 ## § 53
@@ -492,14 +492,14 @@ Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten
 § 60. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten (§ 58) zu beachten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12015715","since":"1996-03-15"} -->
+<!-- {"label":"§ 61","id":"NOR40021138","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Amtlicher Stimmzettel**
 § 61. (1) Zur Stimmabgabe darf nur der amtliche Stimmzettel übergeben werden.
 (2) Der amtliche Stimmzettel hat für jede wahlwerbende Partei eine gleich große Zeile vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der Kurzbezeichnung sowie einen freien Raum zur Eintragung des Namens eines Bewerbers der gewählten Parteiliste, im übrigen aber unter Berücksichtigung der gemäß § 36 erfolgten Veröffentlichung die aus dem Muster Anlage 5 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
-(3) Die Größe des amtlichen Stimmzettels hat sich nach der Anzahl der zu berücksichtigenden Listennummern zu richten. Das Ausmaß hat zumindest dem Format DIN A4 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste“ ist klein zu drucken. Für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden.
+(3) Die Größe des amtlichen Stimmzettels hat sich nach der Anzahl der zu berücksichtigenden Listennummern zu richten. Das Ausmaß hat zumindest dem Format DIN A4 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste” ist klein zu drucken. Für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden.
 (4) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaft und die Gemeinde, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde zuzüglich einer Reserve von 15 Prozent zu übermitteln. Eine weitere Reserve von 5 Prozent ist der Bezirksverwaltungsbehörde für den allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine in zweifacher Ausfertigung herzustellende Empfangsbestätigung auszufolgen. Hierbei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
-(5) Wer unbefugt amtliche Stimmzettel oder wer den amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hierbei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die einem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
+(5) Wer unbefugt amtliche Stimmzettel oder wer den amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hierbei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die einem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
 (6) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 62
