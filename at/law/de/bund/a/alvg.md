@@ -114,6 +114,11 @@ language_status: "official"
 (2) Ist der Bezugsberechtigte handlungsunfähig, so ist die Leistung dessen gesetzlichem Vertreter oder dessen Bevollmächtigtem zur Verwendung für den Bezugsberechtigten auszuzahlen.
 (3) Ist der Bezugsberechtigte trunksüchtig oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
 
+## Art. 3 § 54
+<!-- {"label":"Art. 3 § 54","id":"NOR12098222","since":"1983-02-10","amended_by":"BGBl. Nr. 61/1983"} -->
+
+§ 54. Die näheren Bestimmungen über die Auszahlung der Leistungen nach diesem Bundesgesetz werden durch Verordnung des Bundesministers für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
+
 ## Art. 3 § 55
 <!-- {"label":"Art. 3 § 55","id":"NOR12098223","since":"1977-12-22"} -->
 
