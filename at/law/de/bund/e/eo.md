@@ -1194,6 +1194,32 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 **§. 396.**
 Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines angebrachten Recurses aufgeschoben wurde, unstatthaft, wenn seit dem Tage, an welchem die Bewilligung verkündet oder der antragstellenden Partei durch Zustellung des Beschlusses bekannt gegeben wurde, mehr als ein Monat verstrichen ist.
 
+## § 397
+<!-- {"label":"§ 397","id":"NOR12021350","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+
+**Widerspruch.**
+**§. 397.**
+(1) Gegen die Bewilligung einer einstweiligen Verfügung kann der Gegner der gefährdeten Partei, falls er nicht bereits vor der Beschlussfassung einvernommen wurde, Widerspruch erheben. Gegen eine einstweilige Verfügung nach § 382a ist ein Widerspruch unzulässig.
+(2) Der Widerspruch muss innerhalb vierzehn Tagen nach Zustellung des Beschlusses bei dem Gerichte erhoben werden, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde.
+(3) Durch die Erhebung des Widerspruches wird die Vollziehung der getroffenen Verfügung nicht gehemmt.
+
+## § 399a
+<!-- {"label":"§ 399a","id":"NOR12021353","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+
+§ 399a. (1) Eine einstweilige Verfügung nach § 382a ist soweit einzuschränken, als sich aus den Pflegschaftsakten ergibt oder der Gegner bescheinigt, daß er dem Minderjährigen offenbar nicht in dieser Höhe zu Unterhalt verpflichtet ist.
+(2) Eine einstweilige Verfügung nach § 382a ist aufzuheben:
+- 1. wenn sich aus den Pflegschaftsakten ergibt oder der Gegner bescheinigt, daß er dem Minderjährigen zu Unterhalt nicht verpflichtet ist oder eine Bewilligungsvoraussetzung nach § 382a Abs. 1 nicht vorliegt;
+- 2. wenn das Unterhaltsverfahren beendet ist.
+(3) Die Aufhebung oder Einschränkung der einstweiligen Verfügung nach § 382a wirkt ab der Verwirklichung des Aufhebungsbeziehungsweise Einschränkungsgrundes. Dieser Zeitpunkt ist im Beschluß über die Aufhebung oder Einschränkung der einstweiligen Verfügung festzustellen.
+(4) Der § 399 ist nicht anzuwenden.
+
+## § 399b
+<!-- {"label":"§ 399b","id":"NOR12021354","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
+
+§ 399b. (1) Im Fall der Aufhebung oder Einschränkung der einstweiligen Verfügung nach § 382a kann der Gegner den Ersatz der Beträge verlangen, die er nach Wirksamwerden der Aufhebung oder Einschränkung dem Minderjährigen zu Unrecht geleistet hat. Über den Grund und die Höhe des Ersatzanspruchs sowie die Leistungsfrist ist nach Billigkeit zu entscheiden. Dabei sind besonders die Bedürfnisse des Minderjährigen und des Gegners auf eigenen angemessenen Unterhalt sowie seine Sorgepflichten abzuwägen; es ist auch zu berücksichtigen, ob der Minderjährige oder sein gesetzlicher Vertreter wußte oder ohne weitere Erhebungen wissen mußte, daß der Gegner zu Unterhaltsleistung nicht oder nicht in der bewilligten Höhe verpflichtet ist.
+(2) Das Gericht kann die Aufrechnung des Ersatzanspruchs gegen künftig fällig werdende Unterhaltsbeiträge nach Billigkeit bewilligen.
+(3) Das Gericht kann sich die Entscheidung über den Antrag auf Ersatz und Aufrechnung bis zur Beendigung des Unterhaltsverfahrens vorbehalten.
+
 ## § 400
 <!-- {"label":"§ 400","id":"NOR12021355","since":"1898-01-01"} -->
 
