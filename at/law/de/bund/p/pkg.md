@@ -22,7 +22,7 @@ language_status: "official"
 (4) Die Bestimmungen dieses Bundesgesetzes finden für Unternehmen der Vertragsversicherung mit Ausnahme des § 43 insoweit keine Anwendung, als sie den Pensionskassengeschäften ähnliche Geschäfte betreiben, die zu den ihnen eigentümlichen Geschäften gehören.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12076898","since":"1990-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12078309","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1992"} -->
 
 § 2. (1) Die Pensionskasse hat die Pensionskassengeschäfte im Interesse der Anwartschafts- und Leistungsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
 (2) Wenn der jährliche Veranlagungsüberschuß II gemäß Formblatt B abzüglich der Verwaltungskosten, bezogen auf das Vermögen (Formblatt A, Aktiva, ausgenommen die Pos. XIV) der jeweiligen Veranlagungs- und Risikogemeinschaft, im Durchschnitt der letzten fünf Geschäftsjahre nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen der vergangenen fünf Jahre abzüglich 0,75 erreicht, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus dem Eigenkapital der Pensionskasse gutzuschreiben.
@@ -95,7 +95,7 @@ language_status: "official"
 - 10. wenn bei betrieblichen Pensionskassen die Betriebsvereinbarung und allfällige Vereinbarungen gemäß Vertragsmuster betreffend die Gründung einer betrieblichen Pensionskasse nicht den Vorschriften des Betriebspensionsgesetzes (BPG) entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12076907","since":"1990-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR12077486","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 10. (1) Der Bundesminister für Finanzen hat die Konzession zurückzunehmen,
 - 1. wenn der Geschäftsbetrieb, auf den sie sich bezieht, nicht innerhalb von zwei Jahren nach Konzessionserteilung aufgenommen wurde;
@@ -103,17 +103,17 @@ language_status: "official"
 - 3. wenn sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonstwie erschlichen worden ist;
 - 4. wenn die Pensionskasse ihre Verpflichtungen gegenüber den Anwartschafts- und Leistungsberechtigten nicht erfüllt;
 - 5. wenn die Voraussetzungen des § 33 Abs. 5 Z 3 vorliegen.
-(2) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt gesellschaftsrechtlich wie ein Auflösungsbeschluß der Pensionskasse, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Pensionskassengeschäfte als Unternehmensgegenstand aufgegeben werden und die Firma nicht entsprechend dem § 42 geändert wird. Der Bundesminister für Finanzen hat eine Ausfertigung dieses Bescheides dem Registergericht zuzustellen; der Bescheid ist in das Handelsregister einzutragen.
+(2) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt gesellschaftsrechtlich wie ein Auflösungsbeschluß der Pensionskasse, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Pensionskassengeschäfte als Unternehmensgegenstand aufgegeben werden und die Firma nicht entsprechend dem § 42 geändert wird. Der Bundesminister für Finanzen hat eine Ausfertigung dieses Bescheides dem Registergericht zuzustellen; der Bescheid ist in das Firmenbuch einzutragen.
 (3) Das Registergericht hat auf Antrag der Finanzprokuratur, die vom Bundesminister für Finanzen in Anspruch zu nehmen ist, Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12076909","since":"1990-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12077487","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 11. (1) Die Konzession erlischt
 - 1. mit ihrer Zurücklegung;
 - 2. mit der Beendigung der Abwicklung der Pensionskasse;
 - 3. mit der Eröffnung des Konkursverfahrens über das Vermögen einer Pensionskasse;
-- 4. mit der Eintragung der Verschmelzung der Pensionskasse mit einer anderen Pensionskasse oder der Eintragung der Umwandlung einer Pensionskasse auf eine andere Pensionskasse in das Handelsregister.
+- 4. mit der Eintragung der Verschmelzung der Pensionskasse mit einer anderen Pensionskasse oder der Eintragung der Umwandlung einer Pensionskasse auf eine andere Pensionskasse in das Firmenbuch.
 (2) Das Erlöschen der Konzession ist vom Bundesminister für Finanzen durch Bescheid festzustellen. § 10 Abs. 2 und 3 gelten sinngemäß.
 
 ## § 12
@@ -250,7 +250,7 @@ language_status: "official"
 (2) Der Gesamtwert der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte ist zum Abschlußstichtag zu ermitteln. Erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder einem früheren Geschäftsjahr entstanden sind, sind zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlußstichtag und dem Tag der Aufstellung des Jahresabschlusses bekanntgeworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12076927","since":"1990-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12078310","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1992"} -->
 
 **Schwankungsrückstellung**
 § 24. (1) Übersteigt der Veranlagungsüberschuß I (Formblatt B), bezogen auf das Vermögen der Veranlagungs- und Risikogemeinschaft (Formblatt A, Aktiva, ausgenommen die Pos. XIV), die im Geschäftsplan vorgesehenen rechnungsmäßigen Überschüsse, so ist der Unterschiedsbetrag einer Schwankungsrückstellung zuzuführen. Unterschreitet der Veranlagungsüberschuß I, bezogen auf das Vermögen der Veranlagungs- und Risikogemeinschaft (Formblatt A, Aktiva, ausgenommen die Pos. XIV), die im Geschäftsplan vorgesehenen rechnungsmäßigen Überschüsse, so ist die Schwankungsrückstellung im Ausmaß dieses Fehlbetrages aufzulösen.
@@ -480,10 +480,10 @@ diese dürfen die Geschäftsräume der Pensionskasse betreten und haben sich zu 
 (4) Der Bundesminister für Finanzen kann bis zur Durchführung der Übertragung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere Pensionskasse nach Einholung von deren Zustimmung anordnen, wenn dies im Interesse der Anwartschafts- und Leistungsberechtigten liegt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12076945","since":"1990-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR12077488","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-**Eintragungen in das Handelsregister**
-§ 42. Eine Pensionskasse und jede nach den §§ 40 und 41 bewilligungspflichtige Veränderung dürfen in das Handelsregister nur dann eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder in beglaubigter Abschrift (Kopie) vorliegen. Verfügungen und Beschlüsse über solche Handelsregistereintragungen sind dem Bundesminister für Finanzen zuzustellen.
+**Eintragungen in das Firmenbuch**
+§ 42. Eine Pensionskasse und jede nach den §§ 40 und 41 bewilligungspflichtige Veränderung dürfen in das Firmenbuch nur dann eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder in beglaubigter Abschrift (Kopie) vorliegen. Verfügungen und Beschlüsse über solche Firmenbucheintragungen sind dem Bundesminister für Finanzen zuzustellen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12076946","since":"1990-07-01"} -->
@@ -520,7 +520,7 @@ Begehung mit einer Geldstrafe bis zu 150 000 S zu bestrafen.
 (2) Der Täter ist nur auf Antrag des Bundesministers für Finanzen zu verfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12076954","since":"1990-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR12078311","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1992"} -->
 
 **Übertragung**
 § 48. Die Übertragung von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen auf eine Pensionskasse im Sinne dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
@@ -529,12 +529,12 @@ Begehung mit einer Geldstrafe bis zu 150 000 S zu bestrafen.
 - 3. der Arbeitgeber hat für die dem Anspruch entsprechenden und noch nicht übertragenen Vermögenswerte eine Ausfallshaftung zu übernehmen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12076956","since":"1990-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR12077489","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **Übergangsbestimmungen**
 § 49. (1) Die Konzession nach § 4 VAG von Unternehmen der Vertragsversicherung, deren Geschäftsgegenstand zum 1. Jänner 1990 ausschließlich der Betrieb von Pensionskassengeschäften war, erlischt
 - 1. mit der Übertragung des gesamten Versicherungsbestandes auf eine Pensionskasse im Sinne dieses Bundesgesetzes,
-- 2. mit der Eintragung des Unternehmens als Pensionskasse im Sinne dieses Bundesgesetzes in das Handelsregister,
+- 2. mit der Eintragung des Unternehmens als Pensionskasse im Sinne dieses Bundesgesetzes in das Firmenbuch,
 - 3. spätestens jedoch ein Jahr nach Inkrafttreten dieses Bundesgesetzes.
 (2) Abweichend von Abs. 1 Z 3 erlischt die Konzession nach § 4 VAG von Unternehmen der Vertragsversicherung, die Pensionskassen im Sinne des § 62 Abs. 2 VAG sind, spätestens mit 31. Dezember 1994.
 
