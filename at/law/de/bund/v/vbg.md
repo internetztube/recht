@@ -13,13 +13,13 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12161397","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
+<!-- {"label":"§ 1","id":"NOR12102466","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
 -----------------------
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz findet, soweit nicht die Abs. 3 bis 5 etwas anderes bestimmen, auf Personen Anwendung, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen.
+§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5 oder die §§ 2b bis 2d etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch - soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
 - a) auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
@@ -53,6 +53,37 @@ Stellenplan und Planstellen
 (3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundeskanzlers an der Besetzung einer Planstelle bzw. die Antragstellung hiefür sind auf Vertragsbedienstete sinngemäß anzuwenden.
 (4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 (5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12102467","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
+
+Eignungsausbildung
+§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen festzulegen.
+(2) Zu dieser Eignungsausbildung können Bewerber, die die österreichische Staatsbürgerschaft besitzen und ein Dienstverhältnis zum Bund im Gehobenen oder im Mittleren Dienst anstreben, vom zuständigen Bundesminister zugelassen werden.
+(3) Die Eignungsausbildung umfaßt eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung mit abschließender Kontrolle des Teilnahmeerfolges, sowie die praktische Erprobung auf einem Arbeitsplatz. Die Eignungsausbildung endet spätestens nach einer Gesamtdauer von neun Monaten.
+(4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
+
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR12102468","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
+
+§ 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
+(2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
+- 1. für den Mittleren Dienst 4 750 S,
+- 2. für den Gehobenen Dienst 5 750 S.
+(3) Außer dem monatlichen Ausbildungsbeitrag gebührt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des für den Monat der Auszahlung zustehenden Ausbildungsbeitrages. Steht der Teilnehmer während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Ausbildungsbeitrages, so gebührt ihm als Sonderzahlung nur der entsprechende Teil.
+(4) Auf die Auszahlung
+- 1. des Ausbildungsbeitrages ist § 18 Abs. 1,
+- 2. der Sonderzahlung ist § 18 Abs. 2
+in Verbindung mit § 18 Abs. 3 und 4 sinngemäß anzuwenden.
+(5) Einem Teilnehmer, der
+- 1. nach Monatsbeginn mit der Eignungsausbildung beginnt,
+- 2. vor dem Monatsende aus der Eignungsausbildung ausscheidet oder
+- 3. der Eignungsausbildung fernbleibt,
+ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende verhältnismäßige Teil des Ausbildungsbeitrages auszuzahlen. Dabei ist für einen Tag ein Dreißigstel des monatlichen Ausbildungsbeitrages zu rechnen.
+(6) Ist der Teilnehmer nach Beginn der Eignungsausbildung durch Unfall oder frühestens 14 Tage nach Beginn der Eignungsausbildung durch Krankheit an der Teilnahme verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er abweichend vom Abs. 5 Z 3 den Anspruch auf den Ausbildungsbeitrag bis zur Dauer von insgesamt 42 Kalendertagen ungekürzt.
+(7) Der Leiter der Dienststelle, in dem die Eignungsausbildung stattfindet, kann dem Teilnehmer aus wichtigen persönlichen oder familiären Gründen eine Abwesenheit von bis zu drei Werktagen genehmigen. Auf diese Tage ist Abs. 5 Z 3 nicht anzuwenden.
+(8) Ist der Teilnehmer verhindert, an der Eignungsausbildung teilzunehmen, so hat er den Hinderungsgrund dem Leiter der Dienststelle, in der die Eignungsausbildung stattfindet, unverzüglich mitzuteilen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
+(9) Für die pflichtgemäße Teilnahme an Kursen besteht Anspruch auf Reisegebühen nach Maßgabe der für Bedienstete der Gebührenstufe 1 geltenden Bestimmungen der RGV 1955, BGBl. Nr. 133.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12098119","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
@@ -436,7 +467,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12161400","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
+<!-- {"label":"§ 26","id":"NOR12103023","since":"1986-08-01","amended_by":"BGBl. Nr. 238/1987"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -482,7 +513,7 @@ Anspruch auf Erholungsurlaub
 (2) Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12101925","since":"1985-01-01","amended_by":"BGBl. Nr. 573/1985"} -->
+<!-- {"label":"§ 27a","id":"NOR12102471","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
 
 Ausmaß des Erholungsurlaubes
 § 27a. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -493,6 +524,7 @@ Ausmaß des Erholungsurlaubes
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
+(7) Ist dem Dienstverhältnis eine Eignungsausbildung im Sinne der §§ 2b bis 2d unmittelbar vorangegangen, so ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag der Eignungsausbildung begonnen hätte.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR12100056","since":"1983-01-01","amended_by":"BGBl. Nr. 137/1983"} -->
@@ -1083,7 +1115,7 @@ BGBl. Nr. 86)
 Art. VI der 45. Gehaltsgesetz-Novelle, BGBl. Nr. 387/1986, ist auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161435","since":"1986-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161450","since":"1986-08-01"} -->
 
 Artikel VI
 (Anm.: Zu § 41 Abs. 1 des
