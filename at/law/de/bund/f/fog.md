@@ -283,12 +283,6 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 (4) Zur Beratung einzelner Angelegenheiten können weitere Experten beigezogen werden. Soweit vom Beirat Angelegenheiten einer Sammlung und sonstigen Einrichtungen der Österreichischen Nationalbibliothek behandelt werden, ist der Leiter derselben der Beratung als Auskunftsperson beizuziehen.
 (5) Die Geschäftsordnung für den Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung zu erlassen.
 
-## § 30a
-<!-- {"label":"§ 30a","id":"NOR12127124","since":"1997-02-01"} -->
-
-§ 30a. (1) Die Österreichische Phonothek als Bundesanstalt für audiovisuelle Medien (audiovisuelle Datenträger) ist eine Einrichtung des Bundes zur Sammlung, Bewahrung und Erschließung von Ton- und Bildträgern. Sie untersteht dem Bundesminister für Unterricht und kulturelle Angelegenheiten. §§ 28 bis 30 und § 31a gelten sinngemäß.
-(2) Die von der Österreichischen Phonothek zu besorgenden Aufgaben sind durch Verordnung festzulegen.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12120731","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
 
