@@ -352,12 +352,12 @@ Ausschluß von bestimmten Formen des Zollverfahrens
 (2) Die der gewerbsmäßigen Beförderung von Personen oder Waren über die Zollgrenze dienenden Unternehmen sind verpflichtet, den Zollstellen und Zollorganen über Aufforderung für Zwecke der Ausübung der Zollaufsicht Auskünfte über ihnen vorliegende Daten wie Name, Herkunft und Bestimmung der beförderten Personen sowie über Herkunft, Bestimmung, Versender und Empfänger der beförderten Waren zu geben und den Zollorganen Einblick in die diesbezüglich vorhandenen Aufzeichnungen zu gestatten, selbst wenn diese automationsunterstützt geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12054542","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 31","id":"NOR40043948","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Überwachung im Luftverkehr
 § 31. (1) Aus Drittstaaten eingeflogene oder zum Abflug nach Drittstaaten bestimmte Luftfahrzeuge dürfen im Anwendungsgebiet nur landen oder abfliegen
 - 1. auf einem Flugplatz, auf dem eine Zollstelle eingerichtet ist (Zollflugplatz), oder
-- 2. außerhalb eines solchen Flugplatzes nach Maßgabe des § 21 Abs. 1 und 2 sowie zur oder nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen.
+- 2. außerhalb eines solchen Flugplatzes nach Maßgabe des § 21 Abs. 1 und 2, zur und nach Hilfeleistung bei Elementarereignissen oder Unglücksfällen sowie im Falle akuter Krankheits- oder anderer medizinisch begründeter Fälle.
 (2) Vor der Landung und nach dem Abflug im Sinn des Abs. 1 dürfen aus dem Luftfahrzeug im Anwendungsgebiet Waren nur mit Zustimmung der Zollstelle abgeworfen werden. Die Zustimmung ist zu erteilen, wenn sichergestellt ist, daß der zollamtlichen Überwachung unterliegende Waren dem vorgesehenen Zollverfahren zugeführt werden.
 (3) Von Notlandungen, Notabwürfen und Notabsprüngen ist die nächstgelegene Zollstelle, allenfalls im Weg der nächstgelegenen Dienststelle der Zollverwaltung, der Sicherheitsbehörden, der Bundespolizei oder der Bundesgendarmerie, zu verständigen. Zur Wahrung der zollamtlichen Überwachung sind einschreitende Zoll- oder Sicherheitsorgane befugt, in die die Waren betreffenden Aufzeichnungen Einsicht zu nehmen und das Luftfahrzeug und die Waren unter Aufsicht zu nehmen.
 (4) Der Halter eines Zollflugplatzes hat auf diesem unter Beachtung diesbezüglichen Gemeinschaftsrechts Sorge zu tragen, daß ein Bereich eingerichtet ist, in dem sich Personen vor der Anmeldung von Waren anläßlich der Ankunft aus Drittstaaten oder nach der Anmeldung von Waren anläßlich des Abflugs nach Drittstaaten oder zwischen der Ankunft und dem Abflug aufhalten und Waren während dieser Zeiten aufbewahrt werden können. Der Verkehr zwischen diesem Bereich und dem übrigen Anwendungsgebiet ist nur über die von der Zollstelle zugelassenen Zu- und Abgänge gestattet. Diese sind vom Flugplatzhalter unter Sperre oder Aufsicht zu halten, soweit sie nicht durch Behördenorgane überwacht werden. Personen dürfen sich in diesem Bereich nur aufhalten, wenn ihnen der Zutritt nach den für die Benützung des Zivilflugplatzes geltenden Rechtsvorschriften gestattet ist und sie sich als berechtigt ausweisen können.
@@ -432,10 +432,11 @@ Zu Art. 4 Nr. 19 ZK
 (3) Personen, die im Rahmen eines Unternehmens zur Besorgung von Geschäften eingesetzt sind, mit denen gewöhnlich auch Abfertigungen verbunden sind, gelten ohne Vorliegen einer schriftlichen Vollmacht als zur Vertretung des Unternehmens bei der Abfertigung bevollmächtigt und befugt; das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wußte oder vernünftigerweise wissen mußte.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12054547","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 40","id":"NOR40043949","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Zu Art. 12 ZK
-§ 40. Zuständige Zollbehörde zur Erteilung verbindlicher Auskünfte nach Art. 12 ZK ist der Bundesminister für Finanzen.
+**Zu Art. 12 ZK**
+§ 40. (1) Zuständige Zollbehörde zur Erteilung verbindlicher Auskünfte nach Art. 12 ZK ist der Bundesminister für Finanzen.
+(2) Der Bundesminister für Finanzen kann diese Zuständigkeit mit Verordnung ganz oder teilweise einer in seinem Wirkungsbereich gelegenen Zollbehörde übertragen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12053845","since":"1995-01-01"} -->
@@ -945,12 +946,6 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 § 97. (1) Die in Artikel 112 der Zollbefreiungsverordnung enthaltene Einfuhrabgabenfreiheit für Treibstoffe in den Hauptbehältern von anderen Nutzfahrzeugen als Omnibussen und von Spezialcontainern (Artikel 112 Abs. 2 Buchstaben a, c und d der Zollbefreiungsverordnung) ist auf eine Menge von insgesamt höchstens 200 Litern je Fahrzeug oder Spezialcontainer beschränkt.
 (2) Sind für die im Hinblick auf Abs. 1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
 
-## § 97a
-<!-- {"label":"§ 97a","id":"NOR12056741","since":"1999-01-01"} -->
-
-Ausnahmeregelung bei Freigrenzen für Reisende
-§ 97a. Der Bundesminister für Finanzen wird ermächtigt, den Reisefreibetrag für Waren, die von Reisenden eingeführt werden, die in das Anwendungsgebiet über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten und den EFTA-Staaten einreisen, mit Verordnung bis auf 75 Euro herabzusetzen.
-
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40018993","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
@@ -983,11 +978,10 @@ Kommissionsgebühren
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40018995","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 100","id":"NOR40043950","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Kostenschuldner
-§ 100. (1) Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
-(2) Der Personalkostenbeitrag ist vom Inhaber der Bewilligung monatlich jeweils bis zum 15. Tag des Monats zu entrichten.
+§ 100. Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40018999","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
@@ -999,17 +993,17 @@ Höhe der Kommissionsgebühren
 (4) Zur Vereinfachung der Bemessung der Personalkosten kann der Bundesminister für Finanzen für die gesamte Amtshandlung oder für Teile derselben (Zurücklegung des Weges, Prüfung der Unterlagen und Beschau der Waren, Bemessung der Abgaben) Durchschnittszeiten in Teilen einer Stunde bestimmen. Diese Durchschnittszeiten treten für die Bemessung der Personalkosten oder Kommissionsgebühren an die Stelle der tatsächlichen Dauer der Amtshandlung oder des entsprechenden Teiles derselben.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12053906","since":"1995-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR40043951","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Personalkostenbeitrag
-§ 102. (1) Wenn einem Kostenpflichtigen für länger als drei Monate ständig kostenpflichtige Amtshandlungen derselben Art bewilligt sind, ist ihm auf Antrag zu bewilligen, die Personalkosten in Form eines monatlichen Personalkostenbeitrages zu entrichten.
+**Personalkostenbeitrag**
+§ 102. (1) Wenn einem Kostenpflichtigen für länger als drei Monate ständig kostenpflichtige Amtshandlungen derselben Art bewilligt sind, ist ihm auf Antrag zu bewilligen, die Personalkosten in Form eines monatlichen Personalkostenbeitrages zu entrichten. Der Personalkostenbeitrag ist vom Inhaber der Bewilligung monatlich jeweils bis zum 15. Tag des Monats zu entrichten.
 (2) Der Personalkostenbeitrag beträgt das Einhundertsechzigfache der auf eine Stunde entfallenden Personalkosten. Wird die regelmäßige Wochendienstzeit der Beamten geändert, so hat der Bundesminister für Finanzen mit Verordnung den Multiplikator des ersten Satzes auf das Vierfache der neuen regelmäßigen Wochendienstzeit zu ändern.
 (3) Wenn ein für in kostenpflichtigen Amtshandlungen eingesetztes Zollorgan durch diese nicht voll ausgelastet wird und daher auch für andere Tätigkeiten der Zollstelle zur Verfügung steht, ist der Personalkostenbeitrag angemessen, höchstens jedoch auf zwei Drittel herabzusetzen. Enden die kostenpflichtigen Amtshandlungen im Laufe eines Monats, so bleibt dies auf den für diesen Monat zu entrichtenden Personalkostenbeitrag ohne Einfluß.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12053908","since":"1995-01-01"} -->
+<!-- {"label":"§ 104","id":"NOR40043952","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 104. (1) Für die Lagerung von Waren in Zollagern des Typs F (Art. 504 Abs. 3 ZK-DVO) und in einer vorübergehenden Verwahrung bei einer Zollstelle sind Verwaltungsabgaben (Lagergeld) zu entrichten, deren Sätze der Bundesminister für Finanzen nach Maßgabe der dem Bund entstehenden Kosten und Risken und unter Bedachtnahme auf die von privaten Lagerhaltern verlangten Entgelte festzusetzen hat.
+§ 104. (1) Für die Lagerung von Waren in Zollagern des Typs F und in einer vorübergehenden Verwahrung bei einer Zollstelle sind Verwaltungsabgaben (Lagergeld) zu entrichten, deren Sätze der Bundesminister für Finanzen nach Maßgabe der dem Bund entstehenden Kosten und Risken und unter Bedachtnahme auf die von privaten Lagerhaltern verlangten Entgelte festzusetzen hat.
 (2) Die Verwaltungsabgaben nach Abs. 1 sind vorzuschreiben
 - 1. anläßlich der Beendigung der Lagerung von Waren, im Fall der Auslagerung einer Teilmenge für die gesamte bis dahin gelagerte Menge,
 - 2. anläßlich einer Behandlung der Waren für die bis dahin gelagerten Waren,
@@ -1118,31 +1112,30 @@ Ermittlungshilfe gegenüber Drittstaaten
 § 116. Für die durch die Leistung von Amtshilfe entstandenen Kosten für Sachverständige oder für auf Ersuchen einer ausländischen Zollbehörde als Zeugen oder Sachverständige in das Ausland entsendete Behördenorgane ist von der ausländischen Zollbehörde Ersatz zu verlangen. Alle anderen durch die Leistung von Amtshilfe entstandenen Kosten hat die Republik Österreich zu tragen, soweit Gegenseitigkeit gewährleistet ist.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12056569","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 117","id":"NOR40043953","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Unterabschnitt 3
 Vollstreckungshilfe
 § 117. (1) Amtshilfe zur Einhebung und zwangsweisen Einbringung (Vollstreckung) von Einfuhr- oder Ausfuhrabgaben wird nur geleistet nach Maßgabe
 - a) völkerrechtlicher Vereinbarungen oder
-- b) der Richtlinie des Rates (76/308/EWG) vom 15. März 1976 über die gegenseitige Unterstützung bei der Beitreibung von Forderungen im Zusammenhang mit Maßnahmen, die Bestandteil des Finanzierungssystems des Europäischen Ausrichtungs- und Garantiefonds für die Landwirtschaft sind, sowie von Abschöpfungen und Zöllen und bezüglich der Mehrwertsteuer und bestimmter Verbrauchsteuern, ABl. EG Nr. L 73 vom 19. März 1976,
-S. 18, (Beitreibungsrichtlinie).
+- b) der Richtlinie 76/308/EWG des Rates vom 15. März 1976 über die gegenseitige Unterstützung bei der Beitreibung von Forderungen in Bezug auf bestimmte Abgaben, Zölle, Steuern und sonstige Maßnahmen, ABl. EG Nr. L 73 vom 19. März 1976, S. 18, (Beitreibungsrichtlinie).
 (2) In einem Ersuchen an eine ausländische Zollbehörde ist, wenn einem gleichartigen Ersuchen dieser Behörde nicht entsprochen werden könnte, auf das Fehlen der Gegenseitigkeit hinzuweisen.
 (3) Bedingungen, die eine ausländische Zollbehörde anläßlich der Gewährung von Amtshilfe gestellt hat, sind einzuhalten.
 (4) Der § 112 mit Ausnahme des Abs. 3 gilt für die Vollstreckungshilfe sinngemäß.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12056570","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 118","id":"NOR40043954","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 118. (1) Die Vollstreckungshilfe wird anderen Mitgliedstaaten gegenüber auf Geldstrafen und Geldbußen, die von einer Zollbehörde wegen einer Zollzuwiderhandlung einzuheben sind, ausgedehnt, wenn der ersuchende Mitgliedstaat Gegenseitigkeit gewährt.
-(2) Das Verfahren richtet sich nach den für die Vollstreckung österreichischer Abgabenansprüche maßgeblichen Vorschriften, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Im übrigen sind die in der Beitreibungsrichtlinie getroffenen Bestimmungen unmittelbar anzuwenden.
-(3) Zuständige Behörden im Sinn des Artikels 3 der Beitreibungsrichtlinie sind die Finanzlandesdirektionen.
+§ 118. (1) Die Vollstreckungshilfe wird anderen Mitgliedstaaten gegenüber auf nicht vom Geltungsbereich der Beitreibungsrichtlinie erfasste Geldstrafen und Geldbußen, die von einer Zollbehörde wegen einer Zollzuwiderhandlung einzuheben sind, ausgedehnt, wenn der ersuchende Mitgliedstaat Gegenseitigkeit gewährt.
+(2) Das Verfahren richtet sich nach den für die Vollstreckung österreichischer Abgabenansprüche maßgeblichen Vorschriften, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Im Übrigen sind die in der Beitreibungsrichtlinie getroffenen Bestimmungen unmittelbar anzuwenden.
+(3) Zuständige Behörde im Sinne des Artikels 3 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen.
+(4) Der Bundesminister für Finanzen kann diese Zuständigkeit mit Verordnung ganz oder teilweise den in seinem Wirkungsbereich gelegenen Zollbehörden übertragen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12053923","since":"1995-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40043955","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 119. (1) Der ausländische Vollstreckungstitel ist von dem Hauptzollamt, in dessen Bereich die Vollstreckungshandlung zu setzen ist, mit Bescheid anzuerkennen, wenn die Voraussetzungen dieses Bundesgesetzes für die Vollstreckung gegeben sind.
-(Anm.: Abs. 2 wurde nicht vergeben)
-(3) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
+§ 119. (1) Der ausländische Vollstreckungstitel ist mit Bescheid anzuerkennen, wenn die Voraussetzungen dieses Bundesgesetzes für die Vollstreckung gegeben sind.
+(2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40032062","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
