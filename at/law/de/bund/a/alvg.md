@@ -894,6 +894,12 @@ Die Entscheidung darüber trifft das zuständige Landesarbeitsamt. Antragsberech
 § 47. (1) Wird der Anspruch auf Arbeitslosengeld, Karenzurlaubsgeld bzw. Notstandshilfe anerkannt, so ist dem Leistungsbezieher eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. Wird der Anspruch nicht anerkannt, so ist darüber dem Antragsteller ein schriftlicher Bescheid auszufolgen. Ausfertigungen, die im Wege der automationsunterstützten Datenverarbeitung erstellt wurden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 (2) Personen, die Kontrollmeldungen einzuhalten haben, ist vom Arbeitsamt eine Meldekarte auszustellen, in der insbesondere die Zahl, die Zeit und der Ort der einzuhaltenden Kontrollmeldungen anzugeben sowie die eingehaltenen Kontrollmeldungen zu bestätigen sind.
 
+## Art. 3 § 48
+<!-- {"label":"Art. 3 § 48","id":"NOR12098216","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+
+§ 48. (1) Wenn in Fällen von Streik oder Aussperrung im Sinne des § 13 die Frage strittig ist, ob die Arbeitslosigkeit die Folge eines durch Streik oder Aussperrung verursachten Betriebsstillstandes ist, entscheidet über diese Frage der zuständige Verwaltungsausschuß des Landesarbeitsamtes. Gegen die Entscheidung des Verwaltungsausschusses ist eine Berufung nicht zulässig.
+(2) Die Entscheidung nach Abs. 1 ist vom Arbeitsamt seiner Entscheidung über den Leistungsanspruch zugrunde zu legen.
+
 ## Art. 3 § 49
 <!-- {"label":"Art. 3 § 49","id":"NOR12098217","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
 
