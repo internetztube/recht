@@ -236,14 +236,6 @@ Selbständiges Entschädigungsverfahren
 (5) Im Verfahren über einen selbständigen Antrag auf Entschädigung nach den §§ 6, 7, 7a oder 7b hat das Gericht auf Antrag des Betroffenen die Veröffentlichung einer kurzen Mitteilung über das eingeleitete Verfahren anzuordnen, wenn anzunehmen ist, daß die Anspruchsvoraussetzungen vorliegen; im übrigen ist § 37 sinngemäß anzuwenden. Ist eine solche Veröffentlichung erfolgt und das Verfahren beendet worden, ohne daß dem Antragsteller eine Entschädigung zuerkannt worden ist, so ist § 39 Abs. 2 bis 6 sinngemäß anzuwenden.
 (6) Im Urteil, in dem auf Grund eines selbständigen Antrags eine Entschädigung nach den §§ 6, 7, 7a oder 7b zuerkannt wird, ist auf Antrag des Betroffenen auf Urteilsveröffentlichung zu erkennen; § 34 ist sinngemäß anzuwenden.
 
-## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12010089","since":"1982-01-01"} -->
-
-Entgegnung
-§ 9. (1) Jede durch eine Tatsachenmitteilung, die in einem periodischen Medium verbreitet worden ist, nicht bloß allgemein betroffene natürliche oder juristische Person (Behörde) hat Anspruch auf unentgeltliche Veröffentlichung einer Entgegnung in diesem Medium, es sei denn, daß die Entgegnung unwahr oder ihre Veröffentlichung aus anderen Gründen ausgeschlossen ist.
-(2) Einer Entgegnung zugängliche Tatsachenmitteilungen sind Angaben, die ihrer Art nach einer Prüfung auf ihre Richtigkeit und Vollständigkeit zugänglich sind und deren wesentliche Aussage nicht bloß in einer persönlichen Meinungsäußerung, einer Wertung oder einer Warnung vor dem zukünftigen Verhalten eines anderen besteht.
-(3) Die Entgegnung hat sich auf die Darstellung zu beschränken, daß und inwieweit die Tatsachenmitteilung unrichtig oder in irreführender Weise unvollständig sei und woraus sich dies ergebe sowie auf die Behauptung der Tatsachen, die im Gegensatz zur Tatsachenmitteilung richtig seien oder letztere in einem erheblichen Punkt ergänzen. Die Entgegnung darf nur den hiezu erforderlichen Umfang haben. Sie muß in der Sprache der Veröffentlichung, auf die sie sich bezieht, abgefaßt sein.
-
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12010090","since":"1982-01-01"} -->
 
@@ -311,22 +303,6 @@ Gerichtliches Verfahren
 (4) Der Antragsgegner hat zu beweisen, daß die Pflicht zur Veröffentlichung nicht bestanden hat. Hat der Antragsgegner eingewendet, die Gegendarstellung sei ihrem Inhalt nach unwahr, so steht diese Einwendung einer Entscheidung auf vollständige oder teilweise Veröffentlichung der Gegendarstellung nicht entgegen, wenn die dazu angebotenen Beweise entweder nicht innerhalb der für eine Entscheidung gesetzten Frist aufgenommen werden können oder nicht ausreichen, als erwiesen anzunehmen, daß die Gegendarstellung zur Gänze oder zum Teil unwahr ist.
 (5) Das Urteil kann nur insoweit mit Berufung angefochten werden, als es nicht die Entscheidung über die Einwendung der Unwahrheit der Gegendarstellung betrifft. Die Berufung hat, insoweit auf Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung erkannt worden ist, keine aufschiebende Wirkung.
 
-## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12010096","since":"1982-01-01"} -->
-
-Nachträgliche Fortsetzung des Verfahrens
-§ 16. (1) Soweit das Gericht im Urteil nach § 15 Abs. 3 auch über die Einwendung der Unwahrheit der Entgegnung entschieden hat, ist das Verfahren auf Verlangen des Antragstellers oder des Antragsgegners fortzusetzen. Der Antrag muß binnen sechs Wochen vom Eintritt der Rechtskraft des Urteils an gestellt werden. Das fortgesetzte Verfahren hat sich auf die Einwendung, die Entgegnung sei unwahr, sowie auf die vorbehaltene Entscheidung über die Geldbuße zu beschränken; dazu können neue Beweismittel vorgebracht werden. Über den Antrag ist nach öffentlicher mündlicher Verhandlung durch Urteil zu erkennen.
-(2) Ergibt das fortgesetzte Verfahren, daß das Begehren nach Veröffentlichung der Entgegnung ganz oder zu einem Teil abzuweisen gewesen wäre, so ist das frühere Urteil für aufgehoben zu erklären und der Antragsgegner, wenn er die Entgegnung veröffentlicht hat, auf sein Verlangen zu ermächtigen, den Urteilsspruch binnen einer angemessenen Frist in einer dem § 13 entsprechenden Form zu veröffentlichen. Dem Antragsteller ist ferner die Zahlung eines angemessenen Einschaltungsentgelts für diese Urteilsveröffentlichung und für die auf Grund des früheren Urteils erfolgte Veröffentlichung sowie der Rückersatz der Verfahrenskosten an den Antragsgegner aufzuerlegen. Im übrigen ist in dieser Entscheidung eine Leistungsfrist von vierzehn Tagen festzusetzen. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
-
-## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12010097","since":"1982-01-01"} -->
-
-Gerichtliche Anordnung der Veröffentlichung
-§ 17. (1) Auf Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung ist zu erkennen, wenn sie zu Unrecht nicht oder nicht gehörig veröffentlicht worden ist. Entsprechen einzelne Teile der Entgegnung oder der nachträglichen Mitteilung nicht den gesetzlichen Voraussetzungen, so hat das Gericht zu entscheiden, welche Teile der Entgegnung oder der nachträglichen Mitteilung zu veröffentlichen sind. Entsprechen Teile der Entgegnung oder der nachträglichen Mitteilung nicht den gesetzlichen Voraussetzungen, sind sie aber durch Änderung ihres Wortlauts ohne Änderung des Sinngehaltes verbesserungsfähig, so hat das Gericht den Antragsteller in der Verhandlung anzuleiten, die Entgegnung oder die nachträgliche Mitteilung zu verbessern, und sodann auf Veröffentlichung in dieser verbesserten Form zu erkennen. Soweit nicht auf Veröffentlichung erkannt wird, ist der Antrag auf Veröffentlichung abzuweisen.
-(2) Ist auf Veröffentlichung in verbesserter Form erkannt worden und können Zweifel über den Wortlaut der Veröffentlichung bestehen, so hat das Gericht bei der Urteilsverkündung dem Antragsgegner auf Verlangen den Wortlaut schriftlich zur Verfügung zu stellen.
-(3) Die vom Gericht angeordnete Veröffentlichung hat in sinngemäßer Anwendung des § 13 zu geschehen.
-(4) Wurde auf Grund eines Urteils erster Instanz eine Entgegnung oder eine nachträgliche Mitteilung veröffentlicht und wird einer gegen das Urteil erhobenen Berufung ganz oder teilweise Folge gegeben, so ist der Antragsgegner zu ermächtigen, das Berufungsurteil in einer dem § 13 entsprechenden Form zu veröffentlichen. Das Gericht hat ferner den Antragsteller zur Zahlung eines Einschaltungsentgelts für die zu Unrecht erwirkte Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung und für die Veröffentlichung des Berufungsurteils zu verurteilen. In Härtefällen kann das Gericht das Einschaltungsentgelt nach billigem Ermessen mäßigen. § 16 Abs. 2 vorletzter und letzter Satz sind anzuwenden.
-
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12014317","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
@@ -335,18 +311,6 @@ Geldbuße
 (2) Über die Geldbuße ist in der Entscheidung über den Antrag auf Veröffentlichung der Gegendarstellung zu erkennen. Ist aber nach § 15 Abs. 4 zweiter Satz eingewendet worden, die Gegendarstellung sei ihrem Inhalt nach unwahr, so ist die Entscheidung über die begehrte Geldbuße dem Urteil in dem allenfalls fortgesetzten Verfahren vorzubehalten, sofern das Verlangen nicht aus anderen Gründen abzuweisen ist. Über die Geldbuße wegen verspäteter Veröffentlichung hat das Gericht in sinngemäßer Anwendung des § 14 Abs. 4 durch Beschluß zu entscheiden. Wird über die Geldbuße durch Beschluß entschieden, so steht die Beschwerde an den übergeordneten Gerichtshof zu.
 (3) Die Höhe der Geldbuße ist nach Maßgabe des Grades des Verschuldens, des Umfangs und der Auswirkungen der Verbreitung der Tatsachenmitteilung sowie des Ausmaßes der Verzögerung zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Die Geldbuße darf bei verspäteter Veröffentlichung und wenn über die Geldbuße im Verfahren nach § 15 Abs. 1 entschieden wird, 10 000 S, sonst 50 000 S nicht übersteigen.
 (4) Für die Zahlung der Geldbuße ist eine Leistungsfrist von vierzehn Tagen zu bestimmen. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
-
-## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12010099","since":"1982-01-01"} -->
-
-Verfahrenskosten
-§ 19. (1) Die Kosten des Verfahrens sind dem Antragsgegner aufzuerlegen, wenn der Antragsteller mit seinem Antrag auf Veröffentlichung zur Gänze obsiegt.
-(2) Das Gericht entscheidet nach billigem Ermessen, von wem und in welchem Verhältnis die Kosten des Verfahrens zu ersetzen sind, wenn
-- 1. auf Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung nach Verbesserungen erkannt wird;
-- 2. auf Veröffentlichung nur eines Teiles der Entgegnung oder der nachträglichen Mitteilung erkannt wird; oder
-- 3. der Veröffentlichungsantrag deshalb abgewiesen wird, weil die Entgegnung oder die nachträgliche Mitteilung zwar verspätet, aber gehörig, oder weil eine gleichwertige redaktionelle Richtigstellung oder Ergänzung (§ 12 Abs. 2) veröffentlicht worden ist und in diesen Fällen der Antragsteller vor der Antragstellung von der Veröffentlichung nicht verständigt worden ist.
-(3) In allen anderen Fällen sind die Kosten des Verfahrens dem Antragsteller aufzuerlegen.
-(4) Die vorstehenden Bestimmungen sind dem Sinne nach in dem Verfahren zur nachträglichen Festsetzung einer Geldbuße anzuwenden.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12014319","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
@@ -365,12 +329,6 @@ Belangsendungen
 - 1. Die Gegendarstellung oder nachträgliche Mitteilung zu einer Belangsendung ist innerhalb der Sendezeit zu veröffentlichen, die dem Gestalter der Belangsendung zur Verfügung steht, und zwar zum ersten oder zweiten nach Einlangen des Begehrens zustehenden Sendetermin, liegt jedoch keiner dieser Termine innerhalb von acht Tagen nach Einlangen des Begehrens, zum nächstfolgenden Termin.
 - 2. Antragsgegner im Sinn des § 14 Abs. 1 ist die politische Partei oder der Interessenverband, der die Belangsendung gestaltet hat.
 - 3. An die Stelle des Sendetages im Sinn des § 20 Abs. 1 tritt der Sendetermin, der dem Antragsgegner zur Verfügung steht.
-
-## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR12010102","since":"1982-01-01"} -->
-
-Verbot von Fernseh-, Hörfunk- und Filmaufnahmen
-§ 22. Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Filmaufnahmen von öffentlichen Gerichtsverhandlungen sind unzulässig.
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12010103","since":"1982-01-01"} -->
