@@ -13,17 +13,18 @@ language_status: "official"
 # Ausbildungsvorbehaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12142967","since":"1998-11-11","amended_by":"BGBl. I Nr. 169/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12142968","since":"1999-01-01","amended_by":"BGBl. I Nr. 169/1998"} -->
 
 § 1. (1) Die Ausbildung zu Tätigkeiten, die durch das 1. Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1998 - ÄrzteG 1998), BGBl. I Nr. 169/1998,
 - 2. Bundesgesetz betreffend die Regelung des Dentistenberufes (Dentistengesetz), BGBl. Nr. 90/1949,
 - 3. Bundesgesetz über den Hebammenberuf (Hebammengesetz - HebG), BGBl. Nr. 310/1994,
 - 4. Bundesgesetz über Gesundheits- und Krankenpflegeberufe (Gesundheits- und Krankenpflegegesetz - GuKG), BGBl. I Nr. 108/1997,
-- 5. Bundesgesetz betreffend die Regelung des medizinisch technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
+- 5. Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
 - 6. Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
 - 7. Bundesgesetz über die Führung der Berufsbezeichnung „Psychologe“ oder „Psychologin“ und über die Ausübung des psychologischen Berufes im Bereich des Gesundheitswesens (Psychologengesetz), BGBl. Nr. 360/1990,
 - 8. Bundesgesetz über die Ausübung der Psychotherapie (Psychotherapiegesetz), BGBl. Nr. 361/1990,
 - 9. Bundesgesetz über den Tierarzt und seine berufliche Vertretung (Tierärztegesetz), BGBl. Nr. 16/1975,
+- 10. Bundesgesetz über den kardiotechnischen Dienst (Kardiotechnikergesetz - KTG), BGBl. I Nr. 96/1998,
 jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nach diesen Bundesgesetzen dafür vorgesehenen Einrichtungen. Das Anbieten oder Vermitteln solcher Ausbildungen durch andere Personen oder Einrichtungen ist verboten.
 (2) Der Versuch ist strafbar. Werbung gilt als Versuch.
 
