@@ -308,8 +308,10 @@ Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamenta
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils
 geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. (Anm.: Tritt mit 1. Juli 1999 in Kraft.)
-- 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung.
+- 24. Ansuchen um Ausstellung und Vornahme der im § 14 Tarifpost 8
+Abs. 1 und 2, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren
+Anwendung.
 Tarifpost 7
 Protokolle (Niederschriften)
 (1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
@@ -338,28 +340,116 @@ Gebühr ................................................ 1 350 S;
 6. Protokolle über die Aufnahme eines
 Wechsel(Scheck)protestes, wenn sie vom Notar
 aufgenommen werden .................................... 180 S.
-(2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b, die ausschließlich die Anpassung der Satzungen oder der Gesellschaftsverträge an die Bestimmungen des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand haben, sind gebührenfrei.
+(2) Protokolle (Niederschriften) nach Abs. 1 Z 4 lit. a und b,
+die ausschließlich die Anpassung der Satzungen oder der
+Gesellschaftsverträge an die Bestimmungen des
+1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998, zum Gegenstand
+haben, sind gebührenfrei.
 Tarifpost
-8 Rechnungen
-(Anm.: Aufgehoben durch Art. II Abs. 1 Z 6 BG, BGBl. Nr. 224/1972)
+8 Einreise- und Aufenthaltstitel
+(1) Erteilung eines Einreisetitels (Visum)
+1. Durchreisevisum (Visum B) ....................... 140 S.
+2. Reisevisum (Visum C)
+a) für den Aufenthalt bis zu 30 Tagen ........... 350 S;
+b) für den Aufenthalt bis zu 90 Tagen ........... 420 S;
+c) für den Aufenthalt bis zu 90 Tagen mit
+mehreren Einreisen, beginnend mit der zweiten
+Einreise ..................................... 490 S;
+d) für die mehrmalige Einreise mit einer
+Gültigkeitsdauer von einem Jahr .............. 700 S;
+e) für die mehrmalige Einreise mit einer
+Gültigkeitsdauer bis zu fünf Jahren .......... 700 S
+plus 420 S
+für jedes
+zusätzliche
+Jahr.
+3. Sammelvisum
+a) Durchreisevisum (Visum B) für 5 bis
+50 Personen .................................. 140 S
+plus 14 S
+pro Person;
+b) Reisevisum (Visum C) für den Aufenthalt bis zu
+30 Tagen und für ein oder zwei Einreisen für
+5 bis 50 Personen ............................ 420 S
+plus 14 S
+pro Person;
+c) Reisevisum (Visum C) für den Aufenthalt bis zu
+30 Tagen für mehr als zwei Einreisen für 5 bis
+50 Personen .................................. 420 S
+plus 42 S
+pro Person.
+4. Durchreisevisum (Visum B) oder Reisevisum
+(Visum C)
+a) mit räumlich beschränkter Gültigkeit ......... 50 vH der für
+die
+betreffende
+Visakategorie
+(B oder C)
+geltenden
+Gebühr;
+b) an der Grenze ausgestellt .................... das Zweifache
+der für die
+betreffende
+Visakategorie
+(B oder C)
+geltenden
+Gebühr.
+5. Aufenthaltsvisum (Visum D) ...................... 600 S.
+(2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Verwaltungsabgaben des Bundes befreit;
+2. Einreisetitel gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
+(3) Die Gebührenschuld für die Erteilung von Einreisetiteln gemäß Abs. 1 entsteht mit der Hinausgabe (Aushändigung) durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Einreisetitel ausgestellt wird. Die Behörde darf den Einreisetitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 30 S zu.
+(5) Erteilung eines Aufenthaltstitels
+1. befristeter Aufenthaltstitel .................... 480 S,
+2. unbefristeter Aufenthaltstitel .................. 1 050 S.
 Tarifpost
 9 Reisedokumente
-(1) 1. Reisepässe sowie die Verlängerung ihrer
-Gültigkeitsdauer oder die Erweiterung ihres
-Geltungsbereiches ..................................... 180 S;
-2. Paßersätze sowie die Verlängerung ihrer
-Gültigkeitsdauer ...................................... 120 S;
-3. Sichtvermerke und Verlängerungen von
-Aufenthaltsberechtigungen
-a) befristete ....................................... 480 S,
-b) unbefristete ..................................... 1 050 S.
-(2) Gebührenfrei sind
-1. Diplomaten- und Dienstpässe;
-2. Sichtvermerke, wenn Gegenseitigkeit gewährleistet
-ist;
-3. Übernahmserklärungen für österreichische
-Staatsbürger (§ 30 des Paßgesetzes, BGBl.
-Nr. 422/1969).
+(1) Reisepässe
+1. gewöhnlicher Reisepass, Fremdenpass,
+Konventionsreisepass ............................ 490 S,
+2. Verlängerung der Gültigkeitsdauer ............... 390 S,
+3. Erweiterung des Geltungsbereiches ............... 375 S,
+4. nachträgliche Miteintragung von Kindern ......... 195 S,
+5. sonstige über Antrag erfolgte Änderungen oder
+Ergänzungen, ohne Rücksicht auf deren Anzahl .... 180 S.
+(2) Passersätze
+1. Personalausweis ................................. 320 S,
+2. Sammelreisepass ................................. 300 S
+plus 15 S
+pro Person,
+mindestens
+jedoch 70 S,
+3. sonstiger Passersatz (zB Grenzkarte,
+Ausflugsschein)
+a) Bewilligung zum einmaligen Grenzübertritt .... 10 S,
+b) Bewilligung zum mehrmaligen Grenzübertritt
+- bei einer Gültigkeitsdauer bis zu einem
+halben Jahr ................................ 20 S,
+- bei einer Gültigkeitsdauer von mehr als
+einem halben Jahr .......................... 30 S,
+c) Bewilligung zum mehrmaligen Grenzübertritt im
+Ausflugsverkehr für mehrere Personen
+(Sammelausflugsschein) je Person ............. 15 S.
+(3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften
+und die Vornahme der darin angeführten Amtshandlungen sind von den
+Verwaltungsabgaben des Bundes befreit.
+(4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung)
+des Reisedokumentes durch die Behörde. Gebührenschuldner ist
+derjenige, für den oder in dessen Interesse das Reisedokument
+ausgestellt wird. Die Behörde darf das Reisedokument nur nach
+erfolgter Entrichtung der Gebühr aushändigen.
+(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde
+eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft
+je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+- des Abs. 1 Z 1 ................................... 130 S,
+- des Abs. 1 Z 2 ................................... 30 S,
+- des Abs. 1 Z 3 und 4 ............................. 15 S,
+- des Abs. 2 Z 1 ................................... 20 S,
+- des Abs. 2 Z 2 ................................... 15 S je
+Person,
+mindestens
+jedoch 70 S.
+In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 10 Übersetzungen,
 die von beeideten Übersetzern beglaubigt sind, von
@@ -472,7 +562,31 @@ Z 6 KFG 1967, in der jeweils geltenden Fassung) ... 660 S,
 b) Bestätigungen der Abmeldung (§ 40a Abs. 5 Z 12 KFG 1967, in
 der jeweils geltenden Fassung) .................... 360 S.
 Tarifpost
-16 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
+16 Führerscheine
+(1) Führerscheine, ausgestellt
+1. auf Grund der Erteilung der Lenkberechtigung .... 660 S,
+ausgenommen solche gemäß § 22 Abs. 1 FSG, BGBl. I
+Nr. 120/1997, in der jeweils geltenden Fassung,
+2. als Duplikat .................................... 540 S,
+3. auf Grund der Umschreibung einer ausländischen
+Lenkberechtigung ................................ 660 S,
+4. auf Grund der Verlängerung einer befristeten
+Lenkberechtigung ................................ 540 S,
+ausgenommen solche gemäß §§ 20 Abs. 4 oder 21
+Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils
+geltenden Fassung,
+5. auf Grund der Ausdehnung der Lenkberechtigung auf
+weitere Klassen oder Unterklassen ............... 540 S,
+6. auf Grund von sonstigen Änderungen oder
+Ergänzungen, ohne Rücksicht auf ihre Anzahl ..... 540 S.
+(2) 1. Vornahme von Änderungen oder Ergänzungen in
+einem Führerschein, ohne Rücksicht auf ihre
+Anzahl ...................................... 360 S,
+2. Wiederausfolgung des Führerscheines nach
+Ablauf der Entziehungsdauer ................. 410 S.
+(3) Ausstellung eines Mopedausweises für eine Person, die das 6. Lebensjahr noch nicht vollendet hat 410 S.
+(4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 200 S, in allen anderen Fällen 180 S je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 17 Katastralumschreibungen
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
@@ -629,8 +743,8 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12057356","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
-§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, innerhalb eines Monats nach dem Entstehen der Gebührenschuld mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
-(2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Bewilligung zur Selbstberechnung (§ 3 Abs. 4), so entfällt für die übrigen die Anzeigepflicht.
+§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
+(2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Verpflichtung zur Selbstberechnung (§ 33 Tarifpost 5 Abs. 5) oder die Bewilligung zur Selbstberechnung (§ 3 Abs. 4) oder wird von der Befugnis zur Selbstberechnung (§ 3 Abs. 4a) Gebrauch gemacht, so entfällt für die übrigen die Anzeigepflicht.
 (3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind diese am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur unmittelbaren Gebührenentrichtung Verpflichtete über die abzuführenden Beträge an das Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze, Spieleinsätze oder Gewinste der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Gebührenanzeige.
 
 ## § 32
