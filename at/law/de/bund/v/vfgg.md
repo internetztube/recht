@@ -755,7 +755,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40014189","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 89","id":"NOR40020553","since":"2001-08-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 **Dritter Abschnitt**
 **Schlußbestimmungen**
@@ -772,7 +772,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (9) § 4 Abs. 1, 3, 5 und 6, § 5b Abs. 2, § 5c Abs. 1, § 5d, § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 und die Aufhebung des § 5 durch das Bundesgesetz BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Soweit Personen mit 1. August 1997 die zeitlichen Voraussetzungen für eine Geldentschädigung nach § 5 erfüllen, ist § 5 weiter anzuwenden.
 (10) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 tritt mit 1. August 1997 in Kraft.
 (11) § 17a und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. August 1997 in Kraft.
-(12) § 5b Abs. 2, § 5e und § 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 und die Aufhebung des § 5d durch das Bundesgesetz BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft.
+(12) § 5b Abs. 2 und § 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 und die Aufhebung des § 5d durch das Bundesgesetz BGBl. I Nr. 86/2001 treten mit 1. Oktober 2000 in Kraft.
 (13) Es treten in Kraft:
 - 1. § 5h in der Fassung des Art. 65 Z 4 lit. a des Bundesgesetzes BGBl. I Nr. 142/2000 mit 1. Oktober 2000,
 - 2. § 5e, § 5f erster Satz und § 5g in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 und § 5h in der Fassung des Art. 65 Z 4 lit. b des Bundesgesetzes BGBl. I Nr. 142/2000 mit 1. Jänner 2001.
