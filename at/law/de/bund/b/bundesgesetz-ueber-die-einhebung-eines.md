@@ -1,0 +1,38 @@
+---
+title: "Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages"
+short: "Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 13/1952"
+source_id: "10011275"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12145432","since":"1952-01-01"} -->
+
+**Wohnbauförderungsbeitrag.**
+§ 1. Zur Förderung der Errichtung von Kleinwohnungshäusern ist ein Wohnbauförderungsbeitrag (im folgenden „Beitrag“ genannt) an den Bundes-Wohn- und Siedlungsfonds zu leisten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12145435","since":"1952-01-01"} -->
+
+**Einhebung und Abfuhr der Beiträge.**
+§ 4. (1) Die Beiträge des Dienstnehmers (Heimarbeiters) sind bei der Zahlung des Entgeltes von diesem einzubehalten. Der Dienstgeber haftet für die Einbehaltung dieser Beiträge.
+(2) Dienstnehmer, die Barlohn nicht unmittelbar vom Dienstgeber erhalten, haben den Beitrag wöchentlich an den Dienstgeber abzuführen.
+(3) Bis zur Abfuhr an die einhebende Stelle ist der vom Dienstgeber einbehaltene oder an ihn abgeführte Beitrag des Dienstnehmers ein dem Dienstgeber anvertrautes Gut. Der Beitrag des Dienstnehmers gilt als im Abzugswege einbehalten, wenn dem Dienstnehmer nur das um seinen Beitrag verkürzte Entgelt ausbezahlt wurde.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12145438","since":"1952-01-01"} -->
+
+§ 7. Das Bundesministerium für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung sowie bei den in § 6 genannten Dienstgebern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Berechnung, die Einhebung, die Gebarung und die Abfuhr der Wohnbauförderungsbeiträge beziehen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12145440","since":"1952-01-01"} -->
+
+**Steuerliche Bestimmungen.**
+§ 9. Der entrichtete Wohnbauförderungsbeitrag bildet bei der Ermittlung der steuerpflichtigen Einkünfte aus nichtselbständiger Arbeit eine Abzugspost. Diese Abzugspost ist beim Steuerabzug vom Arbeitslohn vor Anwendung des Lohnsteuertarifes vom Arbeitslohn abzuziehen.
