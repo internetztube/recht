@@ -32,18 +32,6 @@ language_status: "official"
 - e) Zurücklegung einer Praxis (§ 3) nach Vollendung der Studien;
 - f) Ablegung der Patentanwaltsprüfung (§§ 8 ff.) nach Vollendung der Praxis.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40255650","since":"1967-07-07"} -->
-
-§ 3. (1) Die Praxis hat eine mindestens fünfjährige hauptberufliche Verwendung als Patentanwaltsanwärter bei einem inländischen Patentanwalt zu umfassen.
-Auf diese Praxis ist anzurechnen
-- a) einem Bewerber, der ständiges fachtechnisches Mitglied des Patentamtes war, seine Verwendung als fachtechnischer Beamter des Patentamtes im halben Ausmaß ihrer Dauer;
-- b) eine der Vorbildung (§ 2 lit. d) angemessene und dem Aufgabenkreis eines Patentanwaltes entsprechende praktische Betätigung auf dem Gebiet des gewerblichen Rechtsschutzes, jedoch höchstens im Ausmaß von zwei Jahren.
-(2) Für die staatlich befugten und beeideten Ziviltechniker, die den Voraussetzungen des § 2 lit. d entsprechen, genügt eine bei einem inländischen Patentanwalt zurückgelegte Praxis in der Dauer von zwei Jahren. Auf diese Praxis sind Betätigungen gemäß Abs. 1 sinngemäß anzurechnen, jedoch ist eine Praxis als Patentanwaltsanwärter bei einem inländischen Patentanwalt im Mindestausmaß von einem Jahr erforderlich.
-(3) Die zwanzigjährige Verwendung als fachtechnischer Beamter des Patentamtes ersetzt, sofern auf sie eine mindestens fünfzehnjährige Verwendung als ständiges Mitglied des Patentamtes entfällt, das Erfordernis der Praxis und der Prüfung (§ 2 lit. e und f).
-(4) Die Bestimmungen des Abs. 1 lit. a und des Abs. 3 finden keine Anwendung, wenn der Bewerber auf Grund eines Disziplinarerkenntnisses in den dauernden Ruhestand versetzt oder aus dem Bundesdienst entlassen worden ist.
-(5) Über die Anrechnungen gemäß Abs. 1 und 2 hat das Bundesministerium für Handel, Gewerbe und Industrie nach Anhörung der Patentanwaltskammer zu entscheiden.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40255651","since":"1967-07-07"} -->
 
