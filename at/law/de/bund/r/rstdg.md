@@ -318,7 +318,7 @@ Bewerbungsgesuche.
 Besetzungsvorschläge.
 § 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
 (2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
-(3) (Anm.: Aufgehoben durch Art. I Z 1 BG, BGBl. Nr. 90/1980)
+(3) Für die Planstellen der Richter für den Sprengel des Oberlandesgerichtes ist nur vom Außensenat des Oberlandesgerichtes ein Besetzungsvorschlag zu erstatten und dem Bundesministerium für Justiz vorzulegen.
 (4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
 (6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
@@ -547,10 +547,10 @@ Standesausweis.
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12107841","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
-Zuständigkeit für die Dienstbeschreibung
+**Zuständigkeit für die Dienstbeschreibung**
 § 52. (1) Für die Dienstbeschreibung der Richter ist zuständig:
 - 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei den unterstellten Bezirksgerichten und der beim Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und des (der) Vizepräsidenten;
-- 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der Präsidenten und der Vizepräsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht verwendeten Richter mit Ausnahme des Präsidenten und des Vizepräsidenten;
+- 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der Richter für den Sprengel des Oberlandesgerichtes, der Präsidenten und der Vizepräsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht verwendeten Richter mit Ausnahme des Präsidenten und des Vizepräsidenten;
 - 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der Präsidenten und der Vizepräsidenten der Oberlandesgerichte und der beim Obersten Gerichtshof verwendeten Richter mit Ausnahme des Präsidenten und der Vizepräsidenten.
 (2) Für diejenigen Richter, die bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ausschließlich oder weit überwiegend in Strafsachen verwendet werden, ist abweichend vom Abs. 1 Z 1 der Personalsenat des jeweiligen Landesgerichtes für Strafsachen zuständig.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 507/1994)
