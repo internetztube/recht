@@ -152,7 +152,7 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 (3) Eine im öffentlichen Interesse gewährte Lehrpflichtermäßigung ist mit einer anteiligen Minderung der Bezüge höchstens bis zum Ausmaß der Vertretungskosten zu verbinden, wenn und soweit der Lehrer aus der Tätigkeit, die zur Lehrpflichtermäßigung Anlaß gab, Einkünfte bezieht; hievon kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nur aus wichtigen öffentlichen Interessen abgegangen werden. Das Ausmaß der Vertretungskosten ist nach dem Entgelt eines Vertragslehrers der der Verwendungsgruppe des vertretenen Lehrers entsprechenden Entlohnungsgruppe des Entlohnungsschemas II L zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12104819","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 9","id":"NOR12106573","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Einrechnung von Nebenleistungen
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
@@ -170,7 +170,7 @@ Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als siebeneinhalb Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
-(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstände vorgesehen sind. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
+(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Erzieher, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
 (3) Inwieweit Nebenleistungen, die vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und durch Abs. 1 und 2 nicht erfaßt sind, in die Lehrerverpflichtung eingerechnet werden, hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 und 2 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 (4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
 (5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
