@@ -21,10 +21,11 @@ Allgemeine Bestimmungen
 (2) Bei Beurteilung, ob ein Zeichen hiezu geeignet ist, sind alle Tatumstände, insbesondere die Dauer des Gebrauches des Zeichens, nach Maßgabe der Auffassung der beteiligten Verkehrskreise zu berücksichtigen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12028522","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 2","id":"NOR12041052","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 2. (1) Der Erwerb des Markenrechtes erfordert die Eintragung der Marke in das Markenregister.
 (2) Für Markenrechte, die für das Gebiet von Österreich auf Grund zwischenstaatlicher Vereinbarungen erworben werden, gilt dieses Bundesgesetz sinngemäß. Solche Marken sind außerdem auf Gesetzmäßigkeit (§ 20) zu prüfen.
+(3) Markenrechte, die auf Grund der Verordnung (EG) Nr. 40/94 über die Gemeinschaftsmarke, ABl. Nr. L 11 vom 14. Jänner 1994, S 1, in der Fassung der Verordnung (EG) Nr. 3288/94 zur Umsetzung der im Rahmen der Uruguay-Runde geschlossenen Übereinkünfte, ABl. Nr. L 349 vom 31. Dezember 1994, S 83, erworben werden, sind auf Grund dieses Bundesgesetzes erworbenen Markenrechten gleichzuhalten, sofern aus gemeinschaftsrechtlichen Bestimmungen betreffend das Markenwesen nichts Gegenteiliges hervorgeht. Im übrigen sind die Vorschriften des VIII. Abschnittes anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12028523","since":"1977-08-01"} -->
@@ -32,7 +33,7 @@ Allgemeine Bestimmungen
 § 3. Das Markenrecht kann nur insoweit erworben werden, als die im Waren- und Dienstleistungsverzeichnis enthaltenen Waren und Dienstleistungen aus dem Unternehmen des Anmelders oder des Erwerbers hervorgehen können; es erlischt, soweit diese Voraussetzung wegfällt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12036266","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 4","id":"NOR12041053","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 4. (1) Von der Registrierung ausgeschlossen sind Zeichen, die
 - 1. ausschließlich bestehen
@@ -43,6 +44,8 @@ Allgemeine Bestimmungen
 - 3. zur Bezeichnung bestimmter Gattungen von Waren oder Dienstleistungen im Verkehr allgemein gebräuchlich sind;
 - 4. ärgerniserregende oder sonst gegen die öffentliche Ordnung verstoßende Darstellungen, Aufschriften oder solche Angaben enthalten, die den tatsächlichen Verhältnissen nicht entsprechen und zur Täuschung des Publikums geeignet sind;
 - 5. nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, als Sortenbezeichnung für gleichartige Waren registriert sind.
+(Anm.: Z 6 bis Z 8 treten mit 23. 7. 1999 in Kraft)
+- 9. eine geographische Angabe enthalten oder aus ihr bestehen, durch die Weine gekennzeichnet werden und die für Weine bestimmt sind, die diesen Ursprung nicht haben, oder durch die Spirituosen gekennzeichnet werden und die für Spirituosen bestimmt sind, die diesen Ursprung nicht haben.
 (2) Die Registrierung wird jedoch im Fall des Abs. 1 Z 2 zugelassen, wenn das Zeichen in den beteiligten Verkehrskreisen als Kennzeichen der Waren oder Dienstleistungen des Unternehmens des Anmelders gilt.
 
 ## § 5
@@ -117,7 +120,7 @@ Allgemeine Bestimmungen
 (4) Bei den vom Präsidenten des Patentamtes zu erlassenden Verordnungen nach den Abs. 2 und 3 ist auf die Erfordernisse des Registrierungsverfahrens sowie der Registrierung, der Drucklegung und der Veröffentlichung der Marke Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12036270","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12041065","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 17. (1) In das Markenregister sind bei der Registrierung einzutragen:
 - 1. die Marke,
@@ -127,10 +130,13 @@ Allgemeine Bestimmungen
 - 5. die Waren und Dienstleistungen, für welche die Marke bestimmt ist, geordnet nach der Internationalen Klasseneinteilung (Abkommen von Nizza über die Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, BGBl. Nr. 401/1973 in der jeweils geltenden Fassung),
 - 6. der Beginn der Schutzdauer,
 - 7. gegebenenfalls der Hinweis, daß die Marke auf Grund eines Verkehrsgeltungsnachweises registriert worden ist.
-(2) Marken, die bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung bestehen und für die keine bestimmte Schriftform beansprucht wurde, sind in Großbuchstaben oder arabischen Ziffern einzutragen.
-(3) Über die Registereintragungen gemäß Abs. 1 erhält der Markeninhaber eine amtliche Bestätigung.
-(4) Die Marke ist nach ihrer Registrierung zu veröffentlichen.
-(5) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
+(2) Erfolgt die Registrierung auf Grund eines Umwandlungsantrages, so ist ein Hinweis darauf ins Register aufzunehmen. Außerdem gilt folgendes:
+- 1. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 108 der Verordnung (EG) Nr. 40/94 so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 der Anmeldetag der Gemeinschaftsmarke im Sinne des Art. 27 dieser Verordnung. Gegebenenfalls ist auch der gemäß der Art. 34 oder 35 dieser Verordnung zustehende Zeitrang im Register einzutragen.
+- 2. (Anm.: tritt mit 13. 4. 1999 in Kraft)
+(3) Marken, die bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung bestehen und für die keine bestimmte Schriftform beansprucht wurde, sind in Großbuchstaben oder arabischen Ziffern einzutragen.
+(4) Über die Registereintragungen gemäß Abs. 1 erhält der Markeninhaber eine amtliche Bestätigung.
+(5) Die Marke ist nach ihrer Registrierung zu veröffentlichen.
+(6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12036271","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
@@ -175,9 +181,9 @@ Allgemeine Bestimmungen
 (2) Das Waren- und Dienstleistungsverzeichnis einer angemeldeten oder eingetragenen Marke kann nachträglich erweitert werden. Für eine solche Erweiterung gelten die Vorschriften über die Anmeldung von Marken sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12028544","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 24","id":"NOR12041073","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-§ 24. (1) Die durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973 in der jeweils geltenden Fassung, eingeräumten Prioritätsrechte sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
+§ 24. (1) Die auf Grund zwischenstaatlicher Vereinbarungen eingeräumten Prioritätsrechte sowie Prioritätsrechte gemäß Abs. 2 sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden. Der Antrag unterliegt einer Gebühr im Ausmaß der Hälfte der bei der Anmeldung zu entrichtenden Gebühren.
 (3) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung ist zu bestimmen, welche Belege für diesen Nachweis (Prioritätsbelege) erforderlich und wann sie vorzulegen sind.
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
@@ -467,17 +473,35 @@ Vertreter
 § 68. Auf Verbandsmarken von Verbänden, die ihren Sitz im Ausland haben, und von ausländischen juristischen Personen des öffentlichen Rechtes (ausländische Verbandsmarken) finden die Bestimmungen der §§ 60 und 61 entsprechende Anwendung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12036148","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
+<!-- {"label":"§ 69","id":"NOR12041117","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-VII. ABSCHNITT
-Verbot der Winkelschreiberei
-§ 69. (1) Wer auf dem Gebiet des Markenschutzes, ohne im Inland zur berufsmäßigen Parteienvertretung in solchen Angelegenheiten befugt zu sein, gewerbsmäßig
-- 1. für das Verfahren vor inländischen oder ausländischen Behörden schriftliche Anbringen oder Urkunden verfaßt,
-- 2. Auskünfte erteilt,
-- 3. vor inländischen Behörden Parteien vertritt oder
-- 4. sich zu einer der unter Z 1 bis 3 erwähnten Tätigkeiten anbietet,
-macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 60 000 S zu bestrafen.
-(2) Die besonderen Vorschriften über die Behandlung der Winkelschreiber bei den ordentlichen Gerichten bleiben unberührt.
+**VIII. Abschnitt**
+**Gemeinschaftsmarken**
+§ 69. Anmeldungen für Gemeinschaftsmarken können gemäß Art. 25 Abs. 1b der Verordnung (EG) Nr. 40/94 über die Gemeinschaftsmarke, ABl. Nr. L 11 vom 14. Jänner 1994, S 1, in der Fassung der Verordnung (EG) Nr. 3288/94 zur Umsetzung der im Rahmen der Uruguay-Runde geschlossenen Übereinkünfte, ABl. Nr. L 349 vom 31. Dezember 1994, S 83, beim Patentamt eingereicht werden. Das Patentamt vermerkt auf der Anmeldung den Tag des Einlangens und leitet die Unterlagen ungeprüft innerhalb der im Art. 25 Abs. 2 dieser Verordnung vorgesehenen Frist von zwei Wochen an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) in Alicante weiter.
+
+## § 69a
+<!-- {"label":"§ 69a","id":"NOR12041118","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+
+§ 69a. (1) Wurde für eine angemeldete oder eingetragene Gemeinschaftsmarke gemäß Art. 34 oder 35 der Verordnung (EG) Nr. 40/94 der Zeitrang einer in das Markenregister des Patentamtes eingetragenen Marke oder einer Marke, die auf Grund internationaler Registrierung in Österreich Schutz genießt, in Anspruch genommen und ist diese, den Zeitrang begründende Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung gelöscht worden, so kann, gestützt auf die Löschungstatbestände der §§ 30 bis 34 und des § 66, die Ungültigkeit der Marke nachträglich festgestellt werden.
+(2) Anträge nach Abs. 1 sind gegen den eingetragenen Gemeinschaftsmarkeninhaber zu richten.
+(3) Wird die nachträgliche Feststellung der Ungültigkeit einer Marke nach Abs. 1 im Zusammenhang mit § 33a beantragt, so ist statt auf den im § 33a Abs. 1 und 6 genannten Tag der Antragstellung auf den Wirksamkeitszeitpunkt der Löschung der den Zeitrang begründenden Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung abzustellen.
+
+## § 69b
+<!-- {"label":"§ 69b","id":"NOR12041119","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+
+§ 69b. (1) Das Patentamt entscheidet über die Zulässigkeit (Art. 108 Abs. 2 der Verordnung (EG) Nr. 40/94) eines gemäß Art. 109 Abs. 3 der Verordnung (EG) Nr. 40/94 übermittelten Antrages auf Umwandlung einer angemeldeten oder eingetragenen Gemeinschaftsmarke.
+(2) Der Antragsteller hat nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
+- 1. eine Gebühr in Höhe der Anmelde- und Klassengebühren (§ 18 Abs. 1, § 63 Abs. 2) zu zahlen,
+- 2. die geforderten Darstellungen der Marke, bei Klangmarken überdies eine klangliche Wiedergabe der Marke auf einem Datenträger, gemäß § 16 Abs. 2 vorzulegen,
+- 3. eine deutschsprachige Übersetzung des Umwandlungsantrages und der ihm beigefügten Unterlagen vorzulegen, wenn der Umwandlungsantrag oder die ihm beigefügten Unterlagen nicht bereits in deutscher Sprache übermittelt wurden, und
+- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 110 Abs. 3c der Verordnung (EG) Nr. 40/94 bekanntzugeben.
+(3) Ergibt die Prüfung, daß gegen die Zulässigkeit der Umwandlung Bedenken bestehen, so ist der Antragsteller aufzufordern, sich binnen einer vom Patentamt bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Umwandlung festgestellt oder wurde der Aufforderung gemäß Abs. 2 nicht entsprochen, so ist der Umwandlungsantrag mit Beschluß zurückzuweisen.
+
+## § 69c
+<!-- {"label":"§ 69c","id":"NOR12041120","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+
+§ 69c. (1) Der Antrag ist wie eine nationale Markenanmeldung zu behandeln und mit Ausnahme des im Abs. 2 geregelten Falles auf Gesetzmäßigkeit (§ 20) zu prüfen.
+(2) Betrifft der Umwandlungsantrag eine Marke, die bereits als Gemeinschaftsmarke eingetragen war, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12036287","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
