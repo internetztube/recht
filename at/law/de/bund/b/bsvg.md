@@ -21,6 +21,13 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Kranken- und die Pensionsversicherung sowie die Unfallversicherung der im Inland in der Land- und Forstwirtschaft selbständig Erwerbstätigen und ihrer mittätigen Angehörigen, sowie die Krankenversicherung der Bezieher einer Pension (Übergangspension) aus der Pensionsversicherung nach diesem Bundesgesetz.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40006020","since":"1986-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
+
+**Höherversicherung in der Pensionsversicherung**
+§ 10. (1) Personen, die in der Pensionsversicherung nach diesem Bundesgesetz pflicht- oder weiterversichert sind, können sich höherversichern. Werden die Voraussetzungen für die Höherversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Höherversicherung während eines Kalenderjahres nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
+(2) Die Höherversicherung wird durch die Zahlung des Beitrages für die Höherversicherung bewirkt.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40006021","since":"1979-01-01"} -->
 
@@ -440,7 +447,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006407","since":"1985-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
+<!-- {"label":"Art. 2","id":"NOR40006432","since":"1986-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
