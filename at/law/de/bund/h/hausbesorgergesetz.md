@@ -136,7 +136,7 @@ Dienstverhinderung
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40009483","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 14a. Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 3, 4, 5, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
+§14a. Die Bestimmungen des §2 Abs.3, 5 zweiter Satz und 7, der §§3, 4, 5, 6 und 7 sowie des Abschnittes 2 des Entgeltfortzahlungsgesetzes (EFZG), BGBl. Nr.399/1974, in der Fassung des Bundesgesetzes BGBl.I Nr.44/2000 sind anzuwenden.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR12096152","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
