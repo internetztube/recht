@@ -29,12 +29,13 @@ Diese Gesellschaft trägt die Firmenbezeichnung „Bundesimmobiliengesellschaft 
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12088730","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12091047","since":"1999-03-13"} -->
 
-§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den in der Anlage A, Rubrik Ausland, angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Die Einräumung des Rechtes der Fruchtnießung an den Liegenschaften, die in der durch das Infrastrukturfinanzierungsgesetz 1997 erfolgten Erweiterung der Anlage A, Rubrik Inland, angeführt sind, hat bis spätestens 31. Dezember 1997 mit Wirksamkeit 1. Jänner 1997 zu erfolgen. Das fixe Entgelt für die Einräumung des Rechtes der Fruchtnießung beträgt 5 085 237 969 S, ist mit Wirksamkeit der Einräumung des Rechtes der Fruchtnießung fällig und mit der in der Bilanz der Gesellschaft zum 1. Jänner 1997 ausgewiesenen Forderung aus „Hochbau'' gegen den Bund in der Höhe von 5 085 237 969 S aufzurechnen.
+§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509 ff. ABGB) an den in der Anlage A, Rubrik Ausland, angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Die Einräumung des Rechtes der Fruchtnießung an den Liegenschaften, die in der durch das Infrastrukturfinanzierungsgesetz 1997 erfolgten Erweiterung der Anlage A, Rubrik Inland, angeführt sind, hat bis spätestens 31. Dezember 1997 mit Wirksamkeit 1. Jänner 1997 zu erfolgen. Das fixe Entgelt für die Einräumung des Rechtes der Fruchtnießung beträgt 5 085 237 969 S, ist mit Wirksamkeit der Einräumung des Rechtes der Fruchtnießung fällig und mit der in der Bilanz der Gesellschaft zum 1. Jänner 1997 ausgewiesenen Forderung aus „Hochbau” gegen den Bund in der Höhe von 5 085 237 969 S aufzurechnen.
 (2) Die Gesellschaft ist berechtigt, dem Bund für Liegenschaften, an denen sie das Recht der Fruchtnießung erworben hat, Angebote auf Erwerb des Eigentums, des Baurechtes oder ähnlicher dinglicher und sonstiger Rechte zu stellen. Das angebotene Entgelt ist auf Grund eines Gutachtens des Bundesministeriums für Finanzen zu bemessen. Der Bundesminister für Finanzen ist ermächtigt, solche Angebote anzunehmen und die entsprechenden Verfügungen zu treffen. Die Ablehnung eines Angebotes ist gegenüber der Gesellschaft zu begründen.
 (3) Die Gesellschaft kann Anbote auf Übertragung weiterer Liegenschaften des Bundes stellen. Solche Anbote sind der Bundesregierung zur Kenntnis zu bringen. Die Ablehnung ist gegenüber der Gesellschaft zu begründen.
 (4) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die in der Anlage B angeführten Bundesmietwohngebäude und Wohnungen einer im Alleineigentum der Gesellschaft stehenden Gesellschaft zum Preis von 600 Millionen Schilling zu verkaufen. Der Kaufpreis ist nach Maßgabe der erzielten Weiterveräußerungserlöse in variablen Teilbeträgen fällig zu stellen. Mehrerlöse sind zur Verzinsung des gestundeten Kaufpreises zu verwenden. Die Weiterveräußerung hat mindestens zum Verkehrswert zu erfolgen.
+(5) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die in der Anlage B, Unterpunkt B.1., angeführten Bundesmietwohngebäude und Wohnungen einer im Alleineigentum der Gesellschaft stehenden Gesellschaft zum Preis von 350 Millionen Schilling zu verkaufen. Im übrigen gelten die Bestimmungen des Abs. 4.
 
 ## Art. 1 § 3a
 <!-- {"label":"Art. 1 § 3a","id":"NOR12088732","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -87,12 +88,12 @@ Artikel III
 (2) Verfügungen über Bundesvermögen nach diesem Bundesgesetz unterliegen nicht den Bestimmungen des Bundesgesetzes vom 25. Juli 1956, BGBl. Nr. 165/1956 (1. Staatsvertragsdurchführungsgesetz)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12088733","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 4","id":"NOR12091050","since":"1999-03-13"} -->
 
 Artikel IV
 Mit der Vollziehung ist hinsichtlich
 - 1. des § 1 Abs. 2 1. Satz der Bundesminister für Justiz,
-- 2. des § 3 Abs. 1 erster und dritter Satz und Abs. 4, § 3a Abs. 1 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten; § 3 Abs. 1, zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten;
+- 2. des § 3 Abs. 1 erster und dritter Satz, Abs. 4 und Abs. 5, § 3a Abs. 1 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten; § 3 Abs. 1 zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten;
 - 3. des § 3 Abs. 2 und 3, § 3a Abs. 2, § 4 und § 5 Abs. 2 und § 7 und des Art. III der Bundesminister für Finanzen,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
@@ -103,7 +104,7 @@ Artikel V
 Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12088731","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12091048","since":"1999-03-13"} -->
 
 Anlage A
 --------
@@ -114,6 +115,7 @@ GEMEINDE EZ ANMERKUNG
 01004 Innere Stadt 33
 Wien 37
 82
+168
 174
 219
 292
@@ -306,6 +308,9 @@ Wien 37
 1048
 1052
 1053
+1075
+(derzeit noch nicht im Besitz der
+Republik Österreich)
 1091
 1092
 1097
@@ -359,6 +364,10 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 01214 Unterbaumgarten 523
 01202 Breitensee 11
 01210 Penzing 1
+586 nur Gst. 637/1
+und 637/5
+1984 nur Gst. 637/13
+und 743/4
 01302 Fünfhaus 302
 738
 1495
@@ -370,6 +379,12 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 70
 71
 265
+1601 nur Gst. 1509/2
+(die Republik Österreich ist
+außerbücherliche Erwerberin dieser
+derzeit noch im bücherlichen
+Eigentum der Stadt Wien befindlichen
+Grundstücke).
 01405 Ottakring 1496
 1980
 2981
@@ -556,7 +571,7 @@ Berlin-Tiergarten
 *1) EZ und Gst.-Nr. Grundbuchstand vom 1. März 1993, Bund dzt. außerbücherlicher Erwerber, dzt. Schlußvermessung im Gange, danach sollen diese Flächen ebenfalls der be. EZ 213 zugeschrieben werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12078653","since":"1992-07-18"} -->
+<!-- {"label":"Anl. 2","id":"NOR12091049","since":"1999-03-13"} -->
 
 Anlage B
 --------
@@ -1024,3 +1039,197 @@ Bundesland: WIEN
 1190 Wien, Zahnradbahnstr. 8
 1200 Wien, Klosterneuburger Str. 62
 1210 Wien, Kaing. 35-39
+B.1.
+Bundesland: Burgenland
+7000 Eisenstadt, Bergstraße 17
+7000 Eisenstadt, Ignaz Till-Straße 2
+7000 Eisenstadt, Ignaz Till-Straße 3
+7000 Eisenstadt, Ignaz Till-Straße 4
+7000 Eisenstadt, Ignaz Till-Straße 5
+7000 Eisenstadt, Ignaz Till-Straße 6
+7000 Eisenstadt, Sylvester Straße 2
+7540 Güssing, Groß-Mürbisch 151
+7400 Oberwart, Wienerstraße 24
+7400 Oberwart, Wienerstraße 26
+7400 Oberwart, Wienerstraße 28
+7400 Oberwart, Wienerstraße 30
+7400 Oberwart, Wienerstraße 32
+7400 Oberwart, Wienerstraße 34
+7400 Oberwart, Wienerstraße 36
+Bundesland: Kärnten
+9010 Klagenfurt, Hangstraße 22
+9010 Klagenfurt, Hangstraße 24
+9010 Klagenfurt, Hangstraße 26
+9010 Klagenfurt, Hangstraße 27
+9010 Klagenfurt, Hangstraße 29
+9010 Klagenfurt, Herbertstraße 9
+9010 Klagenfurt, Herbertstraße 11
+9010 Klagenfurt, Karl Ebner-Straße 15
+9010 Klagenfurt, Steinacherstraße 9
+9010 Klagenfurt, Steinacherstraße 11
+9010 Klagenfurt, Steinacherstraße 13
+9500 Villach, Dollhopfgasse 37
+9500 Villach, Gaswerkstraße 26
+9500 Villach, Gaswerkstraße 28
+9500 Villach, Ossiacher Zeile 75
+9500 Villach, Ossiacher Zeile 77
+9500 Villach, Ossiacher Zeile 79
+9500 Villach, Scholzstraße 10
+9500 Villach, Warmbader Allee 35
+9500 Villach, Warmbader Allee 37
+9500 Villach, Warmbader Allee 39
+Bundesland: Niederösterreich
+3950 Gmünd, Michael Hofergasse 4
+3950 Gmünd, Michael Hofergasse 6
+3400 Klosterneuburg, Hölzlgasse 1
+3400 Klosterneuburg, Weinberggasse 23-25, Haus 1
+3400 Klosterneuburg, Weinberggasse 23-25, Haus 2
+3400 Klosterneuburg, Weinberggasse 23-25, Haus 3
+3400 Klosterneuburg, Weinberggasse 23-25, Haus 4
+3400 Klosterneuburg, Weinberggasse 23-25, Haus 5
+2294 Marchegg, Schloßhoferstraße 4
+2294 Marchegg, Schloßhoferstraße 6
+3512 Mautern, Baumgartnerstraße 24
+3512 Mautern, Baumgartnerstraße 26
+3512 Mautern, Baumgartnerstraße 28
+3512 Mautern, Baumgartnerstraße 30
+3512 Mautern, Baumgartnerstraße 32
+3512 Mautern, Baumgartnerstraße 34
+3512 Mautern, Baumgartnerstraße 36
+3512 Mautern, Baumgartnerstraße 38
+3512 Mautern, Baumgartnerstraße 40
+3512 Mautern, Baumgartnerstraße 42
+3512 Mautern, Baumgartnerstraße 44
+3512 Mautern, Baumgartnerstraße 46
+3512 Mautern, Baumgartnerstraße 48
+3512 Mautern, Baumgartnerstraße 50
+3512 Mautern, Baumgartnerstraße 52
+3512 Mautern, Prinz Eugen Straße 22
+3512 Mautern, Prinz Eugen Straße 24
+3512 Mautern, Prinz Eugen Straße 26
+3512 Mautern, Prinz Eugen Straße 47
+3512 Mautern, Prinz Eugen Straße 49
+3512 Mautern, Prinz Eugen Straße 51
+2340 Mödling, Grutschgasse 22
+3863 Reingers 78
+3863 Reingers 79
+3100 St. Pölten, Rennbahnstraße 17
+3108 St. Pölten, Unterwagramerstraße 30b, Top-Nr. 13 (WE-Anteile 28/1223)
+2752 Wöllersdorf, Villenkolonie 214
+2752 Wöllersdorf, Villenkolonie 215
+2752 Wöllersdorf, Villenkolonie 216
+2752 Wöllersdorf, Villenkolonie 217
+2752 Wöllersdorf, Villenkolonie 218
+2752 Wöllersdorf, Villenkolonie 220
+2752 Wöllersdorf, Villenkolonie 221
+2752 Wöllersdorf, Villenkolonie 222
+2752 Wöllersdorf, Villenkolonie 223
+2752 Wöllersdorf, Villenkolonie 224
+2752 Wöllersdorf, Villenkolonie 225
+Bundesland: Oberösterreich
+4810 Gmunden, Rennweg 22, 22a, 22b
+4560 Kirchdorf, Parkstraße 22
+4020 Linz, Gruberstraße 69
+4020 Linz, Ramsauerstraße 50
+4020 Linz, Ramsauerstraße 52
+4020 Linz, Ramsauerstraße 54
+4020 Linz, Ramsauerstraße 56
+4020 Linz, Stechergasse 1
+4020 Linz, Stechergasse 3
+4020 Linz, Stechergasse 5
+4020 Linz, Stechergasse 7
+4020 Linz, Werndlstraße 47
+4020 Linz, Werndlstraße 49
+4600 Wels, Franz Fritsch-Straße 2
+4600 Wels, Franz Fritsch-Straße 4
+4600 Wels, Franz Fritsch-Straße 6
+4600 Wels, Franz Fritsch-Straße 8
+4600 Wels, Franz Fritsch-Straße 10
+4600 Wels, Franz Fritsch-Straße 12
+4600 Wels, Kienzlstraße 8
+4600 Wels, Kienzlstraße 10
+4600 Wels, Kienzlstraße 12
+Bundesland: Salzburg
+5440 Golling 1
+5020 Salzburg, Aignerstraße 11a, Top-Nr. 44 (WE-Anteile 1090/232958)
+5020 Salzburg, Stöcklstraße 18, Top-Nr. 203 (WE-Anteile 1342/232958) 5020 Salzburg, Eduard Baumgartnerstraße 3
+5020 Salzburg, Eduard Baumgartnerstraße 5
+5020 Salzburg, Eduard Baumgartnerstraße 7
+5020 Salzburg, Eduard Baumgartnerstraße 9
+5020 Salzburg, Ignaz Harrerstraße 7
+5020 Salzburg, Josef Resselstraße 1
+5020 Salzburg, Josef Resselstraße 3
+5020 Salzburg, Josef Resselstraße 5
+5020 Salzburg, Josef Resselstraße 7
+5020 Salzburg, Josef Resselstraße 9
+5020 Salzburg, Josef Resselstraße 11
+5020 Salzburg, Josef Resselstraße 13
+5020 Salzburg, Josef Resselstraße 15
+5020 Salzburg, Josef Resselstraße 17
+5020 Salzburg, Josef Madersperger-Straße 13
+5020 Salzburg, Josef Madersperger-Straße 15
+5020 Salzburg, Josef Madersperger-Straße 15a
+5020 Salzburg, Mertensstraße 18
+5020 Salzburg, Nonntaler Hauptstraße 46
+5020 Salzburg, Plainstraße 23
+5071 Wals, Schulstraße 23
+5071 Wals, Schulstraße 25
+5071 Wals, Schulstraße 27
+Bundesland: Steiermark
+8020 Graz, Kärntner Straße 25
+8020 Graz, Lazarettgürtel 54
+8020 Graz, Lazarettgürtel 56
+8750 Judenburg, Friedhofgasse 28
+8750 Judenburg, Friedhofgasse 30
+8750 Judenburg, Gartengasse 16
+8750 Judenburg, Gartengasse 18
+Bundesland: Tirol
+6060 Absam (Hall in Tirol), Fiegerstraße 2
+6060 Absam (Hall in Tirol), Fiegerstraße 2a
+6020 Innsbruck, Fürstenweg 191
+6020 Innsbruck, Fürstenweg 193
+6010 Innsbruck, Hoher Weg 6
+6020 Innsbruck, Ulfiswiese 6
+6330 Kufstein, August Scherl-Straße 6
+6330 Kufstein, August Scherl-Straße 8
+6330 Kufstein, Baumgartnerstraße 10, Top-Nr. 10 (WE-Anteile 47/1800)
+6330 Kufstein, Hötzendorfstraße 4
+6330 Kufstein, Hötzendorfstraße 6
+6330 Kufstein, Salurnerstraße 41
+6330 Kufstein, Schillerstraße 3
+6500 Landeck, Paschegasse 12
+6500 Landeck, Paschegasse 14
+6500 Landeck, Paschegasse 16
+6500 Landeck, Paschegasse 18
+6500 Landeck, Urichstraße 24
+6500 Landeck, Urichstraße 26
+6500 Landeck, Urichstraße 28
+6500 Landeck, Urichstraße 30
+6500 Landeck, Urichstraße 32
+6500 Landeck, Urichstraße 34
+6500 Landeck, Urichstraße 36
+6500 Landeck, Urichstraße 38
+6290 Mayrhofen, Breitlahneweg 293, Top-Nr. 1, 1a (WE-Anteile 36/882 und 44/882)
+6134 Vomp, Innhöfe 7
+6134 Vomp, Innhöfe 8
+6134 Vomp, Innhöfe 9
+6134 Vomp, Innhöfe 10
+6134 Vomp, Innhöfe 12
+6134 Vomp, Innhöfe 13
+6134 Vomp, Innhöfe 14
+6134 Vomp, Innhöfe 16
+Bundesland: Wien
+1140 Wien, Alte Bergenstraße 2a
+1140 Wien, Alte Bergenstraße 2b
+1140 Wien, Alte Bergenstraße 2c
+1140 Wien, Alte Bergenstraße 2d
+1140 Wien, Alte Bergenstraße 2e
+1140 Wien, Breitenseerstraße 61a
+1140 Wien, Breitenseerstraße 61b
+1140 Wien, Breitenseerstraße 61c
+1140 Wien, Breitenseerstraße 61d
+1140 Wien, Breitenseerstraße 61e
+1130 Wien, Grünbergstraße 4
+1020 Wien, Hillerstraße 11
+1140 Wien, Linzerstraße 67
+1090 Wien, Sensengasse 5
