@@ -389,15 +389,16 @@ VII. SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
 § 45. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12035492","since":"1991-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40024978","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen aber frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft treten.
+(2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. das Musterschutzgesetz 1970, BGBl. Nr. 261,
 - 2. die Verordnung des Bundesministeriums für Handel und Wiederaufbau vom 11. November 1959 über bestimmte Erfordernisse bei der Hinterlegung von Mustern, BGBl. Nr. 255,
 - 3. die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 11. November 1969 über die Einrichtung der Musterhinterlegungsstellen und über den Nachweis des Prioritätsrechtes (Musterverordnung), BGBl. Nr. 387.
 (4) Die gemäß Abs. 3 aufgehobenen Rechtsvorschriften sind jedoch auf Muster, die vor dem 1. Jänner 1991 hinterlegt worden sind, weiter anzuwenden.
+(5) § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1 und § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12035493","since":"1991-01-01"} -->
