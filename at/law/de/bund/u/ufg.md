@@ -120,9 +120,9 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 (4) Die Mitglieder und Ersatzmitglieder einer Kommission dürfen ein als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis, das ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40058504","since":"2002-03-27","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40058506","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 11. (1) Mit der Abwicklung der Förderungen wird die Österreichische Kommunalkredit AG als Abwicklungsstelle betraut. Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Österreichischen Kommunalkredit AG abzuschließen.
+§ 11. (1) Mit der Abwicklung der Förderungen nach diesem Bundesgesetz ist eine geeignete Stelle (Abwicklungsstelle) zu betrauen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, die Abwicklungsstelle per Verordnung festzulegen und im Einvernehmen mit dem Bundesminister für Finanzen einen Vertrag über die inhaltliche Ausgestaltung der Abwicklung mit der Abwicklungsstelle abzuschließen.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 (3) Der Vertrag hat insbesondere zu regeln
 - 1. die Aufbereitung und Prüfung der Förderungsansuchen gemäß den Bestimmungen dieses Gesetzes und den jeweiligen Richtlinien;
