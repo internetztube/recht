@@ -85,7 +85,7 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (3) Der Schutz kann erst geltend gemacht werden, wenn das Halbleiterschutzrecht in das Halbleiterschutzregister eingetragen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12034556","since":"1988-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40024999","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 Anmeldungserfordernisse
 § 9. (1) Die Topographie ist beim Patentamt schriftlich anzumelden. Für jede Topographie ist eine gesonderte Anmeldung erforderlich.
@@ -94,7 +94,7 @@ Anmeldungserfordernisse
 - 2. Unterlagen zur Identifizierung oder Veranschaulichung der Topographie oder eine Kombination davon und gegebenenfalls zusätzlich das Halbleitererzeugnis selbst,
 - 3. den Tag der ersten nicht nur vertraulichen geschäftlichen Verwertung der Topographie, wenn dieser Tag vor der Anmeldung liegt und
 - 4. Angaben, aus denen sich im Falle des § 3 Abs. 3 der Anspruch auf Halbleiterschutz ergibt und Angaben über die Berechtigung zur Geltendmachung des Anspruches (§ 5).
-(3) Der Antrag unterliegt einer Gebühr von 3 000 S.
+(3) Der Antrag unterliegt einer Gebühr von 218 €.
 (4) Die näheren Erfordernisse der Anmeldung sowie der vorzulegenden Unterlagen sind mit Verordnung des Bundesministers für wirtschaftliche Angelegenheiten zu bestimmen, wobei auf eine möglichst zweckmäßige, rasche, einfache und kostensparende Regelung sowie auf die Bedürfnisse der Halbleiterindustrie und den Stand der technischen Entwicklung Bedacht zu nehmen ist.
 
 ## § 10
