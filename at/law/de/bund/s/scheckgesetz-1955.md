@@ -442,14 +442,14 @@ Wird der Text eines Schecks geändert, so haften diejenigen, die ihre Unterschri
 (2) Der Anbringung der Klage stehen in bezug auf die Unterbrechung der scheckrechtlichen Verjährung die vom Beklagten bewirkte Streitverkündigung und die Geltendmachung des Anspruchs in der mündlichen Verhandlung gleich.
 
 ## Art. 54
-<!-- {"label":"Art. 54","id":"NOR12025969","since":"1955-05-01"} -->
+<!-- {"label":"Art. 54","id":"NOR12035608","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **ZEHNTER ABSCHNITT.**
 **Allgemeine Vorschriften.**
 **Artikel 54.**
 Als Bankiers im Sinne dieses Bundesgesetzes sind anzusehen:
-- 1. diejenigen Anstalten des öffentlichen Rechtes, diejenigen unter staatlicher Aufsicht stehenden Anstalten sowie diejenigen in das Genossenschaftsregister eingetragenen Genossenschaften, die sich nach den für ihren Geschäftsbetrieb maßgebenden Bestimmungen mit der Annahme von Geld und der Leistung von Zahlungen für fremde Rechnung befassen, ferner die unter amtlicher Aufsicht stehenden Sparkassen, wenn sie die für sie geltenden Aufsichtsbestimmungen erfüllen;
-- 2. die in das Handelsregister eingetragenen Firmen, die gewerbsmäßig Bankiergeschäfte betreiben.
+- 1. diejenigen Anstalten des öffentlichen Rechtes, diejenigen unter staatlicher Aufsicht stehenden Anstalten sowie diejenigen in das Firmenbuch eingetragenen Genossenschaften, die sich nach den für ihren Geschäftsbetrieb maßgebenden Bestimmungen mit der Annahme von Geld und der Leistung von Zahlungen für fremde Rechnung befassen, ferner die unter amtlicher Aufsicht stehenden Sparkassen, wenn sie die für sie geltenden Aufsichtsbestimmungen erfüllen;
+- 2. die in das Firmenbuch eingetragenen Firmen, die gewerbsmäßig Bankiergeschäfte betreiben.
 
 ## Art. 55
 <!-- {"label":"Art. 55","id":"NOR12025970","since":"1978-07-08","amended_by":"BGBl. Nr. 306/1978"} -->
