@@ -34,7 +34,7 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40021817","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40032722","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
 
 Abschnitt II
 Allgemeine Regeln
@@ -46,6 +46,7 @@ Rücktrittsrecht
 - 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
 - 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 15 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 45 Euro nicht übersteigt.
 (4) Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform. Es genügt, wenn der Verbraucher ein Schriftstück, das seine Vertragserklärung oder die des Unternehmers enthält, dem Unternehmer oder dessen Beauftragten, der an den Vertragshandlungen (Anm.: richtig: Vertragsverhandlungen) mitgewirkt hat, mit einem Vermerk zurückstellt, der erkennen läßt, daß der Verbraucher das Zustandekommen oder die Aufrechterhaltung des Vertrages ablehnt. Es genügt, wenn die Erklärung innerhalb des im Abs. 1 genannten Zeitraumes abgesendet wird.
+(5) Der Verbraucher kann ferner von seinem Vertragsantrag oder vom Vertrag zurücktreten, wenn der Unternehmer gegen die gewerberechtlichen Regelungen über das Sammeln und die Entgegennahme von Dienstleistungen über das Aufsuchen von Privatpersonen oder über die Entgegennahme von Bestellungen auf Waren (§§ 54, 57 und 59 GewO 1994) verstoßen hat. Die Bestimmungen des Abs. 1 und 4 sind auch auf dieses Rücktrittsrecht anzuwenden. Es steht dem Verbraucher auch in den Fällen des Abs. 3 zu.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12039267","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
