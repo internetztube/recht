@@ -33,16 +33,16 @@ erwächst.
 (5) Ergeben sich bei der Ermittlung der Auszahlungsbeträge oder ihrer einzelnen Bestandteile Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010230","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40048879","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-§2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
+§ 2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
 - a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
 - b) die Reise zum und vom nächstgelegenen Nächtigungsort, falls die Nächtigung im Ort der auswärtigen Dienstverrichtung nachweislich nicht möglich ist,
 - c) unter der Voraussetzung des ersten Satzes die Reisebewegung in den Ort der Dienstzuteilung und zurück.
 (2) Eine Dienstverrichtung im Dienstort im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund seiner Dienstinstruktion im Dienstort zu einer Dienstverrichtungsstelle begibt und die Wegstrecke von der Dienststelle zur Dienstverrichtungsstelle mehr als 2 Kilometer beträgt.
 (3) Eine Dienstzuteilung im Sinne dieser Verordnung liegt vor, wenn ein Beamter an einem anderen Ort als dem Dienstort einer Dienststelle zur vorübergehenden Dienstleistung zugewiesen wird und für die Dauer dieser Verwendung entweder der Dienstaufsicht des Leiters dieser Dienststelle unterliegt oder mit der Leitung der zugewiesenen Dienststelle betraut wird.
 (4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
-(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für öffentliche Leistung und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
+(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundeskanzler festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40048880","since":"2003-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -395,26 +395,26 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 § 19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für Reisebewegungen zwischen dem Dienst(zuteilungs)ort und dem Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber dem Aufwand für die tägliche Fahrt zum und vom Dienst(zuteilungs)ort sind gegen Nachweis zu ersetzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40010236","since":"2002-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 20","id":"NOR40048881","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **ABSCHNITT III**
 **Dienstverrichtungen im Dienstort**
-§20. (1) Bei Dienstverrichtungen im Dienstort gebührt dem Beamten
+§ 20. (1) Bei Dienstverrichtungen im Dienstort gebührt dem Beamten
 - 1. nach Maßgabe der Bestimmungen des Abschnittes II, Unterabschnitt A, der Ersatz der Kosten für die notwendige Benützung eines Massenbeförderungsmittels oder das Kilometergeld sowie der Ersatz der Kosten der Beförderung des erforderlichen Dienstgepäcks;
 - 2. die Tagesgebühr nach Tarif II, wenn der ununterbrochene Aufenthalt außerhalb der Dienststelle die Dauer von zwölf Stunden übersteigt; übersteigt die Dauer des ununterbrochenen Aufenthaltes acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer des ununterbrochenen Aufenthaltes fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr.
 (2) Die Teilnahme an Sitzungen und Beratungen begründet keinen Anspruch auf die Tagesgebühr.
-(3) Für Dienstverrichtungen, die im Dienstort außerhalb der Dienststelle vorgenommen werden und als regelmäßige und in der Natur des Dienstes gelegene Dienstverrichtungen anzusehen sind, besteht kein Anspruch auf eine Vergütung nach Abs.1.
-(4) Beamten, auf die Abs.3 anzuwenden ist, kann im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport eine besondere Vergütung zuerkannt werden.
+(3) Für Dienstverrichtungen, die im Dienstort außerhalb der Dienststelle vorgenommen werden und als regelmäßige und in der Natur des Dienstes gelegene Dienstverrichtungen anzusehen sind, besteht kein Anspruch auf eine Vergütung nach Abs. 1.
+(4) Beamten, auf die Abs. 3 anzuwenden ist, kann im Einvernehmen mit dem Bundeskanzler eine besondere Vergütung zuerkannt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40010237","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 21","id":"NOR40048882","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **ABSCHNITT IV**
 **Pauschalierung**
-§21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
+§ 21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
 (2) Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Bauschvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 (3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
-(4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
+(4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung abgesehen von dem Falle des normalmäßigen Erholungsurlaubes vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40010239","since":"2002-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -491,12 +491,12 @@ anzuwenden.
 (4) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach § 25 Abs. 1 lit. a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40010240","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 25c","id":"NOR40048883","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 §25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
 (2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
-(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
 
 ## § 25d
 <!-- {"label":"§ 25d","id":"NOR12108007","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -741,9 +741,9 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich.
 (3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag ein Dreißigstel der Pauschalvergütung. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40010241","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 39a","id":"NOR40048886","since":"2003-05-01"} -->
 
-§39a. Für Gendarmeriebeamte, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht §39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport aus Zweckmäßigkeitsgründen anstelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
+§39a. Für Gendarmeriebeamte, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht §39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler aus Zweckmäßigkeitsgründen anstelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12093294","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -834,12 +834,12 @@ gewährt werden.
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40010242","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 49a","id":"NOR40048887","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 §49a. (1) Für die Aufwendungen, die mit der Teilnahme an
 - 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr.498/1995, und
 - 2. gleichwertigen Schulveranstaltungen, die an den Pädagogischen und Berufspädagogischen Akademien durchgeführt werden,
-verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport durch Verordnung festzusetzen sind.
+verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen sind.
 (2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 2a (für Lehrer an Pflichtschulen) und
 2. der Gebührenstufe 2b (für Lehrer an mittleren und höheren Schulen, an Pädagogischen und Berufspädagogischen Akademien)
 auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
@@ -947,18 +947,18 @@ auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber
 § 66. Das Schiffspersonal des Wasserbaudienstes erhält für die Zeitdauer seiner Einschiffung auf schwimmenden Fahrzeugen und Geräten, falls diese außerhalb des Bauleitungsbereiches des Beamten eingesetzt sind, an Stelle der Reisezulage eine monatliche Bauschvergütung in Höhe des 30fachen der nach dem 31. Tage zustehenden Tagesgebühr gemäß § 22 Abs. 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40010243","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40048888","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Straßenbaudienst**
-§67. (1) Für die den Beamten des Straßenwärterdienstes obliegenden Dienstverrichtungen gilt die ständig zugewiesene Dienststrecke als Dienststelle.
-(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport.
+§ 67. (1) Für die den Beamten des Straßenwärterdienstes obliegenden Dienstverrichtungen gilt die ständig zugewiesene Dienststrecke als Dienststelle.
+(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40010244","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 68","id":"NOR40048889","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **PTA-Bereich und Post- und Fernmeldehoheitsverwaltung**
-§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich” bezeichnet), und von Beamten der Post- und Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport.
-(2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
+§ 68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Post- und Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler.
+(2) Für die Anwendung der Bestimmungen des § 2 Abs. 4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12109193","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
