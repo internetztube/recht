@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12033538","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12035831","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -51,7 +51,7 @@ Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 
 angeführt sind, mit der Abgabe der Erledigung des Antrages an die Geschäftsstelle zur Ausfertigung;
 - 7. hinsichtlich der in Tarifpost 14 Z 4 und 5 angeführten Anträge
 mit deren Überreichung; bei Protokollaranträgen mit dem Beginn der Niederschrift;
-- 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung oder aus den Registerakten), Amtsbestätigungen (Zeugnissen) sowie Grundbuchs- und Registerauszügen mit deren Bestellung (Veranlassung);
+- 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren
 Beginn.
 
@@ -64,7 +64,7 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12035103","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR12035601","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a, d, e, h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Gerichtskostenmarken, durch Freistempelabdrucke, durch Einzahlung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung beim Rechnungsführer (bei der Kasse) dieses Gerichtes entrichtet werden.
@@ -78,7 +78,7 @@ II. Art der Gebührenentrichtung
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
 (4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung (Abs. 2 Z 2) zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
-(6) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftsgebühr), 10 IV (Registerauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
+(6) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
 (7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
 ## Art. 1 § 5
@@ -101,27 +101,27 @@ Bemessungsgrundlage
 (3) Wenn ein Betrag in ausländischer Währung die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Schillingbetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12033543","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR12035833","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 IV. Zahlungspflicht
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
 bei prätorischen Vergleichen (§ 433 ZPO) jedoch beide vertragschließende Parteien ohne Rücksicht auf entgegenstehende Vereinbarungen;
 - 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei;
-- 3. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung oder aus den Registerakten), Amtsbestätigungen (Zeugnissen), Grundbuchs- und Registerauszügen derjenige, der darum ansucht oder in dessen Interesse diese Schriftstücke ausgestellt werden;
+- 3. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen (Ergänzungen, Abschriften) derjenige, der darum ansucht oder in dessen Interesse diese Schriftstücke ausgestellt werden;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet.
 (2) Die Vertreter der Parteien sowie die sonstigen am Verfahren Beteiligten haften für die Gerichtsgebühren nicht, sofern nichts anderes gesetzlich festgelegt ist.
 (3) Schreitet ein Bevollmächtigter nach § 38 ZPO ein und wird die Vollmacht nicht fristgerecht nachgewiesen, so ist zur Zahlung der Gebühr der Einschreitende verpflichtet.
 (4) Trifft die Verpflichtung zur Entrichtung desselben Gebührenbetrages zwei oder mehrere Personen, so sind sie zur ungeteilten Hand zahlungspflichtig.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12033544","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR12035834","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 V. Gebührenfreiheit
 Persönliche Gebührenfreiheit auf Grund der Verfahrenshilfe;
 Voraussetzungen
 § 8. (1) Die Bestimmungen über die Verfahrenshilfe im Zivilprozeß (§§ 63 bis 73 ZPO) sind hinsichtlich der Gebührenfreiheit auch außerhalb des Zivilprozesses in allen anderen Verfahrensarten einschließlich im Strafverfahren auf Grund von Privatanklagen sinngemäß anzuwenden.
-(2) Die Gebührenfreiheit erstreckt sich nicht auf die Gebühren von bücherlichen Eintragungen, auf die Gebühren für Grundbuchs- und Registerauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, Tarifpost 10 IV, auf die Abschriftgebühr nach § 29 Abs. 1 GUG sowie auf die Pauschalgebühren nach den Tarifposten 6, 8 und 10.
+(2) Die Gebührenfreiheit erstreckt sich nicht auf die Gebühren für bücherliche Eintragungen nach Tarifpost 9 lit. b, auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
 
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12033545","since":"1985-01-01"} -->
@@ -131,13 +131,14 @@ Wirksamkeit der Verfahrenshilfe
 (2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, und für das Rechtsmittelverfahren. Auf das Exekutionsverfahren erstreckt sie sich nur dann, wenn zwischen dem Abschluß des Verfahrens und der Einleitung der Exekution nicht mehr als ein Jahr verstrichen ist. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die im Laufe und aus Anlaß des Exekutionsverfahrens sich ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12033546","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR12035835","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 Persönliche Gebührenfreiheit aus anderen Gründen
 § 10. Von der Zahlung der Gerichts- und Justizverwaltungsgebühren sind befreit:
 - 1. der Bund, die öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, und die im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe;
 - 2. die übrigen Gebietskörperschaften (einschließlich der Sozialhilfeverbände) im Rahmen ihres öffentlich-rechtlichen Wirkungskreises;
-- 3. alle sonstigen Körperschaften, Vereinigungen und Personen, soweit ihnen durch Gesetz die Befreiung von den Gerichts(Justizverwaltungs)gebühren zukommt, sofern sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung die Gebührenfreiheit unter Hinweis auf die gesetzliche Grundlage in Anspruch nehmen; diese Gebührenfreiheit erstreckt sich nicht auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Registerauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 IV.
+- 3. alle sonstigen Körperschaften, Vereinigungen und Personen, soweit ihnen durch Gesetz die Befreiung von den Gerichts(Justizverwaltungs)gebühren zukommt, sofern sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung die Gebührenfreiheit unter Hinweis auf die gesetzliche Grundlage in Anspruch nehmen; diese Gebührenfreiheit erstreckt sich nicht auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10
+III.
 - 4. der Masseverwalter (Konkursmasse) und der Gläubigerausschuß, außer
   - a) die Gebühren für Rechtsstreitigkeiten, sofern die Konkursmasse als Klägerin oder als Rechtsmittelwerberin auftritt;
   - b) die Pauschalgebühren;
@@ -152,18 +153,17 @@ Rechtsstreitigkeiten, die im Anschluß an das Ausgleichsverfahren geführt werde
 § 11. Genießt der Privatankläger persönliche Gebührenfreiheit, so ist der Beschuldigte zahlungspflichtig, falls ihm diese Befreiung nicht zusteht und soweit er zum Ersatz der Kosten des Strafverfahrens verpflichtet ist.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12033548","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR12035836","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-Wirkung der persönlichen Gebührenfreiheit auf andere am Verfahren
-beteiligte Personen
-§ 12. (1) Die persönliche Gebührenfreiheit (§§ 8 und 10) kommt nur der Partei, der sie durch Bewilligung der Verfahrenshilfe oder durch das Gesetz gewährt wird, und ihrem Bevollmächtigten sowie ihrem gesetzlichen Vertreter zu und geht auf die Rechtsnachfolger nicht über.
-(2) Wird eine gebührenpflichtige Eingabe gemeinschaftlich von einer oder mehreren gebührenpflichtigen und gebührenbefreiten Personen eingebracht, so hat die gebührenpflichtige Partei den vollen Gebührenbetrag zu entrichten. Das gleiche gilt für Abschriften (Duplikate), Amtsbestätigungen (Zeugnisse), Grundbuchs- und Registerauszüge und für Beglaubigungen, die auf gemeinsames Ansuchen gebührenpflichtiger und gebührenbefreiter Personen ausgefertigt werden, weiters für die Gebühren für sonstige Amtshandlungen, an denen gebührenpflichtige und gebührenbefreite Parteien teilnehmen, sofern die Amtshandlung durch gemeinschaftliches Ansuchen dieser Parteien veranlaßt wurde oder sie zur ungeteilten Hand zahlungspflichtig sind (§ 7 Abs. 4).
+**Wirkung der persönlichen Gebührenfreiheit auf andere am Verfahren beteiligte Personen**
+§12. (1) Die persönliche Gebührenfreiheit (§§8 und 10) kommt nur der Partei, der sie durch Bewilligung der Verfahrenshilfe oder durch das Gesetz gewährt wird, und ihrem Bevollmächtigten sowie ihrem gesetzlichen Vertreter zu und geht auf die Rechtsnachfolger nicht über.
+(2) Wird eine gebührenpflichtige Eingabe gemeinschaftlich von einer oder mehreren gebührenpflichtigen und gebührenbefreiten Personen eingebracht, so hat die gebührenpflichtige Partei den vollen Gebührenbetrag zu entrichten. Das gleiche gilt für Abschriften (Duplikate), Amtsbestätigungen (Zeugnisse), Grundbuchs-, Firmenbuch- und Schiffsregisterauszüge und für Beglaubigungen, die auf gemeinsames Ansuchen gebührenpflichtiger und gebührenbefreiter Personen ausgefertigt werden, weiters für die Gebühren für sonstige Amtshandlungen, an denen gebührenpflichtige und gebührenbefreite Parteien teilnehmen, sofern die Amtshandlung durch gemeinschaftliches Ansuchen dieser Parteien veranlaßt wurde oder sie zur ungeteilten Hand zahlungspflichtig sind (§7 Abs.4).
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12033549","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR12035837","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **Sachliche Gebührenfreiheit**
-§ 13. Ist die Befreiung von den Gerichts- und Justizverwaltungsgebühren für die Inanspruchnahme der Tätigkeit der Gerichte und Justizverwaltungsbehörden ohne Beziehung auf bestimmte Personen aus sachlichen Gründen gewährt (sachliche Gebührenfreiheit), so erstreckt sie sich auf alle am Verfahren beteiligten Personen und ihre Bevollmächtigten sowie gesetzlichen Vertreter; sie ist in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung unter Hinweis auf die gesetzliche Grundlage in Anspruch zu nehmen. Diese Gebührenfreiheit erstreckt sich nicht auf die Gebühren für Grundbuchs- und Registerauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, Tarifpost 10 IV sowie auf die Abschriftgebühr nach § 29 Abs. 1 GUG.
+§ 13. Ist die Befreiung von den Gerichts- und Justizverwaltungsgebühren für die Inanspruchnahme der Tätigkeit der Gerichte und Justizverwaltungsbehörden ohne Beziehung auf bestimmte Personen aus sachlichen Gründen gewährt (sachliche Gebührenfreiheit), so erstreckt sie sich auf alle am Verfahren beteiligten Personen und ihre Bevollmächtigten sowie gesetzlichen Vertreter; sie ist in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung unter Hinweis auf die gesetzliche Grundlage in Anspruch zu nehmen. Diese Gebührenfreiheit erstreckt sich nicht auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
 
 ## Art. 1 § 14
 <!-- {"label":"Art. 1 § 14","id":"NOR12033550","since":"1985-01-01"} -->
@@ -345,7 +345,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12035110","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12035602","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1031,6 +1031,16 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 - 14. Auf Anträge auf Eintragung in die öffentlichen Register ist dieses Bundesgesetz anzuwenden, wenn der Antrag nach dem 31. Dezember 1984 bei Gericht eingelangt ist.
 - 15. Für Abschriften (Duplikate, Abschriften aus der Urkundensammlung oder aus den Registerakten) und Amtsbestätigungen (Zeugnisse), Grundbuchs- und Registerauszüge, die einer Partei ausgestellt werden, sind die Vorschriften dieses Bundesgesetzes nur dann anzuwenden, wenn der Antragsteller die Ausstellung der Urkunde nach dem Inkrafttreten dieses Bundesgesetzes verlangt hat.
 - 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 23
+<!-- {"label":"Art. 23","id":"NOR12160272","since":"1991-01-01"} -->
+
+**Artikel XXIII**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 10/1991, zu den §§ 2, 4, 7, 8, 10, 12, 13 und 32, BGBl. Nr. 501/1984)**
+(Anm.: Abs. 1 bis Abs. 13 betreffen andere Rechtsvorschriften)
+(14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
+(Anm.: Abs. 15 und Abs. 16 betreffen andere Rechtsvorschriften)
 
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160260","since":"1989-08-01"} -->
