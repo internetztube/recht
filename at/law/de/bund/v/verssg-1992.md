@@ -196,13 +196,14 @@ Strafbestimmungen
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12087398","since":"1996-12-31","amended_by":"BGBl. Nr. 790/1996"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12090260","since":"1998-12-05","amended_by":"BGBl. I Nr. 176/1998"} -->
 
 Geltungsdauer und Vollziehung
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
 (2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
 (3) § 14 Abs. 2 Z 1 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 790/1996 treten mit 1. Jänner 1997 in Kraft.
-(4) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
+(4) § 14 Abs. 2 Z 1, § 14 Abs. 3 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1998 treten mit 1. Jänner 1999 in Kraft.
+(5) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## Art. 2 § 22
 <!-- {"label":"Art. 2 § 22","id":"NOR12087399","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
