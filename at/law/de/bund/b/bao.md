@@ -970,11 +970,11 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40013952","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 133","id":"NOR40025135","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 **4. Abgabenerklärungen.**
 §133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
-(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. In Abgabenerklärungen ist, wenn dies im Vordruck vorgesehen ist, die Versicherungsnummer (§31 Abs.4 Z1 ASVG) anzugeben.
+(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. In Abgabenerklärungen sind, wenn dies im Vordruck vorgesehen ist, die Versicherungsnummer (§31 Abs.4 Z1 ASVG), die Firmenbuchnummer (§30 Firmenbuchgesetz) und die Melderegisterzahl (§16 Meldegesetz1991), sofern diese bekannt ist, anzugeben.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12043908","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
@@ -1332,15 +1332,15 @@ automationsunterstützt geführte zentrale Gewerberegister und in das automation
 nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unternehmers zuständig ist.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12052923","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 188","id":"NOR40025138","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 §188. (1) Einheitlich und gesondert werden festgestellt die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
 - b) aus Gewerbebetrieb,
 - c) aus selbständiger Arbeit,
 - d) aus Vermietung und Verpachtung unbeweglichen Vermögens, wenn an den Einkünften mehrere Personen beteiligt sind.
-(2) Werden zusammen mit den Einkünften, für die eine einheitliche Feststellung nach Abs.1 stattfindet, andere gemeinschaftliche Einkünfte, insbesondere Einkünfte aus Kapitalvermögen, verwaltet, so hat die einheitliche Feststellung auch diese anderen Einkünfte zu erfassen.
-(3) Gegenstand der Feststellung gemäß Abs.1 und 2 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
+(2) (Anm.: aufgehoben durch BGBl.I Nr.144/2001)
+(3) Gegenstand der Feststellung gemäß Abs.1 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
 (4) Die Vorschriften des Abs.1 finden keine Anwendung, wenn das unbewegliche Vermögen (Abs.1 lit.a und d) nicht im Inland gelegen oder wenn in den Fällen des Abs.1 lit.b die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat. Eine Feststellung nach Abs.1 lit.d hat zu unterbleiben, wenn hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht. Die Vorschriften des Abs.1 finden ferner keine Anwendung bei nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit, wenn ihr alleiniger Zweck sich auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt.
 
 ## § 189
@@ -2407,7 +2407,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40018896","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 323","id":"NOR40025139","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2418,7 +2418,8 @@ S. 489;
 (7) Bewilligungen gemäß §131 Abs.1 vierter Satz verlieren mit Inkrafttreten der Neufassung des §131 Abs.1 durch das Bundesgesetz BGBl.I Nr.142/2000 ihre Wirksamkeit. §205 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 1999 entstanden ist; abweichend von §205 Abs.1 ist für Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2001 entsteht, anstelle des 1.Juli der 1.Oktober 2001 für den Beginn der Verzinsung maßgebend.
 §214 Abs.4 lit.e in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch am 31.Dezember 2000 entstanden ist. §240 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entsteht.
 (8) Die §§210 Abs.6, 212 Abs.2 lit.a, 212 Abs.3, 212a Abs.7, 214 Abs.5, 217 sowie 230 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2001 entsteht. Auf Abgaben, für die der Abgabenanspruch vor dem 1.Jänner 2002 entsteht, sind die §§212 Abs.3 sowie 218 Abs.2 und 6 (jeweils in der Fassung vor dem Bundesgesetz BGBl.I Nr.142/2000) weiterhin mit der Maßgabe anzuwenden, dass die dort genannten Zweiwochenfristen jeweils einen Monat betragen.
-(9) §111 Abs.3, §112 Abs.2, §112a, §204, §212 Abs.2 und §242, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, treten mit 1.Jänner 2002 in Kraft. §45a und §125 Abs.1 lit.a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001, sind erstmals auf im Jahr 2002 ausgeführte Umsätze anzuwenden. §125 Abs.1 lit.b in der Fassung des Bundesgesetzes BGBl.I Nr.59/2001 ist erstmals auf Werte zum 1.Jänner 2002 anzuwenden.
+(9) §45a und §125 Abs.1 lit.a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001, sind erstmals auf im Jahr 2002 ausgeführte Umsätze anzuwenden. §204, §212 Abs.2 und §242, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001, sowie §111 Abs.3, §112 Abs.2, §112a, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.144/2001, treten mit 1.Jänner 2002 in Kraft. §125 Abs.1 lit.b in der Fassung des Bundesgesetzes BGBl.I Nr.58/2001 ist erstmals auf Werte zum 1.Jänner 2002 anzuwenden.
+§188 in der Fassung vor dem Bundesgesetz BGBl.I Nr.144/2001 ist letztmalig auf das Jahr 2000 betreffende Feststellungen anzuwenden.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR12056857","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
