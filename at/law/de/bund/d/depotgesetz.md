@@ -13,14 +13,14 @@ language_status: "official"
 # Depotgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12028054","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
+<!-- {"label":"§ 1","id":"NOR40220711","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Vorschriften**
 **§ 1. Wertpapiere. Verwahrer. Wertpapiersammelbank**
 (1) Wertpapiere im Sinne dieses Bundesgesetzes sind Aktien, Zwischenscheine, Genußscheine, Wandelschuldverschreibungen, Gewinnschuldverschreibungen, Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, Bankschuldverschreibungen, Kassenobligationen, Kassenscheine, Investmentzertifikate und sonstige Wertpapiere, wenn diese vertretbar sind, sowie Nebenurkunden (Zins-, Gewinnanteil-, Erträgnis- und Erneuerungsscheine), nicht jedoch Papiergeld.
 (2) Verwahrer im Sinne dieses Bundesgesetzes ist, wer auf Grund des Kreditwesengesetzes oder auf Grund besonderer bundesgesetzlicher Regelungen zur Verwahrung von Wertpapieren berechtigt ist.
-(3) Falls es für den Wertpapierverkehr förderlich ist, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung eine am jeweiligen Sitz einer zum Handel mit Wertpapieren berechtigten Börse befindliche, nach ihren Erfahrungen und Einrichtungen geeignete Bank mit der Aufgabe einer Wertpapiersammelbank zu betrauen. Sie darf sich als Wertpapiersammelbank bezeichnen. Ihre Aufgabe ist die Sammelverwahrung von Wertpapieren, die von Banken hinterlegt werden und über die mit Anweisung verfügt werden kann (Girosammelverwahrung).
+(3) Falls es für den Wertpapierverkehr förderlich ist, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung eine am jeweiligen Sitz einer zum Handel mit Wertpapieren berechtigten Börse befindliche, nach ihren Erfahrungen und Einrichtungen geeignetes Kreditinstitut mit der Aufgabe einer Wertpapiersammelbank zu betrauen. Sie darf sich als Wertpapiersammelbank bezeichnen. Ihre Aufgabe ist die Sammelverwahrung von Wertpapieren, die von Kreditinstituten hinterlegt werden und über die mit Anweisung verfügt werden kann (Girosammelverwahrung).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12028055","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
@@ -90,10 +90,10 @@ language_status: "official"
 (4) Bei Drittverwahrung im Ausland hat der Zwischenverwahrer dem ausländischen Drittverwahrer ausdrücklich und schriftlich mitzuteilen, daß die Wertpapiere nicht sein Eigentum sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40220765","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 10","id":"NOR40220766","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **§ 10. Ermächtigung zur Verpfändung**
-(1) Der Verwahrer darf ihm anvertraute Wertpapiere oder Sammelbestandanteile nur an eine Bank, nur bis zur Höhe des von ihm dem Hinterleger eingeräumten Kredites oder gewährten Darlehens und nur auf Grund einer Ermächtigung verpfänden; einem dem Hinterleger eingeräumten Kredit oder gewährten Darlehen steht ein einem Dritten eingeräumter Kredit oder gewährtes Darlehen gleich, wenn der Hinterleger die Haftung übernimmt.
+(1) Der Verwahrer darf ihm anvertraute Wertpapiere oder Sammelbestandanteile nur an ein Kreditinstitut, nur bis zur Höhe des von ihm dem Hinterleger eingeräumten Kredites oder gewährten Darlehens und nur auf Grund einer Ermächtigung verpfänden; einem dem Hinterleger eingeräumten Kredit oder gewährten Darlehen steht ein einem Dritten eingeräumter Kredit oder gewährtes Darlehen gleich, wenn der Hinterleger die Haftung übernimmt.
 (2) Die im Abs. 1 genannte Ermächtigung muß bei sonstiger Rechtsunwirksamkeit für das einzelne Verwahrungsgeschäft ausdrücklich und schriftlich erteilt werden und darf nicht mit anderen Erklärungen verbunden werden. Ein Hinweis auf andere Urkunden oder in Geschäftsbedingungen vorgesehene Ermächtigungen sind nicht ausreichend.
 
 ## § 11
@@ -106,10 +106,10 @@ language_status: "official"
 (4) Eine Eintragung oder Anmerkung kann durch Zeichen (Zahlen) ersetzt werden, wenn sich ihre Bedeutung aus sonstigen buchmäßigen Aufzeichnungen ergibt. Das Verwahrungsbuch kann durch buchmäßigen Aufzeichnungen gleichwertige Aufzeichnungen ersetzt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40220767","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 12","id":"NOR40220768","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **§ 12. Sonstige Fälle**
-Falls eine Bank Wertpapiere, die ihr zu anderen Zwecken als zur Verwahrung anvertraut sind, nicht als Eigentümer inne hat, so sind die §§ 2 bis 6, 9 und 10 sinngemäß anzuwenden. Die Wertpapiere sind buchmäßig aufzuzeichnen.
+Falls ein Kreditinstitut Wertpapiere, die ihr zu anderen Zwecken als zur Verwahrung anvertraut sind, nicht als Eigentümer inne hat, so sind die §§ 2 bis 6, 9 und 10 sinngemäß anzuwenden. Die Wertpapiere sind buchmäßig aufzuzeichnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12028066","since":"1970-01-01"} -->
@@ -145,10 +145,10 @@ Falls eine Bank Wertpapiere, die ihr zu anderen Zwecken als zur Verwahrung anver
 Die Übersendung des Stückeverzeichnisses kann unterbleiben, soweit innerhalb der hiefür bestimmten Frist die Wertpapiere auf Grund eines Auftrages des Kommittenten zur Ausfolgung bereitgestellt oder dem Kommittenten schon ausgefolgt sind oder ein Auftrag des Kommittenten zur Veräußerung ausgeführt ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12028070","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
+<!-- {"label":"§ 17","id":"NOR40220712","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **§ 17. Erfüllung durch Übertragung von Miteigentum am Sammelbestand**
-(1) Auf Grund einer ausdrücklichen und schriftlichen Ermächtigung durch den Kommittenten kann der Kommissionär statt Eigentum an bestimmten Stücken Miteigentum an Wertpapieren verschaffen, die zum Sammelbestand des Kommissionärs oder zum Sammelbestand eines anderen Verwahrers gehören; diese Ermächtigung kann auch in allgemeinen Geschäftsbedingungen enthalten sein. Diese Formvorschrift gilt nicht, wenn Wertpapiere von einer Kreditunternehmung für eine andere angeschafft werden.
+(1) Auf Grund einer ausdrücklichen und schriftlichen Ermächtigung durch den Kommittenten kann der Kommissionär statt Eigentum an bestimmten Stücken Miteigentum an Wertpapieren verschaffen, die zum Sammelbestand des Kommissionärs oder zum Sammelbestand eines anderen Verwahrers gehören; diese Ermächtigung kann auch in allgemeinen Geschäftsbedingungen enthalten sein. Diese Formvorschrift gilt nicht, wenn Wertpapiere von einem Kreditinstitut für ein anderes angeschafft werden.
 (2) Mit der Eintragung des Sammelbestandanteiles des Kommittenten im Verwahrungsbuch des Kommissionärs geht, soweit dieser verfügungsberechtigt ist, das Miteigentum auf den Kommittenten über, wenn es nicht auf Grund anderer gesetzlicher Bestimmungen schon früher auf ihn übergegangen ist. Der Kommissionär hat dem Kommittenten die Verschaffung des Miteigentums unverzüglich schriftlich mitzuteilen.
 
 ## § 18
@@ -167,10 +167,10 @@ Die Übersendung des Stückeverzeichnisses kann unterbleiben, soweit innerhalb d
 (2) Der Kommissionär, der die Pflichten gemäß Abs. 1 nicht erfüllt, verliert den Anspruch auf Provision für die Ausführung des Auftrages (§ 396 Abs. 1 des Handelsgesetzbuches).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40220769","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 20","id":"NOR40220770","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **§ 20. Unabdingbarkeit der Verpflichtungen des Kommissionärs**
-Die Verpflichtungen des Kommissionärs gemäß §§ 13 bis 19 können durch Rechtsgeschäft weder aufgehoben noch beschränkt werden; dies gilt nicht, wenn der Kommittent eine Bank ist.
+Die Verpflichtungen des Kommissionärs gemäß §§ 13 bis 19 können durch Rechtsgeschäft weder aufgehoben noch beschränkt werden; dies gilt nicht, wenn der Kommittent ein Kreditinstitut ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12028074","since":"1970-01-01"} -->
@@ -186,17 +186,17 @@ Gibt der Kommissionär einen ihm erteilten Auftrag zur Anschaffung von Wertpapie
 Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder zum Umtausch von Wertpapieren durch Selbsteintritt ausgeführt wird; das gleiche gilt für Eigengeschäfte.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40220713","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 23","id":"NOR40220714","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **IV. ABSCHNITT**
 **Insolvenzverfahren**
 **§ 23. Vorrechte von Hinterlegern und Kommittenten**
 (1) Im Konkursverfahren eines Verwahrers (§ 1) oder eines Kommissionärs (§ 13) haben die Hinterleger und Kommittenten ein Vorrecht nach Maßgabe der folgenden Bestimmungen.
-(2) Kommittenten, deren Anspruch auf Verschaffung von Eigentum oder Miteigentum an Wertpapieren bei Eröffnung des Konkursverfahrens noch nicht erfüllt ist, die aber ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Bank als Kommissionär gegenüber vollständig erfüllt haben, sind gemäß Abs. 6 zu befriedigen.
-(3) Hinterleger und Kommittenten, deren Eigentum oder Miteigentum an Wertpapieren durch eine rechtswidrige Verfügung der Bank als Verwahrers oder Kommissionärs oder ihrer Leute verletzt worden ist, sind gemäß Abs. 6 zu befriedigen, wenn sie bei Eröffnung des Konkursverfahrens ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere der Bank gegenüber vollständig erfüllt haben.
+(2) Kommittenten, deren Anspruch auf Verschaffung von Eigentum oder Miteigentum an Wertpapieren bei Eröffnung des Konkursverfahrens noch nicht erfüllt ist, die aber ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere dem Kreditinstitut als Kommissionär gegenüber vollständig erfüllt haben, sind gemäß Abs. 6 zu befriedigen.
+(3) Hinterleger und Kommittenten, deren Eigentum oder Miteigentum an Wertpapieren durch eine rechtswidrige Verfügung des Kreditinstituts als Verwahrers oder Kommissionärs oder ihrer Leute verletzt worden ist, sind gemäß Abs. 6 zu befriedigen, wenn sie bei Eröffnung des Konkursverfahrens ihre Verpflichtungen aus dem Geschäft über diese Wertpapiere dem Kreditinstitut gegenüber vollständig erfüllt haben.
 (4) Abs. 2 und 3 sind auch anzuwenden, wenn der nichterfüllte Teil der Verpflichtungen von Hinterlegern und Kommittenten bei Eröffnung des Konkursverfahrens 10 vom Hundert des Wertes ihres Wertpapierlieferungsanspruches nicht übersteigt und wenn binnen einer Woche nach Aufforderung durch den Masseverwalter diese Verpflichtungen vollständig erfüllt worden sind. Diese Aufforderung hat der Masseverwalter binnen drei Wochen nach Eröffnung des Konkursverfahrens im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Als Wert des Wertpapierlieferungsanspruches bei der Einkaufskommission gilt der Kaufpreis.
 (5) Gleiches gilt für Ansprüche aus Geschäften gemäß § 22.
-(6) Die der Bank gehörenden Wertpapiere derselben Art und die Ansprüche der Bank auf Lieferung solcher Wertpapiere bilden eine Sondermasse. Die Ansprüche gemäß Abs. 2 bis 5 werden vor den Forderungen anderer Konkursgläubiger aus dieser Sondermasse berichtigt. Sind Wertpapiere derselben Art nicht in ausreichender Menge vorhanden, so sind sie, soweit dies nach dem Verhältnis der Ansprüche möglich ist, an die Berechtigten zu verteilen. Verbleibende Wertpapiere (Spitzen) sind in sinngemäßer Anwendung der handelsrechtlichen Bestimmungen über den Pfandverkauf zu verwerten und ihr Erlös ist nach dem Verhältnis der nichtbefriedigten Ansprüche zu verteilen. Soweit solche Ansprüche nicht aus der Sondermasse befriedigt werden, sind sie wie andere Konkursforderungen zu behandeln.
+(6) Die dem Kreditinstitut gehörenden Wertpapiere derselben Art und die Ansprüche des Kreditinstituts auf Lieferung solcher Wertpapiere bilden eine Sondermasse. Die Ansprüche gemäß Abs. 2 bis 5 werden vor den Forderungen anderer Konkursgläubiger aus dieser Sondermasse berichtigt. Sind Wertpapiere derselben Art nicht in ausreichender Menge vorhanden, so sind sie, soweit dies nach dem Verhältnis der Ansprüche möglich ist, an die Berechtigten zu verteilen. Verbleibende Wertpapiere (Spitzen) sind in sinngemäßer Anwendung der handelsrechtlichen Bestimmungen über den Pfandverkauf zu verwerten und ihr Erlös ist nach dem Verhältnis der nichtbefriedigten Ansprüche zu verteilen. Soweit solche Ansprüche nicht aus der Sondermasse befriedigt werden, sind sie wie andere Konkursforderungen zu behandeln.
 (7) Zur Geltendmachung von Ansprüchen mit einem Vorrecht (Abs. 1 bis 6) ist ein Kurator vom Konkursgericht zu bestellen. Artikel V der Kaiserlichen Verordnung vom 10. Dezember 1914, RGBl. Nr. 337, über die Einführung einer Konkursordnung, einer Ausgleichsordnung und einer Anfechtungsordnung sowie die Bestimmungen des Gesetzes vom 24. April 1874, RGBl. Nr. 49, und des Gesetzes vom 5. Dezember 1877, RGBl. Nr. 111, sind sinngemäß anzuwenden. Das Stimmrecht nach § 10 Abs. 3 des zuletztgenannten Gesetzes richtet sich nach dem Wert des Anspruches zur Zeit der Konkurseröffnung.
 (8) Die vorstehenden Bestimmungen sind auch im Verfahren über die Geschäftsaufsicht sinngemäß anzuwenden.
 
@@ -219,11 +219,11 @@ Schlußbestimmungen
 Dieses Bundesgesetz tritt mit dem 1. Jänner 1970 in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40220715","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+<!-- {"label":"§ 28","id":"NOR40220716","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **§ 28. Übergangsbestimmungen**
-(1) Ermächtigungen, die einer Bank auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
-(2) Ist eine Bank am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt diese Bank als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut.
+(1) Ermächtigungen, die einem Kreditinstitut auf Grund des Gesetzes über die Verwahrung und Anschaffung von Wertpapieren vom 4. Februar 1937, deutsches RGBl. I S. 171, erteilt worden sind, gelten mit der Wirkung weiter, die sich aus diesem Bundesgesetz ergibt.
+(2) Ist ein Kreditinstitut am Tage des Inkrafttretens dieses Bundesgesetzes durch Verordnung als Wertpapiersammelbank bezeichnet, so gilt dieses Kreditinstitut als mit der Aufgabe einer Wertpapiersammelbank gemäß § 1 Abs. 3 betraut.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12028082","since":"1970-01-01"} -->
