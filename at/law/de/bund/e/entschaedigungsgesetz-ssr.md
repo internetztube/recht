@@ -19,11 +19,32 @@ language_status: "official"
 **Anspruch**
 § 1. Entschädigung ist für Vermögenschaften, Rechte und Interessen (Vermögenswerte) österreichischer Personen zu leisten, wenn diese Vermögenswerte bis zum 19. Dezember 1974 tschechoslowakischen Konfiskations-, Nationalisierungs- oder ähnlichen gesetzlichen Maßnahmen unterzogen worden sind.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12010313","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 2. Dieses Bundesgesetz ist nicht anzuwenden auf
+- 1. Vermögenswerte, die auf eine Weise erworben worden sind, welche nach der österreichischen Rechtsordnung eine nichtige Vermögensentziehung dargestellt hätte;
+- 2. Ansprüche aus Lieferungen, Leistungen und Förderungen aller Art, die für oder im Auftrage des ehemaligen Deutschen Reiches, seiner Einrichtungen oder deutscher Personen in der Tschechoslowakei bis zum Ende des Zweiten Weltkrieges erbracht worden oder entstanden sind. Unter deutschen Personen sind deutsche physische und juristische Personen zu verstehen;
+- 3. Ansprüche aus Schuldverschreibungen jeglicher Art, die in der Tschechoslowakei emittiert worden sind und auf Reichsmark lauten;
+- 4. Ansprüche, die aus der noch offengebliebenen Einlösung der vom tschechoslowakischen Staat, von Gebietskörperschaften und von Unternehmungen im Gebiet der Tschechoslowakischen Sozialistischen Republik ausgegebenen Fremdwährungsanleihen herrühren;
+- 5. Ansprüche aus dem Bereich der Sozialversicherung.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12008384","since":"1975-09-09"} -->
 
 § 3. (1) Vermögensverluste, welche durch die im § 1 genannten Maßnahmen bewirkt wurden, gelten als am 8. Mai 1945 eingetreten.
 (2) Wurden Vermögenswerte erst nach dem 8. Mai 1945 erworben, so gilt ihr Verlust als an jenem Tag eingetreten, an dem der Erwerb erfolgt ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12010314","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 4. Entschädigung ist nicht zu leisten für
+- 1. Vermögenswerte, die einer Maßnahme (§ 1) unterzogen worden sind und in Durchführung des Briefwechsels 1 und 2 zum Vermögensvertrag österreichischen Personen ins Eigentum übertragen oder übergeben wurden;
+- 2. Vermögenswerte, die durch das tschechoslowakische Gesetz vom 30. Mai 1953 über die Geldreform, Nr. 41 Slg., betroffen wurden. Dies gilt jedoch nicht für Aktien und Kuxe, wenn diese gemäß dem tschechoslowakischen Dekret des Präsidenten der Republik vom 20. Oktober 1945, Nr. 95 Slg., registriert und hinterlegt worden sind;
+  - 3. a) Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, die von Kreditunternehmungen im Sinne des Rekonstruktionsgesetzes, BGBl. Nr. 183/1955, und von Unternehmen im Sinne des Art. I des Versicherungswiederaufbaugesetzes BGBl. Nr. 185/1955, als Verlust ausgewiesen wurden, wenn sich diese Ansprüche gegen tschechoslowakische Personen richten, deren Vermögenswerte einer Maßnahme (§ 1) unterzogen worden sind;
+  - b) Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, wenn sich diese Ansprüche gegen andere als tschechoslowakische Personen richten;
+- 4. Vermögenswerte, soweit für deren Verlust bereits nach den Gesetzen anderer Staaten eine Leistung erbracht wurde oder ein Anspruch auf eine solche Leistung besteht;
+- 5. Ansprüche aus Patentrechten, Marken- und Musterschutzrechten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12008385","since":"1975-09-09"} -->
@@ -203,10 +224,48 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 
 § 28. Die Bemessungsgrundlage für die Ermittlung der RE für einzelne bewegliche Wirtschaftsgüter des Anlagevermögens oder des Material- und Warenlagers, die zum Betriebsvermögen eines Unternehmens mit dem Sitz oder dem Standort außerhalb des Gebietes der Tschechoslowakei gehören, ist 20 vom Hundert des gemeinen Wertes dieser Wirtschaftsgüter nach den Preisverhältnissen in Österreich zum 8. Mai 1945. Die Ermittlung der RE für Grundstücke hat nach den Bestimmungen des § 25 zu erfolgen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12010315","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 29. Zum sonstigen Vermögen gehören, wenn sie nicht dem land- und forstwirtschaftlichen Vermögen, dem Grundvermögen oder dem Betriebsvermögen zuzurechnen sind,
+- 1. Aktien und Anteile an Kapitalgesellschaften, Kuxe bergrechtlicher Gewerkschaften und Anteile an Genossenschaften, wenn diese ihren Sitz im Gebiet der Tschechoslowakei gehabt haben;
+- 2. Ansprüche aus Lieferungen, Leistungen und Forderungen aller Art, wenn sich diese gegen tschechoslowakische physische und juristische Personen richten;
+- 3. Pfandrechte (Hypotheken) und sonstige Rechte an einer Liegenschaft, wenn diese einer Maßnahme (§ 1) unterzogen worden ist;
+- 4. Brauereigerechtigkeiten;
+  - 5. a) Kunstgegenstände und Sammlungen von musealem Wert;
+  - b) andere als in lit. a genannte Sammlungen;
+- 6. Gegenstände des Hausrates, die in der Anlage zum UVEG genannt sind, und
+- 7. sonstige bewegliche körperliche Sachen.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12008404","since":"1975-09-09"} -->
 
 § 30. Bei der Ermittlung der RE für die im § 29 Z 1 genannten Vermögenswerte ist vom Nennwert auszugehen. Die Bemessungsgrundlage beträgt 25 vom Hundert dieses Wertes.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12010316","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 31. (1) Bei der Ermittlung der RE für die in § 29 Z 2 genannten Ansprüche, soweit sie nicht unter Abs. 2 oder 4 fallen, ist vom Nennwert zum Zeitpunkt der Maßnahme (§ 1) auszugehen.
+(2) Forderungen auf wiederkehrende Nutzungen und Leistungen sind mit ihrem Kapitalwert anzusetzen, der nach den §§ 15 und 16 des Bewertungsgesetzes 1955 zu ermitteln ist.
+(3) Bei der Ermittlung der RE für das Pfandrecht an einer Liegenschaft (Hypothek) ist von dem im Zeitpunkt der Maßnahme (§ 1) noch offenen Betrag der sichergestellten Schuldforderung auszugehen. Eine Ermittlung der RE findet nur statt, wenn nach Eintritt des Vermögensverlustes (§ 3) die Schuldforderung nicht geltend gemacht werden konnte oder soweit die Geltendmachung erfolglos geblieben ist.
+(4) Für Ansprüche auf wiederkehrende Nutzungen und Leistungen, die nicht in Geld bestehen, sowie für alle anderen Ansprüche aus nicht mit einer Geldforderung verbundenen Rechten sind als Bemessungsgrundlage je 250 RE anzusetzen.
+(5) In den Fällen der Abs. 1 bis 3 beträgt die Bemessungsgrundlage 10 vom Hundert der ermittelten Werte; sie ist gemäß § 11 Abs. 3 in RE umzurechnen. In Fällen des Abs. 4 darf die Bemessungsgrundlage insgesamt 1 500 RE nicht übersteigen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12010317","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 32. Die Bemessungsgrundlage beträgt bei Brauereigerechtigkeiten (§ 29 Z 4) einheitlich 1 500 RE.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12010318","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 33. Die Bemessungsgrundlage für die im § 29 Z 5 lit. a genannten Vermögenswerte beträgt 10 vom Hundert des gemeinen Wertes nach den Preisverhältnissen in Österreich zum 8. Mai 1945 und ist gemäß § 11 Abs. 3 in RE umzurechnen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12010319","since":"1982-12-01","amended_by":"BGBl. Nr. 549/1982"} -->
+
+§ 34. (1) Für die Ermittlung der RE für Gegenstände des Hausrates ist die Anlage zum Umsiedler- und Vertriebenen-Entschädigungsgesetz UVEG, BGBl. Nr. 177/1962, sinngemäß anzuwenden, jedoch Z 7 mit der Maßgabe, daß 4 Punkte einer RE entsprechen. Ist jedoch für solche Gegenstände bereits eine Entschädigung nach § 6 UVEG geleistet worden, so ist Z 7 mit der Maßgabe anzuwenden, daß 8 Punkte einer RE entsprechen.
+(2) Die Bemessungsgrundlage für die im § 29 Z 5 lit. b genannten Sammlungen und die im § 29 Z 7 genannten beweglichen körperlichen Sachen beträgt 5 vom Hundert des gemeinen Wertes nach den Preisverhältnissen in Österreich zum 8. Mai 1945 und ist gemäß § 11 Abs. 3 in RE umzurechnen. Die Bemessungsgrundlage ist mit je 1 500 RE begrenzt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12008405","since":"1975-09-09"} -->
