@@ -133,11 +133,11 @@ Dienstvertrag
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12102776","since":"1988-01-01","amended_by":"BGBl. Nr. 641/1987"} -->
+<!-- {"label":"§ 5","id":"NOR12104069","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Allgemeine Dienstpflichten und Pflichtenangelobung
 § 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 und § 46 Abs. 1 bis 4 BDG 1979, BGBl. Nr. 333, sind sinngemäß anzuwenden.
-(2) Der Vertragsbedienstete hat dem Dienstgeber den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, zu melden.
+(2) Der Vertragsbedienstete hat dem Dienstgeber den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zu melden.
 (3) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
 (4) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
@@ -518,13 +518,13 @@ Ausmaß des Erholungsurlaubes
 (7) Ist dem Dienstverhältnis eine Eignungsausbildung im Sinne der §§ 2b bis 2d unmittelbar vorangegangen, so ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag der Eignungsausbildung begonnen hätte. Die Zahl der Tage, die der Vertragsbedienstete während der Eignungsausbildung im Sinne des § 2c Abs. 10 freigestellt war, ist in diesem Fall vom gesamten Urlaubsanspruch abzuziehen.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR12103460","since":"1988-10-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 27b","id":"NOR12104070","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Erhöhung des Urlaubsausmaßes für Invalide
 § 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um zwei Werktage, wenn am Stichtag (§ 27a Abs. 5) eine der folgenden Voraussetzungen gegeben ist:
 - 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/ 1964, wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
-- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970;
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes;
 - 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969 in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
 (2) Das im Abs. 1 genannte Ausmaß von zwei Werktagen erhöht
 sich bei einer Minderung der Erwerbsfähigkeit von mindestens
@@ -654,7 +654,7 @@ Pflegeurlaub
 (3) § 27c Abs. 1 und 2 sowie § 27d sind für den Pflegeurlaub sinngemäß anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12096243","since":"1971-08-06","amended_by":"BGBl. Nr. 281/1971"} -->
+<!-- {"label":"§ 30","id":"NOR12104071","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Enden des Dienstverhältnisses
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet, unbeschadet der Bestimmungen des § 24 Abs. 9 und des § 46 Abs. 6,
@@ -667,6 +667,15 @@ Ein auf bestimmte Zeit eingegangenes Dienstverhältnis endet auch mit dem Ablauf
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
+(5) Ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 lit. b), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen, wenn die Ausbildungskosten für die betreffende Verwendung am Tag der Beendigung dieser Ausbildung das Sechsfache des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen übersteigen. Der Ersatz der Ausbildungskosten entfällt, wenn
+- 1. das Dienstverhältnis mehr als fünf Jahre (bei Piloten mehr als acht Jahre) nach der Beendigung der Ausbildung geendet hat,
+- 2. das Dienstverhältnis vom Dienstgeber aus den im § 32 Abs. 2 lit. b, e und g angeführten Gründen gekündigt worden ist oder
+- 3. der Vertragsbedienstete aus den im § 34 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten ist.
+(6) Bei der Ermittlung der Ausbildungskosten sind
+- 1. die Kosten einer Grundausbildung,
+- 2. die Kosten, die dem Bund aus Anlaß der Vertretung des Vertragsbediensteten während der Ausbildung erwachsen sind, und
+- 3. die dem Vertragsbediensteten während der Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren,
+nicht zu berücksichtigen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
@@ -771,7 +780,7 @@ Sonderverträge
 § 36. In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von den Bestimmungen dieses Bundesgesetzes abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12103197","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 37","id":"NOR12104072","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 ABSCHNITT II
 Sonderbestimmungen für Vertragsbedienstete im Lehramt
@@ -780,6 +789,7 @@ Anwendungsbereich
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
 (2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. c - Anwendung.
 (3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten (Hochschulen) verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
+(4) Der Besetzung einer freien Planstelle eines Vertragslehrers hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren ist § 203 Abs. 2 bis 6 BDG 1979 anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12099893","since":"1981-09-01","amended_by":"BGBl. Nr. 350/1982"} -->
@@ -1000,20 +1010,20 @@ Abfertigung der Vertragslehrer
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage das Monatsentgelt und die Haushaltszulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12103200","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 50","id":"NOR12104076","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
 Universitäten (Hochschulen)
 Vertragslehrer
 § 50. (1) Die §§ 155 bis 160, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
-(2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I - ausgenommen § 1 Abs. 3 lit. c - und die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 40 Abs. 4, 41, 45 und 49 anzuwenden.
+(2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 - und die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 40 Abs. 4, 41, 45 und 49 anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12103201","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 51","id":"NOR12104077","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Vertragsassistenten
-§ 51. (1) Vertragsassistenten sind auf bestimmte Zeit aufgenommene Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+§ 51. (1) Vertragsassistenten sind auf bestimmte Zeit aufgenommene Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitäts(Hochschul)assistenten erfüllen.
 (3) Die Aufnahme ist nur zulässig
 - 1. als teilbeschäftigter Vertragsassistent,
@@ -1084,7 +1094,7 @@ Abfertigung des Vertragsassistenten
 § 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 Z 1 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12103206","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 56","id":"NOR12104078","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
 Abschnitt IV
 Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
@@ -1093,7 +1103,7 @@ Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
 - 1. Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und
 - 2. Demonstratoren.
 (2) Als Mitarbeiter im Lehrbetrieb können Studierende aufgenommen werden, die die für die Verwendung in Betracht kommenden Prüfungen oder wesentliche Teile derselben schon abgelegt haben.
-(3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und der §§ 26 und 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
+(3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12103207","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
@@ -1157,9 +1167,9 @@ ABSCHNITT V
 (2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt V (ausgenommen § 62) enthaltenen Zitierungen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12103215","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 65","id":"NOR12104079","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
-§ 65. (Anm.: Gegenstandslos)
+§ 65. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12103216","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
