@@ -113,9 +113,9 @@ Dienstreisen
 (3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels; steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle zum Bahnhof mehr als zwei Kilometer, so gebührt das Kilometergeld.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12093276","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 6","id":"NOR12103937","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
-§6. (1) Massenbeförderungsmittel im Sinne dieser Verordnung ist jedes Beförderungsmittel, das der Vermittlung des Verkehrs zwischen bestimmten Orten (Ortsteilen) dient und dessen Inanspruchnahme mehreren Personen gleichzeitig, jedoch unabhängig voneinander gegen Entrichtung eines allgemein festgesetzten Fahrpreises offen steht. Schnellzüge dürfen für Entfernungen bis zu 50 Bahnkilometern nur mit Bewilligung der Dienststelle benützt werden. Schlafwagenplätze dürfen nur in Ausnahmefällen, Luxuszüge und Flugzeuge in der Regel nur bei Dienstreisen in das Ausland bei zwingender Notwendigkeit benützt werden; in allen diesen Fällen ist überdies die Bewilligung durch den zuständigen Bundesminister erforderlich.
+§ 6. (1) Massenbeförderungsmittel im Sinne dieser Verordnung ist jedes Beförderungsmittel, das der Vermittlung des Verkehrs zwischen bestimmten Orten (Ortsteilen) dient und dessen Inanspruchnahme mehreren Personen gleichzeitig, jedoch unabhängig voneinander gegen Entrichtung eines allgemein festgesetzten Fahrpreises offen steht. Zuschlagspflichtige Züge dürfen für Entfernungen bis zu 50 Bahnkilometern nur mit Bewilligung der Dienststelle benützt werden. Schlafwagenplätze dürfen nur in Ausnahmefällen, Luxuszüge und Flugzeuge in der Regel nur bei Dienstreisen in das Ausland bei zwingender Notwendigkeit benützt werden; in allen diesen Fällen ist überdies die Bewilligung durch den zuständigen Bundesminister erforderlich.
 (2) Massenbeförderungsmittel sind ohne Fahrtunterbrechung zu benützen. Wenn es die Wichtigkeit und Dringlichkeit der Dienstreise verlangt, ist der Beamte verpflichtet, auch die in der Nachtzeit (22 Uhr bis 6 Uhr) verkehrenden Massenbeförderungsmittel zu benützen.
 (3) Führen außer der Eisenbahn noch andere Massenbeförderungsmittel zu demselben Ziel, so dürfen sich bei ihrer Benützung die gesamten Reisegebühren nicht höher stellen als bei Benützung der Eisenbahn.
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
@@ -146,7 +146,7 @@ zu erfolgen.
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103438","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 10","id":"NOR12104279","since":"1989-05-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
 §10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des §6 Abs.1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
 (2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus §7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
@@ -164,17 +164,17 @@ je Fahrkilometer ............................... 3,70S.
 (8) Patrouillengänge und Dienstgänge der Wache- und sonstigen Aufsichts- und Schutzorgane, sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs.2 bis 7.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12101760","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 11","id":"NOR12103938","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 §11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als zwei Kilometern zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art innerhalb von 24 Stunden zurückgelegten Wegstrecken
-- a) für den ersten bis fünften Kilometer je 2,30S,
-- b) ab dem sechsten Kilometer 4,60S.
+- 1. für den ersten bis fünften Kilometer je 2,60S,
+- 2. ab dem sechsten Kilometer je 5,20S.
 Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
 (2) Das Kilometergeld gebührt auch dann, wenn ein Massenbeförderungsmittel zwar vorhanden ist, aber nach Lage der Verhältnisse nicht benützt werden kann oder durch die Zurücklegung der betreffenden Wegstrecke ohne Benützung eines Massenbeförderungsmittels die Dauer der Dienstreise wesentlich abgekürzt wird.
 (3) Die Bestimmungen des §10 Abs.8 finden auf das Kilometergeld sinngemäß Anwendung.
 (4) Bei Bergbesteigungen entspricht der Strecke von einem Kilometer ein Höhenunterschied von 75 Metern im An- oder Abstieg.
-(5) Ist im Zuge einer Amtshandlung eine Begehung im Gelände erforderlich, so gebührt für jede halbe Stunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes nach Abs.1 lit.a.
-(6) Ist im Zuge einer Amtshandlung die Befahrung von Gruben erforderlich, so gebührt für jeden Tag und jeden Betrieb an Stelle des Kilometergeldes eine Vergütung in der Höhe von 17S.
+(5) Ist im Zuge einer Amtshandlung eine Begehung im Gelände erforderlich, so gebührt für jede halbe Stunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes nach Abs.1 Z1.
+(6) Ist im Zuge einer Amtshandlung die Befahrung von Gruben erforderlich, so gebührt für jeden Tag und jeden Betrieb an Stelle des Kilometergeldes eine Vergütung in der Höhe von 19S.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12100068","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
@@ -190,19 +190,19 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet; werden für Strecken, für die das Kilometergeld gebührt, keine Auslagen verrechnet, so gebührt die Vergütung nach Abs.3. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12101761","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 13","id":"NOR12103939","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 **UNTERABSCHNITT B**
 **Reisezulage**
 §13. (1) Die Reisezulage beträgt:
-In der Tagesgebühr Nächtigungs-
-Gebühren- in Schilling gebühr
-stufe Tarif I Tarif II in Schilling
-1 222 174 124
-2 255 204 124
-3 291 222 170
-4 330 255 217
-5 423 324 217
+In der Tagesgebühr in Schilling Nächtigungs-
+Gebührenstufe gebühr
+Tarif I Tarif II in Schilling
+1 249 195 142
+2 288 228 142
+3 327 249 196
+4 363 282 249
+5 465 357 249
 (2) Die Tagesgebühr wird nach Tarif I berechnet:
 - a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise), ausgenommen die Reisebewegung gemäß Abs.3 lit.a;
 - b) für die ersten 30 Tage des Aufenthaltes in derselben Ortsgemeinde; bei Dienstreisen innerhalb des politischen Bezirkes, in dessen Gebiet der Dienstort oder der Ort der Dienstzuteilung des Beamten liegt (Bezirksreisen), jedoch nur dann, wenn hiebei ein Anspruch auf Nächtigungsgebühr erwächst.
@@ -336,12 +336,12 @@ anzuwenden.
 (4) Als Dienstreisen im Sinne des Abs.1 lit.c gelten auch Dienstreisen in ein Zollausschlußgebiet.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12103440","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 25a","id":"NOR12103940","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 §25a. (1) Bei Dienstreisen und Dienstzuteilungen nach §25 Abs.1 sind dem Beamten folgende Nebenkosten zu ersetzen:
 - a) die notwendigen Anschaffungskosten für den Reisepaß;
 - b) die Kosten der Sichtvermerke;
-- c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener Impfungen;
+- c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener oder gesundheitspolizeilich empfohlener Impfungen;
 - d) die Kosten der Lichtbilder für die Reisedokumente mit dem Betrag von 30S je Lichtbild.
 (2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 Z2, §35b oder §35c Anspruch auf Reisekostenersatz hat.
 
@@ -563,15 +563,15 @@ zugrunde zu legen.
 §38. Die anweisende Dienststelle überprüft die Reiserechnung und veranlaßt ohne Verzug die Auszahlung des gebührlich befundenen Betrages.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12103446","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 39","id":"NOR12103941","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 **Gendarmeriedienst**
 §39. (1) Für den normalen Sicherheits- und Patrouillendienst, den Funkpatrouillendienst und den motorisierten Verkehrsdienst sowie andere regelmäßig zu leistende und in der Natur des Dienstes gelegene Dienstverrichtungen außerhalb des Dienstortes im Überwachungsrayon der Bezirksgendarmeriekommanden, Gendarmerieposten, Außenstellen der Gendarmerieposten, Verkehrsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
 (2) Die Pauschalvergütung nach Abs.1 beträgt:
-1. Für die Bezirksgendarmeriekommandanten, deren
-Stellvertreter und die Beamten der Außenstellen der
-Verkehrsabteilungen .................................... 910S,
-2. Für die übrigen Beamten ................................ 455S.
+1. für die Bezirksgendarmeriekommandanten, deren
+Stellvertreter und die Beamten der Außenstellen
+der Verkehrsabteilungen ....................... 1 024S,
+2. für die übrigen Beamten ....................... 512S.
 (3) Als Überwachungsrayon im Sinne des Abs.1 gilt:
 - 1. für die Beamten der Bezirksgendarmeriekommanden, Gendarmerieposten, deren Außenstellen und der Verkehrsposten der Bereich der zuständigen Bezirksverwaltungsbehörde,
 - 2. für die Beamten der Stromgendarmerieposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen der dauernd zugewiesene Überwachungsbereich.
@@ -636,11 +636,14 @@ Organe der Bundespolizeibehörden
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12101917","since":"1986-02-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 49a","id":"NOR12103942","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
-§49a. (1) Für die mit der Teilnahme an Schulveranstaltungen im Sinne der Verordnung des Bundesministers für Unterricht und Kunst über die Art, die Anzahl und die Durchführung von Schulveranstaltungen, BGBl. Nr.369/1974, verbundenen Aufwendungen haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
+§49a. (1) Für die Aufwendungen, die mit der Teilnahme an
+- 1. Schulveranstaltungen im Sinne der Verordnung des Bundesministers für Unterricht und Kunst über die Art, die Anzahl und die Durchführung von Schulveranstaltungen, BGBl. Nr.369/1974, und
+- 2. gleichwertigen Schulveranstaltungen, die an den Pädagogischen und Berufspädagogischen Akademien durchgeführt werden,
+verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 (2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 3 (für Lehrer an Pflichtschulen) und
-2. der Gebührenstufe 4 (für Lehrer an mittleren und höheren Schulen)
+2. der Gebührenstufe 4 (für Lehrer an mittleren und höheren Schulen, an Pädagogischen und Berufspädagogischen Akademien)
 auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
 
 ## § 50
@@ -728,10 +731,10 @@ Spielbankaufsicht
 § 63. Die für die Vornahme eichtechnischer Amtshandlungen und für die Durchführung eichpolizeilicher Überprüfungen im Dienstort außerhalb der Dienststelle anfallenden Gebühren sind in besonderen Vorschriften geregelt.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12101765","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 64","id":"NOR12103943","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
 
 **Vermessungsdienst**
-§64. (1) Den Beamten des Vermessungsdienstes und Beamten, die in gleichartiger Verwendung stehen, gebührt bei der Durchführung vermessungstechnischer Feldarbeiten für die bei diesem Anlasse zurückzulegenden Wegstrecken einschließlich der technischen Begehungen im Gelände an Stelle des Kilometergeldes eine tägliche Pauschalvergütung von 42S.
+§64. (1) Den Beamten des Vermessungsdienstes und Beamten, die in gleichartiger Verwendung stehen, gebührt bei der Durchführung vermessungstechnischer Feldarbeiten für die bei diesem Anlasse zurückzulegenden Wegstrecken einschließlich der technischen Begehungen im Gelände an Stelle des Kilometergeldes eine tägliche Pauschalvergütung von 47S.
 (2) Zur Bauschvergütung nach Abs.1 tritt ein Zuschlag, wenn bei Zurücklegung der Wegstrecke erreicht wurde
 Seehöhe Zuschlag
 1601 m bis 2600 m . . . . . . . . . . . . 50vH
