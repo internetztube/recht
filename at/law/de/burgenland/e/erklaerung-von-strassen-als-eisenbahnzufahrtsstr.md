@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010407","since":"2003-09-19","amended_by":"LGBl. Nr. 60/2003"} -->
+<!-- {"label":"§ 1","id":"LBG40010408","since":"2005-02-05","amended_by":"LGBl. Nr. 8/2005"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -22,8 +22,7 @@ Bahnhöfe
 - 3. Zurndorf:
 Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bahnhofes Zurndorf, 877 Meter.
 - 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 3/1999)
-- 5. Neudorf:
-Von der Ortsstraße in Neudorf (Bahn-km. 47,224) bis zur Einfahrt zum dem Gütermagazin des Bahnhofes Neudorf (Bahnkm. 46,982), 250 Meter.
+- 5. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 - 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 7. Pama:
 Von der Pama - Deutsch Jahrndorf Bezirksstraße (Bahn-km. 56,235), bis zur Einfahrt zu den Güterdienstanlagen des Bahnhofes Pama (Bahn-km. 56,235), 200 Meter.
@@ -84,15 +83,12 @@ Bahnhöfe
 - 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 72/2002)
 - 2. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 60/2003)
 - 3. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
-- 4. Hannersdorf:
-Von der Niveaukreuzung bei km. 27,1 bis zum Magazinsplatz des Bahnhofes Hannersdorf, 116 Meter.
+- 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 - 5. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 55/2002)
 - 6. (aufgelassen gem. der Verordnung LGBl. Nr. 27/1964)
 - 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/1998)
-- 8. Oberschützen:
-Von der Oberschützener Bezirksstraße, bei km. 2,6 bis 14 Meter vor der straßenseitigen Flucht des Aufnahmsgebäudes des Bahnhofes Oberschützen, 547 Meter.
-- 9. Bad Tatzmannsdorf:
-Von der Oberschützener Bezirksstraße bis km. 0,4 bis zum Bahnhofvorplatz, 60 Meter.
+- 8. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
+- 9. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 F. Zum Bezirk Güssing.
 Bahnhöfe
 - 1. Strem:
