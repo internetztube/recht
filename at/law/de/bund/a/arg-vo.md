@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12101121","since":"1993-07-17","amended_by":"BGBl. Nr. 468/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR12109606","since":"1994-10-12","amended_by":"BGBl. Nr. 815/1994"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -731,6 +731,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabsti
 Bankgeschäfte im Sinne des § 1 Abs. 2 des Kreditwesengesetzes, BGBl. Nr. 63/1979, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
 - 20. Kreditkartenunternehmen
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
+- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
 XVII. Handel
 - 1. Verkaufstätigkeiten an Samstagen
   - a) Alle Tätigkeiten in Verkaufsstellen im Sinne des § 1 Abs. 1 bis 3 des Ladenschlußgesetzes, BGBl. Nr. 156/1958, soweit die jeweils geltenden Ladenschlußvorschriften ein Offenhalten dieser Verkaufsstellen vorsehen;
