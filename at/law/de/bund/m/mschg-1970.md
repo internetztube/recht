@@ -155,10 +155,10 @@ Registrierung, Umschreibung und Löschung der Marken
 (2) Die Mitteilung gemäß Abs. 1 oder ihr Unterbleiben ist für die Beurteilung des Schutzbereiches der betroffenen Zeichen ohne Belang. Sie bedarf weder einer Unterschrift noch einer Beglaubigung der Behörde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12028542","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
+<!-- {"label":"§ 22","id":"NOR12036249","since":"1992-12-05","amended_by":"BGBl. Nr. 773/1992"} -->
 
 § 22. (1) Auf Antrag hat das Patentamt jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, möglicherweise gleich oder ähnlich (§ 14) ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer.
-(2) Auf Antrag können Auskünfte gemäß Abs. 1 einmalig oder laufend, und zwar für jedes halbe Jahr, für jedes Jahr oder für alle zwei Jahre beantragt werden. Laufende Mitteilungen werden jeweils im Jänner, halbjährlich auch im Juli versendet. Der Zeitraum, für den Auskünfte beantragt werden, darf sechs Jahre nicht übersteigen.
+(2) Auf Antrag können Auskünfte gemäß Abs. 1 einmalig oder laufend, und zwar für jedes halbe Jahr, für jedes Jahr oder für alle zwei Jahre beantragt werden. Laufende Mitteilungen werden jeweils im Jänner, halbjährlich auch im Juli versendet.
 (3) Mit dem Antrag sind pro Zeichen für jede in den beantragten Zeitraum fallende Auskunft zwei Fünftel der Anmeldegebühr, für eine einmalige Auskunft drei Fünftel der Anmeldegebühr zu zahlen.
 (4) Bei einem Verzicht auf weitere Auskünfte ist der darauf entfallende Betrag zurückzuzahlen.
 
@@ -262,12 +262,6 @@ Registrierung, Umschreibung und Löschung der Marken
 kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag innerhalb von zwei Monaten, nachdem es erstmals zu einer der unter lit. a oder b erwähnten Handlungen gekommen war, überreicht wurde.
 (4) Dem Gebrauch der Marke steht der Gebrauch eines ihr ähnlichen Zeichens (§ 14) gleich. Der Gebrauch für bestimmte Waren und Dienstleistungen wirkt auch für gleichartige Waren und Dienstleistungen des Waren- und Dienstleistungsverzeichnisses.
 (5) Der Gebrauch (Abs. 1) ist vom Markeninhaber nachzuweisen.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12028556","since":"1977-08-01"} -->
-
-§ 34. (1) In den Fällen der §§ 30 bis 32 wirkt das Löschungserkenntnis auf den Beginn der Schutzdauer (§ 19 Abs. 1) der gelöschten Marke zurück. Dasselbe gilt im Fall des § 33, wenn die Marke deshalb gelöscht wird, weil sie nicht hätte registriert werden dürfen.
-(2) Im Fall des § 33a Abs. 1 wirkt das Löschungserkenntnis fünf Jahre, gerechnet vom Tag der Antragstellung an, zurück, jedoch höchstens bis zum Ablauf des fünften Jahres der Schutzdauer.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12028557","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
