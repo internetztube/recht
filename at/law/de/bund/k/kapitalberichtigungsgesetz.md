@@ -18,13 +18,13 @@ language_status: "official"
 § 1. Bei Erhöhung des Grundkapitals von Aktiengesellschaften oder des Stammkapitals von Gesellschaften mit beschränkter Haftung aus Gesellschaftsmitteln sind die Vorschriften des Aktiengesetzes 1965, BGBl. Nr. 98, und des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung nach der Maßgabe der folgenden Bestimmungen anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12027742","since":"1967-06-14"} -->
+<!-- {"label":"§ 2","id":"NOR12035131","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
 
 § 2. (1) Über die Kapitalerhöhung aus Gesellschaftsmitteln beschließt die Hauptversammlung (Generalversammlung) mit der Mehrheit, die für die Beschlußfassung über eine Kapitalerhöhung (Erhöhung des Stammkapitals) nach Gesetz oder Satzung (Gesellschaftsvertrag) erforderlich ist. Für die einzelnen Aktiengattungen bedarf es des im § 149 Abs. 2 des Aktiengesetzes 1965 vorgesehenen Beschlusses der Aktionäre der einzelnen Gattungen auch dann nicht, wenn dies in der Satzung vorgesehen ist.
-(2) Die Kapitalerhöhung aus Gesellschaftsmitteln kann nur mit Rückwirkung zum Beginn eines Geschäftsjahres in einer solchen Hauptversammlung (Generalversammlung) beschlossen werden, der der vorausgehende festgestellte Jahresabschluß (Rechnungsabschluß) vorliegt oder die über diesen beschlossen hat. Bei Aktiengesellschaften muß der Jahresabschluß mit einem uneingeschränkten Bestätigungsvermerk der Abschlußprüfer versehen sein; ein eingeschränkter Bestätigungsvermerk hindert jedoch dann nicht die Kapitalerhöhung aus Gesellschaftsmitteln, wenn dies im Prüfungsbericht (Abs. 5) ausdrücklich erklärt wird. Die Gewinnbeteiligung der neuen Anteilsrechte beginnt, falls nicht andersbeschlossen wird, mit dem Beginn des Geschäftsjahres, in dem die Kapitalerhöhung aus Gesellschaftsmitteln beschlossen worden ist.
-(3) Nur in dem im Abs. 2 bezeichneten Jahresabschluß (Rechnungsabschluß) ausgewiesene offene Rücklagen einschließlich eines Gewinnvortrages können umgewandelt werden, soweit ihnen nicht ein Verlust einschließlich eines Verlustvortrages gegenübersteht. Für bestimmte Zwecke gebildete Rücklagen können nur umgewandelt werden, soweit dies mit ihrer Zweckbestimmung vereinbar ist. Die gesetzliche Rücklage kann nur umgewandelt werden, soweit sie den zehnten oder den in der Satzung bestimmten höheren Teil des Grundkapitals nach der Umwandlung übersteigt. Dies gilt sinngemäß für die Umwandlung der Umstellungsrücklage (§ 12 Abs. 3 des Schillingeröffnungsbilanzengesetzes, BGBl. Nr. 190/1954).
-(4) Der der Kapitalerhöhung aus Gesellschaftsmitteln zugrunde gelegte Jahresabschluß (Rechnungsabschluß) muß zu einem Stichtag aufgestellt sein, der nicht mehr als neun Monate vor der Anmeldung des Beschlusses über diese Kapitalerhöhung zur Eintragung in das Handelsregister liegt.
-(5) Wird eine Kapitalerhöhung aus Gesellschaftsmitteln einer Aktiengesellschaft beantragt, so hat der Vorstand einen Bericht aufzustellen und der Hauptversammlung vorzulegen, in dem die Vorschläge für diese Kapitalerhöhung zu machen und die wesentlichen Umstände darzulegen sind, die für die Vorschläge maßgebend sind. Auf den Bericht sind im übrigen die Vorschriften des Aktiengesetzes 1965 über den Geschäftsbericht sinngemäß anzuwenden. Dieser Bericht ist durch den oder die zur Prüfung des Jahresabschlusses (Abs. 2) bestellten Abschlußprüfer gesondert zu prüfen; die Prüfung hat sich darauf zu erstrecken, ob der Vorschlag für die Kapitalerhöhung aus Gesellschaftsmitteln den gesetzlichen Bestimmungen entspricht. Der Prüfungsbericht ist dem Vorstand, dem Aufsichtsrat und der Hauptversammlung vorzulegen. Werden in dieser Gegenvorschläge gemacht, so hat (haben) der (die) Abschlußprüfer über sie vor der Beschlußfassung der Hauptversammlung zu berichten; wird dieser Bericht mündlich erstattet, so ist er in der Niederschrift über die Hauptversammlung (§ 111 Aktiengesetz 1965) anzuführen.
+(2) Die Kapitalerhöhung aus Gesellschaftsmitteln kann nur mit Rückwirkung zum Beginn eines Geschäftsjahres in einer solchen Hauptversammlung (Generalversammlung) beschlossen werden, der der vorausgehende festgestellte Jahresabschluß vorliegt oder die über diesen beschlossen hat. Bei Aktiengesellschaften muß der Jahresabschluß mit einem uneingeschränkten Bestätigungsvermerk der Abschlußprüfer versehen sein; ein eingeschränkter Bestätigungsvermerk hindert jedoch dann nicht die Kapitalerhöhung aus Gesellschaftsmitteln, wenn dies im Prüfungsbericht (Abs. 5) ausdrücklich erklärt wird. Die Gewinnbeteiligung der neuen Anteilsrechte beginnt, falls nicht andersbeschlossen wird, mit dem Beginn des Geschäftsjahres, in dem die Kapitalerhöhung aus Gesellschaftsmitteln beschlossen worden ist.
+(3) Nur in dem im Abs. 2 bezeichneten Jahresabschluß ausgewiesene offene Rücklagen einschließlich eines Gewinnvortrages können umgewandelt werden, soweit ihnen nicht ein Verlust einschließlich eines Verlustvortrages gegenübersteht. Für bestimmte Zwecke gebildete Rücklagen können nur umgewandelt werden, soweit dies mit ihrer Zweckbestimmung vereinbar ist. Die gebundenen Rücklagen können nur umgewandelt werden, soweit sie den zehnten oder den in der Satzung bestimmten höheren Teil des Grundkapitals nach der Umwandlung übersteigen. Dies gilt sinngemäß für die Umwandlung der Umstellungsrücklage (§ 12 Abs. 3 des Schillingeröffnungsbilanzengesetzes, BGBl. Nr. 190/1954).
+(4) Der der Kapitalerhöhung aus Gesellschaftsmitteln zugrunde gelegte Jahresabschluß muß zu einem Stichtag aufgestellt sein, der nicht mehr als neun Monate vor der Anmeldung des Beschlusses über diese Kapitalerhöhung zur Eintragung in das Handelsregister liegt.
+(5) Wird eine Kapitalerhöhung aus Gesellschaftsmitteln einer Aktiengesellschaft beantragt, so hat der Vorstand einen Bericht aufzustellen und der Hauptversammlung vorzulegen, in dem die Vorschläge für diese Kapitalerhöhung zu machen und die wesentlichen Umstände darzulegen sind, die für die Vorschläge maßgebend sind. Auf den Bericht ist im übrigen § 243 HGB sinngemäß anzuwenden. Dieser Bericht ist durch den oder die zur Prüfung des Jahresabschlusses (Abs. 2) bestellten Abschlußprüfer gesondert zu prüfen; die Prüfung hat sich darauf zu erstrecken, ob der Vorschlag für die Kapitalerhöhung aus Gesellschaftsmitteln den gesetzlichen Bestimmungen entspricht. Der Prüfungsbericht ist dem Vorstand, dem Aufsichtsrat und der Hauptversammlung vorzulegen. Werden in dieser Gegenvorschläge gemacht, so hat (haben) der (die) Abschlußprüfer über sie vor der Beschlußfassung der Hauptversammlung zu berichten; wird dieser Bericht mündlich erstattet, so ist er in der Niederschrift über die Hauptversammlung (§ 111 Aktiengesetz 1965) anzuführen.
 (6) Der Abschlußprüfung (Abs. 2) und der Prüfung gemäß Abs. 5 steht die aufsichtsbehördliche Prüfung (§ 259 Abs. 2 Aktiengesetz 1965) gleich.
 
 ## § 3
@@ -61,3 +61,22 @@ language_status: "official"
 <!-- {"label":"§ 7","id":"NOR12027747","since":"1967-06-14"} -->
 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 6 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160262","since":"1990-08-01"} -->
+
+**Artikel IX**
+**Verweisungen**
+**(Anm.: aus BGBl. Nr. 475/1990, zu § 2, BGBl. Nr. 171/1967)**
+Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12160261","since":"1990-08-01"} -->
+
+**Artikel XI**
+**Inkrafttreten, Aufhebung von Rechtsvorschriften, Vollziehungsklausel**
+**(Anm.: aus BGBl. Nr. 475/1990, zu § 2, BGBl. Nr. 171/1967)**
+(1) Die Vorschriften dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
+(Anm.: Abs. 2 betrifft das Handelsgesetzbuch, RGBl. S 219/1897)
+(Anm.: Abs. 3 Außerkrafttretensbestimmung)
+(Anm.: Abs. 4 Vollziehungsklausel)
