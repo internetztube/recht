@@ -41,7 +41,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (3) Kurzarbeitsbeihilfen nach dem AMFG und Beihilfen nach dem AMSG können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115438","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40043999","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Arbeitslosenversicherungsbeitrag
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Versicherungspflicht nach den Bestimmungen der §§ 1 bis 3 des Arbeitslosenversicherungsgesetzes 1977 unterliegen, und deren Dienstgebern eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des ASVG in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
@@ -54,6 +54,7 @@ Arbeitslosenversicherungsbeitrag
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
 (7) Für Bedienstete gemäß § 1 Abs. 7 AlVG beträgt der Arbeitslosenversicherungsbeitrag ab 1. Jänner 2000 2 vH, ab 1. Jänner 2001 4 vH und ab 1. Jänner 2002 den für die übrigen Versicherten festgesetzten Prozentsatz.
+(8) Für Frauen, die das 56. Lebensjahr und für Männer, die das 58. Lebensjahr vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des folgenden Kalendermonates aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108423","since":"1995-01-01"} -->
@@ -91,9 +92,9 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder die eingestellte Person nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt wird.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40017951","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 5b","id":"NOR40044000","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer**
+Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 § 5b. (1) Wird das Dienstverhältnis einer Person, die zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, aufgelöst, so hat der Dienstgeber einen Beitrag zu entrichten, wenn das Dienstverhältnis mindestens zehn Jahre gedauert hat. Bei der Berechnung der Dauer des Dienstverhältnisses werden Unterbrechungen der Beschäftigung bis zu einem Jahr sowie die Zeit der Beschäftigung in einem anderen Unternehmen innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) eingerechnet.
 (2) Die Beitragspflicht besteht nicht, wenn
 - 1. die Dienstnehmerin oder der Dienstnehmer
@@ -101,7 +102,7 @@ Einhebung des Arbeitslosenversicherungsbeitrages
   - b) ohne wichtigen Grund vorzeitig ausgetreten ist oder
   - c) aus gesundheitlichen Gründen vorzeitig ausgetreten ist oder
   - d) im Zeitpunkt der Auflösung des Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
-  - e) im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder
+  - e) zum Zeitpunkt der Auflösung des Dienstverhältnisses das frühestmögliche Pensionsanfallsalter erreicht hat oder
   - f) im Zeitpunkt der Auflösung des Dienstverhältnisses die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt oder
 - 2. die Entlassung gerechtfertigt ist oder
 - 3. innerhalb eines Konzerns oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) im unmittelbaren Anschluss an das beendete Dienstverhältnis ein neues Dienstverhältnis begründet wird oder
@@ -110,9 +111,8 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 - 6. ein Teilbetrieb stillgelegt wird und keine Beschäftigungsmöglichkeit in einem anderen Teilbetrieb besteht.
 (3) Der Beitrag ist in einem Betrag zu entrichten und ist wie folgt zu bemessen:
 - 1. Beitragsgrundlage ist die letzte volle Beitragsgrundlage einschließlich anteiliger Sonderzahlungen des gelösten Dienstverhältnisses.
-- 2. Ab Vollendung des 50. Lebensjahres der Dienstnehmerin oder des Dienstnehmers beträgt der Grundbetrag 0,2 vH der Beitragsgrundlage. Dieser Grundbetrag erhöht sich jeweils für je drei weitere vollendete Lebensmonate um 0,1 vH maximal bis zur Höhe des jeweils geltenden Arbeitgeberbeitrages zur Arbeitslosenversicherung.
-- 3. Der Grundbetrag ist mit der Anzahl der Monate, die vom Zeitpunkt der Auflösung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
-- 4. Bei Verletzung der gemäß § 45 des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/ 1969, einzuhaltenden Verpflichtung zur schriftlichen Anzeige des Ausspruches der Kündigung des Arbeitsverhältnisses einer Arbeitnehmerin oder eines Arbeitnehmers, die das 50. Lebensjahr vollendet haben, erhöht sich der nach den Z 1 bis 3 errechnete Betrag um 30 vH.
+- 2. Ab Vollendung des 50. Lebensjahres der Dienstnehmerin oder des Dienstnehmers beträgt der Beitrag 20 vH der Beitragsgrundlage und erhöht sich mit jedem weiteren vollendeten Vierteljahr um jeweils 15 vH bis zum Höchstausmaß von 260 vH. Ab Vollendung des 56. Lebensjahres vermindert sich der Grundbetrag von 260 vH mit jedem weiteren vollendeten Vierteljahr um jeweils 15 vH bis auf ein Mindestausmaß von 80 vH.
+- 3. Der so errechnete Beitrag erhöht sich bei einer Dauer des Dienstverhältnisses von mehr als zehn Jahren für jedes weitere vollendete Jahr um jeweils 2 vH, jedoch um nicht mehr als 30 vH.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR12112110","since":"1996-07-01"} -->
@@ -132,7 +132,7 @@ Sonstige Beiträge und Überweisungen
 (5) Das Arbeitsmarktservice hat ab dem Jahr 2005 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 € nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40044002","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40053756","since":"2004-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Vorschußpflichten und Abrechnung
 § 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 13 (Anm.: richtig: Z 11), vorschussweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 ausgenommen Z 9 (Anm.: richtig Z 6), zu.
