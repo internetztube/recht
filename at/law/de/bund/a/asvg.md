@@ -55,6 +55,14 @@ language_status: "official"
 (5) Die nach Abs. 1 Selbstversicherten sind der Pensionsversicherung der Arbeiter zugehörig, es sei denn, daß sie bereits in der Pensionsversicherung der Angestellten oder in der knappschaftlichen Pensionsversicherung pflichtversichert sind. In diesem Falle sind sie auch in Ansehung der Selbstversicherung dem Versicherungszweig zugehörig, in dem die Pflichtversicherung besteht.
 (6) Bezüglich der Gewährung von Leistungen sowohl nach diesem Bundesgesetz als auch nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221 hat die Selbstversicherung nach Abs. 1 die gleichen Rechtswirkungen wie eine Pflichtversicherung in der Kranken- und in der Pensionsversicherung. Dies gilt auch in Ansehung der Berechtigung zur Weiterversicherung in der Pensionsversicherung.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12093461","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+
+**b) in der freiwilligen Versicherung.**
+§ 22. (1) § 21 Abs. 1 gilt entsprechend für den Antrag eines vermeintlich Versicherungsberechtigten auf Weiterversicherung oder auf Selbstversicherung.
+(2) Die Formalversicherung nach Abs. 1 endet, wenn nicht eine frühere Beendigung gemäß den §§ 16 Abs. 6, 17 Abs. 8, 19 Abs. 3 oder 19a Abs. 3 eintritt, mit dem Tage der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung.
+(3) Die Formalversicherung nach Abs. 1 hat die gleichen Rechtswirkungen wie die entsprechende freiwillige Versicherung.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -144,6 +152,15 @@ language_status: "official"
 **Mitteilung über Beitragsrückstände, Beitragsabrechnung.**
 § 62. (1) Der Versicherungsträger, an den die Beiträge einzuzahlen sind, hat dem Dienstgeber auf Verlangen schriftlich mitzuteilen, ob und in welcher Höhe Rückstände an Beiträgen samt Zuschlägen und Nebengebühren aushaften.
 (2) Der Versicherungsträger, an den die Beiträge einzuzahlen sind, kann mit den einzelnen Dienstgebern Vereinbarungen über die Form der Abrechnung der Beiträge treffen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12093515","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+
+**Abfuhr der Beiträge an die Träger der Unfall- und Pensionsversicherung.**
+§ 63. (1) Die Träger der Krankenversicherung haben die in einem Kalendermonat bei ihnen eingezahlten, auf die Unfall- und Pensionsversicherung entfallenden Beiträge bis zum 20. des folgenden Kalendermonates an die zuständigen Träger der Unfall- und Pensionsversicherung abzuführen. Auf die abzuführenden Beträge haben die Träger der Krankenversicherung bis zum 10., 20. und Letzten des jeweiligen Kalendermonates Anzahlungen in dem Ausmaß zu leisten, das dem Eingang an Beiträgen zur Unfall- und Pensionsversicherung annähernd entspricht.
+(2) Zu nicht rechtzeitig abgeführten Beiträgen und zu nicht rechtzeitig geleisteten Anzahlungen haben die Träger der Krankenversicherung von den Rückständen Verzugszinsen in der sich nach § 59 Abs. 1 jeweils ergebenden Höhe an die Träger der Unfall- und Pensionsversicherung zu entrichten.
+(3) Die Träger der Unfall- und Pensionsversicherung sind berechtigt, die ordnungsgemäße Bemessung, Einhebung, Verrechnung und Abfuhr der für sie bestimmten Beitragsteile bei den Trägern der Krankenversicherung zu überprüfen und bei diesen während der Geschäftsstunden in alle bezüglichen Bücher und sonstigen Aufzeichnungen durch Beauftragte Einsicht zu nehmen.
+(4) Der zur Entgegennahme der Beiträge berechtigte Träger der Unfall- oder Pensionsversicherung kann die Verzugszinsen herabsetzen oder nachsehen, wenn den Träger der Krankenversicherung an der verspäteten Abfuhr kein Verschulden trifft.
 
 ## § 63a
 <!-- {"label":"§ 63a","id":"NOR12093516","since":"1978-01-01"} -->
@@ -523,14 +540,6 @@ Die Witwerrente gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigke
 (2) Sind unter den im Abs. 1 genannten Versicherungszeiten, auf Grund deren § 229 Abs. 3, 4 oder 5 anzuwenden ist, auch Versicherungszeiten, die nicht in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, so vermindert sich die sich nach § 229 Abs. 3 ergebende Versicherungszeit um acht bzw. sieben bzw. sechs Zwölftel der im Ruhe(Versorgungs)genuß für den Zeitraum bis zum 31. Dezember 1938 zu berücksichtigenden oder berücksichtigten Zeiten.
 (3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
-## § 232a
-<!-- {"label":"§ 232a","id":"NOR12093733","since":"1971-01-01"} -->
-
-**Sonderbestimmungen für Ersatzzeiten nach § 227 Z. 5**
-§ 232a. (1) Sind Zeiten der im § 227 Z. 5 genannten Art vorhanden, so sind vorerst ohne Berücksichtigung dieser Zeiten die sonstigen Versicherungszeiten in Versicherungsmonate zusammenzufassen. Sodann sind die Zeiten der im § 227 Z. 5 genannten Art, soweit sie nicht in Kalendermonaten liegen, die schon aus einem anderen Grund als Versicherungsmonate gelten, als Ersatzzeiten in Ersatzmonate zusammenzufassen; § 231 Z. 1 gilt entsprechend.
-(2) Ersatzmonate nach Abs. 1 gelten höchstens in dem Ausmaß als erworben, als der Hälfte der vom Versicherten für die Zeit nach dem 31. Dezember 1970 und vor dem Stichtag (§ 223 Abs. 2) erworbenen Beitragsmonate entspricht. Vermindert sich hiedurch die Zahl dieser Ersatzmonate, so gelten die am weitesten zurückliegenden Ersatzmonate nach Abs. 1 als nicht erworben.
-(3) Bei Feststellung der Leistungszugehörigkeit (§ 245) bleiben Ersatzmonate nach Abs. 1 außer Betracht.
-
 ## § 237
 <!-- {"label":"§ 237","id":"NOR12093738","since":"1973-01-01"} -->
 
@@ -544,6 +553,12 @@ Die Witwerrente gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigke
 
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
+
+## § 247a
+<!-- {"label":"§ 247a","id":"NOR12093752","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
+§ 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR12093772","since":"1979-01-01"} -->
@@ -812,6 +827,13 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 (2) Wird einer Anordnung des Versicherungsträgers im Sinne des Abs. 1 nicht entsprochen, so kann er der Entscheidung über den Leistungsanspruch den Sachverhalt, soweit er festgestellt ist, zugrunde legen. Dies darf jedoch nur geschehen, wenn die Anordnung unter Androhung der Säumnisfolgen und mit Setzung einer angemessenen Frist vorgenommen wird. Die Anordnung ist aufzuheben, wenn die aufgeforderte Person glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, der Anordnung fristgerecht nachzukommen.
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
 
+## § 368
+<!-- {"label":"§ 368","id":"NOR12093917","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+
+**Frist für die Bescheiderteilung.**
+§ 368. (1) Bescheide über Anträge auf Zuerkennung von Leistungen aus der Krankenversicherung sind binnen zwei Wochen nach der Einbringung des Antrages, Bescheide über die Feststellung von Leistungen aus der Unfallversicherung binnen sechs Monaten nach dem Einlangen der Unfallsanzeige (nach dem Einlangen des Antrages), Bescheide über Anträge auf Zuerkennung von Leistungen aus der Pensionsversicherung sowie über die Feststellung von Versicherungszeiten der Pensionsversicherung außerhalb des Leistungsfeststellungsverfahrens binnen sechs Monaten nach dem Einlangen des Antrages an den Anspruchswerber zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG. 1950, BGBl. Nr. 172, ausgesetzt ist, werden in diese Fristen nicht eingerechnet.
+(2) Hat der Versicherungsträger einen Bescheid zu erlassen, kann er dies aber innerhalb der nach Abs. 1 in Betracht kommenden Frist nicht, weil der Sachverhalt noch nicht genügend geklärt ist, so hat er, wenn seine Leistungspflicht dem Grunde nach feststeht, die Leistung zu bevorschussen. Solche Vorschüsse kann er auch, sobald seine Leistungspflicht dem Grunde nach feststeht, schon vor Ablauf der Frist nach Abs. 1 gewähren.
+
 ## § 369
 <!-- {"label":"§ 369","id":"NOR12093918","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -924,6 +946,32 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 § 382. (1) Innerhalb jeder Abteilung sind nach Bedarf ein oder mehrere Senate einzurichten.
 (2) Jeder Senat besteht aus dem ständigen Vorsitzenden oder einem seiner Stellvertreter und zwei Beisitzern, von denen der eine dem Kreise der Dienstnehmer, der andere dem Kreise der Dienstgeber angehören muß. Von den Beisitzern ist tunlichst der eine aus dem Kreise der für die Abteilung in Betracht kommenden Dienstnehmer, der andere aus dem Kreise der Dienstgeber dieser Dienstnehmer zu entnehmen. Je nachdem, ob die Streitsache einen Arbeiter oder Angestellten betrifft, ist der Beisitzer aus dem Kreise der Dienstnehmer nach Tunlichkeit aus dem Kreise der Arbeiter oder Angestellten zu entnehmen.
 
+## § 383
+<!-- {"label":"§ 383","id":"NOR12093932","since":"1981-01-01"} -->
+
+**Einleitung des Verfahrens.**
+§ 383. (1) Das Verfahren vor den Schiedsgerichten wird durch Klage eingeleitet.
+(2) Eine Klage in einer Leistungssache nach § 354 Z. 1 oder Z. 4 kann nur erhoben werden,
+- a) wenn der Versicherungsträger über den gegenständlichen Anspruch bzw. über den Antrag auf Feststellung von Versicherungszeiten in der Pensionsversicherung bereits mit Bescheid entschieden hat oder
+- b) wenn er den Bescheid bei Anträgen auf Zuerkennung von Leistungen aus der Unfall- und Pensionsversicherung bzw. auf Feststellung von Versicherungszeiten der Pensionsversicherung innerhalb von neun Monaten, bei Anträgen auf Zuerkennung von Leistungen aus der Krankenversicherung innerhalb von drei Monaten nach Einbringung des Antrages nicht erlassen hat. In den Fällen des § 367 Abs. 1 Z. 2 beginnt diese Frist erst mit der Einbringung des Antrages auf Ausstellung eines Bescheides zu laufen.
+Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
+(3) Eine Klage in einer Leistungssache nach § 354 Z. 2 kann nur erhoben werden, wenn der Versicherungsträger über die Verpflichtung zum Rückersatz einer Versicherungsleistung bereits mit Bescheid entschieden hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
+(4) Eine Klage in einer Leistungssache nach § 354 Z. 3 kann nur erhoben werden, wenn der Versicherungsträger einen vom Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles geltend gemachten Ersatzanspruch ganz oder teilweise schriftlich abgelehnt hat oder wenn er dem Träger der Sozialhilfe innerhalb von sechs Monaten nach Anmeldung des Anspruches seine Stellungnahme hiezu nicht schriftlich mitgeteilt hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von einem Monat nach Zustellung der Ablehnung oder nach Ablauf der sechsmonatigen Frist erhoben werden.
+(5) Klagen in Verfahrenskostensachen gemäß § 359 Abs. 2 und 4 können nur erhoben werden, wenn der Versicherungsträger hierüber bereits mit Bescheid entschieden hat. Die Klage muß bei sonstigem Verlust des Klagerechtes innerhalb der unerstreckbaren Frist von drei Monaten ab Zustellung des Bescheides erhoben werden.
+(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. Nr. 31/1973)
+
+## § 383a
+<!-- {"label":"§ 383a","id":"NOR12093933","since":"1981-01-01"} -->
+
+**Klage**
+§ 383a. (1) Die Klage hat zu enthalten:
+- 1. eine gedrängte Darstellung des Streitfalls,
+- 2. die Bezeichnung der geltend zu machenden Beweismittel,
+- 3. ein unter Bedachtnahme auf die Art des erhobenen Anspruchs hinreichend bestimmtes Begehren.
+(2) Das Klagebegehren ist auch dann hinreichend bestimmt (Abs. 1 Z. 3), wenn es auf die Leistung bzw. die Feststellung von Versicherungszeiten der Pensionsversicherung (§ 247) „im gesetzlichen Ausmaß“ gerichtet ist und die Darstellung des Streitfalles (Abs. 1 Z. 1) die für die Bestimmung der Leistung dem Grund und der Höhe nach bzw. die für die Feststellung von Versicherungszeiten der Pensionsversicherung dem Grund nach erforderlichen Angaben enthält. Ist das Klagebegehren auf eine Leistung gerichtet, ist die Anführung eines bestimmten Geldbetrages nicht erforderlich, ist es auf die Feststellung von Versicherungszeiten der Pensionsversicherung gerichtet, ist die Anführung einer bestimmten Anzahl von Versicherungsmonaten nicht erforderlich.
+(3) Die Klage ist beim Schiedsgericht schriftlich in zweifacher Ausfertigung zu überreichen oder mündlich zu Protokoll zu geben. Der angefochtene Bescheid ist in Ur- oder Abschrift anzuschließen. Die Klage kann auch beim Versicherungsträger eingebracht werden. Der Versicherungsträger hat die bei ihm eingebrachte Klage unter Beifügung seiner Einwendungen sowie einer Ausfertigung des angefochtenen Bescheides binnen zwei Wochen an das zuständige Schiedsgericht weiterzuleiten.
+(4) Kläger, deren Wohn- oder Beschäftigungsort außerhalb des Ortes liegt, an dem das Schiedsgericht oder der Versicherungsträger seinen Sitz hat, können die Klage beim Bezirksgericht des Wohn- bzw. Beschäftigungsortes zu Protokoll geben. Das Bezirksgericht hat das über die Klage aufgenommene Protokoll unter Anschluß der Urschrift oder einer Abschrift des angefochtenen Bescheides ungesäumt an das zuständige Schiedsgericht weiterzuleiten.
+
 ## § 384
 <!-- {"label":"§ 384","id":"NOR12093934","since":"1956-01-01"} -->
 
@@ -931,6 +979,14 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 § 384. (1) Durch die rechtzeitige Einbringung der Klage tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; insoweit werden frühere Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, nicht wieder wirksam.
 (2) Der Versicherungsträger hat dem Kläger die Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
 (3) Die Bestimmung des Abs. 2 gilt nicht, wenn der Versicherungsträger im Hinblick auf eine Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid erläßt, ferner bei Streitigkeiten über die Wiederaufnahme des Heilverfahrens Unfallverletzter.
+
+## § 385
+<!-- {"label":"§ 385","id":"NOR12093935","since":"1981-01-01"} -->
+
+**Zurücknahme und Änderung der Klage.**
+§ 385. (1) Im Verfahren über eine Leistungssache nach § 354 Z. 1 oder Z. 4 kann die Klage auch ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Verhandlung zurückgenommen werden. Hätte der Versicherungsträger, falls die Klage nicht zurückgenommen worden wäre, auch nach dem Zeitpunkt der Zurücknahme der Klage auf Grund der Bestimmungen des § 384 Abs. 2 eine Leistung zu gewähren, so ist er verpflichtet, innerhalb von vier Wochen von dem Zeitpunkt, in dem er von der Zurücknahme der Klage Kenntnis erhalten hat, diese Leistung durch Bescheid festzustellen. Kommt der Versicherungsträger dieser Verpflichtung nicht nach, so kann die Leistung mit Klage (§ 383 Abs. 1) geltend gemacht werden. Die Klage muß innerhalb der unerstreckbaren Frist von drei Monaten nach Ablauf der im zweiten Satz bestimmten Frist bei sonstigem Verlust des Klagerechtes erhoben werden. Im Verfahren über eine Leistungssache nach § 354 Z. 2 kann die Klage nicht zurückgenommen werden.
+(2) Eine Änderung der Klage in einer Leistungssache nach § 354 Z. 1 ist hinsichtlich des Ausmaßes der eingeklagten Versicherungsleistung (des Teiles der Versicherungsleistung), in einer Leistungssache nach § 354 Z. 4 hinsichtlich der eingeklagten Anzahl der festzustellenden Versicherungszeiten der Pensionsversicherung bis zum Schluß der mündlichen Verhandlung, auf welche das Urteil des Schiedsgerichtes ergeht, zulässig; § 383 Abs. 2 erster Satz ist nicht anzuwenden.
+(3) Tritt durch die Klage ein Bescheid des Versicherungsträgers, mit dem er im Hinblick auf eine wesentliche Änderung der Verhältnisse die Leistung neu festgestellt hat, außer Kraft, so ist in dem über diese Klage eingeleiteten Verfahren die Rechtskraft einer den gleichen Anspruch betreffenden früher gefällten Entscheidung des Schiedsgerichtes oder des Oberlandesgerichtes Wien weder von Amts wegen noch auf Einrede zu berücksichtigen.
 
 ## § 386
 <!-- {"label":"§ 386","id":"NOR12093936","since":"1974-01-01"} -->
@@ -971,6 +1027,18 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 
 **Beschlußfassung des Senates.**
 § 390. Der Vorsitzende kann außerhalb der mündlichen Verhandlung die zur Vorbereitung der Verhandlung notwendigen prozeßleitenden Verfügungen treffen; im übrigen hat der Senat über Verfügungen, Zwischenentscheidungen und das Urteil in nichtöffentlicher Sitzung zu beschließen. Zur Beschlußfassung ist die Anwesenheit aller Mitglieder erforderlich, die bei der Verhandlung anwesend waren. Auf die Beratung und Abstimmung des Senates finden die Bestimmungen der §§ 10 bis 13 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, sinngemäß Anwendung. Über die nichtöffentliche Sitzung ist ein abgesondertes Protokoll zu führen, in dem das Ergebnis der Beratung und Abstimmung ersichtlich zu machen ist; § 389 Abs. 3 letzter Satz gilt für dieses Protokoll entsprechend.
+
+## § 391
+<!-- {"label":"§ 391","id":"NOR12093941","since":"1981-01-01"} -->
+
+**Urteile, Inhalt.**
+§ 391. (1) Das Schiedsgericht hat über den erhobenen Anspruch mit Urteil zu entscheiden. Über Klagen in Verfahrenskostensachen nach § 359 Abs. 2 und 4 entscheidet der Vorsitzende des Schiedsgerichtes ohne mündliche Verhandlung durch Beschluß.
+(2) Hält das Schiedsgericht den Anspruch für begründet, so hat es im Urteil tunlichst festzustellen:
+- 1. in Leistungssachen nach § 354 Z. 1 bis 3 den Betrag der Leistung und, wenn es sich um eine fortlaufende Leistung handelt, auch deren Beginn. Wird der Anspruch nur als dem Grunde nach zu Recht bestehend erkannt, so hat das Schiedsgericht im Urteil (§ 390 der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung) auch eine vorläufige Zahlung anzuordnen und deren Betrag festzusetzen; die vorläufigen Zahlungen sind nach der endgültigen Festsetzung der Leistung durch den Versicherungsträger auf diese anzurechnen;
+- 2. in Leistungssachen nach § 354 Z. 4 die Anzahl der festzustellenden Versicherungsmonate der Pensionsversicherung.
+(3) In Leistungssachen nach § 354 Z. 1 kann auch zu Leistungen verurteilt werden, die erst nach Erlassung des Urteiles fällig werden.
+(4) Wird eine Klage in einer Leistungssache nach § 354 Z. 2 abgewiesen, weil eine Verpflichtung zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung besteht, so ist im Urteil dem Kläger der Rückersatz der zu Unrecht empfangenen Leistung an den Beklagten aufzuerlegen.
+(5) Im Urteil ist die Frist festzusetzen, binnen der die auferlegte und schon fällige Leistung (vorläufige Zahlung) erfüllt werden muß. Diese Frist ist nach den Umständen des Falles und nach Billigkeit, höchstens jedoch im Ausmaß von vier Wochen zu bestimmen.
 
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12093942","since":"1956-01-01"} -->
@@ -1063,6 +1131,18 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 <!-- {"label":"§ 405","id":"NOR12093955","since":"1956-01-01"} -->
 
 § 405. Soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, hat das Oberlandesgericht Wien bei Ausübung der ihm in diesem Unterabschnitt übertragenen Aufgaben die für Oberlandesgerichte geltenden Vorschriften der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung, anzuwenden.
+
+## § 406
+<!-- {"label":"§ 406","id":"NOR12093956","since":"1981-01-01"} -->
+
+**5. UNTERABSCHNITT.**
+**Gemeinsame Bestimmungen für das Leistungsstreitverfahren erster und zweiter Instanz.**
+**Kosten der Partei.**
+§ 406. (1) Im Verfahren in Leistungssachen nach § 354 Z. 1, 2 und 4 und in Verfahrenskostensachen nach § 359 Abs. 2 und 4 gelten hinsichtlich der Prozeßkosten folgende Vorschriften:
+- a) Die beklagte Partei hat die Kosten, die ihr durch das Verfahren erwachsen sind, ohne Rücksicht auf dessen Ausgang zu tragen. Das gleiche gilt für den Ersatz der Gebühren der Zeugen, Sachverständigen und Beisitzer;
+- b) ist der Kläger auf Anordnung des Schiedsgerichtes der Sozialversicherung oder des Oberlandesgerichtes Wien zur mündlichen Verhandlung oder auf Anordnung des Schiedsgerichtes beim ärztlichen Sachverständigen erschienen, so werden ihm auf Verlangen die notwendigen Barauslagen und der Entgang an Arbeitsverdienst, an Krankengeld oder an Leistungen nach dem Arbeitslosenversicherungsgesetz 1977. vergütet; sie können vergütet werden, wenn er ohne Anordnung zur mündlichen Verhandlung erschienen ist und das Schiedsgericht der Sozialversicherung oder das Oberlandesgericht Wien ausdrücklich feststellt, daß sein Erscheinen erforderlich war. Diese Kosten hat die beklagte Partei unabhängig vom Ausgang des Verfahrens zu tragen;
+- c) im übrigen hat das Schiedsgericht der Sozialversicherung oder das Oberlandesgericht Wien in seinem Beschluß, der die Streitsache für die Instanz vollständig erledigt, oder im Urteil nach Billigkeit zu bestimmen, ob und welche Kosten die unterliegende beklagte Partei dem Kläger zu ersetzen hat.
+(2) Im Verfahren in Leistungssachen nach § 354 Z. 3 sind hinsichtlich der Prozeßkosten die Vorschriften der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 407
 <!-- {"label":"§ 407","id":"NOR12093957","since":"1956-01-01"} -->
@@ -1707,19 +1787,14 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (10) § 455 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 22 ist auch dann anzuwenden, wenn eine am 31. Dezember 1979 geltende verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) zu diesem Zeitpunkt übernommen war, es sei denn, daß in der nach dem 31. Dezember 1979 nächstfolgenden Hauptversammlung dieses Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung in die Satzung (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) beschlossen wird.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161060","since":"1979-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161068","since":"1981-01-01"} -->
 
 **Artikel VII**
-**Nachträglicher Einkauf von Versicherungszeiten für Zeiten der Kindererziehung (-pflege)**
-**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
-(1) Die Bestimmungen des Art. VII der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in der Fassung des Art. VIa des Sozialversicherungs-Änderungsgesetzes 1977, BGBl. Nr. 648/1977, sind auf den nachträglichen Einkauf von Zeiten, die bei früherem Wirksamkeitsbeginn des § 18 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 zur Selbstversicherung in der Pensionsversicherung berechtigt hätten, mit folgender Maßgabe anzuwenden:
-- 1. Die Erfüllung der im Art. VII Abs. 1 lit. a und b der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz angegebenen Voraussetzungen ist nicht nachzuweisen.
-- 2. Der Einkauf von Zeiten der Pflege und Erziehung eines Kindes, die zur Selbstversicherung in der Pensionsversicherung berechtigt hätten, wird dadurch nicht ausgeschlossen, daß während dieser Zeiten eine Berechtigung zur Weiterversicherung in der Pensionsversicherung nach den jeweils in Geltung gestandenen Vorschriften bestanden hat.
-- 3. Die Antragstellerin muß im Zeitpunkt der Antragstellung nach Art. VII Abs. 1 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, ihren Wohnsitz im Inland haben.
-- 4. Der Zeitraum, in dem die einzukaufenden Versicherungszeiten liegen müssen, beginnt mit dem Kalenderjahr, das auf die Vollendung des 15. Lebensjahres der Antragstellerin folgt, frühestens jedoch mit dem 1. Jänner 1939 und endet mit dem 31. Dezember 1978.
-- 5. Die Entrichtung von Beiträgen ist nur für die Gesamtzahl der vollen Kalendermonate der insgesamt in Betracht kommenden Zeiten, höchstens aber für die letzten 36 solcher Monate zulässig.
-- 6. Art. VII Abs. 12 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz ist nicht anzuwenden.
-(2) Bei der Anwendung des § 18 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 gilt die Voraussetzung, daß die Arbeitskraft der Antragstellerin überwiegend durch die Pflege und Erziehung des Kindes beansprucht worden ist, jedenfalls als erfüllt, wenn während der in Betracht kommenden Zeit Versicherungspflicht in der gesetzlichen Krankenversicherung nicht bestanden hat.
+**Überweisungsbeträge für geistliche Amtsträger der Evangelischen Kirche H.B. in Österreich**
+**(Anm.: aus BGBl. Nr. 585/1980, zu BGBl. Nr. 189/1955)**
+(1) Scheidet ein gemäß Art. VI Abs. 1 von der Vollversicherung ausgenommener geistlicher Amtsträger der Evangelischen Kirche H.B. in Österreich aus dem kirchlichen Dienstverhältnis aus, so hat die Evangelische Kirche H.B. in Österreich nach Maßgabe des § 314a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 18 dem Pensionsversicherungsträger, der aufgrund der vom geistlichen Amtsträger ausgeübten Tätigkeit zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten.
+(2) Die Verpflichtung nach Abs. 1 entfällt, wenn beim Ausscheiden eines geistlichen Amtsträgers durch Tod keine im Sinne der versorgungsrechtlichen Bestimmungen der Evangelischen Kirche H.B. in Österreich versorgungsberechtigten Hinterbliebenen vorhanden sind. Die Verpflichtung nach Abs. 1 gilt auch nicht für versicherungsfreie Zeiten im Sinne des § 308 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes und für Zeiten, für die ein besonderer Pensionsbeitrag nach den pensionsrechtlichen Bestimmungen eines öffentlich-rechtlichen Dienstgebers geleistet wurde.
+(3) Auf den Überweisungsbetrag nach Abs. 1 sind im übrigen die Bestimmungen des § 314a Abs. 5 bis 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 18 entsprechend anzuwenden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161066","since":"1980-01-01"} -->
