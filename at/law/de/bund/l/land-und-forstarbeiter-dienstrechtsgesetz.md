@@ -88,11 +88,11 @@ Dauer des Dienstvertrages
 (2) Läuft die Probezeit ohne Lösung des Dienstverhältnisses ab, so geht das Probedienstverhältnis mangels einer anderweitigen Vereinbarung in ein Dienstverhältnis auf unbestimmte Zeitdauer über.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12114053","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 7a","id":"NOR12117594","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Teilzeitarbeit
 § 7a. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit im Durchschnitt
-- 1. die gesetzliche regelmäßige Wochenarbeitszeit (§ 37) oder
+- 1. die gesetzliche regelmäßige Wochenarbeitszeit (§ 37 Abs. 2) oder
 - 2. eine kollektivvertraglich festgelegte kürzere regelmäßige Wochenarbeitszeit oder
 - 3. eine durch Dienstvertrag im Betrieb üblicherweise allgemein festgelegte regelmäßige Wochenarbeitszeit, die kürzer als die regelmäßige Wochenarbeitszeit gemäß Z 1 oder 2 ist,
 unterschreitet.
@@ -372,6 +372,29 @@ Freizeit bei Beendigung des Dienstverhältnisses
 
 § 35. Schadenersatzansprüche wegen vorzeitiger Auflösung eines Dienstverhältnisses im Sinne der §§ 32 und 33 müssen bei sonstigem Ausschluß binnen sechs Monaten nach Ablauf des Tages, an dem sie erhoben werden konnten, gerichtlich geltend gemacht werden.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12117595","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Verhalten bei Gefahr**
+§ 35a. (1) Dienstnehmer, die bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verlassen, dürfen deswegen nicht benachteiligt werden, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung. Das gleiche gilt, wenn sie unter Berücksichtigung ihrer Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr treffen, wenn sie die sonst zuständigen Personen nicht erreichen, es sei denn, ihre Handlungsweise war grob fahrlässig.
+(2) Wird ein Dienstnehmer wegen eines Verhaltens gemäß Abs. 1 gekündigt oder entlassen, kann er diese Kündigung oder Entlassung binnen zwei Wochen nach Zugang der Kündigung oder Entlassung bei Gericht anfechten. Gibt das Gericht der Anfechtung statt, so ist die Kündigung oder Entlassung rechtsunwirksam.
+(3) Der Kläger hat den Anfechtungsgrund glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Dienstgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR12117596","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Schutzmaßnahmen für Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte, Arbeitsmediziner**
+§ 35b. (1) Sicherheitsvertrauenspersonen und Dienstnehmer, die als Sicherheitsfachkräfte, Arbeitsmediziner oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen vom Dienstgeber wegen der Ausübung dieser Tätigkeit, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung nicht benachteiligt werden.
+(2) Wird ein in Abs. 1 genannter Dienstnehmer, der nicht dem Kündigungsschutz nach § 105 Abs. 3 Z 1 lit. g des Arbeitsverfassungsgesetzes – ArbVG, BGBl. Nr. 22/1974, unterliegt, gekündigt oder entlassen, so kann er diese Kündigung oder Entlassung binnen zwei Wochen nach Zugang der Kündigung oder Entlassung anfechten, wenn sie wegen seiner Tätigkeit für die Sicherheit und den Gesundheitsschutz der Dienstnehmer erfolgt ist. Gibt das Gericht der Anfechtung statt, so ist die Kündigung oder Entlassung rechtsunwirksam.
+(3) Der Kläger hat den Anfechtungsgrund glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Dienstgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war.
+(4) Der Dienstgeber hat vor jeder Kündigung einer Sicherheitsvertrauensperson die zuständige Interessenvertretung der Dienstnehmer nachweislich zu verständigen; bei einer Entlassung hat er diese Verständigung unverzüglich vorzunehmen. Ist keine rechtzeitige Verständigung der Interessenvertretung der Dienstnehmer durch den Dienstgeber erfolgt, so verlängert sich die Anfechtungsfrist nach Abs. 2 oder § 105 ArbVG für die Sicherheitsvertrauensperson um den Zeitraum der verspäteten Verständigung, längstens jedoch auf ein Monat ab Zugang der Kündigung oder Entlassung. Die Rechte des Betriebsrates werden durch diese Verständigungspflicht des Dienstgebers nicht berührt.
+
+## § 35c
+<!-- {"label":"§ 35c","id":"NOR12117597","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Kontrollmaßnahmen**
+§ 35c. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12099449","since":"1980-07-01"} -->
 
@@ -389,55 +412,106 @@ Inhaber
 (2) Bei Betriebsübergang nach Abs. 1 sind § 3 Abs. 3 bis 6, §§ 4 bis 6 und § 8 des Arbeitsvertragsrechts-Anpassungsgesetzes-AVRAG, BGBl. Nr. 459/1993, anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12099450","since":"1980-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR12117598","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 3. ABSCHNITT
 Arbeitsschutz
 Arbeitszeit
-§ 37. (1) Die regelmäßige Wochenarbeitszeit darf, soweit im folgenden nicht anderes bestimmt wird, 40 Stunden nicht überschreiten.
-(2) Wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann die regelmäßige Wochenarbeitszeit durch Kollektivvertrag auf höchstens 60 Stunden verlängert werden.
+§ 37. (1) Tagesarbeitszeit ist die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von 24 Stunden. Wochenarbeitszeit ist die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
+(2) Die regelmäßige Wochenarbeitszeit darf 40 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
+(3) Die Tagesarbeitszeit darf neun Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
+(4) Der Kollektivvertrag kann zulassen, daß die Tagesarbeitszeit bei regelmäßiger Verteilung der gesamten Wochenarbeitszeit auf vier zusammenhängende Tage auf zehn Stunden ausgedehnt wird.
+(5) Wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann die regelmäßige Wochenarbeitszeit durch Kollektivvertrag auf höchstens 60 Stunden, die Tagesarbeitszeit auf höchstens zwölf Stunden verlängert werden. § 42 ist nicht anzuwenden.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12117599","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Durchrechnung der Arbeitszeit
+§ 37a. (1) Der Kollektivvertrag kann zulassen, daß in einzelnen Wochen eines Durchrechnungszeitraumes von bis zu 52 Wochen die regelmäßige Wochenarbeitszeit
+- 1. bei einem Durchrechnungszeitraum von bis zu acht Wochen auf höchstens 50 Stunden,
+- 2. bei einem längeren Durchrechnungszeitraum auf höchstens 48 Stunden
+ausgedehnt wird, wenn sie innerhalb dieses Zeitraumes im Durchschnitt die in § 37 Abs. 2 festgelegte regelmäßige Wochenarbeitszeit nicht überschreitet. Der Kollektivvertrag kann einen längeren Durchrechnungszeitraum unter der Bedingung zulassen, daß der zur Erreichung der durchschnittlichen regelmäßigen Wochenarbeitszeit erforderliche Zeitausgleich jedenfalls in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird. Der Kollektivvertrag kann eine Übertragung von Zeitguthaben in den nächsten Durchrechnungszeitraum zulassen.
+(2) Der Kollektivvertrag kann zu Regelungen gemäß Abs. 1 ermächtigen
+- 1. die Betriebsvereinbarung,
+- 2. die Einzelvereinbarung zwischen Dienstnehmer und Dienstgeber in Betrieben mit weniger als fünf dauernd beschäftigten Dienstnehmern. Diese Vereinbarung bedarf der Schriftform.
+(3) Der Kollektivvertrag kann zulassen, daß die Tagesarbeitszeit bei Durchrechnung der regelmäßigen Wochenarbeitszeit mit einem Durchrechnungszeitraum von 1. bis zu 52 Wochen, wenn der Zeitausgleich in mehrtägigen,
+2. mehr als 52 Wochen, wenn der Zeitausgleich in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird, auf zehn Stunden ausgedehnt wird.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12099451","since":"1980-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR12117600","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 38. (1) Während der Arbeitsspitzen darf die regelmäßige Wochenarbeitszeit in der Landwirtschaft um drei Stunden verlängert werden; sie ist in der arbeitsschwachen Zeit so zu verkürzen, daß die im § 37 festgelegte regelmäßige Wochenarbeitszeit im Jahresdurchschnitt nicht überschritten wird.
+§ 38. (1) Während der Arbeitsspitzen darf die regelmäßige Wochenarbeitszeit in der Landwirtschaft um drei Stunden verlängert werden; sie ist in der arbeitsschwachen Zeit so zu verkürzen, daß die im § 37 Abs. 2 festgelegte regelmäßige Wochenarbeitszeit im Jahresdurchschnitt nicht überschritten wird.
 (2) Die Verteilung der regelmäßigen Wochenarbeitszeit auf die Zeiten der Arbeitsspitzen kann durch Kollektivvertrag bestimmt werden.
+(3) Die Abs. 1 und 2 gelten nicht in den Fällen des § 37a.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12099452","since":"1980-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR12117601","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 39. Als Tagesarbeitszeit gilt die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von 24 Stunden, als Wochenarbeitszeit gilt die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
+Gleitende Arbeitszeit
+§ 39. (1) Gleitende Arbeitszeit liegt vor, wenn der Arbeitnehmer innerhalb eines vereinbarten zeitlichen Rahmens Beginn und Ende seiner Tagesarbeitszeit selbst bestimmen kann.
+(2) Die gleitende Arbeitszeit muß durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch schriftliche Vereinbarung geregelt werden (Gleitzeitvereinbarung).
+(3) Die Gleitzeitvereinbarung hat zu enthalten:
+- 1. die Dauer der Gleitzeitperiode,
+- 2. den Gleitzeitrahmen,
+- 3. das Höchstausmaß allfälliger Übertragungsmöglichkeiten von Zeitguthaben und Zeitschulden in die nächste Gleitzeitperiode und
+- 4. Dauer und Lage der fiktiven Tagesarbeitszeit.
+(4) Der Kollektivvertrag kann eine Verlängerung der Tagesarbeitszeit bis auf zehn Stunden zulassen oder die Betriebsvereinbarung zur Verlängerung ermächtigen. Bei gleitender Arbeitszeit darf die Wochenarbeitszeit innerhalb der Gleitzeitperiode die regelmäßige Wochenarbeitszeit gemäß § 37 Abs. 2 im Durchschnitt nur insoweit überschreiten, als Übertragungsmöglichkeiten von Zeitguthaben nach der Gleitzeitvereinbarung vorgesehen sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12099453","since":"1980-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR12117602","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 40. (1) Die auf Grund ihres Dienstverhältnisses neben ihrer übrigen Tätigkeit auch mit Viehpflege, Melken oder mit regelmäßigen Verrichtungen im Haushalt beschäftigten Dienstnehmer haben diese Arbeiten und die üblichen Früh- und Abendarbeiten (§ 42 Abs. 6) auch über die Wochenarbeitszeit (§§ 37 bis 39) hinaus bis zu einem Ausmaß von sechs Stunden wöchentlich zu verrichten. Hiefür gebührt ihnen ein Freizeitausgleich im Verhältnis 1:1 innerhalb eines Monates. Über dieses Ausmaß hinaus geleistete Arbeiten unterliegen den Bestimmungen des § 42.
+§ 40. (1) Die auf Grund ihres Dienstverhältnisses neben ihrer übrigen Tätigkeit auch mit Viehpflege, Melken oder mit regelmäßigen Verrichtungen im Haushalt beschäftigten Dienstnehmer haben diese Arbeiten und die üblichen Früh- und Abendarbeiten auch über die Wochenarbeitszeit (§§ 37 bis 39) hinaus bis zu einem Ausmaß von sechs Stunden wöchentlich zu verrichten. Hiefür gebührt ihnen ein Freizeitausgleich im Verhältnis 1:1 innerhalb eines Monates. Über dieses Ausmaß hinaus geleistete Arbeiten unterliegen den Bestimmungen des § 42.
 (2) Wenn ein Freizeitausgleich nicht gewährt wird, ist für die Mehrarbeiten im Sinne des Abs. 1 eine besondere Vergütung zu leisten, deren Ausmaß durch Kollektivvertrag bestimmt werden kann.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12099454","since":"1980-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR12117603","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 41. Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Innerhalb des Schichtturnus darf die Wochenarbeitszeit die nach § 37 zulässige Dauer nicht überschreiten.
+Arbeitszeit bei Schichtarbeit
+§ 41. Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Die regelmäßige Wochenarbeitszeit darf
+- 1. innerhalb des Schichtturnusses oder
+- 2. bei Durchrechnung der regelmäßigen Wochenarbeitszeit gemäß § 37a innerhalb des Durchrechnungszeitraumes
+im Durchschnitt die nach § 37 Abs. 2 zulässige Dauer nicht überschreiten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12099455","since":"1980-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR12117604","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Überstundenarbeit
-§ 42. (1) Überstundenarbeit liegt vor, wenn entweder die Grenzen der nach den §§ 37 bis 41 zulässigen Wochenarbeitszeit oder die Tagesarbeitszeit überschritten werden, die sich auf Grund der vereinbarten Verteilung dieser Wochenarbeitszeit ergibt.
-(2) Soweit in den Abs. 3 und 4 nicht anderes bestimmt ist, dürfen von einem Dienstnehmer an einem Wochentag höchstens zwei, an einem sonst arbeitsfreien Werktag höchstens acht, in einer Arbeitswoche jedoch nicht mehr als zwölf Überstunden verlangt werden.
-(3) In landwirtschaftlichen Betrieben mit Arbeitszeiteinteilung nach § 38 Abs. 1 dürfen während der Zeit der Arbeitsspitzen durch höchstens 13 Wochen innerhalb des Kalenderjahres von einem Dienstnehmer an einem Wochentag höchstens drei, an einem sonst arbeitsfreien Werktag höchstens neun und insgesamt in einer Arbeitswoche höchstens 15 Überstunden verlangt werden.
-(4) In landwirtschaftlichen Betrieben, die von der Arbeitszeiteinteilung nach § 38 Abs. 1 keinen Gebrauch machen, dürfen während der Zeit der Arbeitsspitzen durch höchstens dreizehn Wochen innerhalb des Kalenderjahres von einem Dienstnehmer an einem Wochentag höchstens vier, an einem sonst arbeitsfreien Werktag höchstens zehn und insgesamt in einer Arbeitswoche höchstens 18 Überstunden verlangt werden.
+§ 42. (1) Überstundenarbeit liegt vor, wenn die Grenzen der nach §§ 37 bis 41 zulässigen
+1. regelmäßigen Wochenarbeitszeit oder 2. Tagesarbeitszeit
+überschritten werden, die sich aus einer zulässigen Verteilung der Wochenarbeitszeit auf die einzelnen Arbeitstage ergibt.
+(2) Soweit im folgenden nicht anderes bestimmt wird, dürfen
+- 1. an einem Wochentag höchstens zwei,
+- 2. an einem sonst arbeitsfreien Werktag höchstens acht,
+- 3. insgesamt in einer Arbeitswoche höchstens zwölf Überstunden geleistet werden. Die in § 42a festgelegten Höchstgrenzen der Wochenarbeitszeit dürfen jedoch nicht überschritten werden.
+(3) Besteht eine Arbeitszeiteinteilung nach § 38 Abs. 1 dürfen während der Zeit der Arbeitsspitzen durch höchstens 13 Wochen innerhalb des Kalenderjahres
+- 1. an einem Wochentag höchstens drei,
+- 2. an einem sonst arbeitsfreien Werktag höchstens neun,
+- 3. insgesamt in einer Arbeitswoche höchstens 15
+Überstunden geleistet werden. Die in § 42a Abs. 2 festgelegte durchschnittliche Höchstgrenze der Wochenarbeitszeit darf jedoch nicht überschritten werden.
+(4) Ist eine Arbeitszeiteinteilung nach § 38 Abs. 1 zulässig, machen aber landwirtschaftliche Betriebe davon keinen Gebrauch, dürfen während der Zeit der Arbeitsspitzen durch höchstens 13 Wochen innerhalb des Kalenderjahres
+- 1. an einem Wochentag höchstens vier,
+- 2. an einem sonst arbeitsfreien Werktag höchstens zehn,
+- 3. insgesamt in einer Arbeitswoche höchstens 18
+Überstunden geleistet werden. Die in § 42a Abs. 2 festgelegte durchschnittliche Höchstgrenze der Wochenarbeitszeit darf jedoch nicht überschritten werden.
 (5) Die Leistung von Überstunden über die normale Arbeitszeit darf nicht verweigert werden, wenn außergewöhnliche Umstände, wie drohende Wetterschläge und sonstige Elementarereignisse, ferner Gefahren für das Vieh oder drohendes Verderben der Produkte sowie Gefährdung des Waldbestandes eine Verlängerung der Arbeitszeit dringend notwendig machen.
-(6) Die üblichen Früh- und Abendarbeiten, die zu den vertragsmäßigen Verrichtungen eines Dienstnehmers gehören, gelten nicht als Überstunden.
+(6) Am Ende einer Gleitzeitperiode bestehende Zeitguthaben, die nach einer Gleitzeitvereinbarung in die nächste Gleitzeitperiode übertragen werden können, gelten nicht als Überstunden.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12117605","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Höchstgrenzen der Wochenarbeitszeit
+§ 42a. (1) Die Wochenarbeitszeit darf einschließlich Überstunden 52 Stunden nicht überschreiten. Dies gilt nicht für Arbeitszeitverlängerungen gemäß § 42 Abs. 3 oder 4. Diese Höchstgrenze darf auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Arbeitszeit mit Arbeitszeitverlängerungen keinesfalls überschritten werden.
+(2) Die Wochenarbeitszeit darf einschließlich Überstunden in einem Zeitraum von vier Monaten im Durchschnitt 48 Stunden nicht überschreiten.
+(3) Abweichend von Abs. 1 und 2 darf bei Verlängerung der Arbeitszeit bei Arbeitsbereitschaft gemäß § 37 Abs. 5 die Wochenarbeitszeit 60 Stunden nicht überschreiten.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12099456","since":"1980-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR12117606","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Mindestruhezeit
-§ 43. (1) Dem Dienstnehmer gebührt auch in der arbeitsreichen Zeit eine ununterbrochene Nachtruhe von mindestens zehn Stunden innerhalb 24 Stunden.
+**Mindestruhezeit**
+§ 43. (1) Dem Dienstnehmer gebührt auch in der arbeitsreichen Zeit eine ununterbrochene Nachtruhe von mindestens elf Stunden innerhalb 24 Stunden.
 (2) Als Nachtruhezeit gilt in der Regel die Zeit zwischen 19 Uhr und 5 Uhr.
-(3) Die Nachtruhe kann ausnahmsweise aus den im § 42 angeführten Gründen verkürzt werden. Die Verkürzung hat jedoch durch eine entsprechend längere Ruhezeit während der nächstfolgenden Tage ihren Ausgleich zu finden.
-(4) Die Bestimmung des § 41 bleibt von den vorstehenden Regelungen (Abs. 2 und 3) unberührt.
+(3) Die Nachtruhe kann ausnahmsweise aus den im § 42 Abs. 5 angeführten Gründen verkürzt werden. Die Verkürzung hat jedoch durch eine entsprechend längere Ruhezeit während der nächstfolgenden Tage ihren Ausgleich zu finden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 127/1999)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12099457","since":"1980-07-01"} -->
@@ -446,11 +520,11 @@ Mindestruhezeit
 § 44. Dem Dienstnehmer sind während der Arbeitszeit für die Einnahme der Mahlzeiten angemessene Arbeitspausen im Gesamtausmaß von mindestens einer Stunde täglich zu gewähren. Die Arbeitspausen werden in die Arbeitszeit nicht eingerechnet.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12099458","since":"1980-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR12117607","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Sonn- und Feiertagsruhe
 § 45. (1) Die Sonntage sowie folgende Feiertage sind gesetzliche Ruhetage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag) und für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche angehören, auch der Karfreitag.
-(2) Welche sonstigen Tage als Ruhetage anzusehen sind, ist kollektivvertraglich zu regeln.
+(2) Welche sonstigen Tage als Ruhetage anzusehen sind, ist kollektivvertraglich zu regeln. Im Kollektivvertrag kann anstelle der sonstigen Ruhetage ein Ersatz festgelegt werden.
 (3) Die Sonntagsruhe hat spätestens am Samstag um 18.00 Uhr zu beginnen und frühestens am Montag um 05.00 Uhr zu enden.
 (4) Viehpflege, Melken und unaufschiebbare Arbeiten im Haushalt sind von den hiezu bestimmten Dienstnehmern auch an Sonn- und Feiertagen nach Maßgabe der nachstehenden Bestimmungen zu leisten, wobei jedoch ein Sonn- oder gesetzlicher Feiertag im Monat arbeitsfrei zu sein hat:
 - 1. Den im § 40 Abs. 1 genannten Dienstnehmern gebührt für Arbeiten an einem Sonn- oder gesetzlichen Feiertag bis zu zwei Stunden ein Freizeitausgleich im Verhältnis 1 : 1,5 innerhalb eines Monats. Wenn dieser Freizeitausgleich nicht gewährt wird, ist für diese Mehrarbeiten eine besondere Vergütung zu leisten, deren Ausmaß durch Kollektivvertrag bestimmt werden kann.
@@ -459,11 +533,12 @@ Sonn- und Feiertagsruhe
 (6) Den Dienstnehmern ist an Sonn- und Feiertagen die zur Erfüllung religiöser Pflichten erforderliche Zeit freizugeben.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12099459","since":"1980-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR12117608","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Entlohnung der Überstunden und der Sonn- und Feiertagsarbeit
+**Entlohnung der Überstunden und der Sonn- und Feiertagsarbeit**
 § 46. (1) Die Leistungen von Überstunden über die normale Arbeitszeit ist besonders zu vergüten (Überstundenentlohnung), sofern die Mehrdienstleistung nicht durch Freizeit ausgeglichen werden kann.
 (2) Für jede Überstunde gebührt eine besondere Entlohnung, die mindestens 50 vH höher ist als der Stundenlohn, wobei nicht nur die Geld-, sondern auch die Naturalbezüge zu berücksichtigen sind. Für die Bewertung der Naturalbezüge gelten die für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze. Für Arbeiten während der Nachtruhezeit, an Sonntagen und an für Sonntagsarbeit gewährten Ersatzruhetagen gebührt ein 100%iger Aufschlag zum Stundenlohn.
+(2a) Für die Berechnung des Grundlohnes und des Zuschlages für Überstunden ist für Lehrlinge ab Vollendung des 18. Lebensjahres der niedrigste im Betrieb vereinbarte Facharbeiterlohn bzw. Angestelltengehalt heranzuziehen.
 (3) Für Feiertage, die gemäß § 45 Abs. 1 und 2 als Ruhetage gelten, ist das regelmäßige Entgelt (§ 5 Abs. 2) zu leisten. Wird an diesen Tagen gearbeitet, gebührt, sofern die Arbeiten nicht zu den im § 45 Abs. 4 verzeichneten zählen, außer dem regelmäßigen Entgelt das auf die geleistete Arbeit entfallende Entgelt.
 (4) Bei mehrschichtiger Arbeitsweise kann durch Kollektivvertrag eine von den Bestimmungen der Abs. 1 bis 3 abweichende Regelung getroffen werden.
 
@@ -474,11 +549,11 @@ Entlohnung der Überstunden und der Sonn- und Feiertagsarbeit
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12114057","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 48","id":"NOR12117609","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Urlaub
 § 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
-(2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Dienstjahres im Verhältnis zu der im Dienstjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Dienstjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Dienstjahres.
+(2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Dienstjahres im Verhältnis zu der im Dienstjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Dienstjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Dienstjahres. Der Urlaubsanspruch wird durch Zeiten, in denen kein Anspruch auf Entgelt besteht, nicht verkürzt, sofern nicht gesetzlich ausdrücklich anderes bestimmt wird.
 (3) Alle Zeiten, die der Dienstnehmer in unmittelbar vorangegangenen Dienst(Lehr)verhältnissen zum Bund zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
 (4) Anstelle des Dienstjahres kann durch Kollektivvertrag oder Betriebsvereinbarung das Kalenderjahr als Urlaubsjahr festgelegt werden. Solche Vereinbarungen können unbeschadet der Bestimmung des § 89 vorsehen, daß
 - 1. Dienstnehmer, deren Dienstvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat 1/12 des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
@@ -537,7 +612,7 @@ Urlaubsentgelt
 § 53. Vereinbarungen zwischen Dienstgeber und Dienstnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Dienstgebers vorsehen, sind rechtsunwirksam.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12114058","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 54","id":"NOR12117610","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Urlaubsentschädigung
 § 54. (1) Dem Dienstnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
@@ -547,6 +622,7 @@ Urlaubsentschädigung
 - 4. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Dienstnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
 - 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
 - 6. Kündigung seitens des Dienstnehmers ab dem zweiten Dienstjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
+Ist zum Zeitpunkt der Beendigung des Dienstverhältnisses der Dienstnehmer an der Dienstleistung verhindert, ohne daß der Anspruch auf das Entgelt zur Gänze fortbesteht, so ist bei Berechnung der Urlaubsentschädigung das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt bei Entfall der Dienstverhinderung zugestanden wäre.
 (2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
 - 1. Entlassung ohne Verschulden des Dienstnehmers,
 - 2. begründeten vorzeitigen Austritt des Dienstnehmers,
@@ -556,10 +632,10 @@ so ist der Berechnung der Urlaubsentschädigung jene Arbeitszeit zugrunde zu leg
 (3) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Dienstnehmers endet.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12099468","since":"1980-07-01"} -->
+<!-- {"label":"§ 55","id":"NOR12117611","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Urlaubsabfindung
-§ 55. (1) Dem Dienstnehmer gebührt eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Urlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht. Die Abfindung beträgt für jede Woche seit Beginn des Urlaubsjahres, in dem ein Urlaub nicht verbraucht wurde, 1/52 des Urlaubsentgeltes.
+§ 55. (1) Dem Dienstnehmer gebührt eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Urlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht. Die Abfindung beträgt für jede Woche seit Beginn des Urlaubsjahres, in dem ein Urlaub nicht verbraucht wurde, 1/52 des Urlaubsentgeltes. Bei Berechnung der Urlaubsabfindung ist § 54 Abs. 1 letzter Satz anzuwenden.
 (2) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis durch den Tod des Dienstnehmers endet.
 (3) Die Abfindung gebührt nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt.
 
@@ -582,20 +658,27 @@ Schutz der Frauen
 § 59. Weibliche Dienstnehmer, die einen eigenen Haushalt führen, sind ohne Schmälerung des Entgeltes von der Pflicht zur Leistung von Arbeiten an Sonn- und Feiertagen sowie an den Vortagen vor Weihnachten, Ostern und Pfingsten befreit. Allein die bei der Viehpflege und beim Melken notwendigen Arbeiten müssen von ihnen auch an diesen Tagen verrichtet werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12114059","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 60","id":"NOR12117612","since":"1999-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Schutz der Jugendlichen
-§ 60. (1) Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten,
-- 1. bis zur Vollendung des 18. Lebensjahres oder
-- 2. bis zur Beendigung eines Lehr- oder sonstigen mindestens einjährigen Ausbildungsverhältnisses, längstens jedoch bis zur Vollendung des 19. Lebensjahres.
-(2) Die regelmäßige Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit neun Stunden nicht überschreiten. § 38 ist anzuwenden.
-(3) Jugendlichen ist nach Beendigung der täglichen Arbeitszeit eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren. Für Jugendliche, die mit der Viehpflege und Melkung (Stallarbeit) beschäftigt sind, kann die Ruhezeit ab Vollendung des 16. Lebensjahres auf zehn Stunden verkürzt werden.
-(4) Jugendliche dürfen zur Nachtarbeit (§ 43) und zur Überstundenarbeit (§ 42) nicht herangezogen werden.
-(5) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von 41 Stunden zu gewähren, in die der Sonntag zu fallen hat. Diese Wochenfreizeit soll nach Möglichkeit spätestens am Samstag um 13 Uhr beginnen. Arbeiten während der Wochenfreizeit und an Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
-(6) Jugendliche, die während der Wochenfreizeit (Abs. 5) beschäftigt werden, haben in der folgenden Woche unter Fortzahlung des Entgelts Anspruch auf Freizeit in folgendem Ausmaß:
-- 1. Bei einer Beschäftigung am Samstag nach 13 Uhr im Ausmaß der geleisteten Arbeit;
-- 2. bei einer Beschäftigung am Sonntag im doppelten Ausmaß der geleisteten Arbeit;
-- 3. bei einer Beschäftigung während der Wochenfreizeit am Samstag nach 13 Uhr und am Sonntag eine ununterbrochene Wochenfreizeit von 41 Stunden.
+§ 60. (1) Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten, bis zur Vollendung des 18. Lebensjahres. Abweichend davon gilt § 60a Abs. 3 auch für Lehrlinge, die das 18. Lebensjahr vollendet haben.
+(2) Die regelmäßige Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit acht Stunden nicht überschreiten.
+§ 38 Abs. 1 und 2 ist anzuwenden.
+(3) Werden Jugendliche von mehreren Dienstgebern beschäftigt, so darf die Gesamtdauer der einzelnen Beschäftigungen zusammengerechnet die in Abs. 2 vorgesehenen Höchstgrenzen der Arbeitszeit nicht überschreiten.
+(4) Für Personen unter 15 Jahren, die im Rahmen eines Pflicht- oder Ferialpraktikums beschäftigt werden (§ 61 Abs. 7 Z 2 und 3), gilt Abs. 2 mit der Abweichung, daß während der Hauptferien und schulfreier Zeiten, die eine Woche überschreiten, die tägliche Arbeitszeit sieben Stunden und die Wochenarbeitszeit 35 Stunden nicht überschreiten darf. In dieser Zeit ist eine abweichende Verteilung der Arbeitszeit gemäß § 38 nicht zulässig. Beträgt die Unterrichtszeit an einem Schultag mindestens sieben Stunden, ist eine Beschäftigung nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als sieben Stunden, darf die im Betrieb zu verbringende Zeit zwei Stunden nicht überschreiten.
+(5) Während jedes Zeitraumes von 24 Stunden ist
+- 1. Personen unter 15 Jahren (§ 61 Abs. 7) eine ununterbrochende Ruhezeit von mindestens 14 Stunden,
+- 2. den übrigen Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden
+zu gewähren. Für Jugendliche, die mit der Viehpflege und Melkung (Stallarbeit) beschäftigt sind, kann die Ruhezeit ab Vollendung des 16. Lebensjahres auf zehn Stunden verkürzt werden, sofern innerhalb von drei Wochen eine Ruhezeit oder Wochenfreizeit entsprechend verlängert wird.
+(6) § 44 gilt mit der Maßgabe, daß eine Arbeitspause mindestens 30 Minuten zu betragen hat.
+(7) Jugendliche dürfen in der Zeit zwischen 19 Uhr und 5 Uhr nicht beschäftigt und zur Überstundenarbeit (§ 42) nicht herangezogen werden.
+(8) Personen unter 15 Jahren (§ 61 Abs. 7) dürfen vor 6 Uhr nicht zur Arbeit herangezogen werden. Die übrigen Jugendlichen dürfen zu regelmäßiger Arbeit vor 6 Uhr nur herangezogen werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß § 51 Abs. 5 des ArbeitnehmerInnenschutzgesetzes - ASchG, BGBl. Nr. 450/1994, durchgeführt wurde.
+(9) Jugendliche dürfen an Samstagen und Sonntagen nicht beschäftigt werden.
+(10) Während der Arbeitsspitzen muß die Wochenfreizeit mindestens 41 aufeinanderfolgende Stunden, in die der Sonntag zu fallen hat, betragen. Arbeiten während der Wochenfreizeit und an Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
+(11) Jugendliche, die während der Wochenfreizeit (Abs. 10) beschäftigt werden, haben in der folgenden Woche unter Fortzahlung des Entgelts Anspruch auf Freizeit in folgendem Ausmaß bei einer Beschäftigung:
+- 1. am Samstag im Ausmaß der geleisteten Arbeit;
+- 2. am Sonntag im doppelten Ausmaß der geleisteten Arbeit;
+- 3. während der Wochenfreizeit am Samstag und am Sonntag eine ununterbrochene Wochenfreizeit von 48 Stunden.
 Jedes zweite Wochenende muß arbeitsfrei bleiben. Eine Beschäftigung während der Wochenfreizeit ist an höchstens 15 Wochenenden im Kalenderjahr erlaubt.
 
 ## § 60a
@@ -617,16 +700,22 @@ Jedes zweite Wochenende muß arbeitsfrei bleiben. Eine Beschäftigung während d
 (2) Geldstrafen dürfen über Jugendliche als Disziplinarmaßnahmen nicht verhängt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12099474","since":"1980-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR12117613","since":"1999-07-01"} -->
 
-Kinderarbeit
+**Kinderarbeit**
 § 61. (1) Kinder dürfen, soweit im folgenden nicht anderes bestimmt wird, zu Arbeiten nicht herangezogen werden.
-(2) Als Kinderarbeit im Sinne dieses Gesetzes gilt die entgeltliche und die, wenn auch nicht besonders entlohnte, regelmäßige Verwendung von Kindern zu Arbeiten jeglicher Art. (3) Als Kinderarbeit gilt nicht die Beschäftigung von Kindern, die ausschließlich zum Zwecke des Unterrichtes oder der Erziehung erfolgt; ferner nicht die Heranziehung von Kindern zu vereinzelten leichten Dienstleistungen.
+(2) Als Kinderarbeit im Sinne dieses Gesetzes gilt die entgeltliche und die, wenn auch nicht besonders entlohnte, regelmäßige Verwendung von Kindern zu Arbeiten jeglicher Art.
+(3) Als Kinderarbeit gilt nicht die Beschäftigung von Kindern, die ausschließlich zum Zwecke des Unterrichtes oder der Erziehung erfolgt; ferner nicht die Heranziehung von Kindern zu vereinzelten leichten Dienstleistungen.
 (4) Die Beschäftigung Schulpflichtiger darf die Schulausbildung nicht beeinträchtigen.
-(5) Bei der Beschäftigung von Kindern im Sinne des Abs. 3 ist auf deren Gesundheit, Sicherheit und körperliche Entwicklung besonders Rücksicht zu nehmen und jede Gefährdung der Sittlichkeit zu vermeiden.
-(6) Unter Kindern im Sinne dieses Bundesgesetzes sind Minderjährige zu verstehen, die
-- 1. die allgemeine Schulpflicht noch nicht beendet haben;
-- 2. der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden.
+(5) Bei der Beschäftigung von Kindern im Sinne des Abs. 3 ist auf deren Gesundheit, Sicherheit und körperliche Entwicklung besonders Rücksicht zu nehmen und jede Gefährdung der Sittlichkeit zu vermeiden. Kinder, die gemäß Abs. 3 beschäftigt werden dürfen, dürfen an Schultagen und an schulfreien Tagen nicht mehr als zwei Stunden in Anspruch genommen werden, wobei die Gesamtzahl der dem Schulunterricht und den leichten Arbeiten gewidmeten Stunden keinesfalls mehr als sieben Stunden betragen darf. Nach Schluß des Unterrichts und bei geteiltem Unterricht nach Schluß jeden Unterrichtsabschnittes ist ohne Anrechnung auf die für den Schulweg aufgewendete Zeit eine Stunde arbeitsfrei zu halten, es sei denn, daß es sich ausschließlich um eine Beschäftigung mit einem Botengang handelt. Eine Beschäftigung zwischen 19 Uhr und 6 Uhr ist nicht erlaubt.
+(6) Kinder im Sinne dieses Bundesgesetzes sind Minderjährige
+- 1. bis zur Vollendung des 15. Lebensjahres oder
+- 2. bis zur späteren Beendigung der Schulpflicht.
+(7) Für Minderjährige (Abs. 6 Z 1), die die Schulpflicht beendet haben und
+- 1. in einem Lehrverhältnis oder
+- 2. im Rahmen eines Ferialpraktikums oder
+- 3. im Rahmen eines Pflichtpraktikums
+beschäftigt werden, gelten die Bestimmungen für Jugendliche.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12099475","since":"1980-07-01"} -->
