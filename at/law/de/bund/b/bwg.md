@@ -982,7 +982,8 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 2. den effektiven Jahreszinssatz in arabischen Ziffern an auffallender Stelle des Vertrages,
 - 3. einen Hinweis auf den Aushang des geltenden fiktiven Jahreszinssatzes für den Zahlungsverzug gemäß § 35 Abs. 1 Z 1 lit. d,
 - 4. eine allfällige Zinsgleitklausel, die an objektive Maßstäbe zu binden ist (§ 6 Abs. 1 Z 5 KSchG bleibt unberührt) und
-- 5. die Anzahl, die Höhe und die Fälligkeitszeitpunkte der rückzuzahlenden Teilbeträge der Gesamtbelastung.
+- 5. die Anzahl, die Höhe und die Fälligkeitszeitpunkte der rückzuzahlenden Teilbeträge der Gesamtbelastung;
+- 6. einen Hinweis auf die Sparkomponente, wenn zum Zwecke der Kreditbesicherung mit dem Verbraucherkreditvertrag eine Erlebensversicherung oder Er- und Ablebensversicherung abgeschlossen werden soll, sowie einen Hinweis für den Fall, daß die Versicherungssumme höher als die Gesamtbelastung oder die Laufzeit der Versicherung länger als jene des Kredites ist.
 (3) Für den Verbraucherkreditvertrag von revolvierenden Kontokorrentkrediten gelten Abs. 2 erster bis dritter Satz, die Vertragsinhalte gemäß Abs. 2 Z 1, 3 und 4 unter den Tilgungsannahmen des Abs. 5 sowie die Bedingungen zur Zinssatzänderung gemäß Abs. 6. Das Kreditinstitut hat den fiktiven Jahreszinssatz anzugeben und gemäß Abs. 5 zu berechnen. Revolvierende Kontokorrentkredite im Sinne dieser Bestimmung sind Kredite in laufender Verrechnung, bei denen der Verbraucher im Rahmen der vereinbarten Laufzeit über den Kreditbetrag oder Teile davon frei und wiederholt verfügen kann. Die Bestimmungen dieses Absatzes sind nicht anzuwenden auf
 - 1. den Zahlungsverzug bei Verbraucherkrediten und
 - 2. die Überziehung von Verbrauchergirokonten.
@@ -1027,7 +1028,7 @@ i der fiktive Jahreszinssatz.
 (8) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Verbraucherkreditvertrag ganz oder teilweise vorzeitig zu erfüllen. In diesem Fall hat das Kreditinstitut die Gesamtbelastung um jenen Betrag an Zinsen und laufzeitabhängigen Kosten zu vermindern, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrages nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte für den Fall vorzeitiger Rückzahlung ist außer in Fällen der Z 1 und Z 2 nicht zulässig. Für die vorzeitige Rückzahlung kann eine Kündigungsfrist vereinbart werden im Ausmaß
 - 1. von höchstens sechs Monaten bei Krediten, die nachweislich zur Schaffung oder Sanierung von Gebäuden bestimmt sind und eine Laufzeit von zumindest zehn Jahren aufweisen, sowie bei hypothekarisch besicherten Krediten (§ 18 Hypothekenbankgesetz bleibt unberührt), oder
 - 2. der allfällig vereinbarten Festzinsperiode bei Krediten nach Z 1.
-(9) Das Kreditinstitut hat dem Verbraucher einmal jährlich eine Kontomitteilung mit dem Stichtag 31. Dezember des Vorjahres auszuhändigen, in der zumindest die Summe der geleisteten Zahlungen, die Summe der Belastungen sowie die aushaftenden Salden enthalten sind.
+(9) Das Kreditinstitut hat dem Verbraucher im ersten Quartal jedes Jahres eine Kontomitteilung mit dem Stichtag 31. Dezember des Vorjahres auszuhändigen, in der zumindest die Summe der geleisteten Zahlungen, die Summe der Belastungen sowie die aushaftenden Salden enthalten sind.
 (10) Bei im Rahmen der Ausgabe und Verwaltung von Zahlungsmitteln im Sinne § 1 Abs. 1 Z 6 gewährten Krediten an Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG hat das kreditgewährende Kreditinstitut dem Verbraucher bei Vertragsabschluß den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 mitzuteilen. Für die Änderung dieses Zinssatzes gilt Abs. 6.
 
 ## § 34
@@ -1909,9 +1910,9 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 2. die Anzeige der Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG gemäß § 10 Abs. 6 an den Bundesminister für Finanzen unterläßt;
 - 3. die schriftliche Anzeige eines jeden Erwerbes und jeder Abtretung im Sinne des § 20 Abs. 2 und 4 gemäß § 20 Abs. 5 an den Bundesminister für Finanzen unterläßt;
 - 4. die schriftliche Anzeige der Identität der Aktionäre oder sonstiger Gesellschafter, die qualifizierte Beteiligungen halten, sowie den Betrag, wie er sich insbesondere aus den anläßlich der jährlichen Hauptversammlung der Aktionäre oder sonstigen Gesellschafter oder auf Grund der §§ 91 bis 94 BörseG erhaltenen Informationen ergibt, gemäß § 20 Abs. 5 an den Bundesminister für Finanzen unterläßt;
-- 5. dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 4 erteilt;
+- 5. dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 7 erteilt;
 - 6. die Pflichten der §§ 40 und 41 Abs. 1 bis 4 verletzt;
-- 7. die unverzügliche schriftliche Anzeige von in § 73 Abs. 1 Z 1 bis 11 genannten Sachverhalten an den Bundesminister für Finanzen unterläßt;
+- 7. die unverzügliche schriftliche Anzeige von in § 73 Abs. 1 Z 1 bis 11 und Abs. 3 genannten Sachverhalten an den Bundesminister für Finanzen oder an die Oesterreichische Nationalbank unterläßt;
 - 8. die in § 74 vorgesehenen Meldungen dem Bundesminister für Finanzen oder der Oesterreichischen Nationalbank nicht innerhalb der vorgesehenen Fristen oder wiederholt unrichtig oder unvollständig vorlegt;
 - 9. seiner Großkreditmeldepflicht gemäß § 75 nicht nachkommt,
 - 10. unzulässige Werbung mit der Zugehörigkeit zu einem Einlagensicherungssystem betreibt (§ 93 Abs. 11)
