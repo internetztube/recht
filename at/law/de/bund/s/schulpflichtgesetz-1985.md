@@ -247,12 +247,12 @@ Personenkreis
 (4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12124059","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
+<!-- {"label":"§ 23","id":"NOR12126178","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
 
 Befreiung vom Besuch der Berufsschule
-§ 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und Kunst nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest.
+§ 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und kulturelle Angelegenheiten nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest.
 (2) Außerdem können Berufsschulpflichtige auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen aus gesundheitlichen, wirtschaftlichen, sozialen oder sonstigen in ihrer Person liegenden Gründen vom Besuch der Berufsschule ganz oder teilweise, mit oder ohne Verpflichtung zur Ablegung von Prüfungen, befreit werden. Unter wirtschaftlichen Gründen im Sinne dieser Bestimmung sind auch besondere wirtschaftliche Umstände des Betriebes, in dem der Berufsschulpflichtige tätig ist, zu verstehen, wobei jedoch die Befreiung nur bei Schülern von ganzjährigen Berufsschulen zulässig ist und im Laufe eines Schuljahres zwei Unterrichtstage nicht übersteigen darf; in diesem Fall kann das Ansuchen um Befreiung auch vom Lehrberechtigten (Leiter des Ausbildungsbetriebes) gestellt werden.
-(3) Der Landesschulrat hat über die bei ihm einzubringenden Ansuchen um Befreiung vom Besuch der Berufsschule zu entscheiden, und zwar in den Fällen des Abs. 1 auf Grund der Feststellung des Bundesministers für Unterricht und Kunst über die Gleichwertigkeit. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, der nach deren Standort örtlich zuständige Landesschulrat.
+(3) Der Landesschulrat hat über die bei ihm einzubringenden Ansuchen um Befreiung vom Besuch der Berufsschule zu entscheiden, und zwar in den Fällen des Abs. 1 auf Grund der Feststellung des Bundesministers für Unterricht und kulturelle Angelegenheiten über die Gleichwertigkeit. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, der nach deren Standort örtlich zuständige Landesschulrat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12121420","since":"1985-02-22"} -->
@@ -312,20 +312,24 @@ Strafbestimmungen
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12124404","since":"1993-07-31","amended_by":"BGBl. Nr. 513/1993"} -->
+<!-- {"label":"§ 30","id":"NOR12126180","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
 (3) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 456/1992 treten wie folgt in Kraft
 - 1. § 12 Abs. 1, § 23 Abs. 1 und 3 und § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
 - 2. § 5 Abs. 4 mit 1. September 1992.
-(3) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 513/1993 treten wie folgt in Kraft:
+(4) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 513/1993 treten wie folgt in Kraft:
 - 1. § 8, § 8b, § 14 Abs. 1 und 9a, § 15 und § 28a mit 1. August 1993,
 - 2. § 8a für Kinder im ersten Jahr der allgemeinen Schulpflicht mit 1. August 1993, im zweiten Jahr der allgemeinen Schulpflicht mit 1. August 1994, im dritten Jahr der allgemeinen Schulpflicht mit 1. August 1995 und in den weiteren Jahren der allgemeinen Schulpflicht mit 1. August 1996, für Kinder, die im Schuljahr 1992/93 im ersten Jahr der allgemeinen Schulpflicht die Vorschulstufe besucht haben, jedoch jeweils ein Jahr früher, frühestens jedoch mit 1. August 1993.
 § 15 Abs. 5 und 6 tritt mit Ablauf des 31. Juli 1993 außer Kraft.
+(5) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 768/1996 treten wie folgt in Kraft:
+- 1. § 23 Abs. 1 (hinsichtlich der Wendung „Unterricht und kulturelle Angelegenheiten'') und 3 sowie § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. § 5 Abs. 1 Z 3 lit. a, § 8 Abs. 1, § 10 Abs. 1, § 11 Abs. 2, § 12 samt Überschrift, der Entfall des § 14 Abs. 9a, § 18, § 19 Abs. 2, § 23 Abs. 1 letzter Satz sowie § 28 mit 1. September 1997, und
+- 3. § 8 Abs. 3a, § 8a und § 8b mit 1. September 1997 schulstufenweise aufsteigend.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12124060","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
+<!-- {"label":"§ 31","id":"NOR12126181","since":"1996-12-31","amended_by":"BGBl. Nr. 768/1996"} -->
 
-§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht und Kunst erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie vorzugehen.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
+§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht und kulturelle Angelegenheiten erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten vorzugehen.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und kulturelle angelegenheiten, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
