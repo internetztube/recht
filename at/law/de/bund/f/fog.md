@@ -1,0 +1,159 @@
+---
+title: "Forschungsorganisationsgesetz"
+short: "FOG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 341/1981"
+source_id: "10009514"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Forschungsorganisationsgesetz
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12120702","since":"1981-07-25"} -->
+
+**B. BERATUNG UND BERICHTSWESEN**
+**Österreichischer Rat für Wissenschaft und Forschung**
+§ 2. (1) Beim Bundesministerium für Wissenschaft und Forschung ist ein „Österreichischer Rat für Wissenschaft und Forschung” einzurichten. Die Mitglieder des Rates sind vom Bundesminister für Wissenschaft und Forschung für eine Funktionsperiode von 4 Jahren zu bestellen. Sie müssen im Bereich der Forschung und Forschungspolitik qualifiziert sein.
+(2) Dem Österreichischen Rat für Wissenschaft und Forschung hat je ein
+- 1. von der Österreichischen Akademie der Wissenschaften,
+- 2. von der Rektorenkonferenz,
+- 3. von der Bundeskonferenz des wissenschaftlichen und künstlerischen Personals,
+- 4. vom Fonds zur Förderung der wissenschaftlichen Forschung und
+- 5. vom Forschungsförderungsfonds für die gewerbliche Wirtschaft vorgeschlagenes Mitglied anzugehören.
+(3) Der Rat umfaßt acht bis zwölf Mitglieder.
+(4) Den Vorsitz im Österreichischen Rat für Wissenschaft und Forschung führt der Bundesminister für Wissenschaft und Forschung oder ein von ihm beauftragtes Mitglied.
+(5) Für Beratungen im Österreichischen Rat für Wissenschaft und Forschung ist die Anwesenheit der Hälfte der Mitglieder erforderlich. Für eine Beschlußfassung genügt die einfache Mehrheit der abgegebenen Stimmen.
+(6) Der Österreichische Rat für Wissenschaft und Forschung beschließt eine Geschäftsordnung, die der Genehmigung des Bundesministers für Wissenschaft und Forschung bedarf.
+(7) Der Bundesminister für Wissenschaft und Forschung hat eine Tagung des Österreichischen Rates für Wissenschaft und Forschung mindestens einmal im Jahr und außerdem dann einzuberufen, wenn dies wenigstens ein Drittel der Mitglieder verlangt.
+(8) Zur Beratung einzelner Angelegenheiten, insbesondere zur Beratung bei der Vorbereitung der Teilvoranschläge in Angelegenheiten von Wissenschaft und Forschung sowie des gemäß § 8 zu erstellenden Berichtes der Bundesregierung an den Nationalrat, können weitere Experten beigezogen werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12120706","since":"1981-07-25"} -->
+
+**Berichtswesen**
+§ 6. Jeder Bundesminister, der Mittel für die Errichtung und den Ausbau einer wissenschaftlichen Einrichtung, die ein vom Bund verschiedener Rechtsträger ist, oder zur Durchführung von Einzelforschungsvorhaben zur Verfügung stellt oder nachgeordnete Dienststellen seines Ressorts mit der dauernden oder zeitweiligen Durchführung wissenschaftlicher Arbeiten betraut oder für diese Zwecke nachgeordnete Dienststellen einrichtet, hat dem Bundesminister für Wissenschaft und Forschung darüber unverzüglich zu berichten, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12120707","since":"1981-07-25"} -->
+
+§ 7. Jeder Bundesminister hat vorzusorgen, daß von nachgeordneten Dienststellen seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind vom zuständigen Bundesminister dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12120709","since":"1981-07-25"} -->
+
+**C. FORSCHUNGSFÖRDERUNGEN UND FORSCHUNGSAUFTRÄGE**
+**DES BUNDES**
+**Forschungsförderungen**
+§ 10. Förderungen im Sinn dieses Bundesgesetzes sind Zuwendungen des Bundes, insbesondere Zuschüsse, Ausgaben für zins- und amortisationsbegünstigte Gelddarlehen sowie Annuitäten-, Zinsen- und Kreditkostenzuschüsse, die der Bund als Träger von Privatrechten (Art. 17 Abs. 1 des Bundes-Verfassungsgesetzes) einem von (Anm.: richtig: vom) Bund verschiedenen Rechtsträger aus Bundesmitteln
+- 1. für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung im Bereich der Wissenschaft und Forschung,
+- 2. für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung für wissenschaftliche Veranstaltungen, für wissenschaftliche Ausstellungen, für wissenschaftliche Publikationen und für wissenschaftliche Dokumentation und Information,
+- 3. und für eine förderungswürdige, bereits erbrachte oder beabsichtigte Leistung zur Förderung des wissenschaftlichen Nachwuchses
+gewährt, ohne daß damit unmittelbar dem Bund gegenüber eine angemessene geldwerte Gegenleistung zu erbringen ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12120710","since":"1981-07-25"} -->
+
+§ 11. (1) Soweit nichts anderes gesetzlich bestimmt ist, gelten für die Durchführung der Förderung von Vorhaben gemäß § 10 der § 11 Abs. 2, der § 18 Abs. 2, der § 20 und der § 21 des Forschungsförderungsgesetzes, BGBl. Nr. 377/1967, sinngemäß.
+(2) Die Bundesregierung hat zu Einzelheiten der Förderung und der Durchführung der Förderungsmaßnahmen Richtlinien zu erlassen. Diese Richtlinien sind dem Rechnungshof zur Kenntnis zu bringen und sodann im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12120711","since":"1981-07-25"} -->
+
+**Forschungsaufträge und Aufträge für sonstige wissenschaftliche Untersuchungen**
+§ 12. Forschungsaufträge und Aufträge für sonstige wissenschaftliche Untersuchungen (Expertengutachten) im Sinne dieses Bundesgesetzes sind nach den Bestimmungen des Privatrechtes zu beurteilende Vereinbarungen des Bundes mit vom Bund verschiedenen Rechtsträgern im Bereich von Wissenschaft und Forschung gegen eine bestimmte oder bestimmbare Gegenleistung gemäß § 13 Abs. 3.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12120712","since":"1981-07-25"} -->
+
+§ 13. (1) Die Art der Vergabe von Forschungsaufträgen und Aufträgen für sonstige wissenschaftliche Untersuchungen ist – soweit dafür besondere bundesgesetzliche Regelungen nicht bestehen – nach der Natur der Leistungen sowie den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit der Verwaltung zu bestimmen.
+(2) Innerhalb der nach Abs. 1 festgelegten Vergabeart sind von der vergebenden Stelle ein bzw. nach Möglichkeit mehrere Offerte einzuholen, die insbesondere einen Arbeits-, Finanz- und Zeitplan zu beinhalten haben.
+(3) Die Gegenleistung des Bundes für Forschungsaufträge und für Aufträge über sonstige wissenschaftliche Untersuchungen ist auf Grundlage der erforderlichen Kosten zu vereinbaren. Ein darüber hinausgehendes Entgelt kann gewährt werden. Eine Pauschalierung kann vorgenommen werden.
+(4) Die Bundesregierung hat zu Einzelheiten der Vergabe und der Durchführung Richtlinien zu erlassen. In den Richtlinien sind jene Fälle anzuführen, in denen die Vergabe aufgrund einer öffentlichen Ausschreibung zu erfolgen hat und in denen seitens des Auftraggebers eine Projektbegleitung vorzusehen ist. Diese Richtlinien sind dem Rechnungshof zur Kenntnis zu bringen und sodann im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12120713","since":"1981-07-25"} -->
+
+**Berücksichtigung der Auswertung von Ergebnissen**
+**von Forschung und Wissenschaft bei sonstigen**
+**Aufträgen und Förderungen des Bundes**
+§ 14. Auf die mögliche Verwertung von Ergebnissen von Wissenschaft und Forschung im Inland ist
+- 1. bei der Beurteilung des Bestanbotes für sonstige Aufträge des Bundes, die maßgebliche Bedeutung für die wirtschaftliche und soziale Entwicklung haben,
+- 2. sowie bei der Gewährung von sonstigen Förderungen des Bundes für Zwecke der wirtschaftlichen und sozialen Entwicklung unter Berücksichtigung der wirtschaftlichen und sozialen Auswirkungen
+Bedacht zu nehmen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12120716","since":"1981-07-25"} -->
+
+**E. WISSENSCHAFTLICHE EINRICHTUNGEN IM BEREICH DES**
+**BUNDESMINISTERIUMS FÜR WISSENSCHAFT UND FORSCHUNG**
+**UND BUNDESMUSEEN**
+§ 17. Für die dem Bundesminister für Wissenschaft und Forschung unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12120720","since":"1981-07-25"} -->
+
+§ 21. (1) Die Bestimmungen des Lagerstättengesetzes, BGBl. Nr. 246/1947, bleiben unberührt.
+(2) Die Bestimmungen der Allerhöchsten Entschließung vom 15. November 1849 betreffend die Einrichtung einer Geologischen Reichsanstalt treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft. Das der Geologischen Bundesanstalt angeschlossene Museum ist vom Naturhistorischen Museum zu übernehmen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12120723","since":"1981-07-25"} -->
+
+**Österreichisches Archäologisches Institut**
+§ 24. (1) Das Österreichische Archäologische Institut ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
+(2) Seine Aufgaben umfassen Forschungen und Dokumentation und Information über deren Ergebnisse auf dem Gebiet der Archäologie.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12120725","since":"1981-07-25"} -->
+
+**Institut für Österreichische Geschichtsforschung**
+§ 26. (1) Das Institut für Österreichische Geschichtsforschung ist eine Einrichtung des Bundes. Es ist im Sinne des § 2 Abs. 2 des Universitäts-Organisationsgesetzes rechtsfähig. Es untersteht dem Bundesminister für Wissenschaft und Forschung.
+(2) Seine Aufgaben umfassen die Förderung der Erforschung der österreichischen Geschichte und die vertiefte Ausbildung für die Forschungsaufgaben der österreichischen Geschichtswissenschaften unter Einschluß der historischen Hilfswissenschaften, insbesondere auch durch Abhaltung von Lehrgängen, Abnahme von Staatsprüfungen und Vergabe von Stipendien.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12120726","since":"1981-07-25"} -->
+
+§ 27. Der § 25 gilt sinngemäß.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12120729","since":"1981-07-25"} -->
+
+§ 30. (1) Beim Bundesministerium für Wissenschaft und Forschung ist zur Beratung in Angelegenheiten der Österreichischen Nationalbibliothek ein „Wissenschaftlicher Beirat der Österreichischen Nationalbibliothek“ zu bestellen. Seine Mitglieder sind vom Bundesminister für Wissenschaft und Forschung für eine Funktionsperiode von vier Jahren zu bestellen.
+(2) Dem Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek haben je ein
+- 1. von der Österreichischen Akademie der Wissenschaften,
+- 2. vom Fonds zur Förderung der wissenschaftlichen Forschung,
+- 3. von der Österreichischen Rektorenkonferenz,
+- 4. vom Bundesminister für Unterricht und Kunst aus dem Kreis der Vertreter der Erwachsenenbildung,
+vorgeschlagenes Mitglied sowie
+- 5. der Leiter der Österreichischen Nationalbibliothek anzugehören.
+Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus dem Kreis der Vertreter des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens zu bestellen.
+(3) Der Vorsitzende des Wissenschaftlichen Beirates der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung aus dem Kreis der Mitglieder zu bestellen.
+(4) Zur Beratung einzelner Angelegenheiten können weitere Experten beigezogen werden. Soweit vom Beirat Angelegenheiten einer Sammlung und sonstigen Einrichtungen der Österreichischen Nationalbibliothek behandelt werden, ist der Leiter derselben der Beratung als Auskunftsperson beizuziehen.
+(5) Die Geschäftsordnung für den Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung zu erlassen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12120733","since":"1981-07-25"} -->
+
+§ 32. (1) Für jedes Bundesmuseum ist vom zuständigen Bundesminister eine Museumsordnung zu erlassen.
+(2) Die Museumsordnung hat insbesondere nähere Bestimmungen zu enthalten über:
+- 1. die organisatorische Gliederung des Museums,
+- 2. die nähere Regelung für den Dienstbetrieb sowie für die Inanspruchnahme der Leistungen der Anstalt,
+- 3. die Erstellung von Arbeitsprogrammen und Tätigkeitsberichten,
+- 4. die Zusammenarbeit des Museums mit anderen Bundesdienststellen und mit fachverwandten Einrichtungen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12120734","since":"1981-07-25"} -->
+
+**Bibliotheken der wissenschaftlichen Einrichtungen**
+**im Bereich des Bundesministeriums für Wissenschaft**
+**und Forschung und der Bundesmuseen**
+§ 33. (1) Die Bibliotheken der Einrichtungen gemäß §§ 17 bis 32 haben bei Wahrnehmung ihrer Aufgaben auf die Koordination und Zusammenarbeit mit anderen Bibliotheken unter Berücksichtigung der Bedürfnisse der Wissenschaft und Forschung sowie der Öffentlichkeit zu achten.
+(2) Für die in Abs. 1 genannten Bibliotheken ist unter sinngemäßer Anwendung des § 88 Abs. 1 und 2 sowie des § 115 Abs. 3 des Universitäts-Organisationsgesetzes vom Bundesminister für Wissenschaft und Forschung eine Bibliotheksordnung und vom Leiter der Bibliothek eine Benützungsordnung zu erlassen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12120736","since":"1981-07-25"} -->
+
+§ 35. § 34 gilt sinngemäß für die Bibliotheks-, Dokumentations- und Informationsdienste der in den §§ 17 bis 33 genannten Einrichtungen sowie für sonstige Einrichtungen des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens des Bundes sowie für solche Einrichtungen der Universitäten und Hochschulen.
