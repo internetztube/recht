@@ -223,6 +223,13 @@ Nach mehr als zweimonatiger Verhinderung der Organe ruhen für die Dauer der wei
 Ermittlung der Einwohnerzahlen
 § 25. Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung vom Österreichischen Statistischen Zentralamt veröffentlichten Wohnbevölkerung.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"LBG40003989","since":"2004-07-01","amended_by":"LGBl. Nr. 17/2004"} -->
+
+**§ 25a**
+**Bezugskürzung**
+Bestehen neben dem Anspruch auf Bezug nach den §§ 6 bis 21 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach den §§ 6 bis 21 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach den §§ 6 bis 21 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach den §§ 6 bis 21 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
+
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40002202","since":"2002-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
 
