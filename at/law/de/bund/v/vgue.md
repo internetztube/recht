@@ -19,13 +19,13 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, für die Untersuchungen im Sinne des 5. Abschnitts des ArbeitnehmerInnenschutzgesetzes vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112420","since":"1997-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40001623","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG**
 § 2. (1) Arbeitnehmer/innen dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
-- 1. Blei, seine Legierungen und Verbindungen;
+- 1. Blei, seine Legierungen oder Verbindungen;
 - 2. Phosphorsäureester;
-- 3. Quecksilber und seine anorganischen Verbindungen;
+- 3. Quecksilber oder seine anorganischen Verbindungen;
 - 4. Arsen oder seine Verbindungen;
 - 5. Mangan oder seine Verbindungen;
 - 6. Cadmium oder seine Verbindungen;
@@ -36,7 +36,7 @@ language_status: "official"
 - 11. Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzole;
 - 12. Ethylenglykoldinitrat (Nitroglykol), Glyzerintrinitrat (Nitroglyzerin);
 - 13. Kohlenstoffdisulfid (Schwefelkohlenstoff);
-- 14. Rohparaffin, Teer, Teeröle, Anthrazen, Pech oder Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG ergibt, daß eine Gesundheitsgefährdung bestehen könnte;
+- 14. Rohparaffin, Teer, Teeröle, Anthracen, Pech oder Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG ergibt, daß eine Gesundheitsgefährdung bestehen könnte;
 - 15. quarz- oder asbesthaltiger Staub, Hartmetallstaub;
 - 16. Schweißrauch oder Aluminiumstaub;
 - 17. Rohbaumwoll- oder Flachsstaub;
@@ -44,23 +44,23 @@ language_status: "official"
 - 19. Dimethylformamid;
 - 20. Isocyanate.
 (2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden. Dies gilt nicht für Abs. 1 Z 14.
-(3) Abs. 1 ist nicht anzuwenden, wenn Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, nicht mehr als eine Stunde pro Arbeitstag beschäftigt werden.
+(3) Abs. 1 ist nicht anzuwenden, wenn Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, nicht mehr als eine Stunde pro Arbeitstag beschäftigt werden. Dies gilt nicht für die Einwirkung von eindeutig krebserzeugenden Arbeitsstoffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112421","since":"1997-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR40001624","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 2 ASchG**
 § 3. (1) Arbeitnehmer/innen dürfen mit nachfolgenden Tätigkeiten nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
 - 1. Tätigkeiten, bei denen Atemschutzgeräte mit einer Masse von mehr als 5 kg länger als jeweils 30 Minuten pro Arbeitstag getragen werden müssen;
-- 2. Tätigkeiten im Rahmen von Gasrettungsdiensten;
+- 2. Tätigkeiten im Rahmen von Gasrettungsdiensten, Grubenwehren, Gasschutzwehren sowie als deren ortskundige Führer;
 - 3. Tätigkeiten, bei denen eine den Organismus besonders belastende Hitze im Sinne des Art. VII Abs. 2 Z 2 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, idF BGBl. Nr. 473/1992 vorliegt.
-(2) Gasrettungsdienste im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung erster Hilfe oder Rettung von Arbeitnehmern/Arbeitnehmerinnen in Fällen, in denen die Arbeitnehmer/innen infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
+(2) Einrichtungen im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung erster Hilfe oder Rettung von Arbeitnehmer/innen in Fällen, in denen die Arbeitnehmer/innen infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12112422","since":"1997-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40001625","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 **Untersuchungen bei Lärmeinwirkung**
-§ 4. (1) Eine gesundheitsgefährdende Lärmeinwirkung im Sinne des § 50 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, liegt vor, wenn eine tägliche Lärmexposition von L tief A, eq, 8h 85 dB überschritten wird.
+§ 4. (1) Eine gesundheitsgefährliche Lärmeinwirkung im Sinne des § 50 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, liegt vor, wenn eine tägliche persönliche Lärmexposition von L tief A, EP, 8h 85 dB, bzw. bei täglich wechselnder Exposition ein wöchentlicher Mittelwert der Tageswerte von L tief A, EP, 40h 85 dB überschritten wird.
 (2) Bei Durchführung von Untersuchungen gemäß § 50 Abs. 2 ASchG hat der/die untersuchende Arzt/Ärztin dem Arbeitgeber/der Arbeitgeberin eine Bestätigung darüber zu übermitteln, daß eine Untersuchung durchgeführt wurde.
 
 ## § 5
@@ -78,7 +78,7 @@ Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzk
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12112425","since":"1997-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40001626","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 **Gemeinsame Bestimmungen**
 § 6. (1) Bei Aufnahme der Tätigkeit dürfen Eignungsuntersuchungen höchstens zwei Monate zurückliegen.
@@ -86,7 +86,7 @@ Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzk
 (3) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 (4) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen.
 (5) Werden zu Teilbereichen der Untersuchungen andere Ärzte/Ärztinnen oder Labors herangezogen, so sind die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen.
-(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung die von der Österreichischen Staatsdruckerei herausgegebenen Untersuchungsformulare zu verwenden.
+(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung die vom Bundesministerium für Arbeit, Gesundheit und Soziales vorgeschriebenen Untersuchungsformulare, die jenen von der Staatsdruckerei bisher herausgegebenen Formularen entsprechen, zu verwenden. Diese können auch elektronisch hergestellt werden, sofern sie den Untersuchungsformularen inhaltlich entsprechen und gut lesbar sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12112426","since":"1997-03-01"} -->
@@ -111,27 +111,37 @@ Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzk
 § 9. Übertretungen der Bestimmungen dieser Verordnung sind wie folgt zu bestrafen: Übertretungen der §§ 2, 3, 5 und 6 gemäß § 130 Abs. 1 Z 18 ASchG, Übertretungen des § 7 gemäß § 130 Abs. 1 Z 8 ASchG und Übertretungen des § 8 gemäß § 130 Abs. 1 Z 11 ASchG.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12112429","since":"1997-03-01"} -->
+<!-- {"label":"§ 10","id":"NOR40001627","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 **Ausnahme**
-§ 10. (1) Gemäß § 95 Abs. 2 ASchG wird folgende Ausnahme von § 50 Abs. 2, § 55 Abs. 1 und § 56 Abs. 6 ASchG festgelegt:
-- 1. Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährdender Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Untersuchungen gemäß § 50 Abs. 2 ASchG nicht von ermächtigten Ärzten/Ärztinnen, sondern von qualifizierten Bediensteten der Träger der Unfallversicherung durchgeführt werden.
-- 2. Im Falle der Z 1 ist abweichend von Anlage 2, Punkt B 2.1. eine Besichtigung des Außenohres vorzunehmen.
-(2) Abs. 1 gilt nicht für Arbeitnehmer/innen in Arbeitsstätten sowie den dazugehörenden Baustellen und auswärtigen Arbeitsstellen, in denen Untersuchungen gemäß § 50 Abs. 2 ASchG vor dem 1. März 1997 von gemäß § 56 Abs. 2 ASchG ermächtigten Ärzte/Ärztinnen durchgeführt wurden.
+§ 10. Gemäß § 95 Abs. 2 ASchG wird folgende Ausnahme vom § 50 Abs. 2, § 55 Abs. 1 und § 56 Abs. 6 ASchG festgelegt:
+Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12112430","since":"1997-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40001628","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
-**Inkrafttreten, Außerkrafttreten von Rechtsvorschriften**
+**Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
 (2) Die übrigen Bestimmungen dieser Verordnung treten mit 1. März 1997 in Kraft.
 (3) § 5 Abs. 1 Z 2 tritt mit Inkrafttreten einer Verordnung über die Verwendung biologischer Arbeitsstoffe in Kraft.
 (4) Hinsichtlich der Untersuchungen auf Einwirkungen im Sinne von § 2 Abs. 1 Z 15 und 16 wird abweichend von Anlage 2 geregelt, daß bei Röntgenaufnahmen das Erfordernis der Erstellung eines Großformats bis 31. Dezember 1998 entfallen kann.
-(5) § 10 tritt mit 31. Dezember 1999 außer Kraft.
-(6) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
+(5) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
+(6) § 2 Abs. 1 Z 1 und 3, § 2 Abs. 1 Z 14, § 2 Abs. 3, § 3 Abs. 1 Z 2, § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 6, § 10, § 11 (Anm.: Überschrift fehlt) Abs. 5, 6, 7 und 8 sowie Anlage 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 412/1999 treten mit 1. Jänner 2000 in Kraft.
+(7) Folgende gemäß § 195 Abs. 1 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, als Bundesgesetz weitergeltende Bestimmungen, die ausschließlich Belange des Arbeitnehmerschutzes regeln, treten mit Inkrafttreten dieser Verordnung außer Kraft:
+- 1. § 15 Abs. 2, § 16, § 27 Abs. 1 letzter Satz und Anlage 1 der
+Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr.
+21/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975,
+- 2. §§ 288, 326, 326a, 326b und 327 der Allgemeinen
+**Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der**
+**Verordnungen BGBl. Nr. 185/1969, 22/1972, 12/1984, 53/1995,**
+**BGBl. II Nr. 108/1997 und BGBl. II Nr. 134/1997 sowie der**
+Bundesgesetze BGBl. Nr. 259/1975, 355/1990 und 518/1995,
+- 3. Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der
+Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
+(8) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12112431","since":"1997-03-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40001630","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 Anlage 1
 zur Verordnung über die
@@ -216,9 +226,11 @@ Anlage 2)
 Den Organismus belastende 2 Jahre
 Hitze
 ---------------------------------------------------------------------
-Tätigkeiten im 1 Jahr
-Rahmen von
-Gasrettungsdiensten
+Tätigkeiten im Rahmen von 1 Jahr
+Gasrettungsdiensten,
+Grubenwehren, Gasschutzwehren
+sowie als deren ortskundige
+Führer
 ---------------------------------------------------------------------
 Tragen von Atemschutzgeräten 1 Jahr
 ---------------------------------------------------------------------
@@ -229,7 +241,7 @@ Anlage 2)
 Lärm 5 Jahre
 ---------------------------------------------------------------------
 Zeitabstände
-Einwirkungen nach § 50 (ausgenommen Verkürzungen nach
+Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
 Anlage 2)
 ---------------------------------------------------------------------
 Nachtarbeit 3 Jahre
@@ -244,7 +256,7 @@ Biologische Arbeitsstoffe 1 Jahr
 *3) Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, daß eine Gesundheitsgefährdung bestehen könnte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12112432","since":"1997-03-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40001633","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
 Anlage 2
 zur Verordnung über die
@@ -310,7 +322,7 @@ Es ist besonders zu achten auf Zeichen einer peripheren Neuropathie (Sensibilit�
 - - Spezifisches Gewicht
 - - Delta-Aminolävulinsäure (ALA-U)
 - - bei Spritzlackierarbeiten: Sediment, Spezifisches Gewicht, Delta-Aminolävulinsäure (ALA-U)
-Für die Delta-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Delta-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
   - 3. Beurteilung:
 3.1 Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -321,7 +333,7 @@ Hämoglobin: 10 g/dl für Frauen
 12 g/dl für Männer
 Hämatokrit: 30% für Frauen
 35% für Männer
-EPP: 80 myg/100 ml
+EPP: 120 myg/100 ml RBC
 Blutblei: 45 myg/100 ml (Männer, Frauen 45 a)
 35 myg/100 ml (Frauen 45 a)
 3.1.2. Harn:
@@ -333,7 +345,6 @@ ALA-U: 10 mg/l (Davis; Männer, Frauen 45 a)
 3.3. Nichteignung:
 Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für EPP, Blutblei und ALA-U):
 3.3.1. Blut:
-EPP: 120 myg/100 ml
 Blutblei: 70 myg/100 ml (Männer, Frauen 45 a)
 45 myg/100 ml (Frauen ≤ 45 a)
 3.3.2. Harn:
@@ -359,7 +370,7 @@ Im Hinblick auf die selektive Giftwirkung der Bleialkyle auf das zentrale Nerven
 - - immunologischer Teststreifen auf Mikroalbumin (Normbereich: 8-20 mg/l)
 - - spezifisches Gewicht
 - - Blei
-Für die Bleibestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Bleibestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -400,7 +411,7 @@ Die Folgeuntersuchungen sind am Ende der Arbeitswoche und kurz vor Ende der Arbe
 Bestimmung der Aktivität der (Pseudo)Cholinesterase im Serum.
   - 3. Beurteilung:
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
-3.1.1. Bei Unterschreitung von 70% des individuellen Bezugswertes oder bei einem Wert 4.000 mU/l.
+3.1.1. Bei Unterschreitung von 70% des individuellen Bezugswertes oder bei einem Wert 4 000 U/l.
 3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
 3.2. Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Phosphorsäureester verbunden sind, ist im allgemeinen nicht gegeben bei ausgeprägten:
@@ -426,7 +437,7 @@ Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitss
 - - immunologischer Teststreifen auf Mikroalbumin (Normbereich: 8-20 mg/l)
 - - Spezifisches Gewicht
 - - Quecksilberausscheidung quantitativ
-Für die Quecksilberbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Quecksilberbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässiger Grenzwert ist anzusehen:
@@ -455,7 +466,7 @@ Es ist besonders zu achten auf Zeichen einer peripheren Neuropathie (Sensibilit�
 Die Harnuntersuchung ist an drei aufeinanderfolgenden Tagen durchzuführen, für die Beurteilung ist der höchste gemessene Arsen-Wert heranzuziehen.
 - - Spezifisches Gewicht
 - - Arsenbestimmung
-Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -482,7 +493,7 @@ Hauterkrankungen (zB Schuppenflechte, multiple Hyperkeratosen, bekannte Arsenüb
 **Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch**
 Mangan oder seine Verbindungen ausgesetzt sind
 - 1. Allgemeine Anamnese, Arbeitsanamnese und Beschwerden:
-Gezielt ist zu fragen nach allgemeinen Beschwerden wie: Erregung, Müdigkeit, großes Schlafbedürfnis, Kopfschmerzen, Schwäche, Schwindel, häufige Infekte der Atemwege und Hinweise für Episoden eines „Metall-Dampf-Fiebers“.
+Gezielt ist zu fragen nach allgemeinen Beschwerden wie: Erregung, Müdigkeit, großes Schlafbedürfnis, Kopfschmerzen, Schwäche, Schwindel, häufige Infekte der Atemwege und Hinweise für Episoden eines „Metall-Dampf-Fiebers”.
 - 2. Befunderhebung:
 2.1. Allgemeine ärztliche Untersuchung:
 Es ist insbesondere zu achten auf: Reizerscheinungen im Bereich der Luftwege, chronischen Husten, Abfall des systolischen Blutdruckes.
@@ -566,7 +577,7 @@ Die Blutuntersuchung ist bei der Erstuntersuchung und alle sechs Monate durchzuf
 Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 - - Spezifisches Gewicht
 - - Bis 30. Juni 1997 entweder Phenol oder t,t-Muconsäure, ab 1. Juli 1997: t,t-Muconsäure
-Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -613,7 +624,7 @@ Diese Untersuchungen sind spätestens ab 1. 7. 1997 durchzuführen. Die Harnunte
 - - Spezifisches Gewicht
 - - bei Toluolexposition: o-Cresol
 - - bei Xylolexposition: Methylhippursäure
-Für die Hippur- bzw. Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die o-Cresol- bzw. Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1 010 ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -655,13 +666,13 @@ Es ist besonders zu achten auf:
 Appetitlosigkeit, Magenstörungen, Schwindel, Schwächegefühl, Schweißausbrüche, Unruhe, Kopfschmerzen, Herzbeklemmung, Herzjagen, Kurzatmigkeit, Haut- und Schleimhautreizungen, allergischen Dermatosen, Ekzeme und Asthma bronchiale.
 Bei Arbeiten mit Aminoverbindungen ist zusätzlich zu achten auf:
 Miktionsstörungen bzw. -beschwerden.
-Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, daß in „Nitrolacken“ keine Nitroverbindungen, jedoch Toluol und Xylol enthalten sind.
+Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, daß in „Nitrolacken” keine Nitroverbindungen, jedoch Toluol und Xylol enthalten sind.
 - 2. Befunderhebung:
 2.1. Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf Zeichen einer Zyanose (Methämoglobinbildung) an Nägeln, Ohren und Nasenspitze.
 2.2. Blut:
 - - Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
-- - Blutausstrich auf Heinz'sche Innenkörper
+- - Blutausstrich auf Heinz`sche Innenkörper
 - - Bestimmung der Serumtransaminasen SGOT, SGPT sowie Gamma-GT
 2.3. Harn:
 - - Eiweiß
@@ -716,13 +727,13 @@ Es ist nach Hautveränderungen zu fragen.
 2.1. Allgemeine ärztliche Untersuchung:
 2.2. Neurologischer Status:
 Zu berücksichtigen sind: Motorik, Sensibilität, Verhalten der Sehnenreflexe.
-Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht“ besonders zu achten.
+Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht” besonders zu achten.
 2.3. Harn:
 Die Untersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 - - Sediment
 - - Spezifisches Gewicht
 - - quantitative Trichloressigsäurebestimmung
-Für die Trichloressigsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Trichloressigsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -739,9 +750,8 @@ Erkrankungen des peripheren und zentralen Nervensystems,
 vegetativen Störungen,
 chronischen Leberschäden,
 Nierenschäden.
-B. Bei Exposition gegenüber Trichlormethan (Chloroform)
-Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan oder
-Chlorbenzolen:
+**B. Bei Exposition gegenüber Trichlormethan (Chloroform)**
+Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan oder Chlorbenzolen:
 - 1. Anamnese, Arbeitsanamnese, Beschwerden:
 Es ist besonders zu achten auf Beschwerden im Bereich des zentralen, peripheren und vegetativen Nervensystems, wie:
 Kopfschmerzen, Schwindel, Konzentrationsschwäche, Vergeßlichkeit, Sensibilitätsstörungen, Geruchs- und Geschmacksstörungen, Seh- und Hörstörungen, Beklemmungen, Klagen über Herzunruhe, psycho-vegetative Übererregbarkeit.
@@ -813,7 +823,7 @@ Das Erreichen der Leistungsgrenzwerte darf nicht dazu führen, daß routinemäß
 - - Kreatinin
 - - spätestens ab 1. Juli 1997: 2-Thioxothiazolidin-4-carbonsäure
 (TTCA)
-Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l und 1,3 g/l beträgt.
+Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
 3.1.1. Wenn bei der Ergometrie eine Leistung von weniger als 70% des Erwartungswertes (Normwertes) vorliegt oder der Grenzwert für TTCA im Harn von 5 mg/g Kreatinin überschritten wurde.
@@ -916,7 +926,7 @@ Gliederschmerzen, bleierner Schwere in den Gliedern, Steifheit der Wirbelsäule,
 - 2. Befunderhebung:
 2.1. Allgemeine ärztliche Untersuchung:
 Besonders ist zu achten auf: Zustand der Zähne, Reizerscheinungen in den Atemwegen und Augen, chronischer Husten, vermehrter Auswurf, Atemnot.
-Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen („mottled teeth“).
+Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen („mottled teeth”).
 2.2. Röntgenuntersuchung:
 Die Röntgenuntersuchung ist in Abständen von drei Jahren durchzuführen.
 - - Röntgenaufnahme der Beckenknochen
@@ -925,7 +935,7 @@ Auf osteosklerotische Knochenprozesse ist besonders zu achten. Röntgenbilder vo
 2.3. Harn:
 - - Kreatinin
 - - Fluoridausscheidung quantitativ
-Für die Fluoridbestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l und 1,3 g/l beträgt.
+Für die Fluoridbestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
@@ -1005,10 +1015,9 @@ nachgewiesener Arteriosklerose,
 arterieller Verschlußkrankheit,
 hochgradiger Fettleibigkeit (Broca-Index über 130%) in der Eignungsuntersuchung,
 wiederholter Unterschreitung von 70% des entsprechenden Leistungsgrenzwertes in einer Folgeuntersuchung.
-Untersuchung von Arbeitnehmer/innen, die in Gasrettungsdiensten
-eingesetzt werden oder deren Tätigkeit durch das Tragen von schweren
-Atemschutzgeräten (mehr als 5 kg) als besonders belastend
-einzustufen ist
+Untersuchung von Arbeitnehmer/innen, die in Gasrettungsdiensten,
+Grubenwehren, Gasschutzwehren sowie als deren ortskundige Führer eingesetzt werden oder deren Tätigkeit durch das Tragen von schweren Atemschutzgeräten (mehr als 5 kg) als besonders
+belastend einzustufen ist.
 - 1. Allgemeine Anamnese, Arbeitsanamnese, Beschwerden:
 Es ist besonders zu achten auf: Erkrankungen und Beschwerden von seiten des Herz-Kreislauf-Systems (Angina pectoris, Herzinfarkt, Claudicatio intermittens, atypische Herzschmerzen), Erkrankungen des zentralen und peripheren Nervensystems, Bewußtseins- und Gleichgewichtsstörungen, Anfallsleiden, Klaustrophobie, Erkrankungen der Atmungsorgane, Alkoholabhängigkeit.
 - 2. Befunderhebung:
@@ -1052,11 +1061,19 @@ Es ist besonders zu achten auf: Gehörgangsekzem, Ohrfluß. Hinsichtlich der Arb
 - 2. Befunderhebung:
 2.1. Otoskopischer Befund
 2.2. Tonschwellenaudiogramm:
-Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 1 500, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
 Das Knochenleitungsgehör ist dann zu erheben, wenn die Luftleitungskurve zwischen 250 Hz und 1 000 Hz einen Hörverlust von 30 dB überschreitet. In einem solchen Fall ist die Hörschwelle über Knochenleitung in den Frequenzen von 250 Hz bis 4 000 Hz zu untersuchen.
 Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchzuführen.
 Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
-Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM K 2510, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
+Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
+Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minutebung:
+2.1. Otoskopischer Befund
+2.2. Tonschwellenaudiogramm:
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+Das Knochenleitungsgehör ist dann zu erheben, wenn die Luftleitungskurve zwischen 250 Hz und 1 000 Hz einen Hörverlust von 30 dB überschreitet. In einem solchen Fall ist die Hörschwelle über Knochenleitung in den Frequenzen von 250 Hz bis 4 000 Hz zu untersuchen.
+Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchzuführen.
+Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
+Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
 Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
 3. Beurteilung:
 3.1. Folgende Kriterien gelten für jugendliche Arbeitnehmer/innen bis zum 18. Lebensjahr, die vorher beruflich nie lärmexponiert waren:
@@ -1083,23 +1100,22 @@ Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern 
 - 2. Befunderhebung:
 2.1. Otoskopischer Befund:
 2.2. Tonschwellenaudiogramm:
-Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 1 500, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
 Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchzuführen.
 Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
-Die Kalibrierung der Luftleitungshörer ist ensprechend (Anm.: richtig: entsprechend) der ÖNORM K 2510, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
-Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
+Die Kalibrierung der Luftleitungshörer ist ensprechend (Anm.: richtig: entsprechend) der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen. Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
 Überschreitet die ermittelte Hörverlustkurve des besseren Ohres die zugehörige Grenzkurve der Schablone von Prof. Schwetz in mindestens zwei nebeneinander liegenden Frequenzen, ist eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in einem Jahr durchzuführen.
 Ergibt die vorzeitige Untersuchung eine Progredienz, ist nochmals eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in einem Jahr durchzuführen.
 2.3. Beurteilung: bei wiederkehrenden Untersuchungen der Hörfähigkeit hat keine Beurteilung zu erfolgen.
 Zitierte Normen:
 ÖNORM K 2500 „Audiometer; Begriffsbestimmungen, Anforderungen,
-Prüfung“ in geltender Fassung.
-ÖNORM K 2510 „Äquivalente Bezugsschwellen-Schalldruckpegel für die Kalibrierung von Luftleitungs-Tonaudiometern“ in geltender Fassung.
+Prüfung” in geltender Fassung.
+ÖNORM EN ISO 389 „Standardbezugspegel für die Kalibrierung von Reintonluftleitungsaudiometern”.
 ÖNORM EN 26189 „Akustik Reinton-Luftleitungs-Schwellenaudiometrie
-für die Gehörvorsorge“ in geltender Fassung.
+für die Gehörvorsorge” in geltender Fassung.
 ÖNORM EN 27566 „Akustik Standard-Bezugspegel für die Kalibrierung
-von Reinton-Knochenleitungs-Audiometern“ in geltender Fassung. ISO 8253-1:1989 „Acoustics - Audiometric test methods: Basic pure
-tone and bone conduction threshold audiometry“.
+von Reinton-Knochenleitungs-Audiometern” in geltender Fassung. ISO 8253-1:1989 „Acoustics - Audiometric test methods: Basic pure
+tone and bone conduction threshold audiometry”.
 **Teil III**
 Sonstige besondere Untersuchungen
 Untersuchung von Arbeitnehmer/innen, die Nachtarbeit verrichten
@@ -1143,52 +1159,69 @@ Es ist besonders zu achten auf Hautekzeme.
 - - FEV 1
 - - MEF tief 50
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
-**Teil IV**
-**Tabelle 1**
+„Teil IV
+**TABELLE 1**
 **Regressionsgleichungen**
-Männer: n = 4,928, 18-90 Jahre, 1,44-2,00 m
+Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m
 ------------------------
-r 2 s tief e
----------------------------------------------------------------------
-FVC = 11,606+8,172H-0,0339AxH+1,2869 In (A) 0,594 0,628
-FEV tief 1 = -8,125+6,212H-0,0300AxH+0,9770
-In (A) 0,611 0,533
-Wurzel PEF = 1,798+2,311 In (H)+0,0159A-
-0,000248A 2 0,312 0,269
-Wurzel MEF tief 75 = 1,581+1,854 In (H)+
-0,0213A-0,000283A 2 0,193 0,300
-Wurzel MEF tief 50 = 1,490+1,290 In (H)+
-0,0125A-0,000218A 2 0,206 0,314
-Wurzel MEF tief 25 = 1,314+0,898 In (H)+
-0,0083A-0,000026A 2 0,396 0,231
-FEV tief 1%FVC = 101,99-1,191H 2 -
-3,962 In (A) 0,257 5,45
----------------------------------------------------------------------
-TLC = (1,134+0,0053A)VC s tief e = 1,36s tief D(VC)
-Tabelle 2
+r 2 s hoch e
+--------------------------------------------------------------------
+FVD = -11.606+8.172 H-0.0339 A x H + 1.2869
+In(A) 0.594 0.628
+--------------------------------------------------------------------
+FEV tief 1 = -8.125+6.212 H -0.0300 A x H +
+0.9770 In(A) 0.611 0.533
+--------------------------------------------------------------------
+Wurzel PEF = 1.798+2.311 In(H)+0.0159 A -
+0.000248 A 2 0.312 0269
+--------------------------------------------------------------------
+Wurzel MEF tief 75 = 1.581+1.854 In(H)+
+0.0213 A - 0.000283
+A 2 0.193 0.300
+--------------------------------------------------------------------
+Wurzel MEF tief 50 = 1.490+1.290 In(H) +
+0.0125 A - 0.000218
+A 2 0.206 0.314
+--------------------------------------------------------------------
+Wurzel MEF tief 25 = 1.314+0.898 In(H) -
+0.0083 A - 0.000026
+A 2 0.396 0.231
+--------------------------------------------------------------------
+FEV tief 1 % FVC = 101.99-1.191 H 2 -
+3.962 In(A) 0.257 5.45
+--------------------------------------------------------------------
+TLC = (1.134 + 0.0053 A) VC s tief e = 1.36 s tief e (VC)
+TABELLE 2
 Regressionsgleichungen
-Frauen: n = 6,633, 16-90 Jahre, 1,40 - 1,90 m
+Frauen: n = 6.633, 16 - 90 Jahre, 1,40 - 1,90 m
 ------------------------
-r 2 s tief e
----------------------------------------------------------------------
-FVC = 10,815+6,640H-0,0408AxH+1,7293 In (A) 0,658 0,450
-FEV tief 1 = -6,995+5,174H-0,0314AxH+1,0251
-In (A) 0,711 0,384
-Wurzel PEF = 1,832+1,838 In (H)+0,0078A-
-0,000172A 2 0,391 0,236
-Wurzel MEF tief 75 = 1,779+1,421 In (H)+
-0,0096A-0,000179A 2 0,295 0,247
-Wurzel MEF tief 50 = 1,561+1,177 In (H)+
-0,0045A-0,000140A 2 0,304 0,268
-Wurzel MEF tief 25 = 1,372+0,938 In (H)+
-0,0152A-0,000036A 2 0,545 0,212
-FEV tief 1%FVC = 118,993-3,0320H2-6,9053
-In (A) 0,249 5,318
----------------------------------------------------------------------
-TLC = (1,2413+0,0036A)VC s tief e = 1,36s tief D(VC)
-H = Größe (m), A = Alter(J)
-r 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
-Regression
+r 2 s hoch e
+--------------------------------------------------------------------
+FVC = -10.815+6.640 H-0.0408 A x H + 1.7293
+In(A) 0.658 0.450
+--------------------------------------------------------------------
+FEV tief 1 = -6.995+5.174 H-0.0314 A x H +
+1.0251 In(A) 0.711 0.384
+--------------------------------------------------------------------
+Wurzel PEF = 1.832+1.838 In(H) + 0.0078 A -
+0.000172 A 2 0.391 0.236
+--------------------------------------------------------------------
+Wurzel MEF tief 75 = 1.779+1.421 In(H)+0.0096
+A - 0.000179 A 2 0.295 0.247
+--------------------------------------------------------------------
+Wurzel MEF tief 50 = 1.561+1.177 In(H)+0.0045
+A - 0.000140 A 2 0.304 0.268
+--------------------------------------------------------------------
+Wurzel MEF tief 25 = 1.372+0.938 In(H)-0.0152
+A - 0.000036 A 2 0.545 0.212
+--------------------------------------------------------------------
+FEV tief 1 % FVC = 118.993-3.0320 H tief 2 -
+6.9053 In(A) 0.249 5.318
+--------------------------------------------------------------------
+TLC = (1.2413 + 0.0036 A) VC s tief e = 1.36 s tief e (VC)
+H = Größe (m), A = Alter (J)
+r tief 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
+Regression”
 Standardisierter Fragebogen
 bei Einwirkung von Rohbaumwoll- oder Flachsstaub
 Name ........................ Versicherungsnummer .............
@@ -1202,7 +1235,7 @@ anderen Bergbauen o Hanf- u. Juteverarbeitung o
 Steinbrüchen u. ähnl. o anderen Staubberufen o
 Gießereien, Eisen- u.
 Stahlwerken o anderen Baumwollbetrieben o
-Wenn „ja“ , in welchem
+Wenn „ja”, in welchem
 Betrieb Abteilung von - bis Jahre
 ---------------------------------------------------------------------
 ---------------------------------------------------------------------
@@ -1222,14 +1255,14 @@ Tuberkulose o o
 irgendeine Lungenerkrankung, welche
 Arbeitsunfähigkeit bedingt hat Ja Nein
 oder einen Krankenhausaufenthalt notwendig machte? o o
-Wenn „ja“ :
+Wenn „ja”:
 Jahr Krankheitsdauer Auswurf Ärztliche Diagnose
 ---------------------------------------------------------------------
 weniger als 1 Woche oder
 1 Woche mehr ja/nein
 ---------------------------------------------------------------------
 3. Gibt es Lungenerkrankungen in Ihrer Familie?
-Wenn „ja“ , welche:
+Wenn „ja”, welche:
 Husten
 nie geleg. öfter meistens
 4. Husten Sie in der Früh beim Aufstehen o o o o
@@ -1239,7 +1272,7 @@ nie geleg. öfter meistens
 7. Husten Sie während des Tages? o o o o
 8. Husten Sie an einem oder an mehreren
 bestimmten Tagen in der Woche? o o o o
-Wenn „öfter“ oder „meistens“ :
+Wenn „öfter” oder „meistens”:
 9. Welche(r) Tag(e) ist (sind) das?
 Mo Di Mi Do Fr Sa So
 o o o o o o o
@@ -1256,7 +1289,7 @@ Freie? o o o o
 drei Wochen
 oder länger an Husten bzw. Auswurf Ja Nein
 gelitten? o o
-Wenn „ja“ :
+Wenn „ja”:
 15. Leiden Sie in einem Jahr drei Monate
 oder länger an Husten und Auswurf? o o
 Atemnot (Beklemmung)
@@ -1264,11 +1297,11 @@ Atemnot (Beklemmung)
 nie geleg. öfter meistens
 16. Haben Sie ein Gefühl der Beklemmung
 oder Atemnot? o o o o
-Wenn „öfter“ oder „meistens“ :
+Wenn „öfter” oder „meistens”:
 17. Haben Sie diese Beschwerden nur an
 einem oder mehreren bestimmten Tagen nein manchmal immer
 in der Woche? o o o
-Wenn „manchmal“ oder „immer“ :
+Wenn „manchmal” oder „immer”:
 18. An welchem Tag der Woche treten Mo Di Mi Do Fr Sa So
 diese Beschwerden auf? o o o o o o o
 19. Zu welcher Zeit treten am Montag
