@@ -50,6 +50,17 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 (4) Kreditoperationen gemäß Abs. 2 und Abs. 3 dürfen nur mit Zustimmung des Bundesministers für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 6 vorbereitet und abgeschlossen werden.
 (5) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR12149199","since":"1987-01-01"} -->
+
+§ 7. (Anm.: Art. II) Für die Übernahme der Haftung durch den Bund ist kein Entgelt zu entrichten.
+
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12149202","since":"1987-01-01","amended_by":"BGBl. Nr. 80/1987"} -->
+
+§ 10. (Anm.: Art. II) (1) Der Bund hat der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft die mit der Durchführung der in diesem Bundesgesetz bezeichneten Aufgaben zusammenhängenden Kosten zu ersetzen.
+(2) Der Kostenersatz gemäß Abs. 1 ist jährlich zumindest in Höhe des durch die Erträge aus den der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft gemäß § 4 Abs. 1 zufließenden Benützungsentgelten nicht gedeckten Zinsenaufwandes zuzüglich angemessener Personal- und Verwaltungskosten zu leisten. Spätestens mit Fertigstellung sämtlicher von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zur Finanzierung übernommenen Baumaßnahmen ist der jährliche Kostenersatz so zu bemessen, daß auch die Tilgung der Verpflichtungen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft längstens bis zum 31. Dezember 2015 gewährleistet ist.
+
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12149203","since":"1982-11-01"} -->
 
