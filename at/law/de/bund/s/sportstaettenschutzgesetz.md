@@ -31,10 +31,10 @@ language_status: "official"
 - 6. wenn ein Mietgegenstand auf eine Art verwendet werden soll, die in höherem Maße den Interessen der Verwaltung oder einem anderen öffentlichen Interesse dient als die gegenwärtige Verwendung und eine nach Lage und Beschaffenheit gleich verwendbare Ersatzgrundfläche angeboten wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12123191","since":"1991-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40047091","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 § 3. (1) Erachten Vermieter oder Mieter den vereinbarten Mietzins nicht als angemessen, so kann die gerichtliche Festsetzung eines angemessenen Mietzinses im Sinne des § 2 Abs. 2 Z 1 beantragt werden.
-(2) Über Anträge gemäß Abs. 1 entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel der Mietgegenstand gelegen ist, im Verfahren außer Streitsachen, mit der Maßgabe, daß § 37 Abs. 3 Z 10, 12 bis 13 und Z 15 bis 21 MRG anzuwenden ist.
+(2) Über Anträge gemäß Abs. 1 entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel der Mietgegenstand gelegen ist, im Verfahren außer Streitsachen, mit der Maßgabe, daß § 37 Abs. 3 Z 10, 11, 12 zweiter Satz, 13 bis 19 MRG anzuwenden ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12123192","since":"1991-01-01"} -->
@@ -54,3 +54,11 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR12123194","since":"1991-01-01"} -->
 
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40048046","since":"2005-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 113/2003, zu § 3, BGBl. Nr. 456/1990)**
+§ 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
+(Anm.: Abs. 2 bis 4 betreffen andere Rechtsvorschriften)
