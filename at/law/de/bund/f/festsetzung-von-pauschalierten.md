@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096476","since":"1973-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR12107123","since":"1992-12-01","amended_by":"BGBl. Nr. 209/1993"} -->
 
-§ 1. Den Beamten der Justizwache und den Jugenderziehern an Justizanstalten sowie den Beamten des Dienstzweiges “Höherer Dienst an Justizanstalten”, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
+§ 1. Den Beamten der Justizwache und den Erziehern an Justizanstalten sowie den Beamten des Dienstzweiges “Höherer Dienst an Justizanstalten”, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096477","since":"1973-05-01"} -->
@@ -39,9 +39,9 @@ gruppe W 3 ......................................... 120 S
 § 3. Weiters gebührt den im § 1 genannten Beamten für jede dienstliche Tätigkeit während der Nachtzeit (22.00 bis 06.00 Uhr) eine zusätzliche Aufwandsentschädigung (Nachtdienstgeld).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12105884","since":"1991-12-01","amended_by":"BGBl. Nr. 646/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12107124","since":"1992-12-01","amended_by":"BGBl. Nr. 209/1993"} -->
 
-§ 4. Die Aufwandsentschädigung nach § 3 beträgt für jede Stunde der Dienstleistung 17,- S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil des vollen Stundensatzes.
+§ 4. Die Aufwandsentschädigung nach § 3 beträgt für jede Stunde der Dienstleistung 20,- S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil des vollen Stundensatzes.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12096479","since":"1973-05-01"} -->
