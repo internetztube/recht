@@ -4415,7 +4415,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. an die Stelle des am Tag der Antragstellung geltenden Wechselkurses (K) der Wechselkurs von 7,04 S je 1 DM.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40034987","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 280","id":"NOR40037349","since":"2002-12-17","amended_by":"BGBl. I Nr. 166/2002"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 101/2001 (24. Novelle)**
 § 280. (1) Es treten in Kraft:
@@ -4428,7 +4428,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 7. rückwirkend mit 20. August 1999 § 270 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
 - 8. rückwirkend mit 1. Jänner 1999 die §§ 20 Abs. 2 Z 2, 23 Abs. 4b und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001.
 (2) Es treten außer Kraft:
-- 1. rückwirkend mit Ablauf des 30. Juni 2000 § 255 Abs. 21;
+- 1. § 255 Abs. 21;
 - 2. mit Ablauf des 31. Dezember 2000 § 277 Abs. 6.
 (3) Auf Personen, die durch das In-Kraft-Treten des § 2a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991 der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz unterliegen, gemäß Art. III Abs. 2 des Bundesgesetzes BGBl. Nr. 678/1991 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 berechtigt waren einen Antrag auf Befreiung von der Pflichtversicherung in der Pensionsversicherung zu stellen, einen solchen Antrag jedoch nicht gestellt haben, ist zur Erfüllung der Wartezeit für eine Erwerbsunfähigkeitspension bei Vorliegen von Erwerbsunfähigkeit nach § 124 Abs. 2 die Bestimmung des § 111 Abs. 3 Z 2 lit. b in Verbindung mit Abs. 4 Z 3 in der am 31. August 1996 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (4) Die §§ 97 Abs. 8 und 99 gelten ab 1. Juli 2001 auch für Personen, die auf Grund des § 262 Abs. 3 nach dem 31. Dezember 1998 von der Krankenversicherung ausgenommen bleiben.
