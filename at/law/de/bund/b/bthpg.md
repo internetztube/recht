@@ -56,7 +56,7 @@ language_status: "official"
 **Übermittlung personenbezogener Daten über Einkünfte**
 § 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
 (2) Nach Abs. 1 zu übermitteln sind Daten über
-- 1. die Höhe von Einkünften im Sinne des § 17a in Verbindung mit den §§ 15b Abs. 3, 15c Abs. 1 Z 1 bis 3, 17 Abs. 5, 63 Abs. 1 Z 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, und
+- 1. die Höhe von Einkünften im Sinne des § 17a in Verbindung mit den §§ 15b Abs. 3, 15c Abs. 1 Z 1 bis 3, 17 Abs. 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, und
 - 2. die Höhe des Erwerbseinkommens im Sinne des § 1 Z 4 des Teilpensionsgesetzes, BGBl. I Nr. 138/1997.
 (3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automatisationsunterstützt zu erfolgen.
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
@@ -250,7 +250,7 @@ des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemä
 <!-- {"label":"§ 10a","id":"NOR40035031","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Beitrag**
-§ 10a. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
+§ 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12112851","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
