@@ -13,10 +13,10 @@ language_status: "official"
 # Genehmigungsfreistellungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12091070","since":"1999-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR12092061","since":"1999-05-12","amended_by":"BGBl. II Nr. 149/1999"} -->
 
 § 1. Für folgende Arten von Betriebsanlagen ist jedenfalls keine Genehmigung erforderlich, sofern die Merkmale des § 2 erfüllt sind:
-- 1. Erdgasflächenversorgungsleitungsnetze mit einem Druckbereich bis einschließlich 1,6 Mpa;
+- 1. Erdgasflächenversorgungsleitungsnetze mit einem Druckbereich bis einschließlich 1,6 MPa;
 - 2. Fernwärmeversorgungsleitungsnetze zur flächenmäßigen Verteilung von Fernwärme mit einer Betriebstemperatur von höchstens 180 ºC.
 
 ## § 2
