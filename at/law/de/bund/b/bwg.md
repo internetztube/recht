@@ -2934,7 +2934,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40053559","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 103","id":"NOR40061619","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -3065,6 +3065,8 @@ Die §§ 45 bis 56, 58 und 59 treten mit 1. Jänner 1995 in Kraft.
 Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutterunternehmen, deren einziger Zweck darin besteht, Beteiligungen an Tochterunternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, sofern diese Tochterunternehmen ausschließlich oder überwiegend Kreditinstitute sind, einen Konzernabschluß und einen Konzernlagebericht zu erstellen.
 - 28b. (zu § 62 Z 1)
 Revisoren, die gemäß den bis zum Inkrafttreten dieser Bestimmung geltenden Vorschriften zur Bankprüfung befugt waren und diese Pflichtprüfungstätigkeit tatsächlich ausgeübt haben, gelten als zugelassene Revisoren im Sinne des § 13 GenRevG 1997. Diese Zulassung als Bankprüfer ist von den Revisoren bis zum 30. September 1999 unter Nachweis der bisherigen Tätigkeit dem Bundesministerium für Justiz zu melden und von diesem in der Liste der zugelassenen Revisoren (§ 13 Abs. 2 GenRevG 1997) ersichtlich zu machen. Die zur Bankprüfung berechtigten Revisoren sind bei der Eintragung in die Liste der zugelassenen Revisoren mit einem Zusatz zu kennzeichnen, der auf die Berechtigung zur Bankprüfung gemäß § 61 BWG hinweist.
+- 28c. Die §§ 43 Abs. 1, 44 Abs. 1, 59a und 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
+- 28d. § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 muss von übergeordneten Kreditinstuten, von denen lediglich Schuldtitel zum Handel an einem geregelten Markt im Sinne des § 2 Z 37 BWG zugelassen sind oder deren Wertpapiere zum öffentlichen Handel in einem Nichtmitgliedstaat zugelassen sind und die zu diesem Zweck seit einem Geschäftsjahr, das vor dem 11. September 2002 begonnen hat, international anerkannte Standards anwenden, erst für Geschäftsjahre angewandt werden, die nach dem 31. Dezember 2006 beginnen. In diesem Fall ist § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 weiterhin anwendbar.
 - 29. (zu § 63 Abs. 1)
 § 63 Abs. 1 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 beginnen.
 - 29a. § 23 Abs. 13 , § 23 Abs. 14 Z 8, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 4, § 70a Abs. 5 und § 73 Abs. 3 sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
@@ -3170,7 +3172,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40058554","since":"2004-11-30","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 107","id":"NOR40061620","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3220,6 +3222,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (41) § 76 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
 (42) § 3 Abs. 1 Z 8 in der Fassung BGBl. I Nr. 70/2004 tritt mit 1. September 2004 in Kraft.
 (43) § 2 Z 25 lit. c bis e, § 2 Z 26, § 4 Abs. 5, § 20 Abs. 2a, § 23 Abs. 13, § 23 Abs. 14, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 1 Z 3, § 70 Abs. 4, § 70a Abs. 5, § 73 Abs. 3, § 74 Abs. 3 und § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 treten mit 1. Jänner 2005 in Kraft.
+(44) Die §§ 43 Abs. 1, 44 Abs. 1, 59a und 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 treten mit 1. Jänner 2005 in Kraft.
 (45) § 1 Abs. 3, § 21 Abs. 1 Z 8 und Abs. 4 bis 6 in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3259,6 +3262,14 @@ Durch Art. 2 dieses Bundesgesetzes werden die Richtlinien 2002/13/EG (ABl. Nr. L
 § 2. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2001/17/EG über die Sanierung und Liquidation von Versicherungsunternehmen, ABl. Nr. L 110/28 vom 20. April 2001;
 - 2. Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125/15 vom 5. Mai 2001.
+
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061624","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 43, 44, 59a, 65, 103 und Anlage 6, BGBl. Nr. 532/1993)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12055654","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -3455,7 +3466,7 @@ erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
 - 7. Hybrides Kapital gemäß § 24 Abs. 2 Z 5 und 6
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12056788","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"Anl. 6","id":"NOR40061621","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 Anlage 2
 -------------------------
@@ -3486,7 +3497,7 @@ darunter:
     - cc) sonstiger Sozialaufwand
     - dd) Aufwendungen für Altersversorgung und Unterstützung
     - ee) Dotierung der Pensionsrückstellung
-    - ff) Dotierung der Abfertigungsrückstellung
+    - ff) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen
   - b) sonstige Verwaltungsaufwendungen (Sachaufwand)
 - 9. Wertberichtigungen auf die in den Aktivposten 9 und 10 enthaltenen Vermögensgegenstände
 - 10. Sonstige betriebliche Aufwendungen
