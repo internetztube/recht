@@ -33,6 +33,12 @@ Geltungsgebiet des Gesetzes
 - 4. die Dauer des jährlichen Urlaubes,
 - 5. die Dauer der Kündigungsfrist.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12092355","since":"1984-01-01","amended_by":"BGBl. Nr. 81/1983"} -->
+
+**§ 3.**
+Die Dauer des dem Redakteur zu gewährenden jährlichen Urlaubes muß mindestens 30 Werktage, nach mehr als zehnjähriger Dauer des Arbeitsverhältnisses 39 Werktage betragen, innerhalb welcher Zeit die festen Bezüge fortlaufen. Im übrigen gilt Artikel I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12092356","since":"1920-02-29"} -->
 
@@ -105,3 +111,33 @@ Die Vorschriften dieses Gesetzes finden auch auf die am Tage des Wirksamkeitsbeg
 § 17.
 (1) Dieses Gesetz tritt mit dem Tage seiner Kundmachung in Wirksamkeit.
 (2) Mit dessen Durchführung sind die Staatssekretäre für Justiz, für soziale Verwaltung und für Inneres und Unterricht betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160959","since":"1984-01-01"} -->
+
+**ARTIKEL VI**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 81/1983, zu § 3, StGBl. Nr. 88/1920)**
+(1) Das durch Artikel I bis IV vorgesehene Urlaubsausmaß gebührt erstmals für jenes Urlaubsjahr, das im Jahre 1986 beginnt.
+(2) Für das Urlaubsjahr, das im Jahre 1984 beginnt, beträgt das Urlaubsausmaß
+- 1. für Arbeitnehmer, deren Urlaubsausmaß durch das Urlaubsgesetz geregelt ist,
+bei einer Dienstzeit von weniger als 20 Jahren 26 Werktage,
+bei einer Dienstzeit von 20 jedoch weniger als 25 Jahren 30 Werktage,
+nach Vollendung des 25. Jahres 32 Werktage;
+- 2. für Arbeitnehmer, deren Urlaubsausmaß durch das Journalistengesetz geregelt ist,
+bei einer Dienstzeit von weniger als 10 Jahren 26 Werktage, nach Vollendung des 10. Jahres 39 Werktage;
+- 3. für Arbeitnehmer, deren Urlaubsausmaß durch das Hausbesorgergesetz geregelt ist,
+bei einer Dienstzeit von weniger als 20 Jahren 30 Kalendertage,
+bei einer Dienstzeit von 20 jedoch weniger als 25 Jahren 35 Kalendertage,
+nach Vollendung des 25. Jahres 37 Kalendertage.
+(3) Für das Urlaubsjahr, das im Jahre 1985 beginnt, beträgt das Urlaubsausmaß
+- 1. für Arbeitnehmer, deren Urlaubsausmaß durch das Urlaubsgesetz geregelt ist,
+bei einer Dienstzeit von weniger als 20 Jahren 28 Werktage,
+bei einer Dienstzeit von 20 aber weniger als 25 Jahren 30 Werktage,
+nach Vollendung des 25. Jahres 34 Werktage;
+- 2. für Arbeitnehmer, deren Urlaubsausmaß durch das Journalistengesetz geregelt ist,
+bei einer Dienstzeit von weniger als 10 Jahren 28 Werktage, nach Vollendung des 10. Jahres 39 Werktage;
+- 3. für Arbeitnehmer, deren Urlaubsausmaß durch das Hausbesorgergesetz geregelt ist,
+bei einer Dienstzeit von weniger als 20 Jahren 33 Kalendertage,
+bei einer Dienstzeit von 20 aber weniger als 25 Jahren 35 Kalendertage,
+nach Vollendung des 25. Jahres 40 Kalendertage.

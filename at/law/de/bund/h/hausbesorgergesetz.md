@@ -126,6 +126,13 @@ Dienstverhinderung
 
 § 14a. Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 3, 4, 5, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12096153","since":"1984-01-01","amended_by":"BGBl. Nr. 81/1983"} -->
+
+**Urlaub**
+§ 15. (1) Dem Hausbesorger gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den die Vorschriften des Artikels I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390, mit der Maßgabe anzuwenden sind, daß an Stelle des Urlaubsausmaßes von 30 Werktagen ein Urlaubsausmaß von 35 Kalendertagen und an Stelle des Urlaubsausmaßes von 36 Werktagen ein Urlaubsausmaß von 42 Kalendertagen tritt.
+(2) Während des Urlaubes behält der Hausbesorger den Anspruch auf das gesamte Entgelt (§§ 7, 12 und 13).
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096154","since":"1970-07-01"} -->
 
