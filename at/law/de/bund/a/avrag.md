@@ -146,6 +146,16 @@ zu übermitteln. Der in Abs. 1 Z 4 bezeichnete Beauftragte oder der Arbeitnehmer
 - 2. die erforderlichen Unterlagen entgegen Abs. 5 nicht bereithält,
 begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von bis zu 10 000 S, im Wiederholungsfall von 5 000 S bis zu 20 000 S zu bestrafen.
 
+## § 7c
+<!-- {"label":"§ 7c","id":"NOR12117632","since":"1999-10-01"} -->
+
+**Haftung des Generalunternehmers**
+§ 7c. (1) Generalunternehmer ist, wer im Rahmen seiner Unternehmertätigkeit die Erbringung zumindest eines Teiles einer auf Grund eines Auftrages geschuldeten Leistung an einen anderen Unternehmer (Subunternehmer), ausgenommen Arbeitgeber nach § 7a, weitergibt.
+(2) Hat der Generalunternehmer einen Auftrag oder einen Teil eines Auftrages in einer nach den Bestimmungen des Bundesvergabegesetzes 1997, BGBl. I Nr. 56/1997, oder anderen gleichartigen Rechtsvorschriften unzulässigen Weise oder entgegen vertraglichen Vereinbarungen weitergegeben, so haftet er nach § 1355 ABGB als Bürge für Ansprüche auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt der vom Subunternehmer zur Leistungserbringung eingesetzten Arbeitnehmer, das diesen während ihrer Tätigkeit im Rahmen der vereinbarten Leistungserbringung gebührt. Dasselbe gilt, wenn ein Subunternehmer einen Auftrag oder einen Teil eines Auftrages unzulässigerweise weitergibt.
+(3) Der Generalunternehmer haftet nach § 1356 ABGB als Ausfallsbürge für Ansprüche auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt der vom Subunternehmer zur Erbringung von Leistungen auf Baustellen im Sinne des § 2 Abs. 3 ASchG eingesetzten Arbeitnehmer, das diesen während ihrer Tätigkeit im Rahmen der vereinbarten Leistungserbringung gebührt. Hat der Arbeitnehmer Entgeltansprüche im Sinne des ersten Satzes gegenüber dem Arbeitgeber nicht innerhalb von sechs Monaten ab dem Ende der Leistungserbringung gerichtlich geltend gemacht, so kann der Generalunternehmer nicht mehr als Ausfallsbürge in Anspruch genommen werden.
+(4) Abs. 3 gilt nicht, wenn der Generalunternehmer bereits nach Abs. 2 haftet.
+(5) Bei Insolvenz des Subunternehmers entfällt die Haftung des Generalunternehmers gemäß Abs. 3.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108891","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
