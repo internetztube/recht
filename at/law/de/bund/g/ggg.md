@@ -397,7 +397,7 @@ I über 3 000 000 S bis 4 000 000 S I 54 090 S
 I über 4 000 000 S bis 5 000 000 S I 67 620 S
 I über 5 000 000 S I 1,2% vom jeweiligen
 I I Streitwert zuzüglich
-I I 6 760 S
+I I 13 180 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
@@ -431,7 +431,7 @@ I über 4 000 000 S bis 5 000 000 S I 99 440 S
 I über 5 000 000 S I 1,8% vom
 I I Berufungsinteresse
 I I zuzüglich
-I I 9 940 S
+I I 19 380 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO) und gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
@@ -459,7 +459,7 @@ I über 4 000 000 S bis 5 000 000 S I 132 590 S
 I über 5 000 000 S I 2,4% vom jeweiligen
 I I Revisionsinteresse
 I I zuzüglich
-I I 13 250 S
+I I 25 840 S
 I I
 Anmerkungen
 - 1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2
@@ -706,9 +706,13 @@ I 1. bei Einzelkaufleuten, I I 640 S
 I 2. bei offenen I I 1 170 S
 I Handelsgesellschaften, I I
 I Kommanditgesell- I I
-I schaften und einge- I I
+I schaften, einge- I I
 I tragenen Erwerbs- I I
-I gesellschaften I I
+I gesellschaften und I I
+I Europäischen I I
+I wirtschaftlichen I I
+I Interessen- I I
+I vereinigungen (EWIV), I I
 I 3. bei I vom Stamm(Grund)- I 5,5 vT
 I Aktiengesellschaften, I kapital oder I
 I Gesellschaften mit I Gründungsfonds I
@@ -731,9 +735,13 @@ I 1. bei Einzelkaufleuten, I I 370 S
 I 2. bei offenen I I 640 S
 I Handelsgesellschaften, I I
 I Kommanditgesell- I I
-I schaften und einge- I I
+I schaften, einge- I I
 I tragenen Erwerbs- I I
-I gesellschaften I I
+I gesellschaften und I I
+I Europäischen I I
+I wirtschaftlichen I I
+I Interessen- I I
+I vereinigungen (EWIV), I I
 I 3. bei I I 3 420 S
 I Aktiengesellschaften, I I
 I Gesellschaften mit I I
@@ -750,9 +758,10 @@ I sowie des Gründungsfonds I I
 I bei Versicherungsvereinen I I
 I auf Gegenseitigkeit; I I
 I d) Änderungen des I I
-I Gesellschaftsvertrages I I
+I Gesellschaftsvertrags I I
 I oder der I I
-I Stiftungsurkunde, soweit I I
+I Stiftungsurkunde oder des I I
+I Gründungsvertrags, soweit I I
 I sie nicht unter lit. c I I
 I fallen, und Änderungen I I
 I der Firma oder des Namens I I
@@ -764,9 +773,13 @@ I 1. bei Einzelkaufleuten, I I 370 S
 I 2. bei offenen I I 640 S
 I Handelsgesellschaften, I I
 I Kommanditgesell- I I
-I schaften und einge- I I
+I schaften, einge- I I
 I tragenen Erwerbs- I I
-I gesellschaften I I
+I gesellschaften und I I
+I Europäischen I I
+I wirtschaftlichen I I
+I Interessen- I I
+I vereinigungen (EWIV), I I
 I 3. bei I I 900 S
 I Aktiengesellschaften, I I
 I Gesellschaften mit I I
@@ -818,17 +831,17 @@ I die einer Partei auf ihr I I
 I Verlangen erteilt werden. I I
 I I I
 Anmerkungen
-  - 1. Neben den Pauschalgebühren nach Tarifpost 10 sind in Firmenbuch- und Schiffsregistersachen keine weiteren Gerichtsgebühren zu entrichten; fallen Einschaltungskosten an, so ist hiefür jedoch eine zusätzliche Pauschalgebühr von 1 650 S zu entrichten.
+  - 1. Neben den Pauschalgebühren nach Tarifpost 10 sind in Firmenbuch- und Schiffsregistersachen keine weiteren Gerichtsgebühren zu entrichten; fallen Einschaltungskosten für Veröffentlichungen im Inland an, so ist hiefür jedoch eine zusätzliche Pauschalgebühr von 2 500 S zu entrichten. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
   - 2. Wird in einer Eingabe gleichzeitig die Eintragung im Firmenbuch
 oder im Schiffsregister verschiedener Gerichte begehrt, so ist die Pauschalgebühr nur einmal zu entrichten.
   - 3. Der Gebührenpflicht nach Tarifpost 10 I lit. b unterliegt die Eintragung von Zweigniederlassungen, deren Hauptniederlassung sich im In- oder Ausland befindet.
 - 3a. Die Eintragung der Erhöhung des Stamm(Grund)kapitals einer Zweigniederlassung einer ausländischen Kapitalgesellschaft unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. d Z 3.
 - 3b. Bei Eintragungen, die sich auf Anmeldungen über Änderungen
 beziehen, die nicht der beglaubigten Form bedürfen (§ 11 FBG), ermäßigt sich die Gebühr (einschließlich der zusätzlichen Pauschalgebühr nach Anmerkung 1) auf die Hälfte.
-- 4. In der Pauschalgebühr für die Eintragung der Gesellschaft oder
-Genossenschaft oder Privatstiftung ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
+- 4. In der Pauschalgebühr für die Eintragung einer Gesellschaft,
+einer Privatstiftung, einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) oder einer Genossenschaft ist auch die Gebühr für die gleichzeitige Eintragung aller vertretungsberechtigten Personen enthalten. Spätere Eintragungen unterliegen dagegen der Pauschalgebühr nach Tarifpost 10 I lit. d oder g.
 - 5. Bei gleichzeitiger Eintragung oder Löschung von mehreren
-Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren oder von Geschäftsleitern oder von Prokuristen oder von mehreren Mitgliedern des Stiftungsvorstands ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
+Mitgliedern des Vorstandes oder von Geschäftsführern oder von persönlich haftenden Gesellschaftern oder von Liquidatoren (Abwicklern) oder von Geschäftsleitern oder von Prokuristen oder von mehreren Mitgliedern des Stiftungsvorstands ist die Gebühr nach Tarifpost 10 I lit. d oder g nur einmal zu entrichten.
 - 6. Formwechselnde Umwandlungen bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung (§§ 239 bis 244, 245 bis 253 AktG 1965), Umwandlungen nach dem Umwandlungsgesetz 1954, BGBl. Nr. 187/1954, und Umwandlungen nach Art. III § 10 der GmbHNov. 1980, BGBl. Nr. 320/1980, unterliegen der Pauschalgebühr nach Tarifpost 10 I lit. e.
 - 7. Anmerkung 7 zur Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für
 dieselbe Forderung an mehreren Schiffen erworben werden.
