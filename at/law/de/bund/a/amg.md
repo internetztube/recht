@@ -1403,7 +1403,7 @@ soweit diese Daten eine wesentliche Voraussetzung für die ihnen gesetzlich übe
 § 82. Alle mit Aufgaben im Rahmen der Vollziehung dieses Bundesgesetzes betrauten Personen sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus dieser Tätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12139717","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 83","id":"NOR40021273","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **XIII. ABSCHNITT**
 **Strafbestimmungen**
@@ -1418,10 +1418,10 @@ soweit diese Daten eine wesentliche Voraussetzung für die ihnen gesetzlich übe
 - 8. in einem Betrieb im Sinne des § 62 Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 3 belehrt wurden,
 - 9. die Tätigkeit eines Pharmareferenten ohne die Voraussetzungen des § 72 oder vorsätzlich entgegen den §§ 73 oder 74 ausübt oder
 - 10. die Meldepflicht gemäß § 75, § 75a, einer Verordnung gemäß § 75 Abs. 4, einer Verordnung gemäß § 75a Abs. 6 oder 7, oder der Verordnung (EWG) Nr. 2309/93 oder der Verordnung (EG) Nr. 540/95, ABl. Nr. L 55/5 vom 11. 3. 95, vorsätzlich verletzt,
-macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 50 000 S, im Wiederholungsfalle bis zu 100 000 S zu bestrafen.
+macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 3 600 Euro, im Wiederholungsfalle bis zu 7 260 Euro zu bestrafen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12139718","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 84","id":"NOR40021274","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 84. Wer
 - 1. Arzneimittel in Verkehr bringt, die im Sinne des § 3 schädliche Wirkungen haben,
@@ -1446,7 +1446,7 @@ macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwa
 - 16. in einem Betrieb im Sinne des § 62 Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 2 untersucht sind,
 - 17. eine Person beauftragt, die Tätigkeit eines Pharmareferenten entgegen den §§ 72 bis 74 auszuüben, oder
 - 18. den Verfügungen gemäß § 77 oder § 78 zuwiderhandelt,
-macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 100 000 S, im Wiederholungsfalle bis zu 200 000 S zu bestrafen.
+macht sich, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfalle bis zu 14 530 Euro zu bestrafen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12133258","since":"1984-04-01"} -->
