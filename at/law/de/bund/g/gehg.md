@@ -1543,7 +1543,7 @@ __________________________________________________________
 § 56. Dem Lehrer, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40047566","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 57","id":"NOR40060339","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Dienstzulagen
 § 57. (1) Den Leitern von Unterrichtsanstalten (mit Ausnahme der Pädagogischen Institute) gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Gehaltsstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
@@ -1614,8 +1614,8 @@ III 122,5 125,4 133,0
 IV 88,1 90,6 96,0
 V 61,5 62,8 66,0
 VI 42,7 45,0 48,8
-(3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, zu zwei Dritteln einzurechnen.
-(4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) sind der Zeit der Innehabung der Funktion gleichzuhalten.
+(3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur oder der Ausübung einer Inspektionsfunktion im vollen Beschäftigungsausmaß zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 oder gemäß § 71 Abs. 4 oder gemäß § 169 Abs. 2 gebührt, zu zwei Dritteln einzurechnen.
+(4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) oder der Ausübung einer Inspektionsfunktion sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppe L 2a 2 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
 (6) Wenn in den Dienstzulagengruppen I erhebliche Unterschiede an Bedeutung und Umfang der darin eingereihten größten Anstalten auftreten, kann der zuständige Bundesminister durch Verordnung bestimmen, daß die Dienstzulage der Leiter der größten Anstalten, die nach ihrer Bedeutung und nach ihrem Umfang gegenüber den anderen dieser Dienstzulagengruppe zugehörigen Anstalten erheblich hervorragen, um höchstens 15 vH der Dienstzulage erhöht wird. Bei Leitern von Anstalten mit mehr als 40 Klassen tritt an die Stelle der Erhöhung um 15 vH
 - 1. bei 41 bis 50 Klassen eine Erhöhung um 20vH,
@@ -1904,7 +1904,7 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 § 59e. Die Dienstzulagen nach den §§ 57 bis 59d, 71 und 71a und die Ergänzungszulage nach § 58 Abs. 8 sind ruhegenußfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40047572","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 60","id":"NOR40060348","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -1945,8 +1945,7 @@ Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 - 1. Lehrern der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
 eine Dienstzulage von 41,2 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 34,4 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
-(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 12,3 €
-und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 10,3 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
+(4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 12,6 Euro und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 10,5 Euro beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 und Abs. 5a Z 1 und 2.
 (7) Die Dienstzulage nach Abs. 6 gebührt,
@@ -2060,7 +2059,7 @@ Vergütung für die Führung der Klassenvorstandsgeschäfte
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40047576","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 61b","id":"NOR40060445","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2260,18 +2259,12 @@ für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 (2) Wird ein Beamter der Besoldungsgruppen „Schul- und Fachinspektoren“ oder „Beamte des Schulaufsichtsdienstes“ in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung in eine der angeführten Besoldungsgruppen befunden hat, gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR12105530","since":"1992-01-01","amended_by":"BGBl. Nr. 276/1991"} -->
+<!-- {"label":"§ 64a","id":"NOR40060372","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Einstufung in die Verwendungsgruppe L2a2 in bestimmten Fällen
-§ 64a. (1) Erfüllt ein Lehrer an Volksschulen die für Lehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß
-- 1. Anlage Artikel II Abschnitt 2 Z 3 Abs. 1 des Landeslehrer-Dienstrechtsgesetzes 1984, sondern lediglich gemäß Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 (allenfalls in Verbindung mit Z 3 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 oder
-- 2. Anlage 1 Z 24.7 Abs. 1 BDG 1979, sondern lediglich gemäß Anlage 1 Z 24.7 Abs. 2 (allenfalls in Verbindung mit Z 24.7 Abs. 3) BDG 1979,
-so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
-(2) Erfüllt ein Religionslehrer an Volksschulen die für Religionslehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß
-- 1. Anlage Artikel II Abschnitt 2 Z 4 Abs. 1 des Landeslehrer-Dienstrechtsgesetzes 1984, sondern lediglich gemäß Anlage Artikel II Abschnitt 2 Z 4 Abs. 2 (allenfalls in Verbindung mit Z 4 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 oder
-- 2. Anlage 1 Z 24.8 Abs. 1 BDG 1979, sondern lediglich gemäß Anlage 1 Z 24.8 Abs. 2 (allenfalls in Verbindung mit Z 24.8 Abs. 3) BDG 1979,
-so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
-(3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, sondern lediglich gemäß § 125b, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
+**Einstufung in die Verwendungsgruppe L2a2 in bestimmten Fällen**
+§ 64a. (1) Erfüllt ein Lehrer an Volksschulen die für Lehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß der Anlage Artikel II Abschnitt 2 Z 2 LDG 1984, sondern lediglich gemäß der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 (allenfalls in Verbindung mit Z 3 Abs. 3) LDG 1984 in der gemäß Anlage Artikel 1 Abs. 2 LDG 1984 anzuwendenden Fassung, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
+(2) Erfüllt ein Religionslehrer an Volksschulen die für Religionslehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984, sondern lediglich gemäß Anlage Artikel II Abschnitt 2 Z 4 Abs. 2 (allenfalls in Verbindung mit Z 4 Abs. 3) LDG 1984 in der gemäß Anlage Artikel 1 Abs. 2 LDG 1984 anzuwendenden Fassung, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
+(3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und Forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes (LLDG 1985), BGBl. Nr. 296/1985, sondern lediglich gemäß § 125b LLDG 1985, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40047583","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -3758,10 +3751,13 @@ Dienstzulage gemäß § 58 Abs. 6
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
 ## § 115a
-<!-- {"label":"§ 115a","id":"NOR40034651","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 115a","id":"NOR40060401","since":"2004-09-01"} -->
 
-Dienstzulage gemäß § 59 Abs. 3
-§ 115a. Bei Lehrern, die im Schuljahr 2001/2002 in einer Anspruch auf eine Dienstzulage gemäß § 59 Abs. 3 begründenden Verwendung gestanden sind, ist im Falle der ununterbrochenen Fortsetzung dieser Verwendung im folgenden Schuljahr oder in den folgenden Schuljahren Anlage 1 Z 22 BDG 1979 in der bis zum 31. August 2002 geltenden Fassung anzuwenden, wenn es für sie günstiger ist.
+**Dienstzulage gemäß § 59 Abs. 3 oder 4**
+§ 115a. Bei Lehrern, die im Schuljahr 2001/2002 in einer Verwendung gestanden sind, die einen Anspruch auf eine Dienstzulage
+- 1. gemäß § 59 Abs. 3 oder
+- 2. gemäß § 59 Abs. 4 Z 2
+begründet hat, ist im Falle der ununterbrochenen Fortsetzung dieser Verwendung im folgenden Schuljahr oder in den folgenden Schuljahren im Fall der Z 1 Anlage 1 Z 22 und im Fall der Z 2 Anlage 1 Z 23.4 BDG 1979 in der bis zum 31. August 2002 geltenden Fassung anzuwenden, wenn es für sie jeweils günstiger ist.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12109247","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
