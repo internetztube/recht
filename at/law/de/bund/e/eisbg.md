@@ -304,12 +304,9 @@ Erlöschen der Konzession.
 - c) mit dem Tod oder dem sonstigen Erlöschen der Rechtspersönlichkeit des Konzessionsinhabers.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12146276","since":"1957-03-08"} -->
+<!-- {"label":"§ 31","id":"NOR40025730","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-§ 31. (1) Wenn die Konzession einer Haupt- und Nebenbahn nach § 30 Abs. 1 lit. a oder b erlischt, geht das Eigentum an den zur Eisenbahn gehörigen unbeweglichen und beweglichen Vermögensbestandteilen unentgeltlich auf den Bund über; Verbindlichkeiten gehen jedoch nur insoweit auf den Bund über, als sie aus dem Bau und Betrieb stammen oder im Eisenbahnbuch eingetragen sind (Heimfall).
-(2) Sind bei Eintritt des Heimfalles Investitionen, deren Vornahme das Bundesministerium für Verkehr und Elektrizitätswirtschaft nach Maßgabe der Bedürfnisse des Eisenbahnbetriebes oder Eisenbahnverkehrs unter Festsetzung einer im Einvernehmen mit dem Bundesministerium für Finanzen bestimmten, angemessenen Amortisationsdauer zugestimmt hat, noch nicht amortisiert, so hat der Bund die restlichen Amortisationsbeträge zu übernehmen.
-(3) Der Bund kann durch das Bundesministerium für Verkehr und Elektrizitätswirtschaft im Einvernehmen mit dem Bundesministerium für Finanzen auf den Heimfall verzichten.
-(4) Auf Verlangen des Eisenbahnunternehmens hat der Bund auf den Heimfall zu verzichten, wenn ein den öffentlichen Interessen entsprechender Ersatzverkehr sichergestellt ist und öffentliche Verkehrsinteressen (wie insbesondere das Interesse an der Vereinheitlichung oder Rationalisierung des Eisenbahnverkehrs, das Verkehrsvolumen, die Streckenlänge oder die sonstige verkehrswirtschaftliche Bedeutung der Eisenbahn) nicht entgegenstehen sowie die aus dem Bau und Betrieb stammenden Verbindlichkeiten gedeckt und die Ansprüche des Personals befriedigt sind.
+§ 31. (Anm.: Abs. 1 bis 4 aufgehoben durch BGBl. I Nr. 151/2001)
 (5) Der Bund kann durch das Bundesministerium für Verkehr und Elektrizitätswirtschaft im Einvernehmen mit dem Bundesministerium für Finanzen eine Haupt- oder Nebenbahn jederzeit vor Ablauf der Konzessionsdauer, soweit keine andere Vereinbarung getroffen ist, nach den sinngemäß anzuwendenden Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, einlösen, wenn dies aus öffentlichen Verkehrsinteressen erforderlich ist.
 
 ## § 32
@@ -769,13 +766,13 @@ Kosten und Entschädigung der Mitglieder
 § 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld der Mitglieder festlegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12159963","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 86","id":"NOR40025740","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 ABSCHNITT V.
 Strafen, Verwalterbestellung.
-§ 86. (1) Wer den Bestimmungen der §§ 38 bis 44 oder den auf Grund der §§ 46 und 49 durch Verordnung erlassenen Vorschriften zuwiderhandelt, begeht, sofern im folgenden nichts anderes bestimmt ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
-(2) Organe oder Bedienstete des Eisenbahnunternehmens, die trotz wiederholter Ermahnung den Bestimmungen der §§ 20 bis 27 und 37 oder den Bestimmungen der gemäß §§ 19 Abs. 4 und 46 erlassenen Verordnungen zuwiderhandeln oder die die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen nicht befolgen, begehen eine Verwaltungsübertretung und sind hiefür von der Behörde (§ 12) mit Geld bis zu 30.000 S oder mit Arrest bis zu sechs Wochen zu bestrafen.
-(3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 10.000 S zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Arreststrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können Geld- und Arreststrafe auch nebeneinander verhängt werden. Die Verhängung einer Arreststrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
+§ 86. (1) Wer den Bestimmungen der §§ 38 bis 44 oder den auf Grund der §§ 46 und 49 durch Verordnung erlassenen Vorschriften zuwiderhandelt, begeht, sofern im folgenden nichts anderes bestimmt ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
+(2) Organe oder Bedienstete des Eisenbahnunternehmens, die trotz wiederholter Ermahnung den Bestimmungen der §§ 20 bis 27 und 37 oder den Bestimmungen der gemäß §§ 19 Abs. 4 und 46 erlassenen Verordnungen zuwiderhandeln oder die die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen nicht befolgen, begehen eine Verwaltungsübertretung und sind hiefür von der Behörde (§ 12) mit Geld bis zu 2 180 Euro oder mit Arrest bis zu sechs Wochen zu bestrafen.
+(3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 726 Euro zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Arreststrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können Geld- und Arreststrafe auch nebeneinander verhängt werden. Die Verhängung einer Arreststrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
 (4) Zuwiderhandlungen gegen Vorschriften gemäß Abs. 3, die sich ausschließlich auf im Verlaufe von Straßen mit öffentlichem Verkehr (§ 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) angelegte schienengleiche Bahnübergänge beziehen, sind im örtlichen Wirkungsbereich einer Bundespolizeidirektion von dieser zu bestrafen.
 (5) Eine Verwaltungsübertretung liegt nicht vor:
 - 1. wenn durch die Tat Sachschaden an Sicherungseinrichtungen oder Verkehrszeichen an schienengleichen Bahnübergängen entstanden ist, sofern die nächste Bahndienststelle oder die nächste Polizei- oder Gendarmeriedienststelle hievon ohne unnötigen Aufschub und unter Bekanntgabe der Identität der Beteiligten verständigt wurde;
@@ -783,17 +780,17 @@ Strafen, Verwalterbestellung.
 (6) Die Bundespolizeidirektion und die Organe der Bundesgendarmerie haben an der Vollziehung der §§ 39 Abs. 1, 42, 43 Abs. 1 und 7, 44 sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. IX Abs. 1 Z 5 EGVG mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen;
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
-- 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 500 S (§ 50 VStG).
+- 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12159964","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 87","id":"NOR40025741","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-§ 87. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 100 000 S zu bestrafen.
+§ 87. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12159965","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 88","id":"NOR40025742","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-§ 88. (1) Eisenbahnunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 100 000 S zu bestrafen, wenn sie
+§ 88. (1) Eisenbahnunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen, wenn sie
 - a) entgegen § 59 Abs. 1 der Verpflichtung zur Erstellung von allgemeinen Geschäftsbedingungen nicht nachkommen,
 - b) entgegen § 59 Abs. 3 die allgemeinen Geschäftsbedingungen nicht unentgeltlich im Internet bereitstellen;
 - c) entgegen § 59 Abs. 3 die allgemeinen Geschäftsbedingungen nicht mitteilen,
@@ -802,7 +799,7 @@ Strafen, Verwalterbestellung.
 - f) entgegen § 72 Abs. 2 der Mitteilungspflicht nicht nachkommen,
 - g) gegen Auskunftspflichten des § 74 Abs. 1 verstoßen und keine Einschau in Aufzeichnungen und Bücher gewähren, oder
 - h) einem Bescheid der Schienen-Control GmbH nach § 77 Abs. 3 nicht Folge leisten.
-(2) Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 100 000 S zu bestrafen, wenn sie
+(2) Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen, wenn sie
 - a) entgegen § 61 Abs. 2 letzter Satz eine Sicherheitsbescheinigung nicht binnen 14 Tagen ausstellen,
 - b) entgegen § 61 Abs. 3 der Verflichtung zur Ausstellung von Standardsicherheitsbescheinigungen für ihre Strecken nicht nachkommen,
 - c) entgegen § 61 Abs. 4 Standardsicherheitsbescheinigungen für ihre Strecken nicht mitteilen,
@@ -812,7 +809,7 @@ Strafen, Verwalterbestellung.
 - g) entgegen § 74 Abs. 2 der Mitteilungs- und Übermittlungspflicht nicht nachkommen,
 - h) der Informationspflicht gemäß § 74 Abs. 3 nicht nachkommen, oder
 - i) einem Bescheid der Schienen-Control GmbH nach § 77 Abs. 3 nicht Folge leisten.
-(3) Ein Eisenbahnunternehmen und ein Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 500 000 S zu bestrafen, wenn sie trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 69 Abs. 4 und § 71 Abs. 4 faktisch den Anschluß, die Mitbenützung, den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen verhindern.
+(3) Ein Eisenbahnunternehmen und ein Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 36 336 Euro zu bestrafen, wenn sie trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 69 Abs. 4 und § 71 Abs. 4 faktisch den Anschluß, die Mitbenützung, den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen verhindern.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12159966","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
