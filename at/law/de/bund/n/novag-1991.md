@@ -161,3 +161,15 @@ Das Normverbrauchsabgabegesetz 1991, BGBl. Nr. 695, zuletzt geändert durch BGBl
 (Anm.: Z 1 bis Z 3 betreffen die Änderungen des Normverbrauchsabgabegesetzes)
 - 4. Z 1 ist erstmals auf Vorgänge nach dem 31. Dezember 1993 anzuwenden.
 - 5. Z 2 ist erstmals für Fälligkeiten des Kalenderjahres 1994 anzuwenden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12160717","since":"1995-01-06"} -->
+
+**Artikel X**
+**Normverbrauchsabgabegesetz**
+**(Anm.: aus BGBl. Nr. 21/1995, zu den §§ 1, 2 und 3, BGBl. Nr. 695/1991)**
+Das Normverbrauchsabgabegesetz, zuletzt geändert durch BGBl. Nr. 681/1994, wird wie folgt geändert:
+(Anm.: Z 1 bis 3 betreffen die Änderungen des Normverbrauchsabgabegesetzes)
+- 4. Z 1 bis 3 sind auf Vorgänge nach dem Inkrafttreten des Vertrages über den Beitritt Österreichs zur Europäischen Union *) anzuwenden.
+_______________________________
+*) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
