@@ -725,7 +725,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 320 Stunden.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
-(7) §§ 27b, 27a Abs. 10, 27e Abs. 1, 27g, 27h und 28 gelten auch für den Heimaturlaub.
+(7) Die §§ 27a Abs. 9 und 10, 27b, 27e Abs. 1 und 27f bis 28 gelten auch für den Heimaturlaub.
 (8) Die Abs. 1 bis 7 sind nicht auf den Vertragsbediensteten anzuwenden, der gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet ist.
 
 ## § 29a
