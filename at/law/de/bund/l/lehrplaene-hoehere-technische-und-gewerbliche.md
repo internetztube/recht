@@ -4009,7 +4009,7 @@ Verlags- und Zeitungswesen.
 *8) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR12116145","since":"1998-09-01","amended_by":"BGBl. II Nr. 314/1998"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40006514","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 1.7
 ----------
@@ -4042,7 +4042,8 @@ gastgewerbliche Betriebslehre 2 2 2 2 2 10 II
 12. Rechnungswesen und
 Controlling *1) ............. 3 3 3 2 3 14 I
 13. Wirtschaftsinformatik ....... 1 - - - - 1 I
-14. Textverarbeitung *1) ........ 3 2 2 - - 7 III
+14. Textverarbeitung und
+Publishing *1) .............. 3 2 2 - - 7 III
 15. Politische Bildung und Recht - - - 2 2 4 III
 16. Ernährung ................... 2 - - - - 2 III
 17. Küchenführung und
@@ -4064,6 +4065,7 @@ Touristisches Management ........ - - 3 2 3 8 II
 Kulturelle Animation ............ - - 3 2 3 8 III
 Städtetourismus und
 Eventmanagement ................. - - 3 2 3 8 II
+Medieninformatik ................ - - 3 2 3 8 I
 ---------------------------------------------------------------------
 Wochenstundenzahl Lehrver-
 pflich-
@@ -4076,6 +4078,7 @@ Pflichtgegenstände
 mit erhöhtem Stundenausmaß ...... I-V a *4)
 Seminare:
 Fremdsprachenseminar *2) ........ I
+Betriebsorganisatorisches Seminar I
 Allgemeinbildendes Seminar ...... III
 Fachtheoretisches Seminar ....... III
 Praxisseminar ................... IV
@@ -4101,6 +4104,14 @@ Mathematik ...................... (-) (2) (2) (2) (-) (6) I
 Rechnungswesen und Controlling *1)(2) (2) (2) (2) (-) (8) I
 Textverarbeitung *1) ............ (2) (2) (2) (-) (-) (6) III
 ---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) Mit Computerunterstützung.
+*2) In Amtsschriften ist in Klammern die Bezeichnung der
+Fremdsprache anzuführen.
+*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe
+Abschnitt III).
+*4) Wie der jeweilige Pflichtgegenstand
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Die Höhere Lehranstalt für Tourismus dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung unter besonderer Berücksichtigung der Tourismus- und Freizeitwirtschaft.
 Es sind insbesondere Denkmethoden sowie Arbeits- und Entscheidungshaltungen zu vermitteln, die den Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes in der Wirtschaft, insbesondere in der Tourismus- und Freizeitwirtschaft, als auch zur Aufnahme eines wissenschaftlichen Studiums befähigen.
@@ -4123,7 +4134,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -4132,7 +4143,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
@@ -4919,58 +4930,76 @@ Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Beruf. Ein met
 Zu den Anforderungen der Praxis gehört auch das selbständige Einarbeiten in Software, wobei der Anleitung zum Einsatz von Handbüchern und Dokumentationen besondere Bedeutung zukommt.
 Die Motivation der Schüler wird erhöht und ihre Gedächtnisbelastung minimiert, wenn schon auf kurze theoretische Abschnitte Perioden der eigenständigen Arbeit folgen. Aufgabenstellungen werden zweckmäßigerweise in Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände unter Berücksichtigung des dort erreichten Lernfortschrittes sowie des Erfahrungshorizontes der Schüler ausgewählt.
 Der Lehrer soll unter Bedachtnahme auf die Fähigkeiten und Lernfortschritte der Schüler sowie auf die verfügbare Hard- und Software in Eigenverantwortlichkeit Unterrichtsschwerpunkte setzen. 2 einstündige Schularbeiten.
-14. TEXTVERARBEITUNG
+- 14. TEXTVERARBEITUNG UND PUBLISHING
 Bildungs- und Lehraufgabe:
 Der Schüler soll
-- - unter Einsatz von Textverarbeitungsprogrammen sowie unter Einbeziehung der Steno- und Phonotypie und mit Hilfe aktueller bürotechnischer Arbeitsmittel (zB Computer und dazugehörige Peripherie, Diktiergeräte, Schreibmaschinen) Schriftstücke aus den verschiedenen berufsbezogenen Bereichen und aus dem persönlichen Bereich formal und sprachlich richtig selbständig gestalten und praxisgemäß anfertigen können;
-- - die Kurzschrift zum Notieren und Konzipieren verwenden können;
-- - exemplarisch das für die Berufspraxis nötige Organisationswissen über aktuelle Bürotechnologie und -kommunikation erwerben und einschlägige Aufgaben lösen können.
-Insbesondere soll er
-- - das Zehnfinger-Tastschreiben mit einer Geschwindigkeit von etwa 180 Bruttoanschlägen in der Minute sowie mit etwa 50 Silben in der Minute nach Diktat beherrschen;
-- - Gewandtheit im sicheren Erstellen und Gestalten von Schriftstücken nach Vorlagen jeder Art sowie nach Tonträgern unter Beachtung der entsprechenden ÖNORMEN erreichen;
-- - fachspezifische Standardsoftware unter Zuhilfenahme einer Bedienungsanleitung nach kurzer Einarbeitungszeit anwenden können;
-- - Grundkenntnisse der Typographie für die Erstellung druckreifer Vorlagen erwerben;
-- - Texte mit etwa 90 Silben pro Minute auf der Grundlage der Deutschen Einheitskurzschrift (Wiener Urkunde) aufnehmen und wiedergeben können.
+- - die Tastatur inklusive der ausgelagerten Zifferntastatur nach
+der Tastschreibmethode mit einer Mindestgeschwindigkeit von etwa
+200 Anschlägen pro Minute beherrschen;
+- - selbständig Schriftstücke und Texte aus den verschiedenen
+berufsbezogenen Bereichen und aus dem persönlichen Bereich
+formal und sprachlich richtig mit Hilfe aller gängigen
+Eingabemethoden erstellen und gestalten können;
+- - die Richtlinien der Texterstellung entsprechend der ÖNORM kennen
+und anwenden können;
+- - Wendigkeit im Umgang mit der Phonotypie erreichen;
+- - ein marktübliches Textverarbeitungsprogramm mit allen
+Gestaltungs- und Rationalisierungsmöglichkeiten beherrschen und
+mit Daten aus anderen Softwareprodukten verknüpfen können;
+- - Grundkenntnisse der Funktionen einer Software zur Erstellung
+druckreifer Vorlagen erwerben;
+- - die aktuellen Mittel der Bürotechnologie und -kommunikation
+nutzen können, einschließlich der Nutzung eines weltweiten
+Netzes zur Informationsbeschaffung;
+- - das für die Büropraxis erforderliche Organisationswissen
+einsetzen können;
+- - Personendaten und Termine verwalten können;
+- - fachspezifische Standardsoftware unter Einsatz der Hilfefunktion
+nach kurzer Einarbeitungszeit anwenden können.
 Lehrstoff:
 I. Jahrgang:
-Zehnfinger-Tastschreiben aller Zeichen der Schreibmaschinen- und Computertastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
-Textgestaltung, einfache genormte und ungenormte Schriftstücke aus dem Bereich der beruflichen Praxis und aus dem persönlichen Bereich.
-Grundfunktionen eines Textverarbeitungsprogrammes.
-Grundlagen der Verkehrsschrift unter Einbeziehung der wichtigsten praxisgemäßen Kürzel und Kürzungen der Eilschrift.
+Zehnfinger-Tastschreiben aller Zeichen der Tastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
+Funktionen eines Textverarbeitungsprogrammes.
+Grundlagen der Textgestaltung. Richtlinien der Texterstellung entsprechend der ÖNORM.
+Einfache Schriftstücke des betrieblichen und persönlichen Bereiches.
+Einführung in die Phonotypie.
 Büroorganisation:
-Ablage, Kopieren, Postbearbeitung.
+Postbearbeitung, Telefon, Fax.
 II. Jahrgang:
-Erweiterte Funktionen mindestens eines Textverarbeitungsprogrammes.
-Rationelles Gestalten und Bearbeiten von Schriftstücken mit Hilfe eines Textverarbeitungsprogrammes:
-Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Schriftverkehr mit Behörden; innerbetrieblicher Schriftverkehr.
-Schreibfertigkeit von etwa 160 Bruttoanschlägen in der Minute. Arbeiten mit dem Diktiergerät.
-Einsatz der Kurzschrift für die Erstellung praxisgemäßer
-Schriftstücke.
+Erweiterte Funktionen des Textverarbeitungsprogrammes zur rationellen Gestaltung von Schriftstücken.
+Serienbriefe.
+Optionale Anpassung der Benutzeroberfläche.
+Gestaltung anspruchsvoller inner- und außerbetrieblicher Korrespondenz (zB Kaufvertrag, Schriftverkehr mit Behörden) nach Direktdiktat und Tonträgern.
+Einführung in die selbständige Texterstellung.
+Grundlagen der Typographie und des Layouts.
+Möglichkeiten der internen, regionalen und weltweiten Übermittlung und Beschaffung von Daten; Nutzung eines weltweiten Netzes (E-Mail, Informationsbeschaffung); Newsgroups.
+Schreibfertigkeit von etwa 170 Bruttoanschlägen in der Minute.
 Büroorganisation:
-Grundlagen und Einrichtungen der Telekommunikation.
+Grundlagen und Einrichtungen moderner Telekommunikation.
 III. Jahrgang:
-Schwierige Schriftstücke und Fallbeispiele aus der beruflichen Praxis unter Einsatz der bisher erlernten Arbeitstechniken.
-Facheinschlägige Werbetexte (Direct Mailing).
-Serienbrieffunktion mit Selektionen.
-Grundbegriffe der Typographie und des Layouts anhand entsprechender
-Software (Desktop Publishing).
-Verknüpfung von Textverarbeitungsprogrammen mit anderer Software (Verwendung von Datenbanken, Einbindung von Grafiken, Bildern, Tabellenkalkulationen, u.ä.).
-Erstellung druckreifer Vorlagen unter Einbeziehung aller aktuellen technischen Möglichkeiten.
-Schreibfertigkeit von etwa 180 Bruttoanschlägen in der Minute.
+Gestaltung schwieriger Schriftstücke und Fallbeispiele aus der betrieblichen Praxis.
+Rationelles Erstellen und Gestalten umfassender Dokumente mit allen entsprechenden Elementen wie zB Inhaltsverzeichnis, Fußnoten, Zitationen, Stichwortverzeichnis unter Einsatz moderner Arbeitstechniken.
+Selbständige Texterstellung einfacher inner- und außerbetrieblicher Schriftstücke.
+Verknüpfung des Textverarbeitungsprogrammes mit anderen Programmen (Tabellenkalkulation, Datenbanken usw.).
+Grundkenntnisse einer Software zur Erstellung druckreifer Vorlagen. Einbettung und Verknüpfung von Grafiken und Bildern und deren Bearbeitung.
+Direct Mail unter Verwendung einer Datenbank mit Bedingungen und Auswahlkriterien.
+Schreibfertigkeit von etwa 200 Bruttoanschlägen in der Minute.
 Büroorganisation:
-Entwicklungstendenzen im Bereich der Büroorganisation und -kommunikation.
+Termin- und Adressatenverwaltung. Arbeiten mit dem elektronischen Terminkalender.
+Entwicklungstendenzen der Bürotechnologie und -kommunikation.
 Didaktische Grundsätze:
-Hauptkriterium für die Auswahl des Lehrstoffes und der Übungstexte ist der Bezug zur Berufspraxis. Dieser erfordert ua., daß der Schüler
-- - mit verschiedenen Tastaturen (Schreibmaschine, PC-Tastaturen) und peripheren Eingabeeinheiten (Maus, Scanner, u.ä.) vertraut gemacht wird;
-- - für die Zahleneingabe am Computer zum Gebrauch der ausgelagerten Zehnertastatur angehalten wird;
-- - Zugang zur aktueller Standardsoftware (allenfalls Demonstrationsversionen) hat;
-- - beim Erlernen der Kurzschrift von Anfang an mit sinnvollen, praxisgemäßen Texten arbeitet.
-In der Anwendung ist der Fähigkeit, Texte rasch, wortgetreu und sprachlich richtig wiedergeben zu können, der absolute Vorrang einzuräumen, wofür sich die Mischschrift als Methode anbietet.
+Hauptkriterium für die Auswahl des Lehrstoffes und der Übungstexte ist der Bezug zur Berufspraxis. Dieser erfordert ua., dass der Schüler
+- - mit der Tastatur und den peripheren Eingabeeinheiten (Maus,
+Scanner uä.) vertraut gemacht wird;
+- - für die Zahleneingabe am Computer zum Gebrauch der ausgelagerten
+Zehnertastatur angehalten wird;
+- - Zugang zu aktueller Standardsoftware (allenfalls
+Demonstrationsversionen) hat.
 Bei der angegebenen Anzahl der Bruttoanschläge handelt es sich um Richtwerte. Wesentlich mehr Augenmerk ist auf die sorgfältige Ausfertigung der Schriftstücke zu legen.
 Besonders nützlich sind Aufgabenstellungen, bei denen unterschiedliche Standardsoftware zur selbständigen Lösung verschiedener Probleme eingesetzt wird.
-Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre” sowie „Rechnungswesen und Controlling”„ ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer der Pflichtgegenstandes ”Wirtschaftsinformatik„ gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Englisch”, „Zweite lebende Fremdsprache”, „Betriebs- und Volkswirtschaft” und „Rechnungswesen” ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer für „Wirtschaftsinformatik” gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
 Schularbeiten:
-I. - III. Jahrgang: Je 2 einstündige Schularbeiten.
+I. bis III. Jahrgang: Je 2 einstündige Schularbeiten, im III. Jahrgang bei Bedarf auch zweistündig.
 - 15. POLITISCHE BILDUNG UND RECHT
 Bildungs- und Lehraufgabe:
 Der Schüler soll
@@ -5496,6 +5525,70 @@ Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
 Städtemarketing:
 Primär- und sekundärstatistische Methoden und Strategien, Public Relations, neue Tourismusentwicklungen.
 Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des V. Jahrgangs.
+Ausbildungsschwerpunkt
+MEDIENINFORMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der Informationstechnologien kennen und beschreiben können;
+- - entscheiden können, welche Hard- bzw. Software für vorgegebene Anforderungen eingesetzt werden soll;
+- - das Internet zu unternehmerischen und persönlichen Zwecken optimal nutzen können;
+- - unternehmerische Zielsetzungen unter Einsatz des Internet umsetzen können;
+- - den Einsatz von Multimedia beurteilen und an Multimediaproduktionen entscheidend mitarbeiten können;
+- - bei der Planung, Anschaffung und Installation von Informations- und Kommunikationssystemen mitarbeiten können;
+- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen können;
+- - auftretende Störungen exakt beschreiben können und eine rasche und kostengünstige Behebung ermöglichen können;
+- - die mit der Informations- und Kommunikationstechnik zusammenhängenden gesellschaftlichen und ökonomischen Probleme verstehen;
+- - neue Entwicklungen verstehen und mit den Auswirkungen auf die Informationstechnik Schritt halten können.
+Lehrstoff:
+III. Jahrgang:
+Internet:
+Zugang zu Telekommunikationsdiensten:
+Technische Möglichkeiten und Voraussetzungen für einen Zugang;
+Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS);
+Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
+Provider, Online- und Zusatzdienste.
+Kosten eines Internetanschlusses.
+Internetdienste:
+Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
+aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
+Alternative Online-Dienste.
+Web-Design und Management:
+Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
+Erstellung einfacher und fortgeschrittener Web Seiten unter Verwendung aktueller Internet Standards.
+Anbindung von Datenbanken an Websites;
+Erstellen, Verwalten und Warten von Websites.
+Informationstechnologien:
+Datensicherheit: Risiken, Schutzmaßnahmen.
+Datenschutz (Schutz geistigen Eigentums).
+Telekommunikation:
+Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
+Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
+Projekt:
+Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen.
+IV. Jahrgang:
+Internet:
+Web Site Management und -Analyse.
+Telelearning (Internet Online Seminare, ....).
+Grundlagen zu Telemarketing, Data Ware House, Telebanking.
+Zahlungsmöglichkeiten im Internet.
+Informationstechnische Grundlagen:
+Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung).
+Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
+Multimedia:
+Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
+Multimediabeispiele für Computer Based Training.
+Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
+Projekt(e):
+zu den Bereichen des IV. Jahrganges.
+V. Jahrgang:
+Multimedia:
+Multimediaproduktion (Autorensysteme).
+Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
+Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
+Projekt(e):
+zu den Bereichen des V. Jahrganges mit ausführlicher Dokumentation.
+Schularbeiten:
+III. bis V. Jahrgang: Je 2 zwei- oder dreistündige Schularbeiten.
 Schulautonome Pflichtgegenstände
 Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 Folgende Varianten können vorgesehen werden:
@@ -5522,6 +5615,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -5534,6 +5629,7 @@ Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in ei
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe, im Lehrstoff und in den didaktischen Grundsätzen im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -5587,14 +5683,9 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Mit Computerunterstützung.
-*2) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
-*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe Abschnitt III).
-*4) Wie der jeweilige Pflichtgegenstand
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR12111145","since":"1995-09-01","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40006516","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 1.8
 --------------
@@ -5676,6 +5767,8 @@ erhöhtem Stundenausmaß I-V *4)
 Seminare:
 Fremdsprachenseminar
 *1) ................. I
+Betriebsorganisa-
+torisches Seminar ... I
 Allgemeinbildendes
 Seminar ............. III
 Fachtheoretisches
@@ -5710,6 +5803,13 @@ Gradieren und
 Modellgestaltung mit
 CAD ................... (2) (2) (2) (2) (-) (8) II
 ---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+anzuführen.
+*2) Mit Computerunterstützung.
+*3) Festlegung durch schulautonome Lehrplanbestimmungen.
+*4) Wie der jeweilige Pflichtgegenstand.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Die Höhere Lehranstalt für Mode und Bekleidungstechnik dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung auf dem Gebiet der Bekleidungswirtschaft.
 Es sind insbesondere Denkmethoden sowie Arbeits- und Entscheidungshaltungen zu vermitteln, die den Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes in der Wirtschaft, insbesondere in der Bekleidungswirtschaft, als auch zur Aufnahme eines wissenschaftlichen Studiums befähigen.
@@ -5732,7 +5832,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -5741,7 +5841,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neusten technischen Entwicklungen (zB. CAD) einzubeziehen.
@@ -6812,7 +6912,7 @@ Ablauf marktwirtschaftlicher Prozesse.
 Standortwahl; Entscheidung über Inlands- oder Auslandsproduktion.
 Beschaffungspolitik der Modebranche:
 Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und -organisation.
-Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time''-Beschaffung.
+Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time”-Beschaffung.
 Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
 Besonderheiten der Beschaffungspolitik im Modehandel:
 Analyse der Beschaffungsquellen (zB Modemessen, -zentren), Sortimentsplanung, Umfang und Komplexität der Kollektion.
@@ -6903,6 +7003,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -6915,6 +7017,7 @@ Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in ei
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -6922,7 +7025,7 @@ B. Pflichtpraktikum
 Bildungs- und Lehraufgabe:
 Der Schüler soll
 - - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Bekleidungswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
-- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können'
+- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können`
 - - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
 - - über Pflichten und Rechte eines Arbeitnehmers Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
 - - sich Vorgesetzten und Mitarbeitern gegenüber freundlich, korrekt, selbstsicher und effizient verhalten können;
@@ -6949,7 +7052,7 @@ Unverbindliche Übung
 SPIELMUSIK
 Bildungs- und Lehraufgabe, Lehrstoff:
 I. bis V. Jahrgang:
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 Unverbindliche Übung
 CHORGESANG
@@ -6973,13 +7076,9 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
-*2) Mit Computerunterstützung.
-*3) Festlegung durch schulautonome Lehrplanbestimmungen. *4) Wie der jeweilige Pflichtgegenstand.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR12111146","since":"1995-09-01","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40006531","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 1.9
 --------------
@@ -7052,6 +7151,8 @@ erhöhtem Stundenausmaß *4)
 Seminare:
 Fremdsprachenseminar
 *1) ................ I
+Betriebsorganisa-
+torisches Seminar .. I
 Allgemeinbildendes
 Seminar ............ III
 Fachtheoretisches
@@ -7082,6 +7183,13 @@ Mathematik und angewandte
 Mathematik .............. (-) (2) (2) (2) (-) (6) (I)
 Rechnungswesen .......... (2) (2) (2) (2) (-) (8) I
 ---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+anzuführen.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen.
+*3) Mit Computerunterstützung.
+*4) Wie im gleichnamigen Pflichtgegenstand.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Die Höhere Lehranstalt für künstlerische Gestaltung dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung für gestalterische und künstlerische Berufe.
 Es sind insbesondere Denkmethoden sowie Arbeits- und Entscheidungshaltungen zu vermitteln, die den Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes in der Wirtschaft, insbesondere in kreativen Berufen, als auch zur Aufnahme eines wissenschaftlichen Studiums befähigen.
@@ -7107,7 +7215,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -7121,7 +7229,7 @@ Um im Erweiterungsbereich der Vielfalt der Interessenslagen, der Motivations- un
 - - Auf die Entfaltung der individuellen Begabung und das originale Erfinden ist das Hauptaugenmerk zu legen;
 - - die Aufgabenstellungen sollen unterschiedliche Lösungen zulassen, welche individuell zu besprechen, zu betreuen und zu korrigieren sind.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
   - a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 30/1984.
@@ -8184,7 +8292,7 @@ Präsentationsformen; Farbe-, Material- und Medieneinsatz;
 Belichtung, Beleuchtung; Wand-, Boden- und Deckenverankerungen;
 Tragwerk; Modellherstellung; Installation, Raum- und Ausstellungskonzepte; Dokumentationsformen.
 V. Jahrgang:
-Bereichsübergreifende Projekte; Prozesse, Konzepte und Theorien zu den Gestaltungsaufgaben (bereichsübergreifende Projekte lassen sich nach Zuteilung zu einem ,Stammbereich“ je nach Gestaltungsabsicht und Materialbedarf unter Heranziehung der anderen Werkstätteneinrichtungen durchführen).
+Bereichsübergreifende Projekte; Prozesse, Konzepte und Theorien zu den Gestaltungsaufgaben (bereichsübergreifende Projekte lassen sich nach Zuteilung zu einem ,Stammbereich” je nach Gestaltungsabsicht und Materialbedarf unter Heranziehung der anderen Werkstätteneinrichtungen durchführen).
 - b) Schulautonome Pflichtgegenstände
 Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 Folgende Varianten können vorgesehen werden:
@@ -8210,6 +8318,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -8222,6 +8332,7 @@ Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in ei
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -8256,7 +8367,7 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich. Dem thema
 SPIELMUSIK
 Bildungs- und Lehraufgabe, Lehrstoff:
 I. bis V. Jahrgang:
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik“ (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 **Unverbindliche Übung**
 CHORGESANG
@@ -8280,10 +8391,6 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
-*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Mit Computerunterstützung.
-*4) Wie im gleichnamigen Pflichtgegenstand.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12111119","since":"1995-09-01"} -->
@@ -12342,7 +12449,7 @@ Siehe Anlage 3.
 *2) Einschließlich Werktstofftechnik und Werkstoffprüfung. *3) Einschließlich Marketing.
 
 ## Anl. 3/7
-<!-- {"label":"Anl. 3/7","id":"NOR12111147","since":"1995-09-01","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Anl. 3/7","id":"NOR40006532","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 3.7
 --------------
@@ -12408,6 +12515,8 @@ erhöhtem Stundenausmaß I-V *3)
 Seminare:
 Fremdsprachenseminar
 *4) .................. I
+Betriebsorganisa-
+torisches Seminar .... I
 Allgemeinbildendes
 Seminar .............. III
 Fachtheoretisches
@@ -12427,6 +12536,13 @@ Rechnungswesen ............ (2) (2) (2) (-) (6) I
 Schnittkonstruktion,
 Gradieren und
 Modellgestaltung mit CAD .. (2) (2) (2) (-) (6) II
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) Mit Computerunterstützung.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen.
+*3) Wie der jeweilige Pflichtgegenstand.
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+anzuführen.
 ---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Das Kolleg für Mode und Bekleidungstechnik vermittelt im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes Absolventen höherer Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Mode und Bekleidungstechnik und befähigt unter der Voraussetzung der Ableistung einer entsprechenden Praxis zu gehobenen Tätigkeiten bzw. zu Führungspositionen in der Bekleidungswirtschaft.
@@ -12448,7 +12564,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Semestern, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Semestern, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Semestern) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Semestern) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -12457,7 +12573,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
@@ -13054,7 +13170,7 @@ Innerbetriebliche Logistik:
 Fertigungsstruktur; Auslastungsplanung; Qualitätssicherung.
 Beschaffungspolitik der Modebranche:
 Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und Organisation.
-Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time''-Beschaffung.
+Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time”-Beschaffung.
 Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
 Besonderheiten der Beschaffungspolitik im Modehandel:
 Analyse der Beschaffungsquellen (zB Modemessen, -zentren), Sortimentsplanung, Umfang und Komplexität der Kollektion.
@@ -13140,6 +13256,8 @@ Lehrstoff:
 Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß wie im Fremdsprachenunterricht der Höheren Lehranstalt für Mode und Bekleidungstechnik gemäß Anlage 1.8.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -13152,6 +13270,7 @@ Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in ei
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrunde zu legen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülersemester kann rasch erfolgen, ein Seminar kann aber auch über mehrere Semester beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -13190,13 +13309,9 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Mit Computerunterstützung.
-*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie der jeweilige Pflichtgegenstand.
-*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
 
 ## Anl. 3/8
-<!-- {"label":"Anl. 3/8","id":"NOR12116147","since":"1998-09-01","amended_by":"BGBl. II Nr. 314/1998"} -->
+<!-- {"label":"Anl. 3/8","id":"NOR40006533","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 3.8
 KOLLEG FÜR TOURISMUS UND FREIZEITWIRTSCHAFT
@@ -13211,42 +13326,45 @@ Semester Summe tungs-
 --------------------------------------------------------------------
 KERNBEREICH
 1. Religion ................... 1 1 1 1 4 (III)
-2. Lebende Fremdsprache(n) 1)
-2) 3) ...................... 5 5 5 5 20 (I)
+2. Lebende Fremdsprache(n) *1)
+*2) *3) .................... 5 5 5 5 20 (I)
 3. Tourismus und Marketing .... 3 3 3 3 12 II
 4. Verkehr und Reisebüro ...... 2 2 2 2 8 III
 5. Betriebs- und
 Volkswirtschaft ............ 3 3 4 4 14 II
 6. Rechnungswesen und
-Controlling 4) ............. 4 4 4 4 16 I
+Controlling *4) ............ 4 4 4 4 16 I
 7. Textverarbeitung und
-Publishing 4) .............. 2 2 2 2 8 III
+Publishing *4) ............. 2 2 2 2 8 III
 8. Recht ...................... 2 2 2 2 8 III
 9. Betriebspraktikum .......... 3 3 - - 6 (Va)
 --------------------------------------------------------------------
 Wochenstundenzahl Kernbereich .. 25 25 23 23 96
 --------------------------------------------------------------------
 ERWEITERUNGSBEREICH
-a) Fachrichtungen 2) ........... 6 6 6 6 24
-Food and Beverage 3) 4) ..... IVb
+a) Fachrichtungen *2) .......... 6 6 6 6 24
+Food and Beverage *3) *4) ... IVb
 Management für
-Tourismusorganisationen 3) .. II
-b) Ausbildungsschwerpunkte 2) .. 3 3 4 2 12
-Lebende Fremdsprache 1) 2) .. (I)
+Tourismusorganisationen *3) . II
+b) Ausbildungsschwerpunkte *2) . 3 3 4 2 12
+Lebende Fremdsprache *1) *2) (I)
 Fremdsprachen und Wirtschaft
-1) 2) ....................... I
+*1) *2) ..................... I
 Hotelmanagement ............. I
-Touristisches Management 5) . II
+Touristisches Management *5) II
 Städtetourismus und
 Eventmanagement ............. II
 Wirtschaftsinformatik ....... I
 Kulturelle Animation ........ III
+Medieninformatik ............ I
 c) Schulautonome
-Pflichtgegenstände 2) ....... 3 3 5 5 16
+Pflichtgegenstände *2) ...... 3 3 5 5 16
 Pflichtgegenstände mit
-erhöhtem Stundenausmaß ...... I-Va 6)
+erhöhtem Stundenausmaß ...... I-Va *6)
 Seminare:
 Fremdsprachenseminar ...... I
+Betriebsorganisatorisches
+Seminar ................... I
 Allgemeinbildendes Seminar III
 Fachtheoretisches Seminar . III
 Praxisseminar ............. IV
@@ -13255,8 +13373,8 @@ Gesamtwochenstundenzahl ........ 37 37 38 36 148
 --------------------------------------------------------------------
 B. Pflichtpraktikum
 Insgesamt zwölf Wochen vor Eintritt in das 3. Semester.
-C. Freigegenstände und unverbindliche Übungen 2)
-D. Förderunterricht 2)
+C. Freigegenstände und unverbindliche Übungen *2)
+D. Förderunterricht *2)
 Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
 --------------------------------------------------------------------
 Wochenstunden Lehrver-
@@ -13265,13 +13383,24 @@ Semester Summe tungs-
 1. 2. 3. 4. gruppe
 --------------------------------------------------------------------
 KERNBEREICH
-Lebende Fremdsprache(n) 1) ..... (4) (4) - - (8) (I)
+Lebende Fremdsprache(n) *1) .... (4) (4) - - (8) (I)
 Rechnungswesen und Controlling
-4) ............................. (2) (2) - - (4) I
+*4) ............................ (2) (2) - - (4) I
+---------------------------------------------------------------------
+*1) In Amtsschriften ist in Klammern die Bezeichnung der
+Fremdsprache(n) anzuführen.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+Abschnitt III).
+*3) Schulautonome Gliederung in Teilbereiche mit getrennter
+Beurteilung ist möglich.
+*4) Mit Computerunterstützung.
+*5) Nur für die Fachrichtung „Food and Beverage”.
+*6) Wie der jeweilige Pflichtgegenstand.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Das Kolleg für Tourismus und Freizeitwirtschaft hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventen höherer Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Tourismus und darüber hinaus eine zusätzliche Ausbildung auf dem Gebiet der Tourismus- und Freizeitwirtschaft zu vermitteln. Es hat sie zu befähigen, nach Ableistung einer entsprechenden Berufspraxis gehobene Tätigkeiten in der Tourismuswirtschaft und -verwaltung auszuüben und Führungspositionen in diesem Wirtschaftsbereich einzunehmen.
 Der Lehrplan umfasst vor allem die Ausbildung in tourismuswirtschaftlichen und kaufmännischen Unterrichtsgegenständen sowie Pflichtpraktika als Vorbereitung für den Eintritt in das Berufsleben.
-Die Ausbildung in den beiden Fachrichtungen soll den Schüler befähigen, Managementqualifikationen zu entwickeln, in der Fachrichtung „Food and Beverage'' verbunden mit einer fundierten gastronomischen Ausbildung, in der Fachrichtung „Management für Tourismusorganisationen'' mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
+Die Ausbildung in den beiden Fachrichtungen soll den Schüler befähigen, Managementqualifikationen zu entwickeln, in der Fachrichtung „Food and Beverage” verbunden mit einer fundierten gastronomischen Ausbildung, in der Fachrichtung „Management für Tourismusorganisationen” mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
 Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, Fähigkeit der beruflichen Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache und - vor allem auch im beruflichen Bereich - in den Fremdsprachen.
 Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen, im Team zu arbeiten und Mitarbeiter zu führen.
 Der Schüler soll befähigt werden, verantwortungsbewusst und ganzheitlich zu denken und zu handeln. Ausgestattet mit fundierten fachlichen Kenntnissen und Fertigkeiten, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
@@ -13298,7 +13427,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewusstsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Der Lehrer soll daher die Methode seines Unterrichts so wählen, dass der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 Der Unterricht in den Fachrichtungen und in den tourismusbezogenen Ausbildungsschwerpunkten kann auf der Basis rechtlich abgesicherter Vereinbarungen auch disloziert in geeigneten betrieblichen Einrichtungen geführt werden.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
@@ -13629,7 +13758,7 @@ Der Schüler soll
 - - die in den Empfangs-, Beherbergungs- und Verpflegungabteilungen sowie in der Verwaltung und in den Hilfs- und Nebenbetrieben von Hotels, in Reisebüros, bei Reiseveranstaltern und in Tourismusorganisationen anfallenden praktischen und organisatorischen Arbeiten ausführen können;
 - - Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben selbständig erfüllen können und sich in ein Arbeitsteam einfügen.
 Lehrstoff:
-Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing'', „Verkehr und Reisebüro'', „Betriebs- und Volkswirtschaft'', „Rechnungswesen und Controlling'' und „Textverarbeitung und Publishing'' sowie der Pflichtgegenstände der jeweiligen Fachrichtung und des jeweiligen Ausbildungsschwerpunktes und der Fremdsprachen in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
+Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing”, „Verkehr und Reisebüro”, „Betriebs- und Volkswirtschaft”, „Rechnungswesen und Controlling” und „Textverarbeitung und Publishing” sowie der Pflichtgegenstände der jeweiligen Fachrichtung und des jeweiligen Ausbildungsschwerpunktes und der Fremdsprachen in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
 ERWEITERUNGSBEREICH
 a) Fachrichtungen
 FOOD AND BEVERAGE
@@ -13839,8 +13968,7 @@ Kontrollwesen (arbeitsrechtliche, technische und innerbetriebliche Aspekte).
 Kooperation in der Hotellerie und Gastronomie (Ziele und Formen).
 Strategisches Personalmanagement:
 Planung, Auswahl, Schulung und Motivation.
-Projekte unter Berücksichtigung tourismusrelevanter Software und
-neuer Medien zu den Bereichen des jeweiligen Semesters.
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
 TOURISTISCHES MANAGEMENT
 Bildungs- und Lehraufgabe:
 Der Schüler soll
@@ -13938,7 +14066,7 @@ KULTURELLE ANIMATION
 Bildungs- und Lehraufgabe:
 Der Schüler soll
 - - erfahren, dass der Wertewandel in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führt;
-- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente'' Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente” Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
 - - die kulturgeschichtlichen, psychologischen und soziologischen Hintergründe sowie die wirtschaftliche Bedeutung kultureller Erlebnisse in der Freizeit verstehen;
 - - die Anwendungsmöglichkeiten und Methoden der kulturellen Animation im Rahmen des touristischen Angebotes und des professionellen Kulturmanagements kennen;
 - - Freizeitbedürfnisse und Erlebnistrends analysieren können;
@@ -13961,7 +14089,7 @@ Musische und handwerkliche Animation:
 Musikprogramme, Werkstatt- und Atelierbesuche, Ausstellungen,
 Workshops, kreative Kursprogramme.
 Kulturhistorische Animation:
-„Zeitreisen''; historische und religiöse Feste im Jahreskreis;
+„Zeitreisen”; historische und religiöse Feste im Jahreskreis;
 Festgestaltung, Festkalender;
 Stadt-, Kloster-, Kirchen-, Schloss- und Burgführungen. Regionale
 Küche.
@@ -13970,6 +14098,70 @@ Rahmenbedingungen für die Durchführung betrieblicher, örtlicher und regionale
 Phasen des Projektmanagements (Zielsetzung, Planung, Durchführung und Erfolgskontrolle). Zusammenarbeit und Koordination mit Kulturträgern und Medien.
 Kulturmarketing:
 Angebotspolitisches Instrumentarium; Kulturdatenbank. Finanzierung und Kultursponsoring; Absatz- und Kommunikationspolitik. Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
+MEDIENINFORMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der
+Informationstechnologien kennen und beschreiben können;
+- - entscheiden können, welche Hard- bzw. Software für vorgegebene
+Anforderungen eingesetzt werden soll;
+- - das Internet zu unternehmerischen und persönlichen Zwecken
+optimal nutzen können;
+- - unternehmerische Zielsetzungen unter Einsatz des Internet
+umsetzen können;
+- - den Einsatz von Multimedia beurteilen und an
+Multimediaproduktionen entscheidend mitarbeiten können;
+- - bei der Planung, Anschaffung und Installation von Informations-
+und Kommunikationssystemen mitarbeiten können;
+- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen
+können;
+- - auftretende Störungen exakt beschreiben können und eine rasche
+und kostengünstige Behebung ermöglichen können;
+- - die mit der Informations- und Kommunikationstechnik
+zusammenhängenden gesellschaftlichen und ökonomischen Probleme
+verstehen;
+- - neue Entwicklungen verstehen und mit den Auswirkungen auf die
+Informationstechnik Schritt halten können.
+Lehrstoff:
+Internet:
+Zugang zu Telekommunikationsdiensten:
+Technische Möglichkeiten und Voraussetzungen für einen Zugang.
+Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS).
+Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
+Provider, Online- und Zusatzdienste.
+Kosten eines Internetanschlusses.
+Website Management und -Analyse.
+Telelearning (Internet Online Seminare, ....).
+Grundlagen zu Telemarketing, Data Ware House, Telebanking.
+Zahlungsmöglichkeiten im Internet.
+Internetdienste:
+Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
+Aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
+Alternative Online-Dienste.
+Web-Design und Management:
+Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
+Erstellung einfacher und fortgeschrittener Webseiten unter Verwendung aktueller Internet Standards.
+Anbindung von Datenbanken an Websites;
+Erstellen, Verwalten und Warten von Websites.
+Informationstechnologien:
+Datensicherheit: Risiken, Schutzmaßnahmen.
+Datenschutz (Schutz geistigen Eigentums).
+Telekommunikation:
+Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
+Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
+Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung).
+Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
+Multimedia:
+Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
+Multimediabeispiele für Computer Based Training.
+Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
+Multimediaproduktion (Autorensysteme).
+Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
+Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
+Projekt(e):
+Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen und Projekte zu allen Bereichen des Lehrstoffes zum Teil mit ausführlicher Dokumentation.
+Schularbeiten:
+- 1. bis 4. Semester: Je 2 zwei- oder dreistündige Schularbeiten.
   - c) Schulautonome Pflichtgegenstände
 PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
 Siehe auch Abschnitt III (Schulautonome Lehrplanbestimmungen).
@@ -13986,6 +14178,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
 Fachtheoretisches Seminar:
@@ -13997,10 +14191,10 @@ vermitteln sind.
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfasste Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, dass diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff durch schulautonome Lehrplanbestimmungen zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Semester oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für jeweils nachfolgende Schüler kann rasch erfolgen, ein Seminar kann aber auch über längere Zeit beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit anderen Schülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zulässt, ist auch hier Projektunterricht zu empfehlen.
-In Fremdsprachenseminaren ist eine einstündige Schularbeit pro
-Semester vorzusehen.
+In Fremdsprachenseminaren ist eine einstündige Schularbeit pro Semester vorzusehen.
 B. Pflichtpraktikum
 Bildungs- und Lehraufgabe:
 Der Schüler soll
@@ -14021,7 +14215,9 @@ Die Praktikanten sollen von der Schule veranlasst werden, in geeigneter Weise Au
 Die Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
 Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen die Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
-Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen. C. Freigegenstände und unverbindliche Übungen Bildungs- und Lehraufgabe, didaktische Grundsätze:
+Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
+C. Freigegenstände und unverbindliche Übungen
+Bildungs- und Lehraufgabe, didaktische Grundsätze:
 Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
 Eine Blockung in bestimmten Teilen des Unterrichtssemesters ist möglich. Dem thematischen Schwerpunkt entsprechend kann die semester-, schulstufen- und schulartenübergreifende Führung sinnvoll sein.
 D. Förderunterricht
@@ -14035,14 +14231,6 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im Allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-- 1) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache(n) anzuführen.
-- 2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-- 3) Schulautonome Gliederung in Teilbereiche mit getrennter
-Beurteilung ist möglich.
-- 4) Mit Computerunterstützung.
-- 5) Nur für die Fachrichtung „Food and Beverage''.
-- 6) Wie der jeweilige Pflichtgegenstand.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12111131","since":"1995-09-01"} -->
@@ -15623,7 +15811,7 @@ Siehe Anlage 7.
 *4) Bei Bedarf 1 Kurs mit höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis 2 Unterrichtsstunden pro Woche).
 
 ## Anl. 7/7
-<!-- {"label":"Anl. 7/7","id":"NOR12116146","since":"1998-09-01","amended_by":"BGBl. II Nr. 314/1998"} -->
+<!-- {"label":"Anl. 7/7","id":"NOR40006534","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 7.7
 --------------
@@ -15682,12 +15870,15 @@ Kulturelle Animation ........ 3 2 3 8 III
 Sport ....................... 3 2 3 8 IVa
 Städtetourismus und
 Eventmanagement ............. 3 2 3 8 II
+Medieninformatik ............ 3 2 3 8 I
 b) Schulautonome
 Pflichtgegenstände *4) 2 2 2 6
 Pflichtgegenstände mit
 erhöhtem Stundenausmaß ...... *5)
 Seminare:
 Fremdsprachenseminar *1) .. I
+Betriebsorganisatorisches
+Seminar ................... I
 Allgemeinbildendes Seminar III
 Fachtheoretisches Seminar . III
 Praxisseminar ............. IV
@@ -15714,6 +15905,16 @@ Mathematik und angewandte
 Mathematik ..................... (2) (2) (-) (4) (I)
 Rechnungswesen und Controlling . (2) (2) (-) (4) I
 ---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+anzuführen.
+*2) Für Anfänger empfiehlt sich die Erhöhung der Wochenstundenanzahl
+im schulautonomen Bereich.
+*3) Mit Computerunterstützung.
+*4) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+Abschnitt III).
+*5) Wie der jeweilige Pflichtgegenstand.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Der Aufbaulehrgang für Tourismus hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die Hotelfachschule, Tourismusfachschule, dreijährige Fachschule für wirtschaftliche Berufe oder die Handelsschule erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Tourismus zu führen. Dies gilt auch für Absolventen einer Lehre in den Berufen Koch, Kellner, Hotel- und Gastgewerbeassistent oder Reisebüroassistent mit erfolgreich abgelegter Lehrabschlußprüfung bei Erfüllung der Voraussetzungen laut Schulorganisationsgesetz.
 Absolventen der Hotelfachschule sind im I. Jahrgang von den Unterrichtsgegenständen „Ernährung`, „Getränke” und „Betriebspraktikum” sowie im I. und II. Jahrgang von den Unterrichtsgegenständen „Küchenführung und Organisation” und „Restaurant” befreit.
@@ -15733,7 +15934,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -15742,7 +15943,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
@@ -16781,6 +16982,81 @@ Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
 Städtemarketing:
 Primär- und sekundärstatistische Methoden und Strategien, Public Relations, neue Tourismusentwicklungen.
 Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des III. Jahrgangs.
+Ausbildungsschwerpunkt
+MEDIENINFORMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der
+Informationstechnologien kennen und beschreiben können;
+- - entscheiden können, welche Hard- bzw. Software für vorgegebene
+Anforderungen eingesetzt werden soll;
+- - das Internet zu unternehmerischen und persönlichen Zwecken
+optimal nutzen können;
+- - unternehmerische Zielsetzungen unter Einsatz des Internet
+umsetzen können;
+- - den Einsatz von Multimedia beurteilen und an
+Multimediaproduktionen entscheidend mitarbeiten können;
+- - bei der Planung, Anschaffung und Installation von Informations-
+und Kommunikationssystemen mitarbeiten können;
+- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen
+können;
+- - auftretende Störungen exakt beschreiben können und eine rasche
+und kostengünstige Behebung ermöglichen können;
+- - die mit der Informations- und Kommunikationstechnik
+zusammenhängenden gesellschaftlichen und ökonomischen Probleme
+verstehen;
+- - neue Entwicklungen verstehen und mit den Auswirkungen auf die
+Informationstechnik Schritt halten können.
+Lehrstoff:
+I. Jahrgang:
+Internet:
+Zugang zu Telekommunikationsdiensten:
+Technische Möglichkeiten und Voraussetzungen für einen Zugang.
+Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS).
+Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
+Provider, Online- und Zusatzdienste.
+Kosten eines Internetanschlusses.
+Internetdienste:
+Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
+aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
+Alternative Online-Dienste.
+Web-Design und Management:
+Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
+Erstellung einfacher und fortgeschrittener Webseiten unter Verwendung aktueller Internet Standards.
+Anbindung von Datenbanken an Websites.
+Erstellen, Verwalten und Warten von Websites.
+Informationstechnologien:
+Datensicherheit: Risiken, Schutzmaßnahmen.
+Datenschutz (Schutz geistigen Eigentums).
+Telekommunikation:
+Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
+Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
+Projekt:
+Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen.
+II. Jahrgang:
+Internet:
+Website Management und -Analyse.
+Telelearning (Internet Online Seminare, ....).
+Grundlagen zu Telemarketing, Data Ware House, Telebanking.
+Zahlungsmöglichkeiten im Internet.
+Informationstechnische Grundlagen:
+Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung);
+Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
+Multimedia:
+Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
+Multimediabeispiele für Computer Based Training.
+Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
+Projekt(e):
+zu den Bereichen des II. Jahrganges.
+III. Jahrgang:
+Multimedia:
+Multimediaproduktion (Autorensysteme).
+Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
+Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
+Projekt(e):
+zu den Bereichen des III. Jahrganges mit ausführlicher Dokumentation.
+Schularbeiten:
+I. bis III. Jahrgang: Je 2 zwei- oder dreistündige Schularbeiten.
 - b) Schulautonome Pflichtgegenstände
 Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 Folgende Varianten können vorgesehen werden:
@@ -16805,6 +17081,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -16813,9 +17091,13 @@ Inhalte, die die berufsbezogene Bildung im Theoriebereich
 erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu
 nehmen.
 Praxisseminar:
-Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
+Fachpraktische Inhalte in Verbindung mit fachtheoretischen
+Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu
+vermitteln sind.
+Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe, im Lehrstoff und in den didaktischen Grundsätzen im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrunde zu legen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -16869,16 +17151,9 @@ Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes unter Beschrä
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktaufnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
-*2) Für Anfänger empfiehlt sich die Erhöhung der Wochenstundenanzahl
-im schulautonomen Bereich.
-*3) Mit Computerunterstützung.
-*4) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-*5) Wie der jeweilige Pflichtgegenstand.
 
 ## Anl. 7/8
-<!-- {"label":"Anl. 7/8","id":"NOR12111149","since":"1997-09-01","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Anl. 7/8","id":"NOR40006535","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 7.8
 --------------
@@ -16946,6 +17221,8 @@ Pflichtgegenstände mit
 erhöhtem Stundenausmaß ...... I-V *4)
 Seminare:
 Fremdsprachenseminar *2) .. I
+Betriebsorganisatorisches
+Seminar ................... I
 Allgemeinbildendes Seminar III
 Fachtheoretisches Seminar . III
 Praxisseminar ............. IV
@@ -16972,6 +17249,14 @@ Mathematik ..................... (2) (2) (2) (6) (I)
 Rechnungswesen und
 Controlling *1) ................ (2) (2) (2) (6) I
 ---------------------------------------------------------------------
+---------------------------------------------------------------------
+*1) Mit Computerunterstützung.
+*2) In Amtsschriften ist in Klammern die Bezeichnung der
+Fremdsprache anzuführen.
+*3) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+Abschnitt III).
+*4) Wie der jeweilige Pflichtgegenstand.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Der Aufbaulehrgang für Mode- und Bekleidungstechnik hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode und Bekleidungstechnik erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen. Absolventen der vierjährigen Fachschule für Mode und Bekleidungstechnik sind berechtigt, unmittelbar in den II. Jahrgang des Aufbaulehrganges einzutreten, wobei bei Bedarf im Rahmen der Schulautonomie unterstützende Maßnahmen zu setzen sind.
 III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
@@ -16986,7 +17271,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 - 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist, und/oder
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -16995,7 +17280,7 @@ Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterri
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
@@ -17703,7 +17988,7 @@ Ablauf marktwirtschaftlicher Prozesse.
 Standortwahl; Entscheidung über Inlands- oder Auslandsproduktion.
 Beschaffungspolitik der Modebranche:
 Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und -organisation.
-Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time''-Beschaffung.
+Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time”-Beschaffung.
 Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
 Besonderheiten der Beschaffungspolitik im Modehandel:
 Analyse der Beschaffungsquellen (zB Modemessen, -zentren), Sortimentsplanung, Umfang und Komplexität der Kollektion.
@@ -17799,6 +18084,8 @@ Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan ent
 Fremdsprachenseminar:
 Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
 Allgemeinbildendes Seminar:
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
 berufsrelevante Aspekte einzubeziehen sind.
@@ -17811,6 +18098,7 @@ Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in ei
 Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
 In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
@@ -17824,7 +18112,7 @@ Unverbindliche Übung
 SPIELMUSIK
 Bildungs- und Lehraufgabe, Lehrstoff:
 I. bis III. Jahrgang:
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 Unverbindliche Übung
 CHORGESANG
@@ -17864,14 +18152,9 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Mit Computerunterstützung.
-*2) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
-*3) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-*4) Wie der jeweilige Pflichtgegenstand.
 
 ## Anl. 7/9
-<!-- {"label":"Anl. 7/9","id":"NOR12111150","since":"1998-09-01","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Anl. 7/9","id":"NOR40006536","since":"1999-09-01","amended_by":"BGBl. II Nr. 373/1999"} -->
 
 Anlage 7.9
 --------------
@@ -17929,6 +18212,8 @@ Pflichtgegenstände mit
 erhöhtem Stundenausmaß ...... I-V *3)
 Seminare:
 Fremdsprachenseminar *4) .. I
+Betriebsorganisatorisches
+Seminar ................... I
 Allgemeinbildendes Seminar III
 Fachtheoretisches Seminar . III
 Praxisseminar ............. IV
@@ -17948,6 +18233,14 @@ Mathematik und angewandte
 Mathematik ..................... (2) (2) (-) (4) (I)
 Rechnungswesen und
 Controlling *1) ................ (2) (2) (-) (4) I
+---------------------------------------------------------------------
+*1) Mit Computerunterstützung.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+Abschnitt III).
+*3) Wie der jeweilige Pflichtgegenstand.
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+anzuführen.
+---------------------------------------------------------------------
 II. ALLGEMEINES BILDUNGSZIEL
 Der Aufbaulehrgang für Mode- und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode- und Bekleidungstechnik für Hörbehinderte erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen.
 Absolventen der vierjährigen Fachschule für Mode und Bekleidungstechnik für Hörbehinderte sind berechtigt, unmittelbar in den II. Jahrgang des Aufbaulehrganges einzutreten, wobei bei Bedarf im Rahmen der Schulautonomie unterstützende Maßnahmen zu setzen sind.
@@ -17958,7 +18251,7 @@ Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Beson
 Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Unterrichtsgegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
@@ -18104,11 +18397,6 @@ C. Fakultatives Praktikum
 siehe Anlage 7.8
 D. Förderunterricht
 siehe Anlage 7.8
----------------------------------------------------------------------
-*1) Mit Computerunterstützung.
-*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-*3) Wie der jeweilige Pflichtgegenstand.
-*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR12111138","since":"1995-09-01"} -->
