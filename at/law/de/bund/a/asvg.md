@@ -64,7 +64,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40022614","since":"2001-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40022615","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -99,7 +99,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022617","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40022619","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -147,7 +147,7 @@ für 2001: 4 076 S)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40022623","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40022624","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -174,7 +174,7 @@ für 2001: 4 076 S)
   - c) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12117672","since":"2000-01-01","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40023266","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -216,7 +216,8 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 - d) auf Personen, die das 15. Lebensjahr noch nicht vollendet haben;
 - e) auf Personen, die auf Grund der im Abs. 1 Z. 3 lit. a genannten Tätigkeit bereits gemäß § 4 Abs. 1 Z. 1 der Vollversicherung unterliegen.
 (3) Eine Pflichtversicherung nach Abs. 1 Z. 1 lit. a bleibt auch für die Dauer einer Versagung nach § 307b aufrecht.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. Nr. 684/1978)
+(4) Abs. 1 Z 3 lit. c ist nicht auf Personen anzuwenden, die als Volontäre an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 684/1978)
 (6) Schüler an berufsbildenden Schulen sind nur dann gemäß Abs. 1 Z. 3 lit. h pflichtversichert, wenn sie nicht bereits auf Grund eines Lehr- oder Ausbildungsverhältnisses (§ 4 Abs. 1 Z. 2 oder 4) bzw. gemäß Abs. 1 Z. 3 lit. c oder gemäß § 4 Abs. 1 Z. 8 dieses Bundesgesetzes bzw. gemäß § 3 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes pflichtversichert sind.
 
 ## § 9
@@ -278,12 +279,12 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12116956","since":"2000-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40023276","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
 - 1. wenn ihr Beschäftigungsverhältnis durch das Angestelltengesetz, BGBl. Nr. 292/1921, Gutsangestelltengesetz, BGBl. Nr. 538/1923, oder Schauspielergesetz, BGBl. Nr. 441/1922, geregelt ist oder überwiegend Dienstleistungen umfaßt, die den Dienstleistungen in den nach diesen Gesetzen geregelten Beschäftigungsverhältnissen gleichzuhalten sind;
-- 2. wenn ihr Beschäftigungsverhältnis durch das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, geregelt ist und sie nach dem Entlohnungsschema I, K, I L, II L, v bzw. nach dem III. oder IV. Abschnitt des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, entlohnt werden oder zu entlohnen wären, wenn ihre Entlohnung nicht in einem Sondervertrag gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, geregelt wäre;
+- 2. wenn ihr Beschäftigungsverhältnis durch das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, oder nach einer gleichartigen landesgesetzlichen Regelung geregelt ist und sie nach dem Entlohnungsschema I, K, I L, II L, v bzw. nach dem III. oder IV. Abschnitt des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, oder nach einer gleichartigen landesgesetzlichen Regelung entlohnt werden oder zu entlohnen wären, wenn ihre Entlohnung nicht in einem Sondervertrag gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, oder nach einer gleichartigen landesgesetzlichen Regelung geregelt wäre;
 - 3. wenn sie in einem Lehr- oder Ausbildungsverhältnis stehen, das auf ein Beschäftigungsverhältnis nach Z. 1 oder Abs. 3 vorbereitet;
 - 4. wenn sie gemäß § 4 Abs. 1 Z. 9 als Entwicklungshelfer oder Experten versichert sind;
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 139/1997)
@@ -310,7 +311,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (4) Zur knappschaftlichen Pensionsversicherung gehören ferner Personen, die in nichtknappschaftlichen Betrieben tätig sind, hinsichtlich einer Beschäftigung mit Arbeiten im Bereich eines knappschaftlichen oder gleichgestellten Betriebes, die dem Aufschluß, der Gewinnung oder der Förderung von Bodenschätzen, dem Schutze der Belegschaft oder der Erhaltung des Bergwerks oder gefristeter (zeitweilig eingestellter) Bergbauanlagen dienen, sofern es sich nicht um einmalige kurzfristige Arbeiten dieser Art, wie insbesondere Reparatur- oder Montagearbeiten, handelt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12117673","since":"1999-08-01","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40023278","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
@@ -336,7 +337,7 @@ jedoch frühestens 60 Kalendermonate nach dem Ausscheiden.
 (6) Die Selbstversicherung endet außer mit dem Wegfall der Voraussetzungen
 - 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat;
 - 2. wenn die für zwei Kalendermonate fällig gewordenen Beiträge nicht entrichtet sind, mit dem Ende des zweiten Kalendermonates, für den ein Beitragsrückstand besteht; bei der Feststellung des Beitragsrückstandes sind die entrichteten Beiträge ohne Rücksicht auf eine vom Beitragszahler vorgenommene Widmung auf die zurückliegenden Kalendermonate in der Reihenfolge der Fälligkeit (§ 78) anzurechnen;
-- 3. bei den im Abs. 2 bezeichneten Personen mit dem Ablauf des dritten Kalendermonates nach dem Ende des Studien(Schul)jahres (§ 19 des Allgemeinen Hochschul-Studiengesetzes bzw. §§ 2 und 5 des Schulzeitgesetzes), in dem der Hörer letztmalig inskribiert war bzw. einen Lehrgang oder Kurs der Diplomatischen Akademie besucht hat oder in dem die Zulassung zum Studium erloschen ist oder nach dem Verstreichen des letzten Prüfungstermines.
+- 3. bei den im Abs. 2 bezeichneten Personen mit dem Ablauf des dritten Kalendermonates nach dem Ende des Studien(Schul)jahres (§ 6 des Universitäts-Studiengesetzes bzw. §§ 2 und 5 des Schulzeitgesetzes), in dem der Hörer letztmalig inskribiert war bzw. einen Lehrgang oder Kurs der Diplomatischen Akademie besucht hat oder in dem die Zulassung zum Studium erloschen ist oder nach dem Verstreichen des letzten Prüfungstermines.
 In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem Ablauf von sechs aufeinanderfolgenden Kalendermonaten nach dem Beginn der Selbstversicherung, wobei ein neuerlicher Antrag auf Selbstversicherung erst nach Ablauf von weiteren sechs Monaten gestellt werden kann. Dies gilt nicht in den Fällen der Z. 1, wenn der Austritt aus dem Grund des Beginnes der Angehörigeneigenschaft im Sinne des § 123, des § 56 des Beamten-Kranken- und Unfallversicherungsgesetzes, des § 78 des Bauern-Sozialversicherungsgesetzes oder des § 83 des Gewerblichen Sozialversicherungsgesetzes oder aus dem Grund des Beginnes einer Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers erklärt wurde.
 
 ## § 16a
@@ -712,7 +713,7 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 (5) Zu Fragen der Unvereinbarkeit neuer Verwendungszwecke im Sinne des Abs. 1 sowie zu Fragen der Speicherung sonstiger Daten auf den innerhalb des ELSY zu verwendenden Chipkarten nach Abs. 3 Z 3 ist der Datenschutzrat unter Setzung einer angemessenen Frist jedenfalls anzuhören.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40018058","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 31b","id":"NOR40023436","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Durchführung des ELSY**
 § 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
@@ -720,7 +721,7 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 - 2. die Beteiligung von juristischen Personen an der von ihm errichteten Gesellschaft mit beschränkter Haftung zuzulassen,
 - 3. sich an juristischen Personen des Privatrechts zu beteiligen;
 eine Beteiligung nach Z 2 oder nach Z 3 ist nur dann zulässig, wenn sie an oder von juristischen Personen erfolgt, die der Kontrolle des Rechnungshofes unterliegen (Art. 121 Abs. 1 B-VG), und dem Hauptverband maßgeblicher Einfluß auf die Geschäftsführung jener juristischen Person zukommt, die das ELSY betreibt. Die Verantwortlichkeit des Hauptverbandes und der Versicherungsträger als datenschutzrechtliche Auftraggeber bleibt auch im Fall der Errichtung oder Beteiligung an einer juristischen Person im Sinne der Z 1 bis 3 unberührt.
-(2) Beschlüsse des Hauptverbandes zur Ausübung der nach Abs. 1 vorgesehenen Ermächtigungen bedürfen der Zustimmung von drei Vierteln der Mitglieder des Verbandsvorstandes. Die Ausübung der aus der Gesellschaftsgründung nach Abs. 1 resultierenden Gesellschafterrechte des Hauptverbandes bedarf in folgenden Angelegenheiten der Zustimmung von drei Vierteln der Mitglieder des Verbandsvorstandes:
+(2) Beschlüsse des Hauptverbandes zur Ausübung der nach Abs. 1 vorgesehenen Ermächtigungen bedürfen der Zustimmung von drei Vierteln der Mitglieder des Verbandsvorstandes. Die Ausübung der aus der Gesellschaftsgründung nach Abs. 1 resultierenden Gesellschafterrechte des Hauptverbandes bedarf – unbeschadet jener Rechte nach dem Gesetz über Gesellschaften mit beschränkter Haftung, die anderen juristischen Personen aus einer Beteiligung an dieser Gesellschaft zustehen – in folgenden Angelegenheiten der Zustimmung von drei Vierteln der Mitglieder des Verbandsvorstandes:
 - 1. Bestellung und Abberufung von Geschäftsführern einschließlich des Abschlusses und der Beendigung des Anstellungsvertrages und der Festlegung seines Inhaltes;
 - 2. Bestellung und Abberufung von Aufsichtsratsmitgliedern;
 - 3. Änderungen des Gesellschaftsvertrages;
@@ -763,7 +764,7 @@ zu beschließen.
 (3) Das Verbandspräsidium hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit und Generationen abzustimmen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40018060","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 32b","id":"NOR40023439","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Monitoring und Controlling**
 § 32b. (1) Beim Hauptverband ist ein eigener Verwaltungskörper einzurichten, dem das Monitoring und Controlling des Verwaltungshandelns der Versicherungsträger obliegt (Controllinggruppe).
@@ -772,15 +773,18 @@ zu beschließen.
 - 2. zwei vom Bundesminister für soziale Sicherheit und Generationen,
 - 3. eines vom Bundesminister für Finanzen und
 - 4. zwei vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen
-zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebiet des Organisations-, Controlling- und Finanzwesens mit Erfahrung im Non-Profit-Bereich sein. Den Vorsitz in der Controllinggruppe führt der (die) aus ihrer Mitte zu wählende Vorsitzende. Die Mitglieder der Controllinggruppe versehen ihr Amt auf Grund einer öffentlichen Verpflichtung; die Abschnitte II, IVa und VI des Achten Teiles sind sinngemäß anzuwenden.
-(3) Der Controllinggruppe obliegt die Prüfung der Maßnahmen im Zusammenhang mit den Zielvereinbarungen nach § 32a an Hand der von den Versicherungsträgern vorzulegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Der Vorsitzende hat die Ergebnisse der Controllinggruppe dem Bundesminister für soziale Sicherheit und Generationen und der Verbandskonferenz zu übermitteln. Der Hauptverband hat dem Bundesministerium für soziale Sicherheit und Generationen unverzüglich eine Stellungnahme zum Bericht der Controllinggruppe zu übermitteln.
+zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebiet des Organisations-, Controlling- und Finanzwesens mit Erfahrung im Non-Profit-Bereich sein. Den Vorsitz in der Controllinggruppe führt der (die) aus ihrer Mitte zu wählende Vorsitzende, im Verhinderungsfall dessen (deren) Stellvertreter(in), der (die) auf dieselbe Weise zu wählen ist. Die Mitglieder der Controllinggruppe versehen ihr Amt auf Grund einer öffentlichen Verpflichtung; die Abschnitte II, IVa und VI des Achten Teiles sind sinngemäß anzuwenden.
+(3) Der Controllinggruppe obliegt die Prüfung der Maßnahmen im Zusammenhang mit
+- 1. den Zielvereinbarungen nach § 32a und
+- 2. den in diesem Bundesgesetz festgelegten Zielen betreffend die Vollziehung der Sozialversicherung
+unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Der Vorsitzende hat die Ergebnisse der Controllinggruppe dem Bundesminister für soziale Sicherheit und Generationen und der Verbandskonferenz zu übermitteln. Der Hauptverband hat dem Bundesministerium für soziale Sicherheit und Generationen unverzüglich eine Stellungnahme zum Bericht der Controllinggruppe zu übermitteln.
 (4) Der Controllinggruppe sind auf ihr Verlangen alle Unterlagen der Versicherungsträger und des Hauptverbandes vorzulegen. Insbesondere sind die für das Reporting nach § 32d erforderlichen Berichte der Versicherungsträger so rechtzeitig an den Hauptverband zu übermitteln, dass eine ordnungsgemäße Prüfung durch die Controllinggruppe möglich ist.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40018061","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 32c","id":"NOR40023441","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Management**
-§ 32c. Zur Erfüllung der Aufgaben nach den §§ 32a und 32b ist ein Management einzurichten. Die Verbandskonferenz hat hiefür durch Beschluss zwei qualifizierte Mitarbeiter(innen) des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die bei verschiedenen Versicherungsträgern beschäftigt sind, jeweils für die Dauer von zwei Jahren zu bestellen, wobei eine unmittelbare Wiederbestellung unzulässig ist. Zumindest eine(r) dieser zwei qualifizierten Mitarbeiter(innen) muss der (die) leitende Angestellte eines Versicherungsträgers sein. Die bestellten Personen sind zur Amtsübernahme verpflichtet und vom Sozialversicherungsträger für die Dauer der Ausübung des Amtes unter Wahrung ihrer dienst- und besoldungsrechtlichen Ansprüche zu beurlauben. Das Management ist unmittelbar der Controllinggruppe verantwortlich. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
+§ 32c. Zur Erfüllung der Aufgaben nach den §§ 32a und 32b ist ein Management einzurichten. Die Verbandskonferenz hat hiefür durch Beschluss zwei qualifizierte Mitarbeiter(innen) des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die bei verschiedenen Versicherungsträgern beschäftigt sind, jeweils für die Dauer von zwei Jahren zu bestellen, wobei eine unmittelbare Wiederbestellung unzulässig ist. Zumindest eine(r) dieser zwei qualifizierten Mitarbeiter(innen) muss der (die) leitende Angestellte eines Versicherungsträgers sein. Die bestellten Personen sind für die Dauer der Ausübung ihres Amtes unter Fortzahlung ihrer Bezüge vom Dienst freizustellen. Die Versicherungsträger (der Hauptverband) sind verpflichtet, die vom Management zur Erfüllung seiner Aufgaben ergehenden Aufträge vorrangig zu erfüllen und überdies bei Bedarf dem Management das zur Erfüllung seiner Aufgaben notwendige Personal sowie die erforderlichen Räumlichkeiten und Mittel vorrangig zur Verfügung zu stellen. Dieses Personal ist in gleicher Weise wie das Management vom Dienst freizustellen. Dienstort ist der Sitz sowohl des Hauptverbandes als auch jenes Versicherungsträgers, dem die jeweils in das Management bestellte Person angehört. Das Management ist hinsichtlich seines aufgabenbezogenen Verhaltens der Controllinggruppe unmittelbar verantwortlich; die Controllinggruppe entscheidet auch über die Erforderlichkeit des zur Verfügung zu stellenden Personals und der zur Verfügung zu stellenden Räumlichkeiten und Mittel. Der Hauptverband hat unter Einhaltung der Bestimmungen des § 588 Abs. 14 den Versicherungsträgern die Kosten des zur Verfügung gestellten Personals und der zur Verfügung gestellten Räumlichkeiten und Mittel zu ersetzen. Aus der Wahrnehmung der vom Management ergehenden Aufträge zur Erfüllung seiner Aufgaben resultiert kein Kostenersatzanspruch an den Hauptverband. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
 
 ## § 32d
 <!-- {"label":"§ 32d","id":"NOR40018062","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -807,11 +811,11 @@ zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebi
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 139/1997)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12093474","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40023446","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Meldung von Änderungen.**
 § 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
-(2) Der Träger der Krankenversicherung kann mit dem Dienstgeber ein schriftliches Übereinkommen treffen, wonach an Stelle der im Abs. 1 vorgeschriebenen Meldungen Listen oder an deren Stelle Meldungen über die Gesamtsumme des Entgeltes für einen Beitragszeitraum an den Zahltagen oder nach Ablauf eines jeden Beitragszeitraumes vorgelegt werden. Der Träger der Krankenversicherung kann für diese Listen Vordrucke auflegen.
+(2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jeden Beitragszeitraumes die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus bezahlten Entgelte zu melden. Ferner hat er jährlich im Nachhinein für jeden einzelnen Versicherten einen Nachweis über die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen zu erbringen. Die Fristen für die Vorlage dieser Meldungen sind in der Satzung des Krankenversicherungsträgers zu regeln.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
@@ -1208,6 +1212,17 @@ und als Zusatzbeitrag 0,25%,
 (4) § 44 Abs. 5 gilt entsprechend.
 (5) Der Zusatzbeitrag nach § 51a und § 51b, der Ergänzungsbeitrag nach § 51c und die Pauschalbeiträge nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40023512","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+
+**Entrichtung von Beitragsteilen durch Dritte**
+§ 54a. (1) Die auf den Versicherten entfallenden Beitragsteile sind zu entrichten
+- 1. von einer Gebietskörperschaft oder
+- 2. von einer beruflichen Interessenvertretung oder
+- 3. von einem Verein, der im Wirkungsbereich einer Gebietskörperschaft oder einer beruflichen Interessenvertretung tätig ist,
+wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherungsträger unter gleichzeitiger Verständigung des Dienstgebers getroffen wird. Ab dem Zeitpunkt dieser Verständigung hat der Dienstgeber lediglich den auf ihn selbst entfallenden Beitragsteil zu entrichten.
+(2) Die Gebietskörperschaft oder die berufliche Interessenvertretung oder der Verein, die (der) die Entrichtung der auf den Versicherten entfallenden Beitragsteile nach Abs. 1 vereinbart hat, schuldet diese Beitragsteile selbst und hat sie auf eigene Gefahr und Kosten selbst einzuzahlen.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12113214","since":"1997-04-23","amended_by":"BGBl. I Nr. 39/1997"} -->
 
@@ -1257,7 +1272,7 @@ für 2001: 53 S)
 entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12117662","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 58","id":"NOR40023513","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
@@ -1266,7 +1281,7 @@ entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 - 1. der Dienstgeber (die Gebietskörperschaft),
 - 2. der Dienstnehmer
 gemäß § 4 Abs. 4 für Beitragsnachzahlungen, die auf Grund unwahrer oder mangelnder Auskunft gemäß § 43 Abs. 2 zu entrichten sind, die jeweils auf sie entfallenden Beitragsteile. Sie haben die jeweiligen Beitragsteile auf eigene Gefahr und Kosten einzuzahlen.
-(4) Der Beitragsschuldner hat die Beiträge an den zuständigen Träger der Krankenversicherung unaufgefordert einzuzahlen, sofern die Beiträge nicht von diesem dem Beitragsschuldner vorgeschrieben werden. Der Träger der Krankenversicherung kann die Beiträge in den Fällen vorschreiben, in denen dies zur Erleichterung der Beitragseinzahlung zweckmäßig erscheint. Für die in der Unfall- und Pensionsversicherung Teilversicherten, für die nur in der Pensionsversicherung Teilversicherten und für die nur in der Unfallversicherung gemäß § 7 Z 3 lit. a Teilversicherten sind die Beiträge an den Träger der Krankenversicherung bzw. an den Träger der Pensionsversicherung einzuzahlen, bei dem die Meldungen gemäß § 33 Abs. 2 bzw. § 37a zu erstatten sind.
+(4) Der Beitragsschuldner hat die Beiträge von der Gesamtsumme der im Beitragszeitraum gebührenden und darüber hinaus bezahlten Entgelte zu ermitteln (Lohnsummenverfahren) und an den zuständigen Träger der Krankenversicherung unaufgefordert einzuzahlen, sofern dieser die Beiträge nicht vorschreibt. Durch die Satzung kann geregelt werden, dass bestimmten Gruppen von Dienstgebern die Beiträge vorzuschreiben sind. Dienstgebern, in deren Betrieb weniger als 15 Dienstnehmer beschäftigt sind, sind auf Verlangen die Beiträge jedenfalls vorzuschreiben. Für die in der Unfall- und Pensionsversicherung Teilversicherten, für die nur in der Pensionsversicherung Teilversicherten und für die nur in der Unfallversicherung gemäß § 7 Z 3 lit. a Teilversicherten sind die Beiträge an den Träger der Krankenversicherung bzw. an den Träger der Pensionsversicherung einzuzahlen, bei dem die Meldungen gemäß § 33 Abs. 2 bzw. § 37a zu erstatten sind.
 (5) Bei der Berechnung der auf die Versicherten und deren Dienstgeber entfallenden Beiträge kann der Versicherungsträger aus Gründen der Verwaltungsvereinfachung allgemein Beträge unter fünf Groschen unberücksichtigt lassen; Beträge von fünf oder mehr Groschen können als zehn Groschen gerechnet werden.
 (6) Der Träger der Krankenversicherung, bei dem nach Abs. 4 die Beiträge einzuzahlen sind, ist ausschließlich berufen, die Beitragsforderung rechtlich geltend zu machen. Soweit ein Versicherungsträger Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen, andere Versicherungsträger ua.) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Forderungen aus der Einhebung von Krankenscheingebühren (§§ 135 Abs. 3, 153 Abs. 4) sowie von Gerichts- und Justizverwaltungsgebühren gelten in diesem Zusammenhang als Beitragsforderungen.
 (7) Die Fälligkeit und die Einzahlung der Beiträge für die nur in der Unfallversicherung Teilversicherten mit Ausnahme der gemäß § 7 Z 3 lit. a Teilversicherten werden unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung des Versicherungsträgers geregelt.
@@ -1283,13 +1298,13 @@ gemäß § 4 Abs. 4 für Beitragsnachzahlungen, die auf Grund unwahrer oder mang
 - 3. Der Jahresausgleich ist nach dem Ende des Kalenderjahres bzw. nach Beendigung des Dienstverhältnisses in der Weise durchzuführen, daß der auf Grund des tatsächlich erzielten Entgeltes einschließlich der fällig gewordenen Sonderzahlungen errechnete Durchschnittsbetrag als Beitragsgrundlage gilt. Hiebei ist der Monat mit 30 Kalendertagen anzusetzen. Falls der auf den Kalendertag entfallende Durchschnittsbetrag niedriger ist als die jeweils in Betracht kommende Höchstbeitragsgrundlage, so hat der für die Beitragseinhebung zuständige Versicherungsträger die auf den Differenzbetrag entfallenden Beiträge dem Dienstgeber rückzuerstatten. Der Dienstgeber ist verpflichtet, den hievon auf den Versicherten entfallenden Beitragsteil spätestens bei der auf die Rückerstattung des Beitrages nächstfolgenden Entgeltzahlung in barem auszufolgen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12115857","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 59","id":"NOR40023517","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Verzugszinsen.**
 § 59. (1) Werden Beiträge nicht innerhalb von 15 Tagen
 - 1. nach der Fälligkeit,
 - 2. in den Fällen des § 4 Abs. 4 nach dem Ende des Monats, in dem der Dienstgeber Entgelt leistet,
-eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß § 113 Abs. 1 ein Beitragszuschlag vorgeschrieben wird, Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus der jeweiligen von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf volle 10 S abgerundet werden.
+eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß § 113 Abs. 1 ein Beitragszuschlag vorgeschrieben wird, Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus der jeweiligen von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf volle 10 S abgerundet werden.
 (2) Der zur Entgegennahme der Zahlung berufene Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch ihre Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
 (3) Der im Abs. 1 vorgesehene Zeitraum von 15 Tagen beginnt in den Fällen, in denen die Beiträge vom Träger der Krankenversicherung gemäß § 58 Abs. 4 dem Beitragsschuldner vorgeschrieben werden, erst mit Ablauf des zweiten Werktages nach Aufgabe der Beitragsvorschreibung (sie gilt als Zahlungsaufforderung) zur Post; wird die Beitragsvorschreibung durch Organe des Trägers der Krankenversicherung zugestellt, so beginnt die Frist mit dem Zeitpunkt der Zustellung.
 (4) Die vom Träger der Krankenversicherung eingehobenen Verzugszinsen sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen.
@@ -1616,12 +1631,13 @@ zu überweisen.
 § 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12093542","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 81","id":"NOR40023524","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **5. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
 **Verwendung der Mittel.**
-§ 81. Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+§ 81. (1) Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+(2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von einem Versicherungsträger (dem Hauptverband) errichtet (gegründet) wurden, zulässig.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12093543","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -1843,7 +1859,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12093568","since":"1997-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 104","id":"NOR40023528","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Auszahlung der Leistungen.**
 § 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
@@ -1852,6 +1868,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (4) Alle Pensions- und Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
 (5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
 (6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen sowie der anstelle von Sachleistungen gewährten Erstattungsbeträge.
+(7) Die Träger der Pensionsversicherung können sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12093569","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -2130,7 +2147,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Die Strafbarkeit lebt wieder auf, wenn der Zahlungsverpflichtete seine nach Abs. 3 Z. 2 eingegangene Verpflichtung nicht einhält.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12093594","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 116","id":"NOR40023568","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ZWEITER TEIL.**
 **Leistungen der Krankenversicherung.**
@@ -2147,7 +2164,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 - 1. Maßnahmen zur Festigung der Gesundheit (§ 155) und
 - 2. Maßnahmen zur Krankheitsverhütung (§ 156)
 gewährt werden.
-(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
@@ -2239,7 +2256,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 4 766 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40018071","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 123","id":"NOR40023570","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2259,7 +2276,8 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
-  - b) erwerbslos sind.
+  - b) erwerbslos sind;
+- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
@@ -2273,7 +2291,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(10) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(10) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie Abs. 7 und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
@@ -2337,21 +2355,21 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Die im Abs. 3 als Ersatz der Kosten für Heilmittel und ärztliche Hilfe für den Kalendertag der Behandlungszeit vorgesehenen Höchstsätze werden für jene Zeit verdoppelt, in welcher der Anspruch des Versicherten auf Krankengeld gemäß § 143 Abs. 1 Z. 3 zur Gänze ruht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12093610","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 131","id":"NOR40023571","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Erstattung von Kosten der Krankenbehandlung.**
 § 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
 (2) Durch die Satzung des Versicherungsträgers sind für die Fälle der Inanspruchnahme einer Ersatzleistung nach Abs. 1 nähere Bestimmungen über das Verfahren zur Feststellung des Versicherungsfalles, insbesondere des Beginnes und des Endes der durch die Krankheit verursachten Arbeitsunfähigkeit, zu treffen. Durch die Krankenordnung kann die Erstattung von Kosten der Krankenbehandlung ausgeschlossen werden, wenn der Versicherte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers in Anspruch nimmt.
-(3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächsterreichbare Arzt (Dentist), erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt (Vertragsdentist) beziehungsweise eine Vertragskrankenanstalt oder eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner (§ 338) oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
+(3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächsterreichbare Arzt (Dentist) oder die nächsterreichbare Gruppenpraxis, erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt (Vertragsdentist), eine Vertrags-Gruppenpraxis, eine Vertragskrankenanstalt oder eine eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner (§ 338) oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
 (4) Bergungskosten und die Kosten der Beförderung bis ins Tal werden bei Unfällen in Ausübung von Sport und Touristik nicht ersetzt.
-(5) Für Leistungen eines approbierten Arztes (§ 3c des Ärztegesetzes 1984) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+(5) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 (6) Wenn die flächendeckende Versorgung der Versicherten durch Verträge nicht in ausreichendem Maße gesichert ist, so kann in der Satzung des Versicherungsträgers das Ausmaß des Ersatzes der Kosten der Krankenbehandlung gemäß Abs. 1 mit mehr als 80 vH, höchstens jedoch mit 100 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre, festgesetzt werden. Die flächendeckende Versorgung ist im Regelfall dann anzunehmen, wenn Gesamtverträge nach dem Sechsten Teil bestehen.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR12093611","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+<!-- {"label":"§ 131a","id":"NOR40023574","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
-**Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
-§ 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
+**Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten) oder mit den Gruppenpraxen.**
+§ 131a. Stehen Vertragsärzte (Vertragsdentisten) oder Vertrags-Gruppenpraxen infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) oder einer Wahl-Gruppenpraxis zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
 
 ## § 131b
 <!-- {"label":"§ 131b","id":"NOR12093612","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -2366,14 +2384,14 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 132. Die Träger der Krankenversicherung können in ihren Satzungen bestimmen, daß für Versicherte, deren Arbeitsverdienst einen in der Satzung festzusetzenden Betrag überschreitet, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR12115872","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 132a","id":"NOR40023576","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT II.**
 **Leistungen im Besonderen.**
 **1. UNTERABSCHNITT**
 **Früherkennung von Krankheiten und sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 **Jugendlichenuntersuchungen**
-§ 132a. (1) Die Träger der Krankenversicherung haben die bei ihnen pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchung kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+§ 132a. (1) Die Träger der Krankenversicherung haben die bei ihnen pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchung kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
 (3) Der Träger der Krankenversicherung hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
 (4) Der Bund ersetzt dem Träger der Krankenversicherung 50 v. H. der tatsächlich entstandenen nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes nach Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
@@ -2381,11 +2399,11 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Der Hauptverband hat die nach seinen Richtlinien (§ 31 Abs. 5 Z 17) ausgewerteten Ergebnisse der Jugendlichenuntersuchungen unverzüglich nach deren Vorliegen den Bundesministerien für Gesundheit und Umweltschutz, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft sowie für soziale Verwaltung bekanntzugeben.
 
 ## § 132b
-<!-- {"label":"§ 132b","id":"NOR12093615","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 132b","id":"NOR40023578","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Vorsorge(Gesunden)untersuchungen**
 § 132b. (1) Die Versicherten haben für sich und ihre Angehörigen (§ 123) Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung.
-(2) Der Hauptverband hat die Durchführung dieser Vorsorge(Gesunden)untersuchungen durch Richtlinien zu regeln; in diesen Richtlinien sind unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie der vom Bundesministerium für Gesundheit und Umweltschutz jeweils als besonders vordringlich erklärten Maßnahmen zur Erhaltung der Volksgesundheit die Untersuchungsziele und der Kreis der für die Untersuchung in Betracht kommenden Personen festzulegen. Bei der Festlegung der Untersuchungsziele ist darauf Bedacht zu nehmen, daß die Vorsorge(Gesunden)untersuchungen insbesondere der Früherkennung von Volkskrankheiten, wie Krebs, Diabetes, Herz- und Kreislaufstörungen, zu dienen haben. Für die Durchführung der Untersuchungen kommen unter Bedachtnahme auf das Untersuchungsziel insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht. Die Träger der Krankenversicherung können überdies dafür Vorsorge treffen, daß Vorsorge(Gesunden)untersuchungen im Einvernehmen mit dem in Betracht kommenden Dienstgeber (Träger der Ausbildungsstätte) und dem in Betracht kommenden Organ der Betriebsvertretung auch in den Arbeits- oder Ausbildungsstätten der Versicherten durchgeführt werden können.
+(2) Der Hauptverband hat die Durchführung dieser Vorsorge(Gesunden)untersuchungen durch Richtlinien zu regeln; in diesen Richtlinien sind unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie der vom Bundesministerium für Gesundheit und Umweltschutz jeweils als besonders vordringlich erklärten Maßnahmen zur Erhaltung der Volksgesundheit die Untersuchungsziele und der Kreis der für die Untersuchung in Betracht kommenden Personen festzulegen. Bei der Festlegung der Untersuchungsziele ist darauf Bedacht zu nehmen, daß die Vorsorge(Gesunden)untersuchungen insbesondere der Früherkennung von Volkskrankheiten, wie Krebs, Diabetes, Herz- und Kreislaufstörungen, zu dienen haben. Für die Durchführung der Untersuchungen kommen unter Bedachtnahme auf das Untersuchungsziel insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht. Die Träger der Krankenversicherung können überdies dafür Vorsorge treffen, daß Vorsorge(Gesunden)untersuchungen im Einvernehmen mit dem in Betracht kommenden Dienstgeber (Träger der Ausbildungsstätte) und dem in Betracht kommenden Organ der Betriebsvertretung auch in den Arbeits- oder Ausbildungsstätten der Versicherten durchgeführt werden können.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 647/1982)
 (4) § 132a Abs. 6 gilt mit der Maßgabe, daß die Ergebnisse der Vorsorge(Gesunden)untersuchungen den Bundesministerien für Gesundheit und Umweltschutz sowie für soziale Verwaltung bekanntzugeben sind.
 (5) Die im Zusammenhang mit den Vorsorge(Gesunden)untersuchungen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
@@ -2431,7 +2449,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40023631","since":"2001-04-18","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 135","id":"NOR40023655","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 131 Abs. 1), durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen (Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2681,15 +2699,15 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12115879","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 153","id":"NOR40023660","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **5. UNTERABSCHNITT.**
 **Zahnbehandlung und Zahnersatz; Hilfe bei körperlichen Gebrechen.**
 **Zahnbehandlung und Zahnersatz.**
 § 153. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere, soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht. Diese Leistungen der Zahnbehandlung können in der Satzung des Versicherungsträgers von der Erfüllung einer Wartezeit abhängig gemacht werden. § 121 Abs. 3 gilt entsprechend.
 (2) Der unentbehrliche Zahnersatz kann unter Kostenbeteiligung des Versicherten gewährt werden. An Stelle der Sachleistung können auch Zuschüsse zu den Kosten eines Zahnersatzes geleistet werden. Das Nähere wird durch die Satzung des Versicherungsträgers bestimmt.
-(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte (§ 131 Abs. 1), nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, Wahldentisten (§ 131 Abs. 1), in eigens hiefür ausgestatteten Einrichtungen (Ambulatorien) der Versicherungsträger (des Hauptverbandes) oder in Vertragseinrichtungen gewährt. Für die Zahnbehandlung gilt hiebei § 135 Abs. 2 entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 sind oder waren.
-(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist ein Zahnbehandlungsschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Zahnbehandlungsschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Zahnbehandlungsscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. § 135 Abs. 3 vierter und fünfter Satz ist anzuwenden.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte oder Vertrags-Gruppenpraxen, Wahlärzte oder Wahl-Gruppenpraxen (§ 131 Abs. 1), nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, Wahldentisten (§ 131 Abs. 1), in eigens hiefür ausgestatteten Einrichtungen (Ambulatorien) der Versicherungsträger (des Hauptverbandes) oder in Vertragseinrichtungen gewährt. Für die Zahnbehandlung gilt hiebei § 135 Abs. 2 entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten sowie bei den Vertrags-Gruppenpraxen gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 sind oder waren.
+(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer Vertrags-Gruppenpraxis oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist ein Zahnbehandlungsschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Zahnbehandlungsschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Zahnbehandlungsscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. § 135 Abs. 3 vierter und fünfter Satz ist anzuwenden.
 (5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154
@@ -3314,20 +3332,21 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40012528","since":"2000-11-17","amended_by":"BGBl. I Nr. 113/2000"} -->
+<!-- {"label":"§ 210","id":"NOR40023706","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
-**Entschädigung aus mehreren Versicherungsfällen.**
-§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei den nach § 8 Abs. 1 Z 3 lit. h und i teilversicherten Schülern und Studenten, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
-- a) ein Dienstunfall oder eine Berufskrankheit nach den §§ 90 bis 92 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967,
-- b) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964 bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947,
-- c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
-- d) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969,
-- e) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1973, Entschädigung zu leisten ist,
-- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind,
-- g) ein Arbeitsunfall oder eine Berufskrankheit nach den §§ 148c bis 148e des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978.
-(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles nach diesem Bundesgesetz an ist die Rente nach dem Grad der durch alle Versicherungsfälle nach diesem Bundesgesetz verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
-(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle nach diesem Bundesgesetz in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger ohne Anspruch auf Ersatz gegen die anderen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung ohne Anspruch auf Ersatz gegenüber anderen Trägern der Unfallversicherung zu gewähren. Ist die Gesamtrente durch einen Träger der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz zu bilden, so gilt § 108 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes.
-(4) Solange die Gesamtrente nach Abs. 2 nicht festgestellt ist, gebührt dem Versehrten unter den Voraussetzungen des Abs. 1 eine Rente entsprechend dem Grade der durch die neuerliche Schädigung allein verursachten Minderung der Erwerbsfähigkeit; dies gilt auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der in Abs. 1 angeführten gesetzlichen Vorschriften vorangegangen ist.
+**Entschädigung aus mehreren Versicherungsfällen**
+§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei den nach § 8 Abs. 1 Z 3 lit. h und i teilversicherten Schülern und Studenten, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 mindestens 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an eine Gesamtrente festzustellen. Eine abgefundene Versehrtenrente ist bei der Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+(2) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung nach diesem Bundesgesetz zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu erbringen. Ist die Gesamtrente nach dem B-KUVG zu bilden, so gilt § 108 Abs. 4 B-KUVG.
+(3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
+- a) eines Dienstunfalles oder einer Berufskrankheit nach den §§ 90 bis 92 B-KUVG oder
+- b) einer anerkannten Schädigung nach dem KOVG 1957 oder nach dem HVG oder nach dem Opferfürsorgegesetz oder
+- c) einer anerkannten Schädigung nach dem Verbrechensopfergesetz oder
+- d) eines Unfalles oder einer Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes oder
+- e) von Schäden, für die nach Maßgabe des Impfschadengesetzes Entschädigung zu leisten ist, oder
+- f) von Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind, oder
+- g) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 148c bis 148e BSVG
+erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab dem Zeitpunkt, in dem eine Dauerrente (Gesamtrente) spätestens festzustellen gewesen wäre, gesondert zu entschädigen.
+(4) Bis zur Feststellung einer Gesamtrente nach Abs. 1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§ 203) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf § 204 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs. 3 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12093705","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -5211,14 +5230,14 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR12115934","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 338","id":"NOR40023709","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und anderen Vertragspartnern.**
 **ABSCHNITT I.**
 **Gemeinsame Bestimmungen.**
 **Regelung durch Verträge.**
-§ 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 151 erbringen, und anderen Vertragspartnern werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form.
+§ 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten, Gruppenpraxen nach den §§ 52a und 52b des Ärztegesetzes 1998, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 151 erbringen, und anderen Vertragspartnern werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form.
 (2) Durch die Verträge nach Abs. 1 ist die ausreichende Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen mit den gesetzlich und satzungsmäßig vorgesehenen Leistungen sicherzustellen. Eigene Einrichtungen der Versicherungsträger dürfen für die Versorgung mit diesen Leistungen nur nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften herangezogen werden.
 (2a) Die Versicherungsträger haben sich beim Abschluß von Verträgen nach Abs. 1 an einen vom Bund nach Abstimmung mit der Sozialversicherung und im Einvernehmen mit den Ländern festzulegenden Großgeräteplan zu halten. Verträge, die dem widersprechen, sind ungültig.
 (3) Die Abs. 1, 2 und 2a gelten entsprechend für die Regelung der Beziehungen der Träger der Sozialversicherung zu den Krankenanstalten.
@@ -5232,62 +5251,71 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
-<!-- {"label":"§ 340","id":"NOR12093878","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+<!-- {"label":"§ 340","id":"NOR40023711","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT II.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten.**
 **Ärzteausschüsse.**
-§ 340. (1) Zur Beratung von grundsätzlichen Fragen, welche die Beziehungen zwischen den Trägern der Sozialversicherung und den freiberuflich tätigen Ärzten betreffen, insbesondere zur Beratung der Gesamtverträge gemäß § 341, ist ein Bundes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Österreichischen Ärztekammer und des Hauptverbandes angehören.
+§ 340. (1) Zur Beratung von grundsätzlichen Fragen, welche die Beziehungen zwischen den Trägern der Sozialversicherung und den freiberuflich tätigen Ärzten oder Gruppenpraxen betreffen, insbesondere zur Beratung der Gesamtverträge gemäß § 341, ist ein Bundes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Österreichischen Ärztekammer und des Hauptverbandes angehören.
 (2) Zur Beratung von Fragen, die sich bei der Durchführung der abgeschlossenen Verträge im Bereich der einzelnen Länder ergeben, ist in jedem Bundesland ein Landes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Ärztekammer des betreffenden Landes und der in diesem Land tätigen Träger der Krankenversicherung angehören.
 (3) Die Aufgaben und die Tätigkeit des Bundes-Ärzteausschusses und der Landes-Ärzteausschüsse regeln Geschäftsordnungen, die zwischen der Österreichischen Ärztekammer und dem Hauptverband vereinbart werden.
 
 ## § 341
-<!-- {"label":"§ 341","id":"NOR12093879","since":"1982-11-20","amended_by":"BGBl. Nr. 544/1982"} -->
+<!-- {"label":"§ 341","id":"NOR40023712","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Gesamtverträge.**
-§ 341. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Ärzten werden durch Gesamtverträge geregelt, die für die Träger der Krankenversicherung durch den Hauptverband mit den örtlich zuständigen Ärztekammern abzuschließen sind. Die Gesamtverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den der Gesamtvertrag abgeschlossen wird. Die Österreichische Ärztekammer kann mit Zustimmung der beteiligten Ärztekammer den Gesamtvertrag mit Wirkung für diese abschließen.
+§ 341. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Ärzten sowie den Gruppenpraxen werden jeweils durch Gesamtverträge geregelt. Diese sind für die Träger der Krankenversicherung durch den Hauptverband mit den örtlich zuständigen Ärztekammern abzuschließen. Die Gesamtverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den der Gesamtvertrag abgeschlossen wird. Die Österreichische Ärztekammer kann mit Zustimmung der beteiligten Ärztekammer den Gesamtvertrag mit Wirkung für diese abschließen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 168/1966)
-(3) Der Inhalt des Gesamtvertrages ist auch Inhalt des zwischen dem Träger der Krankenversicherung und dem Arzt abzuschließenden Einzelvertrages. Vereinbarungen zwischen dem Träger der Krankenversicherung und dem Arzt im Einzelvertrag sind rechtsunwirksam, insoweit sie gegen den Inhalt eines für den Niederlassungsort des Arztes geltenden Gesamtvertrages verstoßen.
-(4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
+(3) Der Inhalt des Gesamtvertrages ist auch Inhalt des zwischen dem Träger der Krankenversicherung und dem Arzt oder der Gruppenpraxis abzuschließenden Einzelvertrages. Vereinbarungen zwischen dem Träger der Krankenversicherung und dem Arzt oder der Gruppenpraxis im Einzelvertrag sind rechtsunwirksam, insoweit sie gegen den Inhalt eines für den Niederlassungsort des Arztes oder für den Sitz der Gruppenpraxis geltenden Gesamtvertrages verstoßen.
+(4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR12093880","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 342","id":"NOR40023714","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die zwischen dem Hauptverband und den Ärztekammern abzuschließenden Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
-- 1. die Festsetzung der Zahl und der örtlichen Verteilung der Vertragsärzte mit dem Ziel, daß unter Berücksichtigung der örtlichen und Verkehrsverhältnisse sowie der Bevölkerungsdichte und -struktur eine ausreichende ärztliche Versorgung im Sinne des § 338 Abs. 2 erster Satz der in der gesetzlichen Krankenversicherung Versicherten und deren Angehörigen gesichert ist; in der Regel soll die Auswahl zwischen mindestens zwei in angemessener Zeit erreichbaren Vertragsärzten freigestellt sein;
-- 2. die Auswahl der Vertragsärzte, Abschluß und Lösung der mit diesen zu treffenden Abmachungen (Einzelverträge);
-- 3. die Rechte und Pflichten der Vertragsärzte, insbesondere auch ihre Ansprüche auf Vergütung der ärztlichen Leistung;
+- 1. die Festsetzung der Zahl und der örtlichen Verteilung der Vertragsärzte und Vertrags-Gruppenpraxen mit dem Ziel, daß unter Berücksichtigung der örtlichen und Verkehrsverhältnisse sowie der Bevölkerungsdichte und -struktur eine ausreichende ärztliche Versorgung im Sinne des § 338 Abs. 2 erster Satz der in der gesetzlichen Krankenversicherung Versicherten und deren Angehörigen gesichert ist; in der Regel soll die Auswahl zwischen mindestens zwei in angemessener Zeit erreichbaren Vertragsärzten oder einem Vertragsarzt und einer Vertrags-Gruppenpraxis freigestellt sein;
+- 2. die Auswahl der Vertragsärzte und Vertrags-Gruppenpraxen, Abschluß und Lösung der mit diesen zu treffenden Abmachungen (Einzelverträge);
+- 3. die Rechte und Pflichten der Vertragsärzte und Vertrags-Gruppenpraxen, insbesondere auch ihre Ansprüche auf Vergütung der ärztlichen Leistung;
 - 4. die Vorsorge zur Sicherstellung einer wirtschaftlichen Behandlung und Verschreibweise;
 - 5. die Ausstellung von Bescheinigungen, die für die Durchführung der Krankenversicherung erforderlich sind;
-- 6. die Zusammenarbeit der Vertragsärzte mit dem beim Versicherungsträger eingerichteten chef- und kontrollärztlichen Dienst unter Zugrundelegung des Heilmittelverzeichnisses (§ 31 Abs. 3 Z 12) und der Richtlinien gemäß § 31 Abs. 5 Z 10 und 13;
+- 6. die Zusammenarbeit der Vertragsärzte und Vertrags-Gruppenpraxen mit dem beim Versicherungsträger eingerichteten chef- und kontrollärztlichen Dienst unter Zugrundelegung des Heilmittelverzeichnisses (§ 31 Abs. 3 Z 12) und der Richtlinien gemäß § 31 Abs. 5 Z 10 und 13;
 - 7. die Kündigung und Auflösung des Gesamtvertrages;
-- 8. die Verlautbarung des Gesamtvertrages und seiner Abänderungen.
-(2) Die Vergütung der vertragsärztlichen Tätigkeit ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) enthalten.
+- 8. die Verlautbarung des Gesamtvertrages und seiner Abänderungen;
+- 9. Regelungen über die Sicherstellung eines behindertengerechten Zuganges zu Vertrags-Gruppenpraxen nach den Bestimmungen der ÖNORM B 1600 „Barrierefreies Bauen“ sowie der ÖNORM B 1601 „Spezielle Baulichkeiten für behinderte und alte Menschen.
+(2) Die Vergütung der Tätigkeit von Vertragsärzten und Vertrags-Gruppenpraxen ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) bzw. für die Tätigkeit von Vertrags-Gruppenpraxen einschließlich der Rückvergütungen bei Inanspruchnahme von Wahl-Gruppenpraxen enthalten.
+(3) Die vorherige Zustimmung der Gesamtvertragspartner ist erforderlich, wenn
+- 1. ein oder mehrere Gesellschafter nach dem Zeitpunkt des Vertragsabschlusses mit einer Vertrags-Gruppenpraxis zusätzlich in diese aufgenommen werden oder
+- 2. sich eine Änderung hinsichtlich der medizinischen Fachgebiete, die von der Vertrags-Gruppenpraxis vertreten werden, ergibt.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR12113508","since":"1998-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 343","id":"NOR40023719","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
-§ 343. (1) Die Auswahl der Vertragsärzte und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Versicherungsanstalt des österreichischen Bergbaues und für die Sozialversicherungsanstalt der Bauern wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 3c des Ärztegesetzes 1984) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
-(2) Das Vertragsverhältnis zwischen dem Vertragsarzt und dem Träger der Krankenversicherung erlischt ohne Kündigung im Falle:
+§ 343. (1) Die Auswahl der Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Zu diesem Zweck sind auf Vorschlag der Österreichischen Ärztekammer durch Verordnung des Bundesministers für soziale Sicherheit und Generationen verbindliche Kriterien für die Reihung der Bewerber (Bewerberinnen) um Einzelverträge festzulegen (Reihungskriterien). Dabei sind auch die fachliche Eignung der Bewerber (Bewerberinnen) und die zeitliche Reihenfolge der Bewerbungen um Einzelverträge zu berücksichtigen; die Reihungskriterien haben jedenfalls dem Gleichheitsgebot, der Erwerbsausübungs- und Niederlassungsfreiheit sowie den Bestimmungen der Europäischen Menschenrechtskonvention, BGBl. Nr. 210/1958, zu entsprechen. Vor Erlassung dieser Verordnung ist der Hauptverband anzuhören. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Versicherungsanstalt des österreichischen Bergbaues und für die Sozialversicherungsanstalt der Bauern wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 44 Abs. 1 des Ärztegesetzes 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
+(2) Das Vertragsverhältnis zwischen dem Vertragsarzt oder der Vertrags-Gruppenpraxis und dem Träger der Krankenversicherung erlischt ohne Kündigung im Falle:
 - 1. der Auflösung des Trägers der Krankenversicherung;
-- 2. des Wirksamwerdens gesetzlicher Vorschriften, durch die die Tätigkeit des Trägers der Krankenversicherung entweder eine örtliche oder eine sachliche Einschränkung erfährt, in deren Folge die Tätigkeit als Vertragsarzt nicht mehr in Frage kommt;
-- 3. des Todes des Vertragsarztes, wobei die bis zu diesem Zeitpunkt erworbenen Honoraransprüche des Arztes auf die Erben übergehen;
-- 4. der rechtskräftigen Verurteilung des Vertragsarztes
+- 2. des Wirksamwerdens gesetzlicher Vorschriften, durch die die Tätigkeit des Trägers der Krankenversicherung entweder eine örtliche oder eine sachliche Einschränkung erfährt, in deren Folge die Tätigkeit als Vertragsarzt oder der Vertrags-Gruppenpraxis nicht mehr in Frage kommt;
+- 3. des Todes des Vertragsarztes oder der Auflösung der Vertrags-Gruppenpraxis, wobei die bis zu diesem Zeitpunkt erworbenen Honoraransprüche des Arztes auf die Erben, jene der Vertrags-Gruppenpraxis auf die Gesellschafter übergehen;
+- 4. der rechtskräftigen Verurteilung des Vertragsarztes oder eines persönlich haftenden Gesellschafters der Vertrags-Gruppenpraxis
   - a) wegen einer oder mehrerer mit Vorsatz begangener gerichtlich strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder
   - b) wegen einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung.
-- 5. einer im Zusammenhang mit der Ausübung des ärztlichen Berufes wegen groben Verschuldens strafgerichtlichen rechtskräftigen Verurteilung;
-- 6. eines wiederholten rechtskräftigen zivilgerichtlichen Urteils, in welchem ein Verschulden des Vertragsarztes im Zusammenhang mit der Ausübung seiner vertragsärztlichen Tätigkeit festgestellt wird.
-(3) Der Träger der Krankenversicherung ist zur Auflösung des Vertragsverhältnisses mit einem Vertragsarzt verpflichtet, wenn der Arzt die Staatsbürgerschaft eines Mitgliedstaates des Europäischen Wirtschaftsraumes oder die Berechtigung zur Ausübung des ärztlichen Berufes verliert oder wenn ihm diese Berechtigung von Anfang an fehlte oder wenn einvernehmlich mit der zuständigen Ärztekammer festgestellt wird, daß die Voraussetzungen, die zur Bestellung des Vertragsarztes erforderlich sind, von Anfang an nicht gegeben waren.
-(4) Das Vertragsverhältnis kann unbeschadet der Bestimmungen der Abs. 2 und 3 von beiden Teilen unter Einhaltung einer einmonatigen Kündigungsfrist zum Ende eines Kalendervierteljahres gekündigt werden. Kündigt der Träger der Krankenversicherung, so hat er dies schriftlich zu begründen. Der gekündigte Arzt kann innerhalb von zwei Wochen die Kündigung bei der Landesschiedskommission mit Einspruch anfechten. Die Landesschiedskommission hat innerhalb von sechs Monaten nach Einlangen des Einspruches über diesen zu entscheiden. Der Einspruch hat bis zum Tag der Entscheidung der Landesschiedskommission aufschiebende Wirkung. Die Landesschiedskommission kann die Kündigung für unwirksam erklären, wenn sie für den Arzt eine soziale Härte bedeutet und nicht eine so beharrliche oder eine so schwerwiegende Verletzung des Vertrages oder der ärztlichen Berufspflichten im Zusammenhang mit dem Vertrag vorliegt, daß die Aufrechterhaltung des Vertragsverhältnisses für den Träger der Krankenversicherung nicht zumutbar ist. Eine vom gekündigten Arzt eingebrachte Berufung an die Bundesschiedskommission hat ohne Zustimmung des Krankenversicherungsträgers keine aufschiebende Wirkung.
+- 5. einer im Zusammenhang mit der Ausübung des ärztlichen Berufes wegen groben Verschuldens strafgerichtlichen rechtskräftigen Verurteilung des Vertragsarztes oder eines persönlich haftenden Gesellschafters der Vertrags-Gruppenpraxis;
+- 6. eines wiederholten rechtskräftigen zivilgerichtlichen Urteils, in welchem ein Verschulden des Vertragsarztes oder eines persönlich haftenden Gesellschafters der Vertrags-Gruppenpraxis im Zusammenhang mit der Ausübung der vertraglichen Tätigkeit festgestellt wird.
+In den Fällen der Z 4 bis 6 kann eine Vertrags-Gruppenpraxis das Erlöschen des Einzelvertrages verhindern, wenn sie innerhalb von vier Wochen ab Rechtskraft der gerichtlichen Entscheidung den betroffenen persönlich haftenden Gesellschafter aus der Vertrags-Gruppenpraxis ausschließt. Die Wiederaufnahme eines ausgeschlossenen persönlich haftenden Gesellschafters in eine Vertrags-Gruppenpraxis kann nur mit Zustimmung der zuständigen Sozialversicherungsträger erfolgen.
+(3) Der Träger der Krankenversicherung ist zur Auflösung des Vertragsverhältnisses mit einem Vertragsarzt oder mit einer Vertrags-Gruppenpraxis verpflichtet, wenn der Arzt oder ein persönlich haftender Gesellschafter einer Vertrags-Gruppenpraxis die Staatsbürgerschaft eines Mitgliedstaates des Europäischen Wirtschaftsraumes oder die Berechtigung zur Ausübung des ärztlichen Berufes verliert oder wenn ihm diese Berechtigung von Anfang an fehlte oder wenn im Einvernehmen mit der zuständigen Ärztekammer festgestellt wird, dass die Voraussetzungen, die zur Bestellung des Vertragsarztes oder der Vertrags-Gruppenpraxis erforderlich sind, von Anfang an nicht gegeben waren. Abs. 2 letzter Satz gilt sinngemäß.
+(4) Das Vertragsverhältnis kann unbeschadet der Bestimmungen der Abs. 2 und 3 von beiden Teilen unter Einhaltung einer einmonatigen Kündigungsfrist zum Ende eines Kalendervierteljahres gekündigt werden. Kündigt der Träger der Krankenversicherung, so hat er dies schriftlich zu begründen. Der gekündigte Arzt oder die gekündigte Vertrags-Gruppenpraxis kann innerhalb von zwei Wochen die Kündigung bei der Landesschiedskommission mit Einspruch anfechten. Die Landesschiedskommission hat innerhalb von sechs Monaten nach Einlangen des Einspruches über diesen zu entscheiden. Der Einspruch hat bis zum Tag der Entscheidung der Landesschiedskommission aufschiebende Wirkung. Die Landesschiedskommission kann die Kündigung für unwirksam erklären, wenn sie für den Arzt oder für einen persönlich haftenden Gesellschafter der Vertrags-Gruppenpraxis eine soziale Härte bedeutet und nicht eine so beharrliche oder eine so schwerwiegende Verletzung des Vertrages oder der ärztlichen Berufspflichten im Zusammenhang mit dem Vertrag vorliegt, daß die Aufrechterhaltung des Vertragsverhältnisses für den Träger der Krankenversicherung nicht zumutbar ist. Eine Vertrags-Gruppenpraxis kann die Kündigung des Einzelvertrages abwenden, wenn sie innerhalb von acht Wochen ab Rechtskraft der Kündigung jenen persönlich haftenden Gesellschafter, der ausschließlich den jeweiligen Kündigungsgrund gesetzt hat, aus der Vertrags-Gruppenpraxis ausschließt. Eine vom gekündigten Arzt (von der gekündigten Gruppenpraxis) eingebrachte Berufung an die Bundesschiedskommission hat ohne Zustimmung des Krankenversicherungsträgers keine aufschiebende Wirkung.
+(5) Die Tätigkeit der Vertragsärzte und der Vertrags-Gruppenpraxen ist ab dem Zeitpunkt des Vertragsabschlusses fünfjährlich einer Evaluierung nach fachspezifischen Qualitätsstandards zu unterziehen; die Qualitätsstandards sind durch die Österreichische Ärztekammer mit ihren Fachgruppen und der Kurie niedergelassener Ärzte bis längstens 1. Juli 2002 auszuarbeiten und nach Anhörung des Hauptverbandes dem Bundesminister für soziale Sicherheit und Generationen zur Genehmigung vorzulegen. Ein Kündigungsgrund nach Abs. 4 liegt vor, wenn
+- 1. die Evaluierung nicht oder nicht rechtzeitig durchgeführt wird oder
+- 2. sich aus der Evaluierung ergibt, dass die Tätigkeit des Vertragsarztes oder der Vertrags-Gruppenpraxis nicht den Qualitätsstandards entspricht, sofern festgestellte Mängel nicht innerhalb eines Jahres beseitigt werden.
+Die Ergebnisse der Evaluierung sind anonymisiert für die Qualitätsberichterstattung des Bundes zur Verfügung zu stellen.
 
 ## § 343a
-<!-- {"label":"§ 343a","id":"NOR12093882","since":"1984-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+<!-- {"label":"§ 343a","id":"NOR40023720","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Gesamtvertrag für die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1**
 § 343a. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1 regelt und der die Vergütung der ärztlichen Leistungen vorsieht; dieser Gesamtvertrag bedarf der Zustimmung der beteiligten Träger der Krankenversicherung und der beteiligten Ärztekammern.
-(2) Jeder freiberuflich tätige Arzt hat Anspruch auf Abschluß eines Einzelvertrages im Sinne des Gesamtvertrages nach Abs. 1. Der Krankenversicherungsträger kann nach Maßgabe des § 343 Abs. 1 den Abschluß dieses Einzelvertrages davon abhängig machen, daß der Arzt auch einen Vertrag im Sinne des § 343 abschließt. Lehnt der Arzt einen solchen Vertragsabschluß ab, so erlischt sein Anspruch. Der Anspruch erlischt ferner, wenn der Einzelvertrag oder ein nach § 343 abgeschlossener Einzelvertrag wirksam gekündigt wurde, gemäß § 343 Abs. 2 ohne Kündigung erloschen oder gemäß § 343 Abs. 3 aufgelöst worden ist.
+(2) Jeder freiberuflich tätige Arzt (jede Gruppenpraxis) hat Anspruch auf Abschluß eines Einzelvertrages im Sinne des Gesamtvertrages nach Abs. 1. Der Krankenversicherungsträger kann nach Maßgabe des § 343 Abs. 1 den Abschluß dieses Einzelvertrages davon abhängig machen, daß der Arzt (die Gruppenpraxis) auch einen Vertrag im Sinne des § 343 abschließt. Lehnt der Arzt (die Gruppenpraxis) einen solchen Vertragsabschluß ab, so erlischt sein Anspruch. Der Anspruch erlischt ferner, wenn der Einzelvertrag oder ein nach § 343 abgeschlossener Einzelvertrag wirksam gekündigt wurde, gemäß § 343 Abs. 2 ohne Kündigung erloschen oder gemäß § 343 Abs. 3 aufgelöst worden ist.
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343b
@@ -5299,13 +5327,13 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343c
-<!-- {"label":"§ 343c","id":"NOR12115935","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 343c","id":"NOR40023722","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Gesamtvertrag über den Tätigkeitsumfang der Zahnambulatorien und über Richttarife für den festsitzenden Zahnersatz**
 § 343c. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein Gesamtvertrag abzuschließen, der
 - 1. den Tätigkeitsumfang der Zahnambulatorien, soweit dieser über den in den Satzungen und Verträgen (§ 341) festgesetzten Tätigkeitsumfang hinausgeht, eingrenzt und
-- 2. Richttarife festsetzt, die dem Versicherten von Vertragsärzten (Vertragsdentisten) für Leistungen des festsitzenden Zahnersatzes in Rechnung gestellt werden dürfen.
-(2) Die gemäß Abs. 1 Z 2 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Ärzte bzw. Dentisten verbindlich.
+- 2. Richttarife festsetzt, die dem Versicherten von Vertragsärzten (Vertragsdentisten, Vertrags-Gruppenpraxen) für Leistungen des festsitzenden Zahnersatzes in Rechnung gestellt werden dürfen.
+(2) Die gemäß Abs. 1 Z 2 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Ärzte bzw. Dentisten oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 344
 <!-- {"label":"§ 344","id":"NOR12093884","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
@@ -5439,25 +5467,25 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Gegen Entscheidungen der Bundesschiedskommission oder im Fall ihrer Säumnis ist in Angelegenheiten gemäß § 348c, § 348d und § 348e Beschwerde an den Verwaltungsgerichtshof zulässig.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR12115936","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 349","id":"NOR40023723","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu anderen Vertragspartnern.**
 **Gesamtverträge.**
 § 349. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Dentisten werden durch Gesamtverträge geregelt. Hiebei finden die Bestimmungen der § 340 Abs. 1, 341 bis 343a und 343c mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammern die Österreichische Dentistenkammer in Wien tritt.
 (2) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen klinischen Psychologen bzw. den freiberuflich tätigen Psychotherapeuten werden durch je einen Gesamtvertrag mit beruflichen Interessenvertretungen der klinischen Psychologen, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychologenbeirates (§ 20 Abs. 1 Z 8 des Psychologengesetzes), sowie beruflichen Interessenvertretungen der Psychotherapeuten, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychotherapiebeirates (§ 21 Abs. 1 Z 9 des Psychotherapiegesetzes) vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festgestellt worden ist, geregelt. Hiebei finden die §§ 341, 342 und 343 Abs. 1 bis 3 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die jeweilige freiwillige berufliche Interessenvertretung tritt. Stehen keine Gesamtverträge in Geltung, können für die Träger der Krankenversicherung vom Hauptverband Einzelverträge mit freiberuflich tätigen klinischen Psychologen bzw. mit freiberuflich tätigen Psychotherapeuten nach einheitlichen Grundsätzen abgeschlossen werden. Diese Einzelverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den sie abgeschlossen werden.
-(3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern als Ärzten, Dentisten, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt.
+(3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern als Ärzten, Gruppenpraxen, Dentisten, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt.
 (4) Sieht ein gemäß Abs. 3 abgeschlossener Gesamtvertrag vor, daß ohne Abschluß von Einzelverträgen die im Gesamtvertrag angeführten Verbandsangehörigen die Sachleistungen für Rechnung der Träger der Krankenversicherung zu erbringen haben, dann regelt der Gesamtvertrag selbst mit verbindlicher Wirkung die Beziehungen zwischen den Verbandsangehörigen und den Versicherungsträgern.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR12093897","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 350","id":"NOR40023726","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
 - 1. Bestehen eines Vertragsverhältnisses mit dem Krankenversicherungsträger,
-- 2. Verordnung durch einen mit dem Krankenversicherungsträger in einem Vertragsverhältnis stehenden Arzt und
+- 2. Verordnung durch einen (eine) mit dem Krankenversicherungsträger in einem Vertragsverhältnis stehende(n) Arzt (Gruppenpraxis) und
 - 3. freie Verschreibbarkeit nach dem vom Hauptverband herausgegebenen Heilmittelverzeichnis (§ 31 Abs. 3 Z 11 lit. b) bzw. nach den Richtlinien über die ökonomische Verschreibweise (§ 31 Abs. 3 Z 11 lit. a) oder bei Vorliegen einer chef- oder kontrollärztlichen Bewilligung.
-(2) Verschreibungen von Heilmitteln durch Wahlärzte (§ 131 Abs. 1) sind, wenn die Anspruchsberechtigung gegeben und die Verordnung nach den Richtlinien über die ökonomische Verschreibweise zugelassen ist, im Falle der Bestätigung durch den Versicherungsträger den von den Vertragsärzten ausgestellten Rezepten gleichzustellen.
+(2) Verschreibungen von Heilmitteln durch Wahlärzte oder Wahl-Gruppenpraxen (§ 131 Abs. 1) sind, wenn die Anspruchsberechtigung gegeben und die Verordnung nach den Richtlinien über die ökonomische Verschreibweise zugelassen ist, im Falle der Bestätigung durch den Versicherungsträger den von den Vertragsärzten (Vertrags-Gruppenpraxen) ausgestellten Rezepten gleichzustellen.
 
 ## § 351
 <!-- {"label":"§ 351","id":"NOR12093898","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -5527,12 +5555,12 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 356. Zur Entscheidung von Streitigkeiten aus Abschnitt IV des Fünften Teiles, betreffend Schadenersatz und Haftung, sind die ordentlichen Gerichte berufen.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR12093906","since":"1983-03-01","amended_by":"BGBl. Nr. 647/1982"} -->
+<!-- {"label":"§ 357","id":"NOR40023727","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **2. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen für das Verfahren in Verwaltungs- und in Leistungssachen vor den Versicherungsträgern.**
 **Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
-§ 357. (1) Für das Verfahren vor den Versicherungsträgern in Leistungssachen und in Verwaltungssachen gelten entsprechend die nachstehenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172: § 6 über die Wahrnehmung der Zuständigkeit mit der Maßgabe, daß § 361 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes unberührt bleibt, § 7 über die Befangenheit von Verwaltungsorganen, § 8 über Beteiligte, Parteien, § 9 über Rechts- und Handlungsfähigkeit, §§ 10 bis 12 über Vertreter, §§ 13 bis 17 über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht, § 18 Abs. 1, 2 und 4 über Erledigungen, §§ 21 und 22 über Zustellungen, §§ 32 und 33 über Fristen, § 38 über die Beurteilung von Vorfragen, § 58, §§ 59 bis 61 und § 62 Abs. 4 über Inhalt und Form der Bescheide, §§ 69 und 70 über Wiederaufnahme des Verfahrens, §§ 71 und 72 über Wiedereinsetzung in den vorigen Stand.
+§ 357. (1) Für das Verfahren vor den Versicherungsträgern in Leistungssachen und in Verwaltungssachen gelten entsprechend die nachstehenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172: § 6 über die Wahrnehmung der Zuständigkeit mit der Maßgabe, daß § 361 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes unberührt bleibt, § 7 über die Befangenheit von Verwaltungsorganen, § 8 über Beteiligte, Parteien, § 9 über Rechts- und Handlungsfähigkeit, §§ 10 bis 12 über Vertreter, §§ 13 bis 17a über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht, § 18 Abs. 1, 2 und 4 über Erledigungen, §§ 21 und 22 über Zustellungen, §§ 32 und 33 über Fristen, § 38 über die Beurteilung von Vorfragen, § 58, §§ 59 bis 61 und § 62 Abs. 4 über Inhalt und Form der Bescheide, §§ 69 und 70 über Wiederaufnahme des Verfahrens, §§ 71 und 72 über Wiedereinsetzung in den vorigen Stand.
 (2) Die in Abs. 1 angeführte Bestimmung des § 18 Abs. 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950 ist mit der Maßgabe anzuwenden, daß Ausfertigungen, die mittels elektronischer Datenverarbeitungsanlagen hergestellt werden, weder einer Unterschrift noch einer Beglaubigung bedürfen.
 
 ## § 358
@@ -5987,7 +6015,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 437
-<!-- {"label":"§ 437","id":"NOR12093987","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 437","id":"NOR40023734","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 437. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -5997,7 +6025,8 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
 - 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
 - 6. der Abschluß von Verträgen mit den im Sechsten Teil bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 84 Abs. 6 über die Verwendung der Mittel des Unterstützungsfonds.
+- 7. die Erlassung von Richtlinien gemäß § 84 Abs. 6 über die Verwendung der Mittel des Unterstützungsfonds;
+- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von einem Versicherungsträger (dem Hauptverband) errichtet (gegründet) wurden, nach § 81 Abs. 2.
 (2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
 (3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
 
@@ -6228,10 +6257,10 @@ anzugehören haben.
 (3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 446a
-<!-- {"label":"§ 446a","id":"NOR12094009","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 446a","id":"NOR40023760","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2.
 
 ## § 447
 <!-- {"label":"§ 447","id":"NOR12115942","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -6261,15 +6290,15 @@ anzugehören haben.
 - 4. ein Betrag von jährlich 100 Millionen Schilling, erstmals für das Geschäftsjahr 2001, aus Mitteln nach Abs. 4.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR40018099","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 447b","id":"NOR40023761","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Zuschüsse aus dem Ausgleichsfonds**
 § 447b. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 7 für ein Geschäftsjahr Zuschüsse aus dem Ausgleichsfonds, wenn in diesem Geschäftsjahr die durchschnittliche Beitragseinnahme je Pflichtversicherten die Ausgleichsgrenze (Abs. 2) nicht erreicht.
 (2) Ausgleichsgrenze ist der Durchschnitt aller Beitragseinnahmen je Pflichtversicherten, die im Rechnungsabschluß des betreffenden Geschäftsjahres bei allen beitragspflichtigen Krankenversicherungsträgern nachgewiesen sind.
 (3) Bei der Ermittlung der durchschnittlichen Beitragseinnahme je Pflichtversicherten gemäß Abs. 1 und Abs. 2 ist der sich aus der monatlichen Zählung der Pflichtversicherten ergebende Jahresdurchschnitt heranzuziehen.
 (4) In den Fällen des Abs. 1 gebührt der Zuschuß – unbeschadet der Bestimmungen der Abs. 5 und 7 – in der Höhe des Betrages, der sich durch Vervielfachung des Unterschiedsbetrages zwischen der Ausgleichsgrenze und der durchschnittlichen Beitragseinnahme je Pflichtversicherten des in Betracht kommenden Krankenversicherungsträgers mit der Zahl der bei diesem im Jahresdurchschnitt pflichtversicherten Personen ergibt.
-(5) Der Zuschuß gebührt für ein Geschäftsjahr höchstens in dem Ausmaß, das erforderlich ist, um die bei dem Krankenversicherungsträger am Ende des Geschäftsjahres vorhandenen liquiden Mittel auf ein Sechstel der Jahresaufwendungen dieses Versicherungsträgers zu erhöhen. Er gebührt überdies höchstens im Ausmaß des Betrages, um den bei dem in Betracht kommenden Krankenversicherungsträger 101 v. H. der Aufwendungen des betreffenden Geschäftsjahres die Einnahmen – ausgenommen allfällige Zuschüsse und Zuwendungen aus dem Ausgleichsfonds – übersteigen.
-(6) Als liquide Mittel im Sinne des Abs. 5 gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und 70 v. H. des Bilanzwertes der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
+(5) Der Zuschuß gebührt für ein Geschäftsjahr höchstens in dem Ausmaß, das erforderlich ist, um die bei dem Krankenversicherungsträger am Ende des Geschäftsjahres vorhandenen liquiden Mittel auf ein Zwölftel der Jahresaufwendungen dieses Versicherungsträgers zu erhöhen. Er gebührt überdies höchstens im Ausmaß des Betrages, um den bei dem in Betracht kommenden Krankenversicherungsträger 101 v. H. der Aufwendungen des betreffenden Geschäftsjahres die Einnahmen – ausgenommen allfällige Zuschüsse und Zuwendungen aus dem Ausgleichsfonds – übersteigen.
+(6) Als liquide Mittel im Sinne des Abs. 5 gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und der Bilanzwert der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
 (7) Die sich aus der Anwendung der Abs. 4 und 5 für ein Geschäftsjahr ergebenden Zuschüsse dürfen zusammen 20 vH der am Ende dieses Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds der Krankenversicherungsträger nicht überschreiten und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
 (8) Darüber hinaus gebührt Gebietskrankenkassen, die gemäß § 23 Abs. 6 zum Betrieb einer Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, verpflichtet sind, ein Zuschuß, um diese erhöhte Belastung ganz oder teilweise zu decken.
 (9) Der Hauptverband hat die gemäß Abs. 1 bzw. Abs. 8 gebührenden Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern zu überweisen.
@@ -6432,7 +6461,7 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 (15) die Verbandskonferenz hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach Abs. 14 unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im Jahr 1999 von den einzelnen Sozialversicherungsträgern aufzubringen sind. Weiters sind mit diesem Beschluss der Verbandskonferenz die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR12117688","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 447g","id":"NOR40023766","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ausgleichsfonds der Pensionsversicherungsträger**
 § 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
@@ -6450,24 +6479,16 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 - 2. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern auf Grund der Gewährung von vorzeitigen Alterspensionen (Knappschaftsalterspensionen) bei Arbeitslosigkeit erwachsen, die im § 6 Abs. 8 AMPFG genannten Beträge.
 (4) Zur Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung der Ersatzzeiten gemäß § 227 Abs. 1 Z 11, § 228 Abs. 1 Z 1 lit. b sowie § 228 Abs. 1 Z 7 und 8 erwachsen, ist an den Ausgleichsfonds nach Abs. 1 aus Mitteln der Kriegsopferversorgung sowie aus Mitteln der Opferfürsorge jeweils ein jährlicher Pauschbetrag zu überweisen. Ausmaß und Fälligkeit dieser Pauschbeträge werden durch ein besonderes Bundesgesetz bestimmt.
 (5) Der Hauptverband hat für jedes Geschäftsjahr von den Erträgen an Zusatzbeiträgen (Abs. 2 lit. a) zunächst insgesamt 5 vH an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und an die Sozialversicherungsanstalt der Bauern, beide Anstalten als Träger der Pensionsversicherung, zu überweisen. Die verbleibenden Mittel gemäß Abs. 2 abzüglich der Ersätze gemäß § 70 dieses Bundesgesetzes, gemäß § 127b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 118b des Bauern-Sozialversicherungsgesetzes sowie sonstiger Ausgaben sind an die Träger der Pensionsversicherung nach diesem Bundesgesetz zu überweisen. Die Überweisung an die Pensionsversicherungsträger ist nach den sich gemäß Abs. 7 ergebenden Aufteilungsschlüsseln vorzunehmen.
-(6) Der Hauptverband hat am 1., 13. und 23. eines jeden Kalendermonates die Zahlungen gemäß Abs. 5 zu bevorschussen, und zwar nach Aufteilungsschlüsseln, die der Bundesminister für Arbeit, Gesundheit und Soziales für das in Betracht kommende Geschäftsjahr auf Grund der voraussichtlichen Gebarungsergebnisse unter Berücksichtigung des Abs. 7 durch Schätzung festsetzt. Für diese Vorschußzahlungen hat der Hauptverband alle beim Ausgleichsfonds jeweils eingelangten Beträge heranzuziehen und an die im Abs. 1 genannten Träger der Pensionsversicherung zu überweisen.
-(7) Die Aufteilungsschlüssel gemäß Abs. 5 für ein Geschäftsjahr sind – getrennt für die Träger der Pensionsversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz und dem Bauern-Sozialversicherungsgesetz – unter Zugrundelegung des Verhältnisses, in welchem der nicht gedeckte Aufwand aller Pensionsversicherungsträger nach diesem Bundesgesetz bzw. der Pensionsversicherungsträger der Selbständigen auf die einzelnen Träger entfällt, festzusetzen. Die Aufteilungsschlüssel sind auf zwei Dezimalstellen zu runden.
-(8) Nicht gedeckter Aufwand gemäß Abs. 7 ist der Betrag, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag gemäß § 80 Abs. 1 dieses Bundesgesetzes, gemäß § 34 Abs. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31 Abs. 2 und 3 des Bauern-Sozialversicherungsgesetzes, die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 80b dieses Bundesgesetzes, gemäß § 34b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31e des Bauern-Sozialversicherungsgesetzes und die Überweisung gemäß Abs. 5 außer Betracht zu lassen. Der nicht gedeckte Aufwand eines Geschäftsjahres ist von jedem Pensionsversicherungsträger nach Abs. 1 bis zum 30. April des folgenden Jahres dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
+(6) Der Hauptverband hat am 1., 13. und 23. eines jeden Kalendermonates die Zahlungen nach Abs. 5 nach den Aufteilungsschlüsseln des in Betracht kommenden Geschäftsjahres zu bevorschussen. Für diese Vorschußzahlungen hat der Hauptverband alle beim Ausgleichsfonds jeweils eingelangten Beträge heranzuziehen und an die im Abs. 1 genannten Träger der Pensionsversicherung zu überweisen.
+(7) Die Aufteilungsschlüssel gemäß Abs. 5 für ein Geschäftsjahr sind – getrennt für die Träger der Pensionsversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz und dem Bauern-Sozialversicherungsgesetz – unter Zugrundelegung des Verhältnisses, in welchem der nicht gedeckte Aufwand des zweitvorangegangenen Geschäftsjahres aller Pensionsversicherungsträger nach diesem Bundesgesetz bzw. der Pensionsversicherungsträger der Selbständigen auf die einzelnen Träger entfällt, festzusetzen. Die Aufteilungsschlüssel sind auf zwei Dezimalstellen zu runden. Die vorläufigen Aufteilungsschlüssel des Geschäftsjahres 2001 gelten für dieses Geschäftsjahr als endgültig.
+(8) Nicht gedeckter Aufwand gemäß Abs. 7 ist der Betrag, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 80 Abs. 1 dieses Bundesgesetzes, gemäß § 34 Abs. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31 Abs. 2 und 3 des Bauern-Sozialversicherungsgesetzes, die Ersätze für Ausgleichszulagen und die Überweisung gemäß Abs. 5 außer Betracht zu lassen. Der nicht gedeckte Aufwand eines Geschäftsjahres ist von jedem Pensionsversicherungsträger nach Abs. 1 bis zum 30. April des folgenden Jahres dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
 (9) Der Hauptverband hat aus den Mitteln des Ausgleichsfonds jährlich einen Betrag in der Höhe des Aufwandes für Arbeitslosengeld, einschließlich allfälliger Familienzuschläge sowie der Beiträge zur Kranken- und Pensionsversicherung, für Bezieher von Arbeitslosengeld, die die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen (§ 23 Abs. 3 AlVG) an die Gebarung Arbeitsmarktpolitik zu überweisen.
 (10) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich bis zum 31. Oktober, erstmals für das Kalenderjahr 1999 bis zum 31. Oktober 2000, der Bundesregierung einen Bericht über
 - 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Ersatzzeiten zur Sichtbarmachung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung dieser Versicherungszeiten erwachsen, sowie
 - 2. die sich im abgelaufenen Kalenderjahr für die Träger der Pensionsversicherung aus der Wanderversicherung gemäß den §§ 251a dieses Bundesgesetzes, 129 GSVG und 120 BSVG ergebenden Änderungen der Leistungszuständigkeit
 vorzulegen.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 5 711 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
-
-## § 447i
-<!-- {"label":"§ 447i","id":"NOR12116958","since":"1999-01-01"} -->
-
-**Ausgleich von Änderungen der Einnahmen- und Risikostruktur durch Zuständigkeitswechsel**
-§ 447i. (1) Der Hauptverband hat jährlich bis zum 31. Dezember, erstmals für das Kalenderjahr 1999 bis zum 31. Dezember 2000, dem Bundesminister für Arbeit, Gesundheit und Soziales einen Bericht darüber vorzulegen, ob und wie Einnahmen- und Risikostruktur der jeweils betroffenen einzelnen Versicherungsträger durch Veränderungen in der Zuständigkeit für die Durchführung der Versicherung von Vertragsbediensteten beeinflußt werden. Die Auswirkungen solcher Veränderungen sind durch Zahlungen der dadurch begünstigten Versicherungsträger an die dadurch benachteiligten Versicherungsträger auszugleichen.
-(2) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Ausgleichszahlungen gemäß Abs. 1 jährlich auf Grund des Berichtes des Hauptverbandes durch Verordnung festzusetzen. Die Verordnung ist dem Hauptausschuß des Nationalrates zur Zustimmung vorzulegen.
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 
 ## § 448
 <!-- {"label":"§ 448","id":"NOR12115948","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -7976,7 +7997,7 @@ Diese Beträge sind spätestens bis zum 31. Dezember 2000 zu überweisen, wobei 
 (2) Die §§ 51 Abs. 2 und 53 Abs. 2 zweiter Satz treten mit Ablauf des 30. Juni 1997 außer Kraft.
 
 ## § 572
-<!-- {"label":"§ 572","id":"NOR40003914","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 572","id":"NOR40023777","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Schlußbestimmungen zu Art. 7 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (54. Novelle)**
 § 572. (1) Es treten in Kraft:
@@ -7985,8 +8006,8 @@ Diese Beträge sind spätestens bis zum 31. Dezember 2000 zu überweisen, wobei 
 - 2. mit 1. August 1999 die §§ 8 Abs. 1 Z 3 lit. i und 16 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
 - 3. mit 1. Jänner 2000 die §§ 3 Abs. 2 lit. e, 4 Abs. 1 Z 6, 8 Abs. 1 Z 3 lit. g und Z 4, 10 Abs. 2 in der Fassung der Z 23, 10 Abs. 3 und 5, 30 Abs. 3, 31 Abs. 5 Z 33, 36 Abs. 1 Z 5 und 9 sowie Abs. 3, 44 Abs. 1 Z 3 und 6 sowie Abs. 4 und Abs. 6 lit. a, 51 Abs. 5, 52 Abs. 1 und 2, 70a Abs. 1, 74 Abs. 2 und 3 Z 1, 95 Abs. 1, 162 Abs. 3, 181 Abs. 4, 225 Abs. 1 Z 2, 239 Abs. 1, 240, 261, 264 Abs. 1 Z 4, 274, 284, 285 Abs. 2, 3 und 5 sowie 306 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
 - 4. mit 1. Jänner 2001 die §§ 91 Abs. 2 in der Fassung der Z 90, 254 Abs. 6 bis 8, 271 Abs. 3 und 279 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
-- 4a. mit 1. Jänner 2002 die §§ 128 und 447h in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
-- 5. mit 1. Jänner 2003 § 238 Abs. 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
+(Anm.: Z 4a aufgehoben durch BGBl. I Nr. 99/2001)
+- 5. mit 1. Jänner 2003 die §§ 128, 238 Abs. 1 bis 5 und 447h in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
 - 6. rückwirkend mit 23. April 1997 die §§ 44 Abs. 8, 44a Überschrift, 45 Abs. 3, 51 Abs. 1 Einleitung und Z 1 lit. d, 108a Abs. 2 und 138 Abs. 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
 - 7. rückwirkend mit 1. August 1996 § 564 Abs. 13 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997;
 - 8. rückwirkend mit 1. Juli 1996 die §§ 8 Abs. 1 Z 1 lit.a, 10 Abs. 6, 12 Abs. 5 erster Satz, 73 Überschrift sowie Abs. 1 und 2, 86 Abs. 3 Z 2 letzter Satz, 306 Abs. 1 und 563 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997.
@@ -8136,14 +8157,14 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) Für die der WIENER STADTWERKE Holding AG zur Dienstleistung in dem im Abs. 1 genannten Zeitpunkt zugewiesenen, in einem durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten bleibt die Zuständigkeit hinsichtlich der Durchführung der Krankenversicherung gemäß § 26 Abs. 1 der Betriebskrankenkasse der Wiener Verkehrsbetriebe, hinsichtlich der Durchführung der Unfallversicherung gemäß § 28 Z 3 bzw. der Pensionsversicherung gemäß § 29 Abs. 1 und 2 der Versicherungsanstalt der österreichischen Eisenbahnen bis zum Ausscheiden aus dem Dienstverhältnis zur Gemeinde Wien oder bis zum Widerruf der Zuweisung zur WIENER STADTWERKE Holding AG gewahrt.
 
 ## § 581
-<!-- {"label":"§ 581","id":"NOR40003916","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 581","id":"NOR40023779","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 173/1999 (57. Novelle)**
 § 581. (1) Es treten in Kraft:
 - 1. mit 1. Juli 1999 die §§ 16 Abs. 3, 176 Abs. 1 Z 1 und 479 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/1999;
 - 1a. mit 1. August 1999 die §§ 8 Abs. 1 Z 1 lit. a, 73 Abs. 1 Z 2 und Abs. 2 sowie 175 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/1999;
 - 2. mit 1. Jänner 2000 § 16a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/1999;
-- 3. mit 1. Jänner 2002 § 128 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/1999.
+- 3. mit 1. Jänner 2003 § 128 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/1999.
 (1a) Die im § 4 Abs. 3 Z 3 in der am 31. Dezember 1999 geltenden Fassung genannten selbständigen Musiker, Artisten und Kabarettisten sowie die im § 8 Abs. 1 Z 4 lit. a in der am 31. Dezember 1999 geltenden Fassung genannten freiberuflich tätigen bildenden Künstler sind jedenfalls bis zum Ablauf des 31. Dezember 2000 nach den für sie jeweils geltenden Bestimmungen dieses Bundesgesetzes pflichtversichert. § 572 Abs. 4 ist auf die im § 4 Abs. 3 Z 3 genannten selbständigen Musiker, Artisten und Kabarettisten mit der Maßgabe anzuwenden, daß an die Stelle des 31. Dezember 1999 der 31. Dezember 2000 tritt.
 (2) War eine Selbstversicherung nach § 18a ausschließlich auf Grund des Vorliegens einer Ersatzzeit nach § 227a ausgeschlossen, so tritt – zum Zweck der Pensionsberechnung – auf Antrag des (der) Versicherten für die Zeit dieses Ausschlusses die Beitragsgrundlage nach § 76b Abs. 4 als Bemessungsgrundlage an die Stelle der Bemessungsgrundlage nach § 239 Abs. 1, wenn und solange diese Bemessungsgrundlage niedriger ist als die Beitragsgrundlage nach § 76b Abs. 4.
 (2a) Personen, die am 31. Dezember 1999 Anspruch auf eine Zuschußleistung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen haben, gebührt ein besonderer Steigerungsbetrag im Sinne des § 248 Abs. 5 nach Maßgabe der folgenden Sätze. Die Beiträge, die der Bemessung dieses besonderen Steigerungsbetrages zugrunde zu legen sind, gelten als zur Höherversicherung geleistet. Über den besonderen Steigerungsbetrag hat das Pensionsinstitut für Verkehr und öffentliche Einrichtungen einen Bescheid zum Stichtag 31. Dezember 1999 zu erlassen. Der besondere Steigerungsbetrag gebührt
@@ -8235,7 +8256,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (8) Der Vorsitzende und die Vorsitzenden-Stellvertreter des beim Hauptverband errichteten Beirates sind nach § 440a Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gelten der amtierende Vorsitzende und sein Stellvertreter als ihres Amtes enthoben.
 
 ## § 588
-<!-- {"label":"§ 588","id":"NOR40018106","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 588","id":"NOR40023782","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 588. (1) Es treten in Kraft:
@@ -8248,7 +8269,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 - 7. rückwirkend mit 1. Juli 1996 § 227 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
 (2) Die §§ 108f Abs. 3, 251a Abs. 7 Z 3, 253 Abs. 2 und 276a bis 276c treten mit Ablauf des 30. September 2000 außer Kraft.
 (3) § 108d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt erstmals für die Ermittlung des Anpassungsrichtwertes für das Kalenderjahr 2001.
-(4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 3 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird.
+(4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 2 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird.
 (Anm.: Abs. 4a aufgehoben durch VfGH, BGBl. I Nr. 33/2001)
 (5) § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 227 Abs. 3 bis 5 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
 (6) Die §§ 253a Abs. 1, 253b Abs. 1, 253c Abs. 1 und 264 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
@@ -8299,7 +8320,7 @@ der Gesamtbemessungsgrundlage begrenzt mit 66% der Gesamtbemessungsgrundlage geb
 (14) Der auf die Krankenversicherung, Unfallversicherung und Pensionsversicherung jeweils entfallende Verwaltungs- und Verrechnungsaufwand der Versicherungsträger nach diesem Bundesgesetz, dem GSVG, dem BSVG, dem B-KUVG und des Hauptverbandes ist ab dem Geschäftsjahr 2001 bis zum Geschäftsjahr 2003 auf die Höhe des jeweiligen Verwaltungs- und Verrechnungsaufwandes des Geschäftsjahres 1999 in der Krankenversicherung, Unfallversicherung und Pensionsversicherung zurückzuführen. Dabei sind
 - 1. die Entwicklungs- und Implementierungskosten für Standardprodukte sowie die Verwaltungskostenersätze hiefür,
 - 2. die Entwicklungs- und Implementierungskosten für das ELSY nach den §§ 31a ff. und
-- 3. die Vergütung für die Mitwirkung an fremden Aufgaben nach § 82 Abs. 1 dieses Bundesgesetzes und nach § 250 Abs. 2 GSVG
+- 3. die Vergütung für die Mitwirkung an fremden Aufgaben nach § 82 dieses Bundesgesetzes und nach § 250 Abs. 2 GSVG
 jeweils außer Acht zu lassen. Ferner ist auf die Veränderung des Versichertenstandes ab dem Geschäftsjahr 1999 bis zum Geschäftsjahr 2003 Bedacht zu nehmen. Der 6. Unterabschnitt des Abschnittes III des Ersten Teiles ist anzuwenden.
 (15) Auf Versicherte, die nach der am 30. September 2000 geltenden Rechtslage Anspruch auf vorzeitige Alterspension nach § 253b mit Stichtag 1. Oktober 2000 oder 1. November 2000 oder 1. Dezember 2000 oder 1. Jänner 2001 oder 1. Februar 2001 hätten und deren Arbeitsverhältnis nachweislich bis zum 30. Juni 2000 zu einem Termin zwischen dem 31. August 2000 und dem 31. Dezember 2000 nachweislich wegen Inanspruchnahme der Pension gelöst wurde, ist § 253b Abs. 1 in der am 30. September 2000 geltenden Fassung anzuwenden.
 
