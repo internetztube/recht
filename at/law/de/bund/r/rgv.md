@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010232","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40010233","since":"1999-10-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -797,25 +797,25 @@ der Bundespolizeibehörden anzuwenden.
 §48. Strafvollzugsbedienstete an Justizanstalten, die bei einer Eskorte die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach Durchführung der Eskorte hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR12113277","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 48a","id":"NOR12117525","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-**Hochschullehrer**
-§48a. (1) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann bei der Ernennung zum Universitäts(Hochschul)professor
+**Universitätslehrer**
+§ 48a. (1) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann bei der Ernennung zum Universitätsprofessor
 - 1. der Ersatz der Reise- und Frachtkosten, die durch die Wohnsitzverlegung aus Anlaß der Ernennung entstehen, und
-- 2. ein Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitäts(Hochschul)professor gezwungen ist, einen doppelten Haushalt zu führen,
+- 2. ein Haushaltszuschuß bis zur Höhe der Trennungsgebühr für die Zeit, in der der Universitätsprofessor gezwungen ist, einen doppelten Haushalt zu führen,
 gewährt werden.
-(2) Eine Begünstigung nach Abs.1 darf nur gewährt werden, wenn der Wissenschafter oder Künstler sich vor seiner Ernennung zum Universitäts(Hochschul)professor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
-(3) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs.1 gewährt worden ist, innerhalb der im Abs.2 genannten Frist aus dem Bundesdienst aus, so sind die nach Abs.1 gewährten Begünstigungen dem Bund zu ersetzen.
+(2) Eine Begünstigung nach Abs. 1 darf nur gewährt werden, wenn der Wissenschafter oder Künstler sich vor seiner Ernennung zum Universitätsprofessor schriftlich verpflichtet, innerhalb von drei Jahren nach seinem Dienstantritt seinen Arbeitsplatz nicht aufzugeben.
+(3) Tritt ein Universitätsprofessor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 2 genannten Frist aus dem Bundesdienst aus, so sind die nach Abs. 1 gewährten Begünstigungen dem Bund zu ersetzen.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR12113276","since":"1998-03-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 48b","id":"NOR12117526","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§48b. Hochschullehrern kann im Zusammenhang mit einer Freistellung nach §160 BDG1979 ein Reisekostenzuschuß höchstens bis zum Ausmaß der Ansprüche, die bei Anwendung des I. Hauptstückes entstanden wären, gewährt werden. Bei der Bemessung der Höhe des Reisekostenzuschusses ist auf den Anlaß der Freistellung sowie auf die mit dem Anlaß und der Zeit der Freistellung verbundene Einkünfte und Aufwendungen Bedacht zu nehmen.
+§ 48b. Universitätslehrern kann im Zusammenhang mit einer Freistellung nach § 160 BDG 1979 ein Reisekostenzuschuß höchstens bis zum Ausmaß der Ansprüche, die bei Anwendung des I. Hauptstückes entstanden wären, gewährt werden. Bei der Bemessung der Höhe des Reisekostenzuschusses ist auf den Anlaß der Freistellung sowie auf die mit dem Anlaß und der Zeit der Freistellung verbundene Einkünfte und Aufwendungen Bedacht zu nehmen.
 
 ## § 48c
-<!-- {"label":"§ 48c","id":"NOR12113278","since":"1997-07-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 48c","id":"NOR12117527","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§48c. Auf Hochschullehrer, die im Rahmen des Lehrbetriebs der betreffenden Universitätseinrichtung Exkursionen ins Gelände durchzuführen haben, ist §64 anzuwenden.
+§ 48c. Auf Universitätslehrer, die im Rahmen des Lehrbetriebs der betreffenden Universitätseinrichtung Exkursionen ins Gelände durchzuführen haben, ist § 64 anzuwenden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12093302","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
