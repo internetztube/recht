@@ -841,7 +841,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40021010","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40026601","since":"2002-01-05","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
 (1a) § 1 Abs. 2 und 2a, § 2 Abs. 2, § 5 samt Überschrift, § 6 Abs. 1, § 6a samt Überschrift, § 7 Abs. 2, der Entfall des § 8 Abs. 2 Z 7, § 8 Abs. 2 Z 8, § 8 Abs. 3, § 9, § 10 Abs. 1 Z 5, § 10 Abs. 3, § 11 Abs. 1 Z 5, § 11 Abs. 3, § 12 Abs. 2 bis 5, § 15 Abs. 1, § 15 Abs. 3 Z 9, § 15 Abs. 3a, § 15a, § 17, § 18 Abs. 1, § 18 Abs. 2, § 20 Abs. 2 und 4, der Entfall des § 20 Abs. 5, § 20a samt Überschrift, § 21, § 23, § 24 samt Überschrift, § 24a samt Überschrift, § 25, § 26, § 27 Abs. 2 und 4 bis 6, der Entfall des § 27 Abs. 3, § 28 Abs. 3, § 29 Abs. 1 und 3, § 30, § 30a, § 31 Abs. 2 bis 4, § 32 samt Überschrift, § 33 Abs. 3 bis 8, § 33a, der Entfall des § 35, § 36, § 41 Abs. 1 Z 1, § 46 Abs. 1, § 46a, § 48 Abs. 1, § 48 Abs. 6 bis 8, § 49, § 50 Z 1 und 2, § 51 Abs. 1a und 1b und die Anlagen 1 und 2 zu § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 755/1996 treten mit 1. Jänner 1997 in Kraft.
@@ -856,6 +856,8 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 (1j) § 23 Abs. 1 Z 6 und § 25 Abs. 2 Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. September 2001 in Kraft.
 (1k) § 1 Abs. 2 Z 1 und Abs. 2a, § 7 Abs. 2, § 21 Abs. 8, § 22 Abs. 2, § 31 Abs. 1 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
 (1l) § 6a Abs. 1, 2, 3, 5, 6 und 7, § 8 Abs. 1 (Anm.: § 8 von Novelle nicht betroffen), § 10 Abs. 1, 2 und 3, § 11 Abs. 2, § 12 Abs. 5, § 15 Abs. 4, § 20 Abs. 4 und 5, § 20a Abs. 3 und 4, § 21 Abs. 3, 4, 5, 9 und 10, § 30 Abs. 4, § 30a Abs. 1 und 4, § 31 Abs. 2 und 3, § 33 Abs. 1, 2, 3, 4, 4a, 5, 6, 7, 8 und 9, § 35, § 36 Abs. 1 und 2, § 37 Abs. 3, § 40, § 41 Abs. 1 und 4, § 42, § 46 Abs. 1, § 46a, § 47 Abs. 2 und § 49 Z 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
+(1m) § 3 Abs. 4 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
+(1n) § 6a Abs. 2, § 8 Abs. 1 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 treten mit 1. April 2002 in Kraft.
 (2) Soweit durch dieses Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 12
