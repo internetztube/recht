@@ -1230,9 +1230,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR12039291","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 165a","id":"NOR40052489","since":"2004-10-01","amended_by":"BGBl. I Nr. 62/2004"} -->
 
-§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen zweier Wochen nach dem Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
+§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach dem Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 9a Abs. 1 Z 1 VAG) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
