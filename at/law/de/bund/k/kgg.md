@@ -500,8 +500,18 @@ ASVG;
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12113780","since":"1997-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR12112659","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Inkrafttreten**
 § 57. (1) Dieses Bundesgesetz tritt mit Ausnahme des Abschnittes 6 und des § 50 mit 1. Juli 1997 in Kraft und gilt für Ansprüche auf Karenzgeld, Teilzeitbeihilfe und Zuschüsse zu diesen Leistungen auf Grund von Geburten nach dem 30. Juni 1997.
 (2) Abschnitt 6 dieses Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
+(3) § 2 Abs. 2, § 4 Abs. 1 Z 6 und Abs. 3, § 5 Abs. 2, § 8 Abs. 2 und 3, § 12 Abs. 2, § 15 Abs. 2, § 23 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12112660","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Sonderbestimmung für 1998 und 1999**
+§ 58. In den Jahren 1998 und 1999 sind nicht anzuwenden:
+- 1. § 7 Abs. 2,
+- 2. § 25, soweit die Beträge gemäß den §§ 20, 22 und 23 betroffen sind,
+- 3. § 18 des Karenzurlaubszuschußgesetzes, BGBl. Nr. 297/1995, soweit die Beträge gemäß den §§ 6 und 8 betroffen sind.
