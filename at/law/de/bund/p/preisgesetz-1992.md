@@ -131,10 +131,10 @@ zu erfolgen.
 (4) Ein Anspruch auf Ersatz der mit der Auskunftserteilung verbundenen Kosten besteht nicht.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12078376","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40013468","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Kostenbeitrag
-§ 12. (1) Für eine nach diesem Bundesgesetz auf Antrag vorgenommene Preisbestimmung ist ein Kostenbeitrag von mindestens 300 S und höchstens 6 000 S zu leisten. Die in diesem Rahmen vorzunehmende Bemessung des Kostenbeitrages hat sich im Einzelfall nach dem Umfang und der Schwierigkeit der Preisbestimmung und dem Wert der von der Preisbestimmung betroffenen Sachgüter oder Leistungen zu richten.
+**Kostenbeitrag**
+§ 12. (1) Für eine nach diesem Bundesgesetz auf Antrag vorgenommene Preisbestimmung ist ein Kostenbeitrag von mindestens 22 Euro und höchstens 435 Euro zu leisten. Die in diesem Rahmen vorzunehmende Bemessung des Kostenbeitrages hat sich im Einzelfall nach dem Umfang und der Schwierigkeit der Preisbestimmung und dem Wert der von der Preisbestimmung betroffenen Sachgüter oder Leistungen zu richten.
 § 76 AVG wird durch diese Bestimmung nicht berührt.
 (2) Zum Kostenbeitrag gemäß Abs. 1 ist der Antragsteller verpflichtet. Mehrere Antragsteller haften als Gesamtschuldner.
 
@@ -173,17 +173,17 @@ soweit diese Daten von den Genannten für die Besorgung ihrer Aufgaben im Rahmen
 - 4. den Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12078380","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40013469","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Strafbestimmungen
-§ 16. (1) Wer für ein Sachgut oder eine Leistung einen höheren Preis als den von der Behörde nach diesem Bundesgesetz bestimmten Höchst- oder Festpreis oder einen niedrigeren Preis als den von der Behörde nach diesem Bundesgesetz bestimmten Mindest- oder Festpreis auszeichnet, fordert, annimmt oder sich versprechen läßt, oder wer entgegen einem Preisstopp einen Preis erhöht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 0000 S, im Wiederholungsfall jedoch mit Geldstrafe bis zu 200 0000 S zu bestrafen.
+**Strafbestimmungen**
+§ 16. (1) Wer für ein Sachgut oder eine Leistung einen höheren Preis als den von der Behörde nach diesem Bundesgesetz bestimmten Höchst- oder Festpreis oder einen niedrigeren Preis als den von der Behörde nach diesem Bundesgesetz bestimmten Mindest- oder Festpreis auszeichnet, fordert, annimmt oder sich versprechen läßt, oder wer entgegen einem Preisstopp einen Preis erhöht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 265 Euro, im Wiederholungsfall jedoch mit Geldstrafe bis zu 14 535 Euro zu bestrafen.
 (2) Der unzulässige Mehrbetrag ist ganz oder teilweise für verfallen zu erklären.
-(3) Wer einer Auflage gemäß § 6 Abs. 3, einer Verordnung oder einem Bescheid gemäß § 4 oder dem § 11 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 15 000 S zu bestrafen.
+(3) Wer einer Auflage gemäß § 6 Abs. 3, einer Verordnung oder einem Bescheid gemäß § 4 oder dem § 11 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 090 Euro zu bestrafen.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR12078381","since":"1992-06-01"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR40013470","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 17. (1) Wer dem § 7 zuwiderhandelt oder wer zwar die Preise dem § 7 entsprechend herabsetzt, die Auswirkung der Senkung von Steuern, Abgaben oder Zöllen sowie von Ausgleichsabgabebeträgen für landwirtschaftliche Erzeugnisse oder deren Verarbeitungsprodukte aber dadurch umgeht, daß er, ohne daß dies durch entsprechende Kostenerhöhungen verursacht ist, die Senkung der genannten Eingangsabgaben durch eine Preiserhöhung ganz oder teilweise unwirksam macht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen.
+§ 17. (1) Wer dem § 7 zuwiderhandelt oder wer zwar die Preise dem § 7 entsprechend herabsetzt, die Auswirkung der Senkung von Steuern, Abgaben oder Zöllen sowie von Ausgleichsabgabebeträgen für landwirtschaftliche Erzeugnisse oder deren Verarbeitungsprodukte aber dadurch umgeht, daß er, ohne daß dies durch entsprechende Kostenerhöhungen verursacht ist, die Senkung der genannten Eingangsabgaben durch eine Preiserhöhung ganz oder teilweise unwirksam macht, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 630 Euro zu bestrafen, ausgenommen in jenen Fällen, in denen die vorangegangene Einführung oder Erhöhung der entsprechenden Abgabe oder Steuer in den Preisen nicht berücksichtigt wurde.
 (2) Bei Nichtweitergabe der Senkung von Steuern, Abgaben oder Zöllen sowie von Ausgleichsabgabebeträgen für landwirtschaftliche Erzeugnisse und deren Verarbeitungsprodukte kann das unzulässige Entgelt ganz oder teilweise für verfallen erklärt werden.
 
 ## Art. 2 § 18
