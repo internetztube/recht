@@ -150,7 +150,7 @@ An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitr
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40049357","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40055092","since":"2004-07-01","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -285,7 +285,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40023277","since":"2001-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40055093","since":"2004-07-01","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -531,7 +531,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Träger der Pensionsversicherung führen die Pensionsversicherung, für die sie zuständig sind, nach den Vorschriften dieses Bundesgesetzes durch. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 34 Abs. 2 Z 2 und 3 des Arbeitsmarktservicegesetzes zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben zu beteiligen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40034199","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40055094","since":"2004-07-01","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **2. UNTERABSCHNITT.**
 **Zuständigkeit der Versicherungsträger.**
@@ -3421,7 +3421,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40043183","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 222","id":"NOR40043184","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
@@ -3518,7 +3518,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 4. der Invalidenversicherung nach der Reichsversicherungsordnung auf Grund einer Beschäftigung als Arbeiter, die in einem im Gebiet der Republik Österreich gelegenen Betrieb seit dem 1. Jänner 1939 bis zu der spätestens am 31. Dezember 1955 erfolgten Einbeziehung der Dienstnehmer dieses Betriebes in die knappschaftliche Rentenversicherung zurückgelegt worden sind, als Beitragszeiten der knappschaftlichen Pensionsversicherung.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40049407","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 227","id":"NOR40060043","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Ersatzzeiten nach dem 31. Dezember 1955.**
 § 227. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten
@@ -3711,7 +3711,7 @@ Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberüh
 Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter oder der Angestellten erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt, Versicherungsanstalt der österreichischen Eisenbahnen.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR40034252","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 233","id":"NOR40043186","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 233. (1) Für die Bildung der Bemessungsgrundlagen (§§ 238 und 239), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 240), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 242), die Feststellung der Leistungszugehörigkeit (§ 245) und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
@@ -3720,7 +3720,7 @@ leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a
 Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 227a und 228a,
 leistungsunwirksamer Ersatzmonat.
-(2) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 253a Abs. 1 Z 2, 253b Abs. 1 Z 2 und 253c Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+(2) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
 Ersatzmonat nach den §§ 227a und 228a, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a,
@@ -3766,7 +3766,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige oder für Frauen im Ausbildungsdienst geltenden versorgungsrechtlichen Vorschriften ist.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40043187","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 236","id":"NOR40043188","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Erfüllung der Wartezeit**
 § 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
@@ -4037,35 +4037,17 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR40018081","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 253","id":"NOR40043193","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT II.**
 **Pensionsversicherung der Arbeiter.**
 **Alterspension**
 § 253. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 236) erfüllt ist.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b) oder eine Gleitpension (§ 253c) besteht.
-
-## § 253b
-<!-- {"label":"§ 253b","id":"NOR40024481","since":"2002-01-01"} -->
-
-**Vorzeitige Altersrente bei langer Versicherungsdauer.**
-§ 253b. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
-- 1. die Wartezeit (§ 236) erfüllt ist,
-  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
-  - b) 420 Beitragsmonate der Pflichtversicherung erworben sind, wobei die im § 236 Abs. 4a genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung gelten,
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
-- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 2 400 € nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
-- 1. nach § 471h trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2) oder
-- 2. nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit
-(weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird.
-(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung).
-(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
-(5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40049415","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 254","id":"NOR40049417","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
@@ -4170,22 +4152,6 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 71/2003)
 (7) Besteht bei Eintritt eines Versicherungsfalles der geminderten Arbeitsfähigkeit oder des Alters ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 4 für diese Pension auch für die hinzutretende Leistung.
 
-## § 261b
-<!-- {"label":"§ 261b","id":"NOR40018086","since":"2001-04-18"} -->
-
-**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
-§ 261b. (1) Wird in den Fällen des § 253c Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
-(2) In den Fällen der §§ 253a und 253b, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
-(3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
-- 1. für je zwölf Kalendermonate des Bezuges der Teilpension
-  - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
-  - b) bei einer Teilpension von 40% bis 60% mit dem Faktor 1,02,
-- 2. für je zwölf Kalendermonate des Wegfalles der Teilpension gemäß § 253c Abs. 6 mit dem Faktor 1,04
-zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 92 Abs. 1 ermittelte Teilpension für die Faktorenzuordnung maßgebend. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
-(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
-(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Sozialversicherungsgesetz der freiberuflich selbständig Erwerbstätigen oder dem Bauern-Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
-(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
-
 ## § 261c
 <!-- {"label":"§ 261c","id":"NOR40049423","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
@@ -4201,7 +4167,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40049746","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 264","id":"NOR40060056","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4291,21 +4257,21 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 265 Abs. 2 wieder auflebt.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40011845","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 270","id":"NOR40043198","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT III.**
 **Pensionsversicherung der Angestellten.**
 **Leistungen mit Ausnahme der Berufsunfähigkeitspension**
-§ 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
+§ 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12115923","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 271","id":"NOR40043199","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Berufsunfähigkeitsrente.**
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Berufsunfähigkeit (§ 273) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 236) und
-- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension oder eine vorzeitige Alterspension bei langer Versicherungsdauer nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
 (2) Anspruch auf die Berufsunfähigkeitspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
 (3) § 254 Abs. 3 bis 8 und § 256 sind entsprechend anzuwenden.
 
@@ -4333,10 +4299,10 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 (2) Der Anspruch auf Knappschaftssold ruht ab dem Tag des Anfalles einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder einer vorzeitigen Knappschaftsalterspension, für die Dauer des bescheidmäßig zuerkannten Anspruches auf eine solche Leistung. Er fällt mit dem Anfall der Knappschaftsalterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40018089","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 276","id":"NOR40043200","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Knappschaftsalterspension, vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit, vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer, Knappschaftsgleitpension**
-§ 276. (1) Für die Begründung der Ansprüche auf Knappschaftsalterspension, vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit, vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer und Knappschaftsgleitpension gelten die §§ 253 bis 253c entsprechend. Bei Anwendung der §§ 261 bis 261c sind die §§ 284 bis 284c zu beachten.
+**Knappschaftsalterspension**
+§ 276. (1) Für die Begründung des Anspruches auf Knappschaftsalterspension gilt § 253 entsprechend. Bei Anwendung der Berechnungsvorschriften der §§ 261 und 261c sind die §§ 284 und 284c zu beachten.
 (2) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn er die Wartezeit (§ 236) für den Knappschaftssold erfüllt hat.
 
 ## § 277
@@ -4356,13 +4322,13 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 278. Als dienstunfähig gilt der Versicherte, der infolge seines körperlichen oder geistigen Zustandes weder imstande ist, die von ihm bisher verrichtete Tätigkeit noch andere im wesentlichen gleichartige und nicht erheblich geringer entlohnte Tätigkeiten von Personen mit ähnlicher Ausbildung sowie gleichwertigen Kenntnissen und Fähigkeiten auszuüben.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12113502","since":"2001-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 279","id":"NOR40043201","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Knappschaftsvollrente.**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
 - 1. die Invalidität (§ 280) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 236) und
-- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension oder eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer nach diesem Bundesgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension nach diesem Bundesgesetz erfüllt hat.
 (2) Anspruch auf Knappschaftsvollpension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
 (3) Die §§ 254 Abs. 3 bis 8 und 256 sind anzuwenden.
 
@@ -4404,12 +4370,6 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 - 3. Statt 1,78 Steigerungspunkten sind jeweils 1,955 Steigerungspunkte und statt 4,2% der Leistung sind jeweils 4,45% der Leistung heranzuziehen; das Höchstausmaß der Verminderung beträgt 15,575% der Leistung.
 - 4. An die Stelle von 60% der (Gesamt)Bemessungsgrundlage treten jeweils 66% hievon.
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 71/2003)
-
-## § 284b
-<!-- {"label":"§ 284b","id":"NOR40018091","since":"2001-04-18"} -->
-
-**Erhöhung der Leistungen aus den Versicherungsfällen des Alters bei Inanspruchnahme einer Teilpension oder bei Wegfall der Pension**
-§ 284b. Für die Erhöhung der Leistungen aus den Versicherungsfällen des Alters bei Inanspruchnahme einer Teilpension oder bei Wegfall der Pension gilt § 261b, jedoch tritt an die Stelle der Alterspension die Knappschaftsalterspension und an die Stelle des Prozentsatzes von 80 der Prozentsatz von 87.
 
 ## § 284c
 <!-- {"label":"§ 284c","id":"NOR40049750","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -6491,7 +6451,7 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 (15) Der Verwaltungsrat hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 im Jahr 1999 von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss des Verwaltungsrates die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr, erstmals für das Jahr 2002, bis zum 31. Juli des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR40049868","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 447g","id":"NOR40055155","since":"2004-07-01"} -->
 
 **Ausgleichsfonds der Pensionsversicherungsträger**
 § 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
@@ -6657,7 +6617,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 459c
-<!-- {"label":"§ 459c","id":"NOR12094033","since":"1995-01-01","amended_by":"BGBl. Nr. 132/1995"} -->
+<!-- {"label":"§ 459c","id":"NOR40055156","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
@@ -6686,7 +6646,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 460b
-<!-- {"label":"§ 460b","id":"NOR40049873","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 460b","id":"NOR40049874","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Mittel für Pensionen nach den Dienstordnungen**
 § 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
@@ -6893,7 +6853,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (2) Der Anspruch auf Krankengeld ruht, solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50% der Bemessungsgrundlage im Sinne des Abs. 1 vor dem Eintritt der Arbeitsunfähigkeit hat; besteht Anspruch auf Weiterleistung von 50% dieser Bemessungsgrundlage, so ruht das Krankengeld zur Hälfte.
 
 ## § 472
-<!-- {"label":"§ 472","id":"NOR40049876","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 472","id":"NOR40055158","since":"2004-07-01","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **ABSCHNITT II.**
 **Versicherung der Bediensteten der dem öffentlichen Verkehr dienenden Eisenbahnen.**
@@ -6915,7 +6875,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 704/1976)
 
 ## § 472a
-<!-- {"label":"§ 472a","id":"NOR40043269","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 472a","id":"NOR40055160","since":"2004-07-01","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **Versicherungsbeiträge**
 § 472a. (1) In der Krankenversicherung nach § 472 gilt als Grundlage für die Bemessung der Beiträge (Beitragsgrundlage) und der Leistungen der Monatsbezug bzw. die Pensionsleistung. Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Monatliche Mindest- bzw. Höchstbeitragsgrundlage sind die jeweils gemäß § 19 Abs. 5 des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter als Mindest- bzw. Höchstbeitragsgrundlage geltenden Beträge. Für die Ermittlung des Monatsbezuges gilt § 49 entsprechend. Die Bestimmungen des § 49 Abs. 2 und des § 54 Abs. 1 über die Sonderzahlungen und Sonderbeiträge sind bei der Bemessung der Beiträge entsprechend mit der Maßgabe anzuwenden, daß die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage der Bemessung der Sonderbeiträge zugrunde zu legen sind.
@@ -6924,7 +6884,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (4) Abweichend von Abs. 2 zweiter und dritter Satz vermindert sich der Beitrag im Jahr 1992 in den Fällen, in denen der Beitrag vom Versicherten und vom Dienstgeber zu gleichen Teilen zu tragen ist, um je 0,7 Prozentpunkte; die Verminderung des Beitrages für den Versicherten im Jahr 1992 um 0,7 Prozentpunkte gilt nicht in den Fällen, in denen der Versicherte Anspruch auf eine Pensionsleistung hat. In den Fällen, in denen der Beitrag vom Versicherten bzw. Dienstgeber allein zu tragen ist, vermindert sich der Beitrag im Jahr 1992 um 1,4 Prozentpunkte.
 
 ## § 472b
-<!-- {"label":"§ 472b","id":"NOR12094060","since":"1971-01-01","amended_by":"BGBl. Nr. 385/1970"} -->
+<!-- {"label":"§ 472b","id":"NOR40055162","since":"2004-07-01"} -->
 
 **Anwendung von Bestimmungen des Zweiten, Fünften, Sechsten, Siebenten und Achten Teiles**
 § 472b. In der Krankenversicherung nach § 472 sind entsprechend anzuwenden:
@@ -8666,7 +8626,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
 
 ## § 607
-<!-- {"label":"§ 607","id":"NOR40060071","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 607","id":"NOR40060072","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 607. (1) Es treten in Kraft:
@@ -8872,7 +8832,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 608. Die §§ 31 Abs. 3 Z 13 und 4 Z 2, 32a Abs. 3, 32b Abs. 2 Z 2 und 4 sowie Abs. 3, 32d Abs. 1 bis 3, 81 Abs. 3, 81a, 108e Abs. 2, 415 Abs. 1 und 3, 416 samt Überschrift, 420 Abs. 5 Z 2 und 3, 421 Abs. 1 und 4 Z 2, 423 Abs. 5, 441b Abs. 1 und 7, 441d Abs. 1 und 2, 442a Abs. 2 Z 1, 3 und 8 sowie Abs. 9, 442c, 444 Abs. 1 und 6, 446 Abs. 3, 446a, 447 Abs. 1 und 3, 448 Abs. 1 bis 5, 449 Abs. 2 und 5, 450 Abs. 1, 452, 455 Abs. 1 und 2, 456 Abs. 1, 456a Abs. 2 bis 4 und 460 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
 
 ## § 609
-<!-- {"label":"§ 609","id":"NOR40055168","since":"2003-12-31","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 609","id":"NOR40055169","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 145/2003 (61. Novelle)**
 § 609. (1) Es treten in Kraft:
