@@ -170,8 +170,9 @@ oder
 (6) Die Information über Umweltdaten nach diesem Bundesgesetz ist soweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als diese im Rahmen im eigenen Wirkungsbereich zu besorgender Angelegenheiten bundesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes wahrnehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12136664","since":"1993-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40022798","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 10 Abs. 2 mit 1. Juli 1993 in Kraft. § 10 Abs. 2 tritt mit 1. Jänner 1995 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dessen Inkrafttreten erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(3) § 15 lit. a und lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.

@@ -832,12 +832,12 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (4) Die Gebühren für gutachtliche Stellungnahmen des Bundesministeriums für Gesundheit und Konsumentenschutz (§ 11 Abs. 5 und § 16 Abs. 4) sind zugunsten dieses Bundesministeriums zu vereinnahmen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12141734","since":"1997-03-01"} -->
+<!-- {"label":"§ 67","id":"NOR40022825","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes Stoffe, Zubereitungen und Fertigwaren, die diesem Bundesgesetz unterliegen, einschließlich ihrer Verpackung (im folgenden „Gegenstände“ genannt) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, daß sie
 - 1. entgegen einer gemäß § 17 erlassenen Verordnung oder einem gemäß § 18 erlassenen Bescheid hergestellt, in Verkehr gesetzt oder verwendet werden,
-- 2. entgegen der Verordnung (EG) Nr. 3093/94 des Rates vom 15. Dezember 1994 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. Nr. L 333/1 vom 22. Dezember 1994, hergestellt, in Verkehr gesetzt oder verwendet werden,
+- 2. entgegen der Verordnung (EG) Nr. 2037/2000 vom 29. Juni 2000 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. EG Nr. L 244 vom 29. 9. 2000, hergestellt, in Verkehr gesetzt oder verwendet werden,
 - 3. entgegen der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. Nr. L 251/13 vom 29. August 1992, ein- oder ausgeführt werden,
 - 4. ohne die erforderliche Anmeldung (§ 5) in Verkehr gesetzt werden,
 - 5. als Wasch- oder Reinigungsmittel entgegen einer Verordnung gemäß § 32 oder § 33 in Verkehr gesetzt werden,
@@ -879,7 +879,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12141738","since":"1997-03-01"} -->
+<!-- {"label":"§ 71","id":"NOR40022983","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
@@ -888,7 +888,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 2. einen Stoff entgegen einem mit Bescheid oder Verordnung verfügten Verbot (§§ 13 Abs. 3, 14 Abs. 7) herstellt oder in Verkehr setzt,
 - 3. der Verordnung (EWG) Nr. 793/93 des Rates vom 23. März 1993 zur Bewertung und Kontrolle der Umweltrisiken chemischer Altstoffe, ABl. Nr. L 84/1 vom 5. April 1993, zuwiderhandelt,
 - 4. Verboten oder Beschränkungen einer gemäß § 17 erlassenen Verordnung zuwiderhandelt,
-- 5. der Verordnung (EG) Nr. 3093/94 des Rates vom 15. Dezember 1994 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. Nr. L 333/1 vom 22. Dezember 1994, zuwiderhandelt,
+- 5. der Verordnung (EG) Nr. 2037/2000 vom 29. Juni 2000 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. EG Nr. L 244 vom 29. 9. 2000, zuwiderhandelt,
 - 6. einem Bescheid gemäß § 18 zuwiderhandelt,
 - 7. der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. EG Nr. L 251/13 vom 29. August 1992, zuwiderhandelt,
 - 8. als Verantwortlicher im Sinne des § 27 die Nachforschungs- und Einstufungspflichten (§ 21) verletzt oder den Vorschriften über die Verpackung oder Kennzeichnung von Stoffen, Zubereitungen und Fertigwaren (§§ 23, 24 und 26) zuwiderhandelt, die nach diesem Bundesgesetz und den dazu ergangenen Verwaltungsakten bestehen,
@@ -948,7 +948,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40011839","since":"2000-09-30","amended_by":"BGBl. I Nr. 105/2000"} -->
+<!-- {"label":"§ 77","id":"NOR40022827","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft. Stoffe und Zubereitungen, die hinsichtlich ihrer Einstufung, Verpackung und Kennzeichnung den Vorschriften des Chemikaliengesetzes, BGBl. Nr. 326/1987, und den dazu ergangenen Verordnungen entsprechen, dürfen noch bis zu einem Jahr nach Inkrafttreten dieses Bundesgesetzes in unveränderter Aufmachung in Verkehr gesetzt werden. Dies gilt auch für die in den Geltungsbereich dieses Bundesgesetzes fallenden Stoffe und Zubereitungen, auf die die chemikalienrechtlichen Vorschriften bisher nicht anzuwenden waren.
@@ -965,6 +965,7 @@ S 360/1936, in der Fassung der Verordnung dRGBl. 633/1936, zuletzt geändert dur
 S 72/1941, zuletzt geändert durch die Bundesgesetze BGBl. Nr. 234/1972 und BGBl. Nr. 450/1994;
 - 5. die Verordnung vom 28. August 1941 über die Abgabe von thalliumhaltigen Ungeziefermitteln (Schädlingsbekämpfungsmitteln) in den Reichsgauen der Ostmark, dRGBl. I S 551/1941.
 (3) §§ 4, 58, 68 und 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2000 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
+(3) § 67 Abs. 1 Z 2 in der Fassung BGBl. I Nr. 108/2001 und § 71 Abs. 1 Z 5 in der Fassung BGBl. I Nr. 108/2001 treten an dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft. § 71 Abs. 1 erster Satz, vorletzter und letzter Halbsatz, und Abs. 2 erster Satz, vorletzter und letzter Halbsatz, in der Fassung BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12141745","since":"1997-03-01"} -->
