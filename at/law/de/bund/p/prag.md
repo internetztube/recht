@@ -135,11 +135,13 @@ Strafbestimmungen
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12078403","since":"1992-06-01"} -->
+<!-- {"label":"§ 17","id":"NOR12090634","since":"1998-08-15","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 Inkrafttreten
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(3) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/1998 tritt mit 1. Jänner 1999 in Kraft und mit Ablauf des 31. Dezember 2001 außer Kraft.
+(4) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 146/1992 tritt mit 1. Jänner 2002 wieder in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
