@@ -18,7 +18,7 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40031386","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40033198","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -34,7 +34,8 @@ language_status: "official"
 - h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
 - j) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern im Sinne des §1 Abs.1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz1984, BGBl. Nr.302, vorgesehenen Regelungen bestimmt,
-- k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist.
+- k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist,
+- l) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §3 richtet.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
 
 ## § 2a
