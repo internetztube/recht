@@ -167,6 +167,7 @@ entsprechen
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40187221","since":"1999-09-01","amended_by":"BGBl. Nr. 513/1993"} -->
 
+**D. Befreiung von der allgemeinen Schulpflicht**
 **Befreiung eines Kindes von der allgemeinen Schulpflicht wegen Schulunfähigkeit**
 § 15. (1) Schulunfähige Kinder sind von der allmeinen (Anm.: richtig: allgemeinen) Schulpflicht zu befreien, solange die Schulunfähigkeit dauert.
 (2) Schulunfähigkeit liegt vor, wenn medizinische Gründe einen Schulbesuch ausschließen, nach einem angemessenen Beobachtungszeitraum mit besonderer Förderung kein Entwicklungsfortschritt feststellbar ist oder der Schulbesuch eine unzumutbare Belastung für das Kind darstellen würde.
