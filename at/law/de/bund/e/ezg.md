@@ -48,11 +48,11 @@ Gefahrenzuschlag
 (2) Als Beginn der unmittelbaren Vorbereitung eines Einsatzes gilt die Alarmierung zur sofortigen Herstellung der Bereitschaft der Truppe zum Einsatz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017097","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40017098","since":"2002-01-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 Auszahlung
 § 4. (1) Geldleistungen nach diesem Bundesgesetz sind monatlich im Nachhinein auszuzahlen.
-(2) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(2) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen („kaufmännische Rundung”).
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40017100","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->

@@ -166,8 +166,8 @@ angenommen werden.
 die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen auf solche Goldstücke wird jedoch hiedurch nicht berührt;
 - 3. die Herstellung, die Einfuhr und die Verbreitung von Erzeugnissen, die wegen ihrer Ähnlichkeit mit Scheidemünzen oder Handelsmünzen zur Verwechslung mit diesen geeignet sind;
 - 4. die Herstellung, die Einfuhr und die Verbreitung von Medaillen, die wegen ihrer Ähnlichkeit mit den bereits festgelegten Münzbildern von Euro- oder Cent-Münzen zur Verwechslung mit diesen geeignet sind. Auf Medaillen darf die Bezeichnung Euro oder Cent(s) nicht enthalten sein.
-(2) Wer den Verboten des Abs. 1 Z 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 100 000 S, im Nichteinbringungsfall mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
-(3) Wer dem Verbot des Abs. 1 Z 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedacht ist, mit Geldstrafe bis zu 50 000 S zu bestrafen.
+(2) Wer den Verboten des Abs. 1 Z 1, 3 und 4 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 000 Euro zu bestrafen.
+(3) Wer dem Verbot des Abs. 1 Z 2 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 500 Euro zu bestrafen.
 (4) Gegenstände, auf die sich eine nach Abs. 2 strafbare Handlung bezieht, sind zu Gunsten des Bundes für verfallen zu erklären.
 
 ## § 18
@@ -186,7 +186,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 - 2. das Bundesgesetz, BGBl. Nr. 303/1976, über die Ausprägung von Goldmünzen (Bundesgoldmünzengesetz 1976);
 - 3. das Bundesgesetz, BGBl. Nr. 133/1964, über die Ausprägung von Goldmünzen (Goldmünzengesetz).
 (4) Die §§ 11 Abs. 2 und 21 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1992 treten mit 1. Jänner 1989 in Kraft.
-(5) (Anm.: Tritt am 1.1.2002 in Kraft)
+(5) § 10 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000 findet auf Scheidemünzen, deren Umwechslungsfrist (§ 10 Abs. 2 Z 4 in der Fassung BGBl. Nr. 425/1996) am 1. Jänner 1999 bereits abgelaufen ist, keine Anwendung.
 (6) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 tritt mit der Teilnahme Österreichs an der dritten Stufe der Wirtschafts- und Währungsunion (WWU) ohne Ausnahmeregelung im Sinne des Artikels 109k des Vertrages zur Gründung der Europäischen Gemeinschaft (EG-Vertrag) in Kraft.
 (7) § 2, § 3, §§ 8 bis 12, § 17 Abs. 2 und 3, § 19 Abs. 5, § 21 sowie der Entfall von § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2000 treten am 1. Jänner 2002 in Kraft.
 
