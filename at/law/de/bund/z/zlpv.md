@@ -1909,6 +1909,12 @@ fliegerärztlicher Sachverständigengutachten.
 (1) Fliegerärztliche Sachverständigengutachten, die in der Zeit vom 1. Jänner 1958 bis zum Inkrafttreten dieser Verordnung abgegeben wurden, gelten als nach den Bestimmungen dieser Verordnung abgegeben.
 (2) Bis 30. Juni 1959 können fliegerärztliche Sachverständigengutachten wie bisher eingeholt werden. Für die Erstellung dieser Gutachten gelten jedoch die Bestimmungen dieser Verordnung.
 
+## § 167
+<!-- {"label":"§ 167","id":"NOR40045116","since":"2003-09-17","amended_by":"BGBl. II Nr. 442/2003"} -->
+
+In- und Außer-Kraft-Treten
+§ 167. § 1, § 15 Abs. 1, § 16 Abs. 3, § 27 Abs. 1 und 4, § 40 Abs. 4, § 52 Abs. 2, § 140, § 146 Abs. 1, § 147, § 153 Abs. 1, die Gliederungsüberschrift vor § 154a, die §§ 154a bis 154d jeweils samt Überschrift und die Anlage II in der Fassung der Verordnung BGBl. II Nr. 442/2003 treten mit 15. September 2003 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12146517","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
 
