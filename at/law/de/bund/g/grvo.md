@@ -100,7 +100,7 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (2) Ein Fixpreis gemäß Abs. 1 gilt jedenfalls als angemessen im Sinne des § 23 Abs. 4c WGG, wenn sich die Bauvereinigung aus Anlass der erstmaligen Überlassung der Baulichkeit zu einer Fixpreisermittlung gemäß § 15d WGG unter Bedachtnahme auf die Grundsätze des § 15a WGG (in Verbindung mit § 14 Abs. 1a WGG) und § 18a Abs. 1 Entgeltrichtlinienverordnung 1994 verpflichtet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40025184","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40042527","since":"2003-07-30","amended_by":"BGBl. II Nr. 348/2003"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1980 in Kraft.
 (2) § 5 Abs. 3 in der Fassung der Verordnung BGBl. Nr. 549/1991 tritt mit 1. Jänner 1992 in Kraft; er ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
@@ -108,6 +108,7 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (4) § 2 Abs. 2, § 5 Abs. 2, § 6a, § 6b und § 7 in der Fassung der Verordnung BGBl. II Nr. 29/2001 treten mit 1. Jänner 2001 in Kraft.
 (5) § 6 in der Fassung der Verordnung BGBl. II Nr. 29/2001 tritt mit 1. Jänner 2001 in Kraft und ist für Baulichkeiten anzuwenden, deren Baubeginn nach dem 1. Juli 2000 gelegen ist.
 (6) Anlage B in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
+(6) § 7c in der Fassung der Verordnung BGBl. II Nr. 348/2003 tritt mit 1. April 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12148753","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
