@@ -76,12 +76,12 @@ Besorgung des Exekutivdienstes
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12066013","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40011470","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Bundesminister für Inneres
 § 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit.
 (2) Die der Generaldirektion für die öffentliche Sicherheit beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
-(3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung organisierter Kriminalität oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
+(3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung krimineller Verbindungen oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12063309","since":"1993-05-01"} -->
@@ -265,7 +265,7 @@ Gefahrenabwehr
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen unverzüglich ein Ende zu setzen. Hiefür ist dieses Bundesgesetz auch dann maßgeblich, wenn bereits ein bestimmter Mensch der strafbaren Handlung verdächtig ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12066014","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40010884","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Vorbeugender Schutz von Rechtsgütern
 § 22. (1) Den Sicherheitsbehörden obliegt der besondere Schutz
@@ -273,17 +273,17 @@ Vorbeugender Schutz von Rechtsgütern
 - 2. der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit;
 - 3. der Vertreter ausländischer Staaten, internationaler Organisationen und anderer Völkerrechtssubjekte, der diesen zur Verfügung stehenden amtlichen und privaten Räumlichkeiten sowie des ihnen beigegebenen Personals in dem Umfang, in dem dies jeweils durch völkerrechtliche Verpflichtung vorgesehen ist;
 - 4. von Sachen, die ohne Willen eines Verfügungsberechtigten gewahrsamsfrei wurden und deshalb nicht ausreichend vor gefährlichen Angriffen geschützt sind;
-- 5. von Menschen, die über einen gefährlichen Angriff oder organisierte Kriminalität Auskunft erteilen können und deshalb besonders gefährdet sind.
+- 5. von Menschen, die über einen gefährlichen Angriff oder kriminelle Verbindungen Auskunft erteilen können und deshalb besonders gefährdet sind.
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen auf Leben, Gesundheit, Freiheit, Sittlichkeit, Vermögen oder Umwelt vorzubeugen, sofern solche Angriffe wahrscheinlich sind.
 (3) Nach einem gefährlichen Angriff haben die Sicherheitsbehörden, unbeschadet ihrer Aufgaben nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, die maßgebenden Umstände, einschließlich der Identität des dafür Verantwortlichen, zu klären, soweit dies zur Vorbeugung weiterer gefährlicher Angriffe erforderlich ist. Sobald ein bestimmter Mensch der strafbaren Handlung verdächtig ist, gelten ausschließlich die Bestimmungen der StPO; die §§ 57 und 58 sowie die Bestimmungen über den Erkennungsdienst bleiben jedoch unberührt.
 (4) Hat die Sicherheitsbehörde Grund zur Annahme, es stehe ein gefährlicher Angriff gegen Leben, Gesundheit, Freiheit oder Vermögen bevor, so hat sie die betroffenen Menschen hievon nach Möglichkeit in Kenntnis zu setzen. Soweit diese das bedrohte Rechtsgut deshalb nicht durch zumutbare Maßnahmen selbst schützen, weil sie hiezu nicht in der Lage sind, haben die Sicherheitsbehörden die erforderlichen Schutzmaßnahmen zu treffen. Verzichtet jedoch derjenige, dessen Rechtsgut gefährdet ist, auf den Schutz ausdrücklich, so kann er unterbleiben, sofern die Hinnahme der Gefährdung nicht gegen die guten Sitten verstößt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12063325","since":"1993-05-01"} -->
+<!-- {"label":"§ 23","id":"NOR40011471","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **Aufschub des Einschreitens**
 § 23. (1) Die Sicherheitsbehörden können davon Abstand nehmen, gefährlichen Angriffen vorzubeugen oder ein Ende zu setzen, soweit ein überwiegendes Interesse
-- 1. an der Abwehr bandenmäßiger oder organisierter Kriminalität oder
+- 1. an der Abwehr krimineller Verbindungen oder
 - 2. am Verhindern eines von einem bestimmten Menschen geplanten Verbrechens (§ 17 StGB) gegen Leben, Gesundheit, Sittlichkeit, Freiheit oder Vermögen noch während seiner Vorbereitung (§ 16 Abs. 3)
 besteht. § 25 StPO bleibt unberührt.
 (2) Auch bei Vorliegen der Voraussetzungen des Abs. 1 dürfen die Sicherheitsbehörden ihr Einschreiten nur aufschieben,
@@ -630,17 +630,17 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12067205","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 53","id":"NOR40011472","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Zulässigkeit der Ermittlung und Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und verarbeiten
 - 1. für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht (§ 19);
-- 2. für die Abwehr bandenmäßiger oder organisierter Kriminalität (§§ 16 Abs. 1 Z 2 und 21);
+- 2. für die Abwehr krimineller Verbindungen (§§ 16 Abs. 1 Z 2 und 21);
 - 3. für die Abwehr gefährlicher Angriffe (§§ 16 Abs. 2 und 3 sowie 21 Abs. 2);
 - 4. für die Vorbeugung wahrscheinlicher gefährlicher Angriffe gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt (§ 22 Abs. 2 und 3);
 - 5. um bei einem bestimmten Ereignis die öffentliche Ordnung aufrechterhalten zu können.
 (2) Die Sicherheitsbehörden dürfen für die Zwecke und unter den Voraussetzungen, die in Abs. 1 genannt sind, Daten verarbeiten, die sie in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben; hiebei darf die Verknüpfung solcher Daten mit gemäß Abs. 1 verarbeiteten Daten nicht programmgesteuert erfolgen. Bestehende Übermittlungsverbote bleiben unberührt.
-(3) Die Sicherheitsbehörden sind berechtigt, von den Dienststellen der Gebietskörperschaften, den anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten die Auskünfte zu verlangen, die sie als wesentliche Voraussetzung für die Abwehr gefährlicher Angriffe oder für die Abwehr bandenmäßiger oder organisierter Kriminalität benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft zu erteilen; sie muß sich jedoch auf Namen, Geschlecht, Wohnanschrift, Geburtsdatum und Geburtsort sowie auf die von der Sicherheitsbehörde zum Gegenstand der Anfrage gemachten Umstände beschränken. Eine Verweigerung der Auskunft unter Berufung darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, ist nur zulässig, wenn die Auskunftsbeschränkung ausdrücklich auch Sicherheitsbehörden gegenüber gilt. Eine Verweigerung der Auskunft ist außerdem zulässig, soweit andere öffentliche Interessen die Abwehrinteressen deutlich überwiegen. Über die Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) hinausgehende sonstige gesetzliche Verpflichtungen zur Verschwiegenheit bleiben unberührt.
+(3) Die Sicherheitsbehörden sind berechtigt, von den Dienststellen der Gebietskörperschaften, den anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten die Auskünfte zu verlangen, die sie als wesentliche Voraussetzung für die Abwehr gefährlicher Angriffe oder für die Abwehr krimineller Verbindungen benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft zu erteilen; sie muß sich jedoch auf Namen, Geschlecht, Wohnanschrift, Geburtsdatum und Geburtsort sowie auf die von der Sicherheitsbehörde zum Gegenstand der Anfrage gemachten Umstände beschränken. Eine Verweigerung der Auskunft unter Berufung darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, ist nur zulässig, wenn die Auskunftsbeschränkung ausdrücklich auch Sicherheitsbehörden gegenüber gilt. Eine Verweigerung der Auskunft ist außerdem zulässig, soweit andere öffentliche Interessen die Abwehrinteressen deutlich überwiegen. Über die Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) hinausgehende sonstige gesetzliche Verpflichtungen zur Verschwiegenheit bleiben unberührt.
 (3a) Die Sicherheitsbehörden sind berechtigt, von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die Bezeichnung dieses Anschlusses kann für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die Abwehr gefährlicher Angriffe auch durch Bezugnahme auf ein von diesem Anschluß geführtes Gespräch durch Bezeichnung des Zeitpunktes und der passiven Teilnehmernummer erfolgen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
 (4) Im übrigen sind die Sicherheitsbehörden für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, wie insbesondere durch Zugriff auf allgemein zugängliche Daten, Einholen von Auskünften, Beobachten und durch Einsatz von Bild- und Tonaufzeichnungsgeräten, zu ermitteln.
 
@@ -722,7 +722,7 @@ Geheimschutzordnung
 (3) Erweisen sich übermittelte personenbezogene Daten im nachhinein als unvollständig oder unrichtig, so sind sie gegenüber dem Empfänger zu berichtigen, wenn dies zur Wahrung schutzwürdiger Interessen des Betroffenen erforderlich scheint. Dies gilt jedoch nicht für Auskünfte aus der Zentralen Informationssammlung (§ 57); Berichtigungen in Datensätzen der Zentralen Informationssammlung sind aber in allen weiteren Auskünften als solche kenntlich zu machen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12066145","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
+<!-- {"label":"§ 57","id":"NOR40011473","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Die Sicherheitsbehörden dürfen Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, allenfalls vorhandenen erkennungsdienstlichen Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -730,7 +730,7 @@ Geheimschutzordnung
 - 2. gegen den Betroffenen ein sicherheitsbehördlicher Befehl zur Festnahme gemäß § 177 Abs. 1 Z 2 StPO besteht;
 - 3. gegen den Betroffenen ein Vorführbefehl nach dem Strafvollzugsgesetz, BGBl. Nr. 144/1969, besteht;
 - 4. gegen den Betroffenen ein ausländischer richterlicher Befehl zur Festnahme oder eine andere, nach den Formvorschriften des ersuchenden Staates getroffene Anordnung mit gleicher Rechtswirkung besteht, die im Inland wirksam ist;
-- 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr bandenmäßiger oder organisierter Kriminalität ermittelt wird;
+- 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr krimineller Verbindungen ermittelt wird;
 - 6. gegen den Betroffenen Ermittlungen im Dienste der Strafrechtspflege eingeleitet worden sind;
 - 7. auf Grund bestimmter Tatsachen zu befürchten ist, der Betroffene, dessen Aufenthalt unbekannt ist, habe Selbstmord begangen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Behinderung hilflos ist;
@@ -822,10 +822,10 @@ Begriffsbestimmungen
 (6) Soweit die Zulässigkeit einer Maßnahme nach diesem Hauptstück vom Verdacht abhängt, der Betroffene habe einen gefährlichen Angriff begangen, bleibt diese Voraussetzung auch nach einer rechtskräftigen Verurteilung wegen der entsprechenden gerichtlich strafbaren Handlung (§ 16 Abs. 2) bestehen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12067212","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40011474","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Erkennungsdienstliche Behandlung
-§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der in Verdacht steht, eine mit Strafe bedrohte Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn der Betroffene im Rahmen bandenmäßiger oder organisierter Kriminalität tätig wurde oder dies sonst zur Vorbeugung gefährlicher Angriffe des Betroffenen erforderlich scheint.
+§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der in Verdacht steht, eine mit Strafe bedrohte Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn der Betroffene im Rahmen krimineller Verbindungen tätig wurde oder dies sonst zur Vorbeugung gefährlicher Angriffe des Betroffenen erforderlich scheint.
 (2) Die Sicherheitsbehörden sind ermächtigt, im Zusammenhang mit der Klärung der Umstände eines bestimmten gefährlichen Angriffes Menschen erkennungsdienstlich zu behandeln, wenn diese nicht im Verdacht stehen, den gefährlichen Angriff begangen zu haben, aber Gelegenheit hatten, Spuren zu hinterlassen, soweit dies zur Auswertung vorhandener Spuren notwendig ist.
 (3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 Z 3 festgestellt werden muß und die über ihre Identität keine ausreichenden Aussagen machen wollen oder können, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
 (4) Wer erkennungsdienstlich zu behandeln ist, hat an den dafür erforderlichen Handlungen mitzuwirken.
@@ -1101,7 +1101,7 @@ Sicherheitsbericht
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12067222","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 94","id":"NOR40010894","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
@@ -1117,6 +1117,7 @@ Sicherheitsbericht
 (9) (Verfassungsbestimmung) § 15a tritt mit 1. September 1999 in Kraft.
 (10) Die §§ 9 Abs. 3 und 4, 10a, 14 Abs. 3 und 4, 15b und 15c, 55 bis 55c, 64 Abs. 2, 65 Abs. 1, 5 und 6, 67, 70 Abs. 3, 78 sowie 96 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. September 1999 in Kraft.
 (11) Die §§ 25 Abs. 3, 35 Abs. 1 Z 6 und 7, 35a, 38 Abs. 4, 38a, 39, 47 Abs. 3, 53 Abs. 1 und 3a, 56 Abs. 1 Z 6 und 7, 84 Abs. 1 Z 2, 86, 89 Abs. 3, 90 Abs. 1, 93, 93a sowie 98 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 treten mit 1. Jänner 2000 in Kraft.
+(12) Die §§ 16 Abs. 1 Z 2 und Abs. 2 Z 1, 17, 21 Abs. 3, 28, 28a, 29 Abs. 1, 35a Abs.1 und Abs. 5, 53 Abs. 1 Z 2a, 54 Abs. 2 bis 4a, 62 Abs. 2 Z 2, 62a sowie 62b in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2000 treten mit 1. Oktober 2000 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
