@@ -439,6 +439,14 @@ Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Per
 (1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
 (2) In Rechtssachen, die sich auf den Betrieb des Handelsgewerbes einer Person beziehen, kann die Zustellung für den Principal an den Procuristen geschehen.
 
+## § 100
+<!-- {"label":"§ 100","id":"NOR12020233","since":"1967-07-01","amended_by":"BGBl. Nr. 193/1967"} -->
+
+**§. 100.**
+(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen darf eine Zustellung, sofern sie nicht durch die Post vollzogen wird, nur mit Erlaubnis des Gerichtes erfolgen, das die Zustellung veranlaßt. Die Erlaubnis ist nur zu erteilen, wenn die Zustellung wegen der Gefahr des Ablaufes einer Frist oder des Verlustes eines Rechtes oder aus einem ähnlich wichtigen Grund dringlich ist. Sie ist auf dem zuzustellenden Schriftstück ersichtlich zu machen.
+(2) Der Beschluss, durch welchen die Erlaubnis ertheilt oder verweigert wird, kann durch ein Rechtsmittel nicht angefochten werden.
+(3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Zustellung zur Nachtzeit bewirkt werden soll.
+
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12020246","since":"1919-03-01"} -->
 
@@ -1142,6 +1150,15 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (1) Die Parteien können von sämmtlichen ihre Rechtssache betreffenden, bei Gericht befindlichen Acten (Processacten), mit Ausnahme der Entwürfe zu Urtheilen und Beschlüssen, der Protokolle über Berathungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disciplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften und Auszüge ertheilen lassen. Zum Zwecke der Vorbereitung ihrer Vorträge ist ihnen insbesondere auch in die Protokolle und Acten eines vorbereitenden Verfahrens Einsicht zu gewähren.
 (2) Mit Zustimmung beider Parteien können auch dritte Personen von den Processacten Einsicht nehmen und Abschriften erheben. Fehlt eine solche Zustimmung, so kann einem Dritten, insoweit er ein rechtliches Interesse glaubhaft macht, eine solche Einsicht- und Abschriftnahme vom Vorsteher des Gerichtes gestattet werden.
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR12020355","since":"1967-07-01","amended_by":"BGBl. Nr. 193/1967"} -->
+
+Achter Titel.
+Sonntagsruhe und Gerichtsferien.
+§. 221.
+(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen dürfen Tagsatzungen nicht abgehalten werden.
+(2) Welche Tage im Sinne dieses Gesetzes als Feiertage zu gelten haben, wird durch Verordnung bestimmt.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12020362","since":"1898-01-01"} -->

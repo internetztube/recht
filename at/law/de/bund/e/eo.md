@@ -93,6 +93,14 @@ In das Eigenthum einer unter staatlicher Aufsicht stehenden, dem öffentlichen V
 §. 29.
 Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht oder der Gendarmerie darf mit dem Executionsvollzuge erst begonnen werden, nachdem dem vorgesetzten Commando dieser Personen von der Bewilligung der Execution Anzeige gemacht wurde.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12020952","since":"1967-07-01","amended_by":"BGBl. Nr. 193/1967"} -->
+
+§. 30.
+(1) An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Exekutionshandlungen nur in dringlichen Fällen, insbesondere wenn der Zweck der Exekution anders nicht erreicht werden kann, auf Anordnung des Richters des Bezirksgerichtes vorgenommen werden, das zum Exekutionsvollzug berufen ist.
+(2) Der Beschluss, durch welchen die Erlaubnis ertheilt wird, ist dem Verpflichteten auf Verlangen bei der Executionshandlung in schriftlicher Fassung vorzuweisen.
+(3) Die Ertheilung oder Versagung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020954","since":"1898-01-01"} -->
 
