@@ -486,7 +486,7 @@ VII. Abschnitt:
 (11) Für Anträge gemäß § 12 WBFG, die vor dem 31. Dezember 1992 beim Fonds eingelangt sind, ist in den Richtlinien gemäß § 13 dieses Bundesgesetzes ein vereinfachtes Verfahren vorzusehen. Die Höhe der Förderung ist dafür zunächst in dem voraussichtlich zu erwartenden Ausmaß abzuschätzen, sie hat jedoch mindestens 20% der förderbaren Investitionskosten zu betragen. Stellt sich bei der endgültigen Festlegung heraus, daß die vorläufig geschätzte Förderungshöhe über oder unter der endgültigen Förderungshöhe liegt, so sind die Annuitätenzuschüsse entsprechend anzupassen und bereits ausbezahlte zu hohe Förderungsbeträge zurückzubezahlen. Werden die auf Grund dieser Richtlinie erforderlichen Unterlagen nicht bis zum 31. Dezember 1995 vorgelegt, so ist nach Setzung einer angemessenen Nachfrist das Förderungsausmaß in diesen Fällen endgültig auf 20% der förderbaren Investitionskosten festzulegen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12141271","since":"1997-08-15","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 38","id":"NOR40022803","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten**
 § 38. (1) Dieses Bundesgesetz tritt am 1. April 1993 in Kraft.
@@ -494,3 +494,4 @@ VII. Abschnitt:
 (3) § 11 Abs. 2 zweiter Satz und Abs. 11 treten mit Inkrafttreten des BGBl. I Nr. 96/1997 außer Kraft.
 (4) § 11 Abs. 2 erster Satz in der Fassung BGBl. Nr. 185/1993 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (5) § 11 Abs. 1 und § 37 Abs. 2 zweiter Satz, jeweils in der Fassung BGBl. I Nr. 96/1997, treten mit 1. Jänner 1998 in Kraft.
+(6) § 6 Abs. 2 lit. a und lit. b, § 6 Abs. 2a sowie § 37 Abs. 5a und Abs. 5f in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
