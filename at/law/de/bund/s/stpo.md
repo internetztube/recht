@@ -734,13 +734,13 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (5) Nach Leistung des Geldbetrages und allfälliger Schadensgutmachung hat der Staatsanwalt von der Verfolgung zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
 
 ## § 90d
-<!-- {"label":"§ 90d","id":"NOR12040847","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 90d","id":"NOR40059255","since":"2005-01-01"} -->
 
 **III. Rücktritt von der Verfolgung nach gemeinnützigen Leistungen**
 § 90d. (1) Unter den Voraussetzungen des § 90a kann der Staatsanwalt von der Verfolgung einer strafbaren Handlung vorläufig zurücktreten, wenn sich der Verdächtige ausdrücklich bereit erklärt hat, innerhalb einer zu bestimmenden Frist von höchstens sechs Monaten unentgeltlich gemeinnützige Leistungen zu erbringen.
 (2) Gemeinnützige Leistungen sollen die Bereitschaft des Verdächtigen zum Ausdruck bringen, für die Tat einzustehen. Sie sind in der Freizeit bei einer geeigneten Einrichtung zu erbringen, mit der das Einvernehmen herzustellen ist.
 (3) Soweit dies möglich und zweckmäßig ist, ist der Rücktritt von der Verfolgung nach gemeinnützigen Leistungen überdies davon abhängig zu machen, daß der Verdächtige binnen einer zu bestimmenden Frist von höchstens sechs Monaten aus der Tat entstandenen Schaden gutmacht oder sonst zum Ausgleich der Folgen der Tat beiträgt und dies unverzüglich nachweist.
-(4) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung beabsichtigt sei, aber vorläufig unterbleiben werde, wenn er sich bereit erklärt, binnen bestimmter Frist gemeinnützige Leistungen in nach Art und Ausmaß bestimmter Weise zu erbringen und gegebenenfalls Tatfolgenausgleich zu leisten. Der Staatsanwalt hat den Verdächtigen dabei im Sinne des § 90j zu belehren; er kann auch eine in der Sozialarbeit erfahrene Person um diese Mitteilung und Belehrung sowie darum ersuchen, die gemeinnützigen Leistungen zu vermitteln (§ 29b des Bewährungshilfegesetzes). Die Einrichtung (Abs. 2) hat dem Verdächtigen oder dem Sozialarbeiter eine Bestätigung über die erbrachten Leistungen auszustellen, die unverzüglich vorzulegen ist.
+(4) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung beabsichtigt sei, aber vorläufig unterbleiben werde, wenn er sich bereit erklärt, binnen bestimmter Frist gemeinnützige Leistungen in nach Art und Ausmaß bestimmter Weise zu erbringen und einen Kostenbeitrag (§ 388) sowie gegebenenfalls Tatfolgenausgleich zu leisten. Der Staatsanwalt hat den Verdächtigen dabei im Sinne des § 90j zu belehren; er kann auch eine in der Sozialarbeit erfahrene Person um diese Mitteilung und Belehrung sowie darum ersuchen, die gemeinnützigen Leistungen zu vermitteln (§ 29b des Bewährungshilfegesetzes). Die Einrichtung (Abs. 2) hat dem Verdächtigen oder dem Sozialarbeiter eine Bestätigung über die erbrachten Leistungen auszustellen, die unverzüglich vorzulegen ist.
 (5) Nach Erbringung der gemeinnützigen Leistungen und allfälligem Tatfolgenausgleich hat der Staatsanwalt von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
 
 ## § 90e
@@ -753,12 +753,12 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (5) Erleidet der Verdächtige bei Erbringung gemeinnütziger Leistungen einen Unfall oder eine Krankheit, so gelten die Bestimmungen der §§ 76 bis 84 des Strafvollzugsgesetzes dem Sinne nach.
 
 ## § 90f
-<!-- {"label":"§ 90f","id":"NOR12040849","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 90f","id":"NOR40059256","since":"2005-01-01"} -->
 
 **IV. Rücktritt von der Verfolgung nach einer Probezeit**
 § 90f. (1) Unter den Voraussetzungen des § 90a kann der Staatsanwalt von der Verfolgung einer strafbaren Handlung unter Bestimmung einer Probezeit von einem Jahr bis zu zwei Jahren vorläufig zurücktreten. Der Lauf der Probezeit beginnt mit der Zustellung der Verständigung über den vorläufigen Rücktritt von der Verfolgung.
 (2) Soweit dies möglich und zweckmäßig ist, ist der vorläufige Rücktritt von der Verfolgung überdies davon abhängig zu machen, daß sich der Verdächtige ausdrücklich bereit erklärt, während der Probezeit bestimmte Pflichten zu erfüllen, die als Weisungen (§ 51 StGB) erteilt werden könnten, und sich durch einen Bewährungshelfer (§ 52 StGB) betreuen zu lassen. Dabei kommt insbesondere die Pflicht in Betracht, den entstandenen Schaden nach Kräften gutzumachen oder sonst zum Ausgleich der Folgen der Tat beizutragen.
-(3) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung für eine bestimmte Probezeit vorläufig unterbleibe, und ihn im Sinne des § 90j zu belehren. Gegebenenfalls hat der Staatsanwalt dem Verdächtigen mitzuteilen, daß dieser vorläufige Rücktritt von der Verfolgung voraussetze, daß er sich ausdrücklich bereit erklärt, bestimmte Pflichten auf sich zu nehmen und sich von einem Bewährungshelfer betreuen zu lassen (Abs. 2). In diesem Fall kann der Staatsanwalt auch eine in der Sozialarbeit erfahrene Person um die Mitteilung und Belehrung sowie darum ersuchen, den Verdächtigen bei der Erfüllung solcher Pflichten zu betreuen (§ 29b des Bewährungshilfegesetzes).
+(3) Der Staatsanwalt hat dem Verdächtigen mitzuteilen, daß die Durchführung eines Strafverfahrens gegen ihn wegen einer bestimmten strafbaren Handlung für eine bestimmte Probezeit vorläufig unterbleibe, und ihn im Sinne des § 90j zu belehren. Gegebenenfalls hat der Staatsanwalt dem Verdächtigen mitzuteilen, daß dieser vorläufige Rücktritt von der Verfolgung voraussetze, daß er einen Kostenbeitrag leiste (§ 388) und sich ausdrücklich bereit erklärt, bestimmte Pflichten auf sich zu nehmen und sich von einem Bewährungshelfer betreuen zu lassen (Abs. 2). In diesem Fall kann der Staatsanwalt auch eine in der Sozialarbeit erfahrene Person um die Mitteilung und Belehrung sowie darum ersuchen, den Verdächtigen bei der Erfüllung solcher Pflichten zu betreuen (§ 29b des Bewährungshilfegesetzes).
 (4) Nach Ablauf der Probezeit und Erfüllung allfälliger Pflichten hat der Staatsanwalt von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 90h nachträglich einzuleiten oder fortzusetzen ist.
 
 ## § 90g
@@ -771,13 +771,13 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Der Konfliktregler hat dem Staatsanwalt über Ausgleichsvereinbarungen zu berichten und deren Erfüllung zu überprüfen. Einen abschließenden Bericht hat er zu erstatten, wenn der Verdächtige seinen Verpflichtungen zumindest soweit nachgekommen ist, daß unter Berücksichtigung seines übrigen Verhaltens angenommen werden kann, er werde die Vereinbarungen weiter einhalten, oder wenn nicht mehr zu erwarten ist, daß ein Ausgleich zustande kommt.
 
 ## § 90h
-<!-- {"label":"§ 90h","id":"NOR12040851","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 90h","id":"NOR40059257","since":"2005-01-01"} -->
 
 **VI. Nachträgliche Einleitung oder Fortsetzung des Strafverfahrens**
 § 90h. (1) Nach einem nicht bloß vorläufigen Rücktritt von der Verfolgung des Verdächtigen nach diesem Hauptstück (§§ 90c Abs. 5, 90d Abs. 5, 90f Abs. 4 und 90g Abs. 1) ist eine Einleitung oder Fortsetzung des Strafverfahrens nur unter den Voraussetzungen der ordentlichen Wiederaufnahme zulässig. Vor einem solchen Rücktritt ist das Strafverfahren jedenfalls dann einzuleiten oder fortzusetzen, wenn der Verdächtige dies verlangt.
 (2) Hat der Staatsanwalt dem Verdächtigen vorgeschlagen, einen Geldbetrag zu bezahlen (§ 90c Abs. 4), gemeinnützige Leistungen zu erbringen (§ 90d Abs. 4) oder eine Probezeit und allfällige Pflichten auf sich zu nehmen (§ 90f Abs. 3), oder ist der Staatsanwalt von der Verfolgung der strafbaren Handlung vorläufig zurückgetreten (§§ 90d Abs. 1, 90f Abs. 1), so hat er das Strafverfahren einzuleiten oder fortzusetzen, wenn
 - 1. der Verdächtige den Geldbetrag samt allfälliger Schadensgutmachung oder die gemeinnützigen Leistungen samt allfälligem Tatfolgenausgleich nicht vollständig oder nicht rechtzeitig zahlt oder erbringt,
-- 2. der Verdächtige übernommene Pflichten nicht hinreichend erfüllt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht oder
+- 2. der Verdächtige übernommene Pflichten nicht hinreichend erfüllt, den Kostenbeitrag (§ 388 Abs. 1 und 2) nicht leistet oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht oder
 - 3. gegen den Verdächtigen vor Zahlung des Geldbetrages samt allfälliger Schadensgutmachung oder vor Erbringung der gemeinnützigen Leistungen samt allfälligem Tatfolgenausgleich oder vor Ablauf der Probezeit wegen einer anderen strafbaren Handlung ein Strafverfahren eingeleitet wird. In diesem Fall ist die nachträgliche Einleitung oder Fortsetzung des Verfahrens zulässig, sobald gegen den Verdächtigen wegen der neuen oder neu hervorgekommenen strafbaren Handlung Anklage erhoben wird, und zwar auch noch während eines Monats nach Erhebung dieser Anklage, selbst wenn inzwischen der Geldbetrag gezahlt, die gemeinnützigen Leistungen erbracht oder der Tatfolgenausgleich bewirkt wurde oder die Probezeit abgelaufen ist. Das nachträglich eingeleitete oder fortgesetzte Strafverfahren ist jedoch nach Maßgabe der übrigen Voraussetzungen einzustellen, wenn das neue Strafverfahren auf andere Weise als durch einen Schuldspruch beendet wird.
 (3) Von der Einleitung oder Fortsetzung des Verfahrens kann jedoch abgesehen werden, wenn dies in den Fällen des Abs. 2 Z 1 aus besonderen Gründen vertretbar erscheint, in den Fällen des Abs. 2 Z 2 und 3 nach den Umständen nicht geboten ist, um den Verdächtigen von strafbaren Handlungen abzuhalten. Im übrigen ist die Einleitung oder Fortsetzung des Verfahrens in den im Abs. 2 angeführten Fällen außer unter den in Z 1 bis 3 angeführten Voraussetzungen nur zulässig, wenn der Verdächtige den dort erwähnten Vorschlag des Staatsanwalts nicht annimmt.
 (4) Wenn der Verdächtige den Geldbetrag nicht vollständig oder nicht rechtzeitig zahlen oder den übernommenen Verpflichtungen nicht vollständig oder nicht rechtzeitig nachkommen kann, weil ihn dies wegen einer erheblichen Änderung der für die Höhe des Geldbetrages oder die Art oder den Umfang der Verpflichtungen maßgeblichen Umstände unbillig hart träfe, so kann der Staatsanwalt die Höhe des Geldbetrages oder die Verpflichtung angemessen ändern.
@@ -914,9 +914,9 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Untersuchungsrichter hat ein Tagebuch zu führen, in dem alle Akten der Voruntersuchung genau zu verzeichnen sind.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40023157","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 108","id":"NOR40059260","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 108. (1) Gegen Personen, die sich ungeachtet vorausgegangener Abmahnung bei einer Amtshandlung des Untersuchungsrichters ein ungebührliches oder beleidigendes Betragen zuschulden kommen lassen, kann der Untersuchungsrichter eine Ordnungsstrafe bis zu 726 Euro verhängen. Gegen Rechtsbeistände der Parteien kann eine Geldstrafe nur verhängt werden, wenn sie nicht der Disziplinargewalt einer Standesbehörde unterliegen.
+§ 108. (1) Gegen Personen, die sich ungeachtet vorausgegangener Abmahnung bei einer Amtshandlung des Untersuchungsrichters ein ungebührliches oder beleidigendes Betragen zuschulden kommen lassen, kann der Untersuchungsrichter eine Ordnungsstrafe bis zu 1 000 Euro verhängen. Gegen Rechtsbeistände der Parteien kann eine Geldstrafe nur verhängt werden, wenn sie nicht der Disziplinargewalt einer Standesbehörde unterliegen.
 (2) Jede solche Verfügung ist in den Akten ersichtlich zu machen und der Ratskammer sogleich anzuzeigen; dieser kommt die Befugnis zu, die vom Untersuchungsrichter verhängten Strafen auch von Amts wegen aufzuheben oder zu mildern (§ 113).
 
 ## § 109
@@ -994,10 +994,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (3) Nach Abs. 1 und 2 darf nur vorgegangen werden, soweit dadurch nicht die Grundsätze eines die Verteidigung sichernden, fairen Strafverfahrens beeinträchtigt werden.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40023158","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 119","id":"NOR40059262","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 119. (1) Die Wahl der Sachverständigen steht dem Untersuchungsrichter zu. Sind solche für ein bestimmtes Fach beim Gerichte bleibend angestellt, so soll er andere nur dann zuziehen, wenn Gefahr im Verzug ist oder wenn jene durch besondere Verhältnisse abgehalten sind oder im einzelnen Fall als bedenklich erscheinen.
-(2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 726 Euro über ihn verhängen.
+(2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 1 000 Euro über ihn verhängen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12039100","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -1161,11 +1161,11 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Das über die Durchsuchung aufzunehmende Protokoll ist von allen Anwesenden zu unterfertigen. Ist nichts Verdächtiges ermittelt worden, so ist dem Beteiligten auf sein Verlangen eine Bestätigung hierüber zu erteilen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40023159","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 143","id":"NOR40059277","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **II. Beschlagnahme**
 § 143. (1) Werden Gegenstände gefunden, die für die Untersuchung von Bedeutung sein können oder dem Verfall oder der Einziehung unterliegen, so sind sie in ein Verzeichnis zu bringen und in gerichtliche Verwahrung oder doch unter gerichtliche Obhut oder in Beschlag zu nehmen (§ 98).
-(2) Jedermann ist verpflichtet, solche Gegenstände, insbesondere auch Urkunden, auf Verlangen herauszugeben. Wird die Herausgabe eines Gegenstandes, dessen Innehabung zugestanden oder sonst erwiesen ist, verweigert und läßt sich die Abnahme nicht durch Hausdurchsuchung bewirken, so kann der Besitzer, falls er nicht selbst der strafbaren Handlung verdächtig erscheint oder von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist, durch Verhängung einer Beugestrafe bis zu 726 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu angehalten werden. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung des Gegenstandes oder zu den persönlichen Umständen des Herausgabepflichtigen außer Verhältnis stehen.
+(2) Jedermann ist verpflichtet, solche Gegenstände, insbesondere auch Urkunden, auf Verlangen herauszugeben. Wird die Herausgabe eines Gegenstandes, dessen Innehabung zugestanden oder sonst erwiesen ist, verweigert und läßt sich die Abnahme nicht durch Hausdurchsuchung bewirken, so kann der Besitzer, falls er nicht selbst der strafbaren Handlung verdächtig erscheint oder von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist, durch Verhängung einer Beugestrafe bis zu 1 000 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu angehalten werden. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung des Gegenstandes oder zu den persönlichen Umständen des Herausgabepflichtigen außer Verhältnis stehen.
 (3) Der zur Herausgabe verpflichteten Person sind, soweit sie nicht selbst der Tat verdächtig ist, auf ihren Antrag die angemessenen und ortsüblichen Kosten zu ersetzen, die ihr durch die Trennung von Urkunden oder sonstigen beweiserheblichen Gegenständen von anderen oder durch die Ausfolgung von Ablichtungen (Kopien, Wiedergaben) notwendigerweise entstanden sind.
 
 ## § 144
@@ -1490,14 +1490,14 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Diese Vorschrift hat auch dann zu gelten, wenn Angestellte von Eisenbahnen und Dampfschiffen, Berg-, Hütten-, Hammer- und Walzwerksarbeiter, im Bundes-, Landes- oder Gemeindedienste stehende Sanitätspersonen, im öffentlichen oder Privatforstdienste stehende Personen vorzuladen sind.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40023180","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 159","id":"NOR40059281","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 159. Wenn ein Zeuge der ihm zugestellten Vorladung nicht Folge leistet, so ist er neuerlich unter Androhung einer Geldstrafe bis zu 726 Euro für den Fall des Nichterscheinens und unter der weiteren Drohung vorzuladen, daß ein Vorführungsbefehl gegen ihn werde erlassen werden. Bleibt der Zeuge ohne gültige Entschuldigungsgründe dennoch aus, so hat der Untersuchungsrichter die Geldstrafe wider ihn zu verhängen und den Vorführungsbefehl auszufertigen. In dringenden Fällen kann der Untersuchungsrichter schon nach dem ersten nicht gerechtfertigten Ausbleiben gegen ihn einen Vorführungsbefehl erlassen. Die Kosten der Vorführung hat der Zeuge zu vergüten.
+§ 159. Wenn ein Zeuge der ihm zugestellten Vorladung nicht Folge leistet, so ist er neuerlich unter Androhung einer Geldstrafe bis zu 1 000 Euro für den Fall des Nichterscheinens und unter der weiteren Drohung vorzuladen, daß ein Vorführungsbefehl gegen ihn werde erlassen werden. Bleibt der Zeuge ohne gültige Entschuldigungsgründe dennoch aus, so hat der Untersuchungsrichter die Geldstrafe wider ihn zu verhängen und den Vorführungsbefehl auszufertigen. In dringenden Fällen kann der Untersuchungsrichter schon nach dem ersten nicht gerechtfertigten Ausbleiben gegen ihn einen Vorführungsbefehl erlassen. Die Kosten der Vorführung hat der Zeuge zu vergüten.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40023181","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 160","id":"NOR40059282","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 726 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung der Aussage des Zeugen oder zu dessen persönlichen Umständen außer Verhältnis stehen.
+§ 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 1 000 Euro und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß. Diese Beugemittel dürfen nur angewendet werden, soweit sie nicht zum Gewicht der Strafsache, zur Bedeutung der Aussage des Zeugen oder zu dessen persönlichen Umständen außer Verhältnis stehen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12030463","since":"1975-12-31"} -->
@@ -2050,11 +2050,11 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (4) Wenn mehrere Anklagepunkte vorliegen, kann er verfügen, daß über jeden oder über einzelne davon abgesondert zu verhandeln sei.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR40023182","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 233","id":"NOR40059285","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 233. (1) Dem Vorsitzenden liegt die Erhaltung der Ruhe und Ordnung und des der Würde des Gerichtes entsprechenden Anstandes im Gerichtssaal ob.
 (2) Vor Gericht ist jedermann ein Sitz zu gestatten.
-(3) Zeichen des Beifalles oder der Mißbilligung sind untersagt. Der Vorsitzende ist berechtigt, Personen, die die Sitzung durch solche Zeichen oder auf eine andere Weise stören, zur Ordnung zu ermahnen und nötigenfalls einzelne oder alle Zuhörer aus dem Sitzungssaal entfernen zu lassen. Widersetzt sich jemand oder werden die Störungen wiederholt, so kann der Vorsitzende über die Widersetzlichen eine Ordnungsstrafe bis zu 726 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
+(3) Zeichen des Beifalles oder der Mißbilligung sind untersagt. Der Vorsitzende ist berechtigt, Personen, die die Sitzung durch solche Zeichen oder auf eine andere Weise stören, zur Ordnung zu ermahnen und nötigenfalls einzelne oder alle Zuhörer aus dem Sitzungssaal entfernen zu lassen. Widersetzt sich jemand oder werden die Störungen wiederholt, so kann der Vorsitzende über die Widersetzlichen eine Ordnungsstrafe bis zu 1 000 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
 
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12030539","since":"1975-12-31"} -->
@@ -2062,14 +2062,14 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 § 234. Wenn der Angeklagte die Ordnung der Verhandlung durch ungeziemendes Benehmen stört und ungeachtet der Ermahnung des Vorsitzenden und der Androhung, daß er aus der Sitzung werde entfernt werden, nicht davon absteht, so kann er durch Beschluß des Gerichtshofes auf einige Zeit oder für die ganze Dauer der Verhandlung aus dieser entfernt, die Sitzung in seiner Abwesenheit fortgesetzt und ihm das Urteil durch ein Mitglied des Gerichtshofes in Gegenwart des Schriftführers verkündet werden.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40023185","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 235","id":"NOR40059286","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 235. Der Vorsitzende hat darüber zu wachen, daß gegen niemand Beschimpfungen oder offenbar ungegründete oder zur Sache nicht gehörige Beschuldigungen vorgebracht werden. Hat sich der Angeklagte oder Privatankläger, der Privatbeteiligte, ein Zeuge oder ein Sachverständiger solche Äußerungen erlaubt, so kann der Gerichtshof gegen ihn auf Antrag des Beleidigten oder des Staatsanwaltes oder von Amts wegen eine Ordnungsstrafe bis zu 726 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
+§ 235. Der Vorsitzende hat darüber zu wachen, daß gegen niemand Beschimpfungen oder offenbar ungegründete oder zur Sache nicht gehörige Beschuldigungen vorgebracht werden. Hat sich der Angeklagte oder Privatankläger, der Privatbeteiligte, ein Zeuge oder ein Sachverständiger solche Äußerungen erlaubt, so kann der Gerichtshof gegen ihn auf Antrag des Beleidigten oder des Staatsanwaltes oder von Amts wegen eine Ordnungsstrafe bis zu 1 000 Euro, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40023187","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 236","id":"NOR40059287","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 236. (1) Macht sich ein Parteienvertreter (Verteidiger, Vertreter des Privatanklägers oder Privatbeteiligten), der nicht der Disziplinargewalt einer Standesbehörde unterliegt, eines solchen Verhaltens schuldig oder verletzt er die dem Gerichte gebührende Achtung, so kann er vom Gerichtshof mit einem Verweis oder einer Geldstrafe bis zum Betrage von 726 Euro belegt werden.
+§ 236. (1) Macht sich ein Parteienvertreter (Verteidiger, Vertreter des Privatanklägers oder Privatbeteiligten), der nicht der Disziplinargewalt einer Standesbehörde unterliegt, eines solchen Verhaltens schuldig oder verletzt er die dem Gerichte gebührende Achtung, so kann er vom Gerichtshof mit einem Verweis oder einer Geldstrafe bis zum Betrage von 1 000 Euro belegt werden.
 (2) Setzt ein solcher Parteienvertreter sein ungebührliches Benehmen fort, so kann ihm der Vorsitzende das Wort entziehen und die Partei zur Wahl eines anderen Vertreters auffordern. Kommt der Angeklagte einer solchen Aufforderung nicht nach, so kann ihm auch von Amts wegen ein Verteidiger beigegeben werden.
 (3) Bei erschwerenden Umständen kann der Gerichtshof zweiter Instanz auf Antrag des Gerichtes dem schuldigen Parteienvertreter auch die Befugnis, als Vertreter in Strafsachen vor Gericht zu erscheinen, für die Dauer von einem bis zu sechs Monaten entziehen.
 
@@ -2118,11 +2118,11 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (2) Bei den Sachverständigen kann der Vorsitzende in allen Fällen, in denen er es für die Erforschung der Wahrheit zweckdienlich findet, verfügen, daß sie sowohl während der Vernehmung des Angeklagten als auch der Zeugen im Sitzungssaale bleiben.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40023190","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 242","id":"NOR40059289","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 242. (1) Wenn Zeugen oder Sachverständige, der an sie ergangenen Vorladung ungeachtet, bei der Hauptverhandlung nicht erscheinen, so kann der Gerichtshof deren ungesäumte Vorführung verfügen.
 (2) Ist diese nicht möglich, so entscheidet der Gerichtshof nach Anhörung des Anklägers und des Angeklagten oder seines Verteidigers, ob die Hauptverhandlung vertagt oder fortgesetzt werden und statt der mündlichen Abhörung jener Zeugen oder Sachverständigen die Verlesung ihrer in der Voruntersuchung abgelegten Aussagen vorgenommen werden soll.
-(3) Der Ausgebliebene ist zu einer Geldstrafe bis 726 Euro zu verurteilen. Ist die Hauptverhandlung vertagt worden, so hat er überdies die Kosten der durch sein Ausbleiben vereitelten Sitzung zu tragen. Auch kann, um sein Erscheinen bei der neu angeordneten Sitzung zu sichern, ein Vorführungsbefehl wider ihn erlassen werden.
+(3) Der Ausgebliebene ist zu einer Geldstrafe bis 1 000 Euro zu verurteilen. Ist die Hauptverhandlung vertagt worden, so hat er überdies die Kosten der durch sein Ausbleiben vereitelten Sitzung zu tragen. Auch kann, um sein Erscheinen bei der neu angeordneten Sitzung zu sichern, ein Vorführungsbefehl wider ihn erlassen werden.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12030550","since":"1975-12-31"} -->
@@ -2816,9 +2816,9 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
 (2) Mehrere Abdrucke dieser Belehrung sowie der Bestimmungen der §§ 326, 329, 330, 331, 332 Abs. 1 bis 3 sowie des § 340 sollen im Beratungszimmer der Geschworenen angeschlagen sein.
 
 ## § 326
-<!-- {"label":"§ 326","id":"NOR40023193","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 326","id":"NOR40059296","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 326. Die Geschworenen dürfen ihr Beratungszimmer nicht verlassen, bevor sie ihren Ausspruch über die an sie gerichteten Fragen gefällt haben. Niemand darf während der Beratung und Abstimmung ohne Bewilligung des Vorsitzenden in ihr Beratungszimmer eintreten; auch ist den Geschworenen jeder Verkehr mit dritten Personen untersagt. Gegen Geschworene und dritte Personen, die diesem Verbot zuwiderhandeln, ist vom Gerichtshof eine Ordnungsstrafe bis zu 726 Euro zu verhängen. Gegen eine solche Entscheidung steht dem Bestraften die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
+§ 326. Die Geschworenen dürfen ihr Beratungszimmer nicht verlassen, bevor sie ihren Ausspruch über die an sie gerichteten Fragen gefällt haben. Niemand darf während der Beratung und Abstimmung ohne Bewilligung des Vorsitzenden in ihr Beratungszimmer eintreten; auch ist den Geschworenen jeder Verkehr mit dritten Personen untersagt. Gegen Geschworene und dritte Personen, die diesem Verbot zuwiderhandeln, ist vom Gerichtshof eine Ordnungsstrafe bis zu 1 000 Euro zu verhängen. Gegen eine solche Entscheidung steht dem Bestraften die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
 
 ## § 327
 <!-- {"label":"§ 327","id":"NOR12036963","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
@@ -3214,10 +3214,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 375. Wenn bei einem Beschuldigten ein nach allem Anscheine fremdes Gut gefunden wird, dessen Eigentümer er nicht angeben kann oder will, und wenn sich binnen einer angemessenen Frist niemand mit einem Eigentumsanspruche gemeldet hat, ist vom Untersuchungsrichter die Beschreibung eines solchen Gutes so abzufassen, daß es zwar vom Eigentümer erkannt werden kann, daß jedoch einige wesentliche Unterscheidungszeichen verschwiegen werden, um ihre Bezeichnung dem Eigentümer als Beweis seines Rechtes vorzubehalten.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR40023195","since":"2003-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 376","id":"NOR40059299","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 376. (1) Eine solche Beschreibung ist durch Aufnahme in die Ediktsdatei öffentlich bekannt zu machen (§ 89j Abs. 1 GOG). In diesem Edikt ist der Eigentümer aufzufordern, sich binnen eines Jahres ab Bekanntmachung zu melden und sein Recht nachzuweisen.
-(2) Die Auffindung von Gegenständen, deren Wert 363 Euro nicht erreicht und derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht aus anderen Gründen notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden.
+(2) Die Auffindung von Gegenständen, derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden.
 
 ## § 377
 <!-- {"label":"§ 377","id":"NOR12030701","since":"1975-12-31"} -->
@@ -3246,23 +3246,23 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Werden Beschuldigte zu Wagen befördert, so haben die Gemeinden den nötigen Vorspann beizuschaffen und dafür die Vergütung nach den für den Vorspann bestehenden Vorschriften anzusprechen.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR40023202","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 381","id":"NOR40059300","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
-- 2. die Gebühren der Sachverständigen, sofern diese Gebühren insgesamt den Betrag von 73 Euro übersteigen;
+- 2. die Gebühren der Sachverständigen;
 - 3. eine Vergütung für Auskünfte, Befunde und Gutachten von Behörden (Ämtern, Anstalten) in der Höhe, wie sie für solche Auskünfte, Befunde und Gutachten in Privatangelegenheiten zu entrichten wäre;
-- 4. die Kosten der Beförderung und Bewachung des Beschuldigten im Zusammenhang mit seiner Überstellung aus einem anderen Staat sowie die Kosten aus dem Ausland geladener Zeugen, sofern diese Kosten insgesamt den Betrag von 73 Euro übersteigen;
-- 5. die durch die Beschlagnahme von Sachen verursachten Kosten, sofern sie insgesamt den Betrag von 73 Euro übersteigen;
+- 4. die Kosten der Beförderung und Bewachung des Beschuldigten im Zusammenhang mit seiner Überstellung aus einem anderen Staat sowie die Kosten aus dem Ausland geladener Zeugen;
+- 5. die durch die Beschlagnahme von Sachen oder Durchsuchung von Papieren, ein Vorgehen gemäß § 145a oder die Mitwirkung eines Betreibers an der Überwachung einer Telekommunikation verursachten Kosten (§ 149c Abs. 1 zweiter Satz), es sei denn, dass dies im Hinblick auf die Tat oder die Strafe eine unverhältnismäßige Härte bedeuten würde;
 - 6. die Kosten der Vollstreckung des Strafurteiles, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
 - 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
 - 8. die Kosten der Verteidiger und anderer Parteienvertreter.
 (2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391.
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 4 361 Euro,
-- 2. im Verfahren vor den Schöffengerichten 2 181 Euro,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 872 Euro,
-- 4. im Verfahren vor den Bezirksgerichten 436 Euro.
+- 1. im Verfahren vor den Geschworenengerichten 5 000 Euro,
+- 2. im Verfahren vor den Schöffengerichten 2 500 Euro,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 1 500 Euro,
+- 4. im Verfahren vor den Bezirksgerichten 500 Euro.
 (4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind.
 (5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen.
 (6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt.
@@ -3299,9 +3299,11 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 387. (Aufgehoben; BGBl. Nr. 145/1969, Art. II Z. 3)
 
 ## § 388
-<!-- {"label":"§ 388","id":"NOR40023203","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 388","id":"NOR40059301","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 388. Im Fall eines außergerichtlichen Tatausgleichs kann der Staatsanwalt von der Verfolgung erst zurücktreten oder das Gericht das Strafverfahren erst einstellen, nachdem der Verdächtige einen Pauschalkostenbeitrag bis zu 145 Euro bezahlt hat. Die Zahlung eines Pauschalkostenbeitrags ist insoweit nachzusehen, als dadurch der zu einer einfachen Lebensführung notwendige Unterhalt des Verdächtigen und seiner Familie, für deren Unterhalt er zu sorgen hat, oder die Erfüllung des Tatausgleichs gefährdet würde.
+§ 388. (1) Der vorläufige Rücktritt von der Verfolgung und die vorläufige Einstellung des Verfahrens unter Bestimmung einer Probezeit setzen die Leistung eines Beitrages zu den nach § 381 Abs. 1 Z 1 bis 3 zu ersetzenden Kosten bis zu 250 Euro voraus (§§ 90d Abs. 1 und 90f Abs. 1).
+(2) Im Fall gemeinnütziger Leistungen oder eines außergerichtlichen Tatausgleichs kann der Staatsanwalt von der Verfolgung erst zurücktreten oder das Gericht das Strafverfahren erst einstellen, nachdem der Verdächtige einen Pauschalkostenbeitrag bis zu 250 Euro bezahlt hat.
+(3) Für die Bemessung der Kostenbeiträge gilt § 381 Abs. 5 sinngemäß. Die Zahlung ist insoweit nachzusehen, als dadurch der zu einer einfachen Lebensführung notwendige Unterhalt des Verdächtigen und seiner Familie, für deren Unterhalt er zu sorgen hat, Schadensgutmachung, Tatfolgenausgleich oder die Erfüllung des Tatausgleichs gefährdet würde.
 
 ## § 389
 <!-- {"label":"§ 389","id":"NOR12039121","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3339,23 +3341,23 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Die Beschwerden sind bei dem Gerichte, das in erster Instanz entschieden hat, längstens binnen vierzehn Tagen zu überreichen und von diesem an den Gerichtshof zweiter Instanz einzubegleiten, der darüber endgültig entscheidet.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40050446","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 393","id":"NOR40059302","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Beschuldigter, dem ein Verteidiger nach § 41 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.
 (2) Einem nach § 41 Abs. 2 beigegebenen Verteidiger sind, soweit nicht nach § 38a Abs. 2 vorzugehen ist, auf sein Verlangen die nötig gewesenen und wirklich bestrittenen baren Auslagen vom Bund zu vergüten. Zu diesen Auslagen gehören auch die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war; solche Kosten sind bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
-(3) Dem Pflichtverteidiger (§ 42 Abs. 2) gebührt für seine Tätigkeit eine von Amts wegen auszuzahlende Entlohnung von 182 Euro, hat er jedoch auch bei einer Vernehmung nach § 162a einzuschreiten, ein weiterer Betrag von 182 Euro, wodurch auch die jeweiligen Barauslagen abgegolten sind, zuzüglich der auf die jeweilige Höhe der Entlohnung entfallenden Umsatzsteuer. Schreitet bei der Vernehmung nach § 162a oder der Haftverhandlung ein anderer Verteidiger für den Beschuldigten ein, so steht dem Pflichtverteidiger für seine Tätigkeit die Hälfte des jeweils angeführten Betrages zu. Wird der Beschuldigte verurteilt und gemäß § 389 zum Kostenersatz verpflichtet, so hat er die Kosten des Pflichtverteidigers zu ersetzen, es sei denn, daß die Voraussetzungen des § 41 Abs. 2 vorliegen.
+(3) Dem Pflichtverteidiger (§ 42 Abs. 2) gebührt für seine Tätigkeit eine von Amts wegen auszuzahlende Entlohnung von 200 Euro, hat er jedoch auch bei einer Vernehmung nach § 162a einzuschreiten, ein weiterer Betrag von 200 Euro, wodurch auch die jeweiligen Barauslagen abgegolten sind, zuzüglich der auf die jeweilige Höhe der Entlohnung entfallenden Umsatzsteuer. Schreitet bei der Vernehmung nach § 162a oder der Haftverhandlung ein anderer Verteidiger für den Beschuldigten ein, so steht dem Pflichtverteidiger für seine Tätigkeit die Hälfte des jeweils angeführten Betrages zu. Wird der Beschuldigte verurteilt und gemäß § 389 zum Kostenersatz verpflichtet, so hat er die Kosten des Pflichtverteidigers zu ersetzen, es sei denn, daß die Voraussetzungen des § 41 Abs. 2 vorliegen.
 (4) In den Fällen, in denen dem Beschuldigten, dem Privatankläger, dem Privatbeteiligten (§ 48) oder dem, der eine wissentlich falsche Anzeige gemacht hat, der Ersatz der Prozeßkosten überhaupt zur Last fällt, haben diese Personen auch alle Kosten der Verteidigung und der Vertretung zu ersetzen.
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
-<!-- {"label":"§ 393a","id":"NOR40023206","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 393a","id":"NOR40059303","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 48) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353, 362 oder 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 41 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 4 361 Euro,
-- 2. im Verfahren vor den Schöffengerichten 2 181 Euro,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 1 091 Euro,
-- 4. im Verfahren vor den Bezirksgerichten 364 Euro.
+- 1. im Verfahren vor den Geschworenengerichten 5 000 Euro,
+- 2. im Verfahren vor den Schöffengerichten 2 500 Euro,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 1 250 Euro,
+- 4. im Verfahren vor den Bezirksgerichten 450 Euro.
 (2) Wird ein Angeklagter in einem Strafverfahren, in dem die Vertretung durch einen Verteidiger in der Hauptverhandlung zwingend vorgeschrieben war (§ 41 Abs. 1 Z 1 und 2), lediglich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung für schuldig erkannt, so gebührt ihm ein angemessener Teil des im Fall eines Freispruches oder einer Einstellung nach Abs. 1 Z 1, 2 oder 3 zustehenden Betrages.
 (3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit der Tat aus Gründen entfällt, die erst nach Einbringung der Anklageschrift oder des Antrages auf Bestrafung eingetreten sind.
 (4) Der Antrag ist bei sonstigem Ausschluß innerhalb von drei Jahren nach der Entscheidung oder Verfügung zu stellen.
@@ -3459,10 +3461,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 423/1974, Art. I Z. 114)
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR40023208","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 408","id":"NOR40059304","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 408. (1) Ist der Verfall oder die Einziehung von Vermögenswerten oder Gegenständen ausgesprochen und befinden sich diese nicht bereits in gerichtlicher Verwahrung, so ist der Verurteilte oder sonst Betroffene (§ 444) vom Strafgericht schriftlich aufzufordern, sie binnen vierzehn Tagen zu erlegen oder dem Gericht die Verfügungsmacht zu übertragen, widrigenfalls zwangsweise vorgegangen werden würde. Kommt der Verfügungsberechtigte dieser Aufforderung nicht nach, so ist die Einbringungsstelle um die Einleitung der Exekution zu ersuchen.
-(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 2 181 Euro übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
+(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 3 000 Euro übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten.
 
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12039125","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -3693,9 +3695,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (4) Das Urteil kann in sinngemäßer Anwendung der §§ 463 bis 468 (§ 489) zugunsten und zum Nachteil des Betroffenen mit Berufung angefochten werden; § 444 Abs. 1 letzter Satz gilt entsprechend.
 
 ## § 445a
-<!-- {"label":"§ 445a","id":"NOR40023211","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 445a","id":"NOR40059306","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 445a. (1) Über einen Antrag auf Einziehung in einem selbständigen Verfahren kann das Bezirksgericht nach Anhörung des Anklägers und der Betroffenen (§ 444) durch Beschluß entscheiden, wenn der Wert des von der Einziehung bedrohten Gegenstandes 726 Euro nicht übersteigt oder es sich um einen Gegenstand handelt, dessen Besitz allgemein verboten ist. Sofern der Aufenthaltsort des Betroffenen im Ausland liegt oder ohne besonderen Verfahrensaufwand nicht feststellbar ist, kann von dessen Anhörung abgesehen werden.
+§ 445a. (1) Über einen Antrag auf Einziehung in einem selbständigen Verfahren kann das Bezirksgericht nach Anhörung des Anklägers und der Betroffenen (§ 444) durch Beschluß entscheiden, wenn der Wert des von der Einziehung bedrohten Gegenstandes 1 000 Euro nicht übersteigt oder es sich um einen Gegenstand handelt, dessen Besitz allgemein verboten ist. Sofern der Aufenthaltsort des Betroffenen im Ausland liegt oder ohne besonderen Verfahrensaufwand nicht feststellbar ist, kann von dessen Anhörung abgesehen werden.
 (2) Gegen einen Beschluß nach Abs. 1 steht dem Betroffenen und dem Ankläger die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zu. Die Beschwerde ist dem Gegner mit dem Bedeuten mitzuteilen, daß er binnen vierzehn Tagen eine Gegenausführung überreichen könne.
 
 ## § 446

@@ -483,7 +483,7 @@ sind lediglich die §§ 1, 2, 6 bis 17, 35 bis 38, 40, 44 bis 49, 50 Abs. 1 Z 2,
 zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40033887","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 47","id":"NOR40059338","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Ausnahmebestimmungen für bestimmte Personen**
 § 47. (1) Dieses Bundesgesetz ist nicht anzuwenden
@@ -494,7 +494,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
   - c) die sie auf Grund völkerrechtlicher Vereinbarungen oder anderer gesetzlicher Bestimmungen im Bundesgebiet besitzen dürfen.
 (2) Personen, die nach den gewerberechtlichen Vorschriften befugt sind, im Bundesgebiet Waffen und Munition zu erzeugen, zu bearbeiten, instandzusetzen, zu vermieten oder Handel mit diesen zu treiben sowie die bei diesen beschäftigten Menschen, unterliegen hinsichtlich des Erwerbes, Besitzes, der Einfuhr und der Verwahrung von Waffen und Munition, die den Gegenstand ihrer Geschäftstätigkeit bilden, nicht diesem Bundesgesetz. §§ 17 und 37 bleiben unberührt.
 (3) Der Abs. 2 und § 46 Z 2 lit. b sind auf die Inhaber ausländischer entsprechender Gewerbeberechtigungen und die bei diesen beschäftigten Menschen nur dann anzuwenden, wenn sie im Besitz einer Bestätigung der zuständigen österreichischen Vertretungsbehörde über den Inhalt der Gewerbeberechtigung sind. Die Bestätigung ist mit einer Gültigkeitsdauer bis zu einem Jahr auszustellen. Bei der Durchführung des Verfahrens ist das AVG - mit Ausnahme der §§ 76 bis 78 - anzuwenden. Gegen die Ablehnung des Antrages ist keine Berufung zulässig.
-(4) Auf Menschen, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einer Gebietskörperschaft von dieser genehmigungspflichtige Schußwaffen als Dienstwaffen zugeteilt worden sind, ist § 8 Abs. 7 nur anzuwenden, wenn Anhaltspunkte dafür vorliegen, der Berechtigte könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein oder weil er insbesondere unter psychischer Belastung dazu neigt, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
+(4) Auf Menschen, die nachweisen, dass ihnen im Rahmen eines Dienstverhältnisses zu einer Gebietskörperschaft von dieser genehmigungspflichtige Schusswaffen als Dienstwaffen zugeteilt worden sind, oder denen im Rahmen einer völkerrechtlichen Vereinbarung über die gegenseitige Anerkennung von Dokumenten gemäß Art. 12 Abs. 3 der Richtlinie über die Kontrolle des Erwerbs und des Besitzes von Waffen (91/477/EWG), ABl. Nr. L 256 vom 13.09.1991 S 51, ein waffenrechtliches Dokument ausgestellt worden ist, ist § 8 Abs. 7 nur anzuwenden, wenn Anhaltspunkte dafür vorliegen, der Berechtigte könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht verlässlich sein oder insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 (5) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung Ausnahmebestimmungen für die Einfuhr, den Besitz und das Führen von Schusswaffen durch Organe ausländischer Sicherheitsbehörden in Fällen festzusetzen, in denen glaubhaft gemacht wird, dass sie diese im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen.
 
 ## § 48

@@ -60,7 +60,7 @@ language_status: "official"
 (15) Kulturfähige Erde im Sinne dieses Bundesgesetzes ist nicht kontaminiertes bodenidentes oder bodenähnliches mineral-organisches Material, das in den wesentlichen Merkmalen natürlich entstandenem Boden entspricht und relevante Bodenfunktionen (zB Lebensraum-, Filter-, Puffer- und Transformatorfunktion) übernehmen kann. Nicht als kulturfähige Erde gelten reine Mischungen von feinkörnigen mineralischen Substraten mit einem Nährstofflieferanten, zB Sand mit Klärschlamm. Bei Einsatz von organischen Ausgangsmaterialien sind diese vorher einem Humifizierungsprozess (wie Kompostierung oder Vererdung) zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043905","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40059769","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -88,8 +88,8 @@ language_status: "official"
 (2) Von der Beitragspflicht ausgenommen ist
 - 1. das Ablagern, Lagern und Befördern von Abfällen, die nachweislich im Zuge der Sicherung oder Sanierung von
   - a) im Verdachtsflächenkataster eingetragenen Verdachtsflächen oder
-  - b) im Altlastenatlas eingetragenen Altlasten anfallen,
-oder
+  - b) im Altlastenatlas ausgewiesenen Altlasten
+anfallen, oder
 - 2. das Umlagern von Abfällen innerhalb einer Deponie und das Umlagern von Abfällen, soweit bereits ein Altlastenbeitrag entrichtet wurde.
 Der Nachweis gemäß Z 1 ist durch eine Bestätigung der zuständigen Behörde, dass Sicherungs- oder Sanierungsmaßnahmen für die entsprechende Verdachtsfläche oder Altlast genehmigt oder beauftragt wurden, zu erbringen.
 (3) Von der Beitragspflicht ausgenommen ist eine Rekultivierungsschicht von maximal 2 m Dicke für Deponien, für Verfüllungen oder im Rahmen von Geländeanpassungen, wenn der Nachweis der Einhaltung folgender Voraussetzungen erbracht wird:
@@ -213,41 +213,41 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 Umweltförderungsgesetz, BGBl. Nr. 185/1993, in der jeweils geltenden Fassung für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40043918","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40059772","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
 (2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
-(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2001 und 2002 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 Verwaltungsvollstreckungsgesetz (VVG), BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, jeweils in den Jahren 2001 und 2002 bis zu 22 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung von Ersatzvornahmen bei Altlasten zu verwenden. Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2003 und 2004 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, in beiden Jahren insgesamt bis zu 78 Millionen Euro aus den Mitteln der Altlastenbeiträge für die Finanzierung der Ersatzvornahmen zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal – und Amtsachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
+(4) Für den Fall, dass über die budgetären Vorkehrungen in den Jahren 2005 und 2006 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür in beiden Jahren insgesamt bis zu 15 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40043919","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 13","id":"NOR40059773","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **III. ABSCHNITT**
-**Erfassung,Abschätzung und Bewertung von Altlasten**
+**Erfassung, Abschätzung und Bewertung von Altlasten**
 **Aufsuchen von Altlasten**
-§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen; dazu zählen auch Beobachtungen, soweit diese für die Bewertung der Verdachtsfläche notwendig sind, weil eine abschließende Bewertung auf Grund der vorgenommenen ergänzenden Untersuchungen noch nicht möglich ist. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an das Umweltbundesamt zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten alle Maßnahmen zur Abschätzung des Gefährdungspotentials der erfaßten Verdachtsflächen zu koordinieren. Die auf Grund der Gefährdungsabschätzung festgestellten sicherungs- bzw. sanierungsbedürftigen Verdachtsflächen sind in einem Altlastenatlas (11 Abs. 2 Z 2) als Altlasten auszuweisen, der vom Umweltbundesamt zu führen ist. Der Bundesminister für Umwelt, Jugend und Familie hat den Landeshauptmann von der beabsichtigten Eintragung der festgestellten Altlasten zu verständigen. Die Eintragung von Altlasten in den Altlastenatlas erfolgt durch das Bundesministerium für Umwelt, Jugend und Familie nach Ablauf einer Woche, gerechnet ab dem Genehmigungsdatum der Mitteilung. Der Landeshauptmann hat jene Eigentümer, die zum Zeitpunkt der Eintragung Eigentümer der betroffenen Liegenschaften sind, von der Eintragung in den Altlastenatlas zu verständigen. In den Altlastenatlas ist beim Bundesministerium für Umwelt, Jugend und Familie und beim Amt der jeweiligen Landesregierung während der Amtsstunden öffentliche Einsicht zu gewähren.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat beim Umweltbundesamt die EDV-technischen und fachlichen Voraussetzungen für die Führung des Verdachtsflächenkatasters und für die Führung und Einsichtnahme in den Altlastenatlas zu schaffen.
+§ 13. (1) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie Verdachtsflächen bekanntzugeben. Der Bundesminister für Umwelt, Jugend und Familie hat zur Erfassung von Altlasten die bundesweite Erfassung, Abschätzung und Bewertung von Verdachtsflächen im Zusammenwirken mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft zu koordinieren und ergänzende Untersuchungen, soweit diese zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen sowie zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen; dazu zählen auch Beobachtungen, soweit diese für die Bewertung der Verdachtsfläche notwendig sind, weil eine abschließende Bewertung auf Grund der vorgenommenen ergänzenden Untersuchungen noch nicht möglich ist. Die aus der Erfassung gewonnenen Daten und Kenntnisse sind an die Umweltbundesamt Gesellschaft mit beschränkter Haftung (Umweltbundesamt) zu übermitteln, durch das Umweltbundesamt zu verwerten und in einem Verdachtsflächenkataster (§ 11 Abs. 2 Z 2) zu führen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Erfassung von Altlasten alle Maßnahmen zur Abschätzung des Gefährdungspotentials der erfassten Verdachtsflächen zu koordinieren. Die auf Grund der Gefährdungsabschätzung festgestellten sicherungs- oder sanierungsbedürftigen Flächen sind als Altlasten in einer Verordnung (Altlastenatlas) auszuweisen. Das Umweltbundesamt hat als Dienstleister für den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Datenbank über die Gefährdungsabschätzungen und die Prioritätenklassifizierungen gemäß § 14 Abs. 1 zu den Verdachtsflächen und Altlasten zu führen und die Daten auf der Internetseite des Umweltbundesamtes zu veröffentlichen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 136/2004)
 (4) Das Bundesministerium für Umwelt, Jugend und Familie hat jedermann auf Anfrage Auskunft zu geben:
 - 1. ob eine bestimmte Liegenschaft im Verdachtsflächenkataster geführt wird und
 - 2. über die Art der Verdachtsfläche.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12136056","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 14","id":"NOR40059774","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Prioritätenklassifizierung**
-§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat auf Grund der von den Landeshauptmännern bekanntgegebenen Verdachtsflächen und auf Grund der Untersuchungsergebnisse gemäß den §§ 13 Abs. 1 und 14 Abs. 3 nach Anhörung der Landeshauptmänner für eine Einstufung der untersuchten Altlasten nach ihrem Gefährdungsgrad und dem sich daraus ergebenden Umfang sowie der Dringlichkeit der Finanzierung der erforderlichen Sicherungs- und Sanierungsmaßnahmen eine Prioritätenklassifizierung insbesondere nach folgenden Kriterien zu erstellen und fortzuschreiben:
+§ 14. (1) Der Bundesminister für Umwelt, Jugend und Familie hat auf Grund der von den Landeshauptmännern bekanntgegebenen Verdachtsflächen und auf Grund der Untersuchungsergebnisse gemäß den §§ 13 Abs. 1 und 14 Abs. 3 für eine Einstufung der untersuchten Altlasten nach ihrem Gefährdungsgrad und dem sich daraus ergebenden Umfang sowie der Dringlichkeit der Finanzierung der erforderlichen Sicherungs- und Sanierungsmaßnahmen eine Prioritätenklassifizierung insbesondere nach folgenden Kriterien zu erstellen und fortzuschreiben:
 - 1. festgestellte Schadstoffausbreitung und Verunreinigung sowie deren Ausmaß;
 - 2. Nutzung gefährdeter Objekte und Nutzungsbeschränkungen;
 - 3. Möglichkeiten der Schadstoffausbreitung;
 - 4. Eigenschaften der abgelagerten Abfälle und das Ausmaß der Kontamination;
 - 5. vorhandene Schutzeinrichtungen zur Verhinderung einer möglichen Schadstoffausbreitung;
-(2) Altlasten, bei denen erforderliche Sicherungs- und Sanierungsmaßnahmen abgeschlossen sind, sind als gesichert oder saniert durch Änderung der Prioritätenklassifizierung im Altlastenatlas zu kennzeichnen.
+(2) Altlasten, bei denen erforderliche Sicherungs- und Sanierungsmaßnahmen abgeschlossen sind, sind als gesichert oder saniert durch Änderung der Prioritätenklassifizierung im Altlastenatlas auszuweisen.
 (3) Reichen die aus der Erfassung, Abschätzung und Bewertung der Verdachtsflächen (§ 13) gewonnenen Daten zur Erstellung der Prioritätenklassifizierung nicht aus, so hat der Bundesminister für Umwelt, Jugend und Familie ergänzende Untersuchungen, soweit diese zur Prioritätenklassifizierung erforderlich sind, nach Maßgabe der vorhandenen Mittel (§ 12 Abs. 2) durch den Landeshauptmann zu veranlassen.
 (4) Die Verpflichtung der Behörden nach anderen Bundesgesetzen einzuschreiten, wird durch die Prioritätenklassifizierung nicht berührt.
-(5) Die Prioritätenklassifizierung ist zur öffentlichen Einsicht im Bundesministerium für Umwelt, Jugend und Familie sowie in den Ämtern der Landesregierungen während der Amtsstunden aufzulegen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 136/2004)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12136057","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
@@ -261,11 +261,11 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (4) Die mit den durchzuführenden Maßnahmen Betrauten sind über alle ihnen bei der Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse zur Verschwiegenheit verpflichtet.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12136058","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
+<!-- {"label":"§ 17","id":"NOR40059775","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Zwangsrechte**
 § 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 32 Abfallwirtschaftsgesetz, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Sachlich in Betracht kommende Oberbehörde ist in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Abfallwirtschaftsgesetz der Bundesminister für Umwelt, Jugend und Familie.
-(2) Die Zuständigkeitskonzentration beim Landeshauptmann tritt mit der Eintragung der festgestellten Altlast in den Altlastenatlas beim Bundesministerium für Umwelt, Jugend und Familie (§ 13 Abs. 2) ein.
+(2) Die Zuständigkeitskonzentration beim Landeshauptmann tritt mit der Ausweisung der Altlast in der Verordnung (Altlastenatlas) ein.
 (3) Die mündliche Verhandlung in den Verfahren nach den in Abs. 1 genannten Rechtsvorschriften sowie nach Abs. 3 ist nach Möglichkeit unter einem durchzuführen.
 (4) Kann die Sicherung oder Sanierung nach anderen bundesrechtlichen Vorschriften nicht oder nicht in jenem Umfang angeordnet werden, daß dadurch die von der Altlast für die Gesundheit des Menschen oder die Umwelt ausgehenden Gefahren insbesondere für Boden, Gewässer und Luft abgewendet werden können, so hat der Landeshauptmann die betroffenen Liegenschaftseigentümer sowie die an deren Liegenschaft dinglich oder obligatorisch Berechtigten zu verpflichten, die notwendigen Sicherungs- oder Sanierungsmaßnahmen zu dulden. Hiebei ist in bestehende Rechte nicht im größeren Umfang einzugreifen, als dies zur Durchführung der Sicherung oder Sanierung erforderlich ist. Für das Verfahren ist § 16 sinngemäß anzuwenden.
 (5) Parteien im Verwaltungsverfahren sind die betroffenen Liegenschaftseigentümer und die an deren Liegenschaften dinglich oder obligatorisch Berechtigten, die betroffenen Wassernutzungsberechtigten sowie der Bund als Träger von Privatrechten (§ 18 Abs. 1) und die betroffenen Gemeinden.
@@ -308,10 +308,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 21. Sofern nicht anderes bestimmt ist, ist Behörde im Sinne dieses Bundesgesetzes die Bezirksverwaltungsbehörde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40013634","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40059777","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Strafbestimmungen**
-§ 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 3 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 21 800 Euro, im Wiederholungsfall mit Geldstrafe bis zu 36 300 Euro zu bestrafen.
+§ 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 4 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 21 800 Euro, im Wiederholungsfall mit Geldstrafe bis zu 36 300 Euro zu bestrafen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 185/1993)
 
 ## § 23a
@@ -353,7 +353,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 | statt | 22 000 000,00 Euro | 300 000 000 S. |
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40043925","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40059778","since":"2005-01-01"} -->
 
 § 27. Mit 1. Jänner 2004 bis zum Ablauf des 31. Dezember 2005 lautet § 6 Abs. 1 bis 4 wie folgt:
 (1) Der Altlastenbeitrag beträgt für gemäß § 3 beitragspflichtige Tätigkeiten je angefangene Tonne für
@@ -377,11 +377,11 @@ Im Falle der Einbringung in Untertagedeponien ist der Zuschlag nicht abzuführen
 - 2. auf einer Deponie abgelagert, deren Anpassung an den für den jeweiligen Deponietyp in der Deponieverordnung, BGBl. Nr. 164/1996, festgelegten Stand der Technik – mit Ausnahme der Anforderungen an den Deponiestandort und das Deponiebasisdichtungssystem – abgeschlossen wurde (Altanlage), oder
 - 3. zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert – bei der Beurteilung der Gleichwertigkeit des Deponietyps sind die wesentlichen Abfallannahmekriterien, insbesondere die genehmigten Abfallarten, zu berücksichtigen –,
 beträgt der Altlastenbeitrag je angefangene Tonne für
-- 1. Baurestmassendeponien
+- a) Baurestmassendeponien
 ab 1. Jänner 2004 7,20 €,
-- 2. Reststoffdeponien
+- b) Reststoffdeponien
 ab 1. Jänner 2004 14,50 €,
-- 3. Massenabfalldeponien
+- c) Massenabfalldeponien
 ab 1. Jänner 2004 21,80 €.
 
 ## Art. 7
