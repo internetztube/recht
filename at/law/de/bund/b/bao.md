@@ -753,13 +753,13 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12053987","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 97","id":"NOR40034349","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 §97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
 - b) bei mündlichen Erledigungen durch deren Verkündung.
 (2) Ist in einem Fall, in dem §191 Abs.4 oder §194 Abs.5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
-(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger für das Verfahren, in dem die Erledigung ergeht, ausdrücklich und schriftlich zugestimmt hat; sie hat an das vom Empfänger bekanntgegebene Empfangsgerät zu erfolgen. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinne des Datenschutzgesetzes. §96 letzter Satz gilt sinngemäß.
+(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der durch Verordnung vorgesehenen Weise ist überdies nur zulässig, wenn ihr der Empfänger ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinne des Datenschutzgesetzes. §96 letzter Satz gilt sinngemäß.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12043871","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
@@ -977,11 +977,11 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (3) Wer Aufbewahrungen in Form des Abs. 2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen. Werden dauerhafte Wiedergaben erstellt, so sind diese auf Datenträgern zur Verfügung zu stellen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40025135","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 133","id":"NOR40034350","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **4. Abgabenerklärungen.**
-§133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
-(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. In Abgabenerklärungen sind, wenn dies im Vordruck vorgesehen ist, die Versicherungsnummer (§31 Abs.4 Z1 ASVG), die Firmenbuchnummer (§30 Firmenbuchgesetz) und die Melderegisterzahl (§16 Meldegesetz1991), sofern diese bekannt ist, anzugeben.
+§ 133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
+(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 31 Abs. 4 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12043908","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
@@ -995,9 +995,9 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 §135. Abgabepflichtigen, die die Frist zur Einreichung einer Abgabenerklärung nicht wahren, kann die Abgabenbehörde einen Zuschlag bis zu 10 Prozent der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12043910","since":"1962-01-01"} -->
+<!-- {"label":"§ 136","id":"NOR40034351","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
-§136. Wenn in Abgabenerklärungen Wertangaben zu machen sind und der angegebene Wert vom Regelfall (Nennwert, Kurswert, Anschaffungs- oder Herstellungskosten) abweicht, hat der Abgabepflichtige die Tatsachen anzuführen, die für den in der Abgabenerklärung ausgewiesenen Wert maßgebend waren.
+§ 136. Wenn in Abgabenerklärungen Wertangaben zu machen sind und der angegebene Wert vom Regelfall (Nennwert, Kurswert, Anschaffungs- oder Herstellungskosten) abweicht, hat der Abgabepflichtige auf Verlangen der Abgabenbehörde die Tatsachen anzuführen, die für den in der Abgabenerklärung ausgewiesenen Wert maßgebend waren.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12056397","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
@@ -2346,16 +2346,16 @@ Kosten.
 § 313a. Ist eine Partei gehörlos oder hörbehindert, so ist erforderlichenfalls ein Dolmetscher beizustellen. § 181 gilt sinngemäß; die Gebühr für die Mühewaltung richtet sich nach § 54 Gebührenanspruchsgesetz 1975.
 
 ## § 314
-<!-- {"label":"§ 314","id":"NOR40030676","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 314","id":"NOR40034352","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **B. Kosten im Verbrauchsteuer- und Monopolverfahren.**
-§314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
+§ 314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
 - 1. für alle Amtshandlungen, die auf Antrag zu einer vom Antragsteller gewünschten bestimmten Zeit vorgenommen werden;
-- 2. für besondere Überwachungsmaßnahmen im Sinn des §155;
-- 3. für die zweite und jede weitere Alkoholfestsetzung innerhalb eines Kalendermonats in derselben Verschlussbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
+- 2. für besondere Überwachungsmaßnahmen im Sinn des § 155;
+- 3. für die zweite und jede weitere Alkoholfeststellung innerhalb eines Kalendermonats in derselben Verschlussbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
 - 4. für die Vergällung von Alkohol;
 - 5. für Sachverständigengutachten und für chemische oder technische Untersuchungen von Waren anläßlich der Prüfung von Anträgen auf Gewährung von Begünstigungen.
-- 6. (Anm.: aufgehoben durch BGBl. Nr.681/1994)
+(Anm.: Z 6 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## § 315
 <!-- {"label":"§ 315","id":"NOR12056855","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->

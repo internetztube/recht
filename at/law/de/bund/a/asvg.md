@@ -8370,6 +8370,13 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 **Schlussbestimmung zu Art. 29 des Bundesgesetzes BGBl. I Nr. 100/2002**
 § 599. Die §§ 34 Abs. 1, 34b samt Überschrift, 41 Abs. 2 Z 4 und 5 sowie 49 Abs. 3 Z 18 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 
+## § 601
+<!-- {"label":"§ 601","id":"NOR40034334","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+
+**Schlussbestimmungen zu Art. XI des Bundesgesetzes BGBl. I Nr. 132/2002**
+§ 601. (1) Die §§ 31 Abs. 5 Z 15 und Abs. 11, 34 Abs. 2, 41a samt Überschrift, 43a samt Überschrift, 321 Abs. 1, 360 Abs. 7 und 545 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 treten mit 1. Jänner 2003 in Kraft.
+(2) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist für Beitragszeiträume anzuwenden, die nach Ablauf des 31. Dezember 2002 enden; § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist auf Prüfungen anzuwenden, die nach Ablauf des 31. Dezember 2002 beginnen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
