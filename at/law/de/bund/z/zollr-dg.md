@@ -35,13 +35,14 @@ language_status: "official"
 (4) Soweit die Anwendung von Bestimmungen des Zollrechts von Wertgrenzen abhängig ist, ist als Wert der Rechnungspreis unter Abzug von Rabatten und Skonti, in Ermangelung eines solchen Preises der Zollwert maßgebend.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12056522","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 2a","id":"NOR12057413","since":"1999-01-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 2a. (1) Für sonstige Eingangsabgaben gelten diejenigen zollrechtlichen Vorschriften nicht, denen zufolge eine Zollschuld
 - a) im Anwendungsgebiet entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld in einem anderen Mitgliedstaat befindet, oder
 - b) in einem anderen Mitgliedstaat entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld im Anwendungsgebiet befindet.
 (2) In Fällen des Abs. 1 Buchstabe b sind die übrigen zollrechtlichen Vorschriften für die sonstigen Eingangsabgaben mit der Maßgabe anzuwenden, daß eine in einem anderen Mitgliedstaat entstandene Zollschuld im selben Zeitpunkt als im Anwendungsgebiet entstanden gilt.
 (3) Bestimmungen über die Amtshilfe werden durch die vorstehenden Absätze nicht berührt.
+(4) In den Fällen des Abs. 1 kann der nach Art. 2 Abs. 3 des Beschlusses des Rates vom 31. Oktober 1994 über das System der Eigenmittel der Europäischen Gemeinschaften an Erhebungskosten von den Mitgliedstaaten einzubehaltende Betrag von 10% der Eigenmittel auf die am Zollverfahren beteiligten Mitgliedstaaten aufgeteilt werden. Bei den dazu mit anderen Mitgliedstaaten zu treffenden Verwaltungsabsprachen ist für das Ausmaß der Aufteilung auf den im Anwendungsgebiet entstehenden Verwaltungsaufwand Bedacht zu nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12053807","since":"1995-01-01"} -->
@@ -446,7 +447,7 @@ Zu Art. 12 ZK
 § 42. Durch die Regelung des Artikels 16 ZK und des § 23 bleiben die sich aus anderen Rechtsvorschriften ergebenden Aufbewahrungspflichten unberührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12054548","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 43","id":"NOR12056738","since":"1999-01-01"} -->
 
 Zu Art. 18 ZK
 § 43. (1) Der Gegenwert des ECU in österreichischen Schillingen ist der im Amtsblatt der Europäischen Gemeinschaften, Reihe C, jeweils kundgemachte Gegenwert.
@@ -576,7 +577,7 @@ Zu Art. 66 ZK
 § 58. Wenn Waren dem Anmelder aus den in Artikel 75 ZK angeführten Gründen nicht überlassen werden können, gilt § 51 sinngemäß, sofern keine andere zollrechtliche Verfügung über die Waren zulässig ist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12056539","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 59","id":"NOR12056573","since":"1999-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
 
 Zu Art. 76 ZK
 § 59. (1) Für die Erteilung der Bewilligung im Sinn des Art. 76 Abs. 1 ZK ist das Zollamt zuständig, bei dem die Waren in das betreffende Zollverfahren übergeführt werden.
@@ -974,7 +975,7 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 (2) Sind für die im Hinblick auf Abs. 1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
 
 ## § 97a
-<!-- {"label":"§ 97a","id":"NOR12056562","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 97a","id":"NOR12056741","since":"1999-01-01"} -->
 
 Ausnahmeregelung bei Freigrenzen für Reisende
 § 97a. Der Bundesminister für Finanzen wird ermächtigt, den Reisefreibetrag für Waren, die von Reisenden eingeführt werden, die in das Anwendungsgebiet über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten und den EFTA-Staaten einreisen, mit Verordnung bis auf 75 ECU herabzusetzen.
