@@ -560,13 +560,13 @@ nicht betraut werden.
 (2) Dem Bundeskommunikationssenat obliegt auch die Rechtsaufsicht über die Tätigkeit der Tochtergesellschaften des Österreichischen Rundfunks im Hinblick auf die Einhaltung der Bestimmungen dieses Bundesgesetzes.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40019628","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40054441","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 **Beschwerden und Anträge**
-§ 36. (1) Der Bundeskommunikationssenat entscheidet gemäß § 35 Abs. 1 – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
+§ 36. (1) Der Bundeskommunikationssenat entscheidet neben den in § 11a KOG genannten Fällen gemäß § 35 Abs. 1 – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
 - 1. auf Grund von Beschwerden
   - a) einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
-  - b) eines die Rundfunkgebühr entrichtenden oder von dieser befreiten Rundfunkteilnehmers im Sinne des Rundfunkgebührengesetzes, sofern die Beschwerde von mindestens 300 weiteren solchen Rundfunkteilnehmern unterstützt wird;
+  - b) eines die Rundfunkgebühr entrichtenden oder von dieser befreiten Rundfunkteilnehmers im Sinne des Rundfunkgebührengesetzes, sofern die Beschwerde von mindestens 120 solchen Personen oder Personen, die mit einem die Rundfunkgebühr entrichtenden oder mit einem von dieser Gebühr befreiten Rundfunkteilnehmer im gemeinsamen Haushalt wohnen, unterstützt wird;
   - c) einer Person, die begründet behauptet, durch eine Verletzung der Vorschriften der §§ 10 Abs. 1, 2 und Abs. 11 bis 13, 13 Abs. 3, Abs. 4 erster Satz, Abs. 7 vorletzter und letzter Satz, § 14 Abs. 1, 2, Abs. 3, Abs. 7 und 8, §§ 16 und 17 Abs. 1 bis 4 in Fernsehprogrammen in ihren spezifisch in ihrer Person liegenden Interessen betroffen zu sein, sofern der behaupteten Verletzung im Hinblick auf die Zielsetzungen der angeblich verletzten Bestimmung erhebliche Bedeutung zukommt – wie etwa durch eine schwer wiegende Beeinträchtigung der sittlichen Entwicklung Jugendlicher oder durch einen massiven Verstoß gegen den Schutz der Menschenwürde – und die in dieser Beschwerde relevierten Beschwerdepunkte nicht schon Gegenstand einer nach lit. a und b oder dieser Litera eingebrachten Beschwerde sind, sowie
   - d) eines Unternehmens, dessen rechtliche oder wirtschaftliche Interessen durch die behauptete Verletzung berührt werden.
 - 2. auf Antrag
@@ -584,10 +584,10 @@ S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates
 - 2. die begründete Darlegung, in welchen Interessen und aus welchen Gründen sich der Beschwerdeführer verletzt erachtet sowie eine begründete Darlegung, aus der die erhebliche Bedeutung der behaupteten Verletzung hervorgeht.
 (4) Beschwerden sind innerhalb von sechs Wochen, Anträge sind innerhalb von sechs Monaten, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen. Offensichtlich unbegründete Beschwerden und Anträge sind ohne weiteres Verfahren zurückzuweisen.
 (5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung des Bundeskommunikationssenats hat er diesem die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
-(6) Der Bundeskommunikationssenat entscheidet ferner gemäß § 35 Abs. 2 – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
+(6) Der Bundeskommunikationssenat entscheidet neben den in § 11a KOG genannten Fällen ferner gemäß § 35 Abs. 2 – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
 - 1. auf Grund von Beschwerden;
   - a) einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
-  - b) einer Person, die ihren Hauptwohnsitz in Österreich hat, sofern die Beschwerde von mindestens 300 weiteren solchen Personen unterstützt wird;
+  - b) einer Person, die ihren Hauptwohnsitz in Österreich hat, sofern die Beschwerde von mindestens 120 weiteren solchen Personen unterstützt wird;
   - c) einer Person, die begründet behauptet, durch eine Verletzung der Vorschriften der §§ 10 Abs. 1, 2 und Abs. 11 bis 13, § 13 Abs. 3, Abs. 4 erster Satz, Abs. 7 vorletzter und letzter Satz, § 14 Abs. 1, Abs. 2, Abs. 3, §§ 15, 16 und 17 Abs. 1 bis 4 in Fernsehprogrammen in ihren spezifisch in ihrer Person liegenden Interessen betroffen zu sein, sofern der behaupteten Verletzung im Hinblick auf die Zielsetzungen der angeblich verletzten Bestimmung erhebliche Bedeutung zukommt – wie etwa durch eine schwerwiegende Beeinträchtigung der sittlichen Entwicklung Jugendlicher oder durch einen massiven Verstoß gegen den Schutz der Menschenwürde – und die in dieser Beschwerde relevierten Beschwerdepunkte nicht schon Gegenstand einer nach lit. a und b oder dieser Litera eingebrachten Beschwerde sind, sowie
   - d) eines Unternehmens, dessen rechtliche oder wirtschaftliche Interessen durch die behauptete Verletzung berührt werden.
 - 2. auf Antrag
