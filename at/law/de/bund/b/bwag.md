@@ -25,12 +25,12 @@ Gegenstand der Bodenwertabgabe sind die unbebauten Grundstücke gemäß § 55 de
 Bemessungsgrundlage für die Bodenwertabgabe ist der für den Beginn des jeweiligen Kalenderjahres maßgebende Einheitswert des einzelnen Abgabegegenstandes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40260297","since":"1962-01-06","amended_by":"BGBl. Nr. 4/1962"} -->
+<!-- {"label":"§ 3","id":"NOR40260298","since":"1965-07-21","amended_by":"BGBl. Nr. 183/1965"} -->
 
 **§ 3. Befreiungen.**
 (1) Soweit für unbebaute Grundstücke keine Grundsteuer zu entrichten ist, entfällt auch die Entrichtung der Bodenwertabgabe.
 (2) Die Entrichtung der Bodenwertabgabe entfällt außerdem
-- 1. für unbebaute Grundstücke mit einem Einheitswert bis einschließlich 50.000 S,
+- 1. für unbebaute Grundstücke mit einem Einheitswert bis einschließlich 100.000 S,
 - 2. für unbebaute Grundstücke,
   - a) die im Eigentum von Gebietskörperschaften stehen und nicht Betriebsgrundstücke sind oder
   - b) die im Eigentum von gemeinnützigen Bau-, Wohnungs- und Siedlungsvereinigungen stehen, sowie für unbebaute Grundstücke oder für Anteile an solchen Grundstücken, die durch physische oder juristische Personen von diesen Vereinigungen zum Zwecke der Bebauung oder zum Zwecke der Begründung von Wohnungseigentum erworben wurden, oder
@@ -41,11 +41,11 @@ Bemessungsgrundlage für die Bodenwertabgabe ist der für den Beginn des jeweili
 (3) Tritt ein Befreiungsgrund erstmalig ein oder fällt ein Befreiungsgrund weg, so hat der Abgabepflichtige dies dem Finanzamt innerhalb eines Monates anzuzeigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40260303","since":"1962-01-06","amended_by":"BGBl. Nr. 4/1962"} -->
+<!-- {"label":"§ 4","id":"NOR40260304","since":"1965-07-21","amended_by":"BGBl. Nr. 183/1965"} -->
 
 **§ 4. Festsetzung des Jahresbetrages.**
 (1) Für das Kalenderjahr 1961 beträgt die Bodenwertabgabe 2 vom Hundert des maßgebenden Einheitswertes; bei unbebauten Grundstücken mit einem Einheitswert von mehr als 10.000 S bis einschließlich 20.000 S ermäßigt sich die Bodenwertabgabe auf 1 vom Hundert des maßgebenden Einheitswertes.
-(2) Für das Kalenderjahr 1962 und die folgenden Kalenderjahre beträgt die Bodenwertabgabe 1 v. H. des maßgebenden Einheitswertes, soweit dieser 50.000 S übersteigt.
+(2) Für das Kalenderjahr 1962 und die folgenden Kalenderjahre beträgt die Bodenwertabgabe 1 v. H. des maßgebenden Einheitswertes, soweit dieser 100.000 S übersteigt.
 (3) Der Jahresbetrag der Abgabe ist mit Bescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermeßbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Bescheid zu erlassen ist.
 
 ## § 5
@@ -74,9 +74,10 @@ Die Berechnung und Festsetzung des Jahresbetrages der Bodenwertabgabe sowie die 
 Hinsichtlich der Entrichtung der Bodenwertabgabe gelten sinngemäß die Bestimmungen der §§ 29 und 30 des Grundsteuergesetzes 1955.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40260306","since":"1962-01-06","amended_by":"BGBl. Nr. 4/1962"} -->
+<!-- {"label":"§ 9","id":"NOR12044594","since":"1965-07-21","amended_by":"BGBl. Nr. 183/1965"} -->
 
-§ 9. Wird ein abgabepflichtiges unbebautes Grundstück mit einem Einfamilienhaus bebaut und erfolgt deshalb eine Artfortschreibung, so ist die für die letzten fünf Jahre vor dem Fortschreibungszeitpunkt entrichtete Bodenwertabgabe zu erstatten, wenn das Einfamilienhaus vom Abgabeschuldner errichtet wurde.
+**§ 9. Wegfall der Abgabepflicht bei Errichtung eines Einfamilienhauses**
+Wird auf einem der Bodenwertabgabe unterliegenden unbebauten Grundstück ein Einfamilienhaus errichtet und erfolgt aus diesem Grunde eine Artfortschreibung, so ist, wenn das Einfamilienhaus vom Abgabeschuldner (§ 5) selbst errichtet wurde, die für die letzten fünf Jahre vor dem Fortschreibungszeitpunkt erfolgte Festsetzung der Bodenwertabgabe von Amts wegen aufzuheben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12043605","since":"1961-01-01"} -->
@@ -85,12 +86,13 @@ Hinsichtlich der Entrichtung der Bodenwertabgabe gelten sinngemäß die Bestimmu
 Die Bodenwertabgabe ist eine ausschließliche Bundesabgabe im Sinne des § 6 Z 1 des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40260308","since":"1962-01-06"} -->
+<!-- {"label":"Art. 2","id":"NOR12160485","since":"1965-07-21"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 4/1962, zu §§ 3, 4 und 9, BGBl. Nr. 285/1960)**
-(1) Bis zur Zustellung des Bodenwertabgabebescheides für das Jahr 1962 hat der Abgabepflichtige zu den Fälligkeitszeitpunkten Vorauszahlungen unter Zugrundelegung des für 1961 festgesetzten Jahresbetrages zu entrichten.
-(2) Tritt für ein unbebautes Grundstück auf Grund des § 3 Abs. 2 Z. 2 des Bundesgesetzes BGBl. Nr. 285/1960 in der Fassung des Artikels I dieses Bundesgesetzes eine Befreiung von der Bodenwertabgabe ein, so hat das Finanzamt auf Antrag die Vorauszahlungen an Bodenwertabgabe bis zur Zustellung des Bescheides für das Kalenderjahr 1962 nicht einzuheben.
+**(Anm.: aus BGBl. Nr. 183/1965, zu §§ 3, 4 und 9, BGBl. Nr. 285/1960)**
+(1) Dieses Bundesgesetz ist für Veranlagungszeiträume ab 1. Jänner 1963 anzuwenden.
+(2) Sofern die auf Grund der bisherigen Vorschriften vor der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt ergangenen Abgabebescheide mit den Bestimmungen dieses Bundesgesetzes in Widerspruch stehen, sind sie ohne Rücksicht auf ihre Rechtskraft von Amts wegen oder auf Antrag durch Abgabebescheide zu ersetzen, die den Bestimmungen dieses Bundesgesetzes entsprechen.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40260309","since":"1962-01-06"} -->
