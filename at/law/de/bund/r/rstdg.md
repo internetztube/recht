@@ -650,13 +650,13 @@ Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12103837","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 65a","id":"NOR12104867","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 Gehalt des Richteramtsanwärters
 § 65a. Der Gehalt des Richteramtsanwärters beträgt 17 132 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12104313","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
+<!-- {"label":"§ 66","id":"NOR12104868","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -1446,12 +1446,6 @@ Aufhebung der Suspendierung.
 Rechtsmittel gegen den Beschluß über die Suspendierung.
 § 149. (1) Gegen den Beschluß, mit dem das Oberlandesgericht die Suspendierung verfügt hat, kann der Beschuldigte, gegen den Beschluß, mit dem es die Suspendierung abgelehnt oder aufgehoben hat, der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben.
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
-
-## § 150
-<!-- {"label":"§ 150","id":"NOR12094711","since":"1978-07-01"} -->
-
-Minderung der Bezüge für die Dauer der Suspendierung
-§ 150. Durch Beschluß des Disziplinargerichtes können die Bezüge des Richters mit Ausnahme der Haushaltszulage für die Dauer der Suspendierung bis auf zwei Drittel gemindert werden.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12094712","since":"1962-05-01"} -->
