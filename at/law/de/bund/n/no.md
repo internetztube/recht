@@ -185,3 +185,9 @@ Der Justizminister wird für die Dauer von drei Jahren, vom Beginne der Wirksamk
 
 **Artikel IX.**
 Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40015917","since":"1974-01-01"} -->
+
+**Anhang**
+(Anm.: aufgehoben durch BGBl. Nr. 576/1973)
