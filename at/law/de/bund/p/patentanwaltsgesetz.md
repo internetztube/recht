@@ -13,35 +13,36 @@ language_status: "official"
 # Patentanwaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12027622","since":"1967-07-07"} -->
+<!-- {"label":"§ 1","id":"NOR12036252","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
 **ABSCHNITT I**
 **Erfordernisse zur Ausübung des Patentanwaltsberufes**
-§ 1. (1) Der Beruf des Patentanwaltes ist ein freier Beruf und unterliegt nicht den Bestimmungen der Gewerbeordnung. Zur Ausübung dieses Berufes ist nur befugt, wer in der Liste der Patentanwälte eingetragen ist.
+§ 1. (1) Der Beruf des Patentanwalts ist ein freier Beruf. Zur Ausübung dieses Berufs ist nur befugt, wer in die Liste der Patentanwälte oder in das Verzeichnis gemäß § 16a Abs. 2 eingetragen ist.
 (2) Die in der Liste der Patentanwälte eingetragenen Patentanwälte bilden die Patentanwaltskammer (Abschnitt IV).
-(3) Die Liste der Patentanwälte ist von der Patentanwaltskammer zu führen.
+(3) Die Liste der Patentanwälte und das Verzeichnis gemäß § 16a Abs. 2 sind von der Patentanwaltskammer zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12027623","since":"1967-07-07"} -->
+<!-- {"label":"§ 2","id":"NOR12036253","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
-§ 2. Die Eintragung in die Liste der Patentanwälte ist an den Nachweis der Erfüllung nachstehender Erfordernisse gebunden:
-- a) Österreichische Staatsbürgerschaft;
+§ 2. (1) Die Eintragung in die Liste der Patentanwälte ist an den Nachweis der Erfüllung nachstehender Erfordernisse gebunden:
+- a) österreichische Staatsangehörigkeit oder Staatsangehörigkeit eines anderen EWR-Staates;
 - b) Eigenberechtigung;
-- c) ständiger Wohnsitz in Österreich;
-- d) Vollendung der Studien technischer oder mathematisch-naturwissenschaftlicher Fächer an einer inländischen Hochschule oder Nostrifizierung eines entsprechenden ausländischen akademischen Grades gemäß § 40 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966;
+- c) ständiger Wohnsitz und Kanzleisitz in Österreich;
+- d) Vollendung der Studien technischer oder mathematisch-naturwissenschaftlicher Fächer an einer inländischen Universität oder Nostrifizierung eines entsprechenden ausländischen akademischen Grades gemäß § 40 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966;
 - e) Zurücklegung einer Praxis (§ 3) nach Vollendung der Studien;
 - f) Ablegung der Patentanwaltsprüfung (§§ 8 ff.) nach Vollendung der Praxis.
+(2) Bei Staatsangehörigen eines EWR-Staates, welche die in Art. 3 der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG), ABl. EG Nr. L 19 (1989), S 16, angeführten Voraussetzungen hinsichtlich des patentanwaltlichen Berufs erfüllen, ersetzt die Eignungsprüfung (§§ 15a und 15b) die Erfordernisse gemäß Abs. 1 lit. d bis f.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12027624","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 3","id":"NOR12036254","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
-§ 3. (1) Die Praxis hat eine mindestens fünfjährige tatsächliche Verwendung in Normalarbeitszeit als Patentanwaltsanwärter bei einem inländischen Patentanwalt zu umfassen. Auf diese Praxis ist anzurechnen
-- a) einem Bewerber, der ständiges fachtechnisches Mitglied des Patentamtes war, seine Verwendung als fachtechnischer Beamter des Patentamtes im halben Ausmaß ihrer Dauer;
-- b) eine der Vorbildung (§ 2 lit. d) angemessene und dem Aufgabenkreis eines Patentanwaltes entsprechende praktische Betätigung auf dem Gebiet des gewerblichen Rechtsschutzes, jedoch höchstens im Ausmaß von zwei Jahren.
-(2) Für die staatlich befugten und beeideten Ziviltechniker, die den Voraussetzungen des § 2 lit. d entsprechen, genügt eine bei einem inländischen Patentanwalt zurückgelegte Praxis in der Dauer von zwei Jahren. Auf diese Praxis sind Betätigungen gemäß Abs. 1 sinngemäß anzurechnen, jedoch ist eine Praxis als Patentanwaltsanwärter bei einem inländischen Patentanwalt im Mindestausmaß von einem Jahr erforderlich.
-(3) Die zwanzigjährige Verwendung als fachtechnischer Beamter des Patentamtes ersetzt, sofern auf sie eine mindestens fünfzehnjährige Verwendung als ständiges Mitglied des Patentamtes entfällt, das Erfordernis der Praxis und der Prüfung (§ 2 lit. e und f).
+§ 3. (1) Die Praxis hat eine mindestens fünfjährige tatsächliche Verwendung in Normalarbeitszeit als Patentanwaltsanwärter bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt zu umfassen. Auf diese Praxis ist anzurechnen
+- a) einem Bewerber, der ständiges fachtechnisches Mitglied des Patentamts war, seine Verwendung als fachtechnischer Beamter des Patentamts im halben Ausmaß ihrer Dauer;
+- b) eine der Vorbildung (§ 2 Abs. 1 lit. d) angemessene und dem Aufgabenkreis eines Patentanwalts entsprechende praktische Betätigung auf dem Gebiet des gewerblichen Rechtsschutzes, jedoch höchstens im Ausmaß von zwei Jahren.
+(2) Für die staatlich befugten und beeideten Ziviltechniker, die den Voraussetzungen des § 2 Abs. 1 lit. d entsprechen, genügt eine bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt zurückgelegte Praxis in der Dauer von zwei Jahren. Auf diese Praxis sind Betätigungen gemäß Abs. 1 anzurechnen, jedoch ist eine Praxis als Patentanwaltsanwärter bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt im Mindestausmaß von einem Jahr erforderlich.
+(3) Die zwanzigjährige Verwendung als fachtechnischer Beamter des Patentamts ersetzt, sofern auf sie eine mindestens fünfzehnjährige Verwendung als ständiges Mitglied des Patentamts entfällt das Erfordernis der Praxis und der Prüfung (§ 2 Abs. 1 lit. e und f).
 (4) Die Bestimmungen des Abs. 1 lit. a und des Abs. 3 finden keine Anwendung, wenn der Bewerber auf Grund eines Disziplinarerkenntnisses in den dauernden Ruhestand versetzt oder aus dem Bundesdienst entlassen worden ist.
-(5) Über die Anrechnungen gemäß Abs. 1 und 2 hat das Bundesministerium für Handel, Gewerbe und Industrie nach Anhörung der Patentanwaltskammer zu entscheiden.
+(5) Über die Anrechnungen gemäß Abs. 1 und 2 hat der Präsident des Patentamts nach Anhörung der Patentanwaltskammer zu entscheiden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12027625","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
@@ -64,12 +65,12 @@ language_status: "official"
 (3) Der Verlust des gemäß Abs. 1 ausgestellten Ausweises ist vom Patentanwalt unverzüglich der Patentanwaltskammer und von dieser dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12027628","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 7","id":"NOR12036255","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
 § 7. (1) Die Berechtigung zur Ausübung des Patentanwaltsberufes erlischt
-- a) durch Verlust der österreichischen Staatsbürgerschaft;
-- b) durch Verlust der Eigenberechtigung sowie durch Eröffnung des Konkurses;
-- c) durch Aufgabe des ständigen Wohnsitzes in Österreich;
+- a) durch Verlust der gemäß § 2 Abs. 1 lit. a erforderlichen Staatsangehörigkeit;
+- b) durch Verlust der Eigenberechtigung sowie durch Eröffnung des Konkurses oder Abweisung des Konkursantrags mangels Masse;
+- c) durch Aufgabe des ständigen Wohnsitzes oder Kanzleisitzes in Österreich;
 - d) durch den Eintritt in ein öffentliches Dienstverhältnis des Dienststandes, sofern es sich nicht um ein Lehramt handelt;
 - e) durch ein Dienstverhältnis, dessen Gegenstand Tätigkeiten eines Patentanwaltes (§ 16 Abs. 1) umfaßt;
 - f) durch Ernennung zum Mitglied des Obersten Patent- und Markensenates;
@@ -82,12 +83,12 @@ language_status: "official"
 (5) Bei Erlöschen der Berechtigung zur Ausübung des Patentanwaltsberufes ist der gemäß § 6 Abs. 1 ausgestellte Lichtbildausweis von der Patentanwaltskammer einzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12027629","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 8","id":"NOR12036256","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
 **ABSCHNITT II**
-**Patentanwaltsprüfung**
-§ 8. (1) Die Patentanwaltsprüfung (§ 2 lit. f) ist beim Patentamt abzulegen. Der Patentanwaltsanwärter ist zur Prüfung zuzulassen, wenn alle übrigen, im § 2 vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind. Über das Ansuchen um Zulassung zur Patentanwaltsprüfung hat der Präsident des Patentamtes nach Anhörung der Patentanwaltskammer zu entscheiden.
-(2) Für das Ansuchen ist eine Gebühr im vierfachen Ausmaß der Anmeldegebühr gemäß § 166 Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung an das Patentamt zu entrichten.
+**Patentanwaltsprüfung und Eignungsprüfung**
+§ 8. (1) Die Patentanwaltsprüfung (§ 2 Abs. 1 lit. f) ist beim Patentamt in deutscher Sprache abzulegen. Der Patentanwaltsanwärter ist zur Prüfung zuzulassen, wenn die im § 2 Abs. 1 lit. a, b, d und e vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind. Über das Ansuchen um Zulassung zur Patentanwaltsprüfung hat der Präsident des Patentamts nach Anhörung der Patentanwaltskammer zu entscheiden.
+(2) Für das Ansuchen ist eine Gebühr im vierfachen Ausmaß der Anmeldegebühr gemäß § 166 Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259, an das Patentamt zu zahlen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12027630","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
@@ -103,9 +104,9 @@ language_status: "official"
 § 10. Im Fall der Verhinderung eines Mitgliedes tritt an seine Stelle das nächste Ersatzmitglied. Der Präsident des Patentamtes hat für eine bestimmte Prüfung an Stelle eines der Kommission angehörenden Mitgliedes ein Ersatzmitglied zum Kommissionsmitglied zu bestimmen, wenn nach den Umständen des Falles die Unbefangenheit des Mitgliedes in Zweifel steht oder wenn dieses selbst seine Befangenheit geltend macht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12027632","since":"1967-07-07"} -->
+<!-- {"label":"§ 11","id":"NOR12036257","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
-§ 11. Die Prüfungskommission hat sich zu überzeugen, ob der Patentanwaltsanwärter über eingehende Kenntnisse des Patent-, Marken- und Musterrechtes sowie des zwischenstaatlichen Vertragsrechtes dieser Rechtsgebiete verfügt, ob er mit den Vorschriften des Wettbewerbsrechtes und mit den wichtigsten ausländischen Rechtsvorschriften auf diesen Gebieten vertraut ist, ferner ob er die zur praktischen Anwendung der Vorschriften erforderliche Auffassung, Urteilsgabe und Gewandtheit sowie einen geordneten Vortrag besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
+§ 11. Die Prüfungskommission hat sich zu überzeugen, ob der Patentanwaltsanwärter über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Halbleiterschutz-, Marken-, Muster- und Patentanwaltsrechts und des einschlägigen zwischenstaatlichen Vertragsrechts verfügt, ob er mit den Vorschriften des österreichischen Wettbewerbsrechts und mit den wichtigsten ausländischen Rechtsvorschriften auf diesen Gebieten sowie mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts und Zivilprozeßrechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind, und ob er die zur praktischen Anwendung der Vorschriften erforderliche Auffassung, Urteilsgabe und Gewandtheit sowie einen geordneten Vortrag besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12027633","since":"1967-07-07"} -->
@@ -132,6 +133,16 @@ language_status: "official"
 
 § 15. Bei Nichtbestehen der Prüfung kann sie nach einer Frist, die die Kommission unter Berücksichtigung der bei der Prüfung zutage getretenen Wissenslücken festzusetzen hat und die nicht weniger als drei Monate, jedoch nicht mehr als ein Jahr betragen darf, wiederholt werden. Eine zweite Wiederholung der Prüfung ist frühestens nach einem Jahr seit der letzten Prüfung möglich. Eine weitere Wiederholung ist nicht zulässig.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12036258","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
+
+§ 15a. Auf die Eignungsprüfung (§ 2 Abs. 2) sind die §§ 8 bis 10 und 12 bis 15 mit der Maßgabe anzuwenden, daß die Zulassung zur Prüfung zu erfolgen hat, wenn die im § 2 Abs. 1 lit. a und b und Abs. 2 vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12036259","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
+
+§ 15b. Die Prüfungskommission hat sich zu überzeugen, ob der Prüfungskandidat über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Halbleiterschutz-, Marken-, Muster- und Patentanwaltsrechts verfügt sowie ob er mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts, Zivilprozeßrechts und Wettbewerbsrechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12036633","since":"1993-03-01","amended_by":"BGBl. Nr. 109/1993"} -->
 
@@ -140,6 +151,12 @@ language_status: "official"
 § 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Sortenschutz-, Halbleiterschutz-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt und vor dem Obersten Patent- und Markensenat sowie in Angelegenheiten des Sorten- und des Musterschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
 (2) In Rechtsstreitigkeiten, deren Gegenstand Angelegenheiten des Abs. 1 sind, ist auf Antrag einer Partei ihrem Patentanwalt das Wort zu gestatten.
 (3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung oder Beschwerdeabteilung des Patentamtes teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Bundesministeriums für Handel, Gewerbe und Industrie werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12036260","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
+
+§ 16a. (1) Staatsangehörige eines EWR-Staates, welche die Eignungsprüfung gemäß § 2 Abs. 2 abgelegt haben, jedoch nicht in die Liste der Patentanwälte eingetragen sind, sind zur vorübergehenden berufsmäßigen Beratung und Vertretung im Sinne des § 16 Abs. 1 nur dann berechtigt, wenn sie in das Verzeichnis gemäß Abs. 2 eingetragen sind. Während der Dauer dieser Dienstleistung ist der Berechtigte befugt, den Titel „Patentanwalt“ zu führen.
+(2) Die im Abs. 1 genannten Personen sind auf Antrag in ein von der Patentanwaltskammer zu führendes Verzeichnis einzutragen, wenn die von der Patentanwaltskammer zu überprüfenden Eintragungsvoraussetzungen erfüllt sind. Die §§ 4 bis 7, 17 bis 22, 44 bis 46 und 48 bis 75 sind sinngemäß anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12027638","since":"1967-07-07"} -->
@@ -212,17 +229,17 @@ language_status: "official"
 (3) Der Patentanwalt ist ferner befugt, fachlich entsprechend befähigte Angestellte, die nicht Patentanwaltsanwärter sind, unter seiner Verantwortung zu Besprechungen, zur Entgegennahme von Aufträgen, zur Akteneinsicht und zur Empfangnahme von Urkunden und Erledigungen zu ermächtigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12027648","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 27","id":"NOR12036261","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
-§ 27. (1) Patentanwaltsanwärter müssen die im § 2 lit. a bis d vorgeschriebenen Erfordernisse erfüllen.
+§ 27. (1) Patentanwaltsanwärter müssen die im § 2 Abs. 1 lit. a, b und d vorgeschriebenen Erfordernisse erfüllen und ihren ständigen Wohnsitz in einem EWR-Staat haben.
 (2) Die Liste der Patentanwaltsanwärter ist von der Patentanwaltskammer zu führen. Die Eintragung in die Liste der Patentanwaltsanwärter ist von dem Patentanwalt, bei dem der Anwärter in Verwendung tritt, bei der Patentanwaltskammer zu beantragen. Sie hat zu erfolgen, wenn der Nachweis aller gesetzlichen Voraussetzungen (Abs. 1) erbracht ist. Die Praxis des Patentanwaltsanwärters wird vom Tag des Einlangens dieses Antrages an gerechnet.
 (3) Der Patentanwalt ist verpflichtet, jeden Austritt eines Anwärters sowie jede mehr als drei Monate dauernde ununterbrochene Verhinderung eines Anwärters der Patentanwaltskammer anzuzeigen.
 (4) Die Bestimmung des § 4 Abs. 2 gilt sinngemäß auch für die Eintragung in die Liste der Patentanwaltsanwärter.
 (5) Der Lichtbildausweis, mit dem sich der Patentanwaltsanwärter im Fall der Vertretung gemäß § 26 Abs. 1 auszuweisen hat, ist auf Antrag des Patentanwaltes, bei dem der Anwärter in Verwendung steht, von der Patentanwaltskammer auszustellen.
 (6) Die Bestimmungen des § 6 Abs. 3 und des § 7 Abs. 1 bis 3 und 5 sind auf Patentanwaltsanwärter sinngemäß anzuwenden.
-(7) Patentwälte, die auf die Ausübung des Patentanwaltsberufes gemäß § 7 Abs. 1 lit. h verzichtet haben, können bei einem Patentanwalt als Patentanwaltsanwärter beschäftigt werden, sofern
-- 1. sie die Voraussetzungen gemäß § 2 lit. a bis c weiterhin erfüllen;
-- 2. ihnen die Ausübung des Patentanwaltsberufes nicht durch ein Disziplinarerkenntnis untersagt worden ist;
+(7) Patentanwälte, die auf die Ausübung des Patentanwaltsberufs gemäß § 7 Abs. 1 lit. i verzichtet haben, können bei einem Patentanwalt als Patentanwaltsanwärter beschäftigt werden, sofern
+- 1. sie die Voraussetzungen gemäß § 2 Abs. 1 lit. a und b weiterhin erfüllen und ihren ständigen Wohnsitz in einem EWR-Staat haben;
+- 2. ihnen die Ausübung des Patentanwaltsberufs nicht durch ein Disziplinarerkenntnis untersagt worden ist;
 - 3. der Verzicht nicht während eines anhängigen Disziplinarverfahrens erfolgt ist.
 Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind die §§ 4 bis 6 anzuwenden. Eine neuerliche Prüfung ist jedoch nicht erforderlich.
 
@@ -289,13 +306,13 @@ Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der P
 (6) Im Fall der Beschlußunfähigkeit der Hauptversammlung hat unter Hinweis darauf deren neuerliche Einberufung mit gleicher Tagesordnung für einen höchstens zwei Wochen später liegenden Termin zu erfolgen. Hiezu sind alle Kammermitglieder nachweislich (Abs. 1) zu laden. Diese Hauptversammlung ist ohne Rücksicht auf die Zahl der Anwesenden beschlußfähig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12027656","since":"1983-03-23","amended_by":"BGBl. Nr. 172/1983"} -->
+<!-- {"label":"§ 35","id":"NOR12036262","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
 § 35. (1) Der Vorstand besteht aus dem Präsidenten, dem Vizepräsidenten und drei weiteren Vorstandsmitgliedern. Die Einberufung des Vorstandes erfolgt durch den Präsidenten, bei seiner Verhinderung durch den Vizepräsidenten; die Beschlußfähigkeit des Vorstandes ist bei Anwesenheit von fünf Mitgliedern (Ersatzmitgliedern) gegeben.
 (2) In den Wirkungskreis des Vorstandes fallen alle Angelegenheiten, die nicht durch dieses Gesetz ausdrücklich einem anderen Organ zugewiesen sind, jedenfalls
-- a) die Führung der Liste der Patentanwälte (§ 1 Abs. 3) und die Entscheidung über die Eintragung in diese (§ 4);
+- a) die Führung der Liste der Patentanwälte und des Verzeichnisses gemäß § 16a Abs. 2 sowie die Entscheidung über die Eintragung in diese;
 - b) die Führung der Liste der Patentanwaltsanwärter (§ 27 Abs. 2) und die Entscheidung über die Eintragung in diese (§ 27 Abs. 2 und 4);
-- c) die Aufsicht über die Erfüllung der den Kammermitgliedern obliegenden Pflichten (§ 31);
+- c) die Aufsicht über die Erfüllung der den Kammermitgliedern obliegenden Pflichten und die Disziplinaraufsicht über die in das Verzeichnis gemäß § 16a Abs. 2 eingetragenen Personen bei der Erbringung ihrer Dienstleistung in Österreich (§ 31);
 - d) die Erlassung von Richtlinien zur Ausübung des Patentanwaltsberufes, zur Überwachung der Pflichten des Patentanwaltes, für die Ausbildung von Patentanwaltsanwärtern unter Bedachtnahme auf die Anrechenbarkeit ihrer praktischen Verwendung sowie für die von den Patentanwälten für ihre Leistungen zu vereinbarenden Entlohnungen;
 - e) die Erstattung des Vorschlages für die Bestellung der dem Patentanwaltsstand angehörenden Mitglieder und Ersatzmitglieder der Prüfungskommission (§ 9 Abs. 2);
 - f) die Erstattung von Gutachten über die Angemessenheit eines Honorars;
@@ -574,11 +591,11 @@ Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der P
 (6) Wird der Patentanwalt im wiederaufgenommenen Verfahren freigesprochen oder zu einer milderen Strafe verurteilt, so sind etwa bereits entrichtete Geldstrafen und Kostenersätze in entsprechendem Ausmaß dem Patentanwalt rückzuerstatten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12027697","since":"1967-07-07"} -->
+<!-- {"label":"§ 76","id":"NOR12036263","since":"1994-01-01","amended_by":"BGBl. Nr. 772/1992"} -->
 
 **ABSCHNITT VI**
 **Schutz des Titels „Patentanwalt“**
-§ 76. (1) Wer sich des Titels „Patentanwalt“ bedient, ohne in der Liste der Patentanwälte eingetragen zu sein, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3000 S oder mit Arrest bis zu zwei Wochen zu bestrafen.
+§ 76. (1) Wer sich des Titels „Patentanwalt“ bedient, ohne in die Liste der Patentanwälte oder in das Verzeichnis gemäß § 16a Abs. 2 eingetragen zu sein, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 60 000 S zu bestrafen.
 (2) Von der Einleitung eines Verfahrens gemäß Abs. 1 ist die Patentanwaltskammer zu verständigen. Ihr kommt Parteistellung im Sinne des § 8 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, zu. Gegen die Einstellung des Verfahrens steht ihr die Berufung zu. § 56 Abs. 3 des Verwaltungsstrafgesetzes 1950 findet hiebei Anwendung.
 
 ## § 77
@@ -627,6 +644,11 @@ Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der P
 
 § 83. Die vom Bund der Patentanwaltskammer gemäß § 24 zu leistende Pauschalvergütung ist erstmalig für jenes Kalenderjahr zu leisten, das nach dem Inkrafttreten dieses Bundesgesetzes beginnt.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR12036264","since":"1994-01-01"} -->
+
+§ 83a. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12027705","since":"1967-07-07"} -->
 
@@ -637,9 +659,9 @@ Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der P
 - 4. das Patentanwalts-Gesetz 1950, BGBl. Nr. 128.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12027706","since":"1967-07-07"} -->
+<!-- {"label":"§ 85","id":"NOR12036265","since":"1994-01-01"} -->
 
-§ 85. Mit der Vollziehung dieses Bundesgesetzes sind betraut
+§ 85. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 51 die Bundesregierung, das Bundesministerium für Justiz und das Bundesministerium für Handel, Gewerbe und Industrie, je nach ihrem Wirkungsbereich;
 - 2. hinsichtlich des § 54 Abs. 1 die Bundesregierung und das Bundesministerium für Handel, Gewerbe und Industrie, je nach ihrem Wirkungsbereich;
 - 3. hinsichtlich des § 32 Abs. 1 und 3 alle Bundesministerien;
@@ -647,6 +669,9 @@ Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der P
 - 5. hinsichtlich des § 24 das Bundesministerium für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesministerium für Finanzen;
 - 6. hinsichtlich des § 16 Abs. 2 das Bundesministerium für Justiz;
 - 7. hinsichtlich aller übrigen Bestimmungen das Bundesministerium für Handel, Gewerbe und Industrie.
+(2) § 1 Abs. 1 und 3, §§ 2, 3 Abs. 1 bis 3 und 5, § 7 Abs. 1 lit. a bis c, die Überschrift des II. Abschnitts, §§ 8, 11, 15a, 15b, 16a, 27 Abs. 1 und 7, § 35 Abs. 2 lit. a und c, § 76 Abs. 1, §§ 83a und 85 in der Fassung des Bundesgesetzes BGBl. Nr. 772/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160210","since":"1983-03-23"} -->
