@@ -120,85 +120,10 @@ Die in lit. b, c und d angeführten Mitglieder des Kuratoriums sind von der Dele
 
 § 10. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40009383","since":"2000-07-12"} -->
-
-ABSCHNITT III
-Forschungsförderungsfonds für die gewerbliche Wirtschaft
-§ 11. (1) Dem Forschungsförderungsfonds für die gewerbliche Wirtschaft (in diesem Abschnitt im folgenden „Fonds” genannt) obliegen nachstehende Aufgaben:
-- a) Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses; die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch die Gewährung von Förderungszuschüssen für eigen- und fremdfinanzierte Vorhaben, Kreditkostenzuschüssen, Haftungen und Darlehen für bestimmte, genau umschriebene Forschungs- und Entwicklungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingungen für ein bestimmtes Vorhaben sind, zu erfolgen;
-- b) widmungsgemäße Verwaltung der dem Fonds zufließenden Mittel (§ 3);
-- c) jährliche Erstattung eines Berichts über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für Verkehr, Innovation und Technologie bis 31. März eines jeden Jahres vorzulegen;
-- d) Unterrichtung der Öffentlichkeit über die Bedeutung der Forschung im Bereich der gewerblichen Wirtschaft und ihrer Förderung;
-- e) Abwicklung von Forschungsförderungen und Durchführung von Programmen auf vertraglicher Basis im Namen und auf Rechnung des Bundes nach Maßgabe von gesondert bereitzustellenden finanziellen Mitteln.
-(2) Der Fonds kann die Gewährung von Förderungen gemäß Abs. 1 lit. a von Bedingungen abhängig machen. Bei Forschungs- und Entwicklungsvorhaben von unmittelbarem wirtschaftlichen Nutzen für den Förderungswerber hat dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten.
-
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40026726","since":"2002-01-01"} -->
-
-§ 11a. (1) Der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, den Fonds schadlos zu halten, wenn dieser aus der Erfüllung seiner Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 4 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 5 und auf § 11b sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 4 zu regeln. Der Abschluß dieses Vertrages bedarf der Zustimmung des Bundesministers für wirtschaftliche Angelegenheiten.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo in Höhe von 145 345 668 Euro an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf der Bundesminister für Finanzen eine Verpflichtung nur bis zu 3 633 641 Euro an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte vom Fonds besicherte Obligo des geförderten Unternehmens einen Betrag von 7 267 283 Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
-(3) Der Fonds kann ohne Schadloshaltung des Bundes gemäß Abs. 1 über das Gesamtobligo gemäß Abs. 2 hinaus Haftungen eingehen. Das Gesamtobligo dieser Haftungen darf 109 009 251 Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigen.
-(4) Der Fonds hat für Haftungen gemäß Abs. 1 und 3 Konten für Haftungsrücklagen einzurichten und mit mindestens vier Prozent des jeweiligen Haftungsobligos zu dotieren.
-(5) Der Bund kann vom Fonds aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 4 die Summe der Gutschriften übersteigt.
-
-## § 11b
-<!-- {"label":"§ 11b","id":"NOR12128517","since":"1999-05-21"} -->
-
-§ 11b. (1) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte hat zu überprüfen, ob die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß § 11a erfüllt sind.
-(2) Die Zustimmung des Beauftragten ist Voraussetzung für die Schadloshaltung durch den Bund. Verweigert der Beauftragte die Zustimmung, kann der Fonds binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages des Fonds die Zustimmung verweigert.
-(3) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger des Fonds Einsicht zu nehmen, insoweit es zur Erfüllung ihrer Aufgaben gemäß Abs. 2 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
-
-## § 11c
-<!-- {"label":"§ 11c","id":"NOR12128518","since":"1999-05-21"} -->
-
-§ 11c. Auf Verpflichtungen zur Schadloshaltung, die der Bundesminister für Finanzen gemäß diesem Bundesgesetz übernimmt, ist § 66 Abs. 2 BHG nicht anzuwenden.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12120765","since":"1982-09-04"} -->
-
-§ 12. Die Organe des Fonds sind:
-- a) das Kuratorium (§ 13),
-- b) das Präsidium (§ 14).
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40009384","since":"2000-07-12"} -->
-
-§ 13. (1) Dem Kuratorium gehören als stimmberechtigte Mitglieder vierundzwanzig Personen an, von denen fünfzehn von der Bundeskammer der gewerblichen Wirtschaft und je drei vom Österreichischen Arbeiterkammertag, von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und dem Österreichischen Gewerkschaftsbund für jeweils drei Jahre zu entsenden sind. Für jedes stimmberechtigte Mitglied ist ein Stellvertreter gleichfalls für jeweils drei Jahre zu entsenden. Jedes Mitglied und jeder Stellvertreter kann seine Funktion nur durch drei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig. Je ein Vertreter der Bundesministerien für Verkehr, Innovation und Technologie, für Bildung, Wissenschaft und Kultur, für Wirtschaft und Arbeit und für Finanzen sowie drei Vertreter des Fonds zur Förderung der wissenschaftlichen Forschung gehören dem Kuratorium mit beratender Stimme an.
-(2) Dem Kuratorium obliegt:
-- a) die Beschlußfassung über die Geschäftsordnung für die Fondsverwaltung;
-- b) die Beschlußfassung über den Bericht nach § 11 Abs. 1 lit. c;
-- c) die Beschlußfassung über den Jahresvoranschlag und den Rechnungsabschluß;
-- d) die Wahl der stimmberechtigten Mitglieder (Stellvertreter) des Präsidiums.
-(3) Das Kuratorium ist vom Präsidium mindestens einmal im Jahr einzuberufen, ferner, wenn es ein Drittel der Mitglieder verlangt. Das Kuratorium ist bei Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder beschlußfähig. Es faßt seine Beschlüsse mit einfacher Stimmenmehrheit der anwesenden stimmberechtigten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Präsidenten, bei dessen Verhinderung die Stimme des von ihm mit dem Vorsitz betrauten Vizepräsidenten den Ausschlag.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40009385","since":"2000-07-12"} -->
-
-§ 14. (1) Dem Präsidium gehören als stimmberechtigte Mitglieder elf Personen an, die vom Kuratorium aus dessen Mitte auf drei Jahre gewählt werden. Sechs Mitglieder sind aus dem Kreise der von der Bundeskammer der gewerblichen Wirtschaft entsandten Kuratoriumsmitglieder, vier Mitglieder aus dem Kreise der vom Österreichischen Arbeiterkammertag und vom Österreichischen Gewerkschaftsbund entsandten Kuratoriumsmitglieder und ein Mitglied aus dem Kreis der von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs entsandten Kuratoriumsmitglieder zu wählen. Für jedes stimmberechtigte Mitglied ist ein Stellvertreter, der derselben Kurie wie das Mitglied anzugehören hat, gleichfalls für jeweils drei Jahre zu wählen. Die stimmberechtigten Mitglieder des Präsidiums wählen für drei Jahre aus ihrer Mitte einen Präsidenten und drei Vizepräsidenten, wobei zwei Vizepräsidenten aus dem Kreis der vom Österreichischen Arbeiterkammertag und vom Österreichischen Gewerkschaftsbund entsandten Kuratoriumsmitglieder zu wählen sind. Die Vertreter der Bundesministerien für Verkehr, Innovation und Technologie, für Bildung, Wissenschaft und Kultur, für Wirtschaft und Arbeit und für Finanzen sowie die drei Vertreter des Fonds zur Förderung der wissenschaftlichen Forschung (§ 13 Abs. 1) gehören auch dem Präsidium mit beratender Stimme an.
-(2) Dem Präsidium obliegt:
-- a) die Entscheidung über die Förderung von Forschungsvorhaben;
-- b) die Antragstellung an das Kuratorium in den Angelegenheiten des § 13 Abs. 2;
-- c) die Einberufung des Kuratoriums;
-- d) die Durchführung der Beschlüsse des Kuratoriums;
-- e) die Beschlußfassung in Angelegenheiten des Sekretariatspersonals;
-- f) die Beschlußfassung in allen Angelegenheiten, die nicht ausdrücklich dem Kuratorium vorbehalten sind.
-(3) Das Präsidium ist vom Präsidenten bei Bedarf einzuberufen. Es ist bei Anwesenheit von mindestens zwei Dritteln der stimmberechtigten Mitglieder beschlußfähig. Das Präsidium faßt seine Beschlüsse mit einfacher Stimmenmehrheit der anwesenden stimmberechtigten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12120768","since":"1982-09-04"} -->
-
-§ 15. Der Präsident ist der gesetzliche Vertreter des Fonds. Er führt in den Organen des Fonds den Vorsitz und lädt zu den Sitzungen der Organe ein, und zwar zu den Sitzungen des Kuratoriums auf Grund eines entsprechenden Beschlusses des Präsidiums nach § 14 Abs. 2 lit. c. Der Präsident wird im Falle seiner Verhinderung durch den von ihm betrauten Vizepräsidenten vertreten.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12120769","since":"1982-09-04"} -->
-
-§ 16. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
-
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40043984","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 16a","id":"NOR40053655","since":"2004-07-15"} -->
 
-Abschnitt IIIa
+Abschnitt II
 Finanzierung von Forschung, Entwicklung und Umstellungen
 Mittel und Vorhaben
 § 16a. (1) Zur Förderung von Forschung, Entwicklung und Umstellungen, insbesondere im Rahmen von strategischen Technologieprogrammen, stellt der Bund zusätzliche Mittel nach Maßgabe des jährlichen Bundesfinanzgesetzes für nachstehend genannte Vorhaben bereit:
@@ -270,6 +195,13 @@ Rat für Forschung und Technologieentwicklung
 - 7. die Ausarbeitung von Vorschlägen für ein Monitoring aller forschungs-, innovations- und technologieorientierten Einrichtungen mit Beteiligung des Bundes unter Berücksichtigung internationaler Standards.
 (8) Die Mitglieder des Rates haben Anspruch auf eine angemessene Entschädigung der tatsächlichen Aufwendungen bzw. ihrer Barauslagen. Diese Entschädigung ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Finanzen festzulegen.
 
+## § 17h
+<!-- {"label":"§ 17h","id":"NOR40053667","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
+
+§ 17h. (1) Der FTE-Rat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie. Die Aufsicht erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie die Gebarung des FTE-Rates. Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie ist berechtigt, Überprüfungen vorzunehmen und die von ihr oder ihm angeforderten Unterlagen einzusehen. Die Organe des FTE-Rates sind verpflichtet, in diesem Zusammenhang alle zweckdienlichen Auskünfte zu erteilen und Geschäftsstücke vorzulegen. In Erfüllung des Aufsichtsrechts erforderliche Weisungen sind durch die Bundesministerin oder den Bundesminister für Verkehr, Innovation und Technologie in schriftlicher Form zu erteilen und an die Geschäftsführung und in Angelegenheiten des § 17c an die Vorsitzende oder den Vorsitzenden der Ratsversammlung zu richten.
+(2) Der FTE-Rat hat bei der Vergabe von Aufträgen das Bundesgesetz über die Vergabe von Aufträgen (Bundesvergabegesetz 2002 BVergG), BGBl. I Nr. 99/2002, anzuwenden.
+(3) Die Gebarung des FTE-Rates unterliegt der Prüfung des Rechnungshofes. Für die im Namen des FTE-Rats begründeten Rechte und Pflichten trifft den Bund keine Haftung.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12120771","since":"1982-09-04"} -->
 
@@ -310,10 +242,9 @@ Gemeinsame Bestimmungen
 (3) Die in Abs. 2 angeführten Personen sind verpflichtet, die ihnen bei Ausübung ihres Amtes bekanntgewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheimzuhalten; sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach dem Ausscheiden aus dem Amte und nach Beendigung des Dienstverhältnisses.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12120776","since":"1982-09-04"} -->
+<!-- {"label":"§ 23","id":"NOR40053672","since":"2004-07-15"} -->
 
-§ 23. Scheiden Mitglieder der Organe des Fonds zur Förderung der wissenschaftlichen Forschung bzw. des Forschungsförderungsfonds für die gewerbliche Wirtschaft während der Dauer einer Funktionsperiode aus, sind nach den Bestimmungen über die Bestellung der Organe diese Mitglieder für den Rest der Funktionsperiode nachzubestellen.
-(BGBl. Nr. 341/1981, Art. II Z 14)
+§ 23. Scheiden Mitglieder der Organe des Wissenschaftsfonds während der Dauer einer Funktionsperiode aus, sind nach den Bestimmungen über die Bestellung der Organe diese Mitglieder für den Rest der Funktionsperiode nachzubestellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40009388","since":"2000-07-12","amended_by":"BGBl. I Nr. 48/2000"} -->
@@ -333,10 +264,10 @@ Die Genehmigung ist zu erteilen, wenn der Beschluß den gesetzlichen Vorschrifte
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 48/2000)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12120779","since":"1982-09-04"} -->
+<!-- {"label":"§ 26","id":"NOR40053675","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
 
-§ 26. (1) Der Fonds zur Förderung der wissenschaftlichen Forschung und der Forschungsförderungsfonds für die gewerbliche Wirtschaft sind abgabenrechtlich wie Körperschaften öffentlichen Rechtes zu behandeln; unentgeltliche Zuwendungen an diese Fonds unterliegen nicht der Erbschafts(Schenkungs)steuer. Die durch dieses Bundesgesetz veranlaßten Schriften und Amtshandlungen sind von den Stempelgebühren und von der Bundesverwaltungsabgabe befreit. (BGBl. Nr. 341/1981, Art. II Z 1)
-(2) Die vom Fonds zur Förderung der wissenschaftlichen Forschung und vom Forschungsförderungsfonds für die gewerbliche Wirtschaft nach den Bestimmungen dieses Bundesgesetzes vergebenen Förderungsdarlehen sind von den Gebühren gemäß § 33 Tarifpost 8 des Gebührengesetzes 1957 befreit. (BGBl. Nr. 341/1981, Art. II Z 17)
+§ 26. (1) Der Wissenschaftsfonds und der Rat für Forschung und Technologieentwicklung sind abgabenrechtlich wie Körperschaften öffentlichen Rechtes zu behandeln; unentgeltliche Zuwendungen an sie unterliegen nicht der Erbschafts- und Schenkungssteuer. Die durch dieses Bundesgesetz veranlassten Schriften und Amtshandlungen sind von den Stempelgebühren und von der Bundesverwaltungsabgabe befreit.
+(2) Die vom Wissenschaftsfonds nach den Bestimmungen dieses Bundesgesetzes vergebenen Förderungsdarlehen sind von den Gebühren gemäß § 33 Tarifpost 8 des Gebührengesetzes 1957 befreit.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40009390","since":"2000-07-12","amended_by":"BGBl. I Nr. 48/2000"} -->
