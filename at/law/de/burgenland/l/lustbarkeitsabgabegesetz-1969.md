@@ -109,13 +109,13 @@ Der Gemeinderat setzt die Höhe der Abgabe in vollen Hundertteilen des Eintritts
 (2) Die als Kartensteuer eingehobene Lustbarkeitsabgabe von ständigen Theater- und Lichtspielunternehmungen ist am 15. jeden Monates für den Vormonat fällig und auf Grund einer Lustbarkeitsabgabeerklärung des Abgabeschuldners beim Gemeindeamt (Magistrat) zu entrichten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40009592","since":"1983-10-07","amended_by":"LGBl. Nr. 29/1983"} -->
+<!-- {"label":"§ 10","id":"LBG40001053","since":"2000-11-28","amended_by":"LGBl. Nr. 71/2000"} -->
 
 **III. Pauschalabgabe**
 **Höhe der Abgabe**
 **§ 10**
 (1) Für Volksbelustigungen (§ 2 Abs. 1 Z 3) beträgt die Pauschalabgabe pro Tag das Zwanzigfache des Einzelpreises oder Einsatzes.
-(2) Für das Halten eines Schau-, Scherz-, Spiel-, Geschicklichkeits- oder ähnlichen Apparates an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Pauschalabgabe pro Monat das Zweihundertfache des höchstmöglichen Einsatzes, für das das Halten von automatischen Kegelbahnen, soweit ein von der Gemeinde plombiertes Zählwerk eingebaut ist, bis zu 10 v.H. des Einspielergebnisses, sonst S 400,- monatlich für jede Bahn.
+(2) Für das Halten eines Schau-, Scherz-, Spiel-, Geschicklichkeits- oder ähnlichen Apparates an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Pauschalabgabe pro Monat das Zweihundertfache des höchstmöglichen Einsatzes, für das Halten von automatischen Kegelbahnen, soweit ein von der Gemeinde plombiertes Zählwerk eingebaut ist, bis zu 10 v.H. des Einspielergebnisses, sonst S 400.- monatlich für jede Bahn. Die Pauschalabgabe von monatlich S 400,-- pro Apparat gilt auch für das Halten eines Dart- und Billardapparates.
 (3) Für Veranstaltungen, die ohne Ausgabe von Eintrittskarten in öffentlichen oder für den Veranstaltungszweck besonders in Anspruch genommenen Räumlichkeiten oder im Freien stattfinden, wird die Abgabe nach der Größe der benützten Zuschauerfläche bemessen und beträgt für je angefangene 10 m2 S 15,-, für Veranstaltungen im Freien die Hälfte.
 (4) Für das Halten einer Vorrichtung zur mechanischen Wiedergabe von Musikstücken oder Deklamationen (Musikautomaten, Plattenspieler, Lautsprecheranlagen und dergleichen) an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Abgabe S 25,- für je angefangene 10 m2 des benützten Raumes pro Monat; Rundfunk- und Fernsehgeräte gelten nicht als Vorrichtung in diesem Sinne.
 (5) Für Veranstaltungen, bei denen weder Eintrittskarten ausgegeben noch die Höhe der Abgabe nach den vorstehenden Bestimmungen festgesetzt werden kann, beträgt die Lustbarkeitsabgabe höchstens 25 v. H. der Bruttoeinnahmen. Ihre Höhe wird vom Gemeinderat festgesetzt (§ 6 Abs. 2).
