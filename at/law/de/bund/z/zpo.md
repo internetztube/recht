@@ -1096,6 +1096,13 @@ Verhandlungsprotokolle.
 (5) Von dem in Kurzschrift aufgenommenen Teile des Protokolls ist eine Übertragung in Vollschrift anzufertigen, vom Richter und Schriftführer zu unterschreiben und binnen drei Tagen nach Schluß der Tagsatzung dem Protokoll als Beilage anzufügen. Die Partei kann binnen drei weiteren Tagen in die Übertragung Einsicht nehmen und gegen Fehler der Übertragung Widerspruch erheben. Der Partei ist, wenn sie dies bei der Tagsatzung beantragt hat, eine Abschrift der Übertragung binnen drei Tagen nach Schluß der Tagsatzung zuzustellen. In diesem Falle beginnt die Frist zur Erhebung des Widerspruches gegen Fehler der Übertragung mit dem Tage nach Zustellung. Der Widerspruch kann mündlich oder mit Schriftsatz erklärt werden. Infolge erhobenen Widerspruches kann die Übertragung vom Gerichte entsprechend geändert werden. Offenbare Unrichtigkeiten der Aufnahme oder der Übertragung können auch nachträglich jederzeit vom Gerichte berichtigt werden.
 (6) Die Übertragung in Vollschrift entfällt, wenn die Rechtssache durch Vergleich, Zurücknahme der Klage oder Anerkenntnisurteil bei dieser Tagsatzung erledigt und keine Protokollsabschrift begehrt wurde. Der Vergleich, die Erklärung der Zurücknahme der Klage und das Anerkenntnis sind in solchem Falle in Vollschrift zu protokollieren.
 
+## § 212a
+<!-- {"label":"§ 212a","id":"NOR12020346","since":"1973-05-01","amended_by":"BGBl. Nr. 121/1973"} -->
+
+§ 212a. (1) Hat der Vorsitzende von der Beiziehung eines Schriftführers abgesehen (§ 207 Abs. 3), so kann er sich für die Abfassung des Verhandlungsprotokolls eines Schallträgers bedienen. Die Angaben des § 207 Abs. 1 und die Feststellung, daß für den übrigen Teil des Protokolls ein Schallträger verwendet wird, sind auf jeden Fall in Vollschrift in das Verhandlungsprotokoll aufzunehmen.
+(2) Der § 212 ist sinngemäß anzuwenden. An Stelle der im § 212 Abs. 1 vorgesehenen Einsichtnahme oder Verlesung des Protokolls können die Parteien die Wiedergabe der Aufnahme verlangen; dies ist im Verhandlungsprotokoll zu beurkunden.
+(3) Die Aufnahme auf dem Schallträger darf erst gelöscht werden, wenn seit Ablauf der Frist zur Erhebung des Widerspruches (§ 212 Abs. 5) ein Monat verstrichen ist.
+
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12020347","since":"1898-01-01"} -->
 
