@@ -648,7 +648,10 @@ Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Karenzurlaube gemäß Abs. 5 sind auf die Gesamtdauer nicht anzurechnen.
+(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Auf die Gesamtdauer sind nicht anzurechnen:
+- 1. Karenzurlaube gemäß Abs. 5,
+- 2. Karenzurlaube, auf die ein Rechtsanspruch besteht,
+- 3. Karenzurlaube, die kraft Gesetzes eintreten.
 (5) In den Fällen. des Abs. 4 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub zur Betreuung
 - 1. eines eigenen Kindes oder
 - 2. eines Wahl- oder Pflegekindes oder
@@ -656,6 +659,8 @@ Karenzurlaub
 bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
 (6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(8) Ein Vertragsbediensteter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+(9) Abs. 8 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten anzuwenden, nicht jedoch auf Beamte und auf Bedienstete, für die die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, gilt.
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR12104875","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -686,17 +691,20 @@ Pflegeurlaub
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Enden des Dienstverhältnisses
-§ 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet, unbeschadet der Bestimmungen des § 24 Abs. 9 und des § 46 Abs. 6,
-- a) durch Tod,
-- b) durch einverständliche Lösung,
-- c) durch Übernahme des Vertragsbediensteten in ein öffentlich-rechtliches Dienstverhältnis zum Bund,
-- d) durch Übernahme des Vertragsbediensteten in ein anderes Dienstverhältnis zum Bund, aus dem dem Vertragsbediensteten eine Anwartschaft auf einen Ruhe(Versorgungs)genuß erwächst oder
-- e) durch vorzeitige Auflösung.
-Ein auf bestimmte Zeit eingegangenes Dienstverhältnis endet auch mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluß der Arbeit, auf die es abgestellt war; ein auf unbestimmte Zeit eingegangenes Dienstverhältnis endet ferner durch Kündigung mit Ablauf der Kündigungsfrist.
+§ 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
+- 1. durch Tod oder
+- 2. durch einverständliche Lösung oder
+- 3. durch Übernahme des Vertragsbediensteten in ein öffentlichrechtliches Dienstverhältnis zum Bund oder
+- 4. durch Übernahme des Vertragsbediensteten in ein anderes Dienstverhältnis zum Bund, aus dem dem Vertragsbediensteten eine Anwartschaft auf einen Ruhe(Versorgungs)genuß erwächst, oder
+- 5. durch vorzeitige Auflösung oder
+- 6. durch Zeitablauf nach § 24 Abs. 9 oder nach § 46 Abs. 6 oder
+- 7. durch Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates oder
+- 8. - wenn das Dienstverhältnis auf bestimmte Zeit eingegangen worden ist - mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluß der Arbeit, auf die es abgestellt war, oder
+- 9. - wenn das Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist - durch Kündigung mit Ablauf der Kündigungsfrist.
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
-(5) Ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 lit. b), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen, wenn die Ausbildungskosten für die betreffende Verwendung am Tag der Beendigung dieser Ausbildung das Sechsfache des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen übersteigen. Der Ersatz der Ausbildungskosten entfällt, wenn
+(5) Ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen, wenn die Ausbildungskosten für die betreffende Verwendung am Tag der Beendigung dieser Ausbildung das Sechsfache des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen übersteigen. Der Ersatz der Ausbildungskosten entfällt, wenn
 - 1. das Dienstverhältnis mehr als fünf Jahre (bei Piloten mehr als acht Jahre) nach der Beendigung der Ausbildung geendet hat,
 - 2. das Dienstverhältnis vom Dienstgeber aus den im § 32 Abs. 2 lit. b, e und g angeführten Gründen gekündigt worden ist oder
 - 3. der Vertragsbedienstete aus den im § 34 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten ist.
@@ -774,7 +782,7 @@ Abfertigung
 - 5. wenn der Dienstnehmer gemäß § 34 Abs. 3 oder 4 entlassen wurde;
 - 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
-- 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 lit. c oder d endet.
+- 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 Z 3,4 oder 7 endet.
 (3) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten, wenn er
 - 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt oder
 - 2. innerhalb von sechs Monaten nach der
