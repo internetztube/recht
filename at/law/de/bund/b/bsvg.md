@@ -538,81 +538,25 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006439","since":"1988-01-01","amended_by":"BGBl. Nr. 751/1988"} -->
+<!-- {"label":"Art. 2","id":"NOR40006452","since":"1989-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 611/1987, zu BGBl. Nr. 559/1978)**
-(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1987 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1987 bestandenen Leistungsanspruch gegeben sind.
-(2) § 106 Abs. 1 Z 1 und 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 24 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1986 liegt.
-(3) § 107 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 25 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt. § 107 Abs. 7 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist für die Bemessung der Leistungen mit folgender Maßgabe weiterhin anzuwenden, und zwar sind diese Zeiten
-  - 1. a) bei männlichen Versicherten der Geburtsjahrgänge bis 1927 mit ihrem vollen Ausmaß,
-bei männlichen Versicherten des Geburtsjahrganges 1928 mit fünf Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1929 mit vier Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1930 mit drei Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1931 mit zwei Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1932 mit einem Sechstel ihres Ausmaßes,
-  - b) bei weiblichen Versicherten der Geburtsjahrgänge bis 1932 mit ihrem vollen Ausmaß,
-bei weiblichen Versicherten des Geburtsjahrganges 1933 mit fünf Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1934 mit vier Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1935 mit drei Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1936 mit zwei Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1937 mit einem Sechstel ihres Ausmaßes,
-- 2. mindestens aber, wenn der Stichtag
-im Kalenderjahr 1988 liegt, mit fünf Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1989 liegt, mit vier Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1990 liegt, mit drei Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1991 liegt, mit zwei Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1992 liegt, mit einem Sechstel ihres Ausmaßes
-zu berücksichtigen. Die zu berücksichtigenden Zeiten sind auf volle Versicherungsmonate aufzurunden.
-(4) Hinsichtlich der im Abs. 3 bezeichneten Zeiten sind, soweit sie für die Bemessung der Leistungen nicht zu berücksichtigen sind, die Bestimmungen des § 107 Abs. 8 bis 10 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 25 entsprechend anzuwenden.
-(5) § 113 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 26 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt, und zwar mit der Maßgabe, daß
-- 1. in Z 2 bis 4 jeweils das Ausmaß von 180 Versicherungsmonaten
-im Jahr 1988 durch 132 Versicherungsmonate,
-im Jahr 1989 durch 144 Versicherungsmonate,
-im Jahr 1990 durch 156 Versicherungsmonate und
-im Jahr 1991 durch 168 Versicherungsmonate
-zu ersetzen ist;
-- 2. in Z 3 jeweils das 60. Lebensjahr bzw. das 55. Lebensjahr
-im Jahr 1988 durch das 64. Lebensjahr bzw. das 59. Lebensjahr,
-im Jahr 1989 durch das 63. Lebensjahr bzw. das 58. Lebensjahr,
-im Jahr 1990 durch das 62. Lebensjahr bzw. das 57. Lebensjahr und
-im Jahr 1991 durch das 61. Lebensjahr bzw. das 56. Lebensjahr
-zu ersetzen ist und
-- 3. für die Ermittlung der Bemessungszeit nach Z 2 und 3
-  - a) bei männlichen Versicherten der Geburtsjahrgänge bis 1927 120 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1928 132 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1929 144 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1930 156 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1931 168 Versicherungsmonate,
-  - b) bei weiblichen Versicherten der Geburtsjahrgänge bis 1932 120 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1933 132 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1934 144 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1935 156 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1936 168 Versicherungsmonate
-höchstens in Betracht kommen.
-(6) Die §§ 114, 116, 127 Abs. 2, 130 Abs. 5 und 139a des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 27, 28, 34, 35 und 37 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt.
-(7) § 119 Abs. 2 Z 1 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 29 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
-(8) § 107 Abs. 10 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 25 lit. b ist mit der Maßgabe anzuwenden, daß für Stichtage vor dem 1. Jänner 1989 die Beiträge noch wirksam entrichtet werden können, wenn sie bis zum 31. Dezember 1988 bei der Sozialversicherungsanstalt der Bauern einlangen.
-(9) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 140 Abs. 5 des Bauern-Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.
+**(Anm.: aus BGBl. Nr. 751/1988, zu BGBl. Nr. 559/1978)**
+(1) § 71 Abs. 4 bis 9 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. b ist auch anzuwenden, wenn der Stichtag der Pension, die durch den Auszahlungsanspruch berührt wird, vor dem 1. Jänner 1989 liegt.
+(2) § 114 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist von Amts wegen weiterhin auf männliche Versicherte der Geburtsjahrgänge bis 1927 und auf weibliche Versicherte der Geburtsjahrgänge bis 1932 anzuwenden, wenn dies für den Versicherten (die Versicherte) günstiger ist; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40006440","since":"1988-01-01","amended_by":"BGBl. Nr. 751/1988"} -->
+<!-- {"label":"Art. 3","id":"NOR40006453","since":"1989-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 611/1987, zu BGBl. Nr. 559/1978)**
-(1) Für Personen, die gemäß Art. II Abs. 1 der 2. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 532/1979, von der Pflichtversicherung in der Pensionsversicherung befreit worden sind, verliert diese Befreiung mit Ablauf des 31. Dezember 1987 ihre Wirksamkeit, sofern die Voraussetzungen für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz nach den am 1. Jänner 1988 geltenden Vorschriften erfüllt sind.
-(2) Für Personen, die gemäß Art. II Abs. 2 der 6. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 649/1982, von der Pflichtversicherung in der Pensionsversicherung ausgeschieden worden sind, verliert diese Ausnahme mit Ablauf des 31. Dezember 1987 ihre Wirksamkeit, sofern die Voraussetzungen für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz nach den am 1. Jänner 1988 geltenden Vorschriften erfüllt sind.
-(3) Art. IV Abs. 2 Z 2 der 9. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 113/1986, lautet:
-- „2. rückwirkend mit 1. Jänner 1985 Art. I Z 6, 21 lit. b und c, 23, 27, 28, 31 und Art. III Abs. 1, 2, 5 und 6.“
-(4) Für das Geschäftsjahr 1987 leistet der Bund abweichend von § 31 Abs. 4 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung in der Pensionsversicherung einen Beitrag in der Höhe des Betrages, um den 100,2 vH der Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die außerordentlichen Zuschüsse des Trägers der Pensionsversicherung als Dienstgeber zur Rückstellung für Pensionszwecke, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
-(5) Abweichend von § 46 des Bauern-Sozialversicherungsgesetzes ist die Anpassung der Pensionen mit Wirksamkeit ab 1. Juli 1988 vorzunehmen.
-(6) Abweichend von den §§ 70 und 135 des Bauern-Sozialversicherungsgesetzes sind die dort genannten festen Beträge in Verbindung mit § 47 des Bauern-Sozialversicherungsgesetzes im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 anzupassen.
-(7) Pensionsberechtigte, die im Jänner 1988 ausschließlich wegen der Verschiebung der Anpassung auf den 1. Juli 1988 Anspruch auf Ausgleichszulage hätten, erhalten den Unterschiedsbetrag zwischen der Summe aus Pension, Nettoeinkommen (§ 140 des Bauern-Sozialversicherungsgesetzes) und den gemäß § 142 des Bauern-Sozialversicherungsgesetzes zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 141 des Bauern-Sozialversicherungsgesetzes) andererseits für die Monate Jänner bis Juni 1988 als Zuschlag zur Pension. Dieser Zuschlag gilt für den Pensionsbezieher als Pensionsbestandteil, ist aber bei der Bemessung eines allfälligen Hilflosenzuschusses außer Betracht zu lassen.
-(8) Der Zuschlag zur Pension nach Abs. 7 ist bei Anwendung der Rechnungsvorschriften nicht als Pensionsaufwand, sondern als Aufwand für Ausgleichszulagen zu verrechnen.
-(9) Art. II Abs. 6 der 8. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 486/1984, wird aufgehoben.
-(10) Bei der Bemessung einer Erwerbsunfähigkeitspension nach § 123 Abs. 3 des Bauern-Sozialversicherungsgesetzes bzw. Art. III Abs. 7 der 9. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 113/1986, bleiben bei der Anwendung des § 113 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 26 und des § 113 Abs. 3 des Bauern-Sozialversicherungsgesetzes Beitragsmonate der Pflichtversicherung unberücksichtigt, wenn deren zugehörige Beitragsgrundlage (§ 118 des Bauern-Sozialversicherungsgesetzes) die Bemessungsgrundlage der laufenden Leistung, die entsprechend aufzuwerten ist, nicht übersteigt.
+**(Anm.: aus BGBl. Nr. 751/1988, zu BGBl. Nr. 559/1978)**
+(1) Für das Geschäftsjahr 1988 beträgt der Finanzierungsrahmen gemäß § 31 Abs. 5 lit. b des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 lit. b 10 Millionen Schilling.
+(2) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1990 nicht zu berücksichtigen.
+(3) Dem Art. II der 11. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 611/1987, wird folgender Abs. 9 angefügt:
+„(9) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 140 Abs. 5 des Bauern-Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.“
+(4) Im Art. III Abs. 4 der 11. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 611/1987, wird der Ausdruck „§ 31 Abs. 3 des Bauern-Sozialversicherungsgesetzes“ durch den Ausdruck „§ 31 Abs. 4 des Bauern-Sozialversicherungsgesetzes“ ersetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40006427","since":"1985-01-01"} -->
