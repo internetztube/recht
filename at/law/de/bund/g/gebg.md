@@ -160,6 +160,11 @@ so ist derjenige, für den diese Handlungen vorgenommen worden sind, zur Entrich
   - b) durch sie einen Vorteil erlangt hat.
 Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschäftsführer zur Entrichtung der Gebühr verpflichtet.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12042975","since":"1977-01-01","amended_by":"BGBl. Nr. 668/1976"} -->
+
+§ 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige oder nicht ordnungsgemäßer Entrichtung der Gebühr in Stempelmarken alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042977","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
 
