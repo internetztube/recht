@@ -158,6 +158,28 @@ Dienstverrichtungen im Dienstort
 
 §24. Im Bezug eines Haushaltungszuschusses stehende Beamte, die länger als drei Monate dienstzugeteilt sind, erhalten nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Dem Familienmitglied gebührt dieselbe Wagen(Schiffs)klasse wie dem Beamten.
 
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR12096232","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
+(2) Das zuständige Bundesministerium hat im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen die Reisezulage im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Reisezulage nicht das Auslangen zu finden vermag.
+(3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall zu bestimmen.
+
+## § 25d
+<!-- {"label":"§ 25d","id":"NOR12096233","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§25d. (1) Die gemäß §25c festgesetzte Reisezulage gebührt für die Dauer des Aufenthaltes im Ausland, der bei Dienstreisen vom Inland in das Ausland oder vom Ausland in das Inland jeweils mit dem Grenzübertritt beginnt oder endet. Wird bei solchen Dienstreisen ein Flugzeug benützt, so gilt als Grenzübertritt der Abflug vom bzw. die Ankunft im inländischen Flughafen.
+(2) Die Tagesgebühr richtet sich nach dem Ansatz für das Land, das bei der Dienstreise durchfahren wird oder in dem sich der Beamte zur Erfüllung seines Dienstauftrages aufhält. Bei Flugreisen richtet sich die Tagesgebühr nach dem Ansatz für das Land, in das die Reise führt. §17 Abs.1 ist mit der Abweichung anzuwenden, daß Bruchteile eines Tages, die bei der Berechnung der im Ausland zustehenden Tagesgebühr unberücksichtigt bleiben, bei der Berechnung der Tagesgebühr für das Inland einzubeziehen sind.
+(3) Ist bei Schiffsreisen die Verpflegung im Fahrpreis enthalten, so gebührt dem Beamten an Stelle des im §13 Abs.6 vorgesehenen Drittels der Tagesgebühr
+in der Gebührenstufe ein Betrag von
+1 80 S
+2 95 S
+3 120 S
+4 135 S
+5 150 S
+(4) Die Nächtigungsgebühr richtet sich nach dem für den Nächtigungsort geltenden Ansatz. Bei Nachtfahrten richtet sich die Nächtigungsgebühr nach dem Ansatz für das Land, das während des überwiegenden Teiles der Nacht durchfahren wird.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12093288","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -175,6 +197,36 @@ Versetzung
 - b) der Frachtkostenersatz,
 - c) die Umzugsvergütung,
 - d) die Mietzinsentschädigung.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12096234","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§29. (1) Als Reisekostenersatz gebührt dem Beamten
+- a) für seine Person die Reisekostenvergütung und die Reisezulage für die Reise vom bisherigen Dienstort in den neuen Dienstort,
+- b) für den Ehegatten und die Kinder, für die dem Beamten gemäß §4 des Gehaltsgesetzes1956, Steigerungsbeträge gebühren, der Ersatz des tarifmäßigen Fahrpreises des Massenbeförderungsmittels nach der dem Beamten zustehenden Wagen(Schiffs)klasse für die Strecke vom bisherigen Wohnort in den neuen Wohnort.
+(2) Verheirateten Beamten gebührt, wenn kein Anspruch auf Trennungsgebühr entstanden ist, zum Reisekostenersatz ein Zuschuß in der Höhe einer Tagesgebühr nach Tarif I und einer Nächtigungsgebühr.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12096235","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§30. (1) Dem Beamten sind die Kosten für die Verbringung des Übersiedlungsgutes vom bisherigen Wohnort in den neuen Wohnort (Frachtkosten) zu ersetzen, soweit das Gewicht oder die Ladefläche des Übersiedlungsgutes
+in den Geb.-St. bei ledigen Beamten bei verheirateten Beamten
+1 und 2 400 kg 5000 kg
+oder 6 Lademeter oder 10 Lademeter
+3 bis 5 800 kg 8000 kg
+oder 6 Lademeter oder 16 Lademeter
+nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Verpackung, einer angemessenen Versicherung des Übersiedlungsgutes und allfällige Zu- und Abstreifkosten.
+(2) Verwitwete und geschiedene Beamte, die mit eigener Wohnungseinrichtung übersiedeln, sind bei Anwendung des Abs.1 verheirateten Beamten gleichzuhalten. Für ledige Beamte, die mit eigener Wohnungseinrichtung übersiedeln, erhöhen sich die Höchstansätze des Gewichtes des Übersiedlungsgutes auf das Dreifache oder das Ausmaß der Ladefläche um 50vH.
+(3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12096236","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+
+§31. (1) Wenn der Beamte verpflichtet wird, ohne Wechsel des Dienstortes eine Dienstwohnung zu beziehen, so gebührt ihm der Frachtkostenersatz. Er wird ihm auch dann gewährt, wenn der Beamte aus einer Dienstwohnung binnen sechs Monaten nach Aufhören der Verpflichtung, sie zu benützen, übersiedelt.
+(2) Verlegt der Beamte aus dem Anlaß seines Ausscheidens aus dem Dienststand seinen Wohnsitz außerhalb des letzten Dienstortes, so kann ihm die Reisekostenvergütung und der Frachtkostenersatz vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt ganz oder zum Teil gewährt werden, wenn an der Räumung der bisherigen Wohnung ein dienstliches Interesse besteht. Unter diesen Voraussetzungen kann auch bei einem Wohnungswechsel im Dienstort der Frachtkostenersatz bewilligt werden.
+(3) Der Frachtkostenersatz wird auch hinterbliebenen Familienmitgliedern eines Beamten, der eine Dienstwohnung innehatte, gewährt, wenn sie innerhalb von sechs Monaten nach dessen Ableben im Dienstort übersiedeln.
+(4) Abs.2 findet auch auf versorgungsberechtigte Familienmitglieder nach einem im Dienststand oder im Ruhestand verstorbenen Beamten sinngemäß Anwendung, wenn die Übersiedlung binnen sechs Monaten nach dem Tode erfolgt.
+(5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12095291","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
@@ -444,3 +496,11 @@ IV. HAUPTSTÜCK
 <!-- {"label":"§ 77","id":"NOR12093331","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
 §77. Die Verordnung des Bundesministeriums für Justiz im Einvernehmen mit dem Bundeskanzleramt vom 30.Dezember 1947, BGBl. Nr.229, über die gerichtlichen Zehr- und Ganggelder in der geltenden Fassung, sowie die Verordnung der Bundesregierung vom 23.August 1949, BGBl. Nr.218, über Nebengebühren der im Bereich der Post- und Telegraphenverwaltung beschäftigten Vertragsbediensteten, die für einen örtlichen Verwaltungsbereich aufgenommen sind, bleiben unberührt.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161225","since":"1971-05-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 192/1971, Zu, BGBl. Nr. 133/1955)**
+(1) Beamten, die bis zum 31. Dezember 1970 einen Zuschuß gemäß § 75 der Reisegebührenvorschrift 1955 in der bis dahin geltenden Fassung bezogen, ist dieser Zuschuß in der bisherigen Höhe an Stelle des Fahrtkostenzuschusses nach § 16a des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der Fassung der 21. Gehaltsgesetz-Novelle, BGBl. Nr. 73/1971 (Anm.: jetzt § 20b des Gehaltsgesetzes 1956), so lange zu gewähren, als er höher ist als der Fahrtkostenzuschuß.
+(2) (Anm.: Gegenstandslos)
