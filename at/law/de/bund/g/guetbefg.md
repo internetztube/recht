@@ -38,6 +38,14 @@ Konzessionspflicht und Arten der Konzessionen
 (6) Die Behörde (§ 20) hat bei Erteilung der Konzession oder bei besonderer Bewilligung der weiteren Betriebsstätte die zur Nahverkehrszone gehörenden Gemeinden (Abs. 4) in alphabetischer Folge namentlich anzuführen. Dem Inhaber einer Konzession für den Güternahverkehr ist nach Maßgabe des Umfanges der Konzession (§ 3) für jedes Kraftfahrzeug ein Verzeichnis der zur Nahverkehrszone gehörenden Gemeinden in alphabetischer Folge auszuhändigen; dieses Verzeichnis hat überdies den Namen des Gewerbetreibenden - gegebenenfalls auch den des Geschäftsführers oder Filialgeschäftsführers - sowie den Standort des Gewerbebetriebes oder der weiteren Betriebsstätte zu enthalten.
 (7) Wird die Nahverkehrszone durch Verlegung von Ortsmittelpunkten, Gemeindezusammenlegungen oder Gemeindetrennungen verändert, so ist die Nahverkehrszone durch die für die Erteilung der Konzession zuständige Behörde (§ 20) neu zu bestimmen; Abs. 6 gilt sinngemäß.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12090307","since":"1995-09-01","amended_by":"BGBl. I Nr. 17/1998"} -->
+
+Umfang der Konzession
+§ 3. (1) Die Konzession ist für eine bestimmte Anzahl von Kraftfahrzeugen zu erteilen.
+(2) Eine Vermehrung der Anzahl der Kraftfahrzeuge bedarf einer Genehmigung, für die, ausgenommen das Erfordernis der Erbringung des Befähigungsnachweises, dieselben Vorschriften wie für die Erteilung der Konzession gelten.
+(3) Mietfahrzeuge sind Kraftfahrzeuge, die einem Konzessionsinhaber im Rahmen eines Vertrages gegen Entgelt für einen bestimmten Zeitraum ohne Beistellung eines Fahrers zur Verfügung gestellt werden. Mietfahrzeuge dürfen im gewerblichen Güterverkehr nur dann verwendet werden, wenn deren Nutzung innerhalb der vom Konzessionsumfang festgelegten Anzahl der Kraftfahrzeuge liegt. Den Mietfahrzeugen sind Kraftfahrzeuge gleichgestellt, bei denen der Konzessionsinhaber nicht Zulassungsbesitzer ist.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12084969","since":"1995-09-01"} -->
 
@@ -97,6 +105,23 @@ festzulegen.
 (9) Die in Abs. 7 Z 1, 2 und 3 angeführten Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession unbeschadet der §§ 87 bis 91 GewO 1994 von der zur Erteilung der Konzession zuständigen Behörde zu entziehen.
 (10) Tritt in den Betrieb eines Einzelkaufmannes ein Gesellschafter ein, so darf die durch den Eintritt des Gesellschafters entstandene Personengesellschaft auf Grund der diesem Betrieb entsprechenden Konzession des Einzelkaufmannes das Gewerbe durch längstens sechs Monate nach der Eintragung der Personengesellschaft in das Firmenbuch weiter ausüben. Die Personengesellschaft hat die Eintragung und die weitere Ausübung innerhalb von zwei Wochen nach Eintragung anzuzeigen. Nach Ablauf von sechs Monaten nach der Eintragung endet die Konzession.
 (11) Die Anzeige gemäß Abs. 10 ist bei der für die Erteilung der Konzession zuständigen Behörde zu erstatten. Sind die im Abs. 10 geforderten Voraussetzungen gegeben, so hat diese Behörde die Anzeige mit Bescheid zur Kenntnis zu nehmen, andernfalls hat sie mit Bescheid festzustellen, daß die Voraussetzungen nicht vorliegen und die weitere Gewerbeausübung zu untersagen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12090309","since":"1995-09-01","amended_by":"BGBl. I Nr. 17/1998"} -->
+
+Bestimmungen über die Gewerbeausübung
+§ 6. (1) Die zur gewerbsmäßigen Beförderung von Gütern verwendeten Kraftfahrzeuge müssen außen an der rechten Längsseite mit einer Tafel versehen sein, auf der der Name des Gewerbetreibenden, der Standort des Gewerbebetriebes, die Art der Konzession (§ 2 Abs. 2) sowie das Kennzeichen des Kraftfahrzeuges ersichtlich sind. Mietfahrzeuge müssen mit zwei Tafeln versehen sein; auf einer Tafel müssen Name und Standort des vermietenden Unternehmens, auf der anderen die Konzessionsart (§ 2 Abs. 2) sowie die gemäß § 20 Abs. 6 zuständige Behörde ersichtlich sein. Den Mietfahrzeugen gemäß § 3 Abs. 3 dritter Satz gleichgestellte Fahrzeuge müssen nur mit einer Tafel versehen sein, auf der die Konzessionsart sowie die für den Unternehmer gemäß § 20 Abs. 6 zuständige Behörde ersichtlich sind. Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung festzusetzen:
+- 1. Maße und Beschriftung,
+- 2. Farbe,
+- 3. Ausgabe,
+- 4. Rückgabe,
+- 5. Kostentragung für die Herstellung und Verwaltung und
+- 6. Anbringung
+der Tafeln.
+(2) In jedem der zur Ausübung des Güternahverkehrs (§ 2 Abs. 2 Z 1) verwendeten Kraftfahrzeuge ist ein Verzeichnis gemäß § 2 Abs. 6 mitzuführen. Bei Durchführung von Stichfahrten (§ 2 Abs. 3) sind Aufzeichnungen wie Lieferscheine, Ausfolgescheine und Fahrtaufträge, aus denen der Belade- und Entladeort ersichtlich sind, mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
+(3) Für die Dauer einer vorübergehend erhöhten Nachfrage nach Transportleistungen, wie insbesondere aus Anlaß der Durchführung von Großbauvorhaben, bei Großveranstaltungen oder zu Erntezeiten, kann der Landeshauptmann auf Antrag des Inhabers einer Konzession nach § 2 Abs. 2 Z 1 die Ausübung des Güternahverkehrs mit einer bestimmten Anzahl von Kraftfahrzeugen bewilligen. Die Bewilligung hat den besonderen Anlaß, die Gültigkeitsdauer sowie die Anzahl der Kraftfahrzeuge anzuführen.
+(4) Gewerbetreibende, die zur Ausübung einer Konzession gemäß diesem Bundesgesetz berechtigt sind, müssen die beabsichtigte Einstellung der Gewerbeausübung oder deren beabsichtigtes Ruhen durch mehr als einen Monat der Bezirksverwaltungsbehörde vier Wochen vorher anzeigen.
+(5) Wenn die Versorgung der Bevölkerung oder der Wirtschaft mangels ausreichenden Transportraumes nicht gewährleistet erscheint, kann der Bundesminister für öffentliche Wirtschaft und Verkehr für die Dauer dieses Versorgungsnotstandes durch Verordnung mit der Ausübung des Güternahverkehrs (§ 2 Abs. 2 Z 1) verbundene räumliche Beschränkungen aufheben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12084972","since":"1995-09-01"} -->
