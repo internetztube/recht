@@ -74,7 +74,7 @@ language_status: "official"
 § 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12017392","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40017594","since":"2000-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und gesetzliche berufliche Interessenvertretungen, den Österreichischen Gewerkschaftsbund und die Vereinigung der österreichischen Industrie zu vergeben. Dieser Teil darf je Programm 1 vH dieser Sendezeit nicht überschreiten und ist auf die im Nationalrat vertretenen politischen Parteien nach ihrem Stärkeverhältnis und auf die anderen Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Belangsendungen sind in ihrer An- und Absage zu kennzeichnen.
 (2) Der Österreichische Rundfunk hat
@@ -366,15 +366,15 @@ Hörfunkwerbesendungen dürfen im Jahresdurchschnitt die tägliche Dauer von ins
 (4) Ein nach Abs. 2 zustande gekommenes Redakteurstatut tritt außer Kraft, sobald ein neues Redakteurstatut vereinbart und wirksam geworden ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12010900","since":"1984-09-29"} -->
+<!-- {"label":"§ 20","id":"NOR12017283","since":"2000-01-01","amended_by":"BGBl. I Nr. 159/1999"} -->
 
 **ABSCHNITT IV**
 **Programmentgelt**
-§ 20. (1) Mit der Erteilung der Rundfunk-(Fernsehrundfunk)Hauptbewilligung ist für die Dauer ihres Bestehens der Inhaber zum Empfang der Rundfunk- bzw. Fernsehrundfunksendungen des Österreichischen Rundfunks gegen ein fortlaufendes Programmentgelt (Rundfunkentgelt, Fernsehrundfunkentgelt) berechtigt. Die Höhe des Programmentgelts wird vom Kuratorium festgesetzt, wobei dafür zu sorgen ist, daß unter Zugrundelegung einer sparsamen Verwaltung die gesetzmäßigen Aufgaben des Rundfunks kostendeckend erfüllt werden können; hiebei ist auf die gesamtwirtschaftliche Entwicklung Bedacht zu nehmen.
+§ 20. (1) Jedermann ist zum Empfang der Hörfunk- bzw. Fernsehsendungen des Österreichischen Rundfunks gegen ein fortlaufendes Programmentgelt (Radioentgelt, Fernsehentgelt) berechtigt. Die Höhe des Programmentgelts wird vom Kuratorium festgesetzt, wobei dafür zu sorgen ist, daß unter Zugrundelegung einer sparsamen Verwaltung die gesetzmäßigen Aufgaben des Rundfunks kostendeckend erfüllt werden können; hiebei ist auf die gesamtwirtschaftliche Entwicklung Bedacht zu nehmen.
 (2) Der Beschluß, mit dem die Höhe des Programmentgelts festgesetzt wird, bedarf der Genehmigung der Hörer- und Sehervertretung. Wird innerhalb von sechs Monaten nach der Beschlußfassung im Kuratorium von der Hörer- und Sehervertretung kein Einspruch erhoben, so gilt die Genehmigung als erteilt. Wird jedoch innerhalb dieser Frist von der Hörer- und Sehervertretung die Genehmigung ausdrücklich versagt, so wird der Beschluß des Kuratoriums nur dann wirksam, wenn es einen Beharrungsbeschluß faßt.
-(3) Das Programmentgelt ist unabhängig von der Häufigkeit oder der Güte der Sendungen oder ihres Empfanges zu zahlen. Der Beginn und das Ende der Pflicht zur Entrichtung dieses Programmentgelts sowie die Befreiung von dieser Pflicht richten sich nach den für die Rundfunk(Fernsehrundfunk)gebühren geltenden bundesgesetzlichen Vorschriften.
-(4) Die Post- und Telegraphenverwaltung hat das Programmentgelt gleichzeitig mit den Rundfunk(Fernsehrundfunk)gebühren und in gleicher Weise wie diese einzuheben; eine andere Art der Zahlung tilgt die Schuld nicht. Der Bund (Post- und Telegraphenverwaltung) ist berechtigt, als Vergütung für die Einhebung 4 vH des Gesamtbetrages der eingehobenen Programmentgelte einzubehalten.
-(5) Rückständige Programmentgelte können zugunsten des Österreichischen Rundfunks von den Fernmeldebehörden in gleicher Weise wie rückständige Rundfunk(Fernsehrundfunk)gebühren im Verwaltungsweg hereingebracht werden.
+(3) Das Programmentgelt ist unabhängig von der Häufigkeit und der Güte der Sendungen oder ihres Empfanges zu zahlen. Der Beginn und das Ende der Pflicht zur Entrichtung des Programmentgelts sowie die Befreiung von dieser Pflicht richten sich nach den für die Rundfunkgebühren geltenden bundesgesetzlichen Vorschriften. Der durch solche Befreiungen dem Österreichischen Rundfunk nachweislich entstehende Entfall des Programmentgelts ist ihm nach Ablauf jedes Kalenderjahres vom Bund abzugelten; die Abgeltung erfolgt erstmals für das Kalenderjahr 2001 im Ausmaß von 25% des Entfalls an Programmentgelt; dieser Prozentsatz erhöht sich für das Kalenderjahr 2002 auf 50, für das Kalenderjahr 2003 auf 75, und beträgt in der Folge 100% des Entfalls an Programmentgelt. Der Österreichische Rundfunk hat diese Abgeltung als Mittel im Sinne des § 2c für die Beauftragung von Herstellern europäischer Werke, die von Fernsehveranstaltern unabhängig sind, zusätzlich zu verwenden; darüber ist dem Kuratorium jährlich zu berichten.
+(4) Das Programmentgelt ist gleichzeitig mit den Rundfunkgebühren und in gleicher Weise wie diese einzuheben; eine andere Art der Zahlung tilgt die Schuld nicht.
+(5) Rückständige Programmentgelte können zugunsten des Österreichischen Rundfunks von dem mit der Einbringung der Rundfunkgebühren beauftragten Rechtsträger in gleicher Weise wie rückständige Rundfunkgebühren im Verwaltungsweg hereingebracht werden.
 (6) Das Tarifwerk des Werbefunks sowie die Höhe der Programmentgelte sind im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen.
 
 ## § 21
@@ -431,12 +431,12 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (2) Die Kommission entscheidet mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12017401","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+<!-- {"label":"§ 27","id":"NOR12017284","since":"2000-01-01","amended_by":"BGBl. I Nr. 159/1999"} -->
 
 § 27. (1) Die Kommission entscheidet – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
 - 1. auf Grund von Beschwerden
   - a) einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
-  - b) eines Inhabers einer Rundfunk-(Fernsehrundfunk)Hauptbewilligung, sofern eine solche Beschwerde von mindestens 500 weiteren Inhabern einer derartigen Bewilligung unterstützt wird;
+  - b) eines die Rundfunkgebühr entrichtenden oder von dieser befreiten Rundfunkteilnehmers im Sinne des Rundfunkgebührengesetzes, sofern die Beschwerde von mindestens 500 weiteren solchen Rundfunkteilnehmern unterstützt wird, sowie
   - c) einer Person, die begründet behauptet, durch eine unrichtige Tatsachendarstellung oder durch eine Verletzung des Rundfunkgesetzes in ihren Rechten verletzt zu sein.
 - 2. auf Antrag
   - a) des Bundes oder eines Landes;
@@ -447,7 +447,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 - 1. Den Nachweis der tatsächlichen Empfangsmöglichkeit der Sendung, in der die behauptete Verletzung stattgefunden hat,
 - 2. die begründete Darlegung, in welchen Rechten sich der Beschwerdeführer verletzt erachtet und aus welchen Gründen.
 (4) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen. Offensichtlich unbegründete Beschwerden sind ohne weiteres Verfahren zurückzuweisen.
-(5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 3)
+(5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40000021","since":"1999-09-04"} -->
@@ -531,12 +531,3 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 - 1. Mit Wirkung vom 1. Jänner 2001 gilt § 5 Abs. 9 des Rundfunkgesetzes in der Fassung des Art. I mit der Maßgabe, daß Fernsehwerbung im Jahresdurchschnitt die Dauer von 5 vH der täglichen Sendezeit pro Programm nicht überschreiten darf, wobei für die Ermittlung der Dauer der zulässigen Fernsehwerbung die tägliche Sendezeit unabhängig vom tatsächlichen Ausmaß mit höchstens 14 Stunden pro Tag und Programm angenommen wird.
 - 2. Mit Wirkung vom 1. Jänner 2000 entfällt in § 5 Abs. 8 des Rundfunkgesetzes in der Fassung des Art. I der Satz „Werden dieselben Hörfunkwerbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.“ und ist in § 5 Abs. 8 die Wortfolge „die tägliche Dauer von insgesamt 120 Minuten“ durch die Wortfolge „die tägliche Dauer von insgesamt 172 Minuten“ zu ersetzen und folgender Satz anzufügen: „In einem Programm dürfen Werbesendungen im Jahresdurchschnitt 8 vH der täglichen Sendezeit nicht überschreiten.“
 - 3. Art. II Z 4 und 5 des Bundesgesetzes, mit dem das Rundfunkgesetz geändert wird (Rundfunkgesetz-Novelle 1993), BGBl. Nr. 505/1993, wird aufgehoben.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12160096","since":"1997-08-01"} -->
-
-Artikel VI
-(Anm.: Zu § 20 Abs. 5, BGBl. Nr. 379/1984)
-(1) Fernmeldebehörde im Sinne des § 20 Abs. 5 des Rundfunkgesetzes und im Sinne der gemäß Bundesgesetz vom 5. Juli 1972, BGBl. Nr. 267, als Bundesgesetz geltenden Verordnung des Bundesministers für Verkehr und Elektrizitätswirtschaft vom 23. November 1965 über die Errichtung und den Betrieb von Rundfunk- und Fernsehrundfunk-Empfangsanlagen (Rundfunkverordnung), BGBl. Nr. 333/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 43/1997, ausgenommen deren § 2 Abs. 4 und deren Abschnitt VI, ist der Bundesminister für Wissenschaft und Verkehr.
-(2) Der Bundesminister für Wissenschaft und Verkehr kann durch Verordnung aus Gründen der Sparsamkeit, Zweckmäßigkeit und Einfachheit der PTA mit der Entscheidung über Anträge auf Erteilung von Rundfunk- und Fernsehrundfunkbewilligungen, mit der Entscheidung über den Widerruf von Rundfunk- und Fernsehrundfunkbewilligungen sowie mit der Einhebung der Rundfunk- und Fernsehrundfunkgebühren betrauen und ermächtigen, in seinem Namen tätig zu werden. In einer solchen Verordnung ist auch eine Abgeltung für diese Tätigkeit festzusetzen.
-(3) Wird die PTA auf Grund der gemäß Abs. 2 erlassenen Verordnung tätig, hat sie das AVG 1991 anzuwenden.
