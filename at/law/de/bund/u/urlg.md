@@ -195,7 +195,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022537","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40031559","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -206,6 +206,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (6) § 9 samt Überschrift tritt mit Ablauf des 31. Dezember 2000 außer Kraft, ausgenommen für jenes Urlaubsjahr, das vor dem 1. Jänner 2001 begonnen hat.
 (7) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Oktober 2000 in Kraft. Bis zum 30. September 2000 entstandene Erstattungsansprüche nach § 16 Abs. 2 letzter Satz richten sich nach den Bestimmungen des Abschnittes 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/ 1974, in der Fassung BGBl. I Nr. 44/2000.
 (8) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
+(9) Die §§ 4 Abs. 5 letzter Satz, 10 Abs. 4 und 16 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12097996","since":"1976-08-04"} -->
