@@ -5798,10 +5798,21 @@ Insonderheit durch Verzögerung der Zahlung.
 
 § 1477. Wer die Ersitzung auf einen Zeitraum von dreyßig oder vierzig Jahren stützt, bedarf keiner Angabe des rechtmäßigen Titels. Die gegen ihn erwiesene Unredlichkeit des Besitzes schließt aber auch in diesem längeren Zeitraume die Ersitzung aus.
 
+## § 1478
+<!-- {"label":"§ 1478","id":"NOR12019224","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Verjährungszeit. Allgemeine.**
+§ 1478. In so fern jede Ersitzung eine Verjährung in sich begreift, werden beyde mit den vorgeschriebenen Erfordernissen in Einem Zeitraume vollendet. Zur eigentlichen Verjährung aber ist der bloße Nichtgebrauch eines Rechtes, das an sich schon hätte ausgeübt werden können, durch dreyßig Jahre hinlänglich.
+
 ## § 1479
 <!-- {"label":"§ 1479","id":"NOR12019225","since":"1812-01-01"} -->
 
 § 1479. Alle Rechte gegen einen Dritten, sie mögen den öffentlichen Büchern einverleibt seyn oder nicht, erlöschen also in der Regel längstens durch den dreyßigjährigen Nichtgebrauch, oder durch ein so lange Zeit beobachtetes Stillschweigen.
+
+## § 1480
+<!-- {"label":"§ 1480","id":"NOR12019226","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1480. Forderungen von rückständigen jährlichen Leistungen, insbesondere Zinsen, Renten, Unterhaltsbeiträgen, Ausgedingsleistungen, sowie zur Kapitalstilgung vereinbarten Annuitäten erlöschen in drei Jahren; das Recht selbst wird durch einen Nichtgebrauch von dreißig Jahren verjährt.
 
 ## § 1481
 <!-- {"label":"§ 1481","id":"NOR12019227","since":"1812-01-01"} -->
@@ -5824,10 +5835,27 @@ Insonderheit durch Verzögerung der Zahlung.
 
 § 1484. Zur Verjährung solcher Rechte, die nur selten ausgeübt werden können, wird erfordert, daß während der Verjährungszeit von dreyßig Jahren von drey Gelegenheiten, ein solches Recht auszuüben, kein Gebrauch gemacht worden sey (§. 1471).
 
+## § 1485
+<!-- {"label":"§ 1485","id":"NOR12019231","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1485. (1) In Rücksicht der in dem § 1472 begünstigten Personen werden, wie zur Ersitzung, also auch zur Verjährung, vierzig Jahre erfordert.
+(2) Die allgemeine Regel, daß ein Recht wegen des Nichtgebrauches erst nach Verlauf von dreißig oder vierzig Jahren verloren gehe, ist nur auf diejenigen Fälle anwendbar, für welche das Gesetz nicht einen kürzeren Zeitraum ausgemessen hat (§ 1465).
+
+## § 1487
+<!-- {"label":"§ 1487","id":"NOR12019234","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 1487. Die Rechte, eine Erklärung des letzten Willens umzustoßen; den Pflichtteil oder dessen Ergänzung zu fordern; eine Schenkung wegen Undankbarkeit des Beschenkten zu widerrufen oder den Beschenkten wegen Verkürzung des Pflichtteils in Anspruch zu nehmen; einen entgeltlichen Vertrag wegen Verletzung über die Hälfte aufzuheben, oder die vorgenommene Teilung eines gemeinschaftlichen Gutes zu bestreiten; und die Forderung wegen einer bei dem Vertrage unterlaufenen Furcht oder eines Irrtums, wobei sich der andere vertragmachende Teil keiner List schuldig gemacht hat, müssen binnen drei Jahren geltend gemacht werden. Nach Verlauf dieser Zeit sind sie verjährt.
+
 ## § 1488
 <!-- {"label":"§ 1488","id":"NOR12019235","since":"1812-01-01"} -->
 
 § 1488. Das Recht der Dienstbarkeit wird durch den Nichtgebrauch verjährt, wenn sich der verpflichtete Theil der Ausübung der Servitut widersetzt, und der Berechtigte durch drey auf einander folgende Jahre sein Recht nicht geltend gemacht hat.
+
+## § 1490
+<!-- {"label":"§ 1490","id":"NOR12019237","since":"1916-04-01"} -->
+
+§ 1490. (1) Klagen über Ehrenbeleidigungen, die lediglich in Beschimpfungen durch Worte, Schriften oder Geberden bestehen, können nach Verlauf eines Jahres nicht mehr erhoben werden. Besteht aber die Beleidigung in Tätlichkeiten, so dauert das Klagerecht auf Genugtuung durch drei Jahre.
+(2) Auf Schadenersatzklagen wegen Gefährdung des Kredits, des Erwerbes oder des Fortkommens eines andern durch Verbreitung unwahrer Tatsachen sind die Vorschriften des § 1489 anzuwenden.
 
 ## § 1491
 <!-- {"label":"§ 1491","id":"NOR12019238","since":"1812-01-01"} -->
