@@ -160,6 +160,16 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (3) Jeder Schulstufe hat eine Klasse zu entsprechen.
 (4) Die Bestimmungen der Abs. 1 und 2 gelten nicht für die im § 37 Abs. 1 Z. 1 und 2 vorgesehenen Sonderformen.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12118447","since":"1989-09-01"} -->
+
+§ 38. Höhere Internatsschulen.
+(1) Höhere Internatsschulen sind allgemeinbildende höhere Schulen, die mit einem Schülerheim derart organisch verbunden sind, daß die Schüler nach einem einheitlichen Erziehungsplan Unterricht, Erziehung und Betreuung, ferner Unterkunft und Verpflegung erhalten.
+(2) In erziehlicher Hinsicht haben die Höheren Internatsschulen insbesondere die Aufgabe, die Erziehung auf lebenskundlichem Gebiet zu gewähren sowie die musischen Anlagen der Zöglinge, ihre Ausbildung in Fertigkeiten, ihre Leibeserziehung und ihre Beziehungen zur Gemeinschaft zu fördern.
+(3) Höhere Internatsschulen können auch als Werkschulheime geführt werden, wobei der Bildungsgang gegenüber dem im § 35 vorgesehenen Ausmaß bis zu einem Schuljahr verlängert werden kann.
+(4) Die Höheren Internatsschulen können auch als Anstalten für Knaben oder als Anstalten für Mädchen geführt werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 327/1988)
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12118451","since":"1963-09-01"} -->
 
