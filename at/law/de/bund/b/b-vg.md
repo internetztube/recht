@@ -321,13 +321,14 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12007826","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 30","id":"NOR12008919","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 (3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommmt.
-(4) Die Ernennung der Bediensteten der Parlamentsdirektion steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(4) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
+(6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR12008098","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
@@ -382,9 +383,9 @@ Artikel 37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz 
 Artikel 38. Der Nationalrat und der Bundesrat treten als Bundesversammlung in gemeinsamer öffentlicher Sitzung zur Angelobung des Bundespräsidenten, ferner zur Beschlußfassung über eine Kriegserklärung am Sitz des Nationalrates zusammen.
 
 ## Art. 39
-<!-- {"label":"Art. 39","id":"NOR12002713","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 39","id":"NOR12008920","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
 
-Artikel 39. (1) Die Bundesversammlung wird - abgesehen von den Fällen des Artikels 60, Absatz 6, des Artikels 63, Absatz 2, des Artikels 64, Absatz 2 und des Artikels 68, Absatz 2 - vom Bundespräsidenten einberufen. Der Vorsitz wird abwechselnd vom Präsidenten des Nationalrates und vom Vorsitzenden des Bundesrates, das erstemal von jenem, geführt.
+Artikel 39. (1) Die Bundesversammlung wird - abgesehen von den Fällen des Artikels 60, Absatz 6, des Artikels 63, Absatz 2, des Artikels 64, Absatz 4 und des Artikels 68, Absatz 2 - vom Bundespräsidenten einberufen. Der Vorsitz wird abwechselnd vom Präsidenten des Nationalrates und vom Vorsitzenden des Bundesrates, das erstemal von jenem, geführt.
 (2) In der Bundesversammlung wird die Geschäftsordnung des Nationalrates sinngemäß angewendet.
 (3) Die Bestimmungen des Artikels 33 gelten auch für die Sitzungen der Bundesversammlung.
 
@@ -402,13 +403,13 @@ Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Ant
 (2) Jeder von 200.000 Stimmberechtigten oder von je der Hälfte der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundesregierung dem Nationalrat zur geschäftsordnungsmäßigen Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"NOR12002716","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 42","id":"NOR12008921","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
 
 Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich durch dessen Präsidenten dem Bundeskanzler zu übermitteln, der ihn sofort dem Bundesrat bekanntzugeben hat.
 (2) Ein Gesetzesbeschluß kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluß keinen mit Gründen versehenen Einspruch erhoben hat.
 (3) Dieser Einspruch muß durch Vermittlung des Bundeskanzlers dem Nationalrat innerhalb acht Wochen nach Einlangen des Gesetzesbeschlusses beim Bundesrat schriftlich mitgeteilt werden.
 (4) Wiederholt der Nationalrat seinen ursprünglichen Beschluß bei Anwesenheit von mindestens der Hälfte der Mitglieder, so ist dieser zu beurkunden und kundzumachen. Beschließt der Bundesrat, keinen Einspruch zu erheben oder wird innerhalb der im Absatz 3 festgesetzten Frist kein mit Begründung versehener Einspruch erhoben, so ist der Gesetzesbeschluß zu beurkunden und kundzumachen.
-(5) Gegen Beschlüsse des Nationalrates, die ein nach Artikel 64, Absatz 1, ergehendes Bundesgesetz über die Vertretung des Bundespräsidenten, ein Gesetz über die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, die Bewilligung des Bundesvoranschlages, die Genehmigung des Rechnungsabschlusses, die Aufnahme oder Konvertierung von Bundesanleihen oder die Verfügung über Bundesvermögen betreffen, kann der Bundesrat keinen Einspruch erheben. Diese Gesetzesbeschlüsse des Nationalrates sind ohne weiteres zu beurkunden und kundzumachen.
+(5) Gegen Beschlüsse des Nationalrates, die ein Gesetz über die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, die Bewilligung des Bundesvoranschlages, die Genehmigung des Rechnungsabschlusses, die Aufnahme oder Konvertierung von Bundesanleihen oder die Verfügung über Bundesvermögen betreffen, kann der Bundesrat keinen Einspruch erheben. Diese Gesetzesbeschlüsse des Nationalrates sind ohne weiteres zu beurkunden und kundzumachen.
 
 ## Art. 43
 <!-- {"label":"Art. 43","id":"NOR12002717","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -553,10 +554,12 @@ Artikel 63. (1) Eine behördliche Verfolgung des Bundespräsidenten ist nur zul�
 (2) Der Antrag auf Verfolgung des Bundespräsidenten ist von der zuständigen Behörde beim Nationalrat zu stellen, der beschließt, ob die Bundesversammlung damit zu befassen ist. Spricht sich der Nationalrat dafür aus, hat der Bundeskanzler die Bundesversammlung sofort einzuberufen.
 
 ## Art. 64
-<!-- {"label":"Art. 64","id":"NOR12002738","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 64","id":"NOR12008922","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
 
-Artikel 64. (1) Wenn der Bundespräsident verhindert oder wenn seine Stelle dauernd erledigt ist, gehen alle Funktionen des Bundespräsidenten zunächst auf den Bundeskanzler über. Dauert die Verhinderung voraussichtlich länger als zwanzig Tage, so ist die Vertretung bundesgesetzlich zu regeln.
-(2) Im Fall der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen und der Bundeskanzler nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
+Artikel 64. (1) Wenn der Bundespräsident verhindert ist, gehen alle seine Funktionen zunächst auf den Bundeskanzler über. Dauert die Verhinderung jedoch länger als 20 Tage, oder ist der Bundespräsident gemäß Art. 60 Abs. 6 an der ferneren Ausübung seines Amtes verhindert, so üben der Präsident, der zweite Präsident und der dritte Präsident des Nationalrates als Kollegium die Funktionen des Bundespräsidenten aus. Das gleiche gilt, wenn die Stelle des Bundespräsidenten dauernd erledigt ist.
+(2) Das nach Abs. 1 mit der Ausübung der Funktion des Bundespräsidenten betraute Kollegium entscheidet mit Stimmenmehrheit. Der Vorsitz im Kollegium obliegt dem Präsidenten des Nationalrates, ebenso dessen Vertretung in der Öffentlichkeit.
+(3) Ist einer oder sind zwei der Präsidenten des Nationalrates verhindert, oder ist deren Stelle dauernd erledigt, so bleibt das Kollegium auch ohne deren Mitwirkung beschlußfähig; entsteht dadurch Stimmengleichheit, so gibt die Stimme des ranghöheren Präsidenten den Ausschlag.
+(4) Im Falle der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen; das Kollegium hat nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
 
 ## Art. 65
 <!-- {"label":"Art. 65","id":"NOR12007829","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
