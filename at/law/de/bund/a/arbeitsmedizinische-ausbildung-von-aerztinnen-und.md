@@ -18,10 +18,15 @@ language_status: "official"
 § 1. Bei allen personenbezogenen Bezeichnungen (Ärzte, Lehrgangsteilnehmer usw.) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12138257","since":"1995-07-29"} -->
+<!-- {"label":"§ 2","id":"NOR12140283","since":"1996-11-30","amended_by":"BGBl. Nr. 664/1996"} -->
 
-§ 2. (1) Ausbildungslehrgänge für Ärzte, die beabsichtigen, eine Tätigkeit als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994, auszuüben, sind an einer gemäß § 14 Abs. 4 des Ärztegesetzes 1984, BGBl. Nr. 373, in der Fassung des Bundesgesetzes BGBl. Nr. 100/1994, anerkannten Akademie für Arbeitsmedizin zu führen, die über die zur Erreichung des Ausbildungszieles erforderlichen Lehrkräfte sowie Lehrmittel verfügt.
-(2) Der Träger einer Akademie für Arbeitsmedizin hat zum Leiter des Ausbildungslehrganges einen zur selbständigen Ausübung des ärztlichen Berufes berechtigten Arzt zu bestellen, der über die erforderlichen Kenntnisse und Erfahrungen auf dem Gebiet der Arbeitsmedizin verfügt. Als Lehrpersonal dürfen nur Ärzte und sonstige Personen herangezogen werden, die auf den betreffenden Ausbildungsgebieten ausgebildet und erfahren sind.
+§ 2. (1) Ausbildungslehrgänge für Ärzte, die beabsichtigen, eine Tätigkeit als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994, auszuüben, sind an einer Akademie für Arbeitsmedizin zu führen, die über die zur Erreichung des Ausbildungszieles erforderlichen Lehrkräfte sowie Lehrmittel verfügt. Die Ausbildungslehrgänge sind gemäß § 14 Abs. 4 des Ärztegesetzes 1984, BGBl. Nr. 373, in der Fassung des Bundesgesetzes BGBl. Nr. 100/1994, vom Bundesminister für Gesundheit und Konsumentenschutz anzuerkennen.
+(2) Der Träger einer Akademie für Arbeitsmedizin hat zum Leiter des Ausbildungslehrgangs einen zur selbständigen Ausübung des ärztlichen Berufs berechtigten Arzt zu bestellen, der über umfassende Kenntnisse und praktische Erfahrungen auf dem Gebiet der arbeitsmedizinischen Betreuungstätigkeit im Sinne des ArbeitnehmerInnenschutzgesetzes sowie über pädagogische Fähigkeiten verfügt. Als Lehrpersonal dürfen nur Ärzte und sonstige Personen herangezogen werden, die auf den betreffenden Ausbildungsgebieten ausgebildet und erfahren sind.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12140284","since":"1996-11-30","amended_by":"BGBl. Nr. 664/1996"} -->
+
+§ 2a. Der Träger einer Akademie für Arbeitsmedizin hat dem Bundesminister für Gesundheit und Konsumentenschutz längstens bis zum 31. Jänner eines jeden Jahres die Liste des Lehrpersonals für das laufende Jahr vorzulegen sowie jeden Wechsel des Leiters des Ausbildungslehrgangs und Verhinderungen des sonstigen Lehrpersonals, die voraussichtlich mehr als drei Monate übersteigen werden, unverzüglich anzuzeigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12138258","since":"1995-07-29"} -->
@@ -65,10 +70,10 @@ Berufserkrankungen durch chemische Stoffe, berufsbedingte Schäden durch physika
 § 6. Die regelmäßige Teilnahme an den einzelnen Ausbildungsabschnitten ist von der Lehrgangsleitung aufzuzeichnen und den Lehrgangsteilnehmern schriftlich zu bestätigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12138262","since":"1995-07-29"} -->
+<!-- {"label":"§ 7","id":"NOR12140285","since":"1996-11-30","amended_by":"BGBl. Nr. 664/1996"} -->
 
-§ 7. (1) Nach Absolvierung des gesamten Ausbildungslehrganges haben die Lehrgangsteilnehmer ein Abschlußkolloquium über die im Ausbildungslehrgang vermittelten Lehrinhalte abzulegen.
-(2) Das Abschlußkolloquium ist vor einer Kommission, bestehend aus zwei Mitgliedern des Lehrpersonals, abzulegen. Über ein „mit ausgezeichnetem Erfolg“ oder ein „mit Erfolg“ abgelegtes Abschlußkolloquium ist dem Teilnehmer ein Zertifikat nach dem Muster der Anlage auszustellen und vom Leiter des Ausbildungslehrgangs zu unterzeichnen.
+§ 7. (1) Nach Absolvierung des gesamten Ausbildungslehrganges haben die Lehrgangsteilnehmer ein Abschlußkolloquium über die im Ausbildungslehrgang vermittelten Lehrinhalte abzulegen. Der Träger einer Akademie für Arbeitsmedizin hat dem Bundesminister für Gesundheit und Konsumentenschutz die Termine von Abschlußkolloquien und die Zahl der dafür vorgemerkten Kandidaten sowie nach jedem Abschlußkolloquium die Zahl der erfolgreich abgelegten Kolloquien mitzuteilen.
+(2) Das Abschlußkolloquium ist vor einer Kommission, bestehend aus dem Leiter des Ausbildungslehrgangs oder einer von ihm bestellten Person und zwei Mitgliedern des Lehrpersonals, abzulegen. Der Bundesminister für Gesundheit und Konsumentenschutz ist berechtigt, zu einem Abschlußkolloquium einen Vertreter aus dem Kreis der fachlich qualifizierten Beamten des Bundesministeriums für Gesundheit und Konsumentenschutz zu entsenden. Über ein „mit ausgezeichnetem Erfolg“ oder ein „mit Erfolg“ abgelegtes Abschlußkolloquium ist dem Teilnehmer ein Zertifikat nach dem Muster der Anlage auszustellen und vom Leiter des Ausbildungslehrgangs zu unterzeichnen.
 (3) Das Abschlußkolloquium kann zweimal wiederholt werden. Die zweite Wiederholung ist vor einer Kommission gemäß Abs. 2, der ein fachlich qualifizierter Beamter des Bundesministeriums für Gesundheit und Konsumentenschutz zuzuziehen ist, abzulegen.
 
 ## § 8
