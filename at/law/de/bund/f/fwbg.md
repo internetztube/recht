@@ -30,16 +30,6 @@ language_status: "official"
 
 § 3. Verfahren nach §§ 1 und 2 dürfen vom Antragsgegner nicht zum Anlaß genommen werden, den von einer Verhaltensweise nach diesen Bestimmungen betroffenen Unternehmer von einer weiteren Belieferung oder Abnahme zu angemessenen Bedingungen auszuschließen.
 
-## § 3b
-<!-- {"label":"§ 3b","id":"NOR12031236","since":"1988-07-30"} -->
-
-§ 3b. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 424/1988.)
-
-## § 3c
-<!-- {"label":"§ 3c","id":"NOR12031237","since":"1988-07-30"} -->
-
-§ 3c. (Anm.: Aufgehoben durch Art. I Z 2, BGBl. Nr. 424/1988.)
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12031194","since":"1977-10-01"} -->
 
