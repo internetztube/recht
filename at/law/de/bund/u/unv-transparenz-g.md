@@ -22,13 +22,13 @@ language_status: "official"
 (BGBl. Nr. 545/1980, Art. I Z 2)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12010551","since":"1983-06-24"} -->
+<!-- {"label":"§ 2","id":"NOR12016232","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-§ 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre und die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte) dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
+§ 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte), der Präsident des Nationalrates, die Obmänner der Klubs im Nationalrat (im Falle der Bestellung eines geschäftsführenden Obmannes dieser), der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft und die amtsführenden Präsidenten des Landesschulrates (Stadtschulrates für Wien) dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
 (2) Unverzüglich nach Amtsantritt haben die Mitglieder der Bundesregierung und die Staatssekretäre dem Unvereinbarkeitsausschuß des Nationalrates (§ 6), die Mitglieder der Landesregierungen dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages die Ausübung eines Berufes (Abs. 1) anzuzeigen. Genehmigt der Ausschuß die Ausübung des Berufes unter Bedachtnahme auf die Gewährleistung einer objektiven und unbeeinflußten Amtsführung nicht, so ist die Ausübung des Berufes spätestens drei Monate nach einem solchen Beschluß des Ausschusses einzustellen.
 (3) Eine im Abs. 1 bezeichnete Person darf während ihrer Amtstätigkeit eine Berufstätigkeit (Abs. 1) nur mit Genehmigung des Ausschusses beginnen.
 (4) Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, gelten nicht als Ausübung eines Berufes (Abs. 1).
-(BGBl. Nr. 545/1980, Art. I Z 3)
+(5) Die Landesgesetzgebung ist ermächtigt, für die öffentlichen Funktionäre der Länder und Gemeinden weitergehende Regelungen zu treffen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12010552","since":"1983-06-24"} -->
@@ -74,6 +74,12 @@ erteilt werden.
 (2) Die Mitglieder des Nationalrates oder Bundesrates, die eine der im § 4 bezeichneten Stellen bekleiden, haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, und wenn die Bestellung zu einer solchen Stelle erst nach erfolgter Wahl geschah, innerhalb eines Monats nach der Bestellung dem Präsidenten oder Vorsitzenden des Vertretungskörpers hievon die Anzeige unter Angabe der Bezüge zu erstatten.
 (3) Über die Zulässigkeit der Beteiligung entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
 (4) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegen, ehrenamtlich aus.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12016233","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+§ 6a. (1) Die Mitglieder des Nationalrates, des Bundesrates oder eines Landtages, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen, haben dies unter Angabe ihres Tätigkeitsbereiches innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, wenn das Dienstverhältnis nach erfolgter Wahl begründet wurde, innerhalb eines Monats dem Präsidenten des Vertretungskörpers anzuzeigen.
+(2) (Verfassungsbestimmung) Über die Zulässigkeit der weiteren Ausübung einer solchen Tätigkeit entscheidet der Unvereinbarkeitsausschuß – im Falle der Mitglieder der Landtage der zuständige Ausschuß der Landtage – mit einfacher Stimmenmehrheit. Richtern, Staatsanwälten, Beamten im Exekutivdienst (Wachebeamten) sowie im übrigen öffentlichen Sicherheitsdienst, Beamten im militärischen Dienst und Bediensteten im Finanz- oder Bodenschätzungsdienst ist die weitere Ausübung ihrer dienstlichen Aufgaben untersagt, es sei denn, der Ausschuß beschließt im Einzelfall, daß die weitere Ausübung zulässig ist, weil ungeachtet der Mitgliedschaft im Vertretungskörper auf Grund der im Einzelfall obliegenden Aufgaben eine objektive und unbeeinflußte Amtsführung gewährleistet ist. Sonstigen öffentlich Bediensteten ist die Ausübung einer Tätigkeit untersagt, wenn dies der Ausschuß beschließt, weil eine objektive und unbeeinflußte Amtsführung nicht gewährleistet ist. In diesen Fällen ist dem betroffenen Mitglied des Nationalrates oder Bundesrates innerhalb von zwei Monaten ein mindestens gleichwertiger, zumutbarer Arbeitsplatz zuzuweisen oder, wenn dies nicht möglich ist, mit seiner Zustimmung ein möglichst gleichwertiger Arbeitsplatz; verweigert das Mitglied seine Zustimmung, ist es mit Ablauf dieser Frist unter Entfall der Dienstbezüge außer Dienst zu stellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12010557","since":"1983-06-24"} -->

@@ -194,11 +194,11 @@ II. Abschnitt.
 (5) Die gesetzlichen beruflichen Vertretungen haben dem Rechnungshof alljährlich unverzüglich den Voranschlag und den Rechnungsabschluß zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12015781","since":"1997-01-01","amended_by":"BGBl. Nr. 119/1996"} -->
+<!-- {"label":"§ 21","id":"NOR12016258","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-V. Abschnitt.
-Sonstige Bestimmungen.
-§ 21. Der Präsident des Rechnungshofes wird vor Antritt seines Amtes vom Bundespräsidenten angelobt. Die Bestellungsurkunde wird vom Bundespräsidenten mit dem Tage der Angelobung ausgefertigt und vom Bundeskanzler gegengezeichnet. In den Bezügen ist der Präsident des Rechnungshofes den Bundesministern gleichgestellt.
+| V. Abschnitt. |
+**Sonstige Bestimmungen.**
+§ 21. Der Präsident des Rechnungshofes wird vor Antritt seines Amtes vom Bundespräsidenten angelobt. Die Bestellungsurkunde wird vom Bundespräsidenten mit dem Tage der Angelobung ausgefertigt und vom Bundeskanzler gegengezeichnet. Außer den Bezügen ist der Präsident des Rechnungshofes einem Bundesminister gleichgestellt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12003712","since":"1948-08-14"} -->

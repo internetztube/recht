@@ -41,7 +41,7 @@ language_status: "official"
 (5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12013827","since":"1992-06-15"} -->
+<!-- {"label":"§ 3","id":"NOR12016248","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Vergütungsfähige Aufwendungen**
 § 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 35 vH des monatlichen Gehaltes eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6 zuzüglich der anteiligen Sonderzahlungen.
@@ -50,6 +50,7 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (3) Zusätzlich und soweit das laufende Entgelt einschließlich der Nebenkosten im Sinne des Abs. 2 innerhalb der Höchstgrenze gemäß Abs. 2 seine Deckung gefunden hat, werden vergütet:
 - 1. Die Kündigungsentschädigung, wenn das Dienstverhältnis vor dem Ausscheiden des Mitgliedes aus dem Nationalrat durch begründeten vorzeitigen Austritt des Dienstnehmers endet und das Mitglied an der vorzeitigen Auflösung des Vertrages kein Verschulden trifft;
 - 2. die Abfertigung, die dem Dienstnehmer nach dem Angestelltengesetz für jenen Zeitraum gebührt, den er nach den Bestimmungen dieses Bundesgesetzes in den Diensten des Mitgliedes verbracht hat.
+(3a) Der Vergütungsanspruch für das Jahr 1997 erhöht sich um die in § 1 Z 1 und § 2 Z 1 des Bundesgesetzes über eine Einmalzahlung für den öffentlichen Dienst in den Jahren 1996 und 1997, BGBl. Nr. 201/1996, genannten Beträge. Soweit der Abgeordnete diese Beträge für Leistungen an auf Grund von Dienstverträgen beschäftigte parlamentarische Mitarbeiter verwendet, finden auf diese Zahlungen die §§ 6 und 7 des Art. 17 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201/1996, sinngemäß Anwendung.
 (4) Für Aufwandersatz (insbesondere Reisekosten) wird ein Vergütungsanspruch nicht gewährt.
 (5) Auf Ansprüche nach diesem Bundesgesetz kann nicht rechtswirksam zugunsten anderer Personen verzichtet werden.
 
@@ -100,12 +101,6 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 § 9. (1) Nach der Zuerkennung eines Anspruches durch den Präsidenten des Nationalrates erfolgt die Zahlbarstellung auf Grund eines Zahlungs- und Verrechnungsauftrages durch das Bundespensionsamt direkt an den parlamentarischen Mitarbeiter. Dabei ist bei Dienstverträgen, deren Aufwendungen (§ 3 Abs. 2) in der Vergütung des Mitgliedes des Nationalrates bzw. der Mitglieder einer Arbeitsgemeinschaft (§ 4) ihre Deckung finden, die Abrechnung in der Weise vorzunehmen, daß im Namen des Mitgliedes des Nationalrates (der Arbeitsgemeinschaft) das auf Grund des Dienstverhältnisses zu leistende Entgelt an den parlamentarischen Mitarbeiter und die vom Entgelt einbehaltenen Beträge, Steuern und Umlagen sowie Abgaben und sonstige Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen, direkt abgeführt werden. Desgleichen ist bei Werkverträgen das zu leistende Honorar einschließlich Umsatzsteuer an den Auftragnehmer zu leisten.
 (2) Bei Dienstverträgen, die den Höchstbetrag im Sinne des § 3 Abs. 1 überschreiten, ist eine Zahlbarstellung und Verrechnung durch das Bundespensionsamt analog zu Abs. 1 unter Heranziehung der nach dem Bezügegesetz, BGBl. Nr. 273/1972, bestehenden Ansprüche vorzunehmen.
 (3) Der Wirtschaftstreuhänder (§ 8) hat dem jeweiligen Mitglied des Nationalrates und seinem parlamentarischen Mitarbeiter eine schriftliche Bestätigung über die zur Zahlbarstellung durch das Bundespensionsamt errechneten Beträge bzw. die abzuführenden Steuern und Sozialabgaben zu übermitteln. Eine Abschrift dieser Bestätigung ergeht an die Parlamentsdirektion.
-
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR12015879","since":"1997-04-01"} -->
-
-**Bürokosten im Wahlkreis**
-§ 9a. Dem Mitglied des Nationalrates und des Bundesrates werden nach Maßgabe der diesbezüglichen Ansätze im Bundesfinanzgesetz nachgewiesene Bürokosten am Ort des Mittelpunktes der politischen Tätigkeit, wie Kosten für die Miete oder Zurverfügungstellung eines Büros und Betriebskosten des Büros sowie sonstige unmittelbar aus der Ausübung des Mandates entstehende Kosten einschließlich von Fahrtkosten nach Maßgabe von Richtlinien ersetzt, die der Präsident des Nationalrates - für Mitglieder des Bundesrates nach Anhörung des Präsidenten des Bundesrates - nach Rücksprache mit den Mitgliedern der Präsidialkonferenz erläßt. Die Richtlinien können auch vorsehen, daß dem Abgeordneten bestimmte Sachleistungen zum Betrieb des Büros zur Verfügung gestellt werden. Vorschläge für solche Richtlinien werden von einem Ausschuß erarbeitet, der aus drei Wirtschaftstreuhändern besteht, die vom Präsidenten der Kammer der Wirtschaftstreuhänder ernannt werden. § 8 findet sinngemäße Anwendung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12013834","since":"1992-06-15"} -->

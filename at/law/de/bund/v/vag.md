@@ -13,13 +13,14 @@ language_status: "official"
 # Volksanwaltschaftsgesetz 1982
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12010190","since":"1982-09-04"} -->
+<!-- {"label":"§ 1","id":"NOR12016260","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **I. ABSCHNITT**
 **Organisation der Volksanwaltschaft**
 § 1. (1) Zur kollegialen Beschlußfassung der Volksanwaltschaft ist die Anwesenheit aller Mitglieder erforderlich. Regelungen in der Geschäftsordnung über die Vertretung eines Mitgliedes der Volksanwaltschaft in Angelegenheiten, die der kollegialen Beschlußfassung bedürfen, sind zulässig. Die Beschlüsse werden, soweit verfassungsgesetzlich nicht anderes bestimmt ist, mit Stimmenmehrheit gefaßt; Stimmenthaltung ist nicht zulässig.
 (2) Der kollegialen Beschlußfassung der Volksanwaltschaft unterliegen die ihr entsprechend der Geschäftsordnung oder der Geschäftsverteilung vorbehaltenen Angelegenheiten, jedenfalls aber die Geschäftsordnung und die Geschäftsverteilung selbst, sowie die Beschlußfassung über Berichte an den Nationalrat und über die Anrufung des Verfassungsgerichtshofes in den Fällen der Art. 148e und 148f B-VG.
 (3) Die wechselseitige Vertretung der Mitglieder der Volksanwaltschaft in der Wahrnehmung der zur selbständigen Behandlung übertragenen Aufgaben im Fall vorübergehender Verhinderung und dauernder Erledigung des Amtes wird durch die Geschäftsordnung der Volksanwaltschaft geregelt.
+(4) Außer den Bezügen sind die Mitglieder der Volksanwaltschaft einem Staatssekretär, der mit der Besorgung bestimmter Aufgaben betraut ist, gleichgestellt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12010191","since":"1982-09-04"} -->
