@@ -271,12 +271,12 @@ Wahlrecht
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12014975","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 24","id":"NOR12016990","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
-Ort der Eintragung
+**Ort der Eintragung**
 § 24. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag seinen Hauptwohnsitz hat. Für im Ausland lebende Wahlberechtigte bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Wählerevidenz.
 (2) Jeder Wahlberechtigte darf in den Wählerverzeichnissen nur einmal eingetragen sein.
-(3) Wahlberechtigte, die zum ordentlichen oder außerordentlichen Präsenzdienst einberufen oder zum ordentlichen oder außerordentlichen Zivildienst zugewiesen werden, sind, außer im Fall einer Verlegung ihres Hauptwohnsitzes während der Leistung des Präsenzdienstes oder des Zivildienstes, in das Wählerverzeichnis der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren Hauptwohnsitz hatten.
+(3) Wahlberechtigte, die zum Präsenz- oder Ausbildungsdienst einberufen oder zum Zivildienst zugewiesen werden, sind, außer im Fall einer Verlegung ihres Hauptwohnsitzes während der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes, in das Wählerverzeichnis der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren Hauptwohnsitz hatten.
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
