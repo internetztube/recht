@@ -358,10 +358,10 @@ Beitrag für Hausbesorgerarbeiten
 (3) Im übrigen gilt § 21 Abs. 3 bis 5 sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12032514","since":"1982-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12036247","since":"1992-10-01","amended_by":"BGBl. Nr. 827/1992"} -->
 
-Anteil an besonderen Aufwendungen
-§ 24. (1) Ist der Hauptmieter eines Mietgegenstandes auf Grund des Mietvertrags oder einer anderen Vereinbarung berechtigt, eine der gemeinsamen Benützung der Bewohner dienende Anlage des Hauses, wie einen Personenaufzug, eine zentrale Wärmeversorgungsanlage oder eine zentrale Waschküche zu benützen, so bestimmt sich sein Anteil an den Gesamtkosten des Betriebes dieser Anlage nach den Grundsätzen des § 17, es sei denn, daß der Verbrauch oder der Anteil am Gesamtverbrauch jedes einzelnen Benützers dieser Anlage durch besondere Vorrichtungen (Geräte) feststellbar ist; ist der Verbrauch oder der Anteil am Gesamtverbrauch jedes einzelnen Benützers einer zentralen Wärmeversorgungsanlage durch besondere Vorrichtungen (Geräte) feststellbar, so sind von den Hauptmietern, die die Anlage benützen, 60 vH der durch den Betrieb der Anlage auflaufenden Kosten des Verbrauches nach Maßgabe des durch die besonderen Vorrichtungen (Geräte) festgestellten Verbrauches oder Anteils am Gesamtverbrauch, der Restbetrag der Verbrauchskosten und die sonstigen Kosten des Betriebes aber nach den Grundsätzen des § 17 zu tragen.
+**Anteil an besonderen Aufwendungen**
+§ 24. (1) Ist der Hauptmieter eines Mietgegenstandes auf Grund des Mietvertrags oder einer anderen Vereinbarung berechtigt, eine der gemeinsamen Benützung der Bewohner dienende Anlage des Hauses, wie einen Personenaufzug, eine gemeinsame Wärmeversorgungsanlage oder eine zentrale Waschküche zu benützen, so bestimmt sich sein Anteil an den Gesamtkosten des Betriebes dieser Anlage – soweit nicht das Heizkostenabrechnungsgesetz anzuwenden ist – nach den Grundsätzen des § 17.
 (2) Zu den besonderen Aufwendungen im Sinn des Abs. 1 zählen auch die Kosten für die Betreuung von Grünanlagen sowie für den Betrieb von sonstigen Gemeinschaftsanlagen, die allen Mietern zur Verfügung stehen.
 (3) Im übrigen gilt § 21 Abs. 3 bis 5 sinngemäß.
 
