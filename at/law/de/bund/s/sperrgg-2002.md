@@ -13,7 +13,7 @@ language_status: "official"
 # Sperrgebietsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027944","since":"2002-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40033205","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
 - 1. ständig
@@ -24,6 +24,7 @@ kann nach Maßgabe militärischer Erfordernisse durch Verordnung zum Sperrgebiet
 (2) Der Zeitraum, für den ein Gebiet nach Abs. 1 Z 2 zum Sperrgebiet erklärt wird, darf über den Zeitraum nicht hinausgehen, für den dieses Gebiet dem Bundesheer zur Verfügung steht.
 (3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung.
 (4) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
+(5) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40027945","since":"2002-03-01"} -->
@@ -39,7 +40,7 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 (4) Ein Sperrgebiet ist in der Natur deutlich als solches zu kennzeichnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40027946","since":"2002-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR40033208","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 § 3. (1) Das Betreten und Befahren eines Sperrgebietes ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
@@ -49,9 +50,7 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 (4) Die zuständigen militärischen Dienststellen können anderen Personen nach Maßgabe militärischer Interessen aus wichtigen, insbesondere persönlichen oder wirtschaftlichen Gründen das Betreten oder Befahren eines Sperrgebietes oder eines Teiles eines solchen erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder aus Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
 (5) Zuständige militärische Dienststelle nach den Abs. 3 und 4 ist
 - 1. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. a das Kommando des Truppenübungsplatzes,
-- 2. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. b
-  - a) das Militärkommando, in dessen Bereich das Gebiet liegt, oder,
-  - b) sofern sich ein solches Gebiet über den Bereich mehrerer Militärkommanden erstreckt, der Bundesminister für Landesverteidigung und
+- 2. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. b das Militärkommando, in dessen Zuständigkeitsbereich das Gebiet zur Gänze oder überwiegend gelegen ist, und
 - 3. für ein Gebiet nach § 1 Abs. 1 Z 2 das Kommando der übenden Truppe.
 Über Berufungen gegen Entscheidungen nach Abs. 4 hat der Bundesminister für Landesverteidigung zu entscheiden.
 
