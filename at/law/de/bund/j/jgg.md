@@ -516,12 +516,11 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 (3) Wenn es die Witterung gestattet, haben sich jugendliche Strafgefangene, die nicht im Freien arbeiten, täglich, andere jugendliche Strafgefangene an arbeitsfreien Tagen mindestens zwei Stunden im Freien zu bewegen, wobei diese Zeit womöglich zur körperlichen Entwicklung durch Leibesübungen, Sport und Spiel zu verwenden ist. Bei schlechter Witterung ist zu diesem Zweck von den dafür geeigneten Räumlichkeiten innerhalb der Anstalt Gebrauch zu machen.
 (4) Jugendliche Strafgefangene sind nur mit Arbeiten zu beschäftigen, die auch erzieherisch nützlich sind. Sie sind insbesondere auch zu Arbeiten im Freien heranzuziehen. Zu Arbeiten außerhalb der Anstalt dürfen jugendliche Strafgefangene nur verwendet werden, wenn sie dabei der Öffentlichkeit nicht in einer Weise ausgesetzt sind, die geeignet ist, ihr Ehrgefühl abzustumpfen. Die tägliche Arbeitszeit ist durch mindestens zwei längere Erholungspausen zu unterbrechen.
 (5) In den Sonderanstalten haben die Strafgefangenen regelmäßigen Unterricht zu erhalten. In anderen Anstalten zum Vollzug von Freiheitsstrafen ist im Jugendstrafvollzug Unterricht zu erteilen, soweit das möglich und tunlich ist. Der Unterricht hat die Beseitigung von Mängeln der Pflichtschulbildung der Strafgefangenen anzustreben und darüber hinaus ihre Allgemeinbildung zu fördern. Die Erfolge des Unterrichtes sind in geeigneter Weise festzustellen. Die Zeit des Unterrichtes ist in die Arbeitszeit einzurechnen.
-(6) Die im § 93 des Strafvollzugsgesetzes vorgesehenen zeitlichen Beschränkungen für den Besuchsempfang gelten für jugendliche Strafgefangene nicht. Diese dürfen wenigstens jede Woche einen Besuch in der Dauer von einer Stunde empfangen. Zum Besuch dürfen auch Personen vorgelassen werden, die nicht zu den im § 86 Abs. 2 des Strafvollzugsgesetzes genannten Angehörigen des Strafgefangenen gehören, wenn sie das vierzehnte Lebensjahr vollendet haben.
-(7) Jedem in Einzelhaft angehaltenen jugendlichen Strafgefangenen ist täglich mindestens zweimal Gelegenheit zu einem Gespräch zu geben.
-(8) Die Ordnungsstrafe des Hausarrestes darf nur für die Dauer von höchstens zwei Wochen verhängt werden.
-(9) Jugendlichen Strafgefangenen, die im Strafvollzug in gelockerter Form angehalten werden, kann als Vergünstigung auch die Teilnahme an einem Ausgang in kleiner Gruppe und in Begleitung einer im Jugendstrafvollzug tätigen Person gestattet werden. Bei diesen Ausgängen haben die Strafgefangenen ihre eigene Kleidung zu tragen.
-(10) Die Bestimmungen des Strafvollzugsgesetzes über den Strafvollzug in Stufen sind nicht anzuwenden.
-(11) Für die Behandlung Jugendlicher, an denen eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird, gelten die Abs. 1 bis 10 dem Sinne nach.
+(6) Die Bestimmungen über einen generellen Ausschluß Strafgefangener vom Paketempfang (§ 91 Abs. 3 zweiter und dritter Satz des Strafvollzugsgesetzes) sind auf jugendliche Strafgefangene nicht anzuwenden.
+(7) Jugendliche Strafgefangene dürfen wenigstens jede Woche einen Besuch in der Dauer von einer Stunde empfangen.
+(8) Jedem in Einzelhaft angehaltenen jugendlichen Strafgefangenen ist täglich mindestens zweimal Gelegenheit zu einem Gespräch zu geben.
+(9) Die Ordnungsstrafe des Hausarrestes darf nur für die Dauer von höchstens zwei Wochen verhängt werden.
+(10) Für die Behandlung Jugendlicher, an denen eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird, gelten die Abs. 1 bis 9 dem Sinne nach.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12034482","since":"1989-01-01"} -->
@@ -533,7 +532,7 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 <!-- {"label":"§ 60","id":"NOR12037077","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Kosten des Strafvollzuges**
-§ 60. Die wegen einer Jugendstraftat verurteilten Personen sind zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
+§ 60. Die Arbeitsvergütung ist den wegen einer Jugendstraftat verurteilten Personen in gleicher Weise wie Erwachsenen gutzuschreiben. Im übrigen sind sie zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160288","since":"1994-01-01"} -->
