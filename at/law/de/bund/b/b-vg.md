@@ -545,7 +545,7 @@ Artikel 49. (1) Die Bundesgesetze und die im Art. 50 bezeichneten Staatsverträg
 (3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 49a
-<!-- {"label":"Art. 49a","id":"NOR12016020","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
+<!-- {"label":"Art. 49a","id":"NOR12016262","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
 
 Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze, mit Ausnahme dieses Gesetzes, und im Bundesgesetzblatt kundgemachte Staatsverträge mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
 (2) Anläßlich der Wiederverlautbarung können
@@ -978,10 +978,10 @@ Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach 
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
 
 ## Art. 88a
-<!-- {"label":"Art. 88a","id":"NOR12014767","since":"1994-07-01","amended_by":"BGBl. Nr. 506/1994"} -->
+<!-- {"label":"Art. 88a","id":"NOR12016261","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
 
 Artikel 88a
-Die Gerichtsverfassung kann bestimmen, daß bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 2 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneten Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
+Die Gerichtsverfassung kann bestimmen, daß bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 2 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
 <!-- {"label":"Art. 89","id":"NOR12008104","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
@@ -1643,7 +1643,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017378","since":"1997-07-04","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017379","since":"1997-07-25","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
