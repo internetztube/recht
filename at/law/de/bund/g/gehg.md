@@ -541,11 +541,11 @@ Vergütung nach § 23 des Volksgruppengesetzes
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten gebührt, solange er seinen Dienstort im Ausland hat und dort wohnen muß,
-- 1. eine monatliche Kaufkraftausgleichszulage, wenn die Kaufkraft des Schillings dort geringer ist als im Inland,
+- 1. eine monatliche Kaufkraftausgleichszulage, wenn die Kaufkraft des Euro dort geringer ist als im Inland,
 - 2. eine monatliche Auslandsverwendungszulage, wenn ihm durch die Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes im Ausland besondere Kosten entstehen, und
 - 3. auf Antrag ein Auslandsaufenthaltszuschuß, wenn ihm durch den Aufenthalt im Ausland besondere Kosten entstanden sind.
 Der Anspruch kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
-(2) Die Kaufkraftausgleichszulage ist nach dem Verhältnis der Kaufkraft des Schillings im Inland zur Kaufkraft des Schillings im Gebiet des ausländischen Dienstortes des Beamten zu bemessen. Sie ist in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage festzusetzen.
+(2) Die Kaufkraftausgleichszulage ist nach dem Verhältnis der Kaufkraft des Euro im Inland zur Kaufkraft des Euro im Gebiet des ausländischen Dienstortes des Beamten zu bemessen. Sie ist in einem Hundertsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage festzusetzen.
 (3) Bei der Bemessung der Auslandsverwendungszulage und des Auslandsaufenthaltszuschusses ist auf folgende Umstände billige Rücksicht zu nehmen:
 - 1. auf die dienstliche Verwendung des Beamten,
 - 2. auf seine Familienverhältnisse,
@@ -577,7 +577,7 @@ diese Änderung wird mit dem auf den Ablauf dieser Frist folgenden Tag bis zum l
   - b) wenn diese Eingliederung nicht zumutbar ist, durch die Fortsetzung der fremdsprachigen Schulausbildung seiner Kinder
 entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung liegt und die der Beamte nicht selbst zu vertreten hat.
 (12) Die Kaufkraftausgleichszulage, die Auslandsverwendungszulage, der Auslandsaufenthaltszuschuß und der Folgekostenzuschuß gelten als Aufwandsentschädigung und sind vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport zu bemessen.
-(13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
+(13) (Anm.: aufgehoben durch BGBl. I Nr. 87/2001)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40031116","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2148,9 +2148,9 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 
 Vergütung für die Klassenführung bei den Landeslehrern
 § 61c. (1) Einem Lehrer
-- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 750 S,
-- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 1 500 S,
-- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 1 500 S, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
+- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 54,9 Euro,
+- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 109,9 Euro,
+- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 109,9 Euro, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (2) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (4) Auf Lehrer an Berufsschulen, die aus Gründen der Schulorganisation die Klassenvorstandsgeschäfte während des Unterrichtsjahres in unterschiedlichem Ausmaß zu führen haben, sind Abs. 1 und 3 mit der Maßgabe anzuwenden, dass die Gesamthöhe der Vergütung in einem Schuljahr jener eines Lehrers entspricht, der die Führung von Klassenvorstandsgeschäften gleichmäßig während des gesamten Unterrichtsjahres zu führen hat.
@@ -5541,9 +5541,12 @@ mit 1. Jänner 2002.
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40020338","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Artikel II
-(Anm.: Zu den §§ 48 und 50 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. März als auch am 1. April 1986 ordentlicher Universitäts(Hochschul)professor des Dienststandes ist, ist mit Wirkung vom 1. April 1986 um ein Jahr zu verbessern. Diese Verbesserung gilt jedoch nicht für die im § 50a Abs. 1 des Gehaltsgesetzes 1956 vorgesehene Dienstzeit von 15 Jahren.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 396/1975, zu den §§ 55 und 58, BGBl. Nr. 54)**
+(1) Lehrern für Volksschuldidaktik und für Schul- und Erziehungspraxis an Pädagogischen Akademien und Lehrern an Übungsschulen an Pädagogischen Akademien (Dienstzweig 12 der Lehrer-Dienstzweigeordnung, Anlage zu Abschnitt IIIa des Gehaltsüberleitungsgesetzes, BGBl. Nr. 22/1947, in der Fassung des Bundesgesetzes BGBl. Nr. 296/1968) ist, wenn sich anläßlich ihrer Ernennung zu Bundeslehrern ein Bezugsabfall ergeben würde, zum Ausgleich dieser Härte eine nach Maßgabe des Erreichens der Gehaltsstufe 16 der Verwendungsgruppe L 1 einzuziehende, ruhegenußfähige Ergänzungszulage zu gewähren, die bis zum Erreichen der Gehaltsstufe 10 der Verwendungsgruppe L 1 58,1 Euro und ab diesem Zeitpunkt 72,7 Euro beträgt.
+(2) Die Ergänzungszulage nach Abs. 1 ist auch den im Zeitpunkt des Inkrafttretens dieses Artikels bereits ernannten Lehrern des Dienstzweiges 12 der Lehrer-Dienstzweigeordnung mit Wirkung ab 1. Jänner 1975 zu gewähren.
+(3) Die Ergänzungszulage gilt bei Anwendung des § 58 Abs. 6 des Gehaltsgesetzes 1956 als Teil des Bezuges als Lehrer der Verwendungsgruppe L 1.
+(Anm.: Abs. 4 Zu § 41 Abs. 2 PG 1965, BGBl. Nr. 340)
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40013975","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
