@@ -19,9 +19,10 @@ language_status: "official"
 (2) Die Organisation und die Aufgaben (§ 31 ff. FOG, BGBl. Nr. 341/1981, in der Fassung BGBl. Nr. 246/1989) der auf dem in Abs. 1 genannten Areal unterzubringenden Bundesmuseen werden dadurch nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12123072","since":"1990-07-04"} -->
+<!-- {"label":"§ 2","id":"NOR12124776","since":"1993-04-17","amended_by":"BGBl. Nr. 252/1993"} -->
 
-§ 2. Der Bundesminister für Wissenschaft und Forschung kann im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten der Gesellschaft die Planung, den Bau, die Erhaltung, die Liegenschaftsverwaltung und die Betriebsführung zwecks Gestaltung von Teilen oder des ganzen Areals als Museumsquartier übertragen, wenn dies im Interesse einer wirtschaftlichen und zügigen Abwicklung liegt.
+§ 2. (1) Der Bundesminister für Wissenschaft und Forschung hat im Interesse einer wirtschaftlichen und zügigen Abwicklung im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten der Gesellschaft die Planung, den Bau, die Erhaltung, die Liegenschaftsverwaltung und die Betriebsführung sowie die in diesem Zusammenhang erforderlichen Verfügungen zwecks Gestaltung von Teilen oder des ganzen Areals als Museumsquartier zu übertragen.
+(2) Der Bundesminister für Finanzen wird ermächtigt, der Gesellschaft an der Liegenschaft EZ 320, KG Neubau bestehend aus den Grundstücken Nr. 266, Nr. 267, Nr. 268, Nr. 1863/10, Nr. 1863/11, Nr. 1863/12 ein unentgeltliches Fruchtgenußrecht auf unbestimmte Zeit einzuräumen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12123073","since":"1990-07-04"} -->
@@ -38,6 +39,14 @@ language_status: "official"
 - 3. auch andere Rechtsträger, die Dauernutzungsrechte in oder an Teilen des Museumsquartiers erwerben, verpflichtet werden, auch zu den Herstellungskosten des Museumsquartiers in dem Ausmaß beizutragen, in dem sie das Museumsquartier für ihre Zwecke in Anspruch nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12123075","since":"1990-07-04"} -->
+<!-- {"label":"§ 5","id":"NOR12124777","since":"1993-04-17","amended_by":"BGBl. Nr. 252/1993"} -->
 
-§ 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für Finanzen betraut.
+§ 5. Die Gesellschaft kann sich von der Finanzprokuratur unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12124778","since":"1993-04-17","amended_by":"BGBl. Nr. 252/1993"} -->
+
+§ 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
+- 1. des § 2 Abs. 2 der Bundesminister für Finanzen,
+- 2. im übrigen der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für Finanzen
+betraut.
