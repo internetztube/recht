@@ -12,6 +12,17 @@ language_status: "official"
 
 # Postsparkassengesetz 1969
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12069407","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+ABSCHNITT I
+Allgemeine Bestimmungen
+§ 1. (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird die Österreichische Postsparkasse mit eigener Rechtspersönlichkeit errichtet, sie ist die Hauptstelle für den Postscheckverkehr und den Postsparverkehr.
+(2) Der Bund haftet für alle Verbindlichkeiten der Österreichischen Postsparkasse als Bürge (§§ 1346, 1355 allgemeines bürgerliches Gesetzbuch).
+(3) Die Österreichische Postsparkasse hat ihren Sitz in Wien; sie ist berechtigt, auch außerhalb ihres Sitzes Zweigstellen zu unterhalten.
+(4) Soweit im folgenden nicht etwas anderes bestimmt wird, findet das Bankwesengesetz BGBl. Nr. 532/1993 in der jeweils geltenden Fassung mit Ausnahme der §§ 4 bis 7, 21 und 73 Abs. 1 Z 1 und 7 Anwendung.
+(5) Die Österreichische Postsparkasse ist berechtigt, Partizipationskapital im Sinne des § 23 Abs. 4 und 5 BWG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG aufzunehmen und zu erwerben sowie Vereinbarungen über nachrangiges Kapital im Sinne des § 23 Abs. 8 BWG abzuschließen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12069408","since":"1983-02-17","amended_by":"BGBl. Nr. 80/1983"} -->
 
@@ -32,6 +43,41 @@ language_status: "official"
 (2) Der Staatskommissär und seine Stellvertreter sind berechtigt, an den Vorstandsitzungen (§ 8) teilzunehmen; der Staatskommissär (sein Stellvertreter) kann von der Österreichischen Postsparkasse alle Aufklärungen verlangen, die zur Erfüllung seiner Aufgaben notwendig sind. Er ist berechtigt, gegen Maßnahmen des Vorstandes, durch die er Gesetze, Verordnungen oder die Geschäftsordnung für verletzt erachtet, Einspruch zu erheben. Durch diesen Einspruch wird die Durchführung der Maßnahmen bis zur aufsichtsbehördlichen Entscheidung aufgeschoben. Der Gouverneur (sein Vertreter) kann binnen einer Woche nach Einspruch die Entscheidung der Aufsichtsbehörde schriftlich beantragen. Kommt dem Gouverneur (Vertreter) nicht binnen einer Woche nach Einlangen des Antrages bei der Aufsichtsbehörde deren Entscheidung zu, so tritt der Einspruch außer Kraft.
 (3) Dem Staatskommissär und seinen Stellvertretern steht das Recht zu, in Ausübung ihrer Aufsichtsfunktion in alle Bücher, Rechnungen, Urkunden und sonstige Schriften der Österreichischen Postsparkasse Einsicht zu nehmen.
 (4) Dem Staatskommissär und den Stellvertretern ist vom Bund für ihre Aufsichtsfunktion eine angemessene Vergütung (Funktionsgebühr) zu leisten; der Bundesminister für Finanzen kann der Österreichischen Postsparkasse die Zahlung eines jährlichen Pauschalbetrages vorschreiben.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12069411","since":"1994-01-01"} -->
+
+§ 5. (1) Der Geschäftsbereich der Österreichischen Postsparkasse umfaßt:
+- 1. Den Betrieb folgender Bankgeschäfte nach § 1 Abs. 1 BWG:
+  - a) Z 1 (Einlagengeschäft),
+  - b) Z 2 (Girogeschäft)
+  - c) Z 3 (Kreditgeschäft), jedoch eingeschränkt auf Darlehen und Kredite an Bund oder Gebietskörperschaften der Republik Österreich und auf Darlehen und Kredite für die der Bund, ein Bundesland oder die Gemeinde Wien haften, jedoch nur in Gemeinschaft mit anderen Banken (Anm.: jetzt: Kreditinstitut) (Darlehen und Konsortialdarlehen) und auf die Einräumung von Rahmen für kurzfristige Überziehungen auf Konten des Zahlungsverkehrs,
+  - d) Z 4 (Diskontgeschäft), jedoch eingeschränkt auf die Diskontierung von längstens in drei Monaten fälligen Wechseln, die bereits von einer Bank (Anm.: jetzt: Kreditinstitut) diskontiert sind, insoweit ihr Rediskont bei der Oesterreichischen Nationalbank möglich ist sowie auf das Inkasso von Schecks und Wechseln,
+  - e) Z 5 (Depotgeschäft),
+  - f) Z 6 (die Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks),
+  - g) Z 7 lit. a bis f, jedoch hinsichtlich lit. e (Effektengeschäft) beim Handel auf eigene Rechnung eingeschränkt auf Geldmarkt-, (Offenmarkt)Papiere, Schatzscheine und Schatzwechsel des Bundes, inländische Kassenscheine und Kassenobligationen, Bundesanleihen und andere inländische langfristige festverzinsliche Wertpapiere sowie Wertpapiere, die von internationalen Finanzinstitutionen, denen die Republik Österreich oder die Oesterreichische Nationalbank als Mitglied im Zeitpunkt des Erwerbes angehören, ausgegeben werden, sofern der Gesamtstand dieser Wertpapiere nicht mehr als 1 vH der Einlagen beträgt und die Bundesregierung hiezu ihre Zustimmung gibt,
+  - h) Z 8 (Garantiegeschäft), jedoch nur bis zur Höhe von insgesamt 2 vH der Verpflichtungen der Österreichischen Postsparkasse aus Einlagen und Wertpapieremissionen,
+  - i) Z 9 (Wertpapieremissionsgeschäft) und Z 10 (sonstiges Wertpapieremissionsgeschäft), jedoch nicht die Ausgabe von Pfandbriefen und Kommunalschuldverschreibungen, und
+  - j) Z 11 (Loroemissionsgeschäft), eingeschränkt auf Emissionen festverzinslicher Wertpapiere inländischer Schuldner sowie die Mitwirkung an Kurs- und Marktregulierungssyndikaten für derartige Wertpapiere;
+- 2. die Belehnung von bei der Österreichischen Postsparkasse hinterlegten, von der Oesterreichischen Nationalbank belehnbar erklärten Wertpapieren, die Eskontierung von Zinsscheinen und verlosten festverzinslichen inländischen Wertpapieren, soweit sie längstens in drei Monaten fällig sind;
+- 3. den Betrieb einer Geschäftsstelle der Klassenlotterie und einer Annahmestelle der Österreichischen Lotterien GesmbH;
+- 4. sonstige Geschäfte und Maßnahmen, wie den Erwerb von dauernden Beteiligungen an anderen Unternehmungen, soweit sie der Erreichung der durch dieses Bundesgesetz umschriebenen Aufgaben der Österreichischen Postsparkasse dienen;
+- 5. die Mitwirkung an der Verwaltung der Staatsschuld durch
+  - a) Empfehlungen an den Bundesminister für Finanzen betreffend volkswirtschaftliche Auswirkungen der Finanzoperationen im Zusammenhang mit der Finanzschuld des Bundes auf Basis der Ergebnisse von Untersuchungen und Analysen der Geld- und Kapitalmärkte;
+  - b) Vorbereitung von Kreditoperationen des Bundes, insbesondere von Konversionen und Prolongationen und durch Teilnahme an solchen Kreditoperationen, wenn der Bundesminister für Finanzen die Österreichische Postsparkasse hiezu in Anspruch nimmt;
+  - c) Übernahme, Ankauf und Vertrieb von Schatzscheinen des Bundes sowie Beteiligung an der Übernahme und den Vertrieb von Bundesanleihen und anderen festverzinslichen Schuldverschreibungen des Bundes;
+- 6. den Postscheckverkehr und den Postsparverkehr;
+- 7. die Vermietung von Schrankfächern;
+- 8. den schaltermäßigen Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und den schaltermäßigen Verkauf von ausländischen Geldsorten und Schilling-Reiseschecks (Wechselstubengeschäft);
+- 9. den Handel mit Münzen und Medaillen sowie mit Barren aus Gold.
+(2) Die Veranlagungen der Österreichischen Postsparkasse in Bundesanleihen, anderen inländischen langfristigen festverzinslichen Wertpapieren und in Darlehen und Krediten (einschließlich Überziehungsrahmen) gemäß Abs. 1 Z 1 lit. c dürfen insgesamt 60 vH ihrer Verpflichtungen aus Einlagen und Wertpapieremissionen nicht übersteigen, wobei innerhalb dieser Grenze die Rahmen für kurzfristige Überziehungen auf Konten des Zahlungsverkehrs insgesamt 5 vH ihrer Verpflichtungen aus Einlagen und Wertpapieremissionen nicht übersteigen dürfen.
+(3) Die Österreichische Postsparkasse ist berechtigt, Einlagen bei Kreditinstituten im Sinne des § 2 Z 23 BWG zu tätigen.
+(4) Soweit die Österreichische Postsparkasse im Rahmen ihres Geschäftsgegenstandes auf Grund dieses Bundesgesetzes Bankgeschäfte betreibt, bedarf sie hiezu keiner behördlichen Bewilligung nach § 4 BWG.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12069412","since":"1994-01-01"} -->
+
+§ 6. (Anm.: Aufgehoben durch Art. X Z 3, BGBl. Nr. 532/1993.)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12069413","since":"1970-01-01"} -->
@@ -83,6 +129,48 @@ der Dienststellenausschuß beim Österreichischen Postsparkassenamt zwei Mitglie
 (7) Die Beschlüsse werden mit einfacher Stimmenmehrheit gefaßt. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 (8) Verhandlungsprotokolle sind vom Vorsitzenden und vom Staatskommissär (Stellvertreter), falls er in der Sitzung anwesend war, zu unterfertigen.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12069417","since":"1994-01-01"} -->
+
+§ 11. (1) Der Verwaltungsrat hat über folgende Angelegenheiten zu beschließen:
+- 1. Die Festsetzung der Geschäftsordnung des Verwaltungsrates;
+- 2. Festlegung von Richtlinien für Einlagen (§ 5 Abs. 3);
+- 3. die Bedingungen und Grenzen für die Gewährung von Darlehen und Krediten (einschließlich Überziehungen im Sinne des § 5 Abs. 1 Z 1 lit. c);
+- 4. Vorschläge an die Bundesregierung über den Erwerb von
+Wertpapieren, die von internationalen Finanzinstitutionen, denen die Republik Österreich oder die Oesterreichische Nationalbank als Mitglied angehören, begeben werden (§ 5 Abs. 1 Z 1 lit. g);
+- 5. Bestimmung der Betragsgrenze, bis zu welcher eine Belehnung bei
+der Österreichischen Postsparkasse hinterlegter Wertpapiere stattfinden darf (§ 5 Abs. 1 Z 2);
+- 6. die Zinssätze (§ 19);
+- 7. die Geschäftsbestimmungen (§ 20);
+- 8. die generelle Festsetzung der Entgelte für Dienstleistungen
+(§ 21);
+- 9. Mitwirkung an der Verwaltung der Staatsschuld (§ 5 Abs. 1 Z 5)
+auf Grund von Berichten oder Anträgen des Ausschusses für die Mitwirkung an der Verwaltung der Staatsschuld (§ 12);
+- 10. sonstige Angelegenheiten, die im Einzelfall vom Vorstand dem Verwaltungsrat vorgelegt werden;
+- 11. über Maßnahmen zur Überwachung der Geschäftsführung des Vorstandes, insbesondere durch Einholung aller erforderlichen Auskünfte und Berichte;
+- 12. die Genehmigung des jährlichen Jahresabschlusses und des Voranschlages für das nächste Geschäftsjahr;
+- 13. die Bestellung von zwei Bankprüfern;
+- 14. Veräußerungen von Liegenschaften der Österreichischen
+Postsparkasse und Erwerb von Liegenschaften;
+- 15. über die Zuweisung an die besondere Rücklage und deren
+Verwendung (§ 13).
+- 16. (Anm.: Aufgehoben durch Art. I Z 11, BGBl. Nr. 532/1993);
+- 17. dauernde Beteiligungen an anderen Unternehmungen (§ 5 Abs. 1 Z 4);
+- 18. der Erwerb von Forderungen aus Partizipations- und Ergänzungskapital.
+(2) Werden Vorschläge des Vorstandes in den der Entscheidung des Verwaltungsrates vorbehaltenen Angelegenheiten abgelehnt oder abgeändert, so kann der Vorstand, wenn er auf seinen Vorschlägen beharrt, im Wege des Bundesministers für Finanzen die Entscheidung der Bundesregierung einholen. Das gleiche Recht steht dem Vorstand zu, wenn der Verwaltungsrat initiativ Beschlüsse faßt, gegen die der Vorstand Bedenken hegt.
+(3) Wird die Beantwortung einer in einer Sitzung des Verwaltungsrates gestellten Anfrage eines Mitgliedes des Verwaltungsrates vom Vorstand verweigert, so steht dem betreffenden Mitglied das Recht zu, im Wege des Staatskommissärs die Entscheidung des Bundesministers für Finanzen über die Beantwortung der Anfrage anzurufen.
+(4) Der Vorstand hat die Geschäftsbestimmungen und deren jeweilige Änderung, ferner den im Abs. 1 Z 5 vorgesehenen Beschluß im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Diese Geschäftsbestimmungen (Änderungen) treten am Tag nach der Kundmachung in Kraft.
+(5) Wenn in Angelegenheiten, die der Beschlußfassung des Verwaltungsrates vorbehalten sind, eine Verfügung sich als dringend notwendig erweist, so kann diese Verfügung auf Grund eines Beschlusses des Vorstandes getroffen werden. Solche Vorstandsbeschlüsse sind dem Verwaltungsrat in seiner nächsten Sitzung zur Kenntnis zu bringen, dem es vorbehalten bleibt, im Gegenstand neuerlich Beschluß zu fassen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12069418","since":"1994-01-01"} -->
+
+§ 12. (1) Der Verwaltungsrat kann Ausschüsse bilden. Die Ausschüsse müssen so zusammengesetzt sein, daß in ihnen alle Stellen vertreten sind, die auf Grund dieses Bundesgesetzes Verwaltungsräte entsenden. Der innerhalb des Verwaltungsrates unmittelbar nach dessen Zusammentritt zu bildende Ausschuß für die Mitwirkung an der Verwaltung der Staatsschuld (§ 5 Abs. 1 Z 5) ist wie folgt zusammenzusetzen:
+Je zwei Verwaltungsräte, die von der Bundesregierung, von der Bundeskammer der gewerblichen Wirtschaft im Einvernehmen mit der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und vom Österreichischen Arbeiterkammertag entsendet wurden. Dem Ausschuß gehören mit beratender Stimme der Vorstand und, falls sie es wünscht, ein Vertreter der Oesterreichischen Nationalbank sowie der Staatskommissär oder einer seiner Stellvertreter an.
+(2) Der Ausschuß für die Mitwirkung an der Verwaltung der Staatsschuld hat für die im § 5 Abs. 1 Z 5 genannte Tätigkeit der Österreichischen Postsparkasse unter Bedachtnahme auf die Geld- und Finanzpolitik der Bundesregierung und die der Oesterreichischen Nationalbank auf dem Gebiete der Währungs- und Kreditpolitik zufallenden Aufgaben (§ 3 Abs. 3) durch den Entwurf von Richtlinien und von Weisungen an den Vorstand die Grundlagen zu schaffen. Zur Vorbereitung für die im § 5 Abs. 1 Z 5 vorgesehenen Maßnahmen hat er insbesondere Untersuchungen über die Lage und die Entwicklungstendenzen des Geld- und Kapitalmarktes anzustellen.
+(3) Der Ausschuß für die Mitwirkung an der Verwaltung der Staatsschuld gibt sich selbst eine Geschäftsordnung. Er faßt seine Beschlüsse mit Stimmenmehrheit und teilt sie unverzüglich in Form von Berichten oder Anträgen dem Verwaltungsrat mit, der über diese Berichte oder Anträge zu befinden hat.
+(4) Die Österreichische Postsparkasse hat jährlich einen Bericht über die gemäß § 5 Abs. 1 Z 5 dem Bundesminister für Finanzen gegebenen Empfehlungen unter Anschluß der Berichte und Anträge des Ausschusses für die Mitwirkung an der Staatsschuld gemäß Abs. 2 zu erstatten, den der Bundesminister für Finanzen dem Nationalrat und der Bundesregierung vorzulegen hat.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12069419","since":"1970-01-01"} -->
 
@@ -107,6 +195,12 @@ Geschäftsbetrieb
 (6) Wird innerhalb der Aufgebotsfrist von dritter Seite ein Anspruch geltend gemacht, ist das Aufgebot gegenstandslos. Die Beteiligten sind auf den ordentlichen Rechtsweg zu verweisen.
 (7) Die Österreichische Postsparkasse kann mit Zustimmung des Bundesministers für Verkehr und verstaatlichte Unternehmungen mit ausländischen Postverwaltungen vertraglich vereinbaren, daß Einlagen auf ausländische Postsparbücher und Rückzahlungen aus diesen im Gebiet der Republik Österreich und Einlagen auf österreichische Postsparbücher und Rückzahlungen aus diesen im Ausland erfolgen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12069422","since":"1994-01-01"} -->
+
+§ 16. (1) Daneben ist die Österreichische Postsparkasse auch berechtigt, Sparurkunden auszugeben, die auf Überbringer oder auf eine bestimmte Bezeichnung, insbesondere auf Namen, lauten können.
+(2) Geht eine solche Sparurkunde verloren, so hat der Verlustträger dies der Österreichischen Postsparkasse unverzüglich anzuzeigen. Die Kraftloserklärung hat nach den Bestimmungen des Kraftloserklärungsgesetzes 1951, BGBl. Nr. 86, in der jeweils geltenden Fassung zu erfolgen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12069423","since":"1970-01-01"} -->
 
@@ -117,6 +211,11 @@ Geschäftsbetrieb
 <!-- {"label":"§ 18","id":"NOR12069424","since":"1970-01-01"} -->
 
 § 18. Mündelgeld darf auf Postsparbücher und Überbringersparbücher angelegt werden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12069425","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 19. Die Österreichische Postsparkasse hat die Aushänge gemäß § 35 Abs. 1 lit. a, b und d BWG auch in den Schalterräumen der Postämter zu gewährleisten.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12069426","since":"1970-01-01"} -->
@@ -136,6 +235,14 @@ Geschäftsbetrieb
 (3) (Anm.: Aufgehoben durch § 36 Abs. 6, BGBl. Nr. 63/1979.)
 (4) (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 80/1983.)
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12069429","since":"1994-01-01"} -->
+
+ABSCHNITT IV
+Rechnungslegung
+§ 23. (1) Das Geschäftsjahr der Österreichischen Postsparkasse ist das Kalenderjahr. Die Veröffentlichungen gemäß § 65 BWG haben jedenfalls im Amtsblatt zur Wiener Zeitung zu erfolgen. Für die Rechnungslegung der Österreichischen Postsparkasse sind die für Banken (Anm.: jetzt: Kreditinstitut) in der Rechtsform von Aktiengesellschaften geltenden Regelungen anzuwenden. Die sonst nach den aktienrechtlichen Rechnungslegungsvorschriften dem Aufsichtsrat zukommenden Agenden sind bei der Österreichischen Postsparkasse durch den Verwaltungsrat wahrzunehmen. Als Bankprüfer sind beeidete Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften mit Sitz in Wien zu bestellen. Die Gebarung der Österreichischen Postsparkasse unterliegt überdies der Kontrolle des Rechnungshofes.
+(2) Der bilanzmäßige Reingewinn ist mit 50 vH dem allgemeinen Reservefonds zuzuführen. Der verbleibende Reingewinn ist nach Bedienung des Partizipationskapitals und des Ergänzungskapitals an den Bund abzuführen. Falls durch ein Bundesfinanzgesetz ein Teil des abgeführten Reingewinnes der Österreichischen Postsparkasse zugewiesen wird, ist dieser Betrag dem allgemeinen Reservefonds zuzuführen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12069430","since":"1970-01-01"} -->
 
@@ -145,6 +252,11 @@ ABSCHNITT V
 (2) Den Dienststellen des Bundes, die bei Inkrafttreten dieses Bundesgesetzes Liegenschaften und Gebäude benützen, welche gemäß Abs. 1 auf die Österreichische Postsparkasse übertragen werden, steht dieses Recht der Benützung im bisherigen Ausmaß weiterhin zu.
 (3) Die Österreichische Postsparkasse übernimmt alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aufrechten, von der Republik Österreich, Österreichisches Postsparkassenamt, nach dem 26. April 1945 erworbenen Forderungen und nach diesem Zeitpunkt eingegangene Verpflichtungen.
 (4) Die Vermögensübertragungen gemäß Abs. 1 und 3 sind von allen bundesgesetzlich geregelten Abgaben befreit.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12069431","since":"1994-01-01"} -->
+
+§ 25. (Anm.: Aufgehoben durch Art. I Z 17, BGBl. Nr. 532/1993.)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12069432","since":"1970-01-01"} -->
