@@ -1154,13 +1154,14 @@ Entscheidungspflicht
 (6) Durch dieses Bundesgesetz oder die auf Grund dieses Bundesgesetzes erlassenen Verordnungen festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12124162","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 75","id":"NOR12125458","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 Nostrifikation ausländischer Zeugnisse
-§ 75. (1) Zeugnisse über einen im Ausland zurückgelegten Schulbesuch oder über im Ausland abgelegte Prüfungen von Personen mit ordentlichem Wohnsitz im Inland oder von österreichischen Staatsbürgern mit ordentlichem Wohnsitz im Ausland sind auf deren Ansuchen vom Bundesminister für Unterricht und Kunst mit einem Zeugnis über einen Schulbesuch oder die Ablegung von Prüfungen im Sinne dieses Bundesgesetzes als gleichwertig anzuerkennen (Nostrifikation), wenn glaubhaft gemacht wird, daß die Nostrifikation für das Erlangen einer angestrebten Berechtigung oder eines angestrebten Anspruches erforderlich ist und die in den folgenden Bestimmungen festgelegten Voraussetzungen erfüllt sind. Eine Nostrifikation ist nicht erforderlich, wenn ein Schüler die Aufnahme in eine Schule anstrebt und die Ablegung von Einstufungsprüfungen (§ 3 Abs. 6) zulässig ist. Die Nostrifikation kann auch mit Zeugnissen von Schularten und mit Prüfungen, die nicht mehr bestehen, vorgenommen werden; ausgenommen davon ist eine Anerkennung als dem Zeugnis einer Lehrerbildungsanstalt gleichartig, soweit es sich um die Lehrbefähigung handelt.
+§ 75. (1) Zeugnisse über einen im Ausland zurückgelegten Schulbesuch oder über im Ausland abgelegte Prüfungen von Personen mit Hauptwohnsitz im Inland oder von österreichischen
+Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom Bundesminister für Unterricht und Kunst mit einem Zeugnis über einen Schulbesuch oder die Ablegung von Prüfungen im Sinne dieses Bundesgesetzes als gleichwertig anzuerkennen (Nostrifikation), wenn glaubhaft gemacht wird, daß die Nostrifikation für das Erlangen einer angestrebten Berechtigung oder eines angestrebten Anspruches erforderlich ist und die in den folgenden Bestimmungen festgelegten Voraussetzungen erfüllt sind. Eine Nostrifikation ist nicht erforderlich, wenn ein Schüler die Aufnahme in eine Schule anstrebt und die Ablegung von Einstufungsprüfungen (§ 3 Abs. 6) zulässig ist. Die Nostrifikation kann auch mit Zeugnissen von Schularten und mit Prüfungen, die nicht mehr bestehen, vorgenommen werden; ausgenommen davon ist eine Anerkennung als dem Zeugnis einer Lehrerbildungsanstalt gleichartig, soweit es sich um die Lehrbefähigung handelt.
 (2) Dem Ansuchen sind anzuschließen:
 - a) Geburtsurkunde;
-- b) bei österreichischen Staatsbürgern, die ihren ordentlichen Wohnsitz im Ausland haben, der Nachweis der österreichischen Staatsbürgerschaft, bei Personen, die ihren ordentlichen Wohnsitz im Inland haben, der Nachweis des ordentlichen Wohnsitzes im Inland;
+- b) bei österreichischen Staatsbürgern, die ihren Hauptwohnsitz im Ausland haben, der Nachweis der österreichischen Staatsbürgerschaft, bei Personen, die ihren Hauptwohnsitz im Inland haben, der Nachweis des Hauptwohnsitzes im Inland;
 - c) Nachweise über den zurückgelegten Schulbesuch bzw. die abgelegten Prüfungen.
 (3) Der Bundesminister für Unterricht und Kunst hat zu prüfen, ob der Schulbesuch und die abgelegten Prüfungen den Anforderungen für ein Zeugnis entsprechen, mit dem die Gleichhaltung angestrebt wird.
 (4) Soweit den Anforderungen nach Abs. 3 nur zum Teil entsprochen wird, ist die Nostrifikation vom erfolgreichen Besuch einzelner Schulstufen oder Unterrichtsgegenstände als außerordentlicher Schüler oder von der erfolgreichen Ablegung von Prüfungen abhängig zu machen. Auf diese Prüfungen ist § 42 sinngemäß anzuwenden.
@@ -1170,13 +1171,13 @@ Nostrifikation ausländischer Zeugnisse
 (8) Die Abs. 1 bis 7 gelten sinngemäß für den Besuch von Privatschulen mit ausländischem Lehrplan, die das Öffentlichkeitsrecht besitzen, und von Schulen, die auf Grund zwischenstaatlicher Vereinbarungen in Österreich bestehen. Die Nostrifikation kann im Einzelfall oder - sofern dies aus Gründen der Verwaltungsvereinfachung zweckmäßig ist - durch Verordnung erfolgen. Bei Nostrifikation durch Verordnung kann ein diesbezüglicher Vermerk von der Schule in das betreffende Zeugnis aufgenommen werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12124163","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 76","id":"NOR12125459","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 Ersatzbestätigungen für verlorene Zeugnisse
-§ 76. (1) Die Ausstellung einer Ersatzbestätigung für ein verlorenes inländisches Zeugnis kann beim örtlich zuständigen Landesschulrat beantragt werden. Die Ausstellung einer Ersatzbestätigung für ein verlorenes ausländisches Zeugnis kann von Personen, die ihren ordentlichen Wohnsitz im Inland haben, beim Bundesministerium für Unterricht und Kunst beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
+§ 76. (1) Die Ausstellung einer Ersatzbestätigung für ein verlorenes inländisches Zeugnis kann beim örtlich zuständigen Landesschulrat beantragt werden. Die Ausstellung einer Ersatzbestätigung für ein verlorenes ausländisches Zeugnis kann von Personen, die ihren Hauptwohnsitz im Inland haben, beim Bundesministerium für Unterricht und Kunst beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
 (2) Dem Ansuchen sind anzuschließen:
 - a) Geburtsurkunde;
-- b) Staatsbürgerschaftsnachweis und Nachweis des ordentlichen Wohnsitzes;
+- b) Staatsbürgerschaftsnachweis und Nachweis des Hauptwohnsitzes;
 - c) Angaben über Beweismittel, aus denen der seinerzeitige Erwerb des Zeugnisses hervorgeht.
 (3) Die Ersatzbestätigung ist auszustellen, wenn sich der Erwerb des Zeugnisses im Ermittlungsverfahren zweifelsfrei ergibt. Andernfalls ist der Antrag abzuweisen.
 (4) Mit einer gemäß Abs. 3 ausgestellten Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem verlorenen Zeugnis verbunden.
