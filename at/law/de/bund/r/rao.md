@@ -514,6 +514,12 @@ Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung
 (5) Für nach § 16 Abs. 4 erster Satz erbrachte Leistungen ist eine angemessene Pauschalvergütung gesondert festzusetzen. Diese Leistungen bleiben bei der Neufestsetzung der Pauschalvergütung nach Abs. 3 außer Betracht. Abs. 3 erster Halbsatz ist anzuwenden. Auf die mit Verordnung gesondert festzusetzende Pauschalvergütung kann der Bundesminister für Justiz dem Österreichischen Rechtsanwaltskammertag auf dessen Antrag für bereits erbrachte Verfahrenshilfeleistungen im Rahmen der jeweils im Bundesfinanzgesetz für diese Zwecke verfügbaren Mittel einen angemessenen Vorschuß gewähren; ist die tatsächlich festgesetzte Pauschalvergütung geringer als der gewährte Vorschuß, so hat der Österreichische Rechtsanwaltskammertag dem Bundesminister für Justiz den betreffenden Betrag zurückzuerstatten.
 (6) Die vorangehenden Bestimmungen sind auch sinngemäß auf die Fälle des § 16 Abs. 5 anzuwenden.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR40012488","since":"2001-01-01","amended_by":"BGBl. I Nr. 27/2000"} -->
+
+§48. (1) Der Österreichische Rechtsanwaltskammertag hat die Pauschalvergütung auf die einzelnen Rechtsanwaltskammern so zu verteilen, dass eine Hälfte der Pauschalvergütung nach der Anzahl der am vorangegangenen 31.Dezember in die Liste der Rechtsanwälte eingetragenen Mitglieder verteilt wird, die andere Hälfte der Pauschalvergütung nach der Anzahl der auf die Mitglieder der Rechtsanwaltskammer im vorangegangenen Jahr entfallenden Bestellungen nach §45. Die Pauschalvergütung nach §47 Abs.5 ist der zuständigen Rechtsanwaltskammer zu überweisen.
+(2) Die Rechtsanwaltskammern haben die Pauschalvergütung nach §47 Abs.1 bis 3 für die Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung der Rechtsanwälte zu verwenden.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40012489","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
