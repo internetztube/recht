@@ -59,67 +59,6 @@ vertreten durch den Synodalrat.
 
 § 6. Hinsichtlich des Vermögens, das am 13. März 1938 im Eigentum eines Religionsfonds gestanden ist und nicht unter § 5 Abs. 1 fällt, wird die Religionsfonds-Treuhandstelle durch dieses Bundesgesetz berechtigt, Rückstellungsansprüche auf solche Vermögen nach den Bestimmungen der Rückstellungsgesetze geltend zu machen.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12005221","since":"1955-12-30"} -->
-
-§ 7. Die Bestimmungen des § 2 Abs. 1 und 2 des 2. Rückstellungsanspruchsgesetzes, BGBl. Nr. 176/1951, in der Fassung des 3. Rückstellungsanspruchsgesetzes, BGBl. Nr. 23/1954, gelten mit der Maßgabe, daß die Religionsfonds-Treuhandstelle Eigenbedarf und Selbstbetrieb nach § 1 Abs. 4 des Ersten, § 1 Abs. 5 des Zweiten und § 12 des Dritten Rückstellungsgesetzes nicht geltend machen kann.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12005222","since":"1955-12-30"} -->
-
-§ 8. (1) Die Befugnisse der Religionsfonds-Treuhandstelle zur Verfügung über die nach § 5 oder § 6 rückgestellten Vermögen sind im übrigen auf die eines öffentlichen Verwalters im Sinne des Verwaltergesetzes 1952, BGBl. Nr. 100/1953, eingeschränkt.
-(2) Das Bundesministerium für Unterricht ist zuständig, im Einvernehmen mit den jeweils in Betracht kommenden Bundesministerien die erforderlichen Genehmigungen zu erteilen.
-(3) Bei der grundbücherlichen Einverleibung von Rechten zugunsten der Religionsfonds-Treuhandstelle sind gleichzeitig die Beschränkungen gemäß Abs. 1 im Grundbuch ersichtlich zu machen.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12005223","since":"1955-12-30"} -->
-
-§ 9. (1) Die Religionsfonds-Treuhandstelle wird durch ein Kuratorium vertreten und verwaltet, das aus vier Mitgliedern besteht, die dem Stande der Beamten des Dienststandes der Bundesministerien für Inneres, für Unterricht, für Finanzen und für Land- und Forstwirtschaft zu entnehmen sind.
-(2) Die Mitglieder des Kuratoriums werden von der Bundesregierung bestellt und abberufen. Sie üben ihre Tätigkeit ehrenamtlich aus. Auch Sitzungsgelder dürfen nicht bezahlt werden.
-(3) Den Vorsitz im Kuratorium führt der Vertreter des Bundesministeriums für Unterricht; im Falle seiner Verhinderung übt das rangälteste Mitglied die Funktion des Vorsitzenden aus.
-(4) Das Kuratorium wird nach außen vom Vorsitzenden vertreten.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12005224","since":"1955-12-30"} -->
-
-§ 10. (1) Das Kuratorium gibt sich seine Geschäftsordnung selbst; sie unterliegt der Genehmigung durch die Bundesregierung und ist nach Erteilung der Genehmigung im amtlichen Teil der “Wiener Zeitung” zu veröffentlichen.
-(2) Das Kuratorium ist beschlußfähig, wenn mindestens drei Mitglieder anwesend sind.
-(3) Das Kuratorium faßt seine Beschlüsse mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des auch sonst mitstimmenden Vorsitzenden, wobei die Überstimmten die endgültige Entscheidung des Bundesministers für Unterricht verlangen können.
-(4) Dem Kuratorium wird zu seiner Unterstützung ein Büro angegliedert; das nötige Personal wird vom Bundesministerium für Unterricht beigestellt.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12005225","since":"1955-12-30"} -->
-
-§ 11. (1) Für die Religionsfonds-Treuhandstelle wird in der Weise rechtsgültig gezeichnet, daß entweder der Vorsitzende oder ein vom Kuratorium zu bestimmendes Mitglied gemeinsam mit einem zweiten Mitglied des Kuratoriums der Bezeichnung “Religionsfonds-Treuhandstelle” ihre Unterschrift beisetzen.
-(2) Das Bundesministerium für Unterricht hat über die Zeichnungsberechtigung eine Amtsbestätigung auszustellen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12005226","since":"1955-12-30"} -->
-
-§ 12. (1) Die Religionsfonds-Treuhandstelle errichtet alljährlich für den 31. Dezember einen Rechnungsabschluß nach kaufmännischen Grundsätzen und legt ihn spätestens am 30. April des nächstfolgenden Jahres dem Bundesministerium für Unterricht vor.
-(2) Die Gebarung der Religionsfonds-Treuhandstelle unterliegt der Überprüfung durch den Rechnungshof.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12005227","since":"1955-12-30"} -->
-
-§ 13. Die Religionsfonds-Treuhandstelle kann sich vor Gericht, vor den Verwaltungsbehörden, dem Verwaltungsgerichtshof sowie dem Verfassungsgerichtshof durch die Finanzprokuratur vertreten lassen.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12005228","since":"1955-12-30"} -->
-
-§ 14. Die Religionsfonds-Treuhandstelle kann mit Genehmigung des Bundesministeriums für Unterricht im Einvernehmen mit den beteiligten Bundesministerien die unmittelbare Verwaltung ihrer Liegenschaften Dienststellen des Bundes oder insbesondere was ihren Forstbesitz anlangt den Österreichischen Bundesforsten übertragen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12005229","since":"1955-12-30"} -->
-
-§ 15. Die Religionsfonds-Treuhandstelle untersteht der Aufsicht des Bundesministeriums für Unterricht.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12005230","since":"1955-12-30"} -->
-
-**Abschnitt III.**
-§ 16. Solange das Kuratorium (§§ 9 bis 11) nicht konstituiert ist und keine genehmigte Geschäftsordnung besitzt, wird die Religionsfonds-Treuhandstelle durch das Bundesministerium für Unterricht vertreten und verwaltet.
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12005231","since":"1955-12-30"} -->
 
