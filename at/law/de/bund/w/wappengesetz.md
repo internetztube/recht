@@ -1,0 +1,104 @@
+---
+title: "Wappengesetz"
+short: "Wappengesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 159/1984"
+source_id: "10000782"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Wappengesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12010859","since":"1984-04-27"} -->
+
+**Das Wappen der Republik Österreich**
+§ 1. Das Wappen der Republik Österreich (Bundeswappen) ist im Art. 8a Abs. 2 B-VG bestimmt und entspricht der Zeichnung des Bundeswappens in der einen Bestandteil dieses Gesetzes bildenden Anlage 1.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12010860","since":"1984-04-27"} -->
+
+**Das Siegel der Republik Österreich**
+§ 2. (1) Das Siegel der Republik Österreich ist kreisförmig und trägt im oberen Halbkreis um das Bundeswappen die Aufschrift „Republik Österreich“.
+(2) Je ein Exemplar des Siegelstockes wird vom Bundespräsidenten und vom Bundeskanzler verwahrt.
+(3) Hartdruck- oder Farbstampiglien mit dem Bundeswappen und der Aufschrift „Republik Österreich“ im oberen Halbkreis gelten als Siegel im Sinne des Abs. 1.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12010861","since":"1984-04-27"} -->
+
+**Die Farben und die Flagge der Republik Österreich**
+§ 3. (1) Die Farben der Republik Österreich sind rot-weiß-rot.
+(2) Die Flagge der Republik Österreich besteht aus drei gleich breiten waagrechten Streifen, von denen der mittlere weiß, der obere und der untere rot sind.
+(3) Die Dienstflagge des Bundes entspricht der Flagge der Republik Österreich, weist aber außerdem in ihrer Mitte das Bundeswappen auf, welches gleichmäßig in die beiden roten Streifen hineinreicht. Das Verhältnis der Höhe der Dienstflagge des Bundes zu ihrer Länge ist zwei zu drei. Die Zeichnung der Dienstflagge des Bundes ist aus der einen Bestandteil dieses Gesetzes bildenden Anlage 2 (Anm.: die Anlage wird aus technischen Gründen nicht wiedergegeben) ersichtlich.
+(4) Die im Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, enthaltenen Bestimmungen über die Flagge der Republik Österreich zur See (Seeflagge) werden durch dieses Bundesgesetz nicht berührt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12010862","since":"1984-04-27"} -->
+
+**Das Recht zum Führen des Bundeswappens**
+§ 4. (1) Das Bundeswappen führt im Sinne dieses Bundesgesetzes, wer es in Ausübung staatlicher Funktionen verwendet.
+(2) Das Recht zum Führen des Bundeswappens steht dem Bundespräsidenten, den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates, dem Präsidenten und dem Vizepräsidenten des Rechnungshofes, den Mitgliedern der Bundesregierung, den Staatssekretären und den Mitgliedern der Volksanwaltschaft zu.
+(3) Das Recht zum Führen des Bundeswappens steht ferner dem Landeshauptmann als Organ der mittelbaren Bundesverwaltung, den Behörden, Ämtern, Anstalten und sonstigen Dienststellen des Bundes, den Österreichischen Bundesforsten sowie dem Bundesheer zu; ebenso den Universitäten und Hochschulen einschließlich ihrer Institute, den Fakultäten, den Abteilungen und den besonderen Universitätseinrichtungen, soweit sie wenigstens beschränkte Rechtspersönlichkeit haben, sowie den Verwaltungen der Staatsmonopole.
+(4) Körperschaften des öffentlichen Rechts, juristische und physische Personen, die durch Bundesgesetz dazu berechtigt sind oder denen dieses Recht durch einen Verwaltungsakt auf Grund bundesgesetzlicher Bestimmungen verliehen wurde, dürfen das Bundeswappen führen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12010863","since":"1984-04-27"} -->
+
+**Das Recht zum Führen der Stampiglien des Bundes**
+§ 5. (1) Das Recht zum Führen von Hartdruck- oder Farbstampiglien, die dem Siegel der Republik Österreich entsprechen, zusätzlich aber den Berechtigten bezeichnen, steht den im § 4 Abs. 2 und 3 genannten Berechtigten, ausgenommen Verwaltungen der Staatsmonopole, die als Aktiengesellschaft eingerichtet sind, sowie den dem Landeshauptmann als Organ der mittelbaren Bundesverwaltung unterstellten Landesbehörden zu.
+(2) In den im Abs. 1 angeführten Hartdruck- oder Farbstampiglien ist die abgekürzte Aufschrift „Rep. Österreich“ zulässig.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12010864","since":"1984-04-27"} -->
+
+**Das Recht zum Führen der Dienstflagge des Bundes**
+§ 6. Das Recht zum Führen der Dienstflagge des Bundes steht den im § 4 Abs. 2 und 3 genannten Berechtigten, ausgenommen Verwaltungen der Staatsmonopole, die als Aktiengesellschaft eingerichtet sind, zu.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12010865","since":"1984-04-27"} -->
+
+**Die Verwendung der Abbildungen von Hoheitszeichen der Republik Österreich**
+§ 7. Die Verwendung von Abbildungen des Bundeswappens, von Abbildungen der Flagge der Republik Österreich sowie der Flagge selbst ist zulässig, soweit sie nicht geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12010866","since":"1984-04-27"} -->
+
+Strafbestimmungen
+§ 8. Wer
+- 1. unbefugt das Bundeswappen führt,
+- 2. unbefugt das Siegel der Republik Österreich oder Hartdruck- oder Farbstampiglien im Sinne des § 5 führt,
+- 3. unbefugt die Dienstflagge des Bundes führt,
+- 4. Abbildungen des Bundeswappens oder Abbildungen der Flagge der Republik Österreich oder die Flagge selbst in einer Weise verwendet, die geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, nach § 54 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981, oder nach anderen Verwaltungsvorschriften zu ahnden ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen. Über Berufungen entscheidet der Landeshauptmann.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12010867","since":"1984-04-27"} -->
+
+**Schlußbestimmungen**
+§ 9. (1) Rechtsvorschriften, die ein Recht zum Verleihen und zum Führen von Hoheitszeichen der Republik Österreich einräumen, werden durch dieses Bundesgesetz nicht berührt.
+(2) Bisher verwendete Hartdruck- oder Farbstampiglien, die nicht den Vorschriften des § 5 entsprechen, dürfen weiter verwendet werden, jedoch längstens bis zum Ablauf von fünf Jahren nach dem Inkrafttreten dieses Bundesgesetzes. Dies gilt nicht für Hartdruck- oder Farbstampiglien, deren Gestaltung gesetzlich gesondert geregelt ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12010868","since":"1984-04-27"} -->
+
+**Vollziehungsklausel**
+§ 10. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 8 der Bundesminister für Inneres, im übrigen aber die Bundesregierung betraut.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12010869","since":"1984-04-27"} -->
+
+Inkrafttreten
+§ 11. Dieses Bundesgesetz tritt mit 27. April 1984 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40128639","since":"1984-04-27"} -->
+
+(Anm.: Anlage ist als PDF dokumentiert.)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40128640","since":"1984-04-27"} -->
+
+(Anm.: Anlage ist als PDF dokumentiert.)
