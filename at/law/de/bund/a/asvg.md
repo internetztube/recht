@@ -8103,8 +8103,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 **Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 26/2000**
 § 585. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
 
+## § 586
+<!-- {"label":"§ 586","id":"NOR40011866","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**Schlussbestimmung zu Art. 12 des Bundesgesetzes BGBl. I Nr. 44/2000**
+§ 586. Die §§ 11 Abs. 2, 51 Abs. 1 Z 1 lit. b, d, e und f sowie Abs. 3, 52 Abs. 2, 253a Abs. 2 Z 4, 253b Abs. 1 Z 4 und Abs. 3, 276a Abs. 2 Z 4, 276b Abs. 1 Z 4 und Abs. 3 sowie 474 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
+
 ## § 587
-<!-- {"label":"§ 587","id":"NOR40024086","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 587","id":"NOR40266078","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 35/2000**
 § 587. § 7 Z 1 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2000 tritt mit 1. Juli 2000 in Kraft.

@@ -414,7 +414,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12092421","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 10","id":"NOR40009491","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -422,11 +422,12 @@ Unberührt bleiben:
 - 2. § 16 und § 23a Abs. 1, 1a und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
 - 3. § 6 Abs. 3 und § 40 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
 - 4. § 22 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+- 5. § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12092422","since":"1921-07-01"} -->
+<!-- {"label":"Art. 11","id":"NOR40009492","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-**Artikel XI.**
-Mit dem Vollzuge dieses Gesetzes sind die Bundesminister für Justiz und für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
+**Artikel XI**
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.

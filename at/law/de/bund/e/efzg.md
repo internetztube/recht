@@ -240,7 +240,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (5) Die Fonds gemäß §§ 14 und 15 sind aufzulösen. Der Bundesminister für Wirtschaft und Arbeit hat im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen durch Verordnung nähere Bestimmungen über die Auflösung der Fonds zu treffen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12114945","since":"1998-08-15","amended_by":"BGBl. I Nr. 112/1998"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40009476","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -248,6 +248,8 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (3) Die §§ 8 Abs. 1 lit. a und 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 treten mit 1. Jänner 1997 in Kraft.
 (4) Die §§ 8 Abs. 1 lit. a und 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 (5) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/1998 tritt mit 1. Juli 1998 in Kraft und mit Ablauf des 31. Dezember 1999 außer Kraft.
+(6) § 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
+(7) § 2 Abs. 1 und 3a und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Arbeitsverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind. Die verlängerte Anspruchsdauer nach § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 bewirkt keine Verlängerung einer in Kollektivverträgen, Betriebsvereinbarungen oder Arbeitsverträgen vorgesehenen längeren Anspruchsdauer. Sehen Kollektivverträge, Betriebsvereinbarungen oder Arbeitsverträge einen zusätzlichen Anspruch im Anschluss an den Anspruch nach § 2 Abs. 1 vor, wird die Gesamtdauer der Ansprüche nicht verlängert.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -279,13 +281,16 @@ Der Hauptverband hat für die Aufteilung dieses Zuschusses auf die einzelnen Tr�
 (5) Die Bedeckung für die Mehrausgaben aus dem zu Lasten des finanzgesetzlichen Ansatzes 1/15677 bereitzustellenden Betrag von 300 Millionen Schilling ist in den beim finanzgesetzlichen Ansatz 2/52014 zu erwartenden Mehreinnahmen zu finden.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12097416","since":"1974-09-01"} -->
+<!-- {"label":"Art. 9","id":"NOR40009477","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Artikel IX**
-**INKRAFTTRETEN UND VOLLZIEHUNG**
+**Inkrafttreten und Vollziehung**
 (1) Dieses Bundesgesetz tritt hinsichtlich des Art. I § 13 und des Art. VI Z. 1 und 2 mit dem Beginn des Beitragszeitraumes (§ 44 Abs. 2 ASVG) September 1974, im übrigen mit 1. September 1974 in Kraft.
 (2) Im Arbeits(Kalender)jahr, in das der Geltungsbeginn dieses Bundesgesetzes fällt, sind auf die Anspruchsdauer gemäß § 2 Zeiten, für die vor dem Inkrafttreten dieses Bundesgesetzes volles oder Teilentgelt für Arbeitsverhinderungen wegen Krankheit (Unglücksfall), Arbeitsunfall oder Berufskrankheit bezogen wurde, zur Hälfte anzurechnen.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung, soweit Art. VII die Beteiligung des Bundes am Erstattungsfonds vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. der Bundesminister für Wirtschaft und Arbeit hinsichtlich der §§ 1 bis 7;
+- 2. die Bundesministerin für soziale Sicherheit und Generationen hinsichtlich der §§ 8 bis 19;
+- 3. der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen hinsichtlich des § 19a.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161248","since":"1991-05-11","amended_by":"BGBl. Nr. 234/1991"} -->
