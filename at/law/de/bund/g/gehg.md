@@ -619,7 +619,7 @@ der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung
 - 1. für die im Abs. 2 genannten Wohnungen und sonstigen Baulichkeiten, die ab dem 1. April 1997 festgesetzt worden sind, und
 - 2. für die in Abs. 2 Z 1 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind,
 vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzinses mit Wirksamkeit dieser Änderung.
-(6) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
+(6) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt "Statistik Österreich" folgenden übernächsten Monatsersten.
 (7) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 5 und 6 mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
 - 1. für eine Garage in der Höhe des Zwanzigfachen,
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
@@ -2195,33 +2195,32 @@ Gehalt
 § 72. (1) Das Gehalt des Beamten des Exekutivdienstes wird durch
 die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und
 beträgt
---------------------------------------------------------------------
+____________________________________________________________________
 in der Verwendungsgruppe
----------------------------------------------------------
-in der
+in der _______________________________________________________
 Gehalts- E 1 E 2a E 2b E 2c
-stufe ---------------------------------------------------------
+stufe _______________________________________________________
 Schilling
---------------------------------------------------------------------
-1 - - - 14 942
-2 - - 16 249 15 167
-3 - - 16 633 15 392
-4 21 077 18 575 17 389 15 673
-5 21 999 19 026 17 772 15 954
-6 22 920 20 128 18 154 16 265
-7 23 842 20 533 18 537 16 575
-8 24 763 20 937 18 918 16 886
-9 25 684 21 342 19 300 -
-10 27 664 21 746 19 683 -
-11 29 644 22 151 20 610 -
-12 30 658 22 681 21 537 -
-13 32 113 24 093 22 361 -
-14 33 569 24 885 22 753 -
-15 34 582 25 677 23 681 -
-16 35 596 26 526 24 608 -
-17 36 610 27 376 25 536 -
-18 37 624 28 225 26 462 -
-19 39 975 28 745 26 981 -
+____________________________________________________________________
+1 - - 16 324 15 242
+2 - - 16 549 15 467
+3 - - 16 933 15 692
+4 21 393 18 875 17 689 15 973
+5 22 329 19 326 18 072 16 254
+6 23 264 20 430 18 454 16 565
+7 24 200 20 841 18 837 16 875
+8 25 134 21 251 19 218 17 186
+9 26 069 21 662 19 600 -
+10 28 079 22 072 19 983 -
+11 30 089 22 483 20 919 -
+12 31 118 23 021 21 860 -
+13 32 595 24 454 22 696 -
+14 34 073 25 258 23 094 -
+15 35 101 26 062 24 036 -
+16 36 130 26 924 24 977 -
+17 37 159 27 787 25 919 -
+18 38 188 28 648 26 859 -
+19 40 575 29 176 27 386 -
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 73
@@ -3163,10 +3162,10 @@ ____________________________________________________________________
 Pflegedienst-Chargenzulage
 § 111. (1) Beamten des Krankenpflegedienstes gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 2 251 S,
-- 2. für Oberschwestern (Oberpfleger), Lehrerinnen (Lehrer) für Gesundheits- und Krankenpflege, Lehrhebammen und Medizinisch-technische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 897 S,
+- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 2 285 S,
+- 2. für Oberschwestern (Oberpfleger), Lehrerinnen (Lehrer) für Gesundheits- und Krankenpflege, Lehrhebammen und Medizinisch-technische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 940 S,
 - 3. für Oberinnen (Pflegevorsteher), Direktorinnen (Direktoren) einer Schule für Gesundheits- und Krankenpflege und Leitende
-medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 539 S.
+medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 592 S.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40001938","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -3796,9 +3795,9 @@ Pflegedienstzulage
 Pflegedienst-Chargenzulage
 § 124. (1) Beamten, die zur Ausübung von Tätigkeiten im Sinne des § 1 Z 1 GuKG berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationspfleger und Stationsschwestern 2 251 S,
-- 2. für Oberpfleger und Oberschwestern sowie Lehrer und Lehrerinnen für Gesundheits- und Krankenpflege 2 897 S,
-- 3. für Pflegevorsteher und Oberinnen sowie Direktoren und Direktorinnen einer Schule für Gesundheits- und Krankenpflege 3 539 S.
+- 1. für Stationspfleger und Stationsschwestern 2 285 S,
+- 2. für Oberpfleger und Oberschwestern sowie für Lehrer und Lehrerinnen für Gesundheits- und Krankenpflege 2 940 S,
+- 3. für Pflegevorsteher und Oberinnen sowie Direktoren und Direktorinnen einer Schule für Gesundheits- und Krankenpflege 3 592 S.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12109277","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
