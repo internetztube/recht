@@ -922,7 +922,7 @@ Nichtbefolgen einer Weisung
 (7) Sofern der Dienst gemäß § 12b vor dem 1. Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 festgesetzten Betrag zu ersetzen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40014325","since":"2000-12-30","amended_by":"BGBl. I Nr. 133/2000"} -->
+<!-- {"label":"§ 76c","id":"NOR40017162","since":"2001-03-31","amended_by":"BGBl. I Nr. 31/2001"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -941,6 +941,7 @@ Nichtbefolgen einer Weisung
 (15) Die §§ 3 Abs. 2, 5 Abs. 2, 8 Abs. 3 und 3a, 8 Abs. 6 Z 2, 9 Abs. 2, 12b Abs. 8 bis 12, 21 Abs. 2, 25 Abs. 1, Abs. 1a und Abs. 2 Z 3 und 4, 25a, 27 Abs. 1, 28, 28a, 32 Abs. 1 und 4, 32a Abs. 1, 34 Abs. 2 Z 4, 34 Abs. 3, 37b Abs. 1 Z 1, 37d Abs. 1, 42, 43 Abs. 2 Z 1, 54a, 55 Abs. 1 und 3, 56 Abs. 2, 57 Abs. 2, 57a Abs. 2, 65, 67 sowie 76b Abs. 6 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2000 treten mit 1. Jänner 2001 in Kraft.
 (16) Die §§ 9 Abs. 3, 29, 30 und 41 treten mit 31. Dezember 2000 außer Kraft. Mit Ablauf des 31. Dezember 2004 treten der Abschnitt VIIa sowie in § 3 Abs. 2 die Worte “und Dienst in den Bereichen Umweltschutz und Jugendarbeit” außer Kraft und wird der Beistrich durch einen Punkt ersetzt.
 (17) Mit Ablauf des 31. Dezember 2004 tritt § 12b Abs. 8 bis 12 außer Kraft und tritt § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 wieder in Kraft.
+(18) § 75a in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2001 tritt mit 1. April 2001 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
