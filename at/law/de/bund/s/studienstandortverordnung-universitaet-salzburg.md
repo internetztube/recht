@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40034595","since":"2002-08-07","amended_by":"BGBl. II Nr. 310/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40035728","since":"2002-09-21","amended_by":"BGBl. II Nr. 345/2002"} -->
 
 §1. An der Universität Salzburg werden eingerichtet:
 (1) An der Geisteswissenschaftlichen Fakultät:
@@ -60,9 +60,9 @@ abgekürzt
 jeweils “Mag.
 phil.”
 ____________________________________________________________________
-Klassische Bakkalaureatsstudium 6 “Bakkalaurea
-Philologie Antike Literatur-, der
-- Griechisch Geistes- und Philosophie”
+Bakkalaureatsstudium 6 “Bakkalaurea
+Antike Literatur-, der
+Geistes- und Philosophie”
 Rezeptionsgeschichte bzw.
 “Bakkalaureus
 der
@@ -155,6 +155,24 @@ lateinisch “Magistra
 rerum naturalium”
 bzw. “Magister rerum
 naturalium”,
+abgekürzt jeweils
+“Mag. rer. nat.”
+____________________________________________________________________
+Geographie Bakkalaureatsstudium 6 “Bakkalaurea der
+Geographie Naturwissenschaften”
+bzw. “Bakkalaureus
+der
+Naturwissenschaften”,
+abgekürzt jeweils
+“Bakk. rer. nat.”
+___________________________________________________
+Magisterstudium 4 für alle
+Angewandte Magisterstudien:
+Geoinformatik; “Magistra der
+Magisterstudium Naturwissenschaften”
+Landschafts-, Stadt- bzw.
+und Regionalmanagement 4 “Magister der
+Naturwissenschaften”,
 abgekürzt jeweils
 “Mag. rer. nat.”
 ____________________________________________________________________
