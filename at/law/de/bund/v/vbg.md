@@ -733,7 +733,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR12106631","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 29e","id":"NOR12109553","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29e. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -741,22 +741,22 @@ Dienstfreistellung für Gemeindemandatare
 - 2. Bezirksvorsteher oder
 - 3. Bezirksvorsteher-Stellvertreter oder
 - 4. Mitglied eines Gemeindevorstandes oder eines Stadtsenates oder eines Gemeinderates oder einer Bezirksvertretung
-ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfreistellung zu gewähren, wenn dem Bund von der Gebietskörperschaft, für die der Vertragsbedienstete tätig wird, Ersatz nach Abs. 6 geleistet wird.
+ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfreistellung zu gewähren, wenn dem Bund von der Gebietskörperschaft, für die der Vertragsbedienstete tätig wird, Ersatz nach Abs. 6 geleistet wird, oder der Vertragsbedienstete diese Dienstfreistellung unter anteiliger Kürzung der Bezüge beantragt hat.
 (2) Die Dienstfreistellung ist nur dann zu gewähren, wenn
 - 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
-- 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von acht Stunden je Kalendermonat, bei Bürgermeistern bis zum Höchstausmaß von 16 Stunden je Kalendermonat
+- 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
 (3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
-(4) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen.
-(5) Die Dienstfreistellung kann bis zum Ausmaß von zehn Stunden je Woche und nur in vollen Stunden gewährt werden. Der Zeitraum der Inanspruchnahme ist unter Berücksichtigung der Erfordernisse eines geordneten Dienstbetriebes und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume im vorhinein datums- und uhrzeitmäßig von der Dienstbehörde festzulegen.
+(4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Vertragsbediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
+(5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
+(5a) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
 (6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Vertragsbediensteten und
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
   - a) Bezüge nach § 8a (mit Ausnahme der Haushaltszulage) und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
-(7) Die Abs. 1 bis 6 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden. Nicht anzuwenden sind die Abs. 1 bis 6 jedoch
-- 1. auf Bedienstete der Österreichischen Bundesbahnen, die sich in einem pensionsversicherungsfreien Dienstverhältnis befinden, und
-- 2. auf Bedienstete, die unter den Anwendungsbereich der Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, fallen.
+(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 7 und 11 des Gehaltsgesetzes 1956, BGBl. Nr. 54, anzuwenden.
+(8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden, nicht jedoch auf Bedienstete, für die die Bundesforste-Dienstordnung 1986 gilt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1221,14 +1221,15 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 6. § 29d Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12107112","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
+<!-- {"label":"§ 47a","id":"NOR12109554","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Dienstfreistellung für Gemeindemandatare
-§ 47a. (1) § 29e Abs. 1 bis 4 ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
-- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29e Abs. 2 Z 2 dürfen nicht mehr als vier Unterrichtsstunden je Kalendermonat und bei Bürgermeistern nicht mehr als acht Unterrichtsstunden je Kalendermonat entfallen.
-- 2. Die Dienstfreistellung darf das Ausmaß von fünf Unterrichtsstunden je Woche nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren.
-- 3. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 und 2 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
-- 4. Die datums- und uhrzeitmäßige Festlegung nach § 29e Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
+§ 47a. (1) § 29e ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29e Abs. 2 Z 2 dürfen nicht mehr als 36 und bei Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
+- 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
+- 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
+- 4. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
+- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29e Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
 (2) § 29e ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
 ## § 48
