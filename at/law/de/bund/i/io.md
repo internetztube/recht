@@ -1431,12 +1431,13 @@ Gläubigerschutzverbände
 (2) Die Entscheidung ist dem Gläubigerschutzverband, dem Gemeinschuldner, dem Masseverwalter und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12023370","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 128","id":"NOR40041857","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
 
-Befriedigung der Konkursgläubiger.
-§128.
+**Befriedigung der Konkursgläubiger.**
+**§128.**
 (1) Mit der Befriedigung der Konkursgläubiger kann erst nach der allgemeinen Prüfungstagsatzung begonnen werden.
 (2) Verteilungen an die Konkursgläubiger haben so oft stattzufinden, als ein hinreichendes Massevermögen vorhanden ist.
+(2a) Hat ein Konkursgläubiger im Rahmen eines ausländischen Insolvenzverfahrens eine Quote seiner Forderung erlangt, so nimmt er an der Verteilung erst dann teil, wenn die anderen Konkursgläubiger die gleiche Quote erlangt haben.
 (3) Die Verteilung hat der Masseverwalter nach Einvernehmung des Gläubigerausschusses und mit Zustimmung des Konkursgerichts vorzunehmen.
 
 ## § 129
@@ -2005,12 +2006,6 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 - 3. (Anm.: aufgehoben durch BGBl. Nr.624/1994)
 - 4. die §§171 bis 177 sind nicht anzuwenden.
 
-## § 180
-<!-- {"label":"§ 180","id":"NOR12039529","since":"1997-10-01"} -->
-
-**Ausländische Maßnahmen**
-§180. Für die Anerkennung von Maßnahmen, die im Ausland im Rahmen eines dem österreichischen Konkursverfahren entsprechenden Verfahren getroffen werden, insbesondere für Entscheidungen, mit denen ein Organ bestellt oder unmittelbar über im Inland gelegenes Vermögen verfügt wird, gelten §§79 bis 86 EO.
-
 ## § 181
 <!-- {"label":"§ 181","id":"NOR12037262","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
@@ -2375,26 +2370,44 @@ nicht berührt.
 (4) Die Entscheidung, mit der die Restschuldbefreiung widerrufen wird, ist öffentlich bekanntzumachen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12037298","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 217","id":"NOR40041861","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 **Vierter Teil**
-**Schluß- und Übergangsbestimmungen**
-**Vollziehung**
-§217. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+**Internationales Insolvenzrecht**
+**Erstes Hauptstück**
+**Völkerrecht und Rechtsakte der Europäischen Gemeinschaften**
+**Erster Abschnitt**
+**Allgemeines**
+**Grundsatz**
+§217. Die Bestimmungen des Vierten Teils der Konkursordnung sind nur anzuwenden, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften, insbesondere nach der Verordnung (EG) Nr.1346/2000 vom 29.Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), anderes bestimmt ist.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR12037299","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 218","id":"NOR40041862","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
 
-**Verweisungen**
-§218. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+**Zweiter Abschnitt**
+**Ergänzende Bestimmungen zur EU-Insolvenzverordnung**
+**EU-Insolvenzverordnung Insolvenzedikt**
+§ 218. (1) Öffentliche Bekanntmachungen nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung) sind an das Handelsgericht Wien zu richten, das die bekannt gegebenen Daten in die Insolvenzdatei aufzunehmen hat.
+(2) Die öffentliche Bekanntmachung der Eröffnung eines Insolvenzverfahrens hat zu enthalten:
+- 1. die Bezeichnung des Gerichts der Verfahrenseröffnung samt Adresse;
+- 2. Namen (Firma) und Wohnort des Schuldners, Sitz des Unternehmens (der Niederlassung) sowie gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
+- 3. den wesentlichen Inhalt der Entscheidung über die Verfahrenseröffnung unter Angabe, ob sich die Zuständigkeit aus Art. 3 Abs. 1 oder aus Art. 3 Abs. 2 der EU-Insolvenzverordnung ergibt;
+- 4. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Verwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Verwaltung vertritt;
+- 5. die Aufforderung an die Gläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40019663","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 219","id":"NOR40041863","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
 
-**Inkrafttreten**
-§219. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
-(2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
-(3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
+**Verpflichtende Bekanntmachung und Registereintragung**
+§ 219. (1) Wird auf Grund der EU-Insolvenzverordnung ein Hauptinsolvenzverfahren im Ausland eröffnet und hat der Schuldner im Inland eine Niederlassung, so ist die Eröffnung des Hauptinsolvenzverfahrens im Inland öffentlich bekannt zu machen.
+(2) Hat der Schuldner im Inland unbewegliches Vermögen oder eine Niederlassung, so hat der im Rahmen des Hauptinsolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die Eröffnung des Verfahrens dem Grundbuchs- bzw. Firmenbuchgericht bekannt zu geben. Das Grundbuchs- bzw. Firmenbuchgericht hat die Eröffnung des Verfahrens einzutragen.
+(3) Der im Rahmen eines ausländischen Hauptinsolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch Verletzung seiner Pflichten nach Abs. 1 und Abs. 2 entstehen, verantwortlich.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR40041864","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Zuständigkeit für Sicherungsmaßnahmen**
+§ 220. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 bezeichnete Gericht zuständig.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR40041865","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2650,6 +2663,28 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 
 **Bekanntmachungen und Registereintragungen**
 § 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. §§ 218 und 219 sind entsprechend anzuwenden.
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR40041858","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Fünfter Teil**
+**Schluß- und Übergangsbestimmungen**
+**Vollziehung**
+§252. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR40041859","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Verweisungen**
+§253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR40041860","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+**Inkrafttreten**
+§254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
+(2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
+(3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
