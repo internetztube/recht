@@ -133,6 +133,15 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 - 4. Genossenschaften, die dauernd mindestens 40 Arbeitnehmer beschäftigen, sowie
 - 5. Sparkassen im Sinne des Sparkassengesetzes, BGBl. Nr. 64/1979, in der jeweils geltenden Fassung.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12097258","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+**3. ABSCHNITT**
+**Arbeitnehmervertreter im Aufsichtsrat eines herrschenden Unternehmens gemäß § 110 Abs. 6 ArbVG**
+**Vorbereitung der Entsendung**
+§ 16. (1) Unmittelbar nach seiner Konstituierung hat der gemäß § 1 zur Entsendung der Arbeitnehmervertreter in den Aufsichtsrat berufene Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) eines in der Rechtsform einer Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft geführten herrschenden Unternehmens die Unternehmensleitung aufzufordern, ihm die im Sinne des § 110 Abs. 6 ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993 beherrschten Unternehmen sowie die Zahl der im Zeitpunkt der Konstituierung in jedem dieser Unternehmen beschäftigten Arbeitnehmer schriftlich bekanntzugeben.
+(2) Die Unternehmensleitung hat der Aufforderung des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) binnen einer Woche nachzukommen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12097259","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
 
@@ -145,6 +154,14 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 
 § 18. (1) Der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens hat das Ergebnis der Berechnung gemäß § 17 Abs. 2 sowie die Unterlagen hiezu unverzüglich den Vorsitzenden aller in den beherrschten Unternehmen bestellten Betriebsräte schriftlich bekanntzugeben, die die Mitglieder des Betriebsrates davon in Kenntnis zu setzen haben.
 (2) Kommt der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens oder dessen Vorsitzender seinen Aufgaben gemäß §§ 16, 17 und 18 Abs. 1 nicht nach, so ist der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), der nach der Zahl der Arbeitnehmer bei der jeweils letzten (Zentral)Betriebsratswahl die meisten Arbeitnehmer vertritt, oder dessen Vorsitzender zur Wahrnehmung dieser Aufgaben berufen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12097261","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+**Entsendung und Abberufung der Arbeitnehmervertreter durch den Zentralbetriebsrat des herrschenden Unternehmens**
+§ 19. (1) Auf die Entsendung und Abberufung von Arbeitnehmervertretern durch den Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens sind die §§ 1 bis 15 sinngemäß anzuwenden.
+(2) Der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß) des herrschenden Unternehmens hat das Recht, auch dann einen Arbeitnehmervertreter in den Aufsichtsrat zu entsenden, wenn nach der Berechnung gemäß § 17 Abs. 2 kein Arbeitnehmervertreter auf die Arbeitnehmerschaft des herrschenden Unternehmens entfiele. In diesen Fällen verringert sich die Zahl der durch die Mitglieder der beherrschten Unternehmen zu wählenden Arbeitnehmervertreter (§ 20) um eins.
+(3) Das Recht des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens, gemäß Abs. 2 einen Arbeitnehmervertreter zu entsenden, entfällt, wenn sich die Tätigkeit des herrschenden Unternehmens auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12097262","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
@@ -242,12 +259,45 @@ dauernde Funktionsunfähigkeit liegt insbesondere dann vor, wenn ein ausgeschied
 § 31. (1) Erreicht der Antrag auf Enthebung der Arbeitnehmervertreter die Mehrheit von zwei Drittel der abgegebenen Stimmen, so ist ab dem Zeitpunkt der Feststellung des Abstimmungsergebnisses durch den Wahlvorstand die Tätigkeitsdauer der Arbeitnehmervertreter beendet.
 (2) Der Wahlvorstand hat die Arbeitnehmervertreter unverzüglich von ihrer Enthebung in Kenntnis zu setzen; § 20 Abs. 3 und 4 gilt sinngemäß.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12097275","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+**Arbeitnehmerlose Holding**
+§ 31a. (1) Die Arbeitnehmervertretung im Aufsichtsrat eines herrschenden Unternehmens im Sinne des § 110 Abs. 6 erster Satz ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993,
+- 1. dessen Tätigkeit sich nicht auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt und
+- 2. in dem kein Betriebsrat zu errichten ist,
+sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsräte zu wählen.
+(2) Für die Wahl gelten die §§ 20 bis 31 mit der Maßgabe, daß alle Arbeitnehmervertreter zu wählen sind.
+(3) Abs. 1 und 2 gelten nicht für Banken und Versicherungsunternehmungen.
+
+## § 31b
+<!-- {"label":"§ 31b","id":"NOR12097276","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+**Entsendung der Arbeitnehmervertreter durch**
+**die Konzernvertretung**
+§ 31b. (1) Ist in einem Konzern, in dem nach den Bestimmungen der §§ 16 ff. oder des § 31a Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden sind, eine Konzernvertretung errichtet, so hat diese die Arbeitnehmervertretung in den Aufsichtsrat zu entsenden.
+(2) Der Vorsitzende der Konzernvertretung hat die Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer und die Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer zu ermitteln. Die Leitungen der Konzernunternehmen sind zu entsprechenden Auskünften verpflichtet.
+(3) Der Vorsitzende hat eine Sitzung der Konzernvertretung zur Beschlußfassung über die Entsendung der Arbeitnehmervertreter einzuberufen.
+(4) Die aus dem Zentralbetriebsrat (Betriebsausschuß, Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht. Die übrigen Arbeitnehmervertreter werden von der Kurie der aus den Zentralbetriebsräten (Betriebsausschüssen, Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitgliedern vorgeschlagen. Die Konzernvertretung ist an die Vorschläge der Kurien gebunden. Kommt eine Kurie ihrem Vorschlagsrecht nicht nach, so entscheidet die Konzernvertretung mit einfacher Mehrheit. Die Konzernvertretung kann eine Frist für die Ausübung des Vorschlagrechtes beschließen.
+(5) Die Beschlußfassung innerhalb der Kurien hat unter sinngemäßer Anwendung der Bestimmungen der §§ 2 bis 7 zu erfolgen, wobei die Sitzungen der Kurien zur Vorbereitung und Beschlußfassung über die Entsendung jeweils von dem an Lebensjahren ältesten Kurienmitglied zu leiten sind. Kommen die innerhalb der Kurie vorschlagsberechtigten wahlwerbenden Gruppen ihrem Vorschlagsrecht innerhalb einer unter Bedachtnahme auf Abs. 4 letzter Satz angemessenen Frist nicht nach, so entscheidet die Kurie.
+(6) Für die Durchführung der Entsendung durch die Konzernvertretung, für die Aufsichtsratsmitgliedschaft und die Abberufung von Arbeitnehmervertretern gelten die §§ 8 bis 12 sinngemäß mit der Maßgabe, daß die Abberufung über Vorschlag der jeweils entsendungsberechtigten Kurie, die ihrerseits wiederum an ein entsprechendes Verlangen der jeweiligen vorschlagsberechtigten wahlwerbenden Gruppen gebunden ist, zu erfolgen hat.
+(7) Im übrigen gelten die §§ 13 und 14.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12097277","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
 
 **4. ABSCHNITT**
 **Wahl der Arbeitnehmervertreter in den Aufsichtsrat einer Gesellschaft mit beschränkter Haftung gemäß § 110 Abs. 7 ArbVG**
 § 32. Auf die Wahl der Arbeitnehmervertreter durch die Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte finden die §§ 20 bis 31 sinngemäß mit der Maßgabe Anwendung, daß das Verfahren zur Bestellung des Wahlvorstandes vom Vorsitzenden des größten Betriebsrates des nach der Zahl der Arbeitnehmer größten Betriebes einzuleiten ist.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR12097278","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+**5. ABSCHNITT**
+**Arbeitnehmervertreter in Ausschüssen des Aufsichtsrats**
+§ 32a. (1) Die gemäß § 110 Abs. 4 ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993 zu bestellenden Ausschußmitglieder werden von der Gesamtheit der Arbeitnehmervertreter im Aufsichtsrat aus ihrer Mitte mit einfacher Mehrheit namhaft gemacht. Bei mehreren Ausschüssen ist zugleich festzulegen, für welchen Ausschuß die Bestellung erfolgt. Die Bestellung desselben Arbeitnehmervertreters für mehrere Ausschüsse ist zulässig.
+(2) Die Bestellung der Ausschußmitglieder ist dem Vorsitzenden des Aufsichtsrats unter Angabe, für welchen Ausschuß die Bestellung erfolgt, unverzüglich bekanntzugeben.
+(3) Die Abs. 1 und 2 gelten sinngemäß auch für die Abberufung eines von den Arbeitnehmervertretern namhaft gemachten Ausschußmitglieds.
 
 ## § 32b
 <!-- {"label":"§ 32b","id":"NOR12097279","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
@@ -267,3 +317,8 @@ dauernde Funktionsunfähigkeit liegt insbesondere dann vor, wenn ein ausgeschied
 <!-- {"label":"§ 34","id":"NOR12097281","since":"1990-11-17","amended_by":"BGBl. Nr. 690/1990"} -->
 
 § 34. Diese Verordnung tritt mit 1. Juli 1974 in Kraft. §§ 15, 18, 19 Abs. 3 und 20a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12097282","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+
+§ 35. Die Tätigkeitsdauer der zum Zeitpunkt der Errichtung einer Konzernvertretung bestellten Arbeitnehmervertreter im Aufsichtsrat des herrschenden Unternehmens eines Konzerns gemäß § 31b endet mit der Entsendung der Arbeitnehmervertreter durch die Konzernvertretung.
