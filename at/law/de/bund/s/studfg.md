@@ -40,7 +40,7 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12123964","since":"1992-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12125328","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
@@ -70,11 +70,12 @@ Gleichgestellte Ausländer und Staatenlose
 (3) Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12123966","since":"1992-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12124890","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
 
 Sonstige Gleichstellungen
 § 5. (1) Der Bundesminister für Wissenschaft und Forschung hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Studienberechtigungsprüfung vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums ordentlichen Hörern im Hinblick auf den Anspruch auf Studienbeihilfe gleichzustellen sind. Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
-(2) Der Bundesminister für Unterricht und Kunst hat mit Verordnung jene Hauptstudiengänge an Konservatorien zu bestimmen, deren ordentliche Studierende Rechtsansprüche auf Grund dieses Bundesgesetzes haben. Diese Studiengänge müssen
+(2) Der Bundesminister für Wissenschaft und Forschung hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums mit Studierenden von Fachhochschul-Studiengängen gleichzusetzen sind. Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
+(3) Der Bundesminister für Unterricht und Kunst hat mit Verordnung jene Hauptstudiengänge an Konservatorien zu bestimmen, deren ordentliche Studierende Rechtsansprüche auf Grund dieses Bundesgesetzes haben. Diese Studiengänge müssen
 - 1. in praktisch-künstlerischen Fertigkeiten bis zur höchsten Stufe führen und eine entsprechende theoretische Ausbildung bieten oder zu einer Lehrbefähigung führen,
 - 2. mindestens acht Semester dauern und
 - 3. in den Pflichtgegenständen ein durchschnittliches Ausmaß von mindestens zehn Wochenstunden je Semester aufweisen.
@@ -221,10 +222,10 @@ oder
 (2) Studienwechsel, bei welchen die gesamten Vorstudienzeiten in die neue Studienrichtung eingerechnet werden, sowie Studienwechsel nach Ablegung der ersten Diplomprüfung, bei welchen die gesamten Vorstudienzeiten bis auf ein Semester in die neue Studienrichtung eingerechnet werden, gelten nicht als Studienwechsel im Sinne des Abs. 1 Z 1 und 2.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12123979","since":"1992-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR12124891","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
 
 Anspruchsdauer
-§ 18. (1) Die Anspruchsdauer umfaßt grundsätzlich die zur Absolvierung von Diplomprüfungen, Rigorosen, Lehramtsprüfungen oder anderen das Studium oder den Studienabschnitt abschließenden Prüfungen vorgesehene Studienzeit zuzüglich eines weiteren Semesters. Wenn wichtige Gründe für die Überschreitung dieser Zeitspanne vorliegen, kann die Anspruchsdauer entsprechend verlängert werden (§ 19).
+§ 18. (1) Die Anspruchsdauer umfaßt grundsätzlich die zur Absolvierung von Diplomprüfungen, Rigorosen, Lehramtsprüfungen oder anderen das Studium oder den Studienabschnitt abschließenden Prüfungen vorgesehene Studienzeit zuzüglich eines weiteren Semesters. Sofern das Ausbildungsjahr nicht in Semester gegliedert ist, umfaßt die Anspruchsdauer die vorgesehene Studienzeit zuzüglich eines halben Ausbildungsjahres. Wenn wichtige Gründe für die Überschreitung dieser Zeitspanne vorliegen, kann die Anspruchsdauer entsprechend verlängert werden (§ 19).
 (2) Nach Überschreitung der Anspruchsdauer liegt ein günstiger Studienerfolg so lange nicht vor, bis die abschließende Prüfung abgelegt wird.
 (3) Die Anspruchsdauer wird nicht durch Semester verkürzt, die vor Absolvierung der den vorhergehenden Studienabschnitt abschließenden Diplomprüfung oder des jeweiligen Rigorosums absolviert wurden und in den laufenden Studienabschnitt einzurechnen sind.
 (4) Für Studierende an Universitäten und Kunsthochschulen, die die erste Diplomprüfung (das erste Rigorosum) in der vorgesehenen Studienzeit abgelegt haben, verlängert sich in dieser Studienrichtung die Anspruchsdauer im zweiten Studienabschnitt um ein Semester. Entsprechendes gilt bei Studienrichtungen, die in drei Studienabschnitte gegliedert sind, für die zweite Diplomprüfung (das zweite Rigorosum).
@@ -290,6 +291,14 @@ Studienerfolg an Kunsthochschulen
 Studienerfolg an Theologischen Lehranstalten
 § 22. An den Theologischen Lehranstalten sind die Bestimmungen sinngemäß anzuwenden, die für Studierende an den Katholischtheologischen Fakultäten gelten.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12124892","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
+
+Studienerfolg in Fachhochschul-Studiengängen
+§ 22a. Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges zu erbringen:
+- 1. im ersten Ausbildungsjahr durch die Aufnahme als Studierender des Fachhochschul-Studienganges;
+- 2. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 300 Stunden aus den Pflicht- und Wahlgegenständen des jeweils vorangegangenen Ausbildungsjahres, deren Notendurchschnitt nicht schlechter als 2,5 sein darf.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12123984","since":"1992-09-01"} -->
 
@@ -318,7 +327,7 @@ Studienerfolg an Konservatorien
 - 3. nach dem zweiten Semester und danach nach jedem vierten Semester durch Zeugnisse über die erfolgreiche Ablegung der im Organisationsstatut vorgesehenen Prüfungen in den Ergänzungsfächern der jeweiligen Studienrichtung in einem der zurückgelegten Studienzeit entsprechenden Ausmaß.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12123986","since":"1992-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR12125329","since":"1993-10-01"} -->
 
 Studienerfolg an medizinisch-technischen Schulen
 § 25. (1) An medizinisch-technischen Schulen ist der Nachweis des günstigen Studienerfolges zu erbringen:
@@ -452,7 +461,7 @@ Zuständigkeit der Studienbeihilfenbehörde
 - 6. die Stipendienstelle in Klagenfurt für Studierende an Einrichtungen in Kärnten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12123998","since":"1992-09-01"} -->
+<!-- {"label":"§ 37","id":"NOR12125330","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Senate der Studienbeihilfenbehörde
 § 37. (1) Bei jeder Stipendienstelle ist für jede zu ihrem örtlichen Wirkungsbereich gehörende Universität, Kunsthochschule, Akademie und medizinisch-technische Schule ein Senat der Studienbeihilfenbehörde einzurichten.
@@ -468,7 +477,7 @@ Senate der Studienbeihilfenbehörde
 (6) Die Senate entscheiden über Vorstellungen und erstellen Gutachten über die Verlängerung und Überschreitung der Anspruchsdauer (§ 19 Abs. 6).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12123999","since":"1992-09-01"} -->
+<!-- {"label":"§ 38","id":"NOR12125331","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Zusammensetzung der Senate
 § 38. (1) Die Senate bestehen aus vier Mitgliedern:
@@ -488,7 +497,7 @@ Zusammensetzung der Senate
 - 3. der Bedienstete der Studienbeihilfenbehörde nach Anhörung des Leiters der Studienbeihilfenbehörde.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12124000","since":"1992-09-01"} -->
+<!-- {"label":"§ 39","id":"NOR12125332","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 8. Abschnitt
 Verfahren
@@ -538,17 +547,17 @@ Vorentscheidung über die Vorstellung
 § 44. Gegen eine Vorentscheidung über die Vorstellung kann die Partei binnen zwei Wochen den Antrag stellen, daß die Vorstellung dem Senat zur Entscheidung vorgelegt wird. In der Vorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12124006","since":"1992-09-01"} -->
+<!-- {"label":"§ 45","id":"NOR12124896","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
 
-Entscheidung des Senates
+**Entscheidung des Senates**
 § 45. (1) Der Senat der Studienbeihilfenbehörde hat zu entscheiden
 - 1. über Vorstellungen, über die keine Vorentscheidung erfolgt ist, sowie
 - 2. über Vorlageanträge gegen eine Vorentscheidung.
-(2) Der Senat ist beschlußfähig, wenn das rechtskundige Mitglied (Ersatzmitglied), ein Mitglied (Ersatzmitglied) aus dem Kreis der Studierenden der betreffenden Einrichtung und das Mitglied (Ersatzmitglied) aus dem Kreis der Bediensteten der Studienbeihilfenbehörde anwesend sind. Der Senat faßt seine Beschlüsse mit einfacher Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Auf Beschluß des Senates sind auch Abstimmungen im Umlaufweg zulässig.
+(2) Der Senat ist beschlußfähig, wenn außer dem rechtskundigen Mitglied (Ersatzmitglied) ein weiteres Mitglied oder Ersatzmitglied anwesend ist und alle Mitglieder mindestens eine Woche vor der Sitzung eingeladen wurden. Der Senat faßt seine Beschlüsse mit einfacher Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Auf Beschluß des Senates sind auch Abstimmungen im Umlaufweg zulässig.
 (3) Über die Beratung und Abstimmung des Senates ist eine Niederschrift aufzunehmen, die vom Vorsitzenden und vom Schriftführer zu unterfertigen ist. Kein Mitglied darf die Abgabe der Stimme über eine zur Beschlußfassung gestellte Frage verweigern. Das Beratungs- und Abstimmungsprotokoll ist, wenn eine mündliche Verhandlung stattgefunden hat, von der hierüber aufgenommenen Niederschrift zu trennen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12124007","since":"1992-09-01"} -->
+<!-- {"label":"§ 46","id":"NOR12125333","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Berufung gegen die Senatsentscheidung
 § 46. (1) Für Berufungen gegen Bescheide des Senates der Studienbeihilfenbehörde sind zuständig:
@@ -560,7 +569,7 @@ Berufung gegen die Senatsentscheidung
 (3) Gegen Berufungsbescheide ist kein weiteres ordentliches Rechtsmittel zulässig.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12124008","since":"1992-09-01"} -->
+<!-- {"label":"§ 47","id":"NOR12125334","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 9. Abschnitt
 Bezug der Studienbeihilfe
@@ -574,7 +583,7 @@ wenn der Anspruch nicht vorher erloschen ist oder ruht.
 (3) Die Anweisung von Studienbeihilfen hat im bargeldlosen Zahlungsverkehr zu erfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12124009","since":"1992-09-01"} -->
+<!-- {"label":"§ 48","id":"NOR12125335","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Nachweise
 § 48. (1) Studierende, die in den ersten beiden Semestern ihres Studiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der Antragsfrist für das ab Studienbeginn dritte Semester (zweites Ausbildungsjahr) Nachweise über ihren Studienerfolg vorzulegen. Diese Nachweise müssen zum Ausschluß der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug der Studienbeihilfe gefordert werden. Schüler an medizinisch-technischen Schulen haben stattdessen eine Bestätigung der Schulleitung über die erfolgreiche Ablegung wenigstens der Hälfte der vorgeschriebenen Einzelprüfungen vorzulegen.
@@ -590,7 +599,7 @@ Ruhen des Anspruches
 (4) Der Anspruch ruht während der Monate, in denen Studierende vor Ablauf der in § 11 Abs. 5 genannten Jahresfrist eine Berufstätigkeit aufnehmen. Ausgenommen hievon sind die in § 8 Abs. 4 genannten Tätigkeiten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12124011","since":"1992-09-01"} -->
+<!-- {"label":"§ 50","id":"NOR12125336","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Erlöschen des Anspruches
 § 50. (1) Der Anspruch auf Studienbeihilfe erlischt mit Ende des Monats, in dem der Studierende
@@ -624,14 +633,15 @@ sonst den Unterschiedsbetrag zwischen der seinerzeit berechneten Studienbeihilfe
 (6) Mit der Bestätigung der Vollstreckbarkeit versehene Rückzahlungsbescheide sind Exekutionstitel. Im Exekutionsverfahren wegen der im vorigen Satz genannten Titel wird der Bund von der Finanzprokuratur vertreten, die die Eintreibung unmittelbar beim zuständigen Gericht beantragen kann.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12124013","since":"1992-09-01"} -->
+<!-- {"label":"§ 52","id":"NOR12124900","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
 
 **III. HAUPTSTÜCK**
 **SONSTIGE STUDIENFÖRDERUNGSMASSNAHMEN**
 **1. Abschnitt**
 **Fahrtkostenbeihilfe**
-§ 52. (1) Studienbeihilfenbezieher haben ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester Anspruch auf eine Fahrtkostenbeihilfe von monatlich 300 S. Die Fahrtkostenbeihilfe wird jährlich für höchstens zehn Monate zuerkannt.
-(2) Ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester wird die Fahrtkostenbeihilfe gemeinsam mit der Studienbeihilfe ausbezahlt, ohne daß es eines eigenen Antrages bedarf.
+§ 52. (1) Studienbeihilfenbezieher haben ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester (Ausbildungsjahr) Anspruch auf eine Fahrtkostenbeihilfe von monatlich 300 S. Die Fahrtkostenbeihilfe wird jährlich für höchstens zehn Monate zuerkannt.
+(2) Ab dem auf die Vollendung des 27. Lebensjahres folgenden Semester (Ausbildungsjahr) wird die Fahrtkostenbeihilfe gemeinsam mit der Studienbeihilfe ausbezahlt, ohne daß es eines eigenen Antrages bedarf.
+(3) Für die Rückzahlung der Fahrtkostenbeihilfe ist § 51 sinngemäß anzuwenden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12124014","since":"1992-09-01"} -->
@@ -821,7 +831,7 @@ Strafbestimmungen
 § 73. Wer wissentlich unwahre oder unvollständige Angaben macht oder auf andere gesetzwidrige Art wissentlich eine Studienbeihilfe oder eine andere Förderungsmaßnahme nach diesem Bundesgesetz zu erlangen sucht oder hiebei Hilfe leistet, macht sich einer Verwaltungsübertretung schuldig und wird, falls die Tat nicht nach anderen Bestimmungen mit strengeren Strafen bedroht ist, mit einer Geldstrafe bis zu 30 000 S oder mit Freiheitsstrafe bis zu zwei Wochen bestraft. In diesem Fall verliert der Studierende einen allfälligen Anspruch auf Studienbeihilfe oder eine andere Förderungsmaßnahme nach diesem Bundesgesetz.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12124035","since":"1992-09-01"} -->
+<!-- {"label":"§ 74","id":"NOR12125337","since":"1993-10-01"} -->
 
 **V. HAUPTSTÜCK**
 **ÜBERGANGSBESTIMMUNGEN UND VOLLZIEHUNG**
@@ -851,7 +861,7 @@ Strafbestimmungen
 (6) Das Studienförderungsgesetz 1983 ist mit der Abkürzung StudFG 1983 zu zitieren.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12124037","since":"1992-09-01"} -->
+<!-- {"label":"§ 76","id":"NOR12125338","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Vollziehung
 § 76. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -867,8 +877,9 @@ Außerkrafttreten
 § 77. Das Studienförderungsgesetz 1983 tritt mit Ablauf des 31. August 1992 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12124039","since":"1992-09-01"} -->
+<!-- {"label":"§ 78","id":"NOR12124902","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie können frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Der § 3 Abs. 1 Z 9 und Abs. 5, der § 5 Abs. 2 und 3, der § 18 Abs. 1, der § 22a, der § 37 Abs. 3 bis 7, der § 38 Abs. 2 bis 7, der § 38 Abs. 5, der § 39 Abs. 2, der § 45 Abs. 2, der § 46 Abs. 1 Z 1, der § 47 Abs. 1 Z 4, der § 50 Abs. 2 und 3, der § 52, der § 76 Abs. 1 Z 1 und der § 78 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 343/1993 tritt mit 1. Oktober 1993 in Kraft.
