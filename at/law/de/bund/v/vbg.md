@@ -133,6 +133,14 @@ Dienstvertrag
 (3) Das Dienstverhältnis gilt nur dann als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Arbeit oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monates eingegangen werden.
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12106071","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
+
+Besorgung von Aufgaben der europäischen
+Integration
+§ 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit der Besorgung der Aufgaben der europäischen Integration eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, sind Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft sowie einer Eignungsausbildung zu berücksichtigen.
+(2) Abs. 1 gilt auch für vertragliche Dienstverhältnisse zum Bund, auf die die Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12104069","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
 
@@ -1085,11 +1093,11 @@ Vertragsassistenten
 (5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12104523","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 52","id":"NOR12106074","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist jeweils mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich.
-(2) Das Höchstausmaß der Gesamtverwendungsdauer des Vertragsassistenten beträgt vier Jahre. In die Gesamtverwendungsdauer sind bis zu einem Höchstausmaß von einem Jahr Zeiten
+(2) Das Höchstausmaß der Gesamtverwendungsdauer des Vertragsassistenten beträgt vier Jahre. In die Gesamtverwendungsdauer sind bis zu einem Höchstausmaß von zwei Jahren Zeiten
 - 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§2 bis 5 und 9 EKUG und
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
 nicht einzurechnen.
@@ -1158,11 +1166,11 @@ Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
 (3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12104525","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 57","id":"NOR12106075","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
 
 Verwendungsdauer und Beschäftigungsausmaß
 § 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden.
-(2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von einem Jahr Zeiten
+(2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von zwei Jahren Zeiten
 - 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
 nicht einzurechnen.
