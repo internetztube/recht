@@ -29,14 +29,14 @@ Der Gerichtshof, welcher einen gemeinsamen Curator bestellt hat, ist auch berufe
 Wurden die Theilschuldverschreibungen von einer Unternehmung ausgegeben, welche unter besonderer staatlicher Aufsicht steht, so ist es der Curatelsbehörde anheimgegeben, sich in allen vorkommenden Angelegenheiten mit dem diese Aufsicht ausübenden öffentlichen Organe (Aufsichtsbehörde oder deren abgeordneter Commissär) in das Einvernehmen zu setzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40271825","since":"1874-05-08"} -->
+<!-- {"label":"§ 3","id":"NOR12019971","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
 **§. 3.**
 Die Bestellung eines gemeinsamen Curators zur Sicherung der gefährdeten Rechte der Besitzer von Theilschuldverschreibungen kann jeder Betheiligte, und wenn die Theilschuldverschreibungen von einer unter besonderer staatlicher Aufsicht stehenden Unternehmung ausgegeben wurden, auch das diese Aufsicht ausübende öffentliche Organ begehren.
 In dem Ansuchen ist der Sachverhalt, welcher das Begehren veranlaßt, und der Zweck der Curatelbestellung anzugeben.
 Wird das Begehren von einem Besitzer von Theilschuldverschreibungen gestellt, so hat dieser seine Berechtigung zum Einschreiten durch Vorweisung der Theilschuldverschreibungen oder des Originales einer Urkunde über die Verwahrung der ihm gehörigen Theilschuldverschreibungen bei einer öffentlichen Behörde oder bei einer unter staatlicher Aufsicht stehenden Anstalt darzuthun.
 Findet das Gericht das Begehren begründet, so hat es die Bestellung des Curators unter Angabe des Anlasses und Zweckes der Bestellung zu verfügen.
-Wenn das Begehren von einem Besitzer von Theilschuldverschreibungen ausgeht, so kann die Bestellung des Curators von der Leistung einer angemessenen Sicherheit für die daraus entstehenden Kosten abhängig gemacht werden.
+Wenn das Begehren von einem Besitzer von Theilschuldverschreibungen ausgeht, so kann die Bestellung des Curators von der Leistung einer angemessenen Sicherheit für die daraus entstehenden Kosten abhängig gemacht werden (§ 6, Absatz 5 und 6).
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12019972","since":"1874-05-08"} -->
@@ -56,13 +56,15 @@ Werden die Theilschuldverschreibungen in einem amtlichen Coursblatte notirt, so 
 Die Ausfertigung des Edictes hat jedoch in denjenigen Fällen zu unterbleiben, in welchen die Bestellung des Curators nur zu dem Zwecke erfolgt, um die Verständigung von der bücherlichen Eintragung des Pfandrechtes für die Besitzer der Theilschuldverschreibungen oder von der in Folge der Einlösung der Theilschuldverschreibungen vorgenommenen Löschung dieses Pfandrechtes vollziehen zu können.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40271826","since":"1874-05-08"} -->
+<!-- {"label":"§ 6","id":"NOR12019974","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
 **§. 6.**
 Die durch die Aufgabe, für welche der gemeinsame Curator bestellt wurde, begränzten Rechte und Pflichten desselben sind nach den allgemeinen Vorschriften, welche sich auf Curatoren beziehen, denen die Wahrung der Rechte von Curanden für einzelne Geschäfte obliegt, zu beurtheilen, sofern nicht in diesem Gesetze besondere Bestimmungen hierüber enthalten sind.
-Die Kosten der Curatel sind von dem aus den Theilschuldverschreibungen Verpflichteten zu bestreiten, und auf Ansuchen desselben oder des Curators von dem Gerichte, welches den Curator bestellt hat, zu bestimmen.
-Hiedurch werden jedoch die Bestimmungen, welche sich auf die Entscheidung über die Gerichtskosten im streitigen Verfahren beziehen, nicht berührt.
-Außerdem bleibt dem Verpflichteten vorbehalten, den Ersatz der durch ihn bestrittenen Kosten der Curatel von denjenigen Besitzern von Theilschuldverschreibungen zu begehren, welche die Bestellung des Curators in grundloser Weise veranlaßten.
+Die Kosten der Kuratel sind von dem aus den Teilschuldverschreibungen Verpflichteten, und zwar höchstens mit dem Betrage zu bestreiten, der sich bei Zugrundelegung des Gesamtbetrages der ausgestellten Teilschuldverschreibungen als Kostenbemessungsgrundlage (Streitwert) ergibt. Die Kostenlast trifft den Verpflichteten, wenn der Kurator auf Antrag von Besitzern von Teilschuldverschreibungen gestellt wurde, jedoch nur dann, wenn seine Tätigkeit den Besitzern der Teilschuldverschreibungen unmittelbar Erfolg gebracht hat.
+Die Kosten bestimmt auf Antrag des Kurators oder des Verpflichteten das Gericht, das den Kurator bestellt hat. Dabei hat das Gericht nach seinem von sorgfältiger Würdigung der Ergebnisse der Tätigkeit des Kurators geleiteten Ermessen zu entscheiden, ob die Kosten gemäß Absatz 2 dem Verpflichteten aufzuerlegen sind. Falls die Tätigkeit des Kurators den Besitzern von Teilschuldverschreibungen nur einen Teilerfolg brachte, ist dem Verpflichteten auch nur ein entsprechender Teil der Kosten aufzuerlegen.
+Die Kosten eines vom Kurator geführten Rechtsstreites sind von dem Verpflichteten nur soweit zu ersetzen, als sie ihm im Rechtsstreite auferlegt wurden.
+Insoweit die Kosten der Kuratel nicht von dem Verpflichteten zu tragen oder einzubringen sind, müssen sie von den Besitzern von Teilschuldverschreibungen bestritten werden, die die Bestellung des Kurators veranlaßt haben.
+Der Verpflichtete kann die ihm durch eine grundlose oder für die Besitzer erfolglos gebliebene Kuratel verursachten Kosten von den Besitzern von Teilschuldverschreibungen begehren, welche die Kuratel veranlaßt haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12019975","since":"1874-05-08"} -->
@@ -157,3 +159,13 @@ Die durch §. 29 des Gesetzes vom 9. Februar 1850 (R. G. Bl. Nr. 50) zugelassene
 **§. 19.**
 Die Wirksamkeit dieses Gesetzes beginnt mit dem Tage seiner Kundmachung.
 Mit dem Vollzuge desselben sind die Minister der Justiz, des Innern und der Finanzen beauftragt.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12160143","since":"1929-07-31"} -->
+
+**Artikel XV.**
+**(ÜR zu den §§ 3 und 6 RGBl. Nr. 49/1874)**
+(Anm.: Abs. 1 Inkrafttretensbestimmungen der Novelle, BGBl. Nr. 222/1929.)
+(2) Die auf Grund des § 51a G. O. G. in der Fassung des Artikels 6 des Verwaltungsersparungsgesetzes vom 26. März 1926, B. G. Bl. Nr. 76, erlassenen Verordnungen bleiben weiter bestehen, solange sie nicht durch eine auf Grund des § 56a G. O. G. erlassene Verordnung abgeändert oder aufgehoben werden. Die Bestimmungen des § 56a, Absatz 2 bis 5, finden für den Wirkungsbereich dieser Verordnungen Anwendung.
+(3) Während der Durchführung, längstens aber drei Jahre nach dem Wirksamwerden dieses Gesetzes, kann der Bundesminister für Justiz, wenn keine geeigneten Fachbeamten zur Verfügung stehen, entsprechend befähigten Kanzleibeamten den erweiterten Wirkungskreis übertragen.
+(4) Die Bestimmungen des Artikels XIV finden auch auf alle bereits anhängenden Kuratelen Anwendung; doch kann das Kuratelsgericht dem Kurator, wenn seine Bestellung von Besitzern der Teilschuldverschreibungen veranlaßt wurde und für seine Leistungen vor dem Inkrafttreten dieses Gesetzes nach den bisher geltenden Vorschriften ein Anspruch auf Entlohnung gegen den Verpflichteten begründet wäre, eine angemessene Entschädigung zu Lasten des Verpflichteten zuerkennen. Rechtskräftige Entscheidungen über die Kosten bleiben unberührt. Der Kostenvorschuß, den ein Kurator vor Inkrafttreten dieser Bestimmungen von dem Verpflichteten erhalten hat, ist auch dann nicht zurückzuerstatten, wenn er die vom Verpflichteten gemäß den Bestimmungen des Artikels XIV, Punkt 2, zu ersetzenden Kosten übersteigt.
