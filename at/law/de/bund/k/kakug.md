@@ -47,7 +47,7 @@ bestimmt sind.
 (3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40051449","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 2a","id":"NOR40060859","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 2a. (1) Allgemeine Krankenanstalten sind einzurichten als
 - a) Standardkrankenanstalten mit bettenführenden Abteilungen zumindest für:
@@ -75,7 +75,7 @@ Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtunge
 (4) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Orthopädie und Orthopädische Chirurgie sowie Urologie weiters die Errichtung von Fachschwerpunkten als bettenführende Organisationseinheit mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot vorsehen. Voraussetzung dafür ist, dass ein wirtschaftlicher Betrieb einer bettenführenden Abteilung mangels Auslastung nicht erwartet werden kann. Die Landesgesetzgebung kann weiters bestimmen, dass im Rahmen von Abteilungen für Innere Medizin Departments für Akutgeriatrie/Remobilisation, Psychosomatik und Pulmologie, im Rahmen von Abteilungen für Chirurgie Departments für Unfallchirurgie, Plastische Chirurgie und Mund-, Kiefer- und Gesichtschirurgie, im Rahmen von Abteilungen für Neurologie Departments für Akutgeriatrie/Remobilisation, und im Rahmen von Abteilungen für Kinder- und Jugendheilkunde Departments für Psychosomatik geführt werden können.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40014907","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40060860","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Hauptstück B.
 Allgemeine Bestimmungen für die Errichtung
@@ -108,7 +108,7 @@ und den Betrieb von Krankenanstalten.
 § 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40015026","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40060862","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 4. (1) Jede geplante räumliche Veränderung ist der Landesregierung anzuzeigen. Wesentliche Veränderungen, auch der apparativen Ausstattung oder des Leistungsangebotes, bedürfen der Bewilligung der Landesregierung. Bei Fondskrankenanstalten ist die Bewilligung insbesondere nur dann zu erteilen, wenn die Vorgaben des jeweiligen Landeskrankenanstaltenplanes und die vorgesehenen Strukturqualitätskriterien erfüllt sind.
 (2) Für die Erwerbung oder die Erweiterung von Ambulatorien eines Krankenversicherungsträgers sind die Bestimmungen des § 3 entsprechend anzuwenden.
@@ -266,7 +266,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40015032","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40060864","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Führung von Krankengeschichten und sonstigen Vormerkungen
 § 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
@@ -288,7 +288,7 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40015033","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 10a","id":"NOR40060866","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, für öffentliche Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und für private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes befindet.
 (2) Dabei sind, um eine verbindliche österreichweite Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die folgenden Grundsätze sicherzustellen:
@@ -308,7 +308,7 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 - 14. Für jedes Land sind die Standortstrukturen und die maximalen Bettenzahlen (für Normalpflege- und Intensivbereich) je Fachrichtung festzulegen. Die Fächerstrukturen (differenziert nach der abgestuften Leistungserbringung) und die maximalen Gesamtbettenzahlen (für Normalpflege- und Intensivbereich) sind für jede Krankenanstalt festzulegen. Weiters sind für jedes Land und für jede Krankenanstalt ausgewählte (spitzenmedizinische) Leistungsbereiche und die Vorhaltung von ausgewählten medizinisch-technischen Großgeräten festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40015034","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40060868","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Wirtschaftsführung und Wirtschaftsaufsicht.
 § 11. (1) Für jede Krankenanstalt sind eine hiefür geeignete Person als verantwortlicher Leiter der wirtschaftlichen, administrativen und technischen Angelegenheiten und das erforderliche Verwaltungspersonal zu bestellen. Für die Ausbildung und Weiterbildung der in der Krankenanstaltenverwaltung und -leitung tätigen Personen ist Vorsorge zu treffen.
@@ -381,7 +381,7 @@ Pflegedienst
 § 15. Das Öffentlichkeitsrecht kann einer Krankenanstalt verliehen werden, wenn sie den Vorgaben des jeweiligen Landeskrankenanstaltenplanes entspricht, sie gemeinnützig ist, die Erfüllung der ihr in diesem Bundesgesetz auferlegten Pflichten sowie ihr gesicherter Bestand und zweckmäßiger Betrieb gewährleistet sind und wenn sie vom Bund, einem Bundesland, einer Gemeinde, einer sonstigen Körperschaft öffentlichen Rechtes, einer Stiftung, einem öffentlichen Fonds, einer anderen juristischen Person oder einer Vereinigung von juristischen Personen verwaltet und betrieben wird. Wenn der Rechtsträger der Krankenanstalt keine Gebietskörperschaft ist, so ist ferner nachzuweisen, daß ihr Rechtsträger über die für den gesicherten Betrieb der Krankenanstalt nötigen Mittel verfügt. Ein Anspruch auf die Verleihung besteht nicht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40015035","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40060870","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 16. (1) Als gemeinnützig ist eine Krankenanstalt zu betrachten, wenn
 - a) ihr Betrieb nicht die Erzielung eines Gewinnes bezweckt;
@@ -474,7 +474,7 @@ Arzneimittelkommission
 (2) Kann ein Säugling nur gemeinsam mit der nicht anstaltsbedürftigen Mutter oder einer anderen Begleitperson oder eine anstaltsbedürftige Mutter nur gemeinsam mit ihrem Säugling aufgenommen werden, so sind Mutter (Begleitperson) und Säugling gemeinsam in Krankenanstaltspflege zu nehmen. Durch die Landesgesetzgebung ist unter Berücksichtigung der in der jeweiligen Krankenanstalt gegebenen räumlichen Verhältnisse die Zulässigkeit der Aufnahme sonstiger nicht anstaltsbedürftiger Begleitpersonen vorzusehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40051461","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 24","id":"NOR40060872","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Entlassung von Pfleglingen.
 § 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
@@ -494,7 +494,7 @@ Leichenöffnung (Obduktion).
 (3) Über jede Obduktion ist eine Niederschrift zur Krankengeschichte aufzunehmen und gemäß § 10 Abs. 1 Z 3 zu verwahren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12130377","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 26","id":"NOR40060873","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Anstaltsambulatorien.
 § 26. (1) In öffentlichen Krankenanstalten der im § 2 Abs. 1 Z 1 und 2 angeführten Arten sind Personen, die einer Aufnahme in Anstaltspflege nicht bedürfen, ambulant zu untersuchen oder zu behandeln, wenn es
@@ -509,7 +509,7 @@ notwendig ist.
 (2) Ferner steht den im Abs. 1 genannten Krankenanstalten das Recht zu, Vorsorgeuntersuchungen ambulant durchzuführen. Die Aufnahme dieser Tätigkeit ist der Landesregierung anzuzeigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40015072","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40060874","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 LKF-Gebühr; Pflege- und Sondergebühr
 § 27. (1) Mit den LKF-Gebühren oder den Pflegegebühren der allgemeinen Gebührenklasse sind, unbeschadet Abs. 2 und § 27a, alle Leistungen der Krankenanstalt abgegolten.
@@ -524,17 +524,17 @@ LKF-Gebühr; Pflege- und Sondergebühr
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im Übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40031577","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+<!-- {"label":"§ 27a","id":"NOR40060876","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
-§ 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 3,63 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
-(2) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, durch den Träger der Krankenanstalt ein Beitrag in der Höhe von 1,45 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
-(3) Der Beitrag gemäß Abs. 2 wird von den Trägern der Krankenanstalten im Namen der Sozialversicherungsträger für die Länder (Landesfonds) eingehoben.
-(4) Der im Abs. 1 genannte Kostenbeitrag vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des Inkrafttretens des Bundesgesetzes, BGBl. Nr. 282/1988, ergibt.
-(5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Betrag gemäß Abs. 2 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse und von Pfleglingen der Sonderklasse ein Beitrag von 0,73 € einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die - abgesehen von der Sonderklassegebühr gemäß § 27 Abs. 4 Z 1 - bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
-(6) Der Betrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in diesen Krankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt.
+§ 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesgesundheitsfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 3,63 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
+(2) Die Landesgesetzgebung wird ermächtigt, für die Jahre 2005 bis einschließlich 2008 den in Abs. 1 genannten Beitrag so weit zu erhöhen, dass die Summe aller Kostenbeiträge nach Abs. 1 bis 6 maximal zehn Euro beträgt.
+(3) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesgesundheitsfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, durch den Träger der Krankenanstalt für die Landesgesundheitsfonds ein Beitrag in der Höhe von 1,45 Euro pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
+(4) Der Kostenbeitrag gemäß Abs. 1 in Verbindung mit Abs. 2 vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes, BGBl. Nr. 282/1988, ergibt. Sofern die Landesgesetzgebung von der Möglichkeit der Erhöhung des Kostenbeitrages gemäß Abs. 2 insoweit Gebrauch macht, dass dadurch für das Jahr 2005 die Summe aller Beiträge nach Abs. 1 bis 6 unter Berücksichtigung der Valorisierung zehn Euro übersteigen würde, ist diese erstmals für das Jahr 2006 vorzunehmen.
+(5) Zusätzlich zum Kostenbeitrag gemäß Abs. 1 und zum Beitrag gemäß Abs. 3 ist von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse und von Pfleglingen der Sonderklasse ein Beitrag von 0,73 Euro einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Beitragspflicht sind jedenfalls Personen, für die - abgesehen von der Sonderklassegebühr gemäß § 27 Abs. 4 Z 1 - bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
+(6) Der Beitrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in diesen Krankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40015080","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 27b","id":"NOR40060878","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Landesfonds
 § 27b. (1) Die an sozialversicherten Pfleglingen in Fondskrankenanstalten erbrachten Leistungen sind mit Ausnahme allfälliger Sondergebühren gemäß § 27 Abs. 4 über Landesfonds abzurechnen. Die Landesgesetzgebung kann vorsehen, dass auch Leistungen, die für nicht sozialversicherte Pfleglinge in Fondskrankenanstalten erbracht werden, über den Landesfonds abgerechnet werden.
@@ -554,7 +554,7 @@ Landesfonds
 (5) Die Übereinstimmung mit den Zielen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 5/2001, ist Voraussetzung dafür, dass der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung erhält.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40023551","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40060879","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 28. (1) Der Eurowert je LKF-Punkt als Grundlage für die Ermittlung der LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren (§ 27 Abs. 4) sind vom Rechtsträger der Krankenanstalt für die Voranschläge und für die Rechnungsabschlüsse unter Bedachtnahme auf § 27 Abs. 3 kostendeckend zu ermitteln. Die LKF-Gebühren ermitteln sich als Produkt der für den einzelnen Pflegling ermittelten LKF-Punkte mit dem von der Landesregierung festgelegten Eurowert je LKF-Punkt. Gelangen LKF-Gebühren zur Verrechnung, ist das österreichweit einheitliche System der leistungsorientierten Diagnosenfallgruppen einschließlich des Bepunktungssystems in geeigneter Weise kundzumachen. Der für die LKF-Gebühren zur Verrechnung gelangende Eurowert je LKF-Punkt, die Pflegegebühren und Sondergebühren sind von der Landesregierung unter Bedachtnahme auf die Ausstattung und Einrichtung, wie sie durch die Funktion der Krankenanstalt erforderlich sind, und die ordnungsgemäße und wirtschaftliche Gebarung festzusetzen und im Landesgesetzblatt kundzumachen. In diese Kundmachung sind auch der kostendeckend ermittelte Eurowert, die kostendeckend ermittelten Pflegegebühren und Sondergebühren aufzunehmen.
 (2) Die Landesgesetzgebung hat für alle öffentlichen und gemäß § 16 gemeinnützig geführten privaten Krankenanstalten, die nicht Fondskrankenanstalten sind, sowie für jene Patientengruppen in Fondskrankenanstalten, die nicht über die Landesfonds abgerechnet werden, festzulegen, ob die Leistungen der allgemeinen Gebührenklasse durch LKF-Gebühren oder Pflegegebühren abgegolten werden.
@@ -563,7 +563,7 @@ Landesfonds
 (5) In den Fällen der Befundung oder Begutachung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40031579","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+<!-- {"label":"§ 29","id":"NOR40060880","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
 (2) Weiters kann die Landesgesetzgebung bestimmen, dass die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
@@ -574,7 +574,7 @@ Landesfonds
 - 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40015083","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40060881","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Einbringung der LKF-Gebühren, Pflege-(Sonder)Gebühren und
 Kostenbeiträge
@@ -588,7 +588,7 @@ Kostenbeiträge
 § 31. Die Landesgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und auf welche Art die Träger der öffentlichen Fürsorge jene Pflegefälle überwachen dürfen, für deren Kosten sie aufzukommen haben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40015084","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40060882","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 32. Die LKF-Gebühren oder Pflege-(Sonder)Gebühren und Kostenbeiträge sind mit dem Tag der Vorschreibung fällig. Gesetzliche Verzugszinsen können nach Ablauf von sechs Wochen ab dem Fälligkeitstag verrechnet werden.
 
@@ -601,7 +601,7 @@ Kostenbeiträge
 (3) Die Landesgesetzgebung kann auch bestimmen, daß das Landesgebiet Beitragsbezirk und Krankenanstaltensprengel für alle öffentlichen Krankenanstalten ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40015085","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40060883","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Deckung des Betriebsganges.
 § 34. (1) Durch die Landesgesetzgebung ist anzuordnen, dass bei der Bildung von Beitragsbezirken und Krankenanstaltensprengeln gemäß § 33 der gesamte sich durch die Betriebs- und Erhaltungskosten gegenüber den Einnahmen ergebende Betriebsabgang in einem bestimmten Verhältnis vom Rechtsträger der Krankenanstalt, vom Beitragsbezirk, vom Krankenanstaltensprengel und vom Bundesland zu decken ist. Hiebei sind die Anteile des Beitragsbezirkes, des Krankenanstaltensprengels und des Bundeslandes so festzusetzen, dass sie zusammen mindestens die Hälfte des Betriebsabganges decken.
@@ -609,7 +609,7 @@ Deckung des Betriebsganges.
 (3) Die Landesgesetzgebung kann die Regelungen gemäß Abs. 1 und 2 für Fondskrankenanstalten durch Finanzierungsregelungen über den Landesfonds zur Gänze oder teilweise ersetzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40015086","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40060884","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Betriebsunterbrechung und Auflassung.
 § 35. (1) Die Rechtsträger öffentlicher Krankenanstalten sind verpflichtet, den Betrieb der Krankenanstalt ohne Unterbrechung aufrecht zu erhalten.
@@ -705,7 +705,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 41. Für die Führung von Abteilungen für Psychiatrie in privaten Krankenanstalten und in privaten Sonderkrankenanstalten für Psychiatrie gelten die §§ 37 bis 40.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40015087","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 42","id":"NOR40060886","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Hauptstück E.
 Gemeinsame Bestimmungen.
@@ -1051,7 +1051,7 @@ Konsumentenschutz
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40029740","since":"2002-04-20","amended_by":"BGBl. I Nr. 64/2002"} -->
+<!-- {"label":"§ 65","id":"NOR40060905","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
@@ -1086,7 +1086,7 @@ Konsumentenschutz
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40015125","since":"2001-01-10"} -->
+<!-- {"label":"Art. 1","id":"NOR40060907","since":"2004-12-31"} -->
 
 **Artikel 1**
 **Änderung des Krankenanstaltengesetzes**
