@@ -3361,6 +3361,7 @@ Vorarlberg 3.
 - 2. hinsichtlich der Vertreter von beim Versicherungsträger Pflichtversicherten jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Versicherter gehört,
 - 3. hinsichtlich der Vertreter der im § 202 Abs. 1 Z 3 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
 (3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 beim Versicherungsträger einzubringen.
+(4) Scheidet ein Beiratsmitglied vor Ablauf der Amtsdauer der Verwaltungskörper aus seinem Amt, so hat der Vorstand des Versicherungsträgers den vorschlagsberechtigten Verein davon unverzüglich zu verständigen und aufzufordern, binnen vier Wochen ein neues Mitglied vorzuschlagen, das abweichend von Abs. 1 vom Vorstand ehestmöglich zu bestellen ist.
 
 ## § 202c
 <!-- {"label":"§ 202c","id":"NOR40006307","since":"1994-01-01"} -->
@@ -3388,7 +3389,8 @@ Vorarlberg 3.
 **Vorsitz im Beirat, Sitzungen**
 § 202e. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 202 Abs. 1 Z 1 und Z 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
 (2) Die erstmalige Sitzung des Beirates ist vom Obmann des Versicherungsträgers einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
-(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens zwei Drittel seiner Mitglieder beschlußfähig.
+(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlußfähig.
+(4) Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 203
 <!-- {"label":"§ 203","id":"NOR40006310","since":"1979-01-01"} -->
@@ -3485,8 +3487,8 @@ Vorarlberg 3.
 - 1. über Rechte und Pflichten der Versicherten (Anspruchsberechtigten) sowie der Beitragsschuldner;
 - 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
 - 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte einzuladen sind;
-- 4. über die Zahl der Mitglieder des Beirates und deren Bestellung;
-- 5. über die Teilnahme des Vorsitzenden und des Vorsitzenden-Stellvertreters des Beirates an den Sitzungen der Generalversammlung und des Vorstandes mit beratender Stimme.
+- 4. über die Zahl der Mitglieder des Beirates und deren Bestellung.
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 43/2000)
 (2) Durch die Satzung des Versicherungsträgers kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung oder des Vorstandes fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger entgehenden Vorteiles vorläufig durch Verfügung des Obmannes des Versicherungsträgers zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
 (3) Änderungen der Satzung des Versicherungsträgers, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 181) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 181) geändert hat.
 
