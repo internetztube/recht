@@ -173,6 +173,21 @@ Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichte
 (2) Im Gründungsbericht sind die wesentlichen Umstände darzulegen, von denen die Angemessenheit der für eingelegte oder übernommene Gegenstände gewährten Leistungen abhängt. Dabei sind anzugeben die vorausgegangenen Rechtsgeschäfte, die auf den Erwerb durch die Gesellschaft hingezielt haben, ferner die Anschaffungs- und Herstellungskosten aus den letzten beiden Jahren und im Fall des Übergangs eines Unternehmens auf die Gesellschaft der Betriebsertrag aus den letzten beiden Geschäftsjahren.
 (3) Im Gründungsbericht ist ferner anzugeben, ob und in welchem Umfang bei der Gründung für Rechnung eines Mitglieds des Vorstands oder des Aufsichtsrats Aktien übernommen sind und ob und in welcher Weise ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12027271","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 25. Gründungsprüfung.
+Allgemeines
+(1) Die Mitglieder des Vorstands und des Aufsichtsrats haben den Hergang der Gründung zu prüfen.
+(2) Außerdem hat eine Prüfung des Hergangs der Gründung durch einen oder mehrere Prüfer (Gründungsprüfer) stattzufinden, wenn
+- 1. ein Mitglied des Vorstands oder des Aufsichtsrats zu den Gründern gehört oder
+- 2. bei der Gründung für Rechnung eines Mitglieds des Vorstands oder des Aufsichtsrats Aktien übernommen sind oder
+- 3. ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat oder
+- 4. eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vorliegt.
+(3) Die Gründungsprüfer bestellt das Gericht.
+(4) Als Gründungsprüfer dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater, Beeidete Buchprüfer und Steuerberater, Wirtschaftsprüfungs- und Steuerberatungsgesellschaften oder Buchprüfungs- und Steuerberatungsgesellschaften bestellt werden.
+(5) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen nicht als Gründungsprüfer bestellt werden; gleiches gilt für Personen und Prüfungsgesellschaften, auf deren Geschäftsführung die Gründer oder Personen, für deren Rechnung die Gründer Aktien übernommen haben, oder die Gesellschaft maßgebenden Einfluß haben. Im übrigen gilt § 271 Abs. 2 HGB sinngemäß.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12027272","since":"1966-01-01"} -->
 
@@ -212,6 +227,15 @@ Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichte
 
 § 41. Verantwortlichkeit des Vorstands und des Aufsichtsrats
 Mitglieder des Vorstands und des Aufsichtsrats, die bei der Gründung ihre Sorgfaltspflicht außer acht lassen, sind der Gesellschaft für den ihr daraus entstehenden Schaden als Gesamtschuldner verantwortlich; sie sind dafür verantwortlich, daß eine zur Annahme von Einzahlungen auf die Aktien bestimmte Stelle (§ 49 Abs. 3) hiezu geeignet ist, namentlich die eingezahlten Beträge zur freien Verfügung des Vorstands stehen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12027288","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§. 42. Verantwortlichkeit der Gründungsprüfer
+(1) Die Gründungsprüfer, ihre Gehilfen und die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft sind zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die sie bei der Wahrnehmung ihrer Obliegenheiten erfahren haben. Wer seine Obliegenheiten verletzt, ist der Gesellschaft zum Ersatz des daraus entstehenden Schadens verpflichtet, mehrere Personen haften als Gesamtschuldner.
+(2) Die Ersatzpflicht von Personen, die fahrlässig gehandelt haben, beschränkt sich auf fünf Millionen Schilling für eine Prüfung; dies gilt auch dann, wenn an der Prüfung mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben.
+(3) Die Verpflichtung zur Verschwiegenheit besteht, wenn eine Prüfungsgesellschaft Gründungsprüfer ist, auch gegenüber dem Aufsichtsrat und den Mitgliedern des Aufsichtsrats der Prüfungsgesellschaft. Der Vorsitzende des Aufsichtsrats der Prüfungsgesellschaft und sein Stellvertreter dürfen jedoch die von der Prüfungsgesellschaft erstatteten Berichte einsehen, die dabei erlangten Kenntnisse aber nur verwerten, soweit es die Erfüllung der Überwachungspflicht des Aufsichtsrats fordert.
+(4) Die Ersatzpflicht nach diesen Vorschriften kann durch Vertrag weder ausgeschlossen noch beschränkt werden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12027293","since":"1966-01-01"} -->
@@ -435,6 +459,13 @@ Der Vorstand hat in der Weise zu zeichnen, daß die Zeichnenden zu der Firma der
 § 76. Bestellung durch das Gericht
 Soweit die zur Vertretung der Gesellschaft erforderlichen Vorstandsmitglieder fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
 
+## § 77
+<!-- {"label":"§ 77","id":"NOR12027323","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 77. Gewinnbeteiligung der Vorstandsmitglieder
+§ 77. Den Vorstandsmitgliedern kann für ihre Tätigkeit eine
+Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß zu bestehen hat.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12027324","since":"1966-01-01"} -->
 
@@ -557,12 +588,49 @@ Ausschüsse
 (2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder vom Vorstand geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
 (3) Der Aufsichtsrat muß mindestens dreimal im Geschäftsjahr eine Sitzung abhalten.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12027340","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 95. Aufgaben und Rechte des Aufsichtsrats
+(1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
+(2) Der Aufsichtsrat kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn der Vorsitzende des Aufsichtsrats oder zwei andere Aufsichtsratsmitglieder das Verlangen unterstützen.
+(3) Der Aufsichtsrat kann die Bücher und Schriften der Gesellschaft sowie die Vermögensgegenstände, namentlich die Gesellschaftskasse und die Bestände an Wertpapieren und Waren, einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
+(4) Der Aufsichtsrat hat eine Hauptversammlung einzuberufen, wenn das Wohl der Gesellschaft es erfordert.
+(5) Maßnahmen der Geschäftsführung können dem Aufsichtsrat nicht übertragen werden. Folgende Geschäfte sollen jedoch nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 HGB) sowie der Erwerb, die Veräußerung und die Stillegung von Unternehmen und Betrieben;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 3. die Errichtung und die Schließung von Zweigniederlassungen;
+- 4. Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
+- 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte im Sinne des § 80 Abs. 1;
+- 10. die Erteilung der Prokura.
+Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
+(6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12027341","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 96. Bericht an die Hauptversammlung
+(1) Der Aufsichtsrat hat den Jahresabschluß, den Vorschlag für die Gewinnverteilung und den Lagebericht zu prüfen und der Hauptversammlung darüber zu berichten.
+(2) In dem Bericht hat der Aufsichtsrat mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Gesellschaft während des Geschäftsjahrs geprüft hat, welche Stelle den Jahresabschluß und den Geschäftsbericht geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlaß gegeben haben.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12027342","since":"1966-01-01"} -->
 
 § 97. Vertretung der Gesellschaft
 (1) Der Aufsichtsrat ist befugt, die Gesellschaft bei der Vornahme von Rechtsgeschäften mit den Vorstandsmitgliedern zu vertreten und gegen diese die von der Hauptversammlung beschlossenen Rechtsstreitigkeiten zu führen.
 (2) Der Aufsichtsrat kann, wenn die Verantwortlichkeit eines seiner Mitglieder in Frage kommt, ohne und selbst gegen den Beschluß der Hauptversammlung gegen die Vorstandsmitglieder klagen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12027343","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 98. Vergütung der Aufsichtsratsmitglieder
+(1) Den Aufsichtsratsmitgliedern kann für ihre Tätigkeit eine mit ihren Aufgaben und mit der Lage der Gesellschaft in Einklang stehende Vergütung gewährt werden. Ist die Vergütung in der Satzung festgesetzt, so kann eine Satzungsänderung, durch die die Vergütung herabgesetzt wird, von der Hauptversammlung mit einfacher Stimmenmehrheit beschlossen werden.
+(2) Den Mitgliedern des ersten Aufsichtsrats kann nur die Hauptversammlung eine Vergütung für ihre Tätigkeit bewilligen. Der Beschluß kann erst in der Hauptversammlung gefaßt werden, die über die Entlastung des ersten Aufsichtsrats beschließt.
+(3) (Anm.: Aufgehoben durch Art. II Z 7 BGBl. Nr. 475/1990)
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12027344","since":"1966-01-01"} -->
@@ -648,6 +716,14 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 § 110. Verzeichnis der Teilnehmer
 In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Aktionäre und der Vertreter von Aktionären mit Angabe ihres Namens und Wohnorts sowie des Betrags der von jedem vertretenen Aktien unter Angabe ihrer Gattung aufzustellen. Wenn jemand in eigenem Namen das Stimmrecht für Aktien ausüben will, die ihm nicht gehören, so hat er den Betrag und die Gattung dieser Aktien zur Aufnahme in das Verzeichnis gesondert anzugeben. Das Verzeichnis ist vor der ersten Abstimmung zur Einsicht aufzulegen; er ist vom Vorsitzenden zu unterzeichnen.
 
+## § 112
+<!-- {"label":"§ 112","id":"NOR12027357","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 112. Auskunftsrecht des Aktionärs
+(1) Jedem Aktionär ist auf Verlangen in der Hauptversammlung Auskunft über Angelegenheiten der Gesellschaft zu geben, die mit dem Gegenstand der Verhandlung in Zusammenhang stehen. Die Auskunftspflicht erstreckt sich auch auf die Beziehungen zu Konzernunternehmen.
+(2) Die Auskunft hat den Grundsätzen einer gewissenhaften und getreuen Rechenschaft zu entsprechen.
+(3) Sie darf nur soweit verweigert werden, als die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen, oder es die nationale Sicherheit des Bundes oder das wirtschaftliche Wohl des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erfordert. Ob diese Voraussetzung vorliegt, entscheidet der Vorstand gemäß den Vorschriften dieses Bundesgesetzes. Verweigert der Vorstand die Auskunft, so kann das Verlangen nur dann weiterverfolgt werden, wenn es vom Aufsichtsrat unterstützt wird.
+
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12027358","since":"1966-01-01"} -->
 
@@ -705,6 +781,19 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 (3) Hat die Hauptversammlung Prüfer bestellt, so kann eine Minderheit, deren Anteile zusammen den zehnten Teil des Grundkaptials erreichen, beim Gericht beantragen, daß andere Personen zu Prüfern bestellt werden; der Antrag ist binnen zwei Wochen seit dem Tage der Hauptversammlung zu stellen.
 (4) Vor der Bestellung sind der Vorstand und der Aufsichtsrat zu hören. Die Bestellung kann im Fall des Abs. 2 auf Verlangen von einer angemessenen Sicherheitsleistung abhängig gemacht werden, wenn glaubhaft gemacht wird, daß der Gesellschafter auf Grund des § 121 Abs. 4 Satz 2 oder von anderen Vorschriften des bürgerlichen Rechts gegen die Antragsteller oder einzelne von ihnen ein Ersatzanspruch zusteht oder erwachsen kann.
 
+## § 119
+<!-- {"label":"§ 119","id":"NOR12027364","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 119. Auswahl der Prüfer
+(1) Das Gericht darf als Prüfer nur Beeidete Wirtschaftsprüfer und Steuerberater, Beeidete Buchprüfer und Steuerberater, Wirtschaftsprüfungs- und Steuerberatungsgesellschaften oder Buchprüfungs- und Steuerberatungsgesellschaften bestellen.
+(2) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen als Prüfer weder gewählt noch bestellt werden; gleiches gilt für Mitglieder des Vorstands oder des Aufsichtsrats sowie Angestellte einer anderen Gesellschaft, die von der zu prüfenden Gesellschaft abhängig ist oder sie beherrscht, sowie für Personen, auf deren Geschäftsführung eine dieser Gesellschaften maßgebenden Einfluß hat. Im übrigen gilt § 271 Abs. 2 HGB sinngemäß.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12027365","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Verantwortlichkeit der Prüfer**
+§ 120. § 275 HGB über die Verantwortlichkeit der Abschlußprüfer gilt sinngemäß.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12027367","since":"1966-01-01"} -->
 
@@ -730,6 +819,23 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 § 124. Verzicht und Vergleich
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
 
+## § 125
+<!-- {"label":"§ 125","id":"NOR12027370","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**FÜNFTER TEIL**
+**Rechnungslegung**
+**ERSTER ABSCHNITT**
+**Jahresabschluß. Gewinnverteilung. Geschäftsbericht**
+§ 125. Feststellung des Jahresabschlusses
+(1) Der Aufsichtsrat kann im Einzelfall die Frist des § 222 Abs. 1 HGB auf Antrag des Vorstands aus wichtigem Grund um längstens zwei Monate verlängern.
+(2) Der Aufsichtsrat hat sich innerhalb von zwei Monaten nach Vorlegung gegenüber dem Vorstand über den Jahresabschluß zu erkären.
+(3) Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
+(4) Entscheiden sie sich für die Feststellung durch die Hauptversammlung oder billigt der Aufsichtsrat den Jahresabschluß nicht, so hat der Vorstand unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
+(5) Die Hauptversammlung zur Feststellung des Jahresabschlusses hat in den ersten acht Monaten des Geschäftsjahres stattzufinden. Für die Verlängerung der Frist gilt § 104 Abs. 1 sinngemäß.
+(6) Der Jahresabschluß und der Konzernabschluß nebst dem Bericht des Aufsichtsrats sind mindestens während der letzten 14 Tage vor dem Tag der Hauptversammlung in dem Geschäftsraum der Gesellschaft zur Einsicht der Aktionäre aufzulegen. Auf Verlangen ist jedem Aktionär spätestens vierzehn Tage vor dem Tag der Versammlung eine Abschrift der Vorlagen zu erteilen. An die Stelle des Tages der Versammlung tritt, wenn die Teilnahme an der Versammlung von der Hinterlegung der Aktien abhängig ist, der Tag, bis zu dessen Ablauf die Aktien zu hinterlegen sind.
+(7) Die Verhandlung über den Jahresabschluß und den Konzernabschluß ist mit den Verhandlungen über die Gewinnverteilung (§ 126) und die Entlastung (§ 104) zu verbinden. Die Verhandlung ist zu vertagen, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit es verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur zu berücksichtigen, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Ist die Verhandlung vertagt, so kann keine neue Vertagung verlangt werden.
+(8) (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 371/1982.)
+
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12027371","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
 
@@ -740,6 +846,122 @@ Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit n
 (3) An den vom Vorstand mit Billigung des Aufsichtsrats festgestellten Jahresabschluß ist die Hauptversammlung gebunden. Sie kann jedoch den Reingewinn ganz oder teilweise von der Verteilung ausschließen, soweit sie auf Grund der Satzung hiezu ermächtigt ist,
 Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorstand vorzunehmen.
 (4) (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 371/1982.)
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12027372","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Aufstellen des Lageberichts**
+§ 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 HGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen. Der Aufsichtsrat kann im Einzelfall diese Frist auf Antrag des Vorstands aus wichtigem Grund um längstens zwei Monate verlängern.
+(2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 4) vorzulegen. § 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12027373","since":"1990-08-01"} -->
+
+§ 128. Inhalt des Geschäftsberichts
+(Anm.: Aufgehoben durch Art. II Z 14 BGBl. Nr. 475/1990)
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12027374","since":"1990-08-01"} -->
+
+§ 129. Inhalt des Jahresabschlusses
+(Anm.: Aufgehoben durch Art. II Z 14 BGBl. Nr. 475/1990)
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12027375","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Gebundene Rücklagen**
+§ 130. (1) Die gebundenen Rücklagen bestehen aus der gebundenen Kapitalrücklage und der gesetzlichen Rücklage.
+(2) In die gebundene Kapitalrücklage sind die im § 229 Abs. 2 Z 1 bis 4 HGB genannten Beträge einzustellen. Der Gesamtbetrag der gebundenen Teile der Kapitalrücklage ist in dieser gesondert auszuweisen.
+(3) In die gesetzliche Rücklage ist ein Betrag einzustellen, der mindestens dem zwanzigsten Teil des um einen Verlustvortrag geminderten Jahresüberschusses entspricht, bis der Betrag der gebundenen Rücklagen insgesamt den zehnten oder den in der Satzung bestimmten höheren Teil des Nennkapitals erreicht hat.
+(4) Die gebundenen Rücklagen dürfen nur zum Ausgleich eines ansonsten auszuweisenden Bilanzverlustes aufgelöst werden. Der Verwendung der gesetzlichen Rücklage steht nicht entgegen, daß freie, zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmte Rücklagen vorhanden sind.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12027376","since":"1990-08-01"} -->
+
+§ 131. Gliederung der Jahresbilanz
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12027377","since":"1990-08-01"} -->
+
+§ 132. Gliederung der Gewinn- und Verlustrechnung
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12027378","since":"1990-08-01"} -->
+
+§ 133. Wertansätze in der Jahresbilanz
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12027379","since":"1990-08-01"} -->
+
+**ZWEITER ABSCHNITT**
+**Prüfung des Jahresabschlusses**
+§ 134. Umfang der Prüfung
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12027380","since":"1990-08-01"} -->
+
+§ 135. Meinungsverschiedenheiten
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12027381","since":"1990-08-01"} -->
+
+§ 136. Bestellung der Abschlußprüfer
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12027382","since":"1990-08-01"} -->
+
+§ 137. Auswahl der Abschlußprüfer
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12027383","since":"1990-08-01"} -->
+
+§ 138. Auskunftsrecht
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12027384","since":"1990-08-01"} -->
+
+§ 139. Prüfungsbericht
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12027385","since":"1990-08-01"} -->
+
+§ 140. Bestätigungsvermerk
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12027386","since":"1990-08-01"} -->
+
+§ 141. Verantwortlichkeit der Abschlußprüfer
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12027387","since":"1990-08-01"} -->
+
+**DRITTER ABSCHNITT**
+**Veröffentlichung des Jahresabschlusses**
+§ 142. Einreichung des Jahresabschlusses und des Geschäftsberichts zum Handelsregister
+**(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)**
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12027388","since":"1990-08-01"} -->
+
+§ 143. Veröffentlichung des Jahresabschlusses
+(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12027389","since":"1990-08-01"} -->
+
+§ 144. Form und Inhalt der Veröffentlichung des Jahresabschlusses
+**(Anm.: Aufgehoben durch Art. II Z 16 BGBl. Nr. 475/1990)**
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12027390","since":"1966-01-01"} -->
@@ -966,6 +1188,48 @@ Mit der Eintragung des Beschlusses über die Herabsetzung des Grundkapitals ist 
 (2) Die Aufforderung zur Einreichung der Aktien hat die Kraftloserklärung anzudrohen. Die Kraftloserklärung kann nur erfolgen, wenn die Aufforderung nach § 58 Abs. 2 veröffentlicht worden ist. Sie geschieht durch Veröffentlichung in den Bekanntmachungsblättern.
 (3) Die an Stelle der für kraftlos erklärten Aktien auszugebenden neuen Aktien hat die Gesellschaft unverzüglich für Rechnung der Beteiligten zum Börsenpreis durch Vermittlung eines Börsesensals und beim Fehlen eines Börsenpreises durch öffentliche Versteigerung zu verkaufen. Ist von der Versteigerung am Sitz der Gesellschaft kein angemessener Erfolg zu erwarten, so sind die Aktien zwecks Erzielung eines höheren Erlöses an einen anderen Ort zur Versteigerung zu übersenden. Zeit, Ort und Gegenstand der Versteigerung sind zu veröffentlichen. Die Beteiligten sind besonders zu benachrichtigen; die Benachrichtigung kann unterbleiben, wenn sie untunlich ist. Veröffentlichung und Benachrichtigung müssen mindestens vierzehn Tage vor der Versteigerung ergehen. Der Erlös ist den Beteiligten auszuzahlen oder, wenn ein Recht zur Hinterlegung besteht, zu hinterlegen.
 
+## § 182
+<!-- {"label":"§ 182","id":"NOR12027427","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Zweiter Unterabschnitt**
+**Vereinfachte Kapitalherabsetzung**
+§ 182. Voraussetzungen
+(1) Eine Herabsetzung des Grundkapitals, die dazu dienen soll, Wertminderungen auszugleichen, sonstige Verluste zu decken oder Beträge in die gebundenen Rücklagen einzustellen, kann in vereinfachter Form vorgenommen werden. Im Beschluß ist festzusetzen, daß die Herabsetzung zu diesen Zwecken stattfindet.
+(2) § 175 Abs. 1, 2 und 4, §§ 176, 177, 179 bis 181 über die ordentliche Kapitalherabsetzung gelten sinngemäß. Daneben gelten die Vorschriften dieses Unterabschnitts.
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR12027428","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Auflösung von Rücklagen**
+§ 183. Die vereinfachte Kapitalherabsetzung ist nur zulässig, nachdem der zehn vom Hundert des nach der Herabsetzung verbleibenden Grundkapitals übersteigende Teil der gebundenen Rücklagen und die zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmten freien Rücklagen vorweg aufgelöst sind.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12027429","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 184. Verbot von Zahlungen an die Aktionäre
+Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen nicht zu Zahlungen an die Aktionäre und nicht dazu verwendet werden, die Aktionäre von der Verpflichtung zur Leistung von Einlagen zu befreien. Sie dürfen nur zum Ausgleich von Wertminderungen, zur Deckung von sonstigen Verlusten und zur Einstellung von Beträgen in die gebundenen Rücklagen verwendet werden; auch eine Verwendung zu einem dieser Zwecke ist nur zulässig, soweit sie im Beschluß als Zweck der Herabsetzung angegeben ist.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12027430","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Einstellung von Beträgen in die gebundene Kapitalrücklage bei zu**
+**hoch angenommenen Verlusten**
+§ 185. Ergibt sich bei Aufstellung der Jahresbilanz für ein Geschäftsjahr, das in den ersten zwei Jahren nach der Beschlußfassung über die Kapitalherabsetzung beginnt, daß Wertminderungen und sonstige Verluste in der bei der Beschlußfassung angenommenen Höhe tatsächlich nicht eingetreten oder ausgeglichen waren, so ist der Unterschiedsbetrag in die gebundene Kapitalrücklage einzustellen.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12027431","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**Beschränkung der Einstellung von Beträgen in die gebundenen Rücklagen**
+§ 186. Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen in die gebundenen Rücklagen nur eingestellt werden, soweit diese zehn vom Hundert des Grundkapitals nicht übersteigen; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag. Bei der Bemessung der zulässigen Höhe bleiben Beträge, die nach der Beschlußfassung über die Kapitalherabsetzung nach § 229 Abs. 2 Z 2 bis 4 HGB in die gebundenen Rücklagen einzustellen sind, auch dann außer Betracht, wenn ihre Zahlung auf einem Beschluß beruht, der zugleich mit dem Beschluß über die Kapitalherabsetzung gefaßt wird.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12027432","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 187. Gewinnausschüttung. Gläubigerschutz
+(1) Gewinn darf nicht ausgeschüttet werden, bevor die gebundenen Rücklagen zehn vom Hundert des Grundkapitals erreicht haben; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag.
+(2) Die Zahlung eines Gewinnanteils von mehr als vier vom Hundert des Grundkapitals ist erst für ein Geschäftsjahr zulässig, das später als zwei Jahre nach der Beschlußfassung über die Kapitalherabsetzung beginnt. Dies gilt nicht, wenn die Gläubiger, deren Forderungen vor der Veröffentlichung der Eintragung des Beschlusses begründet worden waren, befriedigt oder sichergestellt sind, soweit sie sich binnen sechs Monaten nach der Veröffentlichung des Jahresabschlusses, auf Grund dessen die Gewinnverteilung beschlossen ist, zu diesem Zweck gemeldet haben; einer Sicherstellung von Gläubigern bedarf es nicht, denen im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und staatlich überwachten Deckungsmasse zusteht. Die Gläubiger sind in der Veröffentlichung des Jahresabschlusses auf Befriedigung oder Sicherstellung hinzuweisen.
+(3) Die Beträge, die aus der Auflösung von Rücklagen und aus der Kapitalherabsetzung gewonnen sind, dürfen auch nach diesen Vorschriften nicht als Gewinn ausgeschüttet werden.
+
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12027435","since":"1966-01-01"} -->
 
@@ -1024,6 +1288,19 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 (5) Der Vorstand hat die Erhebung der Klage und den Termin der ersten Tagsatzung unverzüglich in den Bekanntmachungsblättern zu veröffentlichen.
 (6) Das Prozeßgericht hat auf Antrag einer Partei den Wert des Streitgegenstandes nach den gesamten im einzelnen Fall gegebenen Verhältnissen unter Berücksichtigung des Interesses der Gesellschaft an der Aufrechterhaltung des angefochtenen Beschlusses festzusetzen; das Prozeßgericht ist an den vom Kläger in der Klage angegebenen Wert hiebei nicht gebunden. Der Antrag kann bis zum Schluß der Verhandlung (§ 193 Zivilprozeßordnung) gestellt werden; gegen den den Wert des Streitgegenstandes festgesetzten Beschluß ist in jedem Fall der Rekurs zulässig.
 
+## § 199
+<!-- {"label":"§ 199","id":"NOR12027444","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**ZWEITER ABSCHNITT**
+**Nichtigkeit**
+§ 199. Nichtigkeitsgründe
+(1) Ein Beschluß der Hauptversammlung ist außer in den Fällen des § 159 Abs. 4, § 181 Abs. 2, § 188 Abs. 3 und § 189 Abs. 2 dieses Bundesgesetzes sowie des § 268 Abs. 1 HGB nur dann nichtig, wenn
+- 1. die Hauptversammlung nicht nach § 105 Abs. 1 und 2 einberufen ist, es sei denn, daß alle Aktionäre erschienen oder vertreten sind,
+- 2. er nicht nach § 111 Abs. 1, 2 und 4 beurkundet ist,
+- 3. er mit dem Wesen der Aktiengesellschaft unvereinbar ist oder durch seinen Inhalt Vorschriften verletzt, die ausschließlich oder überwiegend zum Schutz der Gläubiger der Gesellschaft oder sonst im öffentlichen Interesse gegeben sind,
+- 4. er durch seinen Inhalt gegen die guten Sitten verstößt.
+(2) Die Nichtigkeit eines Hauptversammlungsbeschlusses auf Grund eines über eine Anfechtungsklage (§ 197) ergangenen Urteils oder eines gerichtlichen Beschlusses auf Löschung im öffentlichen Interesse wegen Verletzung zwingender gesetzlicher Vorschriften wird durch Abs. 1 nicht berührt.
+
 ## § 201
 <!-- {"label":"§ 201","id":"NOR12027446","since":"1966-01-01"} -->
 
@@ -1077,6 +1354,16 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 (1) Die Abwickler haben die laufenden Geschäfte zu beenden, die Forderungen einzuziehen, das übrige Vermögen in Geld umzusetzen und die Gläubiger zu befriedigen; um schwebende Geschäfte zu beenden, können sie auch neue eingehen.
 (2) Im übrigen haben die Abwickler innerhalb ihres Geschäftskreises die Rechte und Pflichten des Vorstands; sie unterliegen wie dieser der Überwachung durch den Aufsichtsrat.
 (3) Das Wettbewerbsverbot des § 79 gilt für sie nicht.
+
+## § 211
+<!-- {"label":"§ 211","id":"NOR12027456","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 211. Eröffnungsbilanz, Jahresabschluß und Lagebericht
+(1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Geschäftsbericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
+(2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 125 Abs. 1, 2, 4 bis 7 und § 127 dieses Bundesgesetzes und die §§ 222, 236, 237, 277 und 281 HGB.
+(3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des HGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals oder den Nennbetrag von fünf Millionen Schilling erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 HGB sinngemäß.
+(4) Die Vorschriften des Handelsgesetzbuches über die Handelsbücher sind anzuwenden.
+(5) Die Vorschriften für den Jahresabschluß gelten sinngemäß für die Eröffnungsbilanz.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR12027457","since":"1966-01-01"} -->
@@ -1135,6 +1422,13 @@ Aktiengesellschaften können unter Ausschluß der Abwicklung vereinigt (verschmo
 § 224. Durchführung der Verschmelzung
 (1) Die Verschmelzung kann ohne Erhöhung des Grundkapitals durchgeführt werden, soweit die übernehmende Gesellschaft Aktien der übertragenden Gesellschaft oder eigene Aktien besitzt.
 (2) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese nicht den zehnten Teil des Gesamtnennbetrags der gewährten Aktien der übernehmenden Gesellschaft übersteigen.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12027473","since":"1990-08-01"} -->
+
+§ 228. Wertansätze der übernehmenden Gesellschaft
+(1) Die in der Schlußbilanz der übertragenden Gesellschaft angesetzten Werte gelten für die Jahresbilanzen der übernehmenden Gesellschaft als Anschaffungskosten im Sinne des § 203 Abs. 2 HGB.
+(2) Übersteigt der Gesamtnennbetrag oder der höhere Gesamtausgabebetrag der für die Veräußerung des Vermögens der übertragenden Gesellschaft gewährten Aktien die in der Schlußbilanz angesetzten Werte der einzelnen Vermögensgegenstände, so darf der Unterschied, jedoch nur gesondert, unter die Posten des Anlagevermögens aufgenommen werden; der eingesetzte Betrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR12027475","since":"1966-01-01"} -->
@@ -1215,6 +1509,14 @@ Für den Umtausch der Aktien gegen Geschäftsanteile gilt § 67, bei Zusammenleg
 (2) Die Vorschriften des Gesetzes über Gesellschaften mit beschränkter Haftung betreffend Abänderungen des Gesellschaftsvertrags sind anzuwenden. Ist die Abtretung der Geschäftsanteile von der Genehmigung einzelner Gesellschafter abhängig, so bedarf der Umwandlungsbeschluß zu seiner Wirksamkeit ihrer Zustimmung. Sind Gesellschaftern außer der Leistung von Kapitaleinlagen noch andere Verpflichtungen gegenüber der Gesellschaft auferlegt und können diese Verpflichtungen wegen der einschränkenden Bestimmung des § 50 bei der Umwandlung nicht aufrechterhalten werden, so bedarf der Umwandlungsbeschluß zu seiner Wirksamkeit der Zustimmung dieser Gesellschafter.
 (3) Im Beschluß sind die Firma, die Art der Zusammensetzung des Vorstands und des Aufsichtsrats und die weiteren zur Durchführung der Umwandlung nötigen Abänderungen des Gesellschaftsvertrags festzusetzen.
 
+## § 246
+<!-- {"label":"§ 246","id":"NOR12027491","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 246. Durchführung der Umwandlung
+(1) Die Gesellschafter, die für die Umwandlung gestimmt haben, sind in der Niederschrift namentlich anzuführen.
+(2) Die Gesellschafter haben den ersten Aufsichtsrat zu bestellen; die Bestellung bedarf notarieller Beurkundung. Wenn ein Aufsichtsrat schon für die Gesellschaft mit beschränkter Haftung bestand, können sie seine Mitglieder im Amt bestätigen.
+(3) Die Geschäftsführer haben eine Bilanz aufzustellen, die den §§ 189 bis 220 HGB entspricht.
+
 ## § 250
 <!-- {"label":"§ 250","id":"NOR12027495","since":"1966-01-01"} -->
 
@@ -1248,6 +1550,50 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 **ZWÖLFTER TEIL**
 § 254. Zulassung ausländischer Aktiengesellschaften
 Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerbstätigkeit im Inland bedarf, unbeschadet zwischenstaatlicher Vereinbarungen, der Bewilligung des nach dem Gegenstand des Unternehmens zuständigen Bundesministeriums.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR12027500","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**DREIZEHNTER TEIL**
+**Strafbestimmung**
+§ 255. Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist vom Gericht zu bestrafen, wer als Mitglied des Vorstands oder des Aufsichtsrats oder als Abwickler
+- 1. in Darstellungen, in Übersichten über den Vermögensstand der Gesellschaft, insbesondere in Jahresabschlüssen, in einer öffentlichen Aufforderung zur Beteiligung an der Gesellschaft oder in Vorträgen oder Auskünften in der Hauptversammlung die Verhältnisse der Gesellschaft unrichtig wiedergibt oder erhebliche Umstände verschweigt,
+- 2. in Auskünften, die nach § 272 HGB einem Abschlußprüfer oder die sonstigen Prüfern der Gesellschaft zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Gesellschaft unrichtig wiedergibt oder sonst falsche Angaben macht oder
+- 3. über die im Anhang (§§ 236 bis 240 HGB) oder im Lagebericht (§ 243 HGB) anzugeben den Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12027501","since":"1990-08-01"} -->
+
+§ 256. Stimmrechtsmißbrauch
+(Anm.: Aufgehoben durch Art. II Z 30 BGBl. Nr. 475/1990)
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR12027504","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+**VIERZEHNTER TEIL**
+**Sonderbestimmungen für öffentliche Verkehrsunternehmungen,**
+**Unternehmungen des Post- und Fernmeldewesens und gemeinnützige**
+**Bauvereinigungen**
+§ 259. (1) Für Jahresabschlüsse von Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört oder die Unternehmungen auf dem Gebiet der Schiffahrt betreiben, gelten, wenn diese Geschäftszweige den Hauptbetrieb darstellen, unbeschadet einer weiteren Gliederung die §§ 222 bis 243 HGB insoweit, als nicht der Bundesminister für Justiz im Einvernehmen mit dem in seinem Wirkungsbereich berührten Bundesminister verbindliche Formblätter festlegt; die §§ 201 bis 211 HGB gelten sinngemäß.
+(2) Bei Aktiengesellschaften, bei denen die Erwerbung oder Ausübung einer eisenbahnrechtlichen Konzession zum Gegenstand des Unternehmens gehört, kann, wenn dieser Geschäftszweig den Hauptbetrieb darstellt, die Hauptversammlung beschließen, daß die aktienrechtliche Abschlußprüfung durch die aufsichtsbehördliche Prüfung des Jahresabschlusses ersetzt wird. Ein solcher Beschluß setzt voraus, daß die eisenbahnrechtliche Aufsichtsbehörde einer solchen Übernahme der aktienrechtlichen Abschlußprüfung jeweils zugestimmt hat. Die Prüfung durch die Aufsichtsbehörde hat sinngemäß nach Maßgabe der §§ 269, 272, 273 und 274 HGB zu erfolgen. Diese Bestimmungen sind auch auf Aktiengesellschaften, für die das Bundesministerium für öffentliche Wirtschaft und Verkehr hinsichtlich des Post- und Fernmeldewesens Aufsichtsbehörde ist, anzuwenden.
+(3) An den Versammlungen und Sitzungen der Organe von im Abs. 1 genannten Aktiengesellschaften können Vertreter der Aufsichtsbehörde teilnehmen. Sie überwachen die Einhaltung der Rechtsvorschriften und der sich aus den Genehmigungen und der Satzung ergebenden Verpflichtungen. Für die im Abs. 2 genannten Aktiengesellschaften gilt § 13 des Eisenbahngesetzes 1957.
+(4) Die im Abs. 2 genannten Aktiengesellschaften, die dem Heimfallsrecht unterliegen und deren Aktienkapital satzungsgemäß innerhalb der Konzessionsdauer zu tilgen ist, haben in die Satzung alle für die Einziehung der Aktien maßgebenden Bestimmungen aufzunehmen. Hiebei sind folgende Vorschriften zu beachten:
+- 1. die Einziehung der Aktien hat nach den Vorschriften über die Kapitalherabsetzung zu erfolgen, wobei das Grundkapital nicht unter 100.000 S herabgesetzt werden darf;
+- 2. die Einzahlung der Aktien darf nur gegen Gewährung des Nennbetrags der Aktien geschehen;
+- 3. in die Satzung sind der Zeitpunkt des Beginns der Einziehung und die Art und Weise, wie die einzuziehenden Aktien bestimmt werden, aufzunehmen;
+- 4. die Satzung kann bestimmen, daß zur Durchführung der Einziehung alljährlich ein bestimmter Betrag einem besonderen Vermögensstock zuzuweisen ist. Diese Zuweisungen dürfen nur aus dem Gewinn oder aus freien Rücklagen der Gesellschaft oder aus solchen Mitteln geschehen, die der Gesellschaft zu diesem Zweck von anderer Seite zur Verfügung gestellt werden. Die dem Vermögensstock zugewiesenen Beträge sind von dem sonstigen Betriebsvermögen abzusondern und in einer ihrem Zweck entsprechenden Weise anzulegen. Die Einziehung von Aktien aus den Mitteln des Vermögensstockes steht einer Einziehung nach § 192 Abs. 3 Z 2 gleich;
+- 5. die Satzung kann ferner bestimmen, daß den Inhabern der einzuziehenden Aktien ein Anspruch auf weitere Teilnahme am Gewinn der Gesellschaft und im Falle ihrer Auflösung ein Anteil an dem nach der Rückgewähr des Aktienkapitals verbleibenden Vermögen der Gesellschaft zu gewähren ist.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR12027505","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+
+§ 260. (1) Die Jahresabschlüsse von Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, sind unbeschadet einer weiteren Gliederung nach dem in der Anlage 2 enthaltenen Formblatt aufzustellen.
+(2) Für die im Abs. 1 genannten Aktiengesellschaften gelten die §§ 201 bis 211, 260 und 274 HGB sinngemäß, die §§ 268 bis 273, 275 und 276 HGB gelten nicht.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR12027506","since":"1990-08-01"} -->
+
+§ 261. (Anm.: Aufgehoben durch Art. II Z 34 BGBl. Nr. 475/1990)
 
 ## § 263
 <!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->
@@ -1336,6 +1682,27 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1983 in Kraft.
 (2) Diesen Vorschriften widersprechende Bestimmungen der Satzung einer Aktiengesellschaft oder des Gesellschaftsvertrages einer Gesellschaft mit beschränkter Haftung treten gleichzeitig außer Kraft.
 (3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30 j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgestellt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12160206","since":"1990-08-01"} -->
+
+**Artikel X**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 475/1990, zu den §§ 119-121, 125, 128-144, 182-187, 199, 211, 228, 246, 255, 259-261, BGBl. Nr. 98/1965)**
+(Anm.: Abs. 1 bis 10 ÜR zum RLG, BGBl. Nr. 475/1990)
+(11) Die neuen Vorschriften können auch schon auf ein früheres Geschäftsjahr angewendet werden, jedoch nur insgesamt.
+(Anm.: Abs. 12 bis 14 ÜR zum RLG, BGBl. Nr. 475/1990)
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12160208","since":"1990-08-01"} -->
+
+**Artikel XI**
+**Inkrafttreten, Aufhebung von Rechtsvorschriften, Vollziehungsklausel**
+**(Anm.: aus BGBl. Nr. 475/1990, zu den §§ 96, 119-121, 125, 128-144, 182-187, 199, 211, 228, 246, 255, 259-261, BGBl. Nr. 98/1965)**
+(1) Die Vorschriften dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
+(Anm.: Abs. 2 betrifft Handelsgesetzbuch, RGBl. S 219/1897)
+(Anm.: Abs. 3 Außerkrafttretensbestimmung)
+(Anm.: Abs. 4 Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40269136","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
