@@ -60,6 +60,14 @@ Geltungsbereich
 - 4. in der Vertretung der Arbeitgeber- oder der Arbeitnehmerinteressen gegenüber der anderen Seite unabhängig sind.
 (3) Für Arbeitsverhältnisse zu Vereinen, die vermöge der Zahl ihrer Mitglieder, des Umfanges ihrer Tätigkeit und der Zahl ihrer Arbeitnehmer eine maßgebende Bedeutung haben, sind diese selbst kollektivvertragsfähig, soweit sie nicht für Arbeitsverhältnisse bestimmter Betriebs- oder Verwaltungsbereiche einer kollektivvertragsfähigen Körperschaft der Arbeitgeber angehören.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12096973","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit**
+§ 5. (1) Die Kollektivvertragsfähigkeit im Sinne des § 4 Abs. 2 und 3 ist auf Antrag nach Anhörung der zuständigen gesetzlichen Interessenvertretungen durch das Bundeseinigungsamt zuzuerkennen.
+(2) Die Entscheidung über die Zuerkennung der Kollektivvertragsfähigkeit ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen und dem Bundesministerium für soziale Verwaltung sowie jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof zur Kenntnis zu bringen. Die Kosten der Kundmachung hat die freiwillige Berufsvereinigung (der Verein), der (dem) die Kollektivvertragsfähigkeit zuerkannt wurde, zu tragen.
+(3) Die Kollektivvertragsfähigkeit ist durch das Bundeseinigungsamt von Amts wegen oder auf Antrag einer kollektivvertragsfähigen Berufsvereinigung oder einer gesetzlichen Interessenvertretung abzuerkennen, wenn die Voraussetzungen des § 4 Abs. 2 oder 3 nicht mehr gegeben sind; die Bestimmungen des Abs. 2 sind sinngemäß anzuwenden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096974","since":"1974-07-01"} -->
 
@@ -108,11 +116,55 @@ Geltungsbereich
 **Nachwirkung**
 § 13. Die Rechtswirkungen des Kollektivvertrages bleiben nach seinem Erlöschen für Arbeitsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Arbeitsverhältnisse nicht ein neuer Kollektivvertrag wirksam oder mit den betroffenen Arbeitnehmern nicht eine neue Einzelvereinbarung abgeschlossen wird.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12096982","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Hinterlegung und Kundmachung des Kollektivvertrages**
+§ 14. (1) Jeder Kollektivvertrag ist nach seinem Abschluß unverzüglich von den daran beteiligten kollektivvertragsfähigen Körperschaften der Arbeitnehmer in zwei, bei Kollektivverträgen für Arbeitnehmer in der Land- und Forstwirtschaft, soweit auf sie dieses Bundesgesetz Anwendung findet, in drei gleichlautenden Ausfertigungen, die von den vertragschließenden Parteien ordnungsgemäß gezeichnet sein müssen, beim Bundesministerium für soziale Verwaltung mit gleichzeitiger Angabe der Anschriften der vertragschließenden Parteien zu hinterlegen.
+(2) Auch die im § 4 bezeichneten kollektivvertragsfähigen Körperschaften der Arbeitgeber sowie die juristischen Personen öffentlichen Rechts (§ 7) sind berechtigt, die von ihnen abgeschlossenen Kollektivverträge beim Bundesministerium für soziale Verwaltung zu hinterlegen.
+(3) Das Bundesministerium für soziale Verwaltung hat innerhalb einer Woche nach der Hinterlegung die Kundmachung des Abschlusses des Kollektivvertrages durch Einschaltung im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Die Kosten der Kundmachung sind von den vertragschließenden Parteien zu gleichen Teilen zu tragen.
+(4) Nach erfolgter Kundmachung im „Amtsblatt zur Wiener Zeitung“ (Abs. 3) hat das Bundesministerium für soziale Verwaltung dem Hinterleger eine Ausfertigung des Kollektivvertrages mit der Bestätigung der durchgeführten Hinterlegung und Bekanntgabe der Zahl, unter der der Kollektivvertrag im Register für Kollektivverträge eingetragen und im Kataster eingereiht wurde sowie des Tages der Kundmachung im „Amtsblatt zur Wiener Zeitung“ zurückzustellen. Bei Kollektivverträgen für Arbeitnehmer in der Land- und Forstwirtschaft, auf die dieses Bundesgesetz Anwendung findet, ist eine Ausfertigung mit Bekanntgabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ dem Bundesministerium für Land- und Forstwirtschaft vorzulegen. Eine Ausfertigung ist dem Kataster der Kollektivverträge einzuverleiben. Das Bundesministerium für soziale Verwaltung hat jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung des Kollektivvertrages, mit Angabe des Datums seiner Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Zahl, unter der der Kollektivvertrag im Register eingetragen und im Kataster des Bundesministeriums für soziale Verwaltung eingereiht wurde, unverzüglich zu übermitteln.
+(5) Der Hinterleger eines Kollektivvertrages hat innerhalb von zwei Wochen nach Einlangen der Bestätigung des Bundesministeriums für soziale Verwaltung über die Hinterlegung des Kollektivvertrages je eine Ausfertigung desselben dem Österreichischen Statistischen Zentralamt in Wien, den nach dem Geltungsbereich des Kollektivvertrages in Betracht kommenden gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer, sofern diese nicht selbst vertragschließende Parteien sind, zu übermitteln. Diese Ausfertigungen sind mit der Zahl, unter der der Kollektivvertrag vom Bundesministerium für soziale Verwaltung im Register für Kollektivverträge eingetragen und im Kataster eingereiht wurde und mit dem Datum der Kundmachung im „Amtsblatt zur Wiener Zeitung“ zu versehen. Auf diesen Exemplaren kann die Zeichnung der vertragschließenden Parteien auf mechanischem Wege wiedergegeben werden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12096983","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Auflegung des Kollektivvertrages im Betrieb**
+§ 15. Jeder kollektivvertragsangehörige Arbeitgeber hat den Kollektivvertrag binnen drei Tagen nach dem Tage der Kundmachung (§ 14 Abs. 3) im Betrieb in einem für alle Arbeitnehmer zugänglichen Raume aufzulegen und darauf in einer Betriebskundmachung hinzuweisen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096984","since":"1974-07-01"} -->
 
 **Verlängerung und Abänderung von Kollektivverträgen**
 § 16. Die Bestimmungen der §§ 14 und 15 sind auf die Verlängerung und Abänderung von Kollektivverträgen sinngemäß anzuwenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12096985","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Geltungsdauer des Kollektivvertrages**
+§ 17. (1) Enthält der Kollektivvertrag keine Vorschrift über seine Geltungsdauer, so kann er nach Ablauf eines Jahres von jeder vertragschließenden Partei unter Einhaltung einer Frist von mindestens drei Monaten zum Letzten eines Kalendermonats gekündigt werden. Die Kündigung bedarf zu ihrer Rechtswirksamkeit der schriftlichen Form und hat durch eingeschriebenen Brief zu erfolgen.
+(2) Eine Kündigung gemäß Abs. 1 ist von der Partei, die die Kündigung vorgenommen hat, dem Bundesministerium für soziale Verwaltung innerhalb von drei Tagen nach Ablauf der Kündigungsfrist anzuzeigen. Auch die andere Kollektivvertragspartei ist berechtigt, diese Anzeige zu erstatten. Führen andere nicht aus dem Text des Kollektivvertrages ersichtliche Gründe zu seinem Erlöschen, so sind der Zeitpunkt und der Grund des Erlöschens von den Kollektivvertragsparteien dem Bundesministerium für soziale Verwaltung unverzüglich anzuzeigen.
+(3) Wird einer freiwillige Berufsvereinigung gemäß § 5 Abs. 3 die Kollektivvertragsfähigkeit aberkannt, so erlöschen die von dieser Berufsvereinigung abgeschlossenen Kollektivverträge mit dem Tage, an dem die gemäß § 5 Abs. 3 ergangene Entscheidung des Bundeseinigungsamtes im „Amtsblatt zur Wiener Zeitung“ kundgemacht wird. Im Falle des § 6 erlischt ein von der gesetzlichen Interessenvertretung abgeschlossener Kollektivvertrag für die Mitglieder der freiwilligen Berufsvereinigung mit dem Tage, an dem ein von dieser Berufsvereinigung abgeschlossener Kollektivvertrag in Wirksamkeit tritt. Dieser Umstand ist von der freiwilligen Berufsvereinigung dem Bundesministerium für soziale Verwaltung unverzüglich anzuzeigen.
+(4) Das Bundesministerium für soziale Verwaltung hat innerhalb einer Woche nach dem Einlagen der Anzeige nach Abs. 2 eine Kundmachung darüber im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Die Kosten der Kundmachung sind von den Kollektivvertragsparteien zu gleichen Teilen zu tragen. Im Falle des Abs. 3 erster Satz ist diese Kundmachung innerhalb einer Woche nach dem Erlöschen des Kollektivvertrages, im Falle des Abs. 3 zweiter Satz innerhalb einer Woche nach der Anzeige, vom Bundesministerium für soziale Verwaltung zu veranlassen.
+(5) Das Bundesministerium für soziale Verwaltung hat auf der im Kataster hinterlegten Ausfertigung des Kollektivvertrages den Inhalt der Kundmachung nach Abs. 4 mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ zu vermerken. Wurde dem Bundesministerium für Land- und Forstwirtschaft gemäß § 14 Abs. 4 eine Ausfertigung des Kollektivvertrages übermittelt, so ist diesem der Inhalt der Kundmachung nach Abs. 4 mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ mitzuteilen. Die gleiche Mitteilung ist an jeden für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof zu richten.
+(6) In den in Abs. 2 angeführten Fällen hat der Hinterleger den Inhalt und das Datum der Kundmachung im „Amtsblatt zur Wiener Zeitung“ den in § 14 Abs. 5 bezeichneten Stellen innerhalb von zwei Wochen nach der Kundmachung mitzuteilen; in den in Abs. 3 angeführten Fällen obliegt diese Mitteilung dem Bundesministerium für soziale Verwaltung.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12096986","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**2. HAUPTSTÜCK**
+**DIE ERKLÄRUNG VON KOLLEKTIVVERTRÄGEN ZUR SATZUNG**
+**Begriff und Voraussetzungen**
+§ 18. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft, die Partei eines Kollektivvertrages ist, bei Vorliegen der in Abs. 3 angeführten Voraussetzungen diesem Kollektivvertrag durch Erklärung zur Satzung auch außerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches rechtsverbindliche Wirkung zuzuerkennen. Die in der Erklärung als rechtsverbindlich bezeichneten Bestimmungen des Kollektivvertrages bilden die Satzung.
+(2) Gegenstand des Antrages auf Erklärung eines Kollektivvertrages zur Satzung können alle oder auch einzelne Bestimmungen des Kollektivvertrages sein, die für die ihm unterliegenden Arbeitsverhältnisse rechtsverbindlich sind, doch dürfen einzelne Bestimmungen nicht aus einem unmittelbaren rechtlichen und sachlichen Zusammenhang gelöst werden.
+(3) Ein Kollektivvertrag oder ein Teil eines solchen darf nur zur Satzung erklärt werden, wenn
+- 1. der zu satzende Kollektivvertrag gehörig kundgemacht ist und in Geltung steht;
+- 2. der zu satzende Kollektivvertrag oder der Teil eines solchen überwiegende Bedeutung erlangt hat;
+- 3. die von der Satzung zu erfassenden Arbeitsverhältnisse im Verhältnis zu jenen, die dem Kollektivvertrag unterliegen, im wesentlichen gleichartig sind;
+- 4. die von der Satzung zu erfassenden Arbeitsverhältnisse unbeschadet des Abs. 4 nicht schon durch einen Kollektivvertrag erfaßt sind.
+(4) Kollektivverträge, die sich auf die Regelung einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, stehen der Erklärung eines Kollektivvertrages zur Satzung nicht entgegen.
+(5) Kollektivverträge im Sinne des Abs. 4 können auch dann zur Satzung erklärt werden, wenn die Voraussetzungen des Abs. 3 Z 3 nicht vorliegen.
+(6) Kollektivverträge, die von einem kollektivvertragsfähigen Verein (§ 4 Abs. 3) abgeschlossen wurden, können nicht zur Satzung erklärt werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12096987","since":"1974-07-01"} -->
@@ -120,6 +172,35 @@ Geltungsbereich
 **Rechtswirkungen**
 § 19. (1) Die Bestimmungen der gehörig kundgemachten Satzung sind innerhalb ihres räumlichen, fachlichen und persönlichen Geltungsbereiches unmittelbar rechtsverbindlich. § 3 und § 11 Abs. 2 sind sinngemäß anzuwenden.
 (2) Kollektivverträge setzen für ihren Geltungsbereich eine bestehende Satzung außer Kraft. Dies gilt nicht für Kollektivverträge im Sinne des § 18 Abs. 4.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12096988","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Verfahren**
+§ 20. (1) Das Verfahren auf Erklärung eines Kollektivvertrages zur Satzung wird auf Antrag eines gemäß § 18 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich unter Beischluß dieses Kollektivvertrages zu stellen.
+(2) Vor Erklärung eines Kollektivvertrages zur Satzung ist allen von ihr betroffenen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer Gelegenheit zu schriftlicher Stellungnahme sowie zur Äußerung in einer mündlichen Verhandlung zu geben.
+(3) Die Erklärung eines Kollektivvertrages zur Satzung hat ohne unnötigen Aufschub zu erfolgen. In der Erklärung zur Satzung sind der Inhalt, der Geltungsbereich, der Beginn der Wirksamkeit und die Geltungsdauer der Satzung festzusetzen.
+(4) Die Vorschriften der Abs. 1 bis 3 sind auch auf das Verfahren wegen Änderung oder Aufhebung einer Satzung anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch Art. I Z 6, BGBl. Nr. 563/1986)
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12096989","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+Kundmachung und Veröffentlichung der Satzung
+§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist durch Verlautbarung im „Amtsblatt zur Wiener Zeitung'', der volle Wortlaut der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung kundzumachen. In der Kundmachung der Satzungserklärung ist auf die Veröffentlichung des Wortlautes der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung hinzuweisen. Die Kosten der Kundmachung der Erklärung eines Kollektivvertrages zur Satzung und der Veröffentlichung ihres Inhaltes trägt der Bund. Die Satzung ist einem Kataster einzuverleiben.
+(2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung'' und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12096990","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**3. HAUPTSTÜCK**
+**DER MINDESTLOHNTARIF**
+**Begriff und Voraussetzungen**
+§22. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer bei Vorliegen der im Abs.3 angeführten Voraussetzungen Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen festzusetzen. Die in der Erklärung festgesetzten Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen werden als Mindestlohntarif bezeichnet.
+(2) Für Arbeitnehmer, die dem Hausbesorgergesetz, BGBl. Nr.16/1970, in der jeweils geltenden Fassung unterliegen, dürfen Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen nur insoweit festgesetzt werden, als es sich um das anderweitige Entgelt gemäß §12 des Hausbesorgergesetzes handelt.
+(3) Ein Mindestlohntarif darf nur für Gruppen von Arbeitnehmern festgesetzt werden, für die ein Kollektivvertrag nicht abgeschlossen werden kann,
+- 1. weil kollektivvertragsfähige Körperschaften auf Arbeitgeberseite nicht bestehen und
+- 2. sofern eine Regelung von Mindestentgelten und Mindestbeträgen für den Ersatz von Auslagen durch die Erklärung eines Kollektivvertrages zur Satzung nicht erfolgt ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12096992","since":"1974-07-01"} -->
@@ -129,6 +210,36 @@ Geltungsbereich
 (2) Die Bestimmungen des Mindestlohntarifes können durch Betriebsvereinbarung oder Arbeitsvertrag weder aufgehoben noch beschränkt werden. Sondervereinbarungen sind nur gültig, soweit sie für den Arbeitnehmer günstiger sind oder Ansprüche betreffen, die im Mindestlohntarif nicht geregelt sind. § 3 Abs. 2 und § 11 Abs. 2 sind sinngemäß anzuwenden.
 (3) Kollektivverträge und Satzungen setzen für ihren Geltungsbereich einen bestehenden Mindestlohntarif außer Kraft. Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 Abs. 4 und Satzungen auf Grund solcher Kollektivverträge.
 (4) Die Rechtswirkungen des Mindestlohntarifes bleiben nach seinem Erlöschen für Arbeitsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Arbeitsverhältnisse nicht ein neuer Mindestlohntarif, ein Kollektivvertrag oder eine Satzung wirksam oder mit den betreffenden Arbeitnehmern eine neue Einzelvereinbarung abgeschlossen wird.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12096993","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Verfahren**
+§ 25. (1) Das Bundeseinigungsamt darf einen Mindestlohntarif nur für den Bereich eines oder mehrerer Bundesländer oder für das gesamte Bundesgebiet festsetzen.
+(2) Das Verfahren zur Festsetzung eines Mindestlohntarifes wird auf Antrag eines gemäß § 22 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich zu stellen und hat die zur Beurteilung der Notwendigkeit der Festsetzung eines Mindestlohntarifes erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen zu enthalten.
+(3) Das Bundeseinigungsamt hat vor der Festsetzung die nach dem räumlichen Geltungsbereich des beantragten Mindestlohntarifes örtlich zuständigen Landeshauptmänner zu hören.
+(4) Die Festsetzung eines Mindestlohntarifes hat ohne unnötigen Aufschub zu erfolgen. Im Mindestlohntarif sind die Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen, der Geltungsbereich und der Beginn der Wirksamkeit des Mindestlohntarifes festzusetzen.
+(5) Die Vorschriften der Abs. 1 bis 4 sind auch auf das Verfahren wegen Abänderung oder Aufhebung eines Mindestlohntarifes anzuwenden.
+(6) § 21 ist sinngemäß anzuwenden. Eine Abschrift des Mindestlohntarifes ist den örtlich zuständigen Landeshauptmännern (Abs. 3) zu übermitteln.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12096994","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**4. HAUPTSTÜCK**
+**FESTSETZUNG DER LEHRLINGSENTSCHÄDIGUNG**
+**Begriff und Voraussetzungen**
+§ 26. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft die Lehrlingsentschädigung festzusetzen, wenn für den betreffenden Wirtschaftszweig kein Kollektivvertrag wirksam ist.
+(2) Kollektivverträge im Sinne des § 18 Abs. 4 stehen der Festsetzung einer Lehrlingsentschädigung nicht entgegen.
+(3) Bei Festsetzung der Höhe der Lehrlingsentschädigung ist auf die für gleiche, verwandte oder ähnliche Lehrberufe geltenden Regelungen, sofern solche nicht bestehen, auf den Ortsgebrauch Bedacht zu nehmen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12096995","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Verfahren**
+§ 27. (1) Das Verfahren zur Festsetzung einer Lehrlingsentschädigung wird auf Antrag eines gemäß § 26 Abs. 1 Berechtigten eingeleitet. Der Antrag ist schriftlich einzubringen und hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Lehrlingsentschädigung zu enthalten. § 25 Abs. 4 ist sinngemäß anzuwenden.
+(2) Die Festsetzung der Lehrlingsentschädigung ist durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ im vollen Wortlaut kundzumachen. Die Kosten der Kundmachung trägt der Bund. Die Festsetzung der Lehrlingsentschädigung ist einem Kataster einzuverleiben.
+(3) Abs. 1 und 2 sind auf das Verfahren wegen Abänderung oder Aufhebung der festgesetzten Lehrlingsentschädigung sinngemäß anzuwenden.
+(4) § 21 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12096996","since":"1974-07-01"} -->
@@ -162,6 +273,22 @@ Geltungsbereich
 Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszweigen (Kraftfahr-, Schiffahrts-, Straßenbahnlinien und Seilbahnen);
 - 4. die öffentlichen Unterrichts- und Erziehungsanstalten, sofern für sie die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, gelten;
 - 5. die privaten Haushalte.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12097002","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Betriebsbegriff**
+§ 34. (1) Als Betrieb gilt jede Arbeitsstätte, die eine organisatorische Einheit bildet, innerhalb der eine physische oder juristische Person oder eine Personengemeinschaft mit technischen oder immateriellen Mitteln die Erzielung bestimmter Arbeitsergebnisse fortgesetzt verfolgt, ohne Rücksicht darauf, ob Erwerbsabsicht besteht oder nicht.
+(2) Das Gericht hat auf Grund einer Klage festzustellen, ob ein Betrieb im Sinne des Abs. 1 vorliegt. Das Urteil des Gerichtes hat so lange bindende Wirkung, als sich nicht die Voraussetzungen, die für das Urteil maßgebend waren, wesentlich geändert haben und dies in einem neuerlichen Verfahren festgestellt wird.
+(3) Zur Klage im Sinne des Abs. 2 sind bei Vorliegen eines rechtlichen Interesses der Betriebsinhaber, der Betriebsrat, mindestens so viele wahlberechtigte Arbeitnehmer als Betriebsratsmitglieder zu wählen wären, sowie die zuständige freiwillige Berufsvereinigung und die gesetzliche Interessenvertretung der Arbeitnehmer berechtigt. Jeder im Betrieb bestehende Wahlvorstand ist im Verfahren parteifähig.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12097003","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Gleichstellung**
+§ 35. (1) Das Gericht hat auf Grund einer Klage eine Arbeitsstätte, in der dauernd mehr als 50 Arbeitnehmer beschäftigt sind und die nicht alle Merkmale eines Betriebes gemäß § 34 Abs. 1 aufweist, einem selbständigen Betrieb gleichzustellen, wenn sie räumlich vom Hauptbetrieb weit entfernt ist und hinsichtlich Aufgabenbereich und Organisation eine Eigenständigkeit besitzt, die der eines Betriebes nahekommt.
+(2) Das Gericht hat die Gleichstellung auf Grund einer Klage für beendet zu erklären, wenn die Voraussetzungen des Abs. 1 nicht mehr gegeben sind.
+(3) Zur Klage gemäß Abs. 1 und 2 sind der Betriebsrat, mindestens soviele Arbeitnehmer, als Betriebsratsmitglieder zu wählen wären, die zuständige freiwillige Berufsvereinigung und die gesetzliche Interessenvertretung der Arbeitnehmer berechtigt; zur Klage gemäß Abs. 2 ist auch der Betriebsinhaber berechtigt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12097004","since":"1979-02-07","amended_by":"BGBl. Nr. 47/1979"} -->
@@ -299,6 +426,12 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 (4) Die Wahl des Wahlvorstandes erfolgt durch Handerheben der wahlberechtigten Arbeitnehmer in der Betriebs(Gruppen)versammlung. Die Betriebs(Gruppen)versammlung kann auch beschließen, die Wahl des Wahlvorstandes mittels Stimmzettels vorzunehmen. Als gewählt gelten die Kandidaten jenes Vorschlages, der die meisten Stimmen auf sich vereint. Bei Stimmengleichheit entscheidet das Los. Wird nur ein Vorschlag erstattet, so gelten ohne eine Abstimmung die Kandidaten dieses Vorschlages als gewählt.
 (5) In neuerrichteten Betrieben hat zur Vorbereitung und Durchführung der erstmaligen Wahl eines Betriebsrates die Betriebs(Gruppen)versammlung die Bestellung des Wahlvorstandes binnen vier Wochen nach dem Tage der Aufnahme des Betriebes vorzunehmen.
 
+## § 57
+<!-- {"label":"§ 57","id":"NOR12097025","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Mitteilung des Wahlergebnisses**
+§ 57. Das Ergebnis der Wahl ist im Betrieb kundzumachen und dem Betriebsinhaber, dem nach dem Standort des Betriebes zuständigen Arbeitsinspektorat, den zuständigen freiwilligen Berufsvereinigungen und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer mitzuteilen.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12097026","since":"1974-07-01"} -->
 
@@ -309,6 +442,20 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 - 3. es bedarf keiner Einreihung von Wahlvorschlägen im Sinne des § 55 Abs. 4. Wurden solche Wahlvorschläge nicht eingebracht, so ist für jedes Betriebsratsmitglied und für jedes Ersatzmitglied ein gesonderter Wahlgang durchzuführen;
 - 4. erreicht keiner der Wahlvorschläge (Wahlwerber) die Mehrheit, so ist ein zweiter Wahlgang durchzuführen. Im zweiten Wahlgang können gültige Stimmen nur für die beiden Wahlvorschläge (Wahlwerber) abgegeben werden, die im ersten Wahlgang die meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Los.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR12097028","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Nichtigkeit**
+§ 60. Die Nichtigkeit der Wahl kann bei Vorliegen eines rechtlichen Interesses jederzeit auch durch Klage auf Feststellung beim Gericht geltend gemacht werden. Das Urteil des Gerichtes über die Nichtigkeit der Wahl hat bindende Wirkung.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12097029","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+Tätigkeitsdauer des Betriebsrates
+§ 61. (1) Die Tätigkeitsdauer des Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+(2) Erklärt das Gericht die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 oder 2 für ungültig, so führt der frühere Betriebsrat die laufenden Geschäfte bis zur Konstituierung des neu gewählten Betriebsrates, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Betriebsrates gemäß § 62 vorzeitig geendet hat.
+(3) Die nach Beginn der Tätigkeitsdauer (Abs. 1) gesetzten Rechtshandlungen eines Betriebsrates werden in ihrer Gültigkeit durch die zufolge einer Wahlanfechtung nachträglich erfolgte Aufhebung der Betriebsratswahl nicht berührt.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12097034","since":"1974-07-01"} -->
 
@@ -317,6 +464,19 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 - 1. die Zahl der im Betrieb verbliebenen und der wiedereingestellten ehemaligen Betriebsratsmitglieder (Ersatzmitglieder) mindestens die Hälfte der Zahl der ursprünglichen Betriebsratsmandate erreicht und
 - 2. am Tage der Beschlußfassung über die Fortsetzung der Tätigkeitsdauer des Betriebsrates mindestens halb so viele betriebs(gruppen)zugehörige Arbeitnehmer beschäftigt sind, als am Tage der Wahlausschreibung für die Wahl des Betriebsrates, dessen Tätigkeitsdauer verlängert werden soll, beschäftigt waren.
 
+## § 64
+<!-- {"label":"§ 64","id":"NOR12097035","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Beginn und Erlöschen der Mitgliedschaft**
+§ 64. (1) Die Mitgliedschaft zum Betriebsrat beginnt mit Annahme der Wahl und erlischt, wenn
+- 1. die Tätigkeitsdauer des Betriebsrates endet;
+- 2. das Mitglied zurücktritt;
+- 3. das Mitglied aus dem Betrieb ausscheidet;
+- 4. die Arbeitnehmergruppe, die das Mitglied in den Betriebsrat gewählt hat, dieses wegen Verlustes der Zugehörigkeit zu dieser Gruppe binnen vier Wochen enthebt.
+(2) Die Mitgliedschaft zum Betriebsrat erlischt für Mitglieder, die gemäß § 53 Abs. 4 gewählt wurden, auch mit Beendigung einer Funktion oder Anstellung bei der zuständigen freiwilligen Berufsvereinigung der Arbeitnehmer.
+(3) Die Mitgliedschaft aller Mitglieder des Betriebsrates erlischt, wenn die Konstituierung des Betriebsrates nicht innerhalb von sechs Wochen nach Ablauf der im § 66 Abs. 1 gesetzten Frist erfolgt.
+(4) Die Mitgliedschaft zum Betriebsrat ist vom Gericht auf Grund einer Klage abzuerkennen, wenn das Mitglied die Wählbarkeit nicht oder nicht mehr besitzt. Zur Klage sind der Betriebsrat, jedes Betriebsratsmitglied und der Betriebsinhaber berechtigt.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12097036","since":"1974-07-01"} -->
 
@@ -324,6 +484,31 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 § 65. (1) Im Falle des Erlöschens der Mitgliedschaft oder der Verhinderung eines Betriebsratsmitgliedes tritt ein Ersatzmitglied an dessen Stelle. Dies gilt nicht bei Erlöschen der Mitgliedschaft aller Betriebsratsmitglieder gemäß § 64 Abs. 3.
 (2) Ersatzmitglieder sind die auf einem Wahlvorschlag den gewählten Mitgliedern des Betriebsrates folgenden Wahlwerber. Die Reihenfolge des Nachrückens der Ersatzmitglieder wird durch die Reihung auf dem Wahlvorschlag bestimmt. Verzichtet ein Ersatzmitglied auf das Nachrücken, so verbleibt es weiterhin als Ersatzmitglied auf dem Wahlvorschlag in der ursprünglichen Reihung.
 (3) Wurde der Betriebsrat ohne Erstellung von Wahlvorschlägen mit einfacher Mehrheit der abgegebenen Stimmen gewählt (§ 58 Z 3), so tritt das Ersatzmitglied mit der höchsten Stimmenzahl an die Stelle des ausgeschiedenen oder verhinderten Mitgliedes. Bei gleicher Stimmenzahl entscheidet das Los.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12097037","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Konstituierung des Betriebsrates**
+§ 66. (1) Das an Lebensjahren älteste Mitglied des Betriebsrates hat nach Durchführung der Betriebsratswahl die Einberufung der gewählten Mitglieder zur Wahl der Organe des Betriebsrates (konstituierende Sitzung) binnen zwei Wochen vorzunehmen. Die Einberufung hat die konstituierende Sitzung innerhalb von sechs Wochen nach Durchführung der Betriebsratswahl vorzusehen. Kommt das älteste Mitglied dieser Pflicht nicht nach, so kann jedes Mitglied des Betriebsrates, das an erster Stelle eines Wahlvorschlages zu diesem Betriebsrat gereiht war, die Einberufung vornehmen. Im Falle mehrerer Einberufungen gilt die Einberufung desjenigen Betriebsratsmitgliedes, das auf dem Wahlvorschlag mit der größeren Anzahl der gültigen Stimmen gewählt wurde.
+(2) In der konstituierenden Sitzung hat der Einberufer bis zur erfolgten Wahl des Vorsitzenden den Vorsitz zu führen.
+(3) Die Betriebsratsmitglieder haben aus ihrer Mitte mit Mehrheit der abgegebenen Stimmen den Vorsitzenden, einen oder mehrere Stellvertreter und, falls erforderlich, weitere Funktionäre zu wählen. Besteht ein Betriebsratsfonds, ist ein Kassaverwalter zu wählen. Die Wahl der Betriebsratsfunktionäre erfolgt für die Tätigkeitsdauer des Betriebsrates.
+(4) Vor Ablauf der Tätigkeitsdauer des Betriebsrates ist eine Neuwahl eines Funktionärs vorzunehmen, wenn
+- 1. die Mehrheit der Betriebsratsmitglieder die Enthebung eines Funktionärs beschließt;
+- 2. ein Funktionär seine Funktion zurücklegt;
+- 3. die Mitgliedschaft eines Funktionärs zum Betriebsrat erlischt.
+(5) Besteht der Betriebsrat aus Vertretern beider Arbeitnehmergruppen, so dürfen der Vorsitzende und sein Stellvertreter nicht der gleichen Gruppe angehören.
+(6) Bei Stimmengleichheit gilt jenes für die Vorsitzendenstelle vorgeschlagene Betriebsratsmitglied als gewählt, das auf jenem Wahlvorschlag kandidiert hat, der bei der Betriebsratswahl die meisten Stimmen auf sich vereinigt hat. Liegt auch hier Stimmengleichheit vor, so entscheidet das Los. In diesem Fall ist der Vorsitzendestellvertreter jener wahlwerbenden Gruppe zu entnehmen, die auf Grund des Losentscheides nicht den Vorsitzenden stellt. Im Falle der Stimmengleichheit bei der Wahl der übrigen Funktionäre findet § 68 Abs. 2 sinngemäß Anwendung.
+(7) Besteht ein Betriebsrat aus zwei Mitgliedern, so wird mangels Einigung dasjenige Vorsitzender, das bei der Wahl die meisten Stimmen auf sich vereinigt hat. Bei Stimmengleichheit entscheidet das Los. Wurden die Betriebsratsmitglieder auf einem Wahlvorschlag gewählt, so wird mangels Einigung das an erster Stelle gereihte Mitglied Vorsitzender.
+(8) Der Vorsitzende hat unmittelbar nach Beendigung der konstituierenden Sitzung das Ergebnis der Wahl der Betriebsratsfunktionäre sowie die Reihenfolge der Ersatzmitglieder dem Betriebsinhaber, der zuständigen freiwilligen Berufsvereinigung und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer sowie dem zuständigen Arbeitsinspektorat anzuzeigen und im Betrieb durch Anschlag kundzumachen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12097038","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Sitzungen des Betriebsrates**
+§67. (1) Die Sitzungen des Betriebsrates sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens einmal im Monat einzuberufen und zu leiten. Die Mitglieder des Betriebsrates sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden.
+(2) Der Vorsitzende hat den Betriebsrat binnen zwei Wochen einzuberufen, wenn es ein Drittel der Betriebsratsmitglieder, mindestens jedoch zwei Mitglieder verlangen.
+(3) Kommt der Vorsitzende seinen Verpflichtungen gemäß Abs.1 oder 2 nicht nach, so hat das Gericht auf Antrag der gemäß Abs.2 Berechtigten die Sitzung anzuordnen. Hiebei ist §92 Abs.2 des Arbeits- und Sozialgerichtsgesetzes - ASGG, BGBl. Nr.104/1985, sinngemäß anzuwenden. Gegen den Beschluß des Gerichts erster Instanz ist ein Rechtsmittel unzulässig.
+(4) Die Sitzungen des Betriebsrates sind nicht öffentlich. Der Betriebsrat kann bei Erledigung bestimmter Aufgaben auch Personen, die nicht dem Betriebsrat angehören, beratend zuziehen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12097039","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
@@ -462,6 +647,31 @@ Autonome Geschäftsordnung
 **Errichtung und Verwaltung von Wohlfahrtseinrichtungen der Arbeitnehmer**
 § 93. Der Betriebsrat ist berechtigt, zugunsten der Arbeitnehmer und ihrer Familienangehörigen Unterstützungseinrichtungen sowie sonstige Wohlfahrtseinrichtungen zu errichten und ausschließlich zu verwalten.
 
+## § 94
+<!-- {"label":"§ 94","id":"NOR12097066","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Abschnitt 2**
+**Mitwirkung in sozialen Angelegenheiten**
+**Mitwirkung in Angelegenheiten der betrieblichen Berufsausbildung und Schulung**
+§ 94. (1) Der Betriebsinhaber hat den Betriebsrat über geplante Maßnahmen der betrieblichen Berufsausbildung sowie der betrieblichen Schulung und Umschulung zum ehestmöglichen Zeitpunkt in Kenntnis zu setzen.
+(2) Der Betriebsrat hat das Recht, Vorschläge in Angelegenheiten der betrieblichen Berufsausbildung, Schulung und Umschulung zu erstatten und Maßnahmen zu beantragen. Der Betriebsinhaber ist verpflichtet, mit dem Betriebsrat über dessen Vorschläge und Anträge zu beraten.
+(3) Der Betriebsrat hat das Recht, an der Planung und Durchführung der betrieblichen Berufsausbildung sowie betrieblicher Schulungs- und Umschulungsmaßnahmen mitzuwirken. Art und Umfang der Mitwirkung können durch Betriebsvereinbarung geregelt werden.
+(4) Der Betriebsrat hat das Recht, an den Verhandlungen zwischen dem Betriebsinhaber und den Dienststellen der Arbeitsmarktverwaltung über Maßnahme der betrieblichen Schulung, Umschulung und Berufsausbildung teilzunehmen. Zeitpunkt und Gegenstand der Beratungen sind ihm rechtzeitig mitzuteilen. Gleiches gilt, wenn investive Förderungen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, gewährt oder betriebliche Schulungsmaßnahmen in solche umgewandelt werden sollen.
+(5) Der Betriebsrat ist berechtigt, sich an allen behördlichen Besichtigungen zu beteiligen, welche die Planung und Durchführung der betrieblichen Berufsausbildung berühren.
+(6) Der Betriebsrat hat das Recht, an der Verwaltung von betriebs- und unternehmenseigenen Schulungs- und Bildungseinrichtungen teilzunehmen. Art und Umfang der Teilnahme sind durch Betriebsvereinbarung zu regeln. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, entscheidet auf Antrag eines der Streitteile die Schlichtungsstelle.
+(7) Die Errichtung, Ausgestaltung und Auflösung von betriebs- und unternehmenseigenen Schulungs- und Bildungseinrichtungen können durch Betriebsvereinbarung geregelt werden.
+(8) Der Betriebsrat kann die Auflösung einer betriebs- oder unternehmenseigenen Schulungs- oder Bildungseinrichtung binnen vier Wochen beim Gericht anfechten, wenn sie den in einer Betriebsvereinbarung vorgesehenen Auflösungsgründen widerspricht oder, wenn solche Regelungen nicht bestehen, unter Abwägung der Interessen der Arbeitnehmer und des Betriebes nicht gerechtfertigt ist.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12097067","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Mitwirkung an betrieblichen Wohlfahrtseinrichtungen**
+§ 95. (1) Der Betriebsrat hat das Recht, an der Verwaltung von betriebs- und unternehmenseigenen Wohlfahrtseinrichtungen teilzunehmen. Art und Umfang der Teilnahme sind durch Betriebsvereinbarung zu regeln. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, entscheidet auf Antrag eines der Streitteile die Schlichtungsstelle.
+(2) Die Errichtung, Ausgestaltung und Auflösung betriebs- und unternehmenseigener Wohlfahrtseinrichtungen können durch Betriebsvereinbarung geregelt werden.
+(3) Der Betriebsrat kann die Auflösung einer betriebs- oder unternehmenseigenen Wohlfahrtseinrichtung binnen vier Wochen beim Gericht anfechten, wenn
+- 1. die Auflösung der Wohlfahrtseinrichtung den in einer Betriebsvereinbarung vorgesehenen Auflösungsgründen widerspricht, oder
+- 2. eine Betriebsvereinbarung über Gründe, die den Betriebsinhaber zur Auflösung einer Wohlfahrtseinrichtung berechtigen, nicht besteht, der Betriebsratsfonds (Zentralbetriebsratsfonds) oder die Arbeitnehmer zum Errichtungs- und Erhaltungsaufwand der Wohlfahrtseinrichtung erheblich beigetragen haben und die Auflösung unter Abwägung der Interessen der Arbeitnehmer und des Betriebes nicht gerechtfertigt ist.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12097068","since":"1974-07-01"} -->
 
@@ -536,6 +746,12 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 § 104a. (1) Verlangt der Arbeitnehmer vor der Vereinbarung einer einvernehmlichen Auflösung des Arbeitsverhältnisses gegenüber dem Betriebsinhaber nachweislich, sich mit dem Betriebsrat zu beraten, so kann innerhalb von zwei Arbeitstagen nach diesem Verlangen eine einvernehmliche Lösung rechtswirksam nicht vereinbart werden.
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12097082","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Anfechtung durch den Arbeitnehmer**
+§107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen einer Woche nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten.
+
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12097086","since":"1974-07-01"} -->
 
@@ -586,6 +802,49 @@ Staatliche Wirtschaftskommission
 (3) Der Arbeitnehmer behält in Kalenderjahren, in die Zeiten einer Bildungsfreistellung gemäß Abs. 1 fallen, den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1972, BGBl. Nr. 440/1972, in dem Ausmaß, das dem um die Dauer der Bildungsfreistellung verkürzten Kalenderjahr entspricht.
 (4) Soweit sich Ansprüche eines Arbeitnehmers nach der Dauer der Dienstzeit richten, sind Zeiten einer Bildungsfreistellung gemäß Abs. 1, während der das Arbeitsverhältnis bestanden hat, auf die Dauer der Dienstzeit anzurechnen.
 
+## § 120
+<!-- {"label":"§ 120","id":"NOR12097095","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Kündigungs- und Entlassungsschutz**
+§ 120. (1) Ein Mitglied des Betriebsrates darf bei sonstiger Rechtsunwirksamkeit nur nach vorheriger Zustimmung des Gerichts gekündigt oder entlassen werden. Das Gericht hat bei seiner Entscheidung den sich aus § 115 Abs. 3 ergebenden Schutz der Betriebsratsmitglieder wahrzunehmen. In den Fällen der §§ 121 Z 3 und 122 Abs. 1 Z 3 erster Satzteil, Z 4 erster Satzteil und Z 5 hat das Gericht die Klage auf Zustimmung zur Kündigung oder Entlassung eines Betriebsratsmitgliedes abzuweisen, wenn sie sich auf ein Verhalten des Betriebsratsmitgliedes stützt, das von diesem in Ausübung des Mandates gesetzt wurde und unter Abwägung aller Umstände entschuldbar war.
+(2) Im Verfahren nach Abs. 1 ist das Betriebsratsmitglied Partei.
+(3) Der sich aus den §§ 120 bis 122 ergebende Schutz beginnt mit dem Zeitpunkt der Annahme der Wahl durch das Betriebsratsmitglied und endet drei Monate nach Erlöschen der Mitgliedschaft zum Betriebsrat, im Falle der dauernden Einstellung des Betriebes mit Ablauf der Tätigkeitsdauer des Betriebsrates.
+(4) Die §§ 120 bis 122 gelten sinngemäß für
+- 1. Ersatzmitglieder, die an der Mandatsausübung verhinderte Betriebsratsmitglieder durch mindestens zwei Wochen ununterbrochen vertreten haben, bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit, sofern der Betriebsinhaber vom Beginn und Ende der Vertretung ohne unnötigen Aufschub in Kenntnis gesetzt wurde;
+- 2. Mitglieder von Wahlvorständen und Wahlwerber vom Zeitpunkt ihrer Bestellung bzw. Bewerbung bis zum Ablauf der Frist zur Anfechtung der Wahl. Der Schutz des Wahlwerbers beginnt mit dem Zeitpunkt, in dem nach der Bestellung des Wahlvorstandes seine Absicht, auf einem Wahlvorschlag zu kandidieren, offenkundig wird. Scheint der Wahlwerber auf keinem Wahlvorschlag auf, so endet sein Kündigungs- und Entlassungsschutz bereits mit Ende der Einreichungsfrist für Wahlvorschläge.
+- 3. Mitglieder eines Betriebsrates, der nach Beendigung seiner Tätigkeitsdauer die Geschäfte weiterführt (§ 61 Abs. 2) bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12097096","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Kündigungsschutz**
+§ 121. Das Gericht darf einer Kündigung unter Bedachtnahme auf die Bestimmungen des § 120 nur zustimmen, wenn
+- 1. der Betriebsinhaber im Falle einer dauernden Einstellung oder Einschränkung des Betriebes oder der Stillegung einzelner Betriebsabteilungen den Nachweis erbringt, daß er das betroffene Betriebsratsmitglied trotz dessen Verlangens an einem anderen Arbeitsplatz im Betrieb oder in einem anderen Betrieb des Unternehmens ohne erheblichen Schaden nicht weiterbeschäftigen kann;
+- 2. das Betriebsratsmitglied unfähig wird, die im Arbeitsvertrag vereinbarte Arbeit zu leisten, sofern in absehbarer Zeit eine Wiederherstellung seiner Arbeitsfähigkeit nicht zu erwarten ist und dem Betriebsinhaber die Weiterbeschäftigung oder die Erbringung einer anderen Arbeitsleistung durch das Betriebsratsmitglied, zu deren Verrichtung sich dieses bereit erklärt hat, nicht zugemutet werden kann;
+- 3. das Betriebsratsmitglied die ihm auf Grund des Arbeitsverhältnisses obliegenden Pflichten beharrlich verletzt und dem Betriebsinhaber die Weiterbeschäftigung aus Gründen der Arbeitsdisziplin nicht zugemutet werden kann.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12097097","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Entlassungsschutz**
+§ 122. (1) Das Gericht darf unter Bedachtnahme auf die Bestimmungen des § 120 einer Entlassung nur zustimmen, wenn das Betriebsratsmitglied
+- 1. absichtlich den Betriebsinhaber über Umstände, die für den Vertragsabschluß oder den Vollzug des in Aussicht genommenen Arbeitsverhältnisses wesentlich sind, in Irrtum versetzt hat;
+- 2. sich einer mit Vorsatz begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten oder einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung schuldig machte, sofern die Verfolgung von Amts wegen oder auf Antrag des Betriebsinhabers zu erfolgen hat;
+- 3. im Dienste untreu ist oder sich in seiner Tätigkeit ohne Wissen des Betriebsinhabers von dritten Personen unberechtigt Vorteile zuwenden läßt;
+- 4. ein Geschäfts- oder Betriebsgeheimnis verrät oder ohne Einwilligung des Betriebsinhabers ein der Verwendung im Betrieb abträgliches Nebengeschäft betreibt;
+- 5. sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Betriebsinhaber, dessen im Betrieb tätige oder anwesende Familienangehörige oder Arbeitnehmer des Betriebes zuschulden kommen läßt, sofern durch dieses Verhalten eine sinnvolle Zusammenarbeit zwischen Betriebsratsmitglied und Betriebsinhaber nicht mehr zu erwarten ist.
+(2) Das Gericht darf der Entlassung nicht zustimmen, wenn nach den besonderen Umständen des Falles dem Betriebsinhaber die Weiterbeschäftigung des Betriebsratsmitgliedes zumutbar ist.
+(3) In den Fällen des Abs. 1 Z 2 und 5 kann die Entlassung des Betriebsratsmitgliedes gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist sie rechtsunwirksam.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Beendigung der Tätigkeitsdauer**
+§ 127. (1) Die Tätigkeit des Jugendvertrauensrates endet mit Ablauf der Zeit, für die er gewählt wurde (§ 126 Abs. 1).
+(2) Für die vorzeitige Beendigung der Tätigkeitsdauer sind die Vorschriften des § 62 sinngemäß anzuwenden.
+(3) Die Mitgliedschaft zum Jugendvertrauensrat erlischt, wenn das Mitglied des Jugendvertrauensrates eine Wahl zum Mitglied des Betriebsrates annimmt. Im übrigen sind für das Erlöschen der Mitgliedschaft zum Jugendvertrauensrat die Bestimmungen des § 64 Abs. 1 und 3 sinngemäß anzuwenden.
+(4) Die Mitgliedschaft zum Jugendvertrauensrat ist vom Gericht abzuerkennen, wenn das Mitglied des Jugendvertrauensrates, abgesehen von der Vollendung des 21. Lebensjahres, die Wählbarkeit nicht oder nicht mehr besitzt. Zur Klage sind der Betriebsrat, der Jugendvertrauensrat, jedes Mitglied des Jugendvertrauensrates und der Betriebsinhaber berechtigt.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12097103","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
 
@@ -611,6 +870,18 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 - 5. an den Beratungen zwischen Betriebsrat (Betriebsausschuß) und Betriebsinhaber (§§ 92, 94 Abs. 2 letzter Satz und Abs. 4, 109 Abs. 1) durch ein Mitglied teilzunehmen;
 - 6. an den Sitzungen des Betriebsrates (Betriebsausschusses) mit beratender Stimme teilzunehmen (§ 128 Abs. 4 und 5).
 (4) Der Betriebsrat und der Betriebsinhaber sind verpflichtet, dem Jugendvertrauensrat die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12097105","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Rechtsstellung der Mitglieder des Jugendvertrauensrates**
+§ 130. (1) Hinsichtlich der persönlichen Rechte und Pflichten der Mitglieder des Jugendvertrauensrates sind die Bestimmungen der §§ 115 Abs. 1 erster Satz, Abs. 2 bis 4, 116, 120 Abs. 1 bis 3, 121 und 122, hinsichtlich der Ersatzmitglieder, Mitglieder des Wahlvorstandes und Wahlwerber auch jene des § 120 Abs. 4 Z 1 und 2 sinngemäß anzuwenden. Das Gericht darf der Entlassung eines Mitgliedes oder Ersatzmitgliedes des Jugendvertrauensrates, eines Mitgliedes des Wahlvorstandes oder eines Wahlwerbers, sofern diese Personen Lehrlinge im Sinne des Berufsausbildungsgesetzes sind, auch aus den im § 15 Abs. 3 lit. c und f des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, genannten Gründen zustimmen.
+(2) Der Ablauf der gesetzlichen oder einer kollektivvertraglichen Frist nach § 18 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, wird durch die Bewerbung um die Bestellung zum Mitglied des Jugendvertrauensrates, durch die Bestellung zum Mitglied des Wahlvorstandes und durch die Wahl zum Mitglied des Jugendvertrauensrates gehemmt. Die Hemmung dauert für Mitglieder des Wahlvorstandes und für Wahlwerber vom Zeitpunkt ihrer Bestellung bzw. Bewerbung bis zum Ablauf der Frist zur Anfechtung der Wahl, für Mitglieder des Jugendvertrauensrates vom Zeitpunkt der Annahme der Wahl bis zum Ablauf der jeweiligen Tätigkeitsdauer. Auf Grund einer Klage des Betriebsinhabers kann das Gericht einer vorzeitigen Auflösung des Arbeitsverhältnisses auch zustimmen, wenn ein Tatbestand im Sinne des § 121 verwirklicht wurde.
+(3) Für die Teilnahme an Schulungs- und Bildungsveranstaltungen im Sinne des § 118 Abs. 3 hat jedes Mitglied des Jugendvertrauensrates Anspruch auf Freistellung von der Arbeitsleistung unter Fortzahlung des Entgeltes bis zur Dauer von zwei Wochen innerhalb einer Funktionsperiode. § 118 Abs. 4 und 6 ist sinngemäß anzuwenden.
+(4) Die Kündigung eines Arbeitnehmers kann gemäß § 105 auch mit der Begründung angefochten werden, daß der Grund zur Kündigung
+- 1. in seiner früheren Tätigkeit als Mitglied des Jugendvertrauensrates,
+- 2. in seiner Bewerbung um die Bestellung zum Mitglied des Jugendvertrauensrates oder
+- 3. in seiner Tätigkeit als Mitglied des Wahlvorstandes gelegen ist.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12097106","since":"1974-07-01"} -->
@@ -708,11 +979,142 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 § 134b. (1) Werden Häuser eines Hauseigentümers gemeinsam verwaltet, so bilden diese Häuser einen Betrieb im Sinne des § 34 Abs. 1. Die vom Hauseigentümer in diesen Häusern beschäftigten Hausbesorger sowie die für diese Häuser beschäftigten Hausbetreuer sind im Sinne des § 36 Arbeitnehmer dieses Betriebes. Werden in diesem Betrieb dauernd mindestens 20 Hausbesorger und Hausbetreuer beschäftigt, so ist von diesen ein eigener Betriebsrat zu errichten. Hinsichtlich der Hausbetreuer bleibt § 40 unberührt.
 (2) Die sich aus der Bestellung eines Betriebsrates ergebenden Kosten treffen alle Häuser im Sinne des Abs. 1 zu gleichen Teilen. Diese Kosten gelten als Beitrag für die Hausbesorgerarbeiten gemäß § 23 des Mietrechtsgesetzes, BGBl. Nr. 520/1981.
 
+## § 141
+<!-- {"label":"§ 141","id":"NOR12097125","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+III. TEIL
+Behörden und Verfahren
+1. HAUPTSTÜCK
+BUNDESEINIGUNGSAMT UND SCHLICHTUNGSSTELLEN
+Abschnitt 1
+Bundeseinigungsamt
+Errichtung und Zusammensetzung
+§ 141. (1) Beim Bundesministerium für soziale Verwaltung ist ein Bundeseinigungsamt zu errichten. Sein Wirkungsbereich erstreckt sich auf das ganze Bundesgebiet. Das Bundeseinigungsamt besteht aus einem Vorsitzenden und nach Bedarf aus einem oder mehreren Stellvertretern sowie aus der erforderlichen Zahl von Mitgliedern, die aus den Gruppen der Arbeitgeber und der Arbeitnehmer bestellt werden.
+(2) Der Vorsitzende und seine Stellvertreter werden vom Bundesminister für soziale Verwaltung nach Anhörung der Bundeskammer der gewerblichen Wirtschaft und des Österreichischen Arbeiterkammertages für unbestimmte Zeit und auf Widerruf ernannt. Sie haben, wenn sie nicht schon als öffentlich Bedienstete zur unparteiischen und gewissenhaften Ausübung der Amtspflichten verpflichtet wurden, dieses Gelöbnis vor dem Bundesminister für soziale Verwaltung zu leisten.
+(3) Die Mitglieder werden vom Bundesminister für soziale Verwaltung auf Grund von Vorschlägen bestellt, die von der Bundeskammer der gewerblichen Wirtschaft für die Mitglieder aus dem Kreise der Arbeitgeber und vom Österreichischen Arbeiterkammertag für die Mitglieder aus dem Kreise der Arbeitnehmer erstattet werden; soweit es sich um Personengruppen handelt, die nicht diesen gesetzlichen Interessenvertretungen angehören, obliegt die Erstattung der Vorschläge den zuständigen Kammern oder, wenn solche nicht bestehen, den sonstigen Interessenvertretungen der Arbeitgeber einerseits und der Arbeitnehmer andererseits. Wird das Vorschlagsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so ist der Bundesminister für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
+(4) Hinsichtlich der Erfordernisse der Bestellung der Mitglieder ist § 24 ASGG sinngemäß anzuwenden.
+(5) Die Mitglieder werden für eine Amtsdauer von fünf Jahren bestellt. Sie haben vor Antritt ihres Amtes dem Vorsitzenden durch Handschlag gewissenhafte und unparteiische Ausübung des Amtes zu geloben. Das Amt von Mitgliedern, die innerhalb der allgemeinen fünfjährigen Amtsdauer bestellt wurden, endet mit deren Ablauf. Die infolge des Ablaufs der Amtsdauer ausscheidenden Mitglieder haben ihr Amt bis zur Wiederbesetzung auszuüben. Wiederbestellung ist zulässig.
+(6) Der Bundesminister für soziale Verwaltung hat ein Mitglied seines Amtes zu entheben, wenn ein gesetzliches Hindernis (Abs. 4) bekannt wird oder wenn es ohne genügende Entschuldigung die Pflichten seines Amtes wiederholt vernachlässigt. Ein Mitglied ist auch dann zu entheben, wenn in seiner Berufstätigkeit eine solche Änderung eintritt, daß es nicht mehr geeignet erscheint, die Interessen der Berufsgruppe wahrzunehmen, zu deren Vertretung es bestellt wurde oder wenn es selbst um seine Amtsenthebung ersucht.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12097126","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Verhandlung und Beschlußfassung**
+§ 142. (1) Das Bundeseinigungsamt verhandelt und entscheidet in Senaten, die vom Vorsitzenden tunlichst unter Bedachtnahme auf den Verhandlungsgegenstand und erforderlichenfalls auf regionale Gesichtspunkte gebildet werden.
+(2) Ein Senat des Bundeseinigungsamtes ist verhandlungs- und beschlußfähig, wenn außer dem Vorsitzenden oder dessen Stellvertreter je zwei Mitglieder aus der Gruppe der Arbeitgeber und der Arbeitnehmer anwesend sind.
+(3) Sind die Mitglieder einer Gruppe in der Überzahl, so haben in dieser Gruppe die dem Alter nach jüngsten Mitglieder, soweit sie überzählig sind, kein Stimmrecht. Die Beschlüsse werden mit einfacher Mehrheit der Stimmberechtigten gefaßt; der Vorsitzende gibt seine Stimme als letzter ab. Der Vorsitzende darf sich der Stimme nicht enthalten.
+(4) Das Bundeseinigungsamt kann zu den Verhandlungen Sachverständige und Auskunftspersonen beiziehen.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12097128","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Abschnitt 2**
+**Schlichtungsstelle**
+**Errichtung und Zusammensetzung**
+§144. (1) Zur Entscheidung von Streitigkeiten über den Abschluß, die Änderung oder die Aufhebung von Betriebsvereinbarungen in Angelegenheiten, in welchen das Gesetz die Entscheidung durch Schlichtungsstellen vorsieht, ist auf Antrag eines der Streitteile eine Schlichtungsstelle zu errichten. Die Schlichtungsstelle ist am Sitz des mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes, in dessen Sprengel der Betrieb liegt, zu errichten. Bei Streitigkeiten über den Abschluß, die Änderung oder Aufhebung von Betriebsvereinbarungen, deren Geltungsbereich Betriebe umfaßt, die in zwei oder mehreren Sprengeln liegen, ist der Sitz des Unternehmens, dem die Betriebe angehören, maßgebend. Durch Vereinbarung der Streitteile kann die Schlichtungsstelle am Sitz eines anderen mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes errichtet werden. Ein Antrag auf Entscheidung einer Streitigkeit durch die Schlichtungsstelle ist an den Präsidenten des in Betracht kommenden Gerichtshofes zu richten.
+(2) Die Schlichtungsstelle besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende ist vom Präsidenten des Gerichtshofes auf einvernehmlichen Antrag der Streitteile zu bestellen. Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (Abs.1) nicht zustande, so ist er auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes zu bestellen. Die Bestellung hat aus dem Kreise der Berufsrichter zu erfolgen, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befaßt sind. Sie bedarf der Zustimmung des zu Bestellenden.
+(3) Jeder der Streitteile hat zwei Beisitzer namhaft zu machen, davon einen aus einer Beisitzerliste; der zweite Beisitzer soll aus dem Kreise der im Betrieb Beschäftigten namhaft gemacht werden. Hat einer der Streitteile binnen zwei Wochen ab Antragstellung (Abs.1) die Nominierung der Beisitzer nicht vorgenommen, so hat der Präsident des in Betracht kommenden Gerichtshofes sie aus der Liste der Beisitzer jener Gruppe (Arbeitgeber oder Arbeitnehmer), welcher der Säumige angehört, zu bestellen.
+(4) Die Streitteile haben die Einigung auf die Person des Vorsitzenden und die Nominierung der Beisitzer dem Präsidenten des in Betracht kommenden Gerichtshofes mitzuteilen, der den Vorsitzenden der Schlichtungsstelle und die Beisitzer unverzüglich zu bestellen hat.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR12097130","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+Verhandlung und Beschlußfassung
+§ 146. (1) Die Schlichtungsstelle ist - soweit im folgenden nichts anderes bestimmt wird - verhandlungs- und beschlußfähig, wenn sowohl der Vorsitzende als auch von jedem der Streitteile zwei Beisitzer anwesend sind. Wurde eine Verhandlung der Schlichtungsstelle bereits einmal vertagt, weil ein Beisitzer ohne rechtmäßigen Hinderungsgrund nicht erschienen ist, und ist in der fortgesetzten Verhandlung abermals derselbe oder ein anderer von der gleichen Partei namhaft gemachter Beisitzer unentschuldigt nicht erschienen, so wird die Verhandlung und Entscheidung nicht gehindert, sofern der Vorsitzende und mindestens ein Beisitzer anwesend sind. Bei der Beschlußfassung hat sich der Vorsitzende zunächst der Stimme zu enthalten; kommt eine Stimmenmehrheit nicht zustande, so nimmt der Vorsitzende nach weiterer Beratung an der erneuten Beschlußfassung teil. Er gibt seine Stimme als letzter ab. Stimmenthaltung ist unzulässig.
+(2) Die Schlichtungsstelle hat die Entscheidung möglichst rasch innerhalb der durch die Anträge der Parteien bestimmten Grenzen und unter Abwägung der Interessen des Betriebes einerseits und der Belegschaft andererseits zu fällen. Sie ist dabei an das übereinstimmende Vorbringen und die übereinstimmenden Anträge der Streitteile gebunden. Die Entscheidung gilt als Betriebsvereinbarung. Gegen die Entscheidung ist kein Rechtsmittel zulässig.
+(3) Auf das Verfahren vor der Schlichtungsstelle sind im übrigen die für das Verfahren vor dem Bundeseinigungsamt geltenden Vorschriften anzuwenden. § 7 Abs. 1 AVG ist nur auf die aus einer Beisitzerliste namhaft gemachten Beisitzer anzuwenden. § 40 Abs. 1 AVG ist mit der Maßgabe anzuwenden, daß auf einvernehmlichen Antrag der Streitteile die Verhandlungen im Betrieb stattzufinden haben.
+(4) (Anm.: aufgehoben durch Art. I Z 43 lit. c, BGBl. Nr. 563/1986)
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12097131","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Abschnitt 3**
+**Gemeinsame Bestimmungen**
+**Geschäftsführung**
+§ 147. Die Leitung des Bundeseinigungsamtes obliegt, sofern nicht die Beschlußfassung Senaten vorbehalten ist, dem Vorsitzenden. Im Verhinderungsfall leitet der Stellvertreter des Vorsitzenden das Amt. Mit der Führung der laufenden Geschäfte und der Vorbereitung der Verhandlungen unter der Leitung des Vorsitzenden können Bedienstete des Bundesministeriums für soziale Verwaltung betraut werden. Die Kanzleigeschäfte des Bundeseinigungsamtes sind von Bediensteten aus dem Personalstand des Bundesministeriums für soziale Verwaltung, die der Schlichtungsstelle von Bediensteten aus dem Personalstand des jeweils zuständigen mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes (§ 144 Abs. 1) zu besorgen.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12097132","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Gebühren- und Aufwandsentschädigungen**
+§ 148. (1) Die Mitglieder des Bundeseinigungsamtes üben ihre Tätigkeit ehrenamtlich aus.
+(2) Der Vorsitzende, dessen Stellvertreter sowie die Mitglieder des Bundeseinigungsamtes, ferner die Vorsitzenden und Beisitzer der Schlichtungsstellen, die im öffentlichen Dienst stehen, erhalten Reisegebühren nach den für sie geltenden Vorschriften; die übrigen Vorsitzenden (Stellvertreter), Mitglieder und Beisitzer haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten sowie auf die Entschädigung für Zeitversäumnis nach den Bestimmungen und Tarifen, die für Schöffen nach dem Gebührenanspruchsgesetz, BGBl. Nr. 136/1975, gelten.
+(3) Der Vorsitzende des Bundeseinigungsamtes, dessen Stellvertreter sowie die Vorsitzenden und Beisitzer der Schlichtungsstellen erhalten eine Aufwandsentschädigung, deren Höhe vom Bundesminister für soziale Verwaltung festgesetzt wird. Die Vorsitzenden und Beisitzer der Schlichtungsstelle erhalten Aufwandsentschädigungen nur nach Maßgabe ihrer tatsächlichen Inanspruchnahme.
+(4) Die mit der Geschäftsführung des Bundeseinigungsamtes betrauten Bediensteten sowie das Kanzlei- und Schreibpersonal des Bundeseinigungsamtes und der Schlichtungsstellen erhalten für die Ausübung ihrer Funktionen eine Aufwandsentschädigung, deren Höhe vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen festgesetzt wird.
+(5) Hinsichtlich der Geltendmachung, der Bestimmung und Zahlung der Gebühr nach dem Gebührenanspruchsgesetz finden die Bestimmungen des Gebührenanspruchsgesetzes sinngemäß mit der Maßgabe Anwendung, daß der Vorsitzende des Bundeseinigungsamtes, bezüglich der Schlichtungsstellen der Präsident des Gerichtshofes, einen geeigneten Bediensteten dieses Amtes mit der Bestimmung der Gebühr beauftragt und daß gegen die Bestimmung der Gebühr die Beschwerde an den Vorsitzenden des Bundeseinigungsamtes (Präsidenten des Gerichtshofes) zulässig ist. Handelt es sich um eine Beschwerde des Vorsitzenden des Bundeseinigungsamtes, so entscheidet hierüber der Stellvertreter des Vorsitzenden.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12097133","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Einsichtnahme**
+§ 149. Die vom Bundeseinigungsamt beschlossenen Mindestlohntarife, Satzungen und Lehrlingsentschädigungen und die beim Bundesministerium für soziale Verwaltung hinterlegten Kollektivverträge können während der Amtsstunden von jedermann eingesehen werden.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12097134","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Gebührenfreiheit**
+§ 150. (1) Die im Verfahren vor dem Bundeseinigungsamt und den Schlichtungsstellen erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
+(2) Barauslagen gemäß § 76 Abs. 1 AVG, die im Verfahren vor dem Bundeseinigungsamt und vor der Schlichtungsstelle erwachsen, sind von Amts wegen zu tragen.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12097136","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Amtshilfe**
+§ 151. Alle Behörden, die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie der Träger der Sozialversicherung haben das Bundeseinigungsamt und die Schlichtungsstellen bei Erfüllung ihrer Aufgaben zu unterstützten.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12097138","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Mitwirkung bei Verhandlungen über Kollektivverträge**
+§ 153. Das Bundeseinigungsamt ist berufen, bei den Verhandlungen über den Abschluß oder die Änderung von Kollektivverträgen mitzuwirken, wenn ein Antrag von einer der beteiligten Vertragsparteien gestellt wird.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12097139","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Kollektivvertragsstreitigkeiten**
+§ 154. (1) Bei Streitigkeiten über den Abschluß oder die Änderung eines Kollektivvertrages hat das Bundeseinigungsamt über Antrag einer der am Streit beteiligten Parteien Einigungsverhandlungen einzuleiten.
+(2) Das Bundeseinigungsamt hat zwischen den Streitteilen zu vermitteln und auf eine Vereinbarung der Streitteile zwecks Beilegung der Streitigkeit hinzuwirken.
+(3) Schriftliche Vereinbarungen im Sinne des Abs. 2 gelten als Kollektivverträge.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12097140","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Schiedssprüche**
+§ 155. Das Bundeseinigungsamt kann zur Beilegung von Streitigkeiten gemäß § 154 einen Schiedsspruch nur fällen, wenn die Streitteile vorher eine schriftliche Erklärung abgeben, daß sie sich dem Schiedsspruch unterwerfen. Schiedssprüche gelten als Kollektivverträge.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12097143","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Sonstige Zuständigkeiten des Bundeseinigungsamtes**
+§ 158. (1) Das Bundeseinigungsamt ist weiters berufen
+- 1. zur Entscheidung über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit gemäß § 5;
+- 2. auf Ersuchen eines Gerichts oder einer Verwaltungsbehörde ein Gutachten über die Auslegung eines Kollektivvertrages abzugeben;
+- 3. nach Maßgabe der Bestimmungen des 2. und 3. Hauptstückes des I. Teiles dieses Bundesgesetzes Kollektivverträge zur Satzung zu erklären und Mindestlohntarife festzusetzen sowie dieselben abzuändern oder aufzuheben;
+- 4. zur Festsetzung, Abänderung und Aufhebung von Lehrlingsentschädigungen nach Maßgabe der Bestimmungen des 4. Hauptstückes des I. Teiles dieses Bundesgesetzes;
+- 5. einen Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingsentschädigungen zu führen.
+(2) Gegen die Entscheidung des Bundeseinigungsamtes ist eine Berufung nicht zulässig.
+
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12097144","since":"1974-07-01"} -->
 
 **Zuständigkeit der Schlichtungsstelle**
 § 159. In allen Angelegenheiten, in denen das Gesetz bei Nichtzustandekommen einer Einigung über den Abschluß, die Aufhebung oder die Abänderung einer Betriebsvereinbarung die Anrufung der Schlichtungsstelle zuläßt, hat diese zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitfragen zu erstatten und auf eine Vereinbarung der Streitteile hinzuwirken; falls erforderlich, hat sie eine Entscheidung zu fällen.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12097146","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+
+**Vorbehalt weiterer Vorschriften**
+§ 161. (1) Der Bundesminister für soziale Verwaltung hat durch Verordnung insbesondere näher zu regeln:
+- 1. die Vorbereitung und Durchführung der Wahl zum Betriebsrat, Zentralbetriebsrat und Jugendvertrauensrat;
+- 2. die Bestellung und Tätigkeit von Wahlkommissionen und Wahlzeugen;
+- 3. die Geschäftsführung der Betriebs(Gruppen-, Betriebshaupt)versammlung, des Betriebsrates, des Betriebsausschusses, der Betriebsräteversammlung, des Zentralbetriebsrates, der Jugendversammlung und des Jugendvertrauensrates;
+- 4. Die Errichtung, Verschmelzung, Trennung, Auflösung und Verwaltung des Betriebsrats(Zentralbetriebsrats)fonds, die Revision seiner Gebarung sowie Rechte und Pflichten der Revisionsorgane;
+- 5. die Wahl der Rechnungsprüfer und ihre Geschäftsführung;
+- 6. die Geschäftsführung des Bundeseinigungsamtes;
+- 7. im Einvernehmen mit dem Bundesminister für Justiz die Errichtung und Geschäftsführung der Schlichtungsstellen.
+(2) Der Bundeskanzler hat im Einvernehmen mit dem Bundesminister für soziale Verwaltung die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundeskanzleramt durch Verordnung näher zu regeln.
+(3) Der Bundesminister für Verkehr hat im Einvernehmen mit dem Bundesminister für soziale Verwaltung die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundesministerium für Verkehr durch Verordnung näher zu regeln.
+(4) Der Bundesminister für Handel, Gewerbe und Industrie hat im Einvernehmen mit dem Bundesminister für soziale Verwaltung die Berufung der Mitglieder, die Zusammensetzung und die Geschäftsführung der Staatlichen Wirtschaftskommission beim Bundesministerium für Handel, Gewerbe und Industrie durch Verordnung näher zu regeln.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12097147","since":"1974-07-01"} -->
