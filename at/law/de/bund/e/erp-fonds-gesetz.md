@@ -98,14 +98,14 @@ daß die Mitglieder der ERP-Kreditkommission berechtigt sind, Auskünfte über d
 (3) Die Geschäftsordnung bedarf der Genehmigung der Bundesregierung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12068910","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+<!-- {"label":"§ 9","id":"NOR40034386","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-§ 9.
+**§ 9.**
 (1) Die Geschäftsführung vertritt den Fonds nach außen und führt alle Geschäfte des Fonds. Sie hat an jeder Sitzung der ERP-Kreditkommission, ihrer Unterausschüsse und der Fachkommissionen teilzunehmen.
-(2) Die Funktionen der Geschäftsführung sind, soweit nicht gemäß § 15 einzelne Funktionen anderen Bundesministerien übertragen sind, vom Bundesministerium für öffentliche Wirtschaft und Verkehr auszuüben.
+(2) Die Funktionen der Geschäftsführung sind, soweit nicht gemäß § 15 einzelne Funktionen den Bundesministern übertragen sind, von den Geschäftsführern der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auszuüben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12068911","since":"1989-10-21","amended_by":"BGBl. Nr. 499/1989"} -->
+<!-- {"label":"§ 10","id":"NOR40034387","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
 III.
 Jahresprogramm und Richtlinien.
@@ -113,7 +113,7 @@ Jahresprogramm und Richtlinien.
 (1) Die Geschäftsführung hat bis Ende April eines jeden Jahres ein Jahresprogramm für das kommende Wirtschaftsjahr zusammen mit einer Stellungnahme des Bundesministeriums für Finanzen dazu und einem Gutachten der Oesterreichischen Nationalbank über die Auswirkungen des Jahresprogrammes auf die Währungslage der Bundesregierung zur Genehmigung vorzulegen.
 (2) In dem Jahresprogramm ist unter Bedachtnahme auf die in Abs. 1 genannten Unterlagen und auf den vordringlichen Investitionsbedarf der österreichischen Wirtschaft, der nach seinen volkswirtschaftlichen Auswirkungen zu beurteilen ist, das ziffernmäßige Ausmaß der im kommenden Wirtschaftsjahr einzusetzenden Fondsmittel und ihre Aufteilung auf die einzelnen Zweige der Wirtschaft festzusetzen. Im Jahresprogramm ist auch festzusetzen, welche sonstigen Maßnahmen gemäß § 5 Abs. 2 der Fonds neben der Gewährung von Investitionskrediten treffen kann.
 (3) Hat die Bundesregierung bis spätestens zwei Wochen nach Ablauf eines Wirtschaftsjahres kein Jahresprogramm für das neue Wirtschaftsjahr genehmigt, so kann die Geschäftsführung bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung, längstens jedoch auf die Dauer von drei Monaten, die Geschäfte des Fonds unter Zugrundelegung eines monatlichen Rahmens von einem Zwölftel jenes Jahresprogrammes führen, das sie der Bundesregierung gemäß Abs. 1 vorgelegt hat. Darüber hinaus darf der Fonds bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung nur solche Leistungen erbringen, zu denen der Fonds auf Grund bereits eingegangener rechtsverbindlicher Zusagen verpflichtet ist.
-(4) Das Wirtschaftsjahr des Fonds läuft vom 1. Juli bis Ende Juni des folgenden Kalenderjahres.
+(4) Das Wirtschaftsjahr des Fonds ist mit dem Kalenderjahr ident. Es beginnt am 1. Jänner und endet am 31. Dezember eines jeden Jahres.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12068912","since":"1962-07-01"} -->
@@ -125,12 +125,12 @@ Jahresprogramm und Richtlinien.
 (4) Diese Richtlinien müssen mit den für die Gewährung und Rückzahlung von Investitionskrediten anerkannten Bankusancen im Einklang stehen, für Investitionen gleicher Art einheitlich sein und den gemäß § 12 festgesetzten Zinssatz enthalten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12068913","since":"1962-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40034388","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-§ 12.
+**§ 12.**
 (1) Der Zinssatz, zu dem die Kredite des Fonds zu gewähren und zu dem die Finanzwechsel durch die Oesterreichische Nationalbank zu eskontieren sind, ist von der Geschäftsführung einheitlich so festzusetzen, daß er in der Regel den Zinssätzen des Kapitalmarktes nahekommt. Vor Festsetzung des Zinssatzes ist die Oesterreichische Nationalbank zu hören.
 (2) Für bestimmte Arten von Investitionen, die in einzelnen Teilbereichen der Wirtschaft im Interesse einer gesunden wirtschaftlichen Entwicklung eindeutig wünschenswert sind, kann ein abweichender Zinssatz festgesetzt werden, wenn der Ertrag dieser Arten von Investitionen den gemäß Abs. 1 festgesetzten Zinssatz nicht zuläßt.
-(3) Die Entscheidung der Geschäftsführung gemäß Abs. 1 und 2 über den Zinssatz, der eine Stellungnahme des Bundesministeriums für Finanzen beizufügen ist, bedarf der Genehmigung der Bundesregierung.
+(3) Die Entscheidung der Geschäftsführung gemäß Abs. 1 und 2 über den Zinssatz, bedarf der Genehmigung der Bundesregierung.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12068914","since":"1995-03-01","amended_by":"BGBl. Nr. 1105/1994"} -->
@@ -154,11 +154,11 @@ daß die Kreditinstitute halbjährlich im nachhinein dem Fonds eine Liste der ge
 (2) Das Kreditinstitut hat diesen Antrag bankmäßig zu prüfen und – sofern es sich nicht um einen Kleinkredit handelt – gemeinsam mit seiner Beurteilung unter Anschluß der notwendigen Unterlagen dem Fonds mit dem Ansuchen um Entscheidung vorzulegen, ob der Gewährung des Investitionskredites zugestimmt wird. Anträge auf den Gebieten des Agrar- und Tourismussektors und des Verkehrssektors sind gemeinsam mit der Beurteilung unter Anschluß der Unterlagen den zuständigen Fachkommissionen vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12068916","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40034391","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-§ 15.
+**§ 15.**
 (1) Der Fonds kann der Gewährung eines Investitionskredites zustimmen, wenn der beantragte Investitionskredit im Jahresprogramm Deckung findet, das Vorhaben den Investitionsrichtlinien entspricht, der Kreditwerber kreditwürdig und kreditfähig ist und der Investitionskredit ausreichend sichergestellt wird.
-(2) Die Geschäftsführung hat Ansuchen ermächtigter Kreditinstitute um Zustimmung zur Gewährung von Investitionskrediten, die der Entscheidung der ERP-Kreditkommission unterliegen, dieser Kommission mit einem Antrag vorzulegen. Die Geschäftsführung hat, bevor sie einen solchen Antrag stellt, das Ansuchen auf Einhaltung der Investitionsrichtlinien sowie in volkswirtschaftlicher, fachlicher und finanzieller Hinsicht zu überprüfen und zwar in finanzieller Hinsicht gemeinsam mit dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank, nach Anhören des einreichenden ermächtigten Kreditinstitutes (Prüfausschuß).
+(2) Die Geschäftsführung hat Ansuchen ermächtigter Kreditinstitute um Zustimmung zur Gewährung von Investitionskrediten, die der Entscheidung der ERP-Kreditkommission unterliegen, dieser Kommission mit einem Antrag vorzulegen. Die Geschäftsführung hat, bevor sie einen solchen Antrag stellt, das Ansuchen auf Einhaltung der Investitionsrichtlinien sowie in volkswirtschaftlicher, fachlicher und finanzieller Hinsicht zu überprüfen und zwar in finanzieller Hinsicht gemeinsam mit der Oesterreichischen Nationalbank, nach Anhören des einreichenden ermächtigten Kreditinstitutes (Prüfausschuß).
 (3) Sofern die Entscheidung über Ansuchen um Zustimmung zur Gewährung von Investitionskrediten einer Fachkommission obliegt, hat, soweit nicht eine Betrauung gemäß Abs. 4 stattgefunden hat, die Prüfung der Ansuchen nach Anhören des einreichenden ermächtigten Kreditinstitutes und die Antragstellung an diese Kommission durch das Bundesministerium zu erfolgen, das den Vorsitz in der Fachkommission führt.
 (4) Die Geschäftsführung ist mit Zustimmung der Fachkommission berechtigt, Einrichtungen, die eigens zur Ausübung von Treuhandfunktionen für den Wiederaufbau bestimmter Wirtschaftszweige gegründet und bisher auf diesem Gebiete tätig waren, mit Aufgaben der in Abs. 3 genannten Prüfung zu betrauen.
 (5) Die ERP-Kreditkommission hat auf Grund des Antrages der Geschäftsführung, die Fachkommissionen haben auf Grund des Antrages des Bundesministeriums, das den Vorsitz in diesen Kommissionen führt, zu entscheiden, ob eine Zustimmung des Fonds zu der beantragten Kreditgewährung zu erteilen ist.
@@ -197,13 +197,13 @@ daß die Kreditinstitute halbjährlich im nachhinein dem Fonds eine Liste der ge
 (3) Die Kreditinstitute und sonstigen Einrichtungen, die zu Einzahlungen an den Fonds verpflichtet sind, haben alle Gelder, auf die der Fonds als Mittel des Eigenblocks Anspruch hat, unmittelbar auf die gemäß Abs. 1 errichteten Konten einzuzahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40023558","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40034389","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-VI.
-Abwicklung und Kontrolle.
-§ 20.
+**VI.**
+**Abwicklung und Kontrolle.**
+**§ 20.**
 (1) Das ermächtigte Kreditinstitut hat entsprechend den Bestimmungen des Treuhandvertrages und des Kreditvertrages die Abwicklung des Investitionskredites mit der Sorgfalt eines ordentlichen Kaufmannes durchzuführen und insbesondere seine bestimmungsgemäße Verwendung sowie die Einhaltung der Bedingungen und Auflagen des Kreditvertrages einschließlich der Rückzahlungen und Zinsenzahlungen zu überwachen und alle außergerichtlichen und gerichtlichen Maßnahmen zur Einbringung der Kreditforderung zu ergreifen.
-(2) Ausgenommen im Zuge eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens darf der Fonds bei sonstiger Ungültigkeit keinem Nachlaß von Forderungen aus Investitionskrediten zustimmen. Entscheidungen des Fonds über eine Zustimmung zu einem Forderungsnachlaß während eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens, zur Veräußerung von bestellten Sicherheiten außerhalb eines Exekutions- oder Konkursverfahrens oder über sonstige Einbringungsmaßnahmen, deren Entscheidungen sich der Fonds in den Treuhandverträgen vorbehalten hat, hat die Geschäftsführung im Einvernehmen mit der Oesterreichischen Nationalbank und, soweit über die Zustimmung zur Gewährung des Investitionskredites nicht durch eine Fachkommission entschieden worden war, auch im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen; hievon sind je nach ihrem Wirkungsbereich die ERP-Kreditkommission oder die Fachkommissionen in Kenntnis zu setzen; sofern der Forderungsnachlaß oder der Veräußerungsverlust oder der Verlust aus einer sonstigen Einbringungsmaßnahme bei Groß- oder Mittelkrediten mehr als 20 vom Hundert oder mehr als 36 340 € beträgt, bedarf die Zustimmung hiezu der Genehmigung durch die Bundesregierung.
+(2) Ausgenommen im Zuge eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens darf der Fonds bei sonstiger Ungültigkeit keinem Nachlaß von Forderungen aus Investitionskrediten zustimmen. Entscheidungen des Fonds über eine Zustimmung zu einem Forderungsnachlaß während eines gerichtlichen Ausgleichs- oder Zwangsausgleichsverfahrens, zur Veräußerung von bestellten Sicherheiten außerhalb eines Exekutions- oder Konkursverfahrens oder über sonstige Einbringungsmaßnahmen, deren Entscheidungen sich der Fonds in den Treuhandverträgen vorbehalten hat, hat die Geschäftsführung im Einvernehmen mit der Oesterreichischen Nationalbank zu treffen; hievon sind je nach ihrem Wirkungsbereich die ERP-Kreditkommission oder die Fachkommissionen in Kenntnis zu setzen; sofern der Forderungsnachlaß oder der Veräußerungsverlust oder der Verlust aus einer sonstigen Einbringungsmaßnahme bei Groß- oder Mittelkrediten mehr als 20 vom Hundert oder mehr als 36 340 € beträgt, bedarf die Zustimmung hiezu der Genehmigung durch die Bundesregierung.
 (3) Der Fonds darf Eigentum im Zusammenhang mit der Verwertung von bestellten Pfandrechten oder Rechten aus sonstigen Sicherheiten nur im Zuge eines Ausgleichs- oder Konkursverfahrens und insoweit erwerben, als dies die ausschließliche Möglichkeit bietet, sich vor dem Verlust des überwiegenden Teiles seiner Forderung zu schützen. Solcherart erworbenes Eigentum ist ehestens im Wege einer freiwilligen Versteigerung zu veräußern.
 
 ## § 21
@@ -242,24 +242,25 @@ Das Bundesministerium für Finanzen wird ermächtigt, aus dem Bezug amerikanisch
 § 25. Ein Mitglied der ERP-Kreditkommission (§ 7), ein Mitglied einer Fachkommission oder ein zu den Sitzungen dieser Kommission beigezogener Experte darf ein Geschäfts- oder Betriebsgeheimnis, das ihm in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer seiner Bestellung und auch nach Erlöschen seiner Funktion nicht offenbaren oder verwerten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12068927","since":"1962-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40034398","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-§ 26. Aufsicht über den Fonds.
-(1) Der Fonds untersteht der Aufsicht der Bundesregierung.
+**§ 26. Aufsicht über den Fonds.**
+(1) Der Fonds untersteht der Aufsicht der Bundesregierung. Zu diesem Zweck sind von der Geschäftsführung dem Bundesminister für Wirtschaft und Arbeit alle dazu erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln. In Erfüllung des Aufsichtsrechtes der Bundesregierung erforderliche Weisungen an die Geschäftsführung sind durch den Bundesminister für Wirtschaft und Arbeit in schriftlicher Form zu erteilen.
 (2) In Ausübung ihres Aufsichtsrechtes obliegen der Bundesregierung die ihr in diesem Bundesgesetz übertragenen Aufgaben.
 (3) Bei Ausübung dieses Aufsichtsrechtes ist auf die Bestimmungen dieses Bundesgesetzes sowie des Abkommens über die ERP-Counterpart-Regelung, BGBl. Nr. 206/1962, Bedacht zu nehmen und davon in einer Weise Gebrauch zu machen, daß insbesondere der in § 1 Abs. 2 genannte Zweck des Fonds unter Berücksichtigung der jeweiligen wirtschaftlichen Allgemeinlage in zweckmäßiger Weise verwirklicht wird.
-(4) Die Befassung der Bundesregierung und die Durchführung der Beschlüsse derselben in Angelegenheiten, die nach den Bestimmungen dieses Bundesgesetzes der Genehmigung der Bundesregierung bedürfen, obliegt dem Bundeskanzleramt.
+(4) Die Befassung der Bundesregierung und die Durchführung der Beschlüsse derselben in Angelegenheiten, die nach den Bestimmungen dieses Bundesgesetzes der Genehmigung der Bundesregierung bedürfen, obliegt dem Bundesminister für Wirtschaft und Arbeit.
 (5) Die Gebarung des Fonds unterliegt der Überprüfung durch den Rechnungshof.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12068928","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 27","id":"NOR40034399","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
 
-VIII.
-Übergangsbestimmungen.
-§ 27.
+**VIII.**
+**Übergangsbestimmungen.**
+**§ 27.**
 (1) Alle Stellen, die Konten, auf welchen sich im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Gelder des Eigenblocks des Fonds befinden, führen, haben diese mit Stand des Tages des Inkrafttretens dieses Bundesgesetzes abzuschließen und die Salden auf die gemäß § 19 Abs. 1 neugebildeten Konten des Fonds zu übertragen.
 (2) Pfandrechte und sonstige Rechte zur Sicherstellung von Investitionskrediten, die aus Mitteln des Eigenblocks vor Inkrafttreten dieses Bundesgesetzes gewährt worden sind, und die zugunsten einer Person, die nicht ein Kreditinstitut ist, bestellt worden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Fonds über. Der Übergang solcher Rechte wird durch Amtsbestätigungen bescheinigt, die vom Bundeskanzleramt auszustellen sind. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 Abs. 1 des Allgemeinen Grundbuchgesetzes 1955, BGBl. Nr. 39. Soweit solche Rechte in öffentlichen Büchern oder in Schiffsregistern eingetragen sind, sind diese Bücher auf Antrag des Fonds zu berichtigen. Auf Pfandrechte und Rechte aus sonstigen Sicherheiten für Investitionskredite, die aus ERP-Mitteln vor Inkrafttreten dieses Bundesgesetzes gewährt worden sind und die zugunsten eines Kreditinstitutes bestellt wurden, sind die Bestimmungen des § 18 Abs. 2 sinngemäß anzuwenden.
 (3) Rechte und Pflichten des Bundes aus Treuhandverträgen und aus sonstigen Verträgen, soweit sie nicht Verträge über Investitionskredite sind, die Mittel des Eigenblocks zum Gegenstand haben, gehen auf den Fonds über. Der Fonds kann solche Verträge innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes jederzeit unter Einhaltung einer dreimonatigen Frist kündigen.
+(4) Das mit 1. Juli 2002 begonnene Wirtschaftsjahr endet am 31. Dezember 2002.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40034400","since":"2002-08-14","amended_by":"BGBl. I Nr. 130/2002"} -->
