@@ -1018,9 +1018,9 @@ Bestrittene Forderungen.
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12037732","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
-Zuständigkeit für Klagen wegen bestrittener Forderungen.
-§111.
-(1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Konkursforderungen ist ausschließlich das Konkursgericht zuständig.
+**Zuständigkeit für Klagen wegen bestrittener Forderungen.**
+**§111.**
+(1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Konkursforderungen ist ausschließlich das Konkursgericht zuständig. Dies gilt nicht für Arbeitsrechtssachen nach §50 ASGG.
 (2) Die allgemeinen Vorschriften über die Zuständigkeit der Gerichte für Klagen wegen Ansprüche auf Aussonderung, Absonderung oder auf Grund von Masseforderungen werden nicht berührt.
 
 ## § 112
@@ -1667,7 +1667,7 @@ Geringfügigkeit der Konkurse.
 §172. (1) Die Gerichtsbarkeit im Verfahren vor dem Konkursgericht übt in erster Instanz ein Mitglied des Gerichtes als Einzelrichter aus.
 (2) Vereinbarungen über die Zuständigkeit der Gerichte sind unwirksam.
 (3) Gläubiger können sich auch durch einen bevorrechteten Gläubigerschutzverband vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich der Gläubigerschutzverband, wenn er nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines seiner Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Läßt sich ein Gläubiger zur Erhebung eines Rekurses durch einen Gläubigerschutzverband vertreten, so muß das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein. Satzungsgemäß berufenen Organen der bevorrechteten Gläubigerschutzverbände sowie ihren Bevollmächtigten ist auch dann, wenn die Bevollmächtigung durch einen Gläubiger nicht ausgewiesen ist, die Einsichtnahme in die Konkursakten zu gestatten (§219 Abs.2 ZPO), ohne daß ein rechtliches Interesse glaubhaft gemacht werden muß.
-(4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband dann vertreten lassen, wenn er Beschäftigter des Gemeinschuldners (§51 Abs.1 ASGG) ist oder war und ein Rechtsstreit über die Forderung des Beschäftigten gegen den Gemeinschuldner in den Wirkungskreis der Arbeits- und Sozialgerichte fällt oder fiele. Das gilt auch für Gläubiger, die Beschäftigten gleichstehen (§51 Abs.3 ASGG), sowie für diejenigen, deren Klagen nach §52 Z1, 2 und 3 lit.a ASGG vor die Arbeits- und Sozialgerichte gehören.
+(4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach §50 ASGG wäre.
 
 ## § 173
 <!-- {"label":"§ 173","id":"NOR12023425","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1718,12 +1718,11 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 
 **Rechtsstreitigkeiten**
 **Zuständigkeit**
-§178. (1) Vor das Konkursgericht können gebracht werden:
+§178. Vor das Konkursgericht können gebracht werden:
 - 1. Klagen über Ansprüche auf Aussonderung und auf Absonderung;
 - 2. Klagen über Masseforderungen;
 - 3. Klagen über Ansprüche aus pflichtwidrigem Verhalten eines Masseverwalters, eines Mitgliedes des Gläubigerausschusses, eines Sachverständigen und eines Sachwalters, gleichviel, ob das Konkursverfahren noch anhängig ist oder nicht;
 - 4. Klagen über Ansprüche aus Erklärungen Dritter, mit denen diese die Haftung für Nachteile übernommen haben, die Konkursgläubigern aus dem Unterbleiben der Schließung eines Unternehmens erwachsen können.
-(2) Die Zuständigkeit nach Abs.1 besteht auch für Ansprüche, die vor die Arbeits- und Sozialgerichte gehören.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12037735","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
@@ -1732,7 +1731,7 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 §179. Für Rechtsstreitigkeiten, die vor das Konkursgericht gehören oder gemäß §178 vor dieses gebracht werden, gelten folgende Abweichungen:
 - 1. im Verfahren erster Instanz entscheidet ohne Rücksicht auf den Wert des Streitgegenstandes ein Mitglied des Gerichtes als Einzelrichter;
 - 2. die Bestimmungen über das Verfahren vor den Bezirksgerichten sind anzuwenden, es sei denn, die Klage fiele auch ansonsten in die sachliche Zuständigkeit eines Gerichtshofs;
-- 3. fällt oder fiele die Klage in die Zuständigkeit der Arbeits- und Sozialgerichte, so sind die für die Vertretung der Parteien in Arbeitsrechtssachen geltenden Bestimmungen entsprechend anzuwenden;
+- 3. (Anm.: aufgehoben durch BGBl. Nr.624/1994)
 - 4. die §§171 bis 177 sind nicht anzuwenden.
 
 ## § 180
@@ -2126,6 +2125,14 @@ nicht berührt.
 (5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
 (6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
 (7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR12160305","since":"1995-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 624/1994, zu den §§ 111, 178 und 179, RGBl. Nr. 337/1914)**
+§ 2. Es sind anzuwenden
+- 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), III Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
+(Anm.: Z 2 bis 21 betreffen andere Rechtsvorschriften)
 
 ## Art. 11 § 8
 <!-- {"label":"Art. 11 § 8","id":"NOR12160180","since":"1983-01-01"} -->
