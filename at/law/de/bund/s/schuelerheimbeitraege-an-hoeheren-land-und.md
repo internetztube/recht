@@ -42,6 +42,6 @@ language_status: "official"
 § 5. Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 10 Schilling.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12122713","since":"1989-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR12123680","since":"1991-08-15","amended_by":"BGBl. Nr. 444/1991"} -->
 
-§ 6. Diese Verordnung tritt am 1. September 1989 in Kraft.
+§ 6. Diese Verordnung tritt am 1. September 1989, § 5 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 444/1991 mit 1. September 1991 in Kraft.
