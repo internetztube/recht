@@ -56,6 +56,20 @@ language_status: "official"
 (2) Die Bestimmungen des Art. I sind auch auf Ansprüche von Arbeitslosengeld anzuwenden, die im Falle des § 18 Abs. 5 im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes und im Falle des § 18 Abs. 2 lit. c im Zeitpunkt des Inkrafttretens einer Verordnung gemäß § 18 Abs. 4 bestehen oder gemäß § 16 AlVG ruhen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR12098168","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+**ARTIKEL II**
+**Leistungen**
+§ 6. (1) Als Leistungen der Arbeitslosenversicherung kommen in Betracht:
+- a) Arbeitslosengeld;
+- b) Notstandshilfe;
+- c) Bevorschussung von Leistungen aus der Pensionsversicherung;
+- d) Karenzurlaubsgeld;
+- e) Sondernotstandshilfe für alleinstehende Mütter;
+- f) Teilzeitbeihilfe für unselbständig erwerbstätige Mütter.
+(2) Die Bezieher der vorstehenden Leistungen sind krankenversichert.
+
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12098170","since":"1977-12-22"} -->
 
@@ -130,6 +144,22 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 <!-- {"label":"Art. 2 § 30a","id":"NOR12098194","since":"1990-06-13"} -->
 
 § 30a. Das Karenzurlaubsgeld gebührt auf vorherigen Antrag des Vaters ab dem Tag, ab dem die Mutter auf das Karenzurlaubsgeld verzichtet, frühestens jedoch in unmittelbarem Anschluß an den Wochengeldbezug der Mutter, wenn ein Anspruch auf Wochengeld nicht gegeben ist, frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, im Falle des § 26a Abs. 1 Z 3 frühestens ab dem Tag, ab dem das Kind in unentgeltliche Pflege genommen wird. Gilt für die Mutter das Betriebshilfegesetz, BGBl. Nr. 359/1982, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt der Karenzurlaubsgeldbezug frühestens mit dem im § 3 Abs. 1 Satz 4 Betriebshilfegesetz genannten Zeitpunkt. Ist die Mutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt das Karenzurlaubsgeld ab dem dem Tag des Eintrittes des Ereignisses folgenden Tag, jedoch nicht vor Ende des Wochengeldbezuges der Mutter. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
+
+## Art. 2 § 31
+<!-- {"label":"Art. 2 § 31","id":"NOR12098195","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+§ 31. Das Karenzurlaubsgeld wird im Falle der Gewährung eines Karenzurlaubes für die Dauer dieses Urlaubes gewährt, in diesem und in allen anderen Fällen jedoch nur bis zum Höchstausmaß von zwei Jahren vom Tag der Geburt des Kindes an gerechnet.
+
+## Art. 2 § 31b
+<!-- {"label":"Art. 2 § 31b","id":"NOR12098197","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+**Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
+§ 31b. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die die Anwartschaft auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 1 lit. a und Abs. 2 nicht erfüllen und auch keinen Anspruch auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 2 lit. a, b oder d haben, wenn
+- 1. infolge der Entbindung auf Grund eines Dienst- (Ausbildungs-, Lehr)Verhältnisses oder
+- 2. auf Grund des Bezuges von Sonderunterstützung gemäß §§ 29 und 30 des Mutterschutzgesetzes
+ein Anspruch auf Wochengeld entstanden ist.
+(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3.
+(3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland nach Maßgabe des § 29 Abs. 2 und 3 und während des Bezuges von Karenzurlaubsgeld. Im übrigen gelten die §§ 24, 25, 26 Abs. 3 lit. c, 27 Abs. 4 bis 6, 30, 31 und 32 sinngemäß. Bei der Beurteilung des Anspruches des Vaters auf Karenzurlaubsgeld gemäß § 26a steht die Teilzeitbeihilfe dem Anspruch auf Karenzurlaubsgeld für die Mutter gleich.
 
 ## Art. 2 § 32
 <!-- {"label":"Art. 2 § 32","id":"NOR12098198","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
@@ -370,3 +400,18 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 **Vollziehung**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung betraut.
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR12161536","since":"1990-07-01"} -->
+
+Artikel XXI
+Wiedereinstellungsbeihilfe
+(Anm.: zu BGBl. Nr. 609/1977)
+(1) Wird Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz bis zum Ablauf des zweiten Lebensjahres des Kindes nur von einem Elternteil in Anspruch genommen, erhält der Arbeitgeber nach Maßgabe der folgenden Bestimmungen eine Wiedereinstellungsbeihilfe.
+(2) Beschäftigt der Arbeitgeber zum Zeitpunkt der Wiedereinstellung
+- a) bis zu zehn Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 66 vH,
+- b) elf bis 50 Arbeitnehmerinnen (Arbeitnehmer), beträgt die Beihilfe 40 vH
+des der wiedereingestellten Arbeitnehmerin (des wiedereingestellten Arbeitnehmers) zustehenden Bruttolohnes für die ersten drei Monate nach der Wiedereinstellung.
+(3) Endet das Arbeitsverhältnis, das Anlaß für eine Beihilfe nach Abs. 2 war, nach der Wiedereinstellung durch Verschulden oder durch Kündigung des Arbeitgebers vor Ablauf eines Jahres nach dem Ende des gesetzlichen Kündigungsschutzes (vier Wochen), ist die Beihilfe nach Abs. 2 zur Gänze zurückzuzahlen.
+(4) Anträge auf Beihilfen nach diesem Artikel sind bei dem Arbeitsamt einzubringen, in dessen Sprengel der Standort des Betriebes gelegen ist. Der Antrag ist spätestens innerhalb von drei Monaten nach der erfolgten Wiedereinstellung (Abs. 2) zu stellen.
+(5) Die vorstehenden Bestimmungen gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden sowie einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder eines solchen Fonds, sowie für Körperschaften des öffentlichen Rechts.
