@@ -13,30 +13,22 @@ language_status: "official"
 # Schieneninfrastrukturfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12090305","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12092177","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 **Artikel 94**
 **Unternehmenszweck**
-§ 1. Für Zwecke der Finanzierung der Investitionen der Schieneninfrastruktur der Hauptbahnen und Nebenbahnen (Regionalbahnen) ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschänkter (Anm.: richtig: beschränkter) Haftung mit einem Stammkapital von mindestens 10 Millionen Schilling mit Sitz in Wien zu errichten, welche die Bezeichnung „Schieneninfrastrukturfinanzierungs-Gesellschaft mbH“, im folgenden Gesellschaft genannt, führt, deren Anteile zumindest zu 51% dem Bund vorbehalten sind.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12087693","since":"1996-07-01"} -->
-
-**Schieneninfrastruktur**
-§ 2. Schieneninfrastruktur im Sinne dieses Bundesgesetzes umfaßt den in Anlage 1 Teil A der Verordnung (EWG) Nr. 2598/70 der Kommission vom 18. Dezember 1970 zur Festlegung des Inhaltes der verschiedenen Positionen der Verbuchungsschemata des Anhangs I der Verordnung (EWG) Nr. 1108/70 definierten Umfang.
+§ 1. Für Zwecke der Finanzierung der Investitionen in die Schieneninfrastruktur (§ 10a Eisenbahngesetz 1957) der Hauptbahnen und Nebenbahnen (Regionalbahnen) ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von mindestens 10 Millionen Schilling mit Sitz in Wien zu errichten, welche die Bezeichnung „Schieneninfrastrukturfinanzierungs-Gesellschaft mbH“, im folgenden Gesellschaft genannt, führt, deren Anteile zumindest zu 51% dem Bund vorbehalten sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12087694","since":"1996-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12092178","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 **Aufgaben**
 § 3. Der Gesellschaft obliegt
 - 1. die Finanzierung von Schieneninfrastrukturinvestitionen,
-- 2. die Benützungsentgeltfestsetzung und -einhebung
-  - - ab 1. Jänner 1998 für alle Strecken der Österreichischen Bundesbahnen, bis die Schieneninfrastrukturfinanzierungs-Gesellschaft mbH ihren Verpflichtungen aus der Finanzierung von Infrastrukturvorhaben der Österreichischen Bundesbahnen nachgekommen ist,
-  - - entsprechend der vertraglichen Regelungen für Strecken gemäß Z 4 unter Berücksichtigung der auf gesetzlicher Grundlage vorgegebenen allgemeinen Kriterien, und zwar für jeden Streckenbenutzer,
-- 3. die Vermittlung von freien Zugtrassen (Fahrplantrassen),
-- 4. der Abschluß von Verträgen mit Dritten über die Mitfinanzierung und die Verwertung von deren Strecken bzw. Streckenteilen, wobei im Falle, daß Zahlungsverpflichtungen durch die Gesellschaft eingegangen werden, vorher das Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr und dem Bundesminister für Finanzen herzustellen ist, und wobei eine vertragliche Mitfinanzierung Trägern einer eisenbahngesetzlichen Konzession gegenüber davon abhängig gemacht werden kann, daß diese den Betrieb der Schieneninfrastruktur zumindest rechnerisch getrennt von der Erbringung von Verkehrsleistungen organisieren,
-- 5. im Zusammenhang mit der Finanzierungstätigkeit auch die Besorgung aller damit zusammenhängenden Geschäfte und aller Tätigkeiten, die das Ergebnis der Gesellschaft verbessern helfen.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 166/1999)
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 166/1999)
+- 4. die Mitwirkung an und der Abschluß von Verträgen mit Dritten über die Mitfinanzierung, Errichtung bzw. Verwertung von Schieneninfrastruktur, wobei im Falle, daß Zahlungsverpflichtungen durch die Gesellschaft eingegangen werden, vorher das Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr und dem Bundesminister für Finanzen herzustellen ist,
+- 5. die Besorgung aller Geschäfte und Tätigkeiten, die der diskriminierungsfreien Entwicklung und Verbesserung des Eisenbahnwesens sowie neuer Eisenbahntechnologien auf dem Schienennetz dienen, sowie alle damit zusammenhängenden Geschäfte und Tätigkeiten, die das Ergebnis der Gesellschaft verbessern helfen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12088724","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -62,7 +54,7 @@ language_status: "official"
 § 4. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für öffentliche Wirtschaft und Verkehr. Dieser ist berechtigt, der Gesellschaft allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Der Gesellschaftsvertrag hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12088726","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40007772","since":"2000-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Finanzierungsbestimmungen**
 § 5. (1) Die Mittel der Gesellschaft werden aufgebracht:
