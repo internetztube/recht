@@ -12,6 +12,14 @@ language_status: "official"
 
 # Einräumung von Privilegien und Immunitäten an zwischenstaatliche Organisationen
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12005237","since":"1981-01-01","amended_by":"BGBl. Nr. 530/1980"} -->
+
+§ 1. Die Privilegien und Immunitäten im Umfange des Übereinkommens über die Privilegien und Immunitäten der Spezialorganisationen der Vereinten Nationen vom 21. November 1947 werden gemäß der Anlage zur Verordnung vom 28. März 1950, BGBl. Nr. 248, und der einen Bestandteil dieser Verordnung bildenden Anlage eingeräumt:
+1. der Internationalen Arbeitsorganisation, der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen, der Internationalen Zivilluftfahrtsorganisation, der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, dem Internationalen Währungsfonds, der Internationalen Bank für Wiederaufbau und Wirtschaftsförderung, der Weltgesundheitsorganisation, dem Weltpostverein, dem Internationalen Weltnachrichtenverein, der Internationalen Flüchtlingsorganisation und der Meteorologischen Weltorganisation, der Internationalen Finanz-Corporation, der Internationalen Entwicklungsorganisation, sowie der Internationalen Organisation für das gesetzliche Meßwesen (Eichwesen), den Vertretern der Mitgliedstaaten und den Beamten dieser Organisationen sowie den Sachverständigen in amtlicher Mission, sofern für diese die Satzung der betreffenden Organisation Privilegien und Immunitäten vorsieht;
+(Anm.: Z 2 aufgehoben durch BGBl. Nr. 155/1957)
+(Anm.: Z 3 aufgehoben durch § 5 BGBl. Nr. 530/1980)
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12005238","since":"1954-04-28"} -->
 
