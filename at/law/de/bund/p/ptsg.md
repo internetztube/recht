@@ -221,7 +221,7 @@ Vollziehung
 § 23. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 2, 3 und 4 der Bundesminister für Wissenschaft, Verkehr und Kunst, hinsichtlich § 3 Abs. 1 der Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 14 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12156884","since":"1996-05-01"} -->
+<!-- {"label":"§ 24","id":"NOR12157293","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 **Inkrafttreten**
-§ 24. Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft.
+§ 24. Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
