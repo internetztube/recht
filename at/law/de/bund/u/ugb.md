@@ -1211,11 +1211,6 @@ Handelsgeschäfte.
 
 § 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
 
-## § 475
-<!-- {"label":"§ 475","id":"NOR12022006","since":"1941-01-01"} -->
-
-§ 475. (Anm.: Aufgehoben durch Art. 1 Z 2, dRGBl. I S 1609/1940)
-
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
 
