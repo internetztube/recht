@@ -565,7 +565,7 @@ worden ist.
     - bb) an der Akademie der bildenden Künste oder
     - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule
 zurückgelegt worden ist;
-- 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990, BGBl. Nr. 305, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
+- 2. die Zeit der Leistung des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 (WG 2001), BGBl. I Nr. 146, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
@@ -861,7 +861,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
   - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
-(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 2a und 11 des Gehaltsgesetzes 1956 anzuwenden.
+(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung sind § 12e und § 12f Abs. 4 GehG anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29h
@@ -1518,6 +1518,11 @@ wenn die Abwesenheit vom Dienst nach Z 1 bis 4 die Dauer eines Monats überschre
 (8) Ändert sich das Ausmaß der Lehrverpflichtung während der Dienstleistungszeit oder wird die Freistellung vorzeitig beendet, so sind die für die Dauer der Rahmenzeit gebührenden Bezüge, soweit erforderlich, neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann guter Glaube nicht eingewendet werden.
 (9) Scheidet der Vertragslehrer vor Ablauf der Rahmenzeit aus dem Dienstverhältnis oder aus der Entlohnungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann guter Glaube nicht eingewendet werden.
 (10) Abs. 9 ist nicht anzuwenden, wenn der Vertragslehrer unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist die Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung nach den für Beamte geltenden Bestimmungen weiterzuführen.
+(11) Endet die vereinbarte Rahmenzeit einer Herabsetzung der Lehrverpflichtung mit geblockter Dienstzeit nach § 47b in der bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 geltenden Fassung zu einem Zeitpunkt, zu dem der Vertragslehrer die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG noch nicht erfüllt, so hat er wahlweise Anspruch auf
+- 1. vorzeitige Beendigung der Herabsetzung der Lehrverpflichtung mit geblockter Dienstzeit oder
+- 2. Verlängerung der Rahmenzeit um ein oder zwei Schuljahre, sodass mit Ablauf der Freistellung ein Anspruch auf eine vorzeitige Alterspension wegen langer Versicherungsdauer mit Erfolg geltend gemacht werden kann.
+Der Anspruch nach Z 2 ist bei sonstigem Anspruchsverlust spätestens vor Ablauf des letzten Unterrichtsjahres der Dienstleistungszeit geltend zu machen, es sei denn, der Vertragslehrer befindet sich am Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 bereits in der Freistellungsphase. Im Fall der Verlängerung kann die Dienstleistungszeit auch weniger als die Hälfte der Rahmenzeit betragen. § 47c Abs. 8 und 9 ist sinngemäß anzuwenden.
+(12) § 47b Abs. 2 in der bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 87/2002 geltenden Fassung ist auf vor dem Schuljahr 2002/2003 begonnene Zeiten der Herabsetzungen der Lehrverpflichtung mit geblockter Dienstzeit weiterhin anzuwenden.
 
 ## § 47d
 <!-- {"label":"§ 47d","id":"NOR12112917","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
@@ -1928,7 +1933,7 @@ Vertragsassistenten
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40031274","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verwendungsdauer
+**Verwendungsdauer**
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
 (2) Das zeitlich befristete Dienstverhältnis des Vertragsassistenten endet nach Ablauf einer Gesamtbestellungsdauer von vier Jahren, soweit nicht § 51 Abs. 3 Z 2 entgegensteht. Zeiten, die nicht in Vollbeschäftigung, aber mindestens im halben Beschäftigungsausmaß zurückgelegt worden sind, sind auf Antrag in diese Gesamtbestellungsdauer nur im halben Ausmaß einzurechnen. Hiedurch darf jedoch eine Gesamtbestellungsdauer von sechs Jahren nicht überschritten werden.
 (3) Das Dienstverhältnis des Vertragsassistenten verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, unabhängig vom Beschäftigungsausmaß um
@@ -1941,7 +1946,7 @@ Verwendungsdauer
 (4) Eine Gesamtbestellungsdauer im zeitlich befristeten Dienstverhältnis gemäß Abs. 2 und 3 von insgesamt sieben Jahren, im Falle der Teilbeschäftigung von insgesamt neun Jahren, darf nicht überschritten werden.
 (5) Die im Abs. 2 angeführte Zeit von vier Jahren verlängert sich ungeachtet des Abs. 4, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um
 - 1. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
-- 2. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
+- 2. Zeiten von Karenzurlauben gemäß § 29b Abs. 2 Z 1.
 (6) Das Dienstverhältnis eines Vertragsassistenten, der sich am 30. September 1996 seit mehr als zwei Jahren in dieser Verwendung befindet und der bis zum spätest möglichen Zeitpunkt der Antragstellung auf Verlängerung seines Dienstverhältnisses gemäß § 52a Abs. 1 zwar die Voraussetzungen des § 52a Abs. 2 Z 4, noch nicht aber die des § 52a Abs. 2 Z 2 erfüllt, ist abweichend von Abs. 2 bis 5 auf Antrag um zwei Jahre zu verlängern. Wird innerhalb dieses Zeitraumes das fehlende Erfordernis erbracht, so gilt das Dienstverhältnis mit dem auf die Erfüllung des Erfordernisses folgenden Monatsersten als gemäß § 52a Abs. 1 verlängert.
 (7) Abs. 3 Z 2 lit. b und Abs. 5 sind nicht anzuwenden, soweit die in diesen Bestimmungen genannten Zeiträume nach dem 30. September 2001 liegen.
 (8) Ein Vertragsassistent im Dienstverhältnis gemäß Abs. 1 und 2, der schon vor seiner Aufnahme das Erfordernis gemäß § 52a Abs. 2 Z 2 lit. a oder b erbracht hat, ist ab 30. September 2001 berechtigt, einen Antrag gemäß § 52b zu stellen. Für einen Vertragsassistenten in ärztlicher Verwendung gilt dies nur, wenn er die Ausbildung zum Facharzt eines für die Verwendung in Betracht kommenden Sonderfaches bereits vor seiner Aufnahme abgeschlossen hat.
@@ -1965,7 +1970,7 @@ Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkund
 (4) Die im Abs. 1 angeführte Zeit von sechs Jahren verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um folgende zeitlich nach dem Ablauf des Dienstverhältnisses gemäß § 52 liegende Zeiträume:
 - 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG bis zu einem Höchstausmaß von drei Jahren,
 - 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
-- 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
+- 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 2 Z 1.
 (5) Abs. 1 bis 3 ist auf einen Vertragsassistenten, dessen zeitlich befristetes Dienstverhältnis nach dem 29. September 2001 endet, nicht mehr anzuwenden.
 (6) Vertragsassistenten, deren zeitlich begrenztes Dienstverhältnis sich über den 1. September 2001 hinaus gemäß § 52 Abs. 3 Z 1 lit. a und Z 2 kraft Gesetzes verlängert, sind abweichend von Abs. 5 berechtigt, mit Wirkung des Tages des Ablaufs der Verlängerungsfrist einen Antrag gemäß Abs. 1 bis 3 zu stellen.
 (7) Abs. 4 Z 2 und 3 sind nicht anzuwenden, soweit die in diesen Bestimmungen genannten Zeiträume nach dem 30. September 2001 liegen.
@@ -2776,7 +2781,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden
 sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
 (6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
-- 1. Wehrdienst als Zeitsoldat nach § 32 des Wehrgesetzes 1990,
+- 1. Wehrdienst als Zeitsoldat nach § 23 WG 2001,
 - 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
 - 3. Verwendung im Unterrichtspraktikum im Sinne des Unterrichtspraktikumsgesetzes,
 - 4. Tätigkeit als Lehrbeauftragter im Sinne des § 2a Abs. 1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
