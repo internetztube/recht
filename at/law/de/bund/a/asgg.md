@@ -103,12 +103,12 @@ Bei einem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten
 (2) Unter diesen Voraussetzungen kann bei dem im Abs. 1 bezeichneten Gericht auch ein anderer zivilrechtlicher Anspruch zwischen einem Arbeitgeber und einem Arbeitnehmer, zwischen einem Arbeitgeber und einem Dritten oder einem Arbeitnehmer und einem Dritten eingeklagt werden, sofern für die Geltendmachung dieses Anspruchs nicht eine ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist, die auch durch eine Parteienvereinbarung nicht geändert werden könnte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12016424","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40030099","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 4. Zuständigkeits- und Schiedsgerichtsvereinbarungen
 § 9. (1) In Arbeits- und Sozialrechtssachen kann durch Parteienvereinbarung die sachliche Zuständigkeit nicht, die örtliche Zuständigkeit nur für einen bestimmten einzelnen Rechtsstreit der im § 50 Abs. 1 Z 1 bis 3 genannten Art sowie für besondere Feststellungsverfahren nach § 54 Abs. 1 geändert werden.
 (1a) Eine Parteienvereinbarung der inländischen Gerichtsbarkeit in Sozialrechtssachen ist unwirksam, in Arbeitsrechtssachen ist sie nur für bereits entstandene Streitigkeiten wirksam.
-(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung nur für bereits entstandene Streitigkeiten wirksam; zur Aufhebung von Schiedssprüchen ist das zuständige Landesgericht als Arbeits- und Sozialgericht (§ 36) berufen.
+(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung außer für Geschäftsführer und Vorstandsmitglieder einer Kapitalgesellschaft nur für bereits entstandene Streitigkeiten wirksam. Zur Aufhebung von Schiedssprüchen ist das zuständige Landesgericht als Arbeits- und Sozialgericht (§ 36) berufen.
 (3) Die Abs. 1, 1a und 2 sind insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 10
@@ -129,44 +129,30 @@ Bei einem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten
 (4) Über die Ablehnung eines Richters oder fachkundigen Laienrichters haben die Landesgerichte, die Oberlandesgerichte und der Oberste Gerichtshof durch Senate zu entscheiden, die sich aus drei Richtern zusammensetzen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12016425","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 11a","id":"NOR40030100","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Weitere Befugnisse des Vorsitzenden des Gerichts erster Instanz;
-Aufgaben der Dreiersenate der Oberlandesgerichte und des Obersten
-Gerichtshofs
+**Weitere Befugnisse des Vorsitzenden des Gerichts erster Instanz;**
+**Aufgaben der Dreiersenate der Oberlandesgerichte und des Obersten Gerichtshofs**
 § 11a. (1) In Verfahren erster Instanz ist der Vorsitzende auch befugt,
 - 1. über die Bewilligung gerichtlicher Aufkündigungen sowie über Anträge auf Erlassung von Übergabs- und Übernahmsaufträgen (§§ 560 bis 570 ZPO) zu entscheiden;
 - 2. eine gütliche Beilegung eines Rechtsstreits oder die Herbeiführung eines gerichtlichen Vergleichs über einzelne Streitpunkte zu versuchen; kommt ein Vergleich zustande, so kann er dessen Inhalt auf Antrag in ein gerichtliches Protokoll aufnehmen; dies auch wenn es an der nach § 11b erforderlichen qualifizierten Vertretung mangelt;
-- 3. Klagen, Rechtsmittel und Rechtsbehelfe sowie sonstige Anträge und Schriftsätze zurückzuweisen, soweit hiezu das Gericht erster Instanz außerhalb der mündlichen Streitverhandlung berufen ist;
-- 4. außerhalb einer Tagsatzung zur mündlichen Streitverhandlung zu entscheiden über
-  - a) die Verfahrenshilfe;
-  - b) die Verbindung von Rechtssachen zur gemeinsamen Verhandlung und Entscheidung;
-  - c) die Trennung der Verhandlung über Ansprüche, die in der selben Klage geltend gemacht worden sind;
-  - d) die Unterbrechung des Verfahrens;
-  - e) die örtliche oder sachliche Unzuständigkeit sowie über die Überweisung einer Rechtssache an das nicht offenbar unzuständige Gericht;
-  - f) Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand;
-  - g) die einstweilige Zulassung als Bevollmächtigter (§ 38 ZPO);
-  - h) die Sicherheitsleistung für Prozeßkosten (§§ 56 ff ZPO);
-  - i) die Verhängung von Mutwillens- und Ordnungsstrafen;
-  - j) die Berichtigung von Urteilen und Beschlüssen (§§ 419, 430 ZPO);
-  - k) die Ergänzung von Beschlüssen (§ 430 ZPO), die der Vorsitzende nach den lit. a bis j oder nach den Z 1 oder 3 gefaßt hat.
+- 3. in und außerhalb der mündlichen Verhandlung Beschlüsse, ausgenommen Endbeschlüsse, zu fassen und einstweilige Verfügungen zu erlassen.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 76/2002)
 (2) Die Oberlandesgerichte haben durch Senate, die sich nur aus drei Richtern zusammensetzen (Dreiersenate der Oberlandesgerichte), zu entscheiden über
-- 1. Angelegenheiten nach dem Abs. 1 Z 2 bis 4,
-- 2. Rekurse, die gegen Beschlüsse erhoben werden
-  - a) die nur der Vorsitzende des Gerichts erster Instanz gefaßt hat;
-  - b) über den Kostenpunkt sowie
+- 1. Angelegenheiten nach dem Abs. 1 Z 2 und 3,
+- 2. Rekurse, die gegen Beschlüsse, ausgenommen Endbeschlüsse, erhoben werden, sowie
 - 3. eine Mitteilung an den Berufungsgegner nach § 473a ZPO, wenn darüber in nicht öffentlicher Sitzung befunden wird.
 (3) Der Oberste Gerichtshof hat durch einen Dreiersenat (§ 7 des Bundesgesetzes über den Obersten Gerichtshof) zu entscheiden über
-- 1. Angelegenheiten nach dem Abs. 1 Z 3 und 4 sowie
+- 1. Angelegenheiten nach dem Abs. 1 Z 3 sowie
 - 2. Rechtsmittel gegen die nach Abs. 2 Z 1 und 2 gefaßten
 Beschlüsse.
-(4) Eine Nichtigkeit (§ 477 Abs. 1 Z 2 ZPO) liegt auch dann nicht vor, wenn an Stelle der Dreiersenate (Abs. 2 und 3) Senate nach § 11 Abs. 1 entschieden haben.
+(4) Eine Nichtigkeit (§ 477 Abs. 1 Z 2 ZPO) liegt auch dann nicht vor, wenn an Stelle des Vorsitzenden im Verfahren erster Instanz oder der Dreiersenate im Rechtsmittelverfahren (Abs. 2 und 3) Senate nach § 11 Abs. 1 entschieden haben.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR12015025","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 11b","id":"NOR40030101","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Durchführung einzelner Tagsatzungen ohne fachkundige Laienrichter
-§ 11b. (1) Ist auch nur einer der geladenen fachkundigen Laienrichter zu einer Tagsatzung zur mündlichen Streitverhandlung nicht erschienen und ist innerhalb kurzer Zeit auch kein anderer zur Stelle, so kann der Vorsitzende diese Tagsatzung zur mündlichen Streitverhandlung allein durchführen, wenn beide Parteien in dieser Tagsatzung qualifiziert vertreten sind (§ 40 Abs. 1) und dem ausdrücklich zustimmen. Vorbehaltlich des Abs. 2 hat der Vorsitzende in diesem Fall alle Befugnisse des Senats.
+**Durchführung einzelner Tagsatzungen ohne fachkundige Laienrichter**
+§ 11b. (1) Ist auch nur einer der geladenen fachkundigen Laienrichter zu einer Tagsatzung zur mündlichen Streitverhandlung nicht erschienen und ist innerhalb kurzer Zeit auch kein anderer zur Stelle, so kann der Vorsitzende diese Tagsatzung zur mündlichen Streitverhandlung allein durchführen, wenn beide Parteien dem ausdrücklich zustimmen. Die Zustimmung der nicht qualifiziert vertretenen Partei (§ 40 Abs. 1) ist nur dann wirksam, wenn sie vorher durch den Vorsitzenden über die Möglichkeit, ihre Zustimmung zu verweigern, und die Rechtsfolgen ihrer Erklärung belehrt und diese Belehrung im Verhandlungsprotokoll beurkundet worden ist. Vorbehaltlich des Abs. 2 hat der Vorsitzende in diesem Fall alle Befugnisse des Senats.
 (2) Der Vorsitzende kann auch die Verhandlung für geschlossen erklären; er darf jedoch kein Urteil und keinen Endbeschluß fällen; seine Beweisaufnahmen sind solchen eines beauftragten Richters gleichzuhalten.
 (3) Die Abs. 1 und 2 sind im Verfahren vor dem Berufungsgericht mit der Maßgabe sinngemäß anzuwenden, daß die drei Richter die Tagsatzung durchführen können.
 
@@ -458,17 +444,17 @@ oder
 (5) Erklären sich in einer Sozialrechtssache (§65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12015037","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 39","id":"NOR40030102","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Verfahrensbesonderheiten
-§ 39. (1) Das Verfahren ist besonders rasch durchzuführen; Ladungen und Entscheidungen sind unverzüglich auszufertigen. Der § 439 ZPO ist anzuwenden.
-(2) Ist eine Partei nicht Versicherungsträger und wird sie auch nicht durch eine qualifizierte Person (§ 40 Abs. 1) vertreten, so sind darüber hinaus anzuwenden:
-- 1. die Bestimmungen über die richterliche Anleitungs- und Belehrungspflicht (§§ 432, 435 ZPO); hiebei hat der Vorsitzende die Parteien über die bei derartigen Arbeits- und Sozialrechtssachen in Betracht kommenden besonderen Vorbringen und Beweisanbietungen zu belehren, die zur zweckentsprechenden Rechtsverfolgung (Rechtsverteidigung) dienen können, und sie zur Vornahme der sich anbietenden derartigen Prozeßhandlungen anzuleiten;
-- 2. die Bestimmungen über die Möglichkeit des Anbringens zu Protokoll (§§ 434, 520 ZPO); liegt der Wohnsitz, der Aufenthalts- oder der Beschäftigungsort der Partei außerhalb des Bezirksgerichtssprengels (des Ortes), in dem das für das Verfahren zuständige Landesgericht seinen Sitz hat, so können die Anbringen auch beim Bezirksgericht des Wohnsitzes, des Aufenthalts- oder des Beschäftigungsorts der Partei zu Protokoll gegeben werden; das Bezirksgericht hat das Protokoll unverzüglich an das zuständige Landesgericht als Arbeits-und Sozialgericht weiterzuleiten;
-- 3. die Bestimmungen über die Ladung des Klägers beziehungsweise des Beklagten (§§ 437, 438 ZPO).
+**Verfahrensbesonderheiten**
+§39. (1) Das Verfahren ist besonders rasch durchzuführen; Ladungen und Entscheidungen sind unverzüglich auszufertigen. Der §439 ZPO ist anzuwenden.
+(2) Ist eine Partei nicht Versicherungsträger und wird sie auch nicht durch eine qualifizierte Person (§40 Abs.1) vertreten, so sind darüber hinaus anzuwenden:
+- 1. die Bestimmungen über die richterliche Anleitungs- und Belehrungspflicht (§§432, 435 ZPO); hiebei hat der Vorsitzende die Parteien über die bei derartigen Arbeits- und Sozialrechtssachen in Betracht kommenden besonderen Vorbringen und Beweisanbietungen zu belehren, die zur zweckentsprechenden Rechtsverfolgung (Rechtsverteidigung) dienen können, und sie zur Vornahme der sich anbietenden derartigen Prozeßhandlungen anzuleiten;
+- 2. die Bestimmungen über die Möglichkeit des Anbringens zu Protokoll (§§434, 520 ZPO); liegt der Wohnsitz, der Aufenthalts- oder der Beschäftigungsort der Partei außerhalb des Bezirksgerichtssprengels (des Ortes), in dem das für das Verfahren zuständige Landesgericht seinen Sitz hat, so können die Anbringen auch beim Bezirksgericht des Wohnsitzes, des Aufenthalts- oder des Beschäftigungsorts der Partei zu Protokoll gegeben werden; das Bezirksgericht hat das Protokoll unverzüglich an das zuständige Landesgericht als Arbeits-und Sozialgericht weiterzuleiten;
+- 3. die Bestimmungen über die Ladung des Klägers beziehungsweise des Beklagten (§§437, 438 ZPO).
 (3) Vor den Gerichten erster Instanz müssen sich die Parteien nicht vertreten lassen.
-(4) Die Bestimmungen über die Gerichtsferien (§§ 222 bis 225 ZPO) sind nicht anzuwenden.
-(5) Über einen Antrag auf Bewilligung einer Verfahrenshilfe ist ohne Rücksicht darauf zu entscheiden, ob der Antragsteller eine nach dem § 40 Abs. 1 Z 2 qualifizierte Person bevollmächtigen könnte oder bevollmächtigt hat.
+(4) Die Bestimmungen über die verhandlungsfreie Zeit (§§222 bis 225 ZPO) sind nicht anzuwenden.
+(5) Über einen Antrag auf Bewilligung einer Verfahrenshilfe ist ohne Rücksicht darauf zu entscheiden, ob der Antragsteller eine nach dem §40 Abs.1 Z2 qualifizierte Person bevollmächtigen könnte oder bevollmächtigt hat.
 (6) Von einem schriftlichen Befund oder Gutachten ist den Parteien ehestens je eine Ausfertigung zuzustellen.
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
@@ -524,35 +510,11 @@ Vertretung
 (3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40021313","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40030103","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Berufung und Rekurs
-§ 44. (1) Die §§ 500 Abs. 2 bis 4, 501, 508 und 517 ZPO sind nicht anzuwenden.
+**Berufung und Rekurs**
+§ 44. (1) Die §§ 501 und 517 ZPO sind nicht anzuwenden.
 (2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 2 000 Euro nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12016428","since":"1998-01-01"} -->
-
-§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen, ob die Revision nach § 46 Abs. 1 zulässig ist; der Ausspruch ist kurz zu begründen; die Unrichtigkeit des Ausspruchs kann nur in einer außerordentlichen Revision beziehungsweise in der Beantwortung einer ordentlichen Revision geltend gemacht werden.
-(2) Das Rekursgericht hat den Abs. 1 sinngemäß anzuwenden; es darf die Zulässigkeit des Rekurses nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 2 Z 3 bis 6 ZPO unzulässig ist und es die Voraussetzungen des § 46 Abs. 1 für gegeben erachtet.
-(3) In Verfahren nach § 46 Abs. 3 hat ein Ausspruch nach Abs. 1 oder 2 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR40021315","since":"2002-01-01"} -->
-
-Revision und Rekurs an den Obersten Gerichtshof
-§ 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshof abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
-(2) Der Abs. 1 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 ZPO hingewiesen wird, an dessen Stelle.
-(3) Die Revision ist auch bei Fehlen der Voraussetzungen des Abs. 1 in Verfahren zulässig
-- 1. über die Beendigung des Arbeitsverhältnisses, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, insgesamt 4 000 Euro übersteigt oder wenn der Fortbestand des Arbeitsverhältnisses strittig ist;
-- 2. nach § 50 Abs. 2 sowie in besonderen Feststellungsverfahren nach § 54 Abs. 1;
-- 3. über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR12016430","since":"1998-01-01"} -->
-
-§ 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1, Abs. 2 Z 1, 1a und 2 und Abs. 2a ZPO sind nicht anzuwenden; an deren Stelle gelten die Voraussetzungen des § 46 Abs. 1 sinngemäß. Die Beschränkungen der Zulässigkeit eines außerordentlichen Revisionsrekurses nach § 528 Abs. 3 ZPO gelten nicht.
-(2) In Verfahren nach § 46 Abs. 3 ist ein Rekurs an den Obersten Gerichtshof auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12011309","since":"1987-01-01"} -->
@@ -569,7 +531,7 @@ Revision und Rekurs an den Obersten Gerichtshof
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen acht vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12015968","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 50","id":"NOR40033119","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -628,10 +590,10 @@ Gegenstand der Arbeitsrechtssachen
 § 55. Nimmt der Kläger die Zuständigkeit nach § 8 Abs. 2 zu Recht in Anspruch, so sind die für die Rechtsstreitigkeiten nach § 50 Abs. 1 geltenden Vorschriften anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12011316","since":"1987-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40030104","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Mahnverfahren
-§ 56. Die Bestimmungen über das Mahnverfahren (§§ 448 bis 453a ZPO) sind anzuwenden. Der bedingte Zahlungsbefehl ist - vorbehaltlich der Befugnisse eines Rechtspflegers - vom Vorsitzenden zu erlassen.
+**Mahnverfahren**
+§ 56. Die Bestimmungen über das bezirksgerichtliche Mahnverfahren sind anzuwenden. Der bedingte Zahlungsbefehl ist – vorbehaltlich der Befugnisse eines Rechtspflegers – vom Vorsitzenden zu erlassen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12011317","since":"1987-01-01"} -->
@@ -656,13 +618,13 @@ Mahnverfahren
 (4) Im übrigen sind die Bestimmungen über den Kostenersatz (§§ 40 bis 55 und 528 Abs. 2 Z 3 ZPO) sinngemäß anzuwenden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12014414","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 59","id":"NOR40030105","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-2. Unterabschnitt - Verfahren erster Instanz
-Verfahrensvereinfachungen
+**2. Unterabschnitt - Verfahren erster Instanz Verfahrensvereinfachungen**
 § 59. (1) Anzuwenden sind die Bestimmungen über
 - 1. den Vergleichsversuch (§ 433 ZPO); ihn hat der Vorsitzende durchzuführen;
-- 2. die abgesonderte Abhaltung einer ersten Tagsatzung und den Entfall einer Klagebeantwortung (§ 440 Abs. 1 und 2 ZPO); ist nach der Klage, besonders nach dem Inhalt ihr beigelegter Urkunden anzunehmen, daß sich der Beklagte in die Rechtsstreitigkeit einlassen wird, so soll keine abgesonderte erste Tagsatzung abgehalten werden;
+- 2. den Entfall einer Klagebeantwortung (§ 440 Abs. 2 ZPO) und die Beschränkung der vorbereitenden Tagsatzung nach § 440 Abs. 1
+ZPO;
 - 3. die Unzuständigkeitseinrede (§ 441 ZPO);
 - 4. die Versäumungsurteile und die Widersprüche gegen diese (§§ 442, 442a ZPO);
 - 5. die Belehrung über den Vertretungszwang in Rechsmittelverfahren (§ 447 ZPO) mit der Maßgabe, daß sich die Parteien im Verfahren vor der zweiten Instanz außer eines Rechtsanwaltes auch einer anderen qualifizierten Person bedienen können und
@@ -695,12 +657,12 @@ Verfahrensvereinfachungen
 (7) Die Abs. 1 bis 6 gelten auch für Rechtsverhältnisse, in denen auch nur eine Partei eine den Arbeitgebern oder Arbeitnehmern gleichgestellte Person (§ 51 Abs. 2 und 3) ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12015047","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 62","id":"NOR40030106","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung (ersten Tagsatzung zur mündlichen Streitverhandlung) zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkungen nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
+§ 62. (1) Betreffen Rechtsstreitigkeiten nach § 50 Abs. 2 namentlich bestimmte Arbeitnehmer, die nicht Partei sind, so ist auch diesen die Klage und die Ladung zur ersten Tagsatzung zur mündlichen Streitverhandlung zuzustellen; die Rechtskraft der in diesen Rechtsstreitigkeiten ergehenden Urteile sowie die Wirkungen nach § 61 erstrecken sich auch auf diese namentlich bestimmten Arbeitnehmer.
 (1a) Im Verfahren vor dem Prozeßgericht erster Instanz kann ein namentlich bestimmter Arbeitnehmer (Abs. 1) dem Rechtsstreit als Nebenintervenient auch durch Erklärung in der Tagsatzung zur mündlichen Streitverhandlung beitreten.
-(2) In anderen Rechtsstreitigkeiten nach § 50 Abs. 2 ist - außer den Zustellungen an die Parteien - auch die Bekanntmachung des Gegenstandes der Rechtsstreitigkeit sowie des Termins der ersten Tagsatzung (der ersten Tagsatzung zur mündlichen Streitverhandlung) vorzunehmen; die Bekanntmachung ist durch einen Gerichtsbediensteten in dem Betrieb anzuschlagen, auf den sich die Rechtsstreitigkeit bezieht. Der Anschlag ist an einer für Betriebskundmachungen dienenden Stelle oder an einem sonst für alle Betriebsangehörigen zugänglichen Ort anzubringen; der § 26 Abs. 1 und 2 EO ist sinngemäß anzuwenden. Wenn vom Gericht keine längere Frist festgesetzt worden ist, darf die Bekanntmachung frühestens am dreißigsten Tag abgenommen werden; das Beschädigen oder Entfernen der Bekanntmachung läßt die Gültigkeit der Zustellung unberührt.
-(3) Urteile in Rechtsstreitigkeiten nach § 50 Abs. 2 - ausgenommen solche über den Fortbestand des Arbeitsverhältnisses - wirken nicht zurück.
+(2) In anderen Rechtsstreitigkeiten nach § 50 Abs. 2 ist – außer den Zustellungen an die Parteien – auch die Bekanntmachung des Gegenstandes der Rechtsstreitigkeit sowie des Termins der ersten Tagsatzung zur mündlichen Streitverhandlung vorzunehmen; die Bekanntmachung ist durch einen Gerichtsbediensteten in dem Betrieb anzuschlagen, auf den sich die Rechtsstreitigkeit bezieht. Der Anschlag ist an einer für Betriebskundmachungen dienenden Stelle oder an einem sonst für alle Betriebsangehörigen zugänglichen Ort anzubringen; der § 26 Abs. 1 und 2 EO ist sinngemäß anzuwenden. Wenn vom Gericht keine längere Frist festgesetzt worden ist, darf die Bekanntmachung frühestens am dreißigsten Tag abgenommen werden; das Beschädigen oder Entfernen der Bekanntmachung läßt die Gültigkeit der Zustellung unberührt.
+(3) Urteile in Rechtsstreitigkeiten nach § 50 Abs. 2 – ausgenommen solche über den Fortbestand des Arbeitsverhältnisses – wirken nicht zurück.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12011323","since":"1987-01-01"} -->
@@ -808,13 +770,13 @@ Einteilung der Parteien
 (2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12016432","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 75","id":"NOR40030107","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Weitere Verfahrensbesonderheiten
-§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3 und 7, nicht anzuwenden.
+**Weitere Verfahrensbesonderheiten**
+§75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§170 ZPO) sowie über Versäumungsurteile sind, ausgenommen in Rechtsstreitigkeiten nach §65 Abs.1 Z3 und 7, nicht anzuwenden.
 (1a) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
-(2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
-(3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
+(2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
+(3) Rechtsstreitigkeiten können durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12014380","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
@@ -893,10 +855,10 @@ Verständigung vom Verfahrensausgang
 § 84. In einer Sozialrechtssache nach § 65 Abs. 1 Z 1, 2 und 4 bis 8 kann der Versicherte die Klage bei demjenigen Versicherungsträger einbringen, der den Bescheid erlassen hat. Die Klage gilt als beim zuständigen Gericht eingebracht.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12011345","since":"1987-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR40030108","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Klagebeantwortung
-§ 85. (1) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 2 und 4 bis 8 hat der Vorsitzende, ohne eine erste Tagsatzung anzuberaumen, dem geklagten Versicherungsträger die Klagebeantwortung mit schriftlichem Beschluß unter Setzung einer Frist von zwei Wochen aufzutragen.
+**Klagebeantwortung**
+§ 85. (1) In Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 2 und 4 bis 8 hat der Vorsitzende dem geklagten Versicherungsträger die Klagebeantwortung mit schriftlichem Beschluß unter Setzung einer Frist von zwei Wochen aufzutragen.
 (2) Wird die Klage beim Versicherungsträger eingebracht, so hat dieser binnen zwei Wochen nach deren Erhalt
 - 1. die Klage an das zuständige Gericht weiterzuleiten und
 - 2. die Klagebeantwortung ohne gerichtlichen Auftrag zu überreichen.
@@ -963,7 +925,7 @@ Klagebeantwortung
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40021321","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 93","id":"NOR40034189","since":"2003-01-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
 Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
@@ -1095,6 +1057,14 @@ Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
 **(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 49a und 93, BGBl. Nr. 104/1985)**
 Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030109","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu den §§ 9, 11a, 11b, 39, 44, 45, 46, 47, 56, 59, 62, 75 und 85, BGBl. Nr. 104/1985)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR12160088","since":"1995-01-01"} -->
 
@@ -1128,6 +1098,20 @@ im Verhältnis zur Partei bleibt eine andere Vereinbarung über die Höhe der En
 
 **(Anm.: aus BGBl. Nr. 624/1994, zu § 93, BGBl. Nr. 104/1985)**
 § 4. Auf Grund des bisherigen § 93 Abs. 2 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger am 1. April 1994 70 Millionen Schilling an den Bundesminister für Justiz überwiesen; am 1. Oktober 1994 hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen weiteren Betrag von 90 Millionen Schilling zu entrichten; ein darüber hinausgehender Betrag ist für das Jahr 1994 nicht zu leisten.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR40030110","since":"2003-01-01"} -->
+
+**Artikel XI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu den §§ 9, 11a, 44, 45, 46, 47, 59, 62, 75 und 85, BGBl. Nr. 104/1985)**
+(1) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 2003 in Kraft.
+(2) Art. I (JN), Art. II Z 1 bis 8 (§§ 22, 23, 24, 27, 31, 45, 59, 65 ZPO), Z 9 (§ 73 ZPO), Z 19 (§ 198 ZPO), Z 22 bis 24 (§§ 207, 208, 210 ZPO), Z 30 bis 46 lit. a (§§ 225 Abs. 2, 229, 230, 231, 237, 239 bis 251, 257 bis 261, 273, 277, 278 Abs. 1 ZPO), Z 47 bis 49 (§§ 279, 283, 291 ZPO), Z 54 bis 61 (§§ 394 bis 397a, 398, 399, 402 ZPO), Z 65 (§ 434 ZPO), Z 66 lit. a und c (§ 440 Abs. 1 und 4 ZPO), Z 67 bis 72 (§§ 441, 442, 442a, 444, 448, 448a bis 453a ZPO), Z 73 lit. a (§ 460 Z 2 ZPO), Z 74 (§ 498 ZPO), Z 76 bis 78 (§ 522, 552, 571 ZPO) und Art. III Z 2 (§ 11a ASGG), Z 8 und 9 (§§ 59, 62 ASGG), Z 11 (§ 85 ASGG) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2002 bei Gericht eingelangt ist.
+(Anm.: Abs. 3 bis 5 betreffen andere Rechtsvorschriften)
+(6) Art. II Z 75 (§ 502 ZPO) und Art. III Z 5 und Z 6 (§§ 44 Abs. 1, 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung zweiter Instanz nach dem 31. Dezember 2002 liegt.
+(7) Art. III Z 1 (§ 9 Abs. 2 ASGG) ist auf Schiedsvereinbarungen anzuwenden, die nach dem 31. Dezember 2002 geschlossen worden sind.
+(8) Art. III Z 10 lit. a (§ 75 Abs. 1 ASGG) ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2002 liegt.
+(Anm.: Abs. 9 und 10 betreffen andere Rechtsvorschriften)
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160098","since":"1998-01-01"} -->
