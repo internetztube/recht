@@ -365,13 +365,21 @@ Konzessionsfreiheit
 (2) Die Gesellschaften haben das ausschließliche Recht zur Erbringung der Leistungen gemäß Abs. 1.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40048020","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40055195","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 7. Teil
 Bedienstete, Ruhe- und Versorgungsgenussempfänger
 Übernahme der Bediensteten und der Ruhe- und
 Versorgungsgenussempfänger
-§ 52. (1) Das Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge die ÖBB-Holding AG und die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften sowie deren Rechtsnachfolger setzen die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort. Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge für die Befriedigung seiner aus dem Dienstverhältnis zur ÖBB-Holding AG und den im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften erwachsenden Forderungen bis zu dem im nachfolgenden Satz festgelegten Betrag zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt. Diese Haftung gilt für jene Bediensteten, die in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete übergetreten sind, nur für die bis zum Zeitpunkt dieses Übertrittes entstandenen Forderungen aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen.
+§ 52. (1) Das Unternehmen Österreichische Bundesbahnen und mit Rechtswirksamkeit der angeordneten Spaltungs- und Umwandlungsvorgänge die ÖBB-Holding AG, die im 3. Teil dieses Bundesgesetzes angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie die Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind, setzen die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort.
+(1a) Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner Forderungen aus folgenden Dienstverhältnissen zu haften:
+- 1. - Dienstverhältnisse zum Unternehmen Österreichische Bundesbahnen,
+- Dienstverhältnisse zur ÖBB-Holding AG und zu den im 3. Teil
+dieses Bundesgesetzes angeführten Gesellschaften,
+sowie zu deren Rechtsnachfolgern oder Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind;
+- 2. Dienstverhältnisse zu Unternehmen, auf die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Mitarbeiter infolge eines (auch mehrmaligen) Betriebsüberganges nach dem 31. Dezember 2003 übergehen.
+(1b) Die Höhe der Haftung gemäß Abs. 1a ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt.
+(1c) Die Haftung gemäß Abs. 1a gilt für jene Bediensteten, die in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete übergetreten sind, nur für die bis zum Zeitpunkt dieses Übertrittes entstandenen Forderungen aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen.
 (2) Der Bund trägt den Pensionsaufwand für die in den Anwendungsbereich des Bundesbahn-Pensionsgesetzes fallenden Personen (Ruhe- und Versorgungsgenussempfänger) in jenem Ausmaß, das auf Grund der Umsetzung der Maßnahmen gemäß Abs. 6 nachvollziehbar ist.
 (3) Alle Gesellschaften, die Mitarbeiter beschäftigen, für die der Bund gemäß Abs. 2 den Pensionsaufwand zu tragen hat, haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt im Jahr 2003 26,13% und im Jahr 2004 26,26% des Aufwandes an Aktivbezügen der jeweiligen Gesellschaft für jene Personen, für die der Bund den Pensionsaufwand gemäß Abs. 2 zu tragen hat, und ab dem 1. Jänner 2005 entspricht dieser Betrag dem im ASVG vorgesehenen Dienstgeber-Beitrag zur Pensionsversicherung.
 (3a) Der in den Anwendungsbereich des Bundesbahn-Pensionsgesetzes fallende Mitarbeiter hat
@@ -382,7 +390,7 @@ zu entrichten, es sei denn, dass er auf die Pensionsversorgung verzichtet hat. F
 (3c) Der Ruhegenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem Bundesbahn-Pensionsgesetz (BB-PG), BGBl. I Nr. 86/2001, gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 4,05%, ab 1. Jänner 2001 von 4,3%, ab 1. Jänner 2002 von 4,55%, ab 1. Jänner 2003 von 4,8% und ab 1. Jänner 2004 von 5,8% zu leisten.
 (4) Der Versorgungsgenussempfänger hat von den monatlich wiederkehrenden Geldleistungen, die ihm nach dem BB-PG gebühren oder gewährt werden, einen Pensionssicherungsbeitrag von 1,8% zu leisten.
 (4a) Die Haushaltszulage und die Zulage nach § 23 Abs. 3 BB-PG bleiben für die Bemessung von Pensionsbeiträgen und Pensionssicherungsbeiträgen außer Betracht.
-(4b) Bis 31. Dezember 2004 verbleiben Pensionsbeiträge bei den im Abs. 3 angeführten Gesellschaften. Die Pensionssicherungsbeiträge sind bis 31. Dezember 2004 an den Bund abzuführen. Ab 1. Jänner 2005 sind die Pensionsbeiträge und die Pensionssicherungsbeiträge gemäß Abs. 3b an den Bund abzuführen. Rechtmäßig entrichtete Pensionsbeiträge und Pensionssicherungsbeiträge sind nicht zurückzuzahlen.
+(4b) Bis 31. Dezember 2004 verbleiben die Pensionsbeiträge bei den in Abs. 3 angeführten Gesellschaften. Die Pensionssicherungsbeiträge sind bis 31. Dezember 2004 an den Bund abzuführen. Ab 1. Jänner 2005 sind die Pensionsbeiträge und die Pensionssicherungsbeiträge gemäß Abs. 3b, 3c und 4 an den Bund abzuführen. Rechtmäßig entrichtete Pensionsbeiträge und Pensionssicherungsbeiträge sind nicht zurückzuerstatten.
 (5) Der Pensionssicherungsbeitrag vermindert sich wie folgt:
 - 1. Der Pensionssicherungsbeitrag vermindert sich für aktive Bundesbahnbeamte, die auf ihr Ansuchen gemäß § 2 Abs. 1 Z 3 in der am 31. Dezember 2003 geltenden Fassung frühestens mit Ablauf des 30. Juni 2021 in den dauernden Ruhestand zu versetzen gewesen wären, ab 1. Jänner 2000 um
 1,5 Prozentpunkte.
@@ -454,7 +462,7 @@ Von Versorgungsgenüssen, die erstmals ab dem 1. Jänner 2018 gebühren, ist kei
 (5) Für Gehaltsansprüche, die sich aus der Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18. Juni 2009 bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 129/2011 nicht auf die dreijährige Verjährungsfrist anzurechnen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40048022","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 54","id":"NOR40055196","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **8. Teil**
 **Schlussbestimmungen**
@@ -475,6 +483,7 @@ erteilt.
 (10) Der Bundesminister für Finanzen wird ermächtigt, auf Forderungen inklusive der dazugehörigen Währungstauschverträge gegen die Österreichischen Bundesbahnen in Höhe von bis zu 2,9 MilliardenEuro zu verzichten.
 (11) Insoweit die Bestellung der ersten Mitglieder der Vorstände oder Geschäftsführungen der ÖBB-Holding AG und deren umzuwandelnden oder zu gründenden Tochter- und Enkelgesellschaften aus dem Personenkreis der Mitglieder des Vorstandes bzw. der Geschäftsführung sowie der Leiter der Geschäftsbereiche der von den im Art.1 dieses Bundesgesetzes angeordneten Umstrukturierungsmaßnahmen betroffenen Gesellschaften erfolgt, ist für diese Bestellungen das Stellenbesetzungsgesetz, BGBl.I Nr.26/1998, in der jeweils geltenden Fassung mit der Maßgabe anzuwenden, dass eine Ausschreibung der erstmals zu besetzenden Funktion nicht erforderlich ist.
 (12) Bei der Bestellung von Mitgliedern der Vorstände oder Geschäftsführern der ÖBB-Holding AG sowie deren umzuwandelnden oder zu gründenden Tochter- und Enkelgesellschaften ist jedoch eine Ausschreibung nach dem Stellenbesetzungsgesetz jedenfalls erforderlich, wenn die Bestellung nicht aus dem im Abs.11 genannten Personenkreis erfolgt.
+(13) Der Teilbetrieb Bahnbus der Österreichischen Bundesbahnen kann im Wege der Gesamtrechtsnachfolge unter sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften auch vor der im §7 Abs.1 angeordneten Übertragung des Teilbetriebes Personenverkehr der Österreichischen Bundesbahnen aus den Österreichischen Bundesbahnen abgespalten werden, wobei dieser Teilbetrieb nicht an die ÖBB-Personenverkehr AG übertragen werden muss.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40048023","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
