@@ -44,12 +44,12 @@ language_status: "official"
 (5) Der Mandatsverlust auf Grund eines Erkenntnisses des Verfassungsgerichtshofes tritt mit dem auf die Zustellung des Erkenntnisses an den Präsidenten des Bundesrates folgenden Tag ein. Der Präsident hat hievon den Betroffenen und den entsendenden Landtag unverzüglich zu verständigen sowie in der nächsten Sitzung des Bundesrates vom Mandatsverlust Mitteilung zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12012480","since":"1988-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12014689","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
 
-Anwesenheitspflicht der Bundesräte
+**Anwesenheitspflicht der Bundesräte**
 § 4. (1) Jeder Bundesrat ist verpflichtet, an den Sitzungen des Plenums des Bundesrates und der Ausschüsse, in die er gewählt ist, teilzunehmen.
-(2) Ist ein Bundesrat verhindert, an den Plenarsitzungen teilzunehmen, hat er dies dem Präsidenten so bald wie möglich schriftlich unter Angabe des Grundes und der voraussichtlichen Dauer der Verhinderung mitzuteilen.
-(3) Wird dem Präsidenten eine Verhinderung mit der voraussichtlichen Dauer von mehr als 30 Tagen mitgeteilt und ist diese nicht durch Krankheit begründet oder erfolgt bei Abwesenheit durch mehr als 30 Tage keine Mitteilung gemäß Abs. 2, hat der Präsident dies dem Plenum des Bundesrates bekanntzugeben. Werden Einwendungen gegen die Begründung der Abwesenheit erhoben oder liegt keine Mitteilung gemäß Abs. 2 vor, entscheidet das Plenum des Bundesrates ohne Debatte, ob der abwesende Bundesrat aufzufordern ist, unverzüglich wieder an den Plenarsitzungen teilzunehmen oder seine Abwesenheit zu rechtfertigen.
+(2) Ist ein Bundesrat verhindert, an den Plenarsitzungen teilzunehmen, hat er dies dem Präsidenten so bald wie möglich unter Angabe des Grundes und der voraussichtlichen Dauer der Verhinderung mitzuteilen.
+(3) Wird dem Präsidenten eine Verhinderung mit der voraussichtlichen Dauer von mehr als 30 Tagen schriftlich mitgeteilt und ist diese nicht durch Krankheit begründet oder erfolgt bei Abwesenheit durch mehr als 30 Tage keine Mitteilung gemäß Abs. 2, hat der Präsident dies dem Plenum des Bundesrates bekanntzugeben. Werden Einwendungen gegen die Begründung der Abwesenheit erhoben oder liegt keine Mitteilung gemäß Abs. 2 vor, entscheidet das Plenum des Bundesrates ohne Debatte, ob der abwesende Bundesrat aufzufordern ist, unverzüglich wieder an den Plenarsitzungen teilzunehmen oder seine Abwesenheit zu rechtfertigen.
 (4) Leistet ein Bundesrat der an ihn in einer öffentlichen Sitzung des Bundesrates gerichteten Aufforderung, unverzüglich an den Plenarsitzungen teilzunehmen, nicht spätestens nach Ablauf von 30 Tagen Folge oder wird die Rechtfertigung seiner Abwesenheit vom Bundesrat nicht anerkannt, bildet dies einen Grund für den Verlust des Mandates im Sinne des Art. 141 B-VG.
 
 ## § 5
@@ -127,6 +127,17 @@ Anwesenheitspflicht der Bundesräte
 (6) Das Erlöschen des Ausschußmandates wird mit dem Einlangen der diesbezüglichen schriftlichen Mitteilung beim Präsidenten wirksam.
 (7) Die Verhandlungen der Ausschüsse werden durch eine Änderung ihrer Zusammensetzung nicht unterbrochen.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12014690","since":"1993-12-08"} -->
+
+§ 13a. (1) Zur
+- 1. Vorberatung von gemeinsamen Standpunkten des Rates der Europäischen Gemeinschaften in einem vom Abkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) erfaßten Sachgebiet im Sinne des Art. 1 des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993,
+- 2. Mitwirkung des Bundesrates an Beschlüssen des Nationalrates oder an Beschlüssen des Hauptausschusses des Nationalrates, welche die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des Art. 2 des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand haben, wird im Bundesrat ein Ausschuß nach den Grundsätzen des § 13 gewählt.
+Für die Aufgaben nach Z 2 - soweit durch diese nicht Verfassungsrecht geändert oder ergänzt wird -, kann der Präsident des Bundesrates diesem Ausschuß - wenn Gründe für ein vereinfachtes Verfahren vorliegen - solche Beschlüsse des Nationalrates oder des Hauptausschusses des Nationalrates nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zur Beschlußfassung im selbständigen Wirkungsbereich zuweisen.
+(2) Um eine Vertretung aller Bundesländer in diesem Ausschuß zu garantieren, hat jene Fraktion, die einen Erstgereihten eines Landes stellt, jedenfalls ein Mitglied aus diesem Bundesland namhaft zu machen.
+(3) Den Vorsitz in diesem Ausschuß führt der jeweilige Präsident des Bundesrates, im Falle seiner Verhinderung ein Vizepräsident. Die Vizepräsidenten des Bundesrates haben, sofern sie nicht bereits Mitglied des Ausschusses sind oder in Vertretung des Präsidenten den Vorsitz führen, das Recht, an den Sitzungen des Ausschusses mit beratender Stimme teilzunehmen. Weiters können über Beschluß des Ausschusses die Vorsitzenden der sachlich zuständigen vorberatenden Ausschüsse an den Sitzungen des Ausschusses mit beratender Stimme teilnehmen.
+(4) Über die Verhandlungen des Ausschusses im selbständigen Wirkungsbereich (Abs. 1 letzter Satz) werden - soweit der Ausschuß nicht anderes beschließt - Stenographische Protokolle verfaßt und durch Druck veröffentlicht. Hiebei gelten die Bestimmungen des § 65 Abs. 1 bis 3 und 6 sinngemäß.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
 
@@ -144,23 +155,24 @@ Administration
 (3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Kanzleidirektor des Bundesrates''.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12012504","since":"1988-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR12014691","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
 
 **III. Allgemeine Bestimmungen über den Bundesrat**
 **Gegenstände der Verhandlungen**
 § 16. (1) Gegenstände der Verhandlungen des Bundesrates sind:
 - a) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates;
-- b) Selbständige Anträge von Bundesräten;
-- c) Vorlagen der Bundesregierung oder ihrer Mitglieder;
-- d) Berichte von parlamentarischen Delegationen;
-- e) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
-- f) Selbständige Anträge von Ausschüssen;
-- g) Erklärungen der Bundesregierung oder ihrer Mitglieder;
-- h) Wahlen (Wahlvorschläge);
-- i) Anfragen (Anfragebeantwortungen);
-- j) Eingaben (Petitionen).
-(2) Die im Abs. 1 lit. g bis i angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
-(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis e angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
+- b) Beschlüsse des Hauptausschusses des Nationalrates, welche die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand haben;
+- c) Selbständige Anträge von Bundesräten;
+- d) Vorlagen der Bundesregierung oder ihrer Mitglieder;
+- e) Berichte von parlamentarischen Delegationen;
+- f) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
+- g) Selbständige Anträge von Ausschüssen;
+- h) Erklärungen der Bundesregierung oder ihrer Mitglieder;
+- i) Wahlen (Wahlvorschläge);
+- j) Anfragen (Anfragebeantwortungen);
+- k) Eingaben (Petitionen).
+(2) Die im Abs. 1 lit. h bis j angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
+(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis f angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
 (4) Mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte kann der Bundesrat ferner vor Eingang in die Tagesordnung beschließen, daß auch andere als die im Abs. 1 angeführten Gegenstände mit oder ohne Vorberatung in einem Ausschuß in Verhandlung zu nehmen sind.
 
 ## § 17
@@ -170,25 +182,25 @@ Administration
 § 17. Die im § 16 angeführten Gegenstände der Verhandlungen mit Ausnahme von Eingaben (Petitionen) gelten im Sinne des Art. 33 und des Art. 37 Abs. 3 B-VG als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Bundesrates. Dasselbe gilt für die Berichte der Ausschüsse und Minderheitsberichte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12012508","since":"1988-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12014692","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
 
 Vervielfältigung und Verteilung von Geschäftsstücken
-§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis f und i sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
+§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis g und j sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
 (2) Von einer Vervielfältigung und Verteilung kann abgesehen werden, wenn der Inhalt dieser Geschäftsstücke den Bundesräten in anderer geeigneter Weise schriftlich zur Kenntnis gebracht wird. Ausnahmsweise kann der Präsident nach Rücksprache mit den Vizepräsidenten anordnen, daß eine Vervielfältigung und Verteilung zu unterbleiben hat. In diesem Fall ist jedoch die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12012510","since":"1988-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12014693","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
 
 Zuweisung von Verhandlungsgegenständen an Ausschüsse
-§ 19. (1) Der Präsident hat sofort nach dem Einlangen der im § 16 Abs. 1 lit. a bis e angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zur Vorberatung des Verhandlungsgegenstandes zu verfügen.
+§ 19. (1) Der Präsident hat sofort nach dem Einlangen der im § 16 Abs. 1 lit. a bis f angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zu verfügen.
 (2) Der Vorsitzende des Ausschusses hat nach der Zuweisung ein Ausschußmitglied mit der Berichterstattung im Ausschuß zu betrauen.
 (3) Das Plenum des Bundesrates kann, solange der Ausschuß seine Beratung noch nicht abgeschlossen hat, auf Antrag eines Bundesrates einen anderen Ausschuß mit der weiteren Vorberatung eines Verhandlungsgegenstandes betrauen. Der Präsident hat den Antrag vor Eingang in die Tagesordnung oder nach Erledigung derselben bekanntzugeben und gleichzeitig mitzuteilen, zu welchem Zeitpunkt während der Sitzung er den Antrag zur Abstimmung bringen wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12012512","since":"1988-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR12014694","since":"1993-12-08","amended_by":"BGBl. Nr. 837/1993"} -->
 
 Gesetzesbeschlüsse (Beschlüsse) des Nationalrates
-§ 20. (1) Jeder Gesetzesbeschluß (Beschluß) des Nationalrates wird von dessen Präsidenten dem Bundesrat bekanntgegeben.
+§ 20. (1) Jeder Gesetzesbeschluß (Beschluß) des Nationalrates oder jeder Beschluß des Hauptausschusses des Nationalrates, welcher die Genehmigung von Beschlüssen des Gemeinsamen EWR-Ausschusses im Sinne des EWR-Bundesverfassungsgesetzes, BGBl. Nr. 115/1993, zum Gegenstand hat, wird vom Präsidenten des Nationalrates dem Bundesrat bekanntgegeben.
 (2) Der Bundesrat kann unbeschadet der Absätze 4 und 5 gegen einen Gesetzesbeschluß (Beschluß) des Nationalrates einen mit Gründen versehenen Einspruch erheben.
 (3) Der Einspruch muß dem Nationalrat innerhalb von acht Wochen nach dem Einlangen des Gesetzesbeschlusses (Beschlusses) beim Bundesrat von dessen Präsidenten schriftlich übermittelt werden.
 (4) Änderungen der Art. 34 und 35 B-VG bedürfen nach Maßgabe des § 58 Abs. 2 der Zustimmung des Bundesrates. Weiters bedürfen der Zustimmung des Bundesrates nach Maßgabe des § 58 Abs. 3 Beschlüsse des Nationalrates betreffend ein Bundesverfassungsgesetz oder in einfachen Bundesgesetzen oder in Staatsverträgen enthaltene Verfassungsbestimmungen durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung eingeschränkt wird. Der Zustimmung bedürfen ferner Gesetzesbeschlüsse, die für die Erlassung von Ausführungsgesetzen in den Angelegenheiten nach Art. 12 B-VG eine Frist von weniger als sechs Monaten oder mehr als einem Jahr vorsehen.
