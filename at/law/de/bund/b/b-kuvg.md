@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021428","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40021429","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -108,26 +108,26 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12116995","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40021432","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
 - 1. bei den in § 1 Abs. 1 Z 1 bis 4 und 17 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb;
 - 2. bei den in § 1 Abs. 1 Z. 5 genannten Versicherten mit dem Tage des Eintrittes der Unkündbarkeit;
 - 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
-- 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15 und 16 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
+- 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12117793","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40021433","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
 - 1. bei den in § 1 Abs. 1 Z 1 bis 5 und 17 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung;
 - 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
-- 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15 und 16 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
+- 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16 und 19 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
@@ -193,7 +193,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40021435","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40021436","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -245,7 +245,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40021437","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40021438","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -400,7 +400,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12117798","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 26","id":"NOR40021440","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -412,7 +412,8 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
   - e) leistungsorientierte Zuschläge gemäß § 8 des Bundesgesetzes über dienstrechtliche Sonderregelungen für ausgegliederten Einrichtungen zur Dienstleistung zugewiesene Beamte, BGBl. I Nr. 138/1997;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
 - 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
-- 4. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
+- 4. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
+- 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 
@@ -484,7 +485,7 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40021445","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 30a","id":"NOR40021446","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
@@ -1093,12 +1094,12 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12117807","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 84","id":"NOR40021531","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 und 18 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
