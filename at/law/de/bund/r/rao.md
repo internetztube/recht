@@ -723,6 +723,14 @@ Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 (9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
 (Anm.: Abs. 10 Vollziehungsregelung)
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030081","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu § 59, RGBl. Nr. 96/1868)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40012501","since":"1933-08-10"} -->
 
