@@ -19,7 +19,7 @@ ABSCHNITT I
 Allgemeine Bestimmungen
 -----------------------
 Anwendungsbereich
-§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5 oder die §§ 2b bis 2d etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch - soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
+§ 1. (1) Dieses Bundesgesetz ist, soweit nicht die Abs. 3 bis 5, die §§ 2b bis 2d oder Abschnitt V etwas anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen. Auf die in den §§ 2b bis 2d geregelten Ausbildungsverhältnisse sind jedoch soweit nicht § 2c ausdrücklich anderes anordnet - die übrigen Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
 - a) auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
@@ -32,7 +32,7 @@ Anwendungsbereich
 - h) auf das technische Personal der Bundestheater;
 - i) auf Lehrlinge;
 - j) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
-- k) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu acht Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
+- k) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu zwölf Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
 (4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
@@ -110,6 +110,7 @@ in begründeten Ausnahmefällen absehen.
 (3) Ein Absehen von der Erfüllung des Erfordernisses der österreichischen Staatsbürgerschaft wird nur für die Einstufung und Verwendung sowie - bei Teilbeschäftigung - für das Beschäftigungsausmaß wirksam, die für den Vertragsbediensteten vorgesehen sind. Eine Änderung der Entlohnungsgruppe, der Beschäftigungsart oder eine Anhebung des Beschäftigungsausmaßes auf Vollbeschäftigung sind nur nach neuerlicher Maßnahme gemäß Abs. 2 Z 1 zulässig.
 (4) Abweichend vom Abs. 2 Z 1 bedarf das Absehen vom Erfordernis der österreichischen Staatsbürgerschaft bei Personen, die in die Entlohnungsgruppen e des Entlohnungsschemas I oder in die Entlohnungsgruppe p 4 und p 5 des Entlohnungsschemas II eingestuft werden oder einer dieser Entlohnungsgruppen weiterhin angehören, nicht der Herstellung des Einvernehmens mit dem Bundeskanzler. Ein Absehen ist dann nicht erforderlich, wenn der Vertragsbedienstete lediglich von einer der in diesem Absatz angeführten Entlohnungsgruppen in eine andere der in diesem Absatz angeführten Entlohnungsgruppen überstellt wird.
 (5) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
+(6) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen e und d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12100161","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
@@ -235,7 +236,7 @@ Schilling
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12104871","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
-§ 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
+§ 12. Die Tätigkeit eines Verhandlungsschriftführers in Strafsachen ist der Entlohnungsgruppe c zuzuordnen, wenn diese Tätigkeit tatsächlich und nicht bloß fallweise mit mindestens sieben Verhandlungsstunden in der Woche erbracht wird. Andernfalls ist die Tätigkeit eines Verhandlungsschriftführers in Strafsachen der Entlohnungsgruppe d zuzuordnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12099607","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
@@ -511,7 +512,7 @@ Ausmaß des Erholungsurlaubes
 - 1. 30 Werktage bei einem Dienstalter von weniger als 25 Jahren,
 - 2. 36 Werktage bei einem Dienstalter von 25 Jahren.
 (2) In dem Kalenderjahr, in dem das Dienstverhältnis als Vertragsbediensteter begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
-(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes (§ 29b), so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Kalenderjahr entspricht.
+(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes oder einer ungerechtfertigten Abwesenheit vom Dienst, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Tagen, so sind sie auf ganze Tage aufzurunden.
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
@@ -646,23 +647,38 @@ Sonderurlaub
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für
-- 1. die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, und
-- 2. eine Verfügung gemäß Abs. 3
-ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
-(5) Im Fall des Abs. 4 Z 1 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub für die Betreuung eines noch nicht schulpflichtigen
-- 1. eigenen Kindes oder
-- 2. Wahl- oder Pflegekindes
-des Vertragsbediensteten gewährt wird und nicht vor Ablauf eines Jahres nach der Geburt des Kindes beginnt.
+(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
+(4) Die Gewährung eines Karenzurlaubes, der länger als fünf Jahre dauern soll oder der gemeinsam mit früheren in einem Bundesdienstverhältnis zurückgelegten Karenzurlauben eine Gesamtdauer von fünf Jahren übersteigt, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Karenzurlaube gemäß Abs. 5 sind auf die Gesamtdauer nicht anzurechnen.
+(5) In den Fällen. des Abs. 4 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub zur Betreuung
+- 1. eines eigenen Kindes oder
+- 2. eines Wahl- oder Pflegekindes oder
+- 3. eines sonstigen Kindes, das dem Haushalt des Vertragsbediensteten angehört und für dessen Unterhalt überwiegend er und (oder) dessen Ehegatte aufkommt,
+bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
 (6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
-(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR12104875","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Pflegeurlaub
-§ 29c. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
+§ 29c. (1) Dem Vertragsbediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
+- 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
+- 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
+(3) Der Vertragsbedienstete hat den Antrag auf Gewährung des Karenzurlaubes spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
+(4) Der Vertragsbedienstete hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
+(5) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen. Sie wird aber mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(6) Auf Antrag des Vertragsbediensteten kann der Karenzurlaub vorzeitig beendet werden, wenn
+- 1. der Grund für die Karenzierung weggefallen ist,
+- 2. das Ausschöpfen der ursprünglich verfügten Dauer des Karenzurlaubes für den Vertragsbediensteten eine Härte bedeuten würde und
+- 3. keine wichtigen dienstlichen Interessen entgegenstehen.
+
+## § 29d
+<!-- {"label":"§ 29d","id":"NOR12104876","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+
+Pflegeurlaub
+§ 29d. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
 (3) § 27c Abs. 1 und 2 sowie § 27d sind für den Pflegeurlaub sinngemäß anzuwenden.
 
@@ -815,7 +831,7 @@ Anwendungsbereich
 <!-- {"label":"§ 38","id":"NOR12104877","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Dienstvertrag
-§ 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 lit. e), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 Abs. 1 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 244/ 1965, anzuwenden.
+§ 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 lit. e), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 BLVG, BGBl. Nr. 244/1965 anzuwenden.
 (2) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (Schuljahr, Semester, Trimester und dergleichen) abgestellt ist.
 (3) Wird der Vertragslehrer nur zur Vertretung oder für eine vorübergehende Verwendung aufgenommen, so findet die Bestimmung des § 4 Abs. 4 auf das Dienstverhältnis keine Anwendung.
 
@@ -1154,10 +1170,17 @@ Monatsentgelt
 § 58. (1) Das Monatsentgelt der Mitarbeiter im Lehrbetrieb ist unter Anwendung des § 21 von dem Betrag zu ermitteln, der bei Vollbeschäftigung 67,69 vH des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen entspricht.
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR12104878","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+
+ABSCHNITT V
+Verschwiegenheitspflicht sonstiger Organe
+§ 58a. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12104879","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
-ABSCHNITT V
+ABSCHNITT VI
 Übergangs- und Schlußbestimmungen
 ---------------------------------
 § 59. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
@@ -1196,7 +1219,7 @@ ABSCHNITT V
 <!-- {"label":"§ 64","id":"NOR12104880","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 § 64. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt V (ausgenommen § 62) enthaltenen Zitierungen.
+(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt VI (ausgenommen § 62) enthaltenen Zitierungen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12104079","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
@@ -1247,24 +1270,6 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 **(Anm.: aus BGBl. Nr. 602/1988, zu §§ 54a und 54b, BGBl. Nr. 86/1948)**
 (1) Bei Hochschullehrern, Vertragsassistenten und Mitarbeitern im Lehrbetrieb sind Nebengebühren nach den Verordnungen BGBl. Nr. 267/1973 und BGBl. Nr. 268/1973, letztere in der Fassung der Verordnung BGBl. Nr. 192/1975, die für Zeiträume nach dem 31. August 1988 ausbezahlt worden sind, auf die nach den §§ 49a und 49b des Gehaltsgesetzes 1956, nach den §§ 54a und 54b des Vertragsbedienstetengesetzes 1948 und nach Art. III gebührenden Dienstzulagen (Forschungszulagen) und Aufwandsentschädigungen anzurechnen.
 (2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
-
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161449","since":"1987-01-01"} -->
-
-Artikel V
-(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
-- 1. jener Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1989 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. jener Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1989 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
-wird ab 1. Jänner 1989 um 2,9 vH erhöht.
-(2) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
-- 1. jener Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1990 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. jener Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1990 gemäß § 70 der Bundesforste-Dienstordnung 1986 ein Sondervertrag abgeschlossen worden ist,
-wird ab 1. Jänner 1990 um 2,9 vH erhöht.
-(3) Ergeben sich bei der Anwendung der Abs. 1 und 2 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
-(4) Eine Erhöhung nach den Abs. 1 bis 3 ist jedoch nur dann vorzunehmen, wenn
-- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
-- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
-(5) Die nach den Abs. 1 bis 4 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 beziehungsweise im § 70 der Bundesforste-Dienstordnung 1986 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161450","since":"1986-08-01"} -->
