@@ -13,13 +13,13 @@ language_status: "official"
 # Bundes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12105636","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 1","id":"NOR12108282","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT I
 Personalvertretung bei den Dienststellen des Bundes.
 Geltungsbereich
 § 1. (1) Dieser Abschnitt gilt, soweit die Abschnitte II, IIa, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, nicht jedoch für jene Betriebe, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist.
-(2) Die Personalvertretung im Bereiche der Österreichischen Bundesbahnen sowie der Post- und Telegraphenverwaltung wird unter Berücksichtigung der in diesen Bereichen vorliegenden besonderen Verhältnisse durch ein besonderes Bundesgesetz geregelt.
+(2) Die Personalvertretung im Bereich der Post- und Telegraphenverwaltung, des Fernmeldezentralbüros, der nachgeordneten Fernmeldebüros und des Frequenz- und Zulassungsbüros wird unter Berücksichtigung der in diesen Bereichen vorliegenden besonderen Verhältnisse durch ein besonderes Bundesgesetz geregelt.
 (3) Dieser Abschnitt ist auf die Richter und auf die Richteramtsanwärter nicht anzuwenden.
 (4) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die einzelnen Bundesministerien sowie Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
@@ -173,7 +173,7 @@ Akteneinsicht
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105637","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 11","id":"NOR12108283","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -204,7 +204,8 @@ Fachausschüsse
 - 12. bei den Korpskommanden des Bundesheeres, und zwar je einer für alle Bediensteten im örtlichen Wirkungsbereich eines jeden Militärkommandos, das im örtlichen Befehlsbereich des jeweiligen Korpskommandos gelegen ist; ausgenommen die Bediensteten im Befehlsbereich des Kommandos der Fliegerdivision, die Bediensteten des Heeres-Materialamtes und seiner nachgeordneten Dienststellen, die Bediensteten der Akademien und Schulen sowie der dem Bundesministerium für Landesverteidigung unmittelbar unterstellten Anstalten,
 - 13. beim Kommando der Fliegerdivision,
 - 14. beim Heeres-Materialamt,
-- 15. beim Militärkommando Wien.
+- 15. beim Militärkommando Wien,
+- 16. beim Bundesasylamt.
 (2) Der Fachausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuß für einzelne Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmergruppen angehören, für die der Fachausschuß errichtet ist.
 (3) Gehören am Tag der Ausschreibung der Wahl des Fachausschusses dem Fachausschußbereich weniger als 500 Bedienstete an, so besteht der Fachausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
@@ -268,7 +269,7 @@ Zentralausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12105639","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 15","id":"NOR12108835","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 Berufung der Mitglieder der Dienststellenausschüsse
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von vier Jahren - vom Tage der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
@@ -511,7 +512,7 @@ Hochschulen künstlerischer Richtung
 § 36a. An Universitäten, Kunsthochschulen und der Akademie der bildenden Künste in Wien sind Anträge bzw. Maßnahmen des zuständigen Kollegialorganes (der zuständigen akademischen Behörde) den Anträgen bzw. Maßnahmen des Dienststellenleiters gleichzuhalten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12103058","since":"1987-07-17","amended_by":"BGBl. Nr. 310/1987"} -->
+<!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 ABSCHNITT III
 Sonderbestimmungen für im Ausland verwendete
