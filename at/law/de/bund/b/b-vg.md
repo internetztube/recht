@@ -198,12 +198,13 @@ Artikel 21. (1) Das Dienstrecht, einschließlich des Besoldungssystems und des D
 Artikel 22. Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches zur wechselseitigen Hilfeleistung verpflichtet.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"NOR12002697","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 23","id":"NOR12003775","since":"1949-01-01","amended_by":"BGBl. Nr. 19/1949"} -->
 
-Artikel 23. (1) Der Bund, die Länder, die Bezirke oder die Gemeinden haften, soweit sie nicht als Träger von Privatrechten in Betracht kommen, für den Schaden, den die als ihre Organe handelnden Personen einem Dritten dadurch verursachen, daß sie die Rechte, die dem Dritten der Gebietskörperschaft gegenüber zustehen, in rechtswidriger Besorgung ihrer Aufgaben vorsätzlich oder grobfahrlässig verletzen. Das Nähere regelt ein Bundesgesetz.
-(2) Soweit die im Absatz 1 bezeichneten Gebietskörperschaften als Träger von Privatrechten in Betracht kommen, haften sie für den Schaden, den die als ihre Organe handelnden Personen verursachen, nach den Bestimmungen des Zivilrechtes.
-(3) Personen, die als Organe einer im Absatz 1 bezeichneten Gebietskörperschaften handeln, sind ihr nach bundesgesetzlicher Regelung für den Schaden haftbar, den sie in Ausübung ihrer Tätigkeit der Gebietskörperschaft unmittelbar zugefügt haben oder für den die Gebietskörperschaft dritten Personen Ersatz geleistet hat.
-(4) Inwieweit auf dem Gebiet des Post-, Telegraphen- und Fernsprechwesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten, regeln die nach den Absätzen 1 und 3 ergehenden bundesgesetzlichen Vorschriften.
+Artikel 23. (1) Der Bund, die Länder, die Bezirke, die Gemeinden und die sonstigen Körperschaften und Anstalten des öffentlichen Rechts haften für den Schaden, den die als ihre Organe handelnden Personen in Vollziehung der Gesetze durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt haben.
+(2) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, sind ihm, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, für den Schaden haftbar, für den der Rechtsträger dem Geschädigten Ersatz geleistet hat.
+(3) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, haften für den Schaden, den sie in Vollziehung der Gesetze dem Rechtsträger durch ein rechtswidriges Verhalten unmittelbar zugefügt haben.
+(4) Die näheren Bestimmungen zu den Absätzen 1 bis 3 werden durch Bundesgesetz getroffen.
+(5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiete des Post-, Telegraphen- und Fernsprechwesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12002698","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
