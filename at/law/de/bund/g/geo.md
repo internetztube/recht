@@ -749,6 +749,44 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (2) Spalte 1 des Reisetagebuches enthält die fortlaufende, jährlich mit 1 beginnende Zahl. In Spalte 4 ist die Zeit des Beginnes und der Beendigung der auswärtigen Dienstverrichtungen anzuführen; in Spalte 6 ist die Berechnung der Gebühr durch Anführung ihrer einzelnen Bestandteile und der Endsumme darzustellen. Wenn der Buchhaltung des Oberlandesgerichtes eine Reiserechnung eingesendet wird, genügt es, statt der Eintragungen in Spalten 4 und 6 in der Bemerkungsspalte auf diese Rechnung durch die Buchstaben RR zu verweisen.
 (3) Der Oberlandesgerichtspräsident kann anordnen, daß die Reisetagebücher einzelner oder aller Gerichte jährlich oder in anderen Zeitabschnitten im Dienstwege zur Prüfung vorgelegt werden.
 
+## § 79
+<!-- {"label":"§ 79","id":"NOR12003924","since":"1975-05-01"} -->
+
+§ 79. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12003925","since":"1975-05-01"} -->
+
+§ 80. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12003926","since":"1975-05-01"} -->
+
+§ 81. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12003927","since":"1975-05-01","amended_by":"BGBl. Nr. 137/1975"} -->
+
+§ 82. Dolmetsche.
+(1) Ist eine Person zu vernehmen, die der deutschen Sprache unkundig ist und sich auch nicht in einer Sprache ausdrücken kann, deren der Richter und, wenn der Vernehmung ein Schriftführer beizuziehen ist, auch dieser mächtig ist, so ist ein vertrauenswürdiger Dolmetsch beizuziehen. Gleiches gilt für die Vernehmung von Taubstummen, Tauben und Stummen, wenn eine verläßliche Verständigung sonst nicht möglich ist. Der Dolmetsch, der im streitigen und außerstreitigen Verfahren zu Verhandlungen und Beweisaufnahmen (§§ 207, 213 ZPO.) oder im Strafverfahren (§§ 100, 163, 164, 198 StPO.) beigezogen wird, ist vor seiner Verwendung zu beeiden (§ 84). Als Dolmetsch im Sinne dieses Absatzes kann auch ein Richter oder ein anderer Bediensteter des Gerichtes unter Erinnerung an den bei Antritt des Dienstes abgelegten Eid (das abgelegte Gelöbnis) verwendet werden.
+(2) Wo sich das Bedürfnis nach einem Dolmetsch bei mündlichen Vernehmungen häufig ergibt, besonders in Grenzbezirken, kann der Gerichtsvorsteher geeignete und vertrauenswürdige Personen für die Verwendung als Dolmetsch im Sinne des Abs. 1 ein für allemal beeiden (Hausdolmetsch).
+(3) (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12003928","since":"1975-05-01"} -->
+
+§ 83. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12003929","since":"1975-05-01"} -->
+
+§ 84. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12003930","since":"1975-05-01"} -->
+
+§ 85. (Anm.: Aufgehoben durch § 15 Z 2, BGBl. Nr. 137/1975)
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12003931","since":"1953-01-01"} -->
 
