@@ -375,11 +375,6 @@ Wenig zufriedenstellend,
 Nicht zufriedenstellend.
 (3) Durch die Noten für das Verhalten des Schülers in der Schule ist zu beurteilen, inwieweit sein persönliches Verhalten und seine Einordnung in die Klassengemeinschaft den Anforderungen der Schulordnung entsprechen. Die durch die Beurteilung des Verhaltens des Schülers zu beurteilenden Pflichten des Schülers umfassen insbesondere die im § 43 des Schulunterrichtsgesetzes genannten Pflichten. Die Beurteilung des Verhaltens des Schülers hat besonders auch der Selbstkontrolle und Selbstkritik des Schülers zu dienen. Bei der Beurteilung sind die Anlagen des Schülers, sein Alter und sein Bemühen um ein ordnungsgemäßes Verhalten zu berücksichtigen. Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR12119646","since":"1992-09-01"} -->
-
-§ 19. (Anm.: aufgehoben durch BGBl. Nr. 492/1992)
-
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12119647","since":"1977-09-01","amended_by":"BGBl. Nr. 439/1977"} -->
 
