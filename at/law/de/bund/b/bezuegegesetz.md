@@ -277,9 +277,9 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12007579","since":"1977-03-12","amended_by":"BGBl. Nr. 122/1977"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12014371","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
-§ 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
+§ 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -293,13 +293,13 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12007582","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR12014372","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
 (3) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges.
-(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
+(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 6
@@ -334,7 +334,7 @@ Artikel VI
 § 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
 
 ## Art. 6 § 38
-<!-- {"label":"Art. 6 § 38","id":"NOR12013289","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
+<!-- {"label":"Art. 6 § 38","id":"NOR12014373","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
 § 38. Besteht neben dem Anspruch auf Ruhebezug nach § 35 ein Anspruch auf
 - a) einen Bezug nach den §§ 3 und 4 in Verbindung mit den §§ 7 und 8 Abs. 1,
@@ -342,7 +342,7 @@ Artikel VI
 - c) einen Bezug nach § 5 oder einen Ruhebezug nach § 34,
 - d) eine Entschädigung oder ein Ruhebezug nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85,
 - e) Zuwendungen, die für die Tätigkeit als Mitglied eines Landtages, als Mitglied einer Landesregierung, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
-- f) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- f) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
 - g) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung der Bundes einschließlich der Bundesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund mit wenigstens 50 v. H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Oesterreichischen Nationalbank,
 - h) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. g genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
 - i) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
@@ -382,13 +382,13 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12007592","since":"1977-03-12","amended_by":"BGBl. Nr. 122/1977"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR12014374","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
-§ 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
+§ 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
 
 ## Art. 6 § 44a
-<!-- {"label":"Art. 6 § 44a","id":"NOR12007593","since":"1985-01-01","amended_by":"BGBl. Nr. 489/1984"} -->
+<!-- {"label":"Art. 6 § 44a","id":"NOR12014550","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 Artikel VIa
 § 44a. (1) Wird neben einem Ruhebezug nach Art. IV oder VI ein Erwerbseinkommen bezogen, so ist auf den Ruhebezug § 40a des Pensionsgesetzes 1965 anzuwenden. Dies gilt nicht, wenn gleichzeitig Anspruch besteht auf
