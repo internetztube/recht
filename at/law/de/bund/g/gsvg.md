@@ -1945,20 +1945,26 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
   - b) nachgewiesen wird, daß Teilzeit im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor dem Stichtag – von höchstens 70% der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Gleitpension ohne Verpflichtung zur Mehrarbeit über diese Höchstgrenzen hinaus vereinbart worden ist bzw. in Anspruch genommen wird.
 (2) Die Gleitpension gebührt bis zum Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) als Teilpension, deren Höhe wie folgt ermittelt wird:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Wenn das Gesamteinkommen 12 000 S nicht übersteigt, gebührt die Teilpension
+- 2. Wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt, gebührt die Teilpension
   - a) in den Fällen des Abs. 1 Z 1 lit. a im Ausmaß von 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b im Ausmaß von 60%
 der nach § 139 ohne den besonderen Steigerungsbetrag (§ 139) ermittelten Pension; andernfalls ist die nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S bis 16 000 S sind 30%,
-  - b) über 16 000 S bis 20 000 S sind 40%,
-  - c) über 20 000 S bis 24 000 S sind 50% und
-  - d) über 24 000 S sind 60%
+  - a) über 12 000 S (Anm. 1) bis 16 000 S (Anm. 2) sind 30%,
+  - b) über 16 000 S (Anm. 2) bis 20 000 S (Anm. 3) sind 40%,
+  - c) über 20 000 S (Anm. 3) bis 24 000 S (Anm. 4) sind 50% und
+  - d) über 24 000 S (Anm. 4) sind 60%
 dieser Gesamteinkommensteile anzurechnen. Der Anrechnungsbetrag darf jedoch das Ausmaß des Erwerbseinkommens nicht überschreiten.
-- 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 40% und
+- 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 50% und
   - a) in den Fällen des Abs. 1 Z 1 lit. a von höchstens 80%,
-  - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension.
+  - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60%
+der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension.
 An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
+(_______________________
+Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
+Anm. 2: für 1999: 16 240 S
+Anm. 3: für 1999: 20 300 S
+Anm. 4: für 1999: 24 360 S)
 (3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
@@ -1966,14 +1972,10 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 (4) Für das zulässige Höchstausmaß der Arbeitszeit während des Bezuges der Gleitpension ist die im letzten Jahr vor dem Stichtag überwiegende Tätigkeit maßgebend.
 (5) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor dem Stichtag keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben oder die im letzten Jahr vor dem Stichtag nicht erwerbstätig waren, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Gleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor dem Stichtag bei Normalarbeitszeitverpflichtung unselbständig erwerbstätig waren; das gleiche gilt für Zeiten der Ausübung einer versicherungspflichtigen selbständigen Erwerbstätigkeit.
 (6) Wird während des Bezuges von Gleitpension die Arbeitszeit gemäß Abs. 1 Z 3 lit. b auf Grund einer oder mehrerer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeiten im Durchschnitt eines Kalendermonates überschritten oder besteht eine die Pflichtversicherung begründende selbständige Erwerbstätigkeit, so fällt die Gleitpension in diesem Kalendermonat weg.
-(7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so gebührt die nach § 139 ermittelte Pension ab dem folgenden Kalenderjahr als vorzeitige Alterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension weiterzugewähren; dasselbe gilt für den zwischen den Zeitpunkten des Verzichtes und des Anfalles der vorzeitigen Alterspension bei langer Versicherungsdauer liegenden Zeitraum. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
+(7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so gebührt die nach § 139 ermittelte Pension als vorzeitige Alterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
 (8) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. b vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Gleitpension, so besteht Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit erst dann, wenn die Anspruchsvoraussetzungen gemäß § 131a Abs. 1 Z 3 erfüllt sind und bei Anspruch auf Arbeitslosengeld dessen Bezugsdauer erschöpft ist. Die vorzeitige Alterspension bei Arbeitslosigkeit gebührt in der Höhe der für die Gleitpension nach § 139 ermittelten Pension. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Gleitpension als Teilpension im Ausmaß von bis zu 60% der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
-(9) Zum Zeitpunkt der Erreichung des Regelpensionsalters ist die nach § 130 ermittelte Pension gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
-(10) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 gebührt die daran anschließend gewährte vorzeitige Alterspension bei langer Versicherungsdauer ab dem der Erreichung des Regelpensionsalters folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1, wobei § 143 nicht anzuwenden ist.
-(11) Bei einem Verzicht auf die Gleitpension gemäß Abs. 8 gebührt
-- 1. eine allenfalls gewährte vorzeitige Alterspension bei Arbeitslosigkeit ab dem der Erreichung des Regelpensionsalters folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1, wobei § 143 nicht anzuwenden ist;
-- 2. bei einem Antrag auf Alterspension gemäß § 130 Abs. 1 die Alterspension in der Höhe der für die Gleitpension nach § 139 ermittelten Pension, wobei § 143 nicht anzuwenden ist.
-(12) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 139 ermittelte Pension nach § 143 zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
+(10) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 131c
 <!-- {"label":"§ 131c","id":"NOR12116058","since":"1998-01-01"} -->
@@ -2109,7 +2111,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 143","id":"NOR12117788","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
-§ 143. (1) Wird in den Fällen des § 130 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt oder vollendet der (die) Versicherte in den Fällen des § 131b das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß den Abs. 3 und 4 zu berechnen ist.
+§ 143. (1) Wird in den Fällen des § 130 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 131b Abs. 9.
 (2) In den Fällen der §§ 131, 131a und 131c, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
