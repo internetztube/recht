@@ -931,7 +931,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (10) Die §§ 37a und 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft (Anm.: In der Aufzählung fehlt die Umbenennung des 3. Abschnittes.).
 (11) § 37a Abs. 1 Z 1 und § 37b Abs. 2 Z 3 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 treten mit 1. Jänner 2000 in Kraft.
 (12) Die §§ 48 Abs. 1 Z 1, 50 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
-(13) § 35 Abs. 2, 3 und 6, § 38a und § 38b samt Überschriften sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
+(13) § 38a und § 38b samt Überschriften sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 (14) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt rückwirkend mit 1. Jänner 2003 in Kraft.
 (15) § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft.
 
