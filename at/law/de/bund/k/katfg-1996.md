@@ -37,7 +37,7 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR40014563","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR40019327","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2001"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
@@ -45,7 +45,7 @@ language_status: "official"
 - 2. 7,16 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
 - 3. 3,55 vH
   - a) zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind. Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadensfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadensfall 60 vH der Beihilfe des Landes nicht übersteigen.
-  - b) im Jahr 2001 für Zuschüsse zu außergewöhnlichen Aufwendungen, die im Zusammenhang mit der BSE-Krise entstehen. Der Bundesminister für Finanzen wird ermächtigt, nähere Bestimmungen hinsichtlich der Aufbringung der Mittel, Höhe und sonstigen Voraussetzungen der Gewährung des Zuschusses durch Verordnung zu regeln. In diesem Zusammenhang ist vorzusehen, dass die Länder einen gleich hohen Zuschuss wie der Bund zur Verfügung stellen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen haben nach Anhörung des Bundesministers für Finanzen die Abwicklung, insbesondere Art der Aufwendungen und den Begünstigtenkreis, festzulegen.
+  - b) für Zuschüsse zu außergewöhnlichen Aufwendungen, die im Zusammenhang mit der BSE-Krise entstehen, im Ausmaß von bis zu 230 Millionen Schilling im Jahr 2001 und von bis zu 10,9 Millionen Euro im Jahr 2002. Der Bundesminister für Finanzen wird ermächtigt, nähere Bestimmungen hinsichtlich der Aufbringung der Mittel, Höhe und sonstigen Voraussetzungen der Gewährung des Zuschusses durch Verordnung zu regeln. In diesem Zusammenhang ist vorzusehen, dass die Länder für einen Teilbetrag von 130 Millionen Schilling in den Monaten Jänner bis April 2001 einen gleich hohen Zuschuss wie der Bund zur Verfügung stellen, für die weiteren Zuschüsse hingegen in Höhe von zwei Dritteln des Zuschusses des Bundes. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen haben nach Anhörung des Bundesministers für Finanzen die Abwicklung, insbesondere Art der Aufwendungen und den Begünstigtenkreis, festzulegen.
 - 4. 72,58 vH
   - a) zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148/1985;
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
@@ -53,12 +53,13 @@ language_status: "official"
   - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR40014564","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR40019329","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2001"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 400 Millionen Schilling begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
 (2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen. Im Jahr 2000 ist die Rücklage bis zu einem Betrag von 100 Millionen Schilling für die Finanzierung von Zinsenzuschüssen für Betriebsmittelkredite für nachweislich dürregeschädigte Landwirte unter der Voraussetzung zu verwenden, dass die Länder einen gleich hohen Betrag zur Verfügung stellen.
 (3) Im Jahr 2001 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
+(4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
 
 ## Art. 66 § 7
 <!-- {"label":"Art. 66 § 7","id":"NOR12057736","since":"1999-05-21","amended_by":"BGBl. I Nr. 78/1999"} -->
