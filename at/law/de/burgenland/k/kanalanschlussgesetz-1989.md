@@ -45,6 +45,15 @@ Schmutzwässer anfallen und die Niederschlagswässer ohne nachteilige Auswirkung
 (3) Über Ansuchen des Eigentümers der Anschlußgrundfläche, des Baues, der sonstigen Anlage oder des für die Verwaltung der öffentlichen Verkehrsfläche zuständigen Organes ist diesem jedoch der Anschluß zu bewilligen, auch wenn auf Grund des Abs. 2 keine Anschlußpflicht besteht. Für die im Abs. 2 Z 6 geregelten Fälle darf der Anschluß nicht bewilligt werden.
 (4) Wenn die Gefahr einer nachteiligen Auswirkung einer Versickerung oder Verrieselung nach Abs. 2 Z 2 oder 3 besteht, ist von der Behörde eine Überprüfungsverfahren durchzuführen. In diesem Verfahren kommt auch einem Nachbarn, der eine nachteilige Einwirkung auf sein Eigentum behauptet, Parteistellung zu. Wenn sich nach Aufnahme eines Sachverständigengutachtens ergibt, daß sich die Grundfläche für eine Versickerung oder Verrieselung nicht eignet oder eine nachteilige Einwirkung auf Bauten oder Grundflächen durch Vernässerung oder Unterwaschung besteht oder zu erwarten ist, ist mit Bescheid die Versickerung oder Verrieselung zu untersagen und die Anschlußverpflichtung zu verfügen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"LBG12007373","since":"1999-08-04","amended_by":"LGBl. Nr. 47/1999"} -->
+
+**§ 2a**
+**Kanalanschlußpflicht der Gemeinden**
+(1) Die Gemeinden haben für die Errichtung, den Betrieb und die Instandhaltung von öffentlichen Abwasserbeseitigungsanlagen in jenen Gebieten zu sorgen, in welchen durch Besiedlung oder durch wirtschaftliche Aktivitäten Abwässer von mehr als 2.000 Einwohnerwerten (EW) anfallen.
+(2) Diese Verpflichtung besteht nicht für die als Aufschließungsgebiete gekennzeichneten Grundflächen sowie für jene Grundflächen, für deren abwassertechnische Erschließung privatrechtliche Verträge mit der Gemeinde bestehen.
+(3) Gebiete mit mehr als 15.000 Einwohnerwerten (EW) müssen bis zum 31. Dezember 2000, Gebiete von 2.000 bis 15.000 Einwohnerwerten bis zum 31. Dezember 2005 mit einer öffentlichen Abwasserbeseitigungsanlage ausgestattet sein.
+
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12003824","since":"1990-03-31"} -->
 
