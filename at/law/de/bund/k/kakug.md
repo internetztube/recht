@@ -257,6 +257,15 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (2) Der Kinderschutzgruppe haben jedenfalls als Vertreter des ärztlichen Dienstes ein Facharzt für Kinder- und Jugendheilkunde oder ein Facharzt für Kinderchirurgie, Vertreter des Pflegedienstes und Personen, die zur psychologischen Betreuung oder psychotherapeutischen Versorgung in der Krankenanstalt tätig sind, anzugehören. Die Kinderschutzgruppe kann, gegebenenfalls auch im Einzelfall, beschließen, einen Vertreter des zuständigen Jugendwohlfahrtsträgers beizuziehen.
 (3) Der Kinderschutzgruppe obliegt insbesondere die Früherkennung von Gewalt an oder Vernachlässigung von Kindern und die Sensibilisierung der in Betracht kommenden Berufsgruppen für Gewalt an Kindern.
 
+## § 8f
+<!-- {"label":"§ 8f","id":"NOR40060867","since":"2004-12-31","amended_by":"BGBl. I Nr. 168/2004"} -->
+
+**Blutdepot**
+§ 8f. (1) Jede nach Art und Leistungsangebot in Betracht kommende bettenführende Krankenanstalt hat über ein Blutdepot zu verfügen. Dieses dient der Lagerung und Verteilung von Blut und Blutbestandteilen sowie der Durchführung der Kompatibilitätstests für krankenhausinterne Zwecke. Es ist von einem fachlich geeigneten Facharzt zu leiten und mit dem zur Erfüllung der Aufgaben erforderlichen und fachlich qualifizierten Personal auszustatten. Der Leiter und das Personal müssen durch entsprechende Fortbildungsmaßnahmen rechtzeitig und regelmäßig auf den neuesten Stand der Wissenschaften gebracht werden.
+(2) Für die Lagerung und Verteilung von Blut und Blutbestandteilen ist ein auf den Grundsätzen der guten Herstellungspraxis basierendes Qualitätssicherungssystem einzuführen und zu betreiben. Die Bestandteile des Qualitätssicherungssystems, wie Qualitätssicherungshandbuch, Standardarbeitsanweisungen (Standard Operating Procedures-SOPs) und Ausbildungshandbücher sind mindestens einmal jährlich oder bei Bedarf auf den neuesten Stand der Wissenschaften zu bringen.
+(3) Der Träger der Krankenanstalt hat sicherzustellen, dass jeder Eingang und jede Abgabe bzw. Anwendung von Blut oder Blutbestandteilen im Rahmen des Blutdepots dokumentiert wird. Die Dokumentation hat eine nach dem Stand der Wissenschaft lückenlose Nachvollziehbarkeit der Transfusionskette, soweit dies in den Aufgabenbereich des Blutdepots fällt, sicherzustellen. Die Dokumentation ist durch mindestens dreißig Jahre aufzubewahren.
+(4) Die Landesgesetzgebung hat sicherzustellen, dass Lagerung und Verteilung von Blut und Blutbestandteilen durch Blutdepots den Anforderungen nach Artikel 29e der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Jänner 2003, zur Festlegung von Qualitäts- und Sicherheitsstandards für die Gewinnung, Testung, Verarbeitung, Lagerung und Verteilung von menschlichem Blut und Blutbestandteilen entspricht.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40010395","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
@@ -1057,7 +1066,9 @@ Konsumentenschutz
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
 (3) In den zur Ausführung dieses Bundesgesetzes zu erlassenden Landesgesetzen ist festzustellen, daß die sonstigen auf dem Gebiete des Krankenanstaltenwesens in Geltung stehenden Landesgesetze aufgehoben werden.
 (4) Die Landesgesetzgebung hat Ausführungsbestimmungen zu § 2 Abs. 2 lit. d innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
-(5) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des § 2 Abs. 2 lit. d ist der Bundesminister für soziale Sicherheit und Generationen betraut.
+(4a) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 8f binnen sechs Monaten zu erlassen. Dabei ist sicherzustellen, dass bestehende Blutdepots die Anforderungen bis spätestens 8. November 2005 erfüllen.
+(5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
+(6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12130433","since":"1957-01-08"} -->
