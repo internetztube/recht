@@ -77,7 +77,7 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Leistung trägt der Bund.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40020021","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40047855","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Entscheidungsträger**
 § 11. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
@@ -101,7 +101,7 @@ das Bundespensionsamt; für Personen nach lit. a und f im Bereich der Österreic
   - b) dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz (LLDG 1985), BGBl. Nr. 296,
 der Landeshauptmann; im Bereich des Landes Oberösterreich für Personen nach lit. a der Landesschulrat;
 - 4. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Opferfürsorgegesetz (OFG), BGBl. Nr. 183/1947, der Landeshauptmann;
-- 5. für Bezieher einer Pension, eines Ruhe- oder Versorgungsgenusses nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313, oder dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 95/2000, die Österreichischen Bundesbahnen;
+- 5. für Bezieher einer Pension, eines Ruhe- oder Versorgungsgenusses nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313, oder dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 95/2000, die ÖBB-Dienstleistungs Gesellschaft mbH;
 - 6. für Bezieher eines Ruhe- oder Versorgungsgenusses nach dem Verfassungsgerichtshofgesetz (VerfGG 1953), BGBl. Nr. 85, der Bundeskanzler;
 - 7. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Kriegsopferversorgungsgesetz 1957 (KOVG 1957), BGBl. Nr. 152, Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964, und für Bezieher einer Hilfeleistung nach dem Verbrechensopfergesetz (VOG), BGBl. Nr. 288/1972,
 das Bundesamt für Soziales und Behindertenwesen;
@@ -109,14 +109,14 @@ das Bundesamt für Soziales und Behindertenwesen;
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im Abs. 1 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020022","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40047856","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Zusammentreffen gleichartiger Ansprüche**
 § 12. (1) Bei Zusammentreffen mehrerer Ansprüche auf eine Leistung nach diesem Bundesgesetz wird diese nur einmal geleistet.
 (2) In den Fällen des Abs. 1 ist primär der Träger zuständig, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht. Subsidiär gilt folgende Rangordnung:
 - 1. Träger der Pensionsversicherung,
 - 2. Bundespensionsamt sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
-- 3. Österreichische Bundesbahnen,
+- 3. ÖBB-Dienstleistungs Gesellschaft mbH,
 - 4. Bundesamt für Soziales und Behindertenwesen,
 - 5. Landeshauptmann oder Landesschulrat.
 Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der höchste Leistungsanspruch besteht.
@@ -124,10 +124,10 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (4) Bestehen über die Zuständigkeit Zweifel, bestimmt der Bundesminister für soziale Sicherheit und Generationen, welcher Entscheidungsträger zuständig ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40020023","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40047857","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Kostenersatz**
-§ 13. (1) Der Bund hat den Entscheidungsträgern (§ 11) die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 4, den Trägern der Pensionsversicherung, der Unfallversicherung und den Österreichischen Bundesbahnen weiters die Zustellgebühren (§ 10 Abs. 3), den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 4 ersetzt.
+§ 13. (1) Der Bund hat den Entscheidungsträgern (§ 11) die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 4, den Trägern der Pensionsversicherung, der Unfallversicherung und der ÖBB-Dienstleistungs Gesellschaft mbH weiters die Zustellgebühren (§ 10 Abs. 3), den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 4 ersetzt.
 (2) Der Bund hat den Entscheidungsträgern (§ 11) den nach Abs. 1 gebührenden Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 14
