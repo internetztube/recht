@@ -4099,6 +4099,11 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 Inkrafttreten
 § 403. Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
+## § 404
+<!-- {"label":"§ 404","id":"NOR12160369","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 404. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->
 

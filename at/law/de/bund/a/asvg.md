@@ -7917,6 +7917,11 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 § 573. (1) § 122 Abs. 2 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) § 162 Abs. 3 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt rückwirkend mit 1. Juli 1997 in Kraft.
 
+## § 574
+<!-- {"label":"§ 574","id":"NOR12115396","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 574. Die §§ 8 Abs. 1 Z 1 lit. c, 12 Abs. 6, 17 Abs. 5 lit. d, 30 Abs. 4, 37c samt Überschrift, 56a samt Überschrift, 86 Abs. 5, 89a samt Überschrift, 122 Abs. 2 Z 2 lit. a, 227 Abs. 1 Z 7 und 8, 235 Abs. 3 lit. c sowie 447g Abs. 3 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
