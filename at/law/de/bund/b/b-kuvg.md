@@ -551,6 +551,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Verjährung der Ersatzansprüche**
 § 127. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR12095616","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+**ABSCHNITT IV**
+**Verfahren**
+§ 129. Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gelten die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung öffentlich Bediensteter – ausgenommen eine Leistung nach § 88 Z. 1 lit. b – jedenfalls ein Bescheid zu erlassen ist.
+
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12095646","since":"1967-07-01"} -->
 
