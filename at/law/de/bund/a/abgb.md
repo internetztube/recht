@@ -250,6 +250,11 @@ Veranlassung zur Bestellung.
 Wer den Vormund zunächst bestelle.
 § 190. Das Gericht muß, sobald es zur Kenntniß gelanget ist, von Amts wegen die Bestellung eines tauglichen Vormundes vornehmen.
 
+## § 192
+<!-- {"label":"§ 192","id":"NOR12017915","since":"1914-10-13"} -->
+
+§ 192. Auch Ordensgeistlichen und Ausländern soll in der Regel keine Vormundschaft aufgetragen werden.
+
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12017922","since":"1812-01-01"} -->
 
