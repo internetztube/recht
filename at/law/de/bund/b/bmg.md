@@ -258,7 +258,7 @@ Verkehr mit dem Ausland
 (2) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40005066","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
+<!-- {"label":"§ 17b","id":"NOR40014581","since":"2000-12-30","amended_by":"BGBl. I Nr. 141/2000"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -283,6 +283,7 @@ Verkehr mit dem Ausland
   - c) der aus dem Bundesministerium für Arbeit, Gesundheit und Soziales in das Bundesministerium für Wirtschaft und Arbeit
 übernommenen Bediensteten anzuwenden.
 - 6. Z 5 lit. b und § 16 Z 1 bis 4 gilt sinngemäß für die dem Bundesministerium für wirtschaftliche Angelegenheiten nachgeordneten Dienststellen.
+(14) Abschnitt L Z 21 lit. f bis h des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2000 tritt mit 1. Jänner 2001 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
