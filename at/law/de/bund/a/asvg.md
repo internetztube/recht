@@ -368,13 +368,6 @@ language_status: "official"
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
-## § 319c
-<!-- {"label":"§ 319c","id":"NOR12093854","since":"1962-01-01"} -->
-
-**Weiterer Ersatzanspruch im Verhältnis zwischen den im § 319a Abs. 1 genannten Versicherungsträgern.**
-§ 319c. (1) Im Verhältnis zwischen den im § 319a Abs. 1 genannten Versicherungsträgern hat die Allgemeine Unfallversicherungsanstalt dem Krankenversicherungsträger über den Pauschbetrag nach § 319a Abs. 1 hinaus die wiederkehrenden Geldleistungen aus der Krankenversicherung sowie die Aufwendungen für Anstaltspflege bei der durch einen Arbeitsunfall verursachten Krankheit oder bei einer Berufskrankheit ab dem ersten Tage der 27. Woche nach dem Arbeitsunfall beziehungsweise nach dem Beginn der Berufskrankheit zu ersetzen.
-(2) Soweit das Krankengeld von der Allgemeinen Unfallversicherungsanstalt nach Abs. 1 ersetzt wird, entfällt die Ersatzpflicht des Pensionsversicherungsträgers gemäß § 320a.
-
 ## § 320b
 <!-- {"label":"§ 320b","id":"NOR12093857","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -693,6 +686,17 @@ language_status: "official"
 
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
+
+## § 472b
+<!-- {"label":"§ 472b","id":"NOR12094060","since":"1971-01-01","amended_by":"BGBl. Nr. 385/1970"} -->
+
+**Anwendung von Bestimmungen des Zweiten, Fünften, Sechsten, Siebenten und Achten Teiles**
+§ 472b. In der Krankenversicherung nach § 472 sind entsprechend anzuwenden:
+- 1. § 119 über die Gewährung der Leistungen bei Arbeitsunfällen und Berufskrankheiten;
+- 2. die Bestimmungen der §§ 315 bis 319a über die Ersatzansprüche im Verhältnis zwischen Kranken- und Unfallversicherung sowie die Bestimmung des § 320b über sonstige Ersatzansprüche der Versicherungsträger untereinander;
+- 3. die Bestimmungen des Sechsten Teiles über die Beziehungen zu den Vertragspartnern;
+- 4. die Bestimmungen des Siebenten Teiles über das Verfahren;
+- 5. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung; bei der Entsendung der Versicherungsvertreter in die Verwaltungskörper ist darauf Bedacht zu nehmen, daß die nach § 472 versicherten Dienstnehmer durch eine ihrer Zahl entsprechende Anzahl von Versicherungsvertretern vertreten sind.
 
 ## § 475
 <!-- {"label":"§ 475","id":"NOR12094063","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
@@ -1077,7 +1081,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161027","since":"1970-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161030","since":"1971-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
 **Artikel II**
 **Neubemessung von Pensionen aus der Pensionsversicherung der Angestellten**
@@ -1091,18 +1095,20 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (7) Die Neubemessung nach Abs. 1 und 2 ist von Amts wegen vorzunehmen. Auf Grund der Neubemessung ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 des Allgemeinen Sozialversicherungsgesetzes nicht vorzunehmen. Die sich bei der Neubemessung ergebenden Mehrbeträge vermindern jedoch eine zu der Pension gebührende Ausgleichszulage. Über die Neubemessung ist ein schriftlicher Bescheid nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1970 verlangt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161028","since":"1970-07-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161031","since":"1971-01-01"} -->
 
 **Artikel III**
-**Übergangs- und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 446/1969, zu BGBl. Nr. 189/1955)**
-(1) Die Bestimmungen des § 251a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 6 dieses Bundesgesetzes gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1970 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1970 liegt, aber im Zeitpunkt des Todes ein Anspruch auf eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters aus der Zeit vor dem 1. Jänner 1971 bestand oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1971 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tod anerkannt wurde.
-(2) Die Bestimmungen der §§ 264a, 266 und 267 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 bis 9 dieses Bundesgesetzes sind von Amts wegen auch auf Leistungsansprüche anzuwenden, die am 30. Juni 1970 bereits bestehen.
-(3) Der mit Wirksamkeit vom 1. Jänner 1971 vorzunehmenden Anpassung nach § 292 Abs. 4 und § 522k Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, sind die in Art. I Z. 10 lit. b bzw. Z. 16 angeführten Beträge zugrunde zu legen.
-(4) Die auf Grund der Bestimmungen des Art. I Z. 10 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(5) Im Jahre 1970 beträgt der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) 25 Millionen Schilling; dieser Betrag ist in zwei gleichen Teilbeträgen am 1. April und am 1. Oktober 1970 dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen.
-(6) Die sich aus § 522 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 15 lit. a dieses Bundesgesetzes ergebenden Leistungsansprüche gebühren ab 1. Juli 1970.
-(7) Die Witwenpension nach § 522l Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 17 dieses Bundesgesetzes gebührt ab 1. Juli 1970, wenn der Antrag bis 31. Dezember 1970 gestellt wird. Wird der Antrag später gestellt, gebührt die Pension ab dem der Antragstellung folgenden Monatsersten.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 385/1970, zu BGBl. Nr. 189/1955)**
+(1) Für das Jahr 1971 gilt als Richtzahl (§ 108a des Allgemeinen Sozialversicherungsgesetzes) 1,071.
+(2) Für die Jahre 1971 und 1972 leistet der Bund in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den 101,5 v. H. des für das einzelne Geschäftsjahr erwachsenden Aufwandes – ausgenommen die Aufwendungen für die Ausgleichszulagen und die Wohnungsbeihilfen – die Einnahmen für das betreffende Geschäftsjahr – ausgenommen den Bundesbeitrag, die Ersätze für Ausgleichszulagen und Wohnungsbeihilfen – übersteigen.
+(3) Ein Drittel des sich nach Abs. 2 ergebenden Mehrertrages jedes Geschäftsjahres ist abgesondert vom übrigen Vermögen des Versicherungsträgers fruchtbringend entweder in mündelsicheren inländischen Wertpapieren oder in gebundenen Einlagen bei Kreditunternehmen anzulegen, auf welche die Voraussetzungen des § 446 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes zutreffen. Über die so angelegten Mittel darf der Versicherungsträger nur verfügen, um eine ungünstige Kassenlage zu beheben, die dadurch entstanden ist, daß die Einnahmen oder der Pensionsaufwand oder beide Größen von der Berechnung nach § 108e Abs. 12 des Allgemeinen Sozialversicherungsgesetzes erheblich abweichen. Die Verfügung bedarf der Zustimmung des Bundesministers für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
+(4) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 2 gebührende Beitrag des Bundes ist in den Monaten April und September mit einem Betrag in der Höhe des voraussichtlichen Aufwandes der in den folgenden Monaten zur Auszahlung gelangenden Pensionssonderzahlung zu bevorschussen. Der restliche Beitrag des Bundes ist monatlich im erforderlichen Ausmaß, nach Tunlichkeit mit je einem Zwölftel, zu bevorschussen.
+(5) Für die Jahre 1971 und 1972 ist § 80 des Allgemeinen Sozialversicherungsgesetzes nicht anzuwenden.
+(6) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1971 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 100 Millionen Schilling zu überweisen. Dieser Betrag ist jeweils zu einem Viertel am 25. März und 25. Juni und zur Hälfte am 25. September 1971 fällig.
+(7) Die Bestimmungen des § 251a Abs. 3 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 6 der 24. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 446/1969, gelten entsprechend auch für Leistungen, bei denen der Stichtag vor dem 1. Jänner 1971 liegt.
+(8) Die Bestimmungen des § 251a Abs. 3 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 20 lit. b gelten entsprechend auch für Leistungen, bei denen der Stichtag vor dem 1. Juli 1971 liegt.
+(9) Art. V Abs. 6 zweiter Halbsatz der 21. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 6/1968, wird aufgehoben.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161022","since":"1968-01-01"} -->
