@@ -28,7 +28,7 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 6. Maßnahmen zur Erschließung und zur Förderung von Wohngebieten, soweit sie im Zusammenhang mit Maßnahmen nach Z 1 bis 3 stehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052570","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12056100","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 **Geschäftsgegenstand**
 § 2. (1) Bausparkassen dürfen keine anderen als die nachstehend angeführten Bankgeschäfte betreiben:
@@ -39,38 +39,42 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
   - c) Gelddarlehen im eigenen oder fremden Namen und für Rechnung Dritter, wenn diese der Finanzierung wohnungswirtschaftlicher Maßnahmen dienen,
   - d) Gelddarlehen an Unternehmen, an denen die Bausparkasse beteiligt ist,
 - 3. das Einlagengeschäft nach § 1 Abs. 1 Z 1 BWG,
-- 4. das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10 BWG, eingeschränkt auf die Ausgabe von Schuldverschreibungen, deren Laufzeit sechs Jahre nicht übersteigt,
+- 4. das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10
+BWG;
+- 5. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere nach § 1 Abs. 1 Z 8 BWG, sofern die übernommene Verpflichtung auf Geldleistungen lautet und im Zusammenhang mit der Gewährung von Darlehen einer Bausparkasse für wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 steht.
 (2) Bausparkassen dürfen eine Beteiligung an einem Unternehmen nur erwerben, wenn dadurch der Betrieb des Bauspargeschäftes gefördert wird und die Haftung der Bausparkasse aus der Beteiligung durch die Rechtsform des Unternehmens beschränkt ist.
 (3) Bausparkassen dürfen sich vor Verständigung von der Zuteilung einer Vertragssumme nicht verpflichten, diese zu einem bestimmten Zeitpunkt auszuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12052571","since":"1994-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12056101","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 **Geschäftsplan und Allgemeine Bedingungen für das Bauspargeschäft**
 § 3. (1) Bausparkassen haben ihrem Geschäftsbetrieb einen Geschäftsplan und Allgemeine Bedingungen für das Bauspargeschäft zugrunde zu legen.
 (2) Der Geschäftsplan hat insbesondere zu enthalten:
 - 1. Grundsätze über die Entgegennahme von Bauspareinlagen,
-- 2. Grundsätze über die Gewährung von Bauspardarlehen,
+- 2. Grundsätze über die Gewährung von Bauspardarlehen und von Garantien gemäß § 2 Abs. 1 Z 5,
 - 3. Angaben über die Zuteilungsberechnung einschließlich einer Darstellung der längsten und der kürzesten Wartezeit,
-- 4. Bestimmungen über die Sicherstellung der Darlehen, insbesondere über die Berechnung des Beleihungswertes,
+- 4. Bestimmungen über die Sicherstellung der Darlehen und der Garantien gemäß § 2 Abs. 1 Z 5, insbesondere über die Berechnung des Beleihungswertes,
 - 5. Grundsätze der Bildung und Verwendung von Rücklagen zur bauspartechnischen Absicherung,
 - 6. das Verfahren bei Rückzahlung der Einlagen gekündigter Bausparverträge,
 - 7. eine die Belange der Bausparer wahrende vereinfachte Abwicklung der Bausparverträge im Falle der Einstellung des Geschäftsbetriebes der Bausparkasse oder der Rücknahme der Konzession durch den Bundesminister für Finanzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12052572","since":"1994-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12056102","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
-§ 4. Die Allgemeinen Bedingungen für das Bauspargeschäft sind jedem Bausparer bei Vertragsabschluß auszuhändigen und haben jedenfalls Bestimmungen zu enthalten über:
+§ 4. (1) Die Allgemeinen Bedingungen für das Bauspargeschäft sind jedem Bausparer bei Vertragsabschluß auszuhändigen und haben jedenfalls Bestimmungen zu enthalten über:
 - 1. die Höhe und Fälligkeit der Leistungen der Bausparer und der Bausparkasse sowie die Rechtsfolgen, die bei Leistungsverzug eintreten,
 - 2. die Verzinsung der Bauspareinlagen und der Bauspardarlehen,
 - 3. die Ermittlung der Reihenfolge bei der Zuteilung der Vertragssummen unter Anführung der Mindestwartezeit sowie die Bedingungen für die Auszahlung der Vertragssumme; die Mindestwartezeit darf 18 Monate nicht unterschreiten,
-- 4. die Sicherstellung der Darlehen,
+- 4. die Sicherstellung der Darlehen und der Garantien gemäß § 2 Abs. 1 Z 5,
 - 5. die Voraussetzungen, unter denen
   - a) ein Bausparvertrag geteilt oder mit einem anderen Bausparvertrag zusammengelegt werden kann,
   - b) die Vertragssumme erhöht oder ermäßigt werden kann,
 - 6. die Bedingungen, unter denen Ansprüche aus dem Bausparvertrag abgetreten oder verpfändet werden können, ein Bausparvertrag gekündigt werden kann, sowie die Rechtsfolgen, die sich aus der Kündigung des Bausparvertrages ergeben,
 - 7. den Abschluß von Lebensversicherungen auf den Todesfall, die Höhe der Versicherungssumme sowie die Möglichkeit der Anrechnung bereits bestehender Lebensversicherungen, sofern der Bausparer zum Abschluß einer solchen Versicherung verpflichtet wird,
 - 8. die dem Bausparer zu verrechnenden Gebühren.
+(2) Die Bausparkasse hat auf Verlangen dem Interessenten am Abschluß eines Bausparvertrages ihre aktuellen Tarifangebote in übersichtlicher Form und die Allgemeinen Bedingungen für das Bauspargeschäft auszuhändigen. Die aktuellen Tarifangebote haben auch die jeweils gültige Effektivverzinsung für Bauspareinlagen, allenfalls angegeben an Hand eines repräsentativen Beispiels, zu enthalten. In die Berechnung der Effektivverzinsung sind Entgelte, die allenfalls für Dienstleistungen im Zusammenhang mit Bauspareinlagen verlangt werden, einzubeziehen.
+(3) Jede Werbung über die Bereitschaft zum Abschluß eines Bausparvertrages hat sofern sie Zahlenangaben über den Zinssatz für Bauspareinlagen enthält die jeweils gültige Effektivverzinsung gemäß Abs. 2, allenfalls an Hand eines repräsentativen Beispiels, anzugeben.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12052573","since":"1994-01-01"} -->
@@ -92,10 +96,10 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 (2) Für eine Bewilligung nach Abs. 1 entfällt die Voraussetzung des § 5 Abs. 1 Z 1; im übrigen sind die für Bausparkassen geltenden Bestimmungen sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12052575","since":"1994-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12056103","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 Änderung des Geschäftsplans und der Allgemeinen Bedingungen für das Bauspargeschäft
-§ 7. (1) Änderungen des Geschäftsplans und der in § 4 Z 1 bis 8 genannten Allgemeinen Bedingungen für das Bauspargeschäft bedürfen der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, sofern die Änderungen der Sicherung der dauernden Funktionsfähigkeit der Bausparkasse dienen und hiebei die Belange der Bausparer berücksichtigt werden. Eine Bewilligung kann auch mit Wirkung für bestehende Verträge erteilt werden.
+§ 7. (1) Änderungen des Geschäftsplans und der in § 4 Abs. 1 Z 1 bis 7 genannten Allgemeinen Bedingungen für das Bauspargeschäft bedürfen der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, sofern die Änderungen der Sicherung der dauernden Funktionsfähigkeit der Bausparkasse dienen und hiebei die Belange der Bausparer berücksichtigt werden. Eine Bewilligung kann auch mit Wirkung für bestehende Verträge erteilt werden.
 (2) Änderungen von sonstigen Bestimmungen der Allgemeinen Bedingungen für das Bauspargeschäft sind dem Bundesminister für Finanzen mindestens einen Monat vor Inkrafttreten anzuzeigen.
 
 ## § 8
@@ -119,24 +123,28 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 (2) Der Bundesminister für Finanzen kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12052578","since":"1994-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12056104","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 **Sicherstellung der Darlehen**
-§ 10. (1) Forderungen aus Bauspardarlehen und Zwischendarlehen, soweit diese nicht durch Abtretung von Rechten aus Bausparverträgen besichert werden, sowie Forderungen aus sonstigen Gelddarlehen (§ 2 Abs. 1 Z 2 lit. b) sind durch Einverleibung eines Pfandrechtes auf einer Liegenschaft zu sichern. Die Beleihung darf höchstens 80 vH des Verkehrswertes betragen.
+§ 10. (1) Bauspardarlehen, Garantien gemäß § 2 Abs. 1 Z 5 und Zwischendarlehen, soweit diese nicht durch Abtretung von Rechten aus Bausparverträgen besichert werden, sowie Forderungen aus sonstigen Gelddarlehen gemäß § 2 Abs. 1 Z 2 lit. b sind durch Einverleibung eines Pfandrechtes auf einer Liegenschaft zu sichern. Die Beleihung darf höchstens 80 vH des Verkehrswertes betragen.
 (2) Die Bausparkasse kann von einer grundbücherlichen Besicherung gemäß Absatz 1 absehen, soweit ausreichende anderweitige Sicherheiten (Ersatzsicherheiten) gestellt werden.
 (3) Ersatzsicherheiten sind:
 - 1. Bankgarantien oder Bürgschaftsübernahmen durch Kreditinstitute eines Mitgliedstaates (§ 2 Z 5 BWG),
 - 2. Abtretung von Forderungen an Kreditinstitute eines Mitgliedstaates,
 - 3. Verpfändung amtlich notierter Teilschuldverschreibungen des Bundes, eines Landes oder eines Mitgliedstaates unter vergleichbaren Bedingungen,
 - 4. Haftungsübernahme durch eine der unter Z 3 genannten Körperschaften,
-- 5. Abtretung von Ansprüchen aus Lebensversicherungen bis zu 80 vH des Rückkaufwertes gegenüber einem zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen eines Mitgliedstaates.
+- 5. Abtretung von Ansprüchen aus Lebensversicherungen bis zu 80 vH des Rückkaufwertes gegenüber einem zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen eines Mitgliedstaates;
+- 6. Haftungsübernahme durch eine Gemeinde,
+- 7. Abtretung von Ansprüchen gemäß § 17 Wohnungsgemeinnützigkeitsgesetz, BGBl. Nr. 319/1979, oder vergleichbarer Ansprüche von Miet- oder sonstigen Nutzungsberechtigten auf Rückzahlung von Beträgen, die zur Finanzierung des Bauvorhabens geleistet wurden,
+- 8. Abtretung und Halten von Pfandrechten auf Liegenschaften gemäß § 1422 ABGB durch Kreditinstitute eines Mitgliedstaates (§ 2 Z 5 BWG),
+- 9. Abtretung von Baurechten und Rechten an Bauwerken, die nicht im Eigentum des Grundeigentümers stehen (Superädifikate), soweit diese Rechte im Inland gelegene Grundstücke betreffen.
 (4) Von einer Besicherung durch Pfandrechte oder Ersatzsicherheiten kann abgesehen werden,
-- 1. bei Gewährung von Darlehen an den Bund, ein Land oder an einen Mitgliedstaat oder
-- 2. wenn wegen der geringen Höhe des Darlehens (§ 11 Abs. 2 Z 5) eine Besicherung nicht erforderlich erscheint.
-(5) Der Anteil von Darlehen, für die Ersatzsicherheiten nach Absatz 3 Z 1, 2, 3 und 5 gestellt werden oder bei denen von einer Besicherung nach Absatz 4 Z 2 abgesehen wird, darf insgesamt 10 vH des Gesamtbestandes der Darlehensforderungen (§ 2 Abs. 1 Z 1 und Z 2 lit. a und b) nicht übersteigen.
+- 1. bei Gewährung von Darlehen an den Bund, ein Land, eine Gemeinde oder an einen Mitgliedstaat oder
+- 2. wenn wegen der geringen Höhe des Darlehens oder der Garantie gemäß § 2 Abs. 1 Z 5 eine Besicherung gemäß § 11 Abs. 2 Z 5 nicht erforderlich erscheint.
+(5) Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, für die Ersatzsicherheiten nach Abs. 3 Z 1 bis 3, 5, 7 bis 9 gestellt werden oder bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf insgesamt 20 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 nicht übersteigen. Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf jedenfalls nicht mehr als 10 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 betragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052579","since":"1994-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12056105","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 **Verordnungsermächtigung**
 § 11. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Sicherung der Erfüllung der Verpflichtungen der Bausparkassen gegenüber ihren Gläubigern und einer ausreichenden Zahlungsbereitschaft Verordnungen erlassen; hiebei ist das volkswirtschaftliche Interesse an einer funktionsfähigen Wohnbaufinanzierung zu beachten. Verordnungen können auch in bestehende Verträge eingreifen.
@@ -145,9 +153,10 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 2. den Anteil von Bausparverträgen, die einen festzusetzenden Betrag übersteigen (Großbausparverträge), gemessen an der gesamten nicht zugeteilten Vertragssumme sowie über den Anteil der innerhalb eines Kalenderjahres abgeschlossenen Großbausparverträge an der gesamten Vertragssumme der im betreffenden Jahr abgeschlossenen Bausparverträge,
 - 3. die Grundsätze der Finanzierung von Großbauvorhaben, insbesondere von Miet- und Genossenschaftswohnungen im Rahmen von Großbausparverträgen gemäß Z 2,
 - 4. die Bedingungen, unter denen eine Übertragung von Bausparverträgen an andere Personen erfolgen kann,
-- 5. den Betrag, bis zu dem die Bausparkassen im Einzelfall Kleindarlehen ohne Besicherung gewähren dürfen (§ 10 Abs. 4 Z 2),
+- 5. den Betrag, bis zu dem die Bausparkassen im Einzelfall Darlehen oder Garantien gemäß § 2 Abs. 1 Z 5 ohne Besicherung gewähren dürfen (§ 10 Abs. 4 Z 2),
 - 6. die Bedingungen zur Bildung und Auflösung eines Fonds zur bauspartechnischen Absicherung aus den Mehrerträgen der Veranlagung (§ 8 Abs. 4),
 - 7. die Hundertsätze der anrechenbaren Eigenmittel der Bausparkassen, bis zu denen Darlehen nach § 2 Abs. 1 Z 2 lit. d an ein einzelnes Unternehmen sowie insgesamt gewährt werden dürfen.
+- 8. die Grenzen für Garantien gemäß § 2 Abs. 1 Z 5.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12052580","since":"1994-01-01"} -->
@@ -205,10 +214,11 @@ S 372/1933.
 S 285/1932.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12052586","since":"1994-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12056106","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1994 in Kraft.
+(1a) § 2 Abs. 1 Z 4 und 5, § 3 Abs. 2 Z 2 und 4, § 4 Abs. 1 Z 4 und Abs. 2 und 3, § 7 Abs. 1, § 10 Abs. 1, Abs. 3 Z 6 bis 9, Abs. 4 und 5, § 11 Abs. 2 Z 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1997 treten mit dem Tag nach der Verlautbarung im Bundesgesetzblatt in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit in diesem Bundesgesetz auf das Bankwesengesetz verwiesen wird, ist dieses in seiner jeweils geltenden Fassung anzuwenden.
 
