@@ -70,6 +70,15 @@ Anatomie des Fußes.
 (2) Wenn mehr als zwei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12073391","since":"1982-04-27","amended_by":"BGBl. Nr. 183/1982"} -->
+
+**Zusatzprüfung**
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Orthopädieschuhmacher kann eine Zusatzprüfung im Lehrberuf Schuhmacher abgelegt werden. Diese hat den Gegenstand „Fachgespräch“ zu umfassen.
+(2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Oberteilherrichter kann eine Zusatzprüfung im Lehrberuf Schuhmacher abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
+(3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
+(4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12071314","since":"1976-06-01"} -->
 
