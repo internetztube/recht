@@ -167,16 +167,16 @@ Ausbildungsvorschriften
 (8) Nach Beendigung eines Ausbildungsversuches gemäß Abs.2 hat der Bundesminister für Handel, Gewerbe und Industrie unter Berücksichtigung der beim Ausbildungsversuch und bei den einschlägigen Prüfungen gemachten Erfahrungen zu prüfen, ob die in der Lehrberufsliste für den Lehrberuf festgesetzte Dauer der Lehrzeit zu ändern ist und - falls dies zutrifft - die Dauer der Lehrzeit für diesen Lehrberuf neu festzusetzen (§7).
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12089892","since":"1998-07-24","amended_by":"BGBl. I Nr. 100/1998"} -->
+<!-- {"label":"§ 8b","id":"NOR40011155","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
 Vorlehre
-§ 8b. (1) Für den Zeitraum vom Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des 31. Dezember 2002 kann zur Verbesserung der Eingliederung von benachteiligten Jugendlichen mit persönlichen Vermittlungshindernissen in das Berufsleben der Bildungsinhalt des ersten Lehrjahres eines Lehrberufes im Rahmen einer Vorlehre vermittelt werden, um für diese Personen den Antritt eines in der Lehrberufsliste angeführten Lehrberufs oder den Übertritt in einen in der Lehrberufsliste angeführten Lehrberuf zu erleichtern. In einer Vorlehre kann bis einschließlich 31. Dezember 2000 eingetreten werden. Die Definition des Personenkreises von Jugendlichen für die Vorlehre und allfälliger Förderungen erfolgt durch Richtlinien des AMS unter Beiziehung von Berufsausbildungsexperten der Sozialpartner.
-(2) Die Bildungsinhalte des ersten Lehrjahres eines Lehrberufs sind in höchstens zwei Jahren zu vermitteln.
-(3) Wenn nach absolvierter Ausbildung in einer Vorlehre in den entsprechenden Lehrberuf oder in einen mit diesem Lehrberuf verwandten Lehrberuf eingetreten wird, ist die im Rahmen der Vorlehre zurückgelegte Ausbildungszeit - unbeschadet § 13 Abs. 2 lit. i - jedenfalls im Ausmaß von sechs Monaten auf die Lehrzeit anzurechnen.
-(4) Wenn nach Absolvierung von zumindest sechs Monaten der Vorlehrzeit in eine Ausbildung in den entsprechenden Lehrberuf oder in einen mit diesem Lehrberuf verwandten Lehrberuf eingetreten wird, ist die im Rahmen der Vorlehre zurückgelegte Ausbildungszeit - unbeschadet § 13 Abs. 2 lit. i - jedenfalls im Ausmaß von einem Viertel der im Betrieb zurückgelegten Ausbildungszeit auf die Lehrzeit anzurechnen.
-(5) Die im Rahmen der Vorlehre erfolgreich zurückgelegte oder erfolgreich abgeschlossene Berufsschulzeit ist jedenfalls auf die Ausbildungszeit in der Berufsschule und auf die betriebliche Lehrzeit anzurechnen. Nach Absolvierung der Vorlehre ist ein Zeugnis auszustellen.
-(6) Zur Ausbildung im Rahmen der Vorlehre sind Lehrbetriebe im Sinne dieses Bundesgesetzes, besondere selbständige Ausbildungseinrichtungen gemäß § 30 und sonstige vom Arbeitsmarktservice im Rahmen des Zuweisungsverfahrens der Vorlehrlinge ausgewählte Betriebe und Einrichtungen berechtigt.
-(7) Personen, die im Rahmen einer Vorlehre ausgebildet werden, sind hinsichtlich der Berufsschulpflicht und der arbeits- und sozialrechtlichen Bestimmungen, insbesondere hinsichtlich § 4 Abs. 1 Z 2 ASVG und im Sinne des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Lehrlingen gleichgestellt.
+§ 8b. (1) Zur Verbesserung der Eingliederung von benachteiligten Jugendlichen mit persönlichen Vermittlungshindernissen in das Berufsleben kann der Bildungsinhalt des ersten Lehrjahres eines Lehrberufes im Rahmen einer Vorlehre vermittelt werden, um für diese Personen den Antritt eines in der Lehrberufsliste angeführten Lehrberufs oder den Übertritt in einen in der Lehrberufsliste angeführten Lehrberuf zu erleichtern. Die Bildungsinhalte des ersten Lehrjahres eines Lehrberufs sind in höchstens zwei Jahren zu vermitteln. Die Höchstdauer von zwei Jahren kann auf Grund einer Vereinbarung zwischen dem Vorlehreberechtigten und dem Vorlehrling bzw. dessen gesetzlichen Vertreter um ein weiteres Jahr verlängert werden, wenn dies im Interesse der Ausbildung des Vorlehrlings gelegen ist.
+(2) Wenn nach absolvierter Ausbildung in einer Vorlehre in den entsprechenden Lehrberuf oder in einen Lehrberuf des betreffenden Berufsbereichs eingetreten wird, ist die im Rahmen der Vorlehre zurückgelegte Ausbildungszeit - unbeschadet § 13 Abs. 2 lit. i - jedenfalls im Ausmaß von sechs Monaten auf die Lehrzeit anzurechnen.
+(3) Wenn nach Absolvierung von zumindest sechs Monaten der Vorlehrzeit in eine Ausbildung in den entsprechenden Lehrberuf oder in einen Lehrberuf des betreffenden Berufsbereichs eingetreten wird, ist die im Rahmen der Vorlehre zurückgelegte Ausbildungszeit - unbeschadet § 13 Abs. 2 lit. i - jedenfalls im Ausmaß von einem Viertel der im Betrieb zurückgelegten Ausbildungszeit auf die Lehrzeit anzurechnen.
+(4) Die im Rahmen der Vorlehre erfolgreich zurückgelegte oder erfolgreich abgeschlossene Berufsschulzeit ist jedenfalls auf die Ausbildungszeit in der Berufsschule anzurechnen.
+(5) Nach Absolvierung der Vorlehre ist ein Zeugnis über die in der Vorlehre erworbenen Qualifikationen auszustellen.
+(6) Zur Ausbildung im Rahmen der Vorlehre sind Lehrbetriebe im Sinne dieses Bundesgesetzes und besondere selbständige Ausbildungseinrichtungen gemäß § 30 berechtigt.
+(7) Personen, die im Rahmen einer Vorlehre ausgebildet werden, sind hinsichtlich der Berufsschulpflicht und der arbeits- und sozialrechtlichen Bestimmungen, insbesondere hinsichtlich § 4 Abs. 1 Z 2 ASVG und des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Lehrlingen gleichgestellt. § 15 Abs. 2 gilt mit der Maßgabe, dass die jederzeitige einseitige Auflösung des Vorlehreverhältnisses während der ersten sechs Monate möglich ist. Eine Verpflichtung zur Weiterverwendung von Vorlehrlingen im Sinne des § 18 Abs. 1 besteht dann nicht, wenn der Lehrberechtigte den Vorlehrling bzw. dessen gesetzlichen Vertreter nachweislich mindestens zwei Monate vor Vertragsende auf die Beendigung der Vorlehre hingewiesen hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12071854","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
@@ -239,7 +239,7 @@ Lehrverhältnis und Lehrvertrag
 (7) Durch die Nichteinhaltung der Schriftform und der Bestimmungen der Abs. 3 und 4 wird keine Nichtigkeit des Lehrvertrages bewirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12089893","since":"1998-07-24","amended_by":"BGBl. I Nr. 100/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40011157","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
 Dauer des Lehrverhältnisses
 § 13. (1) Der Lehrvertrag ist für die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b), bei gleichzeitiger Ausbildung in zwei Lehrberufen für die sich aus § 6 Abs. 2 ergebende Zeit, abzuschließen. Eine kürzere als diese Zeit darf nur vereinbart werden, wenn
@@ -257,9 +257,11 @@ Dauer des Lehrverhältnisses
 - g) im Ausland zurückgelegte Ausbildungszeiten, wenn sie gemäß § 27b gleichgehalten sind,
 - h) sofern keine Vereinbarung gemäß lit. i über eine weitergehende Anrechnung vorliegt, die in einem Lehrgang gemäß § 3 des Jugendausbildungs-Sicherungsgesetzes in dem sich aus § 3 Abs. 6 dieses Gesetzes ergebenden Ausmaß oder die in einer Vorlehre für diesen Lehrberuf oder für einen mit diesem Lehrberuf verwandten Lehrberuf zurückgelegte Ausbildungszeit in dem sich aus § 8b Abs. 3 bis 5 ergebenden Ausmaß,
 - i) entsprechend einer Vereinbarung des Lehrberechtigten und des Lehrlings, für minderjährige Lehrlinge auch dessen gesetzlichen Vertreters, die in einem Lehrgang gemäß § 3 des Jugendausbildungs-Sicherungsgesetzes oder die in einer Vorlehre zurückgelegten Ausbildungszeiten,
+- j) die Zeit der Teilnahme an einem Lehrgang, der zur Verbesserung der Eingliederung von benachteiligten Jugendlichen mit persönlichen Vermittlungshindernissen in das Berufsleben eingerichtet wurde, um den Bildungsinhalt des ersten Lehrjahres eines Lehrberufes zu vermitteln, entsprechend einer Vereinbarung des Lehrberechtigten und des Lehrlings, für minderjährige Lehrlinge auch dessen gesetzlichen Vertreters, in dem vereinbarten Ausmaß, höchstens jedoch im Ausmaß der tatsächlich absolvierten Zeit.
 (3) Wenn der Lehrling in einem zusammenhängenden Zeitraum von über vier Monaten aus in seiner Person gelegenen Gründen verhindert ist, den Lehrberuf zu erlernen, so ist die vier Monate überschreitende Zeit nicht auf die für den Lehrberuf festgesetzte Lehrzeit anzurechnen. Das gleiche gilt, wenn die Dauer mehrerer solcher Verhinderungen in einem Lehrjahr insgesamt vier Monate übersteigt.
 (4) In einem Lehrvertrag darf nicht vereinbart werden, daß sich die Dauer des Lehrverhältnisses verlängert oder daß ein neuer Lehrvertrag abzuschließen ist, sofern die Voraussetzung des Abs. 1 lit. d gegeben sein sollte.
 (5) Aus sachlich gerechtfertigten Gründen kann im Einzelfall durch Vereinbarung zwischen dem Lehrberechtigten und dem Lehrling, bei minderjährigen Lehrlingen auch dessen gesetzlichen Vertreter, die bei der Anmeldung des Lehrvertrages der Lehrlingsstelle vorzulegen ist, der gemäß § 28 Abs. 2 festgelegte Lehrzeitersatz um nicht mehr als ein Jahr vermindert werden. Die Lehrlingsstelle hat vor der Eintragung eines derartigen Lehrvertrages ein binnen vier Wochen zu erstattendes Gutachten des Landes-Berufsausbildungsbeirates einzuholen. In diesem Gutachten hat der Landes-Berufsausbildungsbeirat die Interessen des Lehrlings, insbesondere im Hinblick auf die Erreichung des Lehrzieles, zu berücksichtigen. Eine Eintragung des Lehrvertrages unter Bedachtnahme auf eine derartige Vereinbarung kann nur dann erfolgen, wenn das Gutachten des Landes-Berufsausbildungsbeirates die sachliche Rechtfertigung der Vereinbarung sowie das Ausmaß der Lehrzeitverkürzung feststellt.
+(6) § 8b Abs. 7 gilt mit Ausnahme der arbeitsrechtlichen Bestimmungen auch für Teilnehmer an einem Lehrgang gemäß Abs. 2 lit. j.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12071859","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
@@ -275,11 +277,11 @@ Dauer des Lehrverhältnisses
 (3) Wenn ein Lehrverhältnis gemäß Abs. 2 lit. d endet und der Lehrberechtigte innerhalb von sechs Monaten nach Endigung des Lehrverhältnisses seine Tätigkeit wieder aufnimmt, ist das Lehrverhältnis fortzusetzen, wenn der Lehrling innerhalb von zwei Wochen nach Verständigung von der Wiederaufnahme der Tätigkeit durch den Lehrberechtigten oder sonst innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit eine diesbezügliche schriftliche Erklärung abgibt. Die vier Monate übersteigende Zeit zwischen der Endigung des Lehrverhältnisses und seiner Fortsetzung ist auf die für den Lehrberuf festgesetzte Lehrzeit nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12089080","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40011158","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
 Vorzeitige Auflösung des Lehrverhältnisses
-§ 15. (1) Das Lehrverhältnis kann rechtswirksam nur bei Vorliegen einer der Voraussetzungen der Abs. 2 bis 5 vorzeitig aufgelöst werden. Die Auflösung bedarf ferner zur Rechtswirksamkeit der Schriftform und bei minderjährigen Lehrlingen in den Fällen der Abs. 2 und 4 überdies der Zustimmung des gesetzlichen Vertreters, jedoch keiner vormundschaftsbehördlichen Genehmigung.
-(2) Während der ersten zwei Monate - sofern in dieser Zeit der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule erfüllt, jedoch während der ersten sechs Wochen der Ausbildung im Lehrbetrieb (in der Ausbildungsstätte) - kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen.
+§ 15. (1) Während der ersten drei Monate kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen; erfüllt der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule während der ersten drei Monate, kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis während der ersten sechs Wochen der Ausbildung im Lehrbetrieb (in der Ausbildungsstätte) jederzeit einseitig auflösen. Ansonsten ist außer einer einvernehmlichen vorzeitigen Auflösung des Lehrverhältnisses dessen vorzeitige Auflösung durch den Lehrberechtigten oder durch den Lehrling nur aus den in Abs. 3 und 4 angeführten Gründen gestattet.
+(2) Die Auflösung bedarf zur Rechtswirksamkeit der Schriftform und bei minderjährigen Lehrlingen in den Fällen der Abs. 1 und 4 überdies der Zustimmung des gesetzlichen Vertreters, jedoch keiner vormundschaftsbehördlichen Genehmigung.
 (3) Gründe, die den Lehrberechtigten zur vorzeitigen Auflösung des Lehrverhältnisses berechtigen, liegen vor, wenn
 - a) der Lehrling sich eines Diebstahls, einer Veruntreuung oder einer sonstigen strafbaren Handlung schuldig macht, die ihn des Vertrauens des Lehrberechtigten unwürdig macht oder der Lehrling länger als einen Monat in Haft, ausgenommen Untersuchungshaft, gehalten wird;
 - b) der Lehrling den Lehrberechtigten, dessen Betriebs- oder Haushaltsangehörige tätlich oder erheblich wörtlich beleidigt oder gefährlich bedroht hat oder der Lehrling die Betriebsangehörigen zur Nichtbefolgung von betrieblichen Anordnungen, zu unordentlichem Lebenswandel oder zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten sucht;
@@ -328,10 +330,10 @@ Arbeitsverhinderung
 (7) Die Bestimmungen des Artikels I, Abschnitt 1, § 2 Abs. 7, der §§ 3, 4, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG), sind anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12080958","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40011160","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
-Weiterverwendung von ausgelernten Lehrlingen
-§ 18. (1) Der Lehrberechtigte ist verpflichtet, den Lehrling, dessen Lehrverhältnis mit ihm gemäß § 14 Abs. 1 oder § 14 Abs. 2 lit. e endet, im Betrieb vier Monate im erlernten Beruf weiterzuverwenden.
+**Weiterverwendung von ausgelernten Lehrlingen**
+§ 18. (1) Der Lehrberechtigte ist verpflichtet, den Lehrling, dessen Lehrverhältnis mit ihm gemäß § 14 Abs. 1 oder § 14 Abs. 2 lit. e endet, im Betrieb drei Monate im erlernten Beruf weiterzuverwenden.
 (2) Hat der Lehrling bei dem Lehrberechtigten die für den Lehrberuf festgesetzte Lehrzeit bis zur Hälfte zurückgelegt, so trifft diesen Lehrberechtigten die im Abs. 1 festgelegte Verpflichtung nur im halben Ausmaß. Darüber hinaus trifft den Lehrberechtigten diese Verpflichtung in vollem Ausmaß.
 (3) Die Landeskammer der gewerblichen Wirtschaft hat im Einvernehmen mit der Kammer für Arbeiter und Angestellte binnen 14 Tagen auf Antrag dem Lehrberechtigten die im Abs. 1 festgesetzte Verpflichtung zu erlassen oder die Bewilligung zur Kündigung vor Ablauf der im Abs. 1 vorgeschriebenen Beschäftigungsdauer zu erteilen, wenn diese Verpflichtung aus wirtschaftlichen Gründen, insbesondere bei Saisongewerben, nicht erfüllt werden kann. Wird die Entscheidung nicht innerhalb dieser Frist getroffen, so hat die Bezirksverwaltungsbehörde über diesen Antrag nach Anhörung der Landeskammer der gewerblichen Wirtschaft und der Kammer für Arbeiter und Angestellte endgültig zu entscheiden. Wird dem Antrag entsprochen, darf der Lehrberechtigte vor Ablauf der bezeichneten Beschäftigungsdauer keinen neuen Lehrling aufnehmen.
 (4) Bestimmungen über eine allfällige vorzeitige Beendigung des Dienstverhältnisses bleiben unberührt.
@@ -471,12 +473,13 @@ Prüfungszeugnis und Lehrbrief
 (5) Auf Antrag des Prüflings hat die Lehrlingsstelle einen Lehrbrief in Form einer entsprechend gestalteten Urkunde auszustellen. In dem Lehrbrief ist die Beendigung des Lehrverhältnisses und die erfolgreiche Ablegung der Lehrabschlußprüfung in dem betreffenden Lehrberuf, im Falle der Bewertung der Prüfung mit Auszeichnung auch dies zu beurkunden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12089083","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
+<!-- {"label":"§ 27","id":"NOR40011161","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
 Zusatzprüfung
 § 27. (1) Nach erfolgreicher Ablegung einer Lehrabschlußprüfung kann eine Zusatzprüfung in einem verwandten Lehrberuf (§ 5 Abs. 4) abgelegt werden. Handelt es sich um einen verwandten Lehrberuf, dessen festgesetzte Lehrzeit länger als die des erlernten Berufes ist, so ist eine Tätigkeit im erlernten Beruf oder im verwandten Lehrberuf mindestens im Ausmaß der auf die im verwandten Lehrberuf festgesetzte Lehrzeit fehlenden Dauer nachzuweisen.
 (2) Die Zusatzprüfung erstreckt sich grundsätzlich auf die Gegenstände der praktischen Prüfung. Der Bundesminister für wirtschaftliche Angelegenheiten hat in der Prüfungsordnung des verwandten Lehrberufs davon abweichend festzulegen, daß andere oder zusätzliche Gegenstände zu prüfen sind oder daß Teile der praktischen Prüfung nicht zu prüfen sind, wenn dies auf Grund der Verwandtschaft der Lehrberufe zueinander, insbesondere bei Verwandtschaften gemäß § 5 Abs. 4 letzter Satz, im Hinblick auf den im § 21 Abs. 1 festgelegten Zweck sachlich vertretbar ist.
 (3) Die Zusatzprüfung gilt als Lehrabschlußprüfung im verwandten Lehrberuf; §§ 21 bis 23, 25 und 26 haben sinngemäß Anwendung zu finden.
+(4) Personen, die eine berufsbildende mittlere Schule, eine allgemein bildende höhere Schule mit einschlägigen berufsbildenden Inhalten oder eine berufsbildende höhere Schule erfolgreich abgeschlossen haben, können unter sinngemäßer Anwendung der vorstehenden Absätze eine Zusatzprüfung in dem der schwerpunktmäßigen berufsbildenden Ausbildung der Schule entsprechenden Lehrberuf ablegen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12080964","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
@@ -763,17 +766,10 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 § 34a. Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechtes einschließlich der Kollektivverträge sowie des Sozialversicherungsrechtes gilt das Prüfungszeugnis, mit dem der erfolgreiche Abschluß einer mindestens dreijährigen berufsbildenden mittleren Schule, einer berufsbildenden höheren Schule oder deren Sonderformen einschließlich der Schulversuche nachgewiesen wird, zumindest als Nachweis einer mit einer facheinschlägigen Lehrabschlußprüfung abgeschlossenen beruflichen Ausbildung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12089093","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
+<!-- {"label":"§ 35","id":"NOR40011162","since":"2000-09-01","amended_by":"BGBl. I Nr. 83/2000"} -->
 
-Vollziehung
-§ 35. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für wirtschaftliche Angelegenheiten betraut, und zwar
-- 1. im Einvernehmen mit dem gemäß dem Bundesministeriengesetz 1986 zuständigen Bundesminister hinsichtlich der Verordnungen gemäß den §§ 7, 8, 8a, 24 und 28 bezüglich der Lehrberufe gemäß § 5 Abs. 3, die Tätigkeiten zum Gegenstand haben, die in den Wirkungsbereich des jeweiligen Bundesministers fallen;
-- 2. im Einvernehmen mit dem Bundesminister für Unterricht und Kunst hinsichtlich der Erlassung der Verordnungen gemäß § 28 bezüglich der der Aufsicht dieses Bundesministers unterliegenden Schulen;
-- 3. im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung hinsichtlich der Erlassung der Verordnungen gemäß § 28 bezüglich der Universitäten und Kunsthochschulen;
-- 4. im Einvernehmen mit dem Bundesminister für Arbeit und Soziales hinsichtlich der Erlassung der Verordnungen gemäß § 2 Abs. 7, § 6 Abs. 6 und § 29h Abs. 5 § 7 Abs. 1, § 8 Abs. 3 und § 8a;
-- 5. im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 12 Abs. 6, § 16 Abs. 2, § 19 Abs. 9, § 26 Abs. 4 und § 29f Abs. 2;
-- 6. im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich des § 4 Abs. 9.
-(2) Mit der Vollziehung des § 18 sind der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Arbeit und Soziales gemeinsam betraut.
+**Vollziehung**
+§35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40011163","since":"2000-08-09","amended_by":"BGBl. I Nr. 83/2000"} -->
