@@ -1697,7 +1697,7 @@ Rechte
 <!-- {"label":"§ 49j","id":"NOR40038822","since":"2002-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Entgelt
-§ 49j. (1) Das Entgelt des vollbeschäftigten Professors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 600 000 S bis 1 800 000 S zu vereinbaren. Für die Zeit ab 1. Jänner 2002 treten an die Stelle des Betrages von 600 000 S der Betrag von 43 952,5 Euro und an die Stelle des Betrages von 1 800 000 S der Betrag von 131 857,6 Euro.
+§ 49j. (1) Das Entgelt des vollbeschäftigten Professors ist unter Berücksichtigung seiner Aufgaben und Funktionen, der Stellung des zu vertretenden Faches an der betreffenden Universität oder Universität der Künste, des Bedarfs nach den Studienvorschriften und der budgetären Bedeckbarkeit mit einem Jahresbruttobetrag in einem Rahmen von 43 952,5 € bis 131 857,6 € zu vereinbaren.
 (2) Bei Teilbeschäftigung gebührt nach § 21 der entsprechende Anteil.
 (3) Das Jahresentgelt ist in 14 gleiche Teile zu teilen, zwölf davon sind als Monatsentgelt, zwei als Sonderzahlungen nach § 8a Abs. 2 auszuzahlen.
 (4) Wird der Professor nur während eines Teiles des Jahres verwendet, gebührt das Entgelt nach den Regeln des § 8a anteilig.
