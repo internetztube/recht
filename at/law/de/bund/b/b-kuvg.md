@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40034077","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40050201","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -60,7 +60,7 @@ solange sie ihren Wohnsitz im Inland haben;
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40021430","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40050202","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
@@ -111,7 +111,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027190","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40050203","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -125,7 +125,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40027191","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40050204","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -199,7 +199,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40021436","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40050205","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -217,7 +217,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Abweichend von Abs. 1 hat die dem Dienstgeber obliegenden Pflichten bezüglich der im § 19 Abs. 1 Z 1 lit. g und § 26 Abs. 1 Z 1 lit. e genannten Zuschläge die jeweilige ausgegliederte Einrichtung zu erfüllen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12116999","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40050206","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Meldung über die Bezieher von Pensionsleistungen**
 § 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
@@ -252,7 +252,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40120564","since":"2003-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40120563","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -283,7 +283,7 @@ Anm. 1: Ab 1.1.2002 beträgt die monatliche Höchstbeitragsgrundlage 3 270,00 �
 Ab 1.1.2003 beträgt die monatliche Höchstbeitragsgrundlage 3 360,00 € und die monatliche Mindestbeitragsgrundlage 504,00 € (Verordnung des Bundesministers für soziale Sicherheit und Generationen, BGBl. II Nr. 456/2002).)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12095482","since":"1994-11-26","amended_by":"BGBl. Nr. 923/1994"} -->
+<!-- {"label":"§ 20","id":"NOR40043417","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Allgemeiner Beitrag ist ein einheitlicher Hundertsatz der Beitragsgrundlage (§ 19). Der Hundertsatz beträgt ab dem Jahre 1992 6,6.
@@ -320,7 +320,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40021334","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40043419","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -367,7 +367,7 @@ der Beitragsgrundlage.
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40120568","since":"2003-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40120567","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -435,7 +435,7 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40050210","since":"2003-05-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 27a","id":"NOR40050211","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Informations- und Aufklärungspflicht**
 § 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
@@ -471,7 +471,7 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40027197","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 30a","id":"NOR40050212","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
@@ -505,7 +505,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 § 31. Die Ansprüche auf die Leistungen nach diesem Bundesgesetz entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12095502","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40050213","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Anfall der Leistungen**
 § 32. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 31) an.
@@ -603,7 +603,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12117791","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 44","id":"NOR40050214","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Aufrechnung**
 § 44. (1) Die Versicherungsanstalt darf auf die von ihr zu erbringenden Geldleistungen aufrechnen:
@@ -865,7 +865,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40037332","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 64","id":"NOR40050216","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
@@ -895,7 +895,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40037333","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 65a","id":"NOR40050217","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -968,7 +968,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40037334","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 70a","id":"NOR40050219","since":"2004-01-01","amended_by":"BGBl. II Nr. 611/2003"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1065,7 +1065,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40021531","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 84","id":"NOR40050220","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
@@ -1167,7 +1167,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40120575","since":"2003-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40120574","since":"2004-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
@@ -1479,7 +1479,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 120. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12095608","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 121","id":"NOR40050222","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
 § 121. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat die Versicherungsanstalt dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß § 123 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe die erwachsenen Kosten so weit zu ersetzen, als der Versicherungsanstalt selbst Kosten für derartige Sachleistungen erwachsen wären.
@@ -1885,7 +1885,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (3) Beschlüsse der Verwaltungskörper über Vermögensanlagen, die von den Vorschriften der Abs.1 und 2 abweichen, bedürfen zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Gesundheit und Frauen; handelt es sich um Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, so bedürfen solche Beschlüsse der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Dabei ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustellen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40043426","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 153","id":"NOR40043427","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -1942,7 +1942,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 § 158. Hinsichtlich der Satzung, Krankenordnung und Geschäftsordnungen der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes VII des Achten Teiles des ASVG mit der Maßgabe, dass für die Genehmigung der Satzung und jede ihrer Änderungen die Bundesministerin für Gesundheit und Frauen zuständig ist, die das Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz herzustellen hat.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40043432","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 159","id":"NOR40050223","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **ABSCHNITT VI**
 **Bedienstete**
@@ -2370,7 +2370,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 110 Abs. 1 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 in Verbindung mit § 30 dieses Bundesgesetzes ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40027238","since":"2002-01-05","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 203","id":"NOR40050224","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 4/2002 (29. Novelle)**
 § 203. (1) Die §§ 1 Abs. 1 Z 18 bis 20 und Abs. 2, 3 Z 4 und 5, 5 Abs. 1 Z 6, 6 Abs. 1 Z 5, 19 Abs. 1 Z 1 lit. g, 20b Abs. 2, 26 Abs. 1 Z 1 lit. e, 27a, 27b, 30a, 45 Abs. 5, 56 Abs. 2, 58 Abs. 1, 66 Abs. 4, 93 Abs. 1, 3b und 4, 119, 131 Abs. 4, 150 samt Überschrift, 151 Abs. 5, 159a, 159b, 159d Abs. 1 Z 1, 187 Abs. 2a, 193 Abs. 1 Z 2, 194 Abs. 2 und 201 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2002 treten mit 1. Jänner 2002 in Kraft.
@@ -2457,3 +2457,16 @@ Von den im Kalenderjahr 1968 fällig werdenden Sonderzahlungen (§ 21 des Beamte
 (2) Abweichend von § 21 des Beamten-Kranken- und Unfallversicherungsgesetzes sind für die Berechnung der Sonderbeiträge in der Krankenversicherung für das Kalenderjahr 1988 Sonderzahlungen, die bis zum 30. Juni 1988 fällig werden, bis zum Betrag von 40 400 S zu berücksichtigen. Werden weitere Sonderzahlungen nach dem 30. Juni 1988 fällig, so sind alle im Kalenderjahr 1988 fällig werdenden Sonderzahlungen bis zum Betrag von 47 800 S zu berücksichtigen.
 (3) Die Abgeltungsbeträge gemäß § 43a des Arbeitslosenversicherungsgesetzes 1977 in der Fassung des Art. IX werden für das Kalenderjahr 1988 derart festgesetzt, daß die für das letzte Quartal des Kalenderjahres 1988 berechneten Beträge mit 4 zu vervielfachen sind.
 (4) Die Selbstversicherung gemäß § 16 des Allgemeinen Sozialversicherungsgesetzes von Personen, die während der Zeit der Selbstversicherung auch die Voraussetzungen gemäß § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 9 erfüllen, ist für den Zeitraum, in dem diese Voraussetzungen erfüllt sind, unwirksam. Die für diesen Zeitraum entrichteten Beiträge zur Selbstversicherung gelten als zur Ungebühr entrichtet und können vom Versicherten auf Antrag zurückgefordert oder vom zuständigen Krankenversicherungsträger von Amts wegen rückerstattet werden. Das Recht auf Rückforderung verjährt nach Ablauf von drei Jahren nach deren Zahlung. § 107 des Allgemeinen Sozialversicherungsgesetzes findet dabei keine Anwendung.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12161196","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+
+**Artikel XXXIV**
+**(Anm.: aus BGBl. Nr. 628/1991, zu BGBl. Nr. 200/1967)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 31/2003)
+(Anm.: Abs. 4 bis 12 betreffen andere Rechtsvorschriften)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
