@@ -711,7 +711,7 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 (5) Zu Fragen der Unvereinbarkeit neuer Verwendungszwecke im Sinne des Abs. 1 sowie zu Fragen der Speicherung sonstiger Daten auf den innerhalb des ELSY zu verwendenden Chipkarten nach Abs. 3 Z 3 ist der Datenschutzrat unter Setzung einer angemessenen Frist jedenfalls anzuhören.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40011869","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 31b","id":"NOR40018058","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Durchführung des ELSY**
 § 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
@@ -749,7 +749,7 @@ Ebenso kann der Verbandsvorstand mit einer Mehrheit von drei Vierteln seiner Mit
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40011870","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 32a","id":"NOR40018059","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **6. Unterabschnitt**
 **Zielvereinbarungen und Controlling in der Sozialversicherung**
@@ -762,7 +762,7 @@ zu beschließen.
 (3) Das Verbandspräsidium hat die nach Abs. 2 beschlossenen Ziele mit dem Bundesminister für soziale Sicherheit und Generationen abzustimmen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40011871","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 32b","id":"NOR40018060","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Monitoring und Controlling**
 § 32b. (1) Beim Hauptverband ist ein eigener Verwaltungskörper einzurichten, dem das Monitoring und Controlling des Verwaltungshandelns der Versicherungsträger obliegt (Controllinggruppe).
@@ -776,13 +776,13 @@ zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebi
 (4) Der Controllinggruppe sind auf ihr Verlangen alle Unterlagen der Versicherungsträger und des Hauptverbandes vorzulegen. Insbesondere sind die für das Reporting nach § 32d erforderlichen Berichte der Versicherungsträger so rechtzeitig an den Hauptverband zu übermitteln, dass eine ordnungsgemäße Prüfung durch die Controllinggruppe möglich ist.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR40011872","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 32c","id":"NOR40018061","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Management**
 § 32c. Zur Erfüllung der Aufgaben nach den §§ 32a und 32b ist ein Management einzurichten. Die Verbandskonferenz hat hiefür durch Beschluss zwei qualifizierte Mitarbeiter(innen) des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die bei verschiedenen Versicherungsträgern beschäftigt sind, jeweils für die Dauer von zwei Jahren zu bestellen, wobei eine unmittelbare Wiederbestellung unzulässig ist. Zumindest eine(r) dieser zwei qualifizierten Mitarbeiter(innen) muss der (die) leitende Angestellte eines Versicherungsträgers sein. Die bestellten Personen sind zur Amtsübernahme verpflichtet und vom Sozialversicherungsträger für die Dauer der Ausübung des Amtes unter Wahrung ihrer dienst- und besoldungsrechtlichen Ansprüche zu beurlauben. Das Management ist unmittelbar der Controllinggruppe verantwortlich. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
 
 ## § 32d
-<!-- {"label":"§ 32d","id":"NOR40011873","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 32d","id":"NOR40018062","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Reporting**
 § 32d. (1) Der Hauptverband hat am Ende eines jeden Kalendervierteljahres dem Bundesministerium für soziale Sicherheit und Generationen auf der Grundlage des Berichtes der Controllinggruppe einen Finanzcontrollingbericht (einschließlich Cash Management) sowie am Ende eines jeden Kalenderhalbjahres einen übersichtlichen Kosten- und Leistungsbericht zu übermitteln.
@@ -790,7 +790,7 @@ zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebi
 (3) Das Nähere über Inhalt und Form der in den Abs. 1 und 2 genannten Berichte wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 32e
-<!-- {"label":"§ 32e","id":"NOR40011874","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 32e","id":"NOR40018063","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Pflichtverletzung**
 § 32e. Eine Verletzung der sich aus diesem Unterabschnitt ergebenden Berichtspflichten gilt als Pflichtverletzung im Sinne des § 423 Abs. 1 Z 2.
@@ -1740,7 +1740,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40011877","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 91","id":"NOR40018065","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 91. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -1750,7 +1750,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Bei der Anwendung der §§ 253c Abs. 2 und 3 sowie 254 Abs. 6 bis 8 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40011878","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 92","id":"NOR40018066","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
 § 92. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
@@ -1891,7 +1891,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Der Anspruch auf Kostenersatz gemäß § 131 Abs. 1 und 3 sowie auf Pflegekostenzuschuß gemäß § 150 steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40011879","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 108","id":"NOR40018067","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Abschnitt VIa**
 **Aufwertung und Anpassung in der Sozialversicherung**
@@ -1964,7 +1964,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 1,025)
 | 1968 | 3,469 |
 
 ## § 108d
-<!-- {"label":"§ 108d","id":"NOR40011880","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 108d","id":"NOR40018068","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Anpassungsrichtwert**
 § 108d. (1) Der Anpassungsrichtwert für ein Kalenderjahr ist durch Teilung des Nettosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 2) durch den Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung (Abs. 5), vervielfacht mit dem Anpassungsfaktor (§ 108 Abs. 5) des Kalenderjahres, für das der Anpassungsrichtwert berechnet wird, zu ermitteln. Der Anpassungsrichtwert ist auf drei Dezimalstellen zu runden.
@@ -1986,7 +1986,7 @@ sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Anges
 (11) Der Grenzbetrag beträgt 4 245 S für das Kalenderjahr 1991. Für jedes weitere Kalenderjahr ist der Grenzbetrag mit dem Produkt der Bruttosteigerungsfaktoren der durchschnittlichen Beitragsgrundlage (Abs. 3) für das Kalenderjahr 1992 bis zum Kalenderjahr, für das der Grenzbetrag gilt, zu vervielfachen und auf volle Schilling zu runden.
 
 ## § 108e
-<!-- {"label":"§ 108e","id":"NOR40011881","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 108e","id":"NOR40018069","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Kommission zur langfristigen Pensionssicherung**
 § 108e. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Kommission zur langfristigen Pensionssicherung (im Folgenden kurz „Kommission“ genannt) einzurichten.
@@ -2019,7 +2019,7 @@ Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
 (10) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung und der Hauptverband sind verpflichtet, der Kommission und dem Büro der Kommission auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Kommission erforderlich sind.
 
 ## § 108f
-<!-- {"label":"§ 108f","id":"NOR40011882","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 108f","id":"NOR40018070","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Festsetzung des Anpassungsfaktors**
 § 108f. (1) Der Bundesminister für soziale Sicherheit und Generationen hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf das Gutachten nach § 108e Abs. 9 Z 2 festzusetzen.
@@ -2238,7 +2238,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 4 766 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40011883","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 123","id":"NOR40018071","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2430,7 +2430,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40023627","since":"2000-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 135","id":"NOR40023631","since":"2001-04-18","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte, durch Wahlärzte (§ 131 Abs. 1), durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen (Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2459,28 +2459,8 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
-## § 135a
-<!-- {"label":"§ 135a","id":"NOR40016443","since":"2001-01-10"} -->
-
-**Behandlungsbeitrag-Ambulanz**
-§ 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
-- 1. in Krankenanstalten, die über Landesfonds finanziert werden,
-- 2. in bettenführenden Vertragskrankenanstalten,
-- 3. in eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation und der Ambulatorien für physikalische Medizin), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
-ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Er ist einmal im Kalenderjahr einzuheben.
-(2) Der Behandlungsbeitrag darf nicht eingehoben werden
-- 1. in medizinischen Notfällen (Abs. 3),
-- 2. in Fällen der Befundung und Begutachtung nach § 22 Abs. 3 zweiter Halbsatz KAG,
-- 3. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 von der Rezeptgebühr befreit sind,
-- 4. für Personen, die Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
-- 5. für Personen, die Teile des Körpers nach § 120 Abs. 2 oder Blut(plasma) spenden,
-- 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
-Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
-(3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
-(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
-
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40011886","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 136","id":"NOR40018073","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -3489,7 +3469,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40011889","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 222","id":"NOR40018074","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
@@ -3585,7 +3565,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 4. der Invalidenversicherung nach der Reichsversicherungsordnung auf Grund einer Beschäftigung als Arbeiter, die in einem im Gebiet der Republik Österreich gelegenen Betrieb seit dem 1. Jänner 1939 bis zu der spätestens am 31. Dezember 1955 erfolgten Einbeziehung der Dienstnehmer dieses Betriebes in die knappschaftliche Rentenversicherung zurückgelegt worden sind, als Beitragszeiten der knappschaftlichen Pensionsversicherung.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40011894","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 227","id":"NOR40018075","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Ersatzzeiten nach dem 31. Dezember 1955.**
 § 227. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten
@@ -3826,7 +3806,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige oder für Frauen im Ausbildungsdienst geltenden versorgungsrechtlichen Vorschriften ist.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40011895","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 236","id":"NOR40018076","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erfüllung der Wartezeit**
 § 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
@@ -3854,7 +3834,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40011896","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 238","id":"NOR40018077","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Bemessungsgrundlage**
 § 238. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 242) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt nach § 261b liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
@@ -3890,7 +3870,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 § 241. Läßt sich eine Bemessungsgrundlage nach § 238 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte; Erhöhungen dieser Bemessungsgrundlage nach § 180 sind hiebei zu berücksichtigen.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40011898","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 242","id":"NOR40018079","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage**
 § 242. (1) Die für die Bildung der Bemessungsgrundlage gemäß § 238 heranzuziehenden monatlichen Gesamtbeitragsgrundlagen sind unter Bedachtnahme auf die Abs. 2 bis 7 und 9 zu berechnen.
@@ -4032,7 +4012,7 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
 ## § 251a
-<!-- {"label":"§ 251a","id":"NOR40011899","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 251a","id":"NOR40018080","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 251a. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Pensionsversicherung nach diesem Bundesgesetz als auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der geminderten Arbeitsfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -4077,7 +4057,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR40011900","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253","id":"NOR40018081","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT II.**
 **Pensionsversicherung der Arbeiter.**
@@ -4087,7 +4067,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b) oder eine Gleitpension (§ 253c) besteht.
 
 ## § 253a
-<!-- {"label":"§ 253a","id":"NOR40011903","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253a","id":"NOR40018082","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Altersrente bei Arbeitslosigkeit.**
 § 253a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -4109,7 +4089,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 253c Abs. 1 Z 1 lit. b.
 
 ## § 253b
-<!-- {"label":"§ 253b","id":"NOR40011906","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253b","id":"NOR40018083","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Altersrente bei langer Versicherungsdauer.**
 § 253b. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -4127,7 +4107,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 253c
-<!-- {"label":"§ 253c","id":"NOR40011908","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 253c","id":"NOR40018084","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Gleitpension**
 § 253c. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -4166,14 +4146,10 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 (9) Bei einem Verzicht auf die Gleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 261 ermittelte Pension nach § 261b zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Alterspension.
 (10) Ein Antrag auf Gleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
-Anm. 2: für 2000: 16 337 S
-für 2001: 16 468 S
-Anm. 3: für 2000: 20 422 S
-für 2001: 20 585 S
-Anm. 4: für 2000: 24 506 S
-für 2001: 24 702 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
+Anm. 2: für 2001: 16 468 S
+Anm. 3: für 2001: 20 585 S
+Anm. 4: für 2001: 24 702 S)
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12113489","since":"2001-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -4279,7 +4255,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40011910","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 261","id":"NOR40018085","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Alters(Invaliditäts)pension, Ausmaß**
 § 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
@@ -4291,7 +4267,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 261b
-<!-- {"label":"§ 261b","id":"NOR40011911","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 261b","id":"NOR40018086","since":"2001-04-18"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 261b. (1) Wird in den Fällen des § 253c Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
@@ -4307,7 +4283,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
 
 ## § 261c
-<!-- {"label":"§ 261c","id":"NOR40011912","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 261c","id":"NOR40018087","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) zum Steigerungsbetrag nach § 261 eine Erhöhung um 4% der Gesamtbemessungsgrundlage (§ 240). Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4%. Der Prozentsatz ist auf drei Dezimalstellen zu runden. § 261 Abs. 6 ist so anzuwenden, dass sich der Prozentsatz von 80 für je sechs volle Monate der späteren Inanspruchnahme der Alterspension um 1 bis zum Höchstausmaß von 90 erhöht.
@@ -4321,7 +4297,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40011915","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 264","id":"NOR40018088","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4358,7 +4334,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen.
 Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
-(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), den Betrag von 20 000 S überschreitet, tritt diese an die Stelle des Betrages von 20 000 S. An die Stelle des Betrages von 20 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Als eigenes Einkommen gelten:
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), nicht den Betrag von 20 000 S (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), den Betrag von 20 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 20 000 S (Anm. 1). An die Stelle des Betrages von 20 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Als eigenes Einkommen gelten:
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die im § 1 Z 4 lit. c des Teilpensionsgesetzes genannten Bezüge,
 - 3. wiederkehrende Geldleistungen
@@ -4368,8 +4344,8 @@ Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 1
 - 5. außerordentliche Versorgungsbezüge und
 - 6. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme.
 (6a) Überschreitet in einem Kalendermonat die Summe aus
-- 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 6 Z 1 bis 6 und
-- 2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 248)
+1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 6 Z 1 bis 6 und
+2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 248)
 das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache der Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
 (7) Die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind. Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, so gebührt diese auf besonderen Antrag. Die Erhöhung gebührt bis zum Ablauf des Monats, in dem die Voraussetzungen weggefallen sind. Das gleiche gilt für die Festsetzung eines geringeren Ausmaßes der Erhöhung. Die Erhöhung gebührt längstens bis zum Ablauf des Monats, der einer Anpassung von Pensionen gemäß § 108h vorangeht. Aus Anlaß jeder Anpassung von Pensionen gemäß § 108h ist die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 neu festzustellen.
 (7a) Die Verminderung der Witwen-(Witwer-)Pension erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen nach Abs. 6a vorliegen. Ihr Ausmaß ist erstmalig auf Grund des Pensionsantrages festzustellen. Umstände, die zu einer Erhöhung oder Herabsetzung dieser Verminderung führen (insbesondere die Aufwertung der Höchstbeitragsgrundlage), sind auch von Amts wegen wahrzunehmen. Die Verminderung erfolgt bis zum Ablauf des Monats, in dem die Voraussetzungen hiefür weggefallen sind.
@@ -4455,7 +4431,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für das Jahr 2001: 20 160 S)
 (2) Der Anspruch auf Knappschaftssold ruht für die Dauer des bescheidmäßig zuerkannten Anspruches auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie auf eine vorzeitige Knappschaftsalterspension. Er fällt mit dem Anfall des Anspruches auf die Knappschaftsalterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40011916","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 276","id":"NOR40018089","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Knappschaftsalterspension, vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit, vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer, Knappschaftsgleitpension**
 § 276. (1) Für die Begründung der Ansprüche auf Knappschaftsalterspension, vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit, vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer und Knappschaftsgleitpension gelten die §§ 253 bis 253c entsprechend. Bei Anwendung der §§ 261 bis 261c sind die §§ 284 bis 284c zu beachten.
@@ -4544,7 +4520,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 1 096 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40011917","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 284","id":"NOR40018090","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Knappschaftsalters-(Knappschaftsvoll-)Pension, Ausmaß**
 § 284. Für die Bemessung der Leistungen aus den Versicherungsfällen des Alters mit Ausnahme des Knappschaftssoldes und für die Bemessung der Knappschaftsvollpension gilt § 261 mit folgenden Abweichungen:
@@ -4555,19 +4531,19 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
 - 5. Der Steigerungsbetrag ist nach oben hin mit 87% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) begrenzt.
 
 ## § 284b
-<!-- {"label":"§ 284b","id":"NOR40011918","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 284b","id":"NOR40018091","since":"2001-04-18"} -->
 
 **Erhöhung der Leistungen aus den Versicherungsfällen des Alters bei Inanspruchnahme einer Teilpension oder bei Wegfall der Pension**
 § 284b. Für die Erhöhung der Leistungen aus den Versicherungsfällen des Alters bei Inanspruchnahme einer Teilpension oder bei Wegfall der Pension gilt § 261b, jedoch tritt an die Stelle der Alterspension die Knappschaftsalterspension und an die Stelle des Prozentsatzes von 80 der Prozentsatz von 87.
 
 ## § 284c
-<!-- {"label":"§ 284c","id":"NOR40011919","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 284c","id":"NOR40018092","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung der Knappschaftsalterspension bei Aufschub der Geltendmachung des Anspruches**
 § 284c. Für die Erhöhung der Knappschaftsalterspension bei Aufschub der Geltendmachung des Anspruches ist § 261c so anzuwenden, dass an die Stelle des Prozentsatzes von 80 der Prozentsatz von 87 und an die Stelle des Prozentsatzes von 90 der Prozentsatz von 97 tritt.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40011920","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 285","id":"NOR40018093","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Knappschaftspension, Ausmaß**
 § 285. (1) Die Knappschaftspension besteht aus den in den §§ 261 Abs. 1 und 284 Z 1 angeführten Bestandteilen.
@@ -4621,7 +4597,7 @@ für 2001: 165 781 S)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40011922","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 292","id":"NOR40018094","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung und Wertausgleich**
@@ -4659,7 +4635,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 2 983 S
 Anm. 2: für 2001: 2 057 S)
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40011923","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 293","id":"NOR40018095","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -4669,7 +4645,7 @@ Anm. 2: für 2001: 2 057 S)
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
   - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S (Anm. 3),
-falls beide Elternteile verstorben sind 4 661 S (Anm. 4),
+falls beide Elternteile verstorben sind 4 661 S(Anm. 4),
   - bb) nach Vollendung des 24. Lebensjahres 5 516 S (Anm. 5),
 falls beide Elternteile verstorben sind 8 312 S (Anm. 2).
 Der Richtsatz nach lit. a erhöht sich um 885 S (Anm. 6) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
@@ -4745,7 +4721,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 
 ## § 299a
-<!-- {"label":"§ 299a","id":"NOR40011925","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 299a","id":"NOR40018096","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Wertausgleich**
 § 299a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach Abs. 2 nicht erreicht.
@@ -6104,7 +6080,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 (4) Der Obmann (Präsident) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR40011927","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 441","id":"NOR40018097","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT IVa**
 **Verwaltungskörper des Hauptverbandes**
@@ -6150,7 +6126,7 @@ anzugehören haben.
 (6) Zur administrativen Unterstützung der Verbandskonferenz ist eine Konferenz der leitenden Angestellten einzurichten. Sie besteht aus den leitenden Angestellten der in der Verbandskonferenz vertretenen Versicherungsträger und des Hauptverbandes sowie der Versicherungsanstalt des österreichischen Notariates. Ihr obliegt die Mitwirkung an der Vorbereitung des Inhalts der Antragstellung gemäß § 442b und die Koordination der Mitwirkung der einzelnen Versicherungsträger und des Hauptverbandes.
 
 ## § 442b
-<!-- {"label":"§ 442b","id":"NOR40011928","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 442b","id":"NOR40018098","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Aufgaben des Verbandspräsidiums**
 § 442b. Dem Verbandspräsidium obliegt in den im § 442a Abs. 2 Z 2 angeführten Gegenständen die Antragstellung an die Verbandskonferenz gemäß einem Vorschlag durch den Präsidenten, der die Grundsätze und den Zeitrahmen der Ausarbeitung des Antrages zu enthalten hat. Ferner hat das Verbandspräsidium die von der Verbandskonferenz nach § 32a Abs. 2 zu fassenden Beschlüsse vorzubereiten.
@@ -6262,7 +6238,7 @@ anzugehören haben.
 - 4. ein Betrag von jährlich 100 Millionen Schilling, erstmals für das Geschäftsjahr 2001, aus Mitteln nach Abs. 4.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR40011930","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 447b","id":"NOR40018099","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Zuschüsse aus dem Ausgleichsfonds**
 § 447b. (1) Den beitragspflichtigen Krankenversicherungsträgern (§ 447a Abs. 3) gebühren nach Maßgabe der Abs. 2 bis 7 für ein Geschäftsjahr Zuschüsse aus dem Ausgleichsfonds, wenn in diesem Geschäftsjahr die durchschnittliche Beitragseinnahme je Pflichtversicherten die Ausgleichsgrenze (Abs. 2) nicht erreicht.
@@ -6534,7 +6510,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 § 454. Die Satzung des Hauptverbandes hat außer den im § 453 Abs. 1 Einleitung und Abs. 1 Z 2 genannten Bestimmungen auch Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke zu enthalten.
 
 ## § 455
-<!-- {"label":"§ 455","id":"NOR40011931","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 455","id":"NOR40018100","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
@@ -6992,7 +6968,7 @@ Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in �
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40011932","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 502","id":"NOR40028819","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -7008,8 +6984,7 @@ Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in �
 (7) Bei der Anwendung der Vorschriften der Abs. 1 bis 5 gilt § 228 Abs. 1 Z 3 mit der Maßgabe, daß Schuljahre, die aus einem der im § 500 genannten Gründe abgebrochen werden mußten, als vollendet gelten. Zeiten des Besuches einer mittleren oder höheren Schule oder einer Hochschule im Ausland zwischen dem 4. März 1933 und dem 31. März 1959 sind für begünstigte Personen (§ 500) den Zeiten im Sinne des § 227 Abs. 1 Z 1 bzw. § 228 Abs. 1 Z 3 gleichzustellen.
 (8) Die Vorschriften der Abs. 1 bis 7 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 319 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 327 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 327 S)
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR12094101","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -8065,7 +8040,7 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 § 574. Die §§ 8 Abs. 1 Z 1 lit. c, 12 Abs. 6, 17 Abs. 5 lit. d, 30 Abs. 4, 37c samt Überschrift, 56a samt Überschrift, 86 Abs. 5, 89a samt Überschrift, 122 Abs. 2 Z 2 lit. a, 227 Abs. 1 Z 7 und 8, 235 Abs. 3 lit. c sowie 447g Abs. 3 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 575
-<!-- {"label":"§ 575","id":"NOR40011933","since":"2000-08-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 575","id":"NOR40018102","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 138/1998 (55. Novelle)**
 § 575. (1) Es treten in Kraft:
@@ -8200,13 +8175,13 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (5) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 3 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 585
-<!-- {"label":"§ 585","id":"NOR40011934","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 585","id":"NOR40018103","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Schlussbestimmung zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 585. § 44 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft und mit 30. Juni 2010 außer Kraft.
 
 ## § 585a
-<!-- {"label":"§ 585a","id":"NOR40011935","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 585a","id":"NOR40018104","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Schlussbestimmung zu Art. 25 des Bundesgesetzes BGBl. I Nr. 26/2000**
 § 585a. § 80a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
@@ -8224,7 +8199,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 586. Die §§ 11 Abs. 2, 51 Abs. 1 Z 1 lit. b, d, e und f sowie Abs. 3, 52 Abs. 2, 253a Abs. 2 Z 4, 253b Abs. 1 Z 4 und Abs. 3, 276a Abs. 2 Z 4, 276b Abs. 1 Z 4 und Abs. 3 sowie 474 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 587
-<!-- {"label":"§ 587","id":"NOR40266077","since":"2000-08-25","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 587","id":"NOR40016425","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Schlussbestimmungen zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 587. (1) Die §§ 222 Abs. 1 Z 1 lit. d und Abs. 2 Z 1 lit. e, 236 Abs. 4 Z 2, 253 Abs. 3, 255 Abs. 4 bis 6, 261b Abs. 2, 270, 273 Abs. 2, 276 Abs. 4, 284b Abs. 2, 362 Abs. 2, 421 Abs. 1, 1a, 1b und 3, 440 Abs. 3, 5 und 6, 440a Abs. 3 und 5, 440c Abs. 4, 440f samt Überschrift sowie 453 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
@@ -8237,23 +8212,23 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (8) Der Vorsitzende und die Vorsitzenden-Stellvertreter des beim Hauptverband errichteten Beirates sind nach § 440a Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gelten der amtierende Vorsitzende und sein Stellvertreter als ihres Amtes enthoben.
 
 ## § 588
-<!-- {"label":"§ 588","id":"NOR40011939","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"§ 588","id":"NOR40018106","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-**Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 101**
+**Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 588. (1) Es treten in Kraft:
-- 1. mit 1. Oktober 2000 die §§ 31 Abs. 5 Z 16, 31b Abs. 2, 32a bis 32e samt Überschriften, 91 Abs. 2 in der Fassung der Z 2, 92 Abs. 1, 108 Abs. 5 und 7, 108d Abs. 1, 108e samt Überschrift, 108f Abs. 1, 2 und 5, 135 Abs. 6, 136 Abs. 3, 222 Abs. 2 Z 1 lit. c bis e, 227 Abs. 1 Z 5, 236 Abs. 1 Z 2 lit. c, 238 Abs. 1, 242 Abs. 9, 253a Abs. 1, 253b Abs. 1, 253c Abs. 1, 261 Abs. 4 und 5, 261b Abs. 1, 261c Abs. 1, 264 Abs. 1 Z 1 und 2 sowie Abs. 2, 6, 6a und 7a, 276 samt Überschrift, 284 samt Überschrift, 284b samt Überschrift, 284c samt Überschrift, 285 Abs. 1 und 5, 293 Abs. 2, 299a samt Überschrift, 441 Abs. 1 Z 2 lit. b sowie Z 3 und 4 sowie 442b in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 2. mit 1. August 2000 § 575 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 3. mit 1. Jänner 2001 die §§ 91 Abs. 2 in der Fassung der Z 3, 135a samt Überschrift, 261 Abs. 3, 292 Abs. 8 und 447a Abs. 1 bis 4 sowie 447b Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 4. mit 1. Jänner 2003 § 81 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 5. rückwirkend mit 1. Juli 2000 die §§ 264 Abs. 1 Z 5, 421 Abs. 1c und 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 6. rückwirkend mit 1. Jänner 2000 die §§ 31 Abs. 12 und 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 7. rückwirkend mit 1. Juli 1996 § 227 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000.
+- 1. mit 1. Oktober 2000 die §§ 31 Abs. 5 Z 16, 31b Abs. 2, 32a bis 32e samt Überschriften, 91 Abs. 2 in der Fassung der Z 2, 92 Abs. 1, 108 Abs. 5 und 7, 108d Abs. 1, 108e samt Überschrift, 108f Abs. 1, 2 und 5, 135 Abs. 6, 136 Abs. 3, 222 Abs. 2 Z 1 lit. c bis e, 227 Abs. 1 Z 5, 236 Abs. 1 Z 2 lit. c, 238 Abs. 1, 242 Abs. 9, 253a Abs. 1, 253b Abs. 1, 253c Abs. 1, 261 Abs. 4 und 5, 261b Abs. 1, 261c Abs. 1, 264 Abs. 1 Z 1 und 2 sowie Abs. 2, 6, 6a und 7a, 276 samt Überschrift, 284 samt Überschrift, 284b samt Überschrift, 284c samt Überschrift, 285 Abs. 1 und 5, 293 Abs. 2, 299a samt Überschrift, 441 Abs. 1 Z 2 lit. b sowie Z 3 und 4 sowie 442b in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. August 2000 § 575 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2001 die §§ 91 Abs. 2 in der Fassung der Z 3, 135a samt Überschrift, 261 Abs. 3, 292 Abs. 8 und 447a Abs. 1 bis 4 sowie 447b Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 4. mit 1. Jänner 2003 § 81 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 5. rückwirkend mit 1. Juli 2000 die §§ 264 Abs. 1 Z 5, 421 Abs. 1c und 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 6. rückwirkend mit 1. Jänner 2000 die §§ 31 Abs. 12 und 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 7. rückwirkend mit 1. Juli 1996 § 227 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
 (2) Die §§ 108f Abs. 3, 251a Abs. 7 Z 3, 253 Abs. 2 und 276a bis 276c treten mit Ablauf des 30. September 2000 außer Kraft.
-(3) § 108d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 gilt erstmals für die Ermittlung des Anpassungsrichtwertes für das Kalenderjahr 2001.
+(3) § 108d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt erstmals für die Ermittlung des Anpassungsrichtwertes für das Kalenderjahr 2001.
 (4) Die Anpassungsfaktoren für die Jahre 2001 bis 2003 hat der Bundesminister für soziale Sicherheit und Generationen abweichend von den Bestimmungen des § 108f Abs. 3 in den einzelnen Jahren unter Bedachtnahme auf die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 so festzusetzen, dass in den Jahren 2001 und 2002 der Abstand der Anpassungsfaktormesszahl zur Anpassungsrichtwertmesszahl schrittweise verringert und im Jahr 2003 der Gleichstand von Anpassungsfaktormesszahl und Anpassungsrichtwertmesszahl erreicht wird.
-(4a) Die landesgesetzlichen Ausführungsbestimmungen zu § 148 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 567 Abs. 3) zu erlassen.
-(5) § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 227 Abs. 3 bis 5 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
-(6) Die §§ 253a Abs. 1, 253b Abs. 1, 253c Abs. 1 und 264 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
+(Anm.: Abs. 4a aufgehoben durch VfGH, BGBl. I Nr. 33/2001)
+(5) § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 227 Abs. 3 bis 5 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
+(6) Die §§ 253a Abs. 1, 253b Abs. 1, 253c Abs. 1 und 264 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte das 60. Lebensjahr vollendet
 bis einschließlich 30. September 2000 der 720. Lebensmonat,
 im Oktober oder November oder Dezember 2000 der 722. Lebensmonat,
@@ -8274,7 +8249,7 @@ im Oktober oder November oder Dezember 2001 der 670. Lebensmonat,
 im Jänner oder Februar oder März 2002 der 672. Lebensmonat,
 im April oder Mai oder Juni 2002 der 674. Lebensmonat,
 im Juli oder August oder September 2002 der 676. Lebensmonat.
-(7) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 253a Abs. 1, 253b Abs. 1 und 253c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 so anzuwenden, dass
+(7) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 253a Abs. 1, 253b Abs. 1 und 253c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 so anzuwenden, dass
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei sind auch zu berücksichtigen:
@@ -8282,22 +8257,22 @@ dabei sind auch zu berücksichtigen:
 - – bis zu zwölf Ersatzmonate nach § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder nach § 116 Abs. 1 Z 3 GSVG oder nach § 107 Abs. 1 Z 3 BSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
 § 261 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
 (7a) Die Pensionsversicherungsträger werden in den Jahren 2001 und 2002 ermächtigt, in den Richtlinien nach § 84 Abs. 6 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 306, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 6 ergibt, zu begrenzen. Abweichend von § 84 Abs. 3 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
-(8) § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 261 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 6 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 261 Abs. 2 ermittelten Summe der Steigerungspunkte.
-(9) § 261 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist so anzuwenden, dass die Invaliditätspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+(8) § 261 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 261 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 6 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 261 Abs. 2 ermittelten Summe der Steigerungspunkte.
+(9) § 261 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Invaliditätspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
 - 1. 1,78% bei Stichtagen im Jahr 2001,
 - 2. 1,76% bei Stichtagen im Jahr 2002,
 - 3. 1,74% bei Stichtagen im Jahr 2003,
 - 4. 1,72% bei Stichtagen im Jahr 2004
 der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage gebührt. § 261 Abs. 2 dritter und vierter Satz sind anzuwenden.
-(10) § 264 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer-)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 264 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
-(11) § 284 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist so anzuwenden, dass die Knappschaftsvollpension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+(10) § 264 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 264 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
+(11) § 284 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Knappschaftsvollpension für je zwölf Versicherungsmonate mindestens im Ausmaß von
 - 1. 1,95% bei Stichtagen im Jahr 2001,
 - 2. 1,925% bei Stichtagen im Jahr 2002,
 - 3. 1,90% bei Stichtagen im Jahr 2003,
 - 4. 1,875% bei Stichtagen im Jahr 2004
 der Gesamtbemessungsgrundlage begrenzt mit 66% der Gesamtbemessungsgrundlage gebührt. § 261 Abs. 2 dritter und vierter Satz sind anzuwenden.
-(12) Der Hauptverband hat die Befugnis nach § 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 bis zum 1. Oktober 2000 wahrzunehmen. Die Krankenversicherungsträger haben sodann die entsprechenden Satzungsänderungen bis zum 31. Jänner 2001 zu beschließen.
-(13) § 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist auf Antrag auch auf bereits zuerkannte und bestehende Pensionen anzuwenden. Die neubemessene Pension gebührt ab 1. Jänner 2000, wenn der Antrag bis zum Ablauf des 31. Dezember 2000 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(12) Der Hauptverband hat die Befugnis nach § 455 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 bis zum 1. Oktober 2000 wahrzunehmen. Die Krankenversicherungsträger haben sodann die entsprechenden Satzungsänderungen bis zum 31. Jänner 2001 zu beschließen.
+(13) § 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist auf Antrag auch auf bereits zuerkannte und bestehende Pensionen anzuwenden. Die neubemessene Pension gebührt ab 1. Jänner 2000, wenn der Antrag bis zum Ablauf des 31. Dezember 2000 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 (14) Der auf die Krankenversicherung, Unfallversicherung und Pensionsversicherung jeweils entfallende Verwaltungs- und Verrechnungsaufwand der Versicherungsträger nach diesem Bundesgesetz, dem GSVG, dem BSVG, dem B-KUVG und des Hauptverbandes ist ab dem Geschäftsjahr 2001 bis zum Geschäftsjahr 2003 auf die Höhe des jeweiligen Verwaltungs- und Verrechnungsaufwandes des Geschäftsjahres 1999 in der Krankenversicherung, Unfallversicherung und Pensionsversicherung zurückzuführen. Dabei sind
 - 1. die Entwicklungs- und Implementierungskosten für Standardprodukte sowie die Verwaltungskostenersätze hiefür,
 - 2. die Entwicklungs- und Implementierungskosten für das ELSY nach den §§ 31a ff. und
