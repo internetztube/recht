@@ -12,6 +12,27 @@ language_status: "official"
 
 # Publizistikförderungsgesetz 1984
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12010870","since":"1985-01-01","amended_by":"BGBl. Nr. 538/1984"} -->
+
+**ABSCHNITT I**
+**Förderung der staatsbürgerlichen Bildungsarbeit der politischen**
+**Parteien**
+§ 1. (1) Der Bund hat die staatsbürgerliche Bildungsarbeit der politischen Parteien durch Zuwendungen an Stiftungen oder Vereine - im folgenden Rechtsträger genannt - zu fördern, sofern diese Rechtsträger folgende Bedingungen erfüllen:
+- 1. Die Tätigkeit des Rechtsträgers darf nicht auf Gewinn gerichtet sein;
+- 2. der Rechtsträger muß in Übereinstimmung mit seiner Satzung das Ziel verfolgen, die staatsbürgerliche Bildung im Sinne der Grundsätze der Bundesverfassung, die politische und kulturelle Bildung sowie die Einsichten in politische, wirtschaftliche, rechtliche und gesellschaftliche Zusammenhänge auf innerstaatlicher und internationaler Ebene unmittelbar und in gemeinnütziger Weise zu fördern, insbesondere durch Schulungen, Seminare, Enqueten, Vorträge, Arbeitsgruppen, Fernkurse, Stipendien und Publikationen;
+- 3. der Rechtsträger muß von einer mit mindestens fünf Abgeordneten (Klubstärke) im Nationalrat vertretenen politischen Partei als der von ihr bestimmte Förderungswerber bezeichnet sein;
+- 4. der Rechtsträger muß nach seinen satzungsgemäßen Zwecken den §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der geltenden Fassung entsprechen;
+- 5. die Satzung des Rechtsträgers muß Bestimmungen darüber enthalten, daß der Jahresabschluß und die Gebarung alljährlich durch zwei Wirtschaftsprüfer und Steuerberater (Wirtschaftsprüfungs- und Steuerberatungsgesellschaften) oder durch zwei Buchprüfer und Steuerberater (Buchprüfungs- und Steuerberatungsgesellschaften) im Sinne der Wirtschaftstreuhänder-Berufsordnung, BGBl. Nr. 125/1955, in der geltenden Fassung auf Sparsamkeit, Zweckmäßigkeit und Gesetzmäßigkeit bei der Verwendung der Förderungsmittel zu prüfen und der Jahresabschluß im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen ist.
+(2) Hat eine politische Partei mehrere Rechtsträger errichtet, so darf als Förderungswerber nur ein einziger bezeichnet werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12010871","since":"1985-01-01","amended_by":"BGBl. Nr. 538/1984"} -->
+
+§ 2. (1) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen Förderungsmittel zuzuweisen, die aus einem Grundbetrag und aus einem Zusatzbetrag bestehen.
+(2) Der Grundbetrag entspricht dem Jahresbruttobezug von vier ordentlichen Universitäts(Hochschul)professoren der 10. Gehaltsstufe sowie sechs Vertragsbediensteten der Entlohnungsgruppe b, Entlohnungsstufe 20, jeweils einschließlich der Sonderzahlungen. Als Zusatzbetrag erhält der Rechtsträger für jeden Abgeordneten der politischen Partei gemäß § 1 Abs. 1 Z 3 ein Drittel des oben genannten Jahresbruttobezuges eines ordentlichen Universitäts(Hochschul)professors.
+(3) Die einem Rechtsträger gewährten Förderungsmittel dürfen nicht in unbeweglichem Vermögen oder in anderer Art dauernd angelegt werden. Die Rechtsträger dürfen jedoch jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die der Erhaltung und Erneuerung des von den Rechtsträgern gemäß § 12 Abs. 1 erworbenen unbeweglichen Vermögens dient. Die Rechtsträger dürfen ferner jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die für Abfertigungen, freiwillige Pensionsleistungen und Einrichtungen zur Fortbildung der Dienstnehmer dient. (BGBl. Nr. 577/1980, Z 9)
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12010872","since":"1984-09-21"} -->
 
