@@ -28,7 +28,7 @@ language_status: "official"
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40011632","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40018014","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -108,7 +108,7 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 532/1979)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40011633","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40018015","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Beginn der Pflichtversicherung**
 § 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt:
@@ -122,7 +122,7 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40011634","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40018016","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet:
@@ -246,7 +246,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40011635","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40018017","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -474,7 +474,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40011642","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 29a","id":"NOR40018018","since":"2001-04-18"} -->
 
 **Solidaritätsbeitrag**
 § 29a. Von jeder nach diesem Bundesgesetz zur Auszahlung gelangenden Pension und Pensionssonderzahlung ist ein Betrag von 0,5% einzubehalten. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen.
@@ -549,7 +549,7 @@ außer Betracht zu lassen.
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40011644","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40018020","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Fälligkeit und Einzahlung der Beiträge**
 § 33. (1) Die Beiträge der gemäß § 2 Abs. 1 Z. 1 und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von Tätigkeiten gemäß § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach § 23 Abs. 1 Z 3 zu bilden ist, sind am 30. April des Folgejahres fällig. Diese Beiträge sind innerhalb eines Jahres nach Fälligkeit in vier gleichen Teilbeträgen zu entrichten.
@@ -702,7 +702,7 @@ nicht übersteigen.
 (4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40034951","since":"2000-10-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40034952","since":"2001-04-18","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **ABSCHNITT VII**
 **Pensionsanpassung und Anpassung der Renten aus der Unfallversicherung**
@@ -803,7 +803,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40011650","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40018023","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 56. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -813,7 +813,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Bei der Anwendung der §§ 122b Abs. 2 und 3 sowie 123 Abs. 5 bis 7 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40011651","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40018024","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
 § 57. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
@@ -1170,14 +1170,16 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40011656","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 86","id":"NOR40018027","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S zu zahlen. An die Stelle des Betrages von 55 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S (Anm. 1) zu zahlen. An die Stelle des Betrages von 55 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
 
@@ -1335,7 +1337,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (8) Betriebshilfe oder Wochengeld (§ 98) oder Teilzeitbeihilfe (§ 99) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40011658","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 98","id":"NOR40018028","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1346,13 +1348,12 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Die Voraussetzung des Abs. 3 entfällt, wenn infolge der örtlichen Lage des Betriebes eine Hilfe oder Nachbarschaftshilfe nicht herangezogen werden kann.
 (5) Das tägliche Wochengeld nach Abs. 3 beträgt 300 S (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. Dieser Betrag wird jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG erhöht, erstmals zum 1. Jänner 1999.
-(____________________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 305 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 307 S)
 (6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat auf Grund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 101/2000)
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 139/1997)
 (9) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40006128","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1484,7 +1485,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 (4) Witwen (Witwer), die den Betrieb des versicherten Ehegatten (der versicherten Ehegattin) während der Dauer des Verlassenschaftsverfahrens fortführen, können für die Zeit dieser Fortführung wirksame Beiträge zur Pflichtversicherung entrichten, sofern nicht schon auf Grund dieser Fortführung Pflichtversicherung bestanden hat. Für die Bemessung dieser Beiträge, die innerhalb von zwei Jahren nach dem Ende des Verlassenschaftsverfahrens einzuzahlen sind, ist § 23 entsprechend anzuwenden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40011659","since":"1999-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 107","id":"NOR40018029","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Ersatzzeiten**
 § 107. (1) Als Ersatzzeiten gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -1768,7 +1769,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40011660","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 120","id":"NOR40018030","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 120. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Bauern-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Gewerblichen Selbständigen-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -1798,7 +1799,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40011661","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 121","id":"NOR40018031","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **2. Unterabschnitt**
 **Besondere Bestimmungen**
@@ -1808,7 +1809,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122 a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122) oder eine Gleitpension (§ 122b) besteht.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40011705","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 122","id":"NOR40018032","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Alterspension bei langer Versicherungsdauer**
 § 122. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -1826,7 +1827,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 122a
-<!-- {"label":"§ 122a","id":"NOR40011665","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 122a","id":"NOR40018033","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 122a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -2000,7 +2001,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40011668","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 130","id":"NOR40018035","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Alters(Erwerbsunfähigkeits)pension, Ausmaß**
 § 130. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 132 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 116).
@@ -2029,7 +2030,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40011669","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 134","id":"NOR40018036","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 134. (1) Wird in den Fällen des § 122b Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
@@ -2045,7 +2046,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen.
 
 ## § 134a
-<!-- {"label":"§ 134a","id":"NOR40011670","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 134a","id":"NOR40018037","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 134a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 121 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 111) zum Steigerungsbetrag nach § 130 eine Erhöhung um 4% der Gesamtbemessungsgrundlage (§ 116). Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4%. Der Prozentsatz ist auf drei Dezimalstellen zu runden. § 130 Abs. 6 ist so anzuwenden, dass sich der Prozentsatz von 80 für je sechs volle Monate der späteren Inanspruchnahme der Alterspension um 1 bis zum Höchstausmaß von 90 erhöht.
@@ -2059,7 +2060,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40011674","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 136","id":"NOR40018038","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2095,7 +2096,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 11. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes pensionsversicherungsfreier Dienstverhältnisse,
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen. Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
-(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 132), nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 132), den Betrag von 20 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 20 000 S (Anm. 1). An die Stelle des Betrages von 20 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. Als eigenes Einkommen gelten:
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 132), nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 132), den Betrag von 20 000 S überschreitet, tritt diese an die Stelle des Betrages von 20 000 S. An die Stelle des Betrages von 20 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. Als eigenes Einkommen gelten:
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die im § 1 Z 4 lit. c des Teilpensionsgesetzes genannten Bezüge,
 - 3. wiederkehrende Geldleistungen
@@ -2118,8 +2119,6 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 119 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 119 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 20 160 S)
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40006187","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
@@ -2150,7 +2149,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 20 160 S)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40011676","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 140","id":"NOR40018039","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage und Wertausgleich**
@@ -2191,6 +2190,7 @@ gemäß BGBl. Nr. 732/1996 für 1997: 2 860 S
 gemäß BGBl. II Nr. 431/1997 für 1998: 2 898 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 2 941 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 2 983 S
 Anm. 2: gemäß BGBl. Nr. 5/1986 für 1986: 1 187 S
 gemäß BGBl. Nr. 633/1986 für 1987: 1 236 S
 gemäß BGBl. Nr. 691/1987 für 1988: 1 274 S
@@ -2205,10 +2205,11 @@ gemäß BGBl. Nr. 808/1995 für 1996: 1 817 S
 gemäß BGBl. Nr. 732/1996 für 1997: 1 888 S
 gemäß BGBl. II Nr. 431/1997 für 1998: 1 933 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 1 968 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 2 007 S)
+gemäß BGBl. II Nr. 513/1999 für 2000: 2 007 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 2 057 S)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40011677","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 141","id":"NOR40018040","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2287,7 +2288,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 147a
-<!-- {"label":"§ 147a","id":"NOR40011678","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 147a","id":"NOR40018041","since":"2001-04-18"} -->
 
 **Wertausgleich**
 § 147a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 ASVG nicht erreicht. Der Wertausgleich ist eine Einmalzahlung zur Pension aus der Pensionsversicherung.
@@ -3138,7 +3139,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Der Versicherungsträger hat für die Bundesländer Niederösterreich und Wien ein gemeinsames und für jedes weitere Bundesland ein eigenes Regionalbüro zu errichten, deren jeweiliger Sitz durch die Satzung zu bestimmen ist.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40011680","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 184","id":"NOR40018043","since":"2001-04-18"} -->
 
 **ABSCHNITT II**
 **Verwaltungskörper**
@@ -3150,7 +3151,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 4. die regionalen Leistungsausschüsse.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40011681","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 185","id":"NOR40018044","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Versicherungsvertreter**
 § 185. (1) Die Verwaltungskörper bestehen aus Vertretern der Versicherten (Versicherungsvertreter).
@@ -3165,7 +3166,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40011682","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 186","id":"NOR40018045","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 186. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten im Wege der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, jeweils nach Maßgabe des Abs. 2, unter Bedachtnahme auf ihre fachliche Eignung in die Verwaltungskörper des Versicherungsträgers zu entsenden. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Funktionsperiode (§ 190) vorangegangenen Kalenderjahres.
@@ -3182,7 +3183,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 186) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 190 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40011683","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 188","id":"NOR40018046","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Enthebung von Versicherungsvertretern (Stellvertretern)**
 § 188. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
@@ -3213,7 +3214,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 § 190. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40011684","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 191","id":"NOR40018047","since":"2001-04-18"} -->
 
 **Zusammensetzung der Verwaltungskörper**
 § 191. (1) Die Zahl der Versicherungsvertreter beträgt:
@@ -3223,7 +3224,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Die Mitglieder des Vorstandes gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Gruppe anzurechnen, der sie im Vorstand angehören.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40011685","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 192","id":"NOR40018048","since":"2001-04-18"} -->
 
 **Vorsitz in den Verwaltungskörpern**
 § 192. (1) Den Vorsitz im Vorstand und in der Generalversammlung hat der vom Vorstand auf dessen Amtsdauer gewählte Obmann zu führen. Der Obmann ist aus der Mitte des Vorstandes zu wählen. Für die Wahl ist die einfache Mehrheit aller Versicherungsvertreter im Vorstand erforderlich.
@@ -3255,7 +3256,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40011686","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 195","id":"NOR40018049","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
 § 195. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz der Generalversammlung zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er hat für die Bundesländer Niederösterreich und Wien einen gemeinsamen, für jedes weitere Bundesland einen eigenen regionalen Leistungsausschuss aus Mitgliedern der Generalversammlung mit Sitz am jeweiligen Regionalbüro einzurichten. § 186 ist sinngemäß anzuwenden. Die Zahl der Versicherungsvertreter beträgt in den Ausschüssen der Bundesländer Niederösterreich/Wien, Oberösterreich und Steiermark jeweils fünf, in den übrigen jeweils drei. Darüber hinaus kann er unbeschadet seiner eigenen Verantwortlichkeit weitere Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
@@ -3263,7 +3264,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu beteilen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40011687","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 196","id":"NOR40018050","since":"2001-04-18"} -->
 
 **Aufgaben der regionalen Leistungsausschüsse**
 § 196. Den Leistungsausschüssen obliegt
@@ -3311,14 +3312,14 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung des Versicherungsträgers, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40011688","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 200","id":"NOR40018051","since":"2001-04-18"} -->
 
 **Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper des Versicherungsträgers**
 § 200. (1) An den Sitzungen der Generalversammlung, des Vorstandes und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 195 Abs. 1) ist die Betriebsvertretung des Versicherungsträgers mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40011689","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 201","id":"NOR40018052","since":"2001-04-18"} -->
 
 **ABSCHNITT IIIa**
 **Beirat**
@@ -3333,7 +3334,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 202 Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40011690","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 202","id":"NOR40018053","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Mitglieder des Beirates**
 § 202. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
@@ -3561,7 +3562,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 217b. Die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 171.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40011691","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 218","id":"NOR40018054","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **ABSCHNITT VIII**
 **Bedienstete**
@@ -4385,7 +4386,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40015905","since":"2000-08-25","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 274","id":"NOR40262236","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 274. (1) Die §§ 103 Abs. 1 Z 1 lit. d, 111 Abs. 6 Z 2, 121 Abs. 3, 124 Abs. 2, 134 Abs. 2, 183 Abs. 3, 186 Abs. 1 bis 4, 191 Abs. 1 und 2, 201 Abs. 3, 5 und 6, 202 Abs. 4, 202b Abs. 4, 202e Abs. 3 und 4 sowie 213 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
@@ -4405,7 +4406,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 275. Die §§ 122 Abs. 1 Z 4 und Abs. 3 sowie 122a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40022699","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 276","id":"NOR40022700","since":"2001-04-18","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 101**
 § 276. (1) Es treten in Kraft:
