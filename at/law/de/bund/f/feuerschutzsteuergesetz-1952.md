@@ -1,0 +1,78 @@
+---
+title: "Feuerschutzsteuergesetz 1952"
+short: "Feuerschutzsteuergesetz 1952"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 198/1952"
+source_id: "10003831"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Feuerschutzsteuergesetz 1952
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12042355","since":"1952-11-22"} -->
+
+Gegenstand der Steuer.
+§ 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind.
+(2) Eine Feuerversicherung wird auch begründet, wenn zwischen mehreren Personen oder Personenvereinigungen vereinbart wird, solche Schäden gemeinsam zu tragen, die den Gegenstand einer Feuerversicherung bilden können.
+(3) Der Steuer unterliegt nicht die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen bei bäuerlichen Brandschadenversicherungsvereinen, die vorwiegend die Gewährung von Sachleistungen (Hand- und Spanndienste) zum Gegenstand haben. (BGBl. Nr. 57/1948, Art. II lit. a.)
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12042356","since":"1952-11-22"} -->
+
+Versicherungsentgelt.
+§ 2. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist, mit Ausnahme der vom Versicherungsnehmer gesondert angeforderten Feuerschutzsteuer selbst (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Zum Versicherungsentgelt gehört nicht, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+(2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
+(BGBl. Nr. 57/1948, Art. II lit. b.)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12042357","since":"1952-11-22"} -->
+
+Steuerberechnung.
+§ 3. (1) Die Steuer wird, soweit nichts anderes bestimmt wird, vom Gesamtbetrag der in jedem Kalendervierteljahr vereinnahmten Versicherungsentgelte berechnet.
+(2) Der Gesamtbetrag darf um die für Rückversicherungen gezahlten Versicherungsentgelte nicht gekürzt werden.
+(3) Die Art der Umrechnung ausländischer Werte bestimmt das Bundesministerium für Finanzen. (StGBl. Nr. 94/1945, § 2 Abs. 1, BGBl. Nr. 57/1948, Art. II lit. c.)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12042358","since":"1952-11-22"} -->
+
+Steuersatz.
+§ 4. Die Steuer beträgt 8 vH des Gesamtbetrages des Versicherungsentgeltes.
+(BGBl. Nr. 57/1948, Art. II lit. d.)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12042359","since":"1952-11-22"} -->
+
+Steuerschuldner.
+§ 5. (1) Steuerschuldner ist der Versicherer.
+(2) Hat der Versicherer im Inland keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet dieser für die Steuer.
+(3) Der Steuerschuldner ist berechtigt, die Steuer bis zur Höhe von 4 vH des Versicherungsentgeltes neben dem Versicherungsentgelt vom Versicherungsnehmer gesondert anzufordern. Nimmt er Rückversicherung, ist er berechtigt, das an den Rückversicherer zu entrichtende Entgelt um jenen entsprechenden Hundertsatz der Steuer zu kürzen, den er vom Versicherungsnehmer nicht gesondert angefordert hat. Dies gilt auch für den Rückversicherer, der seinerseits Rückversicherung nimmt. (BGBl. Nr. 57/1948, Art. II lit. e.)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12042360","since":"1952-11-22"} -->
+
+Fälligkeit.
+§ 6. Die Steuer wird, soweit nichts anderes bestimmt wird, einen Monat nach Ablauf des Kalendervierteljahres (§ 3 Abs. 1) fällig.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12042361","since":"1952-11-22"} -->
+
+Erstattung der Steuer.
+§ 7. Wird das Versicherungsentgelt ganz oder zum Teil zurückgewährt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12042362","since":"1952-11-22"} -->
+
+Vollzug.
+§ 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
+(BGBl. Nr. 57/1948, Art. II lit. f.)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12042363","since":"1952-11-22"} -->
+
+Inkrafttreten.
+§ 9. Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
+(Verordnung vom 8. Jänner 1942, Deutsches RGBl. I S. 26, § 1 Abs. 1, BGBl. Nr. 57/1948, Art. VI Abs. 1.)
