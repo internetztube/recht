@@ -13,20 +13,22 @@ language_status: "official"
 # Sonderunterstützungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096591","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12110431","since":"1995-04-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Sonderunterstützung nach diesem Bundesgesetz haben Personen, denen das Arbeitsmarktservice auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann und die
-  - 1. a) im Zeitpunkt der Beendigung des Dienstverhältnisses das 55.Lebensjahr, Frauen das 50. Lebensjahr, vollendet haben und
-  - b) vor dem Eintritt der Arbeitslosigkeit in einem Dienstverhältnis standen, das wegen Einschränkung oder Stillegung des Betriebes im Zusammenhang mit wirtschaftlichen Schwierigkeiten als Folge des Abschlusses der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften oder bedeutender Veränderungen der internationalen Wettbewerbsverhältnisse oder einer Strukturbereinigung geendet hat und der Betrieb zu einem Wirtschaftszweig gehört, hinsichtlich dessen eine Feststellung gemäß Abs. 3 vorliegt, oder
+  - 1. a) im Zeitpunkt der Beendigung des Dienstverhältnisses bis zum 31. Dezember 1995 das 51. Lebensjahr und nach dem 31. Dezember 1995 das 52. Lebensjahr vollendet haben und
+  - b) vor dem Eintritt der Arbeitslosigkeit mindestens zehn Jahre in knappschaftlichen Betrieben gemäß § 15 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, die an ihrem Standort eine produktionstechnische Einheit im Sinne des § 34 des Arbeitsverfassungsgesetzes BGBl. Nr. 22/1974, bilden, beschäftigt waren
+    - aa) die vor dem 1. Juli 1993 vom Geltungsbereich dieses Bundesgesetzes erfaßt waren oder
+    - bb) für die eine Feststellung gemäß Abs. 3 vorliegt, oder
   - 2. a) das 59. Lebensjahr, Frauen das 54. Lebensjahr, vollendet haben und
   - b) in den letzten 25 Jahren vor Geltendmachung des Anspruches mindestens 180 Monate arbeitslosenversicherungspflichtig beschäftigt waren sowie die Anwartschaft auf Arbeitslosengeld erfüllen; § 14 Abs. 6 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, ist nicht anzuwenden.
 Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die Personen arbeitsfähig, arbeitswillig und arbeitslos sind und an dem der Beendigung des Dienstverhältnisses folgenden Monatsersten (Stichtag) die Wartezeit für eine Leistung aus einem Versicherungsfall des Alters, ausgenommen den Knappschaftssold, gemäß § 236 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bzw. gemäß § 120 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, bzw. gemäß § 111 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, erfüllen; hiebei gelten § 251a Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes, § 129 Abs. 7 Z 1 des Gewerblichen Sozialversicherungsgesetzes und § 120 Abs. 7 Z 1 des Bauern-Sozialversicherungsgesetzes sinngemäß.
 (2) Zumutbar im Sinne dieses Bundesgesetzes ist eine Beschäftigung, die den körperlichen Fähigkeiten des Arbeitslosen angemessen ist, seine Gesundheit und Sittlichkeit nicht gefährdet und angemessen entlohnt ist. Bei der Beurteilung der Zumutbarkeit einer Beschäftigung ist weiters auf das Alter des Arbeitslosen, auf die noch zu erwartende Dauer der Berufstätigkeit, auf die allfällige Notwendigkeit zu übersiedeln oder zu pendeln sowie auf die Dauer einer allfälligen Arbeitsmarktausbildung Bedacht zu nehmen. Im übrigen finden die Bestimmungen des § 9 Abs. 3 und 4 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß Anwendung.
-(3) Der Bundesminister für Arbeit und Soziales stellt nach Anhörung des Verwaltungsrates des Arbeitsmarktservice im Einvernehmen mit den Bundesministern für Finanzen und wirtschaftliche Angelegenheiten fest, in welchen Wirtschaftszweigen bei der Einschränkung oder Stillegung von Betrieben anzunehmen ist, daß diese mit wirtschaftlichen Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b im Zusammenhang stehen.
-(4) Wenn unterschiedliche Verhältnisse in einem Wirtschaftszweig es erforderlich erscheinen lassen, hat der Bundesminister für soziale Verwaltung in der gemäß Abs. 3 zu treffenden Feststellung auszusprechen, daß vor der Einschränkung oder Stillegung eines Betriebes das örtlich zuständige Landesdirektorium des Arbeitsmarktservice festzustellen hat, ob die Einschränkung oder Stillegung mit wirtschaftlichen Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b im Zusammenhang steht.
-(5) Wirtschaftliche Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b sind in einem Wirtschaftszweig jedenfalls gegeben, wenn die einschlägigen Produkte zwar unter die Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften fallen, aber dem normalen Zollabbauschema der Abkommen nicht unterliegen.
-(6) Eine Betriebseinschränkung oder eine Betriebsstillegung infolge der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften begründet einen Anspruch auf Sonderunterstützung nur dann, wenn die Betriebseinschränkung oder die Betriebsstillegung bis spätestens zum Ablauf von drei Jahren nach Abschluß des Zollabbaues erfolgt.
+(3) Der Bundesminister für Arbeit und Soziales stellt durch Verordnung fest, welche knappschaftlichen Betriebe für die Einschränkung oder Stillegung des Betriebes im Zusammenhang mit wirtschaftlichen Schwierigkeiten für den Anspruch auf Sonderunterstützung nach § 1 Abs. 1 lit. b lit. bb in Betracht kommen. Dabei kann je nach der Art des knappschaftlichen Betriebes und der Tätigkeiten in diesem der Anspruch auf Sonderunterstützung auf einzelne Betriebsteile oder bestimmte Tätigkeiten eingeschränkt werden, wobei die Unterscheidungskriterien insbesondere auch Rohstoffgewinnung bzw. Weiterverarbeitung, bergmännische Tätigkeit, Zuständigkeit der Bergbehörde nach den allgemeinen Arbeitnehmervorschriften und der Vergleich mit Tätigkeiten im allgemeinen Wirtschaftsbereich sind.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
+(5) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
+(6) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096614","since":"1986-01-01","amended_by":"BGBl. Nr. 568/1985"} -->
@@ -147,14 +149,12 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 § 19. Die im Zeitpunkt der Beendigung des Dienstverhältnisses bestandene Leistungszugehörigkeit und Leistungszuständigkeit gemäß den §§ 245 und 246 des Allgemeinen Sozialversicherungsgesetzes bleibt gewahrt, auch wenn nach Beendigung eines Dienstverhältnisses im Sinne des § 1 Abs. 1 Z 1 lit. b Versicherungszeiten in einem anderen Zweig der Pensionsversicherung erworben werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12096611","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 4","id":"NOR12110432","since":"1995-04-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Artikel IV
 Schlußbestimmungen
 (1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 10. März 1967, BGBl. Nr. 117, über die Gewährung einer Sonderunterstützung an im Kohlenbergbau beschäftigte Personen im Falle ihrer Arbeitslosigkeit in der Fassung der Novellen BGBl. Nr. 262/1967, BGBl. Nr. 238/1969 und BGBl. Nr. 166/1972 außer Kraft.
-(2) Personen, die vor Eintritt der Arbeitslosigkeit in einem Dienstverhältnis zu einem knappschaftlichen Betrieb im Sinne des § 15 Abs. 2 und 3 Z 1 ASVG standen, haben Anspruch auf Sonderunterstützung gemäß § 1 Abs. 1 Z 1, sofern sie die sonstigen im Abs. 1 genannten Voraussetzungen erfüllen.
-(3) Abweichend von § 1 Abs. 1 Z 1 lit. a haben die im Abs. 2 angeführten Personen Anspruch auf Sonderunterstützung, wenn sie im Zeitpunkt der Beendigung des Dienstverhältnisses das 50. Lebensjahr vollendet haben.
-(4) § 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
+(2) § 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12096612","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
