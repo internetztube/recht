@@ -189,12 +189,15 @@ Eide Namens der Genossenschaft werden durch den Vorstand geleistet.
 Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft genügt es, wenn dieselbe an ein Mitglied des Vorstandes, welches zu zeichnen oder mitzuzeichnen befugt ist, oder an einen Beamten der Genossenschaft, welcher dieselbe vor Gericht zu vertreten berechtigt ist, geschieht.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12019882","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 22","id":"NOR12039221","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
 §. 22.
-(1) Der Vorstand ist verpflichtet, Sorge zu tragen, daß die erforderlichen Bücher der Genossenschaft geführt werden.
-(2) Denselben kommt, insoferne sie nach Vorschrift des Handelsgesetzbuches geführt sind, zur Nachweisung der Forderung der Genossenschaft aus den ihr gesetzlich gestatteten Geschäften das den Handelsbüchern durch Artikel 34 des Handelsgesetzbuches und nach den §§. 19, 20, 21 und 22 des Einführungsgesetzes zu diesem Handelsgesetze (R. G. Bl. v. J. 1863, Nr. 1) eingeräumte Maß der Beweiskraft zu.
-(3) Der Vorstand muß spätestens in den ersten sechs Monaten jedes Geschäftsjahres einen Rechnungsabschluß des verflossenen Geschäftsjahres nebst der Bilanz bekannt machen. In dieser Bekanntmachung ist insbesondere auch die Zahl der Mitglieder, welche zur Zeit des Bilanzabschlusses der Genossenschaft angehört haben, dann der im Laufe des Bilanzjahres eingetretenen und ausgeschiedenen Mitglieder, sowie die Zahl der beim Bilanzabschlusse bestandenen und der im Laufe des Bilanzjahres zugewachsenen gekündigten oder rückgezahlten Geschäftsantheile anzugeben.
+§ 22. (1) Der Vorstand hat dafür zu sorgen, daß die Bücher der Genossenschaft geführt werden.
+(2) Er hat ferner in den ersten fünf Monaten eines jeden Geschäftsjahres für das vorangegangene Geschäftsjahr einen Abschluß (Jahresabschluß oder sonstiger Rechnungsabschluß) sowie einen Bericht zu erstellen, der Angaben über den Geschäftsverlauf und die Lage des Unternehmens, über die Entwicklung des Mitgliederstandes, der Geschäftsanteile und der darauf entfallenden Haftsummen und geleisteten Beträge enthält, und dem Aufsichtsrat der Genossenschaft, falls ein solcher besteht, zur Prüfung und Weiterleitung an die Generalversammlung vorzulegen. Im Bericht ist auch auf die Erfüllung des Genossenschaftszwecks einzugehen.
+(3) Für Genossenschaften, die einen nach Art und Umfang kaufmännisch eingerichteten Geschäftsbetrieb erfordern, ohne ein Vollhandelsgewerbe zu betreiben und aufsichtsratspflichtig zu sein, gelten die Vorschriften des Ersten Abschnitts des Dritten Buches des HGB.
+(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 HGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des HGB mit der Maßgabe, daß das „Nennkapital'' im Sinn des § 224 Abs. 3 HGB als „Gesamtnennbetrag der Geschäftsanteile'' zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
+(5) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland und gehört dem Mutterunternehmen eine Beteiligung gemäß § 228 HGB an dem oder den anderen unter der einheitlichen Leitung stehenden Unternehmen (Tochterunternehmen), oder stehen ihr bei diesen Unternehmen die Rechte nach § 244 Abs. 2 HGB zu, so gelten die Bestimmungen des Dritten Abschnitts des Dritten Buches des HGB und die Bestimmungen über die Offenlegung und Prüfung des Konzernabschlusses nach dem Vierten Abschnitt des Dritten Buches einschließlich des § 283 HGB mit der Maßgabe, daß Abschlußprüfer des Konzerns der für das Mutterunternehmen bestellte Revisor ist, sofern nicht von dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Revisionsverband oder dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Gericht ein anderer Revisor als Abschlußprüfer des Konzerns gemäß den §§ 2 und 3 GenRevG 1997 bestellt wird. Für Betriebe, die unter die Bestimmungen des II. Teils des ArbVG, BGBl. Nr. 22/1974, fallen, gilt überdies § 108 Abs. 4 ArbVG.
+(6) Für Genossenschaften, die mindestens zwei der im § 221 Abs. 1 HGB bezeichneten Merkmale überschreiten, und für Genossenschaften, die nach § 24 einen Aufsichtsrat zu bestellen haben, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des HGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, daß Abschlußprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12019883","since":"1873-07-01"} -->
@@ -220,9 +223,9 @@ Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränze
 (2) Ist im Fall des § 24 Abs. 1 erster Satz im Genossenschaftsvertrag eine höhere Anzahl als drei Aufsichtsratsmitglieder festgesetzt, so hat das Firmenbuchgericht die im Abs. 1 vorgesehenen Verfügungen zur Ergänzung bezüglich der die Zahl 3 übersteigenden Aufsichtsratsmitglieder nur auf Antrag eines Genossenschafters zu treffen.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR12019960","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 24b","id":"NOR12039222","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
-§ 24b. Der Vorstand hat jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich nach § 5 Z 11 zu veröffentlichen und die Veröffentlichung zur Eintragung in das Firmenbuch anzumelden. Die Veröffentlichung muß die Angaben nach § 5b enthalten.
+§ 24b. Der Vorstand hat jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich nach § 5 Z 11 zu veröffentlichen und die Veröffentlichung zum Firmenbuch einzureichen. Die Veröffentlichung muß die Angaben nach § 5b enthalten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12019886","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -245,6 +248,11 @@ Der Betrieb von Geschäften der Genossenschaft, sowie die Vertretung der Genosse
 (1) Die Rechte, welche den Genossenschaftern in Angelegenheiten der Genossenschaft, insbesondere in Beziehung auf die Führung der Geschäfte, die Einsicht und Prüfung der Bilanz und die Bestimmung der Gewinnvertheilung zustehen, werden von der Gesammtheit der Genossenschafter in der Generalversammlung ausgeübt.
 (2) Jeder Genossenschafter hat hiebei Eine Stimme, wenn nicht der Genossenschaftsvertrag etwas Anderes festsetzt.
 (3) Im Genossenschaftsvertrag kann bestimmt werden, daß die Generalversammlung, solange die Mitgliederzahl mindestens tausend beträgt, aus Abgeordneten besteht, die von bestimmten im Genossenschaftsvertrag zu bezeichnenden Gruppen von Mitgliedern für längstens fünf Jahre aus den Mitgliedern gewählt oder bevollmächtigt werden. Die Art des Wahlvorganges ist im Genossenschaftsvertrag zu regeln.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12160322","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
+
+§ 27a. Die Generalversammlung hat in den ersten acht Monaten jedes Geschäftsjahrs für das abgeschlossene Geschäftsjahr über den Abschluß und den Bericht des Vorstands (§ 22 Abs. 2), über die Ergebnisverwendung und über die Entlastung des Vorstands und des Aufsichtsrats zu beschließen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12019889","since":"1873-07-01"} -->
