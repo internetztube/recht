@@ -196,7 +196,7 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12117634","since":"1999-07-23","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 19","id":"NOR12116507","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -206,6 +206,7 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 - 4. § 9 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1997 tritt mit 1. Jänner 1997 in Kraft.
 - 5. § 1 Abs. 4 und die §§ 11 bis 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft. (Anm.: In der Aufzählung fehlt sowohl die Umnummerierung der §§ als auch die Änderung des § 19 Abs. 1.)
 - 6. Die §§ 7 bis 7c und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Oktober 1999 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen.
+- 7. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. Oktober 1999 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen. § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit 1. Jänner 2000 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
