@@ -339,19 +339,19 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 §36. Hält sich derjenige, dem die Staatsbürgerschaft entzogen werden soll, im Ausland auf und wurde eine Zustellung an ihn bereits erfolglos versucht, so ist §11 AVG1950, BGBl. Nr.172, auch dann anzuwenden, wenn sein Aufenthalt bekannt ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12064734","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 37","id":"NOR12067047","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Verzicht**
-§37. (1) Ein Staatsbürger kann auf die Staatsbürgerschaft verzichten, wenn
+§ 37. (1) Ein Staatsbürger kann auf die Staatsbürgerschaft verzichten, wenn
 - 1. er eine fremde Staatsangehörigkeit besitzt;
 - 2. gegen ihn im Inland wegen einer gerichtlich strafbaren Handlung, die mit mehr als sechs Monaten Freiheitsstrafe bedroht ist, ein Strafverfahren oder eine Strafvollstreckung nicht anhängig ist und
-- 3. sofern männlichen Geschlechtes, er kein Angehöriger des Bundesheeres ist und
+- 3. er kein Angehöriger des Bundesheeres ist und, sofern männlichen Geschlechtes,
   - a) das 16. Lebensjahr noch nicht oder das 36. Lebensjahr bereits vollendet hat,
   - b) den ordentlichen Präsenzdienst oder den ordentlichen Zivildienst geleistet hat,
   - c) von der Stellungskommission als untauglich oder vom zuständigen Amtsarzt als dauernd unfähig zu jedem Zivildienst festgestellt worden ist,
   - d) wegen Geisteskrankheit oder Geistesschwäche von der Einberufung in das Bundesheer ausgeschlossen ist oder
   - e) seine Militärdienstpflicht oder eine an deren Stelle tretende Dienstverpflichtung in einem anderen Staat, dessen Angehöriger er ist, erfüllt hat und deshalb auf Grund eines zwischenstaatlichen Vertrages oder eines internationalen Übereinkommens von der Leistung des ordentlichen Präsenzdienstes oder ordentlichen Zivildienstes befreit ist.
-(2) Die Voraussetzungen des Abs.1 Z2 und 3 entfallen, wenn der Verzichtende seit mindestens fünf Jahren ununterbrochen seinen Hauptwohnsitz außerhalb des Gebietes der Republik hat.
+(2) Die Voraussetzungen des Abs. 1 Z 2 und 3 entfallen, wenn der Verzichtende seit mindestens fünf Jahren ununterbrochen seinen Hauptwohnsitz außerhalb des Gebietes der Republik hat.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12061386","since":"1985-07-31"} -->
