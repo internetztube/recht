@@ -862,30 +862,6 @@ auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber
 **Steueraufsicht**
 § 52. Die den „Dienstort“ und die „Dienststelle“ betreffenden Bestimmungen des I. Hauptstückes haben ohne Rücksicht auf die abweichenden Bestimmungen der Steueraufsichtsvorschrift über den „Standort“ sinngemäß auch für die Steueraufsicht zu gelten.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12093306","since":"1956-02-01"} -->
-
-**Zollwache**
-§53. Die den “Dienstort” und die “Dienststelle” betreffenden Bestimmungen des I. Hauptstückes haben ohne Rücksicht auf die abweichenden Bestimmungen der Zollwachvorschrift über den “Standort” sinngemäß auch für die Zollwache Geltung.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR12093307","since":"1956-02-01"} -->
-
-§54. (1) Vorpassen und Streifungen (Patrouillen) geben weder auf die Benützung eines Beförderungsmittels noch auf das Kilometergeld Anspruch.
-(2) Wenn jedoch der Vollzug dieser Dienstverrichtungen im Grenzdienst die Nächtigung und einen mehrtägigen Aufenthalt in einer außerhalb des Standortes gelegenen Unterkunftsstätte (Blockhaus, Schutzhütte u. dgl. ) erfordert, sodaß letztere den Ausgangspunkt der eigentlichen Dienstverrichtung bildet, gebührt für den Weg vom Standorte zu dieser Unterkunft und zurück, wenn er einfach mehr als 2 km beträgt, das Kilometergeld.
-(3) Streifungen und Vorpassen außerhalb des Standortes begründen einen Anspruch auf Tagesgebühr nur dann, wenn die mit der Dienstleistung verbundene Dauer der Abwesenheit von der Dienststelle acht Stunden übersteigt; hiebei gebührt für jede in Anspruch genommene Nachtunterkunft eine Nächtigungsgebühr.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12093308","since":"1956-02-01"} -->
-
-§55. Im Falle der Mitversehung des Steueraufsichtsdienstes oder sonstiger übertragener Dienstverrichtungen durch Zollwachbeamte bei Streifungen (Patrouillen) besteht für diese Dienstleistungen kein Anspruch auf eine besondere Entschädigung.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12093309","since":"1956-02-01"} -->
-
-§56. (1) Bei Erhebungen wegen Übertretung von Abgabenvorschriften, bei Einlieferungen oder bei Mitwirkung zur Aufrechterhaltung der öffentlichen Sicherheit gebührt kein Kilometergeld.
-(2) Die Bestimmungen der §§41 und 42 finden auf Zollwachbeamte sinngemäß Anwendung.
-
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12093310","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
