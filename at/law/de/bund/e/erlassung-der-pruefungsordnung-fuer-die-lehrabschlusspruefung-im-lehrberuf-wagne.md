@@ -77,6 +77,14 @@ Oberflächenbehandlung.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12071147","since":"1976-07-21","amended_by":"BGBl. Nr. 355/1976"} -->
+
+**Zusatzprüfung**
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Karosseur, Landmaschinenmechaniker, Segelflugzeugbauer, Skierzeuger, Tischler oder Zimmerer kann eine Zusatzprüfung im Lehrberuf Wagner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
+(2) Für die Zusatzprüfung gilt § 2 sinngemäß.
+(3) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Schiffszimmerer kann bis 31. Dezember 1978 eine Zusatzprüfung im Lehrberuf Wagner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen. Für diese Zusatzprüfung gilt § 2 sinngemäß.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12070508","since":"1975-05-01"} -->
 
