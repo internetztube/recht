@@ -1891,10 +1891,10 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (3) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluß aufzustellen hat, haben dem Abschlußprüfer des Konzernabschlusses den Konzernabschluß, den Konzernlagebericht, die Jahresabschlüsse, Lageberichte und, wenn eine Prüfung stattgefunden hat, die Prüfungsberichte des Mutterunternehmens und der Tochterunternehmen vorzulegen. Der Abschlußprüfer hat die Rechte gemäß Abs. 1 und Abs. 2 bei dem Mutterunternehmen und den Tochterunternehmen, die Rechte gemäß Abs. 2 auch gegenüber den Abschlußprüfern des Mutterunternehmens und der Tochterunternehmen.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12021993","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 273","id":"NOR12037428","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **Prüfungsbericht**
-§ 273. (1) Der Abschlußprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß, der Lagebericht, der Konzernabschluß und der Konzernlagebericht den gesetzlichen Vorschriften entsprechen und die gesetzlichen Vertreter die verlangten Aufklärungen und Nachweise erbracht haben. Die Posten des Jahresabschlusses sind aufzugliedern und zu erläutern. Nachteilige Veränderungen der Vermögens-, Finanz- und Ertragslage gegenüber dem Vorjahr und Verluste, die das Jahresergebnis nicht unwesentlich beeinflußt haben, sind anzuführen und zu erläutern.
+§ 273. (1) Der Abschlußprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß, der Lagebericht, der Konzernabschluß und der Konzernlagebericht den gesetzlichen Vorschriften entsprechen und die gesetzlichen Vertreter die verlangten Aufklärungen und Nachweise erbracht haben. Die Posten des Jahresabschlusses sind aufzugliedern und zu erläutern. Nachteilige Veränderungen der Vermögens-, Finanz- und Ertragslage gegenüber dem Vorjahr und Verluste, die das Jahresergebnis nicht unwesentlich beeinflußt haben, sind anzuführen und zu erläutern. Werden Tatsachen nach Abs. 2 nicht festgestellt, so ist dies im Bericht ausdrücklich festzuhalten.
 (2) Stellt der Abschlußprüfer bei Wahrnehmung seiner Aufgaben Tatsachen fest, die den Bestand eines geprüften Unternehmens gefährden oder seine Entwicklung wesentlich beeinträchtigen können oder die schwerwiegende Verstöße der gesetzlichen Vertreter gegen Gesetz, Gesellschaftsvertrag oder Satzung erkennen lassen, so hat er darüber unverzüglich zu berichten.
 (3) Der Abschlußprüfer hat den Bericht zu unterzeichnen und den gesetzlichen Vertretern sowie den Mitgliedern des Aufsichtsrates vorzulegen.
 
@@ -1924,14 +1924,14 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12021997","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 277","id":"NOR12037429","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung,**
 **Prüfung durch das Firmenbuchgericht**
 **Offenlegung bei Aktiengesellschaften**
 § 277. (1) Der Vorstand einer Aktiengesellschaft hat den Jahresabschluß unverzüglich nach seiner Behandlung in der Hauptversammlung mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung oder Einschränkung zum Firmenbuch des Sitzes der Aktiengesellschaft einzureichen. Gleichzeitig sind der Lagebericht, der Bericht des Aufsichtsrats, der Vorschlag für die Verwendung des Ergebnisses und der Beschluß über seine Verwendung einzureichen. Der Vorstand hat unverzüglich nach der Einreichung den Jahresabschluß und den Bestätigungsvermerk zu veröffentlichen und anzugeben, bei welchem Firmenbuch und unter welcher Firmenbuchzahl diese Unterlagen eingereicht worden sind, und die Veröffentlichung zum Firmenbuch mit Angabe des Veröffentlichungsblatts, des Veröffentlichungstages und der Nummer der Veröffentlichung einzureichen. Vom Anhang sind nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis Abs. 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 4 und 10 sowie § 239 Abs. 1 Z 1 und Abs. 2 zu veröffentlichen. Wird der Jahresabschluß bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen und zu veröffentlichen.
-(2) Der Vorstand hat jedenfalls spätestens bis Ablauf von 13 Monaten nach dem Bilanzstichtag den Jahresabschluß zum Firmenbuch einzureichen.
+(2) Der Vorstand hat jedenfalls spätestens bis Ablauf von neun Monaten nach dem Bilanzstichtag den Jahresabschluß zum Firmenbuch einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluß und der Lagebericht ohne die anderen Unterlagen eingereicht, so sind der Bericht und der Vorschlag nach ihrem Vorliegen, die Beschlüsse nach der Beschlußfassung und der Vermerk nach der Erteilung unverzüglich einzureichen.
 (3) In der Veröffentlichung können alle Posten in vollen 1000 Schilling angegeben werden.
 (4) Ist die Aktiengesellschaft verbundenes Unternehmen gemäß § 228 Abs. 3, so hat sie zugleich mit der Veröffentlichung des Jahresabschlusses bekanntzumachen, welchem Konzern sie angehört.
 (5) Für die Wahrung der Fristen ist der Zeitpunkt der Einreichung der Unterlagen bei dem Bekanntmachungsblatt maßgebend.
@@ -1973,19 +1973,20 @@ C Z 2 sowie die Posten „Steuerrückstellungen“ gemäß § 224 Abs. 3 C Z 3 u
 (2) Werden der Jahresabschluß oder der Konzernabschluß in Veröffentlichungen und Vervielfältigungen, die nicht durch Gesetz, Gesellschaftsvertrag oder Satzung vorgeschrieben sind, nicht in der gemäß Abs. 1 vorgeschriebenen Form wiedergegeben, so ist jeweils in einer Überschrift darauf hinzuweisen, daß es sich nicht um eine der gesetzlichen Form entsprechende Veröffentlichung handelt. Ein Bestätigungsvermerk darf nicht beigefügt werden. Ist jedoch auf Grund gesetzlicher Vorschriften eine Prüfung durch einen Abschlußprüfer erfolgt, so ist anzugeben, ob der Abschlußprüfer den in gesetzlicher Form erstellten Jahresabschluß oder den Konzernabschluß bestätigt hat oder ob er die Bestätigung eingeschränkt oder versagt hat. Ferner ist anzugeben, bei welchem Firmenbuch und in welcher Nummer des Bekanntmachungsblattes die Offenlegung erfolgt oder daß die Offenlegung noch nicht erfolgt ist.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12022002","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 282","id":"NOR12037430","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **DRITTER TITEL**
 **Prüfungspflicht und Zwangsstrafen**
 **Prüfungspflicht des Firmenbuchgerichts**
-§ 282. (1) Das Gericht hat zu prüfen, ob die gemäß §§ 277 bis 281 vollständig oder teilweise zum Firmenbuch eingereichten Unterlagen vollzählig sind und, sofern vorgeschrieben, bekanntgemacht worden sind.
-(2) Gibt die Prüfung gemäß Abs. 1 Anlaß zu der Annahme, daß von der Größe der Gesellschaft abhängige Vorschriften nicht hätten in Anspruch genommen werden dürfen, so kann das Gericht zu seiner Unterrichtung von der Gesellschaft innerhalb einer angemessenen Frist die Mitteilung der Bilanzsumme, der Umsatzerlöse gemäß § 231 und der durchschnittlichen Zahl der Arbeitnehmer gemäß § 239 Abs. 1 Z 1 verlangen. Unterläßt die Gesellschaft die fristgemäße Mitteilung, so gelten die Vorschriften als zu Unrecht in Anspruch genommen. Das Gericht hat jedoch nur einzuschreiten, wenn ein Gesellschafter, Gläubiger oder der Betriebsrat (Zentralbetriebsrat) dies beantragt. Die Antragsberechtigung ist glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
+§ 282. (1) Das Gericht hat zu prüfen, ob die gemäß §§ 277 bis 281 vollständig oder teilweise zum Firmenbuch eingereichten Unterlagen vollzählig sind und, sofern vorgeschrieben, bekanntgemacht worden sind. Ist eine gebotene Bekanntmachung unterblieben, so ist diese Tatsache auf Kosten der Gesellschaft im Bekanntmachungsblatt zu veröffentlichen. Im Fall des Unterbleibens einer gebotenen Bekanntmachung ist kein Verbesserungsverfahren durchzuführen.
+(2) Gibt die Prüfung gemäß Abs. 1 Anlaß zu der Annahme, daß von der Größe der Gesellschaft abhängige Vorschriften nicht hätten in Anspruch genommen werden dürfen, so kann das Gericht zu seiner Unterrichtung von der Gesellschaft innerhalb einer angemessenen Frist die Mitteilung der Bilanzsumme, der Umsatzerlöse gemäß § 231 und der durchschnittlichen Zahl der Arbeitnehmer gemäß § 239 Abs. 1 Z 1 verlangen. Unterläßt die Gesellschaft die fristgemäße Mitteilung, so gelten die Vorschriften als zu Unrecht in Anspruch genommen.
+(3) Das Gericht hat in den Fällen des Abs. 1 zweiter Satz und des Abs. 2 jedoch nur einzuschreiten, wenn ein Gesellschafter, Gläubiger oder Betriebsrat (Zentralbetriebsrat) dies beantragt. Die Antragsberechtigung in glaubhaft zu machen. Ein späterer Wegfall der Antragsberechtigung ist unschädlich. Der Antrag kann nicht zurückgenommen werden.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12022003","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 283","id":"NOR12037431","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **Zwangsstrafen**
-§ 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, nach Maßgabe des § 282 Abs. 2 dritter bis sechster Satz zur Befolgung der §§ 244, 245, 247, 248, 270, 272, 277, 278 und 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
+§ 283. (1) Die Vorstandsmitglieder (Geschäftsführer) oder die Abwickler sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, nach Maßgabe des § 282 Abs. 3 zur Befolgung der §§ 244, 245, 247, 248, 270, 272, 277, 278 und 280, die Aufsichtsratsmitglieder zur Befolgung des § 270 vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
 (2) Kommen die Vorstandsmitglieder (Geschäftsführer), die Abwickler und die Aufsichtsratsmitglieder ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist die Zwangsstrafe bis zu 100 000 S zu erhöhen und der Beschluß über die verhängte Zwangsstrafe auf Kosten der Gesellschaft im Bekanntmachungsblatt zu veröffentlichen.
 
 ## § 343

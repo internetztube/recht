@@ -105,15 +105,21 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12036414","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 10","id":"NOR12037440","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 10.
 (1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 1 000 S eingezahlt sein; soweit auf eine Stammeinlage weniger als 1 000 S bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 250 000 S eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
 (2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einem Kreditinstitut im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Kreditinstitute und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
-(3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem aus der Liste ersichtlichen Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis ist im Fall der Einzahlung durch Gutschrift auf ein Konto eines Kreditinstitutes oder der Österreichischen Postsparkasse durch Vorlage einer schriftlichen Bestätigung des Kreditinstitutes oder der Österreichischen Postsparkasse durch Vorlage einer schrftlichen Bestätigung des Kreditinstitutes oder der Österreichischen Postsparkasse zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut oder die Österreichische Postsparkasse der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
+(3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem aus der Liste ersichtlichen Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
 (4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
 (5) Diese Ersatzansprüche verjähren in fünf Jahren von der Eintragung der Gesellschaft an.
 (6) Vergleiche und Verzichtleistungen hinsichtlich solcher Ansprüche haben keine rechtliche Wirkung, soweit der Ersatz zur Befriedigung der Gläubiger erforderlich ist.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12037441","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
+
+§ 10a. (1) Erreicht der Wert einer Sacheinlage im Zeitpunkt der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch nicht den Betrag der dafür übernommenen Stammeinlage, so hat der Gesellschafter in Höhe des Fehlbetrags eine Einlage in Geld zu leisten.
+(2) Der Anspruch der Gesellschaft verjährt in fünf Jahren seit der Eintragung der Gesellschaft in das Firmenbuch.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12022997","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -190,12 +196,11 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (2) Ist nach dem Gesellschaftsvertrage jeder Geschäftsführer für sich allein zur Geschäftsführung berufen, so muß, wenn einer unter ihnen gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, dieselbe unterbleiben, es sei denn, daß der Gesellschaftsvertrag etwas anderes bestimmt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12023009","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 22","id":"NOR12037442","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 22. (1) Die Geschäftsführer haben Sorge zu tragen, daß die erforderlichen Bücher der Gesellschaft geführt werden.
-(2) Die Generalversammlung kann im Einzelfall die Frist des § 222 Abs. 1 HGB auf Antrag der Geschäftsführer aus wichtigem Grund um längstens zwei Monate verlängern.
-(3) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
-(4) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 3 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
+(2) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
+(3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 3 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12023010","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -398,11 +403,11 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Bei der Abstimmung im schriftlichen Wege wird die nach dem Gesetze oder dem Gesellschaftsvertrage zu einer Beschlußfassung der Generalversammlung erforderliche Mehrheit nicht nach der Zahl der abgegebenen, sondern nach der Gesamtzahl der allen Gesellschaftern zustehenden Stimmen berechnet.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12023034","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 35","id":"NOR12037443","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 35.
 (1) Der Beschlußfassung der Gesellschafter unterliegen nebst den in diesem Gesetze an anderen Stellen bezeichneten Gegenständen:
-- 1. die Prüfung und Feststellung des Jahresabschlusses, die Verteilung des Bilanzgewinns, falls letzterer im Gesellschaftsvertrag einer besonderen Beschlußfassung von Jahr zu Jahr vorbehalten ist, und die Entlastung der Geschäftsführer sowie des etwa bestehenden Aufsichtsrats; diese Beschlüsse sind in den ersten acht Monaten jedes Geschäftsjahrs für das abgelaufene Geschäftsjahr zu fassen; diese Frist verlängert sich in demselben Ausmaß, wie die Generalversammlung die Frist gemäß § 22 Abs. 2 verlängert; die Generalversammlung kann jedoch im Einzelfall die Frist zur Beschlußfassung durch die Generalversammlung auf Antrag der Geschäftsführer aus wichtigem Grund um längstens weitere zwei Monate verlängern;
+- 1. die Prüfung und Feststellung des Jahresabschlusses, die Verteilung des Bilanzgewinns, falls letzterer im Gesellschaftsvertrag einer besonderen Beschlußfassung von Jahr zu Jahr vorbehalten ist, und die Entlastung der Geschäftsführer sowie des etwa bestehenden Aufsichtsrats; diese Beschlüsse sind in den ersten acht Monaten jedes Geschäftsjahrs für das abgelaufene Geschäftsjahr zu fassen;
 - 2. die Einforderung von Einzahlungen auf die Stammeinlagen;
 - 3. die Rückzahlung von Nachschüssen;
 - 4. die Entscheidung, ob Prokura oder Handelsvollmacht zum gesamten Geschäftsbetriebe erteilt werden darf;

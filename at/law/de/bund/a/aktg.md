@@ -842,11 +842,11 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (2) Über Fragen der Geschäftsführung kann die Hauptversammlung nur entscheiden, wenn der Vorstand oder, sofern es sich um ein gemäß § 95 Abs. 5 seiner Zustimmung vorbehaltenes Geschäft handelt, der Aufsichtsrat es verlangt.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12027349","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+<!-- {"label":"§ 104","id":"NOR12037432","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 104. Entlastung
-(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Entlastung der Mitglieder des Vorstands und der Mitglieder des Aufsichtsrats. Diese Frist verlängert sich in demselben Ausmaß, wie der Aufsichtsrat die Frist gemäß § 125 Abs. 1 verlängert. Der Aufsichtsrat kann jedoch im Einzelfall die Frist zur Beschlußfassung durch die Hauptversammlung auf Antrag des Vorstands aus wichtigem Grund um längstens weitere zwei Monate verlängern.
-(2) Die Verhandlung über die Entlastung ist mit der Verhandlung über die Gewinnverteilung (§ 126) zu verbinden. Der Vorstand hat den Jahresabschluß mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung vorzulegen. § 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Entlastung der Mitglieder des Vorstands und der Mitglieder des Aufsichtsrats.
+(2) Die Verhandlung über die Entlastung ist mit der Verhandlung über die Gewinnverteilung (§ 126) zu verbinden. Der Vorstand hat den Jahresabschluß mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung vorzulegen. § 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
 (3) (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 371/1982.)
 
 ## § 105
@@ -1024,39 +1024,37 @@ In der Hauptversammlung ist ein Verzeichnis der erschienenen oder vertretenen Ak
 Die Gesellschaft kann auf einen Anspruch, dessen Geltendmachung die Minderheit nach § 122 Abs. 1 verlangt hat, nur verzichten oder sich darüber vergleichen, wenn von den die Minderheit bildenden Aktionären so viele zustimmen, daß die Aktien der übrigen nicht mehr den zehnten Teil und im Fall des § 122 Abs. 1 Satz 3 den zwanzigsten Teil des Grundkapitals erreichen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12027370","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 125","id":"NOR12037433","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **FÜNFTER TEIL**
 **Rechnungslegung**
 **ERSTER ABSCHNITT**
 **Jahresabschluß. Gewinnverteilung. Geschäftsbericht**
-§ 125. Feststellung des Jahresabschlusses
-(1) Der Aufsichtsrat kann im Einzelfall die Frist des § 222 Abs. 1 HGB auf Antrag des Vorstands aus wichtigem Grund um längstens zwei Monate verlängern.
-(2) Der Aufsichtsrat hat sich innerhalb von zwei Monaten nach Vorlegung gegenüber dem Vorstand über den Jahresabschluß zu erkären.
-(3) Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
-(4) Entscheiden sie sich für die Feststellung durch die Hauptversammlung oder billigt der Aufsichtsrat den Jahresabschluß nicht, so hat der Vorstand unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
-(5) Die Hauptversammlung zur Feststellung des Jahresabschlusses hat in den ersten acht Monaten des Geschäftsjahres stattzufinden. Für die Verlängerung der Frist gilt § 104 Abs. 1 sinngemäß.
-(6) Der Jahresabschluß und der Konzernabschluß nebst dem Bericht des Aufsichtsrats sind mindestens während der letzten 14 Tage vor dem Tag der Hauptversammlung in dem Geschäftsraum der Gesellschaft zur Einsicht der Aktionäre aufzulegen. Auf Verlangen ist jedem Aktionär spätestens vierzehn Tage vor dem Tag der Versammlung eine Abschrift der Vorlagen zu erteilen. An die Stelle des Tages der Versammlung tritt, wenn die Teilnahme an der Versammlung von der Hinterlegung der Aktien abhängig ist, der Tag, bis zu dessen Ablauf die Aktien zu hinterlegen sind.
-(7) Die Verhandlung über den Jahresabschluß und den Konzernabschluß ist mit den Verhandlungen über die Gewinnverteilung (§ 126) und die Entlastung (§ 104) zu verbinden. Die Verhandlung ist zu vertagen, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit es verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur zu berücksichtigen, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Ist die Verhandlung vertagt, so kann keine neue Vertagung verlangt werden.
-(8) (Anm.: Aufgehoben durch Art. I Z 10, BGBl. Nr. 371/1982.)
+**Feststellung des Jahresabschlusses**
+§ 125. (1) Der Aufsichtsrat hat sich innerhalb von zwei Monaten nach Vorlegung gegenüber dem Vorstand über den Jahresabschluß zu erklären.
+(2) Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, wenn sich nicht Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entscheiden.
+(3) Entscheiden sie sich für die Feststellung durch die Hauptversammlung oder billigt der Aufsichtsrat den Jahresabschluß nicht, so hat der Vorstand unverzüglich die Hauptversammlung zur Feststellung des Jahresabschlusses einzuberufen.
+(4) Die Hauptversammlung zur Feststellung des Jahresabschlusses hat in den ersten acht Monaten des Geschäftsjahres stattzufinden.
+(5) Der Jahresabschluß und der Konzernabschluß nebst dem Bericht des Aufsichtsrats sind mindestens während der letzten 14 Tage vor dem Tag der Hauptversammlung in dem Geschäftsraum der Gesellschaft zur Einsicht der Aktionäre aufzulegen. Auf Verlangen ist jedem Aktionär spätestens 14 Tage vor dem Tag der Versammlung eine Abschrift der Vorlagen zu erteilen. An die Stelle des Tages der Versammlung tritt, wenn die Teilnahme an der Versammlung von der Hinterlegung der Aktien abhängig ist, der Tag, bis zu dessen Ablauf die Aktien zu hinterlegen sind.
+(6) Die Verhandlung über den Jahresabschluß und den Konzernabschluß ist mit den Verhandlungen über die Gewinnverteilung (§ 126) und die Entlastung (§ 104) zu verbinden. Die Verhandlung ist zu vertagen, wenn es die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit es verlangt, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur zu berücksichtigen, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Ist die Verhandlung vertagt, so kann keine neue Vertagung verlangt werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12027371","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+<!-- {"label":"§ 126","id":"NOR12037434","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 126. Gewinnverteilung
-(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Verteilung des Reingewinns (Gewinnverteilung). Für die Verlängerung der Frist gilt § 104 Abs. 1 sinngemäß.
+(1) Die Hauptversammlung beschließt alljährlich in den ersten acht Monaten des Geschäftsjahrs über die Verteilung des Reingewinns (Gewinnverteilung).
 (2) Der Vorstand hat einen Vorschlag für die Gewinnverteilung dem Aufsichtsrat und mit dessen Bericht der Hauptversammlung vorzulegen.
-§ 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+§ 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
 (3) An den vom Vorstand mit Billigung des Aufsichtsrats festgestellten Jahresabschluß ist die Hauptversammlung gebunden. Sie kann jedoch den Reingewinn ganz oder teilweise von der Verteilung ausschließen, soweit sie auf Grund der Satzung hiezu ermächtigt ist,
 Die Änderungen des Jahresabschlusses, die hiedurch nötig werden, hat der Vorstand vorzunehmen.
 (4) (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 371/1982.)
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12027372","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 127","id":"NOR12037435","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **Aufstellen des Lageberichts**
-§ 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 HGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen. Der Aufsichtsrat kann im Einzelfall diese Frist auf Antrag des Vorstands aus wichtigem Grund um längstens zwei Monate verlängern.
-(2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 4) vorzulegen. § 125 Abs. 6 über die Auflegung des Jahresabschlusses gilt sinngemäß.
+§ 127. (1) Der Vorstand hat in den ersten fünf Monaten des Geschäftsjahrs für das vergangene Geschäftsjahr einen Lagebericht aufzustellen und diesen mit dem Jahresabschluß (§ 222 Abs. 1 HGB) und dem Vorschlag für die Gewinnverteilung (§ 126) dem Aufsichtsrat vorzulegen.
+(2) Der Vorstand hat den Lagebericht mit dem Bericht des Aufsichtsrats (§ 96) der Hauptversammlung zur Verhandlung über die Entlastung, die Gewinnverteilung und die Feststellung des Jahresabschlusses (§ 125 Abs. 3) vorzulegen. § 125 Abs. 5 über die Auflegung des Jahresabschlusses gilt sinngemäß.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12027375","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1421,11 +1419,11 @@ Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetz
 (3) Die Beträge, die aus der Auflösung von Rücklagen und aus der Kapitalherabsetzung gewonnen sind, dürfen auch nach diesen Vorschriften nicht als Gewinn ausgeschüttet werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12027433","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 188","id":"NOR12037436","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 188. Rückwirkung der Kapitalherabsetzung
 (1) Im Jahresabschluß für das letzte vor der Beschlußfassung über die Kapitalherabsetzung abgelaufene Geschäftsjahr können Grundkapital und Rücklagen in der Höhe ausgewiesen werden, wie sie nach der Kapitalherabsetzung bestehen sollen.
-(2) In diesem Fall beschließt die Hauptversammlung über den Jahresabschluß. Der Beschluß ist zugleich mit dem Beschluß über die Kapitalherabsetzung zu fassen. § 125 Abs. 1, 2, 4 bis 7 gilt sinngemäß.
+(2) In diesem Fall beschließt die Hauptversammlung über den Jahresabschluß. Der Beschluß ist zugleich mit dem Beschluß über die Kapitalherabsetzung zu fassen. § 125 Abs. 1, 3 bis 6 gilt sinngemäß.
 (3) Die Beschlüsse sind nichtig, wenn der Beschluß über die Kapitalherabsetzung nicht binnen drei Monaten nach der Beschlußfassung in das Firmenbuch eingetragen worden ist; der Lauf der Frist ist gehemmt, solange eine Anfechtungs- oder Nichtigkeitsklage anhängig ist oder eine zur Kapitalherabsetzung beantragte behördliche Genehmigung noch nicht erteilt ist.
 
 ## § 189
@@ -1479,7 +1477,7 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 (2) Anmeldung und Eintragung der Durchführung der Herabsetzung können mit Anmeldung und Eintragung des Beschlusses über die Herabsetzung verbunden werden.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12027440","since":"1966-01-01"} -->
+<!-- {"label":"§ 195","id":"NOR12037437","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **SIEBENTER TEIL**
 **Anfechtbarkeit und Nichtigkeit der Hauptversammlungsbeschlüsse**
@@ -1490,7 +1488,7 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 (1) Ein Beschluß der Hauptversammlung kann wegen Verletzung des Gesetzes oder der Satzung durch Klage angefochten werden (Anfechtungsklage).
 (2) Die Anfechtung kann auch darauf gestützt werden, daß ein Aktionär mit der Stimmrechtsausübung vorsätzlich für sich oder einen Dritten gesellschaftsfremde Sondervorteile zum Schaden der Gesellschaft oder ihrer Aktionäre zu erlangen suchte und der Beschluß geeignet ist, diesem Zweck zu dienen. § 100 Abs. 3 gilt sinngemäß.
 (3) Stellt die Hauptversammlung den Jahresabschluß fest, so kann eine Anfechtung auf eine Verletzung der Vorschriften über die Gliederung des Jahresabschlusses nicht gestützt werden, wenn Klarheit und Übersichtlichkeit des Jahresabschlusses nur unwesentlich beeinträchtigt sind.
-(4) Eine Verletzung des Gesetzes liegt hinsichtlich des Beschlusses über die Verteilung des Reingewinns oder die Entlastung des Vorstands oder des Aufsichtsrats insbesondere auch dann vor, wenn die Bestimmungen des § 125 Abs. 6 nicht eingehalten worden sind.
+(4) Eine Verletzung des Gesetzes liegt hinsichtlich des Beschlusses über die Verteilung des Reingewinns oder die Entlastung des Vorstands oder des Aufsichtsrats insbesondere auch dann vor, wenn die Bestimmungen des § 125 Abs. 5 nicht eingehalten worden sind.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12027441","since":"1966-01-01"} -->
@@ -1635,11 +1633,11 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 (5) Prokuristen können nicht bestellt werden. Bestehende Prokuren erlöschen und gelten als Handlungsvollmachten. Das Erlöschen der Prokuren ist zum Firmenbuch anzumelden.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12027456","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 211","id":"NOR12037438","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 211. Eröffnungsbilanz, Jahresabschluß und Lagebericht
 (1) Die Abwickler haben für den Beginn der Abwicklung eine Bilanz (Eröffnungsbilanz) und weiterhin für den Schluß jedes Jahres einen Jahresabschluß und einen Geschäftsbericht aufzustellen; das bisherige Geschäftsjahr der Gesellschaft kann beibehalten werden.
-(2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 125 Abs. 1, 2, 4 bis 7 und § 127 dieses Bundesgesetzes und die §§ 222, 236, 237, 277 und 281 HGB.
+(2) Die Hauptversammlung beschließt über die Eröffnungsbilanz, den Jahresabschluß und über die Entlastung der Abwickler und des Aufsichtsrats. Für den Jahresabschluß und den Lagebericht gelten sinngemäß die §§ 125 Abs. 1, 3 bis 6 und § 127 dieses Bundesgesetzes und die §§ 222, 236, 237, 277 und 281 HGB.
 (3) Die §§ 201 bis 211 über die Wertansätze in der Jahresbilanz sowie die §§ 224 bis 230 über die Gliederung und die §§ 269 bis 276 über die Prüfung des Jahresabschlusses des HGB gelten nicht. Das Gericht hat jedoch auf Antrag von Aktionären, deren Anteile zusammen den zwanzigsten Teil des Grundkapitals oder den Nennbetrag von fünf Millionen Schilling erreichen, aus wichtigem Grund eine Prüfung des Jahresabschlusses anzuordnen; in diesem Fall gelten die §§ 269 bis 276 HGB sinngemäß.
 (4) Die Vorschriften des Handelsgesetzbuches über die Handelsbücher sind anzuwenden.
 (5) Die Vorschriften für den Jahresabschluß gelten sinngemäß für die Eröffnungsbilanz.
@@ -2010,10 +2008,10 @@ Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerb
 - 3. über die im Anhang (§§ 236 bis 240 HGB) oder im Lagebericht (§ 243 HGB) anzugeben den Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12027503","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 258","id":"NOR12037439","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 § 258. Zwangsstrafen
-(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 4 bis 6, 126, 127, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
+(1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen handelsrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 104 Abs. 2, 112 Abs. 3, 121 Abs. 1 bis 3, 125 Abs. 3 bis 5, 126, 127, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2 dieses Bundesgesetzes sowie der §§ 14, 222 Abs. 1 und 281 HGB vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
 § 283 Abs. 2 HGB ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 38, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
