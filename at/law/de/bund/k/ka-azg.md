@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12113180","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12115731","since":"1999-01-01","amended_by":"BGBl. I Nr. 96/1998"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -30,14 +30,15 @@ language_status: "official"
 - 10. Kuranstalten
 als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst zur Aufrechterhaltung des Betriebes ununterbrochen erforderlich ist.
 (2) Als Angehörige von Gesundheitsberufen im Sinne dieses Bundesgesetzes gelten
-- 1. Ärzte/Ärztinnen,
-- 2. Angehörige des Krankenpflegefachdienstes gemäß § 4 des Krankenpflegegesetzes, BGBl. Nr. 102/1961,
-- 3. Angehörige der gehobenen medizinisch-technischen Dienste gemäß § 1 MTD-Gesetz, BGBl. Nr. 460/1992,
-- 4. Angehörige der medizinisch-technischen Fachdienste gemäß § 37 des Krankenpflegegesetzes, BGBl. Nr. 102/1961,
-- 5. Angehörige der Sanitätshilfsdienste gemäß § 43a und § 44 Abs. 1 lit. a bis e und lit. g bis i Krankenpflegegesetz, BGBl. Nr. 102/1961,
-- 6. Hebammen gemäß § 2 Hebammengesetz, BGBl. Nr. 310/1994,
-- 7. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen gemäß § 12 Abs. 1 des Psychologengesetzes, BGBl. Nr. 360/1990, sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß § 6 Abs. 1 des Psychologengesetzes, BGBl. Nr. 360/1990,
-- 8. Psychotherapeuten/Psychotherapeutinnen gemäß § 13 Abs. 1 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß §§ 3 Abs. 2 Z 2 und 6 Abs. 3 Z 2 oder 4 des Psychotherapiegesetzes, BGBl. Nr. 361/1990.
+- 1. Ärzte/Ärztinnen gemäß Ärztegesetz 1984, BGBl. Nr. 373,
+- 2. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
+- 3. Angehörige der gehobenen medizinisch-technischen Dienste gemäß MTD-Gesetz, BGBl. Nr. 460/1992,
+- 4. Angehörige des medizinisch-technischen Fachdienstes gemäß dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
+- 5. Angehörige der Sanitätshilfsdienste gemäß MTF-SHD-G, BGBl. Nr. 102/1961,
+- 6. Hebammen gemäß Hebammengesetz, BGBl. Nr. 310/1994,
+- 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
+- 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
+- 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990.
 (3) Dieses Bundesgesetz gilt nicht für leitende Dienstnehmer/innen, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind.
 (4) Dieses Bundesgesetz gilt weiters nicht für die Beschäftigung von Dienstnehmer/innen, für die das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, gilt.
 
@@ -53,7 +54,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113182","since":"1997-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12115732","since":"1999-01-01","amended_by":"BGBl. I Nr. 96/1998"} -->
 
 **Arbeitszeit**
 § 3. (1) Die Tagesarbeitszeit darf 13 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
@@ -61,7 +62,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 1. innerhalb eines Durchrechnungszeitraumes von bis zu 17 Wochen im Durchschnitt 48 Stunden und
 - 2. in den einzelnen Wochen des Durchrechnungszeitraumes 60 Stunden
 nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Im Rahmen seiner Mitwirkungsbefugnisse bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 8), die den Verhandlungen beizuziehen sind, herzustellen.
+(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 9), die den Verhandlungen beizuziehen sind, herzustellen.
 (4) Der Durchrechnungszeitraum gemäß § 4 Abs. 1, 4 und 5 kann durch Betriebsvereinbarung (Abs. 3) auf bis zu 26 Wochen ausgedehnt werden.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
