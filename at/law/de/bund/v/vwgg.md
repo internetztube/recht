@@ -664,7 +664,7 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 §§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40034316","since":"2002-08-14","amended_by":"BGBl. I Nr. 124/2002"} -->
+<!-- {"label":"§ 73","id":"NOR40054254","since":"2004-07-31","amended_by":"BGBl. I Nr. 89/2004"} -->
 
 **Inkrafttreten**
 § 73. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -672,6 +672,12 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 (3) § 23 Abs. 1 und § 24 Abs. 2 zweiter Satz treten gleichzeitig mit dem Inkrafttreten des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999, in Kraft.
 (4) Die §§ 24 Abs. 3 und 4, 33a und 74 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2002 tritt mit 1. Oktober 2002 in Kraft.
+(6) § 21 Abs. 1, § 23, § 24 Abs. 2 und 3, § 28 Abs. 1 Z 1, § 30 Abs. 3, § 33a, § 34 Abs. 1, § 36 Abs. 2 letzter Satz und Abs. 6, § 38a samt Überschrift, § 38b samt Überschrift, § 43 Abs. 3, 8 und 9, § 44, § 47 Abs. 2 Z 1, § 49 Abs. 1 und 5, § 50, § 52 Abs. 1, § 53, § 54 Abs. 1 und 3 und § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2004 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft; zugleich treten § 24 Abs. 4 und § 26a außer Kraft.
+(7) Mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 89/2004 treten, soweit sie noch in Geltung stehen, in ihrer zu diesem Zeitpunkt geltenden Fassung außer Kraft:
+- 1. das Übergangsrecht anläßlich von Novellen zum Verwaltungsgerichtshofgesetz 1965, Anlage 2 zur Kundmachung des Bundeskanzlers vom 20. Dezember 1984, mit der das Verwaltungsgerichtshofgesetz 1965 wiederverlautbart wird, BGBl. Nr. 10/1985;
+- 2. das Bundesgesetz, mit dem das Verwaltungsgerichtshofgesetz 1985 geändert wird, BGBl. Nr. 564/1985;
+- 3. das Bundesgesetz, mit dem das Verwaltungsgerichtshofgesetz und das Richterdienstgesetz geändert werden, BGBl. Nr. 330/1990.
+Durch die aufgehobenen Bundesgesetze geänderte gesetzliche Bestimmungen bleiben unberührt; durch diese aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40023705","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
