@@ -1208,11 +1208,10 @@ der allgemeinen Beitragsgrundlage.
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40030029","since":"2003-04-01","amended_by":"BGBl. I Nr. 74/2002"} -->
+<!-- {"label":"§ 53a","id":"NOR40041183","since":"2003-06-01","amended_by":"BGBl. I Nr. 28/2003"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
-§ 53a. (1) Der Dienstgeber hat für alle bei ihm gemäß § 5 Abs. 2 beschäftigten Personen zu leisten:
-einen Beitrag zur Unfallversicherung in der Höhe von 1,4% der allgemeinen Beitragsgrundlage.
+§ 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,4% der allgemeinen Beitragsgrundlage zu leisten.
 (Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
 (3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 13,65%, für alle anderen Personen 14,2% der allgemeinen Beitragsgrundlage. Davon entfallen
 - a) auf die Krankenversicherung als allgemeiner Beitrag
@@ -1235,14 +1234,14 @@ und als Zusatzbeitrag 0,25%,
 (3) Die Gewährung der Zuschüsse und deren Abwicklung ist durch Verordnung, welche vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen ist, zu regeln.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40021925","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 54","id":"NOR40041184","since":"2003-06-01","amended_by":"BGBl. I Nr. 28/2003"} -->
 
 **Sonderbeiträge.**
 § 54. (1) Von den Sonderzahlungen nach § 49 Abs. 2 sind in der Kranken-, Unfall- und Pensionsversicherung Sonderbeiträge mit dem gleichen Hundertsatz wie für sonstige Bezüge nach § 49 Abs. 1 zu entrichten; hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum 60fachen Betrag der für die betreffende Versicherung in Betracht kommenden Höchstbeitragsgrundlage (§ 45 Abs. 1) unter Bedachtnahme auf § 45 Abs. 2 zu berücksichtigen.
 (2) Der Hauptverband kann mit Zustimmung der zuständigen Interessenvertretungen der Dienstnehmer und Dienstgeber und der zuständigen Krankenversicherungsträger festsetzen, daß die Sonderzahlungen bei bestimmten Gruppen von Versicherten mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt werden. § 49 Abs. 4 vorletzter Satz ist entsprechend anzuwenden.
 (3) Die Bestimmungen der §§ 51 bis 53 über die Aufteilung der allgemeinen Beiträge auf den Versicherten und den Dienstgeber gelten entsprechend für die Sonderbeiträge.
 (4) § 44 Abs. 5 gilt entsprechend.
-(5) Der Zusatzbeitrag nach § 51a und § 51b, der Ergänzungsbeitrag nach § 51c und die Pauschalbeiträge nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
+(5) Der Zusatzbeitrag nach § 51a und § 51b, der Ergänzungsbeitrag nach § 51c und der Pauschalbeitrag nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40023512","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -6536,12 +6535,12 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 (15) Der Verwaltungsrat hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 im Jahr 1999 von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss des Verwaltungsrates die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr, erstmals für das Jahr 2002, bis zum 31. Juli des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR40037403","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
+<!-- {"label":"§ 447g","id":"NOR40041185","since":"2003-06-01","amended_by":"BGBl. I Nr. 28/2003"} -->
 
 **Ausgleichsfonds der Pensionsversicherungsträger**
 § 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
 (2) Die Mittel des Ausgleichsfonds werden aufgebracht durch:
-- a) die Erträge aus Zusatzbeiträgen (§ 51a) und aus den auf die Pensionsversicherung entfallenden Pauschalbeiträgen (§ 53a);
+- a) die Erträge aus Zusatzbeiträgen (§ 51a) und aus dem auf die Pensionsversicherung entfallenden Pauschalbeitrag (§ 53a);
 (Anm.: lit. b aufgehoben durch BGBl. Nr. 411/1996)
 - c) die Überweisungen gemäß Abs. 3 und 4;
 - d) sonstige Einnahmen.
