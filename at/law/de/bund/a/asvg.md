@@ -1203,6 +1203,17 @@ und als Zusatzbeitrag 0,25%,
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
 (5) Die gemäß Abs. 1 Z 2 und gemäß Abs. 3 auf die Pensionsversicherung entfallenden Beiträge sind an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu überweisen.
 
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40049371","since":"2002-10-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Zuschüsse an die Dienstgeber**
+§ 53b. (1) Den Dienstgebern können Zuschüsse aus Mitteln der Unfallversicherung zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften an bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt der österreichischen Eisenbahnen unfallversicherte Dienstnehmer nach Unfällen geleistet werden.
+(2) Abs. 1 ist so anzuwenden, dass die Zuschüsse gebühren
+- 1. nur jenen Dienstgeber(inne)n, die in ihrem Unternehmen regelmäßig weniger als 51 Dienstnehmer(innen) beschäftigen, wobei die Anzahl der Dienstnehmer(innen) nach § 77a ASchG zu ermitteln ist,
+- 2. ab dem ersten Tag der Entgeltfortzahlung bis höchstens sechs Wochen je Arbeitsjahr (Kalenderjahr) und
+- 3. in der Höhe von 50% des entsprechenden fortgezahlten Entgelts.
+(3) Die Gewährung der Zuschüsse und deren Abwicklung ist durch Verordnung, welche vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen ist, zu regeln.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40021925","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
