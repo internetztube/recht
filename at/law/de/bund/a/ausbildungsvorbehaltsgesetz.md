@@ -29,9 +29,9 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 (2) Der Versuch ist strafbar. Werbung gilt als Versuch.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12139625","since":"1996-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40021243","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 2. Wer durch Handlungen oder Unterlassungen gegen § 1 Abs. 1 verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 500 000 S zu bestrafen.
+§ 2. Wer durch Handlungen oder Unterlassungen gegen § 1 Abs. 1 verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 36 300 Euro zu bestrafen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12140568","since":"1997-08-20","amended_by":"BGBl. I Nr. 108/1997"} -->
