@@ -27,8 +27,3 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR12013791","since":"1992-03-14"} -->
 
 § 3. Die Zuständigkeit des Bundesministers für Land- und Forstwirtschaft zur Auszahlung der Förderungsmittel des Bundes durch ihn selbst oder andere hiemit betraute Rechtsträger wird durch §§ 1 und 2 nicht berührt, soweit die den Förderungsmaßnahmen zugrundeliegen Förderungsrichtlinien nicht anderes vorsehen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12013792","since":"1992-03-14"} -->
-
-§ 4. Diese Verordnung tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
