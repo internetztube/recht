@@ -816,16 +816,6 @@ Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht di
 
 Artikel 112. (Anm.: Entfallen.)
 
-## Art. 113
-<!-- {"label":"Art. 113","id":"NOR12002788","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 113. (Anm.: Entfallen.)
-
-## Art. 114
-<!-- {"label":"Art. 114","id":"NOR12002789","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 114. (Anm.: Entfallen.)
-
 ## Art. 115
 <!-- {"label":"Art. 115","id":"NOR12002790","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
