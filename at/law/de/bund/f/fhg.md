@@ -116,9 +116,9 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 <!-- {"label":"§ 8","id":"NOR40029201","since":"2002-05-01"} -->
 
 **Präsident/Präsidentin und Vizepräsident/Vizepräsidentin**
-§ 8. (1) Der Präsident/die Präsidentin und der Vizepräsident/die Vizepräsidentin des Fachhochschulrates werden vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst aus den Mitgliedern des Fachhochschulrates bestellt. Ihre Funktionsperiode beträgt drei Jahre; eine einmalige Wiederbestellung in unmittelbarer Folge für eine weitere Funktionsperiode ist zulässig.
-(2) Dem Präsidenten/der Präsidentin und dem Vizepräsidenten/der Vizepräsidentin ist eine angemessene Vergütung für seine/ihre Tätigkeit zu gewähren. Über die Höhe dieser Vergütungen entscheidet der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst.
-(3) Der Bundesminister für Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister für Unterricht und Kunst auf Antrag oder nach Anhörung des Fachhochschulrates den Präsidenten/die Präsidentin oder den Vizepräsidenten/die Vizepräsidentin des Fachhochschulrates vor Ablauf der Funktionsperiode abzuberufen, wenn dieser/diese seine/ihre Amtspflichten gröblich verletzt oder vernachlässigt hat oder nicht mehr in der Lage ist, seine/ihre Amtspflichten zu erfüllen. Zwecks Anhörung des Fachhochschulrates hat der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst das älteste Mitglied des Fachhochschulrates zur Einberufung einer Sitzung des Fachhochschulrates mit dem Tagesordnungspunkt „Abberufung des Präsidenten/der Präsidentin“ oder „Abberufung des Vizepräsidenten/der Vizepräsidentin“ aufzufordern. Ein Abberufungsantrag des Fachhochschulrates bedarf der Zweidrittelmehrheit.
+§ 8. (1) Der Präsident/die Präsidentin und der Vizepräsident/die Vizepräsidentin des Fachhochschulrates werden von der zuständigen Bundesministerin oder dem zuständigen Bundesminister aus den Mitgliedern des Fachhochschulrates bestellt. Ihre Funktionsperiode beträgt drei Jahre; eine einmalige Wiederbestellung in unmittelbarer Folge für eine weitere Funktionsperiode ist zulässig.
+(2) Dem Präsidenten/der Präsidentin und dem Vizepräsidenten/der Vizepräsidentin ist eine angemessene Vergütung für seine/ihre Tätigkeit zu gewähren. Über die Höhe dieser Vergütungen entscheidet die zuständige Bundesministerin oder der zuständige Bundesminister.
+(3) Die zuständige Bundesministerin oder der zuständige Bundesminister hat auf Antrag oder nach Anhörung des Fachhochschulrates den Präsidenten/die Präsidentin oder den Vizepräsidenten/die Vizepräsidentin des Fachhochschulrates vor Ablauf der Funktionsperiode abzuberufen, wenn dieser/diese seine/ihre Amtspflichten gröblich verletzt oder vernachlässigt hat oder nicht mehr in der Lage ist, seine/ihre Amtspflichten zu erfüllen. Zwecks Anhörung des Fachhochschulrates hat die zuständige Bundesministerin oder der zuständige Bundesminister das älteste Mitglied des Fachhochschulrates zur Einberufung einer Sitzung des Fachhochschulrates mit dem Tagesordnungspunkt „Abberufung des Präsidenten/der Präsidentin” oder „Abberufung des Vizepräsidenten/der Vizepräsidentin” aufzufordern. Ein Abberufungsantrag des Fachhochschulrates bedarf der Zweidrittelmehrheit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40029202","since":"2002-05-01"} -->
@@ -126,7 +126,7 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 **Versammlungen, Beschlußerfordernisse und Geschäftsordnung**
 § 9. (1) Der Fachhochschulrat übt seine Tätigkeit in Vollversammlungen aus. Diese sind vom Präsidenten/von der Präsidentin schriftlich einzuberufen und haben mindestens zweimal pro Jahr stattzufinden.
 (2) Der Fachhochschulrat ist beschlußfähig, wenn mindestens zwei Drittel seiner Mitglieder anwesend sind; er faßt die Beschlüsse mit einfacher Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme des Präsidenten/der Präsidentin den Ausschlag.
-(3) Der Fachhochschulrat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung bedarf der Genehmigung durch den Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst.
+(3) Der Fachhochschulrat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung bedarf der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12124850","since":"1993-05-29"} -->
@@ -138,9 +138,9 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 <!-- {"label":"§ 11","id":"NOR40029203","since":"2002-05-01"} -->
 
 **Aufsicht**
-§ 11. (1) Der Fachhochschulrat unterliegt der Aufsicht durch den Bundesminister für Wissenschaft und Forschung und der Kontrolle durch den Rechnungshof. Die Aufsicht des Bundesministers für Wissenschaft und Forschung erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie auf die Erfüllung der dem Fachhochschulrat obliegenden Aufgaben.
-(2) Der Bundesminister für Wissenschaft und Forschung ist berechtigt, sich über alle Angelegenheiten des Fachhochschulrates zu informieren. Der Bundesminister für Unterricht und Kunst kann entsprechende Informationen im Wege des Bundesministers für Wissenschaft und Forschung einholen. Der Fachhochschulrat ist verpflichtet, dem Bundesminister für Wissenschaft und Forschung Auskünfte über seine Angelegenheiten zu erteilen, Akten und Unterlagen über die vom Bundesminister für Wissenschaft und Forschung bezeichneten Gegenstände vorzulegen, von diesem angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
-(3) Der Bundesminister für Wissenschaft und Forschung hat Beschlüsse und Bescheide des Fachhochschulrates aufzuheben oder deren Durchführung zu untersagen, wenn der Beschluß bzw. Bescheid im Widerspruch zu geltenden Gesetzen oder Verordnungen steht. In diesem Fall ist der Fachhochschulrat verpflichtet, den der Rechtsauffassung des Bundesministers für Wissenschaft und Forschung entsprechenden Rechtszustand unverzüglich herzustellen.
+§ 11. (1) Der Fachhochschulrat unterliegt der Aufsicht durch die zuständige Bundesministerin oder den zuständigen Bundesminister und der Kontrolle durch den Rechnungshof. Die Aufsicht der zuständigen Bundesministerin oder des zuständigen Bundesministers erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie auf die Erfüllung der dem Fachhochschulrat obliegenden Aufgaben.
+(2) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten des Fachhochschulrates zu informieren. Der Fachhochschulrat ist verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte über seine Angelegenheiten zu erteilen, Akten und Unterlagen über die von der zuständigen Bundesministerin oder von dem zuständigen Bundesministerbezeichneten Gegenstände vorzulegen, von diesem angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(3) Die zuständige Bundesministerin oder der zuständige Bundesminister hat Beschlüsse und Bescheide des Fachhochschulrates aufzuheben oder deren Durchführung zu untersagen, wenn der Beschluß bzw. Bescheid im Widerspruch zu geltenden Gesetzen oder Verordnungen steht. In diesem Fall ist der Fachhochschulrat verpflichtet, den der Rechtsauffassung der zuständigen Bundesministerin oder des zuständigen Bundesministers entsprechenden Rechtszustand unverzüglich herzustellen.
 (4) Im aufsichtsbehördlichen Verfahren hat der Fachhochschulrat Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 
 ## § 12
@@ -249,7 +249,7 @@ Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachte
 <!-- {"label":"§ 19","id":"NOR40029208","since":"2002-05-01"} -->
 
 **Vollziehung**
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft und Forschung, hinsichtlich der §§ 6 Abs. 2 und 5, 7 Abs. 2, 5 und 6, 8 Abs. 1 bis 3, 9 Abs. 3, 14 Abs. 3 und 15 Abs. 1 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40029209","since":"2002-05-01","amended_by":"BGBl. I Nr. 58/2002"} -->
