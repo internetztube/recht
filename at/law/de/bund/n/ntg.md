@@ -139,87 +139,87 @@ Aufrundung
 (2) Die Notariatskammer hat auf Ersuchen des Gerichtes eine Stellungnahme über die Richtigkeit und Angemessenheit der beanspruchten Gebühren zu erstatten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12029184","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 18","id":"NOR12039340","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 **II. ABSCHNITT**
 **TARIF**
 **Wertgebühren**
 § 18. (1) Für zweiseitige Rechtsgeschäfte, soweit sie nicht unter die §§ 19, 20 oder 22 fallen, beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 87 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 173 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 50 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 149 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 219 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 368 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 462 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 555 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 110 S mehr,
-- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 110 S mehr,
-- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 110 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 105 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 208 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 60 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 179 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 263 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 442 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 555 S mehr,
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 666 S mehr,
+- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 332 S mehr,
+- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 332 S mehr,
+- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 332 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
 (2) Betrifft jedoch das Rechtsgeschäft hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient es unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 55 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 110 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 40 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 94 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 142 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 188 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 462 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 555 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 110 S mehr,
-- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 110 S mehr,
-- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 110 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 66 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 132 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 48 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 113 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 171 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 226 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 555 S mehr,
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 666 S mehr,
+- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 332 S mehr,
+- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 332 S mehr,
+- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 332 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12029185","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 19","id":"NOR12039341","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 19. (1) Für Verträge (Erklärungen) über Darlehen, sonstige Schuldbekenntnisse, Pfandbestellungen, Krediteinräumungen, Forderungsabtretungen oder Bürgschaften beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 48 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 94 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 35 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 103 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 142 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 219 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 282 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 282 S mehr,
-- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 555 S mehr,
-- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 555 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 58 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 113 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 42 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 124 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 171 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 263 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 339 S mehr
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 339 S mehr,
+- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 666 S mehr,
+- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 666 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
 (2) Betrifft jedoch der Vertrag (die Erklärung) hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient er (sie) unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 40 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 79 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 32 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 72 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 94 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 110 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 282 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 282 S mehr,
-- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 555 S mehr,
-- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 555 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 48 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 95 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 39 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 87 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 113 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 132 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 339 S mehr,
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 339 S mehr,
+- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 666 S mehr,
+- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 666 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12029186","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 20","id":"NOR12039342","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 20. (1) Für Vereinbarungen, die sich nur auf Wertsicherung, Stundung oder Änderung der Verzinsung beziehen, für umfangreiche Vollmachten, die bereits die wesentlichen Bestimmungen des vorzunehmenden Rechtsgeschäfts enthalten, für Anweisungen und für Erklärungen, die die Zustimmung zu einer Einverleibung oder Löschung in den öffentlichen Büchern, eine Vorrangseinräumung oder den Verzicht auf einen bücherlichen Rang oder auf ein anderes bücherliches Recht enthalten, sowie für einseitige Erklärungen, die nicht unter eine andere Bestimmung dieses Tarifes fallen, beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 32 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 63 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 25 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 57 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 75 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 88 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 113 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 225 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 225 S mehr,
-- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 225 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 39 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 76 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 30 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 69 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 90 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 106 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 136 S mehr,
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 270 S mehr,
+- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 270 S mehr,
+- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 270 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
 (2) Betrifft jedoch ein in Abs. 1 genanntes Geschäft hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient es unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 25 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 50 S
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 19 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 44 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 57 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 63 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 75 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 150 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 150 S mehr,
-- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 150 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 30 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 60 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 23 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 53 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 69 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 76 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 90 S mehr,
+- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 180 S mehr,
+- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 180 S mehr,
+- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 180 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12029187","since":"1974-01-01"} -->
@@ -227,59 +227,59 @@ Aufrundung
 § 21. Besorgt der Notar bei Geschäften, die unter die §§ 18 Abs. 2, § 19 Abs. 2 oder § 20 Abs. 2 fallen, auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 100.000 S Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 100.000 S Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12029188","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 22","id":"NOR12039343","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 22. Für einfache Vollmachten, besonders wenn eine Drucksorte verwendet werden kann, und für Quittungen beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 5 000 S 17 S,
-- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 22 S,
-- 3. über 10 000 S bis einschließlich 30 000 S 25 S,
-- 4. über 30 000 S bis einschließlich 50 000 S 37 S,
-- 5. über 50 000 S bis einschließlich 100 000 S 54 S,
-- 6. über 100 000 S 75 S.
+- 1. bis einschließlich 5 000 S 21 S,
+- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 27 S,
+- 3. über 10 000 S bis einschließlich 30 000 S 30 S,
+- 4. über 30 000 S bis einschließlich 50 000 S 45 S,
+- 5. über 50 000 S bis einschließlich 100 000 S 65 S,
+- 6. über 100 000 S 90 S.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12029189","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 23","id":"NOR12039344","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 23. (1) Für Proteste über Wechsel, Schecks und andere Urkunden beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 2 000 S 48 S,
-- 2. über 2 000 S bis einschließlich 50 000 S für je angefangene weitere 1 000 S um 24 S mehr,
-- 3. über 50 000 S bis einschließlich 100 000 S für je angefangene weitere 1 000 S um 13 S mehr,
-- 4. über 100 000 S für je angefangene weitere 1 000 S um 9 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 500 000 S entspräche.
+- 1. bis einschließlich 2 000 S 58 S,
+- 2. über 2 000 S bis einschließlich 50 000 S für je angefangene weitere 1 000 S um 29 S mehr,
+- 3. über 50 000 S bis einschließlich 100 000 S für je angefangene weitere 1 000 S um 16 S mehr,
+- 4. über 100 000 S für je angefangene weitere 1 000 S um 11 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 500 000 S entspräche.
 (2) Für jede weitere Vorlegung des Wechsels, des Schecks oder der anderen Urkunde und für die Nachfrage bei der Meldebehörde ist die Zeitgebühr, jedoch für die halbe Stunde nie mehr als die Wertgebühr zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12029190","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 24","id":"NOR12039345","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 24. (1) Für die Übernahme von Geldern, Sparbüchern, Wertpapieren und Wertsachen zur Verwahrung einschließlich der Verbuchung, Verrechnung und Ausfolgung an den bestimmten Empfänger, der Rückstellung an den Übergeber oder der Besorgung des Erlages bei Behörden beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 17 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 28 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 12 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 25 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 55 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 72 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 188 S mehr,
-- 8. über 300 000 S für je angefangene weitere 50 000 S um 375 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 000 000 S entspräche.
+- 1. bis einschließlich 1 000 S 21 S,
+- 2. über 1 000 S bis einschließlich 2 000 S 34 S,
+- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 15 S mehr,
+- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 30 S mehr,
+- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 66 S mehr,
+- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 87 S mehr,
+- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 226 S mehr,
+- 8. über 300 000 S für je angefangene weitere 50 000 S um 450 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 000 000 S entspräche.
 (2) Die Gebühr nach Abs. 1 gilt für die ersten zwölf Monate der Verwahrung. Für jeden angefangenen weiteren Monat ist ein Zwölftel der Gebühr zu entrichten.
 (3) Für die Gebarung mit Wechseln, Schecks oder anderen Urkunden, die zur Erhebung eines Protestes übernommen werden, ist außer der Protestgebühr keine Gebühr nach Abs. 1 zu entrichten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12029191","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 25","id":"NOR12039346","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 § 25. (1) Für die Beglaubigung einer Unterschrift beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 5 000 S 20 S,
-- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 25 S,
-- 3. über 10 000 S bis einschließlich 50 000 S 50 S,
-- 4. über 50 000 S bis einschließlich 600 000 S für je angefangene weitere 50 000 S um 25 S mehr,
-- 5. über 600 000 S bis einschließlich 1 000 000 S für je angefangene weitere 200 000 S um 25 S mehr,
-- 6. über 1 000 000 S für je angefangene weitere 1 000 000 S um 100 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
+- 1. bis einschließlich 5 000 S 24 S,
+- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 30 S,
+- 3. über 10 000 S bis einschließlich 50 000 S 60 S,
+- 4. über 50 000 S bis einschließlich 600 000 S für je angefangene weitere 50 000 S um 30 S mehr,
+- 5. über 600 000 S bis einschließlich 1 000 000 S für je angefangene weitere 200 000 S um 30 S mehr,
+- 6. über 1 000 000 S für je angefangene weitere 1 000 000 S um 120 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
 (2) Sind gleichzeitig die Unterschriften mehrerer Personen auf einem Schriftstück zu beglaubigen, so ist für die zweite und jede weitere Unterschrift nur die Hälfte der Gebühr nach Abs. 1 zu entrichten.
 (3) Die Gebühren nach Abs. 1 gelten auch für Lebenszeugnisse.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12029192","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 26","id":"NOR12039347","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 **Zeitgebühren**
-§ 26. Die Zeitgebühr beträgt für jede, wenn auch bloß angefangene halbe Stunde 94 S.
+§ 26. Die Zeitgebühr beträgt für jede, wenn auch bloß angefangene halbe Stunde 113 S.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12029193","since":"1974-01-01"} -->
@@ -296,10 +296,10 @@ Aufrundung
 - 4. für die Beurkundung von Beratungen oder Beschlüssen (§ 87 Notariatsordnung) oder von Auslosungen (§ 88 Notariatsordnung) das Achtfache; wird hierbei jedoch ein unter die §§ 18 bis 20 oder 22 fallendes Geschäft beurkundet, so hat hierfür der Notar Anspruch auf die Wertgebühr, sofern diese höher ist als die Zeitgebühr.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12029195","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 29","id":"NOR12039348","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 **Abschriftenbeglaubigungsgebühren**
-§ 29. Für die Bestätigung der Übereinstimmung von Abschriften oder Ablichtungen beträgt die Gebühr für jede Seite der Abschrift oder Ablichtung 17 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+§ 29. Für die Bestätigung der Übereinstimmung von Abschriften oder Ablichtungen beträgt die Gebühr für jede Seite der Abschrift oder Ablichtung 21 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12029196","since":"1974-01-01"} -->
@@ -323,10 +323,10 @@ Aufrundung
 (2) Ist in den Fällen des Abs. 1 wegen Dringlichkeit der Tätigkeit die Benützung eines Kraftwagens geboten, so ist der Aufwand für den Kraftwagen zu ersetzen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12029198","since":"1985-04-01","amended_by":"BGBl. Nr. 99/1985"} -->
+<!-- {"label":"§ 32","id":"NOR12039349","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
 
 **Kanzleigebühren**
-§ 32. Die Schreibgebühr beträgt für jede Seite 17 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+§ 32. Die Schreibgebühr beträgt für jede Seite 21 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12029199","since":"1974-01-01"} -->
