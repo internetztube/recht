@@ -1191,11 +1191,11 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160476","since":"1976-12-17"} -->
+<!-- {"label":"Art. 2","id":"NOR12160472","since":"1977-06-23"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 667/1976, zu § 125 Abs. 5, BGBl. Nr. 194/1961)**
-Auf Grundlage des § 125 Abs. 2 der Bundesabgabenordnung in der Fassung vor diesem Bundesgesetz erlassene Rechtsvorschriften gelten als auf Grund des § 125 Abs. 5 der Bundesabgabenordnung in der Fassung dieses Bundesgesetzes erlassen.
+**(Anm.: aus BGBl. Nr. 320/1977, zu § 212, BGBl. Nr. 194/1961)**
+Die Bestimmung des Art. I ist ab 1. Dezember 1977 anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
