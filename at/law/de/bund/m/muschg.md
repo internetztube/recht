@@ -321,57 +321,57 @@ Musterrechtsverletzungen
 (5) Die Verfahrenskosten sind vom Antragsteller zu tragen, wenn der Antragsgegner durch sein Verhalten zur Antragstellung nicht Anlaß gegeben und den Anspruch innerhalb der ihm für die Gegenschrift gesetzten Frist anerkannt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12035486","since":"1991-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40024971","since":"2002-01-01"} -->
 
 VI. GEBÜHREN
 Bei der Anmeldung zu zahlende Gebühren
 § 40. (1) Bei der Anmeldung sind folgende Gebühren zu zahlen:
 1. Anmeldegebühr
-a) für eine Einzelanmeldung..........................600 S,
-b) für eine Sammelanmeldung (§ 13)...................750 S,
-zuzüglich 80 S für das 11. und für jedes
+a) für eine Einzelanmeldung.......................... 43 €,
+b) für eine Sammelanmeldung (§ 13)................... 54 €,
+zuzüglich 5 € für das 11. und für jedes
 weitere der darin zusammengefaßten Muster;
 2. Zuschlag für eine Geheimmusteranmeldung ( § 14)........50vH
 der zu zahlenden Anmeldegebühr;
-3. Klassengebühr für eine Einzelanmeldung pro Klasse....150 S;
+3. Klassengebühr für eine Einzelanmeldung pro Klasse.... 10 €;
 4. Lagergebühr für dreidimensionale Muster pro
-Musterexemplar.......................................500 S;
+Musterexemplar....................................... 36 €;
 - 5. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist (§ 43 Abs. 1).
 (2) Der Druckkostenbeitrag gemäß Abs. 1 Z 5 ist zurückzuerstatten, wenn die Anmeldung nicht zur Veröffentlichung (§ 17) führt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12035487","since":"1991-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40024974","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 Erneuerungsgebühr
-§ 41. (1) Die Erneuerungsgebühr beträgt für Einzelmuster für die erste Verlängerung der Schutzdauer 900 S und für die zweite Verlängerung 1200 S, für Muster einer Sammelanmeldung für die erste Verlängerung der Schutzdauer 300 S und für die zweite Verlängerung 400 S pro Muster. Sie kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu entrichten.
+§ 41. (1) Die Erneuerungsgebühr beträgt für Einzelmuster für die erste Verlängerung der Schutzdauer 65 € und für die zweite Verlängerung 87 €, für Muster einer Sammelanmeldung für die erste Verlängerung der Schutzdauer 21 € und für die zweite Verlängerung 29 € pro Muster. Sie kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu entrichten.
 (2) Die Erneuerungsgebühren können von jede an dem Muster interessierten Person eingezahlt werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12036237","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
+<!-- {"label":"§ 42","id":"NOR40024976","since":"2002-01-01"} -->
 
 Verfahrensgebühren
 § 42. (1) Die Gebühren betragen für:
-1. die Beschwerde (§ 28)..............................800 S;
+1. die Beschwerde (§ 28).............................. 58 €;
 2. jeden vor der Nichtigkeitsabteilung
-zu verhandelnden Antrag (§ 29)....................2600 S;
-3. die Berufung (§ 30)...............................4000 S;
+zu verhandelnden Antrag (§ 29).................... 188 €;
+3. die Berufung (§ 30)............................... 290 €;
 4. a) den Antrag auf Eintragung eines
 Vorbenützerrechtes (§ 5 Abs. 4),
 auf Übertragung unter Lebenden (§ 10),
 auf Eintragung einer Lizenz (§ 22 Abs. 4)
 oder einer Lizenzübertragung oder auf eine
 der sonst im § 22 Abs. 1 vorgesehenen
-Eintragungen in das Musterregister..............700 S;
+Eintragungen in das Musterregister.............. 50 €;
 b) den Antrag auf Eintragung einer
-Streitanmerkung (§ 22 Abs. 3)...................300 S.
+Streitanmerkung (§ 22 Abs. 3)................... 21 €.
 (2) Die Gebühren gemäß Abs. 1 sind für jedes angemeldete oder geschützte Muster zu zahlen, das Gegenstand des Antrages, der Beschwerde oder der Berufung ist.
 (3) Die Gebühren gemäß Abs. 1 Z 1 und 3 sind zurückzuerstatten, wenn die Beschwerde oder die Berufung im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist. Von den im Abs. 1 Z 2 und 3 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der vor der Nichtigkeitsabteilung zu verhandelnde Antrag oder die Berufung zurückgewiesen oder das Verfahren eingestellt wird, ohne daß es zu einer mündlichen Verhandlung gekommen ist. Von den im Abs. 1 Z 4 festgesetzten Gebühren ist die Hälfte zurückzuerstatten, wenn der Antrag vor der Beschlußfassung zurückgezogen wird.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12036238","since":"1992-12-05","amended_by":"BGBl. Nr. 772/1992"} -->
+<!-- {"label":"§ 43","id":"NOR40024977","since":"2002-01-01"} -->
 
 Besondere Gebühren
-§ 43. (1) Mit Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Musterzertifikate, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 100 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
+§ 43. (1) Mit Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Veröffentlichungen, Beglaubigungen, Registerauszüge, Musterzertifikate, Prioritätsbelege und Amtszeugnisse festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 79 € nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970 sinngemäß anzuwenden.
 (2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund dieses Bundesgesetzes zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht rechtzeitig gezahlt werden.
 
 ## § 44
