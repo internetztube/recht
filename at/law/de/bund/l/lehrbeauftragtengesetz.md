@@ -71,10 +71,12 @@ mehr Schülern .................................... 2,9 €.
 § 3. Der Bundesminister für Bildung, Wissenschaft und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12124840","since":"1993-08-01","amended_by":"BGBl. Nr. 325/1993"} -->
+<!-- {"label":"§ 4","id":"NOR40026545","since":"2002-01-05","amended_by":"BGBl. I Nr. 10/2002"} -->
 
 § 4. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, hinsichtlich des § 3 jedoch im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen, betraut.
 (3) Mit Inkrafttreten dieses Gesetzes tritt das Bundesgesetz über die Vergütung der Unterrichtstätigkeit der Lehrbeauftragten im Bereich des Bundesministeriums für Unterricht und Kunst und des Bundesministeriums für Land- und Forstwirtschaft, BGBl. Nr. 343/1981, außer Kraft.
 (4) Mit Inkrafttreten dieses Gesetzes tritt § 3 der Verordnung des Bundesministers für Unterricht und Kunst über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der Fassung der Verordnung BGBl. Nr. 504/1977 außer Kraft.
 (5) Der Titel sowie § 1 Abs. 6 und §§ 3 und 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 325/1993 treten mit 1. August 1993 in Kraft.
+(6) In der Fassung des Bundesgesetzes BGBl. I Nr. 10/2002 treten in Kraft: Der Titel, § 1 Abs. 1 und 4 in der Fassung der Z 3, § 3 sowie der Entfall des § 1 Abs. 8 mit 1. September 2001.
+(7) Die Umstellung der in § 1 Abs. 4, 5 und 6 genannten Schillingbeträge auf Eurobeträge sowie § 1 Abs. 8 (neu) treten mit 1. Jänner 2002 in Kraft.
