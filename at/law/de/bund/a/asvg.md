@@ -1026,6 +1026,12 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
 
+## § 51c
+<!-- {"label":"§ 51c","id":"NOR12113119","since":"1997-07-01"} -->
+
+**Ergänzungsbeitrag zur Finanzierung der Krankenversicherung der Lehrlinge**
+§ 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12093502","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
