@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12111941","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12114038","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -205,6 +205,8 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
   - k) Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX.
 (2) Für die Einreihung in die Gebührenstufen sind die Besoldungsgruppe, Verwendungsgruppe, Funktionsgruppe, Gehaltsgruppe, Dienstklasse und Gehaltsstufe maßgebend, denen der Beamte zur Zeit der Dienstreise, Dienstzuteilung, Dienstverrichtung im Dienstort oder Übersiedlung angehört.
 (3) Lehrer, denen eine Dienstzulage nach §71 oder nach §71a des Gehaltsgesetzes1956 gebührt, sind in die Gebührenstufe einzureihen, in die sie im Falle ihrer Ernennung zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe einzureihen wären.
+(4) Ändert sich während einer nicht mehr als 30 Tage dauernden Dienstreise oder Dienstzuteilung die Einreihung des Beamten in die Gebührenstufen, so ist die Gebührenstufe maßgebend, der der Beamte zum Zeitpunkt der Beendigung der Dienstreise oder Dienstzuteilung angehört.
+(5) Tritt während einer nicht mehr als 30 Tage dauernden Dienstreise oder Dienstzuteilung eine Änderung der in diesem Bundesgesetz in Schillingbeträgen festgesetzten Tarife in Kraft, so sind die nach diesen Tarifen zu bemessenden Reisegebühren für die gesamte Dauer der Dienstreise oder Dienstzuteilung nach dem zum Zeitpunkt der Beendigung der Dienstreise oder Dienstzuteilung geltenden Tarif zu berechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12107999","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -736,9 +738,9 @@ der Verkehrsabteilungen ....................... 1 260S,
 §41. Gendarmeriebeamte, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12095292","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+<!-- {"label":"§ 42","id":"NOR12114044","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-§42. Die Teilnahme an der gendarmeriefachlichen Grundausbildung in Gendarmerieschulen oder bei Landesgendarmeriekommanden begründet bei unverheirateten Beamten nur den Anspruch auf die Reisekostenvergütung und die Reisezulage für die Reise vom tatsächlichen Wohnort in den Schulort und von diesem nach Beendigung der Ausbildung in den zugewiesenen Dienstort.
+§42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Gendarmeriedienst an einer Gendarmerieschule oder bei einem Landesgendarmeriekommando gebührt einem nicht verheirateten Gendarmeriebeamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluß des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort. Dies gilt nicht, wenn der Gendarmeriebeamte Anspruch auf mindestens eine Kinderzulage hat.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12109191","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -797,16 +799,16 @@ der Bundespolizeibehörden anzuwenden.
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12108014","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 49a","id":"NOR12114045","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §49a. (1) Für die Aufwendungen, die mit der Teilnahme an
-- 1. Schulveranstaltungen im Sinne der Schulveranstaltungsverordnung, BGBl. Nr.397/1990, und
+- 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr.498/1995, und
 - 2. gleichwertigen Schulveranstaltungen, die an den Pädagogischen und Berufspädagogischen Akademien durchgeführt werden,
-verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
+verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 (2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 2a (für Lehrer an Pflichtschulen) und
 2. der Gebührenstufe 2b (für Lehrer an mittleren und höheren Schulen, an Pädagogischen und Berufspädagogischen Akademien)
 auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
-(3) Abweichend von §25 Abs.2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß §§2 bis 5 der Schulveranstaltungsverordnung, BGBl. Nr.397/1990, mit Ausnahme des Schüleraustausches nicht der Zustimmung des zuständigen Bundesministers.
+(3) Abweichend von §25 Abs.2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß der Schulveranstaltungenverordnung nicht der Zustimmung des zuständigen Bundesministers.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093303","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -1020,7 +1022,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12111943","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 77","id":"NOR12114048","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1039,6 +1041,10 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (8) §22 Abs.2, §24, §29 Abs.1 Z2, §32 Abs.2 und 3, §35b Abs.1 lit.a, §35c Abs.3, §35e Abs.1, §35i Abs.1 und §74 Z1 in der Fassung des Bundesgesetzes BGBl. Nr.297/1995 treten mit 1.Mai 1995 in Kraft.
 (9) §73 in der Fassung des Bundesgesetzes BGBl. Nr.522/1995 tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr.522/1995 folgenden Tag in Kraft.
 (10) §3 Abs.1 Z1 lit.e, Z2 lit.i, Z3 lit.i und Z4 lit.h, die Überschrift zu §68 und §68 Abs.1 und 1a in der Fassung des Bundesgesetzes BGBl. Nr.375/1996 treten mit 1.Mai 1996 in Kraft.
+(11) In der Fassung des Bundesgesetzes BGBl.I Nr.61/1997 treten in Kraft:
+- 1. §2 Abs.5, §20 Abs.4, §25c Abs.4, §31 Abs.2, §33 Abs.2, §67 Abs.2 und §68 Abs.1 und die Aufhebung des §68 Abs.1a mit 15.Februar 1997,
+- 2. §10 Abs.3 und 4 mit 1.Juni 1997,
+- 3. §3 Abs.4 und 5, §42 und §49a Abs.1 und 3 mit 1.Juli 1997.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
