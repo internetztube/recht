@@ -45,7 +45,7 @@ language_status: "official"
 - 1. die Firmenbuchnummer;
 - 2. die Firma;
 - 3. die Rechtsform;
-- 4. der Sitz und die für Zustellungen maßgebliche Geschäftsanschrift;
+- 4. der Sitz und die für Zustellungen maßgebliche Geschäftsanschrift; falls die Bezeichnung des Sitzes nicht mit dem Namen der politischen Gemeinde übereinstimmt, ist außerdem die politische Gemeinde, in der der Sitz liegt, anzugeben;
 - 5. eine kurze Bezeichnung des Geschäftszweigs nach eigener Angabe;
 - 6. Zweigniederlassungen mit ihrem Ort, der für Zustellungen maßgeblichen Geschäftsanschrift und ihrer Firma, wenn sie von der Firma der Hauptniederlassung abweicht;
 - 7. der Tag der Feststellung der Satzung bzw. des Abschlusses des Gesellschaftsvertrags;
@@ -56,7 +56,7 @@ language_status: "official"
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
 - 14. die Abweisung eines Antrags auf Eröffnung des Konkurses mangels hinreichenden Vermögens;
-- 15. eine Rechtsnachfolge und ihr Rechtsgrund;
+- 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 
 ## § 4
@@ -64,15 +64,13 @@ language_status: "official"
 
 **Besondere Eintragungen**
 § 4. Bei Einzelkaufleuten, Personengesellschaften des Handelsrechts und Erwerbsgesellschaften sind ferner einzutragen:
-- 1. der Zusammenschluß nach § 11 des Strukturverbesserungsgesetzes;
-hinsichtlich der Einzelkaufleute und der persönlich haftenden Gesellschafter außerdem:
-- 2. Ehepakte;
-- 3. die Bestellung eines Sachwalters, die Verlängerung der Minderjährigkeit und das Verlassenschaftsprovisorium (§ 32a HGB);
-- 4. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
+- 1. Ehepakte;
+- 2. die Bestellung eines Sachwalters, die Verlängerung der Minderjährigkeit und das Verlassenschaftsprovisorium (§ 32a HGB);
+- 3. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
 bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem:
-- 5. der Tag ihres Beginns;
-- 6. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
-- 7. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen.
+- 4. der Tag ihres Beginns;
+- 5. Name und Geburtsdatum der nicht vertretungsbefugten persönlich haftenden Gesellschafter, gegebenenfalls ihre Firmenbuchnummer;
+- 6. Name und Geburtsdatum der Kommanditisten, gegebenenfalls ihre Firmenbuchnummer sowie die Höhe ihrer Vermögenseinlagen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12036748","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
@@ -81,7 +79,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals sowie dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse;
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses nach den §§ 277, 279 und 280 HGB;
-- 4. die Verschmelzung in den Fällen der §§ 219 ff AktG, die Vermögensübertragung in den Fällen der §§ 235 ff AktG, die Umwandlung in den Fällen der §§ 239 ff AktG und nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, die Fusion nach § 96 GmbHG sowie die Einbringung nach § 1 Abs. 2 und § 8 des Strukturverbesserungsgesetzes;
+- 4. die Verschmelzung in den Fällen der §§ 219 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung, die Vermögensübertragung in den Fällen der §§ 235 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung, die Umwandlung in den Fällen der §§ 239 ff. Aktiengesetz 1965 in der jeweils geltenden Fassung und nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, die Fusion nach § 96 GmbHG in der jeweils geltenden Fassung sowie die Spaltung nach dem SpaltG in der jeweils geltenden Fassung;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
 bei Gesellschaften mit beschränkter Haftung außerdem:
 - 6. Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen.
@@ -93,7 +91,7 @@ bei Gesellschaften mit beschränkter Haftung außerdem:
 - 1. das Datum des Genossenschaftsvertrags;
 - 2. die Höhe des Geschäftsanteils und des Haftungsbetrags sowie die Art der Haftung der Genossenschafter;
 - 3. die Art und Weise der von der Genossenschaft ausgehenden Bekanntmachungen;
-- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz und die Einbringung nach § 1 Abs. 2 des Strukturverbesserungsgesetzes.
+- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12035633","since":"1991-01-01"} -->
@@ -285,7 +283,8 @@ bleiben unberührt.
 <!-- {"label":"§ 34","id":"NOR12036750","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Firmenbuchabfrage**
-§ 34. Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
+§ 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
+(2) Firmenbuchabfragen, die sich auf sämtliche Eintragungen aller Firmenbuchgerichte oder zumindest eines Firmenbuchgerichtes beziehen (Sammelabfragen), können nach Maßgabe der technischen und personellen Möglichkeiten durch Übermittlung eines Sammelauszugs auf einem besonderen Datenträger erledigt werden. Die Sammelabfrage ist bei einem Firmenbuchgericht schriftlich einzubringen. Die Eintragungen, die der Sammelauszug enthalten soll, sind dabei durch Angabe eines Stichtages, wenn sich die Abfrage aber auf die während eines bestimmten Zeitraums (bestimmter Zeiträume) geänderten und neu hinzugekommenen Eintragungen bezieht, durch Angabe der Stichtage für Beginn und Ende des Zeitraums zu bezeichnen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12035661","since":"1991-01-01"} -->
