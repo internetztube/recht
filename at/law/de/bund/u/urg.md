@@ -249,6 +249,16 @@ language_status: "official"
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40045691","since":"2003-10-29"} -->
+
+**Artikel VI**
+**In-Kraft-Tretens- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 92/2003, zu § 21, BGBl. I Nr. 114/1997)**
+(1) Art. II bis V treten mit 1. Jänner 2004 in Kraft.
+(Anm.: Abs. 2 bis 6 betreffen andere Rechtsvorschriften)
+(7) § 21 URG in der Fassung des Art. IV ist auf Reorganisationsverfahren anzuwenden, die nach dem 31. Dezember 2003 eingeleitet werden.
+
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022161","since":"2002-01-01"} -->
 
