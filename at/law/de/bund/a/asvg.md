@@ -849,34 +849,41 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160982","since":"1960-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160983","since":"1960-05-01"} -->
 
 **Artikel II.**
-**(Anm.: aus BGBl. Nr. 290/1959, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt am 1. Jänner 1960 in Kraft.
-(2) Sind die Voraussetzungen für den Anspruch auf Hilflosenzuschuß zu Hinterbliebenenrenten aus der Pensionsversicherung am 1. Jänner 1960 erfüllt, so gebührt der Hilflosenzuschuß ab diesem Tage, wenn der Antrag bis zum 30. Juni 1960 gestellt wird.
+**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
+Die gemäß § 51 Abs. 1 Z. 1 und § 77 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes durch die Satzungen der Krankenversicherungsträger festgesetzten Beitragssätze erhöhen sich mit Beginn der Beitragsperiode Mai 1960 um je 0,3. Diese Erhöhung steht einer Änderung der Beitragssätze durch den Versicherungsträger im Rahmen der Bestimmungen des § 51 Abs. 2 und § 77 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160980","since":"1958-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12160984","since":"1960-05-01"} -->
 
 **Artikel III.**
-**(Anm.: aus BGBl. Nr. 157/1958, zu BGBl. Nr. 189/1955)**
-Beiträge zur Pensionsversicherung, die von den in die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz einbezogenen freiberuflich tätigen bildenden Künstlern für die Zeit ab 1. Jänner 1956 in der Pensionsversicherung der Angestellten entrichtet worden sind, sind von der Pensionsversicherungsanstalt der Angestellten an die Pensionsversicherungsanstalt der gewerblichen Wirtschaft zu überweisen. Die Pensionsversicherungsanstalt der gewerblichen Wirtschaft hat die einlangenden Beträge, soweit sie die Zeit ab 1. Jänner 1958 betreffen, zur Bedeckung der Beitragsschuldigkeiten zu verwenden, die für die in Betracht kommenden Versicherten seit 1. Jänner 1958 unter Zugrundelegung der Beitragsgrundlage gemäß § 17 und des Beitragssatzes gemäß § 18 Abs. 1 lit. b entstanden sind. Verbleibende Restbeträge sind von der Pensionsversicherungsanstalt der gewerblichen Wirtschaft zur Abdeckung künftig fällig werdender Beitragsschuldigkeiten zu verwenden. Soweit dies nicht möglich ist, gelten sie als Beiträge zur Höherversicherung.
+**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
+(1) Satzungsmäßige Mehrleistungen (§ 121 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) dürfen nur mit Zustimmung des Hauptverbandes der österreichischen Sozialversicherungsträger neu eingeführt, erhöht oder erweitert werden. Das gleiche gilt für die Neueinführung freiwilliger Leistungen (§§ 155 und 156 des Allgemeinen Sozialversicherungsgesetzes).
+(2) Die Bestimmungen des Abs. 1 treten am 31. März 1961 außer Wirksamkeit.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160979","since":"1958-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12160985","since":"1960-05-01"} -->
 
 **Artikel IV.**
-**Wirksamkeitsbeginn.**
-**(Anm.: aus BGBl. Nr. 294/1957, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt ist, am 1. Jänner 1958 in Kraft.
-(2) Es treten in Kraft
-- a) rückwirkend mit dem 1. Jänner 1956 die Bestimmungen des Art. I Z. 7, 8, 11 bis 14,
-- b) rückwirkend mit dem 1. Jänner 1957 die Bestimmungen des Art. I Z. 6 und 9 lit. b und c,
-- c) mit dem 1. Juli 1958 die Bestimmungen des Art. II Z. 10 und 12.
-(3) Die Bestimmungen des Art. I Z. 2, 3 und 4 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz) nach dem 31. Dezember 1957 liegt. Liegt der Stichtag vor dem 1. Jänner 1958, so sind in der Pensionsversicherung der Angestellten noch die bisherigen Bestimmungen des § 272 Allgemeines Sozialversicherungsgesetz über die Berufsunfähigkeitsrente bei Arbeitslosigkeit weiter anzuwenden, dies auch dann, wenn die Rente nach § 272 Abs. 1 des bezogenen Gesetzes wegen Antrittes einer Beschäftigung oder selbständigen Erwerbstätigkeit nach dem 31. Dezember 1957 wegfällt und diese Beschäftigung (Erwerbstätigkeit) später wieder endet.
-(4) Die Bestimmungen des Art. II Z. 5 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955) nach dem 30. Juni 1958 liegt.
-(5) Die nach den Bestimmungen des § 522a Abs. 2 Z. 2 Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 9 lit. a erhöhten Renten in der Pensionsversicherung der Angestellten gebühren für die Zeit ab 1. Jänner 1958.
+**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
+Für die Zeit vom 1. Mai bis 31. Dezember 1960 ersetzt der Bund den Trägern der Krankenversicherung über den im § 168 des Allgemeinen Sozialversicherungsgesetzes vorgesehenen Ersatz hinaus weitere 50 v. H. des Aufwandes an Wochengeld.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160986","since":"1960-05-01"} -->
+
+**Artikel V.**
+**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
+Für die Zeit vom 1. Mai 1960 bis 31. Dezember 1960 erhöht sich der Bauschbetrag gemäß § 319a um 16⅔ Millionen Schilling.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160987","since":"1960-05-01"} -->
+
+**Artikel VI.**
+**(Anm.: aus BGBl. Nr. 87/1960, zu BGBl. Nr. 189/1955)**
+(1) Die zur Entrichtung der Kranken(Zahnbehandlungs)scheingebühr vom Hauptverband der österreichischen Sozialversicherungsträger beziehungsweise von den Stempelverschleißämtern der Bundesfinanzverwaltung abgegebenen Wertmarken sind, soweit sie nicht verbraucht wurden, bis 31. Dezember 1960 einzulösen.
+(2) Das Nähere kann durch eine Verordnung des Bundesministeriums für Finanzen im Einvernehmen mit dem Bundesministerium für soziale Verwaltung bestimmt werden.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12094189","since":"1956-01-01"} -->
