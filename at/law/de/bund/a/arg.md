@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12100023","since":"1984-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12112097","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
 
 1. ABSCHNITT
 Geltungsbereich
@@ -32,7 +32,7 @@ Geltungsbereich
   - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948;
   - d) das Landarbeitsgesetz, BGBl. Nr. 140/1948;
   - e) das Seeschiffahrtsgesetz, BGBl. Nr. 174/1981;
-- 7. Arbeitnehmer, die dem Bäckereiarbeitergesetz, BGBl. Nr. 69/1955, unterliegen, soweit auf sie nicht § 11 Abs. 4 Bäckereiarbeitergesetz Anwendung findet;
+- 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz 1996, BGBl. Nr. 410/1996, unterliegen;
 - 8. Arbeitnehmer, die in Theaterbetrieben im Sinne des § 1 Abs. 2 Schauspielergesetz, BGBl. Nr. 441/1922, beschäftigt sind;
 - 9. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist.
 (3) Auf Arbeitnehmer gesetzlich anerkannter Kirchen und Religionsgesellschaften, die nicht in Betrieben beschäftigt sind, findet dieses Gesetz Anwendung, wenn keine gleichwertige interne Regelung besteht.
