@@ -22,6 +22,11 @@ language_status: "official"
 
 § 14. Der Rechtsanwalt ist berechtigt, im Verhinderungsfalle einen andern Rechtsanwalt unter gesetzlicher Haftung zu substituiren; in Fällen von andauernder Verhinderung oder längerer Abwesenheit ist die Substitution dem Ausschusse der Rechtsanwaltskammer anzuzeigen, welcher dieß auch dem betreffenden Oberlandesgerichte zur Verständigung an die ihm unterstehenden Gerichte mitzutheilen hat. Einer Urlaubsbewilligung zu einer längeren Abwesenheit bedarf der Rechtsanwalt nicht.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40012447","since":"1956-07-29"} -->
+
+§. 16a. (Anm.: aufgehoben durch Art. I, Z 3, BGBl. Nr. 159/1956)
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40012452","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -39,6 +44,11 @@ language_status: "official"
 <!-- {"label":"§ 31","id":"NOR40012470","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
 § 31. Die zur Ausübung des im §. 15 gedachten Substitutionsrechtes erforderliche Legitimation wird über Einschreiten des Rechtsanwaltes, bei welchem der Candidat in Verwendung steht, ausgefertigt und verliert ihre Geltung, sobald diese Verwendung aufhört.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40012471","since":"1956-07-29"} -->
+
+§ 32. (Anm.: Aufgehoben durch BGBl. Nr. 159/1956, Art. I Z 5.)
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40012422","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
