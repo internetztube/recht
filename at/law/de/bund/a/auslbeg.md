@@ -508,13 +508,13 @@ Gemeinsame Bestimmungen
 § 25. Die Sicherungsbescheinigung, die Beschäftigungsbewilligung oder Entsendebewilligung, die Arbeitserlaubnis bzw. der Befreiungsschein enthebt den Ausländer nicht der Verpflichtung, den jeweils geltenden Vorschriften über die Einreise und den Aufenthalt von Ausländern nachzukommen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12109379","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 26","id":"NOR40000022","since":"1999-11-25","amended_by":"BGBl. I Nr. 199/1999"} -->
 
 Überwachung, Auskunfts- und Meldepflicht
 § 26. (1) Die Arbeitgeber sind verpflichtet, den Landesgeschäftsstellen des Arbeitsmarktservice und den regionalen Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung und den Arbeitsinspektoraten auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung und den Arbeitsinspektoraten die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren.
 (2) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind zur Durchführung ihrer Aufgaben berechtigt, die Betriebsstätten, Betriebsräume und auswärtigen Arbeitsstellen, die Aufenthaltsräume der Arbeitnehmer sowie bei begründetem Verdacht nicht ortsüblicher Unterbringung auch die vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräume und Unterkünfte zu betreten.
 (3) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung haben bei Betreten des Betriebes den Arbeitgeber, in jenen Fällen, in denen der Arbeitgeber Arbeitsleistungen bei einem Auftraggeber erbringen läßt, auch diesen, oder deren Bevollmächtigte und den Betriebsrat von ihrer Anwesenheit zu verständigen; hiedurch darf der Beginn der Betriebskontrolle nicht unnötig verzögert werden. Vor Beginn der Betriebskontrolle ist in Betrieben, die der Aufsicht der Bergbehörden unterliegen, jedenfalls der Bergbauberechtigte oder ein von ihm namhaft gemachter Vertreter zu verständigen. Auf Verlangen haben sich die einschreitenden Organe durch einen Dienstausweis auszuweisen. Dem Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigen sowie dem Betriebsrat steht es frei, die einschreitenden Organe bei der Amtshandlung im Betrieb zu begleiten; auf Verlangen der einschreitenden Organe sind der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigte hiezu verpflichtet. Die Betriebskontrolle hat tunlichst ohne Störung des Betriebsablaufes zu erfolgen.
-(4) Der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigter ist verpflichtet, über die Identität von Personen, die sich an einem in Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufhalten, Auskunft zu geben, wenn Grund zur Annahme besteht, daß es sich bei den in Frage kommenden Personen offensichtlich um ausländische Arbeitskräfte handelt, die beschäftigt werden oder zu Arbeitsleistungen herangezogen werden sollen. Die einschreitenden Organe der in Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind berechtigt, die Identität dieser Personen zu überprüfen.
+(4) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 199/1999)
 (5) Der Arbeitgeber ist verpflichtet,
 - 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde, und
 - 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde,
@@ -538,7 +538,7 @@ Datenübermittlung
 (2) Die Arbeitsinspektion ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice technisch geeigneten Form zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12112603","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 28","id":"NOR40000024","since":"1999-11-25","amended_by":"BGBl. I Nr. 199/1999"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -553,7 +553,7 @@ bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unb
   - c) entgegen dem § 26 Abs. 1 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
   - d) entgegen dem § 26 Abs. 2 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
-  - f) entgegen dem § 26 Abs. 4 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
+  - f) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 199/1999)
 mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000;
 - 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
 - 4. wer
