@@ -121,9 +121,9 @@ language_status: "official"
 § 14. Untersteht der Empfänger einer Anstaltsordnung und dürfen ihm auf Grund gesetzlicher Bestimmungen Sendungen nur durch den Leiter der Anstalt oder durch eine von diesem bestimmte Person oder durch den Untersuchungsrichter ausgehändigt werden, so ist die Sendung dem Leiter der Anstalt oder der von ihm bestimmten Person vom Zusteller zur Vornahme der Zustellung zu übergeben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12060676","since":"1983-03-01"} -->
+<!-- {"label":"§ 15","id":"NOR12066873","since":"1998-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
-§ 15. (1) Zustellungen an Personen, die den ordentlichen oder außerordentlichen Präsenzdienst leisten, sind durch das unmittelbar vorgesetzte Kommando vorzunehmen.
+§ 15. (1) Zustellungen an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, sind durch das unmittelbar vorgesetzte Kommando vorzunehmen.
 (2) Bei sonstigen Zustellungen in Kasernen oder auf anderen militärisch genutzten Liegenschaften ist das für deren Verwaltung zuständige Kommando vorher davon in Kenntnis zu setzen. Auf Verlangen des Kommandos ist ein von ihm zu bestimmender Soldat oder Bediensteter der Heeresverwaltung dem Zusteller beizugeben.
 
 ## § 16
