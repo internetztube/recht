@@ -423,115 +423,45 @@ Das Mindestmaß dieser Gebühren beträgt 25 S.
 § 52. Gegen Bescheide und Verfügungen, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Bescheid, welcher den Versteigerungstermin bestimmt, findet ein Rechtsmittel nicht statt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12042289","since":"1950-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR12051706","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **III. Abschnitt.**
 **Vollstreckung auf grundbücherlich nicht sichergestellte Geldforderungen.**
 **Arbeitseinkommen.**
-§ 53. (1) Arbeitseinkommen, das in Geld zahlbar ist, kann nur nach Maßgabe der folgenden Bestimmungen gepfändet werden.
-(2) Arbeitseinkommen sind die Dienst- und Versorgungsbezüge, Arbeits- und Dienstlöhne, Ruhegelder und ähnliche nach dem einstweiligen oder dauernden Ausscheiden aus dem Dienst- oder Arbeitsverhältnis gewährte fortlaufende Einkünfte, ferner Hinterbliebenenbezüge sowie sonstige Vergütungen für Dienstleistungen aller Art, die die Erwerbstätigkeit des Abgabenschuldners vollständig oder zu einem wesentlichen Teil in Anspruch nehmen.
-(3) Die Pfändung des in Geld zahlbaren Arbeitseinkommens erfaßt alle Vergütungen, die dem Abgabenschuldner aus der Arbeits- oder Dienstleistung zustehen, ohne Rücksicht auf ihre Benennung oder Berechnungsart.
+§ 53. Im abgabenbehördlichen Forderungspfändungsverfahren sind die Bestimmungen der §§ 290 bis einschließlich 291a, der §§ 291d, 291e, 292, 292d, 292e, 292f, 292g, 292h Abs. 1, 292j Abs. 2 bis Abs. 5 und 299a der EO anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12042290","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+<!-- {"label":"§ 54","id":"NOR12051707","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-**Dem Arbeitseinkommen gleichgestellte Bezüge.**
-§ 54. Die für das Arbeitseinkommen erlassenen Vorschriften gelten auch für die folgenden Bezüge, soweit sie in Geld zahlbar sind
-- 1. Bezüge, die ein Dienstnehmer zum Ausgleich für Wettbewerbsbeschränkungen für die Zeit nach Beendigung seines Dienstverhältnisses beanspruchen kann;
-- 2. Renten, die auf Grund von Versicherungsverträgen gewährt werden, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
-- 3. Außerordentliche Zuwendungen, Zulagen, Versorgungsgenüsse und sonstige nicht auf Rechtsansprüchen beruhende Bezüge.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR12042291","since":"1981-12-02"} -->
-
-**Unpfändbare Bezüge.**
-§ 55. Unpfändbar sind:
-- 1. Zur Hälfte das für die Leistung von Überstunden gezahlte Entgelt;
-- 2. die für die Dauer eines Urlaubes über das Arbeitseinkommen hinaus gewährten Bezüge, Zuwendungen aus Anlaß eines besonderen Betriebsereignisses oder für langjährige Dienstleistungen, soweit alle diese Beträge den Rahmen des Üblichen nicht übersteigen;
-- 3. Aufwandsentschädigungen, Zulagen für auswärtige Beschäftigung, das Entgelt für Arbeitsmaterial, das vom Arbeit(Dienst)nehmer selbst beigestellt wird, Schmutz-, Erschwernis- und Gefahrenzulagen, soweit alle diese Beträge durch Gesetz, Kollektivvertrag, Satzung, Mindestlohntarif, Betriebsvereinbarung, Arbeits- oder Dienstordnung festgesetzt sind oder den Rahmen des Üblichen nicht übersteigen;
-- 4. Weihnachtszuwendungen bis zum Betrag der Hälfte des monatlichen Arbeitseinkommens, höchstens aber bis zu dem Betrag, der sich nach den für das gerichtliche Lohnpfändungsverfahren geltenden Vorschriften bestimmt;
-- 5. Zuwendungen aus Anlaß einer Heirat oder einer Geburt;
-- 6. Erziehungsgelder, Studienbeihilfen und ähnliche Bezüge;
-- 7. Beihilfen, die zur Abdeckung des Mehraufwandes wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit gewährt werden;
-- 8. Sterbebezüge.
-Unberührt bleiben sonstige Rechtsvorschriften, nach denen Arbeitseinkommen, Teile hievon, Beihilfen oder Entschädigungen der Exekution entzogen sind.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12042292","since":"1981-12-02"} -->
-
-**Bedingt pfändbare Bezüge.**
-§ 56. (1) Unpfändbar sind ferner
-- 1. Renten, die wegen einer Verletzung des Körpers oder der Gesundheit zu entrichten sind;
-- 2. Unterhaltsrenten, die auf gesetzlicher Vorschrift beruhen, sowie die wegen Entziehung einer solchen Forderung zu entrichtenden Renten;
-- 3. fortlaufende Einkünfte, die ein Schuldner aus Stiftungen oder sonst auf Grund der Fürsorge und Freigebigkeit eines Dritten oder auf Grund eines Altenteils oder Ausgedings(Auszugs)vertrages bezieht;
-- 4. fortlaufende Bezüge aus Witwen-, Waisen-, Sterbe-, Hilfs- und Krankenkassen, die ausschließlich oder zu einem wesentlichen Teil zu Unterstützungszwecken gewährt werden.
-(2) Diese Bezüge können nach den für Arbeitseinkommen geltenden Vorschriften gepfändet werden, wenn nach den Umständen des Falles, insbesondere nach der Art des vollstreckbaren Anspruchs und der Höhe der Bezüge, die Pfändung der Billigkeit entspricht.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR12042293","since":"1963-01-01"} -->
-
-**Pfändungsschutz für Arbeitseinkommen.**
-§ 57. Das Arbeitseinkommen unterliegt im gleichen Ausmaß nicht der Pfändung, als es nach den für das gerichtliche Lohnpfändungsverfahren bestehenden Vorschriften der Pfändung entzogen ist.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12042294","since":"1963-01-01"} -->
-
-**Berechnung des pfändbaren Arbeitseinkommens.**
-§ 58. Für die Berechnung des pfändbaren Arbeitseinkommens gilt folgendes:
-- 1. Nicht mitzurechnen sind
-  - a) die nach § 55 der Pfändung entzogenen Bezüge,
-  - b) Beträge, die unmittelbar auf Grund abgabenrechtlicher oder sozialrechtlicher Vorschriften zur Erfüllung gesetzlicher Verpflichtungen des Abgabenschuldners abzuführen sind,
-  - c) Beiträge, die der Abgabenschuldner an seine gesetzliche Interessenvertretung zu entrichten hat,
-  - d) Beiträge, die der Abgabenschuldner an ein Unternehmen der privaten Krankenversicherung leistet, soweit sie den Rahmen des Üblichen nicht übersteigen.
-- 2. Mehrere Arbeitseinkommen sind zusammenzurechnen. Der unpfändbare Grundbetrag ist in erster Linie dem Arbeitseinkommen zu entnehmen, das die wesentliche Grundlage der Lebenshaltung des Abgabenschuldners bildet. Das Finanzamt hat auf Antrag des Abgabenschuldners zu bestimmen, mit welchem Betrag der der Pfändung unterliegende Teil auf die einzelnen Arbeitseinkommen aufzuteilen ist.
-- 3. Erhält der Abgabenschuldner neben seinem in Geld zahlbaren Einkommen auch Naturalleistungen, so sind Geld- und Naturalleistungen zusammenzurechnen. In diesem Fall ist der in Geld zahlbare Betrag insoweit pfändbar, als der nach § 57 unpfändbare Teil des Gesamteinkommens durch den Wert der dem Abgabenschuldner verbleibenden Naturalleistungen gedeckt ist.
-- 4. Das der Pfändung unterliegende Arbeitseinkommen des Abgabenschuldners ist für die Berechnung des pfändbaren Teiles nach den für das gerichtliche Lohnpfändungsverfahren bestehenden Vorschriften abzurunden.
-- 5. Trifft eine Pfändung, eine Abtretung oder eine sonstige Verfügung wegen eines der im § 6 des Lohnpfändungsgesetzes, BGBl. Nr. 51/1955, bezeichneten Ansprüche mit einer Pfändung wegen eines sonstigen Anspruches zusammen, so sind auf die Unterhaltsansprüche zunächst die gemäß § 6 des Lohnpfändungsgesetzes der Pfändung in erweitertem Umfang unterliegenden Teile des Arbeitseinkommens zu verrechnen. Die Verrechnung nimmt auf Antrag eines Beteiligten das Exekutionsgericht vor. Der Drittschuldner kann, solange ihm eine Entscheidung des Exekutionsgerichtes nicht zugestellt ist, nach dem Inhalt der ihm bekannten Pfändungsbeschlüsse, Abtretungen und sonstige Verfügungen mit befreiender Wirkung leisten.
+**Kontenschutz**
+§ 54. (1) Werden beschränkt pfändbare Geldforderungen auf ein Konto des Abgabenschuldners bei einer Bank oder der Österreichischen Postsparkasse überwiesen, so ist eine Pfändung des Guthabens auf Antrag des Abgabenschuldners vom Finanzamt insoweit aufzuheben, als das Guthaben dem der Pfändung nicht unterworfenen Teil der Einkünfte für die Zeit von der Pfändung bis zum nächsten Zahlungstermin entspricht.
+(2) Wird ein bei einer Bank oder der Österreichischen Postsparkasse gepfändetes Guthaben eines Abgabenschuldners, der eine natürliche Person ist, zur Einziehung überwiesen, so darf erst vierzehn Tage nach der Zustellung des Überweisungsbescheides an den Drittschuldner aus dem Guthaben geleistet oder der Betrag hinterlegt werden.
+(3) Das Finanzamt hat die Pfändung des Guthabens über Antrag des Abgabenschuldners für den Teil aufzuheben, dessen dieser bis zum nächsten Zahlungstermin dringend bedarf, um seinen notwendigen Unterhalt zu bestreiten und seine laufenden gesetzlichen Unterhaltspflichten zu erfüllen. Der freigegebene Teil des Guthabens darf den Betrag nicht übersteigen, der dem Abgabenschuldner voraussichtlich nach Abs. 1 zu belassen ist. Der Abgabenschuldner hat im Antrag wenigstens glaubhaft zu machen, daß beschränkt pfändbare Geldforderungen auf das Konto überwiesen worden sind und daß die Voraussetzungen des ersten Satzes vorliegen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12042295","since":"1950-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR12051708","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Pfändungsschutz in Ausnahmefällen.**
-§ 59. Das Finanzamt kann dem Abgabenschuldner auf Antrag von dem nach den Bestimmungen des § 57 pfändbaren Teil seines Arbeitseinkommens ausnahmsweise einen Teil belassen, wenn dies mit Rücksicht
+§ 59. (1) Das Finanzamt kann auf Antrag des Abgabenschuldners den unpfändbaren Freibetrag (§ 291a EO) erhöhen, wenn dies mit Rücksicht
 - a) auf besondere Bedürfnisse des Abgabenschuldners aus persönlichen oder beruflichen Gründen oder
 - b) auf besonders umfangreiche gesetzliche Unterhaltspflichten des Abgabenschuldners
 geboten ist.
+(2) Das Finanzamt kann den unpfändbaren Freibetrag (§ 291a EO) herabsetzen, wenn der Abgabenschuldner im Rahmen des Arbeitsverhältnisses Leistungen von Dritten erhält, die nicht von § 290a Abs. 2 EO erfaßt werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12042296","since":"1950-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR12051709","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Änderung der Unpfändbarkeitsvoraussetzungen.**
-§ 60. Ändern sich die Voraussetzungen für die Bemessung des unpfändbaren Teils des Arbeitseinkommens, so hat das Finanzamt auf Antrag des Abgabenschuldners den Pfändungsbescheid entsprechend zu ändern. Antragsberechtigt ist auch ein Dritter, dem der Abgabenschuldner kraft Gesetzes Unterhalt zu gewähren hat. Der Drittschuldner kann nach dem Inhalt des früheren Pfändungsbescheides mit befreiender Wirkung leisten, bis ihm der Änderungsbescheid zugestellt wird.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR12042297","since":"1950-01-01"} -->
-
-**Mittelbares Arbeitseinkommen.**
-§ 61. (1) Hat sich der Empfänger der vom Abgabenschuldner geleisteten Arbeiten oder Dienste verpflichtet, Leistungen an einen Dritten zu bewirken, die nach Lage der Verhältnisse ganz oder teilweise eine Vergütung für die Leistung des Abgabenschuldners darstellen, so kann der Anspruch des Drittberechtigten insoweit auf Grund des Schuldtitels gegen den Abgabenschuldner gepfändet werden, wie wenn der Anspruch dem Abgabenschuldner zustände. Die Pfändung des Vergütungsanspruchs des Abgabenschuldners umfaßt ohne weiteres den Anspruch des Drittberechtigten. Der Pfändungsbescheid ist dem Drittberechtigten ebenso wie dem Abgabenschuldner zuzustellen.
-(2) Leistet der Abgabenschuldner einem Dritten in einem ständigen Verhältnis Arbeiten oder Dienste, die nach Art und Umfang üblicherweise vergütet werden, unentgeltlich oder gegen eine unverhältnismäßig geringe Vergütung, so gilt im Verhältnis zu dem Empfänger der Arbeits- und Dienstleistungen eine angemessene Vergütung als geschuldet. Bei der Prüfung, ob diese Voraussetzungen vorliegen, sowie bei der Bemessung der Vergütung ist auf alle Umstände des Einzelfalls, insbesondere die Art der Arbeits- oder Dienstleistung, die verwandtschaftlichen oder sonstigen Beziehungen zwischen dem Dienstberechtigten und dem Dienstverpflichteten und die wirtschaftliche Leistungsfähigkeit des Dienstberechtigten, Rücksicht zu nehmen.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR12042298","since":"1963-01-01"} -->
-
-**Sonderfälle.**
-§ 62. (1) Ist eine nicht wiederkehrend zahlbare Vergütung für persönlich geleistete Arbeiten oder Dienste gepfändet, so hat das Finanzamt dem Abgabenschuldner auf Antrag so viel zu belassen, als er während eines angemessenen Zeitraums für seinen notwendigen Unterhalt und den seines Ehegatten, seines früheren Ehegatten, seiner unterhaltsberechtigten Verwandten oder eines unehelichen Kindes bedarf. Bei der Entscheidung sind die wirtschaftlichen Verhältnisse des Abgabenschuldners, insbesondere seine sonstigen Verdienstmöglichkeiten, frei zu würdigen. Dem Abgabenschuldner ist nicht mehr zu belassen, als ihm nach freier Schätzung des Finanzamtes verbleiben würde, wenn sein Arbeitseinkommen aus laufendem Arbeits- oder Dienstlohn bestände.
-(2) Die Vorschriften des Abs. (1) gelten entsprechend für Vergütungen, die für die Gewährung von Wohngelegenheit oder eine sonstige Sachbenutzung geschuldet werden, wenn die Vergütung zu einem nicht unwesentlichen Teil als Entgelt für neben der Sachbenutzung gewährte Dienstleistungen anzusehen ist.
-(Anm.: Abs. 3 aufgehoben durch Art. I Z 14 BG, BGBl. Nr. 53/1963.)
-
-## § 63
-<!-- {"label":"§ 63","id":"NOR12042299","since":"1981-12-02"} -->
-
-§ 63. Ansprüche auf den Pflichtteil oder auf Schmerzensgeld oder auf Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), soweit sie nicht durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden sind, sowie Naturalvergütungen, die einem Arbeitnehmer in landwirtschaftlichen Betrieben gewährt werden, sind der Pfändung nicht unterworfen.
+§ 60. Ändern sich die für die Berechnung des unpfändbaren Freibetrages maßgebenden Voraussetzungen, so hat das Finanzamt auf Antrag des Abgabenschuldners den Pfändungsbescheid entsprechend zu ändern. Antragsberechtigt ist auch ein Dritter, dem der Abgabenschuldner kraft Gesetzes Unterhalt zu gewähren hat. Der Drittschuldner kann nach dem Inhalt des früheren Pfändungsbescheides mit befreiender Wirkung leisten, bis ihm der Änderungsbescheid zugestellt wird.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12042300","since":"1981-12-02","amended_by":"BGBl. Nr. 521/1981"} -->
+<!-- {"label":"§ 64","id":"NOR12051710","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
 **Zwingendes Recht.**
-§ 64. (1) Die Anwendung der in den §§ 53 bis 63 angeführten Bestimmungen kann durch ein zwischen dem Abgabenschuldner und der Republik Österreich getroffenes Übereinkommen weder ausgeschlossen noch beschränkt werden.
+§ 64. (1) Die Anwendung der Pfändungsbeschränkungen kann durch ein zwischen dem Abgabenschuldner und der Republik Österreich getroffenes Übereinkommen weder ausgeschlossen noch beschränkt werden.
 (2) Jede diesen Vorschriften widersprechende Verfügung durch Abtretung, Anweisung, Verpfändung oder durch ein anderes Rechtsgeschäft ist ohne rechtliche Wirkung.
-(3) Die Aufrechnung gegen den der Vollstreckung entzogenen Teil der Forderung ist, abgesehen von den Fällen, wo nach bereits bestehenden Vorschriften Abzüge ohne Beschränkung auf den der Vollstreckung unterliegenden Teil gestattet sind, nur zulässig zur Einbringung eines Vorschusses, einer im rechtlichen Zusammenhang stehenden Gegenforderung oder einer Schadenersatzforderung, wenn der Schade absichtlich zugefügt wurde.
-(4) Die Beschränkungen der beiden vorhergehenden Absätze gelten nicht für die im § 63 bezeichneten Ansprüche, ausgenommen Naturalvergütungen, die einem Arbeitnehmer in landwirtschaftlichen Betrieben gewährt werden.
-(5) Ein Übereinkommen, wodurch einer Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Vollstreckung oder der Veranschlagung bei Berechnung des der Vollstreckung unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
+(3) Die Aufrechnung gegen den der Vollstreckung entzogenen Teil der Forderung ist, abgesehen von den Fällen, wo nach bereits bestehenden Vorschriften Abzüge ohne Beschränkung auf den der Vollstreckung unterliegenden Teil gestattet sind, nur zulässig zur Einbringung eines Vorschusses, einer im rechtlichen Zusammenhang stehenden Gegenforderung oder einer Schadenersatzforderung, wenn der Schade vorsätzlich zugefügt wurde.
+(4) Ein Übereinkommen, wodurch einer Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Vollstreckung oder der Veranschlagung bei Berechnung des der Vollstreckung unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12042301","since":"1950-01-01"} -->
@@ -558,10 +488,11 @@ geboten ist.
 (5) Wenn die Einklagung der Forderung zur Unterbrechung der Verjährung oder zur Vermeidung sonstiger Nachteile nötig erscheint, hat das Bezirksgericht, in dessen Sprengel das die Vollstreckung führende Finanzamt liegt, auf dessen Antrag zu diesem Zweck einen Kurator zu bestellen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12042304","since":"1950-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR12051714","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-§ 68. (1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen.
-(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Abgabenschuldner infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstherrn keine Anwendung. Sinkt das Diensteinkommen unter den der Vollstreckung unterliegenden Betrag, erreicht es aber innerhalb von fünf Jahren wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechtes auch auf die erhöhten Bezüge.
+§ 68. (1) Das Pfandrecht, welches durch die Pfändung einer Gehaltsforderung oder einer anderen in fortlaufenden Bezügen bestehenden Forderung erworben wird, erstreckt sich auch auf die nach der Pfändung fällig werdenden Bezüge, das an einer verzinslichen Forderung erwirkte Pfandrecht auf die nach der Pfändung fällig werdenden Zinsen. Wird ein Arbeitsverhältnis nicht mehr als sechs Monate oder werden Bezüge nach § 290a Abs. 1 Z 7 und 8 EO und die nicht vom Pensionsversicherungsträger gewährten gesetzlichen Pensionsvorschüsse nicht mehr als zwei Monate unterbrochen, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die gegen denselben Drittschuldner nach der Unterbrechung entstehenden und fällig werdenden Forderungen.
+(2) Durch Pfändung eines Diensteinkommens wird insbesondere auch dasjenige Einkommen getroffen, welches der Abgabenschuldner infolge einer Erhöhung seiner Bezüge, infolge Übertragung eines neuen Amtes, Versetzung in ein anderes Amt oder infolge Versetzung in den Ruhestand erhält. Diese Bestimmung findet jedoch auf den Fall der Änderung des Dienstgebers keine Anwendung. Sinkt das Diensteinkommen unter den unpfändbaren Betrag, erreicht es aber innerhalb von drei Jahren wieder diesen Betrag, so erstreckt sich die Wirksamkeit des Pfandrechts auch auf die erhöhten Bezüge. Diese Bestimmungen gelten hinsichtlich der Erhöhung der Bezüge und des dritten Satzes auch für andere Forderungen, die in fortlaufenden Bezügen bestehen.
+(3) Ein Pfandrecht wird auch dann begründet, wenn eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung zwar nicht im Zeitpunkt der Zustellung des Zahlungsverbotes, aber innerhalb von drei Jahren danach den unpfändbaren Betrag überschreitet.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12042305","since":"1950-01-01"} -->
@@ -571,17 +502,21 @@ geboten ist.
 (3) Erfolgt die Besitznahme der im Abs. (1) bezeichneten Papiere gleichzeitig zugunsten mehrerer Forderungen oder kommen mehrere Zahlungsverbote dem Drittschuldner am nämlichen Tage zu, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Bei Unzulänglichkeit des gepfändeten Anspruches sind sodann die zu vollstreckenden Forderungen samt Nebengebühren nach Verhältnis ihrer Gesamtbeträge zu berichtigen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12042306","since":"1950-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR12051716","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-§ 70. (1) Das Finanzamt kann dem Drittschuldner auftragen, sich binnen vierzehn Tagen darüber zu erklären
+§ 70. (1) Das Finanzamt kann dem Drittschuldner auftragen, sich binnen vier Wochen darüber zu erklären
 - 1. ob und inwieweit er die gepfändete Forderung als begründet anerkenne und Zahlung zu leisten bereit sei;
 - 2. ob und von welchen Gegenleistungen seine Zahlungspflicht abhängig sei;
-- 3. ob und welche Ansprüche andere Personen auf die gepfändete Forderung erheben;
-- 4. ob und wegen welcher Ansprüche zugunsten anderer Gläubiger an der Forderung ein Pfandrecht bestehe;
-- 5. ob und von welchem Gläubiger sowie bei welchem Gerichte die gepfändete Forderung eingeklagt sei.
-(2) Der Drittschuldner haftet für den Schaden, der aus einer Verweigerung der Erklärung sowie aus einer wissentlich unwahren oder unvollständigen Erklärung entsteht. Dies ist ihm bei Zustellung des Auftrages bekannt zu geben.
-(3) Die für den Drittschuldner mit der Abgabe der Erklärung verbundenen Kosten sind einstweilen von der Republik Österreich zu tragen. Sie gelten als Kosten des Vollstreckungsverfahrens.
-(4) Die vorstehenden Bestimmungen finden bei Vollstreckung auf Forderungen, welche dem Abgabenschuldner gegen die Republik Österreich oder einen unter öffentlicher Verwaltung stehenden Fonds zustehen, keine Anwendung.
+- 3. ob und welche Ansprüche andere Personen auf die gepfändete Forderung erheben insbesondere ob eine freiwillige Verpfändung oder eine Übertragung vorliegt;
+- 4. ob und wegen welcher Ansprüche zugunsten anderer Gläubiger an der Forderung ein Pfandrecht bestehe, auch wenn das Verfahren nach § 291c Abs. 2 EO eingestellt wurde;
+- 5. ob und von welchem Gläubiger sowie bei welchem Gerichte die gepfändete Forderung eingeklagt sei;
+- 6. bei beschränkt pfändbaren Geldforderungen:
+entsprechend den Angaben des Abgabenschuldners, ob und in welcher Höhe diesen Unterhaltspflichten treffen sowie ob und in welcher Höhe die Unterhaltsberechtigten ein eigenes Einkommen beziehen;
+- 7. bei Arbeitsentgelt:
+ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat, wenn ja, welcher Teil und von wem.
+(2) Hat der Drittschuldner seine Pflichten nach Abs. 1 schuldhaft nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt, so ist dem Drittschuldner trotz Obsiegens im Drittschuldnerprozeß (§ 308 EO) der Ersatz der Kosten des Verfahrens aufzuerlegen. § 43 Abs. 2 ZPO gilt sinngemäß. Überdies haftet der Drittschuldner dem Finanzamt für den Schaden, der dadurch entsteht, daß er seine Pflichten schuldhaft überhaupt nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt hat. Diese Folgen sind dem Drittschuldner bei Zustellung des Auftrages bekanntzugeben.
+(3) Die für den Drittschuldner mit der Abgabe der Erklärung verbundenen Kosten sind einstweilen von der Republik Österreich zu tragen. Sie gelten als Kosten des Vollstreckungsverfahrens. § 302 Abs. 1 EO ist anzuwenden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 457/1992)
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12042307","since":"1950-01-01"} -->
@@ -593,9 +528,9 @@ geboten ist.
 (4) Der Abgabenschuldner hat die zur Geltendmachung der überwiesenen Forderung nötigen Auskünfte zu erteilen und die über die Forderung vorhandenen Urkunden herauszugeben.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12042308","since":"1950-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR12051718","since":"1992-03-01","amended_by":"BGBl. Nr. 457/1992"} -->
 
-§ 72. (1) Wird die zur Einziehung überwiesene Forderung auch von anderen Personen in Anspruch genommen, so ist der Drittschuldner befugt und auf Begehren eines Überweisungsgläubigers verpflichtet, den Betrag der Forderung samt Nebengebühren nach Maßgabe ihrer Fälligkeit zugunsten einer dieser Personen beim Exekutionsgericht unter Bedachtnahme auf § 80, Abs. (6), in Ermangelung eines solchen bei Gericht zu hinterlegen (§ 1425 a. b. G. B.).
+§ 72. (1) Wird die zur Einziehung überwiesene Forderung auch von anderen Personen in Anspruch genommen, so ist der Drittschuldner bei Vorliegen einer unklaren Sach- und Rechtslage befugt und auf Begehren eines Überweisungsgläubigers verpflichtet, den Betrag der Forderung samt Nebengebühren nach Maßgabe ihrer Fälligkeit zugunsten aller dieser Personen beim Exekutionsgericht unter Bedachtnahme auf § 80 Abs. 6, in Ermangelung eines solchen bei Gericht zu hinterlegen (§ 1425 ABGB).
 (2) Falls wegen Bezahlung der Forderung gegen den Drittschuldner Klagen anhängig gemacht wurden, kann dieser nach Bewirkung des Erlages beim Prozeßgerichte beantragen, aus dem Rechtsstreite entlassen zu werden.
 
 ## § 73
