@@ -17,6 +17,11 @@ language_status: "official"
 
 § 2. Die von Notaren aufgenommenen Notariatsurkunden (Notariatsacte, Notariatsprotokolle und notarielle Beurkundungen), sowie die nach diesem Gesetze ertheilten Ausfertigungen sind, wenn bei der Aufnahme und Ausfertigung alle als wesentlich vorgeschriebenen Förmlichkeiten beobachtet worden sind, öffentliche Urkunden.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40015657","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 8. Der Notar darf alle seine Befugnisse im ganzen Bundesgebiet ausüben.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40015664","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
 
@@ -118,6 +123,22 @@ Papieren.
 
 § 100. Eine Ausfertigung, die den Vorschriften des § 99 nicht entspricht, hat nicht die Kraft einer öffentlichen Urkunde.
 
+## § 106a
+<!-- {"label":"§ 106a","id":"NOR40015761","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 106a. Die §§ 104 bis 106 sind sinngemäß auf die nach § 88 Abs. 5 in Verwahrung genommenen Informationsträger anzuwenden.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR40015769","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§. 113. Das Geschäftsregister muß folgende Rubriken enthalten:
+- a) für die fortlaufende Geschäftszahl;
+- b) für das Datum des Actes;
+- c) für Vor- und Zunamen, Stand und Wohnort der Parteien;
+- d) für den Gegenstand des Vertrages oder Geschäftes mit Angabe des Wertes, wenn dieser in der Urkunde bestimmt ist;
+- e) (Anm.: aufgehoben durch BGBl. Nr. 162/1977)
+- f) für allfällige Anmerkungen.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40015771","since":"1969-03-01","amended_by":"BGBl. Nr. 65/1969"} -->
 
@@ -156,6 +177,41 @@ Papieren.
 (1) Der Präsident führt die Geschäfte mit Hilfe der Kammermitglieder. Er ist befugt, in dringenden und minder wichtigen laufenden Angelegenheiten die Geschäfte der Notariatskammer in deren Vertretung zu erledigen. Er hat aber nachträglich der Kammer zu berichten.
 (2) Der Beschlußfassung der Kammer vorbehalten sind jedoch in allen Fällen die Entscheidungen in Disziplinarsachen, die in § 134, Absatz 2, Z 7, 11 und 12, angeführten Angelegenheiten, die Vorschläge zur Besetzung von Notarstellen und die Abgabe von Gutachten über Fähigkeit und Verwendung von Notaren und Notariatskandidaten.
 (3) der Präsident hat für die Vorbereitung der Beschlußfassung der Kammer zu sorgen.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR40015800","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 140. (1) Die Österreichische Notariatskammer setzt sich aus den Notariatskammern Österreichs zusammen. Sie ist eine Körperschaft öffentlichen Rechtes und hat ihren Sitz in Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(2) Die Österreichische Notariatskammer ist berechtigt, das Staatswappen zu führen; ihr Amtssiegel hat das Staatswappen und die Umschrift “Österreichische Notariatskammer” zu enthalten.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR40015810","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 141. Die Organe der Österreichischen Notariatskammer sind
+- 1. der Delegiertentag;
+- 2. der Präsident;
+- 3. der Ständige Ausschuß;
+- 4. die Rechnungsprüfer.
+
+## § 141c
+<!-- {"label":"§ 141c","id":"NOR40015813","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 141c. Der Präsident hat den Delegiertentag mindestens einmal jährlich und überdies dann einzuberufen, wenn mindestens sieben Mitglieder des Delegiertentags es verlangen. An welchem Ort die Tagung stattfindet, hat der Präsident zu bestimmen.
+
+## § 141i
+<!-- {"label":"§ 141i","id":"NOR40015819","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 141i. Die Österreichische Notariatskammer hat sich eine Geschäftsordnung zu geben. Diese hat Bestimmungen zu enthalten besonders über
+- 1. die Pflicht zum Bericht und zur Auskunft der Kammern über Standesangelegenheiten und über Angelegenheiten ihrer Kollegiumsmitglieder;
+- 2. die Pflicht zum Bericht und zur Auskunft der Kollegiumsmitglieder über die Führung ihrer Geschäfte und ihrer Kanzleien, über Dienstverhältnisse, über die Höhe der Einnahmen und Ausgaben sowie über persönliche Verhältnisse;
+- 3. allgemeine Weisungen in Standesangelegenheiten und Angelegenheiten der Führung der Geschäfte;
+- 4. die innere Organisation und Kassaführung der Österreichischen Notariatskammer;
+- 5. Einberufungsförmlichkeiten, Verhandlungsleitung, Referatsverteilung und Beiziehung von Nichtmitgliedern und Sachverständigen zur Beratung.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR40015820","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
+
+§ 142. Die Beschlüsse des Delegiertentags in den Angelegenheiten des § 140a Abs. 2 Z 8 sind dem Bundesminister für Justiz binnen vier Wochen mitzuteilen. Dieser hat sie aufzuheben, wenn sie Gesetzen oder Verordnungen widersprechen.
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR40015830","since":"1871-09-14"} -->
