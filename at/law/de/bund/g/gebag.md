@@ -106,6 +106,16 @@ Flugzeug
 Schlafwagen und Kabine
 § 11. Dem Zeugen gebührt die Vergütung des Fahrpreises für einen Schlafwagen auf der Eisenbahn oder für eine Kabine auf einem Schiff nur dann, wenn das Gericht (der Vorsitzende), vor dem die Beweisaufnahme stattfinden soll oder stattgefunden hat, das Vorliegen der Voraussetzung für diese Vergütung bestätigt. Diese Voraussetzung ist, daß der Zeuge, um möglichst wenig Zeit zu verlieren, die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) antreten oder nach Mitternacht beenden muß.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12030098","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Kilometergeld
+§ 12. (1) Dem Zeugen gebührt für Wegstrecken, die er zu Fuß zurücklegen muß, ab dem zweiten Kilometer ein Kilometergeld von 6 S für jeden angefangenen Kilometer,
+- 1. wenn ein Massenbeförderungsmittel nicht vorhanden ist oder nach der Lage der Verhältnisse nicht benützt werden kann und die Benützung eines anderen Verkehrsmittels nicht möglich ist oder nicht vergütet wird, oder
+- 2. wenn durch Zurücklegung der Wegstrecke ohne Benützung eines Massenbeförderungsmittels die Dauer der Reise wesentlich abgekürzt wird.
+(2) Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebührt, ist die kürzeste gangbare Verbindung maßgebend. Ist die Länge der zurückgelegten Wegstrecken, für die das Kilometergeld gebührt, nicht feststellbar, so ist für jede Viertelstunde der Bewegung eine Vergütung in der Höhe des Kilometergeldes für einen Kilometer zu leisten.
+(3) Hat der Zeuge größere An- oder Abstiege zu Fuß zu bewältigen, so entspricht ein Höhenunterschied von 75 m der Strecke von 1 km.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12030099","since":"1975-05-01"} -->
 
@@ -113,6 +123,24 @@ Schlafwagen und Kabine
 § 13. Die Aufenthaltskosten (§ 3 Abs. 1 Z 1) umfassen
 - 1. den Mehraufwand für die Verpflegung, wenn die Reise oder der Aufenthalt am Ort der Vernehmung den Zeugen zwingt, das Frühstück, Mittag- oder Abendessen anderswo als an seinem gewöhnlichen Aufenthaltsort einzunehmen, und
 - 2. die Kosten für die unvermeidliche Nächtigung während der Reise und am Ort der Vernehmung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12030100","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Verpflegung
+§ 14. (1) Dem Zeugen sind als Mehraufwand für die Verpflegung zu
+vergüten
+1. für das Frühstück .............. 35 S,
+2. für das Mittagessen ............ 76 S,
+3. für das Abendessen ............. 76 S.
+(2) Der Mehraufwand für das Frühstück ist zu vergüten, wenn der Zeuge die Reise vor 7 Uhr antreten, der Mehraufwand für das Mittagessen, wenn er sie vor 11 Uhr antreten und nach 14 Uhr beenden hat müssen, derjenige für das Abendessen, wenn er die Reise nach 19 Uhr beenden hat müssen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12030101","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Nächtigung
+§ 15. (1) Dem Zeugen ist, sofern ihm nicht ein Anspruch auf Vergütung des Fahrpreises für einen Schlafwagen oder eine Kabine zusteht, für jede unvermeidliche Nächtigung ein Betrag von 111 S zu vergüten. Als unvermeidlich ist die Nächtigung auch dann anzusehen, wenn die Reise zur Nachtzeit (22 Uhr bis 6 Uhr) angetreten oder beendet werden müßte.
+(2) Bescheinigt der Zeuge, daß die Kosten für die in Anspruch genommene Nachtunterkunft den im Abs. 1 angeführten Betrag übersteigen, so sind ihm diese Kosten, jedoch nicht mehr als das Dreifache des im Abs. 1 genannten Betrages, zu ersetzen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12030102","since":"1975-05-01"} -->
@@ -125,6 +153,13 @@ Schlafwagen und Kabine
 
 **Entschädigung für Zeitversäumnis**
 § 17. Die Entschädigung für Zeitversäumnis (§ 3 Abs. 1 Z 2) bezieht sich, vorbehaltlich des § 4, auf den Zeitraum, den der Zeuge wegen seiner Vernehmung außerhalb seiner Wohnung bzw. Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit verbringen muß.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12030104","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Ausmaß der Entschädigung für Zeitversäumnis
+§ 18. (1) Bei der Entschädigung für Zeitversäumnis nach § 3 Abs. 1 Z 2 Buchstabe a ist das entgangene reine Arbeitseinkommen samt zusätzlichen Vergütungen zu ersetzen.
+(2) Vermag der Zeuge zwar die Tatsache eines Anspruches nach § 3 Abs. 1 Z. 2, nicht aber dessen Höhe zu bescheinigen, so gebührt ihm eine Entschädigung von 52 S für jede, wenn auch nur begonnene Stunde, für die ihm eine Entschädigung für Zeitversäumnis zusteht.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12030105","since":"1975-05-01"} -->
@@ -222,6 +257,57 @@ Reisekosten
 - 1. die Kosten, die der Sachverständige für die Arbeitsleistung der Hilfskräfte aufwenden muß, soweit sie das übliche Ausmaß nicht übersteigen;
 - 2. die Reise- und Aufenthaltskosten der Hilfskräfte unter sinngemäßer Anwendung der Bestimmungen über die Gebühr der Zeugen (§§ 6 bis 15).
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12030117","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+**Sonstige Kosten**
+§ 31. Dem Sachverständigen sind die sonst mit seiner Tätigkeit notwendigerweise verbundenen Kosten zu ersetzen. Dazu zählen besonders
+- 1. die Kosten für die Anfertigung von Lichtbildern, Ablichtungen, Lichtpausen, Zeichnungen und für Röntgenuntersuchungen;
+- 2. die Kosten für die bei der Untersuchung verbrauchten Stoffe;
+- 3. die Kosten für das Reinschreiben von Befund und Gutachten einschließlich der Beilagen hierzu und für die Beistellung der Schreibmittel im Betrag von 17 S für jede Seite der Urschrift und von 5 S einer Durchschrift; der § 54 Abs. 3 ist hierbei anzuwenden;
+- 4. die vom Sachverständigen zu entrichtenden Kosten für die Benützung der von ihm nicht selbst beigestellten Werkzeuge und Geräte, die eine dauernde Verwendung zulassen;
+- 5. die Stempel- und Postgebühren;
+- 6. die von der Sachverständigengebühr zu entrichtende Umsatzsteuer; sie ist gesondert an- und zuzusprechen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12030118","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Entschädigung für Zeitversäumnis
+§ 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 204 S, handelt es sich aber um einen Sachverständigen, dessen Mühewaltung nach § 34 Abs. 3 zu entlohnen ist, von 136 S für jede, wenn auch nur begonnene Stunde.
+(2) Der Anspruch auf Entschädigung für Zeitversäumnis besteht so weit nicht,
+- 1. als der Sachverständige Anspruch auf eine Gebühr für Mühewaltung hat,
+- 2. als für die Nachtzeit (22 Uhr bis 6 Uhr),
+  - a) dem Sachverständigen bei Benützung eines Massenbeförderungsmittels ein Anspruch auf Vergütung des Fahrpreises für einen Schlafwagen oder eine Kabine zusteht, oder
+  - b) er bei Benützung des eigenen Kraftfahrzeugs die Gebühr für die Nächtigung in Anspruch nimmt.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12030119","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Erhöhung der Entschädigung für Zeitversäumnis. Aufteilung
+§ 33. (1) Liegt der Ort, der für die Bestimmung der Reisekosten maßgebend ist (§§ 6 und 27 Abs. 1), mehr als 30 km vom Ort der Tätigkeit des Sachverständigen im gerichtlichen Verfahren entfernt, so erhöht sich die Entschädigung für Zeitversäumnis auf 253 S, handelt es sich aber um einen Sachverständigen dessen Mühewaltung nach § 34 Abs. 3 zu entlohnen ist, auf 170 S.
+(2) Nimmt ein Sachverständiger in zumindest annähernd zeitlichem und räumlichem Zusammenhang an einem Tag an mehreren Verhandlungen oder Ermittlungen teil, so ist bei der Bestimmung der Entschädigung für Zeitversäumnis die insgesamt versäumte Zeit auf die mehreren Fälle zu gleichen Teilen aufzuteilen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12030120","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Gebühr für Mühewaltung
+§ 34. (1) Die Gebühr für Mühewaltung steht dem Sachverständigen für die Aufnahme des Befundes und die Erstattung des Gutachtens zu.
+(2) Die Gebühr für Mühewaltung ist nach den Tarifen dieses Bundesgesetzes zu bestimmen. Soweit es sich um Leistungen handelt, die nicht in diesen Tarifen genannt sind, und soweit im Abs. 3 und im § 49 Abs. 1 und 2 nicht anderes bestimmt ist, ist die Gebühr nach der aufgewendeten Zeit und Mühe nach richterlichem Ermessen zu bestimmen. Dabei ist einerseits auf die öffentliche Aufgabe der Rechtspflege zum Wohl der Allgemeinheit Bedacht zu nehmen und andererseits eine weitgehende Annäherung an die Einkünfte anzustreben, die der Sachverständige für eine gleiche oder ähnliche Tätigkeit im außergerichtlichen Erwerbsleben üblicherweise bezöge. Die Bestimmung der Gebühr in der vollen Höhe dieser Einkünfte ist zulässig, wenn das Gutachten des Sachverständigen eine besonders ausführliche wissenschaftliche Begründung enthält und außergewöhnliche Kenntnisse auf wissenschaftlichem oder künstlerischem Gebiet voraussetzt. Bestehen für eine gleiche oder ähnliche außergerichtliche Tätigkeit eines Sachverständigen gesetzlich zulässige Gebührenordnungen, solche Richtlinien oder solche Empfehlungen, so sind die darin enthaltenen Sätze in der Regel als das anzusehen, was der Sachverständige im außergerichtlichen Erwerbsleben üblicherweise bezieht.
+(3) Genügen im Einzelfall einfache gewerbliche oder geschäftliche Erfahrungen, die bei einem Sachverständigen dieses Faches für seine außergerichtliche Berufstätigkeit gewöhnlich vorausgesetzt werden, so gebührt dem Sachverständigen, soweit die Tarife dieses Bundesgesetzes keine Gebühr für die Mühewaltung dieses Sachverständigen vorsehen und auch für seine außergerichtliche Einkünfte Gebührenordnungen, Richtlinien oder Empfehlungen der im Abs. 2 genannten Art nicht bestehen, für jede, wenn auch nur begonnene Stunde 170 S.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12030121","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Gebühr für die Teilnahme an einer Verhandlung
+§ 35. (1) Für die Zeit der Teilnahme an einer Verhandlung, einem gerichtlichen Augenschein oder einer im Auftrag des Gerichtes durchgeführten Ermittlung hat der Sachverständige Anspruch auf eine besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde in der Höhe von 304 S, handelt es sich aber um einen Sachverständigen, dessen Mühewaltung nach § 34 Abs. 3 zu entlohnen ist, in der Höhe von 204 S; fällt die Teilnahme in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so erhöht sich die besondere Gebühr für Mühewaltung für jede, wenn auch nur begonnene Stunde auf 473 S, handelt es sich aber um einen Sachverständigen, dessen Mühewaltung nach § 34 Abs. 3 zu entlohnen ist, auf 337 S.
+(2) Ergänzt der Sachverständige das schriftlich erstattete Gutachten in der Verhandlung oder gibt er darüber wesentliche Aufklärungen oder Erläuterungen, so hat er Anspruch auf eine weitere Gebühr für Mühewaltung; sie ist in einem je nach der aufgewendeten Zeit und Mühe entsprechend niedrigeren Verhältnis zu der Gebühr für die Grundleistung nach richterlichem Ermessen zu bestimmen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12030122","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Gebühr für Aktenstudium
+§ 36. Für das Studium des ersten Aktenbandes gebührt dem Sachverständigen je nach Schwierigkeit und Umfang der Akten ein Betrag von 68 S bis 405 S, für das Studium jedes weiteren Aktenbandes jeweils bis zu 356 S mehr.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12030123","since":"1975-05-01"} -->
 
@@ -273,6 +359,403 @@ Zahlung. Zurückzahlung
 (2) Wird die zunächst bestimmte Gebühr durch eine Rechtsmittelentscheidung erhöht, so ist der Mehrbetrag dem Sachverständigen kostenfrei nachzuzahlen.
 (3) Wird die Gebühr vor ihrer rechtskräftigen Bestimmung gezahlt und durch eine Rechtsmittelentscheidung herabgesetzt oder übersteigt der dem Sachverständigen gezahlte Vorschuß die rechtskräftig bestimmte Gebühr, so hat der Sachverständige den zuviel gezahlten Betrag zurückzuzahlen. Hierzu ist er vom Gericht (vom Vorsitzenden) unter Setzung einer Frist von 14 Tagen aufzufordern. Bei nicht rechtzeitiger Zurückzahlung ist der Betrag vom Sachverständigen nach den für die Einbringung der gerichtlichen Gebühren und Kosten geltenden Vorschriften einzubringen.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12030129","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+TARIFE
+Ärzte
+§ 43. (1) Die Gebühr für Mühewaltung beträgt
+1. für die Untersuchung samt Befund und Gutachten
+a) bei einer einfachen körperlichen Untersuchung ....... 272 S
+b) bei einer einfachen körperlichen Untersuchung mit
+eingehender Begründung des Gutachtens oder
+Einbeziehung eines oder mehrerer Nebengutachten oder
+bei einer besonders zeitaufwendigen körperlichen
+Untersuchung oder bei einer neurologischen oder
+psychiatrischen Untersuchung ........................ 356 S
+c) bei einer einfachen körperlichen Untersuchung mit
+besonders ausführlicher wissenschaftlicher Begründung
+des Gutachtens ...................................... 532 S
+d) bei einer besonders zeitaufwendigen körperlichen
+Untersuchung oder bei einer neurologischen oder
+psychiatrischen Untersuchung, je mit eingehender
+Begründung des Gutachtens ........................... 1046 S
+e) bei einer besonders zeitaufwendigen körperlichen
+Untersuchung oder bei einer neurologischen oder
+psychiatrischen Untersuchung, je mit besonders
+ausführlicher wissenschaftlicher Begründung des
+Gutachtens .......................................... 1760 S
+f) bei einer Untersuchung im Zug von
+Reihenuntersuchungen im Anhalteverfahren bei
+offenbarer Geisteskrankheit oder Geistesschwäche .... 128 S
+2. für die Leichenöffnung (Untersuchung von Leichenresten
+oder -teilen) samt Befund und Gutachten
+a) in einfachen Fällen ................................. 842 S
+b) mit eingehender Begründung des Gutachtens ........... 1179 S
+c) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ........................... 1684 S
+d) bei erschwerenden äußeren Umständen, wie etwa bei
+großer Kälte oder sonstigen widrigen Wetterverhält-
+nissen, bei einer Veränderung der Leiche durch
+Fäulnis oder nach Enterdigung, das Einhalbfache der
+in den Buchstaben a bis c festgesetzten Gebühren
+3. für eine äußere Besichtigung einer Leiche oder einer
+unreifen menschlichen Frucht samt Befund und Gutachten.. 128 S
+4. für eine Untersuchung von Werkzeugen, Kleidung und
+dergleichen mit oder ohne Handlupe samt Befund und
+Gutachten .............................................. 128 S
+5. a) für eine einfache chemische, mikroskopische oder
+spektroskopische Untersuchungen von Harn, Haaren,
+Sekret oder Exkret und dergleichen samt Befund und
+Gutachten für jede Untersuchungsart ................. 150 S
+b) für eine histologische Untersuchung samt Befund und
+Gutachten für jedes Organ und jede Färbung .......... 187 S
+c) für eine histochemische oder neuropathologische
+Untersuchung samt Befund und Gutachten für jedes
+Schnittpräparat und jede Färbung .................... 421 S
+d) für eine makroskopische Untersuchung eines
+Operationspräparates samt Befund und Gutachten ...... 337 S
+e) für eine makroskopische Untersuchung eines
+Skeletteils einschließlich Präparation, Mazeration
+und Rekonstruktion samt Befund und Gutachten
+aa) bis zu drei Bruchstücken ........................ 337 S
+bb) für jedes weitere Bruchstück .................... 35 S
+6. für eine Untersuchung von Blutflecken samt Befund und
+Gutachten
+a) auf Zugehörigkeit zu Blut einer bestimmten Art
+aa) bei Anwendung der Präzipitationsmethode nach
+Uhlenhut ........................................ 242 S
+bb) bei Anwendung der Präzipitationsmethode nach
+Ouchterlony ..................................... 372 S
+cc) sonst ........................................... 130 S
+b) auf Gruppenzugehörigkeit ............................ 337 S
+c) auf Blutmerkmale für jedes Merkmal .................. 372 S
+7. für eine Blutentnahme
+a) bei Kindern über drei Jahre und bei Erwachsenen
+sowie bei Leichen durch Punktion einer Vene ......... 75 S
+b) bei Kindern unter drei Jahren ....................... 130 S
+c) bei Leichen durch Eröffnung einer großen Vene ....... 187 S
+d) bei Kindern und Erwachsenen für eine Untersuchung
+der in der Z. 8 Buchstabe g genannten Merkmale ...... 225 S
+e) in der Zeit von 20 Uhr bis 6 Uhr das Doppelte der
+in den Buchstaben a bis c festgesetzten Gebühren
+8. für eine Untersuchung von flüssigem Blut (auch
+Leichenblut) samt Befund und Gutachten
+a) auf Zugehörigkeit zu Blut einer bestimmten Art ...... 212 S
+b) im System der Blutgruppen der roten Blutkörperchen
+aa) zur Bestimmung der Blutgruppe ................... 130 S
+bb) zur Bestimmung der Blutuntergruppen A1 und A2 ... 130 S
+c) im System der Blutfaktoren der roten Blutkörperchen
+aa) zur Bestimmung der Blutfaktoren für jedes
+Merkmal ......................................... 130 S
+bb) Absorptions-Elutions-Untersuchungen zur
+Differenzierung zwischen Rein- und
+Mischerbigkeit für jede Untersuchung ............ 372 S
+d) im System der Enzymmerkmale zur Bestimmung jedes
+Merkmals ............................................ 225 S
+e) im System der Serumgruppen zur Bestimmung jedes
+Merkmals ............................................ 225 S
+f) zur Bestimmung der Ausscheidereigenschaften in
+Körperflüssigkeiten für jedes Merkmal ................ 130 S
+g) im System der Merkmale der weißen Blutkörperchen
+aa) zur Bestimmung jedes Merkmals ................... 225 S
+bb) zur Gewinnung der weißen Blutkörperchen
+zur unmittelbaren Untersuchung oder Versendung .. 225 S
+9. für eine bakteriologische Untersuchung samt Befund und
+Gutachten
+a) für jeden Kultur- oder Tierversuch .................. 225 S
+b) sonst ................................................ 113 S
+10. a) für jede virologische Untersuchung (z. B. Eikultur,
+Gewebekultur, Tierversuch) samt Befund und Gutachten 465 S
+b) für jede Untersuchung nach Buchstabe a mit
+Blindpassagen oder Neutralisationsproben samt
+Befund und Gutachten ................................ 927 S
+11. für eine Abnahme von Abdrucken zur Nämlichkeitssicherung
+für jeden Abdruck ....................................... 86 S
+12. für eine Röntgenuntersuchung samt Befund und Gutachten
+a) bei Röntgenaufnahme für jede Aufnahme ............... 272 S
+b) bei Durchleuchtung .................................. 170 S
+c) bei Verwendung eines Kontrastmittels das
+Eineinhalbfache der in den Buchstaben a und b
+festgesetzten Gebühren
+13. für eine biostatistische Berechnung der Vaterschafts-
+ausschlußmöglichkeit oder der Vaterschaftswahrschein-
+lichkeit ............................................... 421 S.
+(2) Soweit sich dies nicht bereits aus dem Abs. 1 ergibt, hat der Sachverständige für die Untersuchung mehrerer Personen oder Gegenstände Anspruch je auf die volle Gebühr.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12030130","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Anthropologen
+§ 44. Die Gebühr für Mühewaltung für die Untersuchung samt Befund
+und Gutachten beträgt für jede untersuchte Person
+1. für eine morphologische Untersuchung ................... 793 S
+2. für eine mikroskopische Haaruntersuchung ............... 170 S
+3. für die Geschmacksprüfung ............................... 152 S
+4. für eine Untersuchung der Gaumenfalten ................. 337 S
+5. für eine Untersuchung der Wirbelsäule .................. 777 S
+6. für eine Untersuchung der Nebenhöhlen .................. 777 S
+7. für eine Abnahme und Auswertung von Abdrücken zu
+daktyloskopischen Zwecken je Abdruck .................... 136 S
+8. für eine biostatische Berechnung der Vaterschaftsaus-
+schlußmöglichkeit oder der Vaterschaftswahrscheinlich-
+keit .................................................... 421 S.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12030131","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Dentisten
+§ 45. Die Gebühr für Mühewaltung beträgt für Befund und Gutachten
+1. über eine Untersuchung im Mund
+a) in einfachen Fällen ................................. 136 S
+b) mit eingehender Begründung des Gutachtens ........... 272 S
+c) nach Abnahme von Kronen, Brücken und dergleichen .... 456 S
+2. über eine Untersuchung technischer Arbeiten
+außerhalb des Mundes
+a) in einfachen Fällen ................................. 103 S
+b) mit eingehender Begründung des Gutachtens und nach
+Untersuchung von Materialproben ..................... 356 S
+3. über Materialien und deren Verarbeitung ................ 473 S.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12030132","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Tierärzte
+§ 46. (1) Die Gebühr für Mühewaltung beträgt
+1. für eine körperliche Untersuchung samt Befund und Gutachten
+a) eines Großtiers (z. B. Rind, Pferd, Maulesel,
+Maultier, je über ein Jahr)
+aa) in einfachen Fällen ............................. 272 S
+bb) mit eingehender Begründung des Gutachtens oder
+Einbeziehung eines oder mehrerer Nebengutachten . 356 S
+cc) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ....................... 532 S
+b) eines mittleren Tieres (z. B. Rind, Pferd, Maulesel,
+Maultier, je unter einem Jahr, Schwein, Schaf, Ziege)
+in einfachen Fällen ................................. 144 S
+c) eines Kleintiers (z. B. Hund, Katze, Huhn, Pute,
+Gans, Ente) in einfachen Fällen ..................... 128 S
+2. für eine Massentieruntersuchung einschließlich der
+Berücksichtigung der Umweltbedingungen samt Befund
+und Gutachten
+a) je Großtier oder mittleres Tier mit Ausnahme der
+unter dem Buchstaben b angeführten Tiere in einfachen
+Fällen .............................................. 136 S
+b) bei Schweinen, Schafen oder Ziegen in einfachen
+Fällen bei einem Bestand von
+50 bis 100 Stück insgesamt ........................ 2526 S
+101 bis 250 Stück insgesamt ....................... 4379 S
+251 bis 1000 Stück insgesamt ...................... 7409 S
+mehr als 1000 Stück insgesamt die zuletzt genannte
+Gebühr mit einem Zuschlag von 842 S für jedes
+weitere angefangene Tausend
+c) bei Geflügel (Huhn, Pute, Gans, Ente und dergleichen)
+in einfachen Fällen bei einem Bestand von
+100 bis 200 Stück insgesamt ....................... 842 S
+201 bis 1000 Stück insgesamt ...................... 1179 S
+1001 bis 10.000 Stück insgesamt die zuletzt
+genannte Gebühr mit einem Zuschlag von 421 S
+für jedes weitere angefangene Tausend; von mehr als
+10.000 Stück mit einem Zuschlag von 304 S für jedes
+darüberliegende weitere angefangene Tausend
+3. in den Fällen der Z. 1 Buchstaben b und c und Z. 2
+a) bei einer eingehenden Begründung des Gutachtens
+das Eineinhalbfache,
+b) bei einer besonders ausführlichen wissenschaft-
+lichen Begründung des Gutachtens das Doppelte
+der dort festgesetzten Gebühren
+4. für eine Leichenöffnung ( Untersuchung von Leichen-
+resten oder -teilen) samt Befund und Gutachten
+a) bei einem Großtier
+aa) in einfachen Fällen ............................. 842 S
+bb) mit eingehender Begründung des Gutachtens ....... 1179 S
+cc) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ...................... 1684 S
+dd) bei erschwerenden äußeren Umständen, wie etwa
+bei großer Kälte oder sonstigen widrigen
+Wetterverhältnissen, bei einer Veränderung
+der Leiche durch Fäulnis oder nach Ausgrabung,
+das Eineinhalbfache der in den Doppelbuchstaben
+aa bis cc festgesetzten Gebühren
+b) bei einem mittleren Tier
+aa) in einfachen Fällen ............................. 421 S
+bb) mit eingehender Begründung des Gutachtens ....... 590 S
+cc) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ....................... 842 S
+dd) bei erschwerenden äußeren Umständen, wie etwa
+bei großer Kälte oder sonstigen widrigen
+Wetterverhältnissen, bei einer Veränderung der
+Leiche durch Fäulnis oder nach Ausgrabung, das
+Eineinhalbfache der in den Doppelbuchstaben aa
+bis cc festgesetzten Gebühren
+c) bei einem Kleintier mit Ausnahme von Geflügel
+aa) in einfachen Fällen ............................. 170 S
+bb) mit eingehender Begründung des Gutachtens ....... 421 S
+cc) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ....................... 674 S
+dd) bei erschwerenden äußeren Umständen, wie etwa bei
+großer Kälte oder sonstigen widrigen
+Wetterverhältnissen, bei einer Veränderung der
+Leiche durch Fäulnis oder nach Ausgrabung, das
+Eineinhalbfache der in den Doppelbuchstaben aa
+bis cc festgesetzten Gebühren
+d) bei Geflügel (Huhn, Pute, Gans, Ente und dergleichen)
+aa) in einfachen Fällen ............................. 170 S
+bb) mit eingehender Begründung des Gutachtens ....... 253 S
+cc) mit besonders ausführlicher wissenschaftlicher
+Begründung des Gutachtens ....................... 421 S
+dd) bei erschwerenden äußeren Umständen, wie etwa
+bei großer Kälte oder sonstigen widrigen
+Wetterverhältnissen, bei einer Veränderung der
+Leiche durch Fäulnis oder nach Ausgrabung, das
+Eineinhalbfache der in den Doppelbuchstaben aa
+bis cc festgesetzten Gebühren
+5. für eine äußere Besichtigung einer Leiche oder einer
+unreifen tierischen Frucht samt Befund und Gutachten ... 128 S
+6. a) für eine einfache chemische, mikroskopische oder
+spektroskopische Untersuchung (von Harn, Haaren, Sekret
+oder Exkret und dergleichen) samt Befund und Gutachten
+für jede Untersuchungsart ........................... 150 S
+b) für eine histologische Untersuchung samt Befund und
+Gutachten für jedes Organ und jede Färbung .......... 187 S
+c) für eine histochemische oder neuropathologische
+Untersuchung samt Befund und Gutachten für jedes
+Schnittpräparat und jede Färbung .................... 421 S
+7. für eine Untersuchung von Blutflecken auf Zugehörigkeit
+zu Blut einer bestimmten Art samt Befund und Gutachten
+a) bei Anwendung der Präzipitationsmethode nach
+Uhlenhut ............................................ 242 S
+b) bei Anwendung der Präzipitationsmethode nach
+Ouchterlony ......................................... 372 S
+c) sonst ............................................... 130 S
+8. für eine Blutentnahme .................................. 130 S
+9. für eine Untersuchung von flüssigem Blut (auch
+Leichenblut) samt Befund und Gutachten
+a) zur Bestimmung der Blutgruppe ....................... 130 S
+b) zur Bestimmung der Serumgruppe ...................... 225 S
+c) zur Bestimmung jedes Enzymmerkmals .................. 225 S
+10. für eine bakteriologische Untersuchung samt Befund und
+Gutachten
+a) für jeden Kultur- oder Tierversuch .................. 225 S
+b) für jede Serumagglutination ......................... 58 S
+c) sonst ............................................... 113 S
+11. a) für eine virologische Untersuchung (z. B. Eikultur,
+Gewebekultur, Tierversuch) samt Befund und Gutachten 465 S
+b) für eine Untersuchung nach Buchstabe a mit
+Blindpassagen oder Neutralisationsproben samt
+Befund und Gutachten ................................ 927 S
+12. für eine Röntgenuntersuchung samt Befund und Gutachten
+a) bei Röntgenaufnahme für jede Aufnahme
+aa) bei einem Großtier .............................. 456 S
+bb) sonst ........................................... 272 S
+b) bei Durchleuchtung .................................. 170 S
+c) bei Verwendung eines Kontrastmittels das Einein-
+halbfache der in den Buchstaben a und b festgesetzten
+Gebühren
+13. für eine Untersuchung von Lebensmitteln tierischer
+Herkunft samt Befund und Gutachten
+a) bei sensorischer Untersuchung ....................... 128 S
+b) bei einfacher qualitativer Bestimmung einzelner
+Bestandteile (Stärke, Ammoniak sowie Bestimmung
+des pH-Wertes und dergleichen) je ................... 58 S
+c) bei histologischer Untersuchung (zehn Präparate) .... 742 S
+d) bei bakteriologischer Untersuchung
+aa) bei Bestimmung der aeroben Gesamtkeimzahl ....... 86 S
+bb) bei Isolierung einzelner Keimgruppen und
+Bestimmung deren Anzahl ......................... 128 S
+e) bei serologischer Untersuchung auf Eiweißart ........ 128 S
+f) bei serologischer Bestimmung der Art- und
+Gruppenzugehörigkeit von Bakterien .................. 128 S
+g) bei Bestimmung biochemischer Eigenschaften von
+Bakterien ........................................... 128 S
+h) bei biologischem Nachweis von Hemmstoffen (Antibiotika,
+Konservierungsmittel und dergleichen) ............... 86 S
+i) bei Nachweis von Hormonen oder hormonal wirksamen
+Substanzen (z.B. Östrogene, Thyreostatika) im
+Tierversuch ......................................... 421 S.
+(2) Soweit sich dies nicht bereits aus dem Abs. 1 ergibt, hat der Sachverständige für die Untersuchung mehrerer Tiere oder Gegenstände, ausgenommen für die Massentieruntersuchung in den Fällen der Z. 2 Buchstaben b und c, Anspruch je auf die volle Gebühr.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12030133","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Sachverständige für chemische Untersuchungen
+§ 47. (1) Die Gebühr für Mühewaltung für chemische Untersuchungen,
+soweit sie nicht von anderen Tarifposten erfaßt sind, samt Befund
+und Gutachten beträgt
+1. für eine Untersuchung von Leichenteilen
+a) auf flüchtige Gifte (z. B. Äthylalkohol und
+dergleichen) ........................................ 440 S
+b) auf Metallgifte (z. B. Blei und dergleichen) ........ 658 S
+c) auf Pflanzengifte oder synthetische Arzneistoffe
+(z. B. Strychnin, Barbiturate und dergleichen) ...... 793 S
+2. für eine Untersuchung von Blut (auch Leichenblut),
+Erbrochenem, Mageninhalt, Stuhl, Harn, Graberde, Sargholz,
+von festen Speisen, Flüssigkeiten oder Genußmitteln
+a) auf flüchtige Gifte ................................. 272 S
+b) auf Metallgifte ..................................... 389 S
+c) auf Pflanzengifte oder synthetische Arzneistoffe .... 524 S
+3. für eine Untersuchung von Arzneien, Drogen, Toilette-
+artikeln, technischen Erzeugnissen, Kleidern, Wäsche
+oder Geräten ........................................... 524 S
+4. für eine Untersuchung von einfachen Körpern (z. B.
+Sublimat, Zyankali, Arsenik, Phosphor, Kochsalz,
+Kalomel, Calciumcarbonat, Bariumcarbonat) oder deren
+Lösungen ............................................... 272 S
+5. für eine Untersuchung von Gemischen einfacher Körper
+oder deren Lösungen, soweit sie nicht unter eine andere
+Zahl fallen, ........................................... 524 S
+6. a) für eine einfache mikroskopische, spektroskopische
+oder chemische Untersuchung ......................... 150 S
+b) für eine aufwendige chemische Untersuchung mit
+physikalisch-chemischen Verfahren, wie z. B.
+Dünnschicht - Gaschromatographie, Spektralanalysen
+(Emmission, Absorption), Röntgenfluoreszenz ......... 288 S.
+(2) Dem Sachverständigen gebührt in den Fällen des Abs. 1 Z. 1 bis 5 für jedes quantitativ ermittelte Gift ein Zuschlag in der Höhe der halben Gebühr. Müssen verschiedene Organgruppen oder Organteile getrennt untersucht werden, und ist die Notwendigkeit der getrennten Untersuchung wissenschaftlich nachgewiesen, so gebührt für jede getrennte Untersuchung die volle Gebühr; das gleiche gilt, wenn ein Gegenstand der Reihe nach auf verschiedene Gruppen von Giften untersucht werden muß.
+(3) Der Abs. 1 ist auf pharmakologische und pharmakognostische Untersuchungen nicht anzuwenden.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12030134","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Sachverständige für das Kraftfahrwesen
+§ 48. Die Gebühr für Mühewaltung beträgt für Befund und Gutachten
+1. über den Allgemeinzustand oder die Betriebs- oder
+Verkehrssicherheit eines
+a) Kraftrades .......................................... 253 S
+b) Personen- oder Kombinationskraftwagens .............. 421 S
+c) Lastkraftwagens oder einer Zugmaschine .............. 674 S
+d) Omnibusses, Sattel- oder Gelenkfahrzeugs ............ 927 S
+e) Anhängers, sofern er nicht unter Buchstabe f fällt .. 421 S
+f) Fahrzeugs besonderer Art, wie eines Fahrzeugs, das
+zur Beförderung gefährlicher Güter bestimmt ist
+(besonders eines solchen Tankfahrzeugs), einer selbst-
+fahrenden Arbeitsmaschine, Anhängerarbeitsmaschine
+oder eines Sonderkraftfahrzeugs ..................... 1011 S
+g) Fahrzeugbestandteils oder -zubehörs ................. 170 S
+2. über das Ausmaß und die Höhe eines Schadens an einem
+unter der Z. 1 genannten Fahrzeug, Bestandteil oder
+Zubehör die dort genannte Gebühr mit einem Zuschlag
+von 86 S
+3. über den Wert eines Fahrzeugs, Bestandteils oder
+Zubehörs, die Kosten oder die Beschaffenheit einer
+durchgeführten Instandsetzung bei einem Wert bzw.
+einem Kostenbetrag
+bis 10.000 S ............................................ 506 S
+über 10.000 S bis 50.000 S ............................ 758 S
+über 50.000 S bis 100.000 S ............................ 1011 S
+über 100.000 S bis 300.000 S ............................ 1263 S
+über 300.000 S bis 500.000 S ............................ 1516 S
+über 500.000 S bis 1,000.000 S ............................ 2021 S
+über 1,000.000 S ............................................ 2526 S
+4. über die Wertminderung eines Kraftfahrzeugs, Bestandteils
+oder Zubehörs 421 S
+5. über die technischen Ursachen und den Hergang eines
+Verkehrsunfalls bei Beteiligung
+a) eines Verkehrsteilnehmers ........................... 421 S
+b) zweier Verkehrsteilnehmer ........................... 842 S
+c) dreier oder mehr Verkehrsteilnehmer ................. 1011 S
+- d) bei besonders schwieriger Darstellung der
+technischen Ursachen oder des Unfallhergangs oder bei besonders ausführlicher wissenschaftlicher Begründung des Gutachtens, so bei einer besonderen Berechnung der Geschwindigkeit aus der Art und Stärke des Schadens, das Doppelte der in den Buchstaben a bis c festgesetzten Gebühren.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12030135","since":"1975-05-01"} -->
 
@@ -285,6 +768,52 @@ Gemeinsame Bestimmmungen zu den §§ 43 bis 48
   - a) wenn eine eingehende wissenschaftliche Begründung notwendig ist, drei Viertel,
   - b) sonst die Hälfte der für Befund und Gutachten festgesetzten Gesamtgebühr.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR12030136","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Buchsachverständige
+§ 50. (1) Die Gebühr für Mühewaltung für Befund und Gutachten beträgt für jede, wenn auch nur begonnene Stunde 304 S.
+(2) Bei besonderer Schwierigkeit von Befund und Gutachten kann die Gebühr nach richterlichem Ermessen (§ 34 Abs. 2) bestimmt werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12030137","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Sachverständige für die Schätzungen von Häusern und Baugründen
+§ 51. (1) Die Gebühr für Mühewaltung für Befund und Gutachten über die Schätzung von Häusern und Baugründen beträgt
+- 1. für Hausschätzungen:
+bei einem Wert einschließlich des
+Wertes des bebauten Grundstücks
+bis 30.000 S 524 S
+über 30.000 S bis 50.000 S 877 S
+über 50.000 S bis 75.000 S 1.214 S
+über 75.000 S bis 100.000 S 1.551 S
+über 100.000 S bis 150.000 S 2.460 S
+über 150.000 S bis 200.000 S 2.797 S
+über 200.000 S bis 300.000 S 3.503 S
+über 300.000 S bis 500.000 S 4.379 S
+über 500.000 S bis 1,000.000 S 6.567 S
+über 1,000.000 S für je angefangene weitere
+500.000 S um 1.095 S mehr;
+2. für Baugrundschätzungen:
+bei einem Wert
+bis 10.000 S 337 S
+über 10.000 S bis 20.000 S 421 S
+über 20.000 S bis 30.000 S 608 S
+über 30.000 S bis 50.000 S 758 S
+über 50.000 S bis 70.000 S 1.179 S
+über 70.000 S bis 100.000 S 1.315 S
+über 100.000 S für je angefangene weitere
+50.000 S um 204 S mehr.
+(2) Bei der Schätzung von Hausanteilen ist die Gebühr nach dem Wert des ganzen Hauses, bei der Schätzung von Baugrundanteilen, die im Verhältnis zum Ganzen bestimmt sind (§ 10 GBG 1955), nach dem Wert der ganzen Liegenschaft, bei der Schätzung von zusammenhängenden gleichartigen Grundstücken, die in einer einzigen Grundbuchseinlage (§ 2 GBG 1955) eingetragen sind, vom Gesamtwert aller geschätzten Grundstücke zu bemessen.
+(3) Für die Schätzung einer im Wohnungseigentum stehenden Wohnung oder eines solchen Geschäftsraums ist die Gebühr nach deren oder dessen Schätzwert mit einem Zuschlag von 50 v. H. zu bemessen. Werden mehrere im Wohnungseigentum stehende Wohnungen oder Geschäftsräume einer Liegenschaft geschätzt, so darf die Gebühr für Mühewaltung nicht höher sein, als sie es bei der Schätzung der gesamten Liegenschaft wäre; der Abs. 2 ist in diesem Fall nicht anzuwenden.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12030138","since":"1987-05-01"} -->
+
+Sachverständige für die Schätzung von gewöhnlichen
+Gebrauchsgegenständen
+§ 52. Die Gebühr für Mühewaltung für Befund und Gutachen über die Schätzung von gewöhnlichen Gebrauchsgegenständen beträgt für jede, wenn auch nur begonnene Stunde 152 S.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12030139","since":"1975-05-01"} -->
 
@@ -293,6 +822,23 @@ Dolmetscher
 Umfang. Geltendmachung und Bestimmung der Gebühr
 § 53. (1) Auf den Umfang, die Geltendmachung und Bestimmung der Gebühr des Dolmetschers sind die §§ 24 bis 33, 36, 37 Abs. 2, §§ 38 bis 42 sinngemäß anzuwenden.
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12030140","since":"1987-05-01","amended_by":"BGBl. Nr. 177/1987"} -->
+
+Gebühr für Mühewaltung
+§ 54. (1) Die Gebühr des Dolmetschers beträgt
+- 1. bei schriftlicher Übersetzung für jede volle Seite
+  - a) der Übersetzung ins Deutsche 76 S
+  - b) der Übersetzung in eine fremde Sprache 136 S.
+  - c) wenn das zu übersetzende Schriftstück in anderen als lateinischen oder deutschen Schriftzeichen geschrieben ist, für die Übersetzung andere als lateinische oder deutsche Schriftzeichen zu verwenden sind oder wenn das zu übersetzende Schriftstück schwer lesbar ist, jeweils um 35 S mehr als die Grundgebühr
+  - d) wenn die Übersetzung wegen besonderer sprachlicher oder fachlicher Schwierigkeiten einen erhöhten Zeitaufwand erfordert, das Eineinhalbfache der Grundgebühr;
+- 2. für eine gesetzgemäße Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 27 S;
+- 3. für die Zuziehung zu einer gerichtlichen Vernehmung oder Verhandlung für die erste, wenn auch nur begonnene halbe Stunde 220 S, für jede weitere, wenn auch nur begonnene halbe Stunde 111 S; fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so beträgt die Gebühr insoweit das Eineinhalbfache dieser Beträge;
+- 4. für jede während einer gerichtlichen Vernehmung oder Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z. 3 die Gebühr für die Übersetzung eines Schriftstücks, sofern das zu übersetzende Schriftstück mehr als eine volle Seite umfaßt;
+- 5. für die Überprüfung einer Übersetzung das Eineinhalbfache der für die Übersetzung festgesetzten Gebühr.
+(2) Ist zur Vorbereitung für die Zuziehung zu einer gerichtlichen Vernehmung oder Verhandlung das Studium von Akten auf Anordnung des Gerichtes erforderlich, so hat der Dolmetscher Anspruch auf die Gebühr nach § 36.
+(3) Eine Seite im Sinn des Abs. 1 Z. 1 gilt als voll, wenn sie mindestens 25 Zeilen mit durchschnittlich mindestens 40 Schriftzeichen enthält. Bei geringerem Umfang ist die Gebühr für den entsprechenden Teil zu bestimmen. Sperrungen sind nur dort gestattet, wo sie auch in der Urschrift vorkommen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12030141","since":"1975-05-01"} -->
