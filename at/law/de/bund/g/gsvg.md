@@ -1730,18 +1730,16 @@ leistungsunwirksamer Ersatzmonat.
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension 180 Monate;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 43/2000)
-  - c) für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension 240 Monate;
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 71/2003)
   - d) für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
 (4) Die gemäß Abs. 3 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
 - 1. im Falle des Abs. 3 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
 - 2. im Falle des Abs. 3 Z 2 lit. a bis c innerhalb der letzten 360 Kalendermonate vor dem Stichtag liegen.
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
 (5) Fallen in die Zeiträume gemäß Abs. 4 neutrale Monate (§ 121), so verlängern sich die Zeiträume um diese Monate.
-(6) Die Wartezeit ist auch erfüllt
-- 1. für die Alterspension und für Leistungen aus einem Versicherungsfall der Erwerbsunfähigkeit und des Todes, wenn bis zum Stichtag
-  - a) mindestens 180 Beitragsmonate oder
-  - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
-- 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer und die Gleitpension, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind.
+(6) Die Wartezeit ist für die Alterspension und für Leistungen aus einem Versicherungsfall der Erwerbsunfähigkeit und des Todes auch erfüllt, wenn bis zum Stichtag
+- a) mindestens 180 Beitragsmonate oder
+- b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind.
 (7) Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 sind auch Ersatzmonate nach § 116a dieses Bundesgesetzes oder nach § 227a ASVG oder nach § 107a BSVG im Ausmaß von höchstens 24 Kalendermonaten je Kind zu berücksichtigen, gezählt ab der Geburt des Kindes, wenn
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
@@ -1910,7 +1908,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Erwerbsunfähigkeit (§ 133) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 120) und
-- 3. er (sie) am Stichtag (§ 113 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension oder eine vorzeitige Alterspension bei langer Versicherungsdauer nach diesem Bundesgesetz oder nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 113 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem Bundesgesetz oder nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
 (2) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes oder nach dem Bauern-Sozialversicherungsgesetz sowie nach dem Anfall einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Bauern-Sozialversicherungsgesetz kann ein Anspruch auf Erwerbsunfähigkeitspension nicht mehr entstehen.
 (3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 157 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
 - 1. durch diese Maßnahmen das im § 157 Abs. 3 angestrebte Ziel erreicht wurde;
@@ -4146,7 +4144,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. mit 1. Juli 2004 die §§ 112 Abs. 1 Z 1, 119a Abs. 2, 120 Abs. 6, 132 Abs. 1 Z 3 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003;
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 31. Dezember 2003 die §§ 20 Abs. 2 Z 2, 122 Abs. 5, 131a, 131b, 139 Abs. 6, 273 Abs. 18 und 18a sowie 286 Abs. 5;
-- 2. mit Ablauf des 30. Juni 2004 die §§ 120 Abs. 3 Z 2 lit. c und Abs. 6, 130 Abs. 3 und 131.
+- 2. mit Ablauf des 30. Juni 2004 die §§ 120 Abs. 3 Z 2 lit. c, 130 Abs. 3 und 131.
 (3) § 33a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt. Auf Versicherungsfälle, in denen der Stichtag vor dem 1. Jänner 2004 liegt, ist die zitierte Bestimmung nur dann anzuwenden, wenn der (die) Versicherte bzw. der (die) Leistungsbezieher(in) die Beitragserstattung beantragt, und zwar so, dass eine allfällige Erstattung innerhalb eines Jahres nach der Antragstellung zu erfolgen hat und die Beiträge mit den für das Kalenderjahr 2004 geltenden Aufwertungsfaktoren aufzuwerten sind. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (4) § 122 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass das Höchstausmaß von 480 monatlichen Gesamtbeitragsgrundlagen im Jahr 2004 durch 192,
 im Jahr 2005 durch 204,
@@ -4178,6 +4176,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 130 Abs. 3 sowie 131 Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
 (9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – spätestens am 31. Dezember 2003 erfüllen, sind die §§ 122, 123, 131, 139, 143 und 286 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 286 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
+(9a) Auf Personen, die am Stichtag (§ 113 Abs. 2) nach Abs. 9, 10, 12, 13 oder 13a die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer erfüllen, ist § 132 Abs. 1 Z 3 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (10) Die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer sind – mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 2004 liegt, weiterhin anzuwenden, jedoch tritt abweichend von § 131 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte diesen Lebensmonat vollendet
   - – im Juli oder August oder September 2004 der 740. Lebensmonat,
