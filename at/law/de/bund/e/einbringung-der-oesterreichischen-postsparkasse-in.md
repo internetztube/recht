@@ -36,12 +36,12 @@ language_status: "official"
 (4) Von der Österreichischen Postsparkasse ist an den Bund als Ersatz des Pensionsaufwandes für die ehemals dem Personalstand des Österreichischen Postsparkassenamtes angehörenden Bundesbeamten, ihre Hinterbliebenen und Angehörigen ein Betrag in Höhe der in ihrer Bilanz zum 31. Dezember 1996 ausgewiesenen Rückstellungen für Pensionen innerhalb von zwei Wochen nach Genehmigung des Jahresabschlusses durch den Verwaltungsrat zu entrichten. Auf diesen Betrag sind innerhalb von drei Monaten nach dem Tage des Inkrafttretens von Art. I dieses Bundesgesetzes Vorauszahlungen in Höhe von 3,5 Milliarden Schilling zu entrichten.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12055527","since":"1996-12-21"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40007599","since":"2000-05-17","amended_by":"BGBl. I Nr. 25/2000"} -->
 
 **Abwicklung der Österreichischen Postsparkasse**
 § 3. (1) Die Österreichische Postsparkasse wird mit dem Zeitpunkt der Eintragung der Österreichischen Postsparkasse Aktiengesellschaft in das Firmenbuch aufgelöst. Bis zum Abschluß der Abwicklung der Österreichischen Postsparkasse führt der Vorstand die Geschäfte weiter.
 (2) Die Aktien der Österreichische Postsparkasse Aktiengesellschaft sind von der Österreichischen Postsparkasse nach Durchführung der Einbringung unentgeltlich auf Rechnung des Bundes in das Eigentum der Post und Telekom-Beteiligungsverwaltungsgesellschaft zum Zwecke der Neustrukturierung der Kooperation im Postwesen zu übertragen. Mit dieser Übertragung der Aktien ist die Abwicklung der Österreichischen Postsparkasse beendet und vom Vorstand der Schluß der Abwicklung zum Firmenbuch anzumelden.
-(3) Die Post und Telekom-Beteiligungsverwaltungsgesellschaft ist zur Veräußerung von 49 vH dieser Aktien ermächtigt. 51 vH der Aktien der Österreichische Postsparkasse Aktiengesellschaft müssen in ihrem Eigentum verbleiben. Die Post und Telekom-Beteiligungsverwaltungsgesellschaft ist verpflichtet, auf die Erzielung von Veräußerungserlösen nach Maßgabe des von der Generalversammlung beschlossenen Neustrukturierungs- und Privatisierungskonzeptes hinzuwirken.
+(3) Die Post und Telekombeteiligungsverwaltungsgesellschaft ist zur Veräußerung der Aktien der Österreichische Postparkasse Aktiengesellschaft ermächtigt.
 (4) Zwischen der Post und Telekom-Beteiligungsverwaltungsgesellschaft und der Österreichische Postsparkasse Aktiengesellschaft besteht weder ein Konzernverhältnis im Sinne des § 15 des Aktiengesetzes noch ist die Österreichische Postsparkasse Aktiengesellschaft ein abhängiges Unternehmen der Post und Telekom-Beteiligungsverwaltungsgesellschaft.
 
 ## Art. 1 § 4
