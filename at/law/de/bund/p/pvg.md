@@ -95,7 +95,7 @@ Dienststellenausschüsse
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bundesbediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bundesbediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bundesbediensteten sind der Zahl der Bundesbediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bundesbediensteten der Dienststelle ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12106101","since":"1992-04-01","amended_by":"BGBl. Nr. 179/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12110390","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -130,8 +130,7 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - a) die Aufnahme, die Dienstzuteilung, die Versetzung, die Betrauung eines Bediensteten mit einer Vorgesetztenfunktion und die Abberufung von der bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird;
 - b) die Absicht
   - aa) einen Antrag auf Umwandlung des Dienstverhältnisses eines Universitäts(Hochschul)assistenten in ein Dienstverhältnis auf unbestimmte Zeit nicht zu befürworten,
-  - bb) einen Vertragsassistenten nicht mehr weiterzubestellen und
-  - cc) das Dienstverhältnis eines Mitarbeiters im Lehrbetrieb an Universitäten (Hochschulen) nicht zu verlängern;
+  - bb) einen Vertragsassistenten nicht mehr weiterzubestellen;
 - c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
