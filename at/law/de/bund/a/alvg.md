@@ -1200,7 +1200,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12107764","since":"1993-11-27","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12107776","since":"1993-12-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1209,13 +1209,16 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (4) Der mit Bundesgesetz BGBl. Nr. 799/1993 eingefügte § 66a tritt mit 1. Jänner 1994 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit 1. Jänner 1994 in Kraft treten.
 (5) § 9 Abs. 1, § 10 Abs. 1, § 18 Abs. 5 und 6, § 25 Abs. 2 bis 7, § 36 Abs. 3 lit. B sublit. b, c und e sowie § 76 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (6) Verordnungen auf Grund des Bundesgesetzes BGBl. Nr. 502/1993 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit dem im Abs. 5 bezeichneten Zeitpunkt in Kraft treten.
+(7) § 12 Abs. 3 lit. g und h, Abs. 4, Abs. 6 lit. c, § 12 Abs. 9 bis 11, § 16 Abs. 1 lit. a, § 20 Abs. 4 erster Satz, § 21 Abs. 3, Abs. 4 Z 1 lit. a und b, § 25 Abs. 1 letzter Satz, § 26 Abs. 3 lit. e, Abs. 4 lit. d, § 27 Abs. 1 bis 4, § 32, § 32a und § 36 Abs. 3 lit. A sublit. f und lit. B sublit. d erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 treten mit 1. Jänner 1994 in Kraft. Die Änderung der Höhe des Familienzuschlages im § 20 Abs. 4 erster Satz und der Lohnklasse im § 21 Abs. 3 gilt für alle Neuansprüche, die ab 1. Jänner 1994 geltend gemacht werden. Für die übrigen Fälle ist der Familienzuschlag von 22,60 S täglich und die Lohnklassentabelle gemäß § 21 Abs. 3 in der Fassung der Bundesgesetze BGBl. Nr. 364/1989 und 412/1990 sowie der Verordnungen BGBl. Nr. 717/1990, 594/1991 und 753/1992 weiter anzuwenden.
+(8) § 1 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 817/1993 tritt mit 1. Jänner 1995 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12107760","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12107777","since":"1993-12-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 Außerkrafttreten
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
 (2) § 36 Abs. 3 lit. B sublit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit Ablauf des 31. Dezember 1995 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
+(3) § 1 Abs. 2 lit. c tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12107761","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
