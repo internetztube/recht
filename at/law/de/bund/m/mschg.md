@@ -400,6 +400,14 @@ Behördenzuständigkeit und Verfahrensvorschriften
 (2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
 (3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß §§ 15 Abs. 5, 15a Abs. 1 Z 3, 15c Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von den Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12099247","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+
+§ 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 5 und des § 9 Abs. 4 ist
+- 1. für die dem Arbeitsinspektionsgesetz 1993 unterliegenden Betriebe und für Privathaushalte die Bezirksverwaltungsbehörde;
+- 2. für Betriebe, die der bergbehördlichen Aufsicht unterstehen, die Berghauptmannschaft und
+- 3. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion - VAIG 1987, BGBl. Nr. 100/1988, unterliegen, die gemäß § 20 des genannten Bundesgesetzes zuständige Behörde.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12099248","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
 
@@ -419,3 +427,27 @@ Behördenzuständigkeit und Verfahrensvorschriften
 **Übergangsbestimmungen**
 § 38a. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
 (2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 15 Abs. 2 letzter Satz angerechnet.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12099251","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+
+**Inkrafttreten und Vollziehung**
+§ 39. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. für Dienstverhältnisse zum Bund der Bundeskanzler, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für soziale Verwaltung; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für soziale Verwaltung; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
+- 2. für Dienstverhältnisse zu den Ländern, Gemeinden und Gemeindeverbänden, soweit es sich um Bedienstete handelt, die in Betrieben tätig sind, der Bundesminister für soziale Verwaltung; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
+- 3. für Dienstverhältnisse der Lehrer und Erzieher für die in Art. 14a Abs. 2 lit. a bis d B-VG genannten Einrichtungen der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
+- 4. für sonstige Dienstverhältnisse:
+  - a) soweit es sich um Arbeitnehmer in Betrieben, die in den Wirkungsbereich der Arbeitsinspektion fallen, handelt, der Bundesminister für soziale Verwaltung;
+  - b) soweit es sich um Arbeitnehmer in Betrieben handelt, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+  - c) soweit es sich um Arbeitnehmer in Betrieben handelt, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+  - d) im übrigen der Bundesminister für soziale Verwaltung.
+(2) Für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) sowie der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), obliegt die Vollziehung dieses Bundesgesetzes, soweit nicht die Erlassung von Durchführungsverordnungen dem Bund vorbehalten ist, den Ländern.
+(3) Verordnungen auf Grund dieses Bundesgesetzes sind für die Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) vom Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler, für die Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler zu erlassen; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
+(4) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler betraut. Mit der Wahrnehmung der dem Bund gemäß Art. 14a Abs. 6 B-VG zustehenden Rechte ist für die im Art. 14a Abs. 3 lit. b B-VG genannten Personen der Bundesminister für Land- und Forstwirtschaft betraut.
+(5) Soweit § 35 Abs. 4 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12099252","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+
+§ 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
