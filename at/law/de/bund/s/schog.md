@@ -543,11 +543,11 @@ alternativ Latein oder eine zweite lebende Fremdsprache (5. bis 8. Klasse) sowie
 (6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in das Realgymnasium für Berufstätige an der Theresianischen Militärakademie gemäß § 37 Abs. 4 gelten neben den dort genannten Voraussetzungen die Voraussetzungen für die Aufnahme in ein Oberstufenrealgymnasium sinngemäß. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12126512","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 41","id":"NOR12127754","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 § 41. Reifeprüfung.
 (1) Der Bildungsgang der allgemeinbildenden höheren Schulen wird durch die Reifeprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12126513","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -635,11 +635,11 @@ Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und W
 (3) Die Bestimmung des § 13 Abs. 3 findet Anwendung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12118460","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 51","id":"NOR12127756","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
-§ 51. Klassenschülerzahl.
+**§ 51. Klassenschülerzahl.**
 (1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden.
-(2) Die Ausführungsgesetzgebung hat zu bestimmen, daß der Unterricht in den sprachlichen und praktischen Unterrichtsgegenständen statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Ausführungsgesetzgebung kann ferner weitere Unterrichtsgegenstände bestimmen, in denen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist.
+(2) Die Ausführungsgesetzgebung hat zu bestimmen, daß der Unterricht in den sprachlichen und praktischen Unterrichtsgegenständen statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Ausführungsgesetzgebung kann ferner weitere Unterrichtsgegenstände bestimmen, in denen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Hiebei ist auf die Möglichkeit von Angeboten zur Vorbereitung auf die Berufsreifeprüfung (§ 46 Abs. 3) Bedacht zu nehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 52
@@ -672,17 +672,17 @@ Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fac
 (2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12126515","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 55","id":"NOR12127759","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **Aufnahmsvoraussetzungen**
-§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist der erfolgreiche Abschluß der 8. Schulstufe. Sofern der Aufnahmsbewerber in eine mindestens dreijährige berufsbildende mittlere Schule in einem leistungsdifferenzierten Pflichtgegenstand der Hauptschule zum Abschluß der 4. Klasse in der niedrigsten Leistungsgruppe war, hat er im betreffenden Pflichtgegenstand eine Aufnahmsprüfung abzulegen; eine derartige Aufnahmsprüfung entfällt nach erfolgreichem Besuch der Polytechnischen Schule in der 9. Schulstufe.
+§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist der erfolgreiche Abschluß der 8. Schulstufe. Sofern der Aufnahmsbewerber in eine mindestens dreijährige berufsbildende mittlere Schule in einem leistungsdifferenzierten Pflichtgegenstand der Hauptschule zum Abschluß der 4. Klasse in der niedrigsten Leistungsgruppe war, hat er im betreffenden Pflichtgegenstand eine Aufnahmsprüfung abzulegen; eine derartige Aufnahmsprüfung entfällt nach erfolgreichem Abschluß einer 1. Klasse einer berufsbildenden mittleren Schule oder der Polytechnischen Schule in der 9. Schulstufe.
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR12126516","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 55a","id":"NOR12127760","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 Lehrpläne
-§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Geschichte, Geographie, Politische Bildung, Leibesübungen, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
+§ 55a. (1) In den Lehrplänen (§ 6) der berufsbildenden mittleren Schulen sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, eine lebende Fremdsprache, Politische Bildung, Leibesübungen, in den Lehrplänen der mehrjährigen Fachschulen darüber hinaus Geschichte und Geographie, ferner die für die einzelnen Arten der berufsbildenden mittleren Schulen im Hinblick auf die künftige Berufstätigkeit erforderlichen in den folgenden Bestimmungen näher umschriebenen Pflichtgegenstände.
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
@@ -853,11 +853,11 @@ Lehrpläne
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden höheren Schule Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes das Auslangen gefunden wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12126529","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 69","id":"NOR12127767","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **Reife- und Diplomprüfung**
 § 69. (1) Die Ausbildung an den berufsbildenden höheren Schulen wird durch die Reife- und Diplomprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12118481","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
@@ -994,11 +994,11 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 (4) Die näheren Vorschriften über die Eignungsprüfung (Abs. 1) werden durch ein gesondertes Bundesgesetz geregelt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12126480","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 83","id":"NOR12127826","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 Diplomprüfung
 § 83. (1) Die Ausbildung an der Akademie für Sozialarbeit wird durch die Diplomprüfung beendet. Die erfolgreich abgelegte Diplomprüfung berechtigt zur Führung des geschützten Titels „Diplomsozialarbeiter/Diplomsozialarbeiterin''.
-(2) Die erfolgreiche Ablegung der Diplomprüfung berechtigt Absolventen, die ohne Reifeprüfung die Akademie für Sozialarbeit besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen.
+(2) Die erfolgreiche Ablegung der Diplomprüfung berechtigt Absolventen, die ohne Reifeprüfung die Akademie für Sozialarbeit besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 (3) Kurse zur Ausbildung in Spezialbereichen der Sozialarbeit können mit Zusatzprüfungen zur Diplomprüfung abgeschlossen werden.
 
 ## § 84
@@ -1055,13 +1055,13 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (3) Die Aufnahme in ein Kolleg (§ 95 Abs. 3a) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12126539","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 98","id":"NOR12127775","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **Reife- und Diplomprüfung**
 § 98. (1) Die Ausbildung an der Bildungsanstalt für Kindergartenpädagogik wird durch die Reife- und Diplomprüfung, im Falle des § 94 Abs. 2 durch die Diplomprüfung für Kindergärten und Horte, abgeschlossen.
 (2) Die Kollegs (§ 95 Abs. 3a) schließen mit einer Diplomprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen.
 (3) Die Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) schließen mit der Diplomprüfung für Sonderkindergärten und Frühförderung ab.
-(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 99
@@ -1123,13 +1123,13 @@ Aufnahmsvoraussetzungen
 (3) Die Aufnahme in Lehrgänge (§ 103 Abs. 3) setzt die Befähigung zur Ausübung des Berufes des Erziehers voraus.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12126543","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 106","id":"NOR12127827","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 Reife- und Diplomprüfung
 § 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik wird durch die Reife- und Diplomprüfung abgeschlossen.
 (2) Die Kollegs (§ 103 Abs. 3) schließen mit einer Diplomprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen.
 (3) Die Lehrgänge (§ 103 Abs. 3) schließen mit der Diplomprüfung für Sondererzieher, Facherzieher bzw. Heimleiter ab.
-(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung'' oder die „Befähigungsprüfung'' abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung'' bzw. die „Diplomprüfung'' gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 107
@@ -1211,7 +1211,7 @@ Reife- und Diplomprüfung
 (6) Für gemäß § 112 Abs. 2 verkürzte Studiengänge hat der Bundesminister für Unterricht und kulturelle Angelegenheiten zusätzlich zu den auf Grund des Abs. 5 festzulegenden Aufnahmsvoraussetzungen jene Aufnahmsvoraussetzungen festzulegen, die für die Erreichung des Ausbildungszieles bei der verkürzten Studiendauer erforderlich sind.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12126482","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 114","id":"NOR12127779","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **§ 114. Lehramtsprüfung**
 (1) Die Ausbildung an den Berufspädagogischen Akademien schließt ab:
@@ -1220,7 +1220,7 @@ Reife- und Diplomprüfung
 - c) bei der Lehramtsausbildung für den technischen und gewerblichen Fachunterricht mit der Lehramtsprüfung für den technischen und gewerblichen Fachunterricht an berufsbildenden mittleren und höheren Schulen;
 - d) bei der Lehramtsausbildung für Textverarbeitung mit der Lehramtsprüfung für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie).
 (2) Die Lehramtsprüfung ist vor einer Prüfungskommission abzulegen, deren Vorsitzender vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu bestellen ist.
-(3) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Berufspädagogische Akademie nach Ablegung einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen Akademie. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen.
+(3) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Berufspädagogische Akademie nach Ablegung einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen Akademie. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12118526","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
@@ -1302,11 +1302,11 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule. Ferner ist die körperliche Eignung für die Ausbildung an der Pädagogischen Akademie nachzuweisen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12126474","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 122","id":"NOR12127780","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 § 122. Lehramtsprüfung
 (1) Die Ausbildung an den Pädagogischen Akademien schließt entsprechend dem Studiengang mit der Lehramtsprüfung für Volksschulen, für Hauptschulen, für Polytechnische Schulen oder für Sonderschulen ab; sofern die Ausbildung im Lehrgang für Hauptschulen und Polytechnische Schulen einen nur an einer dieser Schularten geführten Unterrichtsgegenstand erfaßt, hat sich die Lehramtsprüfung auf diesen Bereich zu beschränken. Die Lehramtsprüfung ist vor einer Prüfungskommission abzulegen, deren Vorsitzender vom Bundesminister für Unterricht und kulturelle Angelegenheiten zu bestellen ist.
-(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Pädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen.
+(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Pädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12126496","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -1411,7 +1411,7 @@ Schulraumüberlassung
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12126544","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 131","id":"NOR12127783","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1470,6 +1470,11 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 - 6. § 9 Abs. 3, § 15 Abs. 3, § 16 Abs. 5, § 17 Abs. 1, § 34 Abs. 1 und 2, § 35 Abs. 4a, § 39 Abs. 3, § 40 Abs. 1 und 2, § 42 Abs. 1 sowie § 43 Abs. 1a mit 1. September 1997 schulstufenweise aufsteigend,
 - 7. die Grundsatzbestimmungen des § 14 Abs. 1, § 18 Abs. 3 und 3a, § 20 Abs. 1, § 21, § 24 Abs. 1, § 25 Abs. 1 lit. b und Abs. 3, 4 und 6, die Überschrift des § 30, § 30 Abs. 1, 2, 3 und 4, § 31, § 32 Abs. 1 und 2, § 33 sowie betreffend den Entfall des § 129 Abs. 4 bis 6 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen zu § 14 Abs. 1, § 24 Abs. 1, § 25 Abs. 1 lit. b, Abs. 3 und 4, zur Überschrift des § 30, zu § 30 Abs. 1, 2, 3 und 4, § 31, § 32 Abs. 1 und 2 sowie § 33 sind mit 1. September 1997 in Kraft, jene zu § 18 Abs. 3 und 3a, § 20 Abs. 1, § 21 sowie § 25 Abs. 6 sind mit 1. September 1997 schulstufenweise aufsteigend in Kraft, jene auf Grund des § 129 Abs. 4 bis 6 sind mit Ablauf des 31. August 1996 außer Kraft zu setzen.
 Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits von dem der Kundmachung des genannten Bundesgesetzes im Bundesgesetzblatt folgenden Tag an erlassen werden; sie dürfen frühestens mit 1. September 1997 in Kraft gesetzt werden.
+(13) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/1998 treten wie folgt in Kraft:
+- 1. § 41 Abs. 2, § 55 Abs. 1, § 55a Abs. 1, § 69 Abs. 2, § 83 Abs. 2, § 98 Abs. 4, § 106 Abs. 4, § 114 Abs. 3, § 122 Abs. 2, § 131d Abs. 4 und § 133 Abs. 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 46 Abs. 3, § 56 Abs. 3, § 59 Abs. 2a, die Überschrift des IIa. Hauptstückes, § 128a Abs. 1 sowie § 128c treten mit 1. Jänner 1998 in Kraft,
+- 3. § 10 Abs. 3, § 16 Abs. 1, § 39 Abs. 1a, § 52 Abs. 1 und 2, § 53 Abs. 3, § 59 Abs. 1 Z 1, der Entfall des § 59 Abs. 3, der Entfall des § 61 Abs. 1 lit. b und c, der Entfall des § 62a samt Überschrift, § 63a samt Überschrift, § 66 Abs. 3, der Entfall des § 73 Abs. 1 lit. d, Abs. 2 letzter Satz sowie Abs. 3, der Entfall des § 75 Abs. 1 lit. d und Abs. 2 letzter Satz, § 77 Abs. 1 lit. c, der Entfall des § 77 Abs. 1 lit. d und Abs. 2 letzter Satz, der Entfall des § 80 Abs. 3, der Entfall des § 81 Abs. 3, der Entfall des § 82 Abs. 3, der Entfall des § 83 Abs. 3, § 103 Abs. 3 und 4, § 105 Abs. 3, § 106 Abs. 3 sowie § 132a treten mit 1. September 1998 in Kraft,
+- 4. die Grundsatzbestimmung des § 51 Abs. 2 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12126545","since":"1997-09-01"} -->
@@ -1500,14 +1505,14 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 (3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Volksschulen betreffen, gilt § 7 mit der Maßgabe, daß im Abs. 7 an die Stelle der Prozentzahl „5 vH“ die Prozentzahl „20 vH“ tritt.
 
 ## § 131d
-<!-- {"label":"§ 131d","id":"NOR12126547","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 131d","id":"NOR12127784","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 § 131d. (1) Abweichend von der Voraussetzung für die Aufnahme in eine Pädagogische Akademie gemäß § 121 erster Satz können auch Absolventen der Bildungsanstalt für Arbeitslehrerinnen in die Pädagogische Akademie aufgenommen werden, die einen Vorbereitungslehrgang gemäß Abs. 2 erfolgreich abgeschlossen haben.
 (2) An Pädagogischen Akademien und Pädagogischen Instituten kann bei Bedarf nach Maßgabe der folgenden Bestimmungen in den Schuljahren 1986/87 bis 1991/92 ein Vorbereitungslehrgang geführt werden:
 - 1. Der Vorbereitungslehrgang hat in einem zweisemestrigen Bildungsgang Personen mit der Befähigungsprüfung für Arbeitslehrerinnen auf das Lehramtsstudium an der Pädagogischen Akademie vorzubereiten.
 - 2. Im Lehrplan (§ 6) des Vorbereitungslehrganges sind als Pflichtgegenstände vorzusehen: Religion, Humanwissenschaften, Deutsch, Mathematik, Biologie und Umweltkunde, Physik, Chemie sowie alternativ ein erweiterter Unterricht in Deutsch oder in Mathematik. Ferner ist in diesem Lehrplan als Freigegenstand Lebende Fremdsprache vorzusehen.
 (3) Für Absolventen des Vorbereitungslehrganges, die den Studiengang für das Lehramt an Volksschulen besuchen, entfallen die mit der Ausbildung für Werkerziehung (textiler Bereich) zusammenhängenden Pflichtgegenstände und für jene, die den Studiengang für das Lehramt an Hauptschulen oder Polytechnischen Lehrgängen besuchen, entfällt der Pflichtgegenstand gemäß § 120 Abs. 3 lit. b und die diesem entsprechenden Fachdidaktiken; sie sind jedoch zum Besuch dieser Pflichtgegenstände berechtigt.
-(4) Die erfolgreiche Ablegung einer Lehramtsprüfung an einer Pädagogischen Akademie nach dem Besuch eines Vorbereitungslehrganges berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen.
+(4) Die erfolgreiche Ablegung einer Lehramtsprüfung an einer Pädagogischen Akademie nach dem Besuch eines Vorbereitungslehrganges berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr zu bestimmen.
 
 ## § 131e
 <!-- {"label":"§ 131e","id":"NOR12125584","since":"1994-09-01"} -->
@@ -1524,9 +1529,9 @@ Schulversuche zum Fremdsprachenunterricht in der Volksschule
 (2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12126546","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 133","id":"NOR12127786","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
 
-§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Unterricht und kulturelle Angelegenheiten, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen und der Verordnungen auf Grund der §§ 41 Abs. 2, 69 Abs. 2, 83 Abs. 2, 98 Abs. 3, 106 Abs. 4, 114 Abs. 3, 122 Abs. 2 und 131d Abs. 4 sowie hinsichtlich des Zusammenwirkens mit den Universitäten und Hochschulen gemäß § 126 Abs. 2 im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst, betraut.
+§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Unterricht und kulturelle Angelegenheiten, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen und der Verordnungen auf Grund der §§ 41 Abs. 2, 69 Abs. 2, 83 Abs. 2, 98 Abs. 3, 106 Abs. 4, 114 Abs. 3, 122 Abs. 2 und 131d Abs. 4 sowie hinsichtlich des Zusammenwirkens mit den Universitäten und Hochschulen gemäß § 126 Abs. 2 im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr betraut.
 (2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
 
 ## Art. 2
