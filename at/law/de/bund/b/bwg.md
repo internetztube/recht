@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055437","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12055597","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -58,7 +58,7 @@ Z 5 dieses Bundesgesetzes oder besonderer bundesgesetzlicher Regelungen berechti
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055438","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12055598","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -124,7 +124,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
   - f) in § 93 Abs. 5 Z 1;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055441","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12055600","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -154,7 +154,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, daß an Stelle von 70 Millionen S Anfangskapital 35 Millionen S treten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055442","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12055601","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -180,7 +180,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die Oesterreichische Nationalbank anzuhören. Umfaßt der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2), so ist auch die betroffene Einlagensicherungseinrichtung anzuhören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055443","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12055602","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -229,7 +229,7 @@ persönlich haftende Gesellschafter einer Personengesellschaft des Handelsrechts
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor sämtliche Bankgeschäfte abgewickelt worden sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12054278","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
+<!-- {"label":"§ 8","id":"NOR12055603","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Beziehungen zu Drittländern**
 § 8. (1) Der Bundesminister für Finanzen hat der Europäischen Kommission mitzuteilen:
@@ -376,7 +376,7 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 § 19. Bei der Zustellung von Schriftstücken der zuständigen Behörde eines Aufnahmemitgliedstaates, die Aufforderungen im Sinne der §§ 16 Abs. 1 und 18 Abs. 1 enthalten, kann der Empfänger die Annahme gemäß § 12 Abs. 2 ZustellG nur dann verweigern, wenn diese Schriftstücke nicht in der Amtssprache eines Mitgliedstaates abgefaßt sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12055450","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 20","id":"NOR12055605","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **IV. Eigentümerbestimmungen und Bewilligungen**
 **Qualifizierte Beteiligungen an Kreditinstituten**
@@ -417,7 +417,7 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12055452","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12055606","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
@@ -597,10 +597,10 @@ Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung
 (17) (Anm.: aufgehoben durch BGBl. Nr. 445/1996)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12052392","since":"1994-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR12055454","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **Konsolidierte Eigenmittel**
-§ 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2 und die Eigenmittelbestandteile (§ 23 Abs. 1) der Kreditinstitutsgruppe zu konsolidieren (Vollkonsolidierung). Eigenmittel des übergeordneten Kreditinstituts, die einem in den Konsolidierungskreis einbezogenen nachgeordneten Kredit- oder Finanzinstitut gehören, gelten als eigene Anteile gemäß § 23 Abs. 2.
+§ 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2 und die Eigenmittelbestandteile (§ 23 Abs. 1) der Kreditinstitutsgruppe nach dem Verfahren der Vollkonsolidierung zu konsolidieren. Abweichend ist für nachgeordnete Institute gemäß § 30 Abs. 1 Z 7 das Verfahren der anteilmäßigen Konsolidierung anzuwenden. Eigenmittel des übergeordneten Instituts, die einem gruppenangehörigen nachgeordneten Institut gehören, gelten als eigene Anteile gemäß § 23 Abs. 2.
 (2) Folgende Posten sind als Passivposten den konsolidierten offenen Rücklagen hinzuzurechnen und verringern diese, sofern sie Aktivposten sind:
 - 1. Anteile anderer Gesellschafter gemäß § 259 Abs. 1 HGB;
 - 2. ein aus der Zusammenfassung von Eigenkapital und Beteiligungen im Sinne des § 254 Abs. 3 HGB entstehender Unterschiedsbetrag (Kapitalkonsolidierung);
@@ -608,7 +608,7 @@ Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung
 - 4. ein aus der Equity-Bewertung entstehender Unterschiedsbetrag im Sinne des § 264 Abs. 2 HGB.
 (3) Die Abs. 1 und 2 sind nach Maßgabe folgender Bestimmungen anzuwenden:
 - 1. Die Abs. 1 und 2 Z 1 bis 3 für Unternehmen der Kreditinstitutsgruppe;
-- 2. Abs. 2 Z 4 für Beteiligungen an Kredit- und Finanzinstituten, die nicht in die voll- oder anteilmäßige Konsolidierung (Abs. 4) einbezogen werden;
+- 2. Abs. 2 Z 4 für Beteiligungen an Kredit- und Finanzinstituten, die nicht der Kreditinstitutsgruppe angehören oder nicht freiwillig in die anteilmäßige Konsolidierung (Abs. 4) einbezogen werden;
 - 3. Abs. 2 Z 4 kann einheitlich auch für alle Beteiligungen an Unternehmen angewendet werden, die keine Kredit- oder Finanzinstitute sind; hiebei kann der Beteiligungsbegriff des § 228 Abs. 1 und 2 HGB verwendet und § 263 Abs. 2 HGB (Befreiung einer Beteiligung) in Anspruch genommen werden;
 - 4. die Beträge gemäß Abs. 2 können aus dem letzten festgestellten Konzernabschluß fortgeführt werden, wenn zwischenzeitliche Veränderungen von nur untergeordneter Bedeutung sind.
 (4) Hält ein Kreditinstitut mittelbar und unmittelbar Anteilsrechte an anderen Kredit- oder Finanzinstituten in Höhe von mehr als 10 vH des Kapitals dieser Institute und sind diese nicht Teil der Kreditinstitutsgruppe, so kann eine anteilmäßige Konsolidierung im Sinne des § 262 HGB vorgenommen werden. Von der anteilmäßigen Konsolidierung darf nur in begründeten Fällen abgewichen werden. Abs. 2 Z 2 und 3 ist anzuwenden.
@@ -746,22 +746,25 @@ Für Veranlagungen gemäß Z 1 bis 4 gebildete Rückstellungen sind hievon abzuz
 (7) Überschreitet die Summe der Buchwerte der Veranlagungen nach Abs. 2 Z 1 bis 5 eines Kreditinstitutes bei einer wirtschaftlichen Einheit 15 vH der anrechenbaren Eigenmittel des Kreditinstitutes oder beträgt sie mindestens zehn Millionen Schilling, so haben sich die Geschäftsleiter des Kreditinstitutes vor Einräumung dieser Veranlagungen an eine wirtschaftliche Einheit die wirtschaftlichen Verhältnisse der Verpflichteten oder Haftenden offenlegen zu lassen und sich für die Dauer der Einräumung über die wirtschaftliche Entwicklung der Verpflichteten oder Haftenden sowie über die Werthaltigkeit und Durchsetzbarkeit von Sicherheiten ausreichend zu informieren sowie die laufende Vorlage von Jahresabschlüssen zu verlangen. Bei Nichtvorlage von Jahresabschlüssen haben sich die Geschäftsleiter des Kreditinstitutes anderwärtig ausreichend über die Verpflichteten oder Haftenden zu informieren. Der erste und zweite Satz gelten nicht für Großveranlagungen gemäß Abs. 6 Z 1, 5 und 6 bis 8 sowie für Einlagen beim zuständigen Zentralinstitut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12052396","since":"1994-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR12055457","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
-**Organkredite**
-§ 28. (1) Ein Kreditinstitut darf
+**Organgeschäfte**
+§ 28. (1) Ein Kreditinstitut darf mit
 - 1. seinen Geschäftsleitern,
 - 2. seinen Vorstandsmitgliedern, sofern es die Rechtsform einer Genossenschaft hat,
 - 3. den Mitgliedern seines Aufsichtsrates oder sonstiger nach Gesetz oder Satzung zuständiger Aufsichtsorgane,
-- 4. den bei ihm tätigen Arbeitnehmern,
-- 5. den gesetzlichen Vertretern und leitenden Angestellten in beherrschten und herrschenden Unternehmen
-- 6. Ehegatten oder minderjährige Kinder einer in Z 1 bis 5 genannten Person und
-- 7. Dritten, die für Rechnung einer in Z 1 bis Z 6 genannten Person handeln,
-Kredite und Vorschüsse (Organkredite) nur auf Grund eines einstimmigen Beschlusses aller Geschäftsleiter und mit Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans gewähren. Bei Beschlußfassungen über Organkredite hat der Betroffene kein Stimmrecht. Die Beschlüsse haben auch die Verzinsung und die Rückzahlung zu regeln.
-(2) Organkredite, deren Gesamtausmaß ein Viertel des Jahresbezuges nicht übersteigen, fallen nicht unter die Vorschrift des Abs. 1.
-(3) Ist ein Geschäftsleiter, ein wirtschaftlicher Eigentümer (§ 24 BAO) oder ein Mitglied eines geschäftsführenden Organes des kreditgewährenden Kreditinstitutes gleichzeitig Geschäftsleiter, wirtschaftlicher Eigentümer oder Mitglied eines geschäftsführenden Organes eines Kreditnehmers, so dürfen Organkredite an diesen Kreditnehmer nur auf Grund der Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes des Kreditinstitutes gewährt werden.
-(4) Die Zustimmung nach den Abs. 1 und 3 kann für bestimmte Kreditgeschäfte oder Arten von Kreditgeschäften für ein Jahr im voraus erteilt werden. Dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan ist über jeden dieser Kredite und Vorschüsse mindestens einmal jährlich zu berichten.
-(5) Werden entgegen Abs. 1, 3 und 4 Organkredite gewährt, so sind sie ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt wurden.
+- 4. den gesetzlichen Vertretern und leitenden Angestellten in von ihm beherrschten und herrschenden Unternehmen,
+- 5. Ehegatten, Lebensgefährten im Sinne von § 72 Abs. 2 StGB, Kindern, Wahl- und Pflegekindern einer in Z 1 bis 4 genannten Person, hinsichtlich der Z 4 jedoch nur gesetzliche Vertreter, oder
+- 6. Dritten, die für Rechnung einer in Z 1 bis 5 genannten Person handeln,
+Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschlusses aller Geschäftsleiter und mit Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans abschließen. Bei Beschlußfassungen über Organgeschäfte hat der Betroffene kein Stimmrecht. Die Beschlüsse haben bei Krediten auch die Verzinsung und die Rückzahlung zu regeln. Bei Arbeitnehmern des Kreditinstitutes, deren Ehegatten und minderjährigen Kindern ist eine Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans nur für Kredite und Vorschüsse erforderlich; Z 6 ist anzuwenden.
+(2) Nicht unter die Vorschrift des Abs. 1 fallen
+- 1. Kredite und Vorschüsse, deren Gesamtausmaß ein Viertel des Jahresbezuges nicht übersteigt;
+- 2. andere Rechtsgeschäfte, bei denen das angemessene Entgelt ein Viertel des Jahresbezuges nicht übersteigt oder weniger als 60 000 S beträgt;
+- 3. Dauerschuldverhältnisse, bei denen das angemessene Entgelt jährlich kapitalisiert ein Viertel des Jahresbezuges nicht übersteigt;
+- 4. Bankgeschäfte des täglichen Lebens zu marktüblichen Bedingungen.
+(3) Ist ein Geschäftsleiter, ein wirtschaftlicher Eigentümer (§ 24 BAO) oder ein Mitglied eines geschäftsführenden Organes des Kreditinstitutes oder einer der in Abs. 1 Z 5 genannten Angehörigen dieser Personen gleichzeitig Geschäftsleiter, wirtschaftlicher Eigentümer oder Mitglied eines geschäftsführenden Organes eines Unternehmens, so dürfen Rechtsgeschäfte mit diesem Unternehmen nur auf Grund der Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes des Kreditinstitutes geschlossen werden. Abs. 2 ist anzuwenden.
+(4) Die Zustimmung nach den Abs. 1 und 3 kann für bestimmte Rechtsgeschäfte oder Arten von Rechtsgeschäften für ein Jahr im voraus erteilt werden. Dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan ist über jedes dieser Rechtsgeschäfte sowie jeden dieser Kredite und Vorschüsse mindestens einmal jährlich zu berichten. Die Berichterstattung über Rechtsgeschäfte mit leitenden Angestellten gemäß Abs. 1 Z 4, deren Angehörige gemäß Abs. 1 Z 5 und über Kredite und Vorschüsse an Arbeitnehmer kann auch in aggregierter Form erfolgen; auf Wunsch eines Mitglieds des Aufsichtsorgans ist jedoch über einzelne Rechtsgeschäfte, Kredite und Vorschüsse Auskunft zu erteilen.
+(5) Werden entgegen Abs. 1, 3 und 4 Organgeschäfte geschlossen, so sind gewährte Kredite und Vorschüsse ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt werden. Bei einer Schädigung des Kreditinstitutes aus anderen entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch abgeschlossenen Rechtsgeschäften haften die genannten Personen ebenfalls zur gesamten Hand, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12055458","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
@@ -781,20 +784,43 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Die in den Abs. 1 und 2 festgelegten Grenzen dürfen insoweit überschritten werden, als die über die genannten Grenzen hinausgehenden qualifizierten Beteiligungen zu 100 vH durch anrechenbare Eigenmittel abgedeckt werden und diese anrechenbaren Eigenmittel nicht zur Berechnung des Solvabilitätskoeffizienten herangezogen werden. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist die höhere der beiden Überschreitungen durch anrechenbare Eigenmittel abzudecken.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12052398","since":"1994-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR12055459","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **VI. Kreditinstitutsgruppe**
-§ 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein Kreditinstitut (übergeordnetes Kreditinstitut) bei einem oder mehreren Kredit- oder Finanzinstituten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
+§ 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
 - 1. mehrheitlich mittelbar oder unmittelbar beteiligt ist,
-- 2. über die Mehrheit der Stimmrechte der Gesellschafter verfügt,
+- 2. über die Mehrheit der Stimmrechte der Gesellschaft verfügt,
 - 3. das Recht besitzt, die Mehrheit der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans zu bestellen oder abzuberufen,
-- 4. das Recht besitzt, einen beherrschenden Einfluß auszuüben oder
-- 5. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Tochterunternehmens das Recht zur Entscheidung besitzt, wie Stimmrechte der Gesellschafter, soweit sie mit seinen eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder eines Aufsichtsorgans auszuüben sind.
-(2) Bei Ermittlung der Kreditinstitutsgruppe ist § 244 Abs. 3 und 4 HGB anzuwenden. Mittelbar gehaltene Beteiligungen sind nur einzubeziehen, wenn sie über ein Unternehmen gehalten werden, an dem das übergeordnete Kreditinstitut zu mindestens 20 vH beteiligt ist. Dies gilt entsprechend für mittelbar gehaltene Beteiligungen, die durch mehr als ein Unternehmen vermittelt oder gehalten werden.
-(3) Ist ein Kreditinstitut, das als nachgeordnetes Institut in eine Kreditinstitutsgruppe (Abs. 1 und 2) einbezogen wird, gleichzeitig übergeordnetes Kreditinstitut einer weiteren Kreditinstitutsgruppe, so müssen hinsichtlich dieser Kreditinstitutsgruppe die Konsolidierungsbestimmungen nicht angewendet werden. Dies gilt jedoch nicht, wenn das Aufsichtsorgan oder eine Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreicht, anderes verlangt.
-(4) Das nachgeordnete Institut hat dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Auskünfte zu erteilen. Dieses hat seinerseits sicherzustellen, daß die nachgeordneten Institute alle erforderlichen Auskünfte erteilen.
-(5) Ist bei Erwerb einer konsolidierungspflichtigen Beteiligung die Übermittlung der erforderlichen Auskünfte nicht sichergestellt, so darf das Kreditinstitut diese Beteiligung nicht erwerben.
-(6) Kreditinstitute und Finanzinstitute, die einer Konsolidierungspflicht gegenüber ausländischen Muttergesellschaften unterliegen, haben unter Beachtung der gesetzlichen Vorschriften jene Vorkehrungen zu treffen, um der Konsolidierungspflicht entsprechen zu können.
+- 4. das Recht besitzt, einen beherrschenden Einfluß auszuüben,
+- 5. tatsächlich beherrschenden Einfluß ausübt,
+- 6. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Unternehmens das Recht zur Entscheidung besitzt, wie Stimmrechte der Gesellschafter, soweit sie mit seinen eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder Aufsichtsorgans auszuüben sind, oder
+- 7. mindestens 20 vH der Stimmrechte oder des Kapitals des nachgeordneten Instituts direkt oder indirekt hält, und diese Beteiligung von einem gruppenangehörigen Unternehmen gemeinsam mit einem oder mehreren Unternehmen geleitet wird, die nicht der Kreditinstitutsgruppe angehören.
+Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind, und Unternehmen, die gemäß Art. 2 der Richtlinie 77/780/EWG dauernd von der Anwendung der für Kreditinstitute geltenden Richtlinien ausgeschlossen sind. Zentralbanken der Mitgliedstaaten gelten nicht als Finanzinstitute.
+(2) Ergänzend zu Abs. 1 liegt eine Kreditinstitutsgruppe vor, wenn eine Finanz-Holdinggesellschaft ihren Sitz in einem anderen Mitgliedstaat hat und
+- 1. der Finanz-Holdinggesellschaft mindestens ein Kreditinstitut mit Sitz im Inland nachgeordnet ist (Abs. 1 Z 1 bis 7),
+- 2. der Gruppe jedoch kein in einem Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG, das seinen Sitz im Sitzstaat der Finanz-Holdinggesellschaft hat, als nachgeordnetes Institut angehört, und
+- 3. das Kreditinstitut mit Sitz im Inland eine höhere Jahresbilanzsumme hat als jedes andere in einem Mitgliedstaat zugelassene gruppenangehörige Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG; bei gleich hoher Bilanzsumme entscheidet, wer zuerst die Zulassung erhalten hat.
+(3) Mittelbar gehaltene Beteiligungen sind nur einzubeziehen, wenn sie über ein Unternehmen gehalten werden, an dem das übergeordnete Institut zu mindestens 20 vH beteiligt ist. Dies gilt entsprechend für mittelbar gehaltene Beteiligungen, die durch mehr als ein Unternehmen vermittelt oder gehalten werden. Hiebei ist § 244 Abs. 4 und 5 HGB mit der Maßgabe anzuwenden, daß Konsolidierungspflicht in den Fällen des Abs. 1 Z 2 bis 6 auch ohne das Vorliegen einer Beteiligung besteht.
+(4) Eine Kreditinstitutsgruppe liegt hinsichtlich folgender übergeordneter Institute nicht vor:
+- 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut mit Sitz im Inland nachgeordnet;
+- 2. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig einem Kreditinstitut mit Sitz im Inland oder einer Finanz-Holdinggesellschaft mit Sitz im Inland nachgeordnet;
+- 3. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG.
+(5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat.
+(6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
+(7) Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in bezug auf indirekte Beteiligungen erforderlich sind.
+(8) Das übergeordnete Kreditinstitut hat die Informationsübermittlung und Auskunftserteilung durch die nachgeordneten Institute und eine übergeordnete Finanz-Holdinggesellschaft sicherzustellen. Kommt die übergeordnete Finanz-Holdinggesellschaft ihrer Informationspflicht gemäß Abs. 7 nicht nach, so hat das übergeordnete Kreditinstitut dies dem Bundesminister für Finanzen anzuzeigen. Ist bei Erwerb einer konsolidierungspflichtigen Beteiligung die Übermittlung der erforderlichen Auskünfte nicht sichergestellt, so darf das übergeordnete Institut diese Beteiligung nicht erwerben.
+(9) Tochterunternehmen mit Sitz im Inland, die einer Konsolidierungspflicht gegenüber Finanz-Holdinggesellschaften, Kreditinstituten, Finanzinstituten oder gemischten Unternehmen als Mutterunternehmen mit Sitz im Ausland unterliegen, haben dem Mutterunternehmen alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen.
+(10) Unterlagen und Auskünfte gemäß Abs. 7 und 9 umfassen folgende Bereiche der Konsolidierung:
+- 1. Aktiv- und Passivposten sowie Positionen der Ertragsrechnung,
+- 2. außerbilanzmäßige Geschäfte,
+- 3. besondere außerbilanzmäßige Finanzgeschäfte,
+- 4. Eigenmittel,
+- 5. Großveranlagungen und Großkredite,
+- 6. qualifizierte Beteiligungen gemäß § 29,
+- 7. Jahresabschluß samt Anhang und Lagebericht,
+- 8. Großkreditevidenz und vergleichbare Einrichtungen im Ausland,
+- 9. Devisenpositionen und
+- 10. Positionen, die in die Konsolidierung eines Kurs-, Liquiditäts-, Zinsänderungs- oder Wertpapierrisikos einfließen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12052399","since":"1994-01-01"} -->
@@ -821,7 +847,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (9) Für die Verjährung von Forderungen aus Spareinlagen gelten die allgemeinen Verjährungsvorschriften. Zinsen für Spareinlagen verjähren wie Einlagen. Die Verjährung wird durch jede Zinsenzuschreibung in der Sparurkunde sowie durch jede Einzahlung oder Auszahlung unterbrochen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12055460","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 33","id":"NOR12055461","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **VIII. Verbraucherbestimmungen**
 **Verbraucherkreditverträge**
@@ -923,13 +949,18 @@ sowie
 - 4. vor der Ausgabe von Scheckformularen an Jugendliche hat das Kreditinstitut die Ordnungsgemäßheit der bisherigen Kontogestion, insbesondere den gegenwärtigen Kontostand, zu prüfen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12052405","since":"1994-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR12055463","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **Wertstellung**
-§ 37. Kreditinstitute haben Rückzahlungen aus Verbraucherkreditverträgen, Einzahlungen und Überweisungen auf Verbrauchergirokonten und auf Sparurkunden spätestens mit dem ersten Werktag (Wertstellungstag) zu berücksichtigen, der dem Kalendertag, an dem die Beträge tatsächlich einlangen, folgt.
+§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG Beträge taggleich, spätestens jedoch
+- 1. am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder
+- 2. am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten.
+(2) Die Verfügbarkeit tritt sofort ein bei Erhalt
+- 1. des Betrages oder
+- 2. des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12055464","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 38","id":"NOR12055633","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1018,7 +1049,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 (3) Kreditinstitute in österreichischen Zollausschlußgebieten haben abweichend von § 193 Abs. 4 HGB den Jahresabschluß in Deutscher Mark zu erstellen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12055467","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 44","id":"NOR12055636","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 § 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte einschließlich der bankaufsichtlichen Prüfungsberichte sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters sind von den Kreditinstituten der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und Konzernabschlüsse in standardisierter Form auf elektronischen Datenträgern zu übermitteln.
 (2) Zweigniederlassungen ausländischer Kreditinstitute haben überdies die Jahresabschlüsse des ausländischen Kreditinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
@@ -1161,16 +1192,15 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 (3) Die Differenz zwischen dem Buchwert der Vermögenswerte, der Verbindlichkeiten und der Termingeschäfte und dem Betrag, der sich aus der Umrechnung gemäß den Absätzen 1 und 2 ergibt, ist in der Gewinn- und Verlustrechnung zu erfassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12052427","since":"1994-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR12055468","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **Konzernabschluß**
-§ 59. (1) Das übergeordnete Kreditinstitut hat für die Kreditinstitutsgruppe einen Konzernabschluß und einen Konzernlagebericht zu erstellen.
-(2) Abs. 1 findet auch auf Mutterunternehmen Anwendung, deren einziger Zweck darin besteht, Beteiligungen an Tochterunternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, sofern diese Tochterunternehmen ausschließlich oder überwiegend Kreditinstitute sind.
-(3) Das übergeordnete Kreditinstitut hat auch diejenigen Tochterunternehmen in die Konsolidierung einzubeziehen, deren Tätigkeit in direkter Verlängerung zu der Banktätigkeit steht oder eine Hilfstätigkeit in bezug auf diese darstellt.
-(4) Ein nachgeordnetes Kreditinstitut muß in die Konsolidierung nicht einbezogen werden, wenn der vorübergehende Besitz von Aktien oder Anteilen dieses Unternehmens auf eine finanzielle Stützungsaktion zur Sanierung oder Rettung des genannten Unternehmens zurückzuführen ist.
-(5) Wird ein nachgeordnetes Kreditinstitut nach Abs. 4 nicht in den Konzernabschluß einbezogen, so ist der Jahresabschluß dieses Unternehmens dem Konzernabschluß beizufügen. In den Anhang sind zusätzliche Angaben über die Art und die Bedingungen der finanziellen Stützung nach Abs. 4 aufzunehmen.
-(6) Auf Tochterunternehmen, die keine Kreditinstitute sind, ist § 249 Abs. 2 bis 3 HGB anwendbar.
-(7) Dem Leasing dienendes Anlagevermögen von Leasingunternehmen ist in der Konzernbilanz den einzelnen Forderungskategorien mit dem Barwert der diskontierten Leasingforderungen zuzuordnen.
+§ 59. (1) Das übergeordnete Kreditinstitut hat für die Kreditinstitutsgruppe einen Konzernabschluß und einen Konzernlagebericht zu erstellen. Für den Umfang der Konsolidierung sind § 30 und die Abs. 2 bis 5 maßgeblich.
+(2) Ein nachgeordnetes Kreditinstitut muß in die Konsolidierung nicht einbezogen werden, wenn der vorübergehende Besitz von Aktien oder Anteilen dieses Unternehmens auf eine finanzielle Stützungsaktion zur Sanierung oder Rettung des gesamten Unternehmens zurückzuführen ist. Wird ein solches Kreditinstitut nicht in den Konzernabschluß einbezogen, so ist dessen Jahresabschluß dem Konzernabschluß beizufügen. In den Anhang sind zusätzliche Angaben über die Art und die Bedingungen der finanziellen Stützung aufzunehmen.
+(3) Auf nachgeordnete Institute, die keine Kreditinstitute sind, ist § 249 Abs. 2 und 3 HGB anwendbar.
+(4) Eine Beteiligung muß in die Kreditinstitutsgruppe nicht einbezogen werden, wenn sich die Einbeziehung ausschließlich durch Anwendung des § 30 Abs. 1 Z 7 ergeben würde.
+(5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Nennkapitals oder den Nennbetrag von 20 Millionen Schilling erreicht, anderes verlangt.
+(6) Dem Leasing dienendes Anlagevermögen von Leasingunternehmen ist in der Konzernbilanz den einzelnen Forderungskategorien mit dem Barwert der diskontierten Leasingforderungen zuzuordnen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12052428","since":"1994-01-01"} -->
@@ -1204,7 +1234,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 13. der Bankprüfer seinen Beruf zusammen mit einer nach den Z 2 bis 12 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzungen der Z 3 oder Z 4 erfüllt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12055470","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 63","id":"NOR12055637","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (2) Die Bestimmungen der §§ 268 bis 270 HGB über die Prüfung des Jahresabschlusses (Konzernabschluß) sind für Kreditinstitute mit der Maßgabe anzuwenden, daß an die Stelle des Abschlußprüfers der Bankprüfer tritt. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluß haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
@@ -1333,6 +1363,14 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (6) Dem Regierungskommissär ist nach Beendigung seiner Tätigkeit von der Aufsichtsbehörde eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht.
 (7) Die dem Bund durch Maßnahmen nach Abs. 1 Z 1 und 2, Abs. 2 und 6 sowie § 70a Abs. 2 und 3 entstehenden Kosten sind vom betroffenen Kreditinstitut zu ersetzen.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR12055474","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
+
+§ 70a. (1) Ist das Mutterunternehmen eines Kreditinstitutes ein gemischtes Unternehmen, so ist der Bundesminister für Finanzen unbeschadet der ihm auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute berechtigt, vom Kreditinstitut alle für die Aufsicht erforderlichen Auskünfte über das gemischte Unternehmen als Mutterunternehmen und seine Tochterunternehmen zu verlangen.
+(2) Unbeschadet der auf Grund anderer Bestimmungen dieses Bundesgesetzes bestehenden Befugnisse kann der Bundesminister für Finanzen gemäß § 70 Abs. 1 Z 3 alle gemäß Abs. 1 vom Kreditinstitut zu erteilenden Auskünfte durch eigene Prüfer oder im Wege der Oesterreichischen Nationalbank vor Ort einholen und erteilte Auskünfte nachprüfen; § 71 ist anzuwenden. Mit dieser Prüfung können auch die Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände, Wirtschaftsprüfer oder sonstige vom gemischten Unternehmen unabhängige Sachverständige beauftragt werden.
+(3) Ist das gemischte Unternehmen oder eines seiner Tochterunternehmen ein Unternehmen der Vertragsversicherung mit Sitz im Inland, so ist die Prüfung im Sinne des Abs. 2 von der Versicherungsaufsichtsbehörde vorzunehmen.
+(4) Hat das gemischte Unternehmen oder eines seiner Tochterunternehmen seinen Sitz in einem anderen Mitgliedstaat, so hat das Bundesministerium für Finanzen die zuständigen Behörden des anderen Mitgliedstaates um die Prüfung im Sinne des Abs. 2 zu ersuchen.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12055475","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
 
@@ -1349,14 +1387,14 @@ verlangen.
 (7) Prüfungen von Zweigstellen und Repräsentanzen (§ 70 Abs. 1 Z 3) außerhalb von Mitgliedstaaten dürfen nur mit Zustimmung des betroffenen Staates vorgenommen werden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12052440","since":"1994-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR12055688","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 § 72. (1) Alle Behörden haben sowohl dem Bundesminister für Finanzen als auch der Oesterreichischen Nationalbank bei der Erfüllung ihrer gesetzlichen Obliegenheiten nach diesem Bundesgesetz Hilfe zu leisten.
 (2) Das Bundesrechenamt hat bei der Besorgung der Geschäfte, die dem Bundesministerium für Finanzen nach diesem Bundesgesetz obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit oder Kostenersparnis gelegen ist.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung des Bundesrechenamtes gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12052441","since":"1994-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR12055476","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen:
@@ -1377,6 +1415,7 @@ verlangen.
 - 3. ihren Sitz,
 - 4. Änderungen der in Z 1 bis 3 genannten Umstände und
 - 5. ihre Schließung.
+(3) Das übergeordnete Kreditinstitut hat dem Bundesminister für Finanzen Name, Rechtsform, Sitz und Sitzstaat einer übergeordneten Finanz-Holdinggesellschaft sowie etwaige Änderungen unverzüglich schriftlich anzuzeigen. Der Bundesminister für Finanzen hat der Europäischen Kommission und den zuständigen Behörden der Mitgliedstaaten eine Liste dieser Finanz-Holdinggesellschaften zu übermitteln.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12052442","since":"1994-01-01"} -->
@@ -1630,7 +1669,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen oder vom zuständigen Landeshauptmann zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12055485","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 93","id":"NOR12055643","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **XIX. Einlagensicherung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen, haben der Einlagensicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Einlagensicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2; § 7 Abs. 2 ist anzuwenden.
@@ -1690,7 +1729,7 @@ haben alle Einlagensicherungseinrichtungen unverzüglich anteilsmäßige Beiträ
 (9) Die Einlagensicherungseinrichtungen haben mit den Sicherungssystemen der Mitgliedstaaten gemäß Anhang II der Richtlinie 94/19/EG zusammenzuarbeiten. Kreditinstitute gemäß § 9 Abs. 1, die in Österreich über eine Zweigstelle Einlagen entgegennehmen, haben der zuständigen Einlagensicherungseinrichtung des Herkunftmitgliedstaates alle Informationen zu erteilen, die diese benötigt, um sicherzustellen, daß die Einleger unverzüglich und ordnungsgemäß entschädigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12052465","since":"1994-01-01"} -->
+<!-- {"label":"§ 94","id":"NOR12055644","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **XX. Bezeichnungsschutz**
 § 94. (1) Die Bezeichnungen „Geldinstitut“, „Kreditinstitut“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, dürfen - soweit gesetzlich nichts anderes bestimmt ist - nur Unternehmen, die zum Betrieb von Bankgeschäften berechtigt sind, führen. Unternehmen, die ausschließlich zum Wechselstubengeschäft berechtigt sind, dürfen sich jedoch nur als Wechselstuben bezeichnen.
@@ -1736,7 +1775,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12055490","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 98","id":"NOR12055491","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
 
 § 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
@@ -1767,7 +1806,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 500 000 S zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12055492","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 99","id":"NOR12055647","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, dem Bundesminister für Finanzen die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -1788,6 +1827,13 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 16. als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes oder als Prüfungsorgan nach § 230a ABGB die Bestimmungen über den Deckungsstock gemäß § 230a ABGB (§§ 66 bis 68) verletzt;
 - 17. entgegen unmittelbar anzuwendenden EU-Rechtsvorschriften Verfügungen über Konten durchführt, ohne daß die Handlung eine Verwaltungsübertretung nach dem Devisengesetz darstellt,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
+
+## § 99a
+<!-- {"label":"§ 99a","id":"NOR12055494","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
+
+§ 99a. (1) Übermittelt eine Finanz-Holdinggesellschaft als übergeordnetes Institut trotz Maßnahmen nach § 99 Z 6 in Verbindung mit § 96 dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Informationen und Auskünfte gemäß § 30 Abs. 7 und 8 und ist dieses Ziel nicht durch andere Maßnahmen erreichbar, so kann der Bundesminister für Finanzen bei den Gerichtshöfen, die gemäß Sitz der inländischen nachgeordneten Institute zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständig sind, das Ruhen der Stimmrechte für jene Anteilsrechte beantragen, die gruppenangehörige Institute bei diesen nachgeordneten Instituten halten.
+(2) Verfügt ein Gericht das Ruhen der Stimmrechte gemäß Abs. 1, so hat es gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 5 Abs. 1 Z 3 zu entsprechen hat, und diesem die Ausübung der Stimmrechte zu übertragen. Die Stimmrechte der Anteilseigner ruhen, bis das Gericht den Wegfall der Voraussetzungen des Abs. 1 festgestellt hat. Dies ist dem Bundesminister für Finanzen mitzuteilen.
+(3) Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die Finanz-Holdinggesellschaft und das betroffene nachgeordnete Institut haften dafür zur ungeteilten Hand. Gegen Beschlüsse, womit die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 99b
 <!-- {"label":"§ 99b","id":"NOR12055495","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
@@ -1822,7 +1868,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Hinsichtlich der Prospektpflicht für die Umtauschaktien sind § 3 Abs. 1 Z 7 und 8 und Abs. 2 KMG sowie § 75 Abs. 2 Z 2 BörseG anzuwenden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12055496","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 103","id":"NOR12055658","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -1939,7 +1985,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12052479","since":"1994-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR12055650","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn keine Bundesgesetzblattnummer zitiert wird, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -1947,7 +1993,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12052480","since":"1994-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR12055651","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Außerkrafttreten**
 § 106. Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
@@ -2083,7 +2129,7 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 - 11. Interamerikanische Investitionsgesellschaft.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12052501","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40123898","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 Anlage 1
 --------------------------
@@ -3063,7 +3109,7 @@ Verbindlichkeiten aus Pensionsgeschäften
 - 6. Auslandspassiva
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12052503","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR12055657","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 Anlage 2
 -------------------------
