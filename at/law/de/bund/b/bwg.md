@@ -2567,7 +2567,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 
 **XXIII. Umwandlung von Partizipationskapital**
 § 102. (1) Berechtigten aus Partizipationskapital (§ 23 Abs. 4) einer Aktiengesellschaft kann das Recht eingeräumt werden, ihr Partizipationskapital gegen Aktien umzutauschen. Die §§ 146, 149 Abs. 2, 153 und 160 AktG sowie die §§ 2 Abs. 3 bis 5 und 3 Abs. 1 des Kapitalberichtigungsgesetzes sind anzuwenden. Im Beschluß ist festzusetzen:
-- 1. Das Umtauschverhältnis, wobei die Nominalbeträge nicht unterschiedlich gewichtet werden dürfen;
+- 1. Das Umtauschverhältnis, wobei bei Umwandlung in Nennwertaktien die Nominalbeträge, bei Umwandlung in Stückaktien die Verhältnisse zwischen Gesamtkapital und einzelnem Anteil nicht unterschiedlich gewichtet werden dürfen;
 - 2. allfällige Zuzahlungen;
 - 3. das sich aus Z 1 ergebende Höchstausmaß der bedingten Kapitalerhöhung;
 - 4. der Zeitraum, innerhalb dessen das Umtauschrecht ausgeübt werden kann, wobei das Umtauschrecht auch unbefristet eingeräumt werden kann;
@@ -2577,6 +2577,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Beschlüsse gemäß Abs. 1 und Abs. 2 sind gemäß §§ 162 und 163 AktG zur Eintragung in das Firmenbuch anzumelden und zu veröffentlichen. Die §§ 164 und 168 AktG sind anzuwenden.
 (4) Auf gemäß Abs. 1 und 2 umgewandeltes Partizipationskapital findet § 23 Abs. 4 Z 1 und 2 keine Anwendung. Das gemäß den vorstehenden Bestimmungen eingeräumte Umtauschrecht gilt als angemessener Ausgleich für Berechtigte aus Partizipationskapital gemäß § 23 Abs. 5 erster Satz.
 (5) Hinsichtlich der Prospektpflicht für die Umtauschaktien sind § 3 Abs. 1 Z 7 und 8 und Abs. 2 KMG sowie § 75 Abs. 2 Z 2 BörseG anzuwenden.
+(6) Bereits gefaßte Umwandlungsbeschlüsse der Hauptversammlung behalten auch nach Umstellung auf nennwertlose Stücke ihre Gültigkeit, wenn sich das Umtauschverhältnis nicht ändert.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12056785","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
