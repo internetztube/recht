@@ -68,7 +68,7 @@ language_status: "official"
 (4) Von der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer sind diese Daten über die Statistik Österreich als Dienstleister den zuständigen Anforderungsbehörden im Sinne des § 31 des Militärbefugnisgesetzes, BGBl. I Nr. 86/2000, auf deren Verlangen zu übermitteln, sofern diese Daten eine wesentliche Voraussetzung für eine Anforderung von Leistungen bilden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40062214","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"§ 7a","id":"NOR40062215","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
 
 **Antragstellung**
 § 7a. (1) Vorzulegende Dokumente sind grundsätzlich im Original beizubringen, wobei die Vorlage einer Kopie des Gewerbescheines oder des Auszuges aus dem Gewerberegister als ausreichend anerkannt wird. Leasing- oder Kammerbestätigungen und Prüfgutachten gemäß § 57a KFG 1967, die vom Aussteller per Fax oder Mailübermittlung direkt an die Zulassungsstelle übermittelt werden, sowie Meldenachweise, die von der Meldebehörde direkt übermittelt werden, gelten ebenfalls als Originaldokumente.
@@ -140,7 +140,7 @@ Bei Fehlen eines Nachweises gemäß § 37 Abs. 2 lit. a KFG 1967 ist ein Prüfgu
 Bestätigung einer inländischen Dienststelle des öffentlichen Sicherheitsdienstes und zwar auch dann, wenn der Verlust oder Diebstahl im Ausland erfolgt ist. Bei Verlust des Teils 2 der Zulassungsbescheinigung ist eine Erklärung gegenüber der Zulassungsstelle über den Verlust ausreichend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40062216","since":"2005-02-09","amended_by":"BGBl. II Nr. 33/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40062931","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
 
 **Aktenführung**
 § 8. (1) Über die übertragenen Tätigkeiten haben die Zulassungsstellen Akten anzulegen und den Vorgang zu dokumentieren. Für die ersten drei Monate muss der Akt jedenfalls in Papierform in der Zulassungsstelle vorhanden sein. Danach kann die Aktenführung sowohl elektronisch als auch in Papierform erfolgen. Dabei ist es nicht erforderlich, dass die Archivierung in der Zulassungsstelle selbst erfolgt. Es ist jedoch sicherzustellen, dass ein Akt bei Bedarf binnen drei Arbeitstagen in Papierform vor Ort rekonstruiert werden kann. Bei elektronisch gespeicherten Akten dürfen die Papierunterlagen sofort vernichtet werden.
@@ -231,7 +231,7 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12159189","since":"1998-12-31"} -->
+<!-- {"label":"Anl. 4","id":"NOR40062218","since":"2005-03-01","amended_by":"BGBl. II Nr. 33/2005"} -->
 
 Anlage 4
 (§ 12 Abs. 2)
@@ -248,9 +248,6 @@ forstwirtschaftlichen Betriebes bestimmt
 20 zur Verwendung für die gewerbsmäßige Beförderung
 bestimmt
 --------------------------------------------------------------------
-21 zur Verwendung für die entgeltliche
-Personenbeförderung bestimmt
---------------------------------------------------------------------
 22 zur Verwendung für die gewerbsmäßige Vermietung ohne
 Beistellung eines Lenkers gemäß § 103 Abs. 1 lit. c
 Z 22 der GewO 1973 bestimmt
@@ -259,10 +256,20 @@ Z 22 der GewO 1973 bestimmt
 --------------------------------------------------------------------
 24 zur Beförderung von gefährlichen Gütern bestimmt
 --------------------------------------------------------------------
+25 zur Verwendung im Rahmen des Taxigewerbes bestimmt
+--------------------------------------------------------------------
 26 zur Verwendung von Möbeltransporten bestimmt (§ 106
 Abs. 8)
 --------------------------------------------------------------------
 27 zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3
+bestimmt
+--------------------------------------------------------------------
+28 zur Verwendung im Rahmen des Schaustellergewerbes
+bestimmt
+--------------------------------------------------------------------
+29 zur Verwendung für die entgeltliche
+Personenbeförderung im Rahmen des Ausflugswagen-,
+Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes
 bestimmt
 --------------------------------------------------------------------
 30 zur Verwendung im Bereich des Straßendienstes gemäß
