@@ -498,6 +498,12 @@ Aufgaben und Befugnisse des Jugendvertrauensrates
 **Rechtsausübung durch Minderjährige**
 § 131. Die Ausübung von Rechten und die Übernahme von Pflichten nach den Bestimmungen dieses Hauptstückes bedürfen zu ihrer Rechtsgültigkeit nicht der Einwilligung des gesetzlichen Vertreters.
 
+## § 133a
+<!-- {"label":"§ 133a","id":"NOR12097115","since":"1982-02-01","amended_by":"BGBl. Nr. 48/1982"} -->
+
+Betriebe des Österreichischen Rundfunks
+§ 133a. In Betrieben des Österreichischen Rundfunks, in denen Arbeitsverhältnisse mit journalistischen und programmgestaltenden Mitarbeitern gemäß § 17 Abs. 5 des Rundfunkgesetzes, BGBl. Nr. 397/1974, jeweils nur auf bestimmte Dauer abgeschlossen werden, endet ein solches Arbeitsverhältnis eines Betriebsratsmitgliedes, das diesem Personenkreis angehört, ohne seine Zustimmung nicht vor Ablauf der Tätigkeitsdauer des Betriebsrates. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
+
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12097116","since":"1974-07-01"} -->
 
