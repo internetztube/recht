@@ -195,20 +195,6 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
 (2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
 
-## § 109
-<!-- {"label":"§ 109","id":"NOR12098591","since":"1979-01-01"} -->
-
-**Wochengeld**
-§ 109. (1) Das Wochengeld ist für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung zu gewähren. Mütter nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Falle bis zu dem Zeitpunkt, in dem unter Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde.
-(2) Der Anspruch auf Wochengeld muß spätestens bis zum Ablauf der dreizehnten Woche nach der Entbindung bei sonstigem Verfall geltend gemacht werden.
-(3) Das Wochengeld ist in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren.
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12098592","since":"1979-01-01"} -->
-
-**Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld bzw. Taggeld**
-§ 110. Treffen Ansprüche auf Wochengeld und Krankengeld bzw. Taggeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldbezuges ist auf die Höchstdauer des Krankengeldanspruches nicht anzurechnen. Ist ein Anspruch auf Wochengeld gemäß § 105 Abs. 2 noch nicht gegeben, so ruht für die Zeiten gemäß § 109 Abs. 1 auch der Anspruch auf Krankengeld bzw. Taggeld, wenn die die Arbeitsunfähigkeit herbeiführende Erkrankung mit der Schwangerschaft oder der Entbindung in ursächlichem Zusammenhang steht.
-
 ## § 117a
 <!-- {"label":"§ 117a","id":"NOR12098602","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
 
@@ -527,6 +513,22 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „(2) Soweit nach den Bestimmungen des Gewerblichen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1982 nicht zu berücksichtigen.“
 (2) Personen, die am 31. Dezember 1979 gemäß § 4 Abs. 3 Z. 2 des Gewerblichen Sozialversicherungsgesetzes in der an diesem Tag in Geltung gestandenen Fassung von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, sind auf Antrag von der Pflichtversicherung in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz zu befreien, wenn der Antrag bis 31. Dezember 1981 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 1980 für die Dauer des Bestandes der Voraussetzungen für die seinerzeitige Ausnahme von der Pflichtversicherung.
 (3) Den von der Pflichtversicherung nach Abs. 2 befreiten Personen sind die von ihnen für Zeiträume nach ihrer Befreiung zur Pflichtversicherung in der Gewerblichen Selbständigen-Pensionsversicherung entrichteten Beiträge zu erstatten. Mit der Erstattung der Beiträge verlieren die zurückgelegten Versicherungszeiten jegliche Wirksamkeit. Die Erstattung von Beiträgen ist ausgeschlossen, wenn aus der Versicherung vor der Geltendmachung der Erstattung eine Leistung aus einer gesetzlichen Pensionsversicherung gewährt worden ist und diese Beiträge auf Bestand bzw. Umfang dieses Leistungsanspruches von Einfluß waren.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161282","since":"1982-07-01"} -->
+
+**Artikel IV**
+**Übergangsbestimmungen zu Art. II**
+**(Anm.: aus BGBl. Nr. 359/1982, zu BGBl. Nr. 560/1978)**
+Personen, die vor dem 1. Juli 1982 eine Zusatzversicherung gemäß § 9 des Gewerblichen Sozialversicherungsgesetzes abgeschlossen haben, können diese Zusatzversicherung, sofern sie am 30. Juni 1982 aufrecht war, nach diesem Zeitpunkt fortsetzen, solange die für diese Zusatzversicherung maßgeblich gewesenen Voraussetzungen zutreffen. Für Leistungsansprüche aus einer solchen Zusatzversicherung sind die §§ 105, 109 und 110 des Gewerblichen Sozialversicherungsgesetzes in der am 30. Juni 1982 in Geltung gestandenen Fassung weiterhin anzuwenden.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161283","since":"1982-07-01"} -->
+
+**Artikel VI**
+**Geltungsdauer**
+**(Anm.: aus BGBl. Nr. 359/1982, zu BGBl. Nr. 560/1978)**
+Dieses Bundesgesetz tritt am 1. Juli 1982 in Kraft und mit Ablauf des 31. Dezember 1984 mit der Maßgabe außer Kraft, daß die Bestimmungen des Art. I dieses Bundesgesetzes auf Leistungsansprüche, die bis zu diesem Zeitpunkt entstanden sind, weiterhin anzuwenden sind.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161268","since":"1979-01-01"} -->
