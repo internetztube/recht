@@ -230,7 +230,8 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - 6. einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld oder Weiterbildungsgeld bezogen hat;
 - 7. ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
 - 8. eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
-- 9. auf behördliche Anordnung angehalten worden ist.
+- 9. auf behördliche Anordnung angehalten worden ist;
+- 10. bei Sterbebegleitung eines nahen Verwandten oder bei Begleitung eines schwersterkrankten Kindes gemäß § 29 oder § 32 krankenversichert war oder im Sinne des § 31 Anspruch auf Leistungen der Krankenfürsorge hatte.
 (2) Die Rahmenfrist verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Ausland
 - 1. sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
 - 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
@@ -244,6 +245,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (5) Die Rahmenfrist verlängert sich weiters um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit nach dem GSVG oder BSVG.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
+(8) Die Rahmenfrist für gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommene Personen verlängert sich um Zeiträume einer krankenversicherungspflichtigen Erwerbstätigkeit.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40022442","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -333,7 +335,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40031567","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
-§ 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, die einen Zeitraum enthalten, in dem Karenz(urlaubs)geld oder Kinderbetreuungsgeld bezogen wurde, bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung älter als vier Jahre, so sind diese mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten.
+§ 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, die einen Zeitraum enthalten, in dem Karenz-(Urlaubs)Geld oder Kinderbetreuungsgeld bezogen wurde oder die Normalarbeitszeit zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung herabgesetzt wurde, bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung älter als vier Jahre, so sind diese mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung des Grundbetrages des Arbeitslosengeldes das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Durch Teilung des Entgelts der letzten sechs Kalendermonate durch sechs ergibt sich das monatliche Bruttoeinkommen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
 (3) Als Grundbetrag des Arbeitslosengeldes gebühren täglich 55 vH des täglichen Nettoeinkommens, kaufmännisch gerundet auf einen Cent. Zur Ermittlung des täglichen Nettoeinkommens ist das nach Abs. 1 oder Abs. 2 ermittelte monatliche Bruttoeinkommen um die zum Zeitpunkt der Geltendmachung für einen alleinstehenden Angestellten maßgeblichen sozialen Abgaben und die maßgebliche Einkommensteuer unter Berücksichtigung der ohne Antrag gebührenden Freibeträge zu vermindern und sodann mit zwölf zu vervielfachen und durch 365 zu teilen. Das monatliche Einkommen ist nur bis zu der drei Jahre vor der Geltendmachung des Arbeitslosengeldes für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 2 Abs. 1 AMPFG) zu berücksichtigen.
 (4) Das tägliche Arbeitslosengeld gebührt einschließlich eines allenfalls erforderlichen Ergänzungsbetrages mindestens in der Höhe eines Dreißigstels des Betrages, der dem Richtsatz gemäß § 293 Abs. 1 lit. a lit. bb ASVG entspricht, soweit dadurch die Obergrenzen gemäß Abs. 5 nicht überschritten werden, kaufmännisch gerundet auf einen Cent.
@@ -446,6 +448,43 @@ Weiterbildungsgeld
 
 **Ruhen des Anspruches auf Altersteilzeitgeld**
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
+
+## Art. 2 § 29
+<!-- {"label":"Art. 2 § 29","id":"NOR40031568","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+
+**Abschnitt 2a**
+**Kranken- und Pensionsversicherung bei Sterbebegleitung und bei Begleitung von schwersterkrankten Kindern**
+**Kranken- und Pensionsversicherung für Dienstnehmer**
+§ 29. (1) Personen, die in einem privatrechtlichen Dienstverhältnis stehen und gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
+(2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG heranzuziehen, wenn jedoch die letzte Beitragsgrundlage vor der Sterbebegleitung oder Begleitung eines schwerst erkrankten Kindes niedriger war, diese. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+(3) Besteht die Pflichtversicherung auch ohne Anwendung des Abs. 1 weiter, so ist die monatliche Beitragsgrundlage für die Pensionsversicherung auf die gemäß Abs. 2 maßgebliche Beitragsgrundlage aufzustocken. Der Aufstockungsbeitrag beträgt 22,8% des Unterschiedsbetrages zwischen der Beitragsgrundlage gemäß Abs. 2 und der Beitragsgrundlage auf Grund des Dienstverhältnisses.
+(4) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- bzw. Pensionsversicherungsträger.
+(5) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1, soweit diese nach Abs. 2 zu berechnen sind, und der Aufstockungsbeitrag gemäß Abs. 3 sind aus Mitteln der Arbeitslosenversicherung zu tragen und jährlich im Nachhinein abzurechnen.
+(6) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
+
+## Art. 2 § 30
+<!-- {"label":"Art. 2 § 30","id":"NOR40031569","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+
+**Sonderbestimmungen für Dienstnehmer ohne Pensionsversicherung**
+§ 30. (1) Abweichend von § 29 treten für Personen, die auf Grund des Dienstverhältnisses nicht der Pensionsversicherung unterliegen, an die Stelle der Beiträge zur Pensionsversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Versorgungsleistungen tragen. Die Zeit einer Herabsetzung der Normalarbeitszeit gemäß §§ 14a oder 14b AVRAG gilt als ruhegenussfähige Dienstzeit.
+(2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Pensionsaufwandes oder eines gleichartigen Beitrages.
+
+## Art. 2 § 31
+<!-- {"label":"Art. 2 § 31","id":"NOR40031570","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+
+**Sonderbestimmungen für Dienstnehmer ohne Krankenversicherung**
+§ 31. (1) Abweichend von § 29 treten für Personen, die auf Grund des Dienstverhältnisses nicht der Krankenversicherung unterliegen, unter der Voraussetzung eines vergleichbaren gesetzlichen Anspruches auf Leistungen der Krankenfürsorge an die Stelle der Beiträge zur Krankenversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der Krankenfürsorge tragen. Für die Zeit einer Herabsetzung der Normalarbeitszeit gemäß §§ 14a oder 14b AVRAG besteht jedenfalls Anspruch auf Leistungen der Krankenfürsorge.
+(2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
+
+## Art. 2 § 32
+<!-- {"label":"Art. 2 § 32","id":"NOR40031571","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+
+Kranken- und Pensionsversicherung für Arbeitslose
+§ 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG zu widmen, sind für längstens sechs Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 6,8%, der Beitrag zur Pensionsversicherung 22,8% des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG; wenn jedoch die letzte Beitragsgrundlage auf Grund des Leistungsbezuges niedriger war, so gilt diese. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+(2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen.
+(3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
+(4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind aus Mitteln der Arbeitslosenversicherung zu tragen und jährlich im Nachhinein abzurechnen.
+(5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40022446","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
