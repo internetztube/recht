@@ -1,0 +1,360 @@
+---
+title: "Epidemiegesetz 1950"
+short: "EpiG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 186/1950"
+source_id: "10010265"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Epidemiegesetz 1950
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12129986","since":"1947-08-22"} -->
+
+**Erstattung der Anzeige.**
+§ 2. (1) Jede Erkrankung, jeder Sterbefall an einer anzeigepflichtigen Krankheit, in den Fällen des § 1 Abs. 1 Z 1 auch jeder Verdacht einer solchen Erkrankung, ist der Bezirksverwaltungsbehörde (Gesundheitsamt), in deren Gebiet sich der Kranke oder Krankheitsverdächtige aufhält oder der Tod eingetreten ist, unter Angabe des Namens, des Alters und der Wohnung und, soweit tunlich, unter Bezeichnung der Krankheit binnen 24 Stunden anzuzeigen.
+(2) Binnen der gleichen Frist sind Personen, die, ohne selbst krank zu sein, Erreger der bakteriellen Lebensmittelvergiftung, des Paratyphus, der übertragbaren Ruhr oder des Typhus ausscheiden, der Bezirksverwaltungsbehörde (Gesundheitsamt) bekanntzugeben.
+(3) Die Bezirksverwaltungsbehörde (Gesundheitsamt) hat sich wegen Einleitung und Durchführung der in diesem Gesetz vorgeschriebenen Erhebungen und Vorkehrungen unverzüglich mit der zuständigen Gemeindebehörde ins Einvernehmen zu setzen.
+(BGBl. Nr. 151/1947, Artikel II Z 5 lit. b.)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12129987","since":"1947-08-22"} -->
+
+**Zur Anzeige verpflichtete Personen.**
+§ 3. (1) Zur Erstattung der Anzeige sind verpflichtet:
+- 1. Der zugezogene Arzt, in Kranken-, Gebär- und sonstigen Humanitätsanstalten der Leiter der Anstalt oder der durch besondere Vorschriften hiezu verpflichtete Vorstand einer Abteilung;
+- 2. die zugezogene Hebamme;
+- 3. die berufsmäßigen Pflegepersonen, die mit der Wartung des Kranken befaßt sind;
+- 4. der Haushaltungsvorstand (Leiter einer Anstalt) oder die an seiner Stelle mit der Führung des Haushaltes (der Leitung der Anstalt) betraute Person;
+- 5. die Vorsteher öffentlicher und privater Lehranstalten und Kindergärten in bezug auf die ihrer Leitung unterstehenden Schüler, Lehrpersonen und Schulbediensteten;
+- 6. der Wohnungsinhaber oder die an seiner Stelle mit der Obsorge für die Wohnung betraute Person;
+- 7. Inhaber von Gast- und Schankgewerben sowie deren behördlich genehmigte Stellvertreter bezüglich der von ihnen beherbergten oder bei ihnen bediensteten Personen;
+- 8. der Hausbesitzer oder die mit der Handhabung der Hausordnung betraute Person;
+- 9. bei Milzbrand, Papageienkrankheit, Rotz, Wutkrankheit sowie Bißverletzungen durch wutkranke oder wutverdächtige Tiere, Tularaemie, Bang`scher Krankheit, Trichinose und Leptospiren-Erkrankungen auch Tierärzte, wenn sie in Ausübung ihres Berufes von der erfolgten Infektion eines Menschen oder von dem Verdacht einer solchen Kenntnis erlangen;
+(BGBl. Nr. 151/1947, Artikel II Z 5 lit. c.)
+- 10. der Totenbeschauer.
+(2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12129988","since":"1947-08-22"} -->
+
+**Weitere Anzeige an die Sanitätsbehörden.**
+§ 4. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12129989","since":"1947-08-22"} -->
+
+**Erhebungen über das Auftreten einer Krankheit.**
+§ 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. d.)
+(2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12129990","since":"1947-08-22"} -->
+
+**II. HAUPTSTÜCK.**
+**Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten.**
+**Einleitung von Vorkehrungen bei Auftreten anzeigepflichtiger Krankheiten.**
+§ 6. (1) Über jeden Fall einer anzeigepflichtigen Krankheit sowie über jeden Verdachtsfall einer solchen Krankheit sind, neben den nach § 5 etwa erforderlichen Erhebungen, ohne Verzug die zur Verhütung der Weiterverbreitung der betreffenden Krankheit notwendigen Vorkehrungen im Sinne der folgenden Bestimmungen für die Dauer der Ansteckungsgefahr zu treffen.
+(2) Zur allgemeinen Kenntnis bestimmte Anordnungen sind in jeder Gemeinde des betroffenen Gebietes in ortsüblicher Weise und nach Erfordernis in den zu amtlichen Kundmachungen bestimmten Zeitungen zu verlautbaren. In der gleichen Weise ist auch die Aufhebung solcher Anordnungen ohne Verzug kundzumachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12129991","since":"1947-08-22"} -->
+
+**Absonderung Kranker.**
+§ 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei deren Auftreten die hievon befallenen oder krankheitsverdächtigen Personen abzusondern sind. Hiebei sind auch die Art und Weise zu bestimmen, in der die Absonderung bei jeder einzelnen Krankheit durchzuführen ist.
+(2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
+(3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
+(4) Abgesehen von den Fällen der Absonderung eines Kranken im Sinne des Abs. 2 kann die Überführung aus der Wohnung, in der er sich befindet, nur mit behördlicher Genehmigung und unter genauer Beobachtung der hiebei von der Behörde anzuordnenden Vorsichtsmaßregeln erfolgen.
+(5) Diese Genehmigung ist nur dann zu erteilen, wenn eine Gefährdung öffentlicher Rücksichten hiedurch nicht zu besorgen steht und der Kranke entweder in eine zur Aufnahme solcher Kranker bestimmte Anstalt gebracht werden soll oder die Überführung nach der Sachlage unbedingt geboten erscheint.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12129992","since":"1947-08-22"} -->
+
+**Desinfektion.**
+§ 8. (1) Gegenstände und Räume, von denen anzunehmen ist, daß sie mit Krankheitskeimen einer anzeigepflichtigen Krankheit behaftet (ansteckungsverdächtig) sind, unterliegen der behördlichen Desinfektion. Ist eine zweckentsprechende Desinfektion nicht möglich oder im Verhältnis zum Werte des Gegenstandes zu kostspielig, so kann der Gegenstand vernichtet werden.
+(2) Ansteckungsverdächtige Gegenstände dürfen der Desinfektion oder Vernichtung nicht entzogen und vor Durchführung dieser Maßnahmen nicht aus der Wohnung entfernt werden.
+(3) Von der erfolgten Durchführung der Desinfektion hat die zur Anzeige des betreffenden Falles nach § 3 verpflichtete Person in der nach § 2 vorgeschriebenen Weise die Anzeige zu erstatten.
+(4) Die Desinfektion ist nach Erfordernis unter fachmännischer Leitung durchzuführen.
+(5) Die näheren Vorschriften über die Einleitung und die Art der Durchführung der Desinfektion und der Vernichtung von Gegenständen werden durch Verordnung erlassen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12129993","since":"1947-08-22"} -->
+
+**Ausschließung einzelner Personen von Lehranstalten.**
+§ 9. (1) Bewohner von Ortschaften oder Häusern, in denen eine anzeigepflichtige Krankheit aufgetreten ist, können vom Besuche von Lehranstalten, Kindergärten und ähnlichen Anstalten ausgeschlossen werden.
+(2) Von der erfolgten Ausschließung ist die Leitung der Anstalt zu verständigen.
+(3) Für die Beobachtung dieses Verbotes sind sowohl die ausgeschlossenen Personen selbst, bei Unmündigen deren gesetzliche Vertreter, als auch die zur Überwachung des Besuches der Anstalt berufenen Organe derselben verantwortlich.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12129994","since":"1947-08-22"} -->
+
+**Beschränkung der Wasserbenützung und sonstige Vorsichtsmaßregeln.**
+§ 10. (1) In Ortschaften, in denen eine anzeigepflichtige Krankheit aufgetreten ist oder die von einer solchen anderwärts aufgetretenen Krankheit bedroht sind, sowie in der Umgebung solcher Ortschaften können, soweit dies zur Verhütung der Weiterverbreitung der Krankheit geboten erscheint, die Benützung von öffentlichen Bade-, Wasch- und Bedürfnisanstalten beschränkt oder untersagt und andere geeignete Vorsichtsmaßregeln verfügt werden.
+(2) In gleicher Weise kann beim Auftreten von Abdominaltyphus, Paratyphus, Ruhr, Flecktyphus, Asiatischer Cholera, Ägyptischer Augenentzündung oder Milzbrand die Benützung von Quellen, Brunnen, Wasserleitungen, Bächen, Teichen und anderen Gewässern beschränkt oder untersagt werden. (BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+(3) Die im vorigen Absatz bezeichneten Verbote erstrecken sich jedoch nicht auf die Wasserbenützung zur Erzeugung motorischer Kraft, zu Verkehrs- und Industriezwecken, wohl aber auf die Wasserbenützung zur Erzeugung und zum Vertriebe von Nahrungs- und Genußmitteln.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12129995","since":"1947-08-22"} -->
+
+**Beschränkung des Lebensmittelverkehrs.**
+§ 11. Die Abgabe von Lebensmitteln aus Verkaufsstätten, Häusern oder erforderlichenfalls aus einzelnen Ortsgebieten, in denen Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Ruhr, Flecktyphus, Blattern, Asiatische Cholera, Pest oder Ägyptische Augenentzündung aufgetreten ist, kann untersagt oder von bestimmten Vorsichten abhängig gemacht werden.
+(BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12129996","since":"1947-08-22"} -->
+
+**Abschließung von Wohnungen, Verbot von Totenfeierlichkeiten.**
+§ 12. (1) Beim Auftreten von Scharlach, Diphtherie, Flecktyphus, Blattern, Asiatischer Cholera oder Pest dürfen vor Durchführung der Desinfektion die ansteckungsverdächtigen Räume von unberufenen Personen nicht betreten, Leichenmahle und sonstige Totenfeierlichkeiten im selben Hause nicht veranstaltet werden.
+(2) Durch Verordnung kann bestimmt werden, daß dasselbe Verbot auch beim Auftreten einer anderen anzeigepflichtigen Krankheit Platz zu greifen hat.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12129997","since":"1947-08-22"} -->
+
+**Maßnahmen in Bezug auf Leichen.**
+§ 13. (1) Leichen von mit Flecktyphus, Blattern, Asiatischer Cholera, Pest behafteten Personen sind mit tunlichster Beschleunigung in eine Leichenkammer zu überführen.
+(2) Beim Auftreten von Scharlach, Diphtherie, Milzbrand oder Rotz kann gleichfalls die Überführung der Leichen von mit einer dieser Krankheiten behafteten Personen in eine Leichenkammer angeordnet werden.
+(3) Kann die Überführung in eine Leichenkammer nicht erfolgen, so ist die Leiche bis zur Beerdigung in der Weise abgesondert zu verwahren, daß unberufene Personen nicht Zutritt zur Leiche erhalten.
+(4) Die Überführung oder Absonderung der Leiche ist erforderlichenfalls zwangsweise vorzunehmen.
+(5) Nähere Vorschriften über die Einsargung, Überführung und Bestattung solcher Leichen sowie über Einrichtung von Leichenkammern werden durch Verordnung erlassen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12129998","since":"1947-08-22"} -->
+
+**Vertilgung von Tieren.**
+§ 14. Zur Hintanhaltung der Weiterverbreitung übertragbarer Krankheiten können Maßnahmen zur Vertilgung tierischer Schädlinge getroffen werden.
+(BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12129999","since":"1947-08-22"} -->
+
+**Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
+§ 15. Die Abhaltung von Märkten, Festlichkeiten und anderen besonderen Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen, kann beim Auftreten von Flecktyphus, Blattern, Asiatischer Cholera, Pest oder bei gehäuftem Auftreten von Abdominaltyphus, Paratyphus, Ruhr oder Ägyptischer Augenentzündung allgemein oder mit der Beschränkung auf bestimmte Fälle, auf bestimmte Zeiträume und Gebiete verboten werden.
+(BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12130000","since":"1947-08-22"} -->
+
+**Besondere Meldevorschriften.**
+§ 16. Für Orte und Gebiete, für welche die Gefahr des Entstehens oder der Einschleppung einer anzeigepflichtigen Krankheit aus anderen Gegenden besteht, können unbeschadet der geltenden Meldevorschriften besondere Anordnungen über die Meldung von Fremden und Einheimischen sowie über die Evidenthaltung der Meldungen erlassen werden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12130001","since":"1947-08-22"} -->
+
+**Überwachung bestimmter Personen.**
+§ 17. (1) Personen, die als Träger von Krankheitskeimen einer anzeigepflichtigen Krankheit anzusehen sind, können einer besonderen sanitätspolizeilichen Beobachtung oder Überwachung unterworfen werden. Sie dürfen nach näherer Anordnung der Bezirksverwaltungsbehörde (Gesundheitsamt) nicht bei der Gewinnung oder Behandlung von Lebensmitteln in einer Weise tätig sein, welche die Gefahr mit sich bringt, daß Krankheitskeime auf andere Personen oder auf Lebensmittel übertragen werden. Für diese Personen kann eine besondere Meldepflicht, die periodische ärztliche Untersuchung sowie erforderlichenfalls die Desinfektion und Absonderung in ihrer Wohnung angeordnet werden; ist die Absonderung in der Wohnung in zweckmäßiger Weise nicht durchführbar, so kann die Absonderung und Verpflegung in eigenen Räumen verfügt werden. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. f.)
+(2) Bezieht sich der Ansteckungsverdacht auf die Übertragung des Flecktyphus, der Blattern, der Asiatischen Cholera oder der Pest, so ist die sanitätspolizeiliche Beobachtung und Überwachung der ansteckungsverdächtigen Person im Sinne des vorhergehenden Absatzes jedenfalls durchzuführen.
+(3) Für Personen, die sich berufsmäßig mit der Krankenbehandlung, der Krankenpflege oder Leichenbesorgung beschäftigen, und für Hebammen ist die Beobachtung besonderer Vorsichten anzuordnen. Für solche Personen können Verkehrs- und Berufsbeschränkungen sowie Schutzmaßnahmen, insbesondere Schutzimpfungen, angeordnet werden. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. g.)
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12130002","since":"1947-08-22"} -->
+
+**Schließung von Lehranstalten.**
+§ 18. Die vollständige oder teilweise Schließung von Lehranstalten, Kindergärten und ähnlichen Anstalten kann im Falle des Auftretens einer anzeigepflichtigen Krankheit ausgesprochen werden. Von dieser Verfügung ist die zuständige Schulbehörde zu verständigen, welche die Schließung unverzüglich durchzuführen hat.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12130003","since":"1947-08-22"} -->
+
+**Verbot des Hausierhandels.**
+§ 19. (1) Die Ausübung des Hausierhandels sowie der im Herumwandern ausgeübten Erwerbstätigkeiten kann bei Auftreten einer anzeigepflichtigen Krankheit für das Gebiet einzelner oder mehrerer Ortschaften oder Gemeinden untersagt werden.
+(2) Dieses Verbot sowie seine Aufhebung ist nach Erfordernis auch in den angrenzenden Gemeinden zu verlautbaren.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12130004","since":"1947-08-22"} -->
+
+**Betriebsbeschränkung oder Schließung gewerblicher Unternehmungen.**
+§ 20. (1) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, bakterieller Lebensmittelvergiftung, Flecktyphus, Blattern, Asiatischer Cholera, Pest oder Milzbrand kann die Schließung von Betriebsstätten, in denen bestimmte Gewerbe ausgeübt werden, deren Betrieb eine besondere Gefahr für die Ausbreitung dieser Krankheit mit sich bringt, für bestimmt zu bezeichnende Gebiete angeordnet werden, wenn und insoweit nach den im Betriebe bestehenden Verhältnissen die Aufrechterhaltung desselben eine dringende und schwere Gefährdung der Betriebsangestellten selbst sowie der Öffentlichkeit überhaupt durch die Weiterverbreitung der Krankheit begründen würde. (BGBl. Nr. 449/1925, Artikel III Abs. 2, und BGBl. Nr. 151/1947, Artikel II Z 5 lit. h.)
+(2) Beim Auftreten einer der im ersten Absatz angeführten Krankheiten kann unter den sonstigen dort bezeichneten Bedingungen der Betrieb einzelner gewerbsmäßig betriebener Unternehmungen mit fester Betriebsstätte beschränkt oder die Schließung der Betriebsstätte verfügt sowie auch einzelnen Personen, die mit Kranken in Berührung kommen, das Betreten der Betriebsstätten untersagt werden.
+(3) Die Schließung einer Betriebsstätte ist jedoch erst dann zu verfügen, wenn ganz außerordentliche Gefahren sie nötig erscheinen lassen.
+(4) Inwieweit die in den Abs. 1 bis 3 bezeichneten Vorkehrungen auch beim Auftreten einer anderen anzeigepflichtigen Krankheit getroffen werden können, wird durch Verordnung bestimmt.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12130005","since":"1947-08-22"} -->
+
+**Bezeichnung von Häusern und Wohnungen.**
+§ 21. (1) Beim Auftreten von Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera oder Pest können Häuser, bei Scharlach, Diphtherie, epidemischer Genickstarre Wohnungen, in denen erkrankte Personen sich befinden, durch entsprechende Bezeichnungen kenntlich gemacht werden. Diese Bezeichnungen dürfen nicht vor Durchführung der Desinfektion entfernt werden. (BGBl. Nr. 449/1925, Artikel III Abs. 1.)
+(2) Die Form der Bezeichnung wird durch Verordnung festgestellt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12130006","since":"1947-08-22"} -->
+
+**Räumung von Wohnungen.**
+§ 22. (1) Die Räumung von Wohnungen und Gebäuden, in denen ein Fall von Flecktyphus, Blattern, Asiatischer Cholera oder Pest aufgetreten ist, kann angeordnet und zwangsweise durchgeführt werden, wenn diese Maßnahme sich zum Schutze der von der Krankheit nicht ergriffenen Bewohner und zur wirksamen Bekämpfung der Weiterverbreitung der Krankheit überhaupt als unabweislich darstellt.
+(2) Den betreffenden Bewohnern ist über ihr Begehren, und zwar im Falle ihrer Mittellosigkeit unentgeltlich, eine angemessene Unterkunft und Verpflegung beizustellen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12130007","since":"1947-08-22"} -->
+
+**Verkehrsbeschränkung für bestimmte Gegenstände.**
+§ 23. Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Ruhr, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Milzbrand oder Rotz kann der Verkehr mit Gegenständen, die als Träger von Krankheitskeimen in Betracht kommen und aus einem von der Krankheit befallenen Gebiete stammen, untersagt oder von bestimmten Vorsichten abhängig gemacht werden.
+(BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12130008","since":"1947-08-22"} -->
+
+**Verkehrsbeschränkungen für die Bewohner bestimmter Ortschaften.**
+§ 24. (1) Beim Auftreten von Flecktyphus, Blattern, Asiatischer Cholera oder Pest können Vorschriften behufs Einschränkung des Verkehrs für die Bewohner verseuchter Ortschaften oder vorübergehender Niederlassungen erlassen werden.
+(2) Ebenso können Beschränkungen für den Verkehr mit den Bewohnern solcher Ortschaften und Niederlassungen von außen angeordnet werden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12130009","since":"1947-08-22"} -->
+
+**Verkehrsbeschränkungen gegenüber dem Auslande.**
+§ 25. Durch Verordnung wird auf Grund der bestehenden Gesetze und Staatsverträge bestimmt, welchen Maßnahmen zur Verhütung der Einschleppung einer Krankheit aus dem Auslande der Einlaß von Seeschiffen sowie anderer dem Personen- oder Frachtverkehre dienenden Fahrzeuge, die Ein- und Durchfuhr von Waren und Gebrauchsgegenständen, endlich der Eintritt und die Beförderung von Personen unterworfen werden.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12130010","since":"1947-08-22"} -->
+
+**Vorschriften in Bezug auf Verkehrsanstalten im Inlande.**
+§ 26. (1) Für den Betrieb öffentlicher Verkehrsanstalten (Eisenbahnen, Binnenschiffahrtsunternehmungen, Flöße usw.) und für den Verkehr auf denselben wird durch Verordnung bestimmt, in welcher Weise und durch welche Organe die in diesem Gesetze bezeichneten Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten in Anwendung zu bringen sind.
+(2) In gleicher Weise werden die erforderlichen Anordnungen über die Anwendung der Bestimmungen dieses Gesetzes auf Schiffen und Hafenbauten und sonstigen im Bereiche der Seebehörden gelegenen Objekten durch Verordnung erlassen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12130011","since":"1947-08-22"} -->
+
+**Epidemieärzte.**
+§ 27. (1) Falls bei Auftreten einer anzeigepflichtigen Krankheit die in den betroffenen Gebieten zur Verfügung stehenden Ärzte, in erster Linie die Gemeinde- und Distriktärzte, zur wirksamen Bekämpfung der Krankheit nicht ausreichen, können für die Dauer des Bedarfes Epidemieärzte bestellt werden.
+(2) Bei der Bestellung der Epidemieärzte werden ihre Bezüge durch Vertrag mit der Maßgabe geregelt, daß sie im Falle ihrer Erkrankung auch dann, wenn sie nicht die Berufsunfähigkeit begründet, ihren vollen Gehalt fortbeziehen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12130012","since":"1947-08-22"} -->
+
+**Maßnahmen in Bezug auf Krankheitserreger.**
+§ 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12130013","since":"1947-08-22"} -->
+
+**III. HAUPTSTÜCK.**
+**Entschädigung und Bestreitung der Kosten.**
+**Entschädigungsanspruch.**
+§ 29. (1) Für Gegenstände, die nach den Vorschriften dieses Gesetzes der behördlichen Desinfektion unterzogen und hiebei derart beschädigt worden sind, daß sie zu ihrem bestimmungsgemäßen Gebrauche nicht mehr verwendet werden können, sowie für vernichtete Gegenstände wird eine angemessene Vergütung gewährt.
+(2) Die Entschädigung ist demjenigen auszubezahlen, in dessen Besitz sich der Gegenstand befand.
+(3) Für Gegenstände, die sich im Eigentum einer öffentlichen Körperschaft (Bund, Land, Bezirk, Ortsgemeinde, Schulgemeinde usw.) oder eines öffentlichen Fonds befinden, wird keine Entschädigung gewährt.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12130014","since":"1947-08-22"} -->
+
+**Verlust des Entschädigungsanspruches.**
+§ 30. (1) Der Anspruch auf Entschädigung geht verloren, wenn der Eigentümer oder Besitzer des Gegenstandes sich in Bezug auf die Krankheit, zu deren Verhütung oder Bekämpfung die Desinfektion oder Vernichtung verfügt wurde, einer den Bestimmungen dieses Gesetzes oder der auf Grund derselben erlassenen Anordnungen widerstreitenden Handlung oder Unterlassung schuldig gemacht hat.
+(2) Ebenso geht der Anspruch auf Entschädigung verloren, wenn der Besitzer der beschädigten oder vernichteten Gegenstände sie oder einzelne von ihnen an sich gebracht hat, obwohl er wußte oder den Umständen nach annehmen mußte, daß sie bereits mit dem Krankheitsstoff behaftet oder auf behördliche Anordnung zu desinfizieren waren.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12130015","since":"1947-08-22"} -->
+
+**Ermittlung der Höhe des Schadens.**
+§ 31. (1) Wenn der durch die Desinfektion oder Vernichtung verursachte Schaden nicht auf Grund der Erklärung des Eigentümers, Besitzers oder Verwahrers oder sonstiger geeigneter Anhaltspunkte in ausreichender Weise ermittelt werden kann, ist derselbe vor der Rückstellung oder Vernichtung durch beeidete Sachverständige und, wo dies nicht tunlich ist, durch unbefangene Gedenkzeugen, welche den Wert der beschädigten Gegenstände zu beurteilen vermögen, abzuschätzen.
+(2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12130019","since":"1947-08-22"} -->
+
+**Ruhe- und Versorgungsgenüsse für Ärzte und ihre Hinterbliebenen.**
+§ 34. (1) Wenn ein Arzt bei Bekämpfung einer anzeigepflichtigen Krankheit, im Inland tätig, berufsunfähig wird oder den Tod findet, so gebühren ihm und im Falle seines Ablebens seinen Hinterbliebenen Ruhe- und Versorgungsgenüsse. Bei Zuerkennung dieser Ruhe- und Versorgungsgenüsse sowie des Todfallsbeitrages sind die allgemeinen Pensionsnormen zu beobachten. (BGBl. Nr. 161/1925.)
+(2) Wenn dem Arzt oder seinen Hinterbliebenen nach sonstigen Vorschriften aus seinem Dienstverhältnis Ruhe- und Versorgungsgenüsse gebühren, so werden sie in den im Abs. 1 bezeichneten Fällen auf das in der Verordnung BGBl. Nr. 161/1925 oder in einer an ihre Stelle tretenden Vorschrift vorgeschriebene Ausmaß ergänzt.
+(3) Wenn die dem Arzt oder seinen Hinterbliebenen nach sonstigen Vorschriften aus seinem Dienstverhältnis gebührenden Ruhe- und Versorgungsgenüsse das im Abs. 1 vorgeschriebene Ausmaß erreichen oder übersteigen, so finden die vorangehenden Bestimmungen dieses Paragraphen keine Anwendung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12130020","since":"1947-08-22"} -->
+
+**Ruhe- und Versorgungsgenüsse für Pflegepersonen und ihre Hinterbliebenen.**
+§ 35. (1) Wenn eine Pflegeperson vermöge ihrer dauernden oder vorübergehenden Verwendung im öffentlichen Sanitätsdienst bei Bekämpfung einer anzeigepflichtigen Krankheit erwerbsunfähig wird oder den Tod findet, so gebühren ihr und im Falle ihres Ablebens ihren Hinterbliebenen Ruhe- und Versorgungsgenüsse. Bei Zuerkennung dieser Ruhe- und Versorgungsgenüsse sowie des Todfallsbeitrages sind im übrigen die allgemeinen Pensionsnormen zu beobachten. (BGBl. Nr. 161/1925.)
+(2) Wenn der Pflegeperson oder ihren Hinterbliebenen nach sonstigen Vorschriften aus ihrem Dienstverhältnis Ruhe- und Versorgungsgenüsse gebühren, so werden sie in den im Abs. 1 bezeichneten Fällen auf das in der Verordnung BGBl. Nr. 161/1925 oder in einer an ihre Stelle tretenden Vorschrift vorgeschriebene Ausmaß ergänzt.
+(3) Wenn die der Pflegeperson oder ihren Hinterbliebenen nach sonstigen Vorschriften aus ihrem Dienstverhältnis gebührenden Ruhe- und Versorgungsgenüsse das im Abs. 1 vorgeschriebene Ausmaß erreichen oder übersteigen, so finden die vorangehenden Bestimmungen dieses Paragraphen keine Anwendung.
+(4) Wenn eine Pflegeperson unter den im Abs. 1 bezeichneten Bedingungen erkrankt, ohne daß die dort vorgesehenen Wirkungen eintreten, hat sie Anspruch auf den Fortbezug ihres Gehaltes.
+(5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12130022","since":"1947-08-22"} -->
+
+**Kostenersatz durch die Parteien.**
+§ 37. Wird als nicht mehr geltend festgestellt. (Übergangsnovelle BGBl. Nr. 269/1925.)
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12130023","since":"1947-08-22"} -->
+
+**Prämien und Vergütungen für besondere Leistungen.**
+§ 38. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12130026","since":"1947-08-22"} -->
+
+**Beschlagnahme und Verfall von Gegenständen.**
+§ 41. (1) Gegenstände, durch deren Verwahrung, Behandlung oder Benützung eine Bestimmung dieses Gesetzes oder eine auf Grund desselben erlassene Anordnung verletzt oder umgangen wurde, können von den berufenen Organen der Sanitätsbehörden mit Beschlag belegt werden.
+(2) Gegenstände, mit denen ein nach § 25 erlassenes Verkehrsverbot verletzt oder umgangen wurde, sind jedenfalls mit Beschlag zu belegen und durch die Bezirksverwaltungsbehörde, in deren Sprengel sie betreten wurden, als verfallen zu erklären. (StGBl. Nr. 94/1945 in der Fassung BGBl. Nr. 142/1946, Abschnitt II C § 15 Abs. 2.)
+(3) Die Beschlagnahme und der Verfall von Gegenständen im Sinne des Abs. 2 sind von der Einleitung der Strafverfolgung einer bestimmten Person und von der Verurteilung derselben unabhängig.
+(4) Wenn die Vernichtung eines verfallenen Gegenstandes nicht einzutreten hat, so ist derselbe nach entsprechend durchgeführter Desinfektion im öffentlichen Versteigerungswege zu veräußern.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12130027","since":"1947-08-22"} -->
+
+**Widmung der Geldstrafen.**
+§ 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12130028","since":"1947-08-22"} -->
+
+V. HAUPTSTÜCK.
+Allgemeine Bestimmungen.
+**Behördliche Kompetenzen.**
+§ 43. (1) Die Bestimmungen des Gesetzes vom 30. April 1870, RGBl. Nr. 68, betreffend die Organisation des öffentlichen Sanitätsdienstes, bleiben durch die Vorschriften des gegenwärtigen Gesetzes unberührt.
+(2) Demnach obliegen in erster Linie die Einleitung und Durchführung der im § 5 Abs. 1 bezeichneten Erhebungen und der in den §§ 7 bis 14 und 18 bezeichneten Vorkehrungen zur Verhütung ansteckender Krankheiten und ihrer Weiterverbreitung sowie auch die örtliche Mitwirkung bei allen anderen im Sinne dieses Gesetzes zu treffenden Vorkehrungen den Gemeinden im übertragenen Wirkungskreise.
+(3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen. (BGBl. Nr. 449/1925, Artikel III Abs. 2.)
+(4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den Gemeinden oder im Sinne des Abs. 3 von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der zur Handhabung des staatlichen Wirkungskreises in Sanitätsangelegenheiten berufenen Behörden der allgemeinen staatlichen Verwaltung. (Übergangsgesetz vom 1. Oktober 1920 in der Fassung BGBl. Nr. 368/1925, § 8 Abs. 5 Eingang und lit. a.)
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12130029","since":"1947-08-22"} -->
+
+**Besondere Befugnisse der Sanitätsbehörden und ihrer Organe.**
+§ 44. (1) Die zur Untersuchung eines Krankheitsfalles im Sinne des § 43 Abs. 3 oder auf Grund behördlicher Verfügung berufenen Ärzte sind nach Verständigung des Haushaltungsvorstandes oder der mit der Leitung der Pflege eines Kranken betrauten Person zum Zutritte zum Kranken oder zur Leiche und zur Vornahme der behufs Feststellung der Krankheit erforderlichen Untersuchungen berechtigt. Hiebei ist nach Möglichkeit im Einvernehmen mit dem behandelnden Arzte vorzugehen.
+(2) Den zur Vornahme der Desinfektion oder zu sonstigen Vorkehrungen im Sinne dieses Gesetzes behördlich abgeordneten Organen darf der Zutritt in Grundstücke, Häuser und sonstige Anlagen, insbesondere in ansteckungsverdächtige Räume und zu ansteckungsverdächtigen Gegenständen sowie die Vornahme der erforderlichen Maßnahmen und der zur Desinfektion oder Vernichtung erforderlichen Verfügungen über Gegenstände und Räume nicht verwehrt werden.
+(3) Ergibt sich der Verdacht, daß eine anzeigepflichtige Krankheit verheimlicht wird oder daß ansteckungsverdächtige Gegenstände verborgen werden, so kann durch die Bezirksverwaltungsbehörde nach den Vorschriften der §§ 3 und 5 des Gesetzes vom 27. Oktober 1862, RGBl. Nr. 88, eine Hausdurchsuchung vorgenommen werden. (StGBl. Nr. 94/1945 in der Fassung BGBl. Nr. 142/1946, Abschnitt II C § 15 Abs. 2.)
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12130030","since":"1947-08-22"} -->
+
+**Vorkehrungen im Bereiche der Militärverwaltung.**
+§ 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche der Militärverwaltung zu treffenden Vorkehrungen obliegt den Militärbehörden. Zu den gedachten Zwecken ist zwischen den Militärbehörden und den Sanitätsbehörden das Einvernehmen zu pflegen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12130031","since":"1947-08-22"} -->
+
+**Wirkung von Berufungen.**
+§ 46. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12130032","since":"1947-08-22"} -->
+
+**Portobehandlung.**
+§ 47. (1) Die nach diesem Gesetz zur Erstattung von Anzeigen und Meldungen verpflichteten Personen haben für nicht eingeschriebene und nicht mit Zustellungsnachweis erfolgende Postbeförderung solcher Anzeigen und Meldungen Briefumschläge oder Karten zu verwenden, die mit dem Vermerk „Postgebühr beim Empfänger einheben“ und dem Dienstsiegel der empfangenden Behörde zu versehen sind. Diese hat bei der Aushändigung der Meldung die einfache Postgebühr für die Briefpostsendung zu entrichten.
+(2) Wenn die empfangende Behörde die entfallenden Gebühren nicht in jedem Einzelfalle bezahlen will, so können diese Gebühren monatlich gestundet werden.
+(BGBl. Nr. 151/1947, Artikel II Z 5 lit. i.)
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12130033","since":"1947-08-22"} -->
+
+**Aufhebung älterer Vorschriften.**
+§ 48. (1) Alle Vorschriften über Gegenstände, die in diesem Gesetze geregelt sind, oder auf Grund desselben durch Verordnung geregelt werden, sind mit dem Beginne der Wirksamkeit dieses Gesetzes oder der betreffenden Verordnung außer Kraft getreten.
+(2) Das Hofkanzleidekret vom 11. Jänner 1816, PGS. Bd. 44 Nr. 3, betreffend die Bestreitung der Heilungskosten bei armen, von wütenden Hunden beschädigten Personen, wurde mit 1. September 1925 als dem Wirksamkeitsbeginn des Artikel 35 des Verwaltungsentlastungsgesetzes, BGBl. Nr. 277/1925, aufgehoben.
+(3) Das Patent vom 21. Mai 1805, JGS. Nr. 731, ist mit dem Inkrafttreten dieses Gesetzes in seiner ursprünglichen Fassung außer Wirksamkeit getreten (die Worte „Die §§ 393 bis einschließlich 397 des Strafgesetzes vom 27. Mai 1852, RGBl. Nr. 117 und“ entfallen im Hinblick auf das österreichische Strafgesetz 1945, ASlg. Nr. 2).
+(4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12130034","since":"1947-08-22"} -->
+
+§ 49. Entfällt. (Im Hinblick auf das österreichische Strafgesetz 1945, ASlg. Nr. 2.)
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12130035","since":"1947-08-22"} -->
+
+**Wirksamkeit des Gesetzes.**
+§ 50. Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 - nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 - am 22. August 1947 wieder in Kraft getreten.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12130036","since":"1947-08-22"} -->
+
+**Vollziehung.**
+§ 51. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
