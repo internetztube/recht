@@ -139,7 +139,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40021434","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40034081","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Unterbrechung der Versicherung**
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
@@ -147,6 +147,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
 - 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, oder einer gleichartigen landesgesetzlichen Regelung und eines anschließenden Karenzurlaubes längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG (§ 4 EKUG) oder einer gleichartigen landesgesetzlichen Regelung;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
+(3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach gleichartigen landesgesetzlichen Regelungen an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der (des) Versicherten zu fördern.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12095348","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
@@ -299,11 +300,11 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40027193","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 20b","id":"NOR40034084","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
-(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß. Davon abweichend ist bei Versicherten nach § 1 Abs. 1 Z 18 auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und vom zuständigen Pensionsversicherungsträger an die Versicherungsanstalt zu überweisen.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Für das Verfahren zur Eintreibung des Zusatzbeitrages gilt § 64 ASVG sinngemäß. Davon abweichend ist bei Versicherten nach § 1 Abs. 1 Z 1, Z 2, Z 7 bis 12, Z 14 lit. b, Z 17 und Z 18 auf Antrag der Zusatzbeitrag vom jeweiligen Bezug, vom jeweiligen Ruhe(Versorgungs)bezug bzw. von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und von der zuständigen Körperschaft/Einrichtung oder vom zuständigen Pensionsversicherungsträger an die Versicherungsanstalt zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 56 Abs. 2 Z 2 bis 6 und Abs. 3;
 - 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 56 Abs. 3 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
@@ -375,7 +376,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40027194","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40034085","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -391,6 +392,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 - 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
+(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40021442","since":"2002-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
@@ -744,7 +746,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40027222","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 56","id":"NOR40034088","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -759,7 +761,9 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (3) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
-- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
+  - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
+  - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechens erwerbsunfähig sind oder
   - b) erwerbslos sind;
@@ -1171,7 +1175,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40027226","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 93","id":"NOR40034090","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
@@ -1179,7 +1183,8 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
 (3b) Die Bemessungsgrundlage für die im § 91 Abs. 2 genannten Personen ist, sofern die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist, nach § 181a Abs. 2 erster Satz ASVG oder nach § 182 ASVG zu ermitteln.
-(4) Die Bemessungsgrundlage nach Abs. 1 bis 3b ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+(3c) Bemessungsgrundlage für die in § 7 Abs. 3 genannten Personen ist die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage.
+(4) Die Bemessungsgrundlage nach Abs. 1 bis 3c ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12095574","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1582,11 +1587,11 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12095619","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 132","id":"NOR40034092","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Versicherungsvertreter**
 § 132. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und der Dienstgeber (Versicherungsvertreter).
-(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tage der Berufung das 19. Lebensjahr vollendet und ihren Wohn- oder Beschäftigungs(Dienst)ort im Bundesgebiet haben.
+(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tage der Berufung das 18. Lebensjahr vollendet und ihren Wohn- oder Beschäftigungs(Dienst)ort im Bundesgebiet haben.
 (3) Die Versicherungsvertreter müssen, soweit es sich nicht um Vorstandsmitglieder bzw. Bedienstete gesetzlicher beruflicher Vertretungen oder von Organisationen der Dienstnehmer oder um Vertreter der Dienstgeber nach diesem Bundesgesetz handelt, im Zeitpunkt ihrer Entsendung der Versicherungsanstalt als versicherte Dienstnehmer angehören.
 (4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
 (5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zur Versicherungsanstalt. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
@@ -1597,13 +1602,13 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (6) Bedienstete eines Sozialversicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12095620","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 133","id":"NOR40034093","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Entsendung der Versicherungsvertreter**
 § 133. (1) Die Versicherungsvertreter aus der Gruppe der Dienstnehmer sind für Landesstellenausschüsse vom zuständigen Landeshauptmann, für die übrigen Verwaltungskörper vom Bundesminister für Arbeit und Soziales zu entsenden. Die entsendeberechtigten Stellen haben hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter aus der Gruppe der Dienstgeber sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit der zuständigen Finanzlandesbehörde, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die Dienstgebervertreter. Bei der Entsendung ist auf die fachliche Eignung Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
 (2) Der Bundesminister für Arbeit und Soziales hat, sofern er nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter innerhalb dieser Frist nicht entsendet, so hat sie der Bundesminister für Arbeit und Soziales zu entsenden, ohne an einen Vorschlag gebunden zu sein.
 (3) Vor Verfügungen im Sinne des Abs. 2 ist den entsendeberechtigten Stellen Gelegenheit zur Stellungnahme zu geben.
-(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Entsendung und auf dieselbe Art ein Stellvertreter zu entsenden. Der entsendete Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen.
+(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Entsendung und auf dieselbe Art ein Stellvertreter zu entsenden. Der entsendete Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
 (5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus seinem Amt aus, so hat die Stelle, die den Ausgeschiedenen entsendet hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu entsenden. Bis zur Entsendung des neuen Mitgliedes gilt Abs. 4 zweiter Satz. Ist die Entsendung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 135) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Entsendung des neuen Mitgliedes (Stellvertreters).
 
 ## § 134
@@ -1874,15 +1879,17 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 152","id":"NOR40034094","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Vermögensanlage**
-§ 152. (1) Die zur Anlage verfügbaren Mittel der Versicherungsanstalt sind zinsbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
-- 1. in mündelsicheren inländischen Wertpapieren;
-- 2. in Darlehen, die nach den Bestimmungen des § 230c ABGB zur Anlegung von Mündelgeld geeignet sind;
-- 3. in inländischen Liegenschaften, wenn deren Erwerb nach den Bestimmungen des § 230d ABGB zur Anlegung von Mündelgeld geeignet ist;
-- 4. in Einlagen bei Kreditunternehmen, die nach Art und Umfang ihres Geschäftsbetriebes, dem Verhältnis ihrer Eigenmittel zu den Gesamtverbindlichkeiten oder zufolge einer bestehenden besonderen Haftung ausreichende Sicherheit bieten.
-(2) Die Versicherungsanstalt hat die zur Anlage nach Abs. 1 bestimmten Mittel auf die einzelnen Länder entsprechend verteilt anzulegen.
+§ 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
+- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, oder
+- 2. in verzinslichen Wertpapieren, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z 1 bis 3 und nach Abs. 2 oder
+- 5. in Immobilienfonds.
+Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden.
+(2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z 1 der Anlage 2 zu § 22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
 (3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 153
@@ -2347,13 +2354,14 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (5) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Kranken- und Unfallversicherung nach dem B-KUVG in den Zollausschlussgebieten der Gemeinden Jungholz und Mittelberg, BGBl. Nr. 496/1993, wird mit Ablauf des 31. Dezember 2001 aufgehoben.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40021540","since":"2001-08-08","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 200","id":"NOR40034095","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 102/2001 (28. Novelle)**
 § 200. (1) Es treten in Kraft.
 - 1. mit 1. August 2001 die §§ 1 Abs. 1 Z 13 und 17, 2 Abs. 1 Z 6, 3 Z 3 und 4, 7 Abs. 2 Z 2, 13 Abs. 2, 19 Abs. 1 Z 5, 20b Abs. 2, 26a Abs. 2 Z 4 und Abs. 3, 27, 30a in der Fassung der Z 11, 51 Abs. 3, 56 Abs. 3 Z 2 und 3 sowie Abs. 10, 59 Abs. 4, 60 samt Überschrift, 63 Abs. 1 bis 3, 69 Abs. 3 und 4, 83 Abs. 1, 108 samt Überschrift, 128, 147a Abs. 1 Z 7 und 8, 153a, 187 Abs. 2a, 193 Abs. 1 Z 2 und 194 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001;
 - 2. mit 1. Oktober 2001, die §§ 1 Abs. 1 Z 18 und 19, 5 Abs. 1 Z 4, 6 Abs. 1 Z 3, 13 Abs. 1 Z 6 und 7, 19 Abs. 1 Z 5 und 6, 26 Abs. 1 Z 4 und 5, 30a in der Fassung der Z 10a und 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001.
 (2) § 151a tritt mit Ablauf des 31. Juli 2001 außer Kraft.
+(3) § 108 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001 ist nur auf Versicherungsfälle anzuwenden, die nach dem 31. Juli 2001 eintreten.
 
 ## § 201
 <!-- {"label":"§ 201","id":"NOR40027237","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
