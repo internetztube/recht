@@ -570,11 +570,15 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 (5) In den Fällen des § 9 Abs. 1 zweiter Satz ist eine niedrigere Einstufung gegenüber der Einstufung nach dem jeweiligen Landespflegegeldgesetz wegen der gesetzlichen Änderung der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 oder wegen des Außerkrafttretens der §§ 7 und 8 der Einstufungsverordnung nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist. Dies gilt sinngemäß auch für Fälle, in denen die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Jänner 1999 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Diese Bestimmungen sind auch im gerichtlichen Verfahren anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12114995","since":"1998-08-15","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 49","id":"NOR40019301","since":"2001-07-11","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 3 Abs. 1 Z 4 und 8, § 3 Abs. 2 bis 6, § 4 Abs. 2 bis 4, § 4a samt Überschrift, § 6 Abs. 2 Z 5, § 7 zweiter Satz, § 9, § 11 Abs. 3, § 12, § 18 Abs. 2 bis 4, § 20 Abs. 1, § 22 Abs. 1 Z 3, 5 bis 9, § 24, § 25, § 25a samt Überschrift, § 27 Abs. 4 und 5, § 33 Abs. 4 und § 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1998 treten mit 1. Jänner 1999 in Kraft.
+(3) Es treten in Kraft:
+- 1. mit 1. Juli 2001 die §§ 3 Abs. 1 Z 4 lit. l, 4 Abs. 1, 4a Abs. 1, 11 Abs. 7, 12 Abs. 3 Z 2 und Abs. 5, 16 Abs. 4 und 5, 22 Abs. 1 Z 3 und 5 und 7a, 33 Abs. 3 und der 6a. Abschnitt samt Überschrift in der Fassung des BGBl. I Nr. 69/2001;
+- 2. mit 1. Jänner 2002 die §§ 5, 7, 18 Abs. 4, 44 Abs. 2, 46 Abs. 1, 47 Abs. 1 und 47a in der Fassung des BGBl. I Nr. 69/2001.
+(4) § 29 samt Überschrift tritt mit Ablauf des 30. Juni 2001 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
