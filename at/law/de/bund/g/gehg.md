@@ -294,11 +294,32 @@ Artikel III
 (6) Entschädigungen gemäß den Abs. 1 bis 5 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161244","since":"1973-10-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161253","since":"1976-06-26"} -->
 
 Artikel IV
-(Anm.: Zu § 51 Abs. 2 lit. a des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-Die Bestimmungen des § 51 Abs. 2 lit. a zweiter Satz des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 10 gelten ab 1. Oktober 1974 auch für die Kollegiengeldabgeltungen, die gemäß Art. IV Abs. 2 der 20. Gehaltsgesetz-Novelle, BGBl. Nr. 245/1970, gebühren.
+(1) (Anm.: Gegenstandslos)
+(2) (Anm.: Zu § 51b Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Solange eine Statistik im Sinne des § 51b Abs. 2 des Gehaltsgesetzes 1956 für die nach § 12 und § 111 Abs. 4 des Universitäts-Organisationsgesetzes geteilten Fakultäten nicht vorliegt, gebührt den Dekanen und Prodekanen der nachstehend angeführten Fakultäten sowie den Ordentlichen Universitätsprofessoren, die die Funktion eines Dekans oder Prodekans an einer dieser Fakultäten ausüben, die Amtszulage entsprechend den nachstehend angeführten Amtszulagengruppen.
+Amtszulagengruppe II:
+Geisteswissenschaftliche Fakultät der Universität Wien
+Amtszulagengruppe III:
+Rechtswissenschaftliche Fakultät der Universität Wien Grund- und Integrativwissenschaftliche Fakultät der Universität
+Wien
+Formal- und Naturwissenschaftliche Fakultät der Universität Wien
+Geisteswissenschaftliche Fakultät der Universität Graz Naturwissenschaftliche Fakultät der Universität Graz Geisteswissenschaftliche Fakultät der Universität Salzburg Amtszulagengruppe IV:
+Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Wien
+Rechtswissenschaftliche Fakultät der Universität Graz Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Graz
+Rechtswissenschaftliche Fakultät der Universität Innsbruck Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Innsbruck
+Geisteswissenschaftliche Fakultät der Universität Innsbruck
+Naturwissenschaftliche Fakultät der Universität Innsbruck
+Naturwissenschaftliche Fakultät der Universität Salzburg Fakultät für Raumplanung und Architektur der Technischen
+Universität Wien
+Fakultät für Bauingenieurwesen der Technischen Universität Wien
+Fakultät für Maschinenbau der Technischen Universität Wien
+Fakultät für Elektrotechnik der Technischen Universität Wien
+Fakultät für Architektur der Technischen Universität Graz
+Fakultät für Bauingenieurwesen der Technischen Universität Graz
+Fakultät für Maschinenbau der Technischen Universität Graz
+Fakultät für Elektrotechnik der Technischen Universität Graz Rechtswissenschaftliche Fakultät der Universität Linz Sozial- und Wirtschaftswissenschaftliche Fakultät der Universität Linz
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
