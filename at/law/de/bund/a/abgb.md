@@ -1937,17 +1937,17 @@ Vorschriften über das Finden:
 §388. Es ist im Zweifel nicht zu vermuthen, daß jemand sein Eigenthum wolle fahren lassen; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich dieselbe zueignen. Noch weniger darf sich jemand des Strandrechtes anmaßen.
 
 ## § 389
-<!-- {"label":"§ 389","id":"NOR12018117","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 389","id":"NOR12039749","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 100S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 400S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR12018118","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 390","id":"NOR12039750","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 4000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
 
 ## § 391
-<!-- {"label":"§ 391","id":"NOR12018119","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 391","id":"NOR12039751","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 §391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2000S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
 
@@ -2404,9 +2404,9 @@ Vorschriften über das Finden:
 § 469. Durch Tilgung der Schuld hört das Pfandrecht auf. Der Pfandgeber ist aber die Schuld nur gegen dem zu tilgen verbunden, daß ihm das Pfand zugleich zurückgestellt werde. Zur Aufhebung einer Hypothek ist die Tilgung der Schuld allein nicht hinreichend. Ein Hypothekargut bleibt so lange verhaftet, bis die Schuld aus den öffentlichen Büchern gelöscht ist. Bis dahin kann der Eigentümer des Gutes auf Grund einer Quittung oder einer anderen, das Erlöschen der Pfandschuld dartuenden Urkunde das Pfandrecht auf eine neue Forderung übertragen, die den Betrag der eingetragenen Pfandforderung nicht übersteigt.
 
 ## § 469a
-<!-- {"label":"§ 469a","id":"NOR12018196","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 469a","id":"NOR12039920","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
-§469a. Bei Bestellung des Pfandrechtes kann auf dieses Verfügungsrecht nicht verzichtet werden. Verpflichtet sich der Eigentümer einem andern gegenüber, eine bestimmte Hypothek löschen zu lassen, so kann er über die Hypothek nicht verfügen, wenn diese Verpflichtung im öffentlichen Buch bei der Hypothek angemerkt ist.
+§ 469a. Bei Bestellung des Pfandrechtes kann auf dieses Verfügungsrecht nicht verzichtet werden. Ist jedoch im öffentlichen Buch ein der Hypothek im Rang nachfolgendes oder ihr gleichrangiges, rechtsgeschäftlich bestelltes Recht eingetragen, so kann der Eigentümer über die Hypothek nur dann verfügen, wenn er sich das Verfügungsrecht gegenüber dem Buchberechtigten vertraglich vorbehalten hat und dieser Vorbehalt im öffentlichen Buch bei der Hypothek angemerkt ist.
 
 ## § 470
 <!-- {"label":"§ 470","id":"NOR12018198","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
