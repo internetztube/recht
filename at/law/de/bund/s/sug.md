@@ -165,7 +165,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12112695","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"Art. 5","id":"NOR12115375","since":"1998-01-10","amended_by":"BGBl. I Nr. 7/1998"} -->
 
 Artikel V
 Wirksamkeitsbeginn
@@ -182,7 +182,7 @@ Wirksamkeitsbeginn
 - 3. ihr Dienstverhältnis vor dem 1. April 1995 im Rahmen eines Sozialplanes einvernehmlich aufgelöst und auf Grund der Berücksichtigung von Kündigungsfristen oder auch Kündigungsterminen, die auf Gesetz, Normen der kollektiven Rechtsgestaltung oder Vereinbarungen im Arbeitsvertrag beruhen, welche im Falle einer Kündigung einzuhalten gewesen wären, erst am 31. März 1995 oder später beendet wurde, oder
 - 4. ihr Dienstverhältnis auf Grund eines vor dem 1. April 1995 geschlossenen gerichtlichen Vergleiches erst später beendet wurde.
 (8) § 7 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
-(9) § 1 Abs. 1, § 5, § 7 Abs. 3, § 18 Abs. 3 und 4, § 19 (Anm.: § 19 wurde nicht novelliert) und Art. IV Abs. 3 (Anm.: richtig: und Abs. 4) in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft. Art. IV Abs. 4 zweiter Satz ist anzuwenden. Art. V Abs. 7 gilt für § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1955 mit der Maßgabe, daß in § 1 Abs. 1 anstelle des Ausdruckes ,Geltungsbereich dieses Bundesgesetzes' der Ausdruck ,Geltungsbereich des ASVG' und im Art. V Abs. 7 anstelle des Ausdruckes ,1995' jeweils der Ausdruck ,1996' tritt. § 18 Abs. 4 gilt nur bei Ansprüchen, deren Anfallstag nach dem 31. März 1996 liegt.
+(9) § 1 Abs. 1, § 5, § 7 Abs. 3, § 18 Abs. 3 und 4, § 19 (Anm.: § 19 wurde nicht novelliert) und Art. IV Abs. 3 (Anm.: richtig: und Abs. 4) in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft. Art. IV Abs. 4 zweiter Satz ist anzuwenden. Art. V Abs. 7 gilt für § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1955 mit der Maßgabe, daß in § 1 Abs. 1 anstelle des Ausdruckes ,Geltungsbereich dieses Bundesgesetzes` der Ausdruck ,Geltungsbereich des ASVG` und im Art. V Abs. 7 anstelle des Ausdruckes ,1995` jeweils der Ausdruck ,1996` tritt. § 18 Abs. 4 gilt nur bei Ansprüchen, deren Anfallstag nach dem 31. März 1996 liegt.
 (10) Die §§ 5 Abs. 1, 7 Abs. 1 Z 3, 8 bis 14 und 19 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft. Art. IV Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. April 1996 in Kraft.
 (11) Für Ansprüche auf Sonderunterstützung gemäß Art. IV Abs. 3 in der Fassung des Arbeitsmarktpolitikgesetzes 1996, BGBl. Nr. 153/1996, ist das Sonderunterstützungsgesetz in der Fassung des Arbeitsmarktpolitikgesetzes 1996 weiter anzuwenden. Dabei ist § 51 Abs. 4 des Arbeitslosenversicherungsgesetzes 1977 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 anzuwenden.
 (12) Es treten in Kraft:
@@ -190,6 +190,7 @@ Wirksamkeitsbeginn
 - 2. mit 1. August 1996 § 7 Abs. 1 Z 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996.
 (13) Abs. 11 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 tritt mit 1. Jänner 1997 in Kraft.
 (14) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 tritt mit 1. April 1997 in Kraft.
+(14) § 13 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/1998 tritt mit 1. Jänner 1998 in Kraft und mit Ablauf des 31. Dezember 1999 außer Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
