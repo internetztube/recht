@@ -673,9 +673,9 @@ Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40052052","since":"2004-05-01"} -->
+<!-- {"label":"§ 77","id":"NOR40059167","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-In-Kraft-Treten und Übergangsbestimmungen
+**In-Kraft-Treten und Übergangsbestimmungen**
 § 77. (1) Dieses Bundesgesetz tritt mit Ausnahme des Zweiten Abschnitts des III. Hauptstücks mit 1. Mai 2004 in Kraft. Ab diesem Zeitpunkt sind im Verhältnis zu jenen Mitgliedstaaten, die den europäischen Haftbefehl bereits anwenden, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
 - 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das dazugehörige Zweite Zusatzprotokoll vom 17. März 1978, BGBl. Nr. 297/1983, der Vertrag vom 31. Jänner 1972 zwischen der Republik Österreich und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 35/1977, der Vertrag vom 20. Februar 1973 zwischen der Republik Österreich und der Italienischen Republik über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 559/1977, und das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 27. Jänner 1977, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht,
 - 2. das Übereinkommen zwischen den Mitgliedstaaten der Europäischen Gemeinschaften über die Vereinfachung und Modernisierung der Verfahren zur Übermittlung von Auslieferungsersuchen vom 26. Mai 1989, BGBl. III Nr. 136/1999,
@@ -686,11 +686,12 @@ In-Kraft-Treten und Übergangsbestimmungen
 (3) Dieses Bundesgesetz findet auf Auslieferungsersuchen keine Anwendung, die vor dem In-Kraft-Treten dieses Bundesgesetzes bei den österreichischen Behörden eingegangen sind.
 (4) Dieses Bundesgesetz gilt nicht für die Vollstreckung Europäischer Haftbefehle anderer Mitgliedstaaten, wenn die diesen Haftbefehlen zu Grunde liegenden Taten zumindest teilweise vor dem 7. August 2002 begangen worden sind. Auf solche Europäischen Haftbefehle sind das ARHG in der im Zeitpunkt der Entscheidung geltenden Fassung und die zwischenstaatlichen Vereinbarungen anzuwenden, die am 7. August 2002 in Geltung standen.
 (5) Ersucht ein Mitgliedstaat nach dem In-Kraft-Treten dieses Bundesgesetzes um die Übergabe einer Person wegen Taten, die ausschließlich nach dem 7. August 2002 begangen worden sind, ohne dass ein Europäischer Haftbefehl besteht, so ist dieses Bundesgesetz auch anzuwenden, wenn ein gerichtlicher Haftbefehl oder eine Urkunde gleicher Wirksamkeit oder eine vollstreckbare verurteilende Entscheidung dieses Staats vorliegt, die die Angaben eines Europäischen Haftbefehls enthält. § 19 Abs. 2 gilt sinngemäß.
-(6) Die Erwirkung einer Übergabe aus Frankreich wegen Taten, die zumindest teilweise vor dem 1. November 1993 begangen worden sind, und aus Italien wegen Taten, die zumindest teilweise vor dem 7. August 2002 begangen worden sind, richtet sich nach den Bestimmungen des ARHG und den am 7. August 2002 mit diesen Staaten in Geltung gestandenen zwischenstaatlichen Vereinbarungen.
-(7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 2. August 2005 in Kraft.
+(6) Die Erwirkung einer Übergabe aus Frankreich wegen Taten, die zumindest teilweise vor dem 1. November 1993 begangen worden sind, und aus Italien, Luxemburg und Slowenien wegen Taten, die zumindest teilweise vor dem 7. August 2002 begangen worden sind, richtet sich nach den Bestimmungen des ARHG und den am 7. August 2002 mit diesen Staaten in Geltung gestandenen zwischenstaatlichen Vereinbarungen.
+(7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 (8) Bis zu einer neuerlichen Namhaftmachung nach § 70 Abs. 2 kann im Sprengel des Oberlandesgerichts Innsbruck die Kontaktstelle des Europäischen Justiziellen Netzes (EJN) beim Landesgericht Feldkirch eingerichtet bleiben.
 (9) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes oder völkerrechtliche Vereinbarungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und für Inneres – je nach ihrem Wirkungsbereich – betraut.
+(11) Abs. 6 und 7 und die §§ 24, 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40052053","since":"2004-05-01"} -->
