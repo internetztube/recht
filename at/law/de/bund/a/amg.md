@@ -1119,7 +1119,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (9) Die Abgabe von Arzneimitteln in Selbstbedienung oder durch Versandhandel ist verboten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12139710","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 60","id":"NOR12141886","since":"1998-06-19","amended_by":"BGBl. I Nr. 78/1998"} -->
 
 **Abgrenzungskommission**
 § 60. (1) Zur Beratung des Bundesministers für Gesundheit und Umweltschutz und des Bundesministers für Handel, Gewerbe und Industrie in Fragen der Abgrenzung der Verkaufsrechte im Sinne des § 59 ist beim Bundesministerium für Gesundheit und Umweltschutz eine Kommission (Abgrenzungskommission) einzurichten.
@@ -1132,7 +1132,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 - 6. ein Vertreter der Bundeskammer der Tierärzte Österreichs,
 - 7. ein Vertreter der Bundesarbeitskammer,
 - 8. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger und
-- 9. der Leiter der Bundesstaatlichen Anstalt für experimentellpharmakologische und balneologische Untersuchungen.
+- 9. ein Vertreter des Bundesinstitutes für Arzneimittel.
 (3) Die Mitglieder der Abgrenzungskommission sind vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Hinsichtlich der in Abs. 2 Z 3 bis 8 genannten Vertreter steht den betreffenden Institutionen das Vorschlagsrecht zu.
 (4) Der Bundesminister für Gesundheit und Umweltschutz hat für die in Abs. 3 genannte Zeit einen Beamten seines Ministeriums mit dem Vorsitz in der Abgrenzungskommission zu betrauen.
 (5) Für jedes Mitglied der Abgrenzungskommission sowie für den Vorsitzenden ist ein Stellvertreter zu bestellen.
@@ -1587,3 +1587,11 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 <!-- {"label":"§ 96","id":"NOR12133270","since":"1984-04-01"} -->
 
 § 96. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 59 Abs. 3 und des § 60 Abs. 7 gemeinsam mit dem Bundesminister für Handel, Gewerbe und Industrie und hinsichtlich des § 79 Abs. 1 der Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161722","since":"1998-06-19"} -->
+
+**Artikel 6**
+**Schlußbestimmung**
+**(Anm.: aus BGBl. I Nr. 78/1998, zu § 60, BGBl. Nr. 185/1983)**
+Eine allfällige Änderung der Rechtsform des Bundesinstitutes für Arzneimittel bleibt einem eigenen Bundesgesetz vorbehalten.
