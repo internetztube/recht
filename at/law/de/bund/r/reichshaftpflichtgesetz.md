@@ -56,6 +56,13 @@ War der Getödtete oder Verletzte unter Mitleistung von Prämien oder anderen Be
 Die in den §§. 1. und 2. bezeichneten Unternehmer und der im § 1a bezeichnete Inhaber der Anlage sind nicht befugt, die Anwendung der in den §§. 1. bis 3a. enthaltenen Bestimmungen zu ihrem Vortheil durch Verträge (mittelst Reglements oder durch besondere Uebereinkunft) im Voraus auszuschließen oder zu beschränken.
 Vertragsbestimmungen, welche dieser Vorschrift entgegenstehen, haben keine rechtliche Wirkung.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12019851","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+§. 7.
+Der Schadenersatz wegen Aufhebung oder Minderung der Erwerbsfähigkeit und wegen Vermehrung der Bedürfnisse des Verletzten sowie der nach §. 3 Abs. 2 einem Dritten zu gewährende Schadenersatz ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
+Die Geldrente ist für drei Monate vorauszuzahlen. Statt der Rente kann der Ersatzberechtigte eine Abfindung in Kapital verlangen, wenn ein wichtiger Grund vorliegt. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12019852","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
