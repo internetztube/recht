@@ -13,11 +13,11 @@ language_status: "official"
 # Verfahrenshilfeanträge-Übermittlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40260307","since":"1982-03-16"} -->
+<!-- {"label":"§ 1","id":"NOR12032688","since":"1986-07-01","amended_by":"BGBl. Nr. 378/1986"} -->
 
 § 1. (1) Übermittlungsstellen im Sinn des Art. 2 Abs. 1 des Europäischen Übereinkommens vom 27. Jänner 1977, BGBl. Nr. 190/1982, über die Übermittlung von Anträgen auf Verfahrenshilfe sind die zur Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen berufenen Bezirksgerichte.
 (2) Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen gewöhnlichen Aufenthalt hat; ist der Antragsteller nicht eigenberechtigt, so ist auch das Bezirksgericht zuständig, in dessen Sprengel der gesetzliche Vertreter des Antragstellers seinen gewöhnlichen Aufenthalt hat.
-In Wien ist als Übermittlungsstelle für die Bezirke I bis XX das Bezirksgericht Innere Stadt Wien, für die Bezirke XXI und XXII das Bezirksgericht Floridsdorf und für den Bezirk XXIII das Bezirksgericht Liesing zuständig.
+In Wien ist als Übermittlungsstelle für die Bezirke I und III bis XIX das Bezirksgericht Innere Stadt Wien, für die Bezirke XX und XXI das Bezirksgericht Floridsdorf, für die Bezirke II und XXII das Bezirksgericht Donaustadt und für den Bezirk XXIII das Bezirksgericht Liesing zuständig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12032689","since":"1982-03-16"} -->
