@@ -447,6 +447,13 @@ Die Landesregierung kann die festgesetzte Schonzeit oder das festgesetzte Mindes
 **§ 56.**
 Die vorstehenden Bestimmungen über Schonzeiten und Mindestmaße finden auf Teiche und sonstige Wasserbehälter, die zum Zwecke der Fischzucht angelegt sind, keine Anwendung.
 
+## § 57
+<!-- {"label":"§ 57","id":"LBG40010313","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**§ 57.**
+(1) Dynamit und andere Sprengstoffe und betäubende Mittel dürfen zum Fischfange nicht verwendet werden. Das Fischen mit Legangeln ist nur mit Bewilligung der Bezirksverwaltungsbehörde gestattet, die diese Bewilligung nach Anhörung des Revierausschusses (§ 27) erteilen darf, wenn diese Fangart fischereiwirtschaftlich erforderlich ist. Auch ist das Fischstechen bei Tages- und Nachtzeit verboten. Beim Fischfange und beim Transporte der gefangenen lebenden Fische ist jede Tierquälerei nach Möglichkeit zu vermeiden. Die Landesregierung kann durch Verordnung bestimmte Vorschriften für den Fischtransport erlassen.
+(2) Die Verwendung von Elektrogeräten oder elektrischen Einrichtungen zur Ausübung des Fischfanges bedarf der Bewilligung der Bezirksverwaltungsbehörde. Die Bewilligung ist nach Anhörung der Landwirtschaftskammer nur dann zu erteilen, wenn die nachhaltige Bewirtschaftung des Fischwassers sichergestellt und eine Beeinträchtigung des Fischbestandes der Nachbarreviere nicht zu befürchten ist. Die näheren Bestimmungen werden durch Verordnung der Landesregierung erlassen.
+
 ## § 58
 <!-- {"label":"§ 58","id":"LBG12000307","since":"1935-07-01"} -->
 
@@ -488,32 +495,51 @@ Es ist verboten:
 (2) Wenn ansteckende Krankheiten unter den Wassertieren bedrohlich auftreten, kann die Landesregierung den Fang der Tiere - auch während der Schonzeit - anordnen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG12000312","since":"1935-07-01"} -->
+<!-- {"label":"§ 63","id":"LBG40010314","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
 
 **D. Ausweisurkunden der Fischer (Fischereikarten) und Kennzeichen der Fischerzeuge**
 **§ 63.**
-(1) Personen, die vom Fischereiberechtigten (Pächter, zur Ausübung des Fischereirechtes bestellten Sachverständigen) zum Fischfange in einem oder mehreren Fischwässern entgeltlich oder unentgeltlich zugelassen werden, müssen außer mit einer Fischereikarte (§ 63a) oder einer dieselbe ersetzenden für Ausländer giltigen Bescheinigung noch mit einer auf Namen lautenden und die Personenbeschreibung enthaltenden Bestätigung versehen sein, die vom Fischereiberechtigten (Pächter, zur Ausübung des Fischereirechtes bestellten Sachverständigen) ausgestellt ist. Eine solche Bestätigung müssen auch die Mitglieder von Fischereigesellschaften (§ 17, Abs. 6) besitzen.
+(1) Personen, die vom Fischereiausübungsberechtigten (Fischereiberechtigter, Pächter, zur Ausübung des Fischereirechtes bestellten Sachverständigen) zum Fischfang in einem oder mehreren Fischwässern entgeltlich oder unentgeltlich zugelassen werden, müssen außer mit einer Fischereikarte oder einer Fischereigastkarte auch noch mit einer auf den Namen lautenden Personenbeschreibung enthaltenen Bestätigung versehen sein, die vom Fischereiausübungsberechtigten ausgestellt ist. Eine solche Bestätigung müssen auch die Mitglieder von Fischereigesellschaften (§ 17, Abs. 6) besitzen.
 (2) Der Fischereiberechtigte (Pächter, zur Ausübung des Fischereirechtes bestellte Sachverständige) muß eine Liste der von ihm aufgestellten Bestätigungen führen, in die die Behörde und der der Fischereirevierausschuß jederzeit Einsicht nehmen kann.
 (3) Wenn die Anzahl der von den Fischereiberechtigten erteilten Bestätigungen eine unwirtschaftliche Ausnützung des betreffenden Fischwassers befürchten läßt, kann die Bezirksverwaltungsbehörde eine Höchstzahl festsetzen, über die hinaus der Fischereiberechtigte solche Bescheinigungen nicht ausstellen darf.
 (4) Wenn die Fischereiverhältnisse in einem Gewässer es notwendig oder zweckmäßig erscheinen lassen, hat die Bezirksverwaltungsbehörde anzuordnen, daß die ohne Beisein des Fischers zum Fischfange ausliegenden Fischerzeuge derart gekennzeichnet sind, daß die Person des Fischers ermittelt werden kann.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"LBG12000313","since":"1935-07-01"} -->
+<!-- {"label":"§ 63a","id":"LBG40010315","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
 
 **§ 63a.**
-(1) Die Fischereikarte ist unübertragbar. Sie gilt nur für jene Person, auf deren Namen sie lautet und jeweils bis zum 31. Dezember des Ausstellungsjahres.
-(2) Die Fischereikarte wird von der Bezirksverwaltungsbehörde ausgestellt, in deren Bezirk der Antragsteller seinen ständigen Wohnsitz hat. Hat der Antragsteller im Burgenland keinen ständigen Wohnsitz, so ist hiefür jede Bezirksverwaltungsbehörde zuständig.
-(3) Die Ausstellung der Fischereikarte ist Personen, die die erforderliche Vertrauenswürdigkeit nicht besitzen, zu verweigern, insbesondere:
+(1) Wer die Fischerei ausübt, hat eine auf seinen Namen lautende, mit Lichtbild versehene Fischereikarte oder eine Fischereigastkarte mit sich zu führen und auf Verlangen den Organen der öffentlichen Sicherheit sowie den Fischereischutzorganen vorzuweisen.
+(2) Die Fischereikarte wird mit Giltigkeit für das gesamte Gebiet des Landes Burgenland und ohne Rücksicht auf den Zeitpunkt ihrer Lösung für das laufende Kalenderjahr (Anlage 1) oder auf Begehren des Bewerbers für drei aufeinanderfolgende Kalenderjahre (Anlage 2) ausgestellt.
+(3) Die Fischerei ist unübertragbar. Sie gilt nur für jene Person, auf deren Namen sie lautet.
+(4) Die Fischereikarte wird von der Bezirksverwaltungsbehörde ausgestellt, in deren Bezirk der Antragsteller seinen ständigen Wohnsitz hat. Hat der Antragsteller im Burgenland keinen ständigen Wohnsitz, so ist hiefür jede Bezirksverwaltungsbehörde zuständig.
+(5) Die Ausstellung der Fischereikarte ist zu verweigern:
 - a) Unmündigen und entmündigten Personen;
-- b) Jugendlichen, die ohne Zustimmung des gesetzlichen Vertreters
-ansuchen, soferne sie das 18. Lebensjahr noch nicht vollendet haben;
+- b) Minderjährigen, die ohne Zustimmung des gesetzlichen Vertreters ansuchen, soferne sie das 18. Lebensjahr noch nicht vollendet haben;
 - c) Personen, die wegen eines Verbrechens gegen die Sicherheit der Person oder des Eigentums verurteilt worden sind, für die Dauer von 5 Jahren, gerechnet von dem Tage, an dem die Strafe verbüßt oder nachgesehen worden ist oder als verbüßt oder als erlassen gilt;
-- d) Personen, die wegen Übertretung des Betruges, des Diebstahles oder der Teilnehmung am Diebstahl oder wiederholt wegen Übertretung des Fischereigesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen oder dr zum Schutze von Tierarten erlassenen Vorschriften verurteilt worden sind, für längstens 3 Jahre, gerechnet von dem Tage, an dem die Strafe verbüßt oder nachgesehen worden ist oder als verbüßt oder als erlassen gilt;
-- e) Personen, die nach ihrem bisherigen Verhalten keine Gewähr für eine den gesetzlichen Vorschriften entsprechende Ausübung der Fischerei bieten, für längstens 3 Jahre.
-(4) Wenn Tatsachen, derentwegen die Ausstellung einer Fischereikarte zu verweigern ist, erst nach Erteilung der Fischereikarte eintreten oder der Behörde, welche die Fischereikarte ausgestellt hat, nachträglich bekannt werden, ist die Behörde verpflichtet, die Fischereikarte für ungültig zu erklären und einzuziehen. Ein Anspruch auf Rückerstattung der Fischereikartenabgabe besteht nicht.
-(5) Die Fischereikartenwerber haben für die Ausstellung der Fischereikarte eine Abgabe zu leisten, die dem Lande zufließt und deren Höhe die Landesregierung durch Verordnung festsetzt.
-(6) Für Personen, die ihren ständigen Wohnsitz im Auslande haben, kann anstelle der Fischereikarte eine besondere Fischereibewilligung für Ausländer ausgestellt werden. Die näheren Bestimmungen über die Ausfertigung dieser Bewilligung, sowie über die Höhe, Zahlung und Verwendung der zu leistenden Abgaben und Gebühren hat die Landesregierung durch Verordnung zu erlassen.
-(7) Der Verlust einer Fischereikarte oder der Fischereibewilligung für Ausländer ist unverzüglich jener Verwaltungsbehörde anzuzeigen, die die Kare (Bewilligung) augestellt hat. Die Behörde hat die Kare (Bewilligung) für ungültig zu erklären. Die Kosten sind vom Verlustträger einzubringen. Ein Ersatz für eine abhanden gekommene Karte (Bewilligung) wird nicht geleistet.
+- d) Personen, die wegen Übertretung des Betruges, des Diebstahles oder der Teilnehmung am Diebstahl oder wiederholt wegen Übertretung dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen verurteilt worden sind, für längstens 3 Jahre, gerechnet von dem Tage, an dem die Strafe verbüßt oder nachgesehen worden ist oder als verbüßt oder als erlassen gilt;
+(6) Wenn Tatsachen, derentwegen die Ausstellung einer Fischereikarte zu verweigern ist, erst nach Erteilung der Fischereikarte eintreten oder der Behörde, welche die Fischereikarte ausgestellt hat, nachträglich bekannt werden, ist die Behörde verpflichtet, die Fischereikarte für ungültig zu erklären und einzuziehen. Ein Anspruch auf Rückerstattung der Fischereikartenabgabe besteht nicht.
+
+## § 63b
+<!-- {"label":"§ 63b","id":"LBG12000314","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**§ 63b.**
+(1) An Fischgäste können Fischereigastkarten (Anlage 3) ausgegeben werden. Die Fischereigastkarten werden von den Bezirksverwaltungsbehörden an Fischereiausübungsberechtigte auf ihr Ansuchen unter Eintragung ihres Namens und des Ausstellungstages ausgefertigt. Die Fischereiausübungsberechtigten dürfen die Fischereigastkarten nur nach ordnungsmäßiger Ausfüllung und Unterfertigung an Fischergäste weitergeben, die sie vor Benützung zu unterfertigen haben. Die Fischereigastkarten sind nur gültig bei ausländischen Fischergästen in Verbindung mit einem Personalausweis, bei inländischen Fischergästen in Verbindung mit einer Fischereikarte eines Bundeslandes für das laufende Kalenderjahr.
+(2) Die Fischereiausübungsberechtigten können von den Fischereigastkarten nur während des laufenden Kalenderjahres Gebrauch machen. Die Fischereigastkarte gilt nur für einen Zeitraum von 14. Tagen, gerechnet vom Zeitpunkt der Ausfertigung durch den Fischereiausübungsberechtigten. Sie berechtigt zum Fischfang innerhalb dieser Frist in jedem Fischereirevier im Bundesland Burgenland, für das vom jeweiligen Fischereiausübungsberechtigten eine Bestätigung erteilt wurde.
+(3) Die Bestimmungen des § 63a Absatz 3 und 4 gelten auch für die Fischereigastkarte.
+(4) Der Fischereiausübungsberechtigte kann Fischereigastkarten in beliebiger Anzahl bei der zuständigen Bezirksverwaltungsbehörde lösen. Er hat hiefür die vorgeschriebene Abgaben zu entrichten. Ist der Fischereiausübungsberechtigte nicht in die Lage gekommen, die Fischereigastkarten bis zum Ende des laufenden Jahres, für das sie ausgestellt wurden, zu verwenden, so kann er innerhalb eines Monats nach Ablauf dieses Jahres bei der Bezirksverwaltungsbehörde, welche die Gastkarten ausgestellt hat, den Rückersatz der hiefür erlegten Abgabe gegen Rückstellung der hiefür erlegten Abgabe gegen Rückstellung der Gastkarten ansprechen. Bei Fristversäumnis findet kein Rückersatz statt.
+(5) Die Bezirksverwaltungsbehörde hat die Ausstellung von Fischereigastkarten für einen angemessenen Zeitraum, längstens jedoch für die Dauer von zwei Jahren zu verweigern oder bereits ausgestellte Fischereigastkarten ohne Rückersatz der hiefür erlegten Abgaben einzuziehen, wenn der Fischereiausübungsberechtigte wegen Übertretung der Vorschriften dieses Gesetzes hinsichtlich der Fischereigastkarte bestraft wurde.
+
+## § 63c
+<!-- {"label":"§ 63c","id":"LBG12000315","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**§ 63c.**
+(1) Für die Ausstellung der Fischereikarten und Fischereigastkarten sind folgende Abgaben zu entrichten:
+- a) für die für das laufende Kalenderjahr ausgestellte Fischereikarte S 20,-,
+- b) für die für drei aufeinanderfolgende Kalenderjahre ausgestellte Fischereikarte S 50,-
+und
+- c) für die Fischereigastkarte S 5,-.
+(2) Für die Ausstellung eines Duplikates der Fischereikarte ist eine Abgabe von S 5,- zu entrichten.
+(3) Die Abgaben fließen dem Lande zu.
 
 ## § 64
 <!-- {"label":"§ 64","id":"LBG12000316","since":"1935-07-01"} -->
@@ -595,11 +621,11 @@ Gegen Bescheide der Bezirksverwaltungsbehörden steht die Berufung an die Landes
 Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze erfolgenden Amtshandlungen besondere Verwaltungsabgaben auf Grund des Gesetzes vom 3. Juli 1929, LGBl. Nr. 60, einzuheben sind und welche Tarifsätze hiebei zur Anwendung kommen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG12000325","since":"1935-07-01"} -->
+<!-- {"label":"§ 73","id":"LBG40010316","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
 
 **VII. Übertretungen und Strafen**
 **§ 73.**
-(1) Übertretungen dieses Gesetzes und der auf Grund dessen ergehenden Verordnungen werden, soferne die Handlung nicht nach den allgemeinen Strafgesetzen strafbar ist, von der mit Bezirksverwaltungsbehörde mit Geld bis zu S 200,-, im Falle der Wiederholung sowie dann, wenn dem Fischbestand ein erheblicher Nachteil zugefügt wurde, bis zu S 1000,- bestraft. Die für den Fall der Uneinbringlichkeit der Geldstrafe zu vergängende Freiheitsstrafe darf nicht mehr als 30 Tage betragen.
+(1) Übertretungen dieses Gesetzes werden, soferne die Tat nicht nach anderen Gesetzen mit einer strengeren Strafe bedroht ist, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu S 3.000,- oder Arrest bis zu 6. Wochen bestraft.
 (2) Bei Übertretungen, die von Fischereiberechtigten selbst beim Fischfange oder von Händlern und Wirten durch unstatthafte Feilhaltung, Verabreichung oder Versendung von Fischen begangen werden, kann zugleich auf den Verfall der wider die Vorschriften gefangenen, feilgehaltenen, verabreichten oder versendeten Fische erkannt werden.
 (3) Bei Übertretungen, die mit Anwendung verbotener Fischereigeräte oder Vertilgungsmittel begangen wurden, kann auf deren Verfall erkannt werden, ohne Unterschied, ob sie dem Übertreter gehören oder nicht.
 (4) Bei Übertretungen der Vorschriften des § 63 dieses Gesetzes kann auf den Verfall der gefangenen Fische und der Fischereigeräte erkannt werden.
@@ -631,3 +657,18 @@ Auf Grund des Art. III., des Gesetzes vom 15. April 1947, wird in der Anlage der
 
 **Artikel II**
 Das wiederverlautbarte Gesetz ist als Fischereigesetz 1949 zu bezeichnen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40013312","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40013313","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**Anlage 2**
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG40013314","since":"1958-09-30","amended_by":"LGBl. Nr. 20/1958"} -->
+
+**Anlage 3**
