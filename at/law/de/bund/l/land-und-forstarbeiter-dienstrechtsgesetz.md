@@ -329,6 +329,14 @@ Zeit zum Aufsuchen eines neuen Dienstplatzes
 (2) Verlangt der Dienstnehmer während der Dauer des Dienstverhältnisses ein Zeugnis, so ist ihm ein solches auf seine Kosten auszustellen (Interimszeugnis).
 (3) Zeugnisse des Dienstnehmers, die sich in der Verwahrung des Dienstgebers befinden, sind ihm auf Verlangen jederzeit auszufolgen.
 
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR12112413","since":"1996-12-31","amended_by":"BGBl. Nr. 793/1996"} -->
+
+Übergang von Betrieben oder Betriebsteilen auf einen anderen
+Inhaber
+§ 36a. (1) Geht ein land- und forstwirtschaftlicher Betrieb oder Betriebsteil des Bundes auf einen anderen Inhaber über, so tritt dieser als Arbeitgeber mit allen Rechten und Pflichten in die im Zeitpunkt des Überganges bestehenden Arbeitsverhältnisse ein.
+(2) Bei Betriebsübergang nach Abs. 1 sind § 3 Abs. 3 bis 6, §§ 4 bis 6 und § 8 des Arbeitsvertragsrechts-Anpassungsgesetzes-AVRAG, BGBl. Nr. 459/1993, anzuwenden.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12099450","since":"1980-07-01"} -->
 
