@@ -92,6 +92,23 @@ Auflösung des Vereins
 (2) Der Landeshauptmann kann den Verein auflösen, wenn trotz vorheriger schriftlicher Mahnung die Vereinsversammlung ihre gesetzlichen Aufgaben nicht erfüllt, der Verein seinen statutengemäßen Wirkungskreis überschreitet oder sonst die Voraussetzungen seines rechtlichen Bestands innerhalb einer vom Landeshauptmann gesetzten angemessenen Frist nicht wiederherstellt. Der Landeshauptmann hat einen Abwickler zu bestellen. Die rechtskräftige Auflösung des Vereins bewirkt die Auflösung der Sparkasse, wenn nicht innerhalb von zwölf Monaten ein Sparkassenverein zum Zweck der Fortführung der Sparkasse neu gebildet wird.
 (3) Der Landeshauptmann hat die Auflösung des Vereins im Amtsblatt zur Wiener Zeitung bekanntzumachen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12047006","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Satzung der Sparkasse
+§ 13. (1) Jede Sparkasse muß eine Satzung haben, die bei einer neugegründeten Gemeindesparkasse von der Haftungsgemeinde (§ 2 Abs. 1), bei einer Vereinssparkasse vom Sparkassenverein (§ 3 Abs. 1) zu erstellen ist.
+(2) Die Satzung hat insbesondere zu enthalten:
+- 1. den Namen und den Sitz der Sparkasse;
+- 2. den Geschäftsgegenstand der Sparkasse;
+- 3. die Art der Sparkasse;
+- 4. bei einer Gemeindesparkasse den Namen aller für die Verbindlichkeiten der Sparkasse haftenden Gemeinden;
+- 5. bei Gemeindesparkassen mit mehreren Haftungsgemeinden den Namen jener Haftungsgemeinde, deren Bürgermeister Vorsitzender des Sparkassenrats ist, und die auf die einzelnen Haftungsgemeinden entfallende Anzahl der Mitglieder des Sparkassenrats;
+- 6. die Zahl der Mitglieder des Sparkassenrats;
+- 7. die Zahl der Mitglieder und der stellvertretenden Mitglieder des Vorstands;
+- 8. die Form der Bekanntmachungen der Sparkasse.
+(3) Die Satzung kann für einzelne Arten von Bankgeschäften, insbesondere für Kreditgeschäfte, Höchstgrenzen (Einzelobligo- und Kontingentgrenzen), Laufzeiten und Sicherheiten näher bestimmen und festlegen, welche Kreditgeschäfte der Zustimmung des Sparkassenrats bedürfen.
+(4) Die Satzung und jede Änderung bedürfen der Bewilligung des Bundesministers für Finanzen. Diese ist zu erteilen, sofern die Satzung oder deren Änderung diesem Bundesgesetz sowie anderen bundesgesetzlichen Vorschriften, insbesondere dem Bankwesengesetz nicht widersprechen. Der Anmeldung zur Eintragung in das Firmenbuch ist die Bewilligung der Satzung anzuschließen. Vor der Eintragung in das Firmenbuch besteht die Sparkasse nicht. Wird vorher im Namen der Sparkasse gehandelt, so haften die Handelnden persönlich als Gesamtschuldner.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12047009","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
 
@@ -153,6 +170,27 @@ Innere Ordnung des Sparkassenrats
 § 19. (1) Die Sparkasse wird durch zwei Vorstandsmitglieder oder ein Vorstandsmitglied und einen Gesamtprokuristen gemeinschaftlich vertreten. Mit den handelsgesetzlichen Einschränkungen kann die Sparkasse auch durch zwei Gesamtprokuristen vertreten werden, wenn die Satzung dies vorsieht. Dritten gegenüber sind andere Beschränkungen der Vertretungsbefugnis des Vorstands unwirksam.
 (2) Ist eine Willenserklärung von Dritten der Sparkasse gegenüber abzugeben, genügt die Abgabe gegenüber einem Vorstandsmitglied.
 (3) In Rechtsbeziehungen zwischen den Vorstandsmitgliedern und der Sparkasse wird diese durch den Sparkassenrat vertreten.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12047019","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Freiwillige Auflösung
+§ 26. (1) Die freiwillige Auflösung einer Sparkasse bedarf eines Beschlusses des Sparkassenrats; dieser wird bei Gemeindesparkassen erst nach Zustimmung der Gemeindevertretung(en) der Haftungsgemeinde(n) und bei Vereinssparkassen erst nach Zustimmung der Vereinsversammlung (§ 9) wirksam. Der Vorstand hat sodann die Auflösung der Sparkasse zur Eintragung in das Firmenbuch anzumelden.
+(2) Der Auflösung hat die Abwicklung (§ 27) zu folgen. Der Sparkassenrat oder, wenn dieser nicht innerhalb von zwei Monaten tätig wird, der Landeshauptmann hat zwei Abwickler zu bestellen; sie haben die persönlichen Voraussetzungen der Organmitglieder (§ 15) zu erfüllen und müssen Gewähr für eine ordnungsgemäße Abwicklung bieten. Die Abwickler haben ihre Bestellung und deren Widerruf dem Landeshauptmann anzuzeigen und zur Eintragung in das Firmenbuch anzumelden.
+(3) Der Sparkassenrat oder, wenn dieser nicht innerhalb von drei Monaten tätig wird, der Landeshauptmann hat die Bestellung zu widerrufen, wenn die Voraussetzungen für die Bestellung der Abwickler nicht mehr gegeben sind. Für die Sorgfaltspflicht und Verantwortlichkeit der Abwickler gilt der § 16 Abs. 7 sinngemäß.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12047020","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+Abwicklung
+§ 27. (1) Die Abwickler haben die Gläubiger der Sparkasse unter Hinweis auf die Auflösung der Sparkasse durch dreimalige Einschaltung im Amtsblatt zur Wiener Zeitung aufzufordern, ihre Ansprüche anzumelden.
+(2) Die Abwickler haben einen Abwicklungsplan zu erstellen und nach Genehmigung durch den Sparkassenrat durchzuführen. Im Abwicklungsplan ist insbesondere anzuführen, wie und bis wann die Verbindlichkeiten der Sparkasse voraussichtlich erfüllt werden. Die Abwickler haben die Termine für die Rückzahlung der Einlagen festzulegen und diese insbesondere durch Einschaltung im Amtsblatt zur Wiener Zeitung bekanntzumachen.
+(3) Über die Durchführung des Abwicklungsplans und die sonstige Abwicklung haben die Abwickler dem Sparkassenrat und dem Landeshauptmann vierteljährlich zu berichten. Im übrigen haben die Abwickler innerhalb ihres Geschäftskreises die Rechte und Pflichten des Vorstands und sind vom Sparkassenrat zu überwachen.
+(4) Der § 210 Abs. 3, 4 und 5 erster Satz und der § 211 des Aktiengesetzes 1965 sind sinngemäß anzuwenden. Prokuren erlöschen; dies ist im Firmenbuch gleichzeitig mit der Auflösung der Sparkasse einzutragen.
+(5) Wenn außer Verpflichtungen zu wiederkehrenden Leistungen keine Verbindlichkeiten mehr bestehen, kann die Abwicklung beendet werden, sofern für diese Verpflichtungen den Gläubigern Sicherheit geleistet ist. Meldet sich ein Gläubiger nicht binnen einem Jahr nach der Bekanntmachung (Abs. 1), so ist der geschuldete Betrag für ihn gerichtlich zu hinterlegen. Kann eine Verbindlichkeit nicht beglichen werden oder ist sie streitig, so ist Sicherheit zu leisten.
+(6) Die den Abwicklern zu leistende angemessene Vergütung bestimmt der Landeshauptmann, bei der Auflösung von Amts wegen der Bundesminister für Finanzen. Die Vergütung sowie sonstige Kosten der Abwicklung sind aus der Abwicklungsmasse zu leisten.
+(7) Das nach Erfüllung oder Sicherstellung aller der Sparkasse bekannten Verbindlichkeiten verbleibende Vermögen geht bei Gemeindesparkassen in das Eigentum der Haftungsgemeinde(n), bei Vereinssparkassen in das Eigentum der Sitzgemeinde über und ist für Zwecke der Allgemeinheit zu verwenden.
+(8) Nach Beendigung der Abwicklung haben die Abwickler dem Sparkassenrat Schlußrechnung zu legen und ihre Entlastung zu beantragen. Nach ihrer Entlastung haben sie dem Landeshauptmann einen Schlußbericht zu erstatten und nach dessen Genehmigung die Löschung der Sparkasse im Firmenbuch zu veranlassen. Der Landeshauptmann hat den Schluß der Abwicklung nach Löschung der Sparkasse im Firmenbuch dem Bundesminister für Finanzen bekanntzugeben.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12047024","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
