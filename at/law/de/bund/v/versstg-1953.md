@@ -36,7 +36,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12052201","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12052326","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -60,7 +60,15 @@ language_status: "official"
 - 5. Invalidenkraftfahrzeuge;
 - 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 7. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
-- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden.
+- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden;
+- 9. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
+  - a) Überreichung einer Abgabenerklärung an das Finanzamt im Wege des Versicherers. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; wird der Nachweis der Körperbehinderung erst nachträglich beigebracht, ist die Berechnung der motorbezogenen Versicherungssteuer auf den Zeitpunkt der Überreichung der Abgabenerklärung zu berichtigen;
+  - b) Nachweis der Körperbehinderung durch
+    - – einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960 oder
+    - – eine Feststellung im Sinne des § 36 Abs. 2 Z 3 des Bundesbehindertengesetzes 1990 oder
+    - – die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder der Blindheit im Behindertenpaß (§ 42 Abs. 1 des Bundesbehindertengesetzes 1990);
+  - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Körperbehinderten und für Fahrten, die Zwecken des Körperbehinderten und seiner Haushaltsführung dienen;
+  - d) die Steuerbefreiung steht – von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen – nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12051692","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
@@ -79,7 +87,7 @@ language_status: "official"
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12051693","since":"1992-07-31","amended_by":"BGBl. Nr. 449/1992"} -->
+<!-- {"label":"§ 6","id":"NOR12052329","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 § 6. Steuersatz.
 (1) Die Steuer beträgt:
@@ -91,7 +99,7 @@ H. des Versicherungsentgeltes,
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
 (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages, der in Erfüllung der Versicherungspflicht gemäß § 59 Abs. 1 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, abgeschlossen wurde (motorbezogene Versicherungssteuer), bei
 - a) Krafträdern um 0,22 S je Kubikzentimeter Hubraum;
-- b) Personenkraftwagen und Kombinationskraftwagen um 5,50 S je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens aber um 55 S. Ausgenommen von der motorbezogenen Versicherungssteuer sind Kraftfahrzeuge, für die ein Wechselkennzeichen zugewiesen ist und wenigstens eines ein anderer Kraftwagen als ein Personenkraftwagen oder ein Kombinationskraftwagen ist. Für die mit einem Fremdzündungsmotor ausgestatteten Kraftwagen, die – unabhängig von ihrer Bauweise – den im § 1d Abs. 1 Z 3.1.1. der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der 18. Novelle, BGBl. Nr. 395/1985, angeführten Abgaswerten nicht entsprechen, erhöht sich die Steuer ab dem 1. Jänner 1995 um 20 vH. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
+- b) Personenkraftwagen und Kombinationskraftwagen um 5,50 S je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens aber um 55 S. Ausgenommen von der motorbezogenen Versicherungssteuer sind Kraftfahrzeuge, für die ein Wechselkennzeichen zugewiesen ist und wenigstens eines ein anderer Kraftwagen als ein Personenkraftwagen oder ein Kombinationskraftwagen ist. Für mit einem Fremdzündungsmotor ausgestattete Kraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die Steuer ab dem 1. Jänner 1995 um 20 vH, sofern nicht nachgewiesen wird, daß das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die Steuer ermäßigt sich, wenn das Versicherungsentgelt
   - a) in den Fällen der Z 1 lit. a
     - – vierteljährlich zu entrichten ist, auf 0,216 S;
@@ -106,6 +114,7 @@ H. des Versicherungsentgeltes,
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt (§ 7 Abs. 1 Kraftfahrzeugsteuergesetz 1992, BGBl. Nr. 449) die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
+- 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
 (4) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen ausländischen Versicherer unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, es sei denn, daß der ausländische Versicherer zum Geschäftsbetrieb im Inland zugelassen ist und die Zahlung an die inländische Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 5 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
 (5) Für Versicherungszweige, die von befugten inländischen Versicherern nicht betrieben und durch Kundmachung des Bundesministeriums für Finanzen bekanntgemacht werden, können die im Abs. 4 vorgesehenen Steuersätze bis auf das in den Abs. 1 und 2 angegebene Ausmaß herabgesetzt werden. Außer diesen Fällen kann das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau nur aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von den Bestimmungen des Abs. 4 zulassen.
 
@@ -154,12 +163,16 @@ H. des Versicherungsentgeltes,
 Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052205","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12052330","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 § 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften
 (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, im Falle des § 6 Abs. 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
-(3) § 4 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1992 fällig werden.
+(3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
+- 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
+- 3. § 4 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist auf alle Zahlungen des Versicherungsentgeltes anzuwenden, die nach dem 31. Dezember 1992 fällig werden.
+- 4. § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die Versicherungszeiträume betreffen, die nach dem 30. April 1993 liegen. Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 4 Abs. 3 Z 9, wenn die Bescheinigung dem Versicherer überreicht wird.
+- 5. Die §§ 4 Abs. 4 und 5 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 treten mit 1. Mai 1993 in Kraft.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
