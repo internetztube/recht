@@ -69,10 +69,10 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12036532","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12040921","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgaben für die schriftliche Prüfung gemäß § 13 Z 1 und 2 sind jedenfalls von den Prüfungskommissären aus dem Kreis der Rechtsanwälte auszuwählen.
-(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 8 sind jedenfalls von den Rechtsanwälten zu prüfen.
+(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 9 sind jedenfalls von den Rechtsanwälten zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
@@ -114,18 +114,19 @@ language_status: "official"
 § 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Rechtsanwaltskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12036535","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 20","id":"NOR12040922","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
 
 § 20. Gegenstand der mündlichen Prüfung sind:
 - 1. Bürgerliches Recht einschließlich des Internationalen Privatrechts sowie Grundzüge des Arbeitsrechts und des Sozialrechts;
 - 2. zivilgerichtliches Verfahrensrecht;
-- 3. Strafrecht, Strafprozeßrecht` Grundzüge der Kriminologie und des Strafvollzugsrechts;
+- 3. Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts;
 - 4. Handels- und Wertpapierrecht, Immaterialgüterrecht, gewerblicher Rechtsschutz sowie Wirtschaftsrecht samt Verfahrensrechten, Konkurs-, Ausgleichs- und Anfechtungsrecht;
 - 5. Verfassungsrecht, Verfassungs- und Verwaltungsgerichtsbarkeit;
 Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
 - 6. Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht;
 - 7. Vertragsgestaltung und Urkundenverfassung;
-- 8. Berufs- und Standesrecht der Rechtsanwälte, Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung, sowie Kostenrecht.
+- 8. Berufs- und Standesrecht der Rechtsanwälte, Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung, sowie Kostenrecht;
+- 9. Grundzüge des Europarechts.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12033874","since":"1986-07-01"} -->
@@ -172,19 +173,15 @@ Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
 (3) Die Höhe der Vergütungen und der Prüfungsgebühren im Sinn der Abs. 1 und 2 ist durch Verordnung des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Rechtsanwaltsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Prüfungsgebühren auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160283","since":"1993-01-15"} -->
+<!-- {"label":"Art. 5","id":"NOR12160377","since":"1999-06-01"} -->
 
 **Artikel V**
-**Inkrafttreten, Vollziehung**
-**(Anm.: aus BGBl. Nr. 21/1983, zu den §§ 2, 6, 7, 8, 12, 13, 15, 20, 22 und 25, BGBl. Nr. 556/1985)**
-(Anm.: Z 1 und 2 Inkrafttretensbestimmungen)
-- 3. Ab 1. Jänner 1993 ist die Rechtsanwaltsprüfung in der sich aus dem Art. III ergebenden Form abzulegen.
-- 4. Rechtsanwaltsanwärter, die bis zum 31. März 1993 die Voraussetzungen für die Ablegung der ersten Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen erfüllen und sich bis dahin zu dieser Teilprüfung anmelden, können auf ihren Antrag die erste Teilprüfung noch nach den bisherigen Bestimmungen ablegen.
-- 5. Rechtsanwaltsanwärter, die die erste Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen am 1. Jänner 1993 bereits abgelegt haben oder nach der Z 4 noch ablegen, sind infolge Anrechnung der ersten Teilprüfung befreit:
-  - a) bei der schriftlichen Prüfung von den Arbeiten im Strafrecht und im Zivilrecht;
-  - b) bei der mündlichen Prüfung von den Gegenständen Zivilgerichtliches Verfahrensrecht; Strafrecht, Strafprozeßrecht, Grundzüge der Kriminologie und des Strafvollzugsrechts; Verwaltungsverfahrensrecht und Verwaltungsstrafrecht; Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht.
-Rechtsanwaltsanwärter, die am 1. Jänner 1993 bereits die schriftliche, nicht aber die mündliche Prüfung der zweiten Teilprüfung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen abgelegt haben, sind darüber hinaus zur Gänze von der Ablegung der schriftlichen Prüfung befreit.
-- 6. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz betraut.
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 71/1999, zu den §§ 12 und 20, BGBl. Nr. 556/1985)**
+- 1. Dieses Bundesgesetz tritt – soweit im folgenden nichts anderes bestimmt ist – mit dem 1. Juni 1999 in Kraft.
+(Anm.: Z 2 bis 9 betreffen andere Rechtsvorschriften)
+- 10. Art. III (Rechtsanwaltsprüfungsgesetz) ist anzuwenden, wenn der Prüfungswerber nach dem 31. Mai 1999 die Zulassung zur Rechtsanwaltsprüfung beantragt.
+(Anm.: Z 11 betrifft andere Rechtsvorschrift)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12033886","since":"1987-05-01","amended_by":"BGBl. Nr. 163/1987"} -->
