@@ -58,7 +58,7 @@ Besetzung von Planstellen
 <!-- {"label":"§ 2b","id":"NOR40034663","since":"2002-08-10"} -->
 
 Eignungsausbildung
-§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzulegen.
+§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten.
 (2) Zu dieser Eignungsausbildung kann der zuständige Bundesminister Bewerber zulassen, die
   - 1. a) bei Tätigkeiten, die den im § 6c genannten Verwendungen entsprechen, die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Tätigkeiten die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes
