@@ -1987,61 +1987,6 @@ Fernsprechverbindung.
 5. Lärmverhütung.
 § 314. Lärm von Maschinen und Geräten, der das Erkennen von Gefahren erschwert, ist möglichst zu verhindern.
 
-## § 315
-<!-- {"label":"§ 315","id":"NOR40008913","since":"1997-07-01"} -->
-
-§ 315. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 316
-<!-- {"label":"§ 316","id":"NOR40008914","since":"1997-07-01"} -->
-
-§ 316. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 317
-<!-- {"label":"§ 317","id":"NOR40008915","since":"1997-07-01"} -->
-
-§ 317. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 318
-<!-- {"label":"§ 318","id":"NOR40008916","since":"1997-07-01"} -->
-
-§ 318. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 319
-<!-- {"label":"§ 319","id":"NOR40008917","since":"1997-07-01"} -->
-
-§ 319. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 320
-<!-- {"label":"§ 320","id":"NOR40008918","since":"1997-07-01"} -->
-
-§ 320. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 321
-<!-- {"label":"§ 321","id":"NOR40008919","since":"1997-07-01"} -->
-
-§ 321. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 322
-<!-- {"label":"§ 322","id":"NOR40008920","since":"1997-07-01"} -->
-
-§ 322. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 323
-<!-- {"label":"§ 323","id":"NOR40008921","since":"1997-07-01"} -->
-
-§ 323. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 324
-<!-- {"label":"§ 324","id":"NOR40008922","since":"1997-07-01"} -->
-
-§ 324. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
-## § 325
-<!-- {"label":"§ 325","id":"NOR40008923","since":"1997-07-01"} -->
-
-§ 325. (Anm.: aufgehoben durch BGBl. II Nr. 134/1997)
-
 ## § 328
 <!-- {"label":"§ 328","id":"NOR40008928","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
