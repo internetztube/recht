@@ -195,13 +195,13 @@ Die Beträge für das erste Kind gelten für eine Vollwaise (§ 6) entsprechend.
 § 25. Personen, denen Familienbeihilfe gewährt oder an Stelle der anspruchsberechtigten Person ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 zuständigen Finanzamt zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12115379","since":"1996-05-01","amended_by":"BGBl. I Nr. 8/1998"} -->
+<!-- {"label":"§ 26","id":"NOR40013667","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 26. (1) Wer Familienbeihilfe zu Unrecht bezogen hat, hat die entsprechenden Beträge zurückzuzahlen, soweit der unrechtmäßige Bezug nicht ausschließlich durch eine unrichtige Auszahlung durch eine in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaft oder gemeinnützige Krankenanstalt verursacht worden ist. Zurückzuzahlende Beträge können auf fällige oder fällig werdende Familienbeihilfen angerechnet werden.
 (2) Durch die Bestimmung des Abs. 1 wird das Recht der in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaften oder gemeinnützigen Krankenanstalten auf Rückforderung irrtümlich geleisteter Beihilfenzahlungen nicht ausgeschlossen.
 (3) Für die Rückzahlung eines zu Unrecht bezogenen Betrages an Familienbeihilfe haftet auch derjenige Elternteil des Kindes, der mit dem Rückzahlungspflichtigen in der Zeit, in der die Familienbeihilfe für das Kind zu Unrecht bezogen worden ist, im gemeinsamen Haushalt gelebt hat.
 (4) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung des unrechtmäßigen Bezuges abzusehen, wenn die Rückforderung unbillig wäre.
-(5) Im Falle der Rückforderung von Familienbeihilfe, die auf dem Abgabenkonto gutgeschrieben wurde (§ 24), ist § 213 Abs. 1 der Bundesabgabenordnung nicht anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12095392","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -570,13 +570,13 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12111665","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 39","id":"NOR40013679","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
 § 39. (1) Der Aufwand für die nach diesem Bundesgesetz vorgesehenen Beihilfen und sonstigen Maßnahmen ist, soweit nicht § 46 etwas anderes bestimmt, von dem Ausgleichsfonds für Familienbeihilfen zu tragen, der vom Bundesminister für Familie, Jugend und Konsumentenschutz verwaltet wird. Dieser Fonds besitzt keine Rechtspersönlichkeit; er besteht aus der Sektion A und aus der Sektion B.
 (2) Der Ausgleichsfonds für Familienbeihilfen, Sektion A, hat den Aufwand an Familienbeihilfen zu tragen, der gemäß § 22 den Dienstgebern und auszahlenden Stellen zu ersetzen ist. Der Ausgleichsfonds für Familienbeihilfen, Sektion B, hat den übrigen Aufwand für Beihilfen und Maßnahmen nach diesem Bundesgesetz zu tragen.
-(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird ein Beitrag zum Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in Höhe von 50 vH, im Jahr 1993 in Höhe von 58 vH, im Jahr 1994 und den Folgejahren in Höhe von 70 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld an die Arbeitslosenversicherung geleistet. Weiters ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen der Aufwand für die Teilzeitbeihilfe (Barleistung einschließlich Krankenversicherungsbeiträge) nach dem Arbeitslosenversicherungsgesetz 1977 zur Gänze zu tragen. Der Beitrag zum Karenzurlaubsgeld und der Aufwand für die Teilzeitbeihilfe sind für jedes Jahr auf Grund des im jeweiligen Rechnungsabschluß des Bundes ausgewiesenen Gebarungsergebnisses der Arbeitslosenversicherung im nachhinein zu leisten; es können hierauf Vorschüsse geleistet werden.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird ein Beitrag zum Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in Höhe von 50 vH, im Jahr 1993 in Höhe von 58 vH, im Jahr 1994 und den Folgejahren in Höhe von 70 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld an die Arbeitslosenversicherung geleistet. Weiters ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen der Aufwand für die Teilzeitbeihilfe (Barleistung einschließlich Krankenversicherungsbeiträge) nach dem Arbeitslosenversicherungsgesetz 1977 zur Gänze zu tragen. Der Beitrag zum Karenzurlaubsgeld und der Aufwand für die Teilzeitbeihilfe sind für jedes Jahr auf Grund des im jeweiligen Rechnungsabschluß des Bundes ausgewiesenen Gebarungsergebnisses der Arbeitslosenversicherung im nachhinein zu leisten; es können hierauf Vorschüsse geleistet werden. Diese Regelungen gelten nicht für das Jahr 2001.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
 (5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
 - a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
@@ -616,6 +616,11 @@ gewährleisten, auf Ansuchen fördern.
 (4) Auf die Gewährung von Förderungen besteht kein Rechtsanspruch. Förderungen und Aufwendungen nach Abs. 1 bis Abs. 3 sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (5) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zur Förderung der Elternbildung, von Mediation sowie der Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
+## § 39d
+<!-- {"label":"§ 39d","id":"NOR40013680","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 39d. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind für die In-vitro-Fertilisation die Kosten nach Maßgabe des IVF-Fonds-Gesetzes, BGBl. I Nr. 180/1999, zu tragen.
+
 ## § 39e
 <!-- {"label":"§ 39e","id":"NOR12115383","since":"1998-01-01","amended_by":"BGBl. I Nr. 8/1998"} -->
 
@@ -639,6 +644,16 @@ gewährleisten, auf Ansuchen fördern.
 § 39f. (1) Die für die Schülerfreifahrten und Lehrlingsfreifahrten vorgesehenen Tarife können nur im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft, Verkehr und Kunst festgesetzt werden.
 (2) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
 (3) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
+
+## § 39g
+<!-- {"label":"§ 39g","id":"NOR40013682","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2001 und 2002 jeweils bis zum 1. Juli ein Pauschalbetrag von 300 Millionen Schilling zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
+
+## § 39h
+<!-- {"label":"§ 39h","id":"NOR40013683","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2002 und 2003 je ein Betrag von 200 Millionen Schilling zu zahlen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
@@ -665,8 +680,16 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 - 2. 4 352 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2000
 dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) bis 31. Oktober 2000 zugeführt.
 
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40013685","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 40b. Abweichend von § 40 werden
+- 1. 6 400 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2001 bis 31. Oktober 2001 und
+- 2. 460 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2002 bis 31. Oktober 2002
+dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) zugeführt.
+
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12095440","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 41","id":"NOR40013687","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -679,6 +702,7 @@ dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsver
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 20 000 S, so verringert sie sich um 15 000 S.
 (5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
+(6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095441","since":"1978-01-01"} -->
@@ -898,6 +922,16 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50n. § 40a in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
 
+## § 50o
+<!-- {"label":"§ 50o","id":"NOR40013691","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 50o. (1) Die §§ 39 Abs. 3, 39d, 39g, 39h, 40b, 41 Abs. 6, 53 und 54 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten an dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 142/2000 folgenden Tag in Kraft.
+(2) § 26 Abs. 5 tritt an dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 142/2000 folgenden Tag außer Kraft.
+(3) Die §§ 30a Abs. 1 lit. c, 30a Abs. 2 lit. c, 30a Abs. 5, 30g Abs. 3, 30k Abs. 3, 31 Abs. 6, 31a Abs. 1 Z 1 lit. a, 31g und 39f Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. August 2000 in Kraft.
+(4) § 5 Abs. 2 in der am 31. Dezember 2000 geltenden Fassung tritt mit 31. Dezember 2000 außer Kraft.
+(5) Die §§ 5 Abs. 1, 6 Abs. 3 und 39i in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(6) § 30c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. August 2001 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
@@ -916,6 +950,17 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 <!-- {"label":"§ 52","id":"NOR12111672","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40013689","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 53. (1) Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, soweit es sich aus dem genannten Übereinkommen ergibt, in diesem Bundesgesetz österreichischen Staatsbürgern gleichgestellt. Hiebei ist der ständige Aufenthalt eines Kindes in einem Staat des Europäischen Wirtschaftsraums nach Maßgabe der gemeinschaftsrechtlichen Bestimmungen dem ständigen Aufenthalt eines Kindes in Österreich gleichzuhalten.
+(2) Die Gleichstellung im Sinne des Abs. 1 gilt auch im Bereich der Amtssitzabkommen sowie Privilegienabkommen, soweit diese für Angestellte internationaler Einrichtungen und haushaltszugehörige Familienmitglieder nicht österreichischer Staatsbürgerschaft einen Leistungsausschluss aus dem Familienlastenausgleich vorsehen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40013690","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
