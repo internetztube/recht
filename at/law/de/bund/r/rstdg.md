@@ -1156,10 +1156,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12116605","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 83","id":"NOR40020397","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 Versetzung in den zeitlichen Ruhestand
-§ 83. (1) Der Richter, der das 60. Lebensjahr noch nicht vollendet hat, ist in den zeitlichen Ruhestand zu versetzen, wenn
+§ 83. (1) Der Richter, der den 738. Lebensmonat noch nicht vollendet hat, ist in den zeitlichen Ruhestand zu versetzen, wenn
 - 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
 - 2. er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
 - 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird.
@@ -1189,17 +1189,18 @@ Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12116608","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 87","id":"NOR40020398","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 Anspruch auf Versetzung in den dauernden Ruhestand
-§ 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat.
+§ 87. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
+(2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des 738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12116609","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 88","id":"NOR40020399","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 Versetzung in den dauernden Ruhestand von Amts wegen
 § 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
-- 1. er das 60. Lebensjahr vollendet hat und er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
+- 1. er seinen 738. Lebensmonat vollendet hat und er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
 - 2. seine Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet.
 
 ## § 89
@@ -1829,6 +1830,43 @@ Fristen.
 
 Karenzurlaub
 § 166b. Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
+
+## § 166c
+<!-- {"label":"§ 166c","id":"NOR40020400","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+
+Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
+Versetzung in den Ruhestand
+§ 166c. (1) § 87 ist auf vor dem 1. Oktober 1945 geborene Richter mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein 60. Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
+(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
+- 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
+- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von zwölf Monaten,
+- 4. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
+- 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
+(3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
+(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
+- 1. für Zeiten nach § 53 Abs. 2 lit. h des Pensionsgesetzes 1965 25 000 S und
+- 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 50 000 S.
+Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen.
+(5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
+(6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
+(7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
+(8) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
+
+## § 166d
+<!-- {"label":"§ 166d","id":"NOR40020403","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+
+§ 166d. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in den §§ 83 Abs. 1, 87 Abs. 1 und 88 Z 1 jeweils angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich 1. Oktober 1940 ............... 720.
+2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
+2. Jänner 1941 bis 1. April 1941 ................. 724.
+2. April 1941 bis 1. Juli1941 .................... 726.
+2. Juli 1941 bis 1. Oktober 1941 ................. 728.
+2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
+2. Jänner 1942 bis 1. April 1942 ................. 732.
+2. April 1942 bis 1. Juli 1942 ................... 734.
+2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+(2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
