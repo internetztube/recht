@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländisches Wählerevidenz-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12005785","since":"1996-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40000286","since":"2000-01-19","amended_by":"LGBl. Nr. 7/2000"} -->
 
 **§ 1**
 **Zweck**
-(1) In jeder Gemeinde sind neben der nach dem Wählerevidenzgesetz 1973, BGBl. Nr. 601, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 505/1994, zu führenden Wählerevidenz (Bundes-Wählerevidenz) eine Landes-Wählerevidenz und eine Gemeinde-Wählerevidenz zu führen.
+(1) In jeder Gemeinde sind neben der nach dem Wählerevidenzgesetz 1973, BGBl. Nr. 601, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 30/1998, zu führenden Wählerevidenz (Bundes-Wählerevidenz) eine Landes-Wählerevidenz und eine Gemeinde-Wählerevidenz zu führen.
 (2) Die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz dienen als Grundlage für
 - 1. die Anlegung der Wählerverzeichnisse für
   - a) Wahlen zum Landtag und
@@ -36,13 +36,14 @@ Landes-Wählerevidenz
 (6) Ist eine Person, die über mehrere Wohnsitze im Burgenland verfügt, in die Landes-Wählerevidenz einer Gemeinde einzutragen, so hat diese Gemeinde die Gemeinden, in denen diese Person über weitere Wohnsitze verfügt, von der Eintragung unverzüglich und nachweislich in Kenntnis zu setzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005787","since":"1996-01-01"} -->
+<!-- {"label":"§ 3","id":"LBG40000287","since":"2000-01-19","amended_by":"LGBl. Nr. 7/2000"} -->
 
 **Gemeinde-Wählerevidenz**
-§ 3. (1) In die Gemeinde-Wählerevidenz einer Gemeinde sind alle österreichischen Staatsbürger einzutragen, die vor dem Tag der Eintragung das 18. Lebensjahr vollendet haben, vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und in der Gemeinde gemäß § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mit einem Lichtbild versehenen amtlichen Ausweis nachzuweisen.
+§ 3. (1) In die Gemeinde-Wählerevidenz einer Gemeinde sind alle österreichischen Staatsbürger einzutragen, die vor dem Tag der Eintragung das 18. Lebensjahr vollendet haben, vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und in der Gemeinde gemäß § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Im Antrag sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse anzugeben. Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mit einem Lichtbild versehenen amtlichen Ausweis nachzuweisen. Unionsbürger, die bereits einmal aufgrund eines Antrages gemäß dem zweiten Satz in einer Gemeinde-Wählerevidenz eingetragen waren, sind im Falle einer Wohnsitzverlegung innerhalb des Burgenlandes ohne neuerlichen Antrag in die Gemeinde-Wählerevidenz der nunmehrigen Wohnsitzgemeinde einzutragen.
 (2) Aus der Gemeinde-Wählerevidenz sind unverzüglich jene Personen zu streichen, bei denen die Voraussetzungen für die Eintragung weggefallen sind.
 (3) Die Eintragung einer Person in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz einer anderen Gemeinde schließt die Aufnahme in die Gemeinde-Wählerevidenz nicht aus.
 (4) Im Falle der Aufnahme oder der Streichung oder einer Nichteintragung nach Antrag (Abs. 1 zweiter Satz) einer Person sowie einer Änderung der Eintragung ist, abgesehen vom Falle der Streichung wegen Todesfall, der Betroffene von der Gemeinde zu verständigen.
+(5) Der Bürgermeister hat den Text der vorstehenden Abs. 1 bis 3 sowie der §§ 16 bis 19 der Gemeindewahlordnung 1992 in der jeweils geltenden Fassung spätestens vier Monate vor dem frühestmöglichen Wahltag der allgemeinen Wahlen des Gemeinderates und des Bürgermeisters zur Information für die ausländischen Unionsbürger durch Anschlag an der Amtstafel kundzumachen. Die gleiche Information ist unverzüglich kundzumachen, wenn feststeht, dass eine Wiederholungswahl des Gemeinderates oder des Bürgermeisters, vorzeitige Neuwahlen des Gemeinderates und des Bürgermeisters oder eine Nachwahl des Bürgermeisters durch die Gesamtheit der in der Gemeinde Wahlberechtigten ausgeschrieben wird. Die Information darf erst nach dem Stichtag der Wahl von der Amtstafel abgenommen werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12005788","since":"1996-01-01"} -->
@@ -139,6 +140,13 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 **§ 15**
 **Inkrafttreten**
 Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012336","since":"2000-01-19","amended_by":"LGBl. Nr. 7/2000"} -->
+
+**Artikel II**
+**(laut LGBl. Nr. 7/2000)**
+Artikel I Z 2, 3 und 4 ergeht in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit wohnsitz in einem Mitgliedstaat, dessen Angehörigkeit sie nicht besitzen, Abl. 1994 Nr. L 368, S 38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, Abl. 1996 Nr. l 122, S 14.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012334","since":"1996-01-01"} -->
