@@ -127,6 +127,31 @@ language_status: "official"
 (6) Das Erlöschen des Ausschußmandates wird mit dem Einlangen der diesbezüglichen schriftlichen Mitteilung beim Präsidenten wirksam.
 (7) Die Verhandlungen der Ausschüsse werden durch eine Änderung ihrer Zusammensetzung nicht unterbrochen.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12016624","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
+
+§13a. (1) Zur Beratung von Vorhaben im Rahmen der Europäischen Union gemäß Art.23e und 23f B-VG wird im Bundesrat ein Ausschuß für Angelegenheiten der Europäischen Union (EU-Ausschuß) nach den Grundsätzen des §13 gewählt. Der EU-Ausschuß kann zu diesen Vorhaben im Rahmen der Europäischen Union auch wiederholt
+- 1. Stellungnahmen gemäß Art.23e Abs.1 B-VG abgeben oder
+- 2. dem Bundesrat die Abgabe einer bestimmten Stellungnahme empfehlen.
+(2) Wenn es der Bundesrat beschließt oder jeweils mehr als die Hälfte der Bundesräte dreier Länder bis zum Beginn der Beratungen im EU-Ausschuß verlangt, ist die Abgabe der Stellungnahme dem Bundesrat vorbehalten. Unbeschadet einer sinngemäßen Anwendung des §16 Abs.3 hat der EU-Ausschuß in diesen Fällen bis zum Beginn der Bundesratssitzung, in welcher ein Vorhaben gemäß Art.23e und 23f B-VG verhandelt wird, dem Bundesrat einen Bericht zu erstatten, welcher einen Antrag gemäß §13a Abs.1 Z2 enthalten kann.
+(3) Abgesehen von §28 Abs.3 ist ein Vorhaben der Europäischen Union gemäß Art.23e und 23f B-VG auf die Tagesordnung eines EU-Ausschusses zu setzen, wenn dies
+- 1. das zuständige Mitglied der Bundesregierung verlangt oder
+- 2. jeweils mehr als die Hälfte der Bundesräte dreier Länder oder ein Viertel der Mitglieder des Bundesrates verlangt oder
+- 3. ein Mitglied des EU-Ausschusses bis längstens 48 Stunden vor einer Sitzung verlangt und das Vorhaben voraussichtlich in der nächsten Sitzung des Rates der Europäischen Union beschlossen werden wird, wobei Bundesräte derselben Fraktion nur ein solches Verlangen stellen können.
+
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR12016625","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
+
+§ 13b. (1) Für die Mitwirkung des EU-Ausschusses gemäß Art. 23e und 23f B-VG finden die für die Ausschüsse des Bundesrates geltenden Bestimmungen des IV. Abschnittes sinngemäß Anwendung, sofern in den folgenden Absätzen nicht anderes bestimmt wird.
+(2) Die Beratungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben beziehungsweise von Unterlagen, die sich darauf beziehen, dies erfordern.
+(3) Verhandlungen des EU-Ausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 2 öffentlich, wobei der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt wird. Auf Antrag eines Ausschußmitgliedes kann aus wichtigen Gründen - auch für Teile der Beratung - die Öffentlichkeit ausgeschlossen werden. Ton- und Bildaufnahmen sind zulässig, wenn dies der Ausschuß beschließt.
+(4) Jeder Bundesrat sowie die in Österreich gewählten Mitglieder des Europäischen Parlaments sind berechtigt, bei den Verhandlungen des EU-Ausschusses in Angelegenheiten der Europäischen Union mit beratender Stimme anwesend zu sein.
+(5) Vor Eingang in die Debatte über ein Vorhaben im Rahmen der Europäischen Union kann der Vorsitzende dem zuständigen Bundesminister beziehungsweise einem von diesem entsandten Angehörigen des Ressorts das Wort zu einem einleitenden Bericht über das Vorhaben und die Haltung des zuständigen Bundesministers zu dem Vorhaben erteilen.
+(6) Nach Eröffnung der Debatte über den Verhandlungsgegenstand kann jedes Mitglied des EU-Ausschusses schriftlich Anträge auf Beschlüsse im Sinne des § 13a Abs. 1 einbringen. Anträge auf Stellungnahmen haben Ausführungen darüber zu enthalten, ob das Vorhaben durch ein Bundesverfassungsgesetz umzusetzen ist, das nach Art. 44 Abs. 2 B-VG der Zustimmung des Bundesrates bedürfte.
+(7) Die Verhandlung ist nach Erschöpfung der Rednerliste erledigt, sofern weder ein Antrag nach Abs. 6 noch ein Vertragsantrag gestellt wurde.
+(8) Der Präsident des Bundesrates hat für die unverzügliche Übermittlung der Stellungnahmen an den Bundeskanzler, den Bundesminister für auswärtige Angelegenheiten und an das zuständige Mitglied der Bundesregierung zu sorgen. Wenn der EU-Ausschuß nichts anderes beschließt, sind Stellungnahmen weiters an alle Mitglieder des Bundesrates, den Präsidenten des Nationalrates, die Landtage, die Landeshauptmänner sowie an die in Österreich gewählten Mitglieder des Europäischen Parlaments zu verteilen.
+(9) Über die Verhandlungen des EU-Ausschusses werden - sofern der Ausschuß nicht anderes beschließt oder ein Verlangen gemäß § 13a Abs. 2 gestellt wurde - auszugsweise Darstellungen verfaßt, welche dem Amtlichen Protokoll angeschlossen werden. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
 
@@ -144,23 +169,24 @@ language_status: "official"
 (3) Der leitende Bedienstete in Angelegenheiten des Bundesrates führt die Funktionsbezeichnung „Bundesratsdirektor“, sein Stellvertreter die Bezeichnung „Bundesratsvizedirektor“.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12015626","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 16","id":"NOR12016626","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
 
 **III. Allgemeine Bestimmungen über den Bundesrat**
 **Gegenstände der Verhandlungen**
 § 16. (1) Gegenstände der Verhandlungen des Bundesrates sind:
 - a) Gesetzesbeschlüsse (Beschlüsse) des Nationalrates;
-- b) Selbständige Anträge von Bundesräten;
-- c) Vorlagen der Bundesregierung oder ihrer Mitglieder;
-- d) Berichte von parlamentarischen Delegationen;
-- e) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
-- f) Selbständige Anträge von Ausschüssen;
-- g) Erklärungen der Bundesregierung oder ihrer Mitglieder;
-- h) Wahlen (Wahlvorschläge);
-- i) Anfragen (Anfragebeantwortungen);
-- j) Eingaben (Petitionen).
-(2) Die im Abs. 1 lit. g bis i angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
-(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis e angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
+- b) Vorhaben gemäß Art. 23e und 23f B-VG, über die die zuständigen Mitglieder der Bundesregierung den Bundesrat zu unterrichten haben, sofern ein Beschluß gemäß § 13a Abs. 1 Z 2 oder Abs. 2 gefaßt oder ein Verlangen gemäß § 13a Abs. 2 gestellt wurde;
+- c) Selbständige Anträge von Bundesräten;
+- d) Vorlagen der Bundesregierung oder ihrer Mitglieder;
+- e) Berichte von parlamentarischen Delegationen;
+- f) Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Bundesrates;
+- g) Selbständige Anträge von Ausschüssen;
+- h) Erklärungen der Bundesregierung oder ihrer Mitglieder;
+- i) Wahlen (Wahlvorschläge);
+- k) Anfragen (Anfragebeantwortungen);
+- k) Eingaben (Petitionen).
+(2) Die im Abs. 1 lit. h bis j angeführten Verhandlungsgegenstände werden nur nach Maßgabe der §§ 37 Abs. 5, 57 Abs. 2, 59 Abs. 7, 60 Abs. 1 und 2 und 61 Abs. 1 und 3 einer Debatte im Bundesrat unterzogen.
+(3) Der Bundesrat kann vor Eingang in die Tagesordnung mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte beschließen, daß die im Abs. 1 lit. a bis f angeführten Gegenstände ohne Vorberatung durch einen Ausschuß unmittelbar in Verhandlung zu nehmen sind.
 (4) Mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Bundesräte kann der Bundesrat ferner vor Eingang in die Tagesordnung beschließen, daß auch andere als die im Abs. 1 angeführten Gegenstände mit oder ohne Vorberatung in einem Ausschuß in Verhandlung zu nehmen sind.
 
 ## § 17
@@ -170,17 +196,19 @@ language_status: "official"
 § 17. Die im § 16 angeführten Gegenstände der Verhandlungen mit Ausnahme von Eingaben (Petitionen) gelten im Sinne des Art. 33 und des Art. 37 Abs. 3 B-VG als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Bundesrates. Dasselbe gilt für die Berichte der Ausschüsse und Minderheitsberichte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12015627","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 18","id":"NOR12016627","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
 
-Vervielfältigung und Verteilung von Geschäftsstücken
-§ 18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des § 16 Abs. 1 lit. a bis f und i sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
+**Vervielfältigung und Verteilung von Geschäftsstücken**
+§18. (1) Nach dem Einlangen von Geschäftsstücken im Sinne des §16 Abs.1 lit.a bis g und j sowie nach der Übergabe von schriftlichen Ausschußberichten und Minderheitsberichten sind diese zu vervielfältigen und an alle Bundesräte zu verteilen.
 (2) Von einer Vervielfältigung und Verteilung kann abgesehen werden, wenn der Inhalt dieser Geschäftsstücke den Bundesräten in anderer geeigneter Weise schriftlich zur Kenntnis gebracht wird. Ausnahmsweise kann der Präsident nach Rücksprache mit den Vizepräsidenten anordnen, daß eine Vervielfältigung und Verteilung zu unterbleiben hat. In diesem Fall ist jedoch die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufzulegen.
+(3) Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gemäß Art.23e und 23f B-VG sind vom Präsidenten nach Rücksprache mit den Mitgliedern der Präsidialkonferenz in geeigneter Form an die Fraktionen zu verteilen. Sie liegen für die Mitglieder des Bundesrates in der Parlamentsdirektion zur Einsicht auf, wenn dies die Geheimhaltungsvorschriften der Europäischen Union zulassen. Den Bundesräten sind über ihr schriftliches Verlangen in geeigneter Form die Eingangslisten der EU-Vorlagen sowie einzelne, genau bezeichnete Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gemäß Art.23e und 23f B-VG zur Verfügung zu stellen.
+(4) Sobald Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gemäß Art.23e und 23f B-VG auf der Tagesordnung des EU-Ausschusses stehen, werden sie an die Mitglieder des EU-Ausschusses verteilt. In den Fällen des §13a Abs.1 Z2 und Abs.2 erfolgt die Verteilung an alle Bundesräte. Ausnahmsweise kann der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz anordnen, daß eine Vervielfältigung und Verteilung zu unterbleiben hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12015628","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 19","id":"NOR12016628","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
 
-Zuweisung von Verhandlungsgegenständen an Ausschüsse
-§ 19. (1) Der Präsident hat sofort nach dem Einlangen der im § 16 Abs. 1 lit. a bis e angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zu verfügen.
+**Zuweisung von Verhandlungsgegenständen an Ausschüsse**
+§19. (1) Der Präsident hat sofort nach dem Einlangen der im §16 Abs.1 lit.a und c bis f angeführten Geschäftsstücke deren Zuweisung an einen Ausschuß zu verfügen.
 (2) Der Vorsitzende des Ausschusses hat nach der Zuweisung ein Ausschußmitglied mit der Berichterstattung im Ausschuß zu betrauen.
 (3) Das Plenum des Bundesrates kann, solange der Ausschuß seine Beratung noch nicht abgeschlossen hat, auf Antrag eines Bundesrates einen anderen Ausschuß mit der weiteren Vorberatung eines Verhandlungsgegenstandes betrauen. Der Präsident hat den Antrag vor Eingang in die Tagesordnung oder nach Erledigung derselben bekanntzugeben und gleichzeitig mitzuteilen, zu welchem Zeitpunkt während der Sitzung er den Antrag zur Abstimmung bringen wird.
 
@@ -282,28 +310,28 @@ Ausschußverhandlungen
 (3) Der Beschluß auf Vertraulichkeit der Verhandlungen ist für alle an den Verhandlungen Teilnehmenden verbindlich.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12012535","since":"1988-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12016629","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
 
-Geschäftsbehandlung in den Ausschüssen
-§ 32. (1) Jeder Ausschuß ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist. Zu einem Beschluß des Ausschusses ist, soweit die Geschäftsordnung nicht anderes bestimmt, die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit ist ein Antrag (Vorschlag) abgelehnt. Kann eine Abstimmung oder eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, unterbricht der Vorsitzende die Sitzung.
+**Geschäftsbehandlung in den Ausschüssen**
+§32. (1) Jeder Ausschuß ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist. Zu einem Beschluß des Ausschusses ist, soweit die Geschäftsordnung nicht anderes bestimmt, die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit ist ein Antrag (Vorschlag) abgelehnt. Kann eine Abstimmung oder eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, unterbricht der Vorsitzende die Sitzung.
 (2) Bei der Geschäftsbehandlung im Ausschuß sind sinngemäß anzuwenden:
-- a) für die Einberufung des Ausschusses sowie die Erstellung und Änderung der Tagesordnung §§ 39 und 41 Abs. 2 und 3;
-- b) für die Debatte zum Verhandlungsgegenstand §§ 46 und 47 Abs. 1, 2 und 7 mit der Maßgabe, daß die Redner - ungeachtet ihres Standpunktes - in der Reihenfolge ihrer Anmeldung zum Wort gelangen;
-- c) für Anträge auf Schluß der Debatte § 50 Abs. 1, 2, 3 und 5 mit der Maßgabe, daß nach einem angenommenen Antrag noch alle gemeldeten Redner zum Wort gelangen;
-- d) für die tatsächliche Berichtigung § 48;
-- e) für die Anträge zum Verhandlungsgegenstand § 43 mit der Maßgabe, daß solche Anträge keiner Unterstützung bedürfen;
-- f) für die Anträge und Wortmeldungen zur Geschäftsbehandlung § 49;
-- g) für die Vertagung und den Übergang zur Tagesordnung § 51;
-- h) für die Ausübung des Stimmrechtes § 53 Abs. 1, 2, 4 und 5;
-- i) für die Abstimmungen § 54 Abs. 1 bis 3 und 6 sowie § 55 Abs. 1 bis 5 sowie 7 und 8 mit der Maßgabe, daß eine namentliche Abstimmung auf Verlangen von mindestens einem Viertel der vom Bundesrat festgesetzten Zahl der Ausschußmitglieder zu erfolgen hat und in das Amtliche Protokoll des Ausschusses aufzunehmen ist, wer mit „Ja'' und wer mit „Nein'' gestimmt hat;
-- j) für die Durchführung von Wahlen §§ 56 und 57 mit der Maßgabe, daß Wahlvorschläge keiner Unterstützung bedürfen;
-- k) für die Ordnungsbestimmungen §§ 68 bis 71.
+- a) für die Einberufung des Ausschusses sowie die Erstellung und Änderung der Tagesordnung §§39 und 41 Abs.2 und 3;
+- b) für die Debatte zum Verhandlungsgegenstand §§46 und 47 Abs.1, 2 und 7 mit der Maßgabe, daß die Redner - ungeachtet ihres Standpunktes - in der Reihenfolge ihrer Anmeldung zum Wort gelangen;
+- c) für Anträge auf Schluß der Debatte §50 Abs.1, 2, 3 und 5 mit der Maßgabe, daß nach einem angenommenen Antrag noch alle gemeldeten Redner zum Wort gelangen;
+- d) für die tatsächliche Berichtigung §48;
+- e) für die Anträge zum Verhandlungsgegenstand §§43 und 43a mit der Maßgabe, daß solche Anträge keiner Unterstützung bedürfen;
+- f) für die Anträge und Wortmeldungen zur Geschäftsbehandlung §49;
+- g) für die Vertagung und den Übergang zur Tagesordnung §51;
+- h) für die Ausübung des Stimmrechtes §53 Abs.1, 2, 4 und 5;
+- i) für die Abstimmungen §54 Abs.1 bis 3 und 6 sowie §55 Abs.1 bis 5 sowie 7 und 8 mit der Maßgabe, daß eine namentliche Abstimmung auf Verlangen von mindestens einem Viertel der vom Bundesrat festgesetzten Zahl der Ausschußmitglieder zu erfolgen hat und in das Amtliche Protokoll des Ausschusses aufzunehmen ist, wer mit „Ja“ und wer mit „Nein“ gestimmt hat;
+- j) für die Durchführung von Wahlen §§56 und 57 mit der Maßgabe, daß Wahlvorschläge keiner Unterstützung bedürfen;
+- k) für die Ordnungsbestimmungen §§68 bis 71.
 (3) Die Verhandlung wird mit der Berichterstattung eingeleitet. Ist der bestellte Berichterstatter verhindert, betraut der Vorsitzende ein anderes Ausschußmitglied mit der Berichterstattung.
 (4) Auf Vorschlag des Vorsitzenden oder auf Antrag eines Ausschußmitgliedes kann der Ausschuß mit einer Mehrheit von mindestens zwei Dritteln der anwesenden Mitglieder für die Debatte oder, wenn diese in Teilen abgeführt wird, auch für jeden Teil der Debatte beschließen, daß die Redezeit jedes Bundesrates ein bestimmtes Ausmaß nicht übersteigen darf. Die Redezeit darf jedoch nicht, soweit die Geschäftsordnung nicht anderes bestimmt, auf weniger als 15 Minuten herabgesetzt werden.
 (5) Am Schluß der Verhandlungen über einen Gegenstand hat der Ausschuß einen Berichterstatter für den Bundesrat zu wählen, der das Ergebnis der Ausschußverhandlungen, insbesondere hinsichtlich der Beschlüsse des Ausschusses, in einem schriftlichen Bericht zusammenfaßt. Dieser Bericht ist vom Vorsitzenden und vom Berichterstatter zu unterfertigen und dem Präsidenten zu übergeben.
 (6) Kommt ein Beschluß des Ausschusses über einen Antrag an den Bundesrat infolge Stimmengleichheit nicht zustande, ist ebenfalls ein Berichterstatter zu wählen, der lediglich über den Verlauf der Verhandlungen zu berichten hat. Wird ein Selbständiger Antrag von Bundesräten mit Stimmenmehrheit abgelehnt, ist auf Verlangen von mindestens drei Ausschußmitgliedern ein analoger Bericht an den Bundesrat zu erstatten. Wird vom Ausschuß ein Berichterstatter nicht gewählt, obliegt dem Ausschußvorsitzenden die Berichterstattung.
 (7) Der Ausschuß kann, solange der Bericht dem Präsidenten noch nicht übergeben ist, seine Beschlüsse jederzeit ändern. Ein Selbständiger Antrag eines Ausschusses kann darüber hinaus, bevor der Bundesrat in die Verhandlung eingegangen ist, jederzeit geändert oder zurückgezogen werden. Die Stimmenzahl, mit der ein Beschluß geändert werden soll, darf nicht geringer sein als jene, mit welcher der zu ändernde Beschluß gefaßt wurde. Ist die Stimmenzahl, mit der der frühere Beschluß gefaßt wurde, nicht mehr feststellbar, ist zur Änderung des Beschlusses eine Mehrheit von mindestens zwei Dritteln der anwesenden Ausschußmitglieder erforderlich.
-(8) Eine Minderheit des Ausschusses von wenigstens drei Mitgliedern hat das Recht, dem Bericht des Ausschusses an den Bundesrat einen gesonderten schriftlichen Bericht anzuschließen. Dieser Minderheitsbericht ist dem Präsidenten so rechtzeitig zu übergeben, daß er gleichzeitig mit dem Bericht des Ausschusses in Verhandlung genommen werden kann. Der Präsident verfügt die Vervielfältigung und Verteilung des Minderheitsberichtes an die Bundesräte, wobei der Minderheitsbericht dem Bericht des Ausschusses anzuschließen ist, wenn die im § 44 Abs. 2 für die Verteilung von Ausschußberichten vorgesehene 24stündige Frist eingehalten werden kann. Eine mündliche Berichterstattung über einen Minderheitsbericht im Bundesrat ist unzulässig.
+(8) Eine Minderheit des Ausschusses von wenigstens drei Mitgliedern hat das Recht, dem Bericht des Ausschusses an den Bundesrat einen gesonderten schriftlichen Bericht anzuschließen. Dieser Minderheitsbericht ist dem Präsidenten so rechtzeitig zu übergeben, daß er gleichzeitig mit dem Bericht des Ausschusses in Verhandlung genommen werden kann. Der Präsident verfügt die Vervielfältigung und Verteilung des Minderheitsberichtes an die Bundesräte, wobei der Minderheitsbericht dem Bericht des Ausschusses anzuschließen ist, wenn die im §44 Abs.2 für die Verteilung von Ausschußberichten vorgesehene 24stündige Frist eingehalten werden kann. Eine mündliche Berichterstattung über einen Minderheitsbericht im Bundesrat ist unzulässig.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12012537","since":"1988-07-01"} -->
@@ -404,6 +432,11 @@ Teilnahme von Mitgliedern der Bundesregierung an den Verhandlungen im Bundesrat
 (4) Anträge gemäß Abs.1 sind in der Regel von einem Redner zu verlesen. Ausnahmsweise kann der Präsident die Verlesung durch einen Schriftführer anordnen.
 (5) Zu Anträgen im Sinne des Abs.1 sind Abänderungs- bzw. Zusatzanträge unzulässig.
 (6) Anträge gemäß Abs.1 können vom Antragsteller bis zum Schluß der Debatte über den Verhandlungsgegenstand jederzeit zurückgezogen werden.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR12016630","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
+
+§ 43a. Sobald die Debatte zu einem Vorhaben gemäß Art. 23e und 23f B-VG eröffnet ist, können hiezu schriftliche Anträge auf Stellungnahmen von drei Bundesräten gestellt werden. § 43 Abs. 2 bis 4 und 6 finden sinngemäß Anwendung.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12012559","since":"1988-07-01"} -->
@@ -601,16 +634,16 @@ Teilnahme von Mitgliedern der Bundesregierung an den Verhandlungen im Bundesrat
 (6) Anfragen können bis zum Aufruf in der Fragestunde, im Falle einer schriftlichen Beantwortung bis zum Einlangen derselben beim Präsidenten, vom Fragesteller durch schriftliche Mitteilung an den Präsidenten zurückgezogen werden. Der Befragte ist von der Zurückziehung einer Anfrage unverzüglich zu verständigen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12015633","since":"1996-02-15","amended_by":"BGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 63","id":"NOR12016631","since":"1997-07-15","amended_by":"BGBl. I Nr. 65/1997"} -->
 
-Beantwortung von Anfragen in der Fragestunde
-§ 63. (1) Der Präsident reiht, nach Rücksprache mit den Mitgliedern der Präsidialkonferenz, die in der Fragestunde zum Aufruf gelangenden Anfragen. Er hat insbesondere auf den Zeitpunkt des Einbringens, die ressortmäßige Zugehörigkeit und das Stärkeverhältnis der Fraktionen der anfragenden Bundesräte Bedacht zu nehmen.
+**Beantwortung von Anfragen in der Fragestunde**
+§63. (1) Der Präsident reiht, nach Rücksprache mit den Mitgliedern der Präsidialkonferenz, die in der Fragestunde zum Aufruf gelangenden Anfragen. Er hat insbesondere auf den Zeitpunkt des Einbringens, die ressortmäßige Zugehörigkeit und das Stärkeverhältnis der Fraktionen der anfragenden Bundesräte Bedacht zu nehmen.
 (2) Die zum Aufruf vorgesehenen Anfragen sind zu vervielfältigen und an alle Bundesräte zu verteilen sowie im Sitzungssaal zur Information der Zuhörer aufzulegen. Beim Aufruf ist die Frage vom Anfragesteller mündlich zu wiederholen.
-(3) Entsprechend ihrer Reihung ruft der Präsident die Anfragen zur Beantwortung auf. Der Aufruf und die Beantwortung haben zu unterbleiben, wenn der anfragende Bundesrat nicht anwesend ist und dieser im Falle seiner Verhinderung gemäß § 4 Abs. 2 auch gegenüber dem Präsidenten keinen anderen Bundesrat benennt, der in sein Fragerecht eintritt. Der benannte Bundesrat muß sein Einverständnis mit dem Eintritt in das Fragerecht erklären.
-(4) Das befragte Mitglied der Bundesregierung oder nach Maßgabe des § 37 Abs. 3 der beigegebene Staatssekretär ist verpflichtet, die Anfrage, sobald sie zur Beantwortung aufgerufen wird, mündlich zu beantworten. Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
-(5) Im Anschluß an die Beantwortung der Anfrage ist der Fragesteller berechtigt, bis zu zwei Zusatzfragen zu stellen. Jede Zusatzfrage muß im unmittelbaren Zusammenhang mit der Hauptfrage bzw. der gegebenen Antwort stehen, darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
+(3) Entsprechend ihrer Reihung ruft der Präsident die Anfragen zur Beantwortung auf. Der Aufruf und die Beantwortung haben zu unterbleiben, wenn der anfragende Bundesrat nicht anwesend ist und dieser im Falle seiner Verhinderung gemäß §4 Abs.2 auch gegenüber dem Präsidenten keinen anderen Bundesrat benennt, der in sein Fragerecht eintritt. Der benannte Bundesrat muß sein Einverständnis mit dem Eintritt in das Fragerecht erklären.
+(4) Das befragte Mitglied der Bundesregierung oder nach Maßgabe des §37 Abs.3 der beigegebene Staatssekretär ist verpflichtet, die Anfrage, sobald sie zur Beantwortung aufgerufen wird, mündlich zu beantworten. Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
+(5) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, eine Zusatzfrage zu stellen. Danach können auch andere Bundesräte Zusatzfragen stellen, wobei in der Regel jede Bundesratsfraktion, mit Ausnahme der Fraktion des Fragestellers, berücksichtigt wird. Bundesräte ohne Fraktionszugehörigkeit sollen gleichfalls im Verlauf der Fragestunde in angemessener Weise berücksichtigt werden. Melden sich mehrere Bundesräte gleichzeitig zu einer weiteren Zusatzfrage zu Wort, so bestimmt der Präsident die Reihenfolge unter Bedachtnahme auf die Grundsätze des §47 Abs.2. Jede Zusatzfrage muß in unmittelbarem Zusammenhang mit der Hauptfrage stehen und den Bestimmungen des §62 Abs.2 entsprechen.
 (6) Sofern die Anfrage nicht innerhalb von vier Wochen nach ihrer Einbringung zur Beantwortung aufgerufen wird, kann der Fragesteller binnen weiteren 14 Tagen eine schriftliche Beantwortung verlangen. Eine entsprechende Erklärung ist dem Präsidenten schriftlich zu übermitteln. Der Präsident hat hievon unverzüglich den Befragten in Kenntnis zu setzen.
-(7) Die schriftliche Beantwortung hat binnen einem Monat nach dem Verlangen des Fragestellers gemäß Abs. 6 zu erfolgen. Ist die Erteilung der gewünschten Auskunft nicht möglich, so ist dies in der schriftlichen Beantwortung zu begründen.
+(7) Die schriftliche Beantwortung hat binnen einem Monat nach dem Verlangen des Fragestellers gemäß Abs.6 zu erfolgen. Ist die Erteilung der gewünschten Auskunft nicht möglich, so ist dies in der schriftlichen Beantwortung zu begründen.
 (8) Der Präsident hat die Vervielfältigung der schriftlichen Beantwortung und deren Verteilung an die Bundesräte unter Bedachtnahme darauf, daß den Bundesräten auch der Text der zugrunde liegenden Anfrage zur Kenntnis gebracht wird, zu veranlassen. Das Einlangen der schriftlichen Beantwortung ist überdies in der nächstfolgenden Sitzung des Bundesrates bekanntzugeben.
 
 ## § 64
