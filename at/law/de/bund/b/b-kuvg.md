@@ -109,6 +109,12 @@ language_status: "official"
 § 77. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 64 und 65 gewährt.
 (2) Als freiwillige Leistungen können von der Versicherungsanstalt auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR12095560","since":"1967-07-01"} -->
+
+**Entbindungsbeitrag**
+§ 80. Als Entbindungsbeitrag gebühren für jedes Kind sowie für jede Totgeburt 10 v. H. der Bemessungsgrundlage nach § 79 Abs. 3.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12095578","since":"1967-07-01"} -->
 
