@@ -751,14 +751,14 @@ Strukturfonds
 Zweckzuschüsse des Bundes
 § 57. (1) Der Bund hat dem Strukturfonds gemäß § 56a jährlich die folgenden Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
 - 1. 1,416 vH des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 9 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2001 genannten Betrages;
-- 2. 430 Millionen Schilling;
-- 3. 1 750 Millionen Schilling.
-(2) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an den Strukturfonds gemäß § 56a jährlich Mittel in der Höhe von 1 150 Millionen Schilling.
+- 2. 31 249 318,69 Euro;
+- 3. 127 177 459,79 Euro.
+(2) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an den Strukturfonds gemäß § 56a jährlich Mittel in der Höhe von 83 573 759,29 Euro.
 (3) Der Strukturfonds leistet an die Länder (Landesfonds) zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
 - 1. 1,416 vH des Aufkommens an der Umsatzsteuer im betreffenden Jahr nach Abzug des im § 9 Abs. 2 Z 1 des Finanzausgleichsgesetzes 2001 genannten Betrages;
-- 2. 330 Millionen Schilling;
-- 3. 1 250 Millionen Schilling;
-- 4. 1 750 Millionen Schilling nach Maßgabe des § 59d und nach Abzug der Mittel zur Förderung des Transplantationswesens, der Mittel für die Finanzierung von Planungen und Strukturreformen und allfälliger Mittel für die Anstaltspflege österreichischer PatientInnen im Ausland.
+- 2. 23 982 035,28 Euro;
+- 3. 90 841 042,71 Euro;
+- 4. 127 177 459,79 Euro nach Maßgabe des § 59d und nach Abzug der Mittel zur Förderung des Transplantationswesens, der Mittel für die Finanzierung von Planungen und Strukturreformen und allfälliger Mittel für die Anstaltspflege österreichischer PatientInnen im Ausland.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40015092","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -795,11 +795,11 @@ Vorarlberg 3,708
 Wien 31,465
 (5) Diese Mittel sind in vier gleich hohen Teilbeträgen jeweils am Ende eines jeden Kalenderviertels an die Länder (Landesfonds) zu überweisen.
 (6) Die Mittel des Strukturfonds gemäß § 57 Abs. 3 Z 4 sind gemäß der nachfolgenden Bestimmungen aufzuteilen:
-- 1. Zunächst sind von den 1 750 Millionen Schilling jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
-  - a) 50 Millionen Schilling für das Bundesland (den Landesfonds) Oberösterreich;
-  - b) 60 Millionen Schilling für das Bundesland (den Landesfonds) Steiermark;
-  - c) 50 Millionen Schilling für das Bundesland (den Landesfonds) Tirol.
-- 2. Sodann sind von den verbleibenden 1 590 Millionen Schilling die Mittel zur Förderung des Tansplantationswesens im Ausmaß von 40 Millionen Schilling jährlich, die Mittel für die Finanzierung von Planungen und Strukturreformen im Ausmaß von 30 Millionen Schilling jährlich, bei einem Mehrbedarf jedoch bis zu höchstens 50 Millionen Schilling jährlich, abzuziehen und vom Strukturfonds einzubehalten und gemäß § 59d und § 59e zu verwenden. Von dem sodann verbleibenden Betrag sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 32 Abs. 3 der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung zu verwenden.
+- 1. Zunächst sind von den 127 177 459,79 Euro jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
+  - a) 3 633 641,71 Euro für das Bundesland (den Landesfonds) Oberösterreich,
+  - b) 4 360 370,05 Euro für das Bundesland (den Landesfonds) Steiermark,
+  - c) 3 633 641,71 Euro für das Bundesland (den Landesfonds) Tirol.
+- 2. Sodann sind von den verbleibenden 115 549 806,32 Euro die Mittel zur Förderung des Transplantationswesens im Ausmaß von 2 906 913,37 Euro jährlich, die Mittel für die Finanzierung von Planungen und Strukturreformen im Ausmaß von 2 180 185,03 Euro jährlich, bei einem Mehrbedarf jedoch bis zu höchstens 3 633 641,71 Euro jährlich, abzuziehen und vom Strukturfonds einzubehalten und gemäß § 59d und § 59e zu verwenden. Von dem sodann verbleibenden Betrag sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 32 Abs. 3 der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung zu verwenden.
 - 3. Die nach dem Abzug gemäß Z 2 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Bundesanstalt Statistik Österreich auf Grund der ordentlichen Volkszählung 1991, mit Wirksamkeit ab 1. Jänner 2003 auf Grund der ordentlichen Volkszählung 2001, festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Ländern (Landesfonds) nach Maßgabe des § 59c zu überweisen.
 - 4. Im Ausmaß der Landesquoten gemäß Z 3 sind allenfalls in einem Rechnungsjahr nicht ausgeschöpfte Mittel zur Förderung des Transplantationswesens und für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit den einzelnen Ländern (Landesfonds) zuzuteilen.
 (7) Die Mittel gemäß Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner, wobei die erste Rate am 20. April 2001 fällig ist, an die Länder (Landesfonds) zu überwiesen, sofern die Voraussetzungen des § 59c erfüllt sind.
