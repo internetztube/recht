@@ -521,25 +521,25 @@ erfolgen.
 darf nur erfolgen, sofern der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß § 36 berechtigt ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12143567","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40029495","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege
-§ 36. (1) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist die Berufsberechtigung gemäß § 27.
-(2) Zum Nachweis der Berufsberechtigung sind
-- 1. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates und
-- 2. ein ärztliches Zeugnis über die körperliche und geistige Eignung
-vorzulegen, die bei Vorlage nicht älter als drei Monate sein dürfen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 116/1999)
+§ 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
+- 1. ein Qualifikationsnachweis gemäß §§ 28 bis 31,
+- 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
+- 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
+(2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 40 einzuleiten.
+(3) Gegen eine Untersagung gemäß Abs. 2 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
-(5) Der Landeshauptmann hat die Berechtigung zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zurückzunehmen, wenn die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind. Anläßlich der Zurücknahme der Berechtigung zur freiberuflichen Berufsausübung ist der Vermerk der Freiberuflichkeit im Berufsausweis zu streichen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 65/2002)
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12140608","since":"1997-09-01"} -->
+<!-- {"label":"§ 37","id":"NOR40029496","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Berufssitz**
 § 37. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (2) Jeder freiberuflich tätige Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege hat einen oder höchstens zwei Berufssitze in Österreich zu bestimmen.
-(3) Jeder Berufssitz, dessen Änderung und Auflassung ist dem örtlich zuständigen Landeshauptmann anzuzeigen.
+(3) Jeder Berufssitz, dessen Änderung und Auflassung ist der örtlich zuständigen Bezirksverwaltungsbehörde anzuzeigen.
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ohne bestimmten Berufssitz ist verboten.
 
 ## § 38
@@ -563,19 +563,19 @@ Vorübergehende freiberufliche Ausübung der allgemeinen Gesundheits- und Kranke
 - 2. über den erforderlichen Qualifikationsnachweis verfügt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12140611","since":"1997-09-01"} -->
+<!-- {"label":"§ 40","id":"NOR40029497","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Entziehung der Berufsberechtigung**
-§ 40. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Anläßlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
-- 1. das Diplom gemäß § 28 oder der Zulassungsbescheid gemäß §§ 29 Abs. 5 oder 30 Abs. 2 oder der Nostrifikationsbescheid gemäß § 32 Abs. 7,
-- 2. der Berufsausweis (§ 10) und
-- 3. der Berechtigungsbescheid zur freiberuflichen Berufsausübung (§ 36 Abs. 1)
-einzuziehen.
+§ 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
+(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
+- 1. das Diplom gemäß § 28 oder der Zulassungsbescheid gemäß § 29 Abs. 5 oder § 30 Abs. 2 oder der Nostrifikationsbescheid gemäß § 32 Abs. 7 und
+- 2. der Berufsausweis (§ 10)
+einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 27 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(4) Gegen Bescheide gemäß Abs. 1 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12140612","since":"1997-09-01"} -->
@@ -1260,18 +1260,19 @@ gelten die Regelungen über die Ausbildung in der Pflegehilfe.
 erfolgen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12140662","since":"1997-09-01"} -->
+<!-- {"label":"§ 91","id":"NOR40029498","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Entziehung der Berufsberechtigung**
-§ 91. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
+§ 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
 (2) Anläßlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
 - 1. das Zeugnis gemäß § 86 oder der Zulassungsbescheid gemäß § 87 Abs. 2 oder der Nostrifikationsbescheid gemäß § 89 und
 - 2. der Berufsausweis (§ 10)
-einzuziehen.
+einzuziehen. Die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen sind zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 85 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, deren Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(4) Gegen Bescheide gemäß Abs. 1 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12140663","since":"1997-09-01"} -->
@@ -1452,13 +1453,13 @@ festzulegen.
 § 105. (Anm.: tritt mit Ablauf des 31. Dezember 2001 außer Kraft)
 
 ## § 105a
-<!-- {"label":"§ 105a","id":"NOR12143570","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 105a","id":"NOR40029500","since":"2002-08-01"} -->
 
 § 105a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
 - 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Pflegehilfe heranzieht oder
 - 3. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12 und 83) ausübt, ohne hiezu berechtigt zu sein, oder
-- 4. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 36 Abs. 1, 4 und 5, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3 oder § 96 Abs. 1
+- 4. einer oder mehreren in § 4 Abs. 3, § 6, § 12 Abs. 6, § 36 Abs. 1 und 4, § 37 Abs. 2 bis 4, § 38, § 39 Abs. 1 Z 1, § 50 Abs. 1, § 52 Abs. 3, § 64 Abs. 3, § 65 Abs. 5, § 83 Abs. 3 oder § 96 Abs. 1
 enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
