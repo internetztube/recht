@@ -303,9 +303,3 @@ Mit dem Inkrafttreten dieses Gesetzes treten folgende Rechtsvorschriften außer 
 - 1. § 20 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 25/1997;
 - 2. § 12 des Eisenstädter Stadtrechts, LGBl. Nr. 38/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 7/1996;
 - 3. § 12 des Ruster Stadtrechts, LGBl. Nr. 39/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 8/1996.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40013450","since":"2001-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
-
-**Artikel II (laut LGBl. Nr. 13/2002)**
-Wird Beziehern eines Ruhe- oder Versorgungsbezuges nach dem Landesbeamtengesetz 1985, LGBl. Nr. 48, ein Wertausgleich nach § 41a Pensionsgesetz 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung gewährt, so gebührt Beziehern eines Ruhe- oder Versorgungsbezuges nach dem Burgenländischen Bürgermeister-Pensionsgesetz 1979, LGBl. Nr. 19, unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
