@@ -3383,7 +3383,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (4) Außer diesem Fall aber ist nach Vornahme der etwa nötig befundenen Vorerhebungen ein Tag zur Hauptverhandlung festzusetzen.
 
 ## § 452
-<!-- {"label":"§ 452","id":"NOR12030785","since":"1990-08-01","amended_by":"BGBl. Nr. 455/1990"} -->
+<!-- {"label":"§ 452","id":"NOR12030157","since":"1993-01-01","amended_by":"BGBl. Nr. 455/1990"} -->
 
 § 452. Bei allen Vorerhebungen hat der Richter des Bezirksgerichtes im allgemeinen die für die Untersuchungsrichter erteilten Vorschriften zu beobachten, jedoch unter nachstehenden Beschränkungen:
 - 1. Die vorläufige Festnehmung des Beschuldigten zum Zwecke der Vorführung darf nur in den im § 175 Abs. 1 Z 2 und 3 oder im § 453 erwähnten Fällen sowie dann stattfinden, wenn der ausdrücklich zum persönlichen Erscheinen aufgeforderte Beschuldigte dieser Aufforderung nicht nachkommt. Reisende sind ansonsten an der Fortsetzung der Reise nicht zu hindern.
@@ -3393,14 +3393,6 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 5. Gerichtszeugen sind bei keiner Untersuchungshandlung erforderlich.
 - 6. Die Führung eines Protokolls ist nur bei solchen Erhebungen erforderlich, die zum Beweise bei der Hauptverhandlung gebraucht und in dieser nicht wiederholt werden sollen; in anderen Fällen genügt die kurze Aufzeichnung des wesentlichen Inhaltes der von den vernommenen Personen gemachten Aussagen durch den Protokollführer oder auch durch den vernehmenden Richter selbst.
 - 7. § 41 Abs. 2 ist mit der Maßgabe anzuwenden, daß dem Beschuldigten nur dann ein Verteidiger beizugeben ist, wenn das im Verfahren auf Grund öffentlicher Anklage wegen außergewöhnlich schwieriger Sach- oder Rechtslage, aus besonderen, in der Person des Beschuldigten gelegenen Gründen, wegen der Anhaltung des Beschuldigten in Untersuchungshaft oder zur Ausführung angemeldeter Rechtsmittel und für das Rechtsmittelverfahren im Interesse der Rechtspflege erforderlich ist oder wenn die Anordnung der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher in Betracht kommt.
-
-## § 453
-<!-- {"label":"§ 453","id":"NOR12030786","since":"1990-08-01","amended_by":"BGBl. Nr. 455/1990"} -->
-
-§ 453. (1) Ein Reisender kann unter den Voraussetzungen des § 175 Abs. 1 Z 1 von Organen der Sicherheitsbehörden vorläufig festgenommen werden, um dem Gericht zur unverzüglichen Durchführung der Hauptverhandlung vorgeführt zu werden, wenn zu besorgen ist, daß die Fortsetzung der Reise das Verfahren vereiteln werde. Die Sicherheitsbehörden haben in diesem Fall ehestmöglich die Entscheidung des Richters über die weitere Anhaltung einzuholen.
-(2) Der Richter kann die weitere Anhaltung anordnen, wenn er die Voraussetzungen des Abs. 1 für gegeben erachtet und anzunehmen ist, daß die Hauptverhandlung unverzüglich durchgeführt werden kann. Für diese Anhaltung und die Vorführung zur Hauptverhandlung genügen formlose Anordnungen des Richters.
-(3) Wenn dies zur Sicherung des Verfahrens ausreichend erscheint, hat der Richter anstelle der weiteren Anhaltung die vorläufige Abnahme der Reisepapiere und erforderlichenfalls der zur Führung eines Fahrzeuges nötigen Papiere anzuordnen sowie den Verdächtigen anzuweisen, sich zu einem bestimmten Zeitpunkt zur Hauptverhandlung einzufinden. Abs. 2 zweiter Satz gilt entsprechend.
-(4) Die Anhaltung nach Abs. 1 und 2 ist zu beenden, wenn abzusehen ist, daß ihr Zweck nicht erreicht werden kann, und darf in keinem Fall 48 Stunden überschreiten. Dasselbe gilt für die Rückgabe vorläufig abgenommener Papiere, sofern der Verdächtige zur Hauptverhandlung erscheint.
 
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12030787","since":"1975-12-31"} -->
