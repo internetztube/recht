@@ -2774,7 +2774,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12106732","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 90","id":"NOR12107181","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
 
 § 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
@@ -2782,6 +2782,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 - 2. § 60 Abs. 3 in der Fassung des Art. 1 Z 35 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
 - 3. § 4 Abs. 7a, § 16 samt Überschrift, § 17 Abs. 5, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1, 2 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f samt Überschrift, § 86 Abs. 2 und 3 und § 93 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
 - 4. § 60 Abs. 3 in der Fassung des Art. 1 Z 36 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993.
+(3) § 4 Abs. 9, § 12 Abs. 3, § 15 Abs. 2 und 2a, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 24 Abs. 2, § 55 Abs. 2, § 65 Abs. 2, § 71 Abs. 2, § 71a Abs. 1 und § 73b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12103518","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
