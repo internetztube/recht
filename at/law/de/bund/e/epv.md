@@ -78,19 +78,19 @@ zu verständigen. Erfolgt die Verständigung im Postweg, beginnt die Frist mit d
 werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12104998","since":"1991-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR12106746","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Schulung des Testpersonals
+**Schulung des Testpersonals**
 § 8. (1) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist so zu gestalten, daß auf dem Stand der Erfahrung, des Wissens und des Könnens des Testpersonals aufgebaut wird.
-(2) Wenn es zweckmäßig erscheint, kann die Verwaltungsakademie mit ihrem Einverständnis zu Schulungszwecken auch unmittelbar der Durchführung und Auswertung der Tests beigezogen werden.
+(2) Wenn es zweckmäßig erscheint, kann das Bundeskanzleramt mit seinem Einverständnis zu Schulungszwecken auch unmittelbar der Durchführung und Auswertung der Tests beigezogen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12104999","since":"1991-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR12106747","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Durchführung der Eignungsprüfung
-§ 9. (1) Die Eignungsprüfung ist - abgesehen von der Teilnahme von Bediensteten der Verwaltungsakademie nach § 8 Abs. 2 - nichtöffentlich. Die Eignungsprüfung ist unter Aufsicht durchzuführen.
+**Durchführung der Eignungsprüfung**
+§ 9. (1) Die Eignungsprüfung ist – abgesehen von der Teilnahme von Bediensteten des Bundeskanzleramtes nach § 8 Abs. 2 – nichtöffentlich. Die Eignungsprüfung ist unter Aufsicht durchzuführen.
 (2) Die Tests sind erst unmittelbar zu Beginn der Eignungsprüfung nach dem Zufallsprinzip auszuwählen. Darüber hinaus ist sicherzustellen, daß die Öffentlichkeit keine Kenntnis vom Testinhalt und vom Ergebnis des Testverfahrens erlangt.
-(3) Die Tests sind - soweit dies möglich ist - für die Auswertung zu anonymisieren. Insbesondere ist dabei Vorsorge zu treffen, daß sich auf dem einzelnen zu absolvierenden Testprogramm keine personenbezogenen Daten befinden, auf Grund derer eine an der Auswertung beteiligte Person Rückschlüsse auf die Identität des Bewerbers oder der Bewerberin ziehen kann.
+(3) Die Tests sind – soweit dies möglich ist – für die Auswertung zu anonymisieren. Insbesondere ist dabei Vorsorge zu treffen, daß sich auf dem einzelnen zu absolvierenden Testprogramm keine personenbezogenen Daten befinden, auf Grund derer eine an der Auswertung beteiligte Person Rückschlüsse auf die Identität des Bewerbers oder der Bewerberin ziehen kann.
 (4) Bei Durchführung der Eignungsprüfung ist auf Behinderungen der Bewerber und Bewerberinnen soweit Rücksicht zu nehmen, als dies mit dem Zweck der Eignungsprüfung vereinbar ist.
 
 ## § 10
@@ -103,22 +103,22 @@ Durchführung der Eignungsprüfung
 (4) Für Ersatztermine gemäß Abs. 1 und 2 gilt die Verständigungsfrist des § 3 nicht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105001","since":"1991-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12106748","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Auswertung der Tests
+**Auswertung der Tests**
 § 11. (1) Die Auswertung ist nach wissenschaftlich abgesicherten Methoden durchzuführen. Während des gesamten Auswertungsverfahrens ist die Anonymität der Bewerber und Bewerberinnen gegenüber den an der Auswertung beteiligten Personen zu wahren.
-(2) Die Auswertung der Tests ist - abgesehen von der Teilnahme von Organen der Personalvertretung nach § 42 Abs. 4 AusG und von Bediensteten der Verwaltungsakademie nach § 8 Abs. 2 - nicht öffentlich.
+(2) Die Auswertung der Tests ist – abgesehen von der Teilnahme von Organen der Personalvertretung nach § 42 Abs. 4 AusG und von Bediensteten des Bundeskanzleramtes nach § 8 Abs. 2 – nicht öffentlich.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12105002","since":"1991-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR12106749","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Dokumentation
+**Dokumentation**
 § 12. (1) Über die Eignungsprüfung sind schriftliche Aufzeichnungen zu führen. Diese haben zu enthalten:
 - 1. den Namen, allfällige frühere Namen, das Geburtsdatum, den Geburtsort und das Geschlecht des geprüften Bewerbers sowie seine allfälligen Behinderungen, auf die gemäß § 9 Abs. 4 Rücksicht zu nehmen ist,
 - 2. den Ort und den Tag der Eignungsprüfung,
 - 3. den Gegenstand der Eignungsprüfung (die Testgruppe),
 - 4. das Ergebnis der Eignungsprüfung in Form der nach § 42 Abs. 2 AusG gewichteten Punktewerte,
-- 5. die Namen der von der Personalvertretung gemäß § 42 Abs. 4 AusG zur Auswertung entsendeten Beobachter und der allenfalls gemäß § 8 Abs. 2 von der Verwaltungsakademie zur Verfügung gestellten Schulungspersonen,
+- 5. die Namen der von der Personalvertretung gemäß § 42 Abs. 4 AusG zur Auswertung entsendeten Beobachter und der allenfalls gemäß § 8 Abs. 2 vom Bundeskanzleramt zur Verfügung gestellten Schulungspersonen,
 - 6. allfällige Unterbrechungen der Eignungsprüfung mit den Namen der betreffenden Bewerber,
 - 7. allfällige besondere Ereignisse, die Einfluß auf das Ergebnis der Eignungsprüfung haben konnten, und
 - 8. allfällige Feststellungen der in Z 5 angeführten Beobachter, in denen das Vorliegen von Ereignissen im Sinne der Z 7 behauptet wird.
@@ -140,17 +140,16 @@ Dokumentation
 (3) Eine Zulassung zu einer Eignungsprüfung derselben Testgruppe ist erst für Bewerbungen zulässig, die nach Ablauf dieser Frist erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12105005","since":"1991-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR12106750","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Datenmaterial für die Entwicklung von Tests und
-die Erstellung von Normwerten
-§ 15. (1) Die Bewerber und Bewerberinnen haben im Anschluß an die Eignungsprüfung den in der Anlage angeführten Fragebogen über biographische Daten auszufüllen. Diese Daten sind in anonymisierter Form zu erfassen.
-(2) Diese Daten dürfen gemeinsam mit den anonymisierten Testdaten ausschließlich von der Verwaltungsakademie zur Entwicklung von Tests und zur Erstellung von Normwerten verwendet werden. Ist die Anonymität der Daten nicht gewährleistet, hat das Ausfüllen des Fragebogens zu unterbleiben.
+**Datenmaterial für die Entwicklung von Tests und die Erstellung von Normwerten**
+§ 15. (1) Die Bewerber und Bewerberinnen haben vor der Bearbeitung der Tests der Eignungsprüfung den in der Anlage angeführten Fragebogen über biographische Daten auszufüllen. Diese Daten sind in anonymisierter Form zu erfassen.
+(2) Diese Daten dürfen gemeinsam mit den anonymisierten Testdaten ausschließlich vom Bundeskanzleramt zur Entwicklung von Tests und zur Erstellung von Normwerten verwendet werden. Ist die Anonymität der Daten nicht gewährleistet, hat das Ausfüllen des Fragebogens zu unterbleiben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12105006","since":"1991-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR12106751","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Automationsunterstützte Datenverarbeitung
+**Automationsunterstützte Datenverarbeitung**
 § 16. (1) Die zur Feststellung der Eignung vorgesehenen Tests dürfen automationsunterstützt durchgeführt und ausgewertet werden.
 (2) Folgende Daten dürfen automationsunterstützt verarbeitet werden:
 - 1. Die im § 12 Abs. 1 angeführten Daten,
@@ -164,7 +163,7 @@ Automationsunterstützte Datenverarbeitung
 - 5. die für die Aufnahme zuständige Dienststelle,
 - 6. das Datum des Einlangens des Bewerbungsschreibens bei der in der Ausschreibung angeführten Dienststelle und
 - 7. Angaben über allfällige Umstände, die gemäß § 50 AusG maßgebend sind.
-(4) Die für die wissenschaftliche Neu- und Weiterentwicklung von Eignungstests erforderlichen Daten sind der Verwaltungsakademie in anonymisierter Form zu übermitteln. Sie dürfen von der Verwaltungsakademie für diese Zwecke verarbeitet werden.
+(4) Die für die wissenschaftliche Neu- und Weiterentwicklung von Eignungstests erforderlichen Daten sind dem Bundeskanzleramt in anonymisierter Form zu übermitteln. Sie dürfen vom Bundeskanzleramt für diese Zwecke verarbeitet werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12105007","since":"1991-09-01"} -->
@@ -181,22 +180,33 @@ Automationsunterstützte Datenverarbeitung
 (2) § 8 Abs. 2, § 9 Abs. 1, § 11 Abs. 2, § 12 Abs. 1 Z 5, § 15 Abs. 1 und 2, § 16 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. Nr. 485/1993 treten mit 1. September 1993 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12105009","since":"1991-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12106753","since":"1993-09-01","amended_by":"BGBl. Nr. 485/1993"} -->
 
-Anlage
-------
-FRAGEBOGEN ZU DEN BIOGRAPHISCHEN DATEN
-gemäß § 15 der Eignungsprüfungsverordnung 1991
-* Geschlecht (Zutreffendes ankreuzen) w m
-* Alter (Jahre) .............................................
-* Wohnort
-Bundesland: .........................................
-Bezirk (oder Statutarstadt): ........................
-* Bildungsweg
-Höchster Schultyp, den Sie besucht haben:
-.....................................................
-Höchster Schultyp, den Sie abgeschlossen haben:
-.....................................................
-* Muttersprache .............................................
-* Dieser Fragebogen ist den dazugehörenden anonymisierten
-Testdaten anzuheften
+**Anlage**
+**FRAGEBOGEN ZU DEN BIOGRAPHISCHEN DATEN**
+**gemäß § 15 der Eignungsprüfungsverordnung 1991**
+| * | Geschlecht (Zutreffendes ankreuzen) | w | m |
+| * | Alter (Jahre) …………………………………………………………………………………….. |
+| * | Wohnort |
+| Bundesland: …………………………………………………………………………………….. |
+| Bezirk (oder Statutarstadt): …………………………………………………………………….. |
+| * | Bildungsweg |
+| Höchster Schultyp, den Sie besucht haben: |
+| …………………………………………………………………………………………………… |
+| Höchster Schultyp, den Sie abgeschlossen haben: |
+| …………………………………………………………………………………………………… |
+| * | Muttersprache …………………………………………………………………………………… |
+| Nicht vom Bewerber auszufüllen! |
+| * | Aufnehmende Dienststelle ………………………………………………………………………. |
+| * | Test durchführende Dienstelle …………………………………………………………………… |
+**RÜCKMELDUNG ZUR TESTDURCHFÜHRUNG**
+| * | Testdatum …………………………………………………………………………………………. |
+| * | Uhrzeit des Testbeginns …………………………………………………………………………… |
+| * | Anzahl der Bewerber im Testraum ……………………………………………………………….. |
+| * | Anzahl der Testleiter im Testraum ……………………………………………………………….. |
+| * | Besondere Ereignisse während der Testdurchführung |
+| …………………………………………………………………………………………………….. |
+| …………………………………………………………………………………………………….. |
+| …………………………………………………………………………………………………….. |
+| …………………………………………………………………………………………………….. |
+| * | Dieser Fragebogen ist den dazugehörenden anonymisierten Testdaten anzuheften. |
