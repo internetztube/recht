@@ -120,15 +120,6 @@ language_status: "official"
 § 17. (1) Nähern sich Gruben- oder Tagbaue Eisenbahnen, öffentlichen Wegen, Gebäuden, Wasserläufen, Teichen, Wasserbehältern oder anderen Taganlagen, deren Beschädigung die öffentliche Sicherheit gefährden würde, so hat der Betriebsleiter dafür Sorge zu tragen, daß dies der Berghauptmannschaft angezeigt wird.
 (2) Gleichzeitig ist die Bezirksverwaltungsbehörde durch Übermittlung einer Abschrift der Anzeige zu verständigen.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR40008616","since":"1975-10-01"} -->
-
-Aufbereitungs- und Kohlentrocknungsanlagen
-sowie Brikettfabriken.
-§ 18. (1) Aufbereitungs- und Kohlentrocknungsanlagen sowie Brikettfabriken, in denen gesundheits- oder explosionsgefährlicher Staub entsteht, sind von Staub reinzuhalten. Bei der Reinigung sind Staubaufwirbelungen möglichst zu vermeiden.
-(2) Räume, in denen Kohlenstaub in gefährlicher Menge auftritt, gelten als explosionsgefährdete Betriebsstätten im Sinne der anerkannten Regeln der Technik.
-(3) In den in Abs. 2 genannten Räumen ist das Rauchen und die Verwendung von offenem Feuer verboten. Das Verbot ist an den Eingängen ersichtlich zu machen.
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40008617","since":"1975-10-01"} -->
 
@@ -896,14 +887,14 @@ Hiezu gehören insbesondere:
 (2) Jede Lampe muß mit einer Nummer versehen sein, die mit dem Namen des Benützers vorzumerken ist.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40008724","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
+<!-- {"label":"§ 126","id":"NOR40055044","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 § 126. (1) Die elektrischen Lampen sind in einem besonderen Raum aufzubewahren und instandzuhalten (Lampenkammer).
 (2) Die Lampenkammern müssen feuerbeständig ausgeführt sein und mit säurebeständigem Fußboden versehen sein.
 (3) Die Lampenkammern müssen eine Entlüftungsvorrichtung besitzen, die eine Ansammlung von Gasen sicher verhütet.
 (4) Ausgänge müssen in solcher Zahl und Art vorhanden sein, daß die Beschäftigten leicht ins Freie gelangen können. Die Türen müssen nach außen aufschlagen, die Fenster müssen sich öffnen lassen und dürfen nicht vergittert sein.
 (5) Die Lampenkammern müssen sauber gehalten werden und dürfen nur auf eine Weise geheizt und beleuchtet werden, die jede Entzündungsgefahr ausschließt.
-(6) Lampenkammern gelten hinsichtlich elektrischer Anlagen als explosionsgefährdete Betriebsstätten im Sinne der anerkannten Regeln der Technik (§ 309).
+(6) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 (7) Putzwolle, Putzlappen und ähnliche Mittel zum Reinigen der Lampen sind in Blechgefäßen mit dicht schließenden Deckeln aufzubewahren. Abfälle sind sofort in gleichartige Gefäße zu werfen. Die Abfallgefäße sind täglich zu entleeren.
 (8) In den Lampenkammern müssen Feuerlöscher und mit Sand gefüllte Behälter vorhanden und leicht erreichbar sein.
 (9) Das Rauchen und die Verwendung von offenem Feuer und Licht ist in den Lampenkammern verboten. Diese Verbote sind an den Eingängen ersichtlich zu machen.
