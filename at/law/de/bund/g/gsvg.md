@@ -672,21 +672,32 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 485/1984, zu BGBl. Nr. 560/1978)**
-(1) Im Art. II Abs. 4 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 283/1981, ist der Ausdruck „1. Jänner 1985“ durch den Ausdruck „1. Jänner 1989“ und der Ausdruck „1. Jänner 1989“ durch den Ausdruck „1. Jänner 1995“ zu ersetzen.
-(2) Abweichend von den Bestimmungen des § 29 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes beträgt das Ausmaß des aus Mitteln der Pensionsversicherung zur Krankenversicherung der Pensionisten zu leistenden Beitrages
-| für das Jahr 1985 | 10,0 vH, |
-| für das Jahr 1986 | 10,3 vH. |
-(3) Art. IV Abs. 3 der 8. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 591/1983, wird aufgehoben.
+**(Anm.: aus BGBl. Nr. 112/1986, zu BGBl. Nr. 560/1978)**
+(1) Im Art. II Abs. 1 letzter Satz der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „§ 83 Abs. 6“ durch den Ausdruck „§ 83“ ersetzt.
+(2) Im Art. II Abs. 2 der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „Art. I Z 3 lit. a“ durch den Ausdruck „Art. I Z 5 lit. a“ ersetzt.
+(3) Im Art. II Abs. 4 der 9. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 485/1984, wird der Ausdruck „123 Abs. 1, 2 und 3“ durch den Ausdruck „123 Abs. 3“ ersetzt.
+(4) § 132 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes gilt entsprechend auch für den Bezieher einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz bzw. der dauernden Erwerbunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz, ohne daß ihm Maßnahmen der Rehabilitation gewährt worden sind, sofern er während des Anspruches auf diese Pension mindestens 36 Beitragsmonate der Pflichtversicherung nach dem Gewerblichen Sozialversicherungsgesetz durch eine Erwerbstätigkeit erworben hat und er infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner körperlichen oder geistigen Kräfte dauernd außerstande ist, dieser Erwerbstätigkeit nachzugehen.
+(5) § 149 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 32 lit. a ist mit der Maßgabe anzuwenden, daß in den Zollausschlußgebieten Jungholz und Mittelberg anstelle des Betrages von 2 040 S der Betrag von 334 DM heranzuziehen ist.
+(6) Der gemäß § 13 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, eingerichtete Insolvenz-Ausfallgeld-Fonds hat an die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Pensionsversicherung 500 Millionen Schilling am 20. April 1986 und 500 Millionen Schilling am 20. September 1986 zu überweisen. Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161295","since":"1987-01-01"} -->
 
 **Artikel IV**
-**Inkrafttreten**
-**(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
-(1) Dieses Bundesgesetz tritt am 1. Jänner 1983 in Kraft.
-(2) Zur Vorbereitung der Durchführung kann schon vor dem 1. Jänner 1983 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an eine Verordnung im Sinne des § 229 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 erlassen werden. Diese Verordnung tritt frühestens mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+**Übergangsbestimmungen zu Art. II**
+**(Anm.: aus BGBl. Nr. 158/1987, zu BGBl. Nr. 560/1978)**
+Soweit für das Kalenderjahr 1987 oder für die Kalenderjahre 1987 und 1988 bei Personen, die ihre Pflichtversicherung vor dem 1. Jänner 1987 begonnen haben, eine Beitragsgrundlage gemäß § 25 des Gewerblichen Sozialversicherungsgesetzes nicht festgestellt werden kann, sind die Bestimmungen des § 25a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 2 entsprechend anzuwenden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161296","since":"1987-01-01"} -->
+
+**Artikel V**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 158/1987, zu BGBl. Nr. 560/1978)**
+(1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) 400 Millionen Schilling am 20. September 1987 und 600 Millionen Schilling am 20. November 1987 zu überweisen.
+(2) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1987 nicht zu leisten.
+(3) Dem Art. III Abs. 6 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, wird folgendes angefügt:
+„Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161294","since":"1987-01-01"} -->
