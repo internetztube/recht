@@ -408,17 +408,17 @@ Dienstverrichtungen im Dienstort
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12109189","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12110397","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
 §22. (1) Bei einer Dienstzuteilung erhält der Beamte eine Zuteilungsgebühr; sie umfaßt die Tagesgebühr und die Nächtigungsgebühr. Der Anspruch auf die Zuteilungsgebühr beginnt mit der Ankunft im Zuteilungsort und endet mit der Abreise vom Zuteilungsort oder, wenn der Beamte in den Zuteilungsort versetzt wird, mit dem Ablauf des letzten Tages der Dienstzuteilung. §17 findet sinngemäß Anwendung.
 (2) Die Zuteilungsgebühr beträgt:
-- 1. für die ersten 30 Tage der Dienstzuteilung 100vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
+- 1. für die ersten 30 Tage der Dienstzuteilung 100% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
 - 2. ab dem 31. Tag der Dienstzuteilung
-  - a) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag für zumindest ein Kind gebührt, 75vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
-  - b) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag gebührt, 50vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
-  - c) für die übrigen Beamten 25vH der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
+  - a) für Beamte, wenn ihnen oder ihrem Ehegatten mindestens eine Kinderzulage gebührt, 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - b) für verheiratete Beamte, wenn weder ihnen noch ihrem Ehegatten eine Kinderzulage gebührt, 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - c) für die übrigen Beamten 25% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
 (3) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Zuteilungsort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Zuteilungsgebühr
 - a) den Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im Zuteilungsort, höchstens aber die nach Abs.2 zustehende Nächtigungsgebühr;
 - b) die Tagesgebühr nach Abs.2, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
@@ -439,9 +439,9 @@ Dienstverrichtungen im Dienstort
 (5) Der Anspruch auf Nächtigungsgebühr nach § 22 Abs. 2 entfällt, wenn dem Beamten aus Anlaß eines Kursbesuches von Amts wegen unentgeltlich eine Unterkunft angewiesen wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12103439","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 24","id":"NOR12110398","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§24. Sind Beamte, die den Grundbetrag der Haushaltszulage beziehen, länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
+§24. Sind verheiratete Beamte oder Beamte mit Anspruch auf Kinderzulage länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12104831","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -524,11 +524,11 @@ in der Gebührenstufe ein Betrag von
 - d) die Mietzinsentschädigung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12103442","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 29","id":"NOR12110399","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§29. (1) Als Reisekostenersatz gebührt dem Beamten
-- 1. für seine Person die Reisekostenvergütung gemäß den §§7 und 8 und die Reisezulage für die Reise vom bisherigen Dienstort in den neuen Dienstort,
-- 2. für den Ehegatten und die Kinder, für die dem Beamten gemäß §4 des Gehaltsgesetzes1956 Steigerungsbeträge gebühren, die Reisekostenvergütung für die Strecke vom bisherigen Wohnort in den neuen Wohnort; die §§7 und 8 sind mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
+§ 29. (1) Als Reisekostenersatz gebührt dem Beamten
+- 1. für seine Person die Reisekostenvergütung gemäß den §§ 7 und 8 und die Reisezulage für die Reise vom bisherigen Dienstort in den neuen Dienstort,
+- 2. für den Ehegatten und die Kinder, für die dem Beamten gemäß § 4 des Gehaltsgesetzes 1956 eine Kinderzulage gebührt, die Reisekostenvergütung für die Strecke vom bisherigen Wohnort in den neuen Wohnort; die §§ 7 und 8 sind mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 (2) Verheirateten Beamten gebührt, wenn kein Anspruch auf Trennungsgebühr entstanden ist, zum Reisekostenersatz ein Zuschuß in der Höhe einer Tagesgebühr nach Tarif I und einer Nächtigungsgebühr.
 
 ## § 30
@@ -557,16 +557,16 @@ nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Ve
 (5) Die in den Abs.1 bis 4 vorgesehenen Fristen können in berücksichtigungswürdigen Fällen vom zuständigen Bundesministerium verlängert werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12100072","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+<!-- {"label":"§ 32","id":"NOR12110400","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§32. (1) Zur Bestreitung sonstiger mit der Übersiedlung verbundener Auslagen, für die in diesem Abschnitt keine besondere Vergütung festgesetzt ist, gebührt dem Beamten eine Umzugsvergütung.
+§ 32. (1) Zur Bestreitung sonstiger mit der Übersiedlung verbundener Auslagen, für die in diesem Abschnitt keine besondere Vergütung festgesetzt ist, gebührt dem Beamten eine Umzugsvergütung.
 (2) Die Umzugsvergütung beträgt:
-- a) für ledige Beamte 20vH,
-- b) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag gebührt, sowie für verwitwete und geschiedene Beamte, die keinen Anspruch auf den Grundbetrag haben, 50vH,
-- c) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag und ein Steigerungsbetrag für ein Kind gebühren, 80vH und
-- d) für Beamte, wenn ihnen oder ihrem Ehegatten gemäß §4 des Gehaltsgesetzes1956 der Grundbetrag und Steigerungsbeträge für zwei und mehr Kinder gebühren, 100vH
+- 1. für ledige Beamte 20%,
+- 2. für verheiratete Beamte, wenn weder ihnen noch ihrem Ehegatten eine Kinderzulage gebührt, sowie für verwitwete und geschiedene Beamte, die keinen Anspruch auf Kinderzulage haben, 50%,
+- 3. für Beamte, wenn ihnen oder ihrem Ehegatten eine Kinderzulage für ein Kind gebührt, 80% und
+- 4. für Beamte, wenn ihnen oder ihrem Ehegatten Kinderzulagen für zwei und mehr Kinder gebühren, 100%
 des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfindet.
-(3) Übersiedelt ein Beamter, dem die Umzugsvergütung in dem Ausmaß gebührt, das in Abs.2 lit.b bis d festgesetzt ist, allein und verlegt er nicht gleichzeitig den Familienhaushalt in den neuen Dienstort oder in den anläßlich der Versetzung gewählten neuen Wohnort, so gebührt ihm vorerst eine Teil-Umzugsvergütung im Ausmaß von 20vH des Monatsbezuges, der für den Monat gebührt, in dem er allein übersiedelt. Der Unterschied auf das in Abs.2 lit.b bis d festgesetzte Ausmaß der Umzugsvergütung gebührt nach Durchführung der Übersiedlung des Familienhaushaltes und ist von dem Monatsbezug zu berechnen, der für den Monat gebührt, in dem die Übersiedlung des Haushaltes stattfindet.
+(3) Übersiedelt ein Beamter, dem die Umzugsvergütung in dem Ausmaß gebührt, das in Abs. 2 Z 2 bis 4 festgesetzt ist, allein und verlegt er nicht gleichzeitig den Familienhaushalt in den neuen Dienstort oder in den anläßlich der Versetzung gewählten neuen Wohnort, so gebührt ihm vorerst eine Teil-Umzugsvergütung im Ausmaß von 20% des Monatsbezuges, der für den Monat gebührt, in dem er allein übersiedelt. Der Unterschied auf das in Abs. 2 Z 2 bis 4 festgesetzte Ausmaß der Umzugsvergütung gebührt nach Durchführung der Übersiedlung des Familienhaushaltes und ist von dem Monatsbezug zu berechnen, der für den Monat gebührt, in dem die Übersiedlung des Haushaltes stattfindet.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12099633","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
@@ -606,19 +606,19 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 §35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme des §35 anzuwenden.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR12103443","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 35b","id":"NOR12110401","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 §35b. (1) Der Reisekostenersatz nach §29 Abs.1 Z2 gebührt außerdem
-- a) für ein Kind, für das der Beamte nicht mehr Anspruch auf einen Steigerungsbetrag nach §4 des Gehaltsgesetzes1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
+- a) für ein Kind, für das der Beamte nicht mehr Anspruch auf eine Kinderzulage nach §4 des Gehaltsgesetzes1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
 - b) für die Ehefrau auch dann, wenn sich der Beamte erst nach der Versetzung an seinen Dienstort verehelicht hat und die Ehefrau in den Dienstort des Beamten übersiedelt ist.
 (2) Der Zuschuß zum Reisekostenersatz gemäß §29 Abs.2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
 
 ## § 35c
-<!-- {"label":"§ 35c","id":"NOR12104835","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 35c","id":"NOR12110402","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß §29 Abs.1 Z2 und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß §12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
-(2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 Z2 für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
-(3) Wenn und solange die medizinische Versorgung an einem ausländischen Dienstort nicht gewährleistet ist, können dem Beamten, dessen Ehegatten und den mit dem Beamten im gemeinsamen Haushalt lebenden Kindern, für die dem Beamten ein Steigerungsbetrag nach §4 des Gehaltsgesetzes1956 gebührt, auf Antrag die Kosten für die Durchführung jener Reisen an den nächsten geeigneten Ort genehmigt werden, die für die medizinische Versorgung der betreffenden Person notwendig sind. Hiezu zählen auch die Reisekosten für eine allenfalls erforderliche Begleitperson. Soweit es die besonderen Lebensbedingungen erfordern, können dem Beamten auch aus anderen als medizinischen Gründen derartige Reisen genehmigt werden.
+§ 35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß § 29 Abs. 1 Z 2 und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß § 12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
+(2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs. 1 der Reisekostenersatz nach § 29 Abs. 1 Z 2 für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
+(3) Wenn und solange die medizinische Versorgung an einem ausländischen Dienstort nicht gewährleistet ist, können dem Beamten, dessen Ehegatten und den mit dem Beamten im gemeinsamen Haushalt lebenden Kindern, für die dem Beamten eine Kinderzulage nach § 4 des Gehaltsgesetzes 1956 gebührt, auf Antrag die Kosten für die Durchführung jener Reisen an den nächsten geeigneten Ort genehmigt werden, die für die medizinische Versorgung der betreffenden Person notwendig sind. Hiezu zählen auch die Reisekosten für eine allenfalls erforderliche Begleitperson. Soweit es die besonderen Lebensbedingungen erfordern, können dem Beamten auch aus anderen als medizinischen Gründen derartige Reisen genehmigt werden.
 
 ## § 35d
 <!-- {"label":"§ 35d","id":"NOR12099634","since":"1981-09-01","amended_by":"BGBl. Nr. 482/1981"} -->
@@ -631,9 +631,9 @@ zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersied
 (3) §35b lit.b ist auch hinsichtlich des Frachtkostenersatzes für das Übersiedlungsgut der Ehefrau anzuwenden. Hiebei darf jedoch der gesamte ausgezahlte Frachtkostenersatz den Betrag nicht übersteigen, der verheirateten Beamten als Frachtkostenersatz für die Strecke vom letzten Dienstort in den neuen Dienstort gebühren würde.
 
 ## § 35e
-<!-- {"label":"§ 35e","id":"NOR12096239","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 35e","id":"NOR12110404","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 lit.a 30vH, in den Fällen des §32 Abs.2 lit.b 80vH und in den Fällen des §32 Abs.2 lit.c und d 100vH des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
+§35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 Z1 30%, in den Fällen des §32 Abs.2 Z2 80% und in den Fällen des §32 Abs.2 Z3 und 4 100% des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
 (2) §32 Abs.3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20vH der Hundertsatz 40vH tritt und daß vom Monatsbezug zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956) auszugehen ist.
 
 ## § 35f
@@ -657,9 +657,9 @@ zugrunde zu legen.
 (3) Stirbt der Beamte im Ausland, ohne eine nach Abs. 2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im § 30 Abs. 1 festgesetzte Höchstgrenze nicht übersteigen.
 
 ## § 35i
-<!-- {"label":"§ 35i","id":"NOR12104836","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 35i","id":"NOR12110403","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§35i. (1) Liegt der Dienstort des Beamten im Ausland und hält sich zumindest ein Kind des Beamten, für das ihm nach §4 des Gehaltsgesetzes1956 ein Steigerungsbetrag gebührt, aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
+§35i. (1) Liegt der Dienstort des Beamten im Ausland und hält sich zumindest ein Kind des Beamten, für das ihm nach §4 des Gehaltsgesetzes1956 eine Kinderzulage gebührt, aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
 - 1. im Inland,
 - 2. an einem früheren ausländischen Dienstort des Beamten,
 - 3. an einem Ort im Ausland im Zusammenhang mit der Krankheit oder dem Gebrechen oder
@@ -964,7 +964,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 §73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienstortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist §17 Abs.3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12108017","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 74","id":"NOR12110405","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
@@ -980,8 +980,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
     - cc) der Entlohnungsgruppen l 2b 2, l 2b 3 und l 2a 1 bis Entlohnungsstufe 5,
     - dd) der Entlohnungsgruppe l 2a 2 bis Entlohnungsstufe 4,
   - d) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 3 und l 2,
-  - e) Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und Demonstratoren,
-  - f) Vertragsbedienstete des Entlohnungsschemas K
+  - e) Vertragsbedienstete des Entlohnungsschemas K
     - aa) der Entlohnungsgruppe k 6,
     - bb) der Entlohnungsgruppen k 5, k 4 und k 3 bis Entlohnungsstufe 12,
     - cc) der Entlohnungsgruppen k 2 und k 1 bis Entlohnungsstufe 7,
