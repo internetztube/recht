@@ -122,11 +122,12 @@ beschäftigt wird, wenn diese Arbeiten insgesamt in Österreich nicht länger al
 **Schlußbestimmungen**
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12107369","since":"1993-07-01"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR12108897","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Inkrafttreten und Vollziehung**
-§ 11. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+§ 14. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+1. Die §§ 8 bis 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. (Anm.: In der Aufzählung fehlt die Umbenennung der §§ 8 bis 10 in §§ 11 bis 13)
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
