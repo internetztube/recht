@@ -13,12 +13,12 @@ language_status: "official"
 # Führerscheingesetz-Gesundheitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12158003","since":"1997-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40037059","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) Im Sinne dieser Verordnung bedeutet:
 - 1. ärztliches Gutachten: ein von einem Amtsarzt oder von einem gemäß § 34 FSG bestellten sachverständigen Arzt für Allgemeinmedizin gemäß der Anlage erstelltes Gutachten, das in begründeten Fällen auch fachärztliche Stellungnahmen, gegebenenfalls eine Beobachtungsfahrt gemäß § 9 FSG oder erforderlichenfalls auch eine verkehrspsychologische Stellungnahme zu umfassen hat.
-- 2. fachärztliche Stellungnahme: diese hat ein Krankheitsbild zu beschreiben und dessen Auswirkungen auf das Lenken von Kraftfahrzeugen zu beurteilen und ist von einem Facharzt des entsprechenden Sonderfaches abzugeben. In dieser sind gegebenenfalls auch die kraftfahrspezifischen psychophysischen Leistungsfunktionen mitzubeurteilen.
+- 2. fachärztliche Stellungnahme: diese hat ein Krankheitsbild zu beschreiben und dessen Auswirkungen auf das Lenken von Kraftfahrzeugen zu beurteilen und ist von einem Facharzt des entsprechenden Sonderfaches abzugeben. In dieser ist gegebenenfalls auch die kraftfahrspezifische Leistungsfähigkeit mitzubeurteilen.
 - 3. verkehrspsychologische Untersuchung eines Bewerbers um eine Lenkberechtigung oder eines Führerscheinbesitzers: diese besteht aus
   - a) der Prüfung seiner kraftfahrspezifischen verkehrspsychologischen Leistungsfähigkeit und
   - b) der Untersuchung seiner Bereitschaft zur Verkehrsanpassung.
@@ -38,7 +38,7 @@ language_status: "official"
 - 9. Gruppe 2: Kraftfahrzeuge der Unterklassen C1 und C1+E sowie der Klassen C, D, C+E, D+E und G.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12158995","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40037060","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Allgemeines**
 § 2. (1) Das ärztliche Gutachten hat gegebenenfalls auszusprechen:
@@ -46,13 +46,14 @@ language_status: "official"
 - 2. ob und in welchen Zeitabständen ärztliche Kontrolluntersuchungen erforderlich sind,
 - 3. ob die Verwendung eines Körperersatzstückes oder Behelfes unumgänglich notwendig ist, um das sichere Lenken eines Kraftfahrzeuges zu gewährleisten,
 - 4. ob der Bewerber oder Führerscheinbesitzer nur unter zeitlichen, örtlichen oder sachlichen Beschränkungen zum Lenken von Kraftfahrzeugen geeignet ist.
-Ärztliche Kontrolluntersuchungen können als Bedingung gemäß § 8 Abs. 3 FSG im Zusammenhang mit einer Befristung als Voraussetzung für die amtsärztliche Nachuntersuchung vorgeschrieben werden.
+Ärztliche Kontrolluntersuchungen können in den Fällen der §§ 5 bis 16 als Auflage gemäß § 8 Abs. 3 FSG im Zusammenhang mit einer Befristung als Voraussetzung für die amtsärztliche Nachuntersuchung vorgeschrieben werden.
 (2) Die verkehrspsychologische Untersuchung hat, je nach den Erfordernissen der Verkehrssicherheit, den Gesichtspunkt der kraftfahrspezifischen Leistungsfähigkeit oder der Bereitschaft zur Verkehrsanpassung besonders zu berücksichtigen. Sie kann in den Fällen des § 17 Abs. 3 Z 1 und 2 auf Grund einer positiven Kurzuntersuchung (Screening) abgekürzt werden.
-(3) Im Falle, daß das ärztliche Gutachten eine amtsärztliche Nachuntersuchung oder ärztliche Kontrolluntersuchungen oder die Verwendung von bestimmten Körperersatzstücken oder Behelfen vorschreibt, ist die Lenkberechtigung nur bis zu dem Zeitpunkt der nächsten amtsärztlichen Nachuntersuchung befristet, erforderlichenfalls unter der Bedingung ärztlicher Kontrolluntersuchungen, oder unter der Bedingung der Verwendung dieser Körperersatzstücke oder Behelfe zu erteilen. Die Befristung oder Bedingung ist gemäß § 13 Abs. 2 FSG in den Führerschein einzutragen. Werden ärztliche Kontrolluntersuchungen als Bedingung vorgeschrieben, so ist die fachärztliche Stellungnahme in den vorgeschriebenen Zeitabständen gemeinsam mit dem Führerschein der Behörde vorzulegen.
+(3) Im Falle, daß das ärztliche Gutachten eine amtsärztliche Nachuntersuchung oder ärztliche Kontrolluntersuchungen oder die Verwendung von bestimmten Körperersatzstücken oder Behelfen vorschreibt, ist die Lenkberechtigung nur bis zu dem Zeitpunkt der nächsten amtsärztlichen Nachuntersuchung befristet, erforderlichenfalls unter der Auflage ärztlicher Kontrolluntersuchungen, oder unter der Auflage der Verwendung dieser Körperersatzstücke oder Behelfe zu erteilen. Die Befristung oder Auflage ist gemäß § 13 Abs. 2 FSG in den Führerschein einzutragen. Werden ärztliche Kontrolluntersuchungen als Auflage vorgeschrieben, so ist der Befund oder das Gutachten in den vorgeschriebenen Zeitabständen gemeinsam mit dem Führerschein der Behörde vorzulegen.
 (4) Bei der Erstellung des ärztlichen Gutachtens darf keine fachärztliche oder verkehrspsychologische Stellungnahme miteinbezogen werden, die älter als sechs Monate ist. Aktenkundige Vorbefunde sind jedoch heranzuziehen, um einen etwaigen Krankheitsverlauf beurteilen zu können. Zu diesem Zweck hat die Behörde dem Sachverständigen bei Nachuntersuchungen in diese Vorbefunde Einsicht zu gewähren.
+(5) Soweit in dieser Verordnung bestimmte Beschränkungen der Lenkberechtigung wie beispielsweise Auflagen vorgesehen sind, wird dadurch das Recht der Behörde, erforderlichenfalls zusätzliche Einschränkungen, wie beispielsweise Befristungen zu verfügen, nicht berührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12158996","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40037061","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Allgemeine Bestimmungen über die gesundheitliche Eignung zum**
 **Lenken von Kraftfahrzeugen**
@@ -60,7 +61,7 @@ language_status: "official"
 - 1. die nötige körperliche und psychische Gesundheit besitzt,
 - 2. die nötige Körpergröße besitzt,
 - 3. ausreichend frei von Behinderungen ist und
-- 4. aus ärztlicher Sicht über die nötige kraftfahrspezifische psychophysische Leistungsfähigkeit verfügt.
+- 4. aus ärztlicher Sicht über die nötige kraftfahrspezifische Leistungsfähigkeit verfügt.
 Kraftfahrzeuglenker müssen die für ihre Gruppe erforderlichen gesundheitlichen Voraussetzungen gemäß den nachfolgenden Bestimmungen erfüllen. Um die gesundheitliche Eignung nachzuweisen, ist der Behörde ein ärztliches Gutachten gemäß § 8 Abs. 1 oder 2 FSG vorzulegen.
 (2) Die ärztliche Untersuchung ist in der Regel mit den einem Arzt für Allgemeinmedizin üblicherweise zur Verfügung stehenden Untersuchungsbehelfen durchzuführen. Die Untersuchung umfaßt jedenfalls
 - 1. die Erhebung der Krankheitsgeschichte, bezogen auf die gesundheitliche Eignung zum Lenken von Kraftfahrzeugen;
@@ -76,7 +77,7 @@ Kraftfahrzeuglenker müssen die für ihre Gruppe erforderlichen gesundheitlichen
 - 1. während der, der Feststellung der Erkrankung oder Behinderungen unmittelbar vorangehenden zwei Jahre Kraftfahrzeuge tatsächlich gelenkt haben und
 - 2. die Annahme gerechtfertigt ist, daß ein Ausgleich des bestehenden Mangels durch erlangte Geübtheit eingetreten ist.
 Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist durch das ärztliche Gutachten nötigenfalls im Zusammenhang mit einer Beobachtungsfahrt festzustellen und darf nur auf höchstens fünf Jahre ausgesprochen werden. Bestehen trotz der durchgeführten Beobachtungsfahrt noch Bedenken über die Eignung des zu Untersuchenden, ist zusätzlich eine verkehrspsychologische Stellungnahme zu seiner kraftfahrspezifischen Leistungsfähigkeit einzuholen.
-(5) Personen mit einer fortschreitenden Erkrankung kann eine Lenkberechtigung befristet erteilt oder belassen werden unter der Bedingung ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen. Die Bedingung kann aufgehoben werden, sobald sich die Erkrankung oder Behinderung stabilisiert hat.
+(5) Personen mit einer fortschreitenden Erkrankung kann eine Lenkberechtigung befristet erteilt oder belassen werden unter der Auflage ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen. Die Auflage kann aufgehoben werden, sobald sich die Erkrankung oder Behinderung stabilisiert hat.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12158006","since":"1997-11-01"} -->
@@ -86,7 +87,7 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
 (2) Personen, deren Körpergröße das im Abs. 1 angeführte Mindestmaß nicht erreicht oder Höchstmaß überschreitet, gelten unter den in § 8 Abs. 3 Z 2 oder 3 FSG angeführten Voraussetzungen als zum Lenken von Kraftfahrzeugen geeignet, wenn dieser Mangel durch die Verwendung von Behelfen, Fahrzeugen mit bestimmten Merkmalen oder Ausgleichkraftfahrzeugen ausgeglichen werden kann.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12158997","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40037062","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Gesundheit**
 § 5. (1) Als zum Lenken von Kraftfahrzeugen hinreichend gesund gilt eine Person, bei der keine der folgenden Krankheiten festgestellt wurde:
@@ -97,7 +98,7 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
   - a) Alkoholabhängigkeit oder
   - b) andere Abhängigkeiten, die das sichere Beherrschen des Kraftfahrzeuges und das Einhalten der für das Lenken des Kraftfahrzeuges geltenden Vorschriften beeinträchtigen könnten,
 - 5. Augenerkrankungen, die das Sehvermögen beeinträchtigen.
-(2) Wenn sich aus der Vorgeschichte oder bei der Untersuchung zur Feststellung der Gesundheit gemäß Abs. 1 Z 1 ein krankhafter Zustand ergibt, der die Eignung zum Lenken eines Kraftfahrzeuges einschränken oder ausschließen würde, ist gegebenenfalls eine fachärztliche Stellungnahme einzuholen; bei Erkrankungen gemäß Abs. 1 Z 2, 3 und 4 ist eine entsprechende fachärztliche Stellungnahme einzuholen, die die kraftfahrspezifischen psychophysischen Leistungsfunktionen mitzubeurteilen hat. Bei Erkrankungen gemäß Abs. 1 Z 4 lit. a und b ist zusätzlich eine verkehrspsychologische Stellungnahme einzuholen.
+(2) Wenn sich aus der Vorgeschichte oder bei der Untersuchung zur Feststellung der Gesundheit gemäß Abs. 1 Z 1 ein krankhafter Zustand ergibt, der die Eignung zum Lenken eines Kraftfahrzeuges einschränken oder ausschließen würde, ist gegebenenfalls eine fachärztliche Stellungnahme einzuholen; bei Erkrankungen gemäß Abs. 1 Z 2, 3 und 4 ist eine entsprechende fachärztliche Stellungnahme einzuholen, die die kraftfahrspezifische Leistungsfähigkeit mitzubeurteilen hat. Bei Erkrankungen gemäß Abs. 1 Z 4 lit. a und b ist zusätzlich eine verkehrspsychologische Stellungnahme einzuholen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12158008","since":"1997-11-01"} -->
@@ -114,36 +115,37 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
 (2) Personen, bei denen Defekte an den Gliedmaßen im Sinne des Abs. 1 Z 3 oder 5 festgestellt wurden, die durch Verwendung von Körperersatzstücken oder Behelfen oder von Fahrzeugen mit bestimmten Merkmalen oder von Invalidenkraftfahrzeugen oder Ausgleichkraftfahrzeugen ausgeglichen werden können, gelten unter den in § 8 Abs. 3 Z 2 oder 3 FSG angeführten Voraussetzungen als zum Lenken von Kraftfahrzeugen bedingt oder beschränkt geeignet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12158998","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40037063","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Sehvermögen**
 § 7. (1) Alle Bewerber um eine Lenkberechtigung müssen sich einer Untersuchung unterziehen, um sicherzustellen, daß sie ein für das sichere Lenken von Kraftfahrzeugen ausreichendes Sehvermögen haben. In Zweifelsfällen ist der Bewerber von einem Facharzt für Augenheilkunde und Optometrie zu untersuchen. Bei dieser Untersuchung ist unter anderem die Sehschärfe, das Gesichtsfeld sowie die Fähigkeit zum Dämmerungssehen zu untersuchen und auf fortschreitende Augenkrankheiten zu achten.
 (2) Die im § 6 Abs. 1 Z 6 angeführte mangelhafte Sehschärfe liegt vor, wenn nicht erreicht wird eine Sehschärfe mit oder ohne Korrektur
 - 1. für das Lenken von Kraftfahrzeugen der Gruppe 1 von mindestens 0,5 auf einem Auge und von mindestens 0,4 auf dem anderen Auge;
 - 2. für das Lenken von Kraftfahrzeugen der Gruppe 2 von mindestens 0,8 auf einem Auge und von mindestens 0,5 auf dem anderen.
-(3) Wird die in Abs. 2 geforderte Sehschärfe nur mit Korrektur erreicht, so ist die Verwendung eines entsprechenden Sehbehelfes beim Lenken eines Kraftfahrzeuges als Bedingung gemäß § 8 Abs. 4 FSG vorzuschreiben. Für die Sehbehelfe ist folgendes zu beachten:
+(3) Wird die in Abs. 2 geforderte Sehschärfe nur mit Korrektur erreicht, so ist die Verwendung eines entsprechenden Sehbehelfes beim Lenken eines Kraftfahrzeuges vorzuschreiben. Für die Sehbehelfe ist folgendes zu beachten:
 - 1. Lochbrillen (stenopäische Brillen) dürfen nicht verwendet werden;
 - 2. Zylindergläser dürfen nicht kreisrund sein;
 - 3. bei Verwendung von Kontaktlinsen ist deren Eignung für die betreffende Person von einem Facharzt für Augenheilkunde und Optometrie zu bestätigen.
 (4) Bestehen weitere Mängel des Sehvermögens, so ist die Eignung zum Lenken von Kraftfahrzeugen gemäß § 8 zu beurteilen, wobei Lenkern von Kraftfahrzeugen der Gruppe 2 nur dann eine Lenkberechtigung erteilt oder belassen werden darf, wenn dies ausdrücklich bestimmt ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12158999","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40037064","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Mängel des Sehvermögens**
 § 8. (1) Wird die in § 7 Abs. 2 erforderliche Sehschärfe nur mit Korrektur erreicht, so gilt die Eignung zum Lenken von Kraftfahrzeugen als gegeben, wenn
 - 1. bei Lenkern der Gruppe 1
   - a) die Gläserstärke nicht mehr als +8 oder -10 Dioptrien sphärisch und +-2 Dioptrien zylindrisch beträgt und die Korrekturdifferenz nicht mehr als 2 Dioptrien zwischen den beiden Augen beträgt oder
-  - b) eine entsprechende fachärztliche Stellungnahme vorliegt, die die für das Lenken von Kraftfahrzeugen notwendige Sehschärfe bestätigt,
-und wenn auf Grund der bisherigen Verwendung von Brillen keine Bedenken bestehen;
+  - b) eine entsprechende fachärztliche Stellungnahme vorliegt, die die für das Lenken von Kraftfahrzeugen notwendige Sehschärfe bestätigt oder
+  - c) die erforderliche Sehschärfe mittels Kontaktlinsen erreicht wird,
+und wenn auf Grund der bisherigen Verwendung von Sehbehelfen keine Bedenken bestehen;
 - 2. bei Lenkern der Gruppe 2 das Sehvermögen ohne Korrektur auf keinem Auge weniger als 0,05 beträgt und
-  - a) die Gläserstärke nicht über +8 oder -8 Dioptrien liegt oder
+  - a) die Gläserstärke nicht über +8 oder -8 Dioptrien sphärisch und +-2 Dioptrien zylindrisch beträgt und die Korrekturdifferenz nicht mehr als 2 Dioptrien zwischen den beiden Augen beträgt oder
   - b) die erforderliche Sehschärfe mittels Kontaktlinsen erreicht wird.
-(2) Wird eine fortschreitende Augenkrankheit festgestellt oder angegeben, so kann eine Lenkberechtigung der Gruppe 1 unter der Bedingung ärztlicher Kontrolluntersuchungen erteilt oder belassen werden.
+(2) Wird eine fortschreitende Augenkrankheit festgestellt oder angegeben, so kann eine Lenkberechtigung der Gruppe 1 unter der Auflage ärztlicher Kontrolluntersuchungen erteilt oder belassen werden.
 (3) Ergibt die fachärztliche Untersuchung einen Verdacht auf andere Augenerkrankungen, die das sichere Lenken eines Kraftfahrzeuges einschränken würden, so kann in Ausnahmefällen auf Grund einer erfolgreichen Beobachtungsfahrt eine befristete Lenkberechtigung der Gruppe 1 erteilt werden.
 (4) Ergibt die fachärztliche Untersuchung ein horizontales Gesichtsfeld von weniger als 120 Grad auf einem Auge, so sind die Bestimmungen des Abs. 5 über die funktionelle Einäugigkeit anzuwenden; betrifft der Gesichtsfelddefekt beide Augen, darf eine Lenkberechtigung weder erteilt noch belassen werden.
 (5) Fehlt ein Auge oder ist es praktisch blind oder ist eine funktionelle Einäugigkeit gegeben, so kann eine Lenkberechtigung der Gruppe 1 für einen Zeitraum von höchstens fünf Jahren erteilt werden, wenn durch eine fachärztliche Stellungnahme bestätigt wird, daß beim normal sehenden Auge ein normales Gesichtsfeld und eine Sehschärfe von mindestens 0,8 ohne oder mit Korrektur vorhanden ist. Eventuelle Anzeichen bei beginnender Erkrankung des sehenden Auges müssen dahingehend beurteilt werden, in welchem Zeitraum eine augenärztliche Kontrolluntersuchung erforderlich ist; die Eignung kann nur für diesen Zeitraum angenommen werden. Bei der Festsetzung des Zeitraumes ist auch auf die Ursache und den Zeitpunkt des Verlustes oder der Blindheit des einen Auges Bedacht zu nehmen. Erforderlichenfalls muß durch eine Beobachtungsfahrt oder eine Überprüfung der kraftfahrspezifischen Leistungsfähigkeit festgestellt werden, ob der Verlust eines Auges ausreichend kompensiert werden kann. Bei der Erteilung der Lenkberechtigung für das Lenken von Kraftfahrzeugen ohne Windschutzscheiben oder mit Windschutzscheiben, deren oberer Rand nicht höher liegt als die Augen des Lenkers beim Lenken, ist als Auflage die Benützung eines Augenschutzes vorzuschreiben.
-(6) Im Falle des Doppeltsehens ist die Eignung zum Lenken von Kraftfahrzeugen der Gruppe 1 nach einer befürwortenden fachärztlichen Stellungnahme gegeben, unter der Bedingung der Verwendung einer entsprechenden optischen Vorrichtung wie schwarzes Glas, Mattglas usw., die die Sicht eines Auges ausschaltet. In diesem Fall sind überdies die Bestimmungen des Abs. 5 über die funktionelle Einäugigkeit anzuwenden.
+(6) Im Falle des Doppeltsehens ist die Eignung zum Lenken von Kraftfahrzeugen der Gruppe 1 nach einer befürwortenden fachärztlichen Stellungnahme gegeben, unter der Auflage der Verwendung einer entsprechenden optischen Vorrichtung wie schwarzes Glas, Mattglas usw., die die Sicht eines Auges ausschaltet. In diesem Fall sind überdies die Bestimmungen des Abs. 5 über die funktionelle Einäugigkeit anzuwenden.
 (7) Bei Vorliegen von Augenzittern (Nystagmus) ist auch bei Erbringen der geforderten Sehschärfe eine fachärztliche Stellungnahme beizubringen, die die Eignung zum Lenken von Kraftfahrzeugen der Gruppe 1 bestätigt.
 
 ## § 9
@@ -165,48 +167,48 @@ Wird das in Z 1 oder 2 angeführte Hörvermögen nicht erreicht, so ist eine fac
 (4) Personen, bei denen es im Ruhe- oder Erregungszustand zu Angina-pectoris-Anfällen kommt, darf eine Lenkberechtigung der Gruppe 2 weder erteilt noch belassen werden; für die Gruppe 1 kann eine Lenkberechtigung nur nach einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden. Personen, die einen Herzinfarkt erlitten haben, darf eine Lenkberechtigung nur vorbehaltlich einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12158013","since":"1997-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR40037065","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Zuckerkrankheit**
 § 11. (1) Zuckerkranken darf eine Lenkberechtigung nur nach einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
-(2) Zuckerkranken, die mit Insulin behandelt werden müssen, darf eine Lenkberechtigung der Gruppe 2 nur in außergewöhnlichen, durch die Stellungnahme eines zuständigen Facharztes begründeten Fällen und unter der Bedingung ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen erteilt oder belassen werden.
+(2) Zuckerkranken, die mit Insulin behandelt werden müssen, darf eine Lenkberechtigung der Gruppe 2 nur in außergewöhnlichen, durch die Stellungnahme eines zuständigen Facharztes begründeten Fällen und unter der Auflage ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen erteilt oder belassen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12158014","since":"1997-11-01"} -->
+<!-- {"label":"§ 12","id":"NOR40037066","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Krankheiten des Nervensystems**
 § 12. (1) Personen, die an einer schweren Erkrankung des Nervensystems leiden, darf eine Lenkberechtigung nur erteilt oder belassen werden, wenn die Eignung zum Lenken von Kraftfahrzeugen auch durch eine fachärztliche Stellungnahme bestätigt wird.
-(2) Störungen des Nervensystems, die auf Erkrankungen, Verletzungen oder Operationen des zentralen oder peripheren Nervensystems zurückzuführen sind, sich in motorischen, sensiblen, sensorischen, trophischen und/oder neuropsychiatrischen oder neuropsychologischen Symptomen äußern und das Gleichgewicht und die Koordinierung stören, sind im Hinblick auf ihre kraftfahrspezifische Funktionsbeeinträchtigung und Prognose zu beurteilen. Bei Gefahr einer Verschlechterung kann die Lenkberechtigung nur unter der Bedingung ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen erteilt oder belassen werden.
+(2) Störungen des Nervensystems, die auf Erkrankungen, Verletzungen oder Operationen des zentralen oder peripheren Nervensystems zurückzuführen sind, sich in motorischen, sensiblen, sensorischen, trophischen und/oder neuropsychiatrischen oder neuropsychologischen Symptomen äußern und das Gleichgewicht und die Koordinierung stören, sind im Hinblick auf ihre kraftfahrspezifische Funktionsbeeinträchtigung und Prognose zu beurteilen. Bei Gefahr einer Verschlechterung kann die Lenkberechtigung nur unter der Auflage ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen erteilt oder belassen werden.
 (3) Personen, die unter epileptischen Anfällen oder anderen anfallsartigen Bewußtseinsstörungen oder -trübungen leiden, kann eine Lenkberechtigung der Gruppe 1 nur unter Einbeziehung einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden. Der Facharzt hat die Epilepsie oder andere Bewußtseinsstörungen, deren klinische Form und Entwicklung, die bisherige Behandlung und die Anfallsfreiheit und das Anfallsrisiko zu beurteilen. Hingegen darf solchen Personen keine Lenkberechtigung der Gruppe 2 erteilt oder belassen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12158015","since":"1997-11-01"} -->
+<!-- {"label":"§ 13","id":"NOR40037067","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Psychische Krankheiten und Behinderungen**
-§ 13. (1) Als ausreichend frei von psychischen Krankheiten im Sinne des § 3 Abs. 1 Z 1 gelten Personen, bei denen keine Erscheinungsformen von solchen Krankheiten vorliegen, die eine Beeinträchtigung des Fahrverhaltens erwarten lassen. Wenn sich aus der Vorgeschichte oder bei der Untersuchung der Verdacht einer psychischen Erkrankung ergibt, der die psychische Eignung zum Lenken eines Kraftfahrzeuges einschränken oder ausschließen würde, ist eine psychiatrische fachärztliche Stellungnahme beizubringen, die die kraftfahrspezifischen psychophysischen Leistungsfunktionen mitbeurteilt.
+§ 13. (1) Als ausreichend frei von psychischen Krankheiten im Sinne des § 3 Abs. 1 Z 1 gelten Personen, bei denen keine Erscheinungsformen von solchen Krankheiten vorliegen, die eine Beeinträchtigung des Fahrverhaltens erwarten lassen. Wenn sich aus der Vorgeschichte oder bei der Untersuchung der Verdacht einer psychischen Erkrankung ergibt, der die psychische Eignung zum Lenken eines Kraftfahrzeuges einschränken oder ausschließen würde, ist eine psychiatrische fachärztliche Stellungnahme beizubringen, die die kraftfahrspezifische Leistungsfähigkeit mitbeurteilt.
 (2) Personen, bei denen
 - 1. eine angeborene oder infolge von Krankheiten, Verletzungen oder neurochirurgischen Eingriffen erworbene schwere psychische Störung,
 - 2. eine erhebliche geistige Behinderung,
 - 3. ein schwerwiegender pathologischer Alterungsprozeß oder
 - 4. eine schwere persönlichkeitsbedingte Störung des Urteilsvermögens, des Verhaltens und der Anpassung
-besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn das ärztliche Gutachten auf Grund einer psychiatrischen fachärztlichen Stellungnahme, in der die kraftfahrspezifischen psychophysischen Leistungsfunktionen mitbeurteilt werden, die Eignung bestätigt.
+besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn das ärztliche Gutachten auf Grund einer psychiatrischen fachärztlichen Stellungnahme, in der die kraftfahrspezifische Leistungsfähigkeit mitbeurteilt wird, die Eignung bestätigt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12158016","since":"1997-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR40037068","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Alkohol, Sucht- und Arzneimittel**
 § 14. (1) Personen, die von Alkohol, einem Sucht- oder Arzneimittel abhängig sind oder den Konsum dieser Mittel nicht so weit einschränken können, daß sie beim Lenken eines Kraftfahrzeuges nicht beeinträchtigt sind, darf, soweit nicht Abs. 4 anzuwenden ist, eine Lenkberechtigung weder erteilt noch belassen werden. Personen, bei denen der Verdacht einer Alkohol-, Suchtmittel- oder Arzneimittelabhängigkeit besteht, haben eine fachärztliche psychiatrische Stellungnahme beizubringen.
 (2) Lenker von Kraftfahrzeugen, bei denen ein Alkoholgehalt des Blutes von 1,6 g/l (1,6 Promille) oder mehr oder der Atemluft von 0,8 mg/l oder mehr festgestellt wurde, haben ihre psychologische Eignung zum Lenken von Kraftfahrzeugen durch eine verkehrspsychologische Stellungnahme nachzuweisen.
 (3) Personen, die ohne abhängig zu sein, in einem durch Sucht- oder Arzneimittel beeinträchtigten Zustand ein Kraftfahrzeug gelenkt haben, darf eine Lenkberechtigung weder erteilt noch belassen werden, es sei denn, sie haben ihre Eignung zum Lenken von Kraftfahrzeugen durch eine verkehrspsychologische und eine fachärztliche Stellungnahme nachgewiesen.
 (4) Personen, die aus medizinischen Gründen Sucht- oder Arzneimittel erhalten, die geeignet sind, die Fahrtauglichkeit zu beeinträchtigen, darf nach einer befürwortenden fachärztlichen Stellungnahme eine Lenkberechtigung erteilt oder belassen werden.
-(5) Personen, die alkohol-, suchtmittel- oder arzneimittelabhängig waren oder damit gehäuften Mißbrauch begangen haben, ist nach einer befürwortenden fachärztlichen Stellungnahme und unter der Bedingung ärztlicher Kontrolluntersuchungen eine Lenkberechtigung der Gruppe 1 zu erteilen oder wiederzuerteilen.
+(5) Personen, die alkohol-, suchtmittel- oder arzneimittelabhängig waren oder damit gehäuften Mißbrauch begangen haben, ist nach einer befürwortenden fachärztlichen Stellungnahme und unter der Auflage ärztlicher Kontrolluntersuchungen eine Lenkberechtigung der Gruppe 1 zu erteilen oder wiederzuerteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12158017","since":"1997-11-01"} -->
+<!-- {"label":"§ 15","id":"NOR40037069","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
 
 **Nierenerkrankungen**
-§ 15. (1) Nach einer befürwortenden Stellungnahme eines zuständigen Facharztes kann Personen, die unter einer schweren Niereninsuffizienz leiden, unter der Bedingung ärztlicher Kontrolluntersuchungen eine Lenkberechtigung der Gruppe 1 erteilt oder belassen werden.
-(2) Personen, die unter einer schweren Niereninsuffizienz leiden, darf eine Lenkberechtigung der Gruppe 2 nur in außergewöhnlichen, durch die Stellungnahme eines zuständigen Facharztes begründeten Fällen und unter der Bedingung ärztlicher Kontrolluntersuchungen erteilt oder belassen werden.
+§ 15. (1) Nach einer befürwortenden Stellungnahme eines zuständigen Facharztes kann Personen, die unter einer schweren Niereninsuffizienz leiden, unter der Auflage ärztlicher Kontrolluntersuchungen eine Lenkberechtigung der Gruppe 1 erteilt oder belassen werden.
+(2) Personen, die unter einer schweren Niereninsuffizienz leiden, darf eine Lenkberechtigung der Gruppe 2 nur in außergewöhnlichen, durch die Stellungnahme eines zuständigen Facharztes begründeten Fällen und unter der Auflage ärztlicher Kontrolluntersuchungen erteilt oder belassen werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12158018","since":"1997-11-01"} -->
