@@ -13,10 +13,10 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108716","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12117529","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-**ABSCHNITT I.**
-**Allgemeine Bestimmungen.**
+ABSCHNITT I.
+Allgemeine Bestimmungen.
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Pensionsansprüche der in Vollbeschäftigung und ständiger Verwendung stehenden Bundesbediensteten österreichischer Staatsbürgerschaft, deren Dienstverhältnis durch
 - a) das Schauspielergesetz, BGBl. Nr. 441/1922, oder
@@ -48,9 +48,7 @@ language_status: "official"
   - cc) mit einem sonstigen Bühnendienstvertrag verpflichtetes Mitglied das 50. Lebensjahr oder als
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
 - o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1990, BGBl. Nr. 305, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
-(4) Wenn es im Interesse der Bundestheater gelegen ist, können auf Antrag der Bundestheater und mit Zustimmung des Bundesministers für Finanzen auch Bundestheaterbedienstete dem Anwendungsbereich dieses Bundesgesetzes unterstellt werden, die
-- 1. die österreichische Staatsbürgerschaft nicht besitzen und nicht nach Abs. 1a dem Anwendungsbereich dieses Bundesgesetzes unterstellt sind oder
-- 2. im Abs. 3 lit. n angeführt sind.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 127/1999)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12094458","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
