@@ -96,12 +96,6 @@ Sozialversicherungsgesetzes bzw. § 129 des Gewerblichen
 Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes leistungszuständige Pensionsversicherungsträger hat das Vorliegen der Voraussetzung der Erfüllung der Wartezeit (§ 1 Abs. 1) und die Höhe der Leistungen gemäß § 5 Abs. 1, 2, 8 bzw. 9 dem zuständigen Arbeitsamt auf dessen Ersuchen unverzüglich mitzuteilen.
 (2) Soweit der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG) im Rahmen seiner Aufgaben nach § 31 Abs. 3 Z 14 und 15 des Allgemeinen Sozialversicherungsgesetzes die Verarbeitung von Daten der Versicherten für die Arbeitsämter durchführt, ist er Verarbeiter im Sinne des § 3 Z 4 des Datenschutzgesetzes. Die Inanspruchnahme des Hauptverbandes der österreichischen Sozialversicherungsträger für die Verarbeitung durch die Arbeitsämter bedarf keines Vertrages nach § 13 Abs. 2 des Datenschutzgesetzes, BGBl. Nr. 565/1978.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12096601","since":"1994-01-01"} -->
-
-**Deckung des Aufwandes**
-§ 12. (Anm.: aufgehoben durch BGBl. Nr. 25/1994)
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12096602","since":"1986-01-01","amended_by":"BGBl. Nr. 568/1985"} -->
 
