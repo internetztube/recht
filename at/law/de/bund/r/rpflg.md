@@ -136,7 +136,7 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12035620","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 16","id":"NOR12035829","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
@@ -154,12 +154,12 @@ language_status: "official"
 - 1. die Berichte an vorgesetzte Behörden;
 - 2. die Schreiben an österreichische Vertretungsbehörden im Ausland, an ausländische Vertretungsbehörden im Inland, an andere ausländische Behörden und an zwischenstaatliche Organisationen;
 - 3. die Erledigung von Beschwerden;
-- 4. - vorbehaltlich des § 17 Abs. 2 Z 3 - die Anordnung und die Abnahme eines Eides;
+- 4. die Anordnung und die Abnahme eines Eides;
 - 5. die Anordnung der Haft sowie die Umwandlung von Geldstrafen in Haft;
 - 6. Entscheidungen, bei denen ausländisches Recht anzuwenden ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12033910","since":"1986-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12035830","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 **Wirkungskreis in Zivilprozeß- und Exekutionssachen**
 § 17. (1) Der Wirkungskreis in Zivilprozeßsachen umfaßt ausschließlich die Geschäfte nach § 16 Abs. 1.
@@ -168,7 +168,7 @@ language_status: "official"
   - a) durch zwangsweise Pfandrechtsbegründung nach den §§ 87 bis 96 EO,
   - b) auf das bewegliche Vermögen nach den §§ 249 bis 345 EO;
 - 2. die Exekution zur Sicherstellung nach den §§ 371, 372 EO sowie auf Grund von Sicherstellungsaufträgen nach den §§ 232, 233 BAO oder diesen vergleichbaren Bestimmungen durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung;
-- 3. das Offenbarungseidesverfahren einschließlich der Anordnung des Eides;
+- 3. das Verfahren zur Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht;
 - 4. im Zusammenhang mit den in Z 1 und 2 angeführten Geschäften die Entscheidung über Aufschiebungsanträge nach § 42 Abs. 1 Z 2 a, 3, 4 und 6 EO, nach den §§ 7 Abs. 2 dritter Satz und 9 Abs. 3 GEG 1962 oder über Aufschiebungsanträge anläßlich eines Antrages auf Aufhebung einer gesetzwidrig oder irrtümlich erteilten Bestätigung der Vollstreckbarkeit;
 - 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962).
 (3) Dem Richter bleibt die Exekution auf Grund eines ausländischen Exekutionstitels vorbehalten.
@@ -451,3 +451,18 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 
 **Vollziehung**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 44 Z 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz betraut.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+(Anm.: aus BGBl. Nr. 628/1991, zu den §§ 16 und 17, BGBl. Nr. 560/1985)
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: mit Ablauf des 31.12.2003 außer Kraft getreten, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: Abs. 4 bis 12 betreffen andere Rechtsvorschriften)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 betrifft andere Rechtsvorschrift)
