@@ -1313,11 +1313,6 @@ C. Steuermeßbeträge.
 (2) Für die Selbstberechnung von Abgaben (§201) gilt Abs.1 sinngemäß.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
-## § 205
-<!-- {"label":"§ 205","id":"NOR12043979","since":"1980-04-19"} -->
-
-§205. (Anm.: Aufgehoben durch Art.I Z79 BG, BGBl. Nr.151/1980).
-
 ## § 206
 <!-- {"label":"§ 206","id":"NOR12043980","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1600,11 +1595,6 @@ A. Ordentliche Rechtsmittel.
 §246. (1) Zur Einbringung einer Berufung ist jeder befugt, an den der den Gegenstand der Anfechtung bildende Bescheid ergangen ist.
 (2) Zur Einbringung einer Berufung gegen Feststellungsbescheide und Grundsteuermeßbescheide ist ferner jeder befugt, gegen den diese Bescheide gemäß §191 Abs.3 und 4, und gemäß §194 Abs.5 wirken.
 
-## § 247
-<!-- {"label":"§ 247","id":"NOR12044099","since":"1980-04-19"} -->
-
-§247. (Anm.: Aufgehoben durch Art.1 Z109 BG BGBl. Nr.151/1980.)
-
 ## § 248
 <!-- {"label":"§ 248","id":"NOR12044023","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1639,11 +1629,6 @@ A. Ordentliche Rechtsmittel.
 (2) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid getroffen worden sind, so gilt Abs.1 sinngemäß.
 (3) Ist ein Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid gemäß §295 Abs.3 abgeändert oder aufgehoben worden, so kann der abändernde oder aufhebende Bescheid nicht mit der Begründung angefochten werden, daß die in dem zur Abänderung oder Aufhebung Anlaß gebenden Bescheid getroffenen Entscheidungen unzutreffend sind.
 (4) Die Abs.1 bis 3 sind insoweit nicht anzuwenden, als der dem angefochtenen Abgabenbescheid unmittelbar oder mittelbar zugrunde liegende Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid oder der zur Abänderung oder Aufhebung Anlaß gebende Bescheid dem berufenden Haftungspflichtigen (§248) gegenüber nicht wirkt und der Abgabepflichtige zur Erhebung einer Berufung gegen den zugrunde liegenden oder zur Abänderung oder Aufhebung Anlaß gebenden Bescheid der Abgabenbehörde erster Instanz befugt war.
-
-## § 253
-<!-- {"label":"§ 253","id":"NOR12044028","since":"1980-04-19"} -->
-
-§253. (Anm.: Aufgehoben durch Art.I Z114 BG, BGBl. Nr.151/1980).
 
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12044029","since":"1962-01-01"} -->
