@@ -31,12 +31,6 @@ language_status: "official"
 **Anfang der Wirksamkeit der Gesetze.**
 § 3. Die Wirksamkeit eines Gesetzes und die daraus entspringenden rechtlichen Folgen nehmen gleich nach der Kundmachung ihren Anfang; es wäre denn, daß in dem kund gemachten Gesetze selbst der Zeitpunct seiner Wirksamkeit weiter hinaus bestimmt würde.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12017694","since":"1979-01-01"} -->
-
-Umfang des Gesetzes.
-§ 4. (Anm.: Aufgehoben durch § 51 Abs. 1 Z 2, BGBl. Nr. 304/1978.)
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12017695","since":"1812-01-01"} -->
 
@@ -175,26 +169,6 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 
 **Rechte der Fremden**
 § 33. Den Fremden kommen überhaupt gleiche bürgerliche Rechte und Verbindlichkeiten mit den Eingebornen zu, wenn nicht zu dem Genusse dieser Rechte ausdrücklich die Eigenschaft eines Staatsbürgers erfordert wird. Auch müssen die Fremden, um gleiches Recht mit den Eingebornen zu genießen, in zweifelhaften Fällen beweisen, daß der Staat, dem sie angehören, die hierländigen Staatsbürger in Rücksicht des Rechtes, wovon die Frage ist, ebenfalls wie die seinigen behandle.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12017724","since":"1979-01-01"} -->
-
-§ 34. (Anm.: Aufgehoben durch § 51 Abs. 1 Z 2, BGBl. Nr. 304/1978.)
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12017725","since":"1979-01-01"} -->
-
-§ 35. (Anm.: Aufgehoben durch § 51 Abs. 1 Z 2, BGBl. Nr. 304/1978.)
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12017726","since":"1979-01-01"} -->
-
-§ 36. (Anm.: Aufgehoben durch § 51 Abs. 1 Z 2, BGBl. Nr. 304/1978.)
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12017727","since":"1979-01-01"} -->
-
-§ 37. (Anm.: Aufgehoben durch § 51 Abs. 1 Z 2, BGBl. Nr. 304/1978.)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12017728","since":"1812-01-01"} -->
