@@ -64,6 +64,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Versicherung jede für diese bedeutsame Änderung im Dienstverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Gehaltsanspruches, Antritt und Dauer eines Urlaubes gegen Einstellung der Bezüge, binnen einer Woche der Versicherungsanstalt zu melden.
 (2) Die Versicherungsanstalt kann mit dem Dienstgeber (§ 13) ein schriftliches Übereinkommen treffen, wonach er an Stelle der in Abs. 1 vorgeschriebenen Meldungen Listen an den Zahltagen oder nach Ablauf eines jeden Kalendermonates vorlegt. Die Versicherungsanstalt kann für diese Listen Vordrucke auflegen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12095474","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Meldungen zum Aufbau einer Evidenz der Arbeiterkammerzugehörigen**
+§ 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12095476","since":"1978-05-01","amended_by":"BGBl. Nr. 685/1978"} -->
 
@@ -148,6 +154,12 @@ der Beitragsgrundlage.
 **Gemeinsame Bestimmungen**
 **Verwendung der Mittel**
 § 27. Die Mittel der Kranken- und Unfallversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsanstalt auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12095497","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Vergütung für die Mitwirkung an fremden Aufgaben**
+§ 27a. Soweit die Versicherungsanstalt zur Mitwirkung an der Durchführung der den Arbeiterkammern und der Bundesarbeitskammer übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten gemäß § 45a des Arbeiterkammergesetzes 1992 verpflichtet ist, gebührt ihr zur Abgeltung der Kosten eine Vergütung, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12095498","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1253,6 +1265,13 @@ gebühren.
 **ABSCHNITT VI**
 **Bedienstete**
 § 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß § 460 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes auch auf den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt anzuwenden ist.
+
+## § 159a
+<!-- {"label":"§ 159a","id":"NOR12095657","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Abschnitt VII**
+**Datenverarbeitung**
+§ 159a. Die Versicherungsanstalt ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 159b
 <!-- {"label":"§ 159b","id":"NOR12095658","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
