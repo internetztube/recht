@@ -75,6 +75,11 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 
 § 6. Auf Aufträge der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft an die Länder, mit denen diese mit der Erfüllung der mit der Einräumung des Fruchtgenussrechtes gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113 in der jeweils geltenden Fassung, verbundenen Aufgaben betraut werden, ist das Bundesvergabegesetz 1997 nicht anzuwenden.
 
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR40048088","since":"2003-12-31","amended_by":"BGBl. I Nr. 133/2003"} -->
+
+§ 7. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft wird ermächtigt, den zuständigen Behörden besonders geschulte Personen zur Betrauung als Organe der Straßenaufsicht vorzuschlagen (§ 97 Abs. 2 StVO 1960).
+
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR40028919","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
 
