@@ -104,11 +104,6 @@ language_status: "official"
 
 § 14. Die mit der Anlegung des Eisenbahnbuches verbundenen Kosten mit Ausnahme der Beschaffung der im § 19, Absatz 2, Z 1 und 2, EAG. angeführten Verzeichnisse und Mappen, der Pläne, Pausen und zeichnerischen Darstellungen trägt der Bundesschatz.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12144450","since":"1934-04-28"} -->
-
-§ 15. Hinsichtlich der Eisenbahnlinien der Donau-Save-Adria-Eisenbahn-Gesellschaft (vormals Südbahn-Gesellschaft) sind bis auf weiteres nur die Arbeiten zur Verfassung des Bahnbestandblattes und der zweiten Abteilung des Lastenblattes durchzuführen. Die Vertretung dieser Unternehmung obliegt zu Lasten der Stelle, welche die Kosten der Anlegung des Eisenbahnbuches für die Linien dieser Gesellschaft endgültig zu tragen haben wird, der Unternehmung „Österreichische Bundesbahnen”.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12144451","since":"1934-04-28"} -->
 
