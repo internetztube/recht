@@ -1167,7 +1167,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR12015133","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 117","id":"NOR12016021","since":"1996-11-30","amended_by":"BGBl. Nr. 659/1996"} -->
 
 **Artikel117.**
 (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
@@ -1178,7 +1178,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (3) Zu einem Beschluß des Gemeinderates ist die einfache Mehrheit der in beschlußfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlußfassungserfordernisse vorgesehen werden.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluß behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
-(6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, daß die Staatsbürger, die zur Wahl des Gemeinderates berechtigt sind, den Bürgermeister wählen.
+(6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, daß die zur Wahl des Gemeinderates Berechtigten den Bürgermeister wählen.
 (7) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
@@ -1446,9 +1446,9 @@ Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesre
 (2) Wenn es in einer Vereinbarung im Sinne des Artikels 15a Absatz 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR12012645","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 139","id":"NOR12016022","since":"1996-11-30","amended_by":"BGBl. Nr. 659/1996"} -->
 
-Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Art. 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
 (3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als sie der Verfassungsgerichtshof in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, daß die ganze
 Verordnung
@@ -1457,7 +1457,7 @@ Verordnung
 - c) in gesetzwidriger Weise kundgemacht
 wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlaß für die Einleitung eines amtswegigen Verordnungsprüfungsverfahrens gegeben hat.
 (4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
-(5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, ein Jahr nicht überschreiten darf.
+(5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, 18 Monate nicht überschreiten darf.
 (6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
 ## Art. 139a
@@ -1638,7 +1638,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017375","since":"1996-08-21","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017376","since":"1996-11-30","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
