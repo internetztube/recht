@@ -1169,6 +1169,47 @@ durch das Executionsgericht.
 (3) Von da an haben die beitretenden Gläubiger dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
 (4) Das Executionsgericht, das nach den im Absatz 1 bezeichneten Acten die Versteigerung der nämlichen Liegenschaft bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, hat den Gläubiger, der den Versteigerungsantrag gestellt hat, zu verständigen, dass und welchen anhängigen Versteigerungsverfahren er beigetreten sei. Von jedem Beitritte hat das Executionsgericht außerdem den Verpflichteten, sowie diejenigen Gläubiger zu verständigen, auf deren Antrag das Versteigerungsverfahren eingeleitet wurde oder die schon früher beigetreten sind.
 
+## § 140
+<!-- {"label":"§ 140","id":"NOR12021063","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Anordnung und Vorbereitung der Schätzung; Zubehör
+§. 140.
+(1) Das Executionsgericht hat die Schätzung der zu versteigernden Liegenschaft anzuordnen; die Schätzung soll nicht vor Ablauf von drei Wochen seit der Bewilligung der Versteigerung vorgenommen werden.
+(2) Das Exekutionsgericht hat von Amts wegen die für die Schätzung benötigten Unterlagen anderer Behörden, insbesondere über den Einheitswert und über den Grundsteuermeßbetrag, beizuschaffen. Die Behörden sind zur Überlassung derselben verpflichtet.
+(3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB; § 169 Berggesetz 1975) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs sind §§ 253, 254 Abs. 1 und § 257 sinngemäß anzuwenden.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12021064","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Vornahme der Schätzung
+§ 141. (1) Die Schätzung ist nach dem Liegenschaftsbewertungsgesetz vorzunehmen, soweit im folgenden nicht anderes bestimmt wird. Der für die Schätzung maßgebliche Stichtag ist der Tag der Befundaufnahme.
+(2) Zur Befundaufnahme und Beschreibung der Liegenschaft ist ein Schätzungstermin durchzuführen. Zu diesem sind der Verplichtete, der betreibende Gläubiger sowie alle Personen zu laden, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden (Ausweise) auf der Liegenschaft dingliche Rechte und Lasten begründet sind. Mit der Leitung des Schätzungstermins ist ein Vollstreckungsorgan zu beauftragen.
+(3) Zur Schätzung ist ein beeideter Sachverständiger beizuziehen. Sind Grundstücke verschiedener Kulturgattung, Flächenwidmung oder Nutzung zu schätzen, so sind für die einzelnen Arten von Grundstücken besondere Sachverständige beizuziehen, wenn dies zur richtigen Ermittlung des Wertes unerläßlich erscheint. Die Sachverständigen werden vom Exekutionsgericht bestellt.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12021065","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Unterbleiben der Schätzung
+§. 142.
+(1) Die Anordnung der Schätzung der Liegenschaft kann unterbleiben, wenn die Liegenschaft aus Anlaß eines früheren Versteigerungsverfahrens geschätzt wurde, seither nicht mehr als ein Jahr verstrichen ist und eine wesentliche Veränderung der Beschaffenheit der Liegenschaft inzwischen nicht stattgefunden hat. Unter der gleichen Voraussetzung kann von der neuerlichen Beschreibung und Schätzung des Zubehörs einer Liegenschaft abgesehen werden, falls sich während des seit dem früheren Exekutionsverfahren verstrichenen Jahres weder Beschaffenheit noch Umfang dieses Zubehörs wesentlich geändert haben.
+(2) In einem solchen Falle wird das Ergebnis der früheren Beschreibung und Schätzung dem Versteigerungsverfahren zugrunde gelegt und die Beschreibung des Zubehörs durch Anmerkung auf dem bei der früheren Beschreibung aufgenommenen Protokolle vollzogen.
+(3) Der Beschlußfassung hat eine Einvernehmung beider Teile oder, wenn ein Antrag vorliegt, des Gegners des Antragstellers vorherzugehen.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12021066","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Umfang der Schätzung
+§ 143. (1) Bei der Schätzung ist zu ermitteln, welchen Wert die Liegenschaft bei Aufrechterhaltung der Belastungen und welchen Wert sie ohne diese Belastung hat. Außerdem sind die auf der Liegenschaft lastenden Dienstbarkeiten, Ausgedinge, anderen Reallasten, auf der Liegenschaft eingetragenen Bestandrechte und das Baurecht für sich zu schätzen und die ihnen entsprechenden Kapitalbeträge zu ermitteln.
+(2) Wenn auf der Liegenschaft Lasten haften, die auf den Ersteher von Rechts wegen übergehen, ist nur der Wert zu ermitteln, den die Liegenschaft bei Aufrechterhaltung der Last hat. Eine abgesonderte Schätzung des aus der Last entspringenden Rechtes entfällt.
+(3) Bilden mehrere Grundbuchskörper eine wirtschaftliche Einheit, so ist zu ermitteln, welchen Wert jeder Grundbuchskörper für sich allein und welchen alle zusammen als wirtschaftliche Einheit haben.
+(4) Hat das Gericht die grundstücksweise Versteigerung eines Grundbuchskörpers bewilligt, so ist zu ermitteln, welchen Wert jedes einzelne Grundstück für sich allein und welchen Wert der gesamte Grundbuchskörper hat.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12021067","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Festsetzung des Schätzwertes
+§ 144. Das Gericht hat den Schätzwert durch Beschluß festzusetzen. Vor der Festsetzung des Schätzwertes sind der Verpflichtete, der betreibende Gläubiger sowie alle Personen, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden (Ausweise) auf der Liegenschaft dingliche Rechte und Lasten begründet sind, einzuvernehmen (§ 55 Abs. 1). Auf Vorbringen im Rekurs gegen den Beschluß auf Festsetzung des Schätzwertes darf nur dann Rücksicht genommen werden, wenn es bei der Einvernehmung bereits erstattet wurde.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12021068","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -1347,6 +1388,14 @@ Eine gemäß §. 158 angeordnete Verwaltung hat, wenn der Zuschlag rechtskräfti
 
 §. 165.
 Die vorläufige Feststellung des Lastenstandes erfolgt nach dem letzten Grundbuchsstande und nach den amtlichen Mittheilungen und Ausweisen, die dem Gerichte über die Belastung der Liegenschaft und über die bei der Meistbotsvertheilung voraussichtlich zu berücksichtigenden Ansprüche und Rechte vorliegen. Wer bei der mündlichen Verhandlung die Unrichtigkeit solcher für die Feststellung des Lastenstandes wesentlicher Angaben behauptet, insbesondere wer Angaben über die Höhe oder Rangordnung von Ansprüchen und Lasten bestreitet, die hiebei in Anschlag zu bringen wären, oder wer geltend macht, dass dieselben schon ganz oder theilweise erloschen sind, muss seine Behauptung spätestens innerhalb fünf Tagen nach der Tagsatzung dem Gerichte glaubhaft machen, widrigens der Lastenstand nach Inhalt der obbezeichneten Acten und unter Beobachtung der im §. 166 angegebenen Grundsätze festgestellt wird.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12021089","since":"1992-07-01"} -->
+
+§. 166.
+(1) Soweit sich nicht aus der mündlichen Verhandlung oder aus den vorliegenden Acten etwas anderes ergibt, sind bei der vorläufigen Feststellung des Lastenstandes bedingte Forderungen als unbedingt, betagte als fällig zu behandeln; bei Ansprüchen auf wiederkehrende Leistungen ist der gegenwärtige Capitalswert des Bezugsrechtes anzusetzen. Verzinslichen Forderungen muss, sofern sich nicht aus der mündlichen Verhandlung oder aus den vorliegenden Acten etwas anderes ergibt, ein einjähriger Zinsenrückstand hinzugeschlagen und unter derselben Beschränkung auch bei Rechten auf den Bezug wiederkehrender Leistungen ein einjähriger Rückstand der fällig gewordenen Leistungen angenommen werden. Simultanhypotheken sind bei jeder Liegenschaft nach dem im §. 222 Absatz 2, angegebenen Verhältnisse in Ansatz zu bringen; es sind jedoch der Berechnung, wenn alle mit der Simultanhypothek belasteten Liegenschaften versteigert werden, statt der Reste der Vertheilungsmassen die ermittelten Schätzwerte, wenn hingegen nur einzelne der simultan haftenden Liegenschaften versteigert werden, die Einheitswerte sämmtlicher simultan haftenden Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet.
+(2) Forderungen von unbestimmter Höhe sind nach dem angegebenen Höchstbetrage in Ansatz zu bringen; vorgemerkte Forderungen sind nur zu berücksichtigen, wenn die Rechtfertigungsfrist noch nicht abgelaufen ist oder der Rechtfertigungsprocess schon anhängig gemacht wurde.
+(3) Lasten und Rechte, die vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen oder nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung zu löschen sind (§. 150), bleiben bei der vorläufigen Feststellung des Lastenstandes außer Ansatz.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12021090","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1811,6 +1860,15 @@ Besondere Bestimmungen.
 **§. 221.**
 (1) Die Beträge, welche aus der Vertheilungsmasse nach barer Berichtigung der dem Gläubiger nach §§. 216 und 217 zukommenden Nebengebüren auf pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung entfallen, sind für die Zeit bis zum Eintritte der Bedingung zinstragend anzulegen.
 (2) Die Zinsen sind dem bedingt berechtigten Gläubiger, wenn diesem aber der Zinsenbezug nicht gebürt, den im §. 220 Absatz 2, genannten Personen zuzuweisen. Für die Verwendung des frei werdenden Capitales gelten die Vorschriften des §. 219 Absatz 2.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR12021145","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+§. 222
+(1) Forderungen, für die eine Simultanhypothek bestellt ist, sind durch Barzahlung aus der Vertheilungsmasse zu berichtigen (§§. 216 und 217).
+(2) Werden sämmtliche für die Forderung ungetheilt haftenden Liegenschaften versteigert, so haben die einzelnen Vertheilungsmassen zur Befriedigung der Forderung mit jener Theilsumme beizutragen, die sich zur Forderung einschließlich ihrer Nebengebüren verhält, wie der bei jeder einzelnen Liegenschaft nach Berichtigung der vorausgehenden Ansprüche erübrigende Rest der Vertheilungsmasse zur Summe aller dieser Reste.
+(3) Fordert der Gläubiger die Bezahlung in einem anderen Verhältnisse, so können die nachstehenden Berechtigten, die infolge dessen weniger erhalten, als wenn der Gläubiger seine Befriedigung gemäß Absatz 2 aus allen versteigerten Liegenschaften genommen hätte, begehren, dass aus den einzelnen Vertheilungsmassen der Betrag, welcher nach der in Absatz 2 vorgesehenen Vertheilung auf die ungetheilt haftende Forderung entfallen wäre, insoweit an sie abgeführt werde, als dies zur Deckung ihres Ausfalles nothwendig ist.
+(4) Wenn nicht sämtliche mitverhafteten Liegenschaften zur Versteigerung gelangen, sind der Berechnung des den nachstehenden Berechtigten gebührenden Ersatzes anstelle der Restbeträge der einzelnen Verteilungsmassen die Einheitswerte sämtlicher ungeteilt haftender Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet. Der Ersatzanspruch der nachstehenden Berechtigten ist in diesem Falle zu deren Gunsten auf den nicht versteigerten, mitverhafteten Liegenschaften in der Rangordnung der ganz oder theilweise getilgten und gleichzeitig zu löschenden Forderung des befriedigten Simultanpfandgläubigers einzuverleiben. Diese Einverleibung ist vom Gerichte auf Antrag zu verfügen.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR12021146","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3222,6 +3280,13 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (1) Die durch einen vollstreckbaren Titel angeordnete körperliche Theilung einer gemeinschaftlichen unbeweglichen Sache, die in gleicher Weise angeordnete Erbtheilung oder Theilung einer anderen Vermögensmasse und die durch einen vollstreckbaren Titel angeordnete Berichtigung einer streitigen Grenze sind durch einen richterlichen Beamten des Executionsgerichtes, mit entsprechender Bedachtnahme auf die Vorschriften der §§. 841 bis 853 a. b. G. B. unter Zuziehung der Betheiligten auszuführen.
 (2) Die im Theilungs- und Grenzberichtigungsverfahren ergehenden Beschlüsse des Richters können mit Ausnahme des Beschlusses, wodurch die Theilung oder der Grenzlauf endgiltig bestimmt werden, mittels Recurs nicht angefochten werden.
 
+## § 352
+<!-- {"label":"§ 352","id":"NOR12021302","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+
+Versteigerung einer gemeinschaftlichen Liegenschaft.
+§. 352.
+Betrifft der Anspruch die gerichtliche Versteigerung einer gemeinschaftlichen Liegenschaft zum Zwecke der Auseinandersetzung, so haben auf dessen Vollstreckung die Bestimmungen der §§ 272 bis 279 des kaiserlichen Patentes vom 9. August 1854, R. G. Bl. Nr. 208, Anwendung zu finden.
+
 ## § 352a
 <!-- {"label":"§ 352a","id":"NOR12021303","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -3653,6 +3718,20 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Artikel III.**
 **(Anm.: Zu § 293 EO, RGBl. Nr. 79/1896.)**
 Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geldforderungen ganz entziehen oder nur in bestimmten Grenzen oder unter bestimmten Beschränkungen unterwerfen, finden die Bestimmungen des § 293 EO. in der Fassung des Artikels I, Z 4, dieses Gesetzes Anwendung.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160156","since":"1992-07-01"} -->
+
+**Artikel IV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: Zu den §§ 140, 141, 143 und 144 der EO, RGBl. Nr. 79/1896)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
+(2) 1. Dieses Bundesgesetz ist anzuwenden auf
+- a) Bewertungen, die ab dem 1. Juli 1992 angeordnet werden, auch wenn der Bewertungsstichtag vor dem 1. Juli 1992 liegt,
+- b) hinsichtlich seines Artikels II auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verlassenschaftsverfahren, wenn die Errichtung des Inventars nach dem 30. Juni 1992 angeordnet wurde.
+- c) hinsichtlich seines Artikels III auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Exekutionsverfahren, die Z 2, 4 und 5 jedoch nur dann, wenn die Schätzung der zu versteigernden Liegenschaft nach dem 30. Juni 1992 angeordnet wurde.
+(Anm.: Abs. 3 Außerkrafttretensregelungen)
+(Anm.: Abs. 4 Vollziehungsklausel)
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160155","since":"1983-05-01"} -->
