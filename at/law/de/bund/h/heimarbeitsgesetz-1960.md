@@ -666,10 +666,11 @@ S. 441,
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 24, 39 Abs. 4, 58a, 61 Abs. 2, soweit die Entbindung von der Verschwiegenheitspflicht des Vorsitzenden (Stellvertreters) der Berufungskommission in Frage kommt, der Bundesminister für Justiz, hinsichtlich des § 63 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12094816","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
+<!-- {"label":"§ 74","id":"NOR40009486","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 Inkrafttreten
-§ 74. § 8 Abs. 2 lit. c, Abs. 3 erster Satz, Abs. 5 letzter Satz, Abs. 6 und 7, § 9 Abs. 1, § 10, § 12, § 18, § 23 Abs. 2, § 24, § 25, § 26, § 27 Abs. 1 und 2, § 27a, § 27b, § 30 Abs. 2, 4 und 5, § 32 Abs. 2 letzter Satz, § 39 Abs. 4, 5 und 7 und § 64 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1992 treten mit 1. Jänner 1993 in Kraft.
+§ 74. (1) § 8 Abs. 2 lit. c, Abs. 3 erster Satz, Abs. 5 letzter Satz, Abs. 6 und 7, § 9 Abs. 1, § 10, § 12, § 18, § 23 Abs. 2, § 24, § 25, § 26, § 27 Abs. 1 und 2, § 27a, § 27b, § 30 Abs. 2, 4 und 5, § 32 Abs. 2 letzter Satz, § 39 Abs. 4, 5 und 7 und § 64 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und gilt für Heimarbeitsverhältnisse, die nach dem 31. Dezember 2000 (Tag vor dem Inkrafttreten) begründet werden, sowie für vorher begründete Heimarbeitsverhältnisse mit dem Arbeitsjahr, das nach dem 31. Dezember 2000 (Tag vor dem Inkrafttreten) beginnt.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12094817","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
