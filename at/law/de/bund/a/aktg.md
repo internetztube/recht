@@ -1312,12 +1312,12 @@ Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 Sind vor Eintragung der Gesellschaft Vereinbarungen getroffen worden, wonach auf das genehmigte Kapital eine Sacheinlage zu leisten ist, so muß die Satzung die im Fall der Ausgabe gegen Sacheinlagen bezeichneten Festsetzungen enthalten. Dabei gelten sinngemäß § 20 Abs. 2, §§ 24 bis 27, § 29 Abs. 2 Z 2, 4 und 5, § 42 über die Gründung der Gesellschaft; an die Stelle der Gründer tritt der Vorstand und an die Stelle der Anmeldung und Eintragung der Gesellschaft die Anmeldung und Eintragung der Durchführung der Erhöhung des Grundkapitals.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12027419","since":"1966-06-05","amended_by":"BGBl. Nr. 70/1966"} -->
+<!-- {"label":"§ 174","id":"NOR12035824","since":"1992-01-01","amended_by":"BGBl. Nr. 625/1991"} -->
 
 **Vierter Unterabschnitt**
-§ 174. Wandelschuldverschreibungen. Gewinnschuldverschreibungen
+**§ 174. Wandelschuldverschreibungen. Gewinnschuldverschreibungen**
 (1) Die Ausgabe von Schuldverschreibungen, bei denen den Gläubigern ein Umtausch- oder Bezugsrecht auf Aktien eingeräumt wird (Wandelschuldverschreibungen), oder von Schuldverschreibungen, bei denen die Rechte der Gläubiger mit Gewinnanteilen von Aktionären in Verbindung gebracht werden (Gewinnschuldverschreibungen), ist nur auf Grund eines Beschlusses der Hauptversammlung zulässig. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine andere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen. § 149 Abs. 2 gilt sinngemäß.
-(2) Wandelschuldverschreibungen und Gewinnschuldverschreibungen dürfen nur mit Bewilligung des Bundesministeriums für Finanzen ausgegeben werden; die Bewilligung ist zu erteilen, wenn nicht gesamtwirtschaftliche Interessen entgegenstehen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 625/1991)
 (3) Abs. 1 gilt sinngemäß für die Gewährung von Genußrechten.
 (4) Auf Wandelschuldverschreibungen, Gewinnschuldverschreibungen und Genußrechte haben die Aktionäre ein Bezugsrecht; § 153 gilt sinngemäß.
 
