@@ -41,11 +41,11 @@ language_status: "official"
 § 5. Öffentliche Denkmäler zu Ehren der im § 1 bezeichneten Personen oder zu Ehren der von den Streitkräften einer alliierten Macht im Kampfe um die Befreiung Österreichs vollführten Heldentaten sowie die von den alliierten Mächten errichteten und als solche bezeichneten Gedächtnisstätten sind, gleichgültig in wessen Eigentum sie stehen, Denkmäler im Sinne des Denkmalschutzgesetzes, B. G. Bl. Nr. 533/1923.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255032","since":"1948-09-08"} -->
+<!-- {"label":"§ 6","id":"NOR12058300","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
 
 § 6. (1) Wer aus politischer Gehässigkeit die Grabstätten einer der im § 1 bezeichneten Personen zerstört, beschädigt oder verunehrt oder sich an dem Leichnam oder der Asche des Toten vergreift, macht sich eines Verbrechens schuldig und wird, sofern die Tat nicht eine schwerer verpönte strafbare Handlung darstellt, mit Freiheitsstrafe von einem bis zu fünf Jahren bestraft.
 (2) Ebenso wird bestraft, wer aus politischer Gehässigkeit ein öffentliches Denkmal zu Ehren der im § 1 bezeichneten Personen oder zu Ehren der von Streitkräften einer alliierten Macht im Kampfe um die Befreiung Österreichs vollführten Heldentaten oder eine von einer der alliierten Mächte errichtete und als solche bezeichnete Kriegsgedächtnisstätte zerstört, beschädigt oder besudelt.
-(3) Ist der Täter ein Ausländer, so ist auf Landesverweisung zu erkennen, auch wenn die Tat eine schwerer verpönte strafbare Handlung darstellt.
+(Anm.: Abs. 3 aufgehoben durch Art. IX Abs. 1, BGBl. Nr. 422/1974)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12058301","since":"1948-09-08"} -->
