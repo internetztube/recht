@@ -1,0 +1,805 @@
+---
+title: "Strafvollzugsgesetz"
+short: "StVG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 144/1969"
+source_id: "10002135"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Strafvollzugsgesetz
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12028172","since":"1970-01-01"} -->
+
+**Vollzugsoberbehörde**
+§ 12. (1) Für die gerichtlichen Gefangenenhäuser ist der Präsident des in Strafsachen tätigen Gerichtshofes erster Instanz, in dessen Sprengel die Gefangenenhäuser liegen, Vollzugsoberbehörde.
+(2) Der Vollzugsoberbehörde stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über die gerichtlichen Gefangenenhäuser und die Entscheidung über Beschwerden gegen die Leiter dieser Gefangenenhäuser und deren Entscheidungen zu.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12028173","since":"1970-01-01"} -->
+
+**Oberste Vollzugsbehörde**
+§ 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
+(2) Das Bundesministerium für Justiz hat für die Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen sowie dafür vorzusorgen, daß die Anstalten entsprechend den Bestimmungen dieses Bundesgesetzes betrieben werden können. Ihm stehen ferner nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und die in den §§ 10, 18, 24, 25, 32, 69, 78, 84, 97, 101, 121, 134 und 135 vorgesehenen Verfügungen und Entscheidungen zu, hinsichtlich der Strafvollzugsanstalten auch die im § 12 Abs. 2 vorgesehenen Verfügungen und Entscheidungen.
+(3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12028174","since":"1970-01-01"} -->
+
+**Aufsicht über den Strafvollzug**
+§ 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug von Freiheitsstrafen innerhalb des Bereiches der ihnen unterstellten Einrichtungen, im übrigen, unbeschadet der Bestimmungen des Bundes-Verfassungsgesetzes in der Fassung vom Jahre 1929 über die richterliche Unabhängigkeit, innerhalb ihrer Sprengel durch die Vollzugsoberbehörden und im ganzen Bundesgebiet durch das Bundesministerium für Justiz zu überwachen.
+(2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen. Sie haben zu diesem Zweck regelmäßig in den Anstalten Nachschau zu halten und wahrgenommene Mißstände abzustellen; über Mißstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der gerichtlichen Gefangenenhäuser der Vollzugsoberbehörde und die Leiter der Strafvollzugsanstalten sowie die Vollzugsoberbehörden dem Bundesministerium für Justiz zu berichten.
+(3) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist im § 18 bestimmt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12028175","since":"1970-01-01"} -->
+
+**Gebühren der Sachverständigen im Verfahren der Vollzugsbehörden**
+§ 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1965, in der jeweils geltenden Fassung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12028179","since":"1970-01-01"} -->
+
+**Fünfter Unterabschnitt**
+**Vollzugsunterlagen**
+§ 19. (1) In jeder Anstalt zum Vollzug von Freiheitsstrafen ist ein Verzeichnis aller Strafgefangenen zu führen.
+(2) Alle denselben Strafgefangenen betreffenden Geschäftsstücke sind als Personalakt dieses Strafgefangenen zu vereinigen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12028180","since":"1970-01-01"} -->
+
+**Zweiter Abschnitt**
+**GRUNDSÄTZE DES STRAFVOLLZUGES**
+**Erster Unterabschnitt**
+**Allgemeine Grundsätze**
+**Zwecke des Strafvollzuges**
+§ 20. (1) Der Vollzug der Freiheitsstrafen soll den Verurteilten zu einer rechtschaffenen und den Erfordernissen des Gemeinschaftslebens angepaßten Lebenseinstellung verhelfen und sie abhalten, schädlichen Neigungen nachzugehen. Der Vollzug soll außerdem den Unwert des der Verurteilung zugrunde liegenden Verhaltens aufzeigen.
+(2) Zur Erreichung dieser Zwecke und zur Aufrechterhaltung der Sicherheit und Ordnung in den Anstalten zum Vollzug von Freiheitsstrafen sind die Strafgefangenen nach Maßgabe der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften von der Außenwelt abzuschließen, sonstigen Beschränkungen ihrer Lebensführung zu unterwerfen und erzieherisch zu beeinflussen.
+(3) Wird eine Untersuchungshaft nur deshalb nicht verhängt oder aufrechterhalten, weil sich der Beschuldigte in Strafhaft befindet, so haben die im Vollzug der Freiheitsstrafen gegenüber dem Vollzug der Untersuchungshaft vorgesehenen Lockerungen in der Abschließung des Strafgefangenen von der Außenwelt so lange und in dem Ausmaß zu entfallen, als es der Zweck der Untersuchungshaft im Einzelfall erfordert.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12028181","since":"1970-01-01"} -->
+
+**Abschließung**
+§ 21. (1) Die Strafgefangenen dürfen, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, die Anstalt zum Vollzug von Freiheitsstrafen bis zu ihrer Entlassung nicht verlassen, Außenarbeiten nur unter Aufsicht verrichten und mit Personen außerhalb der Anstalt nicht verkehren.
+(2) Art und Ausmaß des Verkehrs zwischen den im Strafvollzug tätigen Personen, den sonst für die Anstalt tätigen Personen sowie den Bediensteten der öffentlichen Verwaltung, Unternehmern, anderen privaten Auftraggebern (§ 45 Abs. 2) und deren Bediensteten einerseits und den Strafgefangenen anderseits haben sich nach den Zwecken des Strafvollzuges zu richten.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12028182","since":"1970-01-01"} -->
+
+**Verschärfungen**
+§ 23. (1) Wie die im Strafurteil angeordneten Verschärfungen zu vollziehen sind, bestimmt das Strafgesetz.
+(2) An Strafgefangenen, die bettlägerig krank sind, dürfen Verschärfungen nicht vollzogen werden, ebenso nicht an anderen Strafgefangenen, wenn und solange nach der Erklärung des Anstaltsarztes ihre Gesundheit dadurch gefährdet würde.
+(3) Strafgefangene, an denen eine Verschärfung nach § 19 Abs. 1 lit. a des Strafgesetzes vollzogen wird, sind vom Anstaltsarzt zweimal in jeder Woche aufzusuchen. Hat der den ärztlichen Dienst versehende Arzt die Anstalt nicht so oft aufzusuchen, so sind solche Strafgefangene einmal in jeder Woche von ihm und ein weiteres Mal in jeder Woche von einem im Sanitätsdienst erfahrenen Strafvollzugsbediensteten aufzusuchen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12028183","since":"1970-01-01"} -->
+
+**Vergünstigungen**
+§ 24. (1) Einem Strafgefangenen, der durch gute Führung erkennen läßt, daß er an der Erreichung des erzieherischen Zweckes der Strafe mitwirkt, sind unbeschadet der Bestimmungen dieses Bundesgesetzes über den Vollzug in Stufen auf sein Ansuchen geeignete Vergünstigungen zu gewähren.
+(2) Als Vergünstigungen dürfen nur solche Abweichungen von der in diesem Bundesgesetze bestimmten allgemeinen Art des Strafvollzuges gestattet werden, die die Zwecke dieses Vollzuges (§ 20) nicht beeinträchtigen.
+(3) Über die Gewährung, Beschränkung und Entziehung von Vergünstigungen hat unbeschadet der Bestimmungen dieses Bundesgesetzes über das Verfahren bei Ordnungswidrigkeiten und bei Beschwerden der Anstaltsleiter zu entscheiden. Andere als die im folgenden besonders angeführten Vergünstigungen dürfen nur mit Genehmigung des Bundesministeriums für Justiz gewährt werden:
+- 1. Gebrauch eigener Leibwäsche (§ 39 Abs. 2);
+- 2. Ausschmückung des Haftraumes (§ 40 Abs. 2 Z. 1);
+- 3. längere Beleuchtung des Haftraumes (§ 40 Abs. 2 Z. 2);
+- 4. außerordentliche Arbeitsvergütung (§ 53);
+- 5. Geldbelohnung (§ 55);
+- 6. Zeichnen und Malen (§ 63);
+- 7. Teilnahme am Fernsehempfang und an Veranstaltungen (§ 65).
+(4) Soweit ein Strafgefangener die ihm gewährten Vergünstigungen mißbraucht oder sonst die Voraussetzungen, unter denen sie gewährt worden sind, nachträglich wieder wegfallen, sind die Vergünstigungen zu beschränken oder zu entziehen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12028184","since":"1970-01-01"} -->
+
+**Hausordnung**
+§ 25. (1) Der Anstaltsleiter hat die Anordnungen über die Besuchszeiten (§ 94 Abs. 1), über das mündliche Vorbringen von Ansuchen und Beschwerden (§§ 119 und 120 Abs. 2) und andere unter Berücksichtigung der Verhältnisse der Anstalt ergehende allgemeine Anordnungen über den Vollzug, soweit sie das Verhalten der Strafgefangenen betreffen und ihrer Art nach nicht bloß vorübergehender Natur sind, in einer Hausordnung zusammenzufassen. Die Hausordnung bedarf der Genehmigung des Bundesministeriums für Justiz.
+(2) Je ein Abdruck der Hausordnung und der das Verhalten der Strafgefangenen betreffenden Bestimmungen dieses Bundesgesetzes ist in jedem Haftraum aufzulegen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12028185","since":"1970-01-01"} -->
+
+**Allgemeine Pflichten der Strafgefangenen**
+§ 26. (1) Die Strafgefangenen haben den Anordnungen der im Strafvollzug tätigen Personen Folge zu leisten. Sie dürfen die Befolgung von Anordnungen nur ablehnen, wenn die Anordnung gegen strafgesetzliche Vorschriften verstößt oder die Befolgung dagegen verstoßen oder offensichtlich die Menschenwürde verletzen würde.
+(2) Die Strafgefangenen haben alles zu unterlassen, was die Sicherheit und Ordnung in der Anstalt oder sonst die Verwirklichung der Grundsätze des Strafvollzuges gefährden könnte. Sie haben sich so zu benehmen, wie es der Anstand gebietet.
+(3) Die Strafgefangenen dürfen nicht eigenmächtig die ihnen zum Aufenthalt angewiesenen Räume verlassen oder die ihnen bei der Arbeit, bei der Bewegung im Freien, im gemeinsamen Schlafraum oder sonst zugewiesenen Plätze wechseln. Sie haben sich an die Tageseinteilung zu halten.
+(4) Die Strafgefangenen haben die auf die Vermittlung einer rechtschaffenen Lebenseinstellung und auf ihre Wiedereingliederung in das Gemeinschaftsleben gerichteten Bemühungen nach Kräften zu unterstützen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12028186","since":"1970-01-01"} -->
+
+**Verbot der Selbstbeschädigung und des Tätowierens**
+§ 27. (1) Die Strafgefangenen dürfen sich nicht am Körper verletzen oder an der Gesundheit schädigen, um sich zur Erfüllung ihrer Pflichten untauglich zu machen; sie dürfen sich auch nicht zu diesem Zweck durch einen anderen verletzen oder schädigen lassen.
+(2) Das Tätowieren ist verboten.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12028188","since":"1970-01-01"} -->
+
+**Rauchen**
+§ 29. Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, dürfen die Strafgefangenen in der Pause nach dem Mittagessen, während der Bewegung im Freien, während der Arbeitspausen bei Außenarbeiten und in der Freizeit rauchen, es sei denn, daß davon eine Gefährdung ihrer Gesundheit oder der Sicherheit der Anstalt zu besorgen wäre oder andere Personen dadurch belästigt würden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12028189","since":"1970-01-01"} -->
+
+**Geschäfts- und Spielverbot**
+§ 30. (1) Die Strafgefangenen dürfen weder mit einer im Strafvollzug tätigen Person noch mit einem in derselben Anstalt angehaltenen Strafgefangenen oder Untersuchungshäftling Geschäfte abschließen.
+(2) Die Strafgefangenen dürfen sich an Preisausschreiben, Lotteriespielen und anderen Spielen um einen Einsatz nicht beteiligen.
+(3) Soweit in diesem Bundesgesetz nichts anderes bestimmt und davon keine Gefährdung der Ordnung des Strafvollzuges zu befürchten ist, dürfen die Strafgefangenen Nahrungs- und Genußmittel geringen Wertes als Geschenk annehmen; die Entscheidung darüber steht dem Anstaltsleiter oder dem von ihm hiezu ermächtigten unmittelbar aufsichtführenden Strafvollzugsbediensteten zu.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12028190","since":"1970-01-01"} -->
+
+**Unterhalt**
+§ 31. (1) Die Anstalten zum Vollzug von Freiheitsstrafen haben nach Maßgabe der Bestimmungen dieses Bundesgesetzes für den Unterhalt der Strafgefangenen zu sorgen.
+(2) Soweit die Strafgefangenen sich Sachgüter oder Leistungen gegen Entgelt verschaffen dürfen, können sie dafür außer in den in diesem Bundesgesetze bestimmten Fällen nur das Hausgeld verwenden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12028192","since":"1970-01-01"} -->
+
+**Besitz von Gegenständen**
+§ 33. (1) Die Strafgefangenen dürfen weder Geld noch andere als die ihnen bei der Aufnahme belassenen oder später ordnungsgemäß überlassenen Gegenstände in ihrem Gewahrsam haben.
+(2) Außer den in diesem Bundesgesetz sonst bestimmten Fällen sind den Strafgefangenen nur solche eigene Gegenstände zu überlassen, die ihnen bei der Aufnahme zu belassen gewesen wären (§ 132 Abs. 2).
+(3) Alle den Strafgefangenen überlassenen Gegenstände sind zu verzeichnen. Ist ein Mißbrauch zu besorgen, so sind die Gegenstände wieder abzunehmen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12028193","since":"1970-01-01"} -->
+
+**Bezug von Bedarfsgegenständen**
+§ 34. Die Strafgefangenen dürfen unbeschadet der §§ 112 Abs. 2 und 114 Abs. 1 wenigstens alle drei Wochen und höchstens einmal in der Woche auf eigene Kosten vom Anstaltsleiter zugelassene zusätzliche Nahrungs- und Genußmittel sowie Körperpflegemittel und andere einfache Gegenstände des täglichen Bedarfs durch Vermittlung der Anstalt beziehen. Berauschende Mittel dürfen nicht zugelassen werden, alkoholhaltige Körperpflegemittel nur, soweit ein Mißbrauch nicht zu besorgen ist.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12028194","since":"1970-01-01"} -->
+
+**Behandlung von Anstaltsgut**
+§ 35. Die Strafgefangenen haben von ihnen benützte Anstaltsräume und deren Einrichtung sauber und in Ordnung zu halten und die ihnen überlassenen Anstaltssachen sowie die Gegenstände, mit denen sie bei Verrichtung der ihnen zugewiesenen Arbeit zu tun haben, schonend zu behandeln, soweit es notwendig ist zu pflegen und nur ihrer Zweckbestimmung entsprechend zu gebrauchen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12028195","since":"1970-01-01"} -->
+
+**Meldepflicht**
+§ 36. (1) Jeder Strafgefangene, der erkrankt, verletzt oder von Ungeziefer befallen ist, hat dies unverzüglich zu melden.
+(2) Ebenso ist jeder Strafgefangene, der etwas wahrnimmt, woraus eine ernste Gefahr für die körperliche Sicherheit von Menschen oder für die im § 35 bezeichneten Gegenstände in großem Ausmaß entstehen könnte, verpflichtet, dies unverzüglich zu melden, wenn er die Meldung leicht und ohne sich einer Gefahr auszusetzen erstatten kann.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12028196","since":"1970-01-01"} -->
+
+**Verfall von Geld und Gegenständen**
+§ 37. (1) Werden bei einem Strafgefangenen Geld oder Gegenstände entdeckt, die ihm nicht ordnungsgemäß überlassen worden sind, so sind das Geld und die Gegenstände zugunsten des Bundes für verfallen zu erklären, soweit nicht dritte Personen ein nach § 367 des Allgemeinen bürgerlichen Gesetzbuches geschütztes Eigentum nachweisen und sie an dem Zustandekommen des verbotenen Besitzes kein Verschulden trifft. Ebenso ist vorzugehen, wenn sonst im Bereich einer Anstalt zum Vollzug von Freiheitsstrafen verborgenes Geld oder verborgene Gegenstände (§ 395 des Allgemeinen bürgerlichen Gesetzbuches) oder Sachen entdeckt werden, die offensichtlich dazu bestimmt sind, daß sie einem Strafgefangenen entgegen den Bestimmungen dieses Bundesgesetzes zukommen.
+(2) Die Entscheidung über den Verfall steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 2).
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12028197","since":"1970-01-01"} -->
+
+**Zweiter Unterabschnitt**
+**Verpflegung, Bekleidung und Unterbringung**
+**Verpflegung**
+§ 38. (1) Die Strafgefangenen sind mit einfacher Anstaltskost ausreichend zu verpflegen. Die Kost muß den ernährungswissenschaftlichen Erkenntnissen entsprechen und schmackhaft sein; sie ist zu den für die Einnahme von Mahlzeiten allgemein üblichen Tageszeiten auszugeben.
+(2) Die Kost ist für alle Strafgefangenen desselben Geschlechtes nach Art und Maß gleich, soweit nicht für Strafgefangene, die schwere Arbeit verrichten, eine reichlichere Verpflegung zweckmäßig ist, der Anstaltsarzt für einzelne Strafgefangene wegen ihres Gesundheitszustandes etwas anderes verordnet oder die Rücksichtnahme auf die dem Glaubensbekenntnis des Strafgefangenen entsprechenden Speisegebote Ausnahmen verlangt; ist eine Rücksichtnahme auf diese Speisegebote nach den Einrichtungen der Anstalt nicht möglich, so ist den Strafgefangenen zu gestatten, sich insoweit eine diesen Geboten entsprechende Verpflegung unter Bedachtnahme auf Art und Maß der Anstaltskost von dritter Seite zur Verfügung stellen zu lassen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12028198","since":"1970-01-01"} -->
+
+**Bekleidung**
+§ 39. (1) Die Strafgefangenen haben außer in den in diesem Bundesgesetz bestimmten Fällen Anstaltskleidung und -wäsche zu tragen. Auch das Bettzeug sowie Hand- und Taschentücher sind von der Anstalt beizustellen.
+(2) Als Vergünstigung kann Strafgefangenen der Gebrauch eigener Leibwäsche gestattet werden, soweit die regelmäßige Reinigung der Wäsche in der Anstalt möglich ist oder außerhalb der Anstalt von dritter Seite für den Strafgefangenen besorgt wird.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12028199","since":"1970-01-01"} -->
+
+**Unterbringung**
+§ 40. (1) Die Strafgefangenen sind in einfach und zweckmäßig eingerichteten Räumen mit ausreichendem Luftraum und genügendem Tageslicht unterzubringen. Die Hafträume sind gut zu lüften und in der kalten Jahreszeit entsprechend zu heizen. Bei Dunkelheit sind sie außerhalb der Zeit der Nachtruhe so zu beleuchten, daß die Strafgefangenen ohne Gefährdung des Augenlichtes lesen und arbeiten können.
+(2) Als Vergünstigung kann Strafgefangenen gestattet werden:
+- 1. die Ausschmückung des Haftraumes mit Blumen und Bildern, soweit dadurch die Ordnung im Haftraum nicht beeinträchtigt wird;
+- 2. die längere Beleuchtung des Haftraumes am Abend im Ausmaß von höchstens zwei Stunden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12028201","since":"1970-01-01"} -->
+
+**Hygiene**
+§ 42. (1) Die Anstalten sind sauber zu halten.
+(2) Die Strafgefangenen haben ihren Körper so zu pflegen, wie es Gesundheit, Reinlichkeit und Schicklichkeit erfordern. Die Körperpflege ist unter Wahrung des Anstandes zu überwachen. Eine im Zeitpunkt des Strafantrittes getragene ordentliche Haar- oder Barttracht darf beibehalten werden. Im übrigen haben sich die Strafgefangenen so oft es nötig ist, das Haupthaar schneiden zu lassen. Männliche Strafgefangene haben sich zu rasieren, können sie das nicht, so haben sie sich rasieren zu lassen. Soweit ein Mißbrauch zu befürchten ist, haben Haarschneiden und Rasieren in Gegenwart eines Strafvollzugsbediensteten stattzufinden. Weigert sich ein Strafgefangener trotz Belehrung, seinen Körper zu pflegen oder pflegen zu lassen, so daß er Ekel erregt oder sich oder andere an der Gesundheit gefährdet, so ist er einer zwangsweisen Körperpflege insoweit zu unterwerfen, als es zur Behebung dieses Zustandes erforderlich ist.
+(3) Jeder Strafgefangene hat so oft wie es nötig ist, mindestens aber einmal wöchentlich, ein warmes Brause- oder Vollbad zu erhalten. Kann ein solches Bad nicht gegeben werden, so hat jeder Strafgefangene statt dessen so viel warmes Wasser zu bekommen, daß er sich gründlich reinigen kann.
+(4) Die sanitären Anlagen müssen hygienisch eingerichtet und so beschaffen sein, daß die Strafgefangenen jederzeit in sauberer und schicklicher Weise ihren Bedürfnissen nachkommen können.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12028202","since":"1970-01-01"} -->
+
+**Bewegung im Freien**
+§ 43. Wenn es die Witterung gestattet, haben sich Strafgefangene, die nicht im Freien arbeiten, täglich, andere Strafgefangene an arbeitsfreien Tagen eine Stunde im Freien zu bewegen. Die Bewegung im Freien ist darüber hinaus auszudehnen, wenn dies ohne Beeinträchtigung des übrigen Dienstes und der Ordnung in der Anstalt möglich ist. In der für die Bewegung im Freien bestimmten Zeit ist eine sportliche Betätigung zu gestatten, soweit dies nach den zur Verfügung stehenden Einrichtungen möglich ist und nach dem Alter und Gesundheitszustand der Strafgefangenen angemessen erscheint. Bei Strafgefangenen, die nach der Erklärung des Anstaltsarztes mit Rücksicht auf ihren Zustand nicht in der Lage sind, an der Bewegung im Freien teilzunehmen, oder durch die Teilnahme an ihrer Gesundheit gefährdet würden, hat eine Bewegung im Freien zu unterbleiben, wenn es aber ihr Zustand gestattet, hat an die Stelle der Bewegung ein Aufenthalt im Freien zu treten.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12028203","since":"1970-01-01"} -->
+
+**Dritter Unterabschnitt**
+**Arbeit**
+**Arbeitspflicht**
+§ 44. (1) Jeder arbeitsfähige Strafgefangene ist verpflichtet, Arbeit zu leisten.
+(2) Zur Arbeit verpflichtete Strafgefangene haben die Arbeiten zu verrichten, die ihnen zugewiesen werden. Zu Arbeiten, die für die Strafgefangenen mit einer Lebensgefahr oder Gefahr schweren Schadens an ihrer Gesundheit verbunden sind, dürfen sie nicht herangezogen werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12028204","since":"1970-01-01"} -->
+
+**Arbeitsbeschaffung**
+§ 45. (1) Es ist Vorsorge dafür zu treffen, daß jeder Strafgefangene nützliche Arbeit verrichten kann.
+(2) Alle im Betrieb der Anstalten zum Vollzug von Freiheitsstrafen anfallenden Arbeiten, die durch Strafgefangene verrichtet werden können, sind durch Strafgefangene zu besorgen. Im übrigen sind die Strafgefangenen mit sonstigen Arbeiten für die öffentliche Verwaltung, mit gemeinnützigen Arbeiten oder mit der Erzeugung von Gegenständen zum Vertrieb sowie mit Arbeiten für Unternehmen der gewerblichen Wirtschaft oder für andere private Auftraggeber zu beschäftigen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12028205","since":"1970-01-01"} -->
+
+**Bedachtnahme auf die Volkswirtschaft**
+§ 46. (1) Die Preise der von den Strafgefangenen erzeugten Gegenstände sind den für Gegenstände gleicher Art und Güte üblichen Preisen anzugleichen, die für die Arbeit Strafgefangener an die Anstalt zu zahlende Vergütung den für Arbeiten gleicher Art und Güte üblichen Löhnen.
+(2) Betriebe, die der Erzeugung von Gegenständen zum Vertrieb dienen oder in denen Arbeiten für Unternehmen der gewerblichen Wirtschaft erbracht werden, sind in den Anstalten zum Vollzug von Freiheitsstrafen nur soweit einzurichten, als dies volkswirtschaftlich gerechtfertigt ist. Der Anstaltsleiter hat vor der Errichtung jedes solchen Betriebes eine Stellungnahme des Landesarbeitsamtes des Bundeslandes einzuholen, in dem die Anstalt gelegen ist.
+(3) Die Anstalten zum Vollzug von Freiheitsstrafen dürfen Verträge über Gefangenenarbeit für Unternehmen der gewerblichen Wirtschaft nur mit Zustimmung des Landesarbeitsamtes (Abs. 2) abschließen. Die Zustimmung des Landesarbeitsamtes gilt als erteilt, wenn sich das Amt auf ein Ersuchen um eine solche Zustimmung binnen vier Wochen nicht äußert. Verträge über land- oder forstwirtschaftliche Arbeiten bedürfen keiner Zustimmung.
+(4) Beim Vertrieb von Gegenständen an Justizbedienstete und bei Arbeiten für diese Bediensteten sind die Preise und Vergütungen unter Berücksichtigung des Entfalles an Werbungs- und Verkaufskosten und der Verringerung des Unternehmerrisikos zu bemessen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12028206","since":"1970-01-01"} -->
+
+**Arbeitszuweisung**
+§ 47. (1) Bei der Zuweisung der Arbeit ist auf den Gesundheitszustand, das Alter, die Kenntnisse und Fähigkeiten des Strafgefangenen, die Dauer der Strafe, das Verhalten des Strafgefangenen im Vollzuge und sein Fortkommen nach der Entlassung, endlich auch auf seine Neigungen angemessene Rücksicht zu nehmen. Die Art der Beschäftigung darf nur geändert werden, wenn es zur sparsamen, wirtschaftlichen und zweckmäßigen Führung der Anstalt geboten ist.
+(2) Zu Hausarbeiten sind Strafgefangene heranzuziehen, die sich gut führen und von denen ein Mißbrauch dieser Stellung nicht zu befürchten ist.
+(3) Arbeiten, die Einblick in die persönlichen Verhältnisse anderer Personen oder in Personal-, Gerichts- oder Verwaltungsakten ermöglichen, dürfen Strafgefangenen nicht übertragen werden.
+(4) Zur Arbeit außerhalb einer Anstalt dürfen nur Strafgefangene herangezogen werden, von denen ein Mißbrauch der mit der Außenarbeit verbundenen Lockerung des Vollzuges nicht zu befürchten ist.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12028208","since":"1970-01-01"} -->
+
+**Arbeitseinrichtungen**
+§ 49. (1) Die Arbeitsbetriebe sind zeitgemäß einzurichten.
+(2) Arbeiten mit stärkerer Staubentwicklung dürfen in Schlafräumen nicht verrichtet werden, andere Arbeiten nur, wenn davon keine gesundheitliche Gefährdung der Strafgefangenen zu besorgen ist.
+(3) Im Sinne der §§ 34a und 74a Abs. 1 der Gewerbeordnung, RGBl. Nr. 227/1859, in der jeweils geltenden Fassung, ist die Arbeit der Strafgefangenen als im Rahmen eines Gewerbes verrichtet anzusehen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12028209","since":"1970-01-01"} -->
+
+**Arbeitszeit und Arbeitsleistung**
+§ 50. (1) Das Ausmaß der Arbeitszeit ist den in der gewerblichen Wirtschaft üblichen Verhältnissen, soweit es sich aber um land- und forstwirtschaftliche Arbeiten handelt, den in der Land- und Forstwirtschaft üblichen Verhältnissen möglichst anzugleichen. Das Ausmaß der gesetzlich zulässigen Höchstarbeitszeit darf jedoch unbeschadet des im § 61 genannten Rechtes nicht überschritten werden.
+(2) Soweit es die Art der Arbeit zuläßt, hat der Anstaltsleiter unter Berücksichtigung der mittleren Leistung eines freien Arbeiters und der Arbeitsbedingungen in der Anstalt die Arbeitsleistung festzusetzen, die von einem Strafgefangenen an einem Arbeitstag zu erbringen ist.
+(3) An Sonntagen und an den gesetzlichen Feiertagen hat die Arbeit zu ruhen, soweit sie nicht für die Anstaltswirtschaft oder für sonstige Fälle unaufschiebbaren Bedarfes der Anstalt oder deshalb notwendig ist, weil die Arbeit ihrer Art nach keine Unterbrechung duldet. Mit der gleichen Einschränkung dürfen Strafgefangene auch zu anderen Zeiten, für die nach ihrem Glaubensbekenntnis Arbeitsruhe geboten ist, nicht beschäftigt werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12028210","since":"1970-01-01"} -->
+
+**Arbeitsertrag und Arbeitsvergütung**
+§ 51. (1) Der Ertrag der Arbeit fließt dem Bund zu.
+(2) Strafgefangene, die eine befriedigende Arbeitsleistung erbringen, haben für die von ihnen geleistete Arbeit eine Arbeitsvergütung zu erhalten.
+(3) Bei unbefriedigender Arbeitsleistung eines Strafgefangenen, die auf Bosheit, Mutwillen oder Trägheit zurückzuführen ist, ist die Arbeitsvergütung nach vorangegangener Ermahnung in einem der Leistungsminderung entsprechenden Ausmaß zu kürzen oder zu entziehen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12028211","since":"1970-01-01"} -->
+
+**Höhe der Arbeitsvergütung**
+§ 52. (1) Die Höhe der Arbeitsvergütung beträgt für die geleistete Arbeitsstunde
+- a) für leichte Hilfsarbeiten S 1,20
+- b) für schwere Hilfsarbeiten S 1,40
+- c) für handwerksmäßige Arbeiten S 1,60
+- d) für Facharbeiten S 1,80
+- e) für die Arbeiten eines Vorarbeiters S 2,–
+(2) Erhöht sich nach Inkrafttreten dieses Bundesgesetzes bis zum 1. März eines Kalenderjahres der vom Österreichischen Statistischen Zentralamt veröffentlichte Index der Verbraucherpreise gegenüber dem Stande im Zeitpunkt der Veröffentlichung dieses Bundesgesetzes in einem Ausmaß, daß eine entsprechende Erhöhung des im Abs. 1 lit. a genannten Betrages 10 g beträgt, so hat das Bundesministerium für Justiz durch Verordnung für das folgende Kalenderjahr die im Abs. 1 genannten Beträge entsprechend zu erhöhen. Ergeben sich dabei Beträge, die nicht durch 10 g teilbar sind, so sind sie, wenn die Endziffer des ermittelten Betrages wenigstens fünf erreicht, auf den nächsten durch 10 g teilbaren Betrag aufzurunden, andernfalls auf den nächsten durch 10 g teilbaren Betrag abzurunden.
+(3) Die Arbeitsvergütung kann statt als Zeitvergütung als Stückvergütung gewährt werden, insoweit dadurch ein Anreiz zu Mehrleistung zu erwarten ist. Die Höhe der Stückvergütung ist vom Bundesministerium für Justiz auf der Grundlage der Zeitvergütung nach Abs. 1 und 2 durch Verordnung festzustellen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12028213","since":"1970-01-01"} -->
+
+**Hausgeld und Rücklage**
+§ 54. (1) Die Arbeitsvergütung ist dem Strafgefangenen monatlich im nachhinein je zur Hälfte als Hausgeld und als Rücklage gutzuschreiben. Die im § 53 angeführten außerordentlichen Arbeitsvergütungen sind zur Gänze dem Hausgeld zuzuschreiben.
+(2) Das Hausgeld steht dem Strafgefangenen unbeschadet der §§ 112 Abs. 2 und 114 Abs. 1 für die Verschaffung von Sachgütern und Leistungen nach Maßgabe der Bestimmungen dieses Bundesgesetzes zur Verfügung. Auf Verlangen des Strafgefangenen ist ihm das Hausgeld auch ganz oder teilweise für Anschaffungen zu überlassen, die sein Fortkommen nach der Entlassung fördern, sowie für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind.
+(3) Die Rücklage dient der Vorsorge für den Unterhalt in der ersten Zeit nach der Entlassung. Im Strafvollzug steht die Rücklage dem Strafgefangenen nur für Anschaffungen zur Verfügung, die sein Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
+(4) Kann der Strafgefangene ohne sein vorsätzliches oder grob fahrlässiges Verschulden keine Arbeitsvergütung bekommen, so ist ihm monatlich im nachhinein ein Viertel der niedersten Arbeitsvergütung als Hausgeld gutzuschreiben.
+(5) Der Strafgefangene kann einmal in jedem halben Jahr und bei der Entlassung in die Verrechnung seines Guthabens Einsicht nehmen.
+(6) Bei der Entlassung sind dem Strafgefangenen die als Hausgeld und als Rücklage gutgeschriebenen Geldbeträge auszuzahlen. Stirbt der Strafgefangene, so fallen die gutgeschriebenen Geldbeträge in seinen Nachlaß.
+(7) Der Anspruch auf Arbeitsvergütung darf unbeschadet der Bestimmungen der Abs. 2 und 3 und des § 113 nicht übertragen, gepfändet oder verpfändet werden. Daraus herrührende Geldbeträge sind der Exekution entzogen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12028214","since":"1970-01-01"} -->
+
+**Geldbelohnung**
+§ 55. Einem Strafgefangenen, der sich durch besonderen persönlichen Einsatz auszeichnet oder Anregungen gibt, die sich in den Arbeitsbetrieben nutzbringend verwerten lassen, kann als Vergünstigung eine Geldbelohnung bis zum Doppelten der höchsten außerordentlichen Arbeitsvergütung (§ 53) als Hausgeld (§ 54) gutgeschrieben werden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12028215","since":"1970-01-01"} -->
+
+**Vierter Unterabschnitt**
+**Erzieherische Betreuung und Beschäftigung der Strafgefangenen in der Freizeit**
+**Erzieherische Betreuung**
+§ 56. (1) Bei der Durchführung aller Maßnahmen des Strafvollzuges ist eine erzieherische Einwirkung auf die Strafgefangenen anzustreben. Außerdem sollen die Strafgefangenen in Einzel- und Gruppenaussprachen sowie auf andere geeignete Weise noch besonders erzieherisch betreut werden.
+(2) In Anstalten, in denen dies im Hinblick auf die durchschnittliche Zahl der dort angehaltenen Strafgefangenen und die durchschnittliche Dauer ihrer Strafzeit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung nicht widerspricht, sind Strafgefangene, bei denen dies zur Erreichung des erzieherischen Zweckes der Freiheitsstrafe (§ 20 Abs. 1) zweckmäßig erscheint, auch psychohygienisch und psychotherapeutisch zu betreuen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12028216","since":"1970-01-01"} -->
+
+**Unterricht und Fortbildung**
+§ 57. (1) In Anstalten, in denen dies im Hinblick auf die durchschnittliche Zahl der dort angehaltenen Strafgefangenen und die durchschnittliche Dauer ihrer Strafzeit mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, ist Vorsorge dafür zu treffen, daß Strafgefangene, denen die Kenntnisse und Fertigkeiten mangeln, deren Vermittlung Aufgabe der Volksschulen ist, den erforderlichen Unterricht erhalten können. Unter den gleichen Voraussetzungen sind in den Anstalten für geeignete Strafgefangene regelmäßige Fortbildungskurse abzuhalten.
+(2) Die Strafgefangenen dürfen an Fernlehrgängen teilnehmen. Sie dürfen hiefür auch Gelder verwenden, die ihnen sonst im Strafvollzuge nicht zur Verfügung stehen. Im Falle eines Mißbrauches ist die weitere Teilnahme an dem Lehrgang zu untersagen.
+(3) Der Unterricht und die mit der Teilnahme an Fernlehrgängen verbundenen Tätigkeiten sind in der arbeitsfreien Zeit vorzunehmen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12028217","since":"1970-01-01"} -->
+
+**Beschäftigung der Strafgefangenen in der Freizeit**
+§ 58. (1) Die Strafgefangenen sind zu einer sinnvollen Verwendung ihrer Freizeit anzuhalten und dabei erforderlichenfalls anzuleiten. Zu diesem Zweck ist ihnen insbesondere Gelegenheit zum Lesen, zur Teilnahme am Empfang geeigneter Rundfunksendungen, zu sportlicher Betätigung oder, unbeschadet des § 30 Abs. 2, zu Gesellschaftsspielen zu geben, wenn davon keine Gefährdung des erzieherischen Zweckes der Strafe zu befürchten ist.
+(2) Soweit es unter Berücksichtigung der Verhältnisse der Anstalt ohne Beeinträchtigung des Dienstes und der Sicherheit und Ordnung möglich ist, wird den Strafgefangenen gestattet, sich eigene Bücher und Zeitschriften zu verschaffen (§ 60) und in der Freizeit zu arbeiten (§§ 61 und 62).
+(3) Als Vergünstigung kann Strafgefangenen auch gestattet werden, in der Freizeit zu zeichnen oder zu malen (§ 63) und am Fernsehempfang oder an Veranstaltungen (§ 65) teilzunehmen.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12028218","since":"1970-01-01"} -->
+
+**Gefangenenbücherei**
+§ 59. (1) In jeder Anstalt zum Vollzug von Freiheitsstrafen ist eine Bücherei einzurichten, aus der die Strafgefangenen Bücher entlehnen können.
+(2) Die Bücherei hat in ausreichendem Umfang bildende und schöngeistige Werke, von denen keine Gefährdung des erzieherischen Zwecks der Strafe zu befürchten ist, sowie religiöse Schriften zu umfassen. Es sind auch entsprechende Zeitschriften zu halten.
+(3) Bei der Ausgabe des Lesestoffes ist auf die Persönlichkeit des Strafgefangenen und die Art des Strafvollzuges Bedacht zu nehmen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12028220","since":"1970-01-01"} -->
+
+**Arbeit in der Freizeit**
+§ 61. Die Strafgefangenen dürfen in der Freizeit in ihren Hafträumen Arbeiten der im § 45 Abs. 2 zweiter Satz bezeichneten Art für Rechnung des Bundes (§ 51) verrichten oder für wohltätige Zwecke arbeiten. Ebenso dürfen sie für sich und ihre Angehörigen Gegenstände anfertigen, die zum persönlichen Gebrauch bestimmt sind. Arbeiten, durch die die Sicherheit und Ordnung in der Anstalt gefährdet oder Mitgefangene belästigt würden, sind verboten.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12028222","since":"1970-01-01"} -->
+
+**Zeichnen und Malen**
+§ 63. Es kann Strafgefangenen gestattet werden, in der Freizeit in angemessenem Umfang zu zeichnen, zu malen oder sich sonst bildnerisch zu betätigen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12028224","since":"1970-01-01"} -->
+
+**Veranstaltungen**
+§ 65. In den Strafvollzugsanstalten und in den Gefangenenhäusern der Gerichtshöfe ist wenigstens einmal im Vierteljahr eine belehrende, künstlerische oder unterhaltende Veranstaltung abzuhalten.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12028225","since":"1970-01-01"} -->
+
+**Fünfter Unterabschnitt**
+**Ärztliche Betreuung**
+**Gesundheitspflege**
+§ 66. (1) Für die Erhaltung der körperlichen und geistigen Gesundheit der Strafgefangenen ist Sorge zu tragen. Der Gesundheitszustand der Strafgefangenen und ihr Körpergewicht sind zu überwachen.
+(2) Die von ansteckenden Krankheiten betroffenen und von Ungeziefer befallenen Strafgefangenen sind abzusondern. Gegenstände, die von ihnen benützt worden sind, sind zu entseuchen oder zu entwesen; ist das nicht möglich oder nicht tunlich, so sind diese Gegenstände ohne Rücksicht darauf, wem sie gehören, zu vernichten. Räume, in denen sich solche Strafgefangene aufgehalten haben oder die von Ungeziefer befallen sind, sind zu entseuchen oder zu entwesen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12028226","since":"1970-01-01"} -->
+
+**Unzulässigkeit ärztlicher Experimente**
+§ 67. Die Vornahme eines ärztlichen Experimentes an einem Strafgefangenen ist auch dann unzulässig, wenn der Strafgefangene dazu seine Einwilligung erteilt.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12028227","since":"1970-01-01"} -->
+
+**Erkrankung von Strafgefangenen**
+§ 68. (1) Wenn ein Strafgefangener sich krank meldet, wenn er einen Unfall erlitten hat oder auf andere Weise verletzt worden ist, wenn er einen Selbstmordversuch unternommen oder sich selbst beschädigt hat oder wenn sein Aussehen oder Verhalten sonst die Annahme nahelegt, daß er körperlich oder geistig krank sei, so ist davon dem Anstaltsarzt Mitteilung zu machen.
+(2) Der Anstaltsarzt hat in diesen Fällen den Strafgefangenen zu untersuchen und dafür Sorge zu tragen, daß ihm die nötige ärztliche, gegebenenfalls fachärztliche Behandlung und Pflege zuteil wird. Er hat ferner festzustellen, ob der Strafgefangene krank, ob er bettlägerig krank und wo er unterzubringen ist und ob und in welchem Umfang er arbeiten kann.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12028230","since":"1970-01-01"} -->
+
+**Beiziehung eines anderen Arztes**
+§ 70. Kann der Anstaltsarzt nicht erreicht werden, so ist in dringenden Fällen ein anderer Arzt herbeizurufen. Ein anderer Arzt ist ferner zuzuziehen, wenn der Anstaltsarzt dies nach Art und Schwere des Falles für zweckmäßig hält oder wenn der Strafgefangene bei Verdacht einer ernsten Erkrankung darum ansucht und die Kosten dafür übernimmt; zur Bestreitung dieser Kosten darf der Strafgefangene auch Gelder verwenden, die ihm sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12028231","since":"1970-01-01"} -->
+
+**Überstellung in eine andere Anstalt**
+§ 71. (1) Kann ein kranker oder verletzter Strafgefangener in der Anstalt nicht sachgemäß behandelt werden oder geht von ihm eine anders nicht abwendbare Gefährdung für die Gesundheit anderer aus, so ist er in die nächste Anstalt zu überstellen, die über Einrichtungen verfügt, die die erforderliche Behandlung oder Absonderung gewährleisten.
+(2) Kann der Strafgefangene auch in einer anderen Anstalt nicht sachgemäß behandelt werden oder wäre sein Leben durch die Überstellung dorthin gefährdet, so ist er in eine geeignete öffentliche Krankenanstalt zu bringen und dort erforderlichenfalls auch bewachen zu lassen. Die öffentlichen Krankenanstalten sind verpflichtet, den Strafgefangenen aufzunehmen und seine Bewachung zuzulassen. Die Pflegegebühr (§ 27 Abs. 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957) trägt der Bund bis zu dem Zeitpunkt, in dem der Strafvollzug nachträglich aufgeschoben oder beendet wird.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12028233","since":"1970-01-01"} -->
+
+**Zahnbehandlung und Zahnersatz**
+§ 73. (1) Dem Strafgefangenen ist die notwendige Zahnbehandlung zu gewähren. Die konservierende Zahnbehandlung erfolgt in einfacher Form, soweit der Strafgefangene nicht eine besondere Ausführung auf seine Kosten begehrt.
+(2) Zahnersatz ist grundsätzlich nur auf Kosten des Strafgefangenen zu gewähren. Soweit der Strafgefangene nicht über die entsprechenden Mittel (Abs. 3) verfügt, sind aber die Kosten des Zahnersatzes, wenn seine Herstellung oder Umarbeitung nicht ohne Gefährdung der Gesundheit des Strafgefangenen bis zur Entlassung aufgeschoben werden kann, vom Bunde zu tragen.
+(3) Zur Bestreitung der Kosten, die dem Strafgefangenen nach den vorstehenden Absätzen erwachsen können, darf er auch Gelder verwenden, die ihm sonst für die Verschaffung von Leistungen im Strafvollzuge nicht zur Verfügung stehen.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12028236","since":"1970-01-01"} -->
+
+**Sechster Unterabschnitt**
+**Soziale Fürsorge**
+**Soziale Betreuung**
+§ 75. (1) Die Strafgefangenen sind anzuleiten, Beziehungen zu ihren Angehörigen zu pflegen, soweit dies ohne Beeinträchtigung des geordneten Dienstbetriebes in der Anstalt möglich und soweit zu erwarten ist, daß dies die Strafgefangenen günstig beeinflussen, ihr späteres Fortkommen fördern oder sonst für sie von Nutzen sein werde.
+(2) Die Strafgefangenen sind auch anzuleiten, für die Betreuung ihres Vermögens Vorsorge zu treffen. Ihre darauf gerichteten Bemühungen sind auf ihr Ansuchen im Zusammenwirken mit den zuständigen Behörden und Stellen der freien Wohlfahrtspflege mit Rat und Tat zu unterstützen.
+(3) Die Strafgefangenen sind über die Möglichkeiten und Vorteile der freiwilligen Weiterversicherung und Höherversicherung in der Sozialversicherung zu belehren. Für die Entrichtung von Beiträgen zur Sozialversicherung dürfen die Strafgefangenen auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzuge nicht zur Verfügung stehen.
+(4) Die Strafgefangenen sind erforderlichenfalls ferner anzuleiten, Vorsorge zu treffen, daß ihnen nach ihrer Entlassung Unterkunft und Arbeit zur Verfügung stehen. Ihre darauf gerichteten Bemühungen sind auf ihr Ansuchen im Zusammenwirken mit den für die Berufsberatung und Arbeitsvermittlung zuständigen Behörden sowie den Stellen der freien Wohlfahrtspflege mit Rat und Tat zu unterstützen.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12028237","since":"1970-01-01"} -->
+
+**Unfallfürsorge**
+§ 76. (1) Einem Strafgefangenen, der einen nicht von ihm selbst vorsätzlich herbeigeführten Arbeitsunfall erleidet, ist auch über die in diesem Bundesgesetz hinsichtlich der ärztlichen Betreuung sonst getroffenen Vorschriften hinaus Unfallfürsorge zu gewähren.
+(2) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der einem Strafgefangenen zugewiesenen oder auf Rechnung des Bundes oder für wohltätige Zwecke in der Freizeit geleisteten Arbeit ereignen.
+(3) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich auf einem mit der dem Strafgefangenen zugewiesenen oder auf Rechnung des Bundes oder für wohltätige Zwecke in der Freizeit geleisteten Arbeit zusammenhängenden Weg zur oder von der Arbeitsstätte, bei Rettung eines Menschen aus tatsächlicher oder vermuteter Lebensgefahr, dem Versuch einer solchen Rettung, bei der Hilfeleistung in sonstigen Unglücksfällen oder allgemeiner Gefahr oder Not oder bei Heranziehung zum Blutspenden ereignen.
+(4) Einem Strafgefangenen ist Unfallfürsorge unter den in der Anlage 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, angeführten Voraussetzungen auch im Falle einer der dort bezeichneten, nicht von ihm selbst vorsätzlich herbeigeführten Krankheit zu gewähren, sofern die Krankheit durch eine dem Strafgefangenen zugewiesene oder auf Rechnung des Bundes oder für wohltätige Zwecke in der Freizeit geleistete Arbeit verursacht ist.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12028238","since":"1970-01-01"} -->
+
+§ 77. (1) Die Unfallfürsorge umfaßt die zur Wiederherstellung der Gesundheit, Wiedererlangung der Erwerbsfähigkeit, Linderung der Beschwerden und Verhütung einer Verschlimmerung notwendige Heilfürsorge und die zur Wiedergewinnung oder Erhöhung der geminderten Erwerbsfähigkeit und die zur Behebung oder Erleichterung der Unfall(Krankheits)folgen erforderliche Versorgung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln sowie deren Wiederherstellung und Erneuerung.
+(2) Die Heilfürsorge umfaßt die notwendige Heilbehandlung (ärztliche Hilfe, Zahnbehandlung, Beistellung von Heilmitteln und Heilbehelfen, Pflege in Kranken-, Kur- und sonstigen Anstalten) sowie ab dem Zeitpunkt der Entlassung aus der Strafhaft die Gewährung von Tag- und Familiengeld.
+(3) Die Vorschriften der §§ 190, 195 und 196 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, über die Dauer der Unfallheilbehandlung, das Familien- und Taggeld bei Gewährung der Anstaltspflege als Unfallheilbehandlung und die besondere Unterstützung gelten dem Sinne nach.
+(4) Heilfürsorge und Versorgung nach Abs. 1 sind erforderlichenfalls auch nach der Entlassung fortzusetzen, soweit der Verletzte nicht Anspruch auf entsprechende Leistungen aus einer gesetzlichen Krankenversicherung hat. Der Verletzte ist zur fortgesetzten Heilfürsorge und Versorgung der Gebietskrankenkasse seines Wohnsitzes zuzuteilen. Zugeteilte erhalten die Heilfürsorge und Versorgung nach Art und Umfang, wie sie die Gebietskrankenkasse den bei ihr Pflichtversicherten auf Grund gesetzlicher oder satzungsmäßiger Vorschriften zu gewähren hat, Tag- und Familiengeld jedoch nur in der durch Abs. 3 festgesetzten Höhe.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12028239","since":"1970-01-01"} -->
+
+**Ersatzansprüche der Gebietskrankenkassen**
+§ 78. (1) Der nach den Vorschriften dieses Bundesgesetzes zur Gewährung von Unfallfürsorge verpflichteten Gebietskrankenkasse werden die ihr entstandenen Kosten und der entsprechende Anteil an den Verwaltungskosten ersetzt. Der Bund kann diesen Ersatz in Pauschbeträgen gewähren. Das Bundesministerium für Justiz hat die Pauschbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen.
+(2) Die Ersatzansprüche nach Abs. 1 sind ausgeschlossen, wenn sie nicht spätestens sechs Monate nach Beendigung der Leistungen beim Bundesministerium für Justiz geltend gemacht werden.
+(3) Für Streitigkeiten über Ersatzansprüche gelten die Vorschriften über das Verfahren bei Streitigkeiten über Ersatzansprüche der Fürsorgeträger gemäß Abschnitt II des Fünften Teiles des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, dem Sinne nach.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12028240","since":"1970-01-01"} -->
+
+**Unfallrente**
+§ 79. (1) Wurde die Erwerbstätigkeit des Strafgefangenen durch die Folgen eines nicht von ihm selbst vorsätzlich herbeigeführten Unfalles (§ 76 Abs. 2 und 3) oder einer nicht von ihm selbst vorsätzlich herbeigeführten Krankheit (§ 76 Abs. 4) um mindestens 20 v. H. über drei Monate nach Eintritt des Anlaßfalles hinaus herabgesetzt und dauert dieser Zustand auch noch nach der Entlassung aus der Strafhaft an, so hat der Verletzte ab dem Zeitpunkt der Entlassung Anspruch auf eine Rente. Die Rente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20 v. H.
+(2) Die Vorschriften der §§ 182a, 183, 184, 205, 205a, 207, 215 bis 220 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, über das Ausmaß der monatlichen Rente, die Neufeststellung der Rente, die Abfindung von Renten, die Bemessung der Versehrtenrente, die Zusatzrente für Schwerversehrte, den Kinderzuschuß, die Witwenrente, die Witwerrente, die Eheschließung nach Eintritt des Versicherungsfalles, die Waisenrente, die Eltern- und Geschwisterrente und das Höchstausmaß der Hinterbliebenenrenten gelten dem Sinne nach.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12028241","since":"1970-01-01"} -->
+
+§ 80. (1) Für die aus Anlaß eines Unfalles (§ 76 Abs. 2 und 3) oder einer Krankheit (§ 76 Abs. 4) zu gewährenden Leistungen gelten die Vorschriften der §§ 85, 86, 89, 97, 98, 98a, 99, 100 Abs. 1 lit. b, 101, 102 Abs. 2 bis 5, 103 Abs. 1 Z. 2 und 3 und Abs. 2, 104 bis 105a, 106 bis 108, 110, 197, 208 bis 212 und 214 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, über das Entstehen der Leistungsansprüche, den Anfall der Leistungen, das Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt, den Wirksamkeitsbeginn von Änderungen in den Rentenansprüchen aus der Unfall- und Pensionsversicherung, die Übertragung und Verpfändung von Leistungsansprüchen, die Pfändung von Leistungsansprüchen, die Entziehung von Leistungsansprüchen, das Erlöschen von Leistungsansprüchen, die rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen, den Verfall von Leistungsansprüchen infolge Zeitablaufes, die Aufrechnung, die Auszahlung der Leistungen, die Rentensonderzahlungen, den Hilflosenzuschuß, den Zahlungsempfänger, die Rückforderung zu Unrecht erbrachter Leistungen, die Bezugsberechtigung im Falle des Todes des Rentenempfängers, die sachliche Abgabenfreiheit, die Versagung der Versehrtenrente bei Zuwiderhandlung, das Ruhen der Versehrtenrente bei Anstaltspflege, die vorläufige Versehrtenrente, die Gesamtvergütung, die Entschädigung aus mehreren Versicherungsfällen, die Übergangsrente und das Übergangsgeld, das Versehrtengeld aus der Unfallversicherung und das Sterbegeld dem Sinne nach.
+(2) Die Rentenempfänger sind verpflichtet, jede Änderung in den für den Fortbestand ihrer Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes binnen zwei Wochen auch dem Bundesministerium für Justiz anzuzeigen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12028243","since":"1970-01-01"} -->
+
+**Anpassung der Unfallrente**
+§ 82. Mit Wirksamkeit vom 1. Jänner eines jeden Jahres sind die Unfallrenten mit dem Anpassungsfaktor zu vervielfachen, der in Anwendung der Vorschriften des § 108f des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, für diesen Zeitraum festgesetzt worden ist. Die Vorschriften des § 108g des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, gelten dem Sinne nach.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12028244","since":"1970-01-01"} -->
+
+**Übergang von Schadenersatzansprüchen auf den Bund**
+§ 83. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen, den Ersatz des Schadens, der ihnen aus einer der im § 76 genannten Ursachen erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen zu erbringen hat. Ansprüche auf Schmerzengeld gehen auf den Bund nicht über.
+(2) Erbringt der Bund Leistungen nach diesem Bundesgesetz, die der Berechtigte auch auf Grund der Vorschriften des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der jeweils geltenden Fassung, hätte beanspruchen können, so kann der Bund Rückersatz nach den Vorschriften des Amtshaftungsgesetzes begehren.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12028245","since":"1970-01-01"} -->
+
+**Verfahren**
+§ 84. (1) Über die nach diesem Bundesgesetz gebührenden Leistungen entscheidet das Bundesministerium für Justiz.
+(2) Für das Verfahren in Angelegenheiten der Unfallfürsorge und Rentenversorgung gelten die auf die Unfallversicherung anwendbaren Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, dem Sinne nach.
+(3) Insoweit die Leistung der Unfallfürsorge den Gebietskrankenkassen übertragen ist, sind Streitigkeiten zwischen dem Verletzten und den Gebietskrankenkassen im Leistungsstreitverfahren nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zu entscheiden; dieses Verfahren greift nicht Platz, wenn nur die Frage strittig ist, ob ein Unfall (§ 76 Abs. 2 und 3) oder eine Krankheit (§ 76 Abs. 4) mit der dem Verletzten zugewiesenen oder in der Freizeit auf Rechnung des Bundes oder für wohltätige Zwecke geleisteten Arbeit ursächlich zusammenhängt. Die Entscheidung darüber steht dem Bundesministerium für Justiz zu.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12028246","since":"1970-01-01"} -->
+
+**Siebenter Unterabschnitt**
+**Seelsorge**
+§ 85. (1) Jeder Strafgefangene hat das Recht, in der Anstalt am gemeinschaftlichen Gottesdienst und an anderen gemeinsamen religiösen Veranstaltungen seines Glaubensbekenntnisses oder seines früheren Glaubensbekenntnisses teilzunehmen und Heilsmittel dieses Bekenntnisses sowie in angemessenen Zeitabschnitten den Zuspruch des für das Bekenntnis an der Anstalt bestellten oder zugelassenen Seelsorgers zu empfangen. Der Anstaltsleiter kann aus Gründen der Sicherheit und Ordnung nach Anhörung des Seelsorgers Strafgefangene von der Teilnahme am Gottesdienst und an anderen Veranstaltungen ausschließen.
+(2) Einem Strafgefangenen ist auf sein ernstliches Verlangen auch zu gestatten, in der Anstalt den Zuspruch eines nicht für die Anstalt bestellten oder zugelassenen Seelsorgers seines eigenen Bekenntnisses zu empfangen. Die Entscheidung hierüber steht dem Anstaltsleiter zu.
+(3) Ist in der Anstalt für ein Bekenntnis ein Seelsorger weder bestellt noch zugelassen, so ist dem Strafgefangenen auf sein Verlangen nach Möglichkeit ein Seelsorger namhaft zu machen, an den er sich wenden kann. Diesem ist der Besuch des Strafgefangenen zu dessen seelsorgerischer Betreuung zu gestatten.
+(4) Strafgefangenen ist zu gestatten, auch außerhalb der Besuchszeiten (§ 94 Abs. 1) während der Amtsstunden den Besuch eines Seelsorgers zu empfangen. Der Inhalt der zwischen dem Strafgefangenen und dem Seelsorger geführten Gespräche ist nicht zu überwachen. Im übrigen gelten für solche Besuche die §§ 94 und 95 dem Sinne nach.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12028247","since":"1970-01-01"} -->
+
+**Achter Unterabschnitt**
+**Verkehr mit der Außenwelt**
+**Gemeinsame Bestimmungen für Briefverkehr und Besuche**
+§ 86. (1) Die Strafgefangenen dürfen nur nach Maßgabe der Bestimmungen dieses Bundesgesetzes mit anderen Personen schriftlich verkehren und von ihnen Besuche empfangen.
+(2) Jeder Strafgefangene darf unbeschadet der §§ 103 Abs. 3, 112 Abs. 2 und 114 Abs. 1 mit seinem Ehegatten, mit seinen Kindern und Enkeln, Eltern und Großeltern, Geschwistern, Wahl- und Pflegeeltern, Wahl- und Pflegekindern und mit seinem Vormund schriftlich verkehren und Besuche dieser Angehörigen empfangen. Der Briefverkehr und die Besuche sind jedoch zu untersagen, soweit davon eine Gefährdung der Sicherheit und Ordnung der Anstalt oder ein ungünstiger Einfluß auf den Strafgefangenen zu befürchten ist.
+(3) Ein Briefverkehr mit anderen als den in Abs. 2 genannten Personen und Besuche solcher Personen sind unbeschadet der §§ 88 und 96 nur auf Verlangen des Strafgefangenen und so weit zu gestatten, als zu erwarten ist, daß der Verkehr den Strafgefangenen günstig beeinflussen, sein späteres Fortkommen fördern oder sonst für ihn von Nutzen sein werde und davon keine Gefährdung der Sicherheit und Ordnung der Anstalt zu befürchten ist.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12028253","since":"1970-01-01"} -->
+
+**Postgebühren**
+§ 92. (1) Postsendungen der Strafgefangenen dürfen nur abgesendet werden, wenn die Beförderungsgebühr hiefür entrichtet worden ist. Die Postgebühren tragen die Strafgefangenen.
+(2) Eingehende Postsendungen, die mit Gebühren belastet sind, sind nur anzunehmen, wenn der Strafgefangene für die Gebühr aufkommt.
+(3) Zur Bestreitung der Postgebühren dürfen die Strafgefangenen auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzuge nicht zur Verfügung stehen. Ist ein Strafgefangener ohne sein Verschulden nicht imstande, die Gebühren zu bestreiten, so sind sie vom Bunde zu tragen.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12028254","since":"1970-01-01"} -->
+
+**Besuche**
+§ 93. (1) Soweit dieses Bundesgesetz nichts anderes bestimmt, dürfen die Strafgefangenen Besuche nur innerhalb bestimmter Zeitabstände empfangen.
+(2) Die Strafgefangenen dürfen unbeschadet der §§ 103 Abs. 3, 112 Abs. 2 und 114 Abs. 1 wenigstens alle vier Wochen und höchstens jede Woche einen Besuch in der Dauer von einer Viertelstunde empfangen. Soweit es aber ohne Beeinträchtigung des geordneten Dienstbetriebes in der Anstalt möglich ist, hat der Anstaltsleiter die Besuchsdauer bis zum Ausmaß von höchstens einer halben Stunde zu verlängern.
+(3) Mit Bewilligung des Anstaltsleiters können Besuche, die persönliche Angelegenheiten von besonderer Wichtigkeit, wichtige Rechts- oder Geschäftsangelegenheiten oder ernstliche Fragen des Fortkommens des Strafgefangenen betreffen, auch in kürzeren Zeitabständen und in der Dauer von mehr als einer Viertelstunde, höchstens aber in der Dauer von einer Stunde empfangen werden. Besuche in der Dauer von mehr als einer Viertelstunde, höchstens aber in der Dauer von einer Stunde, sind auch im Hinblick auf die Länge des Zureiseweges oder die Seltenheit des Besuches zu gestatten.
+(4) Personen, die nicht zu den im § 86 Abs. 2 genannten Angehörigen des Strafgefangenen gehören, dürfen zum Besuch nur vorgelassen werden, wenn sie das achtzehnte Lebensjahr bereits vollendet haben. Im § 86 Abs. 2 genannte Angehörige des Strafgefangenen, die das vierzehnte Lebensjahr noch nicht vollendet haben, sind nur in Begleitung Erwachsener zum Besuche zuzulassen. Mehr als drei Besucher dürfen nicht gleichzeitig zum Besuch eines Strafgefangenen zugelassen werden.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12028255","since":"1970-01-01"} -->
+
+§ 94. (1) Die Besuche dürfen nur während der vom Anstaltsleiter festzusetzenden Besuchszeiten und in besonderen Besuchsräumen oder, wenn es die Witterung gestattet, innerhalb der dafür vorgesehenen Teile des Anstaltsbereiches im Freien stattfinden. Bei bettlägerigen oder ihrer Krankheit wegen abgesonderten Strafgefangenen hat der Anstaltsleiter nach Anhörung des Anstaltsarztes Besuche im Krankenraum zu gestatten, es sei denn, daß davon eine Gefährdung der Sicherheit und Ordnung des Strafvollzuges oder der Gesundheit des Strafgefangenen, des Besuches oder dritter Personen zu besorgen wäre.
+(2) Die Besucher haben sich, wenn sie nicht bekannt sind, über ihre Person auszuweisen. Sie sind in kurzen und einfachen Worten darüber zu belehren, wie sie sich beim Besuche zu verhalten haben.
+(3) Die Besucher haben sich so zu verhalten, daß die Zwecke des Strafvollzuges nicht gefährdet werden und der Anstand nicht verletzt wird. Die Besucher und die Strafgefangenen dürfen einander keine Gegenstände übergeben. Offenbar grob entstellende Tatsachenmitteilungen über die Verhältnisse in der Anstalt sind untersagt.
+(4) Soweit nicht nach den Bestimmungen dieses Bundesgesetzes eine Überwachung des Inhaltes des Gespräches zwischen dem Strafgefangenen und dem Besucher zu unterbleiben hat, ist das Gespräch verständlich, unzweideutig, in deutscher Sprache und auch sonst so zu führen, daß es leicht überwacht werden kann. Angehörigen einer inländischen sprachlichen Minderheit ist jedoch der Gebrauch ihrer Sprache gestattet. Strafgefangenen, die der deutschen Sprache nicht mächtig sind, ist der Gebrauch einer Fremdsprache zu gestatten.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12028256","since":"1970-01-01"} -->
+
+**Überwachung der Besuche**
+§ 95. Die Besuche sind schonend zu überwachen. Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, hat sich die Überwachung auch auf den Inhalt des zwischen dem Strafgefangenen und dem Besucher geführten Gespräches zu erstrecken. Erforderlichenfalls ist ein fremdsprachenkundiger Strafvollzugsbediensteter oder ein Dolmetscher beizuziehen. Von der Beiziehung eines Dolmetschers ist jedoch abzusehen, wenn die damit verbundenen Kosten im Hinblick darauf, daß von dem Gespräch eine Gefährdung der Sicherheit und Ordnung der Anstalt nicht zu befürchten ist, mit dem Grundsatz einer sparsamen Verwaltung nicht in Einklang stünden. Verstoßen die Strafgefangenen oder die Besucher gegen die Bestimmungen des § 94 Abs. 3 und 4, so sind sie in leichten Fällen abzumahnen. Im Wiederholungsfalle oder bei ernsten Verstößen ist der Besuch unbeschadet der Zulässigkeit einer strafrechtlichen oder verwaltungsstrafrechtlichen Verfolgung abzubrechen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12028257","since":"1970-01-01"} -->
+
+**Besuche von Behördenvertretern und Rechtsbeiständen**
+§ 96. (1) Besuche von Vertretern der im § 88 genannten Stellen und von dort genannten Personen sind auch außerhalb der im § 93 Abs. 2 genannten Zeitabstände während der Amtsstunden zu gestatten, Besuche der im § 88 Abs. 1 Z. 5 genannten Rechtsbeistände jedoch nicht öfter als es zur Wahrung der Rechte des Strafgefangenen in behördlichen Verfahren angebracht erscheint.
+(2) Der Inhalt der zwischen den Strafgefangenen und den im Abs. 1 genannten Besuchern geführten Gespräche ist nicht zu überwachen.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12028258","since":"1970-01-01"} -->
+
+**Vernehmungen**
+§ 97. Auf Ersuchen von Behörden oder Sicherheitsdienststellen ist deren Organen Gelegenheit zu geben, einen Strafgefangenen in der Anstalt zum Vollzug von Freiheitsstrafen im Beisein eines Strafvollzugsbediensteten zu vernehmen. Organen ausländischer Behörden oder Sicherheitsdienststellen ist dies aber nur dann zu gestatten, wenn das Bundesministerium für Justiz die Zulässigkeit der Vernehmung bestätigt hat.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12028259","since":"1970-01-01"} -->
+
+**Ausführungen und Überstellungen**
+§ 98. (1) Ein Strafgefangener darf ausgeführt werden, wenn eine inländische Behörde oder Sicherheitsdienststelle darum ersucht oder wenn dazu aus Vollzugs- oder anderen Verwaltungsgründen Veranlassung besteht.
+(2) Eine Ausführung, um die der Strafgefangene ersucht, ist bis zum Höchstausmaß von vierundzwanzig Stunden zu gestatten, soweit zur Erledigung besonders wichtiger und unaufschiebbarer Angelegenheiten persönlicher, wirtschaftlicher oder rechtlicher Natur die Anwesenheit des Strafgefangenen an einem Ort außerhalb der Anstalt dringend erforderlich und die Ausführung nach der Wesensart des Strafgefangenen, seinem Vorleben und seiner Aufführung während der Anhaltung unbedenklich und ohne Beeinträchtigung des Dienstes und der Ordnung in der Anstalt möglich ist. Die durch eine solche Ausführung entstehenden Kosten hat der Strafgefangene zu tragen. Zur Bestreitung dieser Kosten darf er auch Gelder verwenden, die ihm sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen. In Ermangelung solcher Mittel sind die Kosten in berücksichtigungswürdigen Fällen vom Bunde zu tragen.
+(3) Bei der Ausführung eines Strafgefangenen, bei dem keine Fluchtgefahr besteht, ist der Gebrauch der eigenen Kleidung zu gestatten. Das gleiche gilt für Überstellungen, die nicht ausschließlich in einem geschlossenen Beförderungsmittel durchgeführt werden. Eine unvermeidliche Nächtigung während der Ausführung hat in der nächstgelegenen Anstalt zum Vollzug von Freiheitsstrafen zu geschehen.
+(4) Vor und nach jeder Ausführung oder Überstellung ist der Strafgefangene zu durchsuchen.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12028260","since":"1970-01-01"} -->
+
+**Unterbrechung der Freiheitsstrafe**
+§ 99. (1) Ist ein Strafgefangener nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, sowie nach seinem Lebenswandel vor der Anhaltung und seiner Aufführung während dieser weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich, so ist ihm auf seinen Antrag eine Unterbrechung der Freiheitsstrafe in der Dauer von höchstens acht Tagen zu gewähren,
+- 1. wenn die Freiheitsstrafe drei Jahre nicht übersteigt und der Strafgefangene die Unterbrechung benötigt, um im Inland
+  - a) einen der im § 86 Abs. 2 genannten Angehörigen oder einen anderen ihm besonders nahestehenden Menschen, der lebensgefährlich erkrankt oder verletzt ist, aufzusuchen,
+  - b) an dem Begräbnis einer dieser Personen teilzunehmen oder
+  - c) wichtige Familienangelegenheiten im Zusammenhang mit einem der in den lit. a und b angeführten Anlässe oder mit der Ehescheidung eines Angehörigen oder unaufschiebbare persönliche Angelegenheiten zu ordnen;
+- 2. wenn die Freiheitsstrafe ein Jahr nicht übersteigt und die Unterbrechung für den Wirtschaftsbetrieb, in dem der Strafgefangene tätig war, notwendig erscheint.
+Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterhalt des Strafgefangenen für die Zeit der Unterbrechung gesichert sind. Von der Bewilligung einer Unterbrechung ist die Sicherheitsbehörde des für die Zeit der Unterbrechung in Aussicht genommenen Aufenthaltsortes des Strafgefangenen zu verständigen.
+(2) Die Unterbrechung ist zu widerrufen, wenn der Verurteilte versucht, sich dem weiteren Strafvollzuge zu entziehen, wenn begründete Besorgnis besteht, daß er dies versuchen werde, oder wenn er aufs neue eine gerichtlich strafbare Handlung begeht.
+(3) Der Verurteilte hat die Strafe spätestens mit Ablauf des Zeitraumes, für den die Unterbrechung bewilligt worden ist, wieder anzutreten. Kommt er dieser Verpflichtung nicht nach, so hat der Anstaltsleiter die Vorführung zu veranlassen.
+(4) Die Zeit der Unterbrechung ist in die Strafzeit einzurechnen. Wird jedoch die Unterbrechung widerrufen oder tritt der Verurteilte die Strafe nicht rechtzeitig wieder an, so ist die außerhalb der Strafhaft verbrachte Zeit in die Strafzeit nicht einzurechnen.
+(5) Die Entscheidung über die Unterbrechung einer Freiheitsstrafe, über den Widerruf und über die Nichteinrechnung der außerhalb der Strafhaft verbrachten Zeit in die Strafzeit steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 3). Wird die Unterbrechung widerrufen, so hat das Gericht zugleich die sofortige Vorführung zu veranlassen.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12028262","since":"1970-01-01"} -->
+
+**Eheschließung**
+§ 100. (1) Wünscht ein Strafgefangener eine Ehe zu schließen, so ist ihm hiezu unbeschadet der Bestimmungen der §§ 98 und 99 in der Anstalt Gelegenheit zu geben, wenn ihm ein Aufschub der Eheschließung bis zur Entlassung nicht zugemutet werden kann.
+(2) Abs. 1 gilt auch, wenn ein Strafgefangener wünscht, eine Trauung vor dem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft zu erwirken.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12028263","since":"1970-01-01"} -->
+
+**Neunter Unterabschnitt**
+**Aufsicht**
+**Sicherung der Abschließung**
+§ 101. (1) Auch außer den in diesem Bundesgesetze besonders vorgesehenen Fällen ist über die Abschließung der Strafgefangenen von der Außenwelt zu wachen.
+(2) Personen, die nicht in der Anstalt beschäftigt sind, dürfen die Anstalt außer in den in diesem Bundesgesetz besonders vorgesehenen Fällen nur mit Genehmigung des Anstaltsleiters, wenn es sich aber um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt, nur mit Genehmigung des Bundesministeriums für Justiz betreten. Die Genehmigung darf nur erteilt werden, wenn der Besuch mit den Zwecken des Strafvollzuges vereinbar ist. Besucher, die nicht bekannt sind, müssen sich über ihre Person ausweisen. Hievon kann jedoch abgesehen werden, wenn es sich um einen Besuch zum Zwecke der Besichtigung der Anstalt handelt und der Besucher von einer bekannten Person oder von einer Person, die sich ausweisen kann, begleitet wird.
+(3) Die Besucher haben Gegenstände, von deren Mitnahme eine Gefahr für die Sicherheit und Ordnung des Strafvollzuges zu befürchten wäre, abzugeben. Dies gilt auch für Waffen, zu deren Tragen der Besucher wegen seines öffentlichen Dienstes verpflichtet ist. Lichtbild- und Tonaufnahmegeräte sind abzugeben, soweit nicht das Bundesministerium für Justiz ausnahmsweise eine schriftliche Erlaubnis zur Verwendung solcher Geräte im Anstaltsbereich erteilt hat. Eine solche Erlaubnis darf nur erteilt werden, wenn die Verwendung der Geräte mit den Zwecken des Strafvollzuges vereinbar und nach der Person des Besuchers sowie nach den mit ihm getroffenen Vereinbarungen Gewähr dafür geboten ist, daß von den Lichtbildern und Tonaufnahmen kein Gebrauch gemacht wird, der geeignet wäre, den Strafvollzug oder rechtliche Interessen der Strafgefangenen zu schädigen.
+(4) Fahrzeuge, Taschen und sonstige Behältnisse, die in den Anstaltsbereich gebracht oder von dort herausgebracht werden, sind stichprobenweise und bei Verdacht zu untersuchen.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12028268","since":"1970-01-01"} -->
+
+**Flucht**
+§ 106. (1) Ein Strafgefangener, der flüchtet, ist, soweit dies ohne Vernachlässigung der Aufsicht über andere Strafgefangene geschehen kann, unverzüglich und nachdrücklich zu verfolgen und wieder einzubringen. Kann man seiner nicht sogleich habhaft werden, so hat der Anstaltsleiter überdies im Wege der nächsten Sicherheitsbehörde oder -dienststelle die Fahndung zu erwirken und rechtzeitig die Ausschreibung zur Festnahme zu beantragen.
+(2) Der unmittelbar aufsichtführende Strafvollzugsbedienstete hat jeden Fall einer gelungenen oder versuchten Flucht unverzüglich dem Anstaltsleiter zu melden. Dieser hat den Fall zu untersuchen. Die Untersuchung hat sich insbesondere auch darauf zu erstrecken, ob die Flucht durch ein pflichtwidriges Verhalten einer im Strafvollzug tätigen Person oder durch Mängel der Anstaltseinrichtungen begünstigt worden ist. Über Ausbrüche und aufsehenerregende Fluchtfälle sowie über solche Fluchtfälle, die durch pflichtwidriges Verhalten im Strafvollzug tätiger Personen ermöglicht worden sind, haben die Anstaltsleiter sogleich unmittelbar dem Bundesministerium für Justiz, die Leiter der gerichtlichen Gefangenenhäuser auch der Vollzugsoberbehörde zu berichten.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12028270","since":"1970-01-01"} -->
+
+**Ahndung von Ordnungswidrigkeiten**
+§ 108. (1) Begeht ein Strafgefangener eine Ordnungswidrigkeit, so ist er in jedem Fall durch den aufsichtführenden Strafvollzugsbediensteten abzumahnen.
+(2) Ist die Schuld des Strafgefangenen gering, hat die Ordnungswidrigkeit keine oder nur unbedeutende Folgen nach sich gezogen und scheint die Bestrafung auch nicht geboten, um den Strafgefangenen von künftigen Verfehlungen abzuhalten, so hat es bei der Abmahnung sein Bewenden. Andernfalls ist gegen den Strafgefangenen eine Strafe zu verhängen.
+(3) Der aufsichtführende Strafvollzugsbedienstete hat die Begehung einer Ordnungswidrigkeit dem Anstaltsleiter zu melden, wenn er der Ansicht ist, daß nach Abs. 2 eine Strafe zu verhängen sei, oder wenn er dies zumindest für möglich hält.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12028271","since":"1970-01-01"} -->
+
+**Strafen für Ordnungswidrigkeiten**
+§ 109. Als Strafen für Ordnungswidrigkeiten kommen nur eine oder mehrere der folgenden Maßnahmen in Betracht:
+- 1. der Verweis;
+- 2. die Beschränkung oder Entziehung von Vergünstigungen;
+- 3. die Beschränkung oder Entziehung der Rechte auf Verfügung über das Hausgeld (§ 54), Briefverkehr (§ 87) oder Besuchsempfang (§ 93);
+- 4. die Geldbuße;
+- 5. der Hausarrest.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12028272","since":"1970-01-01"} -->
+
+**Verweis**
+§ 110. Der Verweis besteht in einem nachdrücklichen Tadel, der dem Strafgefangenen vom Anstaltsleiter auszusprechen ist.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12028273","since":"1970-01-01"} -->
+
+**Beschränkung oder Entziehung von Vergünstigungen**
+§ 111. Vergünstigungen dürfen höchstens für die Dauer von drei Monaten beschränkt oder entzogen werden. Mit dem Ablauf der Zeit der Beschränkung oder Entziehung können sie unter den sonst erforderlichen Voraussetzungen (§ 24) wieder ohne die angeordnete Beschränkung oder von neuem erworben werden.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12028276","since":"1970-01-01"} -->
+
+**Hausarrest**
+§ 114. (1) Die Strafe des Hausarrestes ist als einfacher oder strenger Hausarrest für die Dauer von höchstens vier Wochen zu verhängen. Für die Dauer des Hausarrestes ist der Strafgefangene in einem besonderen Einzelraum anzuhalten; bei Strafgefangenen, die in Einzelhaft angehalten werden, kann in leichteren Fällen im Straferkenntnis angeordnet werden, daß sie den Hausarrest in ihrem gewöhnlichen Haftraum zu verbüßen haben. Der Strafgefangene entbehrt während dieser Anhaltung die im § 109 Z. 3 genannten Rechte und die ihm gewährten Vergünstigungen, soweit nicht bei einfachem Hausarrest einzelne dieser Rechte oder Vergünstigungen zur Erreichung des erzieherischen Strafzwecks im Straferkenntnis ausdrücklich aufrechterhalten werden. Bei der Bewegung im Freien ist der Strafgefangene von anderen getrennt zu halten. Der Strafgefangene darf nur mit Arbeiten beschäftigt werden, die im Haftraum verrichtet werden können.
+(2) Wird strenger Hausarrest verhängt, so ist im Straferkenntnis für die Dauer des Hausarrestes zumindest eine der nachstehend angeführten Maßnahmen anzuordnen:
+- 1. Beschränkung der Zeit, in der der Haftraum künstlich beleuchtet wird;
+- 2. Entzug der Arbeit.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12028277","since":"1970-01-01"} -->
+
+**Nichteinrechnung in die Strafzeit**
+§ 115. Hat sich ein Strafgefangener durch eine Selbstbeschädigung oder durch eine andere Ordnungswidrigkeit vorsätzlich seiner Arbeitspflicht entzogen, so ist dem Strafgefangenen die wegen dieser Ordnungswidrigkeit im Hausarrest zugebrachte Zeit ganz oder teilweise nicht in die Strafzeit einzurechnen. Hierüber hat das Vollzugsgericht auf Antrag des Anstaltsleiters zu entscheiden (§ 16 Abs. 2 Z. 6).
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12028279","since":"1970-01-01"} -->
+
+**Mitwirkung des Arztes**
+§ 117. Die Strafe des Hausarrestes darf nicht vollzogen werden, wenn und solange nach der Erklärung des Anstaltsarztes die Gesundheit des Strafgefangenen dadurch gefährdet würde.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12028281","since":"1970-01-01"} -->
+
+**Elfter Unterabschnitt**
+**Ansuchen und Beschwerden**
+**Ansuchen**
+§ 119. Die Strafgefangenen haben das Recht, hinsichtlich des ihre Person betreffenden Vollzuges in angemessener Form mündlich oder schriftlich Ansuchen zu stellen. Zu diesem Zweck haben sie sich in Fällen, die keinen Aufschub dulden, an den zunächst erreichbaren Strafvollzugsbediensteten, sonst zu der in der Hausordnung festzusetzenden Tageszeit an den hiefür zuständigen Strafvollzugsbediensteten zu wenden.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12028283","since":"1970-01-01"} -->
+
+**Verfahren bei Beschwerden**
+§ 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Leiter eines gerichtlichen Gefangenenhauses oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugsoberbehörde zu, richtet sie sich gegen den Leiter einer Strafvollzugsanstalt oder gegen dessen Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, dem Bundesministerium für Justiz.
+(2) Gegen Entscheidungen der Vollzugsoberbehörde ist eine Beschwerde nur zulässig, wenn die Entscheidung über die Verhängung einer Ordnungsstrafe wegen einer gegen den Leiter eines gerichtlichen Gefangenenhauses gerichteten Ordnungswidrigkeit oder über eine gegen einen solchen Leiter gerichtete Beschwerde ergangen ist. Über die Beschwerde hat das Bundesministerium für Justiz zu entscheiden.
+(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt.
+(4) Ein Beschwerdeerkenntnis hat, wenn sich die Beschwerde nicht gegen die Person des Anstaltsleiters gerichtet hat, dieser, sonst sein Stellvertreter dem Strafgefangenen zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerde zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12028284","since":"1970-01-01"} -->
+
+**Anrufung des Aufsichtsrechtes der Vollzugsbehörden**
+§ 122. Die Strafgefangenen haben das Recht, durch Ansuchen und Beschwerden das Aufsichtsrecht der Vollzugsbehörden anzurufen. Auf solche Ansuchen oder Beschwerden braucht den Strafgefangenen jedoch kein Bescheid erteilt zu werden.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12028285","since":"1970-01-01"} -->
+
+**Zwölfter Unterabschnitt**
+**Formen des Strafvollzuges**
+**Differenzierung**
+§ 123. Innerhalb des durch die Bestimmungen dieses Bundesgesetzes geschaffenen Rahmens sind unterschiedliche Formen des Strafvollzuges zu entwickeln, die geeignet sind, die Erreichung der Zwecke des Strafvollzuges (§ 20) zu fördern.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12028286","since":"1970-01-01"} -->
+
+**Gemeinschaftshaft**
+§ 124. (1) Soweit dieses Bundesgesetz nichts anderes bestimmt, sind die Strafgefangenen in Gemeinschaftshaft anzuhalten.
+(2) Beim Strafvollzug in Gemeinschaftshaft sind die Strafgefangenen bei Tag in Gemeinschaft, bei Nacht womöglich von anderen getrennt zu verwahren.
+(3) Bei der Bildung der Gruppen für gemeinschaftliche Arbeit und Freizeit ist darauf Bedacht zu nehmen, daß ein schädlicher Einfluß durch Mitgefangene vermieden und ein nützlicher Einfluß gefördert wird.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12028287","since":"1970-01-01"} -->
+
+**Einzelhaft**
+§ 125. (1) Die Strafgefangenen sind unbeschadet der §§ 103 Abs. 2 Z. 4, 114 Abs. 1 und 116 Abs. 2 nur soweit in Einzelhaft anzuhalten, als das aus gesundheitlichen Gründen oder sonst zur Erreichung der Zwecke des Strafvollzuges (§ 20) um ihrer selbst oder um ihrer Mitgefangenen willen notwendig ist. Sucht ein Strafgefangener darum an, in Einzelhaft angehalten zu werden, so ist diesem Ansuchen zu entsprechen, soweit es die Einrichtungen der Anstalt zulassen und davon weder eine Gefährdung des Strafgefangenen noch eine sonstige Beeinträchtigung der Zwecke des Strafvollzuges (§ 20) zu besorgen ist.
+(2) Beim Strafvollzug in Einzelhaft sind die Strafgefangenen Tag und Nacht von anderen getrennt zu verwahren. Für den Aufenthalt im Freien, für den Gottesdienst und für Veranstaltungen ist jedoch von der Trennung abzusehen.
+(3) Jeder in Einzelhaft angehaltene Strafgefangene muß, soweit er nicht von anderen Personen besucht wird (§ 93), wenigstens an jedem zweiten Tag von einem geeigneten Vollzugsbediensteten aufgesucht werden.
+(4) Ein Strafgefangener darf höchstens sechs Monate ununterbrochen in Einzelhaft angehalten werden. Über vier Wochen hinaus darf ein Strafgefangener gegen seinen Willen in Einzelhaft nur auf Anordnung des Vollzugsgerichtes angehalten werden, das hierüber auf Antrag des Anstaltsleiters zu entscheiden hat (§ 16 Abs. 1 Z. 7).
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12028289","since":"1970-01-01"} -->
+
+**Erstvollzug**
+§ 127. (1) Strafgefangene, die zum ersten Mal eine zeitliche Freiheitsstrafe verbüßen, sind getrennt von Strafgefangenen anzuhalten, bei denen dies nicht der Fall ist; soweit sie dessen bedürfen, sind sie in vermehrtem Ausmaß erzieherisch (§ 56) zu betreuen. Bei der Bewegung im Freien, bei der Arbeit, beim Gottesdienst und bei Veranstaltungen ist jedoch von der Trennung abzusehen, soweit eine Trennung nach den zur Verfügung stehenden Einrichtungen nicht möglich ist.
+(2) Strafgefangene, die bereits eine oder mehrere Freiheitsstrafen verbüßt haben, können in den Erstvollzug aufgenommen werden, wenn die den früheren Verurteilungen zugrunde gelegenen strafbaren Handlungen nicht auf derselben schädlichen Neigung beruhten, die Summe der verbüßten Freiheitsstrafen drei Monate nicht übersteigt und die Aufnahme geeignet ist, die Erreichung der erzieherischen Zwecke des Strafvollzuges (§ 20 Abs. 1) zu fördern.
+(3) Strafgefangene, die bereits früher zweimal oder öfter wegen Straftaten schuldig erkannt worden sind, die auf derselben schädlichen Neigung beruhten oder von denen sonst ein schädlicher Einfluß auf Mitgefangene zu befürchten ist, sind in den Erstvollzug nicht aufzunehmen.
+(4) Bei Beurteilung der Frage, ob ein Strafgefangener bereits wegen bestimmter Straftaten schuldig erkannt worden ist oder ob er bereits eine oder mehrere Freiheitsstrafen verbüßt hat, bleiben getilgte Verurteilungen und Strafen, die auf Grund solcher Verurteilungen verbüßt worden sind, außer Betracht.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12028291","since":"1970-01-01"} -->
+
+**Vollzug an Strafgefangenen, die sich wegen psychischer Besonderheiten nicht für den allgemeinen Strafvollzug eignen**
+§ 129. Strafgefangene, die sich wegen psychischer Besonderheiten nicht für den allgemeinen Strafvollzug eignen, sind unbeschadet des § 133 getrennt von anderen Strafgefangenen zu verwahren und entsprechend ihrem Zustand zu betreuen. § 127 Abs. 1 zweiter Satz gilt dem Sinne nach. Würde die Durchführung des Strafvollzuges auf die regelmäßige Art einem solchen Strafgefangenen schaden, so hat der Anstaltsleiter die der Eigenart des Strafgefangenen angepaßten Abweichungen von den Vorschriften dieses Bundesgesetzes anzuordnen. Dabei dürfen jedoch die den Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12028292","since":"1970-01-01"} -->
+
+**Dritter Abschnitt**
+**ZUSAMMENTREFFEN VON KERKERSTRAFEN UND ARRESTSTRAFEN**
+§ 130. (1) Sind an einem Verurteilten unmittelbar nacheinander eine Kerkerstrafe und eine Arreststrafe in derselben Anstalt zu vollziehen (§ 9 Abs. 5), so ist zuerst die Kerkerstrafe zu vollziehen. Im Vollzug der Arreststrafe darf der Strafgefangene unbeschadet der Bestimmungen dieses Bundesgesetzes über die Aufsicht und über Ordnungswidrigkeiten (§§ 101 bis 118) nicht schlechter gestellt werden, als er im Vollzug der Kerkerstrafe zuletzt gestellt war.
+(2) Bei Anwendung der §§ 145, 148 Abs. 2, 153 und 154 ist so vorzugehen, als ob die Strafzeit der Kerkerstrafe um die Strafzeit der mit ihr zusammentreffenden Arreststrafe verlängert wäre.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12028295","since":"1970-01-01"} -->
+
+**Nachträglicher Aufschub des Strafvollzuges**
+§ 133. (1) Stellt sich nachträglich heraus, daß die Einleitung des Strafvollzuges wegen einer bereits im Zeitpunkt der Aufnahme bestandenen Krankheit, Verletzung, Invalidität, eines solchen sonstigen körperlichen oder geistigen Schwächezustandes oder einer solchen Schwangerschaft oder wegen einer innerhalb der letzten sechs Monate stattgefundenen Entbindung der verurteilten Person aufzuschieben gewesen wäre, und bestehen die den Aufschub begründenden Umstände fort, so ist § 5 dem Sinne nach anzuwenden.
+(2) Die Entscheidung über den nachträglichen Aufschub steht dem Vollzugsgerichte zu (§ 16 Abs. 2 Z. 9).
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12028296","since":"1970-01-01"} -->
+
+**Zweiter Unterabschnitt**
+**Vollzugsplan**
+**Klassifizierung**
+§ 134. (1) Das Bundesministerium für Justiz hat längstens binnen sechs Wochen nach der Aufnahme zu bestimmen, in welcher Strafvollzugsanstalt, in welcher Form und nach welchen Grundsätzen innerhalb des durch die Bestimmungen dieses Bundesgesetzes geschaffenen Rahmens die Strafe im Einzelfall zu vollziehen ist.
+(2) Bei der Bestimmung ist auf die Wesensart des Strafgefangenen, sein Vorleben, seine persönlichen Verhältnisse und die Beschaffenheit der Straftat, deren er schuldig erkannt worden ist, insoweit Bedacht zu nehmen, als es erforderlich ist, um die Erreichung der Zwecke des Strafvollzuges unter bestmöglicher Ausnützung der Vollzugseinrichtungen zu gewährleisten.
+(3) Zur Vorbereitung der Entscheidung ist in den Strafakt über das der Verurteilung zugrunde liegende Verfahren und, soweit die Beischaffung der sonstigen über den Verurteilten vorhandenen Strafakten und früher beim Vollzuge von Freiheitsstrafen oder mit Freiheitsentziehung verbundenen Maßnahmen der Sicherung und Besserung angelegten Personalakten zeitgerecht möglich ist, auch in diese Akten Einsicht zu nehmen. Soweit es darüber hinaus der Kenntnis weiterer Umstände des Einzelfalles bedarf, sind diese auf geeignete Weise zu erheben. Erforderlichenfalls kann auch angeordnet werden, daß der Strafgefangene zum Zwecke der Beobachtung durch sachverständige Personen vorübergehend in einer hiezu besonders eingerichteten Anstalt angehalten wird.
+(4) Ist die nähere Erforschung der Wesensart eines Strafgefangenen erforderlich, so ist er einer besonderen psychiatrischen oder psychologischen Beobachtung und Untersuchung zu unterziehen. Das hierüber erstellte Gutachten hat auch Vorschläge darüber zu enthalten, wie die Strafe vollzogen werden soll.
+(5) Vom Ergebnis der Klassifizierung sind die Leiter der zur Einleitung und Durchführung des Strafvollzuges zuständigen Anstalten zu verständigen. Der Strafgefangene ist davon insoweit in Kenntnis zu setzen, als es sich auf den unmittelbar anschließenden Strafvollzug bezieht, und in die zur Durchführung des weiteren Strafvollzuges zuständige Anstalt zu überstellen.
+(6) Erscheint es im späteren Verlaufe des Strafvollzuges unter Bedachtnahme auf die im Abs. 2 angeführten Umstände und zur Erreichung der dort genannten Zwecke erforderlich, den Strafvollzug in einer anderen Anstalt, in anderer Form oder nach anderen Grundsätzen fortzusetzen, so hat das Bundesministerium für Justiz die entsprechenden Änderungen anzuordnen. Die Abs. 3 bis 5 sind hiebei dem Sinne nach anzuwenden.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12028297","since":"1970-01-01"} -->
+
+**Vollzugsplan**
+§ 135. (1) Der Leiter der zum Strafvollzug bestimmten Anstalt hat festzulegen, wie die Strafe innerhalb des durch die Bestimmungen dieses Bundesgesetzes und das Ergebnis der Klassifizierung geschaffenen Rahmens vollzogen werden soll (Vollzugsplan). Der Vollzugsplan hat sich auf die Form des Strafvollzuges, auf die Arbeit, die erzieherische und ärztliche Betreuung, den Verkehr mit der Außenwelt und die Aufsicht zu erstrecken.
+(2) Jeder Strafgefangene hat zur Vorbereitung des Vollzugsplanes eigenhändig einen Lebenslauf zu schreiben; zu dem gleichen Zweck ist er zu hören. Wenn es zweckmäßig ist, können auch der Anstaltsarzt, der Anstaltspsychiater oder Anstaltspsychologe und andere mit der Wesensart des Strafgefangenen oder mit dem in Aussicht genommenen Vollzug vertraute Strafvollzugsbedienstete gehört werden. Hält der Anstaltsleiter eine Strafvollzugsortsänderung für zweckmäßig oder kann den im Ergebnis der Klassifizierung zum Ausdruck gebrachten Vorschlägen nicht Rechnung getragen werden, so bedarf der Vollzugsplan der Genehmigung des Bundesministeriums für Justiz.
+(3) Im übrigen gilt § 134 dem Sinne nach.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12028299","since":"1970-01-01"} -->
+
+**Stufenfolge**
+§ 137. (1) Der Strafvollzug ist unbeschadet des § 140 zweiter und dritter Satz in drei zeitlich aufeinanderfolgenden Stufen durchzuführen.
+(2) Die Strafgefangenen haben mindestens ein Viertel ihrer Strafzeit in der Unterstufe, mindestens ein Drittel der verbleibenden Strafzeit in der Mittelstufe und die daran anschließende Strafzeit in der Oberstufe zuzubringen. Bei lebenslangen Strafen haben die Strafgefangenen in der Unter- und Mittelstufe jeweils mindestens sieben Jahre zuzubringen.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12028301","since":"1970-01-01"} -->
+
+**Mittel- und Oberstufe**
+§ 139. (1) In der Mittelstufe ist dem Strafgefangenen der Bezug von Bedarfsgegenständen (§ 34) unbeschadet der §§ 112 Abs. 2 und 114 Abs. 1 alle zwei Wochen, in der Oberstufe aber allwöchentlich gestattet. Die Frist für den ordentlichen Besuchsempfang (§ 93 Abs. 2) beträgt in der Mittelstufe drei, in der Oberstufe zwei Wochen.
+(2) In der Mittel- und Oberstufe unterliegt die Gestattung von Vergünstigungen nach Maßgabe des § 24 unbeschadet der §§ 111 und 114 Abs. 1 keinen weiteren Beschränkungen.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12028302","since":"1970-01-01"} -->
+
+**Einstufung**
+§ 140. Der Strafgefangene ist zunächst der Unterstufe zuzuteilen. Dies gilt auch für einen Strafgefangenen, der in den Strafvollzug in Stufen erst nachträglich aufgenommen oder wieder aufgenommen wird, es sei denn, daß eine solche Zuteilung im Hinblick auf die Dauer der bereits in Strafhaft zugebrachten Zeit offenbar unbillig wäre. Strafgefangene im Erstvollzug (§ 127), die nicht in einer Sonderanstalt nach § 8 Abs. 3 Z. 1 angehalten werden, ferner Strafgefangene, die im Zeitpunkt der Einleitung des Vollzuges bereits das sechzigste Lebensjahr überschritten haben oder die gebrechlich oder dauernd arbeitsunfähig sind, sind jedoch sogleich der Mittelstufe zuzuteilen.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12028303","since":"1970-01-01"} -->
+
+**Aufrücken in die höheren Stufen**
+§ 141. (1) Hat ein Strafgefangener der Unter- oder Mittelstufe die im § 137 Abs. 2 festgesetzte Zeit hindurch angehört, so ist zu prüfen, ob er in die nächsthöhere Stufe aufrücken kann.
+(2) Ein Strafgefangener hat von der Unterstufe in die Mittelstufe aufzurücken, wenn er sich gut führt und nach seinem Gesamtverhalten für den erzieherischen Zweck des Strafvollzuges aufgeschlossen erscheint. Er hat von der Mittelstufe in die Oberstufe aufzurücken, wenn er sich weiter gut führt und in seinem Gesamtverhalten bereits eine dem erzieherischen Zweck des Strafvollzuges entsprechende Lebenseinstellung erkennen läßt.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12028304","since":"1970-01-01"} -->
+
+**Zurückversetzung**
+§ 142. (1) Ein Strafgefangener, der in der Mittelstufe angehalten wird, ist in die Unterstufe, ein Strafgefangener, der in der Oberstufe angehalten wird, in die Mittelstufe zurückzuversetzen, wenn seine Führung das weitere Verbleiben in der höheren Stufe nicht mehr rechtfertigt.
+(2) Der Strafgefangene ist aus der Mittel- und Oberstufe in die Unterstufe zurückzuversetzen, wenn er eine Flucht oder einen Fluchtversuch unternommen oder wenn er eine Selbstbeschädigung (§ 27 Abs. 1), einen tätlichen Angriff gegen einen Vollzugsbediensteten oder eine vorsätzliche körperliche Beschädigung an einem Mitgefangenen begangen hat.
+(3) Ein zurückversetzter Strafgefangener kann erst dann wieder in die nächsthöhere Stufe aufrücken, wenn seit seiner Zurückversetzung die Hälfte der Zeit verflossen ist, nach deren Ablauf sonst die Voraussetzungen für das Aufrücken zu prüfen sind.
+
+## § 143
+<!-- {"label":"§ 143","id":"NOR12028305","since":"1970-01-01"} -->
+
+**Verfahrensvorschrift**
+§ 143. Vor der Entscheidung über das Aufrücken in eine höhere Stufe und die Zurückversetzung (§§ 141 und 142) sind außer dem Falle des § 142 Abs. 2 die mit der Wesensart des Strafgefangenen vertrauten Bediensteten zu hören.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12028309","since":"1970-01-01"} -->
+
+**Ausgang**
+§ 147. (1) Einem Strafgefangenen ist auf sein Ansuchen zur Ordnung seiner Angelegenheiten im Hinblick auf die bevorstehende Entlassung einmal oder zweimal ein Ausgang im Inland in der Dauer von jeweils höchstens drei Tagen zu gestatten, wenn nach der Person des Strafgefangenen, seinem Vorleben und seiner Aufführung während der Anhaltung zu erwarten ist, daß er den Ausgang nicht mißbrauchen werde, und wenn eine Unterkunft und der Unterhalt des Strafgefangenen für die Zeit des Ausganges gesichert ist. Von der Bewilligung eines Ausganges ist die Sicherheitsbehörde des für die Zeit des Ausganges in Aussicht genommenen Aufenthaltsortes des Strafgefangenen zu verständigen.
+(2) § 99 Abs. 2 bis 4 gilt dem Sinne nach.
+(3) Die Entscheidung über den Ausgang und über den Widerruf steht dem Anstaltsleiter zu.
+(4) Die Entscheidung über die Nichteinrechnung der Zeit des Ausganges oder der außerhalb der Strafe verbrachten Zeit in die Strafzeit (§ 99 Abs. 4) steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z. 11).
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12028310","since":"1970-01-01"} -->
+
+**Fünfter Unterabschnitt**
+**Entlassung**
+**Zeitpunkt der Entlassung**
+§ 148. (1) Hat ein Strafgefangener die Strafzeit abzüglich des davon etwa unbedingt oder bedingt nachgesehenen oder nachgelassenen Teiles in Strafhaft zugebracht, so ist er zu entlassen.
+(2) Die Strafgefangenen sind jeweils innerhalb der ersten beiden Amtsstunden des Entlassungstages zu entlassen. Endet die Strafzeit (Abs. 1) jedoch vor dem Beginn der Amtsstunden oder an einem Tag, an dem keine Amtsstunden abgehalten werden, so ist so vorzugehen, als ob die Strafzeit an dem letzten vorangehenden Tag endete, an dem Amtsstunden abgehalten werden.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12028311","since":"1970-01-01"} -->
+
+**Entlassung**
+§149. (1) Vor der Entlassung hat der Anstaltsleiter mit dem Strafgefangenen ein abschließendes Gespräch zu führen. Der Strafgefangene ist über die Entlassung zu belehren. Es ist ihm ein Merkblatt zu übergeben, das kurz und in einfachen Worten die auch nach der Entlassung fortdauernden Rechtsnachteile, die ihm aus der Verurteilung erwachsen sind, sowie die Verpflichtungen, die ihm auferlegt sind, und im Falle einer bedingten Entlassung auch die Gründe angibt, aus denen die Entlassung widerrufen werden kann.
+(2) Die Entlassung ist in den dafür besonders vorgesehenen Räumen durchzuführen. Die Strafgefangenen haben sich zu entkleiden und sind körperlich zu durchsuchen; die Bestimmungen des §102 Abs.2 über Durchsuchungen sind dem Sinne nach anzuwenden. Die Strafgefangenen haben ein Bad (§42 Abs.3) zu nehmen. Die Anstaltskleidung und die übrigen den Strafgefangenen zum Gebrauche überlassenen Anstaltssachen sind ihnen abzunehmen.
+(3) Die Strafgefangenen sind vor der Entlassung ärztlich zu untersuchen.
+(4) Von der Entlassung ist die Sicherheitsbehörde des künftigen Aufenthaltsortes des Strafgefangenen zu verständigen.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12028312","since":"1970-01-01"} -->
+
+**Entlassungshilfe**
+§ 150. (1) Ist es einem Strafgefangenen nach seinen Verhältnissen offenbar nicht zumutbar, die notwendigen Kosten der Zureise zu seinem künftigen Aufenthaltsort innerhalb des Bundesgebietes zur Gänze aus eigenem zu tragen, so ist ihm eine Fahrkarte für die Benützung des in Betracht kommenden Massenbeförderungsmittels (§ 8 des Gebührenanspruchsgesetzes 1965) zu beschaffen und der die Verhältnisse des Strafgefangenen übersteigende Teil der Kosten von Amts wegen zu tragen. Liegt der künftige Aufenthaltsort im Ausland, so ist unter den gleichen Voraussetzungen eine Fahrkarte bis zu dem diesem Aufenthaltsort nächstgelegenen Grenzbahnhof innerhalb des Bundesgebietes zu beschaffen. Kann der Strafgefangene seinen künftigen Aufenthaltsort erst nach mehr als sechs Stunden erreichen, so ist ihm auf sein Ersuchen Reiseverpflegung mitzugeben.
+(2) Strafgefangenen, deren Kleidung instandzusetzen nicht tunlich wäre oder deren Kleidung wegen der Jahreszeit oder des Gesundheitszustandes des Strafgefangenen nicht ausreicht und die sich ordentliche Entlassungsbekleidung auf andere Weise nicht beschaffen können, sind die notwendigen einfachen Kleidungsstücke von Amts wegen zuzuteilen.
+(3) Erreichen die dem Strafgefangenen bei der Entlassung nach § 54 Abs. 6 auszuzahlenden Beträge ohne sein Verschulden nicht den Betrag, der auszuzahlen wäre, wenn ihm für ein Jahr die Hälfte der niedersten Arbeitsvergütung als Rücklage gutgeschrieben worden wäre, und ist für den Unterhalt des Strafgefangenen in der ersten Zeit nach der Entlassung nicht anderweitig ausreichend vorgesorgt, so ist ihm ein Zuschuß bis zur Höhe dieses Betrages zu gewähren.
