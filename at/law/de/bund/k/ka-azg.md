@@ -13,14 +13,14 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027519","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40034258","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Dienstnehmer/innen, die in
 - 1. Allgemeinen Krankenanstalten,
 - 2. Sonderkrankenanstalten,
-- 3. Heimen für Genesende, die ärztlicher Betreuung und besonderer Pflege bedürfen,
+- 3. Heimen für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen,
 - 4. Pflegeanstalten für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen,
 - 5. Gebäranstalten und Entbindungsheimen,
 - 6. Sanatorien,
@@ -154,7 +154,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 (3) Bei verlängerten Diensten gemäß § 4 ist innerhalb der nächsten 17 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12113187","since":"1997-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40034264","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **Ausnahmen**
 **Außergewöhnliche Fälle**
@@ -163,7 +163,7 @@ während der Nacht mindestens drei Stunden arbeiten.
 - 2. eine sofortige Betreuung von Patienten/Patientinnen unbedingt erforderlich wird
 und durch andere organisatorische Maßnahmen nicht Abhilfe geschaffen werden kann.
 (2) Weiters finden die §§ 3, 4, 6 und 7 keine Anwendung auf Dienstnehmer/innen im Bereich des Bundesministeriums für Landesverteidigung, die
-- 1. Tätigkeiten in einem Einsatz gemäß § 2 Abs. 1 lit. a bis c des Wehrgesetzes 1990, BGBl. Nr. 305, der unmittelbaren Vorbereitung eines solchen Einsatzes oder im Rahmen einsatzähnlicher Übungen oder
+- 1. Tätigkeiten in einem Einsatz gemäß § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001, BGBl. I Nr. 146/2001, der unmittelbaren Vorbereitung eines solchen Einsatzes oder im Rahmen einsatzähnlicher Übungen oder
 - 2. Tätigkeiten, die im Hinblick auf die in Z 1 genannten Fälle zur Aufrechterhaltung des Dienstbetriebes unbedingt erforderlich sind,
 verrichten.
 (3) Durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung können vorübergehende Ausnahmen von § 4 festgelegt werden, wenn
@@ -224,7 +224,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40027522","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40034270","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
@@ -233,6 +233,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (2b) § 1 Abs. 2 Z 1 und 10, § 3 Abs. 3 und § 4 Abs. 4 Z 1 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (2c) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2d) § 1 Abs. 2 Z 9 bis 11 und § 3 Abs. 3 in der Fassung des BGBl. I Nr. 30/2002 treten mit 1. Juli 2002 in Kraft.
+(2e) Die §§ 5a, 5b, 5c, 5d, 9, 10 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit und Soziales,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit und Soziales.
