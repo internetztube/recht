@@ -98,14 +98,14 @@ language_status: "official"
 (7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12056046","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12057819","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
   - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
-- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes 2,5 vH der Beiträge,
+- 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
 - 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes.
 (1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 vH, wenn
@@ -159,10 +159,10 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12056049","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 9","id":"NOR12057820","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Erstattung der Steuer**
-§ 9. (1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
+§ 9. (1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre. Versicherer (§ 7 Abs. 1) und Bevollmächtigte (§ 7 Abs. 1 und 2), die zur Entrichtung der Steuer verpflichtet sind, können den Erstattungsbetrag selbst berechnen und vom Gesamtsteuerbetrag absetzen.
 (2) Die Steuer wird nicht erstattet:
 - 1. bei Erstattung der Prämienreserve im Falle des § 176 des Gesetzes über den Versicherungsvertrag;
 - 2. in sonstigen Fällen der Erstattung von Prämienreserve;
@@ -183,7 +183,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12056052","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12057821","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -205,6 +205,7 @@ die vor dem 1. Jänner 1997 fällig geworden sind, sind die Bestimmungen über d
 - 11. § 4 Abs. 1 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten für Versicherungsverträge anzuwenden, die vor dem 1. Jänner 1997 abgeschlossen wurden. § 6 Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Mai 1996 fällig wurden. § 6 Abs. 1a erster Satz ist auf Versicherungsverträge anzuwenden, die nach dem 31. Oktober 1996 abgeschlossen worden sind; § 6 Abs. 1a zweiter und dritter Satz ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Oktober 1996 erfolgen.
 - 12. § 8 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz
 BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden. § 8 Abs. 1a ist erstmalig auf Anmeldungszeiträume anzuwenden, die nach dem 31. Oktober 1999 beginnen.
+- 13. § 6 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist hinsichtlich der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 auf Versicherungsentgelte anzuwenden, die für Zeiträume nach dem 31. Dezember 1999 geleistet werden.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
