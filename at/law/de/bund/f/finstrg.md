@@ -70,12 +70,12 @@ Keine Strafe ohne Schuld.
 (2) Bis zum gesetzlichen Nachweis seiner Schuld wird vermutet, daß der eines Finanzvergehens Verdächtige unschuldig ist.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12049659","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40032066","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-Zurechnungsunfähigkeit.
+**Zurechnungsunfähigkeit.**
 § 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
 (2) Nicht strafbar ist, wer zur Zeit der Tat das 14. Lebensjahr noch nicht vollendet hat.
-(3) Ist der Täter zur Zeit der Tat zwar 14, aber noch nicht 19 Jahre alt, so ist er nicht strafbar, wenn er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
+(3) Ist der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt, so ist er nicht strafbar, wenn er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12043039","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -925,10 +925,11 @@ A. Beweismittel.
 (4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 2 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
 
 ## Art. 1 § 99
-<!-- {"label":"Art. 1 § 99","id":"NOR12043129","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 99","id":"NOR40032075","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 99. (1) Die Finanzstrafbehörde ist berechtigt, von jedermann Auskunft für Zwecke des Finanzstrafverfahrens zu verlangen. Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden und andere Unterlagen, die für das Finanzstrafverfahren von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten. Im übrigen gelten die §§ 102 bis 106 und § 108 sinngemäß.
 (2) Die Finanzstrafbehörde ist auch befugt, zur Klärung des Sachverhaltes Nachschauen und Prüfungen im Sinne der Abgaben- oder Monopolvorschriften vornehmen zu lassen. Die einschränkenden Bestimmungen des § 148 Abs. 3 und 5 BAO gelten für solche Prüfungen nicht.
+(3) Die Finanzstrafbehörde ist ferner berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
 
 ## Art. 1 § 100
 <!-- {"label":"Art. 1 § 100","id":"NOR12043130","since":"1959-01-01"} -->
@@ -1077,10 +1078,11 @@ Gang des Verfahrens.
 § 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde erster Instanz Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR12054027","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR40032076","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 120. (1) Die Finanzstrafbehörde erster Instanz ist berechtigt, zur Durchführung der Finanzstrafrechtspflege mit allen Dienststellen der Gebietskörperschaften einschließlich jener der Post- und Telegraphenverwaltung, ferner mit anderen Körperschaften des öffentlichen Rechtes und mit der Oesterreichischen Nationalbank in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartige Ersuchschreiben sind mit möglichster Beschleunigung zu beantworten oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, darf mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
+(3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden für Zwecke des Finanzstrafverfahrens zu.
 
 ## Art. 1 § 121
 <!-- {"label":"Art. 1 § 121","id":"NOR12043151","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1120,7 +1122,7 @@ Gang des Verfahrens.
 § 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR40024968","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR40032077","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist, ein Dolmetscher beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
@@ -1133,6 +1135,7 @@ Die Öffentlichkeit ist auszuschließen:
 (6) Der Verhandlungsleiter hat dafür zu sorgen, daß Erörterungen, die das Verfahren ohne Nutzen für die Aufklärung der Sache verzögern würden, unterbleiben. Er erteilt das Wort und kann es bei Mißbrauch entziehen; ihm obliegt die Erhaltung der Ruhe und Ordnung im Verhandlungsraum. Dabei ist er befugt, den Beschuldigten ausnahmsweise während der Vernehmung eines Mitbeschuldigten oder eines Zeugen aus dem Verhandlungssaal zu entfernen. Er muß ihn aber, sobald er ihn nach seiner Wiederzulassung über den in seiner Abwesenheit verhandelten Gegenstand vernommen hat, von allem in Kenntnis setzen, was in seiner Abwesenheit vorgebracht wurde, insbesondere von den Aussagen, die inzwischen gemacht worden sind. Der Verhandlungsleiter kann die vorübergehende oder endgültige Entfernung eines Zeugen gestatten oder anordnen.
 (7) Personen, die die mündliche Verhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom Verhandlungsleiter zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung aus dem Verhandlungsraum verfügt und über sie eine Ordnungsstrafe bis zu 145 Euro verhängt werden. Wird die Ordnungsstrafe vom Vorsitzenden des Spruchsenates verhängt, ist ein Rechtsmittel nicht zulässig. Bei Entfernung eines Beschuldigten kann die Verhandlung in seiner Abwesenheit fortgesetzt werden. Bei Entfernung eines Verteidigers oder Bevollmächtigten ist dem Beschuldigten oder den Nebenbeteiligten auf Antrag eine angemessene Frist zur Bestellung eines anderen Verteidigers oder Bevollmächtigten einzuräumen.
 (8) Macht sich ein Parteienvertreter, der der Disziplinargewalt einer Standesbehörde unterliegt, des im Abs. 7 umschriebenen Verhaltens schuldig, so ist keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die zuständige Standesbehörde zu erstatten. Die sonstigen im Abs. 7 vorgesehenen Maßnahmen können auch in diesen Fällen vom Verhandlungsleiter getroffen werden.
+(9) Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen sind unzulässig. Tonaufnahmen sind nur über Anordnung des Verhandlungsleiters für die Abfassung der Niederschrift zulässig.
 
 ## Art. 1 § 128
 <!-- {"label":"Art. 1 § 128","id":"NOR12043158","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1595,9 +1598,9 @@ C. Besondere Bestimmungen.
 § 183. Die Finanzstrafbehörde hat dem Pflegschaftsgericht eine Abschrift des Erkenntnisses (der Strafverfügung) zu übersenden und Umstände mitzuteilen, die eine pflegschaftsbehördliche Maßnahme erfordern.
 
 ## Art. 1 § 184
-<!-- {"label":"Art. 1 § 184","id":"NOR12049673","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 184","id":"NOR40032084","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-§ 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 19. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
+§ 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 18. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
 <!-- {"label":"Art. 1 § 185","id":"NOR40024972","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
@@ -2223,10 +2226,12 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR12056907","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40032085","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+(1b) Die §§ 62, 65, 67, 68, 70, 71, 74, 152, 157, 159, 162, 169, 170 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 treten mit 1. Jänner 2003 in Kraft und sind auf alle an diesem Tag unerledigten Rechtsmittel anzuwenden. Die zu diesem Zeitpunkt bestellten Mitglieder der Spruchsenate bleiben bis zum Ablauf ihrer Bestellungsdauer im Amt. Die als Mitglieder der Berufungssenate bestellten Laienbeisitzer gelten als für den unabhängigen Finanzsenat bestellt und bleiben bis zum Ablauf ihrer Bestellungsdauer im Amt. Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit des unabhängigen Finanzsenates erforderlich sind, dürfen bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 97/2002 folgenden Tag an getroffen werden.
+(1c) (Verfassungsbestimmung) § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 tritt mit 1. Jänner 2003 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (4) (Verfassungsbestimmung). Soweit die Regelung der Abs. 1 und 3 den § 429 Abs. 1 der Abgabenordnung vom 22. Mai 1931, Deutsches RGBl. I S. 161 (in Österreich eingeführt durch die Verordnung vom 14. April 1938, Deutsches RGBl. I S. 389), in der Fassung des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geändert wird, betrifft, gilt sie als Verfassungsbestimmung.
