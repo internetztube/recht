@@ -85,3 +85,9 @@ Kosten
 
 **Außerkrafttreten**
 § 10. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres vom 29. Mai 1981, mit der die Einfuhr und die entgeltliche Überlassung bestimmter Munitionsarten verboten werden, BGBl. Nr. 275/1981, außer Kraft.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40024980","since":"2001-11-22","amended_by":"BGBl. II Nr. 400/2001"} -->
+
+In-Kraft-Treten
+§ 11. § 4 in der Fassung der Verordnung BGBl. II Nr. 400/2001 tritt mti 1. Jänner 2002 in Kraft.
