@@ -62,19 +62,18 @@ Der oder die Begleiter ist (sind) berechtigt, an der praktischen Perfektionsschu
 (2) Nach Durchführung dieser Perfektionsschulung ist dem Bewerber die Absolvierung der für den Erwerb der vorgezogenen Lenkberechtigung für die Klasse B erforderlichen Ausbildung auf einem Formular gemäß Anlage 2 zu bestätigen. Diese Bestätigung gilt als Bestätigung über den angestrebten Lernerfolg.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12159534","since":"1999-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40038069","since":"2002-12-21","amended_by":"BGBl. II Nr. 496/2002"} -->
 
 **Kennzeichnung der Fahrzeuge**
-§ 6. (1) Der Begleiter hat dafür zu sorgen, daß bei Ausbildungsfahrten vorne und hinten am Fahrzeug eine Tafel mit der Aufschrift „L 17“ in vollständig sichtbarer und gut lesbarer und unverwischbarer weißer Schrift auf hellblauem Grund sowie eine Tafel mit der vollständig sichtbaren und dauernd gut lesbaren und unverwischbaren Aufschrift „Ausbildungsfahrt“ angebracht ist. Die Tafel mit der Aufschrift „L 17“ hat eine Höhe von 160 mm und eine Länge von 320 mm. Die Größe der Aufschrift ist nach den Abmessungen der Anlage 10 lit. b KDV 1967 auszuführen.
-(2) Nach Erteilung der vorgezogenen Lenkberechtigung für die Klasse B hat deren Besitzer bis zur Vollendung des 18. Lebensjahres vorne und hinten am Fahrzeug eine Tafel mit der Aufschrift „L 17“ gemäß Abs. 1 in vollständig sichtbarer und gut lesbarer und unverwischbarer weißer Schrift auf hellblauem Grund anzubringen.
+§ 6. (1) Der Begleiter hat dafür zu sorgen, daß bei Ausbildungsfahrten vorne und hinten am Fahrzeug eine Tafel mit der Aufschrift „L 17” in vollständig sichtbarer und gut lesbarer und unverwischbarer weißer Schrift auf hellblauem Grund sowie eine Tafel mit der vollständig sichtbaren und dauernd gut lesbaren und unverwischbaren Aufschrift „Ausbildungsfahrt” angebracht ist. Die Tafel mit der Aufschrift “L 17” hat eine Höhe und eine Länge von jeweils 160 mm. Die Höhe der Aufschrift muss den Abmessungen der Anlage 10 lit. b KDV 1967 entsprechen und so gestaltet sein, dass eine ausreichende Erkennbarkeit gegeben ist.
+(2) Tafeln, die vor dem In-Kraft-Treten des Abs. 1 in der Fassung BGBl. II Nr. 496/2002 bereits in Verwendung oder hergestellt waren, dürfen weiter verwendet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40016230","since":"2001-01-20","amended_by":"BGBl. II Nr. 52/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40038070","since":"2002-12-21","amended_by":"BGBl. II Nr. 496/2002"} -->
 
-**Voraussetzungen zur Ausbildung für die vorgezogene**
-**Lenkberechtigung für die Klasse B**
+**Voraussetzungen zur Ausbildung für die vorgezogene Lenkberechtigung für die Klasse B**
 § 7. (1) Die begleitende Schulung und die praktische Perfektionsschulung dürfen nur folgende Personen (Ausbildner) durchführen:
-- 1. Fahrschullehrer im Sinne des § 29a Abs. 5 zweiter Satz KDV 1967,
+- 1. Fahrschullehrer im Sinne des § 3 Abs. 2 dritter Satz der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung FSG-NV) BGBl. II Nr. 357/2002,
 - 2. sonstige Fahrschullehrer, die folgende Voraussetzungen erfüllen:
   - a) eine mindestens einjährige praktische Tätigkeit als Fahrschullehrer und
   - b) die Absolvierung einer besonderen Schulung im Ausmaß von zwölf Stunden bei einer vom Landeshauptmann zur Ausbildung von Fahrlehrern und Fahrschullehrern ermächtigten Einrichtung oder
@@ -88,11 +87,12 @@ Der oder die Begleiter ist (sind) berechtigt, an der praktischen Perfektionsschu
 (3) Die besondere Ausbildung gemäß Abs. 2 Z 1 hat durch Psychologen gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, zu erfolgen, die Ausbildung gemäß Abs. 2 Z 2 und 3 von zur Ausbildung von Fahrlehrern und Fahrschullehrern berechtigten Instruktoren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12159536","since":"1999-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40038071","since":"2002-12-21","amended_by":"BGBl. II Nr. 496/2002"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt am 1. März 1999 in Kraft.
 (2) Schulungen gemäß § 7 Abs. 1 Z 2 lit. b dürfen ab dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag durchgeführt werden.
+(3) § 2 Abs. 1 und § 5 Abs. 1 jeweils in der Fassung BGBl. II Nr. 496/2002 treten mit 1. Jänner 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12159537","since":"1999-03-01"} -->
