@@ -1146,46 +1146,48 @@ durchzuführen.
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161505","since":"1988-09-01"} -->
 
-Artikel VII
-(Anm.: Zu den §§ 40, 41, 43 und 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
-Sind die Beträge, die sich gemäß ... Art. VI Abs. 2 und 3 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 41 Abs. 1, BGBl. Nr. 86/1948)**
+(1) Lehrern an Volksschulen der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 3 LDG 1984 oder gemäß Anlage 1 Z 24.7 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstzulage gemäß Art. XII der 41. Gehaltsgesetz-Novelle, BGBl. Nr. 656/1983) und dem Gehalt eines Lehrers der Verwendungsgruppe L 2a 2 in derselben Gehaltsstufe.
+(2) Religionslehrern an Volksschulen der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984 oder gemäß Anlage 1 Z 24.8 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt eines Lehrers der Verwendungsgruppe L 2a 2 in derselben Gehaltsstufe.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161506","since":"1988-09-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 41 Abs. 1, BGBl. Nr. 86/1948)**
+(1) Lehrern an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 3 LDG 1984 oder gemäß Anlage 1 Z 24.7 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt (einschließlich einer allfälligen Dienstzulage gemäß Art. VII der 34. Vertragsbedienstetengesetz-Novelle, BGBl. Nr. 657/1983) und dem Monatsentgelt eines Lehrers der Entlohnungsgruppe l 2a 2 in derselben Entlohnungsstufe.
+(2) Religionslehrern an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984 oder gemäß Anlage 1 Z 24.8 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Monatsentgelt eines Lehrers der Entlohnungsgruppe l 2a 2 in derselben Entlohnungsstufe.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12161507","since":"1988-09-01"} -->
+
+**Artikel IX**
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 41 Abs. 1, BGBl. Nr. 86/1948)**
+(1) Lehrern an Volksschulen des Entlohnungsschemas II L der Entlohnungsgruppe l 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 3 LDG 1984 oder gemäß Anlage 1 Z 24.7 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrer Jahresentlohnung und der Jahresentlohnung in der Entlohnungsgruppe l 2a 2.
+(2) Religionslehrern an Volksschulen des Entlohnungsschemas II L der Entlohnungsgruppe l 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984 oder gemäß Anlage 1 Z 24.8 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrer Jahresentlohnung und der Jahresentlohnung in der Entlohnungsgruppe l 2a 2.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161508","since":"1988-09-01"} -->
 
 **Artikel X**
-**(Anm.: aus BGBl. Nr. 350/1982, zu den §§ 4, 32 und 40, BGBl. Nr. 86/1948)**
-(1) Solange geeignete Lehrer, die die gemäß § 40 des Vertragsbedienstetengesetzes 1948 für ihre Verwendung vorgeschriebenen Einreihungserfordernisse aufweisen, trotz Ausschreibung der Planstelle nicht gefunden werden, können auch Vertragslehrer aufgenommen werden, die den Nachweis der vorgeschriebenen Einreihungsvoraussetzungen nicht erbringen. Den im ersten Satz angeführten Vertragslehrern sind jene Vertragslehrer gleichzuhalten, die nach dem 31. August 1981 unter Anwendung der gemäß Art. III Z 1 aufgehobenen Bestimmung des § 38 Abs. 3 des Vertragsbedienstetengesetzes 1948 aufgenommen wurden.
-(2) Die gemäß Abs. 1 aufgenommenen Vertragslehrer sind in folgende Entlohnungsgruppen einzureihen:
-- 1. wenn die Verwendung nach § 40 des Vertragsbedienstetengesetzes 1948 für die Entlohnungsgruppe l 1 und nicht auch für eine niedrigere Entlohnungsgruppe als Einreihungsvoraussetzung vorgeschrieben ist und der Vertragslehrer außerdem
-  - a) eine abgeschlossene Hochschulbildung im Sinne des § 35 des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, aufweist, in die Entlohnungsgruppe l 1,
-  - b) die Lehramtsprüfung für höhere Schulen aus mindestens einem Unterrichtsgegenstand abgelegt hat, in der wirtschaftspädagogischen Studienrichtung der sozial- und wirtschaftswissenschaftlichen Studien eine approbierte Diplomarbeit aufweist oder die Einreihungsvoraussetzungen für die Entlohnungsgruppe l 2a 2 an einer anderen Schulart als jener, an der er verwendet werden soll, erfüllt, in die Entlohnungsgruppe l 2a 2,
-  - c) die Einreihungsvoraussetzungen für die Entlohnungsgruppe l 2a 1 an einer anderen Schulart als jener, an der er verwendet werden soll, erfüllt, in die Entlohnungsgruppe l 2a 1;
-- 2. wenn die Verwendung nach § 40 des Vertragsbedienstetengesetzes 1948 für die Entlohnungsgruppe l 2a 1 oder eine höhere Entlohnungsgruppe nicht jedoch für eine niedrigere Entlohnungsgruppe als Einreihungsvoraussetzung vorgeschrieben ist und der Vertragslehrer außerdem die Reifeprüfung einer höheren Schule erfolgreich abgelegt hat, in die Entlohnungsgruppe l 2b 1;
-- 3. in den übrigen Fällen in die Entlohnungsgruppe l 3.
-(3) Auf das Dienstverhältnis der gemäß Abs. 1 und 2 aufgenommenen Vertragslehrer findet § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 keine Anwendung. Die Vertragslehrer des Entlohnungsschemas I L, auf die Abs. 2 anzuwenden ist und die im Zeitpunkt des Inkrafttretens dieses Art. das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens zehn Jahren zurückgelegt haben, sind in ein Dienstverhältnis auf unbestimmte Zeit überzuleiten; auf diese Dienstverhältnisse ist § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
+**(Anm.: aus BGBl. Nr. 372/1989, zu § 41 Abs. 1, BGBl. Nr. 86/1948)**
+Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161509","since":"1988-09-01"} -->
 
 Artikel XI
-(Anm.: Zu § 36 des Vertragsbedienstetengesetzes 1948,
-BGBl. Nr. 86)
-(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
-- 1. jener vollbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1984 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. ...
-wird ab 1. Jänner 1984 um 2,67 vH erhöht; das Ergebnis dieser Berechnung wird um 183 S vermehrt.
-(2) Bei
-- 1. teilbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1984 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
-- 2. ...
-ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 1984 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten ... .
-(3) Zulagen nach einem im Abs. 1 oder 2 angeführten Sondervertrag, die gemäß § 8a Abs. 1 des Vertragsbedienstetengesetzes 1948 dem Monatsentgelt zuzuzählen sind
-..., erhöhen sich, wenn sie in Schillingbeträgen festgelegt sind, abweichend von den Abs. 1 und 2 um 2,67 vH, eine allfällige Verwaltungsdienstzulage jedoch um 3 vH.
-(4) Ergeben sich bei der Anwendung des Abs. 1, 2 oder 3 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
-(5) Eine Erhöhung nach den Abs. 1 bis 4 ist jedoch nur dann vorzunehmen, wenn
-- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
-- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
-(6) Die nach den Abs. 1 bis 4 in Verbindung mit Abs. 5 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 ... vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(Anm.: zu § 40 Abs. 2)
+(1) Die Ernennung eines Lehrers an Volksschulen der Verwendungsgruppe L 2a 1 in die Verwendungsgruppe L 2a 2 kann frühestens mit Wirkung vom 1. Jänner 1992 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse
+- 1. gemäß Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 (allenfalls in Verbindung mit Z 3 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 in der Fassung des Art. I oder
+- 2. gemäß Anlage 1 Z 24.7 Abs. 2 (allenfalls in Verbindung mit Z 24.7 Abs. 3) BDG 1979 in der Fassung des Art. III
+erfüllt.
+(2) Die Ernennung eines Religionslehrers an Volksschulen der Verwendungsgruppe L 2a 1 in die Verwendungsgruppe L 2a 2 kann frühestens mit Wirkung vom 1. Jänner 1992 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse
+- 1. gemäß Anlage Artikel II Abschnitt 2 Z 4 Abs. 2 (allenfalls in Verbindung mit Z 4 Abs. 3) des Landeslehrer-Dienstrechtsgesetzes 1984 in der Fassung des Art. I oder
+- 2. gemäß Anlage 1 Z 24.8 Abs. 2 (allenfalls in Verbindung mit Z 24.8 Abs. 3) BDG 1979 in der Fassung des Art. III
+erfüllt.
+(3) Für die in der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 lit. b und Z 4 Abs. 2 lit. b des Landeslehrer-Dienstrechtsgesetzes 1984 und in der Anlage 1 Z 24.7 Abs. 2 lit. b und Z 24.8 Abs. 2 lit. b BDG 1979 vorgesehenen Ergänzungsstudien an einem Pädagogischen Institut, Religionspädagogischen Institut, an einer Pädagogischen Akademie oder Religionspädagogischen Akademie (einschließlich der Ablegung der Zusatzprüfungen aus diesen Ergänzungsstudien) hat der Lehrer bei der Anmeldung einen Beitrag von 400 S zu leisten. Für die Teilnahme an den genannten Studienveranstaltungen stehen dem Lehrer keine Reisegebühren zu.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161369","since":"1983-01-01"} -->
