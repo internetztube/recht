@@ -106,6 +106,17 @@ Ein Richter kann in bürgerlichen Rechtssachen abgelehnt werden:
 - 1. weil er im gegebenen Falle nach dem Gesetze von der Ausübung richterlicher Geschäfte ausgeschlossen ist;
 - 2. weil ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12020796","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§. 20.
+Richter sind von der Ausübung des Richteramtes in bürgerlichen Rechtssachen ausgeschlossen:
+- 1. in Sachen, in welchen sie selbst Partei sind, oder in Ansehung deren sie zu einer der Parteien in dem Verhältnisse eines Mitberechtigten, Mitverpflichteten oder Regresspflichtigen stehen;
+- 2. in Sachen ihrer Ehegatten oder solcher Personen, welche mit ihnen in gerader Linie verwandt oder verschwägert sind, oder mit welchen sie in der Seitenlinie bis zum vierten Grade verwandt oder im zweiten Grade verschwägert sind;
+- 3. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder, ihrer Mündel und Pflegebefohlenen;
+- 4. in Sachen, in welchen sie als Bevollmächtigte einer der Parteien bestellt waren oder noch bestellt sind;
+- 5. in Sachen, in welchen sie bei einem untergeordneten Gerichte an der Erlassung des angefochtenen Urtheiles oder Beschlusses theilgenommen haben.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12020797","since":"1898-01-01"} -->
 
@@ -266,6 +277,11 @@ Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Ge
 
 **§. 69.**
 Österreichische Staatsangehörige, welche sich in ständiger amtlicher Stellung als Beamte oder Diener des österreichischen Staates oder der österreichisch-ungarischen Monarchie außerhalb des Geltungsgebietes dieses Gesetzes aufhalten, behalten den allgemeinen Gerichtsstand, den sie im Geltungsgebiete dieses Gesetzes hatten. Ist ein solcher nicht begründet oder doch nicht zu ermitteln, so ist für sie der allgemeine Gerichtsstand in Wien, und zwar im Sprengel desjenigen Bezirksgerichtes begründet, in welchem das k. und k. Ministerium des Äußeren seinen Sitz hat.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12020849","since":"1976-01-01"} -->
+
+§ 70. (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 412/1975)
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020853","since":"1898-01-01"} -->

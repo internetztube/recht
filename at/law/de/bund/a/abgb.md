@@ -223,6 +223,51 @@ in ihrer Handlungsfähigkeit Beeinträchtigten
 **Rechtliche Wirkung des Rücktrittes vom Eheverlöbnisse.**
 § 46. Nur bleibt dem Theile, von dessen Seite keine gegründete Ursache zu dem Rücktritte entstanden ist, der Anspruch auf den Ersatz des wirklichen Schadens vorbehalten, welchen er aus diesem Rücktritte zu leiden beweisen kann.
 
+## § 89
+<!-- {"label":"§ 89","id":"NOR12017778","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+**Persönliche Rechtswirkungen der Ehe**
+§ 89. Die persönlichen Rechte und Pflichten der Ehegatten im Verhältnis zueinander sind, soweit in diesem Hauptstück nicht anderes bestimmt ist, gleich.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12017779","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 90. Die Ehegatten sind einander zur umfassenden ehelichen Lebensgemeinschaft, besonders zum gemeinsamen Wohnen, sowie zur Treue, zur anständigen Begegnung und zum Beistand verpflichtet. Im Erwerb des anderen hat ein Ehegatte mitzuwirken, soweit ihm dies zumutbar und es nach den Lebensverhältnissen der Ehegatten üblich ist.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12017780","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 91. Die Ehegatten sollen ihre eheliche Lebensgemeinschaft, besonders die Haushaltsführung und die Erwerbstätigkeit, unter Rücksichtnahme aufeinander und auf das Wohl der Kinder einvernehmlich gestalten.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12017781","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 92. (1) Verlangt ein Ehegatte aus gerechtfertigten Gründen die Verlegung der gemeinsamen Wohnung, so hat der andere diesem Verlangen zu entsprechen, es sei denn, er habe gerechtfertigte Gründe von zumindest gleichem Gewicht, nicht mitzuziehen.
+(2) Ungeachtet des Abs. 1, kann ein Ehegatte vorübergehend gesondert Wohnung nehmen, solange ihm ein Zusammenleben mit dem anderen Ehegatten, besonders wegen körperlicher Bedrohung, unzumutbar oder dies aus wichtigen persönlichen Gründen gerechtfertigt ist.
+(3) In den Fällen der Abs. 1 und 2 kann jeder der Ehegatten vor oder auch nach der Verlegung der Wohnung oder der gesonderten Wohnungnahme die Entscheidung des Gerichtes beantragen. Das Gericht hat im Verfahren außer Streitsachen festzustellen, ob das Verlangen auf Verlegung der gemeinsamen Wohnung oder die Weigerung mitzuziehen oder die gesonderte Wohnungnahme durch einen Ehegatten rechtmäßig war oder ist. Es hat bei der Entscheidung auf die gesamten Umstände der Familie, besonders auf das Wohl der Kinder, Bedacht zu nehmen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12017783","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 94. (1) Die Ehegatten haben nach ihren Kräften und gemäß der Gestaltung ihrer ehelichen Lebensgemeinschaft zur Deckung der ihren Lebensverhältnissen angemessenen Bedürfnisse gemeinsam beizutragen.
+(2) Der Ehegatte, der den gemeinsamen Haushalt führt, leistet dadurch seinen Beitrag im Sinn des Abs. 1; er hat an den anderen einen Anspruch auf Unterhalt, wobei eigene Einkünfte angemessen zu berücksichtigen sind. Dies gilt nach der Aufhebung des gemeinsamen Haushalts zugunsten des bisher Unterhaltsberechtigten weiter, sofern nicht die Geltendmachung des Unterhaltsanspruchs, besonders wegen der Gründe, die zur Aufhebung des gemeinsamen Haushalts geführt haben, ein Mißbrauch des Rechtes wäre. Ein Unterhaltsanspruch steht einem Ehegatten auch zu, soweit er seinen Beitrag nach Abs. 1 nicht zu leisten vermag.
+(3) Auf den Unterhaltsanspruch an sich kann im vorhinein nicht verzichtet werden.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12017784","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 95. Die Ehegatten haben an der Führung des gemeinsamen Haushalts nach ihren persönlichen Verhältnissen, besonders unter Berücksichtigung ihrer beruflichen Belastung, mitzuwirken; ist jedoch ein Ehegatte nicht erwerbstätig, so obliegt diesem die Haushaltsführung.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12017785","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 96. Der Ehegatte, der den gemeinsamen Haushalt führt und keine Einkünfte hat, vertritt den anderen bei den Rechtsgeschäften des täglichen Lebens, die er für den gemeinsamen Haushalt schließt und die ein den Lebensverhältnissen der Ehegatten entsprechendes Maß nicht übersteigen. Dies gilt nicht, wenn der andere Ehegatte dem Dritten zu erkennen gegeben hat, daß er von seinem Ehegatten nicht vertreten sein wolle. Kann der Dritte aus den Umständen nicht erkennen, daß der handelnde Ehegatte als Vertreter auftritt, dann haften beide Ehegatten zur ungeteilten Hand.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12017786","since":"1976-01-01","amended_by":"BGBl. Nr. 412/1975"} -->
+
+§ 97. Ist ein Ehegatte über die Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Ehegatten dient, verfügungsberechtigt, so hat dieser einen Anspruch darauf, daß der verfügungsberechtigte Ehegatte alles unterlasse und vorkehre, damit der auf die Wohnung angewiesene Ehegatte diese nicht verliere. Dies gilt nicht, wenn das Handeln oder Unterlassen des verfügungsberechtigten Ehegatten durch die Umstände erzwungen wird.
+
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
 
