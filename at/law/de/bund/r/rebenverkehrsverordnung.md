@@ -39,11 +39,12 @@ Formblatt
 § 4. Die Aufbereitung hat nach den in Anlage 6 festgelegten Mindestanforderungen zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139828","since":"1996-09-06"} -->
+<!-- {"label":"§ 5","id":"NOR40019163","since":"2001-07-05","amended_by":"BGBl. II Nr. 238/2001"} -->
 
 Etikett
 § 5. (1) Die Angaben und Mindestgrößen der Etiketten sind in Anlage 7 festgelegt.
 (2) Zehn Packungen oder Bündel von Veredlungen und fünf Packungen oder Bündel von Wurzelreben gleicher Eigenschaften können mit jeweils nur einem Etikett gekennzeichnet werden. In diesem Fall sind diese Packungen oder Bündel so miteinander verbunden, daß bei einer Trennung die Bindung verletzt wird und nicht wiederverwendet werden kann. Die Befestigung des Etiketts wird durch diese Verbindung gesichert. Eine Wiederverschließung ist nicht zulässig.
+(3) Bei lose verladenen Topfreben, in-vitro vermehrten Wurzelreben und Grünveredlungen ist das Etikett je Sendung an einer der Pflanzen anzubringen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12141574","since":"1997-01-01","amended_by":"BGBl. II Nr. 29/1997"} -->
@@ -209,7 +210,7 @@ II. Besondere Voraussetzungen
 - 2. Die zur Erzeugung von Wurzelreben und Veredlungen verwendeten Teile von Reben haben aus mit Erfolg geprüften Mutterrebenbeständen zu stammen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12139834","since":"1996-09-06"} -->
+<!-- {"label":"Anl. 5","id":"NOR40019164","since":"2001-07-05","amended_by":"BGBl. II Nr. 238/2001"} -->
 
 Anlage 5
 ------------
@@ -256,10 +257,10 @@ Jede Pflanze hat wenigstens drei gut entwickelte und hinreichend gut verteilte W
   - a) Der Stamm hat mindestens 30 cm lang zu sein;
   - b) Wurzeln: Jede Pflanze hat wenigstens drei gut entwickelte und hinreichend gut verteilte Wurzeln. Die Sorten 420 A und Börner brauchen jedoch nur zwei gut entwickelte Wurzeln haben, sofern diese gegenständig sind.
   - c) Pfropfnarbe: Jede Pflanze hat eine hinreichend verheilte, regelmäßige und feste Pfropfnarbe aufzuweisen.
-- 4. Auf Vermehrungsgut, das zur Herstellung von Grünveredlungen dient, und Grünveredlungen sind die Mindestanforderungen hinsichtlich Durchmesser und Länge nicht anzuwenden.
+- 4. Auf unverholzte grüne Triebe, auf Grünveredlungen und auf in-vitro vermehrte Wurzelreben sind die Mindestanforderungen hinsichtlich Durchmesser und Länge nicht anzuwenden.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12139835","since":"1996-09-06"} -->
+<!-- {"label":"Anl. 6","id":"NOR40019165","since":"2001-07-05","amended_by":"BGBl. II Nr. 238/2001"} -->
 
 Anlage 6
 ------------
@@ -278,6 +279,7 @@ aus Plastik 100
 4. Stecklinge bei Unterlagen und 200 oder 500
 Sorten von Vitis vinifera
 5. Übrige Stecklinge 200
+Auf Topfreben, in-vitro vermehrte Wurzelreben und Grünveredlungen sind diese Bestimmungen nicht anzuwenden.
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12139836","since":"1996-09-06"} -->
