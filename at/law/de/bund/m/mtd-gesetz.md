@@ -134,7 +134,7 @@ sofern dieser Tätigkeit eine Bewilligung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12139617","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 7a","id":"NOR40029504","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Freiberufliche Berufsausübung
 § 7a. (1) Freiberuflich dürfen
@@ -142,10 +142,13 @@ Freiberufliche Berufsausübung
 - 2. der Diätdienst und ernährungsmedizinische Beratungsdienst,
 - 3. der ergotherapeutische Dienst und
 - 4. der logopädisch-phoniatrisch-audiologische Dienst ausgeübt werden.
-(2) Die freiberufliche Ausübung der in Abs. 1 genannten gehobenen medizinisch-technischen Dienste bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Diese ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre den Beruf befugtermaßen durch drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß § 7 Abs. 1 ausgeübt hat.
-(3) Staatsangehörigen eines EWR-Vertragsstaates sind auch Beschäftigungszeiten vor Zulassung zur Berufsausübung in Österreich gemäß § 6b anzurechnen, wenn diese in einem anderen EWR-Vertragsstaat befugtermaßen zurückgelegt wurden.
+(2) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung der in Abs. 1 genannten gehobenen medizinisch-technischen Dienste ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
+- 1. ein Qualifikationsnachweis gemäß § 3 Abs. 1 Z 3 oder Abs. 3,
+- 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
+- 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
+(3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
 (4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
-(5) Die Berechtigung zur freiberuflichen Berufsausübung ist vom Landeshauptmann zurückzunehmen, wenn die Berechtigung zur Berufsausübung gemäß § 12 entzogen wird oder wenn ein grober Verstoß gegen die Berufspflichten (§§ 11 bis 11c) vorliegt.
+(5) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
@@ -154,12 +157,12 @@ Freiberufliche Berufsausübung
 § 7b. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12139599","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40029505","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Berufssitz
 § 8. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (2) Jede(r) freiberuflich tätige Angehörige eines gehobenen medizinisch-technischen Dienstes hat mindestens einen Berufssitz in Österreich zu bestimmen.
-(3) Jeder Berufssitz, dessen Änderung und Auflassung ist dem Landeshauptmann anzuzeigen.
+(3) Jeder Berufssitz, dessen Änderung und Auflassung ist der Bezirksverwaltungsbehörde anzuzeigen.
 (4) Die freiberufliche Ausübung eines gehobenen medizinisch-technischen Dienstes ohne Berufssitz ist verboten.
 
 ## § 9
@@ -226,18 +229,18 @@ Verschwiegenheitspflicht
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12139606","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40029507","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Entziehung der Berufsberechtigung
-§ 12. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
-(2) Anläßlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
+§ 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
+(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
 - 1. das österreichische Diplom oder
 - 2. die Zulassung zur Berufsausübung gemäß § 6b oder
 - 3. der Nostrifikationsbescheid sowie
-- 4. der Berechtigungsbescheid zur freiberuflichen Tätigkeit und
-- 5. der Berufsausweis
-einzuziehen.
-(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen.
+- 4. der Berufsausweis
+einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(4) Gegen Bescheide gemäß Abs. 1 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
