@@ -963,20 +963,23 @@ Verfall des Erholungsurlaubes
 § 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12114071","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 74","id":"NOR40010327","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Sonderurlaub
 § 74. (1) Dem Richter kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Richter den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen. Der Sonderurlaub darf die dem Anlaß angemessene Dauer nicht übersteigen. Er ist in den Erholungsurlaub nicht einzurechnen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12114072","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 75","id":"NOR40010328","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Karenzurlaub
+**Karenzurlaub**
 § 75. (1) Dem Richter kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(2) Ein Richter, der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird, ist für die Dauer der Mitgliedschaft zu diesem Organ gegen Entfall der Bezüge beurlaubt.
+(2) Ein Richter, der
+- 1. befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
+- 2. durch Dienstvertrag mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, betraut wird,
+ist für die Dauer der Mitgliedschaft zu diesem Organ oder der Betrauung mit der Funktion eines Generalsekretärs gegen Entfall der Bezüge beurlaubt.
 (3) Ein Karenzurlaub endet
 - 1. spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben eine Gesamtdauer von zehn Jahren erreicht, oder
 - 2. spätestens mit Ablauf des Jahres, in dem der Richter sein 64. Lebensjahr vollendet.
@@ -2115,14 +2118,14 @@ Richteramtsanwärter.
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40002027","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"Art. 6","id":"NOR40010323","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Artikel VI
 Automationsunterstützte Datenverarbeitung
 (1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
 Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
-(2) Der Bundesminister für Finanzen ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
-(3) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+(2) Der Bundesminister für öffentliche Leistung und Sport ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
+(3) Der Bundesminister für öffentliche Leistung und Sport und der Bundesminister für Finanzen sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12116582","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
