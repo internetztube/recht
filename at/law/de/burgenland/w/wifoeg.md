@@ -82,7 +82,7 @@ die Erstellung von Gutachten und Hilfestellung bei Marktinformationen
 vorzusehen.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"LBG40007517","since":"1994-01-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"LBG12006685","since":"1998-10-03","amended_by":"LGBl. Nr. 64/1998"} -->
 
 **3. Abschnitt**
 **Durchführung der Förderung**
@@ -90,12 +90,11 @@ vorzusehen.
 **Förderungsstelle**
 (1) Die Landesregierung hat zur Durchführung der Förderungsmaßnahmen gemäß § 5 dieses Gesetzes die Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG zu gründen.
 (2) Die Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG ist mit der Durchführung der Maßnahmen gemäß § 5 Z 1 und 2, insbesondere der Begutachtung, der Abwicklung und der Kontrolle, treuhändig zu betrauen, dabei sind Förderungsansuchen bei dieser Gesellschaft einzubringen. Im Rahmen der treuhändischen Betrauung ist vorzusehen, daß die Entscheidung über die Förderung von der Beurteilungskommission für wirtschaftliche Angelegenheiten oder der Beurteilungskommission für Tourismusangelegenheiten getroffen wird. Die näheren Bestimmungen über die Voraussetzungen für die Gewährung einer Förderung und die vom Förderungswerber vorzulegenden Unterlagen sind von der Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG in Richtlinien festzulegen. Die Gewährung einer Förderung darf ausschließlich auf Basis der erlassenen Richtlinien erfolgen. Die Erlassung sowie die Änderung dieser Richtlinien erfolgt nach vorheriger Genehmigung durch die Landesregierung und ist im Landesamtsblatt für das Burgenland zu verlautbaren. Die erstmalige Erlassung dieser Richtlinien kann durch die Landesregierung erfolgen.
-(3) Die Entscheidung über und die unmittelbare Durchführung der Förderungsmaßnahmen gemäß § 5 Z 3 bis 5 obliegen unter Beachtung der Zielsetzungen (§§ 1 und 2) und der Förderungsschwerpunkte (§ 3) ausschließlich der Wirtschaftsservice Burgenland Aktiengesellschaft -
-WiBAG.
+(3) Die Entscheidung über und die Durchführung der Maßnahmen im Sinne des § 5 Z 3 bis 5 obliegen unter Beachtung der Zielsetzungen (§§ 1 und 2) und der Schwerpunkte (§ 3) grundsätzlich der Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG. Sie kann sich dabei sowohl anderer Gesellschaften als auch noch zu gründenden Stiftungen bedienen.
 (4) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG der Landesregierung jährlich zu berichten.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"LBG40007518","since":"1994-01-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"LBG12006686","since":"1998-10-03","amended_by":"LGBl. Nr. 64/1998"} -->
 
 **§ 7**
 **Wirtschaftsförderungsfonds**
@@ -105,7 +104,7 @@ WiBAG.
 - 2. durch Erträgnisse der Veranlagungen der Fondsmittel
 - 3. durch Rückflüsse aus Tilgungen gewährter Darlehen
 - 4. durch sonstige Einnahmen.
-(3) Die Mittel des Fonds sind in der Form zu verwenden, daß der Wirtschaftsservice Burgenland Aktiengesellschaft - WiBAG - dem jeweiligen Finanzmittelbedarf entsprechend - die erforderlichen Geldbeträge in Form von Gesellschaftskapital, aktienrechtlichen Genußrechten oder Gesellschafterdarlehen zur Verfügung gestellt werden.
+(3) Die Mittel des Fonds sind in der Form zu verwenden, daß den in § 6 Abs. 3 genannten juristischen Personen - dem jeweiligen Finanzmittelbedarf entsprechend - die erforderlichen Geldbeträge in Form von Gesellschaftskapital, aktienrechtlichen Genußrechten, Gesellschafterdarlehen oder Nach- und Zustiftungen zur Verfügung gestellt werden.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"LBG12005128","since":"1994-01-01"} -->
