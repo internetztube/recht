@@ -80,7 +80,7 @@ Rücktrittsrecht
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12039269","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12039296","since":"1997-03-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 Unzulässige Vertragsbestandteile
 § 6. (1) Für den Verbraucher sind besonders solche Vertragsbestimmungen im Sinn des § 879 ABGB jedenfalls nicht verbindlich, nach denen
@@ -88,7 +88,7 @@ Unzulässige Vertragsbestandteile
 - 2. ein bestimmtes Verhalten des Verbrauchers als Abgabe oder Nichtabgabe einer Erklärung gilt, es sei denn, der Verbraucher wird bei Beginn der hiefür vorgesehenen Frist auf die Bedeutung seines Verhaltens besonders hingewiesen und hat zur Abgabe einer ausdrücklichen Erklärung eine angemessene Frist;
 - 3. eine für den Verbraucher rechtlich bedeutsame Erklärung des Unternehmers, die jenem nicht zugegangen ist, als ihm zugegangen gilt, sofern es sich nicht um die Wirksamkeit einer an die zuletzt bekanntgegebene Anschrift des Verbrauchers gesendeten Erklärung für den Fall handelt, daß der Verbraucher dem Unternehmer eine Änderung seiner Anschrift nicht bekanntgegeben hat;
 - 4. eine vom Verbraucher dem Unternehmer oder einem Dritten abzugebende Anzeige oder Erklärung einer strengeren Form als der Schriftform oder besonderen Zugangserfordernissen zu genügen hat;
-- 5. dem Unternehmer auf sein Verlangen für seine Leistung ein höheres als das bei der Vertragsschließung bestimmte Entgelt zusteht, es sei denn, daß die für die Erhöhung maßgebenden Umstände im Vertrag umschrieben sind und ihr Eintritt nicht vom Willen des Unternehmers abhängt;
+- 5. dem Unternehmer auf sein Verlangen für seine Leistung ein höheres als das bei der Vertragsschließung bestimmte Entgelt zusteht, es sei denn, daß der Vertrag bei Vorliegen der vereinbarten Voraussetzungen für eine Entgeltänderung auch eine Entgeltsenkung vorsieht, daß die für die Entgeltänderung maßgebenden Umstände im Vertrag umschrieben und sachlich gerechtfertigt sind sowie daß ihr Eintritt nicht vom Willen des Unternehmers abhängt.
 - 6. das Recht des Verbrauchers, seine Leistung nach § 1052 ABGB bis zur Bewirkung oder Sicherstellung der Gegenleistung zu verweigern, für den Fall ausgeschlossen oder eingeschränkt wird, daß der Unternehmer seine Leistung nicht vertragsgemäß erbringt oder ihre Erbringung durch seine schlechten Vermögensverhältnisse, die dem Verbraucher zur Zeit der Vertragsschließung weder bekannt waren noch bekannt sein mußten, gefährdet ist, indem etwa das Leistungsverweigerungsrecht davon abhängig gemacht wird, daß der Unternehmer Mängel seiner Leistung anerkennt;
 - 7. ein dem Verbraucher nach dem Gesetz zustehendes Zurückbehaltungsrecht ausgeschlossen oder eingeschränkt wird;
 - 8. das Recht des Verbrauchers, seine Verbindlichkeiten durch Aufrechnung aufzuheben, für den Fall der Zahlungsunfähigkeit des Unternehmers oder für Gegenforderungen ausgeschlossen oder eingeschränkt wird, die im rechtlichen Zusammenhang mit der Verbindlichkeit des Verbrauchers stehen, die gerichtlich festgestellt oder die vom Unternehmer anerkannt worden sind;
@@ -96,7 +96,7 @@ Unzulässige Vertragsbestandteile
 - 10. der Unternehmer oder eine seinem Einflußbereich unterliegende Stelle oder Person ermächtigt wird, mit bindender Wirkung für den Verbraucher darüber zu entscheiden, ob die ihm vom Unternehmer erbrachten Leistungen der Vereinbarung entsprechen;
 - 11. dem Verbraucher eine Beweislast auferlegt wird, die ihn von Gesetzes wegen nicht trifft;
 - 12. die Rechte des Verbrauchers auf eine Sache, die der Unternehmer zur Bearbeitung übernommen hat, in unangemessen kurzer Frist verfallen;
-- 13. (Anm: tritt mit 1. 3. 1997 in Kraft)
+- 13. die im Fall des Verzugs des Verbrauchers zu zahlenden Zinsen den für den Fall vertragsgemäßer Zahlung vereinbarten Zinssatz um mehr als fünf Prozentpunkte pro Jahr übersteigen;
 - 14. das Recht zur Geltendmachung eines ihm unterlaufenen Irrtums oder des Fehlens oder Wegfalls der Geschäftsgrundlage im vorhinein ausgeschlossen oder eingeschränkt wird, etwa auch durch eine Vereinbarung, wonach Zusagen des Unternehmers nicht die Hauptsache oder eine wesentliche Beschaffenheit derselben (§ 871 Abs. 1 ABGB) betreffen;
 - 15. er sich nach Eintritt des Verzugs zur Zahlung von Betreibungs- oder Einbringungskosten verpflichtet, sofern diese Kosten in der Vereinbarung nicht gesondert und aufgeschlüsselt ausgewiesen sind oder soweit diese Kosten zur zweckentsprechenden Betreibung oder Einbringung der Forderung nicht notwendig waren.
 (2) Sofern der Unternehmer nicht beweist, daß sie im einzelnen ausgehandelt worden sind, gilt das gleiche auch für Vertragsbestimmungen, nach denen
