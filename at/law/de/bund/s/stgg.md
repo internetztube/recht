@@ -52,13 +52,6 @@ Für die todte Hand sind Beschränkungen des Rechtes, Liegenschaften zu erwerben
 
 Artikel 7. Jeder Unterthänigkeits- und Hörigkeitsverband ist für immer aufgehoben. Jede aus dem Titel des getheilten Eigenthumes auf Liegenschaften haftende Schuldigkeit oder Leistung ist ablösbar, und es darf in Zukunft keine Liegenschaft mit einer derartigen unablösbaren Leistung belastet werden.
 
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12000064","since":"1867-12-23"} -->
-
-Artikel 8. Die Freiheit der Person ist gewährleistet.
-Das bestehende Gesetz vom 27. Oktober 1862 (RGBl. Nr. 87) zum Schutze der persönlichen Freiheit wird hiemit als Bestandteil dieses Staatsgrundgesetzes erklärt.
-Jede gesetzwidrig verfügte oder verlängerte Verhaftung verpflichtet den Staat zum Schadenersatz an den Verletzten.
-
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12000065","since":"1867-12-23"} -->
 
