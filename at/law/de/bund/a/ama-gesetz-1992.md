@@ -27,8 +27,9 @@ language_status: "official"
 (4) Die behördliche Zuständigkeit der AMA beginnt – soweit in diesem Bundesgesetz nicht anderes verfügt wird – mit 1. Juli 1993.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12078576","since":"1993-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12083533","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
+1. Abschnitt
 Aufgaben
 § 3. (1) Die AMA hat im eigenen Wirkungsbereich folgende Aufgaben zu vollziehen:
 - 1. Zentrale Markt- und Preisberichterstattung über in- und ausländische Märkte betreffend agrarische Produkte, daraus hergestellte Verarbeitungserzeugnisse und landwirtschaftliche Produktionsmittel,
@@ -51,13 +52,13 @@ Organe
 (2) Die Mitglieder der Organe müssen zum Nationalrat wählbar sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12078578","since":"1992-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12083534","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
 Vorstand
 § 5. (1) Der Vorstand besteht aus bis zu vier Mitgliedern. Ein Vorstandsmitglied übt auch die Funktion des Vorstandsvorsitzenden aus.
 (2) Der Verwaltungsrat hat nach Durchführung einer Ausschreibung gemäß den §§ 6 bis 10 geeignete Personen für die Dauer von fünf Jahren als Mitglieder des Vorstands zu bestellen. Eine neuerliche Betrauung ist zulässig.
 (3) Ferner hat der Verwaltungsrat ein Mitglied des Vorstands für die Dauer seiner Funktionsperiode auch mit der Funktion des Vorstandsvorsitzenden zu betrauen.
-(4) Die Mitglieder des Vorstands führen die Geschäfte der AMA und verwalten das Vermögen der AMA in eigener Verantwortung. Sie vertreten die AMA gerichtlich und außergerichtlich. Der Vorstand faßt gültige Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorstandsvorsitzenden den Ausschlag. Durch die Geschäftsordnung können dem Vorstand oder einzelnen Vorstandsmitgliedern Aufgaben zur selbständigen Entscheidung übertragen werden, soweit es das Interesse an einer raschen Geschäftsabwicklung erfordert und es sich nicht um Angelegenheiten von grundsätzlicher Bedeutung handelt. Der Vorstand ist insbesondere für die Vergabe der Mittel im eigenen Wirkungsbereich der AMA sowie für die allfällige Erteilung von Aufträgen an einschlägige Unternehmen zur Durchführung von Maßnahmen im eigenen Wirkungsbereich zuständig. Der Vorstand und die einzelnen Mitglieder des Vorstands haben die Beschlüsse der übrigen Organe der AMA durchzuführen.
+(4) Die Mitglieder des Vorstands führen die Geschäfte der AMA und verwalten das Vermögen der AMA in eigener Verantwortung. Sie vertreten die AMA gerichtlich und außergerichtlich. Der Vorstand faßt gültige Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorstandsvorsitzenden den Ausschlag. Durch die Geschäftsordnung können dem Vorstand oder einzelnen Vorstandsmitgliedern Aufgaben zur selbständigen Entscheidung übertragen werden, soweit es das Interesse an einer raschen Geschäftsabwicklung erfordert und es sich nicht um Angelegenheiten von grundsätzlicher Bedeutung handelt. Der Vorstand ist insbesondere für die Vergabe der Mittel im eigenen Wirkungsbereich der AMA sowie für die allfällige Erteilung von Aufträgen an einschlägige Unternehmen zur Durchführung von Maßnahmen im eigenen Wirkungsbereich zuständig. Der Vorstand und die einzelnen Mitglieder des Vorstands haben die Beschlüsse der übrigen Organe der AMA durchzuführen. Durch die Geschäftsordnung kann die Zuständigkeit zur Vergabe von Mitteln im eigenen Wirkungsbereich auch einzelnen Vorstandsmitgliedern übertragen werden.
 (5) Dem Vorstandsvorsitzenden kommt die Zeichnungsberechtigung für Angelegenheiten grundsätzlicher Bedeutung oder für Angelegenheiten, die sämtliche Geschäftsbereiche betreffen, zu. Die einzelnen Vorstandsmitglieder sind in ihrem jeweiligen Geschäftsbereich oder für jene Angelegenheiten, mit deren selbständiger Erledigung sie betraut sind, zeichnungsberechtigt.
 (6) Die einzelnen Vorstandsmitglieder sind im Fall der Verhinderung wechselseitig zur Vertretung befugt.
 (7) Der Vorstand, einzelne Mitglieder des Vorstands oder der Vorstandsvorsitzende sind vom Verwaltungsrat abzuberufen,
@@ -183,27 +184,28 @@ Aufgaben der Fachausschüsse
 wahrzunehmen, soweit diese nicht auf Grund der Geschäftsordnung zur selbständigen Erledigung dem Vorstand oder einzelnen Vorstandsmitgliedern übertragen wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12078590","since":"1993-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12083535","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
 Kontrollausschuß
 § 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle des Bundesministers für Land- und Forstwirtschaft der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
 (2) Den Vorsitz im Kontrollausschuß führt jeweils ein von der Bundesarbeitskammer namhaft gemachtes Mitglied. Hinsichtlich dessen Stellvertreter legt die Geschäftsordnung die gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der dieser Stellvertreter namhaft zu machen ist.
 (3) Die Ersatzmitglieder sind wahlweise zur Vertretung der Mitglieder berufen. Im Falle der Verhinderung des Vorsitzenden oder dessen Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
-(4) Die Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die Mitglieder und Ersatzmitglieder anzuwenden.
+(4) Der Vorsitzende und dessen Stellvertreter haben Anspruch auf eine angemessene Entschädigung. § 13 Abs. 1 ist dabei anzuwenden. Die übrigen Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die übrigen Mitglieder und Ersatzmitglieder anzuwenden.
 (5) Der Kontrollausschuß ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einfacher Stimmenmehrheit zu fassen. Mitglieder des Kontrollausschusses, deren Anträge nicht die erforderliche Mehrheit erreicht haben, können die Aufnahme eines Minderheitsberichts in den Bericht gemäß Abs. 6 verlangen.
 (6) Der Kontrollausschuß hat die Gebarung und den Jahresabschluß zu prüfen und darüber dem Verwaltungsrat einen Bericht zu erstatten.
 (7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands, des Verwaltungsrats oder eines Fachausschusses sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12078591","since":"1993-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12083536","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
 Einschaltung von Wirtschaftsprüfern und
 Auskunftspflicht des Vorstands
-§ 18. (1) Zusätzlich zur Prüfung durch den Kontrollausschuß hat sich der Verwaltungsrat zur Prüfung der Gebarung sowie des Jahresabschlusses der AMA auch eines beeideten Wirtschaftsprüfers und Steuerberaters oder einer Wirtschaftsprüfer und Steuerberatungsgesellschaft zu bedienen.
-(2) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und ob der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand und dem Verwaltungsrat vorzulegen.
+§ 18. (1) Zusätzlich zur Prüfung durch den Kontrollausschuß hat sich der Verwaltungsrat zur Prüfung des Jahresabschlusses der AMA auch eines beeideten Wirtschaftsprüfers und Steuerberaters oder einer Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu bedienen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, der Verwaltungsrat oder der Vorstand können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Aktualität oder des Arbeitsumfanges notwendig erscheint.
+(3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und ob der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand und dem Verwaltungsrat vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12078592","since":"1992-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR12083537","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
 Finanzplan
 § 19. (1) Der Vorstand hat für jedes Geschäftsjahr (= Kalenderjahr) einen Finanzplan (einschließlich des Personalplans) aufzustellen und dem Verwaltungsrat zeitgerecht zur Beschlußfassung vorzulegen.
@@ -211,6 +213,7 @@ Finanzplan
 (3) Änderungen des Finanzplans während des Geschäftsjahres unterliegen gleichfalls der Beschlußfassung durch den Verwaltungsrat.
 (4) Der Finanzplan (einschließlich des Personalplans) sowie dessen Änderungen bedürfen vor ihrem Wirksamwerden der Zustimmung des Bundesministers für Land- und Forstwirtschaft. Die Zustimmung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses versagt wird.
 (5) Reichen die der AMA zur Abwicklung von Maßnahmen im übertragenen Wirkungsbereich zur Verfügung stehenden Mittel nicht aus, so ist sie ermächtigt, mit Zustimmung des Bundesministers für Land- und Forstwirtschaft Kredite im erforderlichen Umfang aufzunehmen. Die Zustimmung gilt als erteilt, wenn sie nicht binnen einer Woche nach Einlangen des schriftlichen Beschlusses versagt wird. Die Rückzahlung dieser Kredite durch die AMA ist ehestmöglich sicherzustellen.
+(6) Mit Wirksamwerden des Beitritts Österreichs zur Europäischen Union wird die AMA ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß Abschnitt F des Marktordnungsgesetzes 1985 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft und des Bundesministers für Finanzen erforderlich.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12078593","since":"1992-07-01"} -->
@@ -233,9 +236,194 @@ Jahresabschluß
 Sorgfalt eines ordentlichen Kaufmanns
 § 21. Die Organe der AMA haben die ihnen zur Verfügung stehenden Mittel unter Anwendung der Sorgfalt eines ordentlichen Kaufmanns zu verwalten.
 
-## § 22
-<!-- {"label":"§ 22","id":"NOR12078596","since":"1992-07-01"} -->
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR12083538","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
 
+2. Abschnitt
+Aufbringung von Beiträgen zur Förderung des Agrarmarketings
+Beitragszweck
+§ 21a. Der Agrarmarketingbeitrag (im folgenden Beitrag genannt) wird für folgende Zwecke erhoben:
+- 1. zur Förderung und Sicherung des Absatzes von inländischen land- und forstwirtschaftlichen Erzeugnissen und daraus hergestellten Erzeugnissen;
+- 2. zur Erschließung und Pflege von Märkten für diese Erzeugnisse im In- und Ausland;
+- 3. zur Verbesserung des Vertriebs dieser Erzeugnisse;
+- 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und -sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse);
+- 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängen der Serviceleistungen und Personalkosten).
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR12083539","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Begriffsbestimmungen
+§ 21b. Im Sinne dieses Abschnitts sind:
+- 1. Milch: Kuhmilch, frisch, weder eingedickt noch gezuckert;
+- 2. Versand: die Übernahme von Milch und deren Weiterleitung zur Bearbeitung oder Verarbeitung;
+- 3. Bearbeitungs- und Verarbeitungsbetrieb: Unternehmen, das Milch unter Einhaltung ihrer Wesensart bearbeitet (zum Beispiel pasteurisiert, homogenisiert, auf einen bestimmten Fettgehalt einstellt) oder zu Erzeugnissen aus Milch verarbeitet, soweit diese Tätigkeiten der Gewerbeordnung 1994 unterliegen oder lediglich gemäß § 2 Abs. 1 Z 4 lit. a der Gewerbeordnung 1994 von deren Bestimmungen ausgenommen sind; Gemeinschaftsanlagen gemäß § 16a MOG sowie Betriebe gemäß § 69a MOG gelten nicht als Bearbeitungs- und Verarbeitungsbetriebe;
+- 4. Getreide: Weizen, Roggen, Gerste, Mais, Hafer, Triticale und Menggetreide, für den menschlichen Genuß;
+- 5. Handelsvermahlung: jede Vermahlung, die keine Lohnvermahlung für landwirtschaftliche Selbstversorger ist;
+- 6. Schlachtgeflügel: Masthühner und Truthühner, die zum Schlachten bestimmt sind;
+- 7. Legehennen: Hennen ab dem ersten Legebeginn;
+- 8. Kälber: Jungrinder bis 220 kg, die zum Schlachten bestimmt sind und ausschließlich mit Milch und Milchaustauschfutter gefüttert werden;
+- 9. Obst: Kern-, Stein- und Beerenobst;
+- 10. Gartenbauerzeugnisse: Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut);
+- 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
+- 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
+- 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
+- 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen.
+
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR12083540","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Beitragsgegenstand
+§ 21c. (1) Bei
+- 1. Übernahme von Milch zum Versand oder zur Bearbeitung oder Verarbeitung,
+- 2. Vermahlung von Getreide im Rahmen einer Handelsvermahlung,
+- 3. Schlachtung von Rindern, Kälbern, Schweinen, Lämmern, Schafen und Schlachtgeflügel,
+- 4. Haltung von Legehennen zur Erzeugung von Hühnereiern,
+- 5. Übernahme von Gemüse und Obst,
+- 6. Übernahme von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
+- 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
+- 8. Bewirtschaftung von Weingartenflächen,
+- 9. erstmaligem Inverkehrbringen von Wein in Behältnissen mit einem Inhalt bis zu 50 Litern,
+ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
+(2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
+
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR12083541","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Beitragshöhe
+§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für alle oder einzelne der in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
+Schilling je
+Bezugseinheit
+(2) Der Höchstbeitrag beträgt für
+1. Milch............................... 75 S je t übernommener
+Milch
+2. Getreide.............................45 S je t
+Handelsvermahlung
+3. Rinder, zum
+Schlachten bestimmt................. 150 S je Stück
+geschlachtetem Rind
+4. Kälber, zum
+Schlachten bestimmt................. 30 S je Stück
+geschlachtetem Kalb
+5. Schweine, zum
+Schlachten bestimmt................. 30 S je Stück
+geschlachtetem Schwein
+6. Lämmer, Schafe, zum
+Schlachten bestimmt................. 30 S je Stück
+geschlachtetem Lamm, Schaf
+7. Schlachtgeflügel.................... 30 S je 100 kg
+Lebendgewicht
+8. Legehennen.......................... 0,90 S je
+Legehenne
+9. Gemüse und Obst 20.................. 20 S je 1 000
+angekaufter Waren
+10. Kartoffeln.......................... 20 S je 1 000 S
+angekaufter Waren
+11. Gartenbauerzeugnisse................. 3 S je Flächeneinheit
+(3) Der Beitrag beträgt für
+Wein...................................... 750 S je Hektar
+Weingartenfläche sowie
+0,15 S je Liter Wein
+
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR12083542","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+**Beitragsschuldner**
+§ 21e. Beitragsschuldner ist:
+- 1. für Milch der Versender oder der Inhaber des Bearbeitungs- und Verarbeitungsbetriebs, soweit nicht bereits ein Versender oder Inhaber eines anderen Bearbeitungs- und Verarbeitungsbetriebs beitragspflichtig ist;
+- 2. für Getreide der Inhaber der Mühle;
+- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, unterliegenden Tiere geschlachtet werden und die monatliche Schlachtkapazität mehr als fünf Stück beträgt;
+- 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, deren jährliche Schlachtkapazität mindestens 5 000 Tiere beträgt;
+- 5. für Legehennen der Inhaber des Betriebs, der mehr als 1 000 Legehennen hält;
+- 6. für Gemüse und Obst der Erzeugerzusammenschluß oder der Inhaber des Betriebs, der mit diesen Waren Großhandel treibt, oder soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist – der Inhaber des Betriebs, der diese Waren industriell bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von diesen Waren bestimmt wird;
+- 7. für Kartoffeln der Erzeugerzusammenschluß oder der Inhaber des Betriebs, der mit Kartoffeln Großhandel treibt, oder – soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist – der Inhaber des Betriebs, der Kartoffeln industriell bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von Kartoffeln bestimmt wird;
+- 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
+  - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut: 10,0 m2 Freiland, 1,0 m2 Gewächshaus oder beheizbares Folienhaus;
+  - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
+Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
+- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebs, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 Litern abgefüllt ist, erstmals in Verkehr bringt.
+
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR12083543","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Entstehung der Beitragsschuld
+§ 21f. (1) Die Beitragsschuld entsteht
+- 1. in den Fällen des § 21c Abs. 1 Z 1, 5 und 6 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
+- 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
+- 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
+- 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Quartalsende gehaltenen Legehennen,
+- 5. in den Fällen des § 21c Abs. 1 Z 7 und 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten bzw. bewirtschafteten Weingartenflächen,
+- 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995, für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem 50 Litern.
+(2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
+(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen. Die Genehmigung ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder die Einbringlichkeit gefährdet erscheint.
+
+## § 21g
+<!-- {"label":"§ 21g","id":"NOR12083544","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Beitragserklärung
+§ 21g. (1) Der Beitragsschuldner hat bis zu dem in § 21f Abs. 2 oder 3 genannten Termin unter Verwendung eines hiefür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat zu entrichtenden Beitrag, in den Fällen des § 21f Abs. 1 Z 5 den für das Vorjahr und in den Fällen des § 21f Abs. 1 Z 4 und 6 den für die jeweils vorangehenden drei Monate zu entrichtenden Beitrag selbst zu berechnen hat.
+(2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den Beitrag mit Bescheid vorzuschreiben.
+(3) Stellt die AMA fest, daß der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Verzugszinsen vorschreiben, deren Höhe den Diskontsatz der Oesterreichischen Nationalbank um 6 vH übersteigt.
+
+## § 21h
+<!-- {"label":"§ 21h","id":"NOR12083545","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Aufzeichnungspflicht
+§ 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlagen seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
+- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 6 und 9,
+- 2. Flächeneinheiten, aufgeschlüsselt nach einzelnen Kategorien gemäß § 21e Z 8 lit. a und b und deren überwiegender Bebauung mit den einzelnen Gartenbauerzeugnissen im vergangenen Jahr, in den Fällen des § 21c Abs. 1 Z 7,
+- 3. Art und Menge des vermahlenen Getreides in den Fällen des § 21c Abs. 1 Z 2,
+- 4. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1, 5 und 6,
+- 5. Anzahl der geschlachteten Tiere in den Fällen des § 21c Abs. 1 Z 3,
+- 6. Anzahl der gehaltenen Legehennen in den Fällen des § 21c Abs. 1 Z 4,
+- 7. Wert der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 5 und 6,
+- 8. Anzahl der Flächeneinheiten in den Fällen des § 21c Abs. 1 Z 7,
+- 9. Ausmaß der Weingartenflächen in den Fällen des § 21c Abs. 1 Z 8,
+- 10. Menge des erstmals in Behältnissen mit einem Inhalt bis zu 50 Litern in Verkehr gebrachten Weins in den Fällen des § 21c Abs. 1 Z 9,
+- 11. Name und Anschrift des Beitragsschuldners.
+(2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
+
+## § 21i
+<!-- {"label":"§ 21i","id":"NOR12083546","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Beitragserhebung
+§ 21i. (1) Die Erhebung des Beitrags obliegt der AMA.
+(2) Gegen Bescheide der AMA auf Grund dieses Abschnitts ist eine Berufung an den Bundesminister für Land- und Forstwirtschaft zulässig.
+(3) Die AMA und der Bundesminister für Land- und Forstwirtschaft sind bei der Vollziehung dieses Abschnitts Abgabenbehörden im Sinne des § 49 Abs. 1 BAO in der jeweils geltenden Fassung; weiters ist der Bundesminister für Land- und Forstwirtschaft Oberbehörde bei Ausübung des Aufsichtsrechts.
+
+## § 21j
+<!-- {"label":"§ 21j","id":"NOR12083547","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+**Finanzierung**
+§ 21j. (1) Der Beitrag ist eine Einnahme der AMA. Die AMA hat aus dem Beitragsaufkommen die Kosten, die ihr durch die Beitragserhebung erwachsen, sowie die Verwaltungskosten im Zusammenhang mit der Förderung des Agrarmarketings zu bedecken.
+(2) Das restliche Beitragsaufkommen und allfällige Zinsen sind durch die AMA für die in § 21a genannten Zwecke zu verwenden.
+(3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der österreichischen Weinmarketingservice GesmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreichischen Weinmarketingservice GesmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
+
+## § 21k
+<!-- {"label":"§ 21k","id":"NOR12083548","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Auskunftspflicht und Überprüfung
+§ 21k. (1) Die AMA wird ermächtigt, zur Überprüfung der Einhaltung der Bestimmungen dieses Abschnitts durch ihre Organe oder die von ihr beauftragten Sachverständigen im gesamten Bundesgebiet die in Betracht kommenden Wirtschaftsräume, Betriebsflächen, Transportmittel und Aufzeichnungen zu überprüfen sowie von den Beitragsschuldnern Berichte und Nachweise zu fordern. Insbesondere
+- 1. ist Zutritt zu allen Wirtschaftsräumen, Betriebsflächen und Transportmitteln zu gewähren, die der Haltung, Bewirtschaftung oder Aufbewahrung der in § 21c genannten Erzeugnisse dienen oder dienen können,
+- 2. ist Auskunft über einschlägige Betriebsvorgänge zu geben,
+- 3. sind auf Verlangen vorhandene einschlägige Aufzeichnungen und Unterlagen, aus denen sich insbesondere die Menge der in § 21c genannten Erzeugnisse, die Anzahl der Schlachtungen, die Anzahl der Legehennen, der Wert der Erzeugnisse (§ 21c Abs. 1 Z 5 und 6), die Anzahl der Flächeneinheiten und die Art der Bebauung dieser Flächeneinheiten mit bestimmten Gartenbauerzeugnissen und das Ausmaß der Flächen ergibt, vorzulegen und ist in diese Einsicht zu gewähren und
+- 4. sind auf Verlangen vorhandene einschlägige Betriebseinrichtungen kostenlos zur Verfügung zu stellen, um eine Überprüfung abwickeln zu können.
+(2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird - unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige - auch der Bundesminister für Land- und Forstwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
+
+## § 21l
+<!-- {"label":"§ 21l","id":"NOR12083549","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+Strafbestimmung
+§ 21l. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, ist wegen Verwaltungsübertretung von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. seinen Verpflichtungen gemäß § 21g Abs. 1 oder § 21h Abs. 1 nicht nachkommt oder
+- 2. eine Prüfung, Besichtigung oder Einsichtnahme in geschäftliche Unterlagen nicht duldet oder sonst einer Verpflichtung gemäß § 21k nicht nachkommt oder
+- 3. durch unrichtige oder unvollständige Angaben bewirkt, daß der Beitrag ganz oder teilweise nicht entrichtet wird.
+(2) Der Versuch ist strafbar. Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsstrafbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieses Abschnitts anhängigen Strafverfahren zu verständigen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12083550","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+
+3. Abschnitt
 Personal
 § 22. (1) Der Vorstand ist berechtigt, im Rahmen des geltenden Personalplans Angestellte in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Dienstnehmer ist das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Dienstnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden.
 (2) Die Arbeitsverhältnisse der Dienstnehmer der AMA können einheitlich in einem Kollektivvertrag im Sinne des Arbeitsverfassungsgesetzes geregelt werden.
