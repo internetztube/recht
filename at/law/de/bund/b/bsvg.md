@@ -176,6 +176,16 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 § 31b. Abweichend von § 31 Abs. 3 leistet der Bund für das Geschäftsjahr 1993 einen Beitrag, der sich aus dem nach § 31 Abs. 3 zu ermittelnden Betrag, vermindert um 29 Millionen Schilling, ergibt.
 
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40257660","since":"1995-01-01"} -->
+
+§ 31c. Abweichend von § 31 Abs. 3 leistet der Bund für die Geschäftsjahre 1994 und 1995 einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 31c und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR40257661","since":"1995-01-01"} -->
+
+§ 31d. Abweichend von § 31 Abs. 4 leistet der Bund für das Geschäftsjahr 1995 einen Beitrag, der sich aus dem nach § 31 Abs. 4 zu ermittelnden Betrag vermindert um 150 Millionen Schilling ergibt.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40006047","since":"1979-01-01"} -->
 
@@ -1106,6 +1116,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 - 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
+## § 217b
+<!-- {"label":"§ 217b","id":"NOR40006328","since":"1995-01-01","amended_by":"BGBl. Nr. 132/1995"} -->
+
+**Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
+§ 217b. Die zur Durchführung der im § 136 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 171.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR40006329","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
