@@ -85,10 +85,42 @@ Zu § 10 Abs. 2
 (2) Der Bescheid nach § 15 Abs. 3 des Gesetzes hat den Wortlaut der Berichtigung zu enthalten. Die Berichtigung darf erst nach Rechtskraft des Bescheides vorgenommen werden.
 (3) Die Anordnung der Bezirksverwaltungsbehörde nach § 15 Abs. 5 oder 6 des Gesetzes hat den Wortlaut der Berichtigung zu enthalten.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12060812","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Zu §§ 18 bis 21
+§ 9. (1) Für die Anzeige der Geburt ist der Vordruck nach Anlage 1 und 1a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
+(2) Bei der Anzeige der Geburt hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die Geburtsurkunde (gegebenenfalls auch die Heiratsurkunde) der Mutter des unehelichen Kindes; gegebenenfalls den Nachweis der Auflösung oder Nichtigerklärung der Ehe;
+- 2. den Nachweis der Staatsangehörigkeit der Eltern (der Mutter);
+- 3. den Nachweis des ordentlichen Wohnsitzes der Eltern (der Mutter);
+- 4. die Erklärung über die Vornamensgebung;
+- 5. die Geburtsbestätigung, wenn die Geburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
+(3) Der Standesbeamte hat weitere Urkunden zu verlangen, wenn die im Abs. 2 angeführten Urkunden zur ordnungsgemäßen Beurkundung der Geburt nicht ausreichen.
+(4) Werden fehlende Urkunden nicht innerhalb angemessener Frist nachgereicht, so hat die Personenstandsbehörde die Eltern oder andere in Betracht kommende Personen zur Vorlage der Urkunden aufzufordern.
+(5) Können die erforderlichen Urkunden weder vom Anzeigepflichtigen noch von den Eltern beigebracht werden, so hat die Personenstandsbehörde die Urkunden, soweit ihr dies möglich ist, selbst zu beschaffen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12060813","since":"1984-01-01"} -->
 
 § 10. Das Geschlecht des Kindes ist auf Grund der Anzeige der Krankenanstalt oder der Geburtsbestätigung (§ 9 Abs. 4 des Gesetzes) einzutragen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12060814","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Zu §§ 27 und 28
+§ 11. (1) Für die Anzeige des Todes ist der Vordruck nach Anlage 9 und 9a dieser Verordnung, für die Anzeige der Geburt eines totgeborenen Kindes der Vordruck nach Anlage 2 und 2a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
+(2) Bei der Anzeige des Todes hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
+- 1. die Geburtsurkunde;
+- 2. die Heiratsurkunde über die letzte Eheschließung; gegebenenfalls den Nachweis der Auflösung der Ehe;
+- 3. den Nachweis der Staatsangehörigkeit;
+- 4. den Nachweis des letzten ordentlichen Wohnsitzes;
+- 5. die Todesbestätigung, wenn der Tod nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
+(3) Bei der Anzeige einer Totgeburt hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die Geburtsurkunde der Mutter des unehelichen Kindes;
+- 2. den Nachweis des ordentlichen Wohnsitzes der Eltern (der Mutter);
+- 3. die Geburtsbestätigung und die Todesbestätigung, wenn die Totgeburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
+(4) Für den Fall, daß die nach Abs. 2, gegebenenfalls Abs. 3 verlangten Urkunden zur ordnungsgemäßen Beurkundung des Todes nicht ausreichen, gilt § 9 Abs. 4 und 5 dieser Verordnung sinngemäß für die nächsten Angehörigen des Verstorbenen anstelle der Eltern des Kindes.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12060815","since":"1984-01-01"} -->
@@ -114,6 +146,94 @@ Zu §§ 33 bis 36
 **Zu §37**
 §15. Personen, deren Personenstand durch die Eintragung berührt wird (§37 Abs.1 Z1 des Gesetzes), sind jedenfalls der Ehegatte, die Vorfahren und die Nachkommen der Person, auf die sich die Eintragung bezieht.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12060819","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+§16. (1) Das Recht auf Übermittlung von Verzeichnissen gemäß §37 Abs.4 des Gesetzes steht jedermann zu.
+(2) Die Übermittlung von Verzeichnissen ist als im Privatinteresse des Antragstellers gelegene Amtshandlung verwaltungsabgaben- und gebührenpflichtig.
+(3) Für die Aufnahme von Todesfällen in die Verzeichnisse bedarf es keiner Zustimmung.
+(4) In den Verzeichnissen dürfen außer dem Tag und dem Ort des Ereignisses (Geburt, Eheschließung, Tod) nur die Familiennamen und Vornamen der Personen, auf die sich die Eintragung bezieht (Kind, Ehegatten, Verstorbener), und deren Wohngemeinde (letzte Wohngemeinde des Verstorbenen) angegeben werden; die Anführung der Eltern des Kindes und der Wohnanschrift ist unzulässig.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12060820","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Zu § 38
+§ 17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
+- 1. der Staatsbürgerschaftsevidenzstelle, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
+- 2. der Bezirksverwaltungsbehörde, wenn das Kind unehelich geboren ist;
+- 3. dem Österreichischen Statistischen Zentralamt.
+(2) Die Personenstandsbehörde, die das Ehebuch führt, hat die Eheschließung mitzuteilen:
+- 1. der Personenstandsbehörde, die das Geburtenbuch der Ehegatten führt;
+- 2. der Personenstandsbehörde, die das Geburtenbuch eines gemeinsamen als unehelich beurkundeten Kindes führt; Angaben, die die Verständigung nach § 54 Abs. 4 des Gesetzes erleichtern und von der zur Mitteilung verpflichteten Behörde ohne besonderen Aufwand ermittelt werden können, sind anzufügen;
+- 3. der Personenstandsbehörde, die das Ehebuch der letzten Vorehe führt;
+- 4. der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
+- 5. der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
+- 6. dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist und sich sein Familienname geändert hat;
+- 7. dem Österreichischen Statistischen Zentralamt;
+- 8. der Wählerevidenz, wenn sich der Familienname des Ehegatten geändert hat, dieser österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat.
+(3) Die Personenstandsbehörde, die das Sterbebuch führt, hat den Tod mitzuteilen:
+- 1. der Personenstandsbehörde, die das Geburtenbuch des Verstorbenen führt;
+- 2. der Personenstandsbehörde, die das Ehebuch der zur Zeit des Todes bestehenden Ehe führt;
+- 3. der Staatsbürgerschaftsevidenzstelle, wenn der Verstorbene österreichischer Staatsbürger war;
+- 4. der Meldebehörde des letzten Wohnortes;
+- 5. der Wählerevidenz, wenn der Verstorbene österreichischer Staatsbürger war und das 18. Lebensjahr vollendet hatte;
+- 6. dem Verlassenschaftsgericht;
+- 7. der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Verstorbenen gewesen ist;
+- 8. dem Militärkommando, wenn der verstorbene Mann österreichischer Staatsbürger war, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 51. Lebensjahr vollendet, noch nicht abgelaufen ist;
+- 9. dem Österreichischen Statistischen Zentralamt.
+(4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde dem Österreichischen Statistischen Zentralamt mitzuteilen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12060821","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+§ 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen:
+- 1. Die Eheschließung der Eltern eines unehelichen Kindes, sofern es nicht voll geschäftsfähig und die Vaterschaft des Ehemannes nicht bereits festgestellt ist oder der Ehemann die Vaterschaft vor dem Eheschließungsstandesbeamten anerkannt hat, der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist, sonst dem Vormundschafts- oder Pflegschaftsgericht;
+- 2. Die Legitimation durch nachfolgende Ehe
+  - a) der Personenstandsbehörde, die das Ehebuch des Legitimierten führt, wenn sich der Familienname (Geschlechtsname) eines oder beider Ehegatten geändert hat;
+  - b) der Personenstandsbehörde, die das Geburtenbuch des Kindes des Legitimierten führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
+  - c) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist, sonst dem Vormundschafts- oder Pflegschaftsgericht, sofern nicht bereits eine Mitteilung nach Z 1 ergangen ist;
+  - d) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
+- 3. Die Ehelicherklärung durch den Bundespräsidenten
+  - a) der Personenstandsbehörde, die das Ehebuch des Legitimierten führt, wenn sich der Familienname (Geschlechtsname) eines oder beider Ehegatten geändert hat;
+  - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Legitimierten führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
+  - c) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
+  - d) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
+- 4. Die Namensgebung durch den Ehemann der Mutter oder durch den Vater, dessen Vaterschaft festgestellt ist
+  - a) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn es österreichischer Staatsbürger ist;
+  - b) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
+- 5. Die Feststellung der Unehelichkeit eines Kindes, das als ehelich beurkundet war
+  - a) der Personenstandsbehörde, die das Ehebuch des Kindes führt;
+  - b) der Personenstandsbehörde, die das Geburtenbuch eines unmittelbaren Nachkommen des Kindes führt, wenn sich die namensrechtliche Wirkung auf diesen erstreckt;
+  - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn die zunächst als Vater vermutete Person oder die Mutter österreichischer Staatsbürger ist;
+  - d) der Bezirksverwaltungsbehörde, wenn sie gesetzlicher Vertreter des Kindes ist;
+- 6. Die Annahme an Kindes Statt
+  - a) der Personenstandsbehörde, die das Ehebuch des Wahlkindes führt;
+  - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Wahlkindes führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
+  - c) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Wahlkindes, das österreichischer Staatsbürger ist, geändert hat;
+- 7. Die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 2 bis 6
+  - a) der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
+  - b) der Wählerevidenz, wenn die Person österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
+  - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei der Mitteilung der Legitimation (Z 2 lit. d) oder der Ehelicherklärung (Z 3 lit. d) bekanntgegeben wurde;
+  - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
+- 8. Die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
+(2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
+- 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
+  - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
+  - b) der Bundespolizeidirektion Wien, wenn sich der Familienname des früheren Ehegatten geändert hat;
+  - c) der Wählerevidenz, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
+- 2. Die Wiederannahme des früheren Familiennamens und die Untersagung der Namensführung
+  - a) der Staatsbürgerschaftsevidenzstelle, wenn der frühere Ehegatte österreichischer Staatsbürger ist;
+  - b) der Bundespolizeidirektion Wien;
+  - c) der Wählerevidenz, wenn der frühere Ehegatte österreichischer Staatsbürger ist;
+  - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
+(3) Die Personenstandsbehörde, die eine Eintragung nach § 11 Abs. 3 oder 4 des Gesetzes vorgenommen hat, hat dies mitzuteilen
+- 1. den für die Eintragung eines Vermerks in Betracht kommenden Personenstandsbehörden;
+- 2. der Staatsbürgerschaftsevidenzstelle des Antragstellers, des Ehegatten und der minderjährigen Kinder;
+- 3. der Bezirksverwaltungsbehörde als gesetzlicher Vertreter des Kindes;
+- 4. der Wählerevidenz des Antragstellers und des Ehegatten, wenn sie österreichische Staatsbürger sind und das 18. Lebensjahr vollendet haben;
+- 5. der Bundespolizeidirektion Wien; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
+- 6. dem Militärkommando, wenn der Antragsteller, der Ehegatte oder das minderjährige Kind männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12060822","since":"1984-01-01"} -->
 
@@ -123,6 +243,62 @@ Zu §§ 33 bis 36
 - 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
 (2) Mitteilungen an andere Behörden, das Österreichische Statistische Zentralamt ausgenommen, haben die Angaben nach Abs. 1 Z 2 und 3 sowie die Wohnanschrift der in der Mitteilung angeführten Personen zu enthalten.
 (3) Für die Mitteilung der Geburt an das Österreichische Statistische Zentralamt ist der Vordruck nach Anlage 1a (Lebendgeburt) bzw. 2a (Totgeburt) dieser Verordnung, für die Mitteilung des Todes der Vordruck nach Anlage 9a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.), für die Mitteilung der Eheschließung ein besonderer für diesen Zweck bestimmter Vordruck zu verwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12060823","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+§ 20. (1) Der Personenstandsbehörde, die das Geburtenbuch führt, sind mitzuteilen:
+- 1. vom Gericht
+  - a) die Feststellung der Vaterschaft zu dem Kind;
+  - b) die Feststellung der Unwirksamkeit eines Vaterschaftsanerkenntnisses oder eines Vaterschaftsfeststellungsurteiles;
+  - c) die Feststellung der Mutterschaft zu dem Kind;
+  - d) die Ehelicherklärung des Kindes;
+  - e) die Feststellung der Unehelichkeit des Kindes;
+  - f) die Annahme an Kindes Statt, deren Widerruf und Aufhebung;
+  - g) die Feststellung der Ehelichkeit des Kindes;
+  - h) die Todeserklärung und die Beweisführung des Todes des Kindes, deren Berichtigung und Aufhebung;
+- 2. vom Landeshauptmann die Festsetzung des Familiennamens des Kindes sowie der Eltern, wenn sich die namensrechtliche Wirkung auf das Kind erstreckt;
+- 3. von der Bezirksverwaltungsbehörde als gesetzlicher Vertreter die Anerkennung der Vaterschaft zu dem Kind;
+- 4. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Kindes.
+(2) Der Personenstandsbehörde, die das Ehebuch führt, sind mitzuteilen:
+- 1. vom Bundesminister für Justiz die Anerkennung einer ausländischen Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
+- 2. vom Gericht eine Entscheidung, durch die die Ehe geschieden, aufgehoben, für nichtig erklärt oder durch die das Bestehen oder Nichtbestehen der Ehe festgestellt worden ist;
+- 3. vom Landeshauptmann die Festsetzung des Familiennamens eines (beider) Ehegatten;
+- 4. von der Staatsbürgerschaftsevidenzstelle jede ihr bekannt werdende Änderung der Staatsangehörigkeit des Ehegatten, wenn dessen Geburt nicht in einem inländischen Geburtenbuch beurkundet ist.
+(3) Mitteilungspflichten an die Personenstandsbehörde auf Grund anderer Rechtsvorschriften bleiben unberührt.
+(4) Die Mitteilung hat, wenn die verpflichtete Behörde dazu in der Lage ist, zu enthalten:
+- 1. die Bezeichnung der Eintragung, auf die sich die Mitteilung bezieht;
+- 2. den Familiennamen, den Geschlechtsnamen, die Vornamen sowie Tag, Ort und Eintragung der Geburt der Person, auf die sich die Mitteilung bezieht;
+- 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12060824","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Zu §§ 42 bis 44
+§ 21. (1) Verlobte, deren Personalstatut das österreichische Recht ist, haben zur Beurteilung ihrer Ehefähigkeit vorzulegen:
+- 1. wenn sie ledig und voll geschäftsfähig sind,
+  - a) eine Abschrift aus dem Geburtenbuch, deren Ausstellung nicht länger als sechs Monate zurückliegt, oder eine einer solchen entsprechende Urkunde;
+  - b) den Staatsbürgerschaftsnachweis;
+  - c) den Nachweis des ordentlichen Wohnsitzes, gegebenenfalls auch des Aufenthaltes;
+  - d) gegebenenfalls den Gerichtsbeschluß über die Volljährigerklärung;
+- 2. wenn sie beschränkt geschäftsfähig oder nicht ehemündig sind, außer den in Z 1 angeführten Urkunden:
+  - a) männliche Verlobte zwischen 18 und 19 Jahren und weibliche Verlobte zwischen 15 und 16 Jahren den Gerichtsbeschluß über die Ehemündigerklärung;
+  - b) Verlobte unter 19 Jahren die Einwilligung des gesetzlichen Vertreters und der Erziehungsberechtigten oder den Gerichtsbeschluß, mit dem die Einwilligung ersetzt wird;
+  - c) Verlobte, denen ein Sachwalter nach § 273 ABGB bestellt worden ist, dessen Einwilligung oder den Gerichtsbeschluß, mit dem die Einwilligung ersetzt wird;
+- 3. wenn sie bereits verheiratet waren, außer den in Z 1 oder 2 angeführten Urkunden die Heiratsurkunden aller früheren Ehen und den Nachweis über deren Auflösung oder Nichtigerklärung (Sterbeurkunde; mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Todeserklärung oder die Herstellung des Todesbeweises des anderen Ehegatten oder über die Scheidung, Aufhebung oder Nichtigerklärung der früheren Ehe; Bescheid des Bundesministers für Justiz über die Anerkennung der ausländischen Eheentscheidung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben).
+(2) Verlobte, deren Personalstatut nicht das österreichische Recht ist, haben außer den in Abs. 1 Z 1 angeführten Urkunden vorzulegen:
+- 1. Eine Bestätigung ihrer Ehefähigkeit, wenn sie nach dem Recht, das für sie nach ihrem Personalstatut maßgebend ist, eine solche Bestätigung erlangen können;
+- 2. im Fall einer ausländischen Eheentscheidung den Bescheid des Bundesministers für Justiz über die Anerkennung, sofern nicht ein Gericht des Staates entschieden hat, dem beide Ehegatten zur Zeit der Entscheidung angehört haben;
+- 3. weitere Urkunden, die nach dem Recht, das für sie auf Grund ihres Personalstatutes maßgebend ist, für die Eheschließung erforderlich sind.
+(3) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 und 2 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die bei der ermittelnden Behörde (Dienststelle) befindlichen Personenstandsbücher und Sammelakten festgestellt werden können. Andererseits haben die Verlobten auf Verlangen weitere Urkunden oder Nachweise vorzulegen, wenn die allgemein verlangten Urkunden zur Beurteilung der Ehefähigkeit oder für Eintragungen in den Personenstandsbüchern im Zusammenhang mit der Eheschließung nicht ausreichen.
+(4) Kann ein Verlobter eine Bestätigung der Ehefähigkeit (Abs. 2 Z 1) nicht beibringen, obwohl er sie erlangen könnte, so ist eine Rechtsauskunft des Landeshauptmannes (§ 50 des Gesetzes) einzuholen. Das gleiche gilt, wenn der Standesbeamte trotz der vorgelegten Urkunden rechtliche Zweifel an der Ehefähigkeit hat.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12060825","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+§ 22. (1) Die Verlobten sind auf die Rechtsvorschriften über ihre Namensführung hinzuweisen, vor allem auf Erklärungen, die nur vor oder bei der Eheschließung abgegeben werden können.
+(2) Die Verlobten sind nach gemeinsamen vorehelichen Kindern und weiteren Personen zu befragen, die für eine Erstreckung der namensrechtlichen Wirkungen einer Legitimation in Betracht kommen und von den Voraussetzungen und Wirkungen der Legitimation in Kenntnis zu setzen. Die Verlobten haben die für die Verständigung nach § 54 Abs. 4 des Gesetzes erforderlichen Auskünfte zu geben und die erforderlichen Urkunden vorzulegen; zur Beschaffung von Urkunden nur zu diesem Zweck sind sie jedoch nicht verpflichtet.
+(3) Für den Eintritt der namensrechtlichen Wirkungen der Legitimation erforderliche Erklärungen sind, wenn dies ohne größeren Verwaltungsaufwand möglich ist, zu beurkunden oder zu beglaubigen und unverzüglich der Personenstandsbehörde, die das Geburtenbuch des Kindes führt, zu übermitteln.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12060826","since":"1984-01-01"} -->
@@ -160,6 +336,15 @@ Zu § 47
 § 28. (1) Der Standesbeamte hat sich vor der Trauung von der Persönlichkeit der Verlobten und der Zeugen zu überzeugen.
 (2) Die Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung stattfindet, verstehen und dürfen nicht nach ihrer Körper- oder Geistesbeschaffenheit unvermögend sein, ein Zeugnis abzulegen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12060832","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Zu § 49
+§ 29. (1) In der Geburtsanzeige und im Geburtenbuch sind der Geschlechtsname und der frühere Ehename des Vaters und der Mutter des Kindes anzuführen, wenn sie für die Namensführung des Kindes von Bedeutung sind.
+(2) In der Niederschrift (den Erklärungen) zur Ermittlung der Ehefähigkeit und im Ehebuch ist der Geschlechtsname der Verlobten anzuführen; weiter der frühere Ehename der Verlobten, wenn er für die Namensführung der Ehegatten von Bedeutung ist.
+(3) In der Todesanzeige und im Sterbebuch sowie im Buch für Todeserklärungen ist der Geschlechtsname des Verstorbenen anzuführen.
+(4) Geschlechtsname ist der Familienname, den eine Person zu führen hat, wenn von den namensrechtlichen Wirkungen einer Ehe abgesehen wird.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12060833","since":"1984-01-01"} -->
 
@@ -194,6 +379,34 @@ Zu § 55
 **Schlußbestimmung**
 §34. Diese Verordnung tritt mit 1.Jänner 1984 in Kraft.
 
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12060838","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 1
+--------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 1a
+<!-- {"label":"Anl. 1a","id":"NOR12060839","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 1a
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12060840","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 2
+--------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 2a
+<!-- {"label":"Anl. 2a","id":"NOR12060841","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 2a
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12060842","since":"1984-01-01"} -->
 
@@ -222,6 +435,20 @@ Anlage 5
 --------
 (Anm.: Die Anlage ist nicht darstellbar.)
 
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR12060846","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 6
+--------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12060847","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 7
+--------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR12060848","since":"1984-01-01"} -->
 
@@ -233,6 +460,20 @@ Anlage 8
 <!-- {"label":"Anl. 8a","id":"NOR12060849","since":"1984-01-01"} -->
 
 Anlage 8a
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR12060850","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 9
+--------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 9a
+<!-- {"label":"Anl. 9a","id":"NOR12060851","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 9a
 ---------
 (Anm.: Die Anlage ist nicht darstellbar.)
 
@@ -261,5 +502,47 @@ Anlage 11a
 <!-- {"label":"Anl. 12","id":"NOR12060855","since":"1984-01-01"} -->
 
 Anlage 12
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR12060856","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 13
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR12060857","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 14
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 15
+<!-- {"label":"Anl. 15","id":"NOR12060858","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 15
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 16
+<!-- {"label":"Anl. 16","id":"NOR12060859","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 16
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 17
+<!-- {"label":"Anl. 17","id":"NOR12060860","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 17
+---------
+(Anm.: Die Anlage ist nicht darstellbar.)
+
+## Anl. 18
+<!-- {"label":"Anl. 18","id":"NOR12060861","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+
+Anlage 18
 ---------
 (Anm.: Die Anlage ist nicht darstellbar.)
