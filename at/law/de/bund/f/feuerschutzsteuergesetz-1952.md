@@ -43,13 +43,13 @@ language_status: "official"
 § 4. Die Steuer beträgt 8 vH des Gesamtbetrages des Versicherungsentgeltes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12056037","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40018868","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Steuerschuldner
+**Steuerschuldner**
 § 5. (1) Steuerschuldner ist der Versicherer.
 (2) Hat der Versicherer keinen Wohnsitz (Sitz) in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet dieser für die Steuer.
 (3) Der Steuerschuldner ist berechtigt, die Steuer bis zur Höhe von 4 vH des Versicherungsentgeltes neben dem Versicherungsentgelt vom Versicherungsnehmer gesondert anzufordern. Nimmt er Rückversicherung, ist er berechtigt, das an den Rückversicherer zu entrichtende Entgelt um jenen entsprechenden Hundertsatz der Steuer zu kürzen, den er vom Versicherungsnehmer nicht gesondert angefordert hat. Dies gilt auch für den Rückversicherer, der seinerseits Rückversicherung nimmt.
-(4) Die Steuer, die vom Versicherungsnehmer neben dem Versicherungsentgelt gesondert angefordert wird (Abs. 3) ist jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet; Beträge ab einschließlich 50 Groschen aufgerundet.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12056038","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
@@ -73,14 +73,15 @@ Steuerschuldner
 § 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12056041","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40018869","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Inkrafttreten
-§ 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
-(2) § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist ab dem 1. Jänner 1993 anzuwenden.
-(3) Die §§ 1 Abs. 4 und 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
-(4) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 tritt mit 1. Mai 1993 in Kraft.
-(5) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 tritt am 1. Jänner 1997 in Kraft.
-(6) § 3 Abs. 1 und § 6 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden.
+**Inkrafttreten**
+§9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1.April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr.57/1948, bewirkten Änderungen sind am 1.April 1948 wirksam geworden.
+(2) §6 in der Fassung des Bundesgesetzes BGBl. Nr.13/1993 ist ab dem 1.Jänner 1993 anzuwenden.
+(3) Die §§1 Abs.4 und 5 Abs.2 in der Fassung des Bundesgesetzes BGBl. Nr.13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+(4) §5 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.254/1993 tritt mit 1.Mai 1993 in Kraft.
+(5) §6 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.797/1996 tritt am 1.Jänner 1997 in Kraft.
+(6) §3 Abs.1 und §6 Abs.1 erster Satz in der Fassung vor dem Bundesgesetz BGBl.I Nr.130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1.Jänner 1998 vereinnahmt werden.
+(7) §5 Abs.4 in der Fassung vor dem Bundesgesetz BGBl.I Nr.59/2001 ist bis 31.Dezember 2001 anzuwenden.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
