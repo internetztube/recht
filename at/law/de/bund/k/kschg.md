@@ -123,6 +123,14 @@ Gewährleistung
 **Terminsverlust**
 §13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12031496","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Gerichtsstand
+§ 14. (1) Hat der Verbraucher im Inland seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt oder ist er im Inland beschäftigt, so kann für eine Klage gegen ihn nach den §§ 88, 89, 93 Abs. 2 und 104 Abs. 1 JN nur die Zuständigkeit eines Gerichtes begründet werden, in dessen Sprengel der Wohnsitz, der gewöhnliche Aufenthalt oder der Ort der Beschäftigung liegt.
+(2) Die Unzuständigkeit des Gerichtes ist in jeder Lage des Verfahrens auf Antrag oder von Amts wegen wahrzunehmen; die Bestimmungen über die Heilung der Unzuständigkeit (§ 104 Abs. 3 JN) sind jedoch anzuwenden.
+(3) Eine Vereinbarung, mit der für eine Klage des Verbrauchers gegen den Unternehmer ein nach dem Gesetz gegebener Gerichtsstand ausgeschlossen wird, ist dem Verbraucher gegenüber rechtsunwirksam.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12031498","since":"1979-10-01"} -->
 
@@ -215,6 +223,13 @@ Unterlassungsanspruch
 
 Klageberechtigung
 § 29. Der Anspruch kann von der Bundeskammer der gewerblichen Wirtschaft, dem Österreichischen Arbeiterkammertag, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund und dem Verein für Konsumenteninformation geltend gemacht werden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12031512","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Anwendung des UWG
+§ 30. (1) Die §§ 24, 25 Abs. 3 bis 7 und 26 des Bundesgesetzes vom 26. September 1923, BGBl. Nr. 531, gegen den unlauteren Wettbewerb gelten sinngemäß.
+(2) Der § 7 Abs. 2 erster Satz und der § 8 Abs. 2 JN sind nicht anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12031513","since":"1979-10-01"} -->

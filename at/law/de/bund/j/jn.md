@@ -161,6 +161,17 @@ Ein abgelehnter Richter hat bis zur rechtskräftigen Erledigung des Ablehnungsan
 (1) Gerichtliche Organe, auf welche sich die vorstehenden Bestimmungen nicht beziehen, haben, wenn sie sich in einem Verhältnisse befinden, welches einen Richter von der Ausübung des Amtes ausschließen würde, dieses Verhältnis dem Vorsteher des Gerichtes anzuzeigen.
 (2) Der Vorsteher des Gerichtes hat in Ausübung der ihm zustehenden Geschäftsleitung zu bestimmen, ob sich solche gerichtliche Organe der Ausübung ihres Amtes im einzelnen Falle zu enthalten haben.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12020804","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Dritter Abschnitt.**
+**Zuständigkeit.**
+**Bestimmung der Zuständigkeit durch den Obersten Gerichtshof.**
+§ 28. (1) Sind für eine bürgerliche Rechtssache die Voraussetzung für die örtliche Zuständigkeit eines inländischen Gerichts im Sinne dieses Gesetzes oder einer anderen Rechtsvorschrift nicht gegeben oder nicht zu ermitteln, so hat der Oberste Gerichtshof aus den sachlich zuständigen Gerichten eines zu bestimmen, welches für die fragliche Rechtssache als örtlich zuständig zu gelten hat, wenn
+- 1. Österreich auf Grund eines völkerrechtlichen Vertrages zur Ausübung von Gerichtsbarkeit verpflichtet ist oder
+- 2. die Rechtsverfolgung im Ausland nicht möglich oder unzumutbar wäre.
+(2) Die Bestimmung hat in streitigen bürgerlichen Rechtssachen auf Antrag einer Partei, sonst aber von Amts wegen zu geschehen. In streitigen bürgerlichen Rechtssachen hat der Kläger das Vorliegen der Voraussetzungen der Z 2 (Anm.: richtig: des Abs. 1 Z 2) zu behaupten und zu bescheinigen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12020805","since":"1898-01-01"} -->
 
@@ -183,6 +194,13 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (2) Delegirungen aus einem Oberlandesgerichtssprengel in einen anderen sind dem Obersten Gerichtshofe vorbehalten.
 (3) Ein Antrag auf Delegirung hat keine das Verfahren aufschiebende Wirkung. Die Entscheidung über denselben erfolgt ohne vorgängige mündliche Verhandlung. Vor der Entscheidung sind jedoch dem Gerichte, welches zur Verhandlung oder Entscheidung an sich zuständig wäre, sowie den Parteien unter Bestimmung einer Frist die zur Aufklärung nöthigen Äußerungen abzufordern.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12020808","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 31a. (1) In Streitsachen hat das Gericht erster Instanz die Sache einem anderen Gericht gleicher Art zu übertragen, wenn die Parteien dies spätestens zu Beginn der mündlichen Streitverhandlung übereinstimmend beantragen. Dies gilt auch, wenn die Delegierung einer nicht ausschließlich einem Gerichtshof erster Instanz zugewiesenen Sache an ein Bezirksgericht beantragt wird.
+(2) Eine Streitsache kann auch ohne Antrag und nach Beginn der mündlichen Streitverhandlung einem anderen Gericht gleicher Art übertragen werden, wenn ihr Gegenstand der Anspruch auf Ersatz von Schäden aus der Tötung oder Verletzung einer oder mehrerer Personen, aus einer Freiheitsberaubung oder aus der Beschädigung einer körperlichen Sache ist, bei dem anderen Gericht ein Verfahren über einen gleichartigen Anspruch aus dem selben schädigenden Ereignis abhängig ist und wenn diese Delegierung, besonders wegen der Gleichartigkeit der zu lösenden Tat- und Rechtsfragen, geeignet ist, den Verfahrensaufwand zu verringern. Die Sache darf nur demjenigen Gericht übertragen werden, bei dem als erstem eine Klage eingebracht worden ist. Die übertragene ist mit der bereits anhängigen Sache zu verbinden (§ 187 ZPO), auch wenn weder die Kläger noch die Beklagten der beiden Verfahren ident sind.
+(3) Entscheidungen nach Abs. 2, die bei einer Verhandlung vor dem Senat getroffen werden, obliegen diesem, sonstige Entscheidungen nach Abs. 1 oder 2 dem Vorsitzenden des Senates. Für den weiteren Gang des Verfahrens gilt der § 261 Abs. 6 sechster bis achter Satz ZPO sinngemäß. Im übrigen ist der § 31 Abs. 3 anzuwenden.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020809","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
 
@@ -192,6 +210,11 @@ Gerichtsbezirk
 (2) Jedoch dürfen, soweit im § 15 des Zustellgesetzes, BGBl. Nr. 200/1982, nicht anderes bestimmt ist, gerichtliche Amtshandlungen in Kasernen oder auf anderen militärisch genützten Liegenschaften nur nach vorgängiger Anzeige an den Kommandanten und unter Zuziehung eines von diesem beizugebenden Soldaten oder Bediensteten der Heeresverwaltung vorgenommen werden.
 (3) Zur Ausführung der gerichtlichen Verfügungen, die exterritoriale Personen betreffen, ist die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
 (4) Das gilt auch, wenn gerichtliche Amtshandlungen gegen Personen, die der inländischen Gerichtsbarkeit unterliegen, in den Wohnungen exterritorialer Personen vorzunehmen sind.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12020810","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 33. Ein Gericht darf zur Vornahme der Amtshandlung die Grenzen seines Sprengels überschreiten, wenn Gefahr im Verzug ist, wenn eine Amtshandlung an der Grenze des Gerichtssprengels stattfinden soll oder wenn dies zur Sicherung der Unmittelbarkeit der Beweisaufnahme unter Bedachtnahme auf die Raschheit und die Sparsamkeit der Verfahrensführung geboten ist. Das Gericht, in dessen Sprengel eine solche Amtshandlung vollzogen wird, ist hievon zu verständigen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12020811","since":"1898-01-01"} -->
@@ -208,6 +231,17 @@ Gerichtsbezirk
 (1) Richterliche Amtshandlungen, welche außerhalb einer mündlichen Verhandlung oder außerhalb einer Sitzung vorzunehmen sind, ohne dass die Bedingungen für ein deshalb an ein anderes Gericht zu stellendes Ersuchen vorhanden wären, sind im Verfahren vor Gerichtshöfen einem beauftragten Richter zu übertragen.
 (2) Beschlüsse eines beauftragten Richters können, sofern im Gesetze nichts anderes bestimmt ist, von dem Gerichte, welches den Auftrag ertheilt hat, auf Antrag oder von amtswegen abgeändert werden. Vor der Entscheidung sind die zur Aufklärung des Sachverhaltes erforderlichen Erhebungen zu pflegen.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12020815","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Rechtshilfe auf Ersuchen ausländischer Gerichte.**
+**§. 38.**
+(1) Die im Geltungsgebiete dieses Gesetzes befindlichen Gerichte haben ausländischen Gerichten über Ersuchen Rechtshilfe zu leisten, sofern nicht besondere hierauf bezügliche Anordnungen (Staatsverträge, Regierungserklärungen, Ministerialverordnungen) etwas anderes festsetzen.
+(2) Die Rechtshilfe ist zu verweigern:
+- 1. wenn die von dem ersuchenden Gerichte begehrte Handlung nach den im Inlande hiefür geltenden Bestimmungen dem Geschäftskreise der Gerichte entzogen ist; sollte die begehrte Handlung im Geschäftskreise anderer inländischer Behörden gelegen sein, so kann das ersuchte Gericht das Ersuchen an die hiernach zuständige Behörde leiten;
+- 2. wenn die Vornahme einer Handlung begehrt wird, welche durch die für das inländische Gericht verbindlichen Gesetze verboten ist.
+(Anm.: Z 3 aufgehoben durch Art. II Z 10 BGBl. Nr. 135/1983.)
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12020816","since":"1898-01-01"} -->
 
@@ -220,6 +254,11 @@ Gerichtsbezirk
 
 **§. 40.**
 Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder entstehen aus Anlaß der Gewährung der Rechtshilfe in Bezug auf deren Ausführung oder in anderer Hinsicht Meinungsverschiedenheiten zwischen dem ersuchenden und dem ersuchten Gerichte, so hat auf Begehren des ersuchenden ausländischen Gerichtes oder eines anderen hiezu berufenen ausländischen öffentlichen Organes das dem ersuchten Gerichte vorgesetzte Oberlandesgericht ohne vorhergehende mündliche Verhandlung über die Rechtmäßigkeit der Weigerung oder über den sonstigen Gegenstand der Meinungsverschiedenheit zu entscheiden.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR12020818","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 40a. In welchem Verfahren eine Rechtssache zu behandeln und zu erledigen ist, richtet sich nicht nach der Bezeichnung durch die Partei, sondern nach dem Inhalt des Begehrens und des Vorbringens der Partei. Ist zweifelhaft, welches Verfahren anzuwenden ist, so hat das Gericht darüber zu entscheiden; dieser Beschluß ist selbständig anfechtbar.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12020819","since":"1898-01-01"} -->
@@ -239,6 +278,55 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (3) Ein Ausspruch im Sinne des Absatzes 1 und 2 kann nicht erfolgen, wenn demselben in Ansehung des Grundes der Nichtigkeit eine von demselben oder von einem anderen Gerichte gefällte, noch bindende Entscheidung entgegensteht.
 (4) Die Bestimmungen des Absatzes 1 und 3 haben auch Anwendung zu finden, wenn eine Angelegenheit, welche einen Gegenstand der freiwilligen Gerichtsbarkeit nicht bildet, im Verfahren außer Streitsachen bei Gericht anhängig gemacht wurde.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12020821","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 43.
+(1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen (§ 243 Abs. 4 ZPO) oder ein bedingter Zahlungsbefehl (§ 448 ZPO) erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn der Beklagte rechtzeitig die Einrede der Unzuständigkeit erhebt oder wenn das Gericht nach den Bestimmungen des gegenwärtigen Gesetzes selbst durch ausdrückliche Vereinbarung der Parteien für die betreffende Rechtssache nicht zuständig gemacht werden kann und die Unzuständigkeit noch nicht geheilt ist (§ 104 Abs. 3).
+(2) Dieser Ausspruch erfolgt mittels Beschluss.
+(3) Wenn über die Streitsache der Einzelrichter eines Gerichtshofes zu entscheiden hat (§ 7a), kann die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderer Gerichtshof sachlich zuständig ist. Ebenso kann in Streitsachen, die vor ein Bezirksgericht gehören, die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderes Bezirksgericht sachlich zuständig ist.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12020823","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 45. Nach Eintritt der Streitanhängigkeit getroffenen Entscheidungen, mit denen ein Gericht seine sachliche Zuständigkeit bejaht, sind nicht anfechtbar, solche, mit denen es seine sachliche Unzuständigkeit ausspricht, nur dann, wenn das Gericht, das nach dieser Entscheidung sachlich zuständig wäre, seinen Sitz nicht in derselben Gemeinde hat.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12020824","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 46.**
+(1) Ist die Unzuständigkeit eines Gerichtes auf Grund der Bestimmungen über die sachliche Zuständigkeit der Gerichte rechtskräftig ausgesprochen, so ist diese Entscheidung für jedes Gericht bindend, bei welchem die Rechtssache in der Folge anhängig wird.
+(2) Auf Grund der Entscheidung eines Bezirksgerichtes, welches sich mit Rücksicht auf den Wert des Streitgegenstandes für unzuständig erklärte, kann die Rechtssache schon vor Eintritt der Rechtskraft dieser Entscheidung bei einem Gerichtshofe erster Instanz mit der Wirkung angebracht werden, dass die über die Zuständigkeit erflossene Entscheidung des Bezirksgerichtes für den Gerichtshof erster Instanz insolange maßgebend bleibt, als sie nicht in höherer Instanz rechtskräftig abgeändert wird.
+(3) Der nämliche Grundsatz hat zur Anwendung zu kommen, wenn die Rechtssache von einem Handelsgerichte oder von einem zur Ausübung der Handelsgerichtsbarkeit berufenen Senat als nicht dorthin gehörig an ein Gericht oder einen Senat verwiesen wurde, welche die allgemeine Gerichtsbarkeit auszuüben haben, oder wenn letztere sich mit Rücksicht auf § 51 für unzuständig erklärten.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12020825","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Streitigkeiten über die Zuständigkeit zwischen inländischen Gerichten.**
+**§. 47.**
+(1) Streitigkeiten zwischen verschiedenen Gerichten erster Instanz über die Zuständigkeit für eine bestimmte Rechtssache sind von dem diesen Gerichten zunächst übergeordneten gemeinsamen höheren Gerichte zu entscheiden.
+(2) Die Entscheidung erfolgt auf Antrag einer Partei, auf Anzeige eines der beteiligten Gerichte oder aus Anlaß der Entscheidung über einen Rekurs gegen eine Zuständigkeitsentscheidung mit Beschluß. Die Entscheidung ist ohne vorhergehende mündliche Verhandlung zu erlassen; es kann jedoch das Gericht vor der Entscheidung den Gerichten, welche sich in der Rechtssache für zuständig oder für nichtzuständig erklärten, sowie den Parteien die zur Aufklärung erforderlichen Äußerungen unter Anberaumung einer Frist abfordern.
+(3) Die Entscheidung, welche durch ein Rechtsmittel nicht angefochten werden kann, ist den Parteien durch das als zuständig bestimmte Gericht mitzutheilen.
+(4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12020826","since":"1983-05-01"} -->
+
+§. 48.
+(Anm.: Aufgehoben durch Art. II Z 17, BGBl. Nr. 135/1983)
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12020829","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtshöfe erster Instanz.**
+**§. 50.**
+Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12020832","since":"1983-05-01"} -->
+
+§ 53. (Anm.: Aufgehoben durch Art. II Z 23, BGBl. Nr. 135/1983.)
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12020833","since":"1898-01-01"} -->
 
@@ -253,11 +341,35 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 **§. 57.**
 Bei Streitigkeiten, welche nur die Sicherstellung einer Forderung oder ein Pfandrecht zum Gegenstande haben, ist der Betrag der Forderung, oder wenn der Pfandgegenstand einen geringeren Wert hat, dessen Wert für die Bewertung des Streitgegenstandes maßgebend.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12020837","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 58.**
+(1) Als Wert des Rechtes auf den Bezug von Zinsen, Renten, Früchten oder anderen wiederkehrenden Nutzungen und Leistungen ist bei immerwährender Dauer das Zwanzigfache, bei unbestimmter oder auf Lebenszeit beschränkter Dauer das Zehnfache, sofern es sich um Ansprüche auf Unterhalts- oder Versorgungsbeträge und auf Zahlung von Renten wegen Körperbeschädigung oder Tötung eines Menschen handelt, das Dreifache der Jahresleistung, bei bestimmter Dauer aber der Gesamtbetrag der künftigen Bezüge, jedoch in keinem Fall mehr als das Zwanzigfache der Jahresleistung anzunehmen.
+(2) Ist das Bestehen eines Pacht- oder Mietverhältnisses streitig, so ist der Betrag des auf die gesammte streitige Zeit fallenden Zinses der Bewertung zugrunde zu legen.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12020838","since":"1898-01-01"} -->
 
 **§. 59.**
 Bei Klagen auf Vornahme von Arbeiten oder anderen persönlichen Leistungen, auf Duldung oder Unterlassung, auf Abgabe von Willenserklärungen ist die vom Kläger angegebene Höhe seines Interesses als Wert des Streitgegenstandes anzusehen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12020839","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 60.
+(1) Erscheint bei einer Klage, welche bei einem Gerichtshofe erster Instanz angebracht wurde, die vom Kläger angegebene Summe, zu deren Annahme an Stelle der angesprochenen Sache er sich erboten hat (§ 56 Absatz 1), oder die im Sinne des §. 56 Absatz 2 erfolgte Bewertung des Streitgegenstandes übermäßig hoch gegriffen, so kann das Gericht, wenn es zugleich wahrscheinlich ist, dass bei richtigerer Bewertung des Streitgegenstandes dieser die für die Zuständigkeit des Gerichtshofes oder für die Besetzung des Gerichtes (§ 7a) maßgebende Wertgrenze nicht erreichen dürfte, von amtswegen die ihm zur Prüfung der Richtigkeit der Wertangabe nöthig erscheinenden Erhebungen und insbesondere die Einvernehmung der Parteien, die Vornahme eines Augenscheines und, wenn es ohne erheblichen Kostenaufwand und ohne besondere Verzögerung geschehen kann, auch die Begutachtung durch Sachverständige anordnen. Dies kann erforderlichenfalls auch schon vor Anberaumung der mündlichen Verhandlung geschehen.
+(2) Als Wert einer grund- oder hauszinssteuerpflichtigen unbeweglichen Sache ist jener Betrag anzusehen, welcher als Steuerschätzwert für die Gebürenbemessung in Betracht kommt.
+(3) Muss infolge der Ergebnisse solcher Erhebungen und Beweisführungen die Streitsache von dem Gerichtshofe an das Bezirksgericht abgetreten werden, so hat der Kläger die durch diese Erhebungen und Beweisführungen entstandenen Kosten zu tragen oder zu ersetzen. Dasselbe gilt, wenn nach dem Ergebnisse solcher Erhebungen und Beweisführungen der mit mehr als 500 000 S angegebene Wert des Streitgegenstandes den Betrag von 500 000 S nicht übersteigt (§ 7a).
+(4) Außer dem in Absatz 1 bezeichneten Falle ist die in der Klage enthaltene Bewertung des Streitgegenstandes in Ansehung der Zuständigkeit und der Besetzung des Gerichtes (§ 7a) sowohl für das Gericht als für den Gegner bindend.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12020841","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 62.**
+(1) Wird in den im §. 61 bezeichneten Fällen die Entscheidung über die Einrede der Unzuständigkeit vom Gerichte dem nach Schluss der Verhandlung zur Hauptsache ergehenden Ausspruche vorbehalten, so kann der Vorsitzende, je nachdem die Verweisung an einen Handelssenat oder an einen Civilsenat begehrt wurde, einen fachmännischen Beisitzer oder einen richterlichen Beamten der Verhandlung als Ergänzungsrichter beiziehen. Wird sodann die Einrede der Unzuständigkeit von dem Senate, vor welchem die Verhandlung anberaumt war, auf Grund der Ergebnisse der Verhandlung als gerechtfertigt erkannt, so hat, sofern die vor einem Civilsenate verhandelte Rechtssache vor einen Handelssenat gehört, der als Ergänzungsrichter beigezogene fachmännische Beisitzer zum Zwecke der Entscheidung der Hauptsache an Stelle eines der Mitglieder jenes Senates zu treten. Bei Rechtssachen, welche vor einen Civilsenat gehören, hat hingegen der richterliche Beamte, welcher als Ergänzungsrichter an der Verhandlung theilgenommen hat, an die Stelle des fachmännischen Beisitzers des ursprünglich zur Verhandlung berufenen Senates zu treten. Gegen diese Beschlüsse ist ein abgesondertes Rechtsmittel nicht zulässig.
+(2) Die Veränderung in der Zusammensetzung des Senates und die Namen der Senatsmitglieder, welche an der Urtheilsfällung thatsächlich mitgewirkt haben, sind in diesem Falle bei der Verkündung der Entscheidung stets bekanntzugeben.
+(3) Dasjenige Mitglied des Senates, welches infolge der erhobenen Einrede der Unzuständigkeit vor der Entscheidung der Hauptsache kraft Gerichtsbeschlusses aus dem Senate ausschied, hat sich an der Berathung und Abstimmung über das Urtheil nicht zu betheiligen. Es ist jedoch verpflichtet, dem Vorsitzenden seine Meinung über die Entscheidung der Streitsache in besonderer schriftlicher Ausfertigung innerhalb drei Tagen bekanntzugeben. Dieses Votum ist dem Berathungsprotokolle beizulegen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12020843","since":"1898-01-01"} -->
@@ -273,6 +385,20 @@ Wenn eine gemäß §. 62 unter Zuziehung eines Ergänzungsrichters gefällte Ent
 **Allgemeiner Gerichtsstand.**
 **§. 65.**
 Alle Klagen, für welche nicht ein besonderer Gerichtsstand bei einem anderen Gerichte begründet ist, sind bei dem sachlich zuständigen Bezirksgerichte oder Gerichtshofe erster Instanz anzubringen, bei welchem der Beklagte seinen allgemeinen Gerichtsstand hat.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12020845","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 66.**
+(1) Der allgemeine Gerichtsstand einer Person wird durch deren Wohnsitz bestimmt. Der Wohnsitz einer Person ist an dem Orte begründet, an welchem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, daselbst ihren bleibenden Aufenthalt zu nehmen.
+(2) Der allgemeine Gerichtsstand einer Person wird auch durch ihren gewöhnlichen Aufenthalt begründet. Der Aufenthalt einer Person bestimmt sich ausschließlich nach tatsächlichen Umständen; er hängt weder von der Erlaubtheit noch von der Freiwilligkeit des Aufenthalts ab. Bei der Beurteilung, ob ein Aufenthalt als gewöhnlicher Aufenthalt anzusehen ist, sind seine Dauer und seine Beständigkeit sowie andere Umstände persönlicher oder beruflicher Art zu berücksichtigen, die dauerhafte Beziehungen zwischen einer Person und ihrem Aufenthalt anzeigen.
+(3) Wenn eine Person ihren Wohnsitz und ihren gewöhnlichen Aufenthalt nicht im Sprengel desselben Gerichtes oder wenn sie in den Sprengeln mehrerer Gerichte einen Wohnsitz oder einen gewöhnlichen Aufenthalt hat, so ist für sie bei jedem dieser Gerichte ein allgemeiner Gerichtsstand begründet. Es steht in einem solchen Fall dem Kläger die Wahl frei, bei welchem der verschiedenen Gerichte er die Klage anbringen will.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12020846","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**§. 67.**
+Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewöhnlichen Aufenthalt haben, wird der allgemeine Gerichtsstand durch den Ort ihres jeweiligen Aufenthalts im Inland begründet. Mangels eines solchen oder bei Unbekanntheit des inländischen Aufenthaltsortes können diese Personen wegen aller während ihres Aufenthaltes im Inlande begründeten oder hier zu erfüllenden Verbindlichkeiten bei dem Gerichte des letzten Wohnsitzes oder Aufenthaltes belangt werden, den sie im Inlande gehabt haben.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12020847","since":"1898-01-01"} -->
@@ -368,6 +494,15 @@ Exterritoriale Personen.
 §. 85.
 Die Vorschriften über den ausschließlichen Gerichtsstand der gelegenen unbeweglichen Sache (§. 81), sowie über die in §§. 82 und 83 bezeichneten Gerichtsstände finden auch auf exterritoriale Personen und auf diejenigen Personen Anwendung, welche ihren Gerichtsstand vor dem Obersthofmarschallamte haben.
 
+## § 87
+<!-- {"label":"§ 87","id":"NOR12020873","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand der Niederlassung.**
+**§. 87.**
+(1) Personen, die außerhalb des Gerichtssprengels ihres Wohnsitzes oder ihres gewöhnlichen Aufenthalts ein Bergwerk, eine Fabrik, eine Handelsniederlassung oder eine sonstige Betriebsstätte ihres Geschäftes oder ihres Berufes haben, können in streitigen Rechtssachen, die sich auf ihre geschäftliche oder berufliche Tätigkeit beziehen, bei dem Gericht geklagt werden, in dessen Sprengel sich ihre Niederlassung oder Betriebsstätte befindet.
+(2) Wenn Inhaber von Bergwerken, Fabriken, Handels- oder gewerblichen Unternehmungen außerhalb des Sitzes des Unternehmens besondere Niederlassungen haben, so kann gegen sie in streitigen Rechtssachen, die sich auf diese Niederlassungen beziehen, bei dem Gerichte des Ortes geklagt werden, an dem sich die Niederlassung befindet.
+(3) Personen, welche ein mit Wohn- oder Wirtschaftsgebäuden versehenes Gut als Eigenthümer, Nutznießer oder Pächter bewirtschaften oder durch von ihnen Bestellte bewirtschaften lassen, können aus allen, auf die Bewirtschaftung des Gutes sich beziehenden Rechtsverhältnissen bei dem Gerichte geklagt werden, in dessen Sprengel das Gut gelegen ist.
+
 ## § 87a
 <!-- {"label":"§ 87a","id":"NOR12020874","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -392,12 +527,33 @@ Aus einem Wechsel verpflichtete Personen können vom Inhaber des Wechsels bei de
 **§. 90.**
 Streitigkeiten aus der Schiffsmiete, aus dem Dienstverhältnisse der Schiffsmannschaft und aus Seefrachtgeschäften können auch bei dem Gerichte des Ortes angebracht werden, in welchem sich der Beklagte aufhält, wo die Ware abgeliefert werden soll, wo der Transport des Reisenden zu beendigen ist oder wo die Reise abgebrochen wird.
 
+## § 91
+<!-- {"label":"§ 91","id":"NOR12020878","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand der gelegenen Sache**
+**§. 91.**
+(1) Bei dem nach §. 81 zuständigen Gerichte kann mit der Klage zur Geltendmachung des Pfandrechtes die Klage auf Zahlung der pfandrechtlich versicherten Forderung, mit der Klage auf Aufhebung (Löschung) des Pfandrechtes die Klage auf Feststellung des Nichtbestehens der pfandrechtlich versicherten Forderung verbunden werden, wenn beide Klagen wider denselben Beklagten gerichtet sind.
+(2) Klagen auf die aus einer Reallast rückständigen Leistungen können gegen den Besitzer des belasteten Grundstückes bei dem Gerichte erhoben werden, in dessen Sprengel das belastete Grundstück gelegen ist.
+(3) Klagen über Verträge über die Übergabe der im § 560 ZPO angeführten Sachen können – auch wenn sie nicht unter den § 83 fallen – bei dem Gericht erhoben werden, in dessen Sprengel die unbewegliche Sache liegt.
+
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12020879","since":"1898-01-01"} -->
 
 **Gerichtsstand für Besitzstörungsstreitigkeiten,**
 **§. 92.**
 Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, sofern sie nicht eine unbewegliche Sache betreffen, bei dem Gerichte angebracht werden, in dessen Sprengel die Störung erfolgte.
+
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR12020880","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand der Schadenszufügung**
+§ 92a. Streitigkeiten über den Ersatz des Schadens, der aus der Tötung oder Verletzung einer oder mehrerer Personen, aus einer Freiheitsberaubung oder aus der Beschädigung einer körperlichen Sache entstanden ist, können auch bei dem Gericht angebracht werden, in dessen Sprengel das den Schaden verursachende Verhalten gesetzt worden ist.
+
+## § 92b
+<!-- {"label":"§ 92b","id":"NOR12020881","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Streitigkeiten aus dem Gesellschaftsverhältnis**
+§ 92b. Die im § 51 Abs. 1 Z 6 genannten Streitigkeiten, mit Ausnahme von Klagen gegen Dritte, können bei dem Gericht des Ortes angebracht werden, in dem die Gesellschaft ihren Sitz hat.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12020882","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -430,12 +586,49 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 (1) Bei dem Gerichte der Klage kann eine Widerklage angebracht werden, wenn der mit letzterer geltend gemachte Anspruch mit dem Anspruche der Klage im Zusammenhange steht oder sich sonst zur Compensation eignen würde, ferner wenn die Widerklage auf Feststellung eines im Laufe des Processes streitig gewordenen Rechtsverhältnisses oder Rechtes gerichtet ist, von dessen Bestehen oder Nichtbestehen die Entscheidung über das Klagebegehren ganz oder zum Theile abhängt.
 (2) Der Gerichtsstand der Widerklage tritt nicht ein, wenn die Zuständigkeit des Gerichtes für den mit der Widerklage geltend gemachten Anspruch oder für eine derartige Feststellungsklage auch durch Vereinbarung der Parteien nicht begründet werden könnte, oder wenn zur Zeit der Anbringung der Widerklage die mündliche Verhandlung über die Klage in erster Instanz bereits geschlossen ist.
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR12020886","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand des früheren Wohnsitzes.**
+**§. 97.**
+(1) Handwerker, Kleinverschleißer, Wirte, Schiffer, Fuhrleute und sonstige Gewerbetreibende, ferner Gesellen, Gehilfen, Dienstleute und sonstige Arbeiter um Lohn können wegen ihrer Forderungen für gelieferte Erzeugnisse und Waren, für geleistete Dienste und Arbeiten innerhalb neunzig Tagen von der Zeit der letzten Lieferung oder Leistung bei dem nach dem früheren allgemeinen Gerichtsstand des Abnehmers oder Arbeitgebers zuständigen Gericht klagen, wenn dieser mittlerweile seinen allgemeinen Gerichtsstand in einen anderen Gerichtsbezirk verlegt hat.
+(2) Ein Gleiches steht den Privatlehrern in Betreff ihres Entlohnungsanspruches zu.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12020887","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand der Schiffer und der Schiffsmannschaft.**
+§ 98. Gegen Schiffer und Personen der Schiffsmannschaft können Forderungen der in § 97 bezeichneten Art auch dann bei dem nach dem jeweiligen Aufenthalt des Beklagten zuständigen Gericht geltend gemacht werden, wenn dieser an einem anderen Ort seinen allgemeinen Gerichtsstand hat.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12020888","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Gerichtsstand des Vermögens.**
+**§. 99.**
+(1) Gegen Personen, die im Inland keinen allgemeinen Gerichtsstand haben, kann wegen vermögensrechtlicher Ansprüche bei jedem Gericht eine Klage angebracht werden, in dessen Sprengel sich Vermögen dieser Personen oder der mit der Klage in Anspruch genommene Gegenstand selbst befindet. Der Wert des im Inland befindlichen Vermögens darf jedoch nicht unverhältnismäßig geringer sein als der Wert des Streitgegenstandes; für dessen Berechnung gilt der § 55 Abs. 3 nicht.
+(2) Bei Forderungen gilt der Wohnsitz oder der gewöhnliche Aufenthalt des Drittschuldners als der Ort, an welchem sich das Vermögen befindet. Hat der Drittschuldner im Inlande weder einen Wohnsitz noch einen gewöhnlichen Aufenthalt, befindet sich jedoch eine Sache, welche für diese Forderung zur Sicherheit haftet, im Inlande, so ist der Ort, wo diese Sache gelegen ist, für die Bestimmung des Gerichtsstandes maßgebend.
+(3) Ausländische Anstalten, Vermögensmassen, Gesellschaften, Genossenschaften und andere Personenvereine können überdies auch bei dem inländischen Gerichte geklagt werden, in dessen Sprengel sich ihre ständige Vertretung für das Inland oder ein mit der Besorgung der Geschäfte solcher Anstalten und Gesellschaften betrautes Organ befindet.
+(4) Für Streitigkeiten, welche sich auf Seeschiffe und Seefahrten beziehen, gilt der im Inlande gelegene Heimatshafen des betreffenden Seeschiffes als der Ort, an welchem sich das Vermögen befindet.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12020890","since":"1983-05-01"} -->
+
+§ 101. (Anm.: Aufgehoben durch Art. II Z 47, BGBl. Nr. 135/1983)
+
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12020891","since":"1898-01-01"} -->
 
 **Mehrheit von Gerichtsständen.**
 **§. 102.**
 Unter mehreren zuständigen Gerichten hat der Kläger die Wahl; dieselbe ist mit der Zustellung der Klage an den Beklagten vollzogen.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12020892","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Mehrheit von Bezirksgerichten an einem Orte.**
+**§. 103.**
+(1) Ist jemand bei dem Bezirksgericht an einem Ort zu klagen, wo mehrere Bezirksgerichte eingerichtet sind, so ist die Klage bei demjenigen Bezirksgericht anzubringen, in dessen Sprengel der Beklagte seinen Wohnsitz, seinen gewöhnlichen Aufenthalt oder – ist keines der Fall – seinen Aufenthalt hat. Wenn hingegen der Beklagte an diesem Orte sich nicht wirklich aufhält, so hat der Kläger zwischen den mehreren Bezirksgerichten die Wahl (§. 102).
+(2) Bestehen am Sitz einer zur Vertretung eines Minderjährigen berufenen Bezirksverwaltungsbehörde oder einer zur Anstalts- oder Vereinsvormundschaft berufenen Stelle mehrere Bezirksgerichte, so ist für Klagen, die von der betreffenden Stelle in Vertretung des Minderjährigen bei einem Bezirksgericht erhoben werden, auch das Bezirksgericht zuständig, in dessen Sprengel die die Vertretung besorgende Stelle ihren Sitz hat.
 
 ## § 104a
 <!-- {"label":"§ 104a","id":"NOR12020894","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -470,6 +663,34 @@ Rücksichtlich der im Geltungsgebiete dieses Gesetzes gelegenen unbeweglichen G�
 §. 108.
 Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung über den beweglichen Nachlass eines verstorbenen Ausländers von einem im Geltungsgebiete dieses Gesetzes befindlichen Gerichte zu pflegen ist, so ist hiefür das Bezirksgericht zuständig, bei dem der Ausländer seinen allgemeinen Gerichtsstand hatte; wenn sich dieser aber nicht ermitteln lässt, das Bezirksgericht, in dessen Sprengel sich der größere Theil des hinterlassenen beweglichen Vermögens befindet.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR12020900","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Vormundschaft und Sachverwalterschaft (Kuratel)
+§ 109. (1) Zur Bestellung des Vormundes oder des Sachverwalters (Kurators) und zur Besorgung der sonstigen Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern sowie über die Vormundschaft und die Sachverwalterschaft (Kuratel) dem Gericht obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
+(2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
+
+## § 109a
+<!-- {"label":"§ 109a","id":"NOR12020901","since":"1983-05-01"} -->
+
+§ 109a. (Anm.: Aufgehoben durch Art. II Z 52, BGBl. Nr. 135/1983)
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§ 110. (1) Für die im § 109 genannten Angelegenheiten ist die inländische Gerichtsbarkeit gegeben, wenn der Minderjährige oder sonstige Pflegebefohlene
+- 1. österreichischer Staatsbürger ist oder
+- 2. seinen gewöhnlichen Aufenthalt oder, soweit es um dringende Maßnahmen geht, zumindest seinen Aufenthalt im Inland hat oder
+- 3. Vermögen im Inland hat, soweit es um dieses Vermögen betreffende Maßnahmen geht.
+(2) Hat der österreichische Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt oder Vermögen im Ausland oder handelt es sich um einen ausländischen Minderjährigen oder sonstigen Pflegebefohlenen, so kann das Gericht von der Einleitung oder Fortsetzung des Verfahrens absehen, soweit und solange durch die im Ausland getroffenen oder zu erwartenden Maßnahmen die Rechte und Interessen des Minderjährigen oder sonstigen Pflegebefohlenen ausreichend gewahrt werden. Im Falle eines österreichischen Minderjährigen ist vor der Entscheidung die Bezirksverwaltungsbehörde zu hören, in deren Sprengel das Gericht seinen Sitz hat.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12020903","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 111.
+(1) Wenn dies im Interesse eines Mündels oder Pflegebefohlenen gelegen erscheint und namentlich wenn dadurch die wirksame Handhabung des dem Pflegebefohlenen zugedachten vormundschafts- oder kuratelsbehördlichen Schutzes voraussichtlich befördert wird, kann das zur Besorgung der vormundschafts- oder kuratelsbehördlichen Geschäfte zuständige Gericht von Amts wegen oder auf Antrag seine Zuständigkeit zur Gänze oder die Aufsicht und Fürsorge über die Person des Pflegebefohlenen oder die Ausübung der dem Gerichte in Ansehung der Vermögensangelegenheiten des Pflegebefohlenen zukommenden Obliegenheiten ganz oder zum Teile einem anderen Gerichte übertragen.
+(2) Die Übertragung wird wirksam, wenn das andere Gericht die Zuständigkeit oder die ihm übertragenen Geschäfte übernimmt. Im Falle der Weigerung des anderen Gerichtes bedarf die Übertragung zu ihrer Wirksamkeit der Genehmigung des den beiden Gerichten zunächst übergeordneten gemeinsamen höheren Gerichtes.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12020904","since":"1898-01-01"} -->
 
@@ -502,6 +723,11 @@ Annahme an Kindesstatt.
 - 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Vormundschafts- oder Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
 (3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
 
+## § 113c
+<!-- {"label":"§ 113c","id":"NOR12020908","since":"1983-05-01"} -->
+
+§ 113c. (Anm.: Aufgehoben durch Art. II Z 55, BGBl. Nr. 135/1983)
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12020909","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
 
@@ -509,6 +735,11 @@ Anerkennung der Vaterschaft; vermögensrechtliche
 Ansprüche des unehelichen Kindes
 § 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Vormundschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
 (2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
+
+## § 114b
+<!-- {"label":"§ 114b","id":"NOR12020911","since":"1983-05-01"} -->
+
+§ 114b. (Anm.: Aufgehoben durch Art. II Z 57, BGBl. Nr 135/1983)
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
@@ -530,3 +761,9 @@ Die gerichtliche Aufkündigung einer Hypothekarforderung (§. 59 allgemeines Gru
 **Beglaubigung von Unterschriften und Abschriften, und Aufnahme letztwilliger Anordnungen.**
 **§. 121.**
 Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die gerichtliche Aufnahme letztwilliger Anordnungen können von jedem Bezirksgerichte vorgenommen werden.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12020919","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Mehrheit von Bezirksgerichten an einem Orte.**
+§ 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
