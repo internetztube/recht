@@ -2819,15 +2819,6 @@ durchzuführen.
 **(Anm.: aus BGBl. Nr. 372/1989, zu § 55 Abs. 1, BGBl. Nr. 54/1956)**
 Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
 
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12161476","since":"1988-07-01"} -->
-
-Artikel XII
-(Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Einem als Klassenlehrer verwendeten Volksschullehrer der Verwendungsgruppe L 2a 1 oder einer niedrigeren Verwendungsgruppe gebührt für die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 949 S je Monatswochenstunde. Durch diese Dienstzulage werden die Unterrichtsstunden in der verbindlichen Übung „Lebende Fremdsprache'' zur Gänze abgegolten; sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen, noch als Mehrdienstleistung zu vergüten.
-(2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt eine Vergütung in der Höhe von 25 vH des in Abs. 1 angeführten Betrages.
-(3) Auf die Dienstzulage gemäß Abs. 1 und die Vergütung gemäß Abs. 2 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
-
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161388","since":"1985-01-01"} -->
 
