@@ -139,9 +139,9 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 19. Der Bundesminister für Finanzen informiert die Europäische Kommission darüber, daß die Oesterreichische Nationalbank als inländische Behörde gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG von Insolvenzverfahren in den anderen EWR-Mitgliedstaaten über Vermögen von Teilnehmern an einem System zu verständigen ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12057964","since":"1999-12-10"} -->
+<!-- {"label":"§ 20","id":"NOR40030314","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 9 KO und § 5 Abs. 1 Z 5 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
+§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 KO und § 5 Abs. 1 Z 3 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40021101","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -163,3 +163,14 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 <!-- {"label":"§ 24","id":"NOR12057968","since":"1999-12-10"} -->
 
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 15, 16, 17 und 18 der Bundesminister für Justiz, hinsichtlich der anderen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40030315","since":"2002-07-01"} -->
+
+**Artikel VI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 75/2002, zu § 20, BGBl. I Nr. 123/1999)**
+(1) Artikel I bis IV dieses Bundesgesetzes treten soweit im Folgenden nichts anderes bestimmt ist – mit 1. Juli 2002 in Kraft.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)
+(3) § 74 Abs. 2 Z 3 und Z 5a, § 75 Abs. 1 Z 3, § 79 Abs. 1 und Abs. 2, § 80 Abs. 2 bis Abs. 5, §§ 80a, 80b, 113a, 183 Abs. 1, § 185 Abs. 2, § 186 Abs. 2 sowie § 207 Abs. 2 KO in der Fassung des Artikels II, § 4 Abs. 2 Z 3, § 5 Abs. 1 Z 3, § 29 Abs. 2 bis Abs. 5, §§ 29a, 29b AO in der Fassung des Artikels III und § 20 Finalitätsgesetz in der Fassung des Artikels IV sind auf Verfahren (Konkurs, Anschlusskonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. Juni 2002 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(Anm.: Die Abs. 4 bis 13 betreffen andere Rechtsvorschriften.)
