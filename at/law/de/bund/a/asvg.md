@@ -839,8 +839,9 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR40033212","since":"2002-07-01"} -->
 
-**Meldungen zum Aufbau einer Evidenz der Arbeiterkammerzugehörigen**
-§ 34b. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern dem zuständigen Träger der Krankenversicherung innerhalb der im § 33 Abs. 1 genannten Fristen zu melden.
+**Meldungen zum Aufbau einer Evidenz für die Zugehörigkeit zu einer MV-Kasse**
+§ 34b. (1) Der Dienstgeber hat dem Krankenversicherungsträger bei erstmaliger Anmeldung eines Dienstnehmers, für den das BMVG oder vergleichbare österreichische Rechtsvorschriften gelten, die zur jeweiligen Dienstgeberkontonummer gehörende MVK-Nummer (§ 18 Abs. 3 BMVG) zu melden.
+(2) Der Dienstgeber hat dem Krankenversicherungsträger jede Änderung der MVK-Nummer, bezogen auf die jeweilige Dienstgeberkontonummer, unverzüglich zu melden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12113444","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
