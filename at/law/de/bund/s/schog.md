@@ -1440,7 +1440,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12127409","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 131","id":"NOR12128663","since":"1999-06-26","amended_by":"BGBl. I Nr. 96/1999"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1508,6 +1508,9 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 1. § 10 Abs. 2, § 40 Abs. 3, § 59 Abs. 1, § 68 Abs. 1, § 129, § 131b Abs. 1 und 3, § 131c Abs. 1 und 3 sowie der Entfall des § 131e samt Überschrift treten mit 1. September 1998 in Kraft;
 - 2. § 9 Abs. 1 und 2 sowie § 10 Abs. 1 treten mit 1. September 1999 in Kraft;
 - 3. die Grundsatzbestimmungen des § 11 samt Überschrift, § 12 samt Überschrift, § 13 Abs. 1, § 14 Abs. 2, § 24 samt Überschrift, § 25 Abs. 1, § 27 Abs. 4 sowie § 48 Abs. 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen zu § 11 samt Überschrift, § 12 samt Überschrift, § 13 Abs. 1, § 14 Abs. 2, § 25 Abs. 1, § 27 Abs. 4 sowie § 48 Abs. 2 sind mit 1. September 1999 in Kraft zu setzen, jene zu § 24 samt Überschrift ist mit 1. September 2001 in Kraft zu setzen.
+(15) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1999 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 6 Abs. 1, 3 und 4, § 8 lit. c bis j, § 8a Abs. 3a, im Teil C die Überschrift des I. Abschnittes, im Teil C die Überschrift des 1. Unterabschnittes des I. Abschnittes, im Teil C die Überschrift des 2. Unterabschnittes, im Teil C die Überschrift des II. Abschnittes sowie des 1. Unterabschnittes, § 110 samt Überschrift, § 111 Abs. 1 und 4, § 113 Abs. 1 bis 5, § 114 samt Überschrift, § 115 Abs. 1, § 117 Abs. 1, im Teil C die Überschrift des 2. Unterabschnittes des II. Abschnittes, § 118 samt Überschrift, § 119 Abs. 1, § 122 samt Überschrift, § 123 Abs. 1, im Teil C die Überschrift des 3. Unterabschnittes des II. Abschnittes, § 124 Abs. 2, § 125 samt Überschrift sowie § 131e treten mit 1. September 1999 in Kraft;
+- 2. § 111 Abs. 5 und 7, § 112 samt Überschrift, § 113 Abs. 6, § 119 Abs. 10, § 120 samt Überschrift sowie § 126a samt Überschrift treten mit Ablauf des 31. August 1999 außer Kraft.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12126545","since":"1997-09-01"} -->
