@@ -232,13 +232,14 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (2) Die Erstattungsregelung gilt für Arbeitnehmer, auf die Abschnitt 2 des Urlaubsgesetzes anzuwenden ist.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12113127","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR12114945","since":"1998-08-15","amended_by":"BGBl. I Nr. 112/1998"} -->
 
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 17 Abs. 1 erster bis dritter Satz, Abs. 1 Z 3 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 tritt rückwirkend mit 1. Jänner 1996 in Kraft.
 (3) Die §§ 8 Abs. 1 lit. a und 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 treten mit 1. Jänner 1997 in Kraft.
 (4) Die §§ 8 Abs. 1 lit. a und 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+(5) § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/1998 tritt mit 1. Juli 1998 in Kraft und mit Ablauf des 31. Dezember 1999 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->
