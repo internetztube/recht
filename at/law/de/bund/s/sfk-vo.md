@@ -112,7 +112,8 @@ language_status: "official"
 - 2. zwischen dem 1. September 1993 und dem 31. Dezember 1995 stattgefunden hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12110334","since":"1995-06-01"} -->
+<!-- {"label":"§ 10","id":"NOR40035720","since":"2002-09-21","amended_by":"BGBl. II Nr. 342/2002"} -->
 
 **Inkrafttreten**
-§ 10. Diese Verordnung tritt am 1. Juni 1995 in Kraft.
+§ 10. (1) Diese Verordnung tritt am 1. Juni 1995 in Kraft.
+(2) Der Titel der Verordnung sowie die §§ 1 Abs. 3a und 4, 3 Abs. 4, 9 Abs. 3a, 8a und 9a treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
