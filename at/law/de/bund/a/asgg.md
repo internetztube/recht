@@ -731,7 +731,7 @@ Verfahrensvereinfachungen
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Ausfallgeld oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
-- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Karenzgeld, auf Teilzeitbeihilfe, auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe und auf Wiedereinstellungsbeihilfe nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, und auf Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG
+- 8. Ansprüche auf Sonderruhegeld nach dem Nachtschwerarbeitsgesetz (NSchG), BGBl. Nr. 473/1992, auf Kinderbetreuungsgeld und auf Zuschuss zum Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001.
 (2) Unter den Abs. 1 fallen auch Klagen auf Feststellung. Als Feststellung eines Rechtsverhältnisses oder Rechts gilt auch diejenige, daß eine Gesundheitsstörung Folge eines Arbeits(Dienst)unfalls oder einer Berufskrankheit ist (§ 367 Abs. 1 ASVG).
 
 ## § 66
