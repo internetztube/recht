@@ -190,13 +190,6 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Aus der Pensionsversicherung gebühren in den Fällen des Abs. 1 den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen, im Falle der Z. 2 durch rechtskräftiges Strafurteil, festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenpensionen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
-## § 61
-<!-- {"label":"§ 61","id":"NOR12098537","since":"1986-01-01"} -->
-
-**Zusammentreffen eines Pensionsanspruches mit einer die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit**
-§ 61. (1) Übt der Pensionsberechtigte eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit aus, so ruht der Pensionsanspruch mit Ausnahme eines Anspruches auf Waisenpension für die Dauer dieser Erwerbstätigkeit.
-(2) Abs. 1 ist auf Witwen(Witwer)pensionen nicht anzuwenden, wenn die die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausschließlich in der Führung eines Betriebes besteht, den der verstorbene Betriebsinhaber im Zeitpunkt seines Todes geführt hatte oder dessen Führung er schon vorher seinem Ehegatten ganz oder teilweise übertragen hat und wenn er in der Folge einen bescheidmäßig zuerkannten Anspruch auf eine Erwerbsunfähigkeitspension nach § 132 gehabt hat. Eine solche Erwerbstätigkeit ist jedoch einer Erwerbstätigkeit im Sinne des § 60 gleichzuhalten.
-
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12098540","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
 
@@ -418,6 +411,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Waisenpension**
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
+## § 152
+<!-- {"label":"§ 152","id":"NOR12098649","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Anwendung der Bestimmungen über die Pensionen auf die Ausgleichszulage**
+§ 152. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf die Ausgleichszulage, auf das bei der Feststellung der Ausgleichszulage zu beobachtende Verfahren und auf das Leistungsstreitverfahren über die Ausgleichszulage die Bestimmungen dieses Bundesgesetzes über die Pensionen aus der Pensionsversicherung anzuwenden.
+(2) Bei Anwendung der Bestimmungen der §§ 61a, 62 und 63 ist die Ausgleichszulage außer Betracht zu lassen.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12098651","since":"1979-01-01"} -->
 
@@ -464,6 +464,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Behinderte in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 157 Abs. 3) zu erwarten ist;
 - 2. die Gewährung von Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
 - 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12098668","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Pension und Maßnahmen der Gesundheitsvorsorge**
+§ 171. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 61a durch die Unterbringung des Erkrankten in einer der im § 169 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 170 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 61a ruht) nicht gewährt.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12098675","since":"1979-01-01"} -->
@@ -816,15 +822,16 @@ die im Monat Juli bezogen werden, gebührt eine außerordentliche Sonderzahlung.
 Soweit für das Kalenderjahr 1987 oder für die Kalenderjahre 1987 und 1988 bei Personen, die ihre Pflichtversicherung vor dem 1. Jänner 1987 begonnen haben, eine Beitragsgrundlage gemäß § 25 des Gewerblichen Sozialversicherungsgesetzes nicht festgestellt werden kann, sind die Bestimmungen des § 25a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 2 entsprechend anzuwenden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161296","since":"1987-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161312","since":"1991-04-01"} -->
 
 **Artikel V**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 158/1987, zu BGBl. Nr. 560/1978)**
-(1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) 400 Millionen Schilling am 20. September 1987 und 600 Millionen Schilling am 20. November 1987 zu überweisen.
-(2) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1987 nicht zu leisten.
-(3) Dem Art. III Abs. 6 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, wird folgendes angefügt:
-„Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 157/1991, zu BGBl. Nr. 560/1978)**
+(Anm.: Abs. 1 bis 4 betreffen andere Rechtsvorschriften)
+(5) § 67 Abs. 3 Z 2 und 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 4 gilt nur für jene Pensionen aus dem Versicherungsfall des Alters, deren Stichtag nach dem 31. März 1991 liegt.
+(6) Die §§ 130 Abs. 1, 131 Abs. 1 und 132 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 6 lit. a, 7 und 8 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. März 1991 liegt.
+(7) § 130 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 6 lit. a ist in den Fällen des § 130 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes nicht anzuwenden, wenn der Stichtag der vorzeitigen Alterspension bei langer Versicherungsdauer vor dem 1. April 1991 liegt.
+(Anm.: Abs. 8 bis 10 betreffen andere Rechtsvorschriften)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161294","since":"1987-01-01"} -->
