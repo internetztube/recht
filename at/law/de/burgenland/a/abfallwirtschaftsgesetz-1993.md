@@ -532,6 +532,22 @@ Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlas
 (4) Die Mitglieder der Verbandsversammlung sind binnen vier Wochen nach Ablauf der Funktionsperiode der Verbandsversammlung durch den bisherigen Verbandsobmann zur konstituierenden Sitzung und zur Wahl des Verbandsvorstandes einzuberufen.
 (5) Das Amt eines Mitgliedes der Verbandsversammlung ist ein Ehrenamt. Den Mitgliedern der Verbandsversammlung gebührt aus den Mitteln des Verbandes eine pauschalierte Vergütung als Ersatz der mit der Ausübung ihres Amtes verbundenen baren Auslagen und des entgangenen Arbeitsverdienstes.
 
+## § 45
+<!-- {"label":"§ 45","id":"LBG40000610","since":"1994-01-01","amended_by":"LGBl. Nr. 40/2000"} -->
+
+**§ 45**
+**Aufgaben der Verbandsversammlung**
+(1) Der Verbandsversammlung obliegt die Beschlußfassung in folgenden Angelegenheiten des Verbandes:
+- 1. Die Wahl des Verbandsobmannes, des Verbandsobmannstellvertreters sowie der übrigen Mitglieder des Verbandsvorstandes,
+- 2. die Beschlußfassung über pauschalierte Vergütungen von Barauslagen und Verdienstentgang für Verbandsfunktionäre,
+- 3. die Beschlußfassung über Art und Umfang der öffentlichen Abfallbehandlungsanlagen (einschließlich der Abfuhr von Abfällen) unter Bedachtnahme auf den Landes-Abfallwirtschaftsplan (§ 7),
+- 4. die Beschlußfassung über die Genehmigung des Voranschlages und der Jahresrechnung (Rechnungsabschluß)
+- 5. die Beschlußfassung über die Tarifverordnung (§ 64),
+- 6. die Beschlußfassung über den Dienstposten- bzw. Personalplan
+und
+- 7. die Errichtung von und der Beitritt zu wirtschaftlichen Unternehmungen.
+(2) Beschlüsse der Verbandsversammlung gemäß Abs. 1 Z 2 bis 7 bedürfen der Genehmigung der Landesregierung. Diese Genehmigung darf nur versagt werden, wenn durch die Beschlußfassung Rechtsvorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichtes verhindert oder die ordnungsgemäße Erfüllung der dem Verband übertragenen Aufgaben oder seiner privatrechtlichen Verpflichtungen gefährdet würden, oder wenn die beabsichtigte Maßnahme für den Verband mit einem finanziellen Nachteil oder Risiko verbunden ist.
+
 ## § 46
 <!-- {"label":"§ 46","id":"LBG12004985","since":"1994-01-01"} -->
 
