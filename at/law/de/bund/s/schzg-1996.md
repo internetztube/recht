@@ -86,11 +86,11 @@ Ergänzende Anwendung des PatG
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist, soweit im § 7 in Verbindung mit § 173 des Patentgesetzes 1970, BGBl. Nr. 259, nichts anderes bestimmt ist, der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40024962","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40059682","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schutzzertifikatsgesetz, BGBl. Nr. 635/1994, außer Kraft.
-(2) Auf Schutzzertifikate, die vor Inkrafttreten dieses Bundesgesetzes wirksam geworden sind, ist § 2 des Schutzzertifikatsgesetzes, BGBl. Nr. 635/1994, weiter anzuwenden.
-(3) § 2 Abs. 1 und § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 2 Abs. 1 und § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
+(3) § 2 Abs. 1, § 5 Abs. 2, § 6 Abs. 2, §§ 7, 10 und 10a in der Fassung des BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten die Überschrift des § 4 und § 4 außer Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40024965","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
