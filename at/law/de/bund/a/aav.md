@@ -48,12 +48,12 @@ Luftraum und Bodenfläche in Arbeitsräumen
 (4) Arbeitsräume müssen so bemessen sein, daß für jeden ständig beschäftigten Arbeitnehmer eine zusammenhängende freie Bodenfläche von mindestens 2 m2 vorhanden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108042","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 4","id":"NOR40014200","since":"1997-01-01"} -->
 
 Lichte Höhe der Arbeitsräume
 § 4. (1) Ständige Arbeitsplätze müssen, sofern nachstehend nicht anderes bestimmt ist, in Räumen eingerichtet sein, deren lichte Höhe mindestens 3 m beträgt. Bei einer Verunreinigung der Luft durch gesundheitsgefährdende Arbeitsstoffe und bei erschwerenden Arbeitsbedingungen, wie erhöhter Wärmeeinwirkung, hat die Behörde eine größere lichte Raumhöhe vorzuschreiben.
 (2) Sofern nur Arbeiten mit geringer körperlicher Beanspruchung durchgeführt werden und Verunreinigungen oder Arbeitsbedingungen nach Abs. 1 nicht vorliegen, dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von weniger als 100 m2 auch eingerichtet sein, wenn deren Höhe mindestens 2,50 m beträgt; unter den gleichen Voraussetzungen dürfen ständige Arbeitsplätze in Räumen mit einer Bodenfläche von 100 bis 500 m2 eingerichtet sein, wenn deren Höhe mindestens 2,80 m beträgt.
-(3) Auf Baustellen dürfen ständige Arbeitsplätze auch in Containern oder anderen Raumzellen mit einer lichten Höhe von mindestens 2,30 m und in sonstigen Räumen mit einer lichten Höhe von mindestens 2,60 m eingerichtet werden.
+(3) (Anm.: aufgehoben durch § 124 Abs. 3 Z 14, BGBl. Nr. 450/1994 idF BGBl. I Nr. 9/1997)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12108043","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
