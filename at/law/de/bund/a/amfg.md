@@ -153,6 +153,11 @@ Durchführung der Arbeitsvermittlung
 § 15. (1) Zur Durchführung der Arbeitsvermittlung sind solche Personen heranzuziehen, die auf Grund ihrer beruflichen Tätigkeit oder Vorbildung die erforderliche fachliche und überdies die notwendige persönliche Eignung haben.
 (2) Die Vorschrift des § 8 Abs. 2 findet sinngemäß Anwendung.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12095851","since":"1993-08-01"} -->
+
+§ 16. Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik zu verordnen, daß Personengruppen, deren Vermittlung im Hinblick auf ihre persönlichen Verhältnisse, wie Alter oder Behinderung oder vorzeitige Auflösung des Lehrverhältnisses, erschwert ist, bei der Arbeits- und Lehrstellenvermittlung besonders zu berücksichtigen sind. Gesetzliche Regelungen über die bevorzugte Arbeitsvermittlung werden hiedurch nicht berührt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12095852","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
 
@@ -455,6 +460,21 @@ tätig werden, kann eine Beihilfe gewährt werden.
 (2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
 (3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12095880","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+
+§ 29. (1) Beihilfen gemäß § 27 Abs. 1 lit. d können bei empfindlichen Störungen der Wirtschaft den Dienstgebern für die als Kurzarbeiterunterstützung geleistete Entschädigung im Sinne des Abs. 2 gewährt werden, wenn
+- a) diese Störungen voraussichtlich längere Zeit andauern werden,
+- b) das Arbeitsamt rechtzeitig verständigt wurde und in einer zwischen den Dienststellen der Arbeitsmarktverwaltung und dem Dienstgeber durchzuführenden Beratung, der von der Arbeitsmarktverwaltung der Betriebsrat beizuziehen ist, unter Bedachtnahme auf die nach diesem Bundesgesetz möglichen Maßnahmen keine andere Lösungsmöglichkeit für die bestehenden Beschäftigungsschwierigkeiten gefunden wurde und
+- c) zwischen den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer Vereinbarungen über die Leistung einer Entschädigung während der Kurzarbeit getroffen werden.
+Die Dienststellen der Arbeitsmarktverwaltung haben die gemäß lit. c in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer von einer Beratung gemäß lit. b zu verständigen; diese sind berechtigt, an der Beratung teilzunehmen.
+(2) Durch die Vereinbarung muß hinsichtlich des Beschäftigtenstandes, der Arbeitszeit und der Entschädigung sichergestellt sein:
+- a) während der Kurzarbeit wird der Beschäftigtenstand aufrechterhalten, es sei denn daß das Arbeitsamt in besonderen Fällen eine Ausnahme bewilligt,
+- b) in zwei aufeinanderfolgenden Wochen wird im Betrieb insgesamt mindestens zwei Fünftel, von Arbeitnehmern über 50 Jahren im Kurzarbeitszeitraum von längstens einem Jahr insgesamt mindestens 15 vH, der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit gearbeitet und
+- c) nicht voll beschäftigten Dienstnehmern wird durch den Dienstgeber, wenn die ausfallende Arbeitszeit innerhalb zweier aufeinanderfolgender Wochen mindestens ein Fünftel der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit beträgt, für den Arbeitsausfall als Kurzarbeiterunterstützung eine Entschädigung geleistet. Die Kurzarbeiterunterstützung beträgt für jede ausgefallene Arbeitsstunde mindestens ein Achtel des Tagessatzes des Arbeitslosengeldes.
+(3) Als Tagessatz des Arbeitslosengeldes im Sinne des Abs. 2 lit. c gilt der Tagesbetrag des Arbeitslosengeldes (§ 21 Abs. 3 des Arbeitslosenversicherungsgesetzes 1977), den der betreffende Dienstnehmer im Falle der Arbeitslosigkeit unter Zugrundelegung seines Arbeitsverdienstes bei Vollarbeit beziehen würde. An Stelle der Tagessätze können Pauschalsätze treten, die vom Bundesministerium für soziale Verwaltung unter Bedachtnahme auf den Wochenbeziehungsweise Monatsverdienst, einen allfälligen Alleinverdienerabsetzbetrag und die Anzahl der Kinder laut Familienbeihilfenkarte des von Kurzarbeit betroffenen Dienstnehmers festgesetzt werden.
+(4) Die Vereinbarungen müssen auf bestimmte Zeit abgeschlossen werden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12095881","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
 
@@ -656,6 +676,27 @@ anderen Stellen
 § 45. (1) Die Dienststellen der Arbeitsmarktverwaltung haben bei der Durchführung ihrer Aufgaben auf die Zusammenarbeit mit den Arbeitsinspektoraten und den sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden, mit den Trägern der Sozialversicherung, den Krankenanstalten, den kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer sowie mit den Organen der Arbeitnehmerschaft des Betriebes Bedacht zu nehmen.
 (2) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Beihilfen sind auf Mitteilung des Bundesministeriums für Arbeit und Soziales vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
 (3) Die näheren Bestimmungen über die Auszahlung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes werden durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR12095903","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+
+Mitwirkung der Dienstgeber
+§ 45a. (1) Die Arbeitgeber haben das nach dem Standort des Betriebes zuständige Arbeitsamt durch schriftliche Anzeige zu verständigen, wenn sie beabsichtigen, Arbeitsverhältnisse
+- 1. von mindestens fünf Arbeitnehmern in Betrieben mit in der Regel mehr als 20 und weniger als 100 Beschäftigten oder
+- 2. von mindestens fünf vH der Arbeitnehmer in Betrieben mit 100 bis 600 Beschäftigten oder
+- 3. von mindestens 30 Arbeitnehmern in Betrieben mit in der Regel mehr als 600 Beschäftigten oder
+- 4. von mindestens fünf Arbeitnehmern, die das 50. Lebensjahr vollendet haben,
+innerhalb eines Zeitraumes von 30 Tagen aufzulösen.
+(2) Die Anzeige gemäß Abs. 1 ist mindestens 30 Tage vor der ersten Erklärung der Auflösung eines Arbeitsverhältnisses zu erstatten. Die Verpflichtung zur Anzeige gemäß Abs. 1 besteht auch bei Insolvenz und ist im Falle des Konkurses vom Masseverwalter zu erfüllen, wenn die Anzeige nicht bereits vor Konkurseröffnung erstattet wurde. Abs. 1 Z 4 ist nicht anzuwenden, wenn die Auflösung der Arbeitsverhältnisse ausschließlich auf die Beendigung der Saison bei Saisonbetrieben zurückzuführen ist.
+(3) Die Anzeige nach Abs. 1 hat Angaben über die Gründe für die beabsichtigte Auflösung der Arbeitsverhältnisse und den Zeitraum, in dem diese vorgenommen werden soll, die Zahl und die Verwendung der regelmäßig beschäftigten Arbeitnehmer, die Zahl und die Verwendung der von der beabsichtigten Auflösung der Arbeitsverhältnisse voraussichtlich betroffenen Arbeitnehmer, das Alter, das Geschlecht, die Qualifikationen und die Beschäftigungsdauer der voraussichtlich betroffenen Arbeitnehmer, weitere für die Auswahl der betroffenen Arbeitnehmer maßgebliche Kriterien sowie die flankierenden sozialen Maßnahmen zu enthalten. Gleichzeitig ist die Konsultation des Betriebsrates gemäß § 109 Abs. 1 Z 1a und Abs. 1a des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, nachzuweisen.
+(4) Eine Durchschrift der Anzeige ist vom Arbeitgeber gleichzeitig dem Betriebsrat zu übermitteln. Die Verpflichtungen des Arbeitgebers gemäß § 105 des Arbeitsverfassungsgesetzes und vergleichbaren anderen österreichischen Rechtsvorschriften bleiben unberührt. Besteht kein Betriebsrat, ist die Durchschrift der Anzeige gleichzeitig den voraussichtlich betroffenen Arbeitnehmern zu übermitteln.
+(5) Kündigungen, die eine Auflösung von Arbeitsverhältnissen im Sinne des Abs. 1 bezwecken, sind rechtsunwirksam, wenn sie
+- 1. vor Einlagen der im Abs. 1 genannten Anzeige beim Arbeitsamt oder
+- 2. nach Einlagen der Anzeige beim Arbeitsamt innerhalb der gemäß Abs. 2 festgesetzten Frist ohne vorherige Zustimmung des Landesarbeitsamtes gemäß Abs. 8
+ausgesprochen werden.
+(6) Die Dienststellen der Arbeitsmarktverwaltung haben innerhalb der Frist des Abs. 2 unverzüglich alle im Zusammenhang mit der beabsichtigten Auflösung von Arbeitsverhältnissen notwendigen Beratungen durchzuführen, denen insbesondere der Arbeitgeber, der Betriebsrat und die für den jeweiligen Wirtschaftszweig in Betracht kommenden gesetzlichen Interessenvertretungen und kollektivvertragsfähigen freiwilligen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer beizuziehen sind. Außerdem sind der Verwaltungsausschuß und der Vermittlungsausschuß von solchen Beratungen rechtzeitig zu verständigen.
+(7) Bei den Beratungen gemäß Abs. 6 ist von der Arbeitsmarktverwaltung auf einen weitestmöglichen Einsatz aller in Betracht kommenden Förderungsmaßnahmen nach diesem Bundesgesetz und nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung, besonders Bedacht zu nehmen. Das zuständige Arbeitsamt hat vor allem auch darauf hinzuwirken, daß eine Beschäftigung der betroffenen älteren Arbeitnehmer (Abs. 1 Z 4) im bisherigen oder in einem anderen Betrieb ermöglicht wird.
+(8) Das Landesarbeitsamt kann nach Anhörung des Verwaltungsausschusses die Zustimmung zum Ausspruch der Kündigung vor Ablauf der Frist des Abs. 2 erteilen, wenn hiefür vom Arbeitgeber wichtige wirtschaftliche Gründe, wie zum Beispiel der Abschluß einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 4 in Verbindung mit § 109 Abs. 1 Z 1 des Arbeitsverfassungsgesetzes (Sozialplan), nachgewiesen werden. Dabei ist auch zu berücksichtigen, ob dem Arbeitgeber die fristgerechte Anzeige der beabsichtigten Kündigung möglich oder zumutbar war. Das Landesarbeitsamt hat den Verwaltungsausschuß unverzüglich zum ehestens Zeitpunkt einzuberufen. Den Beratungen können erforderlichenfalls Experten beigezogen werden. Von der Zustimmung des Landesarbeitsamtes ist der Arbeitgeber zu verständigen.
 
 ## § 45b
 <!-- {"label":"§ 45b","id":"NOR12095904","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
