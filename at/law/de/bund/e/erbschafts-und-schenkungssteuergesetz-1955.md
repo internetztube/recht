@@ -119,7 +119,7 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 (2) Im Falle des § 3 Abs. 1 Z. 8 gilt als Geschenkgeber der zuletzt Berechtigte; in den Fällen des § 2 Abs. 2 Z. 1 und § 3 Abs. 1 Z. 7 ist der Besteuerung das Verwandtschaftsverhältnis des nach der Stiftungsurkunde entferntest Berechtigten zu dem Erblasser oder Geschenkgeber zugrunde zu legen, sofern die Stiftung wesentlich im Interesse einer Familie oder bestimmter Familien gemacht ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12052628","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12054985","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **3. Berechnung der Steuer.**
 § 8. (1) Die Steuer beträgt bei Erwerben
@@ -147,10 +147,10 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 - a) von Zuwendungen an solche inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, sowie an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst, und
 - b) von Zuwendungen an Privatstiftungen durch den Stifter selbst. Werden zugewendetes Vermögen oder an dessen Stelle getretene Vermögenswerte innerhalb von zehn Jahren, ausgenommen zurück an den Stifter oder zur satzungsgemäßen Erfüllung von angemessenen Unterhaltsleistungen, unentgeltlich veräußert, so ist die Differenz auf die Steuer nach Abs. 1 nachzuerheben.
 (4) Die sich nach den Abs. 1 und 2 oder nach dem Abs. 3 ergebende Steuer erhöht sich bei Zuwendungen
-- a) an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Zuwendenden oder an ein vom Zuwendenden in Erziehung genommenes Kind um 1 v. H.
-- b) an andere Personen um 2 v. H.
+- a) an den Ehegatten, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Zuwendenden um 2 vH
+- b) an andere Personen um 4 vH
 des Wertes der durch die Zuwendung erworbenen Grundstücke.
-(5) Die sich nach den Abs. 1, 2 und 4 oder nach den Abs. 3 und 4 ergebende Steuer darf im Falle des Abs. 4 lit. a nicht weniger als 1 v. H., im Falle des Abs. 4 lit. b nicht weniger als 2 v. H. des Wertes der erworbenen Grundstücke betragen.
+(5) Die sich nach den Abs. 1, 2 und 4 oder nach den Abs. 3 und 4 ergebende Steuer darf im Falle des Abs. 4 lit. a nicht weniger als 2 vH, im Falle des Abs. 4 lit. b nicht weniger als 4 vH des Wertes der erworbenen Grundstücke betragen.
 (6) Wird durch die Zuwendung auch land- und forstwirtschaftliches Vermögen erworben, so ermäßigt sich die nach den Abs. 1, 2 und 4 errechnete Steuer, soweit sie auf land- und forstwirtschaftliches Vermögen entfällt, um 1500 S.
 
 ## § 9
@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12053982","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12054986","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -236,7 +236,7 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 14. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an inländische juristische Personen, die ausschließlich gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen, an gesetzlich anerkannte Kirchen und Religionsgesellschaften selbst sowie an politische Parteien;
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen;
-- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen;
+- 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden.
 - 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
@@ -333,10 +333,10 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 § 28. Für die Berechnung der Steuer nach § 8 und bei der Anwendung des § 14 und des § 15 Abs. 1 Z. 5 wird der Erwerb auf volle 10 S abgerundet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12044901","since":"1968-01-13","amended_by":"BGBl. Nr. 15/1968"} -->
+<!-- {"label":"§ 29","id":"NOR12054987","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 29. (1) Ist die Steuer vom Kapitalwert von Renten oder anderen wiederkehrenden Nutzungen oder Leistungen zu entrichten, so kann sie nach Wahl des Steuerpflichtigen statt vom Kapitalwert jährlich im voraus vom Jahreswert entrichtet werden. Die Steuer wird in diesem Falle nach dem Hundertsatz erhoben, der sich nach § 8 für den gesamten Kapitalbetrag ergibt.
-(2) Ist die Steuer von einem forstwirtschaftlichen Vermögen zu bemessen, so ist die auf das forstwirtschaftliche Vermögen entfallende Steuer über Antrag statt in einem Betrag in zehn Jahresbeträgen festzusetzen, wenn der Steuerpflichtige für die Steuer Sicherheit leistet und glaubhaft macht, daß er bei ordnungsgemäßer Wirtschaftsführung im Falle der Zahlung der Steuer in einem Betrag gezwungen wäre, das forstwirtschaftliche Vermögen ganz oder teilweise zu veräußern. Der einzelne Jahresbetrag ist in der Weise zu ermitteln, daß der um 20 v. H. erhöhte Gesamtbetrag in zehn gleiche Teile aufgeteilt wird. Die Jahresbeträge für den Zeitraum zwischen dem Entstehen der Steuerschuld und dem Ende des Kalenderjahres, in dem der Steuerbescheid zugestellt wird, werden mit Ablauf eines Monats nach dessen Zustellung fällig. Die Fälligkeit der Jahresbeträge für die auf die Zustellung des Steuerbescheides folgenden Kalenderjahre tritt jeweils am 31. März jedes folgenden Kalenderjahres ein.
+(2) Ist die Steuer von einem land- oder forstwirtschaftlichen Vermögen zu bemessen, so ist die auf das land- oder forstwirtschaftliche Vermögen entfallende Steuer über Antrag statt in einem Betrag in zehn Jahresbeträgen festzusetzen, wenn der Steuerpflichtige für die Steuer Sicherheit leistet und glaubhaft macht, daß er bei ordnungsgemäßer Wirtschaftsführung im Falle der Zahlung der Steuer in einem Betrag gezwungen wäre, das land- oder forstwirtschaftliche Vermögen ganz oder teilweise zu veräußern. Der einzelne Jahresbetrag ist in der Weise zu ermitteln, daß der um 20 vH erhöhte Gesamtbetrag in zehn gleiche Teile aufgeteilt wird. Die Jahresbeträge für den Zeitraum zwischen dem Entstehen der Steuerschuld und dem Ende des Kalenderjahres, in dem der Steuerbescheid zugestellt wird, werden mit Ablauf eines Monats nach dessen Zustellung fällig. Die Fälligkeit der Jahresbeträge für die auf die Zustellung des Steuerbescheides folgenden Kalenderjahre tritt jeweils am 31. März jedes folgenden Kalenderjahres ein.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12042615","since":"1955-07-15"} -->
@@ -363,11 +363,14 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12042618","since":"1955-07-15"} -->
+<!-- {"label":"§ 34","id":"NOR12054988","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
-§ 34. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem Inkrafttreten dieses Bundesgesetzes eintritt. Auf diese Vorgänge sind mit Ausnahme der Bestimmungen im Artikel II des Bundesgesetzes vom 6. Juli 1954, BGBl. Nr. 181, auch alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung stehenden gesetzlichen Bestimmungen anzuwenden, die auf die Erbschaftssteuer oder auf das Erbschaftssteuergesetz hinweisen und nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
+§ 34. (1)
+- 1. Die Bestimmungen dieses Bundesgesetzes sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem Inkrafttreten dieses Bundesgesetzes eintritt. Auf diese Vorgänge sind mit Ausnahme der Bestimmungen im Artikel II des Bundesgesetzes vom 6. Juli 1954, BGBl. Nr. 181, auch alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung stehenden gesetzlichen Bestimmungen anzuwenden, die auf die Erbschaftssteuer oder auf das Erbschaftssteuergesetz hinweisen und nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
+- 2. § 8 Abs. 4 und Abs. 5 sowie § 29 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem 31. Mai 1996 entsteht.
+- 3. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist auf alle Erwerbe von Todes wegen nach Personen anzuwenden, die nach dem 31. Mai 1996 verstorben sind.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
