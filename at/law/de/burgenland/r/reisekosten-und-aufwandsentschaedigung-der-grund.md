@@ -29,3 +29,15 @@ Den Mitgliedern der Grundverkehrslandeskommission und den Mitgliedern der Grundv
 - a) bei einer Dauer der Sitzung bis zu zwei Stunden S 420,-- und
 - b) bei einer Dauer der Sitzung über zwei Stunden S 525,--.
 (3) Dem Vorsitzenden der Grundverkehrslandeskommission gebühren im Falle des Absatzes 1 lit. a S 525,-- im Falle des Absatzes 1 lit. b S 700,-- als Sitzungsgeld.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12001901","since":"1996-01-01"} -->
+
+**§ 3**
+Kommen bei den Verhandlungen der Grundverkehrskommissionen gebühren mehrere Geschäftsstücke zur Behandlung so sind die auf Grund der §§ 1 und 2 erwachsenden Gebühren nach billigem Ermessen auf die einzelnen Fälle aufzuteilen.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12001902","since":"1996-01-01"} -->
+
+**§ 4**
+Mit dem Zeitpunkt des Inkrafttretens dieser Verordnung verliert die Verordnung der Burgenländischen Landesregierung vom 2. Feber 1972, LGBl. Nr. 7, ihre Wirksamkeit.
