@@ -860,11 +860,12 @@ Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12107158","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 77","id":"NOR12107434","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
-§77. §21 Abs.1 und §25c Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.256/1993 treten mit 1.Juli 1993 in Kraft.
+§77. (1) §21 Abs.1 und §25c Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.256/1993 treten mit 1.Juli 1993 in Kraft.
+(2) §13 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.518/1993 tritt mit 1.Juli 1993 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
