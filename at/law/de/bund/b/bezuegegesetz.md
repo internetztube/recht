@@ -94,14 +94,12 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40010988","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40014180","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag beträgt für
-- 1. die Mitglieder des Nationalrates und des Bundesrates ...
-19,29%,
-2. für die übrigen im § 1 Abs. 1 genannten Organe ......... 22,29%
-des Bezuges und der Sonderzahlungen.
+- 1. die Mitglieder des Nationalrates und des Bundesrates 22,79%,
+- 2. für die übrigen im § 1 Abs. 1 genannten Organe 25,79% des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu
 leisten. Dieser beträgt
@@ -111,8 +109,9 @@ leisten. Dieser beträgt
 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 .... 6,5%,
 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 .... 7%,
 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 .. 13%,
-7. für Zeiten ab dem 1. Jänner 1995 .................... 18,49%,
-8. für Zeiten ab dem 1. Oktober 2000 ................... 19,29%.
+7. für Zeiten ab dem 1. Jänner 1995 ..................... 18,49%,
+8. für Zeiten ab dem 1. Oktober 2000 .................... 19,29%,
+9. für Zeiten ab dem 1. Jänner 2001 ..................... 22,79%.
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 64/1997)
 
@@ -297,10 +296,10 @@ angetreten, so gilt je nachdem, von wo die Reise tatsächlich angetreten wurde, 
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR40010999","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR40014181","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
-(2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Europäischen Parlaments 19,29% des Bezuges und der Sonderzahlungen.
+(2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Europäischen Parlaments 22,79% des Bezuges und der Sonderzahlungen.
 (3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
 § 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu
 leisten. Dieser beträgt
@@ -311,7 +310,8 @@ leisten. Dieser beträgt
 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7 %,
 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13 %,
 7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%,
-8. für Zeiten ab dem 1. Oktober 2000 ....................... 19,29%
+8. für Zeiten ab dem 1. Oktober 2000 ...................... 19,29%,
+9. für Zeiten ab dem 1. Jänner 2001 ...................... 22,79%.
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 (4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
 
@@ -682,12 +682,12 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 6 § 44n
-<!-- {"label":"Art. 6 § 44n","id":"NOR40011030","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
+<!-- {"label":"Art. 6 § 44n","id":"NOR40014182","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
 
 Artikel VIb
 § 44n. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes”.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 1,2 Prozentpunkte.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 4,7 Prozentpunkte.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR40014183","since":"2000-12-30","amended_by":"BGBl. I Nr. 128/2000"} -->
