@@ -3609,6 +3609,12 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
   - a) der Anspruch auf Fortzahlung gemäß Abs. 2 Z 1 geendet hat oder
   - b) der Anspruch auf Fortzahlung gemäß Abs. 2 Z 3 in einer Weise geendet hat, die im Fall des Bezuges einer Ergänzungszulage nach der Abberufung gemäß Abs. 1 zum vorzeitigen Erlöschen der Ergänzungszulage geführt hätte.
 
+## § 113f
+<!-- {"label":"§ 113f","id":"NOR40024714","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
+
+**Abfertigung**
+§ 113f. Bei Austritt aus Anlass einer zwischen dem 30. Jänner 2000 und dem 1. Jänner 2002 erfolgten Eheschließung oder einer zwischen dem 30. Jänner 1996 und dem 1. Jänner 2002 erfolgten Geburt im Sinne des § 26 Abs. 3 Z 2 ist § 26 Abs. 3 in der am 31. Dezember 2001 geltenden Fassung weiter anzuwenden.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40013928","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
