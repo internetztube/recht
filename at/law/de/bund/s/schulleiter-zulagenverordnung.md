@@ -226,8 +226,9 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (Anm.: § 5 aufgehoben durch die Verordnung BGBl. Nr. 503/1977)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12109603","since":"1994-09-15","amended_by":"BGBl. Nr. 746/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12110850","since":"1995-11-01","amended_by":"BGBl. Nr. 719/1995"} -->
 
 § 6. (1) Diese Verordnung tritt am 1. September 1966, bezüglich des § 2 Abs. 3 jedoch mit 1. Jänner 1967 in Kraft.
 (2) Mit Ablauf des 31. August 1966 treten die Schulleiter-Zulagenverordnung 1956, BGBl. Nr. 235, und die Verordnung BGBl. Nr. 250/1962 zur Durchführung des § 57 des Gehaltsgesetzes 1956 außer Kraft.
 (3) § 2 Abs. 3 und § 4 Z 10 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 746/1994 treten mit 1. September 1994 in Kraft.
+(4) § 2 Abs. 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 719/1995 tritt mit 1. September 1995 in Kraft.
