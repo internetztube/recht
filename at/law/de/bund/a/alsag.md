@@ -175,12 +175,6 @@ ab 1. Jänner 1997 120 S.
 (4) Die Verpflichtung der Behörden nach anderen Bundesgesetzen einzuschreiten, wird durch die Prioritätenklassifizierung nicht berührt.
 (5) Die Prioritätenklassifizierung ist zur öffentlichen Einsicht im Bundesministerium für Umwelt, Jugend und Familie sowie in den Ämtern der Landesregierungen während der Amtsstunden aufzulegen.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR12134725","since":"1989-07-01"} -->
-
-**Beauftragung des Umwelt- und Wasserwirtschaftsfonds**
-§ 15. Die Durchführung der Aufgaben gemäß § 11 Abs. 2 Z 3 bis 5 wird dem Umwelt- und Wasserwirtschaftsfonds (§ 1 Umwelt- und Wasserwirtschaftsfondsgesetz, BGBl. Nr. 79/1987, in der jeweils geltenden Fassung) übertragen.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12136057","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
 
@@ -205,10 +199,10 @@ ab 1. Jänner 1997 120 S.
 Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „Im § 17 Abs. 1 dritter Satz wird die Wendung „§§ 30 bis 35 und 138“ durch die Wendung „§§ 21a, 30 bis 35 und 138“ ersetzt.“. Richtig wäre: „Im § 17 Abs. 1 erster Satz ....“.)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12134728","since":"1989-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12136516","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
 
 **Sanierungsmaßnahmen durch den Bund**
-§ 18. (1) Sofern nicht einem Verpflichteten nach § 17 Abs. 1 die Sicherung oder Sanierung von Altlasten aufgetragen werden kann, führt der Bund als Träger von Privatrechten die erforderlichen Sicherungs- oder Sanierungsmaßnahmen nach Maßgabe der Prioritätenklassifizierung durch, wobei für den Bund keine über den Ertrag der Altlastenbeiträge hinausgehende finanzielle Belastung entstehen darf. Die Kosten der Sicherungs- und Sanierungsmaßnahmen (mit Ausnahme des Personal- und Amtssachaufwandes) hat der Umwelt- und Wasserwirtschaftsfonds aus den Mitteln gemäß § 12 Abs. 1 zu tragen.
+§ 18. (1) Sofern nicht einem Verpflichteten nach § 17 Abs. 1 die Sicherung oder Sanierung von Altlasten aufgetragen werden kann, führt der Bund als Träger von Privatrechten die erforderlichen Sicherungs- oder Sanierungsmaßnahmen nach Maßgabe der Prioritätenklassifizierung durch, wobei für den Bund keine über den Ertrag der Altlastenbeiträge hinausgehende finanzielle Belastung entstehen darf.
 (2) Wer rechtswidrig und schuldhaft entweder eine Altlast verursacht hat oder als Liegenschaftseigentümer der Ablagerung, die zum Entstehen der Altlast geführt hat, zugestimmt oder sie geduldet hat, ist verpflichtet, dem Bund die zur Sicherung oder Sanierung der Altlast erforderlichen Kosten zu ersetzen, soweit dieser nach § 18 Abs. 1 tätig geworden ist. Haben mehrere Personen das Entstehen der Altlast verschuldet, sind die §§ 1301 und 1302 des Allgemeinen Bürgerlichen Gesetzbuches anzuwenden. Über den Ersatz der Kosten haben die Gerichte zu entscheiden.
 (3) Besteht das Verschulden des Ersatzpflichtigen nur in einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden nach einem niederen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
 
@@ -240,11 +234,11 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 21. Sofern nicht anderes bestimmt ist, ist Behörde im Sinne dieses Bundesgesetzes die Bezirksverwaltungsbehörde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12134732","since":"1989-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR12136517","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
 
 **Strafbestimmungen**
 § 22. (1) Wer gegen eine nach §§ 16 Abs. 1 oder 17 Abs. 3 begründeten Duldungspflicht oder wer gegen § 20 verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S, im Wiederholungsfall mit Geldstrafe bis zu 500 000 S zu bestrafen.
-(2) Die in der Vollziehung dieses Bundesgesetzes verhängten Geldstrafen fließen dem Umwelt- und Wasserwirtschaftsfonds zu und sind für die Aufgaben gemäß § 11 Abs. 2 Z 3 bis 5 zu verwenden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 185/1993)
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12134733","since":"1989-07-01"} -->
@@ -271,9 +265,10 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (5) Mit der Vollziehung des § 20 hinsichtlich gewerblicher Betriebsanlagen und Bergbauanlagen ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12134740","since":"1989-07-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12136518","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
 
 **Artikel VII**
 **Inkrafttreten**
 (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Juli 1989 in Kraft.
 (2) Der II. Abschnitt und der § 20 des Art. I treten mit 1. Jänner 1990 in Kraft.
+(3) § 12 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. April 1993 in Kraft.
