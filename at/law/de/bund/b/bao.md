@@ -275,6 +275,12 @@ A. Abgabenbehörden.
 §64. (1) Für die Erhebung der Grunderwerbsteuer ist das Finanzamt örtlich zuständig, in dessen Bereich das Grundstück (der wertvollste Teil des Grundstückes) gelegen ist.
 (2) Unterliegt ein einheitlicher Erwerbsvorgang teils der Grunderwerbsteuer, teils der Erbschafts- und Schenkungssteuer so richtet sich die örtliche Zuständigkeit nach den Bestimmungen des Abs.1.
 
+## § 65
+<!-- {"label":"§ 65","id":"NOR12043838","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
+
+§65. (1) Unbeschadet der Bestimmung des Abs.2 ist für die Erhebung der Kraftfahrzeugsteuer das Finanzamt, in dessen Bereich die Zulassung zum Verkehr zuletzt erfolgt ist, örtlich zuständig. Bei widerrechtlicher Benützung eines Kraftfahrzeuges ist das Finanzamt örtlich zuständig, das als erstes davon Kenntnis erlangt.
+(2) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen sind die Grenzzollämter für die Erhebung der Kraftfahrzeugsteuer zuständig.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12043839","since":"1962-01-01"} -->
 
@@ -511,6 +517,12 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 §133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
 (2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben.
 
+## § 134
+<!-- {"label":"§ 134","id":"NOR12043908","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
+
+§134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital und die Umsatzsteuer sind bis zum Ende des Monates März jedes Jahres einzureichen. Diese Frist kann vom Bundesminister für Finanzen allgemein erstreckt werden.
+(2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
+
 ## § 136
 <!-- {"label":"§ 136","id":"NOR12043910","since":"1962-01-01"} -->
 
@@ -560,6 +572,11 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 <!-- {"label":"§ 150","id":"NOR12043924","since":"1962-01-01"} -->
 
 §150. Über das Ergebnis der Buch- und Betriebsprüfung ist ein schriftlicher Bericht zu erstatten. Die Abgabenbehörde hat dem Abgabepflichtigen eine Abschrift des Prüfungsberichtes zu übermitteln.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12043926","since":"1973-01-01"} -->
+
+§152. (Anm.: Aufgehoben durch Art.IV Z1 BG, BGBl. Nr.224/1972).
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12043927","since":"1962-01-01"} -->
