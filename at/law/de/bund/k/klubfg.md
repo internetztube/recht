@@ -57,6 +57,11 @@ von 90 vH des Beitrages nach den §§ 2 bis 3.
 
 § 5. Die Beiträge und Zuwendungen nach den §§ 2 bis 4a sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12016410","since":"1998-01-01"} -->
+
+§ 5a. Für die Jahre 1998 und 1999 sind für die Berechnung der Beiträge und Zuwendungen nach den §§ 2 bis 4a die Entgeltansätze des Jahres 1997 heranzuziehen.
+
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR12016411","since":"1997-11-29"} -->
 
