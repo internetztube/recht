@@ -170,7 +170,7 @@ Beteiligungen des Konzessionärs und der Geschäftsleiter
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12051256","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 17","id":"NOR12051535","since":"1992-01-11","amended_by":"BGBl. Nr. 23/1992"} -->
 
 Konzessionsabgabe
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -192,7 +192,11 @@ für alle weiteren Beträge ............ 27,5 vH;
 (4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren und Verkehrsteuern zuständig, in dessen örtlichem Wirkungsbereich der Sitz des Konzessionärs liegt.
 (5) Die Konzessionsabgabe ist jeweils am 10. des der Leistung der Wetteinsätze folgenden zweiten Kalendermonates fällig. Bis zu diesem Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 (6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
-(7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele.
+(7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele. Zu diesem Zweck kann der Konzessionär von der von ihm gemäß Abs. 3 abzuführenden Konzessionsabgabe die von ihm geleisteten Beträge für die generelle mediale Unterstützung im folgenden Ausmaß von der von ihm für ein Kalenderjahr zu leistenden Konzessionsabgabe abziehen:
+von den ersten 1 850 Millionen Schilling
+an Konzessionsabgabe ......................... 15 vH,
+von allen weiteren Beträgen an
+Konzessionsabgabe ............................ 4 vH.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12050481","since":"1990-01-01"} -->
@@ -540,11 +544,12 @@ Teilnahme an ausländischen Glücksspielen
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12051273","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 59","id":"NOR12051536","since":"1992-01-11","amended_by":"BGBl. Nr. 23/1992"} -->
 
 § 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
 (3) § 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 tritt mit 1. Jänner 1992 in Kraft, jedoch sind auf solche Sachverhalte die §§ 40 Abs. 2 bis 4, 46 bis 49 ab dem 1. April 1991 nicht mehr anzuwenden.
+(4) § 17 Abs. 7 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 23/1992 ist auf die ab 10. März 1992 fällige Konzessionsabgabe anzuwenden.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
