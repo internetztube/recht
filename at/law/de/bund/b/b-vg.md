@@ -1097,13 +1097,14 @@ Artikel 119a.
 Artikel 120. Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung sowie die Festsetzung weiterer Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt der Landesgesetzgebung. Die Regelung der Zuständigkeit in Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Gebietsgemeinden ist Sache der Bundesverfassungsgesetzgebung.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR12011527","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 121","id":"NOR12012634","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Fünftes Hauptstück.
 Rechnungs- und Gebarungskontrolle.
 Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger ist der Rechnungshof berufen.
 (2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor.
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
+(4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
 
 ## Art. 122
 <!-- {"label":"Art. 122","id":"NOR12011528","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
@@ -1127,10 +1128,11 @@ Artikel 123a. (1) Der Präsident und der Vizepräsident des Rechnungshofes sind 
 (2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
 
 ## Art. 124
-<!-- {"label":"Art. 124","id":"NOR12008107","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 124","id":"NOR12012635","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinderung vom Vizepräsidenten und, wenn auch dieser verhindert ist, von dem rangältesten Beamten des Rechnungshofes vertreten. Dies gilt auch, wenn das Amt des Präsidenten erledigt ist. Die Stellvertretung des Präsidenten des Rechnungshofes im Nationalrat wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates bestimmt.
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Artikels 123, Absatz 1.
+(3) Der Präsident kann den Vizepräsidenten mit dessen Zustimmung mit der Besorgung bestimmter Geschäfte betrauen; der Vizepräsident ist hiebei dem Präsidenten unterstellt und an dessen Weisungen gebunden.
 
 ## Art. 125
 <!-- {"label":"Art. 125","id":"NOR12005894","since":"1959-07-29","amended_by":"BGBl. Nr. 171/1959"} -->
@@ -1169,26 +1171,26 @@ Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigk
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
-<!-- {"label":"Art. 127","id":"NOR12008926","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
+<!-- {"label":"Art. 127","id":"NOR12012636","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung sowie die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen eines Landes bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken; sie umfaßt jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
 (2) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof zu übermitteln.
 (3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen das Land allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die das Land allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Art. 126b Abs. 2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Landes zu überprüfen.
-(5) Das Ergebnis seiner Überprüfung hat der Rechnungshof der Landesregierung zur Vorlage an den Landtag und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Die Landesregierung hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
-(6) Der Rechnungshof hat den an den Landtag erstatteten Bericht samt einer allfälligen Äußerung der Landesregierung auch der Bundesregierung zur Kenntnis zu bringen.
-(7) Der Rechnungshof hat auf begründetes Ersuchen einer Landesregierung in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+(5) Das Ergebnis seiner Überprüfung gibt der Rechnungshof der betreffenden Landesregierung bekannt. Diese hat hiezu Stellung zu nehmen und die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
+(6) Der Rechnungshof erstattet dem Landtag über seine Tätigkeit im vorausgegangenen Jahr, die sich auf das betreffende Land bezieht, spätestens bis 31. Dezember jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit an den Landtag berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Landtag der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Landtag zu veröffentlichen.
+(7) Der Rechnungshof hat auf Beschluß des Landtages oder auf Verlangen einer durch Landesverfassungsgesetz zu bestimmenden Anzahl von Mitgliedern eines Landtages, die ein Drittel nicht übersteigen darf, in seinen Wirkungsbereich fallende besondere Akte der Gebarungsprüfung durchzuführen. Solange der Rechnungshof auf Grund eines solchen Antrages dem Landtag noch keinen Bericht erstattet hat, darf ein weiterer derartiger Antrag nicht gestellt werden. Desgleichen hat der Rechnungshof auf begründetes Ersuchen der Landesregierung solche Akte durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
 (8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
-<!-- {"label":"Art. 127a","id":"NOR12008935","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
+<!-- {"label":"Art. 127a","id":"NOR12012637","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 20.000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
 (2) Die Bürgermeister haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof und gleichzeitig der Landesregierung zu übermitteln.
 (3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 20 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Art. 126b Abs. 2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 20.000 Einwohnern zu überprüfen.
-(5) Das Ergebnis seiner Überprüfung hat der Rechnungshof dem Bürgermeister zur Vorlage an den Gemeinderat und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Nach Ablauf dieser Frist übermittelt der Rechnungshof das Prüfungsergebnis samt einer allenfalls abgegebenen Äußerung der Landesregierung, die die Vorlage dem Landtag mitteilt. Der Bürgermeister hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
-(6) Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung auch der Bundesregierung mitzuteilen.
+(5) Der Rechnungshof gibt das Ergebnis seiner Überprüfung dem Bürgermeister bekannt. Der Bürgermeister hat hiezu Stellung zu nehmen und die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen. Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung samt einer allenfalls abgegebenen Äußerung des Bürgermeisters der Landesregierung und der Bundesregierung mitzuteilen.
+(6) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31. Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
 (7) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20.000 Einwohnern fallweise zu überprüfen und das Ergebnis dieser Überprüfung der Landesregierung mitzuteilen. Die Absätze 1 und 3 dieses Artikels finden Anwendung.
 (8) Die für die Überprüfung der Gebarung der Gemeinden mit mindestens 20.000 Einwohnern geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
 
