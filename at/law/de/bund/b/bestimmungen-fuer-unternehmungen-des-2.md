@@ -19,13 +19,13 @@ language_status: "official"
 (Anm.: Änderung des Bundesgesetzes über die Verstaatlichung der Elektrizitätswirtschaft (2. Verstaatlichungsgesetz, BGBl. Nr. 81/1947))
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12074819","since":"1987-07-22"} -->
+<!-- {"label":"Art. 2","id":"NOR12081914","since":"1994-01-01","amended_by":"BGBl. Nr. 971/1993"} -->
 
-Artikel II
+**Artikel II**
 (1) Die Anteilsrechte des Bundes an den in der Anlage angeführten Sondergesellschaften gehen gegen ein Entgelt von 6 Milliarden Schilling in das Eigentum der Verbundgesellschaft über. Das Entgelt ist bis spätestens 30. November 1987 zu entrichten.
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen Anteilsrechte an der Verbundgesellschaft bis zu 49 vH des Grundkapitals zu veräußern.
 (3) Zur Fianzierung von Forschungen, Entwicklungen und Umstellungen für den Bereich der gewerblichen Wirtschaft ist durch ein Bundesgesetz ein Fonds einzusetzen.
-(4) Dieser Fonds ist beginnend mit 1. Jänner 1988 in drei Halbjahresetappen zu je 2 Milliarden Schilling zu dotieren. Weiters sind Erlöse gemäß Abs. 2 bis zu 2 Milliarden Schilling per 1. Juli 1989 den Fonds zuzuführen.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 971/1993)
 (5) Erlöse gemäß Abs. 1 und 2 sind bei Kapitel 54 Bundesvermögen zu verrechnen.
 
 ## Art. 3
