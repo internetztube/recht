@@ -56,15 +56,15 @@ language_status: "official"
 § 3. Der Sprengel des Bezirksgerichtes für Handelssachen Wien umfaßt die Bezirke I bis XXIII.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12012589","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
+<!-- {"label":"§ 4","id":"NOR12013232","since":"1991-01-01","amended_by":"BGBl. Nr. 260/1990"} -->
 
-§ 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt – soweit im Abs. 2 nichts anderes angeordnet ist – in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO die Bezirke I, III bis XV sowie XVIII und XIX.
+§ 4. (1) Der Sprengel des Exekutionsgerichtes Wien umfaßt – soweit im Abs. 2 nichts anderes angeordnet ist – in allen Angelegenheiten des Exekutionsverfahrens und der Exekution zur Sicherstellung nach § 18 Z 3 und 4 EO die Bezirke I und III bis XV.
 (2) Exekutionen nach § 349 EO sind von dem Bezirksgericht durchzuführen, in dessen Sprengel der Bestandgegenstand liegt oder die erste Exekutionshandlung vorzunehmen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12012590","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
+<!-- {"label":"§ 5","id":"NOR12013233","since":"1991-01-01","amended_by":"BGBl. Nr. 260/1990"} -->
 
-§ 5. Der Sprengel des Strafbezirksgerichtes Wien umfaßt die Bezirke I, III bis XV sowie XVIII und XIX.
+§ 5. Der Sprengel des Strafbezirksgerichtes Wien umfaßt die Bezirke I und III bis XV.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011389","since":"1986-01-01"} -->
@@ -109,6 +109,18 @@ language_status: "official"
 <!-- {"label":"§ 12","id":"NOR12011395","since":"1985-05-25"} -->
 
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 2 § 2
+<!-- {"label":"Art. 2 § 2","id":"NOR12160058","since":"1991-01-01"} -->
+
+**Artikel II**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 260/1990, zu den §§ 4 und 5, BGBl. Nr. 203/1985)**
+§ 2. (1) Auf Verfahren, die vor dem 1. Jänner 1991 anhängig geworden sind, ist der Art. I auch nach dem 31. Dezember 1990 nicht anzuwenden.
+(2) Auf Exekutionsverfahren ist jedoch der Art. I Z 1 in Verbindung mit dem § 2 Z 6 des Bezirksgerichts-Organisationsgesetzes für Wien auch dann anzuwenden, wenn diese Verfahren mit Ablauf des 31. Dezember 1990 bereits anhängig waren.
+(3) Wird ein vom Strafbezirksgericht Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1990 erneuert (§§ 292, 359, 477 Abs. 1 StPO), so richtet sich die Zuständigkeit für dieses Verfahren nach dem Art. I Z 2 in Verbindung mit dem § 2 Z 6 des Bezirksgerichts-Organisationsgesetzes für Wien.
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit dem Art. I sowie dem § 2 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
+§ 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160041","since":"1989-01-01"} -->
