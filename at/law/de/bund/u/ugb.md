@@ -1247,6 +1247,13 @@ Handelsgeschäfte.
 
 § 452. Auf die Beförderung von Gütern durch die Postverwaltungen des Reichs und der Bundesstaaten finden die Vorschriften dieses Abschnitts keine Anwendung. Die bezeichneten Postverwaltungen gelten nicht als Kaufleute im Sinne dieses Gesetzbuchs.
 
+## § 453
+<!-- {"label":"§ 453","id":"NOR12022005","since":"1988-09-01"} -->
+
+**SIEBENTER ABSCHNITT**
+**Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen**
+§ 453. Für die Beförderung von Personen, Reisegepäck und Gütern auf allen dem öffentlichen Verkehr dienenden Eisenbahnen gilt dieses Gesetz nur insoweit, als das Eisenbahnbeförderungsgesetz, BGBl. Nr. 180/1988, in der jeweils geltenden Fassung keine besonderen Bestimmungen enthält.
+
 ## § 476
 <!-- {"label":"§ 476","id":"NOR12022007","since":"1939-03-01"} -->
 
