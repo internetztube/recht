@@ -75,6 +75,11 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 - b) (Anm.: tritt mit 1. 10. 2000 in Kraft)
 Bleibt ein Rest von weniger als zwölf Monaten, so wird für jeden Restmonat ein Zwölftel von 5% berücksichtigt. Der Prozentsatz ist auf drei Dezimalstellen zu runden.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40011095","since":"2000-08-12","amended_by":"BGBl. I Nr. 93/2000"} -->
+
+§ 6b. Entsteht ein Leistungsanspruch ausschließlich unter Zusammenrechnung der Versicherungszeiten in Anwendung eines Abkommens, so ist die Wartezeit für die Inanspruchnahme der erhöhten Alterspension frühestens mit dem Zeitpunkt des Inkrafttretens dieses Abkommens erfüllt.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12108121","since":"1994-01-01"} -->
 
@@ -119,6 +124,14 @@ sind den Trägern der Sozialversicherung aus Mitteln des Bundes gemäß Art. 8 A
 <!-- {"label":"§ 9b","id":"NOR12111330","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
 
 § 9b. § 1 Abs. 1 Z 7 und § 7a in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten gleichzeitig mit der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 in Kraft. § 7a tritt gleichzeitig mit der genannten Vereinbarung außer Kraft.
+
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR40011096","since":"2000-08-12","amended_by":"BGBl. I Nr. 93/2000"} -->
+
+§ 9c. (1) Die §§ 4 Abs. 2 und 6a mit Ausnahme der lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 treten rückwirkend mit 1. Jänner 2000 in Kraft.
+(2) § 6a lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 tritt mit 1. Oktober 2000 in Kraft.
+(3) Soweit für die Berechnung der Leistung bei Invalidität die am 31. Dezember 1999 geltenden Rechtsvorschriften weiterhin anzuwenden sind, ist auch dieses Bundesgesetz in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
+(4) Wurde eine Leistung, auf die die §§ 4 Abs. 2 und 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2000 anzuwenden sind, bereits vor dem Inkrafttreten dieses Bundesgesetzes bescheidmäßig festgestellt, so ist die Leistung auf Antrag neu festzustellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
