@@ -464,6 +464,14 @@ language_status: "official"
 (2) Gegen seinen Willen kann ein Beisitzer nur durch ein Erkenntnis des Oberlandesgerichtes Wien als Disziplinargericht des Amtes enthoben werden. Auf die Enthebung sind die Bestimmungen des § 21 Abs. 2 des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217, sinngemäß anzuwenden. Gegen die Entscheidung des Disziplinargerichtes ist ein Rechtsmittel nicht zulässig.
 (3) Ist ein Beisitzer vor Ablauf der Amtsdauer ausgeschieden, so hat der Landeshauptmann, wenn erforderlich, für die restliche Amtsdauer des Ausgeschiedenen einen neuen Beisitzer zu berufen.
 
+## § 378
+<!-- {"label":"§ 378","id":"NOR12093927","since":"1965-09-01"} -->
+
+**Rechtsstellung der Mitglieder der Schiedsgerichte.**
+§ 378. (1) Der ständige Vorsitzende und seine Stellvertreter üben ihr Amt als Richter im Sinne des Bundes-Verfassungsgesetzes in der Fassung von 1929 aus. Dem ständigen Vorsitzenden obliegt die Leitung des Schiedsgerichtes. Im Fall seiner Verhinderung vertritt ihn der vom Bundesministerium für Justiz hiezu bestimmte Stellvertreter. Die Geschäftsverteilung bei den Schiedsgerichten wird durch den Personalsenat des für Zivilrechtssachen zuständigen Landesgerichtes, in dessen Sprengel das Schiedsgericht seinen Sitz hat, festgesetzt.
+(2) Die Beisitzer haben vor Antritt ihres Amtes dem ständigen Vorsitzenden oder seinem Stellvertreter (Abs. 1) Gehorsam gegen die Verfassung und die übrigen Gesetze der Republik Österreich, gewissenhafte, unparteiische und uneigennützige Erfüllung der Amtspflichten und Bewahrung des Amtsgeheimnisses mit Handschlag zu geloben.
+(3) Die Beisitzer sind bei Ausübung ihres Amtes an keine Weisungen gebunden.
+
 ## § 379
 <!-- {"label":"§ 379","id":"NOR12093928","since":"1956-01-01"} -->
 
@@ -1053,12 +1061,11 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161010","since":"1965-05-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161014","since":"1965-09-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 81/1965, zu BGBl. Nr. 189/1955)**
-(1) Die Bestimmung des Art. IV Abs. 3 der 14. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 301/1964, ist auf die gemäß Art. I ab 1. Mai 1965 wirksam werdende Änderung des Richtsatzes nicht anzuwenden.
-(2) Die auf Grund der Bestimmungen des Art. I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+**(Anm.: aus BGBl. Nr. 220/1965, zu BGBl. Nr. 189/1955)**
+Für das Kalenderjahr 1965 bereits festgesetzte Geschäftsverteilungen gelten als auf Grund des § 378 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 13 erlassen. Bei allen Änderungen der geltenden Geschäftsverteilungen ist § 378 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der geänderten Fassung jedoch bereits anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161015","since":"1965-07-30"} -->
