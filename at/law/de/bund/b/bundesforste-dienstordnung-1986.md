@@ -33,7 +33,7 @@ beschäftigt werden, ist dieses Bundesgesetz nicht anzuwenden. Als Ferialangeste
 § 2. Der Bund als Dienstgeber wird durch die Generaldirektion der Österreichischen Bundesforste, im folgenden kurz „Generaldirektion“ genannt, vertreten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12102072","since":"1986-06-12"} -->
+<!-- {"label":"§ 3","id":"NOR12104688","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Aufnahme
 § 3. (1) Als Bedienstete der Österreichischen Bundesforste, im folgenden kurz Bedienstete genannt, dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -157,7 +157,7 @@ Arbeitszeit
 (BGBl. Nr. 594/1980, Art. I Z 5)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12102086","since":"1986-06-12"} -->
+<!-- {"label":"§ 17","id":"NOR12104690","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Nebenbeschäftigung
 § 17. (1) Der Bedienstete darf keine Nebenbeschäftigung ausüben, die ihn an der Erfüllung seiner dienstlichen Aufgaben behindert, die Vermutung einer Befangenheit hervorruft oder sonstige wesentliche dienstliche Interessen gefährdet.
@@ -563,7 +563,7 @@ Anspruch auf Erholungsurlaub
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12102113","since":"1986-06-12"} -->
+<!-- {"label":"§ 43","id":"NOR12104692","since":"1990-07-01"} -->
 
 Ausmaß des Erholungsurlaubes
 § 43. (1) Das Urlaubsausmaß beträgt in jedem Kalenderjahr
@@ -641,7 +641,7 @@ Erkrankung während des Erholungsurlaubes
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12102120","since":"1986-06-12"} -->
+<!-- {"label":"§ 50","id":"NOR12104653","since":"1990-07-01"} -->
 
 Verfall des Erholungsurlaubes
 § 50. Der Anspruch auf Erholungsurlaub verfällt, wenn der Bedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
@@ -657,7 +657,7 @@ Urlaubsantrittes
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12102122","since":"1986-06-12"} -->
+<!-- {"label":"§ 52","id":"NOR12104655","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Entschädigung für den Erholungsurlaub
 § 52. (1) Der Bedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
@@ -696,7 +696,7 @@ Entschädigung für den Erholungsurlaub
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12104271","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 56","id":"NOR12104694","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -826,7 +826,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12104272","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 67","id":"NOR12104659","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -950,7 +950,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110702","since":"1990-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110703","since":"1990-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
@@ -993,7 +993,7 @@ Todesfallbeitrag, Bestattungskostenbeitrag und Pflegekostenbeitrag
 (BGBl. Nr. 426/1985, Art. IV Z 6)
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12104274","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 81","id":"NOR12104663","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Beitrag
 § 81. (1) Der Bedienstete hat vom Tage des Dienstantrittes, frühestens jedoch vom Tage der Vollendung des 18. Lebensjahres an, neben seinem Beitrag zur gesetzlichen Pensionsversicherung einen zusätzlichen Beitrag sowie einen Beitrag von jeder Sonderzahlung zu entrichten. Hat der Bedienstete auf Grund eines Verzichtes keine Anwartschaft auf Leistungen nach diesem Abschnitt, so hat er keine Beiträge zu leisten.
@@ -1241,8 +1241,13 @@ I Schilling
 § 95a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Abs. 1 gilt nicht für die im § 44 Abs. 1 Z 4 und im Abschnitt VIII enthaltenen Zitierungen, ebenso nicht für das im § 71 Abs. 2 Z 4 zitierte Bundesgesetz BGBl. Nr. 202/1949.
 
+## § 95b
+<!-- {"label":"§ 95b","id":"NOR12104268","since":"1990-07-01","amended_by":"BGBl. Nr. 500/1989"} -->
+
+§ 95b. Für die Zeit ab 1. Juli 1992 gebührt Oberforstmeistern, die diese Funktion bereits in der Zeit davor ausgeübt haben, wenn es für sie günstiger ist, anstelle des Zuschlages zur Verwendungszulage nach § 28 Abs. 7 Z 2 und der Dienstzulage nach § 29a weiterhin der Zuschlag zur Verwendungszulage nach der gemäß § 28 Abs. 7 Z 1 zuletzt maßgebend gewesenen Punktezahl, höchstens jedoch bis zum Ausmaß von 950 Punkten.
+
 ## § 95c
-<!-- {"label":"§ 95c","id":"NOR12104275","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 95c","id":"NOR12104665","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Übergangsbestimmung zu § 67
 § 95c. Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
