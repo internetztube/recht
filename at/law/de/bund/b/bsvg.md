@@ -702,6 +702,12 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 117
+<!-- {"label":"§ 117","id":"NOR40006156","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage in besonderen Fällen**
+§ 117. Läßt sich eine Bemessungsgrundlage gemäß § 113 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte.
+
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40006158","since":"1993-07-01"} -->
 
