@@ -30,6 +30,13 @@ language_status: "official"
 (2) Ausnahmen von einzelnen Bestimmungen des Abs. 1 lit. a bis d können Studierenden zugestanden werden, denen als Opfer des Kampfes für ein freies, demokratisches Österreich und als Opfer politischer Verfolgung in der Zeit vom 6. März 1933 bis zum 9. Mai 1945 das festgesetzte beste Prüfungsergebnis aus diesem Grunde versagt wurde, so daß der Nachweis der erwähnten Voraussetzungen nicht möglich ist.
 (3) Um die Zulassung zur Promotion ist bei der zuständigen obersten akademischen Behörde unter Beischluß der erforderlichen Belege anzusuchen. Es obliegt der obersten akademischen Behörde, ein Gutachten über die Erfüllung der im Abs. 1 lit. e festgesetzten Voraussetzungen abzugeben.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12118114","since":"1968-12-04","amended_by":"BGBl. Nr. 405/1968"} -->
+
+§ 2a. (1) Beschließt die oberste akademische Behörde, das Ansuchen um Zulassung zur Promotion unter den Auspizien des Bundespräsidenten wegen Erfüllung der Voraussetzungen dem zuständigen Bundesministerium vorzulegen, so hat sie dies mit Bescheid auszusprechen. In dem Bescheid ist der Zeitpunkt anzugeben, zu dem die Promotion des Bewerbers frühestens hätte stattfinden können, wenn ein Ansuchen um Zulassung zur Promotion unter den Auspizien des Bundespräsidenten nicht gestellt worden wäre. Der Bewerber ist mit Wirkung von diesem Zeitpunkt bei Anwendung bundesrechtlicher Vorschriften so zu behandeln, als ob ihm das Doktorat bereits verliehen worden wäre. Dies gilt jedoch nicht für das Recht zur Führung des akademischen Grades.
+(2) Auf Antrag des Bewerbers ist auch ein wegen Fehlens der Voraussetzungen ablehnender Beschluß der obersten akademischen Behörde mit Bescheid auszufertigen.
+(3) Die Abgabe von Gutachten gemäß § 2 Abs. 3 und die Erlassung von Bescheiden gemäß Abs. 1 und 2 sind Angelegenheiten des autonomen Wirkungsbereiches der Hochschulen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12118115","since":"1952-05-01"} -->
 
@@ -46,3 +53,10 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR12118117","since":"1952-05-01"} -->
 
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Unterricht betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161633","since":"1968-12-04"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 405/1968, zu § 2a, BGBl. Nr. 58/1952)**
+Auf Antrag von Personen, denen vor Inkrafttreten dieses Bundesgesetzes das Doktorat unter den Auspizien des Bundespräsidenten verliehen wurde, hat der Rektor mit Bescheid den Zeitpunkt festzustellen, zu dem die Promotion des Antragstellers frühestens hätte stattfinden können, wenn ein Ansuchen um Zulassung zur Promotion unter den Auspizien des Bundespräsidenten nicht gestellt worden wäre. Solche Personen sind auf Antrag bei Anwendung bundesrechtlicher Vorschriften so zu behandeln, als ob ihnen das Doktorat zu diesem Zeitpunkt verliehen worden wäre. Auf Grund bundesrechtlicher Vorschriften bereits ergangene Bescheide sind auf Antrag, soweit die anzuwendenden Vorschriften dies zulassen, in diesem Sinne abzuändern. Die Abänderung gilt rückwirkend für den Zeitpunkt des Wirksamwerdens des abgeänderten Bescheides, sofern dies für den Antragsteller günstiger ist.
