@@ -144,6 +144,13 @@ language_status: "official"
 
 § 15a. Auf eine Vereinbarung, die von den Vorschriften des § 1a, § 3 Abs. 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, § 11a, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12039848","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+
+**Inländische Gerichtsbarkeit**
+§ 15b. (1) Eine Vereinbarung der inländischen Gerichtsbarkeit nach § 104 Abs. 1 JN ist nur für bereits entstandene Streitigkeiten wirksam; das Fehlen der inländischen Gerichtsbarkeit heilt jedoch nach § 104 Abs. 3 JN.
+(2) Der Abs. 1 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12037666","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
 
@@ -1523,3 +1530,15 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
 § 192. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160352","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu § 15b, BGBl. Nr. 2/1959)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 bis Z 7 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
