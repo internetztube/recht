@@ -1,0 +1,99 @@
+---
+title: "Keramik-Verordnung"
+short: "Keramik-Verordnung"
+type: "verordnungen"
+first_published: "BGBl. Nr. 893/1993"
+source_id: "10010737"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Keramik-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12136266","since":"1993-12-24"} -->
+
+§ 1. Gegenstand dieser Verordnung sind Gebrauchsgegenstände gemäß § 6 lit. a LMG 1975 (eingeschränkt auf die Verwendung bei Lebensmitteln und Verzehrprodukten)
+- 1. aus Keramik, die auch mit Glasuren oder Dekors versehen sein können, und
+- 2. solche, die an den mit Lebensmitteln oder Verzehrprodukten in Berührung kommenden Stellen mit einem Überzug aus Email versehen sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12136267","since":"1993-12-24"} -->
+
+§ 2. (1) Es ist verboten, Gebrauchsgegenstände in Verkehr zu bringen, wenn die in Anlage 1 festgelegten Höchstwerte für Schwermetalle, die auf Lebensmittel oder Verzehrprodukte übergehen dürfen, überschritten werden. Zur Bestimmung der Schwermetall-Lässigkeit sind die in Anlage 2 festgelegten Untersuchungsmethoden anzuwenden.
+(2) Besteht ein Gebrauchsgegenstand aus einem Behälter und einem Deckel, so gilt als Höchstwert für den Übergang der angegebenen Schwermetalle der Wert, der nach Anlage 1 für den Behälter allein gilt. Der Behälter allein und die innere Oberfläche des Deckels sind unter den Bedingungen der Anlage 2 getrennt zu prüfen. Die Summe der beiden so festgestellten Werte ist bei Gebrauchsgegenständen mit einer Fülltiefe bis 25 mm auf die Fläche, bei solchen mit einer Fülltiefe von mehr als 25 mm auf das Volumen des Behälters zu beziehen.
+(3) Werden die in Anlage 1 genannten Höchstwerte um nicht mehr als 50% überschritten, so gilt ein Gebrauchsgegenstand dennoch als den Bestimmungen dieser Verordnung entsprechend, wenn
+- - mindestens drei andere in bezug auf Form, Abmessung, Dekor und Glasur identische Gegenstände unter den in Anlage 2 vorgesehenen Bedingungen geprüft werden, dabei
+- - die Höchstwerte der Schwermetall-Lässigkeit im arithmetischen Mittel nicht überschritten werden und
+- - bei keinem dieser Gebrauchsgegenstände diese Höchstwerte um mehr als 50% überschritten werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12136268","since":"1993-12-24"} -->
+
+§ 3. Mit Inkrafttreten dieser Verordnung tritt § 3 lit. a (nur hinsichtlich Email und Glasur) und c der Geschirrverordnung, BGBl. Nr. 258/1960, außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12136269","since":"1993-12-24"} -->
+
+Anlage 1
+--------
+Höchstwerte für Schwermetalle, die aus Gebrauchsgegenständen auf
+Lebensmittel oder Verzehrprodukte übergehen dürfen
+Gebrauchsgegenstände: Blei Cadmium
+nicht füllbar; füllbar mit einer
+Fülltiefe bis 25 mm .......... 0,8 mg/dm 2 0,07mg/dm 2
+füllbar mit einer Fülltiefe
+von mehr als 25 mm ........... 4 mg/l 0,3 mg/l
+zum Kochen oder Backen,
+zum Verpacken oder Lagern
+mit einem Füllvolumen
+größer als 3 Liter ........... 1,5 mg/l 0,1 mg/l
+Gebrauchsgegenstände Zink Antimon Barium
+mit einem Füllvolumen
+- bis 1 Liter ................ 3 mg *1) 1 mg *1) 1 mg *1)
+- größer als 1 Liter ......... 3 mg/l 1 mg/l 1 mg/l
+---------------------------------------------------------------------
+*1) Bezogen auf das Füllvolumen
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12136270","since":"1993-12-24"} -->
+
+Anlage 2
+--------
+BESTIMMUNG DER SCHWERMETALL-LÄSSIGKEIT
+Allgemeines
+- 1. Versuchsflüssigkeit:
+4 Vol.-% Essigsäure in frisch zubereiteter wässriger Lösung.
+- 2. Versuchsbedingungen
+2.1. Der Versuch ist bei einer Temperatur von 22 Grad C (+- 2 Grad C) und über eine Dauer von 24 Stunden (+- 0,5 Stunden) durchzuführen.
+2.2. Soll nur die Bleilässigkeit bestimmt werden, so wird der Gegenstand mit einem geeigneten Material abgedeckt und den in einem Laboratorium üblichen Beleuchtungsbedingungen unterworfen.
+Soll die Cadmium- und Blei- oder die Cadmiumlässigkeit bestimmt werden, so wird die Probe so abgedeckt, daß die zu prüfende Oberfläche in völliger Dunkelheit bleibt.
+3. Befüllen
+3.1. Füllbare Gebrauchsgegenstände:
+Der Gegenstand wird bis auf ein höchstens 1 mm unterhalb des Überlaufpunkts liegendes Niveau, gemessen vom oberen Rand des Gegenstands, mit der Versuchsflüssigkeit (Z. 1) gefüllt. Bei Gegenständen mit flachem oder leicht geneigtem Rand darf der Abstand zwischen der Flüssigkeitsoberfläche und dem Überlaufpunkt jedoch höchstens 6 mm, den geneigten Rand entlang gemessen, betragen.
+3.2. Nicht füllbare Gebrauchsgegenstände:
+Die Oberfläche des Gegenstands, die nicht dazu bestimmt ist, mit Lebensmitteln oder Verzehrprodukten in Berührung zu kommen, ist mit einer geeigneten Schutzschicht zu überziehen, die so beschaffen ist, daß sie der Versuchsflüssigkeit standhält. Dann wird der Gegenstand so in einen Behälter mit einer bestimmten Menge Essigsäurelösung getaucht, daß der Teil seiner Oberfläche, der dazu bestimmt ist, mit Lebensmitteln oder Verzehrprodukten in Berührung zu kommen, vollständig von der Versuchsflüssigkeit bedeckt wird.
+- 4. Bestimmung der Oberfläche
+Die Oberfläche der Gebrauchsgegenstände (nicht füllbare sowie füllbare mit einer Fülltiefe bis 25 mm) wird festgelegt durch die Meniskusfläche der eingefüllten Flüssigkeit, wobei die unter Z. 3.1. genannten Bedingungen erfüllt sein müssen.
+Analysenmethode
+- 5. Gegenstand und Anwendungsbereich
+Die Methode ermöglicht die Bestimmung der Blei- oder Cadmiumlässigkeit.
+Zur Bestimmung von Zink, Antimon und Barium sind die Analysenmethoden für Blei und Cadmium sinngemäß anzuwenden.
+- 6. Methode
+Die Bestimmung der Blei- und Cadmiumlässigkeit wird mittels Atomabsorptionsspektrometrie durchgeführt.
+- 7. Reagenzien
+Alle Reagenzien müssen Analysenqualität aufweisen, sofern nichts anderes angegeben ist. Unter „Wasser'' ist stets destilliertes Wasser oder Wasser entsprechender Qualität zu verstehen.
+7.1.
+4 Vol.-% Essigsäure in wässriger Lösung: 40 ml reiner Essigsäure werden bis auf 1 000 ml mit Wasser verdünnt.
+7.2. Bezugslösungen
+Es werden Bezugslösungen hergestellt, die in 4 Vol.-% Essigsäure 1 000 mg/l Blei bzw. mindestens 500 mg/l Cadmium enthalten.
+8. Geräte
+8.1. Atomabsorptionsspektrometer
+Die Bestimmungsgrenze des Meßverfahrens muß unter oder bei folgenden Werten liegen: 0,1 mg/l für Blei, 0,01 mg/l für Cadmium. Die Bestimmungsgrenze ist jene Analytkonzentration, deren Meßsignal das zehnfache des Signals der Messung der 4 Vol.-% Essigsäure unter identen Meßbedingungen liefert.
+9. Durchführung des Versuchs
+9.1. Vorbereitung der Probe
+Die Probe muß sauber und frei von Fett oder anderen Stoffen sein, die den Versuch beeinflussen können. Die Probe wird bei einer Temperatur von etwa 40 Grad C mit einer Lösung gewaschen, die ein flüssiges Geschirrspülmittel enthält. Sie wird zunächst mit Leitungswasser, dann mit destilliertem Wasser oder mit Wasser entsprechender Qualität gespült. Man läßt abtropfen und trocknen, wobei jegliche Verschmutzung zu vermeiden ist. Nach dieser Reinigung darf die zu prüfende Oberfläche nicht mehr berührt werden.
+9.2. Bestimmung der Blei- oder Cadmiumkonzentration
+Die vorbereitete Probe wird unter den zuvor genannten Bedingungen geprüft. Vor der Verwendung der Versuchslösung zur Bestimmung der Blei- oder Cadmiumkonzentration wird diese Versuchslösung mittels eines geeigneten Verfahrens homogenisiert, wobei ein Verlust an Lösung sowie jede Abreibung der Oberfläche des geprüften Gegenstands zu vermeiden ist. Bei jeder Meßreihe ist das verwendete Reagenz einem vorherigen Leerversuch zu unterziehen. Die Bestimmung der Blei- oder Cadmiumkonzentration wird mittels Atomabsorptionsspektrometrie durchgeführt.
