@@ -120,7 +120,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 (3) Bevor der Bund Staatsverträge, die Durchführungsmaßnahmen im Sinne des Artikels 16 erforderlich machen oder die den selbständigen Wirkungsbereich der Länder in anderer Weise berühren, abschließt, hat er den Ländern Gelegenheit zur Stellungnahme zu geben.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12010773","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 11","id":"NOR12011876","since":"1988-01-01","amended_by":"BGBl. Nr. 640/1987"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
@@ -254,11 +254,12 @@ Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, d
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Absatz 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR12008096","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 20","id":"NOR12011875","since":"1988-01-01","amended_by":"BGBl. Nr. 285/1987"} -->
 
 Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder führen nach den Bestimmungen der Gesetze auf Zeit gewählte Organe oder ernannte berufsmäßige Organe die Verwaltung. Sie sind, soweit nicht verfassungsgesetzlich anderes bestimmt wird, an die Weisungen der ihnen vorgesetzten Organe gebunden und diesen für ihre amtliche Tätigkeit verantwortlich. Das nachgeordnete Organ kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
 (2) Ist durch Bundes- oder Landesgesetz zur Entscheidung in oberster Instanz eine Kollegialbehörde eingesetzt worden, deren Bescheide nach der Vorschrift des Gesetzes nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und der wenigstens ein Richter angehört, so sind auch die übrigen Mitglieder dieser Kollegialbehörde in Ausübung ihres Amtes an keine Weisungen gebunden.
-(3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
+(3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
+(4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12010013","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
