@@ -365,7 +365,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (4) Gegen Bescheide des Landesgeschäftsführers ist eine Berufung nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12112374","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12115808","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Datenverarbeitung
 § 25. (1) Das Arbeitsmarktservice ist zur Ermittlung und Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, das sind Namen;
@@ -383,11 +383,11 @@ Dienstgeberkontonummer; auf das Arbeits- und Beschäftigungsverhältnis bezogene
 vermittlungsrelevante Betriebsdaten und sonstige vermittlungsrelevante Daten, ermächtigt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12111468","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 26","id":"NOR12112682","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-Rechtshilfe
+**Rechtshilfe**
 § 26. (1) Alle Behörden und Ämter des Bundes, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse und die auf Grund bundesgesetzlicher Bestimmungen eingerichteten gesetzlichen Interessenvertretungen sind verpflichtet, das Arbeitsmarktservice in der Erfüllung seiner Aufgaben zu unterstützen.
-(2) Die Träger der Sozialversicherung und der Hauptverband der Österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 und Abs. 5 Z 7 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beiträge, mit denen sie versichert sind oder waren, an das Arbeitsmarktservice zu übermitteln, die für dieses eine wesentliche Voraussetzung zur Durchführung seiner Aufgaben bilden.
+(2) Die Träger der Sozialversicherung und der Hauptverband der Österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 und Abs. 5 Z 7 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beiträge, mit denen sie versichert sind oder waren, an das Arbeitsmarktservice und an das Bundesministerium für Arbeit, Gesundheit und Soziales zu übermitteln, die für diese eine wesentliche Voraussetzung zur Durchführung seiner Aufgaben bilden.
 (3) Die Organe und Mitarbeiter des Arbeitsmarktservice sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 27
@@ -492,18 +492,11 @@ Beihilfen
 (8) Beihilfen gelten nicht als Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR12111334","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 34a","id":"NOR12112685","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 Besondere Eingliederungsbeihilfe
-§ 34a. (1) Wenn eine Eingliederung von Beziehern von Notstandshilfe in den Arbeitsmarkt ohne die Gewährung einer Besonderen Eingliederungsbeihilfe an den Arbeitgeber nicht erfolgen kann, so kann das Arbeitsmarktservice hiefür den Leistungsaufwand aus der Arbeitslosenversicherung heranziehen.
-(2) Das Arbeitsmarktservice bestimmt die Gewährung der Besonderen Eingliederungsbeihilfe durch Richtlinien, wobei insbesondere als Voraussetzungen gegeben sein müssen:
-- 1. die Beschäftigungsaufnahme wäre ohne die Besondere Eingliederungsbeihilfe nicht zustande gekommen;
-- 2. der Arbeitgeber muß die arbeits- und sozialrechtlichen Bestimmungen einhalten;
-- 3. seitens des Arbeitslosen darf zum Arbeitgeber in den letzten zwei Jahren kein Dienstverhältnis bestanden haben;
-- 4. der Arbeitgeber darf hinsichtlich dieses oder eines vergleichbaren Arbeitsplatzes innerhalb von drei Monaten vor oder drei Monaten nach der Einstellung nicht eine andere Arbeitskraft kündigen (Substitution) und muß hiezu alle erforderlichen Auskünfte erteilen;
-- 5. die Besondere Eingliederungsbeihilfe wird maximal in der Höhe der zuletzt bezogenen Leistung aus der Arbeitslosenversicherung einschließlich der Kranken- und Pensionsversicherungsbeiträge gewährt;
-- 6. die Besondere Eingliederungsbeihilfe wird für die Dauer des Dienstverhältnisses, maximal zwölf Monate, gewährt.
-(3) Die Richtlinie des Arbeitsmarktservice gemäß Abs. 2 bedarf der Zustimmung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 34a. (1) Beihilfen im Sinne des § 34 können für Personen, die Anspruch auf Geldleistungen nach dem Arbeitslosenversicherungsgesetz 1977 haben oder im Fall der Arbeitslosigkeit hätten, gegen Bedeckung aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand als Besondere Eingliederungsbeihilfe bis zur Höhe der in Betracht kommenden Leistung aus der Arbeitslosenversicherung einschließlich der Krankenversicherungs- und Pensionsversicherungsbeiträge gewährt werden.
+(2) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Besonderen Eingliederungsbeihilfen festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12108634","since":"1994-07-01"} -->
@@ -543,6 +536,14 @@ Zweck und Leistungsumfang
 Rückforderung
 § 38. (1) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 (2) Forderungen auf Ersatz unberechtigt bezogener Beihilfen oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 können auf Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Empfänger die Hälfte der Leistung frei bleiben muß.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12112684","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+4. HAUPTSTÜCK
+Besondere arbeitsmarktpolitische Maßnahmen
+Vermittlung älterer Arbeitsloser
+§ 38a. Das Arbeitsmarktservice hat die Voraussetzungen zu schaffen, daß Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß § 253a ASVG haben und bei denen die Vermittlungsbemühungen nicht zum gewünschten Erfolg geführt haben, auf deren Verlangen ein geeigneter Arbeitsplatz für die Dauer von mindestens zwölf Monaten im Rahmen geeigneter arbeitsmarktpolitischer Projekte vermittelt werden kann. Diese Voraussetzungen müssen spätestens zu jenem Zeitpunkt gegeben sein, zu dem die durch das Arbeits- und Sozialrechts-Änderungsgesetz 1997, BGBl. I Nr. 139/1997, geänderten Bestimmungen über den Steigerungsbetrag bei den Versicherungsfällen des Alters in Kraft treten.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12112683","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -730,11 +731,11 @@ Auflösung der Rücklage
 (2) Weisungen des Bundesministers für Arbeit und Soziales im behördlichen Verfahren ergehen an den Vorstand, von diesem an den Landesgeschäftsführer und von diesem an den Leiter der regionalen Geschäftsstelle.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12108659","since":"1994-07-01"} -->
+<!-- {"label":"§ 59","id":"NOR12112686","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-Aufgaben im nichtbehördlichen Bereich
+**Aufgaben im nichtbehördlichen Bereich**
 § 59. (1) Soweit das Arbeitsmarktservice nichthoheitliche Aufgaben erfüllt, untersteht es der Aufsicht des Bundesministers für Arbeit und Soziales.
-(2) Der Bundesminister für Arbeit und Soziales hat dem Arbeitsmarktservice für die Durchführung der Arbeitsmarktpolitik allgemeine Zielvorgaben zu geben. Soweit darin Grundsätze über den Einsatz finanzieller Leistungen gemäß dem 2. Teil, 3. Hauptstück enthalten sind, bedürfen diese des Einvernehmens mit dem Bundesminister für Finanzen.
+(2) Der Bundesminister für Arbeit und Soziales hat dem Arbeitsmarktservice für die Durchführung der Arbeitsmarktpolitik allgemeine Zielvorgaben zu geben. Soweit darin Grundsätze über den Einsatz finanzieller Leistungen gemäß dem 2. Teil, 3. Hauptstück enthalten sind, bedürfen diese des Einvernehmens mit dem Bundesminister für Finanzen. Der Bundesminister für Arbeit, Gesundheit und Soziales hat für die erforderlichen Grundlagen und Voraussetzungen für die Festlegung allgemeiner Zielvorgaben der Arbeitsmarktpolitik sowie für die Bekanntmachung der Schwerpunkte der allgemeinen Zielvorgaben in der Öffentlichkeit zu sorgen.
 (3) Bei Ausübung der Aufsicht ist die Gesetzmäßigkeit und die Einhaltung der nach diesem Gesetz ergangenen Vorschriften (Zielvorgaben, Verordnungen, Richtlinien) einschließlich der Ausrichtung der Tätigkeiten und Leistungen des Arbeitsmarktservice auf die im Rahmen der Vollbeschäftigungspolitik der Bundesregierung zu verfolgende aktive Arbeitsmarktpolitik (§ 29) zu prüfen.
 (4) Zur Prüfung gemäß Abs. 3 gehört auch die Beobachtung und Bewertung der Tätigkeiten und Leistungen des Arbeitsmarktservice hinsichtlich ihrer arbeitsmarktpolitischen Effizienz.
 (5) In Ausübung der Aufsicht hat der Bundesminister für Arbeit und Soziales bei Beschlüssen der Organe des Arbeitsmarktservice (§ 3), die im Widerspruch zur gesetzmäßigen Führung der Geschäfte stehen, den Verwaltungsrat unter Setzung einer angemessenen Frist aufzufordern, unverzüglich auf eine gesetzeskonforme Vorgangsweise hinzuwirken. Nach Ablauf dieser Frist geht die Kompetenz zur Vollziehung der entsprechenden Angelegenheit, ungeachtet der sich sonst aus dem Gesetz ergebenden Zuständigkeiten, auf den Verwaltungsrat über. Der Vollzug der Beschlüsse ist während dieser Frist ausgesetzt. Wenn während dieser Frist keine gesetzeskonforme Maßnahme durch das Arbeitsmarktservice gesetzt wird, hat der Bundesminister für Arbeit und Soziales die gesetzwidrigen Beschlüsse aufzuheben.
