@@ -1169,171 +1169,14 @@ Der durchschnittliche Lagerbestand ist die Alkoholmenge, die sich ergibt, wenn d
 § 90. Der Bundesminister für Finanzen hat für die Prüfung technischer Fragen, die sich auf Grund dieses Bundesgesetzes ergeben, Beamte oder Vertragsbedienstete als Prüfer zu bestellen, die insbesondere die Verkehrsfähigkeit von Spirituskontrollmeßapparaten im Sinne des Maß- und Eichgesetzes, BGBl. Nr. 152/1950, zu prüfen haben (Meßrichtigkeitsprüfung). Die Bestellung ist an den Nachweis der erforderlichen technischen Kenntnisse geknüpft. Über das Ergebnis jeder Prüfung ist eine Niederschrift aufzunehmen, die, sofern es sich nicht um die Zulassung eines Meßgerätes handelt, dem Befundprotokoll anzuschließen ist. Der Prüfer kann durch geeignete Maßnahmen die Meßgeräte oder Teile davon gegen eine Veränderung sichern, soweit nicht eine eichbehördliche Sicherung erfolgt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12053419","since":"1995-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR12055428","since":"1997-01-01","amended_by":"BGBl. Nr. 427/1996"} -->
 
 **Teil II**
 **Alkoholmonopol**
 **Gegenstand**
-§ 91. Das Alkoholmonopol umfaßt:
-- 1. die Übernahme von Alkohol gemäß § 1 Abs. 6 Z 1 aus den in § 96 Abs. 2 genannten Verschlußbrennereien durch die Verwertungsstelle des österreichischen Alkoholmonopols,
-- 2. die Verwertung von Alkohol durch die Verwertungsstelle des österreichischen Alkoholmonopols und den Kleinverkauf von Alkohol der Position 2207 der Kombinierten Nomenklatur,
-- 3. die Herstellung von Alkohol der Position 2207 der Kombinierten Nomenklatur,
-- 4. die Herstellung von Alkohol aus Kartoffeln, Getreide, anderen stärkehaltigen Waren und Rübenstoffen,
-- 5. das Reinigen von Alkohol,
-- 6. die Einfuhr von Alkohol gemäß § 1 Abs. 6 Z 1.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR12053420","since":"1995-01-01"} -->
-
-§ 92. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, gelten die Bestimmungen des ersten Teiles dieses Bundesgesetzes auch für Alkohol, der vom Alkoholmonopol umfaßt wird. Monopolgebiet im Sinne dieses Bundesgesetzes ist das Steuergebiet gemäß § 1 Abs. 2.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR12053421","since":"1995-01-01"} -->
-
-**Monopolbehörden**
-§ 93. (1) Für den Bereich des Alkoholmonopols sind Monopolbehörden der Bundesminister für Finanzen und alle ihm unterstellten Abgabenbehörden, denen die Handhabung von Vorschriften übertragen ist, die das Alkoholmonopol betreffen oder die auf das Alkoholmonopol bezogen werden können.
-(2) Der Bundesminister für Finanzen kann notwendige Ergänzungen des Ermittlungsverfahrens auch durch die ihm unterstellten Monopolbehörden vornehmen lassen.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR12053422","since":"1995-01-01"} -->
-
-**Verwertungsstelle**
-§ 94. (1) Der Bund bedient sich der Verwertungsstelle des österreichischen Alkoholmonopols (Verwertungsstelle) zur Besorgung der Wirtschaftsverwaltung dieses Monopols. Die Verwertungsstelle ist eine dem Bundesministerium für Finanzen nachgeordnete Dienststelle. Zur Leitung der Verwertungsstelle hat der Bundesminister für Finanzen einen Geschäftsführer zu bestellen.
-(2) Soweit in Betrieben oder Teilen eines solchen Alkohol, der im Eigentum der Verwertungsstelle steht, aufbewahrt oder gelagert wird, gelten diese als zugelassene offene Alkohollager. Die Erfüllung der nach den Vorschriften dieses Bundesgesetzes dem Inhaber eines Alkohollagers obliegenden Pflichten werden durch die Verwertungsstelle sichergestellt. Eine Verpflichtung zur Leistung einer Sicherheit trifft die Verwertungsstelle auch beim Versand von Alkohol nicht.
-(3) In Rechtsangelegenheiten, die sich auf die Wirtschaftsverwaltung des Alkoholmonopols beziehen, kann der Bund unter der Bezeichnung „Verwertungsstelle des österreichischen Alkoholmonopols“ klagen und geklagt werden.
-(4) Die Einnahmen und Ausgaben der Verwertungsstelle bilden einen Bestandteil der Bundesgebarung.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR12053423","since":"1995-01-01"} -->
-
-§ 95. (1) Die Wirtschaftsverwaltung des Alkoholmonopols umfaßt:
-- 1. die Bedarfsermittlung (§ 96),
-- 2. den Ankauf von Alkohol aus den in § 96 Abs. 2 genannten Verschlußbrennereien,
-- 3. den Verkauf von Alkohol im Steuergebiet,
-- 4. die Vornahme aller Hilfsgeschäfte, die für die in Z 1 bis 3 angeführten Tätigkeiten erforderlich sind, sowie die Verwaltung des Vermögens, das der Verwertungsstelle zur Verfügung steht.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hat die Verwertungsstelle bei Durchführung der ihr übertragenen Aufgaben nach kaufmännischen Grundsätzen zu verfahren. Unter Beachtung dieser Grundsätze hat sie über die Besorgung der Aufgaben, die sie nicht in Eigenregie vornimmt, Verträge abzuschließen.
-(3) In einem Vertrag über das Reinigen oder Lagern von Alkohol hat die Verwertungsstelle insbesondere zu vereinbaren,
-- 1. welche Teile eines Betriebes während der Dauer des Vertrages bereitzustellen und in einwandfreiem, gebrauchsfertigen Zustand zu halten sind sowie in welchem Umfang eine Verwendung dieser Teile des Betriebes zu anderen Zwecken zulässig ist,
-- 2. daß eine Änderung der Teile des Betriebes, die Gegenstand des Vertrages sind, nur im Einvernehmen mit der Verwertungsstelle vorgenommen werden darf,
-- 3. die Alkoholmenge, die die Verwertungsstelle bei Vorliegen bestimmter Erzeugungs- und Absatzverhältnisse für Alkohol dem Betrieb in einem Kalenderjahr mindestens zuweisen wird,
-- 4. die Vertragsdauer und
-- 5. unter welchen Voraussetzungen eine vorzeitige Kündigung erfolgen kann.
-(4) Die Verwertungsstelle hat die allgemeinen Vertragsbedingungen, unter denen sie Alkohol verkauft, im Amtsblatt zur Wiener Zeitung bekanntzugeben.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR12053424","since":"1995-01-01"} -->
-
-§ 96. (1) Die Verwertungsstelle hat vier Monate vor Ablauf eines Kalenderjahres für das folgende Kalenderjahr den voraussichtlichen Bedarf an Alkohol, den sie zur Herstellung von alkoholischen Getränken, Aromen, kosmetischen Erzeugnissen, Arzneimitteln, Essig und zur Abgabe für häusliche Zwecke verkauft, unter Berücksichtigung einer angemessenen Vorratshaltung zu ermitteln.
-(2) Vom Bedarf können
-- 1. die landwirtschaftlichen Brennereien (§ 108 Abs. 1) 39,9064 vH, vermindert um einen Sonderbedarfsanteil von 4 000 hl A,
-- 2. die Melassebrennereien (§ 108 Abs. 2) 46,2358 vH,
-- 3. die gewerblichen Brennereien (§ 108 Abs. 3) 13,8578 vH, vermindert um einen Sonderbedarfsanteil von 7 000 hl A,
-an die Verwertungsstelle liefern.
-(3) Der Sonderbedarf ist mit 11 000 hl A im Kalenderjahr begrenzt. Er ist gegeben, wenn erhebliche Ernteüberschüsse an Kartoffeln abzubauen sind. Der Bundesminister für Finanzen bewilligt die teilweise oder gänzliche Herstellung von Alkohol im Rahmen des Sonderbedarfs für landwirtschaftliche und gewerbliche Brennereien mit Bescheid.
-(4) Wird die Herstellung von Alkohol im Rahmen des Sonderbedarfs in einem Kalenderjahr nicht oder nur zum Teil bewilligt, so erhöht sich nach Aufteilung gemäß Abs. 2 Z 1 und 3 die Alkoholmenge, die die landwirtschaftlichen oder gewerblichen Brennereien im nächsten Kalenderjahr liefern können, um die nicht bewilligten Anteile ihres Sonderbedarfs.
-(5) Stellt die Verwertungsstelle im Kalenderjahr fest, daß der tatsächliche Bedarf den voraussichtlichen Bedarf (Abs. 1) überschreiten wird, ist ein Zusatzbedarf zu ermitteln und entsprechend den Hundertsätzen gemäß Abs. 2 aufzuteilen.
-(6) Lieferungen gemäß Abs. 2, 3 und 5 werden ohne eine Sicherheitsleistung gemäß § 38 Abs. 4 versendet.
-
-## § 97
-<!-- {"label":"§ 97","id":"NOR12053425","since":"1995-01-01"} -->
-
-§ 97. (1) Die Verwertungsstelle übernimmt von landwirtschaftlichen Brennereien, Melassebrennereien und gewerblichen Brennereien im Rahmen der Anteile dieser Verschlußbrennereien am Bedarf Alkohol aus inländischen Kartoffeln, deren Verarbeitungsprodukten, Getreide, anderen stärkehaltigen Rohstoffen und Rübenstoffen oder als Sonderbedarf Alkohol aus inländischen Kartoffeln zu den nach § 103 festzusetzenden Übernahmepreisen und veranlaßt die Reinigung (Monopolbetrieb).
-(2) Der Anteil einer landwirtschaftlichen Brennerei am Bedarf der Verwertungsstelle ist in folgender Weise zu ermitteln:
-- 1. Das Verhältnis des regelmäßigen Brennrechts der Brennerei (§ 108) ist zur Summe der regelmäßigen Brennrechte aller landwirtschaftlichen Brennereien als Hundertsatz zu ermitteln.
-- 2. Der ermittelte Hundertsatz ist auf die Alkoholmenge gemäß § 96 Abs. 2 Z 1 anzuwenden.
-(3) Für die Ermittlung des Anteils einer Melassebrennerei oder gewerblichen Brennerei am Bedarf der Verwertungsstelle gilt Abs. 2 in Verbindung mit § 96 Abs. 2 Z 2 und 3 sinngemäß. Das regelmäßige Brennrecht einer erloschenen Brennerei ist als Verhältniszahl zur Berechnung des Anteils dieser Brennerei zu berücksichtigen.
-
-## § 98
-<!-- {"label":"§ 98","id":"NOR12053426","since":"1995-01-01"} -->
-
-**Besitzwechsel**
-§ 98. (1) Bei einem Besitzwechsel einer in § 96 Abs. 2 genannten Verschlußbrennerei bleibt der gemäß § 97 Abs. 2 oder 3 zu ermittelnde Anteil der Verschlußbrennerei am Bedarf der Verwertungsstelle unberührt. Der erste Satz gilt sinngemäß in den Fällen des § 25 Abs. 1 Z 5 oder 6, wenn unverzüglich nach Beendigung des Konkursverfahrens oder nach Wegfall des für das Erlöschen der Betriebsbewilligung maßgeblichen Grundes für die Brennerei eine Betriebsbewilligung für eine Verschlußbrennerei erwirkt wird.
-(2) Wird der Betrieb einer in § 96 Abs. 2 genannten Verschlußbrennerei vorübergehend oder auf Dauer eingestellt oder wird auf den Betrieb der Brennerei vorübergehend verzichtet, so kann der Bundesminister für Finanzen den für diese Brennerei nach § 97 Abs. 2 oder 3 zu ermittelnden Anteil am Bedarf der Verwertungsstelle auf eine oder mehrere andere im § 96 Abs. 2 genannte Verschlußbrennereien auf Dauer oder vorübergehend übertragen, wenn
-- 1. eine schriftliche Vereinbarung der Inhaber der eingestellten und der Verschlußbrennerei oder den Verschlußbrennereien, auf welche der Anteil zu übertragen ist, vorliegt und
-- 2. die Übertragung im Monopolinteresse gelegen ist, weil die Kostensituation der Verwertungsstelle verbessert wird.
-(3) Wird eine Übertragung auf Dauer beantragt, so ist dem Antrag nur stattzugeben, wenn die Vereinbarung gemäß Abs. 2 Z 1 vorsieht, daß die Übertragung des Anteils unentgeltlich erfolgt.
-(4) Wird der Betrieb einer Verschlußbrennerei nach Abs. 2 vorübergehend eingestellt, so ist abweichend von der Bestimmung des § 25 Abs. 2 Z 2 die Betriebsbewilligung für die Dauer der Übertragung des Anteils nicht zu widerrufen.
-(5) Erlischt das Recht eine Verschlußbrennerei zu betreiben (§ 25) ohne einer Übertragung gemäß Abs. 2, so hat der Bundesminister für Finanzen, ausgenommen in den Fällen des Abs. 1, den für diese Brennerei zu ermittelnden Anteil am Bedarf der Verwertungsstelle (§ 96 Abs. 1) gleichmäßig auf landwirtschaftliche Brennereien aufzuteilen.
-
-## § 99
-<!-- {"label":"§ 99","id":"NOR12053427","since":"1995-01-01"} -->
-
-**Verkaufspreise**
-§ 99. Die Preise, zu denen die Verwertungsstelle Alkohol im Steuergebiet verkauft, sind vom Bundesminister für Finanzen festzusetzen und im Amtsblatt zur Wiener Zeitung kundzumachen. Bei Festsetzung der Verkaufspreise ist auf die Art und Beschaffenheit, den Verwendungszweck des Alkohols und darauf Bedacht zu nehmen, daß das Preisniveau der Europäischen Gemeinschaft nicht durch unüblich niedrige Preise gestört wird.
-
-## § 100
-<!-- {"label":"§ 100","id":"NOR12053428","since":"1995-01-01"} -->
-
-**Verkauf**
-§ 100. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, darf Alkohol der Position 2207 der Kombinierten Nomenklatur im Monopolgebiet nur aus Steuerlagern verkauft werden, die Alkohol im Groß- und Kleinverkauf abgeben.
-(2) Abs. 1 gilt nicht für den Verkauf von Alkohol
-- 1. durch den Inhaber eines Alkohollagers im Rahmen einer vertraglichen Vereinbarung mit der Verwertungsstelle,
-- 2. durch den Inhaber der Verschlußbrennerei, in welcher der Alkohol hergestellt worden ist,
-- 3. in Kleinmengen bis höchstens zehn Raumliter im Einzelfall durch Apotheken oder Drogerien,
-- 4. der vollständig vergällt ist.
-(3) Großverkauf ist die entgeltliche Abgabe von mehr als 500 l A im Einzelfall.
-(4) Kleinverkauf ist die entgeltliche Abgabe bis 500 Raumliter Alkohol im Einzelfall.
-
-## § 101
-<!-- {"label":"§ 101","id":"NOR12053429","since":"1995-01-01"} -->
-
-**Ausfuhr von Alkohol**
-§ 101. (1) Die Ausfuhr von unverarbeitetem Alkohol, den die Verwertungsstelle unmittelbar oder mittelbar abgibt, ist verboten.
-(2) Das Mischen von Alkohol mit Wasser gilt allein nicht als Verarbeiten im Sinne des Abs. 1.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR12053430","since":"1995-01-01"} -->
-
-**Selbstkostenprüfungen**
-§ 102. (1) Zur Ermittlung der Selbstkosten der Alkoholherstellung hat das Bundesministerium für Finanzen in landwirtschaftlichen Brennereien, Melassebrennereien, gewerblichen Brennereien und Reinigungsanstalten Selbstkostenprüfungen vorzunehmen. Bei diesen ist unter Bedachtnahme auf die für die Kostenrechnung allgemein geltenden Grundsätze und die besonderen Produktionsverhältnisse, die sich auf Grund dieses Bundesgesetzes ergeben, der Werteinsatz zum Gewinnen oder Reinigen von Alkohol bei wirtschaftlicher Führung des Betriebes oder die Entwicklung einzelner Kostenansätze im geprüften Betrieb zu ermitteln.
-(2) Die mit der Vornahme von Selbstkostenprüfungen beauftragten Organe haben alle Umstände festzustellen, die für die Selbstkosten der Alkoholherstellung von Bedeutung sind. Ihnen ist insbesondere Einsichtnahme in Bücher und Aufzeichnungen, die auf Grund gesetzlicher Bestimmungen oder ohne gesetzliche Verpflichtung geführt werden, sowie in die zu den Büchern und Aufzeichnungen gehörigen Belege zu gewähren. Der Inhaber des Betriebes hat alle Umstände, die für die Selbstkostenprüfung und die Abgrenzung der Selbstkosten der Alkoholherstellung von Belang sind, vollständig und wahrheitsgemäß offenzulegen.
-(3) Der Werteinsatz zum Gewinnen oder Reinigen von Alkohol ist zu schätzen, soweit er nicht ermittelt oder berechnet werden kann. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind. Zu schätzen ist insbesondere dann, wenn ein wirtschaftliches Gewinnen oder Reinigen von Alkohol nicht gegeben ist oder der Inhaber des Betriebes der ihm nach Abs. 2 obliegenden Offenlegungspflicht nicht nachkommt, Bücher oder Aufzeichnungen nicht vorlegt oder die Bücher beziehungsweise die Aufzeichnungen sachlich unrichtig sind.
-(4) Mit dem Inhaber des Betriebes oder dessen bevollmächtigtem Vertreter ist nach Beendigung der Selbstkostenprüfung eine Besprechung abzuhalten, in der die Ergebnisse der Prüfung, soweit sie aus den vorgelegten Büchern, Aufzeichnungen und Belegen (Abs. 2) abgeleitet werden, und die Grundlagen bekannt zu geben sind, nach denen im übrigen der Werteinsatz zum Gewinnen oder Reinigen von Alkohol ermittelt wurde. Über diese Besprechung ist eine Niederschrift aufzunehmen. Im übrigen gelten § 148 Abs. 1, 2, 4, 5, sowie §§ 150 und 151 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß.
-(5) Das Bundesministerium für Finanzen hat ferner alle Umstände zu erheben, die für die Entwicklung der Kosten der Alkoholherstellung von Bedeutung sind. Es kann für diesen Zweck Auskunft verlangen und Nachschau halten. §§ 143, 144 und 146 der Bundesabgabenordnung gelten sinngemäß.
-(6) Der Bundesminister für Finanzen stellt für Betriebe mit vergleichbaren Produktionsverhältnissen auf Grundlage der Ergebnisse der Selbstkostenprüfungen den wirtschaftlichen Werteinsatz für das Gewinnen oder Reinigen von Alkohol für das nächste Betriebsjahr fest (Grundkosten). Bestehen keine Betriebe mit vergleichbaren Produktionsverhältnissen, so sind die Grundkosten in geeigneter Weise festzustellen.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR12055429","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
-
-**Übernahmepreise und Reinigungsentgelte**
-§ 103. (1) Der Bundesminister für Finanzen setzt auf schriftlichen Antrag oder von Amts wegen die Übernahmepreise für Alkohol, der von in § 96 Abs. 2 genannten Verschlußbrennereien an die Verwertungsstelle vom 1. September bis 31. August des folgenden Kalenderjahres geliefert werden kann, fest. Die Preise sind gestaffelt nach bestimmten Alkoholmengen einer bestimmten Beschaffenheit festzusetzen. Angemessene Abschläge von den Übernahmepreisen sind für den Fall festzusetzen, daß die Beschaffenheit des von einer Verschlußbrennerei gelieferten Alkohols den für den zutreffenden Staffelpreis maßgeblichen Erfordernissen nicht entspricht.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die Übernahmepreise nach Art der zum Gewinnen von Alkohol verwendeten Waren für die Verschlußbrennereien so festzusetzen, daß die Grundkosten (§ 102 Abs. 6) gedeckt werden und ein angemessener Gewinn erzielt werden kann. Der Gewinn der landwirtschaftlichen Brennereien liegt in der Verwertung der Rohstoffe.
-(3) Der Bundesminister für Finanzen setzt auf schriftlichen Antrag oder von Amts wegen die Reinigungsentgelte für Betriebe, die im Auftrag der Verwertungsstelle Alkohol aus den in § 96 Abs. 2 genannten Verschlußbrennereien reinigen, unter Bedachtnahme auf die Beschaffenheit des zu reinigenden Alkohols, die angewandten Verfahren und Ausbeuten sowie auf die geforderte Beschaffenheit des gereinigten Alkohols fest. Abs. 1 und 2 gelten sinngemäß.
-(4) Angemessene Zuschläge zu den Grundkosten können einzelnen Betrieben für wesentliche vorgenommene Rationalisierungsmaßnahmen gewährt werden.
-(5) Anträge (Abs. 1) sind beim Bundesministerium für Finanzen einzubringen. Ihnen sind erläuterte Selbstkostenrechnungen für die Betriebe anzuschließen, für die die Übernahmepreise oder Reinigungsentgelte gelten sollen. Um einen äußeren Betriebsvergleich zu ermöglichen, kann der Bundesminister für Finanzen unter Bedachtnahme auf die zur Herstellung von Alkohol angewandten Verfahren durch Verordnung insbesondere bestimmen, in welche Ansätze die Selbstkostenrechnung aufzugliedern und welche Grundsätze bei Ermittlung der Kostenansätze zu berücksichtigen sind.
-
-## § 104
-<!-- {"label":"§ 104","id":"NOR12053432","since":"1995-01-01"} -->
-
-**Herstellung von Alkohol aus landwirtschaftlichen Rohstoffen**
-§ 104. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist die Herstellung von Alkohol gemäß § 91 Z 3 oder von Alkohol aus Kartoffeln, Getreide, anderen stärkehaltigen Waren und Rübenstoffen außerhalb des Monopolbetriebs verboten. Im Rahmen des Monopolbetriebs gilt auch Alkohol aus inländischen Kartoffeln, deren Verarbeitungsprodukten, Getreide, anderen stärkehaltigen Rohstoffen und Rübenstoffen hergestellt, der bis zur Lieferung an die Verwertungsstelle im Sammelgefäß der Herstellungsanlage der Verschlußbrennerei aufbewahrt oder im Alkohollager des Inhabers der Verschlußbrennerei gelagert wird.
-(2) Der Bundesminister für Finanzen kann auf schriftlichen Antrag des Inhabers einer Verschlußbrennerei die Herstellung von Alkohol aus den in Abs. 1 genannten landwirtschaftlichen Rohstoffen bewilligen, wenn
-- 1. dafür ein wirtschaftliches Bedürfnis besteht und
-- 2. nicht zu erwarten ist, daß die Absatzsituation der Verwertungsstelle dadurch empfindlich gestört wird.
-(3) Alkohol, dessen Herstellung gemäß Abs. 2 bewilligt worden ist, unterliegt keiner Verkaufsbeschränkung.
-
-## § 105
-<!-- {"label":"§ 105","id":"NOR12053433","since":"1995-01-01"} -->
-
-**Reinigen von Alkohol**
-§ 105. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, darf Alkohol außerhalb des Monopolbetriebs nur in Steuerlagern im Rahmen der Betriebsbewilligung bis zu einem Grad gewonnen oder einer Reinigung unterzogen werden, daß die kennzeichnenden Eigenschaften des zu seiner Gewinnung verwendeten Rohstoffs in ausreichendem Maße erkennbar sind.
-(2) Der Bundesminister für Finanzen kann das Gewinnen oder Reinigen von Alkohol über das Ausmaß des Abs. 1 hinaus in einem Steuerlager bewilligen, wenn
-- 1. dafür ein wirtschaftliches Bedürfnis besteht und
-- 2. nicht zu erwarten ist, daß die Absatzsituation der Verwertungsstelle dadurch empfindlich gestört wird.
-
-## § 106
-<!-- {"label":"§ 106","id":"NOR12053434","since":"1995-01-01"} -->
-
-**Einfuhrmonopol**
-§ 106. (1) Die Einfuhr von Alkohol gemäß § 1 Abs. 6 Z 1 durch jemanden anderen als die Verwertungsstelle des österreichischen Alkoholmonopols ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ohne Bewilligung des Bundesministers für Finanzen verboten. Das Verbot des ersten Satzes gilt auch für die Überführung von Alkohol aus Drittländern, der sich in einem Zollverfahren oder in einer Freizone oder einem Freilager des Monopolgebietes befindet, in den zollrechtlich freien Verkehr. Eine monopolbehördliche Bewilligung zur Einfuhr darf nicht erteilt werden, wenn Grund zur Annahme besteht, daß durch das Verbringen des Alkohols in das Monopolgebiet oder durch ein weiteres Verbringen von gleichartigem Alkohol in das Monopolgebiet der Absatz von Alkohol, den die Verwertungsstelle des österreichischen Alkoholmonopols verkauft, gefährdet wurde. Bei Erteilung der Bewilligung ist auf bestehende zwischenstaatliche Vereinbarungen Bedacht zu nehmen.
-(2) Das Verbot des Abs. 1 gilt nicht für Alkohol, der
-- 1. von jeglichen Eingangsabgaben freizulassen ist oder
-- 2. im Reiseverkehr, mit Ausnahme des kleinen Grenzverkehrs, über die eingangsabgabenfreie Menge hinaus eingebracht wird, bis zu einer zusätzlichen Menge von drei Raumliter oder
-- 3. anders als im Reiseverkehr als Geschenk, Muster oder Probe zur Veranschaulichung oder Untersuchung bestimmt ist, bis zu einer Menge von drei Raumliter oder
-- 4. ohne in den zollrechtlich freien Verkehr übergeführt worden zu sein, aus dem Monopolgebiet verbracht wird oder
-- 5. unter amtlicher Überwachung vernichtet oder an den Bund preisgegeben wird oder
-- 6. in ein Versandverfahren oder Zollagerverfahren übergeführt wird. Eine nachfolgende Überführung in den zollrechtlich freien Verkehr ist ohne monopolbehördliche Bewilligung zulässig, wenn eine andere Ausnahme zutrifft.
-(3) Alkohol der Position 2208 der Kombinierten Nomenklatur aus einem anderen Mitgliedstaat unterliegt bis 31. Dezember 1995 dem Einfuhrmonopol beim Verbringen ins Monopolgebiet in Mengen von mehr als drei Raumliter.
+§ 91. Das Alkoholmonopol umfaßt
+- 1. die Herstellung von Alkohol der Pos. 2207 der Kombinierten Nomenklatur und
+- 2. die Herstellung von Alkohol aus Kartoffeln, Getreide, anderen stärkehältigen Waren und Rübenstoffen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12053435","since":"1995-01-01"} -->
@@ -1348,11 +1191,26 @@ an die Verwertungsstelle liefern.
 (2) Inhaber der Verschlußbrennerei ist der Brennereibesitzer.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12053436","since":"1995-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR12055430","since":"1997-01-01","amended_by":"BGBl. Nr. 427/1996"} -->
 
-§ 108. (1) Verschlußbrennereien, die am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt waren, als landwirtschaftliche Verschlußbrennereien für die Verwertungsstelle des Österreichischen Branntweinmonopols im Rahmen ihrer regelmäßigen Brennrechte Alkohol herzustellen, können als landwirtschaftliche Brennereien Alkohol aus inländischen Kartoffeln, Getreide und anderen stärkehaltigen Rohstoffen in einem Ausmaß von insgesamt 39,9064 vH, vermindert um 4 000 hl A entsprechend den für sie jeweils festgestellten regelmäßigen Brennrechten, am Bedarf dieser Dienststelle an Alkohol zur Herstellung von Spirituosen, Essenzen, Süßweinen, kosmetischen Erzeugnissen, Arzneimitteln, Essig und zur Abgabe für häusliche Zwecke herstellen. Die regelmäßigen Brennrechte bleiben ausschließlich zur Ermittlung der Alkoholmenge, die jede landwirtschaftliche Brennerei an die Verwertungsstelle im Kalenderjahr liefern kann, als Verhältniszahl bestehen.
-(2) Verschlußbrennereien, die am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt waren, als gewerbliche Verschlußbrennereien für die Verwertungsstelle des Österreichischen Branntweinmonopols aus Rübenstoffen Alkohol im Rahmen ihrer regelmäßigen Brennrechte herzustellen, können als Melassebrennereien Alkohol aus inländischen Rübenstoffen in einem Ausmaß von insgesamt 46,2358 vH entsprechend den für sie jeweils festgestellten regelmäßigen Brennrechten am Bedarf dieser Dienststelle an Alkohol zur Herstellung von Spirituosen, Essenzen, Süßweinen, kosmetischen Erzeugnissen, Arzneimitteln, Essig und zur Abgabe für häusliche Zwecke herstellen. Abs. 1 letzter Satz gilt sinngemäß.
-(3) Verschlußbrennereien, die am Tag vor Inkrafttreten dieses Bundesgesetzes als gewerbliche Verschlußbrennereien berechtigt waren, für die Verwertungsstelle des österreichischen Branntweinmonopols Alkohol aus inländischen Kartoffeln, deren Verarbeitungsprodukten und Getreide herzustellen, können als gewerbliche Brennereien Alkohol aus inländischen Kartoffeln, deren Verarbeitungsprodukten und Getreide in einem Ausmaß von 13,8578 vH vermindert um 7 000 hl A am Bedarf dieser Dienststelle an Alkohol zur Herstellung von Spirituosen, Essenzen, Süßweinen, kosmetischen Erzeugnissen, Arzneimitteln, Essig und zur Abgabe für häusliche Zwecke insgesamt abgelieferten Alkoholmenge herstellen.
+§ 108. (1) Verschlußbrennereien, die am 1. Jänner 1995 berechtigt waren, als landwirtschaftliche Verschlußbrennereien oder Melassebrennereien Alkohol an die Verwertungsstelle des Österreichischen Alkoholmonopols abzuliefern, können Alkohol selbst oder durch andere in einem dem Jahresdurchschnitt (Abs. 2) entsprechenden Anteil an der Jahresmenge (Abs. 3) aus inländischen alkoholbildenden stärkehaltigen Stoffen oder inländischen Rübenstoffen gewinnen. Wird der Anteil an einer Jahresmenge durch eine andere Verschlußbrennerei gewonnen, so kann er bis zum Ablauf des Kalenderjahres 2000 ausgenützt werden.
+(2) Als Jahresdurchschnitt gilt der Durchschnitt jener Alkoholmengen, die auf Grund regelmäßiger Brennrechte in den Betriebsjahren 1992/93 und 1993/94 hergestellt, sowie von Brennereien als Anteile am Bedarf der Verwertungsstelle des Österreichischen Alkoholmonopols im Kalenderjahr 1995 an diese abgeliefert wurden. Anteile von gewerblichen Verschlußbrennereien werden den landwirtschaftlichen Verschlußbrennereien zugeordnet, auf welche die Anteile übertragen wurden. Übertragungen von Anteilen am Bedarf der Verwertungsstelle des Österreichischen Alkoholmonopols und Befreiungen vom Überbrandabzug sind bei Melassebrennereien zu berücksichtigen.
+(3) Das Bundesministerium für Finanzen stellt für landwirtschaftliche Verschlußbrennereien und Melassebrennereien Alkoholmengen unter Beachtung der Erzeugerpreisregelungen des Abs. 5 als Jahresmengen fest, die nach betriebswirtschaftlichen Grundsätzen mit finanzieller Stützung des Bundes im Jahr
+- a) 1997 von höchstens 120 Millionen Schilling,
+- b) 1998 von höchstens 100 Millionen Schilling,
+- c) 1999 von höchstens 80 Millionen Schilling,
+- d) 2000 von höchstens 60 Millionen Schilling,
+unter Berücksichtigung von Erzeugungs-, Lager-, Transport-, Reinigungs- und Vertriebskosten hergestellt werden können.
+(4) Das Bundesministerium für Finanzen zahlt an die im Abs. 1 bezeichneten Betriebe jene Teile der in Abs. 3 angeführten Stützung, welche auf sie als Anteil an der für sie maßgeblichen Jahresmenge entfallen. Wenn die im Abs. 1 bezeichneten Betriebe ein Unternehmen gründen, das als Erzeugergemeinschaft die Vermarktung des hergestellten Alkohols zum Gegenstand hat, zahlt das Bundesministerium für Finanzen die im ersten Satz angeführte Stützung in monatlichen Teilbeträgen an dieses Unternehmen. Bei Verkauf des Alkohols ist vorzusorgen, daß das Preisniveau der Europäischen Gemeinschaft nicht durch unüblich niedrige Verkaufspreise gestört wird.
+(5) Das Bundesministerium für Finanzen setzt für Zwecke der Alkoholverrechnung Erzeugerpreise für Rohspiritus aus
+- a) landwirtschaftlichen Verschlußbrennereien fest, die davon ausgehen, daß jede Brennerei jährlich 3 000 hl A aus dem billigsten stärkehaltigen Rohstoff herstellt. Degressive Zuschläge können festgesetzt werden, soweit Kartoffeln als Rohstoff eingesetzt werden. Abschläge sind festzusetzen, soweit eine Erzeugung von Alkohol nicht den Produktions- und Vermarktungsbedingungen unterworfen sein soll.
+- b) Melassebrennereien fest, die davon ausgehen, daß Alkohol aus diesen Brennereien im Jahr
+  - ba) 1997 im Ausmaß von 11 500 hl A,
+  - bb) 1998 im Ausmaß von 21 500 hl A,
+  - bc) 1999 im Ausmaß von 26 500 hl A,
+  - bd) 2000 im Ausmaß von 30 000 hl A,
+hergestellt wird, der nicht den Produktions- und Vermarktungsbedingungen unterworfen sein soll.
+(6) Das Bundesministerium für Finanzen kann alle Umstände, die für die Entwicklung der Kosten der Herstellung, der Lagerung, des Transportes und des Vertriebs von Alkohol aus den in Abs. 4 genannten Betrieben von Bedeutung sind, erheben. Es kann für diesen Zweck in den Betrieben Prüfungen vornehmen, Auskunft verlangen und Nachschau halten.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12053437","since":"1995-01-01"} -->
