@@ -13,19 +13,19 @@ language_status: "official"
 # Konsumentenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12039265","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12041200","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
-I. HAUPTSTÜCK
-Besondere Bestimmungen für Verträge zwischen Unternehmern und
-Verbrauchern
-Abschnitt I
-Geltungsbereich
-§ 1 (1) Dieses Hauptstück gilt für Rechtsgeschäfte, an denen
+**I. HAUPTSTÜCK**
+**Besondere Bestimmungen für Verträge zwischen Unternehmern und Verbrauchern**
+**Abschnitt I**
+**Geltungsbereich**
+§ 1. (1) Dieses Hauptstück gilt für Rechtsgeschäfte, an denen
 - 1. einerseits jemand, für den das Geschäft zum Betrieb seines Unternehmens gehört, (im folgenden kurz Unternehmer genannt) und
 - 2. andererseits jemand, für den dies nicht zutrifft, (im folgenden kurz Verbraucher genannt) beteiligt sind.
-(2) Unternehmen im Sinn des Abs. 1 Z. 1 ist jede auf Dauer angelegte Organisation selbständiger wirtschaftlicher Tätigkeit, mag sie auch nicht auf Gewinn gerichtet sein. Juristische Personen des öffentlichen Rechts gelten immer als Unternehmer.
-(3) Geschäfte, die eine natürliche Person vor Aufnahme des Betriebes ihres Unternehmens zur Schaffung der Voraussetzungen dafür tätigt, gehören noch nicht im Sinn des Abs. 1 Z. 1 zu diesem Betrieb.
+(2) Unternehmen im Sinn des Abs. 1 Z 1 ist jede auf Dauer angelegte Organisation selbständiger wirtschaftlicher Tätigkeit, mag sie auch nicht auf Gewinn gerichtet sein. Juristische Personen des öffentlichen Rechts gelten immer als Unternehmer.
+(3) Geschäfte, die eine natürliche Person vor Aufnahme des Betriebes ihres Unternehmens zur Schaffung der Voraussetzungen dafür tätigt, gehören noch nicht im Sinn des Abs. 1 Z 1 zu diesem Betrieb.
 (4) Dieses Hauptstück gilt nicht für Verträge, die jemand als Arbeitnehmer oder arbeitnehmerähnliche Person (§ 51 Abs. 3 ASGG) mit dem Arbeitgeber schließt.
+(5) Die Bestimmungen des I. und des II. Hauptstücks sind auch auf den Beitritt zu und die Mitgliedschaft bei Vereinen anzuwenden, wenn diese zwar von ihren Mitgliedern Beiträge oder sonstige Geldleistungen verlangen, ihnen aber nur eingeschränkte Mitgliedschaftsrechte einräumen und die Mitgliedschaft nicht geschäftlichen Zwecken dient.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12031484","since":"1979-10-01"} -->
@@ -78,6 +78,11 @@ Rücktrittsrecht
 **Kostenvoranschläge**
 § 5. (1) Für die Erstellung eines Kostenvoranschlags im Sinn des § 1170a ABGB durch den Unternehmer hat der Verbraucher ein Entgelt nur dann zu zahlen, wenn er vorher auf diese Zahlungspflicht hingewiesen worden ist.
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
+
+## § 5j
+<!-- {"label":"§ 5j","id":"NOR12041210","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+
+§ 5j. Unternehmer, die Gewinnzusagen oder andere vergleichbare Mitteilungen an bestimmte Verbraucher senden und durch die Gestaltung dieser Zusendungen den Eindruck erwecken, daß der Verbraucher einen bestimmten Preis gewonnen habe, haben dem Verbraucher diesen Preis zu leisten; er kann auch gerichtlich eingefordert werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12039296","since":"1997-03-01","amended_by":"BGBl. I Nr. 6/1997"} -->
@@ -541,9 +546,9 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (10) Die §§ 28a und 29 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12039297","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 42","id":"NOR12041218","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
-§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+§ 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 32 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
