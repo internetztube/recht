@@ -77,7 +77,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (2) Als Einkommen gelten alle tatsächlich erzielten und erzielbaren Einkünfte in Geld oder Güterform einschließlich allfälliger Erträgnisse vom Vermögen, soweit sie ohne Schmälerung der Substanz erzielt werden können, sowie allfälliger Unterhaltsleistungen, soweit sie auf einer Verpflichtung beruhen. Außer Betracht bleiben bei der Feststellung des Einkommens Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, Leistungen der Sozialhilfe und der freien Wohlfahrtspflege sowie Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Pflegezulage, Blindenzulage und gleichartige Leistungen). Auf einer Verpflichtung beruhende Unterhaltsleistungen sind nicht anzurechnen, soweit sie nur wegen der Handlung im Sinne des § 1 Abs. 2 gewährt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12096397","since":"1972-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12116687","since":"1999-01-01","amended_by":"BGBl. I Nr. 11/1999"} -->
 
 **Heilfürsorge**
 § 4. (1) Hilfe nach § 2 Z. 2 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 2 zu leisten. Beschädigte, die infolge einer Handlung im Sinne des § 1 Abs. 2 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 5) erhalten Heilfürsorge bei jeder Gesundheitsstörung.
@@ -86,6 +86,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 2. sonst die örtlich zuständige Gebietskrankenkasse zu erbringen. Die im § 2 Z. 2 angeführten Leistungen gebühren in dem Umfang, in dem sie einem bei der örtlich zuständigen Gebietskrankenkasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen.
 (3) Der Bund ersetzt einem im Abs. 2 Z. 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
 (4) Haben Beschädigte oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
+(5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Beschädigten oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 2, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die der Beschädigte oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12105941","since":"1992-03-01","amended_by":"BGBl. Nr. 687/1991"} -->
@@ -188,10 +189,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 14a. Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen gleichartige Leistungen als Ausgleich gewähren. Ein Anspruch auf einen solchen Ausgleich besteht weder nach dem Gesetz noch auf Grund der Auslobung.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR12112670","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 15b","id":"NOR12116688","since":"1999-01-01","amended_by":"BGBl. I Nr. 11/1999"} -->
 
 **Übergangsrecht**
-§ 15b. § 10 Abs. 1 letzter Satz in der bis zum 31. Dezember 1997 geltenden Fassung ist auf Verfahren weiter anzuwenden, in denen das Ansuchen vor dem 1. Jänner 1998 gestellt wurde und über die Hilfeleistungen noch nicht entschieden wurde.
+§ 15b. (1) § 10 Abs. 1 letzter Satz in der bis zum 31. Dezember 1997 geltenden Fassung ist auf Verfahren weiter anzuwenden, in denen das Ansuchen vor dem 1. Jänner 1998 gestellt wurde und über die Hilfeleistungen noch nicht entschieden wurde.
+(2) Wurde die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 11/1999 gesetzt, gilt § 10 Abs. 1 für Ansuchen auf Kostenersatz nach § 4 Abs. 5 mit der Maßgabe, daß die Zweijahresfrist für das Ansuchen mit 1. Jänner 1999 beginnt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12112671","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
