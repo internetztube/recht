@@ -825,19 +825,20 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40033884","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 98","id":"NOR40050370","since":"2004-03-02","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
-(2) § 20 Abs. 2, § 23, § 24 Abs. 2, die §§ 25 bis 36, die §§ 38 und 39, die §§ 41 bis 47, § 73, § 78 Abs. 1, § 78a, § 78b und die §§ 92 bis 96, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, treten mit 1. Juli 1994 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilungen betreffen, sind sie erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1. Februar 1995 bis 31. Jänner 1996 anzuwenden.
-(3) § 74 Abs. 2 letzter Satz und § 75 Abs. 1 dritter Satz treten mit Ablauf des 30. Juni 1994 außer Kraft.
-(4) § 89i in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Mai 1996 in Kraft.
-(5) Die §§ 26 Abs. 2, 26a, 30 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
-(6) Die §§ 26 Abs. 6 und 32 Abs. 5 in der Fassung BGBl. I Nr. 56/1999 sind erstmals auf das mit 1. Februar 2000 beginnende Geschäftsverteilungsjahr anzuwenden.
-(7) § 79a tritt mit 1. August 1999 in Kraft.
-(8) Die §§ 26 Abs. 7 und 32 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2001 treten mit 1. Juli 2001 in Kraft.
-(9) Die §§ 43 Abs. 1 und 3, 48a, 48b und 78b in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2001 treten mit 1. September 2001 in Kraft.
-(10) § 26 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 tritt mit 1. Oktober 2002 in Kraft.
+(2) §20 Abs.2, §23, §24 Abs.2, die §§25 bis 36, die §§38 und 39, die §§41 bis 47, §73, §78 Abs.1, §78a, §78b und die §§92 bis 96, jeweils in der Fassung des Bundesgesetzes BGBl. Nr.507/1994, treten mit 1.Juli 1994 in Kraft. Soweit diese Bestimmungen die Geschäftsverteilungen betreffen, sind sie erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1.Februar 1995 bis 31.Jänner 1996 anzuwenden.
+(3) §74 Abs.2 letzter Satz und §75 Abs.1 dritter Satz treten mit Ablauf des 30.Juni 1994 außer Kraft.
+(4) §89i in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 tritt am 1.Mai 1996 in Kraft.
+(5) Die §§26 Abs.2, 26a, 30 und 32 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.5/1999 treten mit 1.Jänner 1999 in Kraft.
+(6) Die §§26 Abs.6 und 32 Abs.5 in der Fassung BGBl.I Nr.56/1999 sind erstmals auf das mit 1.Februar 2000 beginnende Geschäftsverteilungsjahr anzuwenden.
+(7) §79a tritt mit 1.August 1999 in Kraft.
+(8) Die §§26 Abs.7 und 32 Abs.6 in der Fassung des Bundesgesetzes BGBl.I Nr.19/2001 treten mit 1.Juli 2001 in Kraft.
+(9) Die §§43 Abs.1 und 3, 48a, 48b und 78b in der Fassung des Bundesgesetzes BGBl.I Nr.95/2001 treten mit 1.September 2001 in Kraft.
+(10) §26 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.134/2002 tritt mit 1.Oktober 2002 in Kraft.
+(11) Die §§26 Abs.7 und 32 Abs.6 in der Fassung des Bundesgesetzes BGBl.I Nr.30/2003 treten mit 1.Februar 2004 in Kraft. Die §§26 Abs.6 und 32 Abs.5 in der Fassung des Bundesgesetzes BGBl.I Nr.15/2004 treten mit 1.Mai 2004 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
@@ -851,6 +852,14 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 
 **(Anm.: aus BGBl. Nr. 20/1991, zu den §§ 48a, 48b, RGBl. Nr. 217/1896)**
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40050371","since":"2004-03-02"} -->
+
+**Artikel VII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 26 und 32, RGBl. Nr. 217/1896)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40030097","since":"2003-01-01"} -->
