@@ -724,7 +724,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12116105","since":"1998-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 56","id":"NOR40011951","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -751,7 +751,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (8) Als Angehörige gelten auch die Eltern (Wahl-, Stief- und Pflegeeltern) des (der) Versicherten, wenn sie mit ihm (ihr) in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden.
 (9) Eine im Abs. 2 Z 1 und Abs. 6 bis 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist, oder
-- b) zu den im § 4 Abs. 2 Z 6 GSVG genannten Personen gehört oder
+- b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
@@ -2316,6 +2316,18 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlussbestimmung zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 195. (1) Die §§ 149a Abs. 3, 5 und 6, 149b Abs. 4, 149d Abs. 4 sowie 149g Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
 (2) Alle Versicherungsvertreter nach diesem Bundesgesetz sind bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR40011956","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Schlussbestimmungen zu Art. 4 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
+§ 196. (1) Es treten in Kraft:
+- 1. mit 1. Oktober 2000 die §§ 52 Z 3 lit. c und 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. Jänner 2001 die §§ 63 Abs. 4 und 63a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2003 § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
+(2) Die §§ 52 Z 3 lit. d, 79 und 81 treten mit Ablauf des 30. September 2000 außer Kraft.
+(2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
+(3) Die §§ 79 und 81 in der am 30. September 2000 geltenden Fassung sind für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
