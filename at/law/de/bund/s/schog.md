@@ -481,7 +481,7 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
   - 2. nur mit Oberstufe: das Oberstufenrealgymnasium.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12118446","since":"1993-09-01","amended_by":"BGBl. Nr. 327/1988"} -->
+<!-- {"label":"§ 37","id":"NOR12125492","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 **§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
 (1) Sonderformen der allgemeinbildenden höheren Schulen sind:
@@ -491,7 +491,7 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 - 4. allgemeinbildende höhere Schulen für Körperbehinderte.
 (2) Das Aufbaugymnasium und das Aufbaurealgymnasium umfassen eine vierjährige Oberstufe; eine einjährige Übergangsstufe kann eingerichtet werden. Sie sind vornehmlich für Schüler bestimmt, die nach erfolgreichem Abschluß der acht Schulstufen der Volksschule das Bildungsziel einer allgemeinbildenden höheren Schule erreichen wollen. Bei größeren Altersunterschieden sind gesonderte Klassen zu führen.
 (3) Das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige umfassen neun Semester. Sie haben die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer allgemeinbildenden höheren Schule zu führen.
-(4) Für Beamte und Vertragsbedienstete in Unteroffiziersfunktion sowie für Wehrpflichtige, die den Wehrdienst als Zeitsoldat leisten, kann an der Theresianischen Militärakademie ein Realgymnasium für Berufstätige in einer gegenüber dem im Abs. 3 genannten Ausmaß verringerten Dauer geführt werden.
+(4) Für Militärpersonen, für Beamte und Vertragsbedienstete in Unteroffiziersfunktion sowie für Wehrpflichtige, die den Wehrdienst als Zeitsoldat leisten, kann an der Theresianischen Militärakademie ein Realgymnasium für Berufstätige in einer gegenüber dem Abs. 3 genannten Ausmaß verringerten Dauer geführt werden.
 (5) Unter Berücksichtigung der musischen oder der sportlichen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfaßt dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
 (6) Für körperbehinderte Schüler können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden.
 
