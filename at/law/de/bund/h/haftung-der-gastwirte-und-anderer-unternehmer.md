@@ -1,0 +1,39 @@
+---
+title: "Haftung der Gastwirte und anderer Unternehmer"
+short: "Haftung der Gastwirte und anderer Unternehmer"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 98/2001"
+source_id: "10001753"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Haftung der Gastwirte und anderer Unternehmer
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12023545","since":"1921-12-10"} -->
+
+§ 1.
+(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 50.000 K beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+(2) Auf die Haftung von Unternehmern, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrnisse und die auf diesen befindlichen Sachen (§ 970, Absatz 2, a. b. G. B.) findet die Vorschrift des Absatzes 1 keine Anwendung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12023546","since":"1921-12-10"} -->
+
+**§ 2.**
+Die im § 970a a. b. G. B. für Kostbarkeiten, Geld und Wertpapiere aufgestellte Haftungsgrenze wird bis auf weiteres von 1000 K auf 20.000 K erhöht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12023547","since":"1921-12-10"} -->
+
+**§ 3.**
+Vereinbarungen, wodurch die Haftung unter das in den §§ 1 und 2 genannte Maß herabgesetzt werden soll, sind unwirksam.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12023548","since":"1921-12-10"} -->
+
+**§ 4.**
+(1) Dieses Gesetz tritt mit dem Beginne des vierzehnten auf seine Kundmachung folgenden Tages in Kraft. Es gilt nur für die nach seinem Inkrafttreten eingebrachten Sachen.
+(2) Mit dem Vollzuge dieses Gesetzes ist der Bundesminister für Justiz betraut; er ist ermächtigt, mit Zustimmung des Hauptausschusses des Nationalrates im Verordnungswege die in diesem Gesetz aufgestellten Höchstbeträge herabzusetzen oder zu erhöhen und den Zeitpunkt festzusetzen, mit dem dieses Gesetz außer Wirksamkeit tritt.
