@@ -1,0 +1,533 @@
+---
+title: "Immobilien-Investmentfondsgesetz"
+short: "ImmoInvFG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 80/2003"
+source_id: "20002870"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Immobilien-Investmentfondsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40043676","since":"2003-09-01"} -->
+
+**Immobilienfonds**
+§ 1. (1) Ein Immobilienfonds ist ein überwiegend aus Vermögenswerten im Sinne des § 21 bestehendes Sondervermögen, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt und nach den Bestimmungen dieses Bundesgesetzes gebildet wird.
+(2) Das Fondsvermögen eines Immobilienfonds steht im Eigentum der Kapitalanlagegesellschaft für Immobilien, die dieses treuhändig für die Anteilinhaber hält und verwaltet.
+(3) Ein Immobilienspezialfonds ist ein Sondervermögen gemäß Abs. 1, dessen Anteilscheine auf Grund der Fondsbestimmungen jeweils von nicht mehr als zehn Anteilinhabern, die der Kapitalanlagegesellschaft für Immobilien bekannt sein müssen und die keine natürliche Personen sind, gehalten werden. Als ein solcher Anteilinhaber gilt auch eine Gruppe von solchen Anteilinhabern, sofern sämtliche Rechte dieser Anteilinhaber im Verhältnis zur Kapitalanlagegesellschaft für Immobilien einheitlich durch einen gemeinsamen Vertreter ausgeübt werden. Die Fondsbestimmungen haben eine Regelung darüber zu enthalten, dass eine Übertragung der Anteilscheine von den Anteilinhabern nur mit Zustimmung der Kapitalanlagegesellschaft für Immobilien erfolgen darf. Das Erfordernis der zumindest zweimaligen Wertermittlung im Monat (§ 8 Abs. 4) kann in den Fondsbestimmungen des Immobilienspezialfonds abweichend von den Bestimmungen dieses Bundesgesetzes festgelegt werden. Ebenso sind Ausgabe- und Rücknahmepreis nicht bei jeder Ausgabe und Rücknahme von Anteilscheinen zu veröffentlichen. Die Prüfung des jährlichen Rechenschaftsberichtes durch den Bankprüfer ist zusätzlich auf die Übereinstimmung der Fondsbestimmungen mit den Vorschriften dieses Bundesgesetzes zu erstrecken. Bei Immobilienspezialfonds ist eine Mitteilung der Kapitalanlagegesellschaft für Immobilien, die Rücknahme der Anteilscheine auszusetzen, nur den Anteilinhabern in geeigneter Weise mitzuteilen; diese sind auch über die Wiederaufnahme der Rücknahme zu unterrichten. Eine diesbezügliche Anzeige an die Finanzmarktaufsichtsbehörde kann bei Immobilienspezialfonds unterbleiben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40043677","since":"2003-09-01"} -->
+
+**Kapitalanlagegesellschaft für Immobilien**
+§ 2. (1) Wer zur Verwaltung von Immobilienfonds berechtigt ist (§ 1 Abs. 1 Z 13a BWG), ist eine Kapitalanlagegesellschaft für Immobilien und unterliegt den Vorschriften dieses Bundesgesetzes.
+(2) Kapitalanlagegesellschaften für Immobilien dürfen außer den Geschäften, die zur Anlage des eigenen Vermögens erforderlich sind, nur das Immobilienfondsgeschäft und Geschäfte, die mit dem Immobilienfondsgeschäft im Zusammenhang stehen, betreiben. Sie können mehrere Immobilienfonds mit verschiedenen Bezeichnungen verwalten.
+(3) Das Immobilienfondsgeschäft darf nur von Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung betrieben werden.
+(4) Die Aktien einer Kapitalanlagegesellschaft für Immobilien müssen auf Namen lauten. Die Übertragung von Aktien oder Geschäftsanteilen einer Kapitalanlagegesellschaft für Immobilien bedarf der Zustimmung des Aufsichtsrates der Gesellschaft.
+(5) Bei Kapitalanlagegesellschaften für Immobilien in der Rechtsform einer Gesellschaft m.b.H. ist ein Aufsichtsrat zu bestellen.
+(6) Bei einer Kapitalanlagegesellschaft für Immobilien in der Rechtsform einer Gesellschaft m.b.H. ist das Aufgeld einer besonderen Rücklage zuzuweisen, die nur zum Ausgleich von Wertverminderungen und zur Deckung von sonstigen Verlusten verwendet werden darf.
+(7) Mindestens die Hälfte des eingezahlten Grundkapitals (Stammkapitals) muss mündelsicher angelegt werden.
+(8) Die Kapitalanlagegesellschaft für Immobilien ist auf unbestimmte Zeit zu errichten. Eine Kapitalanlagegesellschaft für Immobilien kann ihre Auflösung nicht beschließen, bevor ihr Recht zur Verwaltung aller Immobilienfonds gemäß § 15 geendet hat.
+(9) Mitglied des Aufsichtsrates der Kapitalanlagegesellschaft für Immobilien darf weder ein Geschäftsleiter noch ein Mitglied des Aufsichtsrates der Depotbank (§ 35) sein. Geschäftsleiter oder Prokurist der Kapitalanlagegesellschaft für Immobilien darf weder ein Geschäftsleiter noch ein Mitglied des Aufsichtsrates noch ein Prokurist der Depotbank sein.
+(10) Der Bundesminister für Finanzen hat bei jeder Kapitalanlagegesellschaft für Immobilien einen/eine StaatskommissärIn und dessen/deren StellvertreterIn für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die StaatskommissärInnen und deren StellvertreterInnen handeln als Organe der Finanzmarktaufsichtsbehörde und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
+(11) Die statistischen Berichtspflichten, welche die Europäische Zentralbank gemäß Artikel 2 der Verordnung (EG) Nr. 2533/98 des Rates vom 23. November 1998 über die Erfassung statistischer Daten durch die Europäische Zentralbank den Kapitalanlagegesellschaften für Immobilien auferlegen kann, bleiben durch dieses Bundesgesetz unberührt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40043678","since":"2003-09-01"} -->
+
+**Verfügungsrecht der Kapitalanlagegesellschaft**
+§ 3. (1) Nur die Kapitalanlagegesellschaft für Immobilien ist berechtigt, über die Vermögenswerte zu verfügen, die zu einem von ihr verwalteten Immobilienfonds gehören, und die Rechte aus diesen Vermögenswerten auszuüben; sie handelt hiebei im eigenen Namen für Rechnung der Anteilinhaber. Sie hat hiebei die Interessen der Anteilinhaber zu wahren, die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters im Sinne des § 84 Abs. 1 AktG anzuwenden und die Bestimmungen dieses Bundesgesetzes sowie die Fondsbestimmungen einzuhalten.
+(2) Die Kapitalanlagegesellschaften für Immobilien können Fondsvermögen von ihnen verwalteter Immobilienfonds mit Zustimmung des Aufsichtsrats und mit Zustimmung der Depotbank und nach Einholung der Bewilligung der Finanzmarktaufsichtsbehörde, im Wege einer übertragenden Übernahme oder einer Neubildung, zusammenlegen und das aus der Vereinigung entstandene Fondsvermögen ab dem Zusammenlegungsstichtag als Immobilienfonds auf Grund dieses Bundesgesetzes verwalten, soferne der Zusammenlegungsstichtag unter Einhaltung einer mindestens dreimonatigen Ankündigungsfrist veröffentlicht wird. In der Veröffentlichung sind die von der Zusammenlegung betroffenen Immobilienfonds, der Bewilligungsbescheid der Finanzmarktaufsichtsbehörde, Angaben über den Anteilumtausch, Angaben über die den zusammengelegten oder den neugebildeten Immobilienfonds verwaltende Kapitalanlagegesellschaft für Immobilien, ein allfälliger Depotbankwechsel und die ab dem Zusammenlegungsstichtag geltenden Fondsbestimmungen anzuführen. Bruchteilsanteile sind bar abzugelten. Die Bewilligung ist von der Finanzmarktaufsichtsbehörde zu erteilen, wenn die Interessen aller Anteilinhaber ausreichend gewahrt sind. Die Zusammenlegung eines Immobilienspezialfonds mit einem anderen Immobilienfonds, der kein Immobilienspezialfonds ist, ist nicht zulässig.
+(3) Die Kapitalanlagegesellschaft für Immobilien ist berechtigt, sich bei der Verwaltung von Immobilienfonds Dritter zu bedienen und diesen auch das Recht zur Verfügung über die Vermögenswerte zu überlassen; der Dritte handelt hiebei für Rechnung der Anteilinhaber. Die Pflichten der Kapitalanlagegesellschaft für Immobilien gemäß Abs. 1 zweiter Satz, sowie die Pflichten der Depotbank gemäß diesem Bundesgesetz werden durch eine solche Vereinbarung nicht berührt. Die Kapitalanlagegesellschaft für Immobilien haftet für Handlungen des Dritten wie für eigenes Handeln.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40043679","since":"2003-09-01"} -->
+
+**Verfügungsbeschränkungen**
+§ 4. (1) Die Kapitalanlagegesellschaft für Immobilien darf unbeschadet des § 24 für Rechnung eines Immobilienfonds weder Gelddarlehen gewähren noch Verpflichtungen aus einem Bürgschafts- oder einem Garantievertrag eingehen.
+(2) Vermögenswerte eines Immobilienfonds dürfen, ausgenommen in den in diesem Bundesgesetz ausdrücklich vorgesehenen Fällen, wie insbesondere § 5, nicht verpfändet oder sonst belastet, zur Sicherung übereignet oder zur Sicherung abgetreten werden.
+(3) Die Kapitalanlagegesellschaft für Immobilien darf für Rechnung eines Immobilienfonds kurzfristige Kredite bis zur Höhe von 20 vH, bei Immobilienspezialfonds bis zur Höhe von 40 vH, des Fondsvermögens aufnehmen, wenn die Fondsbestimmungen dies vorsehen. Im Rahmen des § 11 Abs. 2 aufgenommene Kredite sind auf diesen Hundertsatz nicht anzuwenden.
+(4) Die Kapitalanlagegesellschaft für Immobilien darf nur mit Zustimmung der Depotbank Liegenschaften, Baurechte, Superädifikate oder Anteile an Grundstücksgesellschaften erwerben, veräußern oder belasten, die zu einem von ihr verwalteten Immobilienfonds gehören oder gehören sollen. Eine Verfügung ohne Zustimmung der Depotbank ist unwirksam. Die Vorschriften zugunsten derjenigen, welche Rechte von einem Nichtberechtigten herleiten, finden entsprechende Anwendung. Die Depotbank muss einer Verfügung zustimmen, die mit den Vorschriften dieses Bundesgesetzes und den Fondsbestimmungen vereinbar ist. Stimmt die Depotbank zu, obwohl dies nicht der Fall ist, berührt dies die Wirksamkeit der Verfügung nicht.
+(5) Die im Fondsvermögen eines Immobilienfonds befindlichen Geldbeträge/Wertpapiere sind auf einem oder mehreren ausschließlich für Rechnung des Immobilienfonds eingerichteten Konten/Depots zu verbuchen. Die Konten/Depots sind von der Depotbank zu führen.
+(6) Aus den gemäß Abs. 5 geführten Konten führt die Depotbank auf Weisung der Kapitalanlagegesellschaft für Immobilien die Bezahlung des Kaufpreises beim Erwerb von Gegenständen für den Immobilienfonds, die Zahlung des Rücknahmepreises bei der Rücknahme von Anteilen und die Ausschüttung der Gewinnanteile an die Anteilinhaber sowie die Begleichung sonstiger durch die Verwaltung des Immobilienfonds bedingter Verpflichtungen durch. Aus den gemäß Abs. 5 geführten Depots stellt die Depotbank der Kapitalanlagegesellschaft für Immobilien auf deren Weisung Wertpapiere zur Beschaffung von Barmitteln oder zu sonstigen im Rahmen einer ordnungsgemäßen Wirtschaftsführung liegenden Zwecken zur Verfügung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40043680","since":"2003-09-01"} -->
+
+**Veräußerung und Belastung von Vermögenswerten**
+§ 5. (1) Die Veräußerung von Vermögenswerten gemäß § 21 ist unbeschadet des § 11 nur zulässig, wenn dies in den Fondsbestimmungen vorgesehen ist und die Gegenleistung den gemäß § 29 ermittelten Wert nicht oder nur unwesentlich unterschreitet.
+(2) Die Kreditaufnahme und die Belastung von Vermögenswerten gemäß § 21 ist unbeschadet des § 11 zulässig, wenn dies in den Fondsbestimmungen vorgesehen und im Rahmen einer ordnungsmäßigen Wirtschaftsführung geboten ist und wenn die Depotbank der Kreditaufnahme und der Belastung zustimmt, weil sie die Bedingungen, unter denen die Kreditaufnahme und die Belastung erfolgen sollen, für marktüblich erachtet. Diese Kreditaufnahme und diese Belastung dürfen insgesamt 40 vH des Verkehrswertes der Vermögenswerte gemäß § 21, bei Immobilienspezialfonds hingegen 50 vH nicht überschreiten. Im Rahmen des § 4 Abs. 3 aufgenommene Kredite sind bei der Berechnung gemäß diesem Absatz anzurechnen und mindern die Zulässigkeit der Kreditaufnahme und die Belastbarkeit entsprechend.
+(3) Die Wirksamkeit einer Verfügung wird durch einen Verstoß gegen die Vorschriften der Abs. 1 und 2 nicht berührt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40043681","since":"2003-09-01"} -->
+
+**Anteilscheine**
+§ 6. (1) Die Anteilscheine sind Wertpapiere; sie verkörpern die Rechte der Anteilinhaber gegenüber der Kapitalanlagegesellschaft für Immobilien sowie der Depotbank, die sich aus der Anlage und aus der Verwaltung des vom Anteilinhaber bei der Kapitalanlagegesellschaft für Immobilien veranlagten Geldes und den Bestimmungen dieses Bundesgesetzes und den Fondsbestimmungen ergeben. Sie verbriefen eine schuldrechtliche Teilhabe an den Vermögenswerten des im Treuhandeigentum der Kapitalanlagegesellschaft für Immobilien stehenden Immobilienfonds. Die Anteilscheine können auf den Inhaber oder auf Namen lauten. Lauten sie auf Namen, so gelten für sie die §§ 61 bis 63 AktG sinngemäß.
+(2) Die Anteilscheine sind von der Kapitalanlagegesellschaft für Immobilien zu unterzeichnen. § 13 AktG ist sinngemäß anzuwenden. Die Anteilscheine haben die handschriftliche Unterfertigung eines Geschäftsleiters oder eines dazu beauftragten Angestellten der Depotbank zu tragen.
+(3) Die Anteilscheine können über einen oder mehrere Anteile ausgestellt werden.
+(4) Jedem interessierten Anleger ist vor Erwerb der Anteilscheine die kostenlose Aushändigung der Fondsbestimmungen ausdrücklich anzubieten. Auf Verlangen des Anteilinhabers sind diesem die Fondsbestimmungen jederzeit kostenlos auszufolgen.
+(5) Die Anteilscheine können durch Sammelurkunden (§ 24 Depotgesetz) vertreten werden. Bestimmungen dieses Bundesgesetzes, die auf die körperliche Ausgabe von Anteilscheinen Bezug nehmen, sind hierauf sinngemäß anzuwenden.
+(6) Nach Maßgabe der Fondsbestimmungen können für einen Immobilienfonds mehrere Gattungen von Anteilscheinen ausgegeben werden.
+(7) Anteilscheine an Immobilienfonds sind zur Anlage von Mündelgeld geeignet, sofern diese auf Grund der Fondsbestimmungen ausschließlich in Liegenschaften veranlagen dürfen, deren Erwerb zur Anlegung von Mündelgeld geeignet ist. Bankguthaben dürfen neben den Erträgnissen 10 vH des Fondsvermögens nicht überschreiten. Solche Anteilscheine sind auch für die Anlegung in den Deckungsstock eines inländischen Kreditinstitutes für Spareinlagen gemäß § 230a ABGB geeignet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40043682","since":"2003-09-01"} -->
+
+**Ausgabe der Anteilscheine**
+§ 7. (1) Ein Angebot von Anteilscheinen darf im Inland nur erfolgen, wenn spätestens einen Werktag davor ein Prospekt veröffentlicht wurde, der alle Angaben zu enthalten hat, die erforderlich sind, damit sich die Anleger über die ihnen angebotene Anlage ein fundiertes Urteil bilden können. Er hat mindestens die in der Anlage A vorgesehenen Angaben sowie die von der Finanzmarktaufsichtsbehörde bewilligten Fondsbestimmungen zu enthalten. Weiters hat der Prospekt einen allgemeinen Hinweis auf den Charakter der Veranlagung sowie auf die damit verbundenen Risiken zu enthalten. Die FMA kann im Interesse einer zuverlässigen Aufklärung der Anleger durch Verordnung Mindestinhalte für diesen Hinweis festlegen. Im Falle eines Angebotes von Anteilscheinen ohne eine vorhergehende Veröffentlichung des Prospektes ist § 5 Abs. 1 und 3 bis 6 KMG sinngemäß anzuwenden.
+(2) Wesentliche Änderungen der Verhältnisse im Sinne des Abs. 1, die geeignet sind, die Beurteilung der Anteilscheine zu beeinflussen, sind unverzüglich zu veröffentlichen.
+(3) Der von der Kapitalanlagegesellschaft für Immobilien unterfertigte Prospekt sowie dessen Änderungen sind der Meldestelle so rechtzeitig zu übersenden, dass sie ihr spätestens am Tag der Veröffentlichung vorliegen. § 12 KMG gilt sinngemäß.
+(4) Jedem interessierten Anleger sind der Prospekt, dessen veröffentlichte Änderungen, der letzte vorhandene Rechenschaftsbericht sowie der auf ihn folgende Halbjahresbericht vor Vertragsabschluss ausdrücklich kostenlos anzubieten. Jedem Anleger sind die vorgenannten Unterlagen auf Verlangen jederzeit kostenlos auszufolgen.
+(5) Die Anteilscheine dürfen nur gegen volle Leistung des Ausgabepreises ausgegeben werden. Die Einbringung von Immobilien oder anderen Vermögenswerten ist nicht zulässig.
+(6) Die Anteilscheine sind vor ihrer Ausgabe der Depotbank in Verwahrung zu geben. Diese darf sie nur ausgeben, wenn ihr der Gegenwert gemäß Abs. 5 ohne jede Beschränkung zur Verfügung gestellt worden ist. Die Depotbank hat den empfangenen Gegenwert unverzüglich dem Fondsvermögen zuzuführen.
+(7) Abs. 1 bis 5 sind nicht auf Immobilienspezialfonds anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40043683","since":"2003-09-01"} -->
+
+**Errechnung des Anteilswertes; Ausgabepreis**
+§ 8. (1) Der Wert eines Anteils ergibt sich aus der Teilung des Gesamtwertes des Immobilienfonds einschließlich der Erträgnisse durch die Zahl der Anteile. Der Gesamtwert des Immobilienfonds ist nach den Fondsbestimmungen auf Grund der nicht länger als ein Jahr zurückliegenden Bewertung gemäß § 29 und der jeweiligen (Kurs)Werte der zum Fonds gehörenden Wertpapiere, Geldbeträge, Guthaben, Forderungen und sonstigen Rechte, abzüglich der Verbindlichkeiten, von der Depotbank zu ermitteln.
+(2) Die Kapitalanlagegesellschaft für Immobilien ist verpflichtet, eine aktuelle Bewertung gemäß § 29 der Depotbank zur Verfügung zu stellen, falls anzunehmen ist, dass der Wert der Vermögenswerte gemäß § 21 von der zuletzt erstellten Bewertung um mehr als 10 vH abweicht. Ab diesem Zeitpunkt ist die aktualisierte Bewertung der Berechnung der Depotbank zu Grunde zu legen.
+(3) Der Ausgabepreis eines Anteils hat seinem errechneten Wert zu entsprechen. Dem errechneten Wert kann zur Deckung der Ausgabekosten der Kapitalanlagegesellschaft für Immobilien ein in den Fondsbestimmungen festgesetzter Aufschlag zugerechnet werden.
+(4) Die Kapitalanlagegesellschaft für Immobilien hat den Ausgabe- und den Rücknahmepreis der Anteile jedes Mal dann zu veröffentlichen, wenn eine Ausgabe oder eine Rücknahme der Anteile stattfindet, mindestens aber zweimal im Monat.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40043684","since":"2003-09-01"} -->
+
+**Eintragungen im Grundbuch**
+§ 9. (1) Die Kapitalanlagegesellschaft für Immobilien hat dafür zu sorgen, dass die Zugehörigkeit von inländischen Liegenschaften und Baurechten für einen Immobilienfonds und die Verfügungsbeschränkung nach § 4 Abs. 4 im Grundbuch angemerkt und bei Superädifikaten in die Urkundensammlung eingereiht wird. Die Depotbank hat die Einhaltung dieser Vorschrift zu überwachen. In der Folge können Eintragungen/Einreihungen im Grundbuch, die der Zustimmung der Depotbank bedürfen, nur auf Grund einer Zustimmungserklärung der Depotbank vorgenommen werden. Die Depotbank ist von allen die Liegenschaft, das Baurecht oder das Superädifikat betreffenden Eintragungen/Einreihungen, soweit sie der Zustimmung der Depotbank bedürfen, vom Grundbuchsgericht zu verständigen.
+(2) Ausländische Immobilien dürfen nur mit Zustimmung der Depotbank erworben werden. Die Depotbank darf die Zustimmung nur erteilen, wenn die Wirksamkeit der Verfügungsbeschränkung nach § 4 Abs. 4 in einer dem Abs. 1 adäquaten Form sichergestellt werden kann, und sie hat die Durchführung der Sicherstellung zu überwachen.
+(3) Die Bestimmungen der Abs. 1 und 2 sind auf Immobilienspezialfonds nicht anzuwenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40043685","since":"2003-09-01"} -->
+
+**Haftungsverhältnisse**
+§ 10. (1) Zur Sicherstellung oder zur Hereinbringung von Forderungen gegen Anteilinhaber kann auf deren Anteilscheine, jedoch nicht auf die Vermögenswerte des Immobilienfonds, Exekution geführt werden.
+(2) Zur Sicherstellung oder zur Hereinbringung von Forderungen aus Verbindlichkeiten, die die Kapitalanlagegesellschaft für Immobilien für einen Immobilienfonds nach den Bestimmungen dieses Bundesgesetzes wirksam begründet hat, kann nur auf die Vermögenswerte des Immobilienfonds Exekution geführt werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40043686","since":"2003-09-01"} -->
+
+**Auszahlung der Anteile**
+§ 11. (1) Auf Verlangen eines Anteilinhabers ist diesem gegen Rückgabe des Anteilscheines, der Erträgnisscheine und des Erneuerungsscheines sein Anteil aus dem Immobilienfonds auszuzahlen. Die Voraussetzungen der Auszahlungen sind in den Fondsbestimmungen zu regeln. Die Auszahlung des Rückgabepreises kann unter gleichzeitiger Anzeige an die Finanzmarktaufsichtsbehörde vorübergehend unterbleiben und vom Verkauf von Vermögenswerten des Immobilienfonds sowie vom Eingang des Verwertungserlöses abhängig gemacht werden, wenn außergewöhnliche Umstände vorliegen, die dies unter Berücksichtigung berechtigter Interessen der Anteilinhaber erforderlich erscheinen lassen. Die Anzeige an die Finanzmarktaufsichtsbehörde kann bei Immobilienspezialfonds unterbleiben.
+(2) Außergewöhnliche Umstände im Sinne des Abs. 1 liegen insbesondere dann vor, wenn die Bankguthaben und der Erlös gehaltener Wertpapiere zur Zahlung des Rücknahmepreises und zur Sicherstellung einer ordnungsgemäßen laufenden Bewirtschaftung nicht ausreichen oder nicht sogleich zur Verfügung stehen. Reichen nach Ablauf einer in den Fondsbestimmungen festgelegten Frist, die ein Jahr nicht übersteigen darf, die Mittel nicht aus, so sind Vermögenswerte des Immobilienfonds zu veräußern. Bis zur Veräußerung dieser Vermögenswerte zu angemessenen Bedingungen, längstens jedoch ein Jahr nach Vorlage des Anteilscheines zur Rücknahme, kann die Kapitalanlagegesellschaft für Immobilien die Rücknahme verweigern. Die Jahresfrist kann durch die Fondsbestimmungen auf zwei Jahre verlängert werden. Nach Ablauf dieser Frist darf die Kapitalanlagegesellschaft für Immobilien Vermögenswerte des Immobilienfonds beleihen, wenn das erforderlich ist, um Mittel zur Rücknahme der Anteilscheine zu beschaffen. Sie ist verpflichtet, diese Belastungen durch Veräußerung von Vermögenswerten des Immobilienfonds oder in sonstiger Weise abzulösen, sobald dies zu angemessenen Bedingungen möglich ist. Belastungen und ihre Ablösung sind der Finanzmarktaufsichtsbehörde unverzüglich anzuzeigen.
+(3) Der Prospekt gemäß § 7 hat einen besonderen Hinweis auf die Rückzahlungsmodalitäten gemäß dieser Bestimmung zu enthalten.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40043687","since":"2003-09-01"} -->
+
+**Rechnungsjahr der Immobilienfonds**
+§ 12. Das Rechnungsjahr der Immobilienfonds ist das Kalenderjahr, falls die Fondsbestimmungen nichts anderes anordnen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40043688","since":"2003-09-01"} -->
+
+**Rechnungslegung und Veröffentlichung**
+§ 13. (1) Die Kapitalanlagegesellschaft für Immobilien hat für jedes Rechnungsjahr über jeden Immobilienfonds einen Rechenschaftsbericht sowie für die ersten sechs Monate eines jeden Rechnungsjahres einen Halbjahresbericht zu erstellen.
+(2) Der Rechenschaftsbericht hat eine Ertragsrechnung, eine Vermögensaufstellung sowie die Fondsbestimmungen zu enthalten, über die Veränderungen des Vermögensbestandes zu berichten und die Zahl der Anteile zu Beginn des Berichtszeitraumes und an dessen Ende anzugeben. Weiters hat der Rechenschaftsbericht einen Bericht über die Tätigkeiten des abgelaufenen Rechnungsjahres und alle sonstigen in der Anlage B vorgesehenen Angaben sowie alle wesentlichen Informationen, die es den Anlegern ermöglichen, sich in voller Sachkenntnis ein Urteil über die Entwicklung der Tätigkeiten und der Ergebnisse des Immobilienfonds zu bilden, zu enthalten. Der Halbjahresbericht hat mindestens die in den Ziffern 1 bis 3 und 5 bis 7 der Anlage B vorgesehenen Angaben zu enthalten; die Zahlenangaben haben, wenn der Immobilienfonds Zwischenausschüttungen vorgenommen hat oder dies vorgeschlagen wurde, das Ergebnis nach Steuern für das betreffende Halbjahr sowie die erfolgte oder vorgesehene Zwischenausschüttung auszuweisen. Die Halbjahresdaten sind mit Vorschaudaten bis Ende des Rechnungsjahres zu ergänzen. Die Vermögenswerte des Immobilienfonds sind mit den Werten gemäß § 29 anzusetzen. Der Rechenschaftsbericht ist innerhalb von vier Monaten, der Halbjahresbericht ist innerhalb von zwei Monaten nach dem Ende des Berichtszeitraumes zu veröffentlichen.
+(3) Der Rechenschaftsbericht ist vom Bankprüfer der Kapitalanlagegesellschaft für Immobilien zu prüfen; für diese Prüfung gelten die §§ 268 bis 276 HGB sinngemäß. Die Prüfung hat sich auch auf die Einhaltung dieses Bundesgesetzes und der Fondsbestimmungen zu erstrecken. Der geprüfte Rechenschaftsbericht ist vom Bankprüfer längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres der Finanzmarktaufsichtsbehörde vorzulegen. Der Halbjahresbericht ist der Finanzmarktaufsichtsbehörde innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
+(4) Der geprüfte Rechenschaftsbericht und der Halbjahresbericht sind dem Aufsichtsrat der Kapitalanlagegesellschaft für Immobilien unverzüglich vorzulegen.
+(5) Der geprüfte Rechenschaftsbericht und der Halbjahresbericht sind in der Kapitalanlagegesellschaft für Immobilien und in der Depotbank zur Einsicht aufzulegen.
+(6) Mit dem Jahresabschluss der Kapitalanlagegesellschaft für Immobilien sind auch die von der Kapitalanlagegesellschaft für Immobilien für die Anteilinhaber verwalteten Immobilienfonds und die Höhe ihres Fondsvermögens zu veröffentlichen.
+(7) Bei Immobilienspezialfonds können im Rechenschaftsbericht die Fondsbestimmungen entfallen. Bei Immobilienspezialfonds kann die Auflage des Rechenschaftsberichtes und des Halbjahresberichtes in der Depotbank entfallen, die Veröffentlichung des geprüften Rechenschaftsberichtes und des Halbjahresberichtes gemäß Abs. 2 kann durch Übersendung an alle Anteilinhaber erfolgen. Halbjahresberichte von Immobilienspezialfonds und der Prüfbericht über den Rechenschaftsbericht sind der Finanzmarktaufsichtsbehörde nur auf Anforderung einzureichen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40043689","since":"2003-09-01"} -->
+
+**Gewinn und Gewinnverwendung**
+§ 14. (1) Der Jahresgewinn eines Immobilienfonds ist an die Anteilinhaber in dem Ausmaß auszuschütten, in dem es die Fondsbestimmungen vorsehen. Insoweit keine Ausschüttung erfolgt, ist vom nicht ausgeschütteten Jahresgewinn ein Betrag in Höhe der gemäß § 40 in Verbindung mit § 93 Abs. 3 Z 6 des Einkommensteuergesetzes 1988 darauf entfallenden Kapitalertragsteuer einschließlich des gemäß § 97 Abs. 2 des Einkommensteuergesetzes 1988 freiwillig geleisteten Betrages auszuzahlen. Zum Ertrag gehören auch Beträge, die neu hinzukommende Anteilinhaber für den zum Ausgabetag ausgewiesenen Ertrag gemäß Abs. 2 Z 1 und 3 leisten (Ertragsausgleich).
+(2) Der Jahresgewinn eines Immobilienfonds setzt sich aus den
+- 1. Bewirtschaftungsgewinnen
+- 2. Aufwertungsgewinnen und
+- 3. Wertpapier- und Liquiditätsgewinnen
+zusammen. Dabei sind Gewinne von Grundstücks-Gesellschaften (§§ 23 ff) unmittelbar dem Immobilienfonds zuzurechnen. Ein Ausgleich von Verlusten ist zunächst vorrangig innerhalb der einzelnen Gewinnarten durchzuführen. Danach ist ein Ausgleich zwischen den einzelnen Gewinnen gemäß Z 1 bis 3 vorzunehmen. Ein Vortrag von Verlusten ist in jedem Falle unzulässig.
+(3) Die Bewirtschaftungsgewinne errechnen sich aus den erhaltenen Erträgen für die entgeltliche Überlassung der jeweiligen Immobilien (Vermögen gemäß § 21) zuzüglich sonstiger Erträge aus der laufenden Bewirtschaftung, soweit diese nicht den Gewinnen gemäß Abs. 2 Z 2 und 3 zuzurechnen sind, abzüglich damit im Zusammenhang stehender Aufwendungen. Die Geltendmachung einer Abschreibung gemäß § 204 HGB für Wertminderung von Gebäuden ist unzulässig. Für Kosten, die durch Hintanhaltung oder Beseitigung von baulichen Schäden aus Abnutzung, Alterung und Witterungseinflüssen entstehen, ist eine Rücklage in Höhe von einem Fünftel der Nettomieteinnahmen als Aufwand abzuziehen (Instandhaltungsrücklage). Eine Durchführung derartiger Maßnahmen ist kein gewinnmindernder Aufwand.
+(4) Aufwertungsgewinne sind 80% der Bewertungsdifferenzen auf der Grundlage korrekter Bewertungen gemäß § 29 abzüglich damit im Zusammenhang stehender Aufwendungen. Aufwendungen sind um 20% zu kürzen und dürfen nur insoweit abgezogen werden als keine Berücksichtigung bei Bewirtschaftungsgewinnen oder bei Wertpapier- und Liquiditätsgewinnen zu erfolgen hat.
+(5) Wertpapier- und Liquiditätsgewinne sind Gewinne aus Zinsen von Vermögen gemäß den §§ 32 und 33.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40043690","since":"2003-09-01"} -->
+
+**Beendigung der Verwaltung durch die Kapitalanlagegesellschaft**
+§ 15. (1) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds nach Einholung der Bewilligung der Finanzmarktaufsichtsbehörde unter Einhaltung einer Kündigungsfrist von mindestens sechs Monaten durch öffentliche Bekanntmachung (§ 19) kündigen. Die Bewilligung ist dann zu erteilen, wenn die Interessen der Anleger ausreichend gewahrt sind.
+(2) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung unter gleichzeitiger Anzeige an die Finanzmarktaufsichtsbehörde ohne Einhaltung einer Kündigungsfrist mit dem Tag der öffentlichen Bekanntmachung kündigen, wenn das Fondsvermögen 300 000 Euro unterschreitet.
+(3) Das Recht der Kapitalanlagegesellschaft für Immobilien zur Verwaltung eines Immobilienfonds erlischt mit dem Wegfall der Konzession für das Immobilienfondsgeschäft oder mit dem Beschluss ihrer Auflösung.
+(4) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds mit Bewilligung der Finanzmarktaufsichtsbehörde ohne Kündigung nach Abs. 1 durch Übertragung der zum Fondsvermögen gehörenden Vermögenswerte in einen anderen, von der gleichen oder einer anderen Kapitalanlagegesellschaft für Immobilien verwalteten Immobilienfonds oder durch Zusammenlegung im Wege der Neubildung beenden. Die Bestimmungen des § 3 Abs. 2 sind anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen.
+(5) Die Kapitalanlagegesellschaft für Immobilien kann die Verwaltung eines Immobilienfonds mit Bewilligung der Finanzmarktaufsichtsbehörde ohne Kündigung nach Abs. 1 auf eine andere Kapitalanlagegesellschaft für Immobilien übertragen. Die Bestimmungen des § 3 Abs. 2 sind sinngemäß anzuwenden. Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten entstehen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40043691","since":"2003-09-01"} -->
+
+**Verwaltung durch die Depotbank oder eine andere Kapitalanlagegesellschaft für Immobilien**
+§ 16. (1) Endet das Recht der Kapitalanlagegesellschaft für Immobilien, einen Immobilienfonds zu verwalten, so geht die Verwaltung nach Maßgabe der Fondsbestimmungen auf die Depotbank über.
+(2) Die Depotbank kann im Fall der Kündigung gemäß § 15 Abs. 1 mit Bewilligung der Finanzmarktaufsichtsbehörde die Verwaltung des Immobilienfonds binnen sechs Monaten nach Beendigung der Verwaltung durch die Kapitalanlagegesellschaft für Immobilien einer anderen Kapitalanlagegesellschaft für Immobilien übertragen. Diese Bewilligung ist zu erteilen, wenn die berechtigten Interessen der Anteilinhaber ausreichend gewahrt sind. Die Betrauung der anderen Kapitalanlagegesellschaft für Immobilien ist von dieser zu veröffentlichen. Die Übertragung eines Immobilienspezialfonds auf eine andere Kapitalanlagegesellschaft für Immobilien bedarf keiner Bewilligung der Finanzmarktaufsichtsbehörde.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40043692","since":"2003-09-01"} -->
+
+**Abwicklung eines Immobilienfonds**
+§ 17. (1) Überträgt die Depotbank nicht gemäß § 16 Abs. 2 die Verwaltung an eine andere Kapitalanlagegesellschaft für Immobilien, so hat sie den Immobilienfonds abzuwickeln. Der Beginn der Abwicklung ist zu veröffentlichen. Vom Tage dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
+(2) Die im Immobilienfonds enthaltenen Vermögenswerte sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des Immobilienfonds sowie der nach den Fondsbestimmungen zulässigen Zahlungen an die Kapitalanlagegesellschaft für Immobilien und die Depotbank vorzunehmen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40043693","since":"2003-09-01"} -->
+
+**Erwerbsverbot für Organe der Kapitalanlagegesellschaft für Immobilien und der Depotbank**
+§ 18. Geschäftsleiter oder Mitglieder des Aufsichtsrates einer Kapitalanlagegesellschaft für Immobilien dürfen weder Vermögenswerte aus den Beständen von Immobilienfonds erwerben, die von dieser Kapitalanlagegesellschaft für Immobilien verwaltet werden, noch Vermögenswerte an einen solchen Fonds verkaufen. Dies gilt nicht für Anteilscheine eines von der Kapitalanlagegesellschaft für Immobilien verwalteten Fonds. Gleiches gilt für die Depotbank sowie deren Geschäftsleiter oder Mitglieder des Aufsichtsrates sowie für gemäß § 29 bestellte Sachverständige, soweit diese den zum Erwerb oder zur Veräußerung anstehenden Vermögenswert gemäß § 29 Abs. 2 bewertet haben.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40043694","since":"2003-09-01"} -->
+
+**Veröffentlichungen**
+§ 19. Für durch dieses Bundesgesetz oder die Fondsbestimmungen angeordnete Veröffentlichungen gilt § 10 KMG sinngemäß. Dies gilt nicht für Veröffentlichungen gemäß § 8, falls diese Werte in der Investmentfondsbeilage zum Kursblatt der Wiener Börse veröffentlicht werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40043695","since":"2003-09-01"} -->
+
+**Schutz von Bezeichnungen**
+§ 20. Die Bezeichnungen „Immobilien-Kapitalanlagefonds“, „Kapitalanlagefonds für Immobilien“, „Immobilienfonds“, „Immobilieninvestmentfonds“, „Immobilieninvestmentanteilschein“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen dürfen nur für Immobilienfonds und deren Anteilscheine verwendet sowie nur in die Firma von Kapitalanlagegesellschaften für Immobilien aufgenommen werden. Der Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen in Verbindung mit Immobilienfonds dürfen nur für Immobilienfonds gemäß § 6 Abs. 7 verwendet werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40043696","since":"2003-09-01"} -->
+
+**Veranlagungsvorschriften**
+§ 21. (1) Nach Maßgabe der Fondsbestimmungen dürfen für einen Immobilienfonds nachstehende in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum belegene Vermögenswerte erworben werden, wobei der Grundsatz der Risikostreuung zu beachten ist:
+- 1. bebaute Grundstücke;
+- 2. Grundstücke im Zustand der Bebauung, wenn nach den Umständen mit einem Abschluss der Bebauung in angemessener Zeit zu rechnen ist und die Aufwendungen für die Grundstücke zusammen mit dem Wert der bereits in dem Immobilienfonds befindlichen Grundstücke im Zustand der Bebauung gemäß dieser Ziffer insgesamt 40 vH des Wertes des Immobilienfonds nicht überschreiten;
+- 3. unbebaute Grundstücke, die für eine alsbaldige eigene Bebauung bestimmt und geeignet sind, wenn zur Zeit des Erwerbs ihr Wert zusammen mit dem Wert der bereits in dem Immobilienfonds befindlichen unbebauten Grundstücke insgesamt 30 vH des Wertes des Immobilienfonds nicht übersteigt;
+- 4. Baurechte, Superädifikate im Sinne von § 435 ABGB, Miteigentum sowie Wohnungseigentum, je unter den Voraussetzungen der Z 1 bis 3.
+(2) Wenn die Fondsbestimmungen dies vorsehen und die Gegenstände einen dauernden Ertrag erwarten lassen, dürfen für einen Immobilienfonds auch erworben werden
+- 1. andere in Mitgliedstaaten der Europäischen Union oder in Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum belegene Grundstücke, Baurechte sowie Rechte in der Form des Wohnungseigentums, Miteigentums und Baurechts und
+- 2. außerhalb der Mitgliedstaaten der Europäischen Union oder außerhalb der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum belegene Grundstücke der in Abs. 1 Z 1 bis 3 bezeichneten Art. Die Grundstücke und Rechte nach Z 1 dürfen nur erworben werden, wenn zur Zeit des Erwerbs ihr Wert zusammen mit dem Wert der bereits in dem Immobilienfonds befindlichen Grundstücke und Rechte in der Art der Z 1 10 vH des Wertes des Immobilienfonds nicht überschreitet. Die Grundstücke nach Z 2 dürfen nur erworben werden, wenn zur Zeit des Erwerbs ihr Wert zusammen mit dem Wert der bereits in dem Immobilienfonds befindlichen Grundstücke in der Art der Z 2 20 vH des Wertes des Immobilienfonds nicht überschreitet. Bei den Grundstücken nach Z 2 gelten ferner die Begrenzungen nach Abs. 1 Z 2 und 3 mit der Maßgabe, dass an die Stelle des Wertes des Immobilienfonds der Wert der Grundstücke nach Z 2 tritt.
+(3) Ein Vermögensgegenstand gemäß Abs. 1 und 2 darf nur erworben werden, wenn er zuvor von wenigstens zwei Sachverständigen (§ 29 Abs. 1 und 2) unabhängig von einander bewertet worden ist und die aus dem Immobilienfonds zu erbringende Gegenleistung den ermittelten Wert nicht oder nur unwesentlich übersteigt.
+(4) Die Grundsätze für die Auswahl der Vermögenswerte gemäß Abs. 1 und 2 und die Veranlagungsgrenzen sind in den Fondsbestimmungen zu regeln.
+(5) Für einen Immobilienfonds dürfen auch Gegenstände erworben werden, die zur Bewirtschaftung der Vermögenswerte des Fonds erforderlich sind.
+(6) Unbeschadet der Regelung in § 23 über Grundstücks-Gesellschaften dürfen für einen Immobilienfonds weder Anteile an anderen Immobilienfonds noch Aktien oder sonstige Beteiligungspapiere erworben werden.
+(7) Die Nichtbeachtung der vorstehenden Vorschriften berührt die Wirksamkeit des Rechtsgeschäftes nicht.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40043697","since":"2003-09-01"} -->
+
+**Mindeststreuung**
+§ 22. (1) Ein Immobilienfonds muss aus mindestens zehn Vermögenswerten gemäß § 21 Abs. 1 und 2 bestehen.
+(2) Keiner der Vermögenswerte gemäß § 21 Abs. 1 und 2 darf zur Zeit seines Erwerbs den Wert von 20 vH des Wertes des Immobilienfonds übersteigen.
+(3) Als Vermögenswert im Sinne des Abs. 1 ist auch eine aus mehreren Grundstücken bestehende wirtschaftliche Einheit anzusehen.
+(4) Die Begrenzungen von Abs. 1 und 2, § 21 Abs. 1 Z 3, § 23 Abs. 6 und § 32 sind für den Immobilienfonds erst dann verpflichtend, wenn seit dem Zeitpunkt seiner Bildung eine Frist von drei Jahren verstrichen ist. Eine Zusammenlegung nach § 3 Abs. 2 gilt nicht als Bildung.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40043698","since":"2003-09-01"} -->
+
+**Grundstücks-Gesellschaften**
+§ 23. (1) Die Kapitalanlagegesellschaft für Immobilien darf für Rechnung des Immobilienfonds Beteiligungen an Grundstücks-Gesellschaften nach Maßgabe der Abs. 2 bis 6 nur erwerben und halten, wenn die Fondsbestimmungen dies vorsehen, die Beteiligung einen dauernden Ertrag erwarten lässt und anders als im Wege einer solchen Grundstücks-Gesellschaft der Erwerb von Immobilien in einem Staat durch die Kapitalanlagegesellschaft für Immobilien rechtlich nicht möglich ist. Grundstücks-Gesellschaften sind Gesellschaften,
+- 1. deren Unternehmensgegenstand im Gesellschaftsvertrag oder in der Satzung auf Tätigkeiten beschränkt ist, welche die Kapitalanlagegesellschaft für Immobilien für den Immobilienfonds ausüben darf, und
+- 2. die nach dem Gesellschaftsvertrag oder der Satzung nur Vermögensgegenstände im Sinne des § 21 Abs. 1 erwerben dürfen, die nach den Fondsbestimmungen unmittelbar für den Immobilienfonds erworben werden dürfen.
+(2) Vor dem Erwerb der Beteiligung an einer Grundstücks-Gesellschaft ist ihr Wert durch einen Abschlussprüfer im Sinne der §§ 268ff HGB zu ermitteln. Dabei ist von dem letzten mit dem Bestätigungsvermerk eines Abschlussprüfers versehenen Jahresabschluss der Grundstücks-Gesellschaft oder, wenn dieser mehr als drei Monate vor dem Bewertungsstichtag liegt, von den Vermögenswerten und Verbindlichkeiten der Grundstücks-Gesellschaft auszugehen, die in einer vom Abschlussprüfer geprüften aktuellen Vermögensaufstellung nachgewiesen sind. Für die Bewertung gilt § 25 Abs. 2.
+(3) Die Kapitalanlagegesellschaft für Immobilien darf für Rechnung des Immobilienfonds eine Beteiligung an einer Grundstücks-Gesellschaft nur erwerben und halten, wenn sie bei der Grundstücks-Gesellschaft die für eine Änderung des Gesellschaftsvertrages oder der Satzung erforderliche Stimmenmehrheit hat und durch die Rechtsform der Grundstücks-Gesellschaft eine über die geleistete Einlage hinausgehende Nachschusspflicht ausgeschlossen ist.
+(4) Die Einlagen der Gesellschafter einer Grundstücks-Gesellschaft, an der die Kapitalanlagegesellschaft für Immobilien für Rechnung des Immobilienfonds beteiligt ist, müssen voll eingezahlt sein. Weitere Gesellschafter dürfen an der Grundstücks-Gesellschaft nur beteiligt sein, wenn sichergestellt ist, dass die Kapitalanlagegesellschaft für Immobilien bei einem Ausscheiden von Mitgesellschaftern deren Anteile für Rechnung des Immobilienfonds zu im Vorhinein festgelegten Bedingungen erwerben kann.
+(5) Der Gesellschaftsvertrag oder die Satzung der Grundstücks-Gesellschaft muss sicherstellen, dass
+- 1. von der Grundstücks-Gesellschaft nicht mehr als drei Vermögenswerte im Sinne des § 21 gehalten werden dürfen,
+- 2. diese Vermögenswerte im Staat des Sitzes der Grundstücks-Gesellschaft belegen sein müssen und
+- 3. die Grundstücks-Gesellschaft einen Vermögenswert nur erwerben darf, wenn sein Wert zusammen mit dem Wert der bereits von der Grundstücks-Gesellschaft gehaltenen Vermögenswerte 20 vH des Wertes des Immobilienfonds, für dessen Rechnung eine Beteiligung an der Grundstücks-Gesellschaft gehalten wird, nicht übersteigt.
+Eine aus mehreren Grundstücken bestehende wirtschaftliche Einheit ist als ein Vermögenswert anzusehen. Entsprechen der Gesellschaftsvertrag oder die Satzung der Grundstücks-Gesellschaft nicht diesen Bestimmungen, darf die Kapitalanlagegesellschaft für Immobilien die Beteiligung an der Grundstücks-Gesellschaft nur erwerben, wenn eine entsprechende Änderung des Gesellschaftsvertrags oder der Satzung unverzüglich nach dem Erwerb der Beteiligung sichergestellt ist.
+(6) Der Wert aller Beteiligungen (inklusive allfälliger Darlehensforderungen) an Grundstücks-Gesellschaften, an denen die Kapitalanlagegesellschaft für Immobilien für Rechnung des Immobilienfonds beteiligt ist, darf 40 vH des Wertes des Immobilienfonds nicht übersteigen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40043699","since":"2003-09-01"} -->
+
+§ 24. (1) Die Kapitalanlagegesellschaft für Immobilien darf einer Grundstücks-Gesellschaft für Rechnung des Immobilienfonds ein Darlehen nur gewähren, wenn sie an der Grundstücks-Gesellschaft für Rechnung des Immobilienfonds beteiligt ist, die Darlehensbedingungen marktgerecht sind, das Darlehen ausreichend besichert ist und bei einer Veräußerung der Beteiligung die Rückzahlung des Darlehens innerhalb von sechs Monaten nach der Veräußerung vereinbart ist. Die Kapitalanlagegesellschaft für Immobilien hat sicherzustellen, dass die Summe der für Rechnung des Immobilienfonds einer Grundstücks-Gesellschaft insgesamt gewährten Darlehen 50 vH des Wertes der von der Grundstücks-Gesellschaft gehaltenen Grundstücke nicht übersteigt. Die Kapitalanlagegesellschaft für Immobilien hat sicherzustellen, dass die Summe der für Rechnung des Immobilienfonds den Grundstücks-Gesellschaften insgesamt gewährten Darlehen 10 vH des Wertes des Immobilienfonds nicht übersteigt.
+(2) Einer Darlehensgewährung nach Abs. 1 steht gleich, wenn ein Dritter im Auftrag der Kapitalanlagegesellschaft für Immobilien der Grundstücks-Gesellschaft ein Darlehen im eigenen Namen für Rechnung des Immobilienfonds gewährt.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40043700","since":"2003-09-01"} -->
+
+§ 25. (1) Die Kapitalanlagegesellschaft für Immobilien muss die Grundstücks-Gesellschaft, an der sie für Rechnung des Immobilienfonds beteiligt ist, vertraglich verpflichten, monatlich Vermögensaufstellungen bei der Kapitalanlagegesellschaft für Immobilien und der Depotbank einzureichen und diese einmal jährlich an Hand des von einem Abschlussprüfer mit einem Bestätigungsvermerk versehenen Jahresabschlusses der Grundstücks-Gesellschaft vom Bankprüfer der Kapitalanlagegesellschaft für Immobilien prüfen zu lassen. Die Vermögensaufstellungen sind bei den Bewertungen zur laufenden Preisermittlung zu Grunde zu legen.
+(2) Die im Jahresabschluss oder der Vermögensaufstellung der Grundstücks-Gesellschaft ausgewiesenen Grundstücke sind mit dem Wert anzusetzen, der von mindestens zwei Sachverständigen gemäß § 29 Abs. 1 festgestellt wurde. § 29 Abs. 2 zweiter Satz ist anzuwenden. Die Sachverständigen haben die Grundstücke vor Erwerb der Beteiligung an der Grundstücks-Gesellschaft und danach mindestens einmal jährlich zu bewerten sowie neu zu erwerbende Grundstücke vor ihrem Erwerb. Die sonstigen Vermögensgegenstände der Grundstücks-Gesellschaft sind ebenso wie die sonstigen Vermögensgegenstände des Immobilienfonds zu bewerten. Die aufgenommenen Kredite und sonstigen Verbindlichkeiten sind von diesen Werten abzuziehen.
+(3) Der sich ergebende Wert der Grundstücks-Gesellschaft ist entsprechend der Höhe der Beteiligung unter Berücksichtigung sonstiger wertbeeinflussender Faktoren in den Immobilienfonds einzustellen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40043701","since":"2003-09-01"} -->
+
+§ 26. Die Kapitalanlagegesellschaft für Immobilien hat mit der Grundstücks-Gesellschaft zu vereinbaren, dass die der Kapitalanlagegesellschaft für Immobilien für Rechnung des Immobilienfonds zustehenden Zahlungen, der Liquidationserlös und sonstige der Kapitalanlagegesellschaft für Immobilien für Rechnung des Immobilienfonds zustehende Beträge unverzüglich auf ein Konto des Immobilienfonds bei der Depotbank einzuzahlen sind. Die Depotbank hat zu überwachen, dass diese Vereinbarung getroffen wird.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40043702","since":"2003-09-01"} -->
+
+§ 27. Die Wirksamkeit eines Rechtsgeschäfts wird durch einen Verstoß gegen die Vorschriften der §§ 23 bis 26 nicht berührt.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40043703","since":"2003-09-01"} -->
+
+§ 28. (1) Die Depotbank hat den Bestand der Beteiligungen an Grundstücks-Gesellschaften laufend zu überwachen. Sie hat ferner zu überwachen, dass beim Erwerb einer Beteiligung die Vorschriften des § 23 beachtet werden.
+(2) Verfügungen über Beteiligungen an Grundstücks-Gesellschaften oder zum Vermögen dieser Gesellschaften gehörende Gegenstände im Sinne des § 21 sowie Änderungen des Gesellschaftsvertrags oder der Satzung bedürfen der Zustimmung der Depotbank. Durch Vereinbarung zwischen Kapitalanlagegesellschaft für Immobilien und Grundstücks-Gesellschaft sind die Befugnisse der Depotbank nach Satz 1 sicherzustellen. Die Depotbank muss einer Verfügung oder Änderung nach Satz 1 zustimmen, wenn dies mit den Vorschriften dieses Gesetzes und den Fondsbestimmungen vereinbar ist und die Interessen der Anteilinhaber gewahrt werden. Stimmt die Depotbank zu, obwohl die Voraussetzungen nicht vorliegen, so berührt dies die Wirksamkeit der Verfügung oder Änderung nicht.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40043704","since":"2003-09-01"} -->
+
+**Bewertung der Vermögenswerte**
+§ 29. (1) Die Kapitalanlagegesellschaft für Immobilien hat in den Fondsbestimmungen die Bewertung der Vermögenswerte gemäß § 21 zu regeln. Für die Bewertung sind von der Kapitalanlagegesellschaft für Immobilien mindestens zwei von ihr und der Depotbank unabhängige, fachlich geeignete Sachverständige für das Fachgebiet der Immobilienschätzung und -bewertung beizuziehen. Die Bestellung der Sachverständigen erfolgt durch die Geschäftsleitung der Kapitalanlagegesellschaft für Immobilien im Einvernehmen mit der Depotbank und mit Zustimmung des Aufsichtsrates der Kapitalanlagegesellschaft für Immobilien. Für die unabhängigen Sachverständigen gelten die Ausschließungsgründe des § 62 BWG, mit Ausnahme von § 62 Z 6a BWG, sinngemäß. Für Fehlverhalten der Sachverständigen haften neben den Sachverständigen auch die Kapitalanlagegesellschaft für Immobilien und die Depotbank zur ungeteilten Hand und zwar wie für einen Erfüllungsgehilfen gemäß § 1313a ABGB.
+(2) Die Bewertung der Vermögenswerte gemäß § 21 hat nach den allgemein anerkannten Bewertungsgrundsätzen und mindestens einmal jährlich zu erfolgen, jedenfalls aber bei Erwerb, Veräußerung oder Belastung derartiger Vermögenswerte, bei Anordnung einer Bewertung durch die Depotbank aus besonderem Anlass sowie in sonstigen, in den Fondsbestimmungen vorgesehenen Fällen. Den jeweiligen Berechnungen für die Wertermittlung des Immobilienfonds und seiner Anteile ist der arithmetische Mittelwert der zum gleichen Stichtag erfolgten Bewertungen der zwei oder mehreren Sachverständigen gemäß Abs. 1 zu Grunde zu legen.
+(3) Bei einer Beteiligung nach § 23 hat die Kapitalanlagegesellschaft für Immobilien in den Vermögensaufstellungen (Rechenschaftsberichten/Halbjahresberichten) die Angaben für die einzelnen Grundstücke und sonstigen Vermögensgegenstände der Grundstücks-Gesellschaft aufzuführen, als ob es sich um eine Direktveranlagung des Fonds handeln würde, und besonders zu kennzeichnen. Zusätzlich sind anzugeben:
+- 1. Firma, Rechtsform und Sitz der Grundstücks-Gesellschaft,
+- 2. das Gesellschaftskapital,
+- 3. die Höhe der Beteiligung und der Zeitpunkt ihres Erwerbs durch die Kapitalanlagegesellschaft für Immobilien und
+- 4. Zahl und Beträge der durch die Kapitalanlagegesellschaft für Immobilien oder Dritte nach § 24 gewährten Darlehen.
+(4) Der Bankprüfer der Kapitalanlagegesellschaft für Immobilien hat bei der Gründung und in der Folge jeweils bei der Prüfung des Rechenschaftsberichtes Stellung zu nehmen, ob die Sachverständigen gemäß Abs. 1 ordnungsgemäß bestellt worden sind und die übrigen Voraussetzungen der Abs. 1 bis 3 vorliegen. Wenn diese Voraussetzungen fehlen oder wegfallen, hat der Bankprüfer diesen Umstand der Depotbank und der Finanzmarktaufsichtsbehörde unverzüglich anzuzeigen. Die Finanzmarktaufsichtsbehörde trifft keine Haftung für die Auswahl und die Eignung der Sachverständigen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40043705","since":"2003-09-01"} -->
+
+**Risikomischung**
+§ 30. Die Fondsbestimmungen müssen die Mindestanzahl der für den Immobilienfonds zu erwerbenden Vermögenswerte gemäß § 21 sowie den höchstmöglichen Wert eines einzelnen derartigen Vermögenswertes im Verhältnis zum gesamten Fondsvermögen festsetzen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40043706","since":"2003-09-01"} -->
+
+**Anlaufzeit**
+§ 31. Die Fondsbestimmungen müssen den Zeitraum bestimmen, der für die Erreichung der Mindestanzahl gemäß § 30 zur Verfügung steht.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40043707","since":"2003-09-01"} -->
+
+**Liquiditätsvorschriften**
+§ 32. (1) Die Kapitalanlagegesellschaft für Immobilien hat vom Fondsvermögen eines Immobilienfonds einen Betrag, der mindestens 10 vH des Fondsvermögens (ohne Erträgnisse) entspricht, in Bankguthaben mit einer Kündigungsfrist von längstens einem Jahr oder in Teilschuldverschreibungen, Kassenobligationen, Wandelschuldverschreibungen, Pfandbriefen, Kommunalschuldverschreibungen und Bundesschatzscheinen mit einer jeweiligen Restlaufzeit von längstens drei Jahren zu unterhalten.
+(2) Nach Maßgabe der Fondsbestimmungen dürfen neben den Erträgnissen Bankguthaben, Teilschuldverschreibungen, Kassenobligationen, Wandelschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen und Bundesschatzscheine bis zu einer Höhe von 40 vH des Fondsvermögens und bis zu einer Höhe von 15 vH des Fondsvermögens bei der selben Kreditinstitutsgruppe (§ 30 BWG) als Schuldner gehalten werden.
+(3) Anteile an geldmarktnahen Kapitalanlagefonds sind Bankguthaben in Anwendung der Abs. 1 und 2 gleichzuhalten.
+(4) Die Rechtswirksamkeit des Erwerbes von Wertpapieren sowie der Veranlagung in Bankguthaben wird durch einen Verstoß gegen die Abs. 1 bis 3 nicht berührt.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40043708","since":"2003-09-01"} -->
+
+**Derivative Produkte**
+§ 33. Für einen Immobilienfonds dürfen und zwar ausschließlich zu Absicherungszwecken Devisenkurssicherungsgeschäfte, Devisenoptionsgeschäfte und Finanzterminkontrakte im Hinblick auf eine ordentliche Verwaltung des Fondsvermögens unter den folgenden Voraussetzungen und Beschränkungen getätigt werden, sofern diese Geschäfte in den Fondsbestimmungen unter Angabe der Märkte ausdrücklich vorgesehen sind:
+- 1. Devisenkurssicherungsgeschäfte:
+  - a) zur Absicherung von Währungsrisiken dürfen für einen Immobilienfonds Devisen auf Termin verkauft werden, soweit verkauften Devisen Vermögensgegenstände des Fondsvermögens im gleichen Umfang und in der gleichen Währung gegenüberstehen;
+  - b) ein offenes Devisen-Terminverkaufsgeschäft darf vorzeitig durch ein entsprechendes kompensierendes Devisenkaufgeschäft geschlossen werden;
+  - c) in den Geschäftsunterlagen hat die Kapitalanlagegesellschaft für Immobilien festzuhalten, dass der Devisenverkauf auf Termin zur Kurssicherung von in Fremdwährung gehaltenen Vermögensgegenständen des Fondsvermögens dient;
+  - d) die für einen Immobilienfonds getätigten Geschäfte nach lit. a sind mit ihrem jeweiligen Börsen- oder Marktpreis zu bewerten. Ist ein Börsen- oder Marktpreis nicht verfügbar, so ist die Option mit einem Preis anzusetzen, der unter Einbeziehung sämtlicher erkennbarer Chancen und Risiken dem Marktpreis in wirtschaftlich vernünftiger Weise am nächsten kommt;
+  - e) die Kapitalanlagegesellschaft für Immobilien hat die Depotbank über den Abschluss und die Abwicklung von Kurssicherungsgeschäften für Rechnung eines Immobilienfonds laufend zu unterrichten.
+- 2. Devisenoptionsgeschäfte:
+  - a) zur Absicherung von Währungsrisiken dürfen für einen Immobilienfonds auch Devisen-Verkaufsoptionen gekauft bzw. Devisen-Kaufoptionen verkauft werden, wenn die Optionen an einer in- oder ausländischen Börse zum Börsenterminhandel zugelassen sind und soweit den verkauften bzw. veroptionierten Devisen Vermögensgegenstände des Fondsvermögens im gleichen Umfang und in der gleichen Währung gegenüberstehen. Im Rahmen der Absicherung von Währungsrisiken ist den Kapitalanlagegesellschaften für Immobilien auch der Verkauf von Devisen-Verkaufsoptionen und der Kauf von Devisen-Kaufoptionen für das Fondsvermögen gestattet;
+  - b) in den Geschäftsunterlagen hat die Kapitalanlagegesellschaft für Immobilien festzuhalten, dass der Abschluss der Devisen-Optionsgeschäfte zur Kurssicherung von in Fremdwährung gehaltenen Vermögensgegenständen des Fondsvermögens dient;
+  - c) die für einen Immobilienfonds erworbenen oder veräußerten Kauf- und Verkaufsoptionen sind mit ihrem jeweiligen Börsen- oder Marktpreis zu bewerten. Ist ein Börsen- oder Marktpreis nicht verfügbar, so ist die Option mit einem Preis anzusetzen, der unter Einbeziehung sämtlicher erkennbarer Chancen und Risiken dem Marktpreis in wirtschaftlich vernünftiger Weise am nächsten kommt;
+  - d) die Kapitalanlagegesellschaft für Immobilien hat die Depotbank über den Abschluss und die Abwicklung von Optionsgeschäften für Rechnung eines Immobilienfonds laufend zu unterrichten.
+- 3. Finanzterminkontrakte:
+  - a) für einen Immobilienfonds dürfen ausschließlich an einer in- oder ausländischen Börse gehandelte Zins- und Währungsterminkontrakte (Finanzterminkontrakte) zur Absicherung von Vermögensgegenständen des Fondsvermögens verkauft werden;
+  - b) Zinsterminkontrakte dürfen nur verkauft werden, soweit den Kontrakten im Fondsvermögen Vermögensgegenstände mit Zinsrisken in dieser Währung gegenüberstehen. Gegengeschäfte zur Deckung dieser Geschäfte sind zulässig;
+  - c) Währungsterminkontrakte dürfen nur verkauft werden, soweit den Kontrakten im Fondsvermögen Vermögensgegenstände mit Fremdwährungsrisken gegenüberstehen. Gegengeschäfte zur Deckung dieser Geschäfte sind zulässig;
+  - d) in den Geschäftsunterlagen hat die Kapitalanlagegesellschaft für Immobilien festzuhalten, dass der Verkauf der Finanzterminkontrakte der Absicherung von Vermögensgegenständen des Fondsvermögens dient;
+  - e) die für einen Immobilienfonds gekauften oder verkauften Finanzterminkontrakte sind mit ihrem jeweiligen Börsen- oder Marktpreis zu bewerten. Ist ein Börsen- oder Marktpreis nicht verfügbar, so ist der Finanzterminkontrakt mit einem Preis anzusetzen, der unter Einbeziehung sämtlicher erkennbarer Chancen und Risken dem Marktpreis in wirtschaftlich vernünftiger Weise am nächsten kommt;
+  - f) die Kapitalanlagegesellschaft für Immobilien hat die Depotbank über den Abschluss und die Abwicklung von Finanzterminkontrakten für Rechnung eines Immobilienfonds laufend zu unterrichten.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40043709","since":"2003-09-01"} -->
+
+**Fondsbestimmungen**
+§ 34. (1) Die Geschäftsleitung der Kapitalanlagegesellschaft für Immobilien hat Fondsbestimmungen aufzustellen, die das Rechtsverhältnis der Anteilinhaber zur Kapitalanlagegesellschaft für Immobilien sowie zur Depotbank regeln. Nach Zustimmung des Aufsichtsrates der Kapitalanlagegesellschaft für Immobilien sind sie der Depotbank zur Zustimmung vorzulegen. Die Fondsbestimmungen bedürfen der Bewilligung der Finanzmarktaufsichtsbehörde, sofern es sich nicht um einen Immobilienspezialfonds (§ 1 Abs. 3) handelt. Diese Bewilligung ist zu erteilen, wenn die Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widersprechen.
+(2) Die Fondsbestimmungen haben außer den sonst in diesem Bundesgesetz vorgeschriebenen Angaben Bestimmungen darüber zu enthalten:
+- 1. ob die Anteilscheine auf Inhaber oder auf Namen lauten;
+- 2. nach welchen Grundsätzen die Immobilien ausgewählt werden, die für den Fonds erworben werden;
+- 3. welcher Anteil des Fondsvermögens höchstens in Bankguthaben bzw. in Forderungswertpapieren gehalten werden darf;
+- 4. in welcher Höhe ein Mindestanteil des Fondsvermögens in Bankguthaben bzw. in Forderungswertpapieren zu halten ist;
+Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als sie für künftige Instandsetzungen von Gegenständen des Fondsvermögens erforderlich sind;
+- 5. die Grundsätze für Vorschaurechnungen für die Entwicklung und Erhaltung des Fondsvermögens;
+- 6. welche Vergütung die Kapitalanlagegesellschaft für Immobilien für die Verwaltung des Fonds erhält und welche Aufwendungen ihr zu ersetzen sind;
+- 7. ob und bejahendenfalls in welcher Höhe bei der Ausgabe der Anteilscheine dem errechneten Anteilswert ein Aufschlag zur Deckung der Ausgabekosten der Kapitalanlagegesellschaft für Immobilien zugerechnet werden darf;
+- 8. inwieweit der Jahresertrag an die Anteilinhaber auszuschütten ist. Hiebei kann auch bestimmt werden, dass für einen Immobilienfonds mehrere Gattungen von Anteilscheinen ausgegeben werden, nämlich Anteilscheine, die Anspruch auf jährliche Ausschüttungen des Jahresertrages an die Anteilinhaber verbriefen (Ausschüttungsanteilscheine) und Anteilscheine, die keinen Anspruch auf Ausschüttungen des Jahresertrages an die Anteilinhaber verbriefen (thesaurierende Anteilscheine);
+- 9. zu welchen Zeitpunkten der Wert der Anteile zu ermitteln ist;
+- 10. ob und bejahendenfalls in welcher Höhe bei der Rücknahme von Anteilscheinen vom Rücknahmepreis eine Vergütung für die Kapitalanlagegesellschaft für Immobilien abgezogen werden darf;
+- 11. welche Vergütung die Depotbank bei Abwicklung des Immobilienfonds erhält.
+(3) Die Kapitalanlagegesellschaft für Immobilien darf die Fondsbestimmungen mit Zustimmung ihres Aufsichtsrates und mit Zustimmung der Depotbank ändern; die Änderung bedarf der Bewilligung der Finanzmarktaufsichtsbehörde, sofern es sich nicht um einen Immobilienspezialfonds (§ 1 Abs. 3) handelt. Diese Bewilligung ist zu erteilen, wenn die Änderung der Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widerspricht. Die Änderung ist zu veröffentlichen, sofern es sich nicht um einen Immobilienspezialfonds (§ 1 Abs. 3) handelt. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft.
+(4) Immobilienfonds im Sinne des § 1 Abs. 1 dürfen, wenn die Fondsbestimmungen nach Abs. 1 bewilligt wurden, nur mit Zustimmung aller Anteilinhaber in Immobilienspezialfonds (§ 1 Abs. 3) umgewandelt werden.
+(5) Die Kapitalanlagegesellschaft für Immobilien hat der Finanzmarktaufsichtsbehörde und der Oesterreichischen Nationalbank unverzüglich jeweils nach dem 30. Juni und 31. Dezember in der Form einer Sammelaufstellung die im abgelaufenen Halbjahr aufgelegten und geschlossenen Immobilienspezialfonds (§ 1 Abs. 3) anzuzeigen. In der Aufstellung sind außer der Bezeichnung der Immobilienspezialfonds, die Zahl der Anleger, die Depotbank sowie das Geschäftsjahr anzugeben. Tritt bei einem bereits angezeigten Immobilienspezialfonds eine Änderung dieser Angaben ein, so ist dies der Finanzmarktaufsichtsbehörde und der Oesterreichischen Nationalbank innerhalb von zwei Monaten nach Wirksamwerden der Änderung anzuzeigen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40043710","since":"2003-09-01"} -->
+
+**Depotbank**
+§ 35. (1) Die Geschäftsleitung der Kapitalanlagegesellschaft für Immobilien hat mit Zustimmung des Aufsichtsrates eine Depotbank zu bestellen. Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist, oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung und der Wechsel der Depotbank bedarf der Bewilligung der Finanzmarktaufsichtsbehörde. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben einer Depotbank gewährleistet. Die Bestellung und der Wechsel der Depotbank ist zu veröffentlichen, die Veröffentlichung hat den Bewilligungsbescheid anzuführen. Auf Antrag der Kapitalanlagegesellschaft für Immobilien kann die Auswahl der Depotbank für Immobilienspezialfonds von der Finanzmarktaufsichtsbehörde allgemein bewilligt werden.
+(2) Die Depotbank hat die Ausgabe und Rücknahme der Anteilscheine sowie die Verwahrung der zu einem Immobilienfonds gehörigen Wertpapiere durchzuführen und die zum Immobilienfonds gehörigen Konten zu führen. Der Depotbank ist bei allen für einen Immobilienfonds abgeschlossenen Geschäften unverzüglich der Gegenwert für die von ihr geführten Depots und Konten des Fonds zur Verfügung zu stellen. Dies gilt insbesondere für die Ausgabe der Anteilscheine und deren Rücknahme. Die Depotbank zahlt die Gewinnanteile für die Anteilinhaber aus. Die Depotbank hat den Bestand an Vermögenswerten gemäß § 21 sowie den Bestand der zum Fondsvermögen gehörenden Geldbeträge, Wertpapiere und sonstigen Vermögenswerte laufend zu überwachen. Sie ist befugt, jederzeit die Bücher und Schriften der Kapitalanlagegesellschaft für Immobilien einzusehen, soweit sich diese auf Vermögensgegenstände der Immobilienfonds beziehen. Streitigkeiten zwischen der Depotbank und der Kapitalanlagegesellschaft für Immobilien nach diesem Bundesgesetz, soweit es sich nicht um bürgerliche Rechtsstreitigkeiten handelt, die dem Prozessgericht zugewiesen sind, entscheidet das Gericht im Außerstreitverfahren.
+(3) Die der Kapitalanlagegesellschaft für Immobilien nach den Fondsbestimmungen für die Verwaltung zustehende Vergütung und der Ersatz für die mit der Verwaltung zusammenhängenden Aufwendungen sind von der Depotbank zu Lasten der für den Fonds geführten Konten zu bezahlen. Die Depotbank darf die ihr für ihre Tätigkeit zustehende Vergütung dem Fonds anlasten. Bei diesen Maßnahmen kann die Depotbank nur auf Grund eines Auftrages der Kapitalanlagegesellschaft für Immobilien handeln.
+(4) Die Depotbank ist berechtigt und verpflichtet, im eigenen Namen gemäß § 37 EO durch Klage Widerspruch zu erheben, wenn auf einen zu einem Immobilienfonds gehörigen Vermögensgegenstand Exekution geführt wird, sofern es sich nicht um eine gemäß diesem Bundesgesetz rechtmäßig begründete Forderung gegen den Immobilienfonds handelt.
+(5) Die Depotbank hat bei der Wahrnehmung ihrer Aufgaben die Bestimmungen dieses Bundesgesetzes und die Fondsbestimmungen und die Interessen der Anteilinhaber zu beachten. Die Depotbank haftet gegenüber der Kapitalanlagegesellschaft für Immobilien und den Anteilinhabern für jede Schädigung, die durch ihre schuldhafte Pflichtverletzung verursacht worden ist.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40043711","since":"2003-09-01"} -->
+
+**Einschränkung der Werbung für Anteilscheine**
+§ 36. (1) Die Werbung für Anteilscheine darf nur unter gleichzeitigem Hinweis auf den veröffentlichten Prospekt, auf dessen allfällige Änderungen sowie auf das Veröffentlichungsorgan, das Erscheinungsdatum, das Datum der Einschaltung im Amtsblatt zur Wiener Zeitung sowie auf allfällige Abholstellen erfolgen. § 4 KMG gilt sinngemäß.
+(2) Die Werbung für Anteile an Immobilienfonds, in denen auf die vergangene Wertentwicklung des Fonds Bezug genommen wird, hat einen Hinweis zu enthalten, aus welchem hervorgeht, dass die Wertentwicklung der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Entwicklung eines Fonds zulässt.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40043712","since":"2003-09-01"} -->
+
+**Strafbestimmungen**
+§ 37. (1) Wer in einem veröffentlichten Prospekt eines Immobilienfonds oder in einer einen solchen Prospekt ändernden oder ergänzenden Angabe oder in einem Rechenschafts- oder Halbjahresbericht eines Immobilienfonds über erhebliche Umstände unrichtige vorteilhafte Angaben macht oder nachteilige Tatsachen verschweigt, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor die für den Erwerb erforderliche Leistung erbracht worden ist, den Erwerb der Fondsanteile verhindert. Der Täter ist auch dann nicht zu bestrafen, wenn die Leistung ohne sein Zutun nicht erbracht wird, er sich jedoch in Unkenntnis dessen freiwillig und ernsthaft bemüht, sie zu verhindern.
+(3) Die Strafbarkeit nach Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben, sofern sich die Schadensgutmachung auf die gesamte für den Erwerb erforderliche Leistung einschließlich der damit verbundenen Nebenkosten bezieht.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40043713","since":"2003-09-01"} -->
+
+§ 38. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen, wer entgegen der Bestimmung des § 36 wirbt.
+(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der Finanzmarktaufsichtsbehörde mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen, wer, ohne hiezu berechtigt zu sein, die Bezeichnungen “Immobilien-Kapitalanlagefonds”, “Kapitalanlagefonds für Immobilien”, “Immobilienfonds”, “Immobilieninvestmentfonds”, “Immobilieninvestmentanteilschein” oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen oder die Bezeichnung “mündelsicher” oder gleichbedeutende Bezeichnungen oder Abkürzungen entgegen § 20 führt.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40043714","since":"2003-09-01"} -->
+
+**Zwangsstrafe**
+§ 39. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG, die Rücknahme der Bewilligung gemäß § 35 tritt.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40043715","since":"2003-09-01"} -->
+
+**Steuern**
+§ 40. (1) Ausschüttungen eines Immobilienfonds von Gewinnen gemäß § 14 sind beim Anteilsinhaber steuerpflichtige Einnahmen. Ausschüttungen aus Bewirtschaftungsgewinnen (§ 14 Abs. 2 Z 1) sowie aus Aufwertungsgewinnen (§ 14 Abs. 2 Z 2) gelten dabei als Einkünfte gemäß § 27 des Einkommensteuergesetzes 1988. Gewinne ausländischer Immobilien bleiben dabei außer Ansatz, wenn auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung die Einkünfte dieser Immobilie von der Besteuerung ausgenommen sind. Ansonsten hat sowohl beim Ausgleich von Verlusten innerhalb als auch zwischen den einzelnen Gewinnarten gemäß § 14 Abs. 2 Z 1 bis 3 zunächst vorrangig der Gewinn mit Verlusten aus Immobilien desselben Landes danach ein Ausgleich mit Immobilien eines anderen Landes zu erfolgen, sofern es sich nicht um Verluste aus Immobilien handelt, die in einem Land gelegen sind, von denen die Einkünfte dieser Immobilie auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung ausgenommen sind. Ein Ausgleich von Verlusten ausländischer Immobilien mit Gewinnen aus inländischen Immobilien oder mit Gewinnen aus Vermögen gemäß §§ 32 und 33 ist jedenfalls unzulässig.
+(2)
+- 1. Insoweit eine tatsächliche Ausschüttung des Jahresgewinnes unterbleibt, gelten mit der Auszahlung der Kapitalertragsteuer (§ 14 Abs. 1 zweiter Satz) sämtliche nicht ausgeschütteten Gewinne des abgelaufenen Geschäftsjahres an die Anteilinhaber in dem aus dem Anteilsrecht sich ergebenem Ausmaß als ausgeschüttet (ausschüttungsgleiche Erträge). Wird diese Auszahlung nicht innerhalb von vier Monaten nach Ende des Geschäftsjahres vorgenommen, gelten die nicht ausgeschütteten Jahresgewinne nach Ablauf dieser Frist als ausgeschüttet. Werden nachweislich diese Gewinne später tatsächlich ausgeschüttet, so sind sie steuerfrei. Wird vor diesen Zeitpunkten oder während des Geschäftsjahres das Anteilsrecht veräußert, so ist eine Ausschüttung zum Veräußerungszeitpunkt anzunehmen. Die Bestimmungen des § 20 Abs. 2 des Einkommensteuergesetzes 1988 und des § 12 Abs. 2 des Körperschaftsteuergesetzes 1988 sind auf Abschreibungen auf den niedrigeren Teilwert und auf Verluste aus der Veräußerung der Anteilscheine anzuwenden. Liegt kein öffentliches Anbot der Anteilscheine eines Fonds sowohl in rechtlicher als auch in tatsächlicher Hinsicht an einen unbestimmten Personenkreis vor, gelten zusätzlich die nicht gemäß § 14 Abs. 4 zu den Aufwertungsgewinnen zählenden realisierten und nicht realisierten Wertveränderungen von Immobilien als ausgeschüttete steuerpflichtige Einnahmen.
+- 2. Die ausschüttungsgleichen Erträge sind durch einen steuerlichen Vertreter den Abgabenbehörden unter Anschluss der notwendigen Unterlagen nachzuweisen. Als steuerlicher Vertreter können inländische Kreditinstitute oder inländische Wirtschaftstreuhänder bestellt werden. Das Erfordernis des steuerlichen Vertreters entfällt bei Nachweis durch ein inländisches Kreditinstitut für einen von ihm selbst verwalteten inländischen Immobilienfonds. Der Bundesminister für Finanzen kann durch Verordnung festlegen, dass die für den Nachweis erforderlichen Daten innerhalb einer bestimmten Frist im Wege des Datenaustausches oder der automationsgestützten Datenübertragung bekannt gegeben werden. Es kann dabei auch die Mitübermittlung anderer im Rechenschaftsbericht enthaltener oder daraus ableitbarer abgabenrechtlicher relevanter Umstände angeordnet werden. In der Verordnung kann vorgesehen werden, sich einer bestimmten geeigneten privaten oder öffentlich-rechtlichen Übermittlungsstelle zu bedienen.
+(3) Für eine allfällige Besteuerung der Anteilinhaber gemäß § 30 Abs. 1 Z 1 lit. b des Einkommensteuergesetzes 1988 ist der Zeitpunkt des Erwerbes und der Veräußerung der Anteilscheine maßgebend, wobei eine Besteuerung gemäß § 30 Abs. 1 Z 1 lit. a des Einkommensteuergesetzes 1988 keine Anwendung findet. Als Veräußerung gilt auch die Auszahlung von Anteilscheinen gemäß § 11. Bei der Veräußerung ist der Unterschiedsbetrag zwischen dem Veräußerungserlös und den Anschaffungskosten um tatsächlich ausgeschüttete steuerfreie Ausschüttungen zu erhöhen sowie um im Veräußerungserlös enthaltene als zugeflossen geltende ausschüttungsgleiche Erträge insoweit zu kürzen, als diese beim Veräußerer steuerpflichtige Einnahmen gebildet haben. Der Umtausch von Anteilen an einem Immobilienfonds auf Grund der Zusammenlegung von Fondsvermögen gemäß § 3 Abs. 2 oder eines Anteilserwerbs gemäß § 15 Abs. 4 gilt nicht als Tausch. Der Fristenlauf des § 30 Abs. 1 Z 1 lit. b des Einkommensteuergesetzes 1988 wird durch einen derartigen Umtausch nicht unterbrochen.
+(4) Werden Anteilscheine nicht in tatsächlicher und rechtlicher Hinsicht an einen unbestimmten Personenkreis angeboten, und erfolgt eine Veranlagung, sind die Ausschüttungen oder als ausgeschüttet geltende Gewinne gemäß 14 Abs. 4 um ein Viertel zu erhöhen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40043716","since":"2003-09-01"} -->
+
+§ 41. (1) Für die Bewertung von Anteilscheinen finden die Bestimmungen der §§ 15 bis 85 des Bewertungsgesetzes 1955 keine Anwendung.
+(2) Durch Ausgabe, Rücknahme oder Übertragung von Anteilen an einem Immobilienfonds verwirklichte Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 sind von der Grunderwerbsteuer befreit.
+(3) Werden durch Übertragung oder Zusammenlegung nach § 3 Abs. 2 oder § 15 Abs. 4 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
+(4) Werden durch die Einbringung von Vermögensgegenständen im Sinne des § 21 von mit eigenem Rechnungskreis eingerichtetem Sondervermögen von Aktiengesellschaften, für welche Genussrechte im Sinne des § 174 Aktiengesetz begeben sind, sowie von Aktiengesellschaften, deren nahezu ausschließlicher Zweck die Verwaltung von Immobilienvermögen ist, gegen Erwerb von Anteilscheinen in einen Immobilienfonds, Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen. Dies gilt nur dann, wenn das Sondervermögen und die Aktiengesellschaft zum 1. September 2003 bestanden hat, und die Anteilscheine an den Immobilienfonds im Zuge einer unmittelbar daran anschließenden Liquidation des Sondervermögens oder der Aktiengesellschaft an die Genussrechts- oder Aktieninhaber durchgereicht werden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40043717","since":"2003-09-01"} -->
+
+§ 42. (1) Die Bestimmungen des § 42 Abs. 2 und 4 des Investmentfondsgesetzes 1993 sowie der §§ 40 und 41 sind auch auf ausländische Immobilienfonds anzuwenden. Als solcher gilt, ungeachtet der Rechtsform, jede einem ausländischen Recht unterstehende Veranlagungsgemeinschaft in Immobilien (§ 14 Kapitalmarktgesetz), die nach Gesetz, Satzung oder tatsächlicher Übung nach den Grundsätzen der Risikostreuung im Sinne dieses Gesetzes errichtet ist.
+(2) Soweit Gewinne aus inländischen Immobilienfonds zur Steuerabgeltung nach § 97 des Einkommensteuergesetzes 1988 führen würden, sind vergleichbare Gewinne ausländischer Immobilienfonds als Sondereinkunft mit einem Einkommensteuersatz von 25% zu versteuern. § 37 Abs. 8 des Einkommensteuergesetzes 1988 ist sinngemäß anzuwenden. Es kann dabei ein Antrag in analoger Anwendung des § 97 Abs. 4 des Einkommensteuergesetzes 1988 gestellt werden.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40043718","since":"2003-09-01"} -->
+
+**Vollzugsklausel**
+§ 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40043719","since":"2003-09-01"} -->
+
+**In-Kraft-Treten**
+§ 44. Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->
+
+**Anlage A**
+**Schema A**
+**Schema für den Prospekt über die Kapitalanlagegesellschaft für Immobilien und den Immobilienfonds**
+**Abschnitt I**
+**Angaben über die Kapitalanlagegesellschaft für Immobilien**
+- 1. Firma und Sitz; Rechtsform; Gründungszeitpunkt; Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt; Angabe des Registers und der Registereintragung; geltende Rechtsordnung
+- 2. Angabe sämtlicher von der Gesellschaft verwalteter Immobilienfonds
+- 3. Name und Funktion der Mitglieder der Geschäftsleitung und des Aufsichtsrates
+- 4. Höhe des Grund(Stamm)kapitals der Gesellschaft; nicht eingezahlte Beträge des gezeichneten Kapitals
+- 5. Geschäftsjahr
+- 6. Angabe der Aktionäre (Gesellschafter), die auf die Gesellschaft unmittelbar oder mittelbar einen beherrschenden Einfluss ausüben oder ausüben können.
+**Abschnitt II**
+**Angaben über den Immobilienfonds**
+- 1. Bezeichnung des Fonds
+- 2. Zeitpunkt der Gründung des Fonds
+- 3. Angabe der Stelle, bei der die Fondsbestimmungen sowie die
+nach dem ImmoInvFG vorgesehenen Berichte erhältlich sind
+- 4. Die steuerliche Behandlung des Anteilscheines
+- 5. Stichtag für den Rechnungsabschluss und Angabe der Häufigkeit
+und Form der Ausschüttung
+- 6. Name des Bankprüfers
+- 7. Voraussetzungen, unter denen die Verwaltung des Fonds
+gekündigt werden kann; Kündigungsfrist
+- 8. Angabe der Art und der Hauptmerkmale der Anteile, insbesondere:
+  - - Originalurkunden oder Zertifikate über diese Urkunden, Eintragung in einem Register oder auf einem Konto
+  - - Merkmale der Anteile: Namens- oder Inhaberpapiere, gegebenenfalls Angabe der Stückelung
+  - - Rechte der Anteilinhaber, insbesondere bei Kündigung
+  - - Je Immobilie: Anschaffungskosten, vermietbare Flächen, Errichtungsjahr, Summe der Kosten der durchgeführten Instandsetzungs-, Instandhaltungs-, Erhaltungs- und Verbesserungsarbeiten, Summe der Kosten geplanter Instandsetzungs-, Instandhaltungs-, Erhaltungs- und Verbesserungsarbeiten, Art der Betriebskostenverrechnung
+  - - Bücherliche Belastung und sonstige Belastungen, soweit sie für die Wertermittlung von wesentlicher Bedeutung sind, je Immobilie
+  - - Darstellung des Kaufpreises der angebotenen Veranlagung samt aller Nebenkosten
+  - - Art und Umfang der grundbücherlichen Sicherung der Veranlagung
+  - - Projektierte Rentabilität und Berechnungsmethode der Rentabilität
+- 9. Angabe der Börsen oder Märkte, an denen die Anteile amtlich notiert oder gehandelt werden
+- 10. Modalitäten und Bedingungen für die Ausgabe und den Verkauf der Anteile
+- 11. Modalitäten und Bedingungen der Rücknahme oder Auszahlung der Anteile und Voraussetzungen, unter denen diese ausgesetzt werden kann
+- 12. Beschreibung der Regeln für die Ermittlung und Verwendung der Erträge und Beschreibung der Ansprüche der Anteilinhaber auf Erträge
+- 13. Beschreibung der Anlageziele des Immobilienfonds, einschließlich der finanziellen Ziele (zum Beispiel Kapital- oder Ertragssteigerung), der Anlagepolitik (zum Beispiel Immobilienspezialisierung auf geographische Gebiete oder Wirtschaftsbereiche), etwaiger Beschränkungen bei dieser Anlagepolitik sowie der Angabe der Befugnisse der Kreditaufnahme, von denen bei der Verwaltung des Immobilienfonds Gebrauch gemacht werden kann
+- 14. Bewertungsgrundsätze
+- 15. Ermittlung der Verkaufs- oder Ausgabe- und der Auszahlungs- oder Rücknahmepreise der Anteile, insbesondere:
+  - - Methode und Häufigkeit der Berechnung dieser Preise
+  - - Angaben der mit dem Verkauf, der Ausgabe, der Rücknahme oder Auszahlung der Anteile verbundenen Kosten
+  - - Angaben von Art, Ort und Häufigkeit der Veröffentlichung dieser Preise
+- 16. Angaben über die Methode, die Höhe und die Berechnung der zu Lasten des Immobilienfonds gehenden Vergütungen für die Kapitalanlagegesellschaft für Immobilien, die Depotbank oder Dritte und der Unkostenerstattungen an die Kapitalanlagegesellschaft für Immobilien, die Depotbank oder Dritte durch den Immobilienfonds
+- 17. sofern Dienste externer Beratungsfirmen oder Anlageberater in Anspruch genommen werden und die Vergütungen hiefür zu Lasten des Immobilienfonds gehen, Angaben über:
+  - - den Namen der Firma oder des Beraters
+  - - Einzelheiten des Vertrages mit der Verwaltungsgesellschaft oder der Investmentgesellschaft, die für die Anteilinhaber von Interesse sind
+  - - andere Tätigkeiten von Bedeutung
+**Abschnitt III**
+**Angaben über die Depotbank**
+    - 1. Firma, Rechtsform; Sitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt
+    - 2. Angaben über den Vertrag der Depotbank mit der Kapitalanlagegesellschaft für Immobilien
+    - 3. Haupttätigkeit der Depotbank
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40043721","since":"2003-09-01"} -->
+
+**Anlage B**
+**Schema B**
+**Schema für die Informationen über den Immobilienfonds, die in den periodischen Berichten enthalten sein müssen**
+- 1. Vermögensstand
+  - - Wertpapiere
+  - - Immobilien und immobiliengleiche Rechte
+    - a) Lage und regionale Verteilung
+    - b) Größe
+    - c) Errichtungsjahr
+    - d) Anschaffungsjahr
+    - e) Anschaffungskosten, getrennt nach Kaufpreis und Nebenkosten, oder Herstellungskosten
+    - f) Vermietbare Flächen
+    - g) Art der Betriebskostenverrechnung
+    - h) Summe der Kosten durchgeführter Instandsetzungen, Instandhaltungen, Erhaltungsarbeiten, Verbesserungsarbeiten und Erweiterungen
+    - i) Summe der Kosten geplanter Instandsetzungen, Instandhaltungen, Erhaltungsarbeiten, Verbesserungsarbeiten und Erweiterungen
+    - j) Kosten der Verwaltung, soweit sie nicht unter Betriebskosten verrechnet wurden
+    - k) Baubehördliche Auflagen, sofern für die Wertermittlung von Bedeutung
+    - l) Bücherliche Belastungen und sonstige Belastungen, soweit sie für die Wertermittlung von wesentlicher Bedeutung sind
+    - m) Feuerversicherung, deren Versicherungssumme und Deckungsgrad
+    - n) gewählte Bewertungsansätze
+      - - Bankguthaben
+      - - Sonstiges Vermögen
+      - - Vermögen insgesamt
+      - - Verbindlichkeiten
+      - - Nettobestandswert
+- 2. Anzahl der umlaufenden Anteile
+- 3. Nettobestandswert je Anteil
+- 4. Wertpapierbestand, wobei zu unterscheiden ist zwischen
+  - a) Wertpapieren, die zur amtlichen Notierung an einer Wertpapierbörse zugelassen sind
+  - b) Wertpapieren, die auf einem anderen geregelten Markt gehandelt werden samt folgenden zusätzlichen Angaben:
+    - - es ist je eine Gliederung nach geeigneten Kriterien für den Immobilienfonds (zum Beispiel nach wirtschaftlichen oder geographischen Kriterien, nach Devisen usw.) nach prozentuellen Anteilen am Reinvermögen vorzunehmen; für jeden vorstehend bezeichneten Vermögensgegenstand ist ein Anteil am Gesamtvermögen des Fonds sowie die Emissionswährung, die Nominalverzinsung (soweit vorhanden), der Wertpapierkurs und der Währungskurs anzugeben
+    - - Angaben der Veränderungen in der Zusammensetzung des Vermögensbestandes während des Berichtszeitraumes
+- 5. Angaben über die Entwicklung des Vermögens des Immobilienfonds während des Berichtszeitraumes, die Folgendes umfassen:
+  - - Erträge aus Anlagen
+  - - sonstige Erträge
+  - - Aufwendungen für die Verwaltung
+  - - Aufwendungen für die Depotbank
+  - - sonstige Aufwendungen und Steuern/Gebühren
+  - - Nettoertrag
+  - - Ausschüttungen und wiederangelegte Erträge
+  - - Erhöhung oder Verminderung der Kapitalrechnung
+  - - Mehr- oder Minderwert der Anlagen
+  - - etwaige sonstige Änderungen, welche das Vermögen und die Verbindlichkeiten des Immobilienfonds berühren
+- 6. Vergleichende Übersicht über die letzten fünf Rechnungsjahre, wobei zum Ende jedes Rechnungsjahres Folgendes anzugeben ist:
+  - - Fondsvermögen
+  - - Errechneter Wert je Anteil (Rechenwert)
+  - - Wertentwicklung in Prozent
+  - - bisher ausgewiesene Erträge
+- 7. Angabe des Betrages der bestehenden Verbindlichkeiten aus von der Kapitalanlagegesellschaft für Immobilien für den Immobilienfonds im Berichtszeitraum getätigten Geschäften, wobei nach Kategorien zu differenzieren ist
+- 8. Ausschüttung je Anteil
+- 9. Steuerliche Behandlung des Anteilscheines unter der Annahme,
+dass der Anteilinhaber den Anteil während des gesamten Geschäftsjahres des Fonds besessen hat.
