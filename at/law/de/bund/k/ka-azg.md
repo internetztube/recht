@@ -161,7 +161,7 @@ verrichten.
 (2) Der/die Dienstgeber/in hat die Vornahme von Arbeiten gemäß § 8 Abs. 1 gesondert aufzuzeichnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12113191","since":"1997-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40022377","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 12. (1) Dienstgeber/innen und deren Bevollmächtigte, die
@@ -169,7 +169,7 @@ verrichten.
 - 2. Ruhepausen gemäß § 6 nicht gewähren,
 - 3. die Ruhezeit gemäß § 7 nicht gewähren,
 - 4. die Auflagepflicht gemäß § 9, die Aushangpflicht gemäß § 10 oder die Aufzeichnungspflicht gemäß § 11 verletzen,
-sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 3 000 S bis 30 000 S, im Wiederholungsfall von 5 000 S bis 50 000 S zu bestrafen.
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 13
