@@ -77,19 +77,19 @@ Der Bundesminister für Arbeit, Gesundheit und Soziales kann hinsichtlich der pr
 (8) Für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, entfällt das Erfordernis des Abs. 2 Z 1 für die selbstständige Berufsausübung im Rahmen eines Dienstverhältnisses und für die unselbstständige Berufsausübung als Turnusarzt, wenn sie Ehegatten eines im Rahmen der Freizügigkeit in Österreich im Lohn- oder Gehaltsverhältnis oder selbstständig tätigen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind. Weiters entfällt das Erfordernis des Abs. 2 Z 1 für die unselbständige Berufsausübung als Turnusarzt für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, wenn sie Kinder eines im Rahmen der Freizügigkeit in Österreich beschäftigten oder beschäftigt gewesenen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind und ihr Hauptwohnsitz in Österreich liegt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40048956","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40061481","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 5. (1) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind zur selbstständigen Ausübung des ärztlichen Berufes im Rahmen einer allgemeinmedizinischen Tätigkeit (§ 31 Abs. 1) berechtigt, wenn sie
 - 1. die im § 4 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen,
 - 2. im Besitz eines ärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises gemäß Anhang A der Richtlinie 93/16/EWG zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. Nr. 165 vom 7. Juli 1993 S 1) oder
-- 3. im Besitz eines ärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung nach Artikel 9 Abs. 1, 3 oder 5 der Richtlinie 93/16/EWG oder
+- 3. im Besitz eines ärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung nach Artikel 9 Abs. 1, 3 oder 5 oder Artikel 9a der Richtlinie 93/16/EWG oder
 - 4. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung gemäß Artikel 42b der Richtlinie 93/16/EWG sind und
 - 5. in die Ärzteliste eingetragen worden sind.
 (2) Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind zur selbstständigen Berufsausübung als Fachärzte berechtigt, wenn sie
 - 1. die in § 4 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen,
 - 2. im Besitz eines ärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises gemäß Abs. 1 Z 2, 3 oder 4 und
 - 3. sofern das Sonderfach in Österreich besteht, im Besitz eines fachärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises gemäß Anhang B der Richtlinie 93/16/EWG in Verbindung mit einer entsprechenden Sonderfachbezeichnung gemäß Anhang C der Richtlinie 93/16/EWG oder
-- 4. im Besitz eines fachärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung nach Artikel 9 Abs. 2, 2a, 4 oder 5 der Richtlinie 93/16/EWG oder
+- 4. im Besitz eines fachärztlichen Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung nach Artikel 9 Abs. 2, 2a, 4 oder 5 oder Artikel 9a der Richtlinie 93/16/EWG oder
 - 5. sofern das entsprechende Sonderfach in Österreich besteht, im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises einschließlich einer Bescheinigung gemäß Artikel 42b der Richtlinie 93/16/EWG sind und
 - 6. in die Ärzteliste eingetragen worden sind.
 
@@ -341,13 +341,13 @@ zahnärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform der eingetr
 (7) Für Personen, die selbst keine Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, entfällt das Erfordernis des Abs. 2 Z 1 für die selbstständige Berufsausübung im Rahmen eines Dienstverhältnisses, wenn sie Ehegatten eines im Rahmen der Freizügigkeit in Österreich im Lohn- oder Gehaltsverhältnis oder selbstständig tätigen Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40049080","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40061482","since":"2004-05-01"} -->
 
 § 19. Staatsangehörige der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind zur selbständigen Berufsausübung als Zahnarzt berechtigt, wenn sie
 - 1. die im § 18 Abs. 2 angeführten allgemeinen Erfordernisse erfüllen und
 - 2. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes gemäß Anhang A der Richtlinie 78/686/EWG für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes und für Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. Nr. 233 vom 24. 7. 1978 S 109) oder
-- 3. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich Bescheinigung gemäß Artikel 7 Abs. 1 oder 3 oder Artikel 7a Abs. 1 der Richtlinie 78/686/EWG oder
-- 4. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Arztes einschließlich einer Bescheinigung gemäß Artikel 19 oder 19a der Richtlinie 78/686/EWG,
+- 3. im Besitz eines Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich einer Bescheinigung gemäß Artikel 7 Abs. 1 oder 3, Artikel 7a Abs. 1 oder Artikel 7b Abs. 1, 2, 3 oder 4 der Richtlinie 78/686/EWG oder
+- 4. im Besitz eines Diploms, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Arztes einschließlich einer Bescheinigung gemäß Artikel 19, 19a, 19c oder 19d der Richtlinie 78/686/EWG oder
 - 4a. im Besitz eines Diplomes, Prüfungszeugnisses oder sonstigen Befähigungsnachweises des Zahnarztes einschließlich einer Bescheinigung gemäß Artikel 23b der Richtlinie 78/686/EWG oder
 - 5. im Besitz eines zahnärztlichen Diplomes, Prüfungszeugnisses oder sonstigen zahnärztlichen Befähigungsnachweises im Sinne des Artikels 1 der Richtlinie 81/1057/EWG (ABl. Nr. 385 vom 31. 12. 1981 S 25) sind und
 - 6. in die Ärzteliste eingetragen worden sind.
@@ -425,16 +425,17 @@ auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG übe
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40049269","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40061483","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Ärzteliste**
 § 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) zu führen. Die Liste ist hinsichtlich Namen, Berufsbezeichnungen, sonstiger Titel, Diplomen der Österreichischen Ärztekammer oder der Ärztekammern in den Bundesländern, Verträgen mit den Sozialversicherungsträgern und Krankenfürsorgeanstalten sowie Berufssitz, Dienstort, Zustelladresse oder - bei Ärzten gemäß § 47 - Wohnadresse öffentlich. Die Einsichtnahme in den öffentlichen Teil der Liste sowie die Anfertigung von Abschriften ist jedermann gestattet; für Kopien ist ein von der Österreichischen Ärztekammer festzusetzender Kostenersatz zu leisten. In Ärzteverzeichnissen und bei Auskünften aus der Ärzteliste können von den Ärzten bekannt gegebene medizinische Tätigkeitsbereiche sowie über die Ordinationstelefonnummer hinausgehende Kommunikationseinrichtungen veröffentlicht werden.
 (2) Personen, die die §§ 4, 5, 5a oder 18, 19 oder 19a für die selbständige oder für die unselbständige Ausübung des ärztlichen Berufes vorgeschriebenen Erfordernisse erfüllen und den ärztlichen Beruf als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt, Zahnarzt oder Turnusarzt auszuüben beabsichtigen, haben sich vor Aufnahme ihrer ärztlichen Tätigkeit bei der Österreichischen Ärztekammer im Wege der Landesärztekammern zu melden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen. Vor Aufnahme einer unselbständigen Ausübung des ärztlichen Berufes ist vom Dienstgeber auf dieses Erfordernis hinzuweisen.
+(2a) Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik und der Republik Ungarn, die eine Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin, approbierter Arzt, Facharzt, Zahnarzt oder Turnusarzt im Rahmen eines Dienstverhältnisses anstreben, haben bei der Anmeldung zur Eintragung in die Ärzteliste die Erfüllung der Voraussetzungen für eine Beschäftigung gemäß § 3 in Verbindung mit § 32a des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, nachzuweisen. Dieser Nachweis gilt als ein Erfordernis gemäß §§ 4 Abs. 2 oder 18 Abs. 2 für die Ausübung des ärztlichen Berufes.
 (3) Der Nachweis der gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch eine Strafregisterbescheinigung oder eine vergleichbare Bescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verlässliche Berufsausübung nicht erwarten lässt. Soweit die entsprechenden Rechts- und Verwaltungsvorschriften des betreffenden Heimat- oder Herkunftsstaates die Ausstellung einer Disziplinarstrafregisterbescheinigung oder einer vergleichbaren Bescheinigung vorsehen, ist der Nachweis der Vertrauenswürdigkeit auch durch eine solche Bescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verlässliche Berufsausübung nicht erwarten lässt. Die Nachweise der gesundheitlichen Eignung und der Vertrauenswürdigkeit dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (4) Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum können den Nachweis der Vertrauenswürdigkeit auch durch eine von der zuständigen Behörde des Heimat- oder Herkunftstaates ausgestellte entsprechende Bescheinigung, aus der die Vertrauenswürdigkeit hervorgeht, erbringen. Wird in diesem Staat ein solcher Nachweis nicht verlangt, so ist, wenn ein Strafregisterauszug nicht beigebracht werden kann, ein gleichwertiger Nachweis zu erbringen. Der Nachweis der gesundheitlichen Eignung kann auch durch Vorlage einer entsprechenden, im Heimat- oder Herkunftstaat erforderlichen Bescheinigung oder, wenn in diesem Staat ein derartiger Nachweis nicht verlangt wird, durch Vorlage eines im Heimat- oder Herkunftstaat ausgestellten ärztlichen Zeugnisses erbracht werden. Die Nachweise der Vertrauenswürdigkeit und der gesundheitlichen Eignung dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (5) Hat die Österreichische Ärztekammer von einem Sachverhalt Kenntnis, der außerhalb des Geltungsbereiches dieses Bundesgesetzes in einem anderen Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum eingetreten sein soll und der geeignet wäre, Zweifel im Hinblick auf die Vertrauenswürdigkeit des Eintragungswerbers zu begründen, so kann sie die zuständige Stelle dieses Staates davon unterrichten und sie ersuchen, den Sachverhalt zu prüfen und ihr binnen längstens drei Monaten mitzuteilen, ob wegen dieses Sachverhaltes gegen die betreffende Person in diesem Staat ermittelt wird oder eine disziplinarrechtliche, administrative oder justizstrafrechtliche Maßnahme verhängt wurde.
 (6) Die Anmeldung zur Eintragung in die Ärzteliste ist in deutscher Sprache einzubringen. Der Nachweis der Vertrauenswürdigkeit und das ärztliche Zeugnis sind, sofern sie nicht in deutscher Sprache ausgestellt sind, auch in beglaubigter Übersetzung vorzulegen.
-(7) Erfüllt die betreffende Person die für die Art der Berufsausübung vorgeschriebenen Erfordernisse, so hat sie die Österreichische Ärztekammer in die Ärzteliste einzutragen und ihr einen mit ihrem Lichtbild versehenen Ausweis (Ärzteausweis) auszustellen. Die ärztliche Tätigkeit darf erst nach Erhalt der Bestätigung über die Eintragung in die Ärzteliste (Ärzteausweis) aufgenommen werden. Ab dem Zeitpunkt der Eintragung haben Personen, die Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, dieselben Rechte und Pflichten wie die in die Ärzteliste eingetragenen österreichischen Ärzte.
+(7) Erfüllt die betreffende Person die für die Art der Berufsausübung vorgeschriebenen Erfordernisse, so hat sie die Österreichische Ärztekammer in die Ärzteliste einzutragen und ihr einen mit ihrem Lichtbild versehenen Ausweis (Ärzteausweis) auszustellen. Wenn die Erfüllung der Voraussetzungen für eine Beschäftigung gemäß § 3 in Verbindung mit § 32a AuslBG zeitlich befristet ist, hat auch die Eintragung in die Ärzteliste entsprechend zeitlich befristet zu erfolgen. Dies ist der Person anlässlich der Eintragung in die Ärzteliste unter dem Hinweis, dass ihre ärztliche Berufsberechtigung nach Fristablauf von Gesetzes wegen erlischt, schriftlich mitzuteilen. In diesem Fall kann von der Erlassung eines Feststellungsbescheides gemäß § 59 Abs. 3 abgesehen werden. Die ärztliche Tätigkeit darf erst nach Erhalt der Bestätigung über die Eintragung in die Ärzteliste (Ärzteausweis) aufgenommen werden. Ab dem Zeitpunkt der Eintragung haben Personen, die Staatsangehörige einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, dieselben Rechte und Pflichten wie die in die Ärzteliste eingetragenen österreichischen Ärzte.
 (8) Erfüllt die betreffende Person die Erfordernisse nicht, so hat die Österreichische Ärztekammer die Eintragung in die Ärzteliste mit Bescheid zu versagen.
 (9) Die Österreichische Ärztekammer hat jede Anmeldung ohne Verzug, längstens jedoch binnen drei Monaten nach Einreichung der vollständigen Unterlagen zu erledigen. Diese Frist wird im Falle eines Ersuchens gemäß Abs. 5 bis zu dem Zeitpunkt gehemmt, in dem die Auskünfte der ersuchten ausländischen Stelle einlangen. Die Österreichische Ärztekammer hat das Verfahren unverzüglich nach Einlangen der Auskünfte oder, sofern die Auskünfte nicht binnen drei Monaten nach Übermittlung des Ersuchens gemäß Abs. 5 einlangen, unverzüglich nach Ablauf der drei Monate fortzusetzen.
 (10) Die Österreichische Ärztekammer hat jede Eintragung in die Ärzteliste ohne Verzug der nach dem gewählten Berufssitz oder Dienstort oder nach dem Wohnsitz (§ 47) zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
@@ -487,15 +488,15 @@ auf Antrag eine Bescheinigung gemäß Artikel 19b der Richtlinie 78/686/EWG übe
 - 2. Fachärzte für Zahn-, Mund- und Kieferheilkunde, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40029485","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 32","id":"NOR40061485","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Selbstständige Berufsausübung auf Grund einer Bewilligung**
 § 32. (1) Die Österreichische Ärztekammer hat Personen, die
-- 1. im Ausland eine Berechtigung zur selbstständigen Ausübung des ärztlichen Berufes erworben haben,
-- 2. nicht gemäß den §§ 4, 5, 18 oder 19 zur selbstständigen Ausübung des ärztlichen Berufes berechtigt sind,
+- 1. im Ausland eine Berechtigung zur selbständigen Ausübung des ärztlichen Berufes erworben haben,
+- 2. nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
 - 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 oder des § 18 Abs. 2 Z 2 bis 5 erfüllen und
-- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß § 5 Abs. 1 Z 2 oder 3 in Verbindung mit einer Bescheinigung nach § 44 Abs. 2 oder gemäß § 5 Abs. 2 Z 2 und 3 oder § 5 Abs. 2 Z 4 oder gemäß § 18 Abs. 3 oder 4 oder § 19 Abs. 1 Z 2, 3, 4 oder 5 oder Abs. 2 erbringen,
-eine auf höchstens drei Jahre befristete Bewilligung zur selbstständigen Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt in Krankenanstalten oder Justizanstalten zu erteilen.
+- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß den §§ 5, 5a, 18 Abs. 3 oder 4, 19 oder 19a erbringen,
+eine auf höchstens drei Jahre befristete Bewilligung zur selbständigen Ausübung des ärztlichen Berufes im Rahmen eines Dienstverhältnisses als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt in Krankenanstalten oder Justizanstalten zu erteilen.
 (2) Voraussetzung für die Erteilung einer Bewilligung gemäß Abs. 1 ist
 - 1. der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen, fachärztlichen oder zahnärztlichen Betreuung der Patienten erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht, und
 - 2. die Bestätigung des Dienstgebers über den beabsichtigten Abschluss eines Dienstverhältnisses mit dem Antragsteller.
@@ -506,7 +507,7 @@ eine auf höchstens drei Jahre befristete Bewilligung zur selbstständigen Ausü
 in Abschrift zur Kenntnis zu bringen.
 (5) Die Österreichische Ärztekammer hat eine Bewilligung gemäß Abs. 1 zurückzunehmen, wenn hervorkommt, dass
 - 1. eines der in den Abs. 1 oder 2 angeführten Erfordernisse schon ursprünglich nicht gegeben war oder
-- 2. ein Erfordernis gemäß Abs. 1 nachträglich weggefallen ist.
+- 2. ein Erfordernis gemäß Abs. 1 Z 1, 3 oder 4 weggefallen ist.
 (6) Bei Fortbestand des Bedarfs hat die Österreichische Ärztekammer auf Antrag weitere, jeweils mit drei Jahren zu befristende Bewilligungen zu erteilen.
 (7) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt wurde, sind unter Hinweis auf die Bewilligung in die Ärzteliste gemäß § 27 einzutragen, ein Ärzteausweis gemäß § 27 Abs. 7 ist nicht auszustellen.
 (8) Eine Bewilligung gemäß Abs. 1 erlischt, wenn
@@ -514,13 +515,13 @@ in Abschrift zur Kenntnis zu bringen.
 - 2. das allgemeine Erfordernis gemäß § 4 Abs. 2 oder § 18 Abs. 2 erfüllt und eine Eintragung in die Ärzteliste gemäß § 27 als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt erfolgt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40029486","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 33","id":"NOR40061488","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 33. (1) Die Österreichische Ärztekammer hat Personen, die
-- 1. im Ausland eine Berechtigung zur selbstständigen Ausübung des ärztlichen Berufes erworben haben,
-- 2. nicht gemäß den §§ 4, 5, 18 oder 19 zur selbstständigen Ausübung des ärztlichen Berufes berechtigt sind,
+- 1. im Ausland eine Berechtigung zur selbständigen Ausübung des ärztlichen Berufes erworben haben,
+- 2. nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind,
 - 3. die allgemeinen Erfordernisse des § 4 Abs. 2 Z 2 bis 5 oder des § 18 Abs. 2 Z 2 bis 5 erfüllen und
-- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß § 5 Abs. 1 Z 2 oder 3 in Verbindung mit einer Bescheinigung nach § 44 Abs. 2 oder gemäß § 5 Abs. 2 Z 2 und 3 oder § 5 Abs. 2 Z 4 oder gemäß § 18 Abs. 3 oder 4 oder gemäß § 19 Abs. 1 Z 2, 3, 4 oder 5 oder Abs. 2 erbringen,
+- 4. einen Qualifikationsnachweis gemäß § 4 Abs. 3 in Verbindung mit § 4 Abs. 4 Z 2 oder § 4 Abs. 5 Z 2 oder gemäß den §§ 5, 5a, 18 Abs. 3 oder 4, 19 oder 19a erbringen,
 eine auf höchstens drei Jahre befristete Bewilligung zur freiberuflichen Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin, Facharzt oder Zahnarzt zu erteilen.
 (2) Voraussetzung für die Erteilung einer Bewilligung gemäß Abs. 1 ist der Nachweis, dass die Bewilligung zur Aufrechterhaltung einer ausreichenden allgemein ärztlichen, fachärztlichen oder zahnärztlichen Betreuung der Patienten in dem für den Berufssitz in Aussicht genommenen Ort und dessen Einzugsgebiet erforderlich ist und ein gemäß § 31 zur selbstständigen Berufsausübung in Österreich berechtigter Arzt trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer und des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht.
 (3) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt worden ist, sind berechtigt, den ärztlichen Beruf auch im Rahmen konsiliarärztlicher Tätigkeiten auszuüben.
@@ -530,7 +531,7 @@ eine auf höchstens drei Jahre befristete Bewilligung zur freiberuflichen Ausüb
 in Abschrift zur Kenntnis zu bringen.
 (5) Die Österreichische Ärztekammer hat eine Bewilligung gemäß Abs. 1 zurückzunehmen, wenn hervorkommt, dass
 - 1. eines der in den Abs. 1 oder 2 angeführten Erfordernisse schon ursprünglich nicht gegeben war oder
-- 2. ein Erfordernis gemäß Abs. 1 nachträglich weggefallen ist.
+- 2. ein Erfordernis gemäß Abs. 1 Z 1, 3 oder 4 weggefallen ist.
 (6) Bei Fortbestand des Bedarfs hat die Österreichische Ärztekammer auf Antrag weitere, jeweils mit drei Jahren zu befristende Bewilligungen zu erteilen.
 (7) Personen, denen eine Bewilligung gemäß Abs. 1 erteilt wurde, sind unter Hinweis auf die Bewilligung in die Ärzteliste gemäß § 27 einzutragen, ein Ärzteausweis gemäß § 27 Abs. 7 ist nicht auszustellen.
 (8) Eine Bewilligung gemäß Abs. 1 erlischt, wenn
@@ -545,12 +546,12 @@ in Abschrift zur Kenntnis zu bringen.
 § 34. Die im Ausland erworbenen medizinischen oder zahnmedizinischen Doktorate der Professoren eines medizinischen oder zahnmedizinischen Faches, die aus dem Ausland berufen und an einer österreichischen Universität zu Universitätsprofessoren ernannt sind, gelten als in Österreich nostrifizierte Doktorate. Besitzen diese Professoren die venia docendi für das gesamte Gebiet eines medizinischen Sonderfaches, gelten sie als Fachärzte dieses Sonderfaches. Ist ihre venia docendi auf ein Teilgebiet des Sonderfaches beschränkt, so sind sie nur zur selbständigen Ausübung des ärztlichen Berufes in Universitätskliniken, Klinischen Instituten und sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten auf jenem Gebiet berechtigt, für das sie die venia docendi besitzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40049272","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 35","id":"NOR40061489","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 Ärztliche Tätigkeit in unselbstständiger Stellung zu Studienzwecken
 § 35. (1) Eine ärztliche Tätigkeit nur in unselbstständiger Stellung und nur zu Studienzwecken dürfen ausüben
 - 1. Ärzte, die nicht österreichische Staatsbürger oder Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, sofern sie nicht über eine Berechtigung gemäß den §§ 32 oder 33 verfügen, sowie
-- 2. Ärzte, die österreichische Staatsbürger oder Staatsangehörige der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, jedoch nicht gemäß den §§ 4, 5, 18 oder 19 zur ärztlichen Berufsausübung berechtigt sind oder deren medizinische oder zahnmedizinische Doktorate nicht den Erfordernissen des § 4 Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 oder des § 18 Abs. 3 oder 4 Z 1 entsprechen.
+- 2. Ärzte, die österreichische Staatsbürger oder Staatsangehörige einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, jedoch nicht gemäß den §§ 4, 5, 5a, 18, 19 oder 19a zur ärztlichen Berufsausübung berechtigt sind oder deren medizinische oder zahnmedizinische Doktorate nicht den Erfordernissen des § 4 Abs. 3 Z 1 oder Abs. 3 Z 1 und 2 oder des § 18 Abs. 3 oder 4 Z 1 entsprechen.
 (2) Die im Abs. 1 genannten Ärzte dürfen in unselbstständiger Stellung und zu Studienzwecken tätig werden
 - 1. in Universitätskliniken, Klinischen Instituten oder sonstigen Organisationseinheiten einschließlich allfälliger Untereinheiten von Medizinischen Universitäten im Rahmen der ihnen zugewiesenen Obliegenheiten mit Bewilligung des Leiters der betreffenden Organisationseinheit oder allfälligen Untereinheit jeweils bis zur Dauer eines Jahres;
 - 2. an allen übrigen Krankenanstalten bzw. medizinisch-wissenschaftlichen Anstalten, die Ausbildungsstätten im Sinne der §§ 9, 10 oder 11 sind, im Rahmen der ihnen zugewiesenen Obliegenheiten mit Bewilligung der Österreichischen Ärztekammer jeweils bis zur Dauer eines Jahres.
@@ -931,7 +932,7 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind d
 (3) Den Kurienversammlungen (§ 84) kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten (§ 84 Abs. 3 bis 5) in eigenem Namen wahrzunehmen. Die Kurienversammlungen sind berechtigt, in diesen Angelegenheiten die Bezeichnung „Ärztekammer für“ in Verbindung mit einem auf das jeweilige Bundesland hinweisenden sowie einen die jeweilige Kurienversammlung bezeichnenden Zusatz zu führen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40049281","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 66","id":"NOR40061490","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 **Wirkungskreis**
 § 66. (1) Die Ärztekammern sind berufen, die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der Ärzte, einschließlich Berufsgruppen von Ärzten und von Gruppenpraxen (§ 52a) wahrzunehmen und zu fördern sowie für die Wahrung des Berufsansehens und der Berufspflichten der Ärzte zu sorgen.
@@ -947,6 +948,7 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Ebenso sind d
 - 9. die Meldungen von Staatsangehörigen der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum hinsichtlich der Erbringung vorübergehender ärztlicher Dienstleistungen im Sinne des Artikels 37 dieses Abkommens entgegenzunehmen und dafür Formblätter aufzulegen;
 - 10. nach Maßgabe der Beschlüsse der Österreichischen Ärztekammer Informationsstellen einzurichten für die Erteilung von Auskünften über die für die ärztliche Berufsausübung maßgeblichen gesundheits- und sozialrechtlichen Vorschriften;
 - 11. zum Abschluß von Kollektivverträgen als gesetzliche Interessenvertretung von Ärzten auf Arbeitgeberseite gegenüber nichtärztlichen Arbeitnehmern nach Maßgabe der § 83 Abs. 1 in Verbindung mit § 84 Abs. 4 Z 1 bzw. Abs. 5 Z 1;
+- 11a. zur Erstattung von Stellungnahmen gemäß § 20 Abs. 2 des AuslBG;
 - 12. die Überprüfung der Qualität der Ausbildung von Turnusärzten in anerkannten Ausbildungsstätten an Ort und Stelle (Visitation);
 - 13. zur Mitwirkung bei der Kontrolle von Qualitätssicherungsmaßnahmen.
 (3) Beschlüsse der Ärztekammern dürfen bestehenden Vorschriften nicht widersprechen.
@@ -2421,7 +2423,7 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 (2) Einrichtungen, die zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt oder für die ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches, als Lehrpraxen oder als Lehrambulatorien anerkannt sind, gelten als anerkannte Aubildungsstätten, Lehrpraxen oder Lehrambulatorien im Sinne der §§ 9 bis 13 dieses Bundesgesetzes.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40029492","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 210","id":"NOR40061505","since":"2004-05-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 210. (1) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Bewilligungen gemäß § 16 Abs. 3 des Ärztegesetzes 1984 gelten mit Inkrafttreten dieses Bundesgesetzes als Bewilligungen gemäß § 35 Abs. 2 dieses Bundesgesetzes. Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Verlängerungen gemäß § 16 Abs. 5 des Ärztegesetzes 1984 gelten mit Inkrafttreten dieses Bundesgesetzes für die in der Verlängerung vorgesehene Dauer als Verlängerungen im Sinne des § 35 Abs. 4.
 (2) Zum Zeitpunkt des Außerkrafttretens des Ärztegesetzes 1984 in Kraft stehende Bewilligungen gemäß § 16a oder 17 des Ärztegesetzes 1984 bleiben unberührt. Die §§ 16a und 17 des Ärztegesetzes 1984 sind für diese Bescheide mit der Maßgabe anzuwenden, dass der Erwerb der österreichischen Staatsbürgerschaft kein Anlass zur Zurücknahme der Bewilligung ist.
@@ -2429,6 +2431,8 @@ sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht 
 (4) Zum Zeitpunkt vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) in Kraft stehende Bewilligungen gemäß §§ 32 und 33 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 bleiben unberührt.
 (5) Zum Zeitpunkt vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle) bestehende Berechtigungen zur Ausübung des ärztlichen Berufes gemäß § 4 Abs. 7 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 sowie des zahnärztlichen Berufes gemäß § 18 Abs. 6 des Ärztegesetzes 1998 in der Fassung BGBl. I Nr. 169 bleiben unberührt.
 (6) Die zum 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten anhängigen Verfahren gemäß den §§ 9, 10, 11, 12, 12a, 13, 32, 33, 35 und 39 Abs. 2 und 3 sind nach der vor diesem Zeitpunkt geltenden Rechtslage durchzuführen und abzuschließen.
+(7) Am 1. Mai 2004 in Kraft stehende Bewilligungen gemäß §§ 32, 33 und 35 für Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Malta, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik, der Republik Ungarn und der Republik Zypern, bleiben ungeachtet einer möglichen Berechtigung zur Berufsausübung gemäß §§ 4, 5, 5a, 18, 19 oder 19a unberührt.
+(8) Staatsangehörige der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Malta, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik, der Republik Ungarn und der Republik Zypern, die am 1. Mai 2004 gemäß §§ 7 Abs. 6 und 8 Abs. 4 und 5 in Ausbildung zum Arzt für Allgemeinmedizin, zum Facharzt, im Hauptfach eines Sonderfaches oder in einem Additivfach stehen, sind berechtigt, ihre Ausbildung nach der vor diesem Zeitpunkt geltenden Rechtslage abzuschließen.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR40022975","since":"2001-08-11"} -->
