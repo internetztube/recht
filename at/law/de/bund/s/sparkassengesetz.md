@@ -449,9 +449,9 @@ Inkrafttreten
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
-Vollziehung
+**Vollziehung**
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 1 Abs. 1, § 13 Abs. 5, § 21, § 25 Abs. 4, § 26 Abs. 1 und 2, § 27 Abs. 4 und 8, §§ 27a bis 27c, § 30 sowie § 41 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und
+- 1. hinsichtlich des § 1 Abs. 1, § 13 Abs. 5, § 21, § 25 Abs. 4, § 26 Abs. 1, 2 und 4, § 27 Abs. 4 und 8, §§ 27a bis 27c, § 30 sowie § 41 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 44
