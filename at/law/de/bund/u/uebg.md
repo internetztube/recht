@@ -313,10 +313,10 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (2) Hängt die Entscheidung in einem zivilgerichtlichen Verfahren von der noch nicht vorliegenden Entscheidung einer Vorfrage ab, die nach diesem Bundesgesetz zu treffen ist, so hat das Gericht das Verfahren zu unterbrechen und einen Feststellungsbescheid der Übernahmekommission betreffend die Vorfrage herbeizuführen. Parteien des Feststellungsverfahrens sind die Parteien des zivilgerichtlichen Verfahrens, der Bieter und die Zielgesellschaft. An den Bescheid, der über die Vorfrage abspricht, ist das Gericht gebunden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12040182","since":"1999-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR12040787","since":"1999-08-20","amended_by":"BGBl. I Nr. 189/1999"} -->
 
 **Verfahren**
-§ 30. (1) Die Entscheidung ist möglichst rasch, längstens innerhalb eines Monats, in Verfahren gemäß § 33 binnen angemessener Frist zu treffen; dies gilt nicht für Entscheidungen gemäß § 35. Die Bescheide der Übernahmekommission unterliegen mit Ausnahme der Bescheide gemäß § 35 keiner Aufhebung oder Abänderung im Verwaltungsweg.
+§ 30. (1) Die Entscheidung ist möglichst rasch, längstens innerhalb eines Monats, in Verfahren gemäß § 33 binnen angemessener Frist zu treffen; dies gilt nicht für Entscheidungen gemäß § 35. Die Bescheide der Übernahmekommission unterliegen keiner Aufhebung oder Abänderung im Verwaltungsweg.
 (2) Das Verfahren vor der Übernahmekommission ist nach dem AVG zu führen, wobei auch der Zweite Abschnitt des Vierten Teils (Besondere Bestimmungen über das Verfahren vor den unabhängigen Verwaltungssenaten) sinngemäß anzuwenden ist. Strafverfahren gemäß § 35 sind nach dem VStG zu führen.
 (3) Die Übernahmekommission kann auf eine mündliche Verhandlung verzichten, wenn anzunehmen ist, daß sie auf Grund der Verhandlung zu keinem anderen Ergebnis kommen kann, insbesondere wenn es sich um einen klaren Sachverhalt sowie eine klare Rechtsfrage handelt und die Notwendigkeit einer raschen Entscheidung die Anberaumung einer mündlichen Verhandlung untunlich erscheinen läßt. Eine mündliche Verhandlung ist jedenfalls im Verwaltungsstrafverfahren (§ 35) durchzuführen, weiters wenn die Parteien nicht auf die mündliche Verhandlung verzichtet haben und die Entscheidung einen der folgenden Gegenstände betrifft:
 - 1. die Feststellung der Gesetzwidrigkeit des Angebots oder der Angebotsunterlage, die Untersagung der Veröffentlichung der Angebotsunterlage oder der Durchführung des Angebots (§ 10 Abs. 3);
@@ -387,7 +387,7 @@ zu erstatten.
 Die Übernahmekommission kann ihre Entscheidungen unter Bedingungen und Auflagen erlassen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12040196","since":"1999-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR12040788","since":"1999-08-20","amended_by":"BGBl. I Nr. 189/1999"} -->
 
 **Strafbestimmungen**
 § 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begehen eine Verwaltungsübertretung
@@ -395,7 +395,7 @@ Die Übernahmekommission kann ihre Entscheidungen unter Bedingungen und Auflagen
 - 2. die Mitglieder der vertretungsbefugten Organe der Zielgesellschaft, wenn sie einer der folgenden Bestimmungen zuwiderhandeln: § 4 Z 3 zweiter Halbsatz in Verbindung mit § 12, § 6 Abs. 2, § 11 Abs. 3, § 14 Abs. 1 und Abs. 3 sowie § 30 Abs. 4 und Abs. 5.
 (2) Die Tat ist mit einer Geldstrafe von 50 000 Schilling bis 500 000 Schilling zu bestrafen.
 (3) Für das Strafverfahren ist in erster Instanz die Übernahmekommission zuständig, über Berufungen entscheidet gemäß § 51 VStG der Unabhängige Verwaltungssenat Wien.
-(4) Sachlich in Betracht kommende Oberbehörde ist der Bundesminister für Finanzen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 189/1999)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12040187","since":"1999-01-01"} -->
