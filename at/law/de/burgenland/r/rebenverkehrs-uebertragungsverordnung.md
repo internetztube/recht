@@ -13,10 +13,10 @@ language_status: "official"
 # Rebenverkehrs-Übertragungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12006253","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40003352","since":"2002-12-05","amended_by":"LGBl. Nr. 108/2002"} -->
 
 **§ 1**
-Die dem Landeshauptmann nach dem Rebenverkehrsgesetz 1996, BGBl. Nr. 418, zukommenden Aufgaben werden der Burgenländischen Landwirtschaftskammer übertragen.
+Die dem Landeshauptmann nach dem Rebenverkehrsgesetz 1996, BGBl. Nr. 418, in der Fassung BGBl. I Nr. 110/2002, zukommenden Aufgaben werden der Burgenländischen Landwirtschaftskammer übertragen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12006254","since":"1997-01-01"} -->
