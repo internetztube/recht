@@ -21,18 +21,22 @@ language_status: "official"
 (2) Zur Kontrolle der Verwaltung in Angelegenheiten der Rundfunkregulierung und zur Rechtsaufsicht über den Österreichischen Rundfunk wird der Bundeskommunikationssenat eingerichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40054431","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40063556","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
-- 1. die Erteilung von Zulassungen für die Veranstaltung von Rundfunk,
-- 2. die Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen,
-- 3. die Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter,
-- 4. die Beobachtung
-  - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der auf die Regelungen des 3. Abschnitts bezugnehmenden Bestimmungen des 4. Abschnittes des ORF-Gesetzes durch den ORF und seine Tochtergesellschaften (§ 9 Abs. 4 ORF-G);
-  - b) der Einhaltung der Bestimmungen der §§ 34 bis 46 des Privatfernsehgesetzes sowie der §§ 19 und 20 des Privatradiogesetzes durch private Rundfunkveranstalter.
-Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen und die Ergebnisse dieser Auswertungen binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung in geeigneter Weise zu veröffentlichen. Zugleich hat die KommAustria jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen.
-(2) Durch die Tätigkeit der KommAustria sollen folgende Ziele erreicht werden:
+- 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G und dem PrTV-G,
+- 2. Verfahren zur Mitbenützung von Sendeanlagen gemäß § 7 ORF-G, § 15 PrR-G und § 19 PrTV-G,
+- 3. Vorbereitung und Einführung von digitalem Rundfunk nach dem 6. Abschnitt des PrTV-G,
+- 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003,
+- 5. sonstige Verfahren gemäß § 120 TKG 2003,
+- 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des PrTV-G sowie nach dem ZuKG,
+- 7. Beobachtung
+  - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der auf die Regelungen des 3. Abschnitts bezugnehmenden Bestimmungen des 4. Abschnittes des ORF-Gesetzes durch den ORF und seine Tochtergesellschaften (§ 9 Abs. 4 ORF G),
+  - b) der Einhaltung der Bestimmungen der §§ 34 bis 46 des PrTV-G sowie der §§ 19 und 20 des PrR-G durch private Rundfunkveranstalter.
+Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen und die Ergebnisse dieser Auswertungen binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung in geeigneter Weise zu veröffentlichen. Zugleich hat die KommAustria jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
+- 8. Verfahren nach dem KartellG und dem WettbewerbsG, soweit der KommAustria die Stellung einer Amtspartei zukommt.
+(2) Durch die gemäß Abs. 1 wahrzunehmenden Aufgaben der KommAustria sollen folgende Ziele erreicht werden:
 - 1. die Förderung des Marktzutritts neuer Anbieter;
 - 2. die Sicherung der Meinungsvielfalt und Förderung der Qualität der Rundfunkprogramme einschließlich der technischen Voraussetzungen für ihre Verbreitung;
 - 3. die Entwicklung von technischen und ökonomischen Konzepten für einen dualen Rundfunkmarkt in Österreich;
@@ -42,10 +46,10 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40017140","since":"2001-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40063557","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Organisation der KommAustria**
-§ 3. (1) Die KommAustria besteht aus einem Behördenleiter und der erforderlichen Anzahl an Mitarbeitern.
+§ 3. (1) Die KommAustria besteht aus einem Behördenleiter und der für die Erfüllung ihrer Aufgaben nach § 2 Abs. 1 sowie der Aufgaben nach dem PresseFG 2004 und dem PubFG 1984 erforderlichen Anzahl an Mitarbeitern.
 (2) Der Bestellung des Behördenleiters und des Stellvertreters hat eine Ausschreibung zur allgemeinen Bewerbung gemäß § 3 des Ausschreibungsgesetzes 1989 voranzugehen.
 (3) Die KommAustria ist eine dem Bundeskanzler unmittelbar nachgeordnete Behörde. Sie bildet hinsichtlich ihrer Geschäftsgebarung nach außen hin eine selbständige Behörde. Alle Erledigungen der Behörde haben unter der Bezeichnung “Kommunikationsbehörde Austria (KommAustria)” zu ergehen.
 (4) Sitz der KommAustria ist Wien.
@@ -68,22 +72,31 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 - 4. durch Verzicht auf die Funktion.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40054433","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40063558","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
-**Geschäftsapparat**
-§ 5. (1) Zur administrativen Unterstützung der KommAustria und der Telekom-Control-Kommission wird eine Gesellschaft mit beschränkter Haftung gegründet. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Gesellschaft führt die Firma “Rundfunk und Telekom Regulierungs-GmbH” (RTR-GmbH). Die Gesellschaft hat zwei Geschäftsführer, einen Geschäftsführer für den Fachbereich Rundfunk und einen Geschäftsführer für den Fachbereich Telekommunikation. Der Geschäftsführer für den Rundfunkbereich wird vom Bundeskanzler und der Geschäftsführer für den Telekommunikationsbereich vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Die Gesellschaft wird in den fachlichen Angegelegenheiten dieser Bereiche vom zuständigen Geschäftsführer allein geleitet, in den übrigen Angelegenheiten von beiden Geschäftsführern gemeinsam. Allfällige Kapitalerhöhungen sind im Einvernehmen zwischen dem Bundeskanzler, dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzunehmen. Die Anteile der Gesellschaft sind zu hundert Prozent dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
-(2) Die nach dem Telekommunikationsgesetz, BGBl. Nr. 100/1997, in der Fassung BGBl. I Nr. 26/2000 eingerichtete Telekom-Control-GmbH wird kraft Gesetzes durch Aufnahme (§ 96 Abs. 1 Z 1 GmbH-Gesetz) auf die RTR-GmbH als übernehmende Gesellschaft verschmolzen. Mit dem In-Kraft-Treten dieses Bundesgesetzes treten die in § 225a Abs. 3 Aktiengesetz in Verbindung mit § 96 Abs. 2 GmbH-Gesetz vorgesehenen Rechtswirkungen ein. Die Geschäftsführung der übernehmenden Gesellschaft hat die Verschmelzung bei beiden Gesellschaften zum Firmenbuch anzumelden. Die §§ 220 bis 225 Aktiengesetz sind auf diese Verschmelzung nicht anzuwenden.
-(3) Die RTR-GmbH hat folgende Aufgaben:
-- 1. Wahrnehmung der der RTR-GmbH zugewiesenen Aufgaben nach dem Telekommunikationsgesetz 2003, BGBl. I Nr. 70/2003,
-- 2. Wahrnehmung der Aufgaben nach dem Signaturgesetz, BGBl. I Nr. 190/1999,
-- 3. Wahrnehmung der Aufgaben des Geschäftsapparates der KommAustria,
-- 4. Durchführung von Verfahren der Streitschlichtung (§ 8),
-- 5. Aufbau und Führung eines Kompetenzzentrums insbesondere für Fragen der Konvergenz von Medien und Telekommunikation,
-- 6. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds (§§ 9a bis 9e) und aus dem Fernsehfilmförderungsfonds (§§ 9f bis 9h).
-(4) Die RTR-GmbH hat alle Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können und der KommAustria sowie der Telekom-Control-Kommission die Erfüllung von deren Aufgaben zu ermöglichen.
-(5) Die RTR-GmbH ist als Arbeitgeber kollektivvertragsfähig.
-(6) Die RTR-GmbH ist von der Körperschaftsteuer befreit.
-(7) Dem Aufsichtsrat der RTR-GmbH haben ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie anzugehören.
+**Organisation der RTR-GmbH**
+§ 5. (1) Zur Unterstützung der KommAustria und der Telekom-Control-Kommission sowie zur Erfüllung sonstiger gesetzlicher Aufgaben ist eine Gesellschaft mit der Firma „Rundfunk und Telekom Regulierungs-GmbH“ (RTR-GmbH) eingerichtet. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Gesellschaft hat zwei Geschäftsführer, einen Geschäftsführer für den Fachbereich Rundfunk und einen Geschäftsführer für den Fachbereich Telekommunikation. Der Geschäftsführer für den Rundfunkbereich wird vom Bundeskanzler und der Geschäftsführer für den Telekommunikationsbereich vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Die Gesellschaft wird in den fachlichen Angelegenheiten dieser Bereiche vom zuständigen Geschäftsführer allein geleitet, in den übrigen Angelegenheiten von beiden Geschäftsführern gemeinsam. Allfällige Kapitalerhöhungen sind im Einvernehmen zwischen dem Bundeskanzler, dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzunehmen. Die Anteile der Gesellschaft sind zu hundert Prozent dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
+(2) Die RTR-GmbH hat alle Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können und der KommAustria sowie der Telekom-Control-Kommission die Erfüllung von deren Aufgaben zu ermöglichen.
+(3) Die RTR-GmbH ist als Arbeitgeber kollektivvertragsfähig.
+(4) Die RTR-GmbH ist von der Körperschaftsteuer befreit.
+(5) Dem Aufsichtsrat der RTR-GmbH haben je ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie anzugehören.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40063559","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+
+**Aufgaben der RTR-GmbH**
+§ 5a. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben (§ 2 Abs. 1) und Ziele (§ 2 Abs. 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
+- 1. die administrative Unterstützung der KommAustria in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH,
+- 2. die fachliche Unterstützung der KommAustria in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen,
+- 3. die Unterstützung der KommAustria bei der Einführung von digitalem Rundfunk in Österreich gemäß dem 6. Abschnitt des PrTV-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der jährlichen Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren.
+(2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
+(3) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation weiters die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, nach § 7 ECG und nach dem KartellG.
+(4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation weiters die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem SigG.
+(5) Die RTR-GmbH nimmt darüber hinaus unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk folgende Tätigkeiten eigenständig wahr:
+- 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds (§§ 9a bis 9e KOG),
+- 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfilmförderungsfonds (§§ 9f bis 9h KOG).
+Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und Personalaufwands erfolgt jeweils aus den Mitteln der genannten Fonds.
+(6) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 9.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40017143","since":"2001-04-01"} -->
@@ -102,30 +115,25 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 § 7. (1) Entscheidungen der KommAustria und des Bundeskommunikationssenates (§ 11) von grundsätzlicher Bedeutung sowie Weisungen gemäß § 6 Abs. 1 sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
 (2) Die Geschäftsführung der RTR-GmbH hat jährlich einen Tätigkeitsbericht zu erstellen. In diesem Bericht sind insbesondere die Aufgaben, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat vorzulegen und darüber hinaus in geeigneter Weise zu veröffentlichen.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40054434","since":"2004-08-01"} -->
-
-**Schlichtung**
-§ 8. (1) Die RTR-GmbH hat in jenen Angelegenheiten, in denen eine Streitschlichtung durch sie bundesgesetzlich vorgesehen ist, die Streitteile zu hören und den der Meinungsverschiedenheit zugrunde liegenden Sachverhalt zu ermitteln. Lässt sich ein Streitteil in die Verhandlung nicht ein, so ist in der Niederschrift festzuhalten, dass keine gütliche Einigung zustande gekommen ist.
-(2) Die RTR-GmbH hat ehestmöglich, längstens jedoch innerhalb von vier Wochen, zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitfragen zu erstatten und auf eine gütliche Einigung der Streitteile hinzuwirken. Sie bestimmt das dabei einzuhaltende Verfahren. Wird einem Streitteil Akteneinsicht gewährt, ist § 17 Abs. 3 AVG anzuwenden. Eine Schlichtung ist abzulehnen, falls sie zur Auffassung gelangt, dass eine Schlichtung nicht erfolgreich vorgenommen werden kann. Von der Ablehnung sind die Streitteile mit kurzer Begründung unverzüglich, jedenfalls aber binnen zwei Wochen zu verständigen.
-(3) Kommt eine gütliche Einigung nicht zustande, so hat die RTR-GmbH noch vor Ablauf der in Abs. 2 genannten vierwöchigen Frist eine begründete Empfehlung zur Beilegung der Meinungsverschiedenheit abzugeben und den Streitteilen bekannt zu geben.
-(4) Der Verlauf und das Ergebnis des Schlichtungsverfahrens sind in einer Niederschrift festzuhalten. Den Streitteilen ist je eine Abschrift hievon zu übermitteln.
-(5) Die RTR-GmbH hat Richtlinien zur Durchführung solcher Verfahren festzulegen. Diese sind in geeigneter Weise zu veröffentlichen.
-(6) Die Möglichkeit, den ordentlichen Rechtsweg zu beschreiten, bleibt unberührt.
-(7) Die §§ 115 und 122 TKG 2003 bleiben unberührt.
-
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017146","since":"2001-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40063560","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Kompetenzzentrum**
-§ 9. (1) Die RTR-GmbH erfüllt im Rahmen der ihr zur Verfügung stehenden finanziellen Mittel unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit die Aufgabe eines Kompetenzzentrums für Angelegenheiten der Branchen audiovisuelle Medien und Telekommunikation.
-(2) Die RTR-GmbH hat dabei die Durchführung wissenschaftlicher Analysen zu Angelegenheiten, die mit den Aufgaben der von ihr unterstützten Regulierungsbehörden in Zusammenhang stehen, insbesondere über Fragen der Frequenzplanung und Frequenzoptimierung, über die Qualität, den Preis, das Kundenservice und den Zugang zu Diensten, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse, zu veranlassen und durch geeignete Maßnahmen für die Zurverfügungstellung von Informationen für die Öffentlichkeit zu sorgen.
+§ 9. (1) Die RTR-GmbH hat unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit die Aufgabe eines Kompetenzzentrums für Angelegenheiten der Branchen Rundfunk und Telekommunikation zu erfüllen. Die Ausgaben für das Kompetenzzentrum sind jährlich mit maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Rundfunk und maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Telekommunikation begrenzt.
+(2) Die Aufgabe eines Kompetenzzentrums im Fachbereich Rundfunk umfasst insbesondere die nachstehenden Tätigkeiten:
+- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der KommAustria zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten insbesondere zu Fragen betreffend die Frequenzplanung und Frequenzoptimierung, die Einführung von digitalem Rundfunk in Österreich, die nationalen und europäischen Werberegelungen, den Minderjährigen- und Jugendschutz, den Zugang zu Kommunikationsnetzen und -diensten sowie zu Fragen betreffend die neuen Technologien und Dienste wie auch die Marktverhältnisse,
+- 2. Dokumentation und Bereitstellung von Informationen für die Öffentlichkeit, unter anderem durch Publikationen und Fachveranstaltungen sowie Veröffentlichungen auf der Website,
+- 3. Mitwirkung an Ausbildungsmaßnahmen für Mitarbeiter von Rundfunkunternehmen.
+(3) Die Aufgabe eines Kompetenzzentrums im Fachbereich Telekommunikation umfasst insbesondere die nachstehenden Tätigkeiten:
+- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der Telekom-Control-Kommission und der RTR-GmbH zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten, insbesondere zu Fragen betreffend die Qualität, den Preis, das Kundenservice und die Leistungsmerkmale von Kommunikationsnetzen und -diensten und den Zugang zu diesen, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse,
+- 2. Dokumentation und Bereitstellung von Informationen für die Öffentlichkeit, unter anderem durch Publikationen und Fachveranstaltungen sowie Veröffentlichungen auf der Website.
+(4) Darüber hinaus ist es Aufgabe der RTR-GmbH im Rahmen des Kompetenzzentrums unter der gemeinsamen Verantwortung der Geschäftsführer der Fachbereiche Rundfunk und Telekommunikation bereichsübergreifende Analysen, Publikationen und Fachveranstaltungen, insbesondere zu Fragen der Konvergenz der Branchen Rundfunk und Telekommunikation durchzuführen. Die Finanzierung dieser Tätigkeiten hat anteilig entsprechend dem Verhältnis der branchenspezifischen Gesamtaufwendungen zueinander zu erfolgen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40042838","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 9a","id":"NOR40063561","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
-§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards im Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 7,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Digitalisierungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
+§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards im Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 6,75 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Dieser Betrag verändert sich ab dem Jahr 2007 um jenen Betrag, um den sich der für die Finanzierung des Fachbereichs Rundfunk in § 10a Abs. 1 angeführte Betrag von 0,75 Millionen Euro jährlich durch die Veränderung des Verbraucherpreisindex vermindert oder erhöht (§10a Abs. 1 letzter Satz). Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
 (2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 9b bis 9e in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 
 ## § 9b
@@ -217,7 +225,7 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 - 4. durch Verzicht auf die Funktion.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40063562","since":"2003-08-20","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40063563","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel**
 § 10. (1) Zur Finanzierung des Aufwandes der RTR-GmbH dienen Finanzierungsbeiträge. Diese sind von den Bereitstellern, die nach § 15 TKG 2003 zur Anzeige verpflichtet sind, soweit es sich nicht um die Bereitsteller von Kommunikationsnetzen und -diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt (Beitragspflichtige), zu leisten.
@@ -235,6 +243,26 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 (13) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der Telekom-Control-Kommission sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
 (14) (Anm.: aufgehoben durch BGBl. I Nr. 21/2005)
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40063564","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+
+**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich**
+**Rundfunk**
+§ 10a. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 5a Abs. 1 Z 1 und 2 sowie Abs. 6 im Fachbereich Rundfunk entstehenden Aufwandes der RTR-GmbH sowie des mit der Erfüllung der Aufgaben der KommAustria nach § 2 Abs. 1 Z 1 bis 2 und 4 bis 8 entstehenden Aufwandes der KommAustria (Abs. 14) dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 0,75 Millionen Euro jährlich ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 2,25 Millionen Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2007 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
+(2) Die Finanzierungsbeiträge sind von der Branche Rundfunk zu leisten. Die Branche Rundfunk umfasst die in Österreich niedergelassenen Rundfunkveranstalter (Beitragspflichtige).
+(3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei alle im Inland aus der Veranstaltung von Rundfunk mit Ausnahme des Programmentgelts (§ 31 ORF-G) erzielten Umsätze für die Berechnung heranzuziehen sind.
+(4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich der Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
+(5) Die KommAustria kann aus Gründen der Verwaltungsökonomie, insbesondere wenn der Aufwand für die Einhebung von Finanzierungsbeiträgen von Beitragspflichtigen in grobem Missverhältnis zu den von ihnen zu entrichtenden Beiträgen stehen würde, durch Verordnung eine Umsatzgrenze festlegen, bei deren Unterschreitung durch einen Beitragspflichtigen dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt werden. Diese Beitragspflichtigen werden nicht zur Leistung des Finanzierungsbeitrages herangezogen. Vor Erlassung der Verordnung ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
+(6) Die Beitragspflichtigen haben jeweils bis spätestens 15. Jänner der RTR-GmbH ihre für das laufende Jahr geplanten Umsätze zu melden. Erfolgt trotz Aufforderung und Setzung einer angemessenen Nachfrist keine Meldung der geplanten Umsätze, hat die RTR-GmbH den voraussichtlichen Umsatz des Beitragspflichtigen zu schätzen.
+(7) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 6 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
+(8) Den Beitragspflichtigen sind die Finanzierungsbeiträge auf Basis der veröffentlichten Schätzungen in vier Teilbeträgen jeweils zum Ende eines Quartals von der RTR-GmbH vorzuschreiben und von diesen an die RTR-GmbH zu entrichten. Die Beitragspflichtigen können auch auf die quartalsmäßige Vorschreibung zugunsten einer jährlichen Vorschreibung verzichten. Bei Beiträgen, die voraussichtlich den Betrag von 1.000 Euro unterschreiten, kann die RTR-GmbH von einer quartalsmäßigen Vorschreibung zugunsten einer jährlichen Vorschreibung Abstand nehmen. In diesem Fall ist der Finanzierungsbeitrag zum Ende des ersten Quartals zu entrichten, der daraus entstehende Zinsvorteil ist dem betroffenen Beitragspflichtigen anzurechnen.
+(9) Die Beitragspflichtigen haben jeweils bis spätestens 31. Mai des Folgejahres ihre tatsächlich erzielten Umsätze der RTR-GmbH zu melden. Umsatzdaten, deren tatsächliche Höhe mit zumutbarem Aufwand nicht erhoben werden kann, sind von der RTR-GmbH zu schätzen.
+(10) Die RTR-GmbH hat den tatsächlichen branchenspezifischen Aufwand sowie den tatsächlichen branchenspezifischen Gesamtumsatz jeweils bis zum 30. September des Folgejahres festzustellen und zu veröffentlichen. Vor Veröffentlichung des tatsächlichen branchenspezifischen Aufwandes sowie des tatsächlichen branchenspezifischen Gesamtumsatzes ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
+(11) Nach der Veröffentlichung des tatsächlichen branchenspezifischen Aufwands und des tatsächlichen branchenspezifischen Gesamtumsatzes hat die RTR-GmbH geleistete Finanzierungsbeiträge allenfalls gutzuschreiben oder eine Nachforderung zu stellen.
+(12) Für den Fall, dass ein Rundfunkveranstalter der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die KommAustria die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen im Sinne des Abs. 11 auf Antrag bescheidmäßig festzustellen.
+(13) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der KommAustria sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
+(14) Für die in der KommAustria tätigen Bediensteten hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche der Veranstaltung von Rundfunk zu berücksichtigen. Für die in der KommAustria tätigen Beamten ist dem Bund außerdem ein Beitrag zur Deckung des Pensionsaufwandes in Höhe von 31,8 vH des Aufwandes an Aktivbezügen zu leisten. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956 ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die Bestimmungen der vorstehenden Sätze dieses Absatzes gelten nicht für die in Angelegenheiten der Vollziehung des PresseFG 2004 und des Abschnittes II des PubFG 1984 tätigen Bediensteten der KommAustria.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40054437","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
@@ -250,12 +278,12 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 (5) Sitz des Bundeskommunikationssenats ist Wien.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40054438","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 11a","id":"NOR40063565","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Anzeige beim Bundeskommunikationssenat**
 § 11a. (1) Der Bundeskommunikationssenat hat über Anzeige der KommAustria über Verletzungen der Bestimmungen der §§ 13 bis 17 sowie der § 9 Abs. 4 und § 18 ORF-Gesetz, soweit sich diese beiden Regelungen auf einzelne Bestimmungen der §§ 13 bis 17 ORF-Gesetz beziehen, zu entscheiden. Dazu kann er die KommAustria anhören.
 (2) § 36 Abs. 5 und 10 ORF-Gesetz sind mit der Maßgabe anzuwenden, dass die Aufzeichnungen der KommAustria auf Anforderung zur Verfügung zu stellen sind.
-(3) Im Fall der Erstattung einer Anzeige ist diese von der KommAustria innerhalb von vier Wochen gerechnet vom Zeitpunkt der Veröffentlichung (§ 2 Abs. 1 Z 4) einzubringen.
+(3) Im Fall der Erstattung einer Anzeige ist diese von der KommAustria innerhalb von vier Wochen gerechnet vom Zeitpunkt der Veröffentlichung (§ 2 Abs. 1 Z 7) einzubringen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40017149","since":"2001-04-01"} -->
@@ -288,16 +316,22 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (3) Bei Beschwerden an den Bundeskommunikationssenat werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40042847","since":"2003-08-20","amended_by":"BGBl. I Nr. 70/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40063566","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Verwaltungsstrafen**
-§ 15. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher nach § 10 Abs. 13 trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
+§ 15. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40017153","since":"2001-04-01"} -->
 
 **Verweisungen**
 § 16. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40063567","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40054440","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
@@ -309,8 +343,16 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (4) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 tritt mit 1. Jänner 2004 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Presseförderungsgesetzes 2004 und des Publizistikförderungsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
 (5) Die Bestimmungen der §§ 2 Abs. 1, 4 Abs. 1 und 8, 5 Abs. 3, 8 Abs. 7, 9b, 9c Abs. 2, 11 Abs. 2, 11a, 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40063570","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+
+**Übergangsbestimmung**
+§ 17a. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
+(2) Auf die Berechnung und Entrichtung von Finanzierungsbeiträgen für den in Abs. 1 genannten Zeitraum sowie auf von der KommAustria und vom Bundeskommunikationssenat zu führende Verfahren über die Höhe von Finanzierungsbeiträgen für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind die Bestimmungen des § 10a Abs. 3 und Abs. 11 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 anzuwenden. Aufgrund der Aufteilung und Berechnung nach Abs. 1 zu viel geleistete Finanzierungsbeiträge sind rückzuerstatten.
+(3) Unverzüglich nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 21/2005 haben die Telekom-Control-Kommission gemäß § 10 Abs. 6 und die KommAustria nach § 10a Abs. 5 für das Jahr 2005 eine Verordnung zu erlassen. Für die Berechnung und Entrichtung von Finanzierungsbeiträgen gemäß § 10a für das Jahr 2005 ist der branchenspezifische Gesamtumsatz gemäß § 10a Abs. 7 unverzüglich zu veröffentlichen. Die Höhe der Finanzierungsbeiträge sowie bereits erfolgte Vorschreibungen für das Jahr 2005 sind zu berichtigen und bei der nächstfolgenden Vorschreibung zu berücksichtigen oder es sind, sofern keine Beitragspflicht mehr besteht, die für das Jahr 2005 geleisteten Finanzierungsbeiträge rückzuerstatten. Auf Antrag hat die Telekom-Control-Kommission für den Fachbereich Telekommunikation oder die KommAustria für den Fachbereich Rundfunk hierüber mit Bescheid abzusprechen.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40042850","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40063571","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Vollziehung**
-§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung des § 5 Abs. 2, des § 9a Abs. 1 erster Satz und des § 9f Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
+§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der §§ 9a Abs. 1 erster Satz, 9f Abs. 1 erster Satz, 10 Abs. 1 zweiter Satz und 10a Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
