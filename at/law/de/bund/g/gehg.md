@@ -188,7 +188,7 @@ ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die
 M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 ersetzt oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
   - b) - solange der Beamte damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
-bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist;
@@ -512,7 +512,10 @@ Jubiläumszuwendung
 - 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
 - 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
-(3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheidet. In diesem Fall ist der Jubiläumszuwendung der Monatsbezug im Zeitraum des Ausscheidens aus dem Dienststand zugrunde zu legen.
+(3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren
+- 1. durch Tod aus dem Dienststand ausscheidet oder
+- 2. aus einem anderen Grund aus dem Dienststand ausscheidet und spätestens am Tag des Ausscheidens das 60. Lebensjahr vollendet.
+In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist gemeinsam mit dem Monatsbezug oder Ruhebezug für den Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums oder
@@ -2861,7 +2864,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 <!-- {"label":"§ 105","id":"NOR12111217","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Dienstzulage, Dienstabgeltung
-§ 105. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+§ 105. (1) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion des PTA-Bereiches betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 in den Gehaltsstufen ab der
 auf Arbeitsplätzen in der ---------------------- Gehalts-
@@ -2896,7 +2899,7 @@ PT 5 1 299 449 601
 1. in der Verwendungsgruppe PT 1:
 1.1. in der Dienstzulagengruppe S:
 1.1.1. im Verwaltungsdienst:
-Leiter einer Gruppe in einer Post- und Telegraphendirektion,
+Leiter einer Gruppe in einer Direktion der PTA,
 1.1.2. im Fernmeldedienst:
 Leiter des Fernmeldetechnischen Zentralamtes,
 1.1.3. in der Fernmeldehoheitsverwaltung:
@@ -2908,12 +2911,12 @@ Leiter der Postautoleitung Wien,
 Leiter des Fernmeldebetriebsamtes Wien, Graz oder Linz,
 1.3. in der Dienstzulagengruppe 1b:
 1.3.1. im Verwaltungsdienst:
-Leiter eines Referates in der Generaldirektion für die Post- und Telegraphenverwaltung,
+Leiter eines Referates in der Generaldirektion der PTA,
 1.3.2. in der Fernmeldehoheitsverwaltung:
 Leiter eines Referates im Fernmeldezentralbüro,
 1.4. in der Dienstzulagengruppe 2:
 1.4.1. im Verwaltungsdienst:
-Leiter einer Abteilung in einer Post- und Telegraphendirektion,
+Leiter einer Abteilung in einer Direktion der PTA,
 1.4.2. im Postautodienst:
 Leiter einer Postautoleitung (ausgenommen Wien),
 1.4.3. im Fernmeldedienst:
@@ -2922,7 +2925,7 @@ Leiter eines Fernmeldebetriebsamtes (ausgenommen Wien, Graz, Linz),
 Leiter eines Fernmeldebüros,
 1.5. in der Dienstzulagengruppe 3:
 1.5.1. im Verwaltungsdienst:
-Referent A in der Generaldirektion für die Post- und Telegraphenverwaltung,
+Referent A in der Generaldirektion der PTA,
 1.5.2. im Postautodienst:
 Postautodienst - Controller A,
 1.5.3. im Fernmeldedienst:
@@ -2931,14 +2934,14 @@ Stellvertreter des Leiters eines Fernmeldebetriebsamtes,
 Referent A im Fernmeldezentralbüro,
 1.6. in der Dienstzulagengruppe 3b:
 1.6.1. im Verwaltungsdienst:
-Leiter eines Referates in einer Abteilung einer Post- und Telegraphendirektion,
+Leiter eines Referates in einer Abteilung einer Direktion der PTA,
 2. in der Verwendungsgruppe PT 2:
 2.1. in der Dienstzulagengruppe S:
 2.1.1. im Verwaltungsdienst:
 Leiter des Fernmeldegebührenamtes,
 2.2. in der Dienstzulagengruppe 1:
 2.2.1. im Verwaltungsdienst:
-Referent A in einer Post- und Telegraphendirektion,
+Referent A in einer Direktion der PTA,
 2.2.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, erster Stufe,
 2.2.3. im Postautodienst:
@@ -2949,12 +2952,14 @@ Leiter der Technischen Stelle in einem Fernmeldebetriebsamt,
 Referent A im Fernmeldebüro,
 2.3. in der Dienstzulagengruppe 1b:
 2.3.1. im Verwaltungsdienst:
-Referent B in der Generaldirektion für die Post- und Telegraphenverwaltung und Referent B 1 in einer Post- und Telegraphendirektion,
+Referent B in der Generaldirektion der PTA und Referent B 1 in einer Direktion der PTA,
 2.3.2. in der Fernmeldehoheitsverwaltung:
 Referent B im Fernmeldezentralbüro,
 2.4. in der Dienstzulagengruppe 2:
 2.4.1. im Verwaltungsdienst:
 Leiter einer Service-Abteilung im Rechenzentrum
+2.4.1. im Verwaltungsdienst:
+Stellvertreter des Leiters des Rechenzentrums,
 2.4.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, zweiter Stufe,
 2.4.3. im Postautodienst:
@@ -2965,14 +2970,14 @@ Leiter eines Betriebsbezirkes mit mehr als 15 000 Teilnehmern oder eines Betrieb
 Leiter der Funküberwachungsstelle Wien,
 2.5. in der Dienstzulagengruppe 2b:
 2.5.1. im Verwaltungsdienst:
-Referent B 2 in einer Post- und Telegraphendirektion,
+Referent B 2 in einer Direktion der PTA,
 2.5.2. im Fernmeldedienst:
 Referent in gehobener technischer Verwendung im Fernmeldetechnischen Zentralamt,
 2.5.3. in der Fernmeldehoheitsverwaltung:
 Referent B in gehobener technischer Verwendung im Frequenzbüro und im Zulassungsbüro,
 2.6. in der Dienstzulagengruppe 3:
 2.6.1. im Verwaltungsdienst:
-ADV-Planer und -Controller im Rechenzentrum
+ADV-Planer und -Controller im Rechenzentrum,
 2.6.2. im Postdienst:
 Leiter eines Postamtes I. Klasse, dritter Stufe,
 2.6.3. im Postautodienst:
@@ -2983,7 +2988,7 @@ Leiter eines Kabelmeß- und -instandhaltungsdienstes,
 Leiter einer Funküberwachungsstelle (ausgenommen Wien),
 2.7. in der Dienstzulagengruppe 3b:
 2.7.1. im Verwaltungsdienst:
-Referent B 3 in einer Post- und Telegraphendirektion,
+Referent B 3 in einer Direktion der PTA,
 2.7.2. in der Fernmeldehoheitsverwaltung:
 Referent B in einem Fernmeldebüro,
 3. in der Verwendungsgruppe PT 3:
@@ -3000,7 +3005,7 @@ Leiter einer Planungsgruppe in einer Bau- und Planungsstelle für Kommunikations
 Leiter eines Funküberwachungsbereiches,
 3.2. in der Dienstzulagengruppe 1b:
 3.2.1. im Verwaltungsdienst:
-Referent B 4 in einer Post- und Telegraphendirektion,
+Referent B 4 in einer Direktion der PTA,
 3.3. in der Dienstzulagengruppe 2:
 3.3.1. im Verwaltungsdienst:
 ADV-Beschaffer und -Disponent im Rechenzentrum,
@@ -3029,9 +3034,9 @@ Heimaufsicht in einem Lehrlingswohnheim,
 5.1. in der Dienstzulagengruppe 1:
 5.1.1. im Postdienst:
 Leiter eines Postamtes III. Klasse.
-(3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
+(3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Finanzen zu erlassen.
 (4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
-(5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
+(5) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 auf Arbeitsplätzen in der
 der Verwendungs- Dienstzulagen- für die Verwendung Schilling
@@ -3057,14 +3062,19 @@ A Omnibuslenkerdienst 2 184
 PT 8 Landzustelldienst,
 B Codierer bei
 automatischen
-Verteilanlagen 449
+Verteilanlagen, Bediener 449
+elektronischer
+Abfertigungsstraßen im
+Rechenzentrum
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, wenn der Beamte infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
-(6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
-(7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Dienstzulagengruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich nach den entsprechenden Bestimmungen des Abs. 2 oder des Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist anzuwenden.
+(6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Finanzen zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
+(6a) Soweit mit einer Maßnahme nach den Abs. 3 oder 6 eine Belastung des Bundeshaushaltes verbunden ist, bedarf sie des Einvernehmens mit dem Bundeskanzler.
+(6b) Die Abs. 3 und 6 gelten für die Beamten der Fernmeldehoheitsverwaltung mit der Maßgabe, daß die Verordnung vom Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundeskanzler zu erlassen ist.
+(7) Übt ein Beamter des Post- und Fernmeldewesens eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Dienstzulagengruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich nach den entsprechenden Bestimmungen des Abs. 2 oder des Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist anzuwenden.
 (7a) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 7 zu laufen.
 (8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und 7 a und gegebenenfalls § 106 Abs. 3 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 106 Abs. 2 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
-(10) Übt ein Beamter der Post- und Telegraphenverwaltung eine im § 103 Abs. 5 angeführte Funktion nicht dauernd, aber mindestens durch 29 aufeinanderfolgende Kalendertage aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung in der Höhe von 50% des Unterschiedsbetrages von
+(10) Übt ein Beamter des Post- und Fernmeldewesens eine im § 103 Abs. 5 angeführte Funktion nicht dauernd, aber mindestens durch 29 aufeinanderfolgende Kalendertage aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung in der Höhe von 50% des Unterschiedsbetrages von
 - 1. seinem Gehalt (einschließlich einer allfälligen Dienstzulage und der nach § 12b zu berücksichtigenden Zulagen) oder
 - 2. seinem Fixgehalt
 und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt höheren Fixgehalt.
