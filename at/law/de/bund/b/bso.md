@@ -129,6 +129,18 @@ zu vermeiden.
 **Überwachung**
 § 1.16. Die Schiffsführer sowie Personen, unter deren Obhut schwimmende Anlagen gestellt sind, haben den Organen der Behörde, welche die Einhaltung der Vorschriften dieser Verordnung überwachen, die erforderliche Unterstützung zu geben.
 
+## § 201
+<!-- {"label":"§ 201","id":"NOR40057058","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Abschnitt II**
+**KENNZEICHEN DER FAHRZEUGE**
+**Kennzeichen**
+§ 2.01. (1) Jedes Fahrzeug muß mit einem von der Behörde zugeteilten Kennzeichen versehen sein, das auf beiden Seiten des Fahrzeuges an gut sichtbarer Stelle anzubringen ist. Ausgenommen hievon sind
+- a) Fahrzeuge, deren Länge, gemessen über alles, unter 2,50 m liegt und die nicht mit Maschinenantrieb ausgestattet sind,
+- b) Segelsurfbretter, Paddelboote und Rennruderboote, die nicht mit Maschinenantrieb ausgestattet sind.
+Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die Anschrift des Eigentümers oder sonst Verfügungsberechtigten tragen.
+(2) Absatz 1, erster Satz, gilt als erfüllt bei einem Fahrzeug mit amtlichem Kennzeichen, das von einer für andere schiffbare Gewässer zuständigen Behörde eines Vertragsstaates des Übereinkommens über die Schiffahrt auf dem Bodensee erteilt wurde.
+
 ## § 202
 <!-- {"label":"§ 202","id":"NOR40057059","since":"1976-04-01"} -->
 
@@ -177,6 +189,12 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 
 **Tagbezeichnung der Fahrzeuge und schwimmenden Anlagen, deren Verankerungen die Schiffahrt gefährden können**
 § 3.11. Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schiffahrt gefährden können, müssen zwei übereinander gesetzte weiße Flaggen so führen, daß sie von allen Seiten sichtbar sind. Soweit es die Sicherheit der Schiffahrt erfordert, sind außerdem die Verankerungen einzeln mit gelben Bojen (Döppern) zu kennzeichnen.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR40057071","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Zeigen des blauen Blinklichtes**
+§ 3.12. Fahrzeuge des öffentlichen Sicherheitsdienstes können ein blaues Blinklicht zeigen, wenn sie sich in dringendem Einsatz befinden. Mit Ermächtigung der Behörde können auch Fahrzeuge der Feuerwehr, der Ölwehr und des öffentlichen Rettungsdienstes in dringendem Einsatz ein blaues Blinklicht zeigen.
 
 ## § 401
 <!-- {"label":"§ 401","id":"NOR40057072","since":"1976-04-01"} -->
@@ -229,6 +247,12 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **Fahrgeschwindigkeit**
 § 6.02. Der Schiffsführer hat die Fahrgeschwindigkeit so einzurichten, daß er jederzeit in der Lage ist, seinen Verpflichtungen im Verkehr Genüge zu leisten. Eine Fahrgeschwindigkeit von 40 km/h darf jedoch nicht überschritten werden.
 
+## § 603
+<!-- {"label":"§ 603","id":"NOR40057080","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Verhalten gegenüber Fahrzeugen mit blauem Blinklicht**
+§ 6.03. Fahrzeugen, die das blaue Blinklicht nach § 3.12 zeigen, müssen andere Fahrzeuge ausweichen. Sie müssen erforderlichenfalls anhalten.
+
 ## § 604
 <!-- {"label":"§ 604","id":"NOR40057081","since":"1976-04-01"} -->
 
@@ -250,6 +274,16 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **Besondere Vorschriften für das Überholen**
 § 6.09. (1) Das Überholen ist nur gestattet, wenn sich der Überholende vergewissert hat, daß dieses Manöver ohne Gefährdung oder Behinderung anderer Fahrzeuge ausgeführt werden kann.
 (2) Der Vorausfahrende muß das Überholen erleichtern, soweit dies notwendig und möglich ist.
+
+## § 610
+<!-- {"label":"§ 610","id":"NOR40057087","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Einfahrt in und Ausfahrt aus Häfen; Landestellen**
+§ 6.10. (1) Fahrzeuge dürfen nur in einen Hafen einfahren oder aus ihm ausfahren, wenn diese Manöver ohne Gefährdung oder Behinderung anderer Fahrzeuge ausgeführt werden können.
+(2) Fahrzeuge, die aus einem Hafen ausfahren, haben gegenüber den einfahrenden den Vorrang. Sie müssen das Ausfahren rechtzeitig vorher durch Abgabe eines langen Tones ankündigen; davon kann abgesehen werden, wenn eine Gefährdung anderer Fahrzeuge nicht zu befürchten ist. Vorrangfahrzeuge, Schleppverbände und Fahrzeuge, die bei Not oder bei stürmischem Wind oder hohem Wellengang im Hafen Schutz suchen müssen, haben unbeschadet des § 6.03 den Vorrang vor anderen Fahrzeugen, wenn sie die Einfahrt rechtzeitig vorher durch Abgabe von drei langen Tönen ankündigen. Beim Zusammentreffen gleichberechtigter Fahrzeuge hat das ausfahrende in jedem Fall den Vorrang.
+(3) Fahrzeuge, die nicht in den Hafen einfahren wollen, dürfen sich in dem für das Ein- oder Ausfahren anderer Fahrzeuge erforderlichen Bereich des Fahrwassers vor der Hafeneinfahrt nicht aufhalten.
+(4) In der Nähe der Landestellen von Fahrgastschiffen müssen sich andere Fahrzeuge vom Kurs der Fahrgastschiffe fernhalten. Die von den Fahrgastschiffen regelmäßig benutzten Bereiche der Landestellen sind von anderen Fahrzeugen freizuhalten.
+(5) Von den Verboten der Abs. 3 und 4 sind Fahrzeuge der Berufsfischer beim Fang ausgenommen, wenn die Verkehrslage dies gestattet und Vorrangfahrzeuge nicht behindert werden können.
 
 ## § 612
 <!-- {"label":"§ 612","id":"NOR40057089","since":"1976-04-01"} -->
@@ -321,6 +355,17 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 
 **Höchstzulässige Anzahl der Fahrgäste**
 § 9.05. Auf Fahrgastschiffen ist an gut sichtbarer Stelle die höchstzulässige Anzahl der Fahrgäste anzugeben.
+
+## § 1001
+<!-- {"label":"§ 1001","id":"NOR40057100","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Abschnitt X**
+**BESONDERE VORSCHRIFTEN FÜR DEN RHEIN**
+**Geltungsbereich**
+§ 10.01. Die Vorschriften dieses Abschnittes gelten für
+- a) den Alten Rhein von der Brücke Rheineck-Gaissau bis zur Mündung in den Bodensee (Ende Spundwand),
+- b) die Strecke vom Frauenpfahl in der Konstanzer Bucht bis zur Landestelle Ermatingen,
+- c) die Strecke von der Linie Landestelle Öningen/oberste Steganlage Eschenz oberhalb der Stiegener Enge bis zur Straßenbrücke Schaffhausen-Feuerthalen.
 
 ## § 1002
 <!-- {"label":"§ 1002","id":"NOR40057101","since":"1976-04-01"} -->
@@ -427,6 +472,21 @@ Zusätzliche Nachtbezeichnung der Vorrangfahrzeuge während der Fahrt
 **BERECHTIGUNG ZUM FÜHREN VON FAHRZEUGEN**
 **Patentpflicht**
 § 12.01. Zur Führung eines Fahrzeuges mit Maschinenantrieb, dessen Maschinenleistung 4,4 kW (ÖNorm V 5003, „Kraftfahrzeugbau, Allgemeine Begriffe, Leistungen“ vom 10. Oktober 1958) übersteigt, sowie eines Segelfahrzeuges mit mehr als 12 m² Segelfläche ist ein Schifferpatent erforderlich.
+
+## § 1203
+<!-- {"label":"§ 1203","id":"NOR40057120","since":"1989-01-01","amended_by":"BGBl. Nr. 617/1988"} -->
+
+**Allgemeine Voraussetzungen für das Schifferpatent**
+§ 12.03. (1) Der Inhaber eines Schifferpatentes muß
+- a) das folgende Alter erreicht haben:
+für das Schifferpatent der
+Kategorie A 18 Jahre
+Kategorie B 21 Jahre
+Kategorie C 21 Jahre
+Kategorie D 14 Jahre;
+- b) zum Schiffsführer geeignet sein;
+- c) die erforderliche Befähigung (§ 12.05) besitzen.
+(2) Die Eignung nach Abs. 1 lit. b ist gegeben, wenn jemand über ausreichende Hör-, Seh- und Farbenunterscheidungsvermögen verfügt und nach seinem bisherigen Verhalten erwarten lässt, daß er als Schiffsführer die Vorschriften beachten und auf andere Rücksicht nehmen wird.
 
 ## § 1204
 <!-- {"label":"§ 1204","id":"NOR40057121","since":"1976-04-01"} -->
