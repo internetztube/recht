@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40052116","since":"2004-05-20","amended_by":"BGBl. II Nr. 216/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40062636","since":"2005-03-04","amended_by":"BGBl. II Nr. 59/2005"} -->
 
 Anlage
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
@@ -142,6 +142,7 @@ Aconitin NR
 ACRIFLAVINIUM CHLORID RP, R 29
 ACRIVASTIN RP
 ACTINOQUINOL RP
+ADALIMUMAB NR
 ADAPALEN RP
 ADEFOVIR NR
 ADENOSIN RP
@@ -212,12 +213,15 @@ Salze der Antimonylweinsäure NR
 ANTITHROMBIN III NR
 Apomorphin RP
 APRACLONIDIN RP
+APREPITANT NR
 APROTININ NR
 ARCITUMOMAB NR
+ARIPIPRAZOL NR
 Arsen und seine Verbindungen NR
 ARTEMETHER NR
 ARTICAIN RP
 L-ASPARAGINASE NR
+ATAZANAVIR NR
 ATENOLOL RP
 3-Äthyl-5,5-dimethyl-oxazolidin-2,4-dion RP
 ATORVASTATIN RP
@@ -290,6 +294,7 @@ Blutgerinnungsfaktor IX vom Menschen NR
 Blutgerinnungsfaktor X vom Menschen NR
 Blutgerinnungsfaktor XIII vom Menschen NR
 BORNAPRIN RP
+BORTEZOMIB NR
 BOSENTAN NR
 BRIMONIDIN RP
 BRINZOLAMID RP
@@ -375,6 +380,7 @@ CETIRIZIN RP, R 81
 CETRIMID RP, R 22
 CETRIMONIUM BROMID RP, R 22
 CETRORELIX NR
+CETUXIMAB NR
 CETYLPYRIDINIUM CHLORID RP, R 22
 CHENODEOXYCHOLSÄURE RP
 Chinidin RP
@@ -407,7 +413,7 @@ CICLOSPORIN NR
 CIDOFOVIR NR
 CILASTATIN NR
 CILAZAPRIL RP
-CIMETIDIN RP
+CIMETIDIN RP, R90, W17
 CINCHOCAIN RP
 CINNARIZIN RP, R 29
 CINOLAZEPAM NR
@@ -446,6 +452,7 @@ Cobalt und seine Verbindungen RP, R 9
 Colchicin NR
 COLECALCIFEROL RP, R 27,
 R 29, W 16
+COLESEVELAM RP
 COLESTYRAMIN RP
 COLFOSCERIL PALMITAT RP
 COLISTIN NR
@@ -544,7 +551,6 @@ DITHRANOL RP
 Dixyrazin RP
 DOBUTAMIN RP
 DOCETAXEL NR
-DOFETILID NR
 DOLASETRON RP
 DOMPERIDON RP
 DONEPEZIL RP
@@ -560,9 +566,10 @@ DOXORUBICIN NR
 DOXYCYCLIN NR
 DOXYLAMIN RP
 DROFENIN RP
-DROPERIDOL RP
+DROPERIDOL NR
 DROSPIRENON RP
 DROTRECOGIN ALFA (AKTIVIERT) NR
+DULOXETIN NR
 DUTASTERID RP
 DYDROGESTERON RP
 EBASTIN RP
@@ -580,6 +587,7 @@ ELETRIPTAN RP
 EMEDASTIN RP
 EMEPRONIUM CARRAGENAT RP
 Emetin RP
+EMTRICITABIN NR
 ENALAPRIL RP
 ENALAPRILAT RP
 ENFLURAN NR
@@ -591,6 +599,7 @@ Ephedrin (RACEPHEDRIN) RP, R 26
 EPINASTIN RP
 EPINEPHRIN RP
 EPIRUBICIN NR
+EPLERENON NR
 EPOETIN ALFA NR
 EPOETIN BETA NR
 EPOETIN DELTA NR
@@ -632,6 +641,7 @@ ETOMIDAT RP
 ETONOGESTREL RP
 ETOPOSID NR
 ETORICOXIB NR
+EVEROLIMUS NR
 EXAMETAZIM NR
 EXEMESTAN NR
 EZETIMIB NR
@@ -721,7 +731,6 @@ GALANTAMIN RP
 GALLOPAMIL RP
 GANCICLOVIR NR
 GANIRELIX NR
-GATIFLOXACIN NR
 GEMCITABIN NR
 GEMFIBROZIL RP
 GENTAMICIN NR
@@ -781,6 +790,7 @@ HYDROXYZIN RP
 HYMECROMON RP
 IBANDRONSÄURE NR
 IBOPAMIN RP
+IBRITUMOMAB TIUXETAN NR
 IBUPROFEN RP, R 61,
 W 10, R 64
 IBUTILID RP
@@ -885,7 +895,7 @@ LEVONORGESTREL RP
 LEVOSIMENDAN NR
 LEVOTHYROXIN RP
 LIDOCAIN RP
-LINDAN RP
+LINDAN NR
 LINEZOLID NR
 LIOTHYRONIN RP
 LISINOPRIL RP
@@ -898,7 +908,7 @@ LONAZOLAC RP
 LOPERAMID RP, R 80
 LOPERAMID OXID RP
 LOPINAVIR NR
-LORATADIN RP
+LORATADIN RP, R91, W10
 LORAZEPAM NR
 LORMETAZEPAM NR
 LORNOXICAM RP
@@ -927,7 +937,9 @@ MEDROXYPROGESTERON RP
 MEFENAMINSÄURE RP
 MEFLOQUIN RP
 MEGESTROL RP
+MELAGATRAN NR
 MELITRACEN NR
+MELOXICAM RP
 MELPERON NR
 MELPHALAN NR
 MEMANTIN RP
@@ -989,13 +1001,13 @@ MIRTAZAPIN NR
 MISOPROSTOL NR
 MITOBRONITOL NR
 MITOMYCIN NR
+MITOTAN NR
 MITOXANTRON NR
 MIVACURIUM CHLORID NR
 MIZOLASTIN RP
 MOCLOBEMID NR
 MODAFINIL NR
 MOEXIPRIL NR
-MOLGRAMOSTIM NR
 MOLSIDOMIN RP
 Molybdate RP, R 47
 MOMETASON NR
@@ -1008,7 +1020,7 @@ MOXONIDIN RP
 Mucopolysaccharidpolyschwefelsäureester RP, R 30
 MUPIROCIN NR
 Mycobacterium tuberculosis und Auszüge und Produkte NR
-MYCOPHENOLAT MOFETIL NR
+MYCOPHENOLSÄURE NR
 NABILON NR
 NADIFLOXACIN NR
 NADROPARIN CALCIUM RP
@@ -1094,6 +1106,7 @@ ORNIPRESSIN RP
 ORPHENADRIN RP
 OSELTAMIVIR NR
 Osteogenes Protein-1: BMP-7 NR
+OXAPROZIN RP
 OXATOMID RP
 OXAZEPAM NR
 OXCARBAZEPIN RP
@@ -1181,7 +1194,6 @@ PIPERACILLIN NR
 PIPRINHYDRINAT RP
 PIRACETAM RP
 PIRARUBICIN NR
-PIRBUTEROL RP
 PIRENZEPIN RP
 PIRETANID RP
 PIROXICAM RP, R 64
@@ -1221,6 +1233,7 @@ PROPYPHENAZON RPF, W 7
 PROTAMIN RP
 Protein C NR
 Protein, gerinnbares (human) NR
+Protein S NR
 PROTHIPENDYL RP
 Prothrombin NR
 PROTIONAMID RP
@@ -1304,7 +1317,7 @@ SIBUTRAMIN NR
 Silber und seine Verbindungen RP
 Silberchlorid RPF
 Stylus Argentici nitrici cum Kalio nitrico RPF
-SILDENAFIL NR
+SILDENAFIL RP
 SILIBININ RP
 SIMVASTATIN RP
 SIROLIMUS NR
@@ -1370,7 +1383,7 @@ TENOXICAM RP
 TERAZOSIN RP
 TERBINAFIN RP
 TERBUTALIN RP
-TERFENADIN RP
+TERFENADIN NR
 TERIPARATID NR
 TERIZIDON NR
 TERLIPRESSIN NR
@@ -1432,7 +1445,6 @@ TOREMIFEN NR
 TRAMAZOLIN RP, R 82
 TRANDOLAPRIL RP
 TRANEXAMSÄURE RP
-TRAPIDIL RP
 TRASTUZUMAB NR
 TRAVOPROST RP
 TRAZODON RP
@@ -1448,7 +1460,6 @@ TRIFLUPROMAZIN RP
 TRIHEXYPHENIDYL RP
 TRIMEBUTIN RP
 TRIMECAIN RP
-TRIMEGESTON RP
 TRIMETAZIDIN RP
 TRIMETHOPRIM RP
 TRIPELENAMIN RP, R 29
@@ -1497,6 +1508,7 @@ VOTUMUMAB NR
 Wasserstoffperoxid RP, R 55
 Wismutverbindungen RP
 XANTINOL NICOTINAT RP
+XIMELAGATRAN NR
 XIPAMID RP
 XYLOMETAZOLIN RP, R 4
 Yohimbin Hydrochlorid RP
@@ -1547,7 +1559,6 @@ Fagi pix RP
 Fucus RP
 Fumaria officinalis RP
 Gelsemium sempervirens RP
-Ginkgo biloba RP
 Harungana madagascariensis RP
 Hydrastis canadensis RP
 Hyoscyamus niger RP
@@ -1585,25 +1596,25 @@ Anhang I
 Ausnahmen
 R 1 ausgenommen in Roborantien und Tonicis
 R 4 ausgenommen zur Behandlung der Nasenschleimhaut
-R 5 ausgenommen bis 0,003 mg pro dosi
-R 6 ausgenommen bis 0,1 mg pro dosi
-R 7 ausgenommen für innerliche Anwendung bis 0,25 mg Jod pro dosi und ausgenommen Kaliumjodid-Tabletten 65 mg zur Prophylaxe im nuklearen Katastrophenfall.
-R 8 ausgenommen bis 0,001 g pro dosi
-R 9 ausgenommen bis 0,001 g Kobalt pro dosi
-R 10 ausgenommen für innerliche Anwendung bis 0,003 g Kupfer pro die und ausgenommen für äußerliche Anwendung
-R 11 ausgenommen bis 0,002 g pro dosi
-R 12 ausgenommen bis 0,0025 g Mangan pro dosi und bis 0,01 g Mangan pro die
-R 14 ausgenommen für innerliche Anwendung bis 0,02 g pro dosi und bis 0,1 g pro die und ausgenommen für äußerliche Anwendung bis 10%
-R 15 ausgenommen bis 0,05 g pro dosi
-R 16 ausgenommen bis 0,65 g pro dosi und bis 2,0 g pro die, sofern mit W 2 versehen
+R 5 ausgenommen bis 0,003 mg pro Dosis
+R 6 ausgenommen bis 0,1 mg pro Dosis
+R 7 ausgenommen für innerliche Anwendung bis 0,25 mg Jod pro Dosis und ausgenommen Kaliumjodid - Tabletten 65 mg zur Prophylaxe im nuklearen Katastrophenfall
+R 8 ausgenommen bis 0,001 g pro Dosis
+R 9 ausgenommen bis 0,001 g Kobalt pro Dosis
+R 10 ausgenommen für innerliche Anwendung bis 0,003 g Kupfer pro Tag und ausgenommen für äußerliche Anwendung
+R 11 ausgenommen bis 0,002 g pro Dosis
+R 12 ausgenommen bis 0,0025 g Mangan pro Dosis und bis 0,01 g Mangan pro Tag
+R 14 ausgenommen für innerliche Anwendung bis 0,02 g pro Dosis und bis 0,1 g pro Tag und ausgenommen für äußerliche Anwendung bis 10%
+R 15 ausgenommen bis 0,05 g pro Dosis
+R 16 ausgenommen bis 0,65 g pro Dosis und bis 2,0 g pro Tag, sofern mit W 2 versehen
 R 18 ausgenommen bis 0,15%
 R 20 ausgenommen zur Behandlung der Mund- und Rachenschleimhaut bis 10% und ausgenommen für äußerliche Anwendung
-R 21 ausgenommen bis 0,05 g Base pro dosi und einer Gesamtmenge bis 1,0 g Base, jedoch nur, wenn noch ein oder mehrere Wirkstoffe enthalten sind
-R 22 ausgenommen für innerliche Anwendung bis 0,002 g pro dosi und ausgenommen für äußerliche Anwendung
-R 25 ausgenommen für innerliche Anwendung bis 0,3 g pro dosi und ausgenommen für äußerliche Anwendung
+R 21 ausgenommen bis 0,05 g Base pro Dosis und einer Gesamtmenge bis 1,0 g Base, jedoch nur, wenn noch ein oder mehrere Wirkstoffe enthalten sind
+R 22 ausgenommen für innerliche Anwendung bis 0,002 g pro Dosis und ausgenommen für äußerliche Anwendung
+R 25 ausgenommen für innerliche Anwendung bis 0,3 g pro Dosis und ausgenommen für äußerliche Anwendung
 R 26 ausgenommen für Nasensalben und Nasenöle und ausgenommen für äußerliche Anwendung bis 3%
-R 27 ausgenommen für innerliche Anwendung bis 600 I.E. pro die, sofern mit W16 versehen
-R 28 ausgenommen für innerliche Anwendung bis 9,0 mg pro die, sofern mit W13 versehen
+R 27 ausgenommen für innerliche Anwendung bis 600 I.E. pro Tag, sofern mit W16 versehen
+R 28 ausgenommen für innerliche Anwendung bis 9,0 mg pro Tag, sofern mit W13 versehen
 R 29 ausgenommen für äußerliche Anwendung
 R 30 ausgenommen für rektale, vaginale und äußerliche Anwendung
 R 31 ausgenommen für äußerliche Anwendung bis 0,1%
@@ -1617,47 +1628,48 @@ R 38 ausgenommen für äußerliche Anwendung bis 5%
 R 39 ausgenommen in Arzneiformen für kleinflächige Anwendung (z.B. Lippen-, Anal- und Abszesssalben) bis 5%
 R 40 ausgenommen in Salben bis 5%
 R 41 ausgenommen für äußerliche Anwendung bis 10%
-R 45 ausgenommen für innerliche Anwendung bis 0,1 g pro dosi und bis 0,2 g pro die
-R 46 ausgenommen bis 0,075 g Eisen pro die
-R 47 ausgenommen bis 0,001 g Molybdän pro dosi
-R 48 ausgenommen bis 0,005 g pro dosi und bis 0,015 g pro die
+R 45 ausgenommen für innerliche Anwendung bis 0,1 g pro Dosis und bis 0,2 g pro Tag
+R 46 ausgenommen bis 0,075 g Eisen pro Tag
+R 47 ausgenommen bis 0,001 g Molybdän pro Dosis
+R 48 ausgenommen bis 0,005 g pro Dosis und bis 0,015 g pro Tag
 R 49 ausgenommen für äußerliche Anwendung und ausgenommen für Anwendung im äußeren Analbereich
-R 51 ausgenommen bis 15 mg Dextromethorphan pro dosi und in Kombination mit Substanzen, die nicht zentral wirksame Antitussiva und narkotische Analgetika sind
+R 51 ausgenommen bis 15 mg Dextromethorphan pro Dosis und in Kombination mit Substanzen, die nicht zentral wirksame Antitussiva und narkotische Analgetika sind
 R 53 ausgenommen für äußerliche Anwendung bis 5% und ausgenommen für innerliche kleinflächige Anwendung (zB Lippen- und Analsalben) bis 5%
-R 54 ausgenommen bis 0,024 g pro die
+R 54 ausgenommen bis 0,024 g pro Tag
 R 55 ausgenommen für äußerliche Anwendung bis 10% und ausgenommen für innerliche Anwendung bis 3%
-R 56 ausgenommen bis 1,0 g pro dosi und bis 3,0 g pro die, sofern mit W 8 versehen
+R 56 ausgenommen bis 1,0 g pro Dosis und bis 3,0 g pro Tag, sofern mit W 8 versehen
 R 57 ausgenommen für Zahnpasten bis zu einer Konzentration von 10%
-R 58 ausgenommen für innerliche Anwendung bis 0,02 g pro dosi und ausgenommen für äußerliche Anwendung bis 1%
-R 59 ausgenommen bis 0,015 g Zink pro die
-R 60 ausgenommen bis 1 mg Folsäure pro die
-R 61 ausgenommen für innerliche Anwendung bis 0,4 g pro dosi und 1,2 g pro die, sofern mit W 10 versehen
-R 62 ausgenommen bis 0,01 mg pro die
-R 63 ausgenommen für innerliche Anwendung bis 5 000 I.E. pro die, sofern mit W 11 versehen
+R 58 ausgenommen für innerliche Anwendung bis 0,02 g pro Dosis und ausgenommen für äußerliche Anwendung bis 1%
+R 59 ausgenommen bis 0,015 g Zink pro Tag
+R 60 ausgenommen bis 1 mg Folsäure pro Tag
+R 61 ausgenommen für innerliche Anwendung bis 0,4 g pro Dosis und 1,2 g pro Tag, sofern mit W 10 versehen
+R 62 ausgenommen bis 0,01 mg pro Tag
+R 63 ausgenommen für innerliche Anwendung bis 5 000 I.E. pro Tag, sofern mit W 11 versehen
 R 64 ausgenommen für äußerliche Anwendung gegen Schmerzen und Schwellungen nach stumpfen Verletzungen, Muskelverspannungen und Hexenschuss
 R 65 ausgenommen für orale Anwendung
-R 66 ausgenommen für orale Anwendung bis 75 mg pro dosi
+R 66 ausgenommen für orale Anwendung bis 75 mg pro Dosis
 R 67 ausgenommen bis 5% gegen Fieberblasen
 R 69 ausgenommen bis 2% für äußerliche Anwendung und zur lokalen Behandlung von Fieberblasen und Aphten im Mund
-R 70 ausgenommen für orale Anwendung bis 5 mg pro dosi
+R 70 ausgenommen für orale Anwendung bis 5 mg pro Dosis
 R 71 ausgenommen zur symptomatischen Behandlung der Obstipation
-R 72 ausgenommen für Raucherentwöhnung in transdermalen Pflastern
-R 73 ausgenommen für Raucherentwöhnung in Kaugummi oder Lutschtabletten
+R 72 ausgenommen zur Raucherentwöhnung
 R 75 ausgenommen für äußerliche Anwendung bis 1%
-R 76 ausgenommen in Nasensalben, Nasenölen, ausgenommen für äußerliche Anwendung bis 3% und ausgenommen bis 60 mg pro dosi, sofern mit W 12 versehen
-R 77 ausgenommen für innerliche Anwendung bis 2,0 g pro die, sofern mit W 14 versehen
-R 78 ausgenommen für innerliche Anwendung bis 0,17 g pro die, sofern mit W 15 versehen
+R 76 ausgenommen in Nasensalben, Nasenölen, ausgenommen für äußerliche Anwendung bis 3% und ausgenommen bis 60 mg pro Dosis, sofern mit W 12 versehen
+R 77 ausgenommen für innerliche Anwendung bis 2,0 g pro Tag, sofern mit W 14 versehen
+R 78 ausgenommen für innerliche Anwendung bis 0,17 g pro Tag, sofern mit W 15 versehen
 R 79 ausgenommen für äußerliche Anwendung bis 15%
-R 80 ausgenommen für feste orale Formen bis 2 mg pro dosi und bis 12 mg pro die
-R 81 ausgenommen für orale Anwendung bis 10 mg pro dosi und pro die
+R 80 ausgenommen für feste orale Formen bis 2 mg pro Dosis und bis 12 mg pro Tag
+R 81 ausgenommen für orale Anwendung bis 10 mg pro Dosis und pro Tag
 R 82 ausgenommen für nasale Anwendung bis 0,1%
-R 83 ausgenommen für innerliche Anwendung als Analgetikum bis 0,2 g pro dosi und 0,6 g pro die, sofern mit W 10 versehen
-R 84 ausgenommen bis äquivalent 1 mg Fluor pro die und ausgenommen für dentale Anwendung
+R 83 ausgenommen für innerliche Anwendung als Analgetikum bis 0,2 g pro Dosis und 0,6 g pro Tag, sofern mit W 10 versehen
+R 84 ausgenommen bis äquivalent 1 mg Fluor pro Tag und ausgenommen für dentale Anwendung
 R 85 ausgenommen für die Anwendung in der Mundhöhle
 R 86 ausgenommen für die Anwendung am Auge bis 0,1%
-R 87 ausgenommen zur vaginalen Anwendung bis 0,5 g pro dosi
+R 87 ausgenommen zur vaginalen Anwendung bis 0,5 g pro Dosis
 R 88 ausgenommen für die Anwendung am Auge bis 2%
-R 89 ausgenommen zur vaginalen Anwendung bis 0,1 g pro dosi
+R 89 ausgenommen zur vaginalen Anwendung bis 0,1 g pro Dosis
+R 90 ausgenommen bis 200 mg pro Dosis und bis 800 mg pro Tag, sofern mit W17 versehen
+R 91 ausgenommen bis 10 mg pro Tag, sofern mit W10 versehen
 Anhang II
 Warnhinweise
 W 1 Darf Kindern unter sechs Jahren nur über ärztliche Anordnung
@@ -1712,6 +1724,8 @@ gesicherten Empfängnisschutz wegen der Gefahr von kindlichen
 Missbildungen sowie während der Stillperiode darf eine
 Tagesdosis von 600 I.E. Colecalciferol bzw. Ergocalciferol
 prinzipiell nicht überschritten werden.
+W 17 Darf Kindern und Jugendlichen unter 18 Jahren nur über
+ärztliche Anordnung gegeben werden
 B. VETERINÄRARZNEIMITTEL
 Teil 1
 veterinär
@@ -1760,6 +1774,7 @@ veterinär
 ACEPROMAZIN RP
 Adenosintriphosphat RP
 Adhäsine RP
+AGLEPRISTON NR
 ALBENDAZOL RP
 ALMASILAT RPF
 Aluminiumverbindungen, magensaftlösliche zur oralen
@@ -1776,10 +1791,8 @@ Arsen und seine Verbindungen NR
 ATIPAMEZOL NR
 Atropin RP
 AZAPERON RP
-BAQUILOPRIM NR
 BENAZEPRIL RP
 BENETHAMIN PENICILLIN NR
-BENZATHIN BENZYLPENICILLIN NR
 BENZOCAIN RP
 Benzoesäurebenzylester RP
 Benzoylperoxid RP
@@ -1863,7 +1876,6 @@ ERYTHROMYCIN NR
 ESTRADIOL RP
 Estriol RP
 ETHACRIDIN RP
-ETILEFRIN RP
 FEBANTEL RP
 FENBENDAZOL RP
 FERTIRELIN NR
@@ -1895,6 +1907,7 @@ IBAFLOXACIN NR
 IMIDAPRIL RP
 INSULIN RP
 ISOFLURAN NR
+ITRACONAZOL RP
 IVERMECTIN NR
 Jod RP
 Jodide RP
@@ -1904,6 +1917,7 @@ KETANSERIN RP
 KETOPROFEN RP
 Kreosot RP
 Kupfer und seine Verbindungen RP
+Lecirelin NR
 LEVAMISOL RP
 LIDOCAIN RP
 LINCOMYCIN NR
@@ -1923,7 +1937,6 @@ METAMIZOL RP
 METHENAMIN RP
 METHOPREN RP
 METHYLTHIONINIUM CHLORID RP
-METRIFONAT RP
 METRONIDAZOL RP
 MICONAZOL RP
 Milbemycin oxim NR
@@ -1933,6 +1946,7 @@ MORANTEL RP
 MOXIDECTIN NR
 Mucopolysaccharidpolyschwefelsäureester RP
 Mycobacterium tuberculosis und Auszüge und Produkte NR
+NAFARELIN – AZAGLY NR
 NAFCILLIN NR
 NALOXON NR
 NANDROLON RP
@@ -1941,13 +1955,12 @@ Natriumhyaluronat RP
 NEOMYCIN NR
 NETOBIMIN RP
 NICERGOLIN RP
-NICOBOXIL RP
 NICOTINSÄURE RP
 Nicotinsäureester RP
 Nitenpyram RP
 NITROSCANAT RP
-NONIVAMID RP
 NYSTATIN NR
+OMEPRAZOL RP
 ORBIFLOXACIN NR
 ORGOTEIN RP
 OXACILLIN NR
@@ -1997,6 +2010,7 @@ Salze, Ester RP
 Salpetersäure RP
 SELAMECTIN NR
 SERUM GONADOTROPIN (vom Pferd) NR
+SEVOFLURAN NR
 Silber und seine Verbindungen RP
 SPECTINOMYCIN NR
 SPIRAMYCIN NR
@@ -2013,7 +2027,6 @@ SULFAMETHOXAZOL RP
 SULFAMETOXYDIAZIN RP
 SULFAMOXOL RP
 SULFANILAMID RP
-SULFAPHENAZOL RP
 SULFATHIAZOL RP
 SULFATROXAZOL RP
 TEPOXALIN RP
@@ -2024,6 +2037,7 @@ Anwendung
 am Auge
 TETRACYCLIN NR
 Theophyllin RP
+THIAMAZOL RP
 Thiocyanate RP
 Thiostrepton NR
 Thymol RP
@@ -2040,6 +2054,7 @@ TRICHLORMETHIAZID RP
 TRICLABENDAZOL RP
 TRIMETHOPRIM RP
 TRIPELENAMIN RP
+TULATHROMYCIN NR
 TYLOSIN NR
 VALNEMULIN NR
 VEDAPROFEN RP
