@@ -1799,6 +1799,12 @@ sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten
 in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
 (8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
 
+## § 72c
+<!-- {"label":"§ 72c","id":"NOR12113067","since":"1997-07-01"} -->
+
+Verjährung
+§ 72c. Die Verjährungsbestimmungen des § 18a sind auf alle im § 18a Abs. 1 und 2 umschriebenen Forderungen anzuwenden, über die bis zum 1. Juli 1997 noch nicht rechtskräftig entschieden worden ist. Dies gilt jedoch nicht für solche Forderungen, die Gegenstand eines am 1. Juli 1997 anhängigen Gerichtsverfahrens sind.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12105584","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
