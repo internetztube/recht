@@ -1333,7 +1333,7 @@ Der Versuch ist strafbar.
 (2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 300 000 Schilling zu bestrafen, wer
 - 1. entgegen der Bestimmung des § 37 Abs. 1 eine Freisetzung ohne vorherige Genehmigung durchführt,
 - 2. entgegen den Bestimmungen des § 54 Erzeugnisse in den Verkehr bringt,
-- 3. (Anm.: tritt mit 1. 10. 1998 in Kraft)
+- 3. wer es entgegen § 79j Abs. 1 zweiter und dritter Satz unterläßt, eine Haftpflichtversicherung abzuschließen.
 (3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Schilling zu bestrafen, wer
 - 1. entgegen den Bestimmungen des § 6 es unterläßt, eine Sicherheitseinstufung vorzunehmen, diese schriftlich festzuhalten oder zu begründen,
 - 2. Vorschriften des § 11 Abs. 1 betreffend den Notfallplan oder den Bereitschaftsdienst zuwiderhandelt,
@@ -1415,6 +1415,7 @@ Der Versuch ist strafbar.
   - d) in Angelegenheiten des Gesundheitswesens, des Veterinärwesens und des Ernährungswesens einschließlich der Nahrungsmittelkontrolle (Art. 10 Abs. 1 Z 12 B-VG) der Bundesminister für Gesundheit, Sport und Konsumentenschutz sowie
   - e) in Angelegenheiten betreffend Maßnahmen des Umweltschutzes, soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angelegenheiten des Chemikaliengesetzes, BGBl. Nr. 326/1987, der Bundesminister für Umwelt, Jugend und Familie,
 - 13. hinsichtlich der §§ 58 Abs. 8 und 108 Abs. 3 letzter Satz der Bundesminister für Land- und Forstwirtschaft,
+- 13a. hinsichtlich des IVa. Abschnitts der Bundesminister für Justiz, hinsichtlich der Aufgaben nach § 79j Abs. 1 letzter Satz aber nach Maßgabe des § 100 der Bundesminister für Wissenschaft und Verkehr oder der Bundeskanzler,
 - 14. hinsichtlich der Nominierungsrechte zur Gentechnikkommission und ihrer Ausschüsse die jeweils in den §§ 81 Abs. 1, 86 Abs. 2 und 87 Abs. 2 genannten Bundesminister,
 - 15. hinsichtlich des § 99 Abs. 4 der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit den gemäß den dort genannten Verordnungsermächtigungen einvernehmensberechtigten Bundesministern,
 - 16. hinsichtlich der Vorlage des Berichtes über die Anwendungen der Gentechnik gemäß § 99 Abs. 5 der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
