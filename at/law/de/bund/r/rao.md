@@ -12,6 +12,16 @@ language_status: "official"
 
 # Rechtsanwaltsordnung
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40012431","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+
+§ 3. (Anm.: aufgehoben durch BGBl. Nr. 556/1985)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40012435","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+
+§. 6. (Anm.: aufgehoben durch BGBl. Nr. 556/1985)
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40012443","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -29,6 +39,11 @@ language_status: "official"
 - a) die Führung eines besoldeten Staatsamtes mit Ausnahme des Lehramtes;
 - b) die Ausübung des Notariates;
 - c) der Betrieb solcher Beschäftigungen, welche dem Ansehen des Rechtsanwaltsstandes zuwiderlaufen.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40012455","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+
+§ 21b. Der Rechtsanwalt hat für eine umfassende Ausbildung des Rechtsanwaltsanwärters entsprechend dem Berufsbild des Rechtsanwalts Sorge zu tragen und ihn dementsprechend hauptberuflich zu verwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40012462","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -72,6 +87,11 @@ language_status: "official"
 - 3. der Name und der Kanzleisitz des bestellten Rechtsanwalts;
 - 4. der Tag des Bestellungsbescheides.
 (2) Die Rechtsanwaltskammern haben diese Register durch sieben Jahre vom Schluß des jeweiligen Kalenderjahrs aufzubewahren und dem Bundesminister für Justiz auf dessen Verlangen jederzeit vorzulegen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40012499","since":"1986-01-01","amended_by":"BGBl. Nr. 556/1985"} -->
+
+§ 58. Im Verwaltungsstrafverfahren nach § 57 sowie in einem anderen Verfahren wegen Winkelschreiberei durch unbefugte Ausübung einer den Rechtsanwälten vorbehaltenen Tätigkeit hat die Rechtsanwaltskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung der Verwaltungsgerichtshofbeschwerde gemäß Art. 131 B-VG.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40012422","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
@@ -146,6 +166,23 @@ Bis zur Constituirung der neuen Rechtsanwaltskammern und deren Ausschüsse haben
 
 **Artikel V.**
 Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40012510","since":"1986-01-01"} -->
+
+**Artikel VI**
+**Inkrafttreten, Aufhebung von Rechtsvorschriften, Übergangsbestimmungen, Vollziehung**
+**(Anm.: aus BGBl. Nr. 556/1985, zu §§ 7, 7a und 8 Abs. 2, RGBl. Nr. 96/1868)**
+(Anm.: Abs. 1 Inkrafttretensregelung)
+(Anm.: Abs. 2 Außerkrafttretensregelung)
+(3) Für Rechtsanwaltsanwärter, die vor dem 1. Jänner 1986 in die Liste der Rechtsanwaltsanwärter eingetragen waren, es in diesem Zeitpunkt sind oder die praktische Verwendung bei Gericht begonnen haben und bis spätestens 1. Jänner 1987 in die Liste der Rechtsanwaltsanwärter eingetragen worden sind, gelten, sofern sie bis spätestens 1. Jänner 1992 die Eintragung in die Liste der Rechtsanwälte erwirken, hinsichtlich der Dauer der zur Ausübung der Rechtsanwaltschaft erforderlichen praktischen Verwendung die bisherigen Bestimmungen.
+(4) Rechtsanwaltsanwärter, die am 1. Juli 1987 die Voraussetzungen für die Ablegung der Rechtsanwaltsprüfung nach den bisherigen Bestimmungen erfüllt und sich zur Prüfung angemeldet haben, können auf ihren Antrag die Prüfung nach den bisherigen Bestimmungen ablegen.
+(5) Am 1. Jänner 1986 bestehende Eintragungen in die Verteidigerliste bleiben aufrecht.
+(6) Gleiches gilt für in diesem Zeitpunkt bestehende Rechte zur Führung einer öffentlichen Agentie nach den Hofkanzleidekreten vom 16. April 1833, PGS Bd. 61, Nr. 59, und vom 5. Februar 1847, PGS Bd. 75, Nr. 14.
+(7) Bestehende Befugnisse, die in den Berechtigungsumfang von freien Gewerben fallen, bleiben durch § 8 Abs. 2 der Rechtsanwaltsordnung in der Fassung des Art. II Z 4 dieses Bundesgesetzes unberührt.
+(Anm.: Abs. 8 ÜR zum Einführungsgesetz zur Zivilprozeßordnung, RGBl. Nr. 112/1895)
+(9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
+(Anm.: Abs. 10 Vollziehungsregelung)
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40012501","since":"1933-08-10"} -->
