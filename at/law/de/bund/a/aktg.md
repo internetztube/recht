@@ -21,11 +21,11 @@ language_status: "official"
 Die Aktiengesellschaft ist eine Gesellschaft mit eigener Rechtspersönlichkeit, deren Gesellschafter mit Einlagen auf das in Aktien zerlegte Grundkapital beteiligt sind, ohne persönlich für die Verbindlichkeiten der Gesellschaft zu haften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12027248","since":"1966-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40052986","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 2. Gründer
 (1) Die Aktionäre, die den Gesellschaftsvertrag (die Satzung) festgestellt haben, sind die Gründer der Gesellschaft. Bei der Stufengründung (§ 30) sind Gründer auch die Aktionäre, die Sacheinlagen machen, ohne sich an der Feststellung der Satzung beteiligt zu haben.
-(2) An der Feststellung der Satzung müssen sich mindestens zwei Personen beteiligen, die Aktien übernehmen.
+(2) An der Feststellung der Satzung müssen sich eine oder mehrere Personen beteiligen, die Aktien übernehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12027249","since":"1966-01-01"} -->
@@ -142,10 +142,10 @@ Die Satzung muß bestimmen:
 - 6. die Form der Veröffentlichungen der Gesellschaft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12027264","since":"1966-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40052987","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 18. Veröffentlichungen der Gesellschaft
-Bestimmt das Gesetz oder die Satzung, daß eine Veröffentlichung der Gesellschaft zu erfolgen hat, so ist sie in der „Wiener Zeitung“ einzurücken. Daneben kann die Satzung auch andere Blätter als Bekanntmachungsblätter bezeichnen.
+Bestimmt das Gesetz oder die Satzung, daß eine Veröffentlichung der Gesellschaft zu erfolgen hat, so ist sie in der “Wiener Zeitung” einzurücken. Daneben kann die Satzung auch andere Blätter oder elektronische Informationsmedien als Bekanntmachungsblätter bezeichnen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12038670","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -191,16 +191,14 @@ Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichte
 (3) Im Gründungsbericht ist ferner anzugeben, ob und in welchem Umfang bei der Gründung für Rechnung eines Mitglieds des Vorstands oder des Aufsichtsrats Aktien übernommen sind und ob und in welcher Weise ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12027271","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 25","id":"NOR40052988","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 25. Gründungsprüfung.
 Allgemeines
 (1) Die Mitglieder des Vorstands und des Aufsichtsrats haben den Hergang der Gründung zu prüfen.
 (2) Außerdem hat eine Prüfung des Hergangs der Gründung durch einen oder mehrere Prüfer (Gründungsprüfer) stattzufinden, wenn
-- 1. ein Mitglied des Vorstands oder des Aufsichtsrats zu den Gründern gehört oder
-- 2. bei der Gründung für Rechnung eines Mitglieds des Vorstands oder des Aufsichtsrats Aktien übernommen sind oder
-- 3. ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat oder
-- 4. eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vorliegt.
+- 1. ein Mitglied des Vorstands oder des Aufsichtsrats sich einen besonderen Vorteil oder für die Gründung oder ihre Vorbereitung eine Entschädigung oder Belohnung ausbedungen hat oder
+- 2. eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vorliegt.
 (3) Die Gründungsprüfer bestellt das Gericht.
 (4) Als Gründungsprüfer dürfen nur Beeidete Wirtschaftsprüfer und Steuerberater, Beeidete Buchprüfer und Steuerberater, Wirtschaftsprüfungs- und Steuerberatungsgesellschaften oder Buchprüfungs- und Steuerberatungsgesellschaften bestellt werden.
 (5) Mitglieder des Vorstands und des Aufsichtsrats sowie Angestellte der Gesellschaft dürfen nicht als Gründungsprüfer bestellt werden; gleiches gilt für Personen und Prüfungsgesellschaften, auf deren Geschäftsführung die Gründer oder Personen, für deren Rechnung die Gründer Aktien übernommen haben, oder die Gesellschaft maßgebenden Einfluß haben. Im übrigen gilt § 271 Abs. 2 HGB sinngemäß.
@@ -239,10 +237,10 @@ Allgemeines
 (2) Sacheinlagen müssen sofort in vollem Umfang bewirkt werden. Der Wert muß den Ausgabebetrag der Aktien erreichen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12038675","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40052989","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 29. Inhalt der Anmeldung
-(1) In der Anmeldung ist die Erklärung abzugeben, daß die Voraussetzungen des § 28 Abs. 2 und des § 28a erfüllt sind; dabei sind der Betrag, zu dem die Aktien ausgegeben werden, und der darauf eingezahlte Betrag anzugeben. Es ist nachzuweisen, daß der Vorstand in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt ist. Der Nachweis ist im Fall der Einzahlung durch Gutschrift auf ein Bankkonto durch Vorlage einer schriftlichen Bestätigung des Kreditinstitutes zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist diese nach Art und Höhe der Beträge nachzuweisen. In der Anmeldung sind ferner das Geburtsdatum und die Vertretungsbefugnis der Vorstandsmitglieder anzugeben.
+(1) In der Anmeldung ist die Erklärung abzugeben, daß die Voraussetzungen des § 28 Abs. 2 und des § 28a erfüllt sind; dabei sind der Betrag, zu dem die Aktien ausgegeben werden, und der darauf eingezahlte Betrag anzugeben. Es ist nachzuweisen, daß der Vorstand in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt ist. Dieser Nachweis ist stets durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist diese nach Art und Höhe der Beträge nachzuweisen. In der Anmeldung sind ferner das Geburtsdatum und die Vertretungsbefugnis der Vorstandsmitglieder anzugeben.
 (2) Der Anmeldung sind beizufügen:
 - 1. die Satzung und die Urkunden gemäß § 16 Abs. 2 und 22;
 - 2. im Fall der §§ 19 und 20 die Verträge, die den Festsetzungen zugrunde liegen oder zu ihrer Ausfüllung geschlossen sind, und eine Berechnung des der Gesellschaft zur Last fallenden Gründungsaufwands; in der Berechnung sind die Vergütungen nach Art und Höhe und die Empfänger einzeln anzuführen;
@@ -307,6 +305,14 @@ Allgemeines
 (2) Übernimmt die Gesellschaft eine vor ihrer Eintragung in ihrem Namen eingegangene Verpflichtung durch Vertrag mit dem Schuldner in der Weise, daß sie an die Stelle des bisherigen Schuldners tritt, so bedarf es zur Wirksamkeit der Schuldübernahme der Zustimmung des Gläubigers nicht, wenn die Schuldübernahme binnen drei Monaten nach der Eintragung der Gesellschaft vereinbart und dem Gläubiger von der Gesellschaft oder dem Schuldner mitgeteilt wird.
 (3) Verpflichtungen aus Vereinbarungen über Sacheinlagen und Sachübernahmen können nicht übernommen werden.
 (4) Anteilsrechte dürfen vor der Eintragung der Gesellschaft nicht übertragen, Aktien oder Zwischenscheine dürfen vorher nicht ausgegeben werden. Die vorher ausgegebenen Aktien oder Zwischenscheine sind nichtig; für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40052990","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
+
+§ 35. Einpersonen-Gesellschaft
+(1) Ist an der Feststellung der Satzung nur eine Person beteiligt, so sind mit der Anmeldung der Gesellschaft zur Eintragung in das Firmenbuch auch der Umstand, dass alle Aktien an der Aktiengesellschaft einem Aktionär gehören, sein Name sowie gegebenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer anzumelden.
+(2) Erwirbt nach Eintragung der Gesellschaft ein Aktionär alle Aktien, die nicht der Gesellschaft selbst gehören, so hat er diesen Umstand sowie die weiteren Angaben nach Abs. 1 dem Vorstand der Gesellschaft mitzuteilen. Der Vorstand hat diese Angaben unverzüglich zur Eintragung im Firmenbuch anzumelden.
+(3) Erwirbt eine weitere Person Aktien an einer Gesellschaft, die als Einpersonen-Gesellschaft im Firmenbuch eingetragen ist, so haben der bisherige Alleinaktionär oder seine Rechtsnachfolger hievon den Vorstand zu unterrichten. Der Vorstand hat die Löschung der Eintragung der Eigenschaft als Einpersonen-Gesellschaft unverzüglich beim Gericht anzumelden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12027285","since":"1966-01-01"} -->
@@ -445,12 +451,12 @@ Unter die Aktionäre darf nur der aus der Jahresbilanz sich ergebende Bilanzgewi
 Für wiederkehrende Leistungen, zu denen die Aktionäre nach der Satzung neben den Einlagen auf das Grundkapital verpflichtet sind, darf eine den Wert der Leistungen nicht übersteigende Vergütung ohne Rücksicht darauf gezahlt werden, ob die Jahresbilanz einen Bilanzgewinn ergibt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12027302","since":"1966-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40052991","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 56. Haftung der Aktionäre beim Empfang verbotener Zahlungen
-(1) Die Aktionäre haften den Gläubigern für die Verbindlichkeiten der Gesellschaft, soweit sie entgegen den Vorschriften dieses Bundesgesetzes Zahlungen von der Gesellschaft empfangen haben. Dies gilt nicht, soweit sie Beträge in gutem Glauben als Gewinnanteile oder Zinsen bezogen haben.
+(1) Die Aktionäre haften den Gläubigern für die Verbindlichkeiten der Gesellschaft, soweit sie entgegen den Vorschriften dieses Bundesgesetzes Zahlungen von der Gesellschaft empfangen haben. Dies gilt nicht, soweit sie Beträge in gutem Glauben als Gewinnanteile bezogen haben.
 (2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so übt während dessen Dauer der Masseverwalter das Recht der Gesellschaftsgläubiger gegen die Aktionäre (Abs. 1) aus.
-(3) Die Gesellschaft kann Beträge nicht zurückfordern, die Aktionäre in gutem Glauben als Gewinnanteile oder Zinsen bezogen haben.
+(3) Die Gesellschaft kann Beträge nicht zurückfordern, die Aktionäre in gutem Glauben als Gewinnanteile bezogen haben.
 (4) Die Ansprüche nach diesen Vorschriften verjähren in fünf Jahren seit dem Empfang der Zahlung.
 
 ## § 57
@@ -744,10 +750,10 @@ von mehr als .... 3 500 000 Euro ... zwanzig.
 (4) Die Bestellung des ersten Aufsichtsrats gilt bis zur Beendigung der ersten Hauptversammlung, die nach Ablauf eines Jahres seit der Eintragung der Gesellschaft in das Firmenbuch zur Beschlußfassung über die Entlastung stattfindet. Sie kann vorher von der Hauptversammlung mit einfacher Stimmenmehrheit widerrufen werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12027333","since":"1966-01-01"} -->
+<!-- {"label":"§ 88","id":"NOR40052992","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 88. Entsendung von Mitgliedern in den Aufsichtsrat
-(1) Die Satzung kann bestimmten Aktionären oder den jeweiligen Inhabern bestimmter Aktien das Recht einräumen, Mitglieder in den Aufsichtsrat zu entsenden. Die Gesamtzahl der entsandten Mitglieder darf ein Drittel aller Aufsichtsratsmitglieder nicht übersteigen.
+(1) Die Satzung kann bestimmten Aktionären oder den jeweiligen Inhabern bestimmter Aktien das Recht einräumen, Mitglieder in den Aufsichtsrat zu entsenden. Die Gesamtzahl der entsandten Mitglieder darf ein Drittel aller Aufsichtsratsmitglieder nicht übersteigen. In Gesellschaften, deren Aktien nicht im Sinn des § 65 Abs. 1 Z 8 börsenotiert sind, darf die Gesamtzahl der entsandten Mitglieder die Hälfte aller Aufsichtsratsmitglieder nicht übersteigen.
 (2) Das Entsendungsrecht kann nur den Inhabern solcher Aktien eingeräumt werden, die auf Namen lauten und deren Übertragung an die Zustimmung der Gesellschaft gebunden ist.
 (3) Die Aktien deren Inhabern das Entsendungsrecht zusteht, gelten nicht als eine besondere Gattung.
 (4) Die entsandten Aufsichtsratsmitglieder können von den Entsendungsberechtigten jederzeit abberufen und durch andere ersetzt werden. Liegt in der Person eines entsandten Mitglieds ein wichtiger Grund vor, so hat das Gericht auf Antrag einer Minderheit, deren Anteile zusammen den zehnten Teil des Grundkapitals erreichen, das Mitglied abzuberufen.
@@ -773,14 +779,14 @@ von mehr als .... 3 500 000 Euro ... zwanzig.
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40017665","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
+<!-- {"label":"§ 92","id":"NOR40052993","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 92. Innere Ordnung des Aufsichtsrats
 (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
-(3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
+(3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
 (4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
-(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
+(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben. Die schriftliche, fernmündliche oder eine andere vergleichbare Form der Stimmabgabe einzelner Aufsichtsratsmitglieder ist zulässig, wenn die Satzung oder der Aufsichtsrat dies vorsieht.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12039579","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -871,13 +877,14 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (3) Die Vorschriften dieses Abschnittes gelten nicht, wenn gesellschaftsfremde Sondervorteile durch Stimmrechtsausübung verfolgt werden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12027347","since":"1966-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR40052994","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **VIERTER ABSCHNITT**
 **Hauptversammlung**
 § 102. Allgemeines
 (1) Die Aktionäre üben ihre Rechte in den Angelegenheiten der Gesellschaft in der Hauptversammlung aus, soweit das Gesetz nichts anderes bestimmt.
 (2) Die Mitglieder des Vorstands und des Aufsichtsrats haben, auch wenn sie nicht Aktionäre sind, das Recht, an der Hauptversammlung teilzunehmen.
+(3) Die Satzung kann bestimmen, dass die Gesellschaft die Hauptversammlung in Ton und Bild aufzeichnen darf. Börsenotierte Gesellschaften dürfen die Aufzeichnungen öffentlich übertragen.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12027348","since":"1966-01-01"} -->
@@ -897,13 +904,13 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (3) (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 371/1982.)
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12027350","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 105","id":"NOR40052995","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Zweiter Unterabschnitt**
 **Einberufung der Hauptversammlung**
 § 105. Allgemeines
 (1) Die Hauptversammlung wird durch den Vorstand einberufen. Personen, die in das Firmenbuch als Vorstand eingetragen sind, gelten als befugt. Das auf Gesetz oder Satzung beruhende Recht anderer Personen, die Hauptversammlung einzuberufen, bleibt unberührt.
-(2) Die Einberufung muß die Firma der Gesellschaft sowie Zeit und Ort der Hauptversammlung angeben. Sie muß in allen Bekanntmachungsblättern veröffentlicht werden.
+(2) Die Einberufung muß die Firma der Gesellschaft sowie Zeit und Ort der Hauptversammlung angeben. Sie muß in allen Bekanntmachungsblättern veröffentlicht werden. Sind von der Gesellschaft ausschließlich Namensaktien ausgegeben, so kann die Satzung vorsehen, dass die Hauptversammlung anstelle der Einberufung durch Veröffentlichung in den Bekanntmachungsblättern mit eingeschriebenem Brief einzuberufen ist; als Tag der Veröffentlichung gilt der erste Werktag – außer Samstag – nach dem Tag der Absendung.
 (3) Wenn die Satzung nichts anderes bestimmt, so muß die Hauptversammlung am Sitz der Gesellschaft stattfinden. Sind die Aktien der Gesellschaft an einer inländischen Börse zum Börsenhandel zugelassen, so kann, wenn die Satzung nichts anderes bestimmt, die Hauptversammlung auch am Sitz dieser Börse stattfinden.
 
 ## § 106
@@ -925,10 +932,10 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 (3) Trifft die Satzung keine Bestimmung gemäß Abs. 2 erster Satz, so müssen die Aktionäre zur Ausübung des Stimmrechts zugelassen werden, wenn sie sich nicht später als am dritten Tag vor der Versammlung anmelden.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12027353","since":"1966-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40052996","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 § 108. Ankündigung der Tagesordnung. Beschlußfähigkeit. Vorsitz
-(1) Der Zweck der Hauptversammlung ist bei der Einberufung bekanntmachen. Jedem Aktionär ist auf Verlangen eine Abschrift der Anträge zu erteilen.
+(1) Der Zweck der Hauptversammlung ist bei der Einberufung bekanntmachen. Jedem Aktionär ist auf Verlangen eine Abschrift der Anträge zu erteilen. Für die Bekanntgabe der Tagesordnung einschließlich der Bekanntgabe deren Ergänzung (§ 106 Abs. 3) gilt § 105 Abs. 2 sinngemäß.
 (2) Über Gegenstände, deren Verhandlung nicht ordnungsgemäß mindestens sieben Tage vor dem Tag der Versammlung angekündigt ist, können keine Beschlüsse gefaßt werden; ist für die Beschlußfassung nach Gesetz oder Satzung die einfache Stimmenmehrheit nicht ausreichend, so muß die Ankündigung mindestens vierzehn Tage vor dem Tag der Versammlung ergehen. An die Stelle des Tages der Versammlung tritt, wenn die Teilnahme an der Versammlung von der Hinterlegung der Aktien abhängig ist, der Tag, bis zu dessen Ablauf die Aktien zu hinterlegen sind.
 (3) Zur Beschlußfassung über den in der Versammlung gestellten Antrag auf Einberufung einer außerordentlichen Hauptversammlung sowie zu Anträgen und zu Verhandlungen ohne Beschlußfassung bedarf es keiner Ankündigung.
 (4) Die Hauptversammlung ist, wenn Gesetz oder Satzung nichts anderes bestimmt, ohne Rücksicht auf die Zahl der erschienenen oder vertretenen Aktionäre und die Zahl der von ihnen erlegten Aktien und vertretenen Stimmen beschlußfähig. Den Vorsitz in der Hauptversammlung führt der Vorsitzende des Aufsichtsrats oder sein Stellvertreter; mangels dieser hat der Notar (§ 111 Abs. 1) die Vesammlung zur Wahl eines Vorsitzenden zu leiten.
@@ -1940,12 +1947,12 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (6) Der gemeinsame Vertreter hat das Verfahren nach Rücknahme sämtlicher Anträge von Aktionären weiterzuführen, soweit nach seiner pflichtgemäßen Beurteilung ein Erfolg seines Antrags zu erwarten ist.
 
 ## § 225g
-<!-- {"label":"§ 225g","id":"NOR12040417","since":"1998-04-03","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 225g","id":"NOR40053745","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Gremium zur Überprüfung des Umtauschverhältnisses**
 § 225g. (1) Das Gericht kann ein Gutachten des Gremiums zur Überprüfung des Umtauschverhältnisses einholen; auf Antrag einer Partei ist ein solches Gutachten einzuholen. Das Gutachten ist unverzüglich zu erstatten.
 (2) Das Gremium hat sich aus einem Vorsitzenden und zwei Beisitzern gemäß § 225m Abs. 2 Z 2 zusammenzusetzen; wenn an der Verschmelzung eine börsennotierte Gesellschaft beteiligt ist, so haben dem Gremium je ein weiterer Beisitzer gemäß § 225m Abs. 2 Z 3 lit. a und b anzugehören.
-(3) Die Geschäftsführung für das Gremium und dessen Kanzleigeschäfte obliegen der BWA.
+(3) Die Geschäftsführung für das Gremium und dessen Kanzleigeschäfte obliegen der FMA.
 (4) Der Vorsitzende leitet die Sitzungen des Gremiums und hat dieses unverzüglich einzuberufen, wenn ein Gericht einen Auftrag zur Erstattung eines Gutachtens erteilt hat.
 (5) Das Gremium ist beschlußfähig, wenn alle gemäß Abs. 2 erforderlichen Mitglieder anwesend sind; bei vorhersehbarer Verhinderung eines Mitglieds hat der Vorsitzende oder dessen Stellvertreter für die Ladung eines Ersatzmitglieds zu sorgen. Die Beschlußfassung des Gremiums erfordert mehr als die Hälfte sämtlicher Stimmen; eine Stimmenthaltung ist unzulässig.
 (6) Das Gremium kann vor Erstattung seines Gutachtens ihm nicht angehörige Sachverständige beauftragen, Befunde aufzunehmen bzw. Gutachten zu erstatten; die Kosten dieser Sachverständigen sind Kosten des Verfahrens (§ 225l Abs. 1).
@@ -1988,7 +1995,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Entsprechen die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen nicht den gesetzlichen Bestimmungen, so ist ein Antrag gemäß § 225c Abs. 2 jedenfalls als zur zweckentsprechenden Rechtsverfolgung gestellt anzusehen (Abs. 1) und hat die übernehmende Gesellschaft überdies die Kosten der rechtsfreundlichen Vertretung der antragstellenden Aktionäre bis zu jenem Zeitpunkt zur Gänze zu tragen, ab dem diese voraussehen konnten, daß sie einen nicht zweckentsprechenden Verfahrensaufwand verursachen.
 
 ## § 225m
-<!-- {"label":"§ 225m","id":"NOR12038744","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 225m","id":"NOR40052998","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
 
 **Bestellung, Verschwiegenheitspflicht und Vergütungsansprüche der Mitglieder des Gremiums**
 § 225m. (1) Zu Mitgliedern des Gremiums dürfen nur Personen bestellt werden, die das 75. Lebensjahr noch nicht vollendet haben und die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
@@ -2001,7 +2008,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Die Mitglieder des Gremiums werden für eine einheitliche Funktionsperiode von fünf Jahren bestellt; ihre Wiederbestellung ist zulässig. Die Funktionsperiode von Mitgliedern, die innerhalb der einheitlichen Funktionsperiode bestellt worden sind, endet mit deren Ablauf.
 (4) Der Bundesminister für Justiz hat ein Gremiumsmitglied seiner Funktion zu entheben, wenn die Voraussetzungen für seine Bestellung gemäß Abs. 1 nicht mehr gegeben sind; statt des enthobenen Gremiumsmitglieds ist ein anderes Mitglied zu bestellen.
 (5) Die Mitglieder des Gremiums sind zur Verschwiegenheit verpflichtet und bei Ausübung ihrer Tätigkeit an keine Weisungen gebunden; alle ihnen aus ihrer Tätigkeit im Rahmen des Gremiums bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwerten.
-(6) Für jede Sitzung des Gremiums hat der Vorsitzende einen Anspruch von 5,34 %, die übrigen Mitglieder von 4,86 % des Gehaltes eines Beamten der allgemeinen Verwaltung in der Dienstklasse V, Gehaltsstufe 2 zuzüglich allfälliger Teuerungszulagen. Wird ein Mitglied des Gremiums als Berichterstatter tätig, so hat er Anspruch auf die doppelte Vergütung; im übrigen gilt § 94 Abs. 4 des KartG 1988 idF KartGNov BGBl. Nr. 520/1995, sinngemäß. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinne des § 225l Abs. 1.
+(6) Für jede angefangene halbe Stunde einer Sitzung des Gremiums haben der Vorsitzende und der Berichterstatter einen Anspruch auf eine Vergütung im Betrag von 146 Euro, die übrigen Mitglieder des Gremiums einen solchen im Betrag von 73 Euro. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinn des § 225l Abs. 1.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR12038745","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
