@@ -13,7 +13,7 @@ language_status: "official"
 # Institutsdirektoren-Zulagenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12102957","since":"1986-10-01","amended_by":"BGBl. Nr. 223/1987"} -->
+<!-- {"label":"§ 1","id":"NOR12102958","since":"1987-06-01","amended_by":"BGBl. Nr. 223/1987"} -->
 
 § 1. Es werden zugewiesen:
 - 1. das Institut für Übersetzer- und Dolmetscherausbildung der Universität Wien der Dienstzulagengruppe I,
@@ -35,6 +35,6 @@ language_status: "official"
 § 2. Mit dem Inkrafttreten dieser Verordnung wird der § 2 Abs. 3 der Schulleiter-Zulagenverordnung 1966, BGBl. Nr. 192, aufgehoben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12097873","since":"1976-11-19","amended_by":"BGBl. Nr. 608/1976"} -->
+<!-- {"label":"§ 3","id":"NOR12102959","since":"1987-06-01","amended_by":"BGBl. Nr. 223/1987"} -->
 
-§ 3. (Anm.: Gegenstandslos)
+§ 3. Das Fremdsprachenzentrum der Universität Linz wird für die Zeit vom 1. März 1984 bis 30. September 1986 der Dienstzulagengruppe V zugewiesen.
