@@ -42,6 +42,96 @@ erwächst.
 (4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann das Bundeskanzleramt festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12100170","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+§3. (1) Die Beamten werden in folgende Gebührenstufen eingereiht:
+Gebührenstufe Personenkreis
+1 Beamte der Allgemeinen Verwaltung der
+Verwendungsgruppe E der Dienstklasse III, der
+Verwendungsgruppe D der Dienstklasse III bis
+Gehaltsstufe 14 einschließlich und der Verwendungsgruppe C
+der Dienstklasse III bis Gehaltsstufe 9 einschließlich;
+Beamte in handwerklicher Verwendung der Verwendungsgruppen P 5 und P 4 der Dienstklasse III, der Verwendungsgruppen P 3 und P 2 der Dienstklasse III bis Gehaltsstufe 14 einschließlich und der Verwendungsgruppe P 1 der Dienstklasse III bis
+Gebührenstufe Personenkreis
+1 Gehaltsstufe 11 einschließlich;
+Lehrer der Verwendungsgruppe L 3 bis Gehaltsstufe 7
+einschließlich;
+Wachebeamte der Verwendungsgruppe W 3 sowie Wachebeamte
+der Verwendungsgruppe W 2 der Dienstklasse III bis Gehaltsstufe 9 einschließlich;
+zeitverpflichtete Soldaten;
+Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 9 in allen Gehaltsstufen, der Verwendungsgruppen PT 8 und PT 7 bis Gehaltsstufe 14 einschließlich und der Verwendungsgruppen PT 6 und PT 5 bis Gehaltsstufe 9 einschließlich.
+2 Beamte der Allgemeinen Verwaltung der Verwendungsgruppe D der Dienstklasse III ab Gehaltsstufe 15, der Verwendungsgruppe C der Dienstklasse III ab Gehaltsstufe 10 und der Verwendungsgruppe B der Dienstklasse III;
+Gebührenstufe Personenkreis
+2 Beamte in handwerklicher Verwendung der
+Verwendungsgruppen P 3 und P 2 der Dienstklasse III ab
+Gehaltsstufe 15 und der Verwendungsgruppe P 1 der
+Dienstklasse III ab Gehaltsstufe 12;
+Lehrer der Verwendungsgruppe L 3 in den Gehaltsstufen 8
+bis 11 einschließlich, der Verwendungsgruppe L 2b 1 bis Gehaltsstufe 7 einschließlich, der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 5 einschließlich und der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 4 einschließlich, ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2;
+Wachebeamte der Verwendungsgruppe W 2 der Dienstklasse III ab Gehaltsstufe 10 und der Verwendungsgruppe W 1 der Dienstklasse III;
+Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklasse III;
+Gebührenstufe Personenkreis
+2 Beamte der Post- und Telegraphenverwaltung der
+Verwendungsgruppen PT 8 und PT 7 ab Gehaltsstufe 15, der
+Verwendungsgruppen PT 6 und PT 5 in den Gehaltsstufen 10
+bis 12 einschließlich und der Verwendungsgruppen PT 4, PT 3
+und PT 2 (ohne Hochschulbildung) bis Gehaltsstufe 7
+einschließlich.
+3 Beamte der Allgemeinen Verwaltung der Verwendungsgruppen
+D, C und B der Dienstklassen IV und V, der
+Verwendungsgruppe A der Dienstklassen III bis V sowie
+Beamte aller Verwendungsgruppen der Dienstklasse VI bis
+Gehaltsstufe 5 einschließlich;
+Beamte in handwerklicher Verwendung der Verwendungsgruppen P 2 und P 1 der Dienstklasse IV;
+Richteramtsanwärter; Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt;
+Gebührenstufe Personenkreis
+3 Hochschulassistenten bis Gehaltsstufe 10 einschließlich;
+Lehrer der Verwendungsgruppe L 3 ab der Gehaltsstufe 12,
+der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 8, der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 6 und der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 5, Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 13 einschließlich und Leiter der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 10 einschließlich, Lehrer der Verwendungsgruppe L 1 bis Gehaltsstufe 12 einschließlich und Lehrer der Verwendungsgruppe L PA bis Gehaltsstufe 11 einschließlich, ausgenommen die Leiter der Verwendungsgruppen L 1 und L PA;
+Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 bis Gehaltsstufe 2 einschließlich;
+Wachebeamte der Verwendungsgruppen W 2 und W 3 ab der Gehaltsstufe 2 der Dienstklasse IV, der Verwendungsgruppe W 1 der Dienstklassen IV und V und der Dienstklasse VI bis
+Gebührenstufe Personenkreis
+3 Gehaltsstufe 5 einschließlich;
+Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklassen IV und V, der Verwendungsgruppe H 1 der Dienstklassen III bis V sowie der Verwendungsgruppen H 1 und H 2 der Dienstklasse VI bis Gehaltsstufe 5 einschließlich;
+Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppen PT 6 und PT 5 ab Gehaltsstufe 13, der Verwendungsgruppe PT 4 ab Gehaltsstufe 8, der Verwendungsgruppe PT 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr) einschließlich, in der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15 einschließlich und der Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 bis Gehaltsstufe 10 einschließlich.
+4 Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab
+der Gehaltsstufe 6 und der Dienstklasse VII bis
+Gebührenstufe Personenkreis
+4 Gehaltsstufe 6 einschließlich;
+Richter und Staatsanwälte der Gehaltsstufe 10 bis 13 der Gehaltsgruppe I, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt; Vizepräsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes bis zur Gehaltsstufe 11 der Gehaltsgruppe I; Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II; Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II;
+Hochschulassistenten ab der Gehaltsstufe 11 und
+außerordentliche Hochschulprofessoren bis Gehaltsstufe 9 einschließlich;
+Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1
+ab der Gehaltsstufe 14 und Leiter der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11, Lehrer der Verwendungsgruppe L 1 ab der Gehaltsstufe 13 und Lehrer der
+Gebührenstufe Personenkreis
+4 Verwendungsgruppe L PA ab der Gehaltsstufe 12, Leiter der
+Verwendungsgruppe L 1 bis Gehaltsstufe 17 einschließlich und Leiter der Verwendungsgruppe L PA bis Gehaltsstufe 14 einschließlich;
+Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 ab der Gehaltsstufe 3 und der VerwendungsgruppeS 1 bis Gehaltsstufe 4 einschließlich;
+Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich;
+Berufsoffiziere der Dienstklasse VI ab der Gehaltsstufe
+6 und der Dienstklasse VII bis Gehaltsstufe 6 einschließlich;
+Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 3 ab Gehaltsstufe 17 (drittes Jahr), der Verwendungsgruppe PT 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 (erstes bis achtes Jahr) und der
+Gebührenstufe Personenkreis
+4 Verwendungsgruppen PT 2 (mit Hochschulbildung) und PT 1 in
+den Gehaltsstufen 11 und 12.
+5 Beamte der Allgemeinen Verwaltung der Dienstklasse VII
+ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX;
+Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I; Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes;
+Vizepräsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes ab der Gehaltsstufe 12 der Gehaltsgruppe I; Leiter der Staatsanwaltschaft; Richter und Staatsanwälte der Gehaltsgruppen II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 4 fallen;
+außerordentliche Hochschulprofessoren ab der Gehaltsstufe 10 und ordentliche Hochschulprofessoren;
+Leiter der Verwendungsgruppe L 1 ab der Gehaltsstufe 18
+und Leiter der Verwendungsgruppe L PA ab der Gehaltsstufe 15;
+Gebührenstufe Personenkreis
+5 Beamte des Schulaufsichtsdienstes der Verwendungsgruppe
+S 1 ab der Gehaltsstufe 5;
+Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklasse VIII;
+Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe
+7 und der Dienstklassen VIII und IX;
+Beamte der Post- und Telegraphenverwaltung der Verwendungsgruppe PT 2 (ohne Hochschulbildung) ab Gehaltsstufe 17 (neuntes Jahr) und der Verwendungsgruppe PT 2 (mit Hochschulbildung) und PT 1 ab Gehaltsstufe 13.
+(2) Für die Einreihung in die Gebührenstufen ist die Besoldungsgruppe, Verwendungsgruppe, Dienstklasse, Gehaltsgruppe und Gehaltsstufe maßgebend, der der Beamte zur Zeit der Dienstreise, Dienstzuteilung, Dienstverrichtung im Dienstort oder Übersiedlung angehört.
+(3) Lehrer, denen eine Dienstzulage nach §71 oder nach §71a des Gehaltsgesetzes1956 gebührt, sind in die Gebührenstufe einzureihen, in die sie im Falle ihrer Ernennung zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe einzureihen wären.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12093274","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -263,6 +353,23 @@ Dienstverrichtungen im Dienstort
 
 §24. Im Bezug eines Haushaltungszuschusses stehende Beamte, die länger als drei Monate dienstzugeteilt sind, erhalten nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Dem Familienmitglied gebührt dieselbe Wagen(Schiffs)klasse wie dem Beamten.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12100172","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+**ABSCHNITT VI**
+**Sonderbestimmungen für Dienstverrichtungen**
+**im Ausland**
+§25.(1) Die Bestimmungen der Abschnitte I bis V sind, soweit in diesem Abschnitt nicht anderes bestimmt ist,
+- a) auf Dienstreisen in das Ausland,
+- b) auf Dienstreisen von einer im Ausland gelegenen Dienststelle (Dienstverrichtungsstelle) aus,
+- c) auf Dienstreisen nach im Ausland gelegenen Grenzorten,
+- d) auf Dienstverrichtungen im ausländischen Dienstort und
+- e) auf Dienstzuteilungen zu im Ausland gelegenen Dienststellen
+anzuwenden.
+(2) Dienstreisen nach Abs.1 lit.a dürfen nur in dem Umfang angeordnet oder bewilligt werden, in dem sie unter Bedachtnahme auf Zweckmäßigkeit und Sparsamkeit erforderlich sind. Das Vorliegen dieser Voraussetzungen ist im Einvernehmen mit dem Bundeskanzleramt vor Anordnung oder Bewilligung der Dienstreise festzustellen. Aus Gründen der Verwaltungsvereinfachung kann das Bundeskanzleramt für bestimmte Arten von Dienstreisen oder bestimmte Beamtengruppen zustimmen, daß von dem Erfordernis der Herstellung des Einvernehmens im Einzelfall Abstand genommen wird.
+(3) Als Grenzort im Sinne des Abs.1 lit.c gelten die im benachbarten Ausland gelegenen Orte, deren Ortsgrenze von der Bundesgrenze in der Luftlinie nicht mehr als 15 Kilometer entfernt ist.
+(4) Als Dienstreisen im Sinne des Abs.1 lit.c gelten auch Dienstreisen in ein Zollausschlußgebiet.
+
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12099383","since":"1980-11-01","amended_by":"BGBl. Nr. 595/1980"} -->
 
@@ -301,6 +408,12 @@ in der Gebührenstufe ein Betrag von
 4 135 S
 5 150 S
 (4) Die Nächtigungsgebühr richtet sich nach dem für den Nächtigungsort geltenden Ansatz. Bei Nachtfahrten richtet sich die Nächtigungsgebühr nach dem Ansatz für das Land, das während des überwiegenden Teiles der Nacht durchfahren wird.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12100173","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+§26. (1) Bei Dienstzuteilungen vom Inland an eine im Ausland gelegene Dienststelle gebührt anstelle der Zuteilungsgebühr eine Vergütung gemäß §21 des Gehaltsgesetzes1956.
+(2) Bei Dienstzuteilungen von einer im Ausland gelegenen Dienststelle an eine andere im Ausland gelegene Dienststelle beträgt die Zuteilungsgebühr für jeden Tag der Dienstzuteilung 50vH der Tagesgebühr und 100vH der Nächtigungsgebühr, die für den Zuteilungsort festgesetzt ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12093288","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -429,6 +542,26 @@ zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersied
 
 §35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 lit.a 30vH, in den Fällen des §32 Abs.2 lit.b 80vH und in den Fällen des §32 Abs.2 lit.c und d 100vH des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
 (2) §32 Abs.3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20vH der Hundertsatz 40vH tritt und daß vom Monatsbezug zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956) auszugehen ist.
+
+## § 35f
+<!-- {"label":"§ 35f","id":"NOR12100174","since":"1984-01-01"} -->
+
+§35f. Bei Versetzungen vom Ausland in das Inland ist für die Bemessung der Mietzinsentschädigung die in §33 Abs.1 enthaltene Frist von 14 Tagen nicht anzuwenden.
+
+## § 35g
+<!-- {"label":"§ 35g","id":"NOR12100175","since":"1984-01-01"} -->
+
+§35g. Der Berechnung der Trennungsgebühr gemäß §34 sind
+- a) bei Versetzungen vom Inland in das Ausland die Tagesgebühr (Tarif I) nach §13 Abs.1 und
+- b) bei Versetzungen im Ausland oder vom Ausland in das Inland die Reisezulage (Tages- und Nächtigungsgebühr) des Landes, in dem der bisherige Dienstort des Beamten liegt,
+zugrunde zu legen.
+
+## § 35h
+<!-- {"label":"§ 35h","id":"NOR12100176","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+§35h. (1) Stirbt ein Beamter im ausländischen Dienstort, so sind die Kosten der Überführung seiner Leiche an den Bestattungsort im Inland vom Bund zu tragen. Wird die Leiche an einen Bestattungsort im Ausland überführt, so werden die Kosten der Überführung bis zu dem Betrag ersetzt, der aufzuwenden wäre, wenn der Bestattungsort der letzte Dienstort des Verstorbenen im Inland wäre. Die vorstehenden Bestimmungen gelten auch im Falle des Ablebens einer Person im Ausland, für die der Beamte im Zeitpunkt ihres Ablebens im Versetzungsfalle Anspruch auf Reisekostenersatz hätte.
+(2) Wenn die im §29 Abs.1 lit.b und im §35b Abs.1 lit.a genannten Personen nach dem Ableben des Beamten vom letzten Dienstort (Wohnort) im Ausland in das Inland übersiedeln, gebühren ihnen zur ungeteilten Hand der Reisekostenersatz nach §29 Abs.1 lit.b sowie der Frachtkostenersatz nach §30.
+(3) Stirbt der Beamte im Ausland, ohne eine nach Abs.2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im §30 Abs.1 festgesetzte Höchstgrenze nicht übersteigen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12097726","since":"1975-01-01","amended_by":"BGBl. Nr. 304/1975"} -->
@@ -570,6 +703,11 @@ Spielbankaufsicht
 **Land- und forstwirtschaftliche Betriebe und Anstalten**
 §58. Für Beamte, die in land- und forstwirtschaftlichen Betrieben und Anstalten, mit Ausnahme der Österreichischen Bundesforste, verwendet werden, gilt der Bereich des Betriebes oder der Anstalt als Dienststelle.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR12093324","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+§ 59. (Anm.: aufgehoben durch das Bundesgesetz BGBl. Nr. 658/1983)
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12093312","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
@@ -658,6 +796,12 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (2) In den Fällen des Einsatzes nach §2 des Wehrgesetzes sind die Bestimmungen des Absatzes 1 mit der Maßgabe anzuwenden, daß die Gebühren von der um ein Drittel erhöhten Tagesgebühr nach Tarif II zu bemessen sind (Einsatzgebühr).
 (3) In den Fällen der Abs.1 und 2 gebührt kein Kilometergeld.
 (4) Im Falle eines Garnisonswechsels haben nur verheiratete Beamte sowie ledige Beamte mit eigenem Haushalt Anspruch auf Übersiedlungsgebühren.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12100177","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+
+Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen
+§73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienstortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, entfällt der Anspruch auf Tagesgebühr für den entsprechenden Kalendertag. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12098317","since":"1978-04-01","amended_by":"BGBl. Nr. 263/1978"} -->
