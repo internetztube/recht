@@ -2957,8 +2957,8 @@ Tabelle der unpfändbaren Freibeträge
 ## § 292g
 <!-- {"label":"§ 292g","id":"NOR40021418","since":"2002-01-01"} -->
 
-Festsetzung von Zuschlägen
-§ 292g. Der Bundesminister für Justiz hat durch Verordnung die in §§ 291a und 292 Abs. 4 angeführten Beträge mit Wirksamkeit für das Kalenderjahr im voraus unter Bedachtnahme auf die Entwicklung der Richtsätze für die Ausgleichszulage nach dem ASVG neu festzusetzen.
+Bekanntmachung von Zuschlägen
+§ 292g. Der Bundesminister für Justiz hat die Beträge nach §§ 291a und 291b im Bundesgesetzblatt kundzumachen.
 
 ## § 292h
 <!-- {"label":"§ 292h","id":"NOR40021419","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
