@@ -19,6 +19,17 @@ language_status: "official"
 **Geschäftsunfähigkeit**
 Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12024701","since":"1945-06-30"} -->
+
+B. Eheverbote
+§ 4. (Anm: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12024703","since":"1945-06-30"} -->
+
+§ 5. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
 
@@ -86,6 +97,15 @@ Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung mit e
 **II. Berufung auf die Nichtigkeit**
 **§ 27**
 Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe durch gerichtliches Urteil für nichtig erklärt worden ist.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12024749","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+
+**§28**
+Klagebefugnis
+(1) Ist eine Ehe auf Grund des §23 dieses Gesetzes nichtig, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
+(2) In allen übrigen Fällen der Nichtigkeit kann der Staatsanwalt und jeder der Ehegatten, im Falle des §24 auch der Ehegatte der früheren Ehe die Nichtigkeitsklage erheben. Ist die Ehe aufgelöst, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
+(3) Sind beide Ehegatten verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
@@ -252,6 +272,18 @@ Ein Ehegatte kann Scheidung begehren, wenn der andere geisteskrank ist, die Kran
 **Ansteckende oder ekelerregende Krankheit**
 Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und ihre Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12024792","since":"1945-06-30"} -->
+
+§ 53. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12024793","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+
+**§ 54**
+**Vermeidung von Härten**
+In den Fällen der §§ 50 bis 52 darf die Ehe nicht geschieden werden, wenn das Scheidungsbegehren sittlich nicht gerechtfertigt ist. Dies ist in der Regel dann anzunehmen, wenn die Auflösung der Ehe den anderen Ehegatten außergewöhnlich hart treffen würde. Ob dies der Fall ist, richtet sich nach den Umständen, namentlich auch nach der Dauer der Ehe, dem Lebensalter der Ehegatten und dem Anlaß der Erkrankung.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12024794","since":"1938-08-01","amended_by":"BGBl. Nr. 303/1978"} -->
 
@@ -267,6 +299,21 @@ Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren anstecke
 **§ 56**
 **Verzeihung**
 Das Recht auf Scheidung wegen Verschuldens besteht nicht, wenn sich aus dem Verhalten des verletzten Ehegatten ergibt, daß er die Verfehlung des anderen verziehen oder sie als ehezerstörend nicht empfunden hat.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12024797","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+
+Fristablauf
+§ 57
+(1) Das Recht auf Scheidung wegen Verschuldens erlischt, wenn der Ehegatte nicht binnen sechs Monaten die Klage erhebt. Die Frist beginnt mit der Kenntnis des Scheidungsgrundes. Sie läuft nicht, solange die häusliche Gemeinschaft der Ehegatten aufgehoben ist. Fordert der schuldige Ehegatte den anderen auf, die Gemeinschaft herzustellen oder die Klage auf Scheidung zu erheben, so läuft die Frist vom Empfang der Aufforderung an.
+(2) Die Scheidung ist nicht mehr zulässig, wenn seit dem Eintritt des Scheidungsgrundes zehn Jahre verstrichen sind.
+(3) Der Erhebung der Klage steht der Antrag auf Anberaumung eines Sühnetermins gleich, sofern die Ladung demnächst erfolgt. Der Antrag verliert diese Wirkung, wenn der Antragsteller im Sühnetermin nicht erscheint oder die Klage nicht binnen drei Monaten seit dem Abschluß des Sühneverfahrens erhebt.
+(4) Für die Sechs- und die Dreimonatsfrist gilt § 40 Abs. 3 und 4 entsprechend.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12024798","since":"1945-06-30"} -->
+
+§ 58. (Anm.: Aufgehoben durch § 1 Z 1 StGBl. Nr. 31/1945.)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12024799","since":"1938-08-01"} -->
@@ -417,6 +464,11 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 
 **§ 104**
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12024847","since":"1945-06-30"} -->
+
+§ 106. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12024850","since":"1938-08-01"} -->
