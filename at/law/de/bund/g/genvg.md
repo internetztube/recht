@@ -36,16 +36,16 @@ language_status: "official"
 § 3. Der Verschmelzungsvertrag bedarf der Schriftform.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12032180","since":"1980-06-11"} -->
+<!-- {"label":"§ 4","id":"NOR12035611","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 4. (1) Der Vorstand jeder Genossenschaft hat die Verschmelzung zur Eintragung in das Genossenschaftsregister des Sitzes seiner Genossenschaft anzumelden.
+§ 4. (1) Der Vorstand jeder Genossenschaft hat die Verschmelzung zur Eintragung in das Firmenbuch des Sitzes seiner Genossenschaft anzumelden.
 (2) Der Anmeldung sind der Verschmelzungsvertrag, das Gutachten des Revisors und die Niederschriften der Verschmelzungsbeschlüsse in Ausfertigung oder öffentlich beglaubigter Abschrift sowie, wenn die Verschmelzung der behördlichen Genehmigung bedarf, die Genehmigungsurkunde beizufügen.
-(3) Der Anmeldung zum Genossenschaftregister des Sitzes der übertragenden Genossenschaft ist ferner eine Bilanz der übertragenden Genossenschaft beizufügen, die für einen höchstens sechs Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Die Schlußbilanz braucht nicht bekanntgemacht zu werden.
+(3) Der Anmeldung zum Firmenbuch des Sitzes der übertragenden Genossenschaft ist ferner eine Bilanz der übertragenden Genossenschaft beizufügen, die für einen höchstens sechs Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Die Schlußbilanz braucht nicht bekanntgemacht zu werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12032181","since":"1980-06-11"} -->
+<!-- {"label":"§ 5","id":"NOR12035612","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 5. (1) Mit der Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft geht das Vermögen dieser Genossenschaft einschließlich der Schulden auf die übernehmende Genossenschaft über und erlischt die übertragende Genossenschaft. Einer besonderen Löschung bedarf es nicht.
+§ 5. (1) Mit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft geht das Vermögen dieser Genossenschaft einschließlich der Schulden auf die übernehmende Genossenschaft über und erlischt die übertragende Genossenschaft. Einer besonderen Löschung bedarf es nicht.
 (2) Das Gericht des Sitzes der übertragenden Genossenschaft hat von Amts wegen die bei ihm aufbewahrten Urkunden und sonstige Schriftstücke nach der Eintragung der Verschmelzung dem Gericht des Sitzes der übernehmenden Genossenschaft zur Aufbewahrung zu übersenden.
 
 ## § 6
@@ -54,18 +54,18 @@ language_status: "official"
 § 6. Für den Gläubigerschutz und für die Wertansätze in den Jahresbilanzen der übernehmenden Genossenschaft gelten die §§ 227 und 228 Abs. 1 des Aktiengesetzes 1965 sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12032183","since":"1980-06-11"} -->
+<!-- {"label":"§ 7","id":"NOR12035613","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 7. (1) Mit der Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft erwerben die Genossenschafter dieser Genossenschaft die Mitgliedschaft bei der übernehmenden Genossenschaft mit allen sich aus dieser Mitgliedschaft ergebenden Rechten und Pflichten.
+§ 7. (1) Mit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft erwerben die Genossenschafter dieser Genossenschaft die Mitgliedschaft bei der übernehmenden Genossenschaft mit allen sich aus dieser Mitgliedschaft ergebenden Rechten und Pflichten.
 (2) Die Genossenschafter der übertragenden Genossenschaft sind bei der übernehmenden Genossenschaft mit mindestens einem Geschäftsanteil beteiligt. Läßt der Genossenschaftsvertrag der übernehmenden Genossenschaft die Beteiligung mit mehreren Geschäftsanteilen zu, so ist jeder Genossenschafter der übertragenden Genossenschaft mit so vielen Geschäftsanteilen bei der Übernehmenden Genossenschaft beteiligt, wie den von ihm bei der übertragenden Genossenschaft auf Geschäftsanteile geleisteten Einzahlungen, vermehrt um gutgeschriebenen Gewinn und vermindert um die zur Deckung von Verlusten gemachten Abschreibungen, entspricht.
 (3) Übersteigt der Gesamtbetrag der Geschäftsanteile, die der Genossenschafter bei der übertragenden Genossenschaft hatte, den Gesamtbetrag der Geschäftsanteile, mit denen er bei der übernehmenden Genossenschaft beteiligt ist, so ist der übersteigende Betrag nach Ablauf von sechs Monaten seit der Veröffentlichung (§ 6) auszuzahlen; die Auszahlung darf jedoch nicht geschehen, bevor die Gläubiger, die sich nach § 6 gemeldet haben, befriedigt oder sichergestellt sind.
 (4) Für die Feststellung der Geschäftsanteile die der Genossenschafter bei der übertragenden Genossenschaft gehabt hat, ist die nach den Grundsätzen ordnungsgemäßer Buchführung aufgestellte Schlußbilanz maßgebend.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12032184","since":"1980-06-11"} -->
+<!-- {"label":"§ 8","id":"NOR12035614","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 8. (1) Der Vorstand der übernehmenden Genossenschaft hat die Genossenschafter der übertragenden Genossenschaft nach der Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft unverzüglich in das Register der Mitglieder der übernehmenden Genossenschaft einzutragen.
-(2) Der Vorstand der übernehmenden Genossenschaft hat jeden Genossenschafter der übertragenden Genossenschaft unverzüglich, spätestens binnen drei Monaten seit der Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft von der Eintragung in das Register der Mitglieder schriftlich zu benachrichtigen und ihm mitzuteilen:
+§ 8. (1) Der Vorstand der übernehmenden Genossenschaft hat die Genossenschafter der übertragenden Genossenschaft nach der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft unverzüglich in das Register der Mitglieder der übernehmenden Genossenschaft einzutragen.
+(2) Der Vorstand der übernehmenden Genossenschaft hat jeden Genossenschafter der übertragenden Genossenschaft unverzüglich, spätestens binnen drei Monaten seit der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft von der Eintragung in das Register der Mitglieder schriftlich zu benachrichtigen und ihm mitzuteilen:
 - 1. den Betrag des Geschäftsanteiles bei der übernehmenden Genossenschaft;
 - 2. bei Genossenschaften mit beschränkter Haftung den Haftungsbetrag der übernehmenden Genossenschaft;
 - 3. den Betrag, mit dem der Geschäftsanteil, den der Genossenschafter bei der übertragenden Genossenschaft hatte, bei der übernehmenden Genossenschaft angerechnet wird;
@@ -73,13 +73,13 @@ language_status: "official"
 - 5. den Betrag der von dem Genossenschafter nach Anrechnung seines Geschäftsanteiles noch zu leistenden Einzahlung oder den Betrag, der nach § 7 Abs. 3 an den Genossenschafter auszuzahlen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12032185","since":"1980-06-11"} -->
+<!-- {"label":"§ 9","id":"NOR12035615","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 9. (1) Die durch die Verschmelzung erworbene Mitgliedschaft kann durch schriftliche Erklärung gegenüber der übernehmenden Genossenschaft kündigen
 - 1. jeder in der Generalversammlung erschienene Genossenschafter, wenn er gegen den Verschmelzungsbeschluß Widerspruch zu Protokoll erklärt hat;
 - 2. jeder in der Generalversammlung nicht erschienene Genossenschafter, wenn er zu der Generalversammlung zu Unrecht nicht zugelassen worden ist oder die Versammlung nicht gehörig berufen oder der Gegenstand der Beschlußfassung nicht gehörig angekündigt worden ist.
 (2) Hat eine Generalversammlung, die aus abgeordneten Genossenschaftern besteht, die Verschmelzung beschlossen, so kann jeder Genossenschafter kündigen. Für die abgeordneten Genossenschafter gilt Abs. 1.
-(3) Die Kündigung kann nur innerhalb eines Monats seit Zugang der Mitteilung des Vorstandes (§ 8 Abs. 2), längstens aber innerhalb sechs Monaten seit Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft erklärt werden.
+(3) Die Kündigung kann nur innerhalb eines Monats seit Zugang der Mitteilung des Vorstandes (§ 8 Abs. 2), längstens aber innerhalb sechs Monaten seit Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft erklärt werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12032186","since":"1980-06-11"} -->
@@ -94,20 +94,20 @@ language_status: "official"
 § 11. Die Ansprüche nach § 10 verjähren binnen drei Jahren. Die Verjährung beginnt mit dem Schluß des Kalenderjahres, in dem die Ansprüche fällig geworden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12032188","since":"1980-06-11"} -->
+<!-- {"label":"§ 12","id":"NOR12035616","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 12. (1) Die Mitglieder des Vorstands und des Aufsichtsrats der übertragenden Genossenschaft sind den Genossenschaftern und den Gläubigern dieser Genossenschaft als Gesamtschuldner zum Ersatz des Schadens verpflichtet, den sie durch die Verschmelzung erleiden. Mitglieder, die bei der Prüfung der Vermögenslage der Genossenschaften und beim Abschluß des Verschmelzungsvertrages ihre Sorgfaltspflicht beobachtet haben, sind von der Ersatzpflicht befreit.
 (2) Zuständig für die Geltendmachung der Ersatzansprüche ist das Gericht, in dessen Sprengel die übertragende Genossenschaft ihren Sitz hatte.
-(3) Die Ersatzansprüche verjähren in fünf Jahren seit Eintragung der Verschmelzung in das Genossenschaftsregister des Sitzes der übertragenden Genossenschaft.
+(3) Die Ersatzansprüche verjähren in fünf Jahren seit Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Genossenschaft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12032189","since":"1980-06-11"} -->
+<!-- {"label":"§ 13","id":"NOR12035617","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **Verschmelzung durch Neubildung**
 § 13. (1) Bei Verschmelzung von Genossenschaften durch Bildung einer neuen Genossenschaft gelten sinngemäß die §§ 2, 3 und 4, § 5 Abs. 2, §§ 6 bis 12; jede der sich vereinigenden Genossenschaften gilt als übertragende und die neue Genossenschaft als übernehmende; außerdem gelten die folgenden Vorschriften.
 (2) Der Genossenschaftsvertrag der neuen Genossenschaft und die Bestellung ihrer Vorstandsmitglieder und ihrer Aufsichtsratsmitglieder bedürfen der Zustimmung der Generalversammlungen der sich vereinigenden Genossenschaften.
 (3) Für die Bildung der neuen Genossenschaft gelten die Vorschriften des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften vom 9. April 1873, RGBl. Nr. 70, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, sinngemäß.
-(4) Die Vorstände der sich vereinigenden Genossenschaften haben die neue Genossenschaft bei dem Gericht, in dessen Sprengel sie ihren Sitz hat, zur Eintragung in das Genossenschaftsregister anzumelden. Die Verschmelzung darf nicht eingetragen werden, bevor die neue Genossenschaft eingetragen worden ist. Mit der Eintragung der neuen Genossenschaft geht das Vermögen der übertragenden Genossenschaften einschließlich der Schulden auf die neue Genossenschaft über und erlöschen die übertragenden Genossenschaften. Einer besonderen Löschung bedarf es nicht.
+(4) Die Vorstände der sich vereinigenden Genossenschaften haben die neue Genossenschaft bei dem Gericht, in dessen Sprengel sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden. Die Verschmelzung darf nicht eingetragen werden, bevor die neue Genossenschaft eingetragen worden ist. Mit der Eintragung der neuen Genossenschaft geht das Vermögen der übertragenden Genossenschaften einschließlich der Schulden auf die neue Genossenschaft über und erlöschen die übertragenden Genossenschaften. Einer besonderen Löschung bedarf es nicht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12032190","since":"1980-06-11"} -->
@@ -124,9 +124,9 @@ language_status: "official"
 § 15. Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei Gericht anhängigen Verfahren zur Verschmelzung durch Aufnahme sind nach den bisher geltenden Vorschriften durchzuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12032192","since":"1980-06-11"} -->
+<!-- {"label":"§ 16","id":"NOR12035618","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-§ 16. Für die Dauer der Geltung des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 314/1979, genügt für die Anmeldung zum Genossenschaftsregister (§ 4 Abs. 3) eine Schlußbilanz, die für einen höchstens neun Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist.
+§ 16. Für die Dauer der Geltung des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 314/1979, genügt für die Anmeldung zum Firmenbuch (§ 4 Abs. 3) eine Schlußbilanz, die für einen höchstens neun Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12032193","since":"1980-06-11"} -->
