@@ -13,9 +13,9 @@ language_status: "official"
 # Abgeltung der dem Dachverband der Sozialversicherungsträger erwachsenden Kosten für die im Wege seiner EDV erfolgende Mitwirkung an der Durchführung der dem Arbeitsmarktservice gesetzlich übertragenen Aufgaben
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106532","since":"1993-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12110606","since":"1995-06-03","amended_by":"BGBl. Nr. 373/1995"} -->
 
-§ 1. Die dem Hauptverband der österreichischen Sozialversicherungsträger zustehende Vergütung für die Mitwirkung an der Durchführung der der Arbeitsmarktverwaltung bzw. der Arbeitslosenversicherung gesetzlich übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten auf automationsunterstütztem Weg beträgt 11,5 Millionen Schilling jährlich.
+§ 1. Die dem Hauptverband der österreichischen Sozialversicherungsträger zustehende Vergütung für die Mitwirkung an der Durchführung der dem Arbeitsmarktservice gesetzlich übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten auf automationsunterstütztem Weg beträgt 11,5 Millionen Schilling jährlich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12106533","since":"1993-01-01"} -->
