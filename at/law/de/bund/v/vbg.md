@@ -863,7 +863,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12106233","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 41","id":"NOR12106633","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -948,7 +948,7 @@ l 3 7 872
 --------------------------------------------------------------------
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12106235","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 44a","id":"NOR12106637","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1187,7 +1187,7 @@ Monatsentgelt
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12105570","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 59","id":"NOR12108383","since":"1992-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
@@ -1351,6 +1351,15 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 <!-- {"label":"§ 72","id":"NOR12105583","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR12106077","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
+
+Übergangsbestimmung zu § 26
+§ 72a. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
+(2) Diese Maßnahme wird wirksam:
+- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
+- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12105584","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
