@@ -1131,7 +1131,7 @@ Dieses Bundesgesetz tritt mit dem 1. Jänner 1992 in Kraft. Es ist auf alle Schr
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12038473","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 6","id":"NOR12039230","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 ARTIKEL VI
 Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
@@ -1153,6 +1153,11 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 - 15a. § 31a ist für den in der Anmerkung 1 zur Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 genannten Betrag mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühr die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 ist.
 - 15b. Die im § 6b Abs. 1 vorgesehene Durchführungsverordnung kann bereits vor dem Inkrafttreten dieser Gesetzesbestimmung erlassen werden; sie darf jedoch nicht vor dem 1. Mai 1996 in Kraft treten.
 - 15c. § 6b, § 21 Abs. 2 und 4, § 29a, die Tarifpost 6 lit. a und b, die Aufhebung der Anmerkung 12 lit. d zur Tarifpost 9, die Tarifpost 10 Z I lit. d und g, die Anmerkungen 1, 1a, 3b und 6 zur Tarifpost 10 sowie die Anmerkungen 6 und 7 zur Tarifpost 15 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996, § 19a tritt mit 1. Jänner 1997 in Kraft.
+- 15d. § 31a ist für die in Tarifpost 1 Anmerkung 9, Tarifpost 2 Anmerkung 6, Tarifpost 3 Anmerkung 6, Tarifpost 9 lit. a, lit. b Z 2, Tarifpost 12 lit. a Z 1 und 2 sowie in der Anmerkung 3 zu dieser Tarifpost in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 zahlenmäßig angeführten Beträge mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in diesen Gesetzesstellen angeführten Gebühren die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
+- 15e. § 16 samt Überschrift, Tarifpost 1 Anmerkung 9, Tarifpost 2 Anmerkung 6, Tarifpost 3 Anmerkung 6, Tarifpost 9 lit. a, Tarifpost 12 lit. a Z 1 und 2 und die Anmerkung 3 zu dieser Tarifpost in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft. Diese Bestimmungen sind auf Schriften und Amtshandlungen anzuwenden, für die der Anspruch auf die Gebühr nach dem 31. Dezember 1997 begründet wird.
+- 15f. Tarifpost 9 lit. b Z 2, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft. Diese Bestimmungen sind anzuwenden, wenn der Antrag, mit dem die Eintragung begehrt wird, nach dem 31. Dezember 1997 bei Gericht einlangt.
+- 15g. Tarifpost 3 Anmerkung 2 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 501/1984 tritt mit Ablauf des 31. Dezember 1997 außer Kraft. Diese Bestimmung ist nicht anzuwenden, wenn der Anspruch auf die Gebühr nach dem 31. Dezember 1997 begründet wird.
+- 15h. Tarifpost 9 Anmerkung 6 in der Fassung des Bundesgesetzes BGBl. Nr. 501/1984 tritt mit Ablauf des 31. Dezember 1997 außer Kraft. Diese Bestimmung ist jedoch auch nach dem 31. Dezember 1997 anzuwenden, wenn der Antrag, mit dem die Eintragung begehrt wird, noch vor dem 1. Jänner 1998 bei Gericht eingelangt ist oder - bei von Amts wegen angeordneten Eintragungen - der Eintragungsbeschluß des Gerichtes noch vor dem 1. Jänner 1998 gefaßt worden ist.
 - 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 7
