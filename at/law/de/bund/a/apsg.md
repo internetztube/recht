@@ -247,10 +247,10 @@ des Landarbeitsgesetzes 1984
 § 26. Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende, für den Arbeitnehmer günstigere Regelungen in Arbeitsverträgen oder Normen der kollektiven Rechtsgestaltung werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12105914","since":"1992-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR12107114","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
-Übergangsbestimmungen
-§ 27. (1) Bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits geleistete Zeiten gemäß § 27 Abs. 3 Z 2 und 7 des Wehrgesetzes 1990, während deren das Arbeitsverhältnis bestanden hat, sind für Ansprüche eines Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, anzurechnen.
+**Übergangsbestimmungen**
+§ 27. (1) Bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits geleistete Zeiten gemäß § 27 Abs. 3 Z 3 und 7 des Wehrgesetzes 1990, während deren das Arbeitsverhältnis bestanden hat, sind für Ansprüche eines Arbeitnehmers, die sich nach der Dauer der Dienstzeit richten, anzurechnen.
 (2) § 9 gilt erstmals für jenes Urlaubsjahr, das ab dem Inkrafttreten dieses Bundesgesetzes beginnt.
 (3) Der Kündigungs- und Entlassungsschutz endet bei einem Präsenzdienst als Zeitsoldat gemäß § 32 des Wehrgesetzes 1990, der im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits angetreten wurde, mit dem Ende des Verpflichtungszeitraumes, längstens jedoch nach vier Jahren nach Inkrafttreten dieses Bundesgesetzes.
 
