@@ -164,7 +164,7 @@ anzuhören.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40036069","since":"2003-01-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40043970","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
@@ -177,7 +177,7 @@ anzuhören.
 - g) den Ersatz von Reise- und Aufenthaltskosten sowie die Entschädigung für Zeitversäumnis (§§ 10 Abs. 4, 12 Abs. 8, 13d, 14 Abs. 8) und die Entschädigung für die in der Berufungskommission tätigen Richter (§ 13d) sowie den Ersatz von Barauslagen der Behindertenvertrauenspersonen (§ 22a);
 - h) Sonderprogramme zur Verbesserung der beruflichen Eingliederung Behinderter;
 - i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen und von Ausbildungseinrichtungen (§ 11a) sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte;
-- j) die Gewährung von Zuschüssen und Darlehen für bis 31. Dezember 2003 durchgeführte investive Maßnahmen in Betrieben, die der Verbesserung der Zugänglichkeit für zu beschäftigende Menschen mit Behinderungen oder die der Betreuung/Gesundheitsvorsorge für Menschen mit Behinderung dienen.
+- j) die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
 (2) Die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
 (2a) Die im Abs. 1 lit. a, d, h und i aufgezählten Hilfen können österreichischen Staatsbürgern, Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlingen (§ 2 Abs. 1) gewährt werden, wenn ihnen ohne diese Hilfsmaßnahmen auf Grund der bisher ausgeübten beruflichen Tätigkeit eine Behinderung im Sinne des § 3 unmittelbar droht.
@@ -293,7 +293,7 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (3) Über die Beratung und Abstimmung ist ein Protokoll zu führen. Es ist vom Vorsitzenden und vom Schriftführer zu unterfertigen. Eine Abschrift des Protokolls ist allen Mitgliedern des Senates zu übermitteln.
 
 ## Art. 2 § 13f
-<!-- {"label":"Art. 2 § 13f","id":"NOR40035641","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 13f","id":"NOR40044036","since":"2003-08-21"} -->
 
 **Geschäftsordnung, Geschäftsverteilung**
 § 13f. (1) Die Leitung der Berufungskommission obliegt, soweit nicht die Beschlußfassung Senaten vorbehalten ist, dem an Dienstjahren als Richter ältesten Vorsitzenden
@@ -359,10 +359,10 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 § 17. Das Bundesamt für Soziales und Behindertenwesen hat die Einhaltung der Beschäftigungspflicht nach § 1 Abs. 1 zu überwachen. Soweit sich die Überwachung auf die Wahrung der Rücksicht auf Leben und Gesundheit (§ 6) der im Sinne dieses Bundesgesetzes beschäftigten Personen erstreckt, hat das Bundesamt für Soziales und Behindertenwesen das Arbeitsinspektorat oder die nach Art des Betriebes sonst zuständige Aufsichtsbehörde heranzuziehen.
 
 ## Art. 2 § 17a
-<!-- {"label":"Art. 2 § 17a","id":"NOR40035646","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 17a","id":"NOR40043971","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Stundung der Ausgleichstaxe**
-§ 17a. (1) Die Befugnis zum Abschluß einer Vereinbarung mit einem Schuldner über die Stundung einer rechtskräftig vorgeschriebenen und fälligen Ausgleichstaxe wird dem zuständigen Bundesamt für Soziales und Behindertenwesen übertragen. Wenn der Schuldner zum Zeitpunkt der Fälligkeit der Forderung nicht in der Lage war, diese zu erfüllen, kann auf seinen Antrag die Stundung der Ausgleichstaxe bis zur Höchstdauer von zwei Jahren unter Berechnung von Zinsen in der Höhe von 3 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz pro Jahr ab dem Beginn des Monates, in dem der Antrag eingebracht worden ist, vereinbart oder die Abstattung in Raten bewilligt werden. Im Falle der Nichtzahlung von mindestens zwei Teilraten ist die bewilligte Abstattung in Raten zu widerrufen und die sofortige Entrichtung aller aushaftenden Teilbeträge samt Zinsen zu verlangen.
+§ 17a. (1) Die Befugnis zum Abschluß einer Vereinbarung mit einem Schuldner über die Stundung einer rechtskräftig vorgeschriebenen und fälligen Ausgleichstaxe wird dem Bundesamt für Soziales und Behindertenwesen übertragen. Wenn der Schuldner zum Zeitpunkt der Fälligkeit der Forderung nicht in der Lage war, diese zu erfüllen, kann auf seinen Antrag die Stundung der Ausgleichstaxe bis zur Höchstdauer von zwei Jahren unter Berechnung von Zinsen in der Höhe von 3 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz pro Jahr ab dem Beginn des Monates, in dem der Antrag eingebracht worden ist, vereinbart oder die Abstattung in Raten bewilligt werden. Im Falle der Nichtzahlung von mindestens zwei Teilraten ist die bewilligte Abstattung in Raten zu widerrufen und die sofortige Entrichtung aller aushaftenden Teilbeträge samt Zinsen zu verlangen.
 (2) Der Bundesminister für Arbeit, Gesundheit und Soziales kann ganz oder teilweise auf die Eintreibung einer rechtskräftig vorgeschriebenen Ausgleichstaxe (zuzüglich Zinsen) verzichten, wenn
 - 1. gegen den Schuldner ein Ausgleichsverfahren oder ein Vorverfahren gemäß § 79 der Ausgleichsordnung, in der Fassung des Bundesgesetzes BGBl. Nr. 370/1982, eröffnet worden ist oder
 - 2. ein Zwangsausgleich gemäß § 140 der Konkursordnung, in der Fassung des Bundesgesetzes BGBl. Nr. 370/1982, abgeschlossen worden ist oder
@@ -488,7 +488,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40036072","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40043972","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -502,6 +502,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (7) 1. (Verfassungsbestimmung) § 19a Abs. 1 tritt mit 1. Jänner 2003 in Kraft.
 2. Artikel 7 Z 1, § 6 Abs. 3 und 5, § 9a, § 10 Abs. 2, § 10 Abs. 3, § 10a Abs. 1 lit. c, § 10a Abs. 1 lit. g, § 10a Abs. 1 lit. i, § 11 Abs. 7, § 12 Abs. 1, § 12 Abs. 2 lit. a, § 12 Abs. 6, § 13 Abs. 4, § 13b Abs. 1, § 13f Abs. 2, § 14 Abs. 1 lit. a, § 14 Abs. 8, § 16 Abs. 2, § 17a Abs. 1, § 19 Abs. 4 und 5, § 19a Abs. 2, § 22a, § 23, § 26 lit. a, § 27 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002, sowie die Aufhebung des § 19 Abs. 4 und 5 treten mit 1. Jänner 2003 in Kraft.
 (8) § 10a Abs. 1 lit. j in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2002 tritt mit 1. Oktober 2002 in Kraft.
+(9) § 10a Abs. 1 lit. j, § 13f Abs. 2 und § 17a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR40035653","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
