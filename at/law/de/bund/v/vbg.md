@@ -1452,7 +1452,7 @@ Abfertigung der Vertragslehrer
 - 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12113257","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 50","id":"NOR12117654","since":"1998-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -1463,7 +1463,7 @@ Vertragslehrer
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
 - 3. § 4 Abs. 4 und 5 BDG 1979.
-(3) § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+(3) § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
@@ -1602,9 +1602,9 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 (2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 bis 6 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, anzuwenden.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR12113275","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 54d","id":"NOR12117484","since":"1998-10-01"} -->
 
-§ 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+§ 54d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsassistenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 54e
 <!-- {"label":"§ 54e","id":"NOR12113260","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
@@ -1685,9 +1685,9 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 (2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 bis 6 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, anzuwenden.
 
 ## § 56d
-<!-- {"label":"§ 56d","id":"NOR12113267","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 56d","id":"NOR12117489","since":"1998-10-01"} -->
 
-§ 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+§ 56d. § 53a des Gehaltsgesetzes 1956 ist auf einen Vertragsdozenten, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 oder KUOG ausübt, anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12113268","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
