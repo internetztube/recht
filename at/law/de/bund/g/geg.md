@@ -82,12 +82,11 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (7) Ein Rechtsmittel gegen den Berichtigungsbescheid ist ausgeschlossen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12026987","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 7a","id":"NOR40007674","since":"2001-01-01"} -->
 
 § 7a. Ist der Bundesminister für Justiz zur Entscheidung über eine Justizverwaltungssache zuständig, gelten folgende Abweichungen:
 - a) über den Berichtigungsantrag entscheidet der Bundesminister für Justiz;
-- b) die Einbringung obliegt der Einbringungsstelle beim Oberlandesgericht Wien;
-- c) über Stundung und Nachlaß entscheidet der Bundesminister für Justiz.
+- b) über Stundung und Nachlaß entscheidet der Bundesminister für Justiz.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12037795","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
@@ -97,10 +96,10 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (3) Soweit fällige Gerichtsgebühren und Kosten durch eine bücherliche Eintragung gesichert sind, kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Beträge nicht eingewendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12039853","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40007675","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 9. (1) Die vorgeschriebene Zahlungsfrist kann auf Antrag verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und entweder durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes. Er kann bis zum Betrage von 52 000 S seine Befugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 390 000 S entscheidet das Bundesministerium für Justiz. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
-(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlaß im öffentlichen Interesse gelegen ist. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes, sonst das Bundesministerium für Justiz.
+§ 9. (1) Die vorgeschriebene Zahlungsfrist kann auf Antrag verlängert oder die Entrichtung in Teilbeträgen gestattet werden (Stundung), wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und entweder durch die Stundung nicht gefährdet oder Sicherheit geleistet wird. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes Wien. Er kann bis zum Betrage von 52 000 S seine Befugnis an den Leiter der Einbringungsstelle übertragen. Bei Beträgen über 390 000 S entscheidet das Bundesministerium für Justiz. Wird eine Rate nicht oder verspätet bezahlt, so wird die Stundung wirkungslos (Terminverlust).
+(2) Gebühren und Kosten können auf Antrag nachgelassen werden, wenn die Einbringung mit besonderer Härte für den Zahlungspflichtigen verbunden wäre oder wenn der Nachlaß im öffentlichen Interesse gelegen ist. Über den Antrag entscheidet bei Beträgen bis zu 390 000 S der Präsident des Oberlandesgerichtes Wien, sonst das Bundesministerium für Justiz.
 (3) § 7 Abs. 2 ist sinngemäß anzuwenden. Über die Aufschiebung der Einbringung entscheidet die Einbringungsstelle.
 (4) Die Entscheidungen nach Abs. 1 und 2 erfolgen im Justizverwaltungsverfahren durch Bescheid; ein Rechtsmittel ist unzulässig. Das Verfahren ist gebührenfrei.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten nicht für Geldstrafen jeder Art und für die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6).
@@ -111,17 +110,17 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 § 10. Nach fruchtlosem Ablauf der im Zahlungsauftrag bestimmten Leistungsfrist (§ 6) verwandelt sich das Zurückbehaltungsrecht (§ 5) in ein gesetzliches Pfandrecht im Range des Zurückbehaltungsrechtes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12039854","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40007676","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle beim Oberlandesgericht namens des Bundes einzutreiben.
+§ 11. (1) Ist der Zahlungspflichtige säumig, so ist der geschuldete Betrag im Wege der gerichtlichen Zwangsvollstreckung durch die Einbringungsstelle namens des Bundes einzutreiben. Die Einbringungsstelle ist beim Oberlandesgericht Wien eingerichtet und untersteht dem Präsidenten dieses Gerichts.
 (2) Soll nicht nur Zwangsvollstreckung auf bewegliche körperliche Sachen (§§ 249 bis 289 EO) geführt werden, so kann die Einbringungsstelle die Finanzprokuratur ersuchen, die Exekution zu führen.
 (3) Würde der geschuldete Betrag außer der Einhebungsgebühr die Wertgrenze von 100 S nicht übersteigen (Kleinbetrag), so hat die Erlassung eines Zahlungsauftrages zu unterbleiben und es ist von der Eintreibung abzusehen; diese Bestimmung ist jedoch auf Geldstrafen und auf solche Kleinbeträge nicht anzuwenden, die deshalb einzubringen sind, weil der Zahlungspflichtige die Schuld nicht zur Gänze berichtigt hat (Restbeträge).
 (4) Lautet ein Zahlungsauftrag, der in das Ausland zuzustellen wäre, auf einen Betrag, der 650 S nicht übersteigt, so ist von der Zustellung des Zahlungsauftrages und der Eintreibung abzusehen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12026992","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+<!-- {"label":"§ 11a","id":"NOR40007677","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-§ 11a. Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den in Vollziehung dieses Bundesgesetzes an sie ergehenden Ersuchen der Einbringungsstellen sowie der Kostenbeamten der Gerichte im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen; in gleicher Weise haben auch die Sozialversicherungsträger (der Hauptverband) Verwaltungshilfe zu leisten.
+§ 11a. Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den in Vollziehung dieses Bundesgesetzes an sie ergehenden Ersuchen der Einbringungsstelle sowie der Kostenbeamten der Gerichte im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen; in gleicher Weise haben auch die Sozialversicherungsträger (der Hauptverband) Verwaltungshilfe zu leisten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12026993","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
@@ -130,17 +129,17 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Kann eine Geldstrafe nicht eingebracht werden, so ist die für diesen Fall bestimmte oder nach § 220 ZPO. oder § 7 StPO 1975 auszusprechende Freiheitsstrafe in Vollzug zu setzen. Wurde eine Geldstrafe nur zum Teil eingebracht, so ist die für den Fall ihrer Uneinbringlichkeit bestimmte Freiheitsstrafe nur im Verhältnis des noch geschuldeten Restes zu vollziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12039855","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40007678","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 13. (1) Von der Einbringung der im § 1 angeführten Gebühren und Kosten ist abzusehen, wenn mit Grund angenommen werden darf, daß sie mangels eines Vermögens erfolglos bleiben wird.
-(1a) Das Bundesministerium für Justiz und die Präsidenten der Oberlandesgerichte sind ermächtigt, in Ausübung des Aufsichtsrechts die ihnen unterstellten Einbringungsstellen nach Herstellung des Einvernehmens mit dem Bundesministerium für Finanzen anzuweisen, von der Einbringung bestimmter Gerichtsgebühren und Kosten (§ 1 Z 1, 3, 4, 5 und 7) ganz oder teilweise Abstand zu nehmen, wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des einzubringenden Betrages steht.
+(1a) Das Bundesministerium für Justiz und der Präsident des Oberlandesgerichtes Wien sind ermächtigt, in Ausübung des Aufsichtsrechts die Einbringungsstelle nach Herstellung des Einvernehmens mit dem Bundesministerium für Finanzen anzuweisen, von der Einbringung bestimmter Gerichtsgebühren und Kosten (§ 1 Z 1, 3, 4, 5 und 7) ganz oder teilweise Abstand zu nehmen, wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des einzubringenden Betrages steht.
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12038465","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 14","id":"NOR40007679","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 14. (1) Der Kostenbeamte kann vor Erlassung des Zahlungsauftrages (§ 6 Abs. 1) den Zahlungspflichtigen auffordern, fällig gewordene Gerichtsgebühren oder Kosten binnen 14 Tagen zu entrichten (Zahlungsaufforderung). Eine Zahlungsaufforderung soll insbesondere dann ergehen, wenn mit der Entrichtung des Betrages gerechnet werden kann.
-(2) Machen die im § 89a Abs. 1 GOG genannten Personen von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 2 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
+(2) Macht ein Zahlungspflichtiger von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 4 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12026995","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
