@@ -141,7 +141,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40031426","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40043126","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -149,3 +149,4 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (3) § 2 Abs. 2 Z 3 und § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Jänner 2001 in Kraft.
 (4) § 2 Abs. 2 Z 3 lit. a und b und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2002 in Kraft. Die im § 2 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 gemäß § 5 zu vervielfachen.
 (5) § 1 Z 4 lit. b und § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten am 1. Jänner 2003 in Kraft.
+(6) § 2 Abs. 2 Z 3 und die Aufhebung des § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 31. Dezember 2003 in Kraft.
