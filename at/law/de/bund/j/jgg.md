@@ -325,13 +325,13 @@ Verbindung von Jugendstrafsachen mit Strafsachen gegen Erwachsene
 so ist die Strafsache gegen den Erwachsenen abgesondert zu führen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12034459","since":"1989-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR12036825","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
-§ 35. (1) Über Jugendliche ist die Verwahrungs- und die Untersuchungshaft (§§ 175, 180 StPO) nicht zu verhängen oder aufrechtzuerhalten, wenn ihr Zweck durch familienrechtliche oder jugendwohlfahrtsrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§ 180 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen. Die für die Entscheidung über die Verhängung und Aufrechterhaltung der Haft maßgeblichen Umstände sind, erforderlichenfalls unter Inanspruchnahme der Organe der Jugendgerichtshilfe, zu erheben.
-(2) Eine Haftprüfungsverhandlung ist von Amts wegen durchzuführen, wenn die Untersuchungshaft schon 20 Tage gedauert hat, ohne daß eine solche Verhandlung stattgefunden hat. § 194 Abs. 3 zweiter Satz StPO ist anzuwenden. Die Ratskammer kann den Haftprüfungsverhandlungen insbesondere Organe der Jugendgerichtshilfe beiziehen.
-(3) Die über einen jugendlichen Beschuldigten verhängte Untersuchungshaft darf bis zum Beginn der Hauptverhandlung nicht länger als drei Monate, liegt dem Beschuldigten aber eine strafbare Handlung zur Last, die in die Zuständigkeit des Schöffengerichtes oder des Geschwornengerichtes fällt, nicht länger als sechs Monate dauern. Auf Antrag des Untersuchungsrichters, Vorsitzenden oder Staatsanwaltes kann der Gerichtshof zweiter Instanz wegen der durch eine Mehrzahl der Beschuldigten oder der zu untersuchenden Taten oder sonst durch außergewöhnliche Umstände bedingten besonderen Schwierigkeit bestimmen, daß die Haft insgesamt bis zu einem Jahr dauern darf. Eine Verlängerung der Haft im bezirksgerichtlichen Verfahren ist unzulässig.
-(4) Von der Anhaltung eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
+§ 35. (1) Über Jugendliche ist die Verwahrungs- und die Untersuchungshaft (§§ 175, 180 StPO) nicht zu verhängen oder aufrechtzuerhalten, wenn ihr Zweck durch familienrechtliche oder jugendwohlfahrtsrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§ 180 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
+(2) Die Ermittlung der für die Entscheidung über die Untersuchungshaft maßgeblichen Umstände kann insbesondere auch durch Organe der Jugendgerichtshilfe erfolgen; diese sind den Haftverhandlungen nach Möglichkeit beizuziehen.
+(3) Ein jugendlicher Beschuldigter ist jedenfalls zu enthaften, wenn er sich schon drei Monate, handelt es sich jedoch um ein Verbrechen, das in die Zuständigkeit des Schöffengerichtes oder des Geschworenengerichtes fällt, schon ein Jahr in Untersuchungshaft befindet, ohne daß die Hauptverhandlung begonnen hat. Im zuletzt genannten Fall darf die Untersuchungshaft über sechs Monate hinaus nur dann aufrechterhalten oder fortgesetzt werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
+(4) Von der Anhaltung eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Jugendwohlfahrtsträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12034460","since":"1989-01-01"} -->
@@ -342,18 +342,20 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (4) Jugendliche Häftlinge sind zu beschäftigen und, soweit es möglich und tunlich ist, zu unterrichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12034461","since":"1989-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR12036826","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 **Beiziehung einer Person des Vertrauens**
-§ 37. Der Befragung eines angehaltenen Jugendlichen zur Sache durch ein Organ des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Sicherheitsbehörde oder das Gericht ist auf Verlangen des Jugendlichen sein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über das Recht auf Beiziehung ist der Jugendliche zu belehren, nachdem er festgenommen worden ist.
+§ 37. (1) Der Befragung eines angehaltenen Jugendlichen zur Sache durch ein Organ des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Sicherheitsbehörde oder das Gericht ist auf Verlangen des Jugendlichen eine Vertrauensperson beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über dieses Recht ist der Jugendliche nach der Festnahme unverzüglich zu belehren.
+(2) Als Vertrauensperson des Jugendlichen kommen sein gesetzlicher Vertreter, ein Erziehungsberechtigter, ein Angehöriger, ein Lehrer, ein Erzieher oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe in Betracht.
+(3) Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der strafbaren Handlung verdächtig oder am Verfahren beteiligt ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12034462","since":"1989-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12036827","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 **Mitwirkung des gesetzlichen Vertreters**
 § 38. (1) Soweit der Beschuldigte das Recht hat, gehört zu werden, Tatsachen vorzubringen und Fragen und Anträge zu stellen oder Untersuchungshandlungen zugezogen zu werden, steht dieses Recht auch dem gesetzlichen Vertreter eines jugendlichen Beschuldigten zu. Soweit der Beschuldigte das Recht hat, Einsicht in die Strafakten zu nehmen und von ihnen Abschriften herzustellen, steht dieses Recht auch dem gesetzlichen Vertreter zu, es sei denn, daß er der Beteiligung an der strafbaren Handlung verdächtig ist.
-(2) Der Beschluß, das Strafverfahren auf Probe oder gegen Auflage vorläufig einzustellen, die Anklageschrift, der Strafantrag und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter auch von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, daß seine Teilnahme empfohlen werde.
-(3) Der gesetzliche Vertreter ist berechtigt, für den Jugendlichen auch gegen dessen Willen Einspruch gegen die Anklageschrift zu erheben und alle Rechtsmittel zu ergreifen, die das Gesetz dem Jugendlichen gewährt. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter, wenn ihm die Entscheidung bekanntzumachen ist, von dem Tag, an dem sie ihm eröffnet wird, sonst von dem Tag, an dem die Frist für den Jugendlichen beginnt.
+(2) Der Beschluß, das Strafverfahren auf Probe oder gegen Auflage vorläufig einzustellen, die Anklageschrift, der Strafantrag und gerichtliche Entscheidungen, mit denen der Jugendliche einer strafbaren Handlung schuldig gesprochen, die Strafe bestimmt, die Haft verhängt, fortgesetzt oder aufgehoben oder eine bedingte Strafnachsicht oder bedingte Entlassung widerrufen wird, sind auch dem gesetzlichen Vertreter bekanntzumachen, wenn dessen Aufenthalt bekannt und im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter auch von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, daß seine Teilnahme empfohlen werde.
+(3) Der gesetzliche Vertreter ist berechtigt, für den Jugendlichen auch gegen dessen Willen Einspruch gegen die Anklageschrift zu erheben und alle Rechtsmittel zu ergreifen, die das Gesetz dem Jugendlichen gewährt. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter von dem Tag, an dem die Frist für den Jugendlichen beginnt. Ist dem gesetzlichen Vertreter die Entscheidung bekanntzumachen, so läuft sie von dem Tag, an dem sie ihm eröffnet wird, es sei denn, daß die Entscheidung in einer mündlichen Verhandlung ergangen ist, an welcher der gesetzliche Vertreter trotz ordnungsgemäßer Benachrichtigung nicht teilgenommen hat.
 (4) Ist dem Gericht bekannt, daß Pflege und Erziehung des jugendlichen Beschuldigten jemand anderem als dem gesetzlichen Vertreter zukommen, so stehen die in den Abs. 1 bis 3 angeführten Rechte auch diesem zu.
 (5) Die Rechte des gesetzlichen Vertreters mit Ausnahme des Rechtes, auf die Ergreifung von Rechtsmitteln gegen ein Urteil zu verzichten, stehen dem Verteidiger zu,
 - 1. wenn ein gesetzlicher Vertreter der Beteiligung an der strafbaren Handlung des Jugendlichen verdächtig oder überwiesen ist oder wenn kein gesetzlicher Vertreter dem Jugendlichen im Strafverfahren beistehen kann;
@@ -361,13 +363,13 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 (6) Sind beide Elternteile gesetzliche Vertreter, ist aber trotz ordnungsgemäßer Benachrichtigung nur einer von ihnen zu einer vom Gericht angeordneten Untersuchungshandlung oder zur Hauptverhandlung erschienen, so ist anzunehmen, daß der Nichterschienene in Zukunft auf Zustellungen und Verständigungen verzichtet, es sei denn, daß sich aus seinem Verhalten offenbar etwas anderes ergibt. Anträge und Rechtsmittel kann der nach den vorstehenden Bestimmungen nicht mehr zu verständigende Elternteil nur innerhalb der Frist einbringen, die dem verständigten Elternteil offensteht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12034463","since":"1989-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR12036828","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 **Notwendige Verteidigung**
 § 39. (1) Einem jugendlichen Beschuldigten muß, wenn für seine Verteidigung nicht anderweitig gesorgt ist, von Amts wegen ein Verteidiger, wenn aber die Verpflichtung zur Zahlung der Verteidigungskosten sein Fortkommen erschweren würde oder die Voraussetzungen des § 41 Abs. 2 StPO vorliegen, nach dieser Gesetzesstelle ein Verteidiger beigegeben werden:
 - 1. im Verfahren vor den Gerichtshöfen und den Geschwornengerichten für das gesamte Verfahren;
-- 2. im bezirksgerichtlichen Verfahren, soweit dies im Interesse der Rechtspflege, vor allem zur Wahrung der Rechte des Jugendlichen, notwendig oder zweckmäßig ist.
-(2) Zur Verteidigung im bezirksgerichtlichen Verfahren können, wenn die Beigebung eines in die Verteidigerliste eingetragenen Verteidigers nicht möglich oder tunlich ist, auch andere geeignete Personen berufen werden, die zur Übernahme der Verteidigung bereit sind.
+- 2. im bezirksgerichtlichen Verfahren, wenn und solange sich der Jugendliche in Untersuchungshaft befindet oder dies sonst im Interesse der Rechtspflege, vor allem zur Wahrung der Rechte des Jugendlichen, notwendig oder zweckmäßig ist.
+(2) Zur Verteidigung im bezirksgerichtlichen Verfahren können, wenn sich der Jugendliche nicht in Untersuchungshaft befindet und die Beigebung eines in die Verteidigerliste eingetragenen Verteidigers nicht möglich oder tunlich ist, auch andere geeignete Personen berufen werden, die zur Übernahme der Verteidigung bereit sind.
 (3) Ein von einem Geschwornengericht oder einem Gerichtshof erster Instanz gefälltes Urteil, mit dem ein Jugendlicher schuldig gesprochen wird, ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Jugendlichen anwesend war.
 
 ## § 40
@@ -506,7 +508,7 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 § 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt dem Bundesministerium für Justiz (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12034481","since":"1989-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR12037076","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Behandlung jugendlicher Strafgefangener**
 § 58. (1) Bei Ausführungen und Überstellungen ist darauf Bedacht zu nehmen, daß der Strafgefangene möglichst nicht vor der Öffentlichkeit bloßgestellt wird. Wenn nicht im einzelnen Fall Bedenken bestehen, sind Ausführungen und Überstellungen von Beamten in Zivilkleidung durchzuführen. Weibliche Gefangene sind nach Möglichkeit von Beamtinnen zu begleiten.
@@ -528,10 +530,22 @@ Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen
 § 59. Erfordert die Eigenart eines jugendlichen Strafgefangenen ein Abweichen vom regelmäßigen Strafvollzug, so hat der Anstaltsleiter die notwendigen Abweichungen von den Vorschriften des Strafvollzugsgesetzes und dieses Abschnittes anzuordnen. Dabei dürfen jedoch die dem Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12034483","since":"1989-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR12037077","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Kosten des Strafvollzuges**
 § 60. Die wegen einer Jugendstraftat verurteilten Personen sind zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160288","since":"1994-01-01"} -->
+
+**Artikel IV**
+**Inkrafttreten und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 526/1993, zu § 35, BGBl. Nr. 599/1988)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(Anm.: Abs. 2 bis 4 betrifft StPO)
+(5) Die neu gefaßten §§ 194 StPO und 35 Abs. 3 JGG (Höchstdauer der Untersuchungshaft) sind auch in Fällen anzuwenden, in denen die Untersuchungshaft vor dem 1. Jänner 1994 verhängt wurde. Beschlüsse des Gerichtshofes zweiter Instanz über eine Verlängerung der Höchstdauer der Untersuchungshaft nach den bisherigen §§ 193 Abs. 4 StPO und 35 Abs. 3 JGG verlieren ihre Wirksamkeit.
+(Anm.: Abs. 6 bis 8 betrifft StPO)
+(9) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12034484","since":"1989-01-01"} -->
