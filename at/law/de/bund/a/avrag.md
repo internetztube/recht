@@ -103,24 +103,46 @@ Ansprüche gegen ausländische Arbeitgeber ohne Sitz in Österreich
 beschäftigt wird, wenn diese Arbeiten insgesamt in Österreich nicht länger als drei Monate dauern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12107366","since":"1993-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR12108891","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
-**Unabdingbarkeit**
-§ 8. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 7 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
+**Verhalten bei Gefahr**
+§ 8. (1) Arbeitnehmer, die bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verlassen, dürfen deswegen nicht benachteiligt werden, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung. Das gleiche gilt, wenn sie unter Berücksichtigung ihrer Kenntnisse und der zur und Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr treffen, wenn sie die sonst zuständigen Personen nicht erreichen, es sei denn, ihre Handlungsweise war grob fahrlässig.
+(2) Wird ein Arbeitnehmer wegen eines Verhaltens gemäß Abs. 1 gekündigt oder entlassen, kann er diese Kündigung oder Entlassung binnen einer Woche nach Zugang der Kündigung oder Entlassung bei Gericht anfechten. Der Kläger hat den Anfechtungsgrund glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war. Gibt das Gericht der Anfechtung statt, so ist die Kündigung oder Entlassung rechtsunwirksam.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12107367","since":"1993-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12108892","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte,**
+**Arbeitsmediziner**
+§ 9. (1) Sicherheitsvertrauenspersonen und Arbeitnehmer, die als Sicherheitsfachkräfte, Arbeitsmediziner oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen vom Arbeitgeber wegen der Ausübung dieser Tätigkeit, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung nicht benachteiligt werden.
+(2) Wird ein in Abs. 1 genannter Arbeitnehmer, der nicht dem Kündigungsschutz nach § 105 Abs. 3 Z 1 lit. g ArbVG unterliegt, gekündigt oder entlassen, so kann er diese Kündigung oder Entlassung binnen einer Woche nach Zugang der Kündigung oder Entlassung anfechten, wenn sie wegen seiner Tätigkeit für die Sicherheit und den Gesundheitsschutz der Arbeitnehmer erfolgt ist. Der Kläger hat den Anfechtungsgrund glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war. Gibt das Gericht der Anfechtung statt, so ist die Kündigung oder Entlassung rechtsunwirksam.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12108893","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Kontrollmaßnahmen**
+§ 10. (1) Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig, es sei denn, diese Maßnahmen werden durch eine Betriebsvereinbarung im Sinne des § 96 Abs. 1 Z 3 ArbVG geregelt oder erfolgen in Betrieben, in denen kein Betriebsrat eingerichtet ist, mit Zustimmung des Arbeitnehmers.
+(2) Die Zustimmung des Arbeitnehmers kann, sofern keine schriftliche Vereinbarung mit dem Arbeitgeber über deren Dauer vorliegt, jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12108894","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Unabdingbarkeit**
+§ 11. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 7 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12108895","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Günstigere Regelungen**
-§ 9. Unberührt bleiben:
+§ 12. Unberührt bleiben:
 - 1. Das Journalistengesetz, StGBl. Nr. 88/1920, sofern es für die Redakteure (Schriftleiter) günstiger ist als dieses Bundesgesetz.
 - 2. Das Schauspielergesetz, BGBl. Nr. 441/1922, sofern es für Bühnenmitglieder günstiger ist als dieses Bundesgesetz.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12107368","since":"1993-07-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR12108896","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Schlußbestimmungen**
-§ 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+§ 13. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12108897","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
