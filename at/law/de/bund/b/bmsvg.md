@@ -559,8 +559,16 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 - 7. des § 27 Abs. 7 der Bundesminister für soziale Sicherheit und Generationen
 betraut.
 
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu Anlage 1, BGBl. I Nr. 100/2002)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40048240","since":"2003-12-31","amended_by":"BGBl. I Nr. 135/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40061644","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 Anlage 1
 zu § 40
@@ -623,7 +631,8 @@ B. Erträge und Aufwendungen der MV-Kasse
 a) Personalaufwand
 - Löhne
 - Gehälter
-- Aufwendungen für Abfertigungen
+- Aufwendungen für Abfertigungen und Leistungen an
+betriebliche Mitarbeitervorsorgekassen
 - Aufwendungen für Altersversorgung
 - Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben
 sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge
