@@ -12,6 +12,40 @@ language_status: "official"
 
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12095342","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Ausnahmen von der Krankenversicherung**
+§ 2. (1) Von der Krankenversicherung sind – unbeschadet der Bestimmung des Abs. 2 – ausgenommen:
+- 1. Personen, die auf Grund der Vorschriften
+  - a) der §§ 472 und 473 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bei der Versicherungsanstalt der österreichischen Eisenbahnen oder
+  - b) der §§ 479a bis 479e des Allgemeinen Sozialversicherungsgesetzes bei der Betriebskrankenkasse der Wiener Verkehrsbetriebe in der Krankenversicherung pflichtversichert sind;
+- 2. Personen, denen im Erkrankungsfall Anspruch auf Leistungen zusteht, die den Leistungen der Krankenversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse, auf einer der dort bezeichneten Funktionen oder auf einem Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z. 7 oder 12 bezeichneten Art beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Krankenfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls gegeben, wenn die Leistungsansprüche gegenüber einer der im folgenden angeführten Krankenfürsorgeeinrichtungen bestehen:
+Krankenfürsorgeanstalt der Bediensteten der Stadt Wien,
+Krankenfürsorge der Beamten der Stadtgemeinde Baden,
+Krankenfürsorge für die Beamten der Landeshauptstadt Linz,
+Krankenfürsorge für oberösterreichische Gemeindebeamte,
+Krankenfürsorge für oberösterreichische Landesbeamte,
+O.ö. Lehrer-, Kranken- und Unfallfürsorge,
+Krankenfürsorgeanstalt für Beamte des Magistrates Steyr,
+Krankenfürsorge für die Beamten der Stadt Wels,
+Krankenfürsorgeanstalt für die Beamten der Landeshauptstadt Graz,
+Krankenfürsorgeanstalt der Beamten der Stadt Villach,
+Krankenfürsorgeanstalt der Magistratsbeamten der Landeshauptstadt Salzburg,
+Kranken- und Unfallfürsorge der Beamten der Landeshauptstadt Innsbruck,
+Kranken- und Unfallfürsorge der Tiroler Landeslehrer,
+Kranken- und Unfallfürsorge der Tiroler Landesbeamten,
+Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten,
+Krankenfürsorgeanstalt der Beamten der Landeshauptstadt Bregenz,
+Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
+- 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
+- 5. die in § 1 Abs. 1 Z. 8, 9, 10 lit. a, 11 und 12 genannten Personen, sofern sie nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind, und die in § 1 Abs. 1 Z. 10 lit. b genannten Personen;
+- 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes;
+- 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
+- 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
+(2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095343","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
 
@@ -20,6 +54,12 @@ language_status: "official"
 - 1. Dienstnehmer, die auf Grund der die Unfallversicherung nach diesem Bundesgesetz begründenden Beschäftigung der Pflichtversicherung in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Versicherung;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
 - 3. Personen, die Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z. 7, 12 oder 14 lit. b bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12095344","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Einbeziehung im Verordnungsweg**
+§ 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12095348","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
@@ -88,6 +128,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Auskünfte zwischen der Versicherungsanstalt und den meldepflichtigen Stellen**
 § 16. Die Dienstgeber (§ 13) haben der Versicherungsanstalt über alle für das Versicherungsverhältnis maßgebenden Umstände auf Anfrage längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen und den gehörig ausgewiesenen Bediensteten der Versicherungsanstalt während der Dienstzeit Einsicht in alle Bücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für das Versicherungsverhältnis von Bedeutung sind. Die Versicherungsanstalt ist ermächtigt, den Dienstgebern alle Informationen über die bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer zu erteilen, soweit die Dienstgeber diese Information für die Erfüllung der Verpflichtungen benötigen, die ihnen in sozialversicherungs- und arbeitsrechtlicher Hinsicht aus dem Beschäftigungsverhältnis der bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer erwachsen.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12095479","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
+§ 17. Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, der Versicherungsanstalt über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 125ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095480","since":"1967-07-01"} -->
 
@@ -115,6 +161,23 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12095484","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Sonderbeiträge**
+§ 21. (1) Von den Sonderzahlungen, das sind Zahlungen, die in größeren Zeiträumen als Kalendermonaten gewährt werden, wie zum Beispiel ein 13. oder 14. Monatsbezug, Weihnachts- oder Urlaubsgeld, Gewinnanteile oder Bilanzgeld, sind unbeschadet der Bestimmung des § 19 Abs. 3 Beiträge mit dem gleichen Hundertsatz wie für die allgemeinen Beiträge (§ 20) zu leisten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage (§ 19 Abs. 6) zu berücksichtigen. § 19 Abs. 7 gilt entsprechend.
+(2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12095485","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Aufteilung der Beitragslast**
+§ 22. (1) Von den nach den §§ 20 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+(2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
+(3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
+(4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
+(5) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind in der Weise zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und solche von 50 oder mehr Groschen als ein voller Schilling gerechnet werden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12095487","since":"1983-01-01","amended_by":"BGBl. Nr. 78/1983"} -->
 
@@ -141,11 +204,35 @@ der Beitragsgrundlage.
 **Beitragspflicht**
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12095493","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Beiträge**
+§ 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
+(2) Einen Beitrag in der Höhe von 175 S (Anm. 1) jährlich haben zu entrichten:
+- 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beitragsmitglied die Versicherungsanstalt;
+- 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
+- 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
+- 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist;
+- 5. für jede nach § 1 Abs. 1 Z. 15 versicherte Person der Bund.
+Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
+(3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 5 erster Satz gelten entsprechend.
+(_____________________
+Anm. 1: gemäß BGBl. Nr. 731/1996 für 1997: 201 S
+gemäß BGBl. II Nr. 432/1997 für 1998: 205 S
+gemäß BGBl. II Nr. 454/1998 für 1999: 210 S)
+
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
 
 **Einzahlung der Beiträge**
 § 26b. Für die Einzahlung der Beiträge nach § 26a gilt § 23 mit der Maßgabe, daß die Beiträge gemäß § 26a Abs. 2 bei der Versicherungsanstalt bis zum 31. März eines jeden Jahres einzuzahlen sind.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR12095495","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Beitragspflicht während des Präsenzdienstes**
+§ 26c. Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12095496","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
@@ -271,6 +358,14 @@ der Beitragsgrundlage.
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 42. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12095513","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Verfall von Leistungsansprüchen infolge Zeitablaufes**
+§ 43. (1) Der Anspruch auf Leistungen aus der Krankenversicherung, mit Ausnahme eines Anspruches auf Kostenerstattung (Kostenersatz) oder auf einen Kostenzuschuß, ist vom Anspruchsberechtigten bei sonstigem Verlust binnen zwei Jahren nach seinem Entstehen, bei nachträglicher Feststellung der Versicherungspflicht binnen zwei Jahren nach Rechtskraft dieser Feststellung geltend zu machen.
+(2) Der Anspruch auf Kostenerstattung (Kostenersatz) oder auf einen Kostenzuschuß ist vom Anspruchsberechtigten bei sonstigem Verlust binnen 42 Monaten nach Inanspruchnahme der Leistung geltend zu machen. Bei nachträglicher Feststellung der Versicherungspflicht verfällt der Anspruch frühestens nach Ablauf von zwei Jahren nach Rechtskraft dieser Feststellung.
+(3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095514","since":"1986-01-01","amended_by":"BGBl. Nr. 115/1986"} -->
 
@@ -359,11 +454,55 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 2. freiwillige Leistungen.
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12095526","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
+§ 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
+(2) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die in Abs. 1 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
+(3) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht der Anspruch des Wehrpflichtigen auf Leistungen der Krankenversicherung für seine Person.
+
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR12095527","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
 **Leistungen bei Wechsel der Versicherungszuständigkeit**
 § 55a. Tritt im Falle des § 55 Abs. 1 zweiter Satz während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Hiebei sind die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12095528","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Anspruchsberechtigung der Angehörigen**
+§ 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
+- 1. im Zusammenhang mit einem auf einem Dienstauftrag beruhenden Auslandsaufenthalt des Versicherten im Ausland oder
+- 2. an dem in einem Grenzort (§ 1 Abs. 4) befindlichen Wohnsitz des Versicherten aufhält.
+(2) Als Angehörige gelten:
+- 1. der Ehegatte;
+- 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
+- 3. die unehelichen Kinder einer weiblichen Versicherten;
+- 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
+- 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
+Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+(3) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
+- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
+  - a) infolge Krankheit oder Gebrechens erwerbsunfähig sind oder
+  - b) erwerbslos sind.
+Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
+(4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 3 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
+(5) Besteht für anspruchsberechtigte Angehörige nach diesem Bundesgesetz auch ein Leistungsanspruch gegen andere Träger einer gesetzlichen Krankenversicherung, so werden diese Leistungen nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
+(6) Als Angehörige gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten oder eine mit dem (der) Versicherten nicht verwandte andersgeschlechtliche Person, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grunde kann nur eine einzige Person sein.
+(7) Als Angehörige gelten auch frühere Ehegatten des (der) Versicherten, wenn und solange ihnen dieser (diese) als Folge einer Nichtigerklärung, Aufhebung oder Scheidung der Ehe Unterhalt zu leisten hat und wenn die Voraussetzungen nach Abs. 1 erfüllt sind.
+(8) Als Angehörige gelten auch die Eltern (Wahl-, Stief- und Pflegeeltern) des (der) Versicherten, wenn sie mit ihm (ihr) in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden.
+(9) Eine im Abs. 2 Z 1 und Abs. 6 bis 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+- a) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, angeführt ist, oder
+- b) eine Pension nach dem in lit. a genannten Bundesgesetz bezieht, oder
+- c) zu den in § 4 Abs. 2 Z 6 des Gewerblichen Sozialversicherungsgesetzes genannten Personen gehört, oder
+- d) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
+(10) Eine im Abs. 2 Z 1 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
+- 1. bis zum dritten Grad verwandt oder verschwägert sind und
+- 2. ständig in Hausgemeinschaft leben.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12095529","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
@@ -597,6 +736,18 @@ für 2001: 203 S)
 **Reise- (Fahrt-) und Transportkosten**
 § 82. Zur Inanspruchnahme der Pflichtleistungen der Krankenversicherung, die aus den Versicherungsfällen der Krankheit und der Mutterschaft (§ 52 Z 2 und 3) entstehen, sind im notwendigen Ausmaß die Reise- (Fahrt-) und Transportkosten nach Maßgabe der folgenden Bestimmungen zu übernehmen.
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR12095563","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+§ 83. (1) Die Reise(Fahrt)kosten, die
+- 1. zur Inanspruchnahme der nächstgelegenen geeigneten Behandlungsstelle durch den Versicherten oder einen Angehörigen (§ 56) oder
+- 2. zur körpergerechten Anpassung von Heilbehelfen und Hilfsmitteln
+notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel innerhalb des Stadtgebietes (Straßenbahn, Autobus) ergeben, können nach Maßgabe der Bestimmungen der Satzung ersetzt werden, wenn die Entfernung mehr als 5 km beträgt. Das Ausmaß des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist in der Satzung unter Bedachtnahme auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benutzung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand festzusetzen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
+(2) Bei Notwendigkeit des Transportes gehunfähig erkrankter Versicherter und Angehöriger (§ 56) zu besonderen Untersuchungen und Behandlungen können über ärztlichen Antrag von der Versicherungsanstalt die Beförderungskosten zur nächstgelegenen geeigneten Behandlungsstelle unter Bedachtnahme auf Abs. 1 nach Maßgabe der Bestimmungen der Satzung übernommen werden.
+(3) Sofern im Falle einer zu gewährenden Anstaltspflege der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Krankenanstalt erfordern, sind die notwendigen Kosten einer solchen Beförderung zur bzw. von der nächstgelegenen geeigneten Krankenanstalt von der Versicherungsanstalt als Pflichtleistung unter Bedachtnahme auf Abs. 1 zu übernehmen. Bei Unfällen im Inland ist der Transport von der Unfallstelle zur Wohnung ebenfalls als Pflichtleistung zu gewähren.
+(4) Bergungskosten und die Kosten der Beförderung bis ins Tal sind bei Unfällen in Ausübung von Sport und Touristik nicht zu ersetzen.
+(5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -829,6 +980,22 @@ Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem
 § 107. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Dienstunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat die Versicherungsanstalt die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 94 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann die Versicherungsanstalt den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 101 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
+## § 108
+<!-- {"label":"§ 108","id":"NOR12095594","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Entschädigung aus mehreren Versicherungsfällen**
+§ 108. (1) Wird ein Versehrter neuerlich durch einen Dienstunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10 vH, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 92 Abs. 3 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
+- a) ein Arbeitsunfall oder eine Berufskrankheit nach dem Allgemeinen Sozialversicherungsgesetz,
+- b) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964 bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947,
+- c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
+- d) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969,
+- e) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1973, Entschädigung zu leisten ist,
+- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind.
+(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles an ist die Rente nach dem Grad der durch alle Versicherungsfälle verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu gewähren.
+(4) Dem für die Erbringung der Gesamtleistung nach Abs. 3 zuständigen Versicherungsträger steht ein Anspruch auf Ersatz gegenüber dem Versicherungsträger zu, der zur Entschädigung des vorangegangenen Versicherungsfalles zuständig war. Für die Höhe des Ersatzanspruches gilt § 184 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß der Berechnung die Versehrtenrente des zur Entschädigung des vorangegangenen Versicherungsfalles zuständigen Versicherungsträgers zugrunde zu legen ist, die im letzten Monat vor Bildung der Gesamtrente gebührt hat.
+(5) Solange die Gesamtrente nach Abs. 2 nicht festgestellt ist, gebührt dem Versehrten unter den Voraussetzungen des Abs. 1 eine Rente entsprechend dem Grade der durch die neuerliche Schädigung allein verursachten Minderung der Erwerbsfähigkeit; dies gilt auch, wenn nur ein Versicherungsfall (Dienstunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der in Abs. 1 angeführten gesetzlichen Vorschriften vorangegangen ist.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12095595","since":"1967-07-01"} -->
 
@@ -853,6 +1020,20 @@ Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem
 (3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
 (4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (5) In den Fällen des Abs. 1 kann die Versicherungsanstalt unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12095598","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Witwen(Witwer)rente**
+§ 112. (1) Wurde der Tod des (der) Versicherten durch einen Dienstunfall oder eine Berufskrankheit verursacht, so gebührt der Witwe (dem Witwer) bis zu ihrem (seinem) Tod oder ihrer (seiner) Wiederverheiratung eine Witwen(Witwer)rente von 20 vH der Bemessungsgrundlage.
+(2) Solange die im Abs. 1 bezeichnete anspruchsberechtigte Person durch Krankheit oder Gebrechen wenigstens die Hälfte ihrer Erwerbsfähigkeit verloren oder wenn die Witwe das 60., der Witwer das 65. Lebensjahr vollendet hat, beträgt die Witwen(Witwer)rente 40 vH der Bemessungsgrundlage. Die Erhöhung der Witwen(Witwer)rente wegen Minderung der Erwerbsfähigkeit wird nur gewährt, wenn diese länger als drei Monate bestanden hat.
+(3) Der Witwe (Dem Witwer) des (der) Verstorbenen, die (der) sich wiederverehelicht hat, gebührt eine Abfertigung in der Höhe des 35-fachen der nach Abs. 1 zu bemessenden Witwen(Witwer)rente.
+(4) Wird die neue Ehe durch den Tod des Ehegatten, durch Scheidung oder durch Aufhebung aufgelöst oder wird die neue Ehe für nichtig erklärt, so lebt der Anspruch auf die Witwen(Witwer)rente wieder auf, wenn
+- 1. die Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der im Abs. 1 bezeichneten anspruchsberechtigten Person geschieden oder aufgehoben worden ist oder
+- 2. bei Nichtigerklärung der Ehe diese Person als schuldlos anzusehen ist.
+(5) Das Wiederaufleben des Anspruches tritt mit der Auflösung oder Nichtigerklärung der letzten Ehe, frühestens jedoch zweieinhalb Jahre nach dem seinerzeitigen Erlöschen des Anspruches auf die Witwen(Witwer)rente ein.
+(6) Auf die Witwen(Witwer)rente, die wiederaufgelebt ist, sind laufende Unterhaltsleistungen und die in § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte anzurechnen, die der Witwe (dem Witwer) aufgrund der aufgelösten oder für nichtig erklärten Ehe zufließen, soweit sie einen wiederaufgelebten Versorgungsbezug übersteigen (§ 21 Abs. 6 des Pensionsgesetzes 1965). Eine Anrechnung laufender Unterhaltsleistungen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden. Erhält die Witwe (der Witwer) statt laufender Unterhaltsleistungen eine Kapitalabfindung, so ist auf die monatliche Witwen(Witwer)rente ein Vierzehntel des Betrages anzurechnen, der sich aus der Annahme eines jährlichen Erträgnisses von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Witwe (des Witwers) unter, so entfällt die Anrechnung.
+(7) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 6 bereits im Zeitpunkt des Wiederauflebens des Versorgungsbezuges bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam, in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12095599","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
@@ -916,6 +1097,12 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 118a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12095606","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Gegenseitige Verwaltungshilfe**
+§ 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12095607","since":"1980-01-01","amended_by":"BGBl. Nr. 534/1979"} -->
@@ -1010,6 +1197,16 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (3) Landesstellen sind für die Länder Wien, Niederösterreich und Burgenland mit dem Sitz in Wien, für das Land Steiermark mit dem Sitz in Graz, für das Land Oberösterreich mit dem Sitz in Linz, für das Land Kärnten mit dem Sitz in Klagenfurt, für das Land Tirol mit dem Sitz in Innsbruck, für das Land Salzburg mit dem Sitz in Salzburg und für das Land Vorarlberg mit dem Sitz in Bregenz zu errichten.
 (4) Auftraggeber im Sinne des § 3 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
 
+## § 133
+<!-- {"label":"§ 133","id":"NOR12095620","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Entsendung der Versicherungsvertreter**
+§ 133. (1) Die Versicherungsvertreter aus der Gruppe der Dienstnehmer sind für Landesstellenausschüsse vom zuständigen Landeshauptmann, für die übrigen Verwaltungskörper vom Bundesminister für Arbeit und Soziales zu entsenden. Die entsendeberechtigten Stellen haben hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter aus der Gruppe der Dienstgeber sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit der zuständigen Finanzlandesbehörde, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die Dienstgebervertreter. Bei der Entsendung ist auf die fachliche Eignung Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
+(2) Der Bundesminister für Arbeit und Soziales hat, sofern er nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter innerhalb dieser Frist nicht entsendet, so hat sie der Bundesminister für Arbeit und Soziales zu entsenden, ohne an einen Vorschlag gebunden zu sein.
+(3) Vor Verfügungen im Sinne des Abs. 2 ist den entsendeberechtigten Stellen Gelegenheit zur Stellungnahme zu geben.
+(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Entsendung und auf dieselbe Art ein Stellvertreter zu entsenden. Der entsendete Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen.
+(5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus seinem Amt aus, so hat die Stelle, die den Ausgeschiedenen entsendet hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu entsenden. Bis zur Entsendung des neuen Mitgliedes gilt Abs. 4 zweiter Satz. Ist die Entsendung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 135) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Entsendung des neuen Mitgliedes (Stellvertreters).
+
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12095621","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
 
@@ -1034,6 +1231,12 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Ist das Mitglied eines Verwaltungskörpers gleichzeitig auch Mitglied eines anderen Verwaltungskörpers bei der Versicherungsanstalt (§ 139 Abs. 2), so erstreckt sich die Enthebung auch auf das Amt in anderen Verwaltungskörpern.
 (6) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
 (7) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12095623","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Pflichten und Haftung der Versicherungsvertreter**
+§ 136. Die Mitglieder der Verwaltungskörper haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der der Versicherungsanstalt aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsanstalt kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht die Versicherungsanstalt trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten der Versicherungsanstalt geltend machen.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12095624","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1114,6 +1317,19 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 § 145. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch das Gesetz der Generalversammlung oder einem Landesstellenausschuß zugewiesen ist, sowie die Vertretung der Versicherungsanstalt. Er kann unbeschadet seiner eigenen Verantwortlichkeit Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen sowie einem Landesstellenausschuß einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann bzw. dem Vorsitzenden eines Landesstellenausschusses und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Versicherungsanstalt übertragen.
 (2) In jenen Fällen, in denen der Vorstand die Vertretung der Versicherungsanstalt übertragen hat, genügt zum Nachweis der Vertretungsbefugnis eine Bescheinigung der Aufsichtsbehörde.
 (3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR12095634","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Aufgaben der Landesstellenausschüsse**
+§ 146. (1) Den Landesstellenausschüssen obliegt die Geschäftsführung in folgenden Angelegenheiten:
+- 1. Feststellung aller Leistungen, soweit dies nicht in den Aufgabenbereich anderer Verwaltungskörper fällt;
+- 2. Standesführung und Kontrolle der Rentenempfänger, die in den Bundesländern beziehungsweise dem Bundesland wohnen, für die (das) der Landesstellenausschuß besteht;
+- 3. Mitwirkung bei der Durchführung der Personalangelegenheiten der Bediensteten der Landesstelle.
+(2) Die den Landesvorständen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 145 Abs. 1 an die Landesstellenausschüsse übertragene Obliegenheiten.
+(3) Die örtliche Zuständigkeit eines Landesstellenausschusses richtet sich bei Versicherten nach deren Wohnsitz. Ist kein Wohnsitz im Inland vorhanden, ist der für Wien, Niederösterreich und Burgenland bestehende Landesstellenausschuß zuständig.
+(4) Der Landesstellenausschuß kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten dem Vorsitzenden und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Landesstelle übertragen.
+(5) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Vorstandes gebunden. Dieser kann auch Beschlüsse der genannten Ausschüsse aufheben oder abändern.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR12095635","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1240,6 +1456,16 @@ gebühren.
 § 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
 
+## § 151
+<!-- {"label":"§ 151","id":"NOR12095647","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**Rechnungsabschluß und Nachweisungen**
+§ 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
+(2) Die Versicherungsanstalt hat statistische Nachweisungen zu verfassen.
+(3) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
+(4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
+(5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12095648","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
 
@@ -1349,6 +1575,19 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **ABSCHNITT X**
 **Sprachliche Gleichbehandlung**
 § 159e. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12095662","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+
+**FÜNFTER TEIL**
+**Übergangs- und Schlußbestimmungen**
+**ABSCHNITT I**
+**Übergangsbestimmungen**
+**1. UNTERABSCHNITT**
+**Übergangsbestimmungen zum Ersten Teil**
+**Fortdauer einer nach früherer Vorschrift bestehenden Pflichtversicherung**
+§ 160. (1) Personen, die am 30. Juni 1967 nach den in diesem Zeitpunkt in Geltung gestandenen Bestimmungen über die Krankenversicherung der Bundesangestellten pflichtversichert waren, nach den Vorschriften des Ersten Teiles aber nicht mehr in der Krankenversicherung versichert wären, bleiben versichert, solange die für den Bestand der Pflichtversicherung nach den bisherigen Vorschriften maßgebend gewesenen Voraussetzungen weiterhin erfüllt werden. Desgleichen sind Hinterbliebene versichert, die nach solchen Personen eine Pensionsleistung der in § 1 Abs. 1 Z. 8 oder 13 bezeichneten Art erhalten, solange sie ihren Wohnsitz im Inland haben.
+(2) Gruppen von Dienstnehmern gesetzlicher beruflicher Vertretungen sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, die nach den am 30. Juni 1967 in Geltung gestandenen Bestimmungen über die Krankenversicherung der Bundesangestellten in diese Versicherung einbezogen waren, gelten mit dem 1. Juli 1967 als gemäß § 4 in die Krankenversicherung nach diesem Bundesgesetz einbezogen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12095663","since":"1967-07-01"} -->
