@@ -181,10 +181,10 @@ language_status: "official"
 (3) Die mit der Schwangerschaft und der Entbindung zusammenhängenden Ansprüche der Mutter gegen den Vater des unehelichen Kindes sind nach dem Personalstatut der Mutter zu beurteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12031312","since":"1979-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40052807","since":"2004-07-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Annahme an Kindesstatt
-§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden zu beurteilen. Ist nach dem Personalstatut des Kindes die Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, erforderlich, so ist insoweit auch dieses Recht maßgebend.
+**Annahme an Kindesstatt**
+§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden und dem Personalstatut des Kindes zu beurteilen. Ist das Kind nicht eigenberechtigt, so ist sein Personalstatut nur hinsichtlich der Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, maßgebend.
 (2) Die Wirkungen der Annahme an Kindesstatt sind nach dem Personalstatut des Annehmenden, bei Annahme durch Ehegatten nach dem für die persönlichen Rechtswirkungen der Ehe maßgebenden Recht, nach dem Tod eines der Ehegatten nach dem Personalstatut des anderen Ehegatten zu beurteilen.
 
 ## § 27
