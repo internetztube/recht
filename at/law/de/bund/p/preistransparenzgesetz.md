@@ -88,14 +88,14 @@ language_status: "official"
 § 9. Daten, die auf Grund dieses Bundesgesetzes einer zwischenstaatlichen Organisation mitzuteilen oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung zu melden sind, dürfen, soweit dies zur Durchführung dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen erforderlich ist, automationsunterstützt ermittelt, verarbeitet und übermittelt werden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12079042","since":"1994-01-01"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40023849","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmungen**
 § 10. Wer
 - 1. einer auf Grund des § 1 Abs. 2, des § 2 Abs. 2 oder des § 7 Abs. 1 erlassenen Verordnung,
 - 2. den Bestimmungen des § 7 Abs. 1 über die Pflicht zur Führung von Aufzeichnungen und zur Gewährung der Einsichtnahme in diese oder
 - 3. der Auskunftspflicht gemäß § 7 Abs. 2
-zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Schilling, im Wiederholungsfall mit Geldstrafe bis zu 100 000 Schilling zu bestrafen.
+zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 €, im Wiederholungsfall mit Geldstrafe bis zu 7 260 € zu bestrafen.
 
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12078282","since":"1994-01-01"} -->
