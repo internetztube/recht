@@ -276,10 +276,11 @@ des Landarbeitsgesetzes 1984
 § 28b. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12105916","since":"1992-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12115426","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Wirksamkeit und Vollziehung
 § 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1992 in Kraft.
+(1a) Die Änderung des Titels, § 3, § 4, § 5 Abs. 1, § 6 Abs. 1 und 3, § 7 Abs. 1 und 3, § 8, § 9, § 10, § 11 Abs. 1, § 12 Abs. 1, 2 und 7, § 13 Abs. 1, § 18 Abs. 1 und 3, § 20 Abs. 2 sowie § 28a und § 28b, jeweils samt Überschrift, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind - hinsichtlich des § 28 Z 2 im Einvernehmen mit dem Bundesminister für Inneres - betraut
 - 1. für Dienstverhältnisse zum Bund der Bundeskanzler; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister;
 - 2. für Dienstverhältnisse der Lehrer gemäß Art. 14a Abs. 2 lit. a bis d B-VG der Bundesminister für Land- und Forstwirtschaft
