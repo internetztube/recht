@@ -175,6 +175,13 @@ Als ein wichtiger Grund, der den Angestellten zum vorzeitigen Austritte berechti
 (1) Wenn der Angestellte ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft, steht dem Dienstgeber der Anspruch auf Ersatz des ihm verursachten Schadens zu.
 (2) Für die schon bewirkten Leistungen, deren Entgelt noch nicht fällig ist, steht dem Angestellten ein Anspruch auf den entsprechenden Teil des Entgeltes nur insoweit zu, als sie nicht durch die vorzeitige Auflösung des Dienstverhältnisses für den Dienstgeber ihren Wert ganz oder zum größten Teil eingebüßt haben.
 
+## Art. 1 § 29
+<!-- {"label":"Art. 1 § 29","id":"NOR12092398","since":"1971-08-01","amended_by":"BGBl. Nr. 292/1971"} -->
+
+**§ 29.**
+(1) Wenn der Dienstgeber den Angestellten ohne wichtigen Grund vorzeitig entläßt oder wenn ihn ein Verschulden an dem vorzeitigen Austritte des Angestellten trifft, behält dieser, unbeschadet weitergehenden Schadenersatzes, seine vertragsmäßigen Ansprüche auf das Entgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen, unter Einrechnung dessen, was er infolge des Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
+(2) Soweit der im Absatz 1 genannte Zeitraum drei Monate nicht übersteigt, kann der Angestellte das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort, den Rest zur vereinbarten oder gesetzlichen (§ 15) Zeit fordern. Der Anspruch auf die dem Angestellten gebührende Abfertigung (§§ 23 und 23a) bleibt unberührt.
+
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR12092399","since":"1921-07-01"} -->
 
