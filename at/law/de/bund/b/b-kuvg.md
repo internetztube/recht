@@ -917,7 +917,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Die Versicherungsanstalt kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß sie sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120573","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120572","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Gewährung der Anstaltspflege oder der medizinischen Hauskrankenpflege**
 § 66. (1) Wenn und solange es die Art der Krankheit erfordert, ist Pflege in einer Krankenanstalt zu gewähren. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren. Die Anstaltspflege ist auch zu gewähren, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -2405,6 +2405,23 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlussbestimmung zu Art. 76 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 207. Die §§ 27a, 132 Abs. 5 Z 2 und 3, 151 Abs. 3, 152 Abs. 3, 153 Abs. 1, 153a, 154 Abs. 1 und 3, 157, 158 sowie 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR40050226","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmung zu Art. 4 Teil 1 des Bundesgesetzes BGBl. I Nr. 145/2003 (31. Novelle)**
+§ 208. Es treten in Kraft:
+- 1. mit 1. Jänner 2004 § 1 Abs. 1 Z 10 lit. b, Z 18, Z 21 und Z 22 und Abs. 2 sowie die §§ 2 Abs. 1 Z 2, 5 Abs. 1 Z 1, 6 Abs. 1 Z 1, 13 Abs. 1 Z 2, 14, 19 Abs. 1 Z 7, 26 Abs. 1 Z 4, Überschrift zu Abschnitt VI des Ersten Teiles, §§ 30a, Überschrift zum dritten Unterabschnitt des Abschnittes II des Zweiten Teiles, die §§ 64 Abs. 3, 84, 93 Abs. 3a und 203 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003;
+- 2. rückwirkend mit 21. August 2003 § 206a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003;
+- 3. rückwirkend mit 31. Mai 2003 § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003.
+
+## § 209
+<!-- {"label":"§ 209","id":"NOR40050227","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmungen zu Art. 4 Teil 2 des Bundesgesetzes BGBl. I Nr. 145/2003 (31. Novelle)**
+§ 209. (1) Die §§ 32 Abs. 3, 44 Abs. 2, 121 Abs. 1 und 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 treten mit 1. Jänner 2004 in Kraft.
+(2) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 3a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
+(3) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 4a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
