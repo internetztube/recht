@@ -676,13 +676,13 @@ Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12106581","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 65a","id":"NOR12107439","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Der Gehalt des Richteramtsanwärters beträgt 20 072 S.
+§ 65a. Das Gehalt des Richteramtsanwärters beträgt 20 693 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12107440","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 66","id":"NOR12107441","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -752,7 +752,7 @@ Dienstzulage.
 § 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12107442","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 68a","id":"NOR12107443","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundert-
@@ -818,15 +818,14 @@ Instanz ................................... 16,50.
 (3) Abs. 2 ist auf die im § 66 Abs. 2 letzter Satz genannten Richter anzuwenden, wenn deren gemäß § 66 Abs. 3 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
 
 ## § 68e
-<!-- {"label":"§ 68e","id":"NOR12103667","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 68e","id":"NOR12107444","since":"1993-07-01"} -->
 
-Aufwandsentschädigung.
-§ 68e. Den Richtern gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
-Hundert-
-satz
-1. Richter der Gehaltsstufen 1 bis 3 ...................... 1,46
-2. Richter der Gehaltsstufen 4 bis 6 ...................... 1,75
-3. alle übrigen Richter ................................... 2,63
+Aufwandsentschädigung
+§ 68e. Den Richtern gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1 für
+Hundertsatz
+1. Richter der Gehaltsstufen 1 bis 3 ........... 1,37
+2. Richter der Gehaltsstufen 4 bis 6 ........... 1,64
+3. alle übrigen Richter ........................ 2,50
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12094627","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -1742,7 +1741,7 @@ Fristen.
 § 170. (Anm.: Gegenstandslos)
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12107445","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 171","id":"NOR12107446","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
 (2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
