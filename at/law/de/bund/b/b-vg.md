@@ -948,81 +948,66 @@ Artikel 127a. (1) Die Gebarung der Gemeinden mit über 20.000 Einwohnern (Städt
 Artikel 128. Die näheren Bestimmungen über die Tätigkeit des Rechnungshofes erfolgen durch Bundesgesetz.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR12002808","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 129","id":"NOR12003564","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
 Sechstes Hauptstück.
 Garantien der Verfassung und Verwaltung.
 A. Verwaltungsgerichtshof.
-Artikel 129. (1) Der Verwaltungsgerichtshof erkennt über Rechtswidrigkeit von Bescheiden (Entscheidungen oder Verfügungen) der Verwaltungsbehörden. Rechtswidrigkeit liegt nicht vor, soweit die Verwaltungsbehörde auf Grund der Bestimmungen des Gesetzes nach freiem Ermessen vorzugehen befugt war und von diesem Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
-(2) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
+Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung ist der Verwaltungsgerichtshof in Wien berufen.
+
+## Art. 130
+<!-- {"label":"Art. 130","id":"NOR12003565","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+
+Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden oder Verletzung der Entscheidungspflicht der Verwaltungsbehörden behauptet wird.
+(2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
+
+## Art. 131
+<!-- {"label":"Art. 131","id":"NOR12003566","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+
+Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann nach Erschöpfung des Instanzenzuges wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet;
 - 2. in den Angelegenheiten der Artikel 11 und 12 auch der zuständige Bundesminister.
-(3) Die Beschwerde gemäß Z 1 des Absatzes 2 kann erst nach Erschöpfung des Instanzenzuges durch die beschwerdeführende Partei, die Beschwerde gemäß Z 2 nur gegen einen Bescheid erhoben werden, der von den Parteien im Instanzenzug nicht mehr angefochten werden kann.
-(4) Unter welchen Voraussetzungen auch in anderen als den im Absatz 2 angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
-(5) Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes sind:
+(2) Unter welchen Voraussetzungen auch in anderen als den in Abs. (1) angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
+
+## Art. 132
+<!-- {"label":"Art. 132","id":"NOR12003567","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+
+Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war.
+
+## Art. 133
+<!-- {"label":"Art. 133","id":"NOR12003568","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+
+Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes sind:
 - 1. die Angelegenheiten, die zur Zuständigkeit des Verfassungsgerichtshofes gehören;
-- 2. die Disziplinarangelegenheiten der Angestellten des Bundes, der Länder, der Bezirke oder der Gemeinden;
+- 2. die Disziplinarangelegenheiten der Angestellten des Bundes, der Länder, der Bezirke und der Gemeinden;
 - 3. die Angelegenheiten des Patentwesens;
 - 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
 
-## Art. 130
-<!-- {"label":"Art. 130","id":"NOR12002809","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 130. (1) Der Verwaltungsgerichtshof erkennt in Verwaltungsstrafsachen über Rechtswidrigkeit eines Straferkenntnisses auf Beschwerde des Bestraften, über Rechtswidrigkeit eines Einstellungsbescheides auf Beschwerde des Privatanklägers.
-(2) Außerdem erkennt er auf Beschwerde des Bestraften auch über die Höhe der in einem Straferkenntnis ausgesprochenen Strafe, wenn es sich um eine Freiheitsstrafe von mehr als einer Woche, um eine Geldstrafe von mehr als 200 S, um die Strafe des Verfalles von Gegenständen in diesem Wert oder um die Strafe der Entziehung einer Berechtigung handelt.
-(3) Die Beschwerden können in allen diesen Fällen erst nach Erschöpfung des Instanzenzuges erhoben werden.
-
-## Art. 131
-<!-- {"label":"Art. 131","id":"NOR12002810","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 131. (1) Der Verwaltungsgerichtshof erkennt über Klagen, womit gegen den Bund, die Länder, die Bezirke oder die Gemeinden vermögensrechtliche Ansprüche geltend gemacht werden, sofern diese Ansprüche weder im ordentlichen Rechtsweg noch vor dem Verfassungsgerichtshof auszutragen sind.
-(2) Inwieweit der Verwaltungsgerichtshof auch berufen ist, über die Haftung des Bundes, der Länder, der Bezirke oder der Gemeinden für den Schaden, den die als ihre Organe handelnden Personen verursacht haben, sowie über die Haftung dieser Organe gegenüber der Gebietskörperschaft zu erkennen, wird in den im Artikel 23, Absätze 1 und 3, bezeichneten bundesgesetzlichen Bestimmungen geregelt.
-
-## Art. 132
-<!-- {"label":"Art. 132","id":"NOR12002811","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 132. (1) Der Verwaltungsgerichtshof erkennt in Streitfällen, die sich aus dem öffentlich-rechtlichen Dienstverhältnis der Angestellten des Bundes, der Länder, der Bezirke oder der Gemeinden ergeben.
-(2) Die Parteien können die Entscheidung des Verwaltungsgerichtshofes anrufen:
-- a) durch eine Klage, womit ein vermögensrechtlicher Anspruch geltend gemacht wird,
-- b) durch eine Beschwerde, womit die Rechtswidrigkeit des Bescheides der Verwaltungsbehörde geltend gemacht wird.
-(3) Wenn über einen vermögensrechtlichen Anspruch durch Bescheid im Verwaltungsverfahren unmittelbar oder mittelbar entschieden wurde, so kann eine Klage nach Absatz 2, lit. a, nur dann eingebracht werden, wenn auch der Bescheid durch eine Beschwerde nach Absatz 2, lit. b, angefochten wird.
-(4) Die Klage oder die Beschwerde kann, sofern nicht nach bundesgesetzlicher Vorschrift die sofortige Erhebung zulässig ist, erst dann erhoben werden, wenn der Instanzenzug erschöpft wurde oder die angerufene Behörde erster oder höherer Instanz nicht binnen der bundesgesetzlich zu bestimmenden Frist in der Sache entschieden hat. Auf die behauptete Rechtswidrigkeit eines Disziplinarerkenntnisses kann weder eine Klage noch eine Beschwerde gegründet werden.
-
-## Art. 133
-<!-- {"label":"Art. 133","id":"NOR12002812","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
-
-Artikel 133. (1) In den Fällen des Artikels 129, des Artikels 130, Absatz 1, und des Artikels 132, Absatz 2, lit. b, hat der Verwaltungsgerichtshof, sofern er die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen findet, den angefochtenen Bescheid als aufgehoben zu erklären.
-(2) Wegen einer in der Verletzung von Verfahrensvorschriften begründeten Rechtswidrigkeit ist die Aufhebung des Bescheides nur dann zulässig, wenn die Verwaltungsbehörde im Fall der Einhaltung der Verfahrensvorschriften zu einem anderen Bescheid hätte kommen können.
-(3) Wird der Bescheid der Verwaltungsbehörde aufgehoben, so sind die Verwaltungsbehörden verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtshofes entsprechenden Rechtszustand herzustellen.
-(4) In den Fällen des Artikels 130, Absatz 2, hat der Verwaltungsgerichtshof, sofern er die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen findet, die Strafe innerhalb des gesetzlichen Ausmaßes selbst festzusetzen.
-(5) In den Fällen des Artikels 131 und des Artikels 132, Absatz 2, lit. a, hat der Verwaltungsgerichtshof, sofern er die Klage nicht zurückzuweisen findet, über den geltend gemachten Anspruch selbst zu entscheiden und gegebenenfalls auch die Frist zu bestimmen, innerhalb welcher der Anspruch zu erfüllen ist. Die Vollstreckung dieser Erkenntnisse obliegt den ordentlichen Gerichten.
-
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR12002813","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 134","id":"NOR12003569","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
 Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder des Verwaltungsgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung. Die Bundesregierung erstattet ihre Vorschläge, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, auf Grund von Dreiervorschlägen der Vollversammlung des Verwaltungsgerichtshofes.
 (3) Alle Mitglieder des Verwaltungsgerichtshofes müssen die rechts- und staatswissenschaftlichen Studien vollendet und bereits durch mindestens zehn Jahre eine Berufsstellung bekleidet haben, für die die Vollendung dieser Studien vorgeschrieben ist. Wenigstens der dritte Teil der Mitglieder muß die Befähigung zum Richteramt haben, wenigstens der vierte Teil soll aus Berufsstellungen in den Ländern, womöglich aus dem Verwaltungsdienst der Länder, entnommen werden.
 (4) Dem Verwaltungsgerichtshof können Mitglieder der Bundesregierung, einer Landesregierung oder eines allgemeinen Vertretungskörpers nicht angehören; für Mitglieder der allgemeinen Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort.
-(5) Zum Präsidenten oder Vizepräsidenten des Verwaltungsgerichtshofes kann nicht bestellt werden, wer eine der im Absatz 4 bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
-(6) Alle Mitglieder des Verwaltungsgerichtshofes sind berufsmäßig angestellte Richter. Die Bestimmungen des Artikels 87, Absätze 1 und 2, und des Artikels 88, Absatz 2, finden auf sie Anwendung. Am 31. Dezember des Jahres, in dem sie das fünfundsechzigste Lebensjahr vollenden, treten die Mitglieder des Verwaltungsgerichtshofes kraft Gesetzes in den dauernden Ruhestand.
+(5) Zum Präsidenten oder Vizepräsidenten des Verwaltungsgerichtshofes kann nicht bestellt werden, wer eine der im Abs. (4) bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
+(6) Alle Mitglieder des Verwaltungsgerichtshofes sind berufsmäßig angestellte Richter. Die Bestimmungen des Artikels 87, Abs. (1) und (2), und des Artikels 88, Abs. (2), finden auf sie Anwendung. Am 31. Dezember des Jahres, in dem sie das 65. Lebensjahr vollenden, treten die Mitglieder des Verwaltungsgerichtshofes kraft Gesetzes in den dauernden Ruhestand.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR12002814","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 135","id":"NOR12003570","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
-Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten; die Fälle, in denen Beschlüsse der Vollversammlung oder von Fachgruppen der Vollversammlung einzuholen sind, bestimmt das im Artikel 136 bezeichnete Bundesgesetz.
-(2) Jedem Senat, der über eine Beschwerde in Angelegenheiten der Landesverwaltung oder über eine Klage gegen ein Land, einen Bezirk oder eine Gemeinde zu erkennen hat, soll in der Regel ein Mitglied angehören, das in dem betreffenden Land beruflich tätig war.
+Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR12002815","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 136","id":"NOR12003562","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
-Artikel 136. Die näheren Bestimmungen über die Einrichtung und das Verfahren des Verwaltungsgerichtshofes enthält ein besonderes Bundesgesetz.
+Artikel 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes enthält ein besonderes Bundesgesetz.
 
 ## Art. 137
-<!-- {"label":"Art. 137","id":"NOR12002816","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 137","id":"NOR12003563","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
-**B. Verfassungsgerichtshof.**
-Artikel 137. Der Verfassungsgerichtshof erkennt über Klagen, womit vermögensrechtliche Ansprüche des Bundes, der Länder, der Bezirke und der Gemeinden gegeneinander geltend gemacht werden, sofern diese Ansprüche im ordentlichen Rechtsweg nicht auszutragen sind.
+B. Verfassungsgerichtshof
+Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
 <!-- {"label":"Art. 138","id":"NOR12002817","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1082,11 +1067,10 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12002823","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 144","id":"NOR12003571","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
 
 Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide (Entscheidungen oder Verfügungen) der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht verletzt zu sein behauptet. Die Beschwerde kann, sofern bundesgesetzlich nicht anderes bestimmt ist, erst nach Erschöpfung des Instanzenzuges erhoben werden.
-(2) Die Bestimmungen des Artikels 133, Absätze 1 und 3, gelten in diesen Fällen sinngemäß für das Erkenntnis des Verfassungsgerichtshofes.
-(3) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde ein verfassungsgesetzlich gewährleistetes Recht nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Artikel 129, Absatz 5, von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten.
+(2) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde ein verfassungsgesetzlich gewährleistetes Recht nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Artikel 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
