@@ -99,7 +99,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (7) Eigentumsübertragungen und sonstige Änderungen, die auf Grund des vorliegenden Bundesgesetzes erfolgen, lösen die Rechtsfolgen des § 12a Abs. 3 MRG keinesfalls aus.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12157577","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 11","id":"NOR12158600","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Post und Telekombeteiligungsverwaltungsgesellschaft**
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes wird die „Post und Telekombeteiligungsverwaltungsgesellschaft“ als Gesellschaft mit beschränkter Haftung errichtet. Die Anteilsrechte der Post und Telekombeteiligungsverwaltungsgesellschaft werden vom Bundesminister für Finanzen verwaltet. Die Gesellschaft führt die Firma „Post und Telekombeteiligungsverwaltungsgesellschaft“. Die Bezeichnung kann als „PTBG“ abgekürzt werden.
@@ -108,7 +108,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (4) Die Organe der Post und Telekombeteiligungsverwaltungsgesellschaft sind der Vorstand, der Aufsichtsrat und die Generalversammlung.
 (5) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die vom Bundesminister für Finanzen auf höchstens sechs Jahre bestellt werden. Ihre Funktionen sind öffentlich auszuschreiben; hierbei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, Anwendung.
 (6) Der Aufsichtsrat besteht aus neun Mitgliedern, wenn die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus sechs Mitgliedern. Der Bundesminister für Finanzen bestellt sechs Mitglieder. Beschäftigt die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer, entsendet die betriebliche Arbeitnehmervertretung aus ihrem Kreis drei Mitglieder. Die Aufsichtsratsmitglieder sind auf sechs Jahre zu bestellen.
-(7) Wird ein Vorstandsmitglied der Gesellschaft in Aufsichtsräte von mehreren Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung, an denen die Gesellschaft direkt oder indirekt eine Beteiligung hält, gewählt, so werden diese Sitze nur als ein Sitz gerechnet. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze inne hat.
+(7) Wird ein Vorstandsmitglied der Gesellschaft in Aufsichtsräte von mehreren Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung, an denen die Gesellschaft direkt oder indirekt eine Beteiligung hält, gewählt, so werden diese Sitze nur als ein Sitz gerechnet; dies gilt sinngemäß für die Position des Vorsitzenden oder Stellvertreters. Diese Bestimmung darf aber nicht dazu führen, daß jemand mehr als 20 Aufsichtsratssitze innehat.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR12157649","since":"1997-08-15","amended_by":"BGBl. I Nr. 97/1997"} -->
