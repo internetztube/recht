@@ -126,7 +126,7 @@ Schiffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht au
 (5) Die Rechtsprechung oberster Instanz im Verfahren vor den Verwaltungsbehörden wegen Verwaltungsübertretungen steht Verwaltungsstrafsenaten zu, die bei den zuständigen Behörden zu bilden sind. Die Mitglieder der Senate sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Den Vorsitz führt der Vorstand der Behörde oder ein von ihm entsendeter Vertreter, der rechtskundig sein muß. Der Bund bestellt zwei Mitglieder auch in den Fällen, in denen die Senate nicht bei Bundesbehörden gebildet werden. Zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes sind auf Grund der Anträge der Verwaltungsstrafsenate in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung die Landeshauptmänner, in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder die Landesregierungen berufen. Das Nähere über die Einrichtung der Verwaltungsstrafsenate und ihre Tätigkeit wird durch Bundesgesetz geregelt.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12007818","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 12","id":"NOR12008092","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter
@@ -136,7 +136,7 @@ Artikel 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendf�
 - 4. Schutz der Pflanzen gegen Krankheiten und Schädlinge;
 - 5. Elektrizitätswesen, soweit es nicht unter Artikel 10 fällt;
 - 6. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt.
-(2) In den Angelegenheiten der Bodenreform steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt.
+(2) In den Angelegenheiten der Bodenreform steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt. Darin ist zu bestimmen, daß die Bescheide der Senate nicht der Aufhebung und Abänderung im Verwaltungsweg unterliegen; der Ausschluß eines ordentlichen Rechtsmittels von der Behörde erster Instanz an die Landesinstanz ist unzulässig.
 (3) Wenn und insoweit in den Angelegenheiten des Elektrizitätswesens die Bescheide der Landesinstanzen voneinander abweichen oder die Landesregierung als einzige Landesinstanz zuständig war, geht die Zuständigkeit in einer solchen Angelegenheit, wenn es eine Partei innerhalb der bundesgesetzlich festzusetzenden Frist verlangt, an das sachlich zuständige Bundesministerium über. Sobald dieses entschieden hat, treten die bisher gefällten Bescheide der Landesbehörden außer Kraft.
 
 ## Art. 13
@@ -243,10 +243,11 @@ Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, d
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Absatz 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR12002694","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 20","id":"NOR12008096","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
 Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder führen nach den Bestimmungen der Gesetze auf Zeit gewählte Organe oder ernannte berufsmäßige Organe die Verwaltung. Sie sind, soweit nicht verfassungsgesetzlich anderes bestimmt wird, an die Weisungen der ihnen vorgesetzten Organe gebunden und diesen für ihre amtliche Tätigkeit verantwortlich. Das nachgeordnete Organ kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
-(2) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
+(2) Ist durch Bundes- oder Landesgesetz zur Entscheidung in oberster Instanz eine Kollegialbehörde eingesetzt worden, deren Bescheide nach der Vorschrift des Gesetzes nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und der wenigstens ein Richter angehört, so sind auch die übrigen Mitglieder dieser Kollegialbehörde in Ausübung ihres Amtes an keine Weisungen gebunden.
+(3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12007824","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -756,13 +757,13 @@ Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach 
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"NOR12006366","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+<!-- {"label":"Art. 89","id":"NOR12008104","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
-Artikel 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Gesetze steht den Gerichten nicht zu.
-(2) Hat ein Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es das Verfahren zu unterbrechen und den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen.
-(3) Ist die vom Gericht anzuwendende Verordnung bereits außer Kraft getreten, so hat der Antrag des Gerichtes die Entscheidung zu begehren, daß die Verordnung gesetzwidrig war.
-(4) Ist die vom Gericht anzuwendende Verordnung durch ein Erkenntnis des Verfassungsgerichtshofes aus dem Grunde der Gesetzwidrigkeit aufgehoben worden, so ist das Gericht, ohne den im Absatz 3 bezeichneten Antrag zu stellen, an die Rechtsanschauung des Verfassungsgerichtshofes gebunden.
-(5) Die Absätze 2 bis 4 sind auf Staatsverträge, die ohne Genehmigung des Nationalrates gemäß Artikel 50 abgeschlossen worden sind, nach Maßgabe des Artikels 140a sinngemäß anzuwenden.
+Art. 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Gesetze, Verordnungen und Staatsverträge steht, soweit in diesem Artikel nicht anderes bestimmt wird, den Gerichten nicht zu.
+(2) Hat ein Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen. Hat der Oberste Gerichtshof oder ein zur Entscheidung in zweiter Instanz zuständiges Gericht gegen die Anwendung eines Gesetzes aus dem Grund der Verfassungswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieses Gesetzes beim Verfassungsgerichtshof zu stellen.
+(3) Ist die vom Gericht anzuwendende Rechtsvorschrift bereits außer Kraft getreten, so hat der Antrag des Gerichtes an den Verfassungsgerichtshof die Entscheidung zu begehren, daß die Rechtsvorschrift gesetzwidrig oder verfassungswidrig war.
+(4) Abs. 2 und Abs. 3 gelten sinngemäß für Staatsverträge nach Maßgabe des Art. 140a.
+(5) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2, Abs. 3 oder Abs. 4 für das beim Gericht anhängige Verfahren hat.
 
 ## Art. 90
 <!-- {"label":"Art. 90","id":"NOR12002764","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1109,9 +1110,13 @@ A. Verwaltungsgerichtshof.
 Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung ist der Verwaltungsgerichtshof in Wien berufen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR12006234","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 130","id":"NOR12008239","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
-Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden oder Verletzung der Entscheidungspflicht der Verwaltungsbehörden behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden gegen Weisungen gemäß Artikel 81a Abs. 4.
+Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit
+- a) Rechtswidrigkeit von Bescheiden der Verwaltungsbehörden,
+- b) Rechtswidrigkeit der Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person oder
+- c) Verletzung der Entscheidungspflicht der Verwaltungsbehörden
+behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden gegen Weisungen gemäß Artikel 81a Abs. 4.
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
@@ -1122,6 +1127,11 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 - 2. in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 sowie in jenen Angelegenheiten, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluß zugrunde liegt, der zuständige Bundesminister, soweit die Parteien den Bescheid im Instanzenzug nicht mehr anfechten können.
 - 3. in den Angelegenheiten des Artikels 15 Absatz 5 erster Satz die zuständige Landesregierung gegen Bescheide des zuständigen Bundesministers.
 (2) Unter welchen Voraussetzungen auch in anderen als den in Abs. (1) angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
+
+## Art. 131a
+<!-- {"label":"Art. 131a","id":"NOR12008241","since":"1976-07-01"} -->
+
+Art. 131a. Gegen die Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person kann diese Person Beschwerde erheben, wenn sie durch die betreffende Maßnahme in ihren Rechten verletzt zu sein behauptet.
 
 ## Art. 132
 <!-- {"label":"Art. 132","id":"NOR12003567","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
@@ -1148,11 +1158,12 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 (6) Alle Mitglieder des Verwaltungsgerichtshofes sind berufsmäßig angestellte Richter. Die Bestimmungen des Artikels 87, Abs. (1) und (2), und des Artikels 88, Abs. (2), finden auf sie Anwendung. Am 31. Dezember des Jahres, in dem sie das 65. Lebensjahr vollenden, treten die Mitglieder des Verwaltungsgerichtshofes kraft Gesetzes in den dauernden Ruhestand.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR12006429","since":"1965-01-01","amended_by":"BGBl. Nr. 212/1964"} -->
+<!-- {"label":"Art. 135","id":"NOR12008242","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
 Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollversammlung aus den Mitgliedern des Gerichtshofes zu bilden sind.
 (2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im voraus zu verteilen.
 (3) Eine nach dieser Einteilung einem Mitglied zufallende Sache darf diesem nur im Falle seiner Behinderung abgenommen werden.
+(4) Art. 89 gilt sinngemäß auch für den Verwaltungsgerichtshof.
 
 ## Art. 136
 <!-- {"label":"Art. 136","id":"NOR12006427","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
@@ -1181,29 +1192,30 @@ Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesre
 (2) Wenn es in einer Vereinbarung im Sinne des Artikels 15a Absatz 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR12006233","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 139","id":"NOR12008237","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
-Artikel 139. (1) Der Verfassungsgerichtshof erkennt:
-über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes, sofern aber eine solche Verordnung die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes bilden soll, von Amts wegen;
-über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung;
-über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung;
-über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Artikel 119a Absatz 6 auch auf Antrag der betroffenen Gemeinde.
-(2) Das Erkenntnis des Verfassungsgerichtshofes, mit dem die Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige Behörde zur unverzüglichen Kundmachung der Aufhebung; die Aufhebung tritt am Tag der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate nicht überschreiten darf.
-(3) Wenn die vom Gericht anzuwendende Verordnung bereits außer Kraft getreten ist und der Antrag daher gemäß Artikel 89 Absatz 3 gestellt wurde, hat sich das Erkenntnis des Verfassungsgerichtshofes auf den Ausspruch zu beschränken, ob die Verordnung gesetzwidrig war.
+Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+(2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
+(3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als sie der Verfassungsgerichtshof in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, daß die ganze
+Verordnung
+- a) der gesetzlichen Grundlage entbehrt,
+- b) von einer unzuständigen Behörde erlassen wurde oder
+- c) in gesetzwidriger Weise kundgemacht
+wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlaß für die Einleitung eines amtswegigen Verordnungsprüfungsverfahrens gegeben hat.
+(4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
+(5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, ein Jahr nicht überschreiten darf.
+(6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR12002819","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 140","id":"NOR12008238","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
-Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf
-Antrag des Obersten Gerichtshofes oder des Verwaltungsgerichtshofes, sofern ein solches Gesetz die Voraussetzung eines Erkenntnisses des antragstellenden Gerichtshofes bildet, ferner von Amts wegen dann, wenn ein solches Gesetz die Voraussetzung für ein Erkenntnis des Verfassungsgerichtshofes selbst bildet;
-über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung;
-über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung.
-(2) Der im Absatz 1 erwähnte Antrag kann jederzeit gestellt werden;
-er ist vom Antragsteller sofort der zuständigen Landesregierung oder der Bundesregierung bekanntzugeben.
-(3) Das Erkenntnis des Verfassungsgerichtshofes, mit dem ein Gesetz oder ein bestimmter Teil eines solchen als verfassungswidrig aufgehoben wird, verpflichtet den Bundeskanzler oder den zuständigen Landeshauptmann zur unverzüglichen Kundmachung der Aufhebung; die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt. Diese Frist darf ein Jahr nicht überschreiten.
-(4) Wird durch ein Erkenntnis des Verfassungsgerichtshofes ein Gesetz oder ein Teil eines solchen als verfassungswidrig aufgehoben, so treten mit dem Tag des Inkrafttretens der Aufhebung, falls das Erkenntnis nicht anderes ausspricht, die gesetzlichen Bestimmungen wieder in Wirksamkeit, die durch das vom Verfassungsgerichtshof als verfassungswidrig erkannte Gesetz aufgehoben worden waren. In der Kundmachung über die Aufhebung des Gesetzes ist auch zu verlautbaren, ob und welche gesetzlichen Bestimmungen wieder in Kraft treten.
-(5) Das Finanz-Verfassungsgesetz bestimmt, inwiefern Landtagsbeschlüsse über Landeszuschläge zu den Bundessteuern beim Verfassungsgerichtshof angefochten werden können und welche rechtlichen Wirkungen mit einem Erkenntnis des Verfassungsgerichtshofes, das die Aufhebung eines solchen Landtagsbeschlusses oder eines Landesgesetzes über Landes- oder Gemeindeabgaben ausspricht, verbunden sind.
-(6) Die Bestimmung des Artikels 89 Absatz 1 gilt nicht für die Prüfung der Verfassungsmäßigkeit von Gesetzen durch den Verfassungsgerichtshof.
+Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz berufenen Gerichtes, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung oder eines Drittels der Mitglieder des Nationalrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+(2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
+(3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, daß das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlaß für die Einleitung eines amtswegigen Gesetzesprüfungsverfahrens gegeben hat.
+(4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
+(5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem ein Gesetz als verfassungswidrig aufgehoben wird, verpflichtet den Bundeskanzler oder den zuständigen Landeshauptmann zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt am Tage der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt. Diese Frist darf ein Jahr nicht überschreiten.
+(6) Wird durch ein Erkenntnis des Verfassungsgerichtshofes ein Gesetz als verfassungswidrig aufgehoben, so treten mit dem Tag des Inkrafttretens der Aufhebung, falls das Erkenntnis nicht anderes ausspricht, die gesetzlichen Bestimmungen wieder in Wirksamkeit, die durch das vom Verfassungsgerichtshof als verfassungswidrig erkannte Gesetz aufgehoben worden waren. In der Kundmachung über die Aufhebung des Gesetzes ist auch zu verlautbaren, ob und welche gesetzlichen Bestimmungen wieder in Kraft treten.
+(7) Ist ein Gesetz wegen Verfassungswidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß ein Gesetz verfassungswidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch das Gesetz weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist das Gesetz auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
 ## Art. 140a
 <!-- {"label":"Art. 140a","id":"NOR12006428","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
@@ -1226,7 +1238,7 @@ Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlver
 (3) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR12006236","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 142","id":"NOR12008244","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1234,7 +1246,7 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 - b) gegen die Mitglieder der Bundesregierung und die ihnen hinsichtlich der Verantwortlichkeit gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des Nationalrates;
 - c) gegen die Mitglieder einer Landesregierung und die ihnen hinsichtlich der Verantwortlichkeit durch dieses Gesetz oder durch die Landesverfassung gleichgestellten Organe wegen Gesetzesverletzung: durch Beschluß des zuständigen Landtages;
 - d) gegen einen Landeshauptmann, dessen Stellvertreter (Artikel 105, Absatz 1) oder ein Mitglied der Landesregierung (Artikel 103, Absatz 2 und 3) wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes in Angelegenheiten der mittelbaren Bundesverwaltung, wenn es sich um ein Mitglied der Landesregierung handelt, auch der Weisungen des Landeshauptmannes in diesen Angelegenheiten: durch Beschluß der Bundesregierung;
-- e) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im selbständigen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluß der Bundesregierung;
+- e) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im eigenen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluß der Bundesregierung;
 - f) gegen einen Landeshauptmann wegen Nichtbefolgung einer Weisung gemäß Artikel 14 Abs. 8: durch Beschluß der Bundesregierung;
 - g) gegen einen Präsidenten oder Amtsführenden Präsidenten des Landesschulrates wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluß der Bundesregierung.
 (3) Wird von der Bundesregierung gemäß Absatz 2, lit. d, die Anklage nur gegen einen Landeshauptmann oder dessen Stellvertreter erhoben, und erweist es sich, daß einem nach Artikel 103, Absatz 2, mit Angelegenheiten der mittelbaren Bundesverwaltung befaßten anderen Mitglied der Landesregierung ein Verschulden im Sinne des Absatzes 2, lit. d, zur Last fällt, so kann die Bundesregierung jederzeit bis zur Fällung des Erkenntnisses ihre Anklage auch auf dieses Mitglied der Landesregierung ausdehnen.
@@ -1247,10 +1259,10 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12003571","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 144","id":"NOR12008245","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
 
-Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide (Entscheidungen oder Verfügungen) der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht verletzt zu sein behauptet. Die Beschwerde kann, sofern bundesgesetzlich nicht anderes bestimmt ist, erst nach Erschöpfung des Instanzenzuges erhoben werden.
-(2) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde ein verfassungsgesetzlich gewährleistetes Recht nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Artikel 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten.
+Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Unter den gleichen Voraussetzungen erkennt der Verfassungsgerichtshof auch über Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gegen eine bestimmte Person. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden, sofern ein solcher in Betracht kommt.
+(2) Findet der Verfassungsgerichtshof, daß durch den angefochtenen Bescheid der Verwaltungsbehörde oder durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ein Recht in Sinne des Abs. 1 nicht verletzt wurde und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof zugleich mit dem abweisenden Erkenntnis auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
