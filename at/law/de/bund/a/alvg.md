@@ -70,6 +70,18 @@ language_status: "official"
 - f) Teilzeitbeihilfe für unselbständig erwerbstätige Mütter.
 (2) Die Bezieher der vorstehenden Leistungen sind krankenversichert.
 
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR12098169","since":"1990-07-01","amended_by":"BGBl. Nr. 412/1990"} -->
+
+**Abschnitt 1**
+**Arbeitslosengeld**
+**Voraussetzungen des Anspruches**
+§ 7. (1) Anspruch auf Arbeitslosengeld hat, wer
+- 1. arbeitsfähig, arbeitswillig und arbeitslos ist,
+- 2. die Anwartschaft erfüllt und
+- 3. die Bezugsdauer noch nicht erschöpft hat.
+(2) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
+
 ## Art. 2 § 8
 <!-- {"label":"Art. 2 § 8","id":"NOR12098170","since":"1977-12-22"} -->
 
@@ -200,6 +212,19 @@ ein Anspruch auf Wochengeld entstanden ist.
 <!-- {"label":"Art. 3 § 45","id":"NOR12098213","since":"1977-12-22"} -->
 
 § 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesarbeitsämtern Parteistellung zu.
+
+## Art. 3 § 46
+<!-- {"label":"Art. 3 § 46","id":"NOR12098214","since":"1990-07-01","amended_by":"BGBl. Nr. 412/1990"} -->
+
+**Geltendmachung des Anspruches auf Arbeitslosengeld**
+§ 46. (1) Der Anspruch auf Arbeitslosengeld ist vom Arbeitslosen persönlich bei dem nach seinem Wohnsitz, mangels eines solchen bei dem nach seinem gewöhnlichen Aufenthaltsort zuständigen Arbeitsamt geltend zu machen. Für die Geltendmachung des Anspruches ist das hiefür bundeseinheitlich aufgelegte Antragsformular zu verwenden. Der Anspruch gilt erst dann als geltend gemacht, wenn das Antragsformular innerhalb der vom Arbeitsamt festgesetzten Frist beim Arbeitsamt persönlich abgegeben wurde. Hat der Arbeitslose die vom Arbeitsamt festgesetzte Frist zur Abgabe des Antrages ohne triftigen Grund versäumt, so ist der Anspruch erst ab dem Tag zu beurteilen, an dem der Antrag beim Arbeitsamt abgegeben wurde. Über die Abgabe des Antrages ist dem Antragsteller eine Bestätigung auszustellen. Die Abgabe des Antrages kann auch durch einen Vertreter erfolgen, wenn der Arbeitslose aus zwingenden Gründen, wie Arbeitsaufnahme oder Krankheit, verhindert ist, den Antrag persönlich abzugeben.
+(2) Das Landesarbeitsamt kann auch andere Stellen bezeichnen, bei denen der Arbeitslose den Anspruch geltend machen kann.
+(3) Abweichend von Abs. 1 gilt:
+- 1. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einem Arbeitsamt vorgesprochen und stellt sich später heraus, daß hiefür nicht dieses, sondern ein anderes Arbeitsamt zuständig ist, so gilt als Tag der Geltendmachung der Tag der Vorsprache beim erstgenannten Arbeitsamt, sofern der Arbeitslose seinen Antrag binnen angemessener Frist bei dem an sich zuständigen Arbeitsamt einbringt.
+- 2. Hat der Arbeitslose zwecks Geltendmachung von Arbeitslosengeld bei einem Amtstag des Arbeitsamtes vorgesprochen, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern die Vorsprache an dem auf den Eintritt der Arbeitslosigkeit nächstfolgenden Amtstag erfolgt ist.
+- 3. Hat der Arbeitslose seinen Wohnsitz (Aufenthaltsort) nach Eintritt der Arbeitslosigkeit in den Zuständigkeitsbereich eines anderen Arbeitsamtes verlegt, so gebührt das Arbeitslosengeld bei Erfüllung der sonstigen Voraussetzungen ab dem ersten Tag der Arbeitslosigkeit, sofern der Arbeitslose binnen angemessener Frist bei dem nunmehr zuständigen Arbeitsamt zwecks Geltendmachung des Arbeitslosengeldes vorspricht.
+(4) Der Arbeitslose hat seinen Anspruch beim Arbeitsamt nachzuweisen. Er hat eine Bestätigung des Dienstgebers über die Dauer und Art des Dienstverhältnisses, über die Höhe des Entgeltes und über die Art der Lösung des Dienstverhältnisses beizubringen. Der Dienstgeber ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für soziale Verwaltung durch Verordnung. Wenn das Arbeitsamt dem Arbeitslosen keine zumutbare Arbeit vermitteln kann, hat es über den Anspruch zu entscheiden.
+(5) Wird der Bezug von Arbeitslosengeld unterbrochen oder das Ruhen des Anspruches (§ 16) ausgesprochen, wobei dem Arbeitsamt das Ende des Unterbrechungs- bzw. Ruhenszeitraumes nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld bzw. auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn in der Folge der Unterbrechungs- bzw. Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung beim Arbeitsamt. Ist aber dem Arbeitsamt das Ende des Unterbrechungs- bzw. Ruhenszeitraumes bekannt und überschreitet die Unterbrechnung bzw. das Ruhen den Zeitraum von 62 Tagen nicht, so ist vom Arbeitsamt ohne gesonderter Geltendmachung und ohne persönliche Wiedermeldung über den Anspruch zu entscheiden. Der Arbeitslose ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- bzw. Ruhenszeitraum eintreten, dem Arbeitsamt zu melden.
 
 ## Art. 3 § 49
 <!-- {"label":"Art. 3 § 49","id":"NOR12098217","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
