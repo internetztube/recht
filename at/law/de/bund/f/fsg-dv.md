@@ -272,6 +272,18 @@ Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
   - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer in § 12 genannten Institution tätig sind oder
   - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12157978","since":"1997-11-01"} -->
+
+**Ermächtigung zur Ausstellung des Mopedausweises**
+§ 12. Die Ermächtigung gemäß § 36 Abs. 1 Z 1 lit. b FSG darf nur erteilt werden
+- 1. Fahrschulen (Besitzern einer Bewilligung gemäß § 108 Abs. 3 KFG 1967),
+- 2. Schulen,
+- 3. Vereinen von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat (§ 130 KFG 1967) vertreten sind,
+- 4. Vereinen zur Förderung der Verkehrssicherheit, sofern sie im Kraftfahrbeirat (§ 130 KFG 1967) vertreten sind, und
+- 5. dem Jugendrotkreuz,
+wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeiten (§ 11 Abs. 3) verfügen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12157979","since":"1997-11-01","amended_by":"BGBl. II Nr. 274/2009"} -->
 
