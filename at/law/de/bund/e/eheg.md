@@ -441,10 +441,10 @@ b) Unterhaltspflicht bei Scheidung aus anderen Gründen
 (2) Die Verwandten haften auch, wenn die Rechtsverfolgung gegen den unterhaltspflichtigen Ehegatten im Inland ausgeschlossen oder erheblich erschwert ist. In diesem Falle geht der Anspruch gegen den Ehegatten auf den Verwandten über, der den Unterhalt gewährt hat. Der Übergang kann nicht zum Nachteil des Unterhaltsberechtigten geltend gemacht werden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12024813","since":"1938-08-01"} -->
+<!-- {"label":"§ 72","id":"NOR40052439","since":"2004-08-01","amended_by":"BGBl. I Nr. 52/2004"} -->
 
-§ 72
-Für die Vergangenheit kann der Berechtigte Erfüllung oder Schadenersatz wegen Nichterfüllung erst von der Zeit an fordern, in der der Unterhaltspflichtige in Verzug gekommen oder der Unterhaltsanspruch rechthängig geworden ist, für eine länger als ein Jahr vor der Rechtshängigkeit liegende Zeit jedoch nur, soweit anzunehmen ist, daß der Verpflichtete sich der Leistung absichtlich entzogen hat.
+**§ 72**
+Für die Vergangenheit kann der Berechtigte Erfüllung oder Schadenersatz wegen Nichterfüllung erst von der Zeit an fordern, in der der Unterhaltspflichtige in Verzug gekommen oder der Unterhaltsanspruch rechthängig geworden ist.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12024814","since":"1938-08-01"} -->
