@@ -13,7 +13,7 @@ language_status: "official"
 # Umgründungssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052853","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12054044","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **1. TEIL**
 **UMGRÜNDUNGSSTEUERGESETZ**
@@ -31,7 +31,7 @@ wenn die Möglichkeit der Besteuerung der stillen Reserven beim Rechtsnachfolger
 (2) Auf Verschmelzungen sind die §§ 2 bis 6 anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052854","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12054045","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Übertragende Körperschaft**
 § 2. (1) Bei der Ermittlung des Gewinnes ist für das mit dem Verschmelzungsstichtag endende Wirtschaftsjahr das Betriebsvermögen mit dem Wert anzusetzen, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung ergibt.
@@ -95,7 +95,7 @@ Der Firmenwert darf insoweit nicht angesetzt werden, als für die erworbenen Ant
 (5) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12052859","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 7","id":"NOR12054046","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Artikel II**
 **Umwandlung**
@@ -158,7 +158,7 @@ erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entsta
 (5) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052864","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12054047","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Artikel III**
 **Einbringung**
@@ -197,7 +197,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 § 15. Bei der Einbringung von Betrieben, Teilbetrieben oder Mitunternehmeranteilen ist zum Einbringungsstichtag eine Einbringungsbilanz nach Maßgabe des § 16 aufzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12052867","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 16","id":"NOR12054048","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Bewertung von Betriebsvermögen**
 § 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung).
@@ -248,7 +248,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (3) Die in Abs. 1 und 2 genannten Anteile und Zuzahlungen müssen dem Einbringenden gewährt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12052869","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 20","id":"NOR12053972","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 **Die Anteile an der übernehmenden Körperschaft**
 § 20. (1) Neue Anteile gelten mit dem Beginn des dem Einbringungsstichtag folgenden Tages als angeschafft. Soweit eine Kapitalerhöhung nach § 19 nicht erfolgt, gilt die Gegenleistung mit Beginn des dem Einbringungsstichtag folgenden Tages als bewirkt.
@@ -260,7 +260,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 - 3. Unterbleibt die Gewährung von Anteilen, weil die Anteile an der einbringenden und der übernehmenden Körperschaft in einer Hand vereinigt sind, sind die steuerlich maßgebenden Anschaffungskosten oder Buchwerte der Anteile an der übertragenden Körperschaft in dem Ausmaß zu vermindern und im gleichen Ausmaß bei den Anteilen an der übernehmenden Körperschaft zuzuschreiben, in dem sich die Werte der Anteile durch die Einbringung verschieben. Der bei der einbringenden Körperschaft entstehende Buchgewinn oder Buchverlust bleibt bei der Gewinnermittlung außer Ansatz.
 (5) Geht durch die Einbringung die Eigenschaft von Anteilen an der übernehmenden Körperschaft als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988 unter, gelten diese Anteile bis zum Ende des zehnten Jahres nach Ablauf des Einbringungsstichtages als Beteiligung im Sinne des § 31 des Einkommensteuergesetzes 1988. § 30 des Einkommensteuergesetzes 1988 bleibt unberührt.
 (6) Gehören die anläßlich der Einbringung erworbenen Anteile nicht zum Betriebsvermögen und ergibt sich die Möglichkeit der Besteuerung der stillen Reserven nicht schon nach den Bestimmungen des Einkommensteuergesetzes 1988, ist Abs. 5 anzuwenden. Dies gilt auch für Anteile, auf die im Sinne des Abs. 4 Z 1 oder Z 3 zu - oder abgeschrieben wurde, hinsichtlich des zu - oder abgeschriebenen Teiles, im Falle der Z 3 jedoch nur, wenn die Möglichkeit der Besteuerung der stillen Reserven hinsichtlich der Anteile an der einbringenden Körperschaft gegeben war.
-(7) Entsteht durch die Einbringung bei der einbringenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 3 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, gilt hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten folgendes:
+(7) Entsteht durch die Einbringung bei der einbringenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, gilt hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten folgendes:
 - 1. Der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten ist als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
 - 2. Die zeitlichen Beschränkungen des § 10 Abs. 2 Z 2 des Körperschaftsteuergesetzes 1988 sind nicht anzuwenden.
 
@@ -343,12 +343,12 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (2) Sind im Hinblick auf die Wertverhältnisse des übertragenen Vermögens Ausgleichszahlungen erforderlich, dürfen sie ein Drittel des Wertes des empfangenen Vermögens des Zahlungsempfängers nicht übersteigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12052876","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 30","id":"NOR12053973","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
 
 **Der Nachfolgeunternehmer**
 § 30. (1) Der Nachfolgeunternehmer hat das übertragene Vermögen mit jenen Werten anzusetzen, die sich bei der geteilten Personengesellschaft bei Anwendung des § 16 unter Beachtung des § 29 ergeben haben. Er ist im Rahmen einer Buchwertteilung für Zwecke der Gewinnermittlung so zu behandeln, als ob er Gesamtrechtsnachfolger wäre.
 (2) § 14 Abs. 2 gilt für den Nachfolgeunternehmer mit Beginn des dem Teilungsstichtag folgenden Tages.
-(3) Entsteht durch die Realteilung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 3 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, gilt hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten folgendes:
+(3) Entsteht durch die Realteilung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß erweitert, gilt hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten folgendes:
 - 1. Der Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten ist als Teilwertabschreibung im Sinne des § 10 Abs. 2 Z 2 lit. b des Körperschaftsteuergesetzes 1988 zu werten.
 - 2. Die zeitlichen Beschränkungen des § 10 Abs. 2 Z 2 des Körperschaftsteuergesetzes 1988 sind nicht anzuwenden.
 
@@ -363,7 +363,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12052878","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 32","id":"NOR12054049","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
 
 **Artikel VI**
 **Spaltung**
