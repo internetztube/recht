@@ -59,7 +59,7 @@ language_status: "official"
 - 3. der im Abs. 8 Z 4 bezeichneten Art ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055264","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12057888","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -72,13 +72,13 @@ language_status: "official"
 - 7. für 1 000 kg Heizöle der Unterpositionen 2710 00 74, 2710 00 76, 2710 00 77 und 2710 00 78 der Kombinierten Nomenklatur, wenn sie zum Verheizen verwendet werden, 500 S, ansonsten für 1 000 l 3 890 S;
 - 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 3 600 S, ansonsten 600 S;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
-(2) Die Mineralölsteuer für Kraftstoffe, ausgenommen biogene Stoffe, beträgt 5 610 S für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 3 890 S.
+(2) Die Mineralölsteuer für Kraftstoffe beträgt 5 610 S für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 3 890 S.
 (3) Die Mineralölsteuer für Heizstoffe beträgt 950 S für 1 000 l.
-(4) Die Mineralölsteuer für biogene Stoffe beträgt 180 S für 1 000 l.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 106/1999)
 (5) Liter (1) im Sinne dieses Bundesgesetzes ist das Liter bei +15 ºC. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055265","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12057889","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -90,7 +90,7 @@ language_status: "official"
   - a) die zu Heizzwecken für Missionsräume oder zum Betrieb von Dienstfahrzeugen an im Steuergebiet befindliche diplomatische oder konsularische Vertretungen fremder Staaten gegenüber der Republik Österreich oder
   - b) die an ausländische Diplomaten oder Berufskonsuln, die den in lit. a angeführten Vertretungen angehören, zum Betrieb ihrer Kraftfahrzeuge abgegeben werden, soweit Gegenseitigkeit gewährleistet ist;
 - 6. Flüssiggas, das als Treibstoff für im Ortslinienverkehr eingesetzte Kraftfahrzeuge verwendet wird. Ortslinienverkehr ist der zugelassene Verkehr auf Linien, deren Anfangs- und Endpunkte innerhalb desselben Gemeindegebietes oder innerhalb aneinandergrenzender Gemeindegebiete liegen und Haltestellen zum Ein- und Aussteigen nur innerhalb dieser Gemeindegebiete bestehen. Als Ortslinienverkehr gilt ferner der Verkehr auf Linien, die sich auch auf nicht unmittelbar aneinandergrenzende Gemeinden erstrecken, wenn diese zueinander im Verhältnis von Wohngemeinden zu Betriebsgemeinden stehen und die Gesamtstrecke der Kraftfahrlinie 25 km nicht übersteigt;
-- 7. Kraftstoffe, die aus biogenen Stoffen in Anlagen hergestellt werden, welche überwiegend der Selbstversorgung landwirtschaftlicher Betriebe dienen, soweit die Kraftstoffe ausschließlich in landwirtschaftlichen Betrieben verwendet werden;
+- 7. Kraftstoffe ausschließlich aus biogenen Stoffen;
 - 8. Mineralöl, das von Inhabern eines Herstellungsbetriebes (§ 26 Abs. 1) zur Aufrechterhaltung dieses Betriebes, jedoch nicht als Treibstoff in Beförderungsmitteln verwendet wird;
 - 9. Mineralöl
   - a) der im § 2 Abs. 8 Z 1 bis 4 bezeichneten Art, das zu anderen Zwecken als zur Verwendung als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden soll, oder
@@ -129,19 +129,19 @@ Verordnung
 (6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme oder die Verwendung des Mineralöls, Kraftstoffs oder Heizstoffs folgenden Kalenderjahres zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12053688","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12057890","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **2. Steuererstattung und Steuervergütung in besonderen Fällen**
 **Beimischung von biogenen Stoffen**
 § 6. (1) Für biogene Stoffe, die im Steuergebiet in einem Steuerlager Mineralöl beigemischt wurden, ist auf Antrag des Betriebsinhabers von der Mineralölsteuer, die auf die beigemischten Mengen entfällt, je Liter ein Betrag von
-- a) 3,20 S, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 1 oder 2 unterliegt, und
-- b) 2,58 S, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 4 unterliegt,
+- 1. 3,20 S, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 1 oder 2 unterliegt, und
+- 2. 3,89 S, wenn das Gemisch dem Steuersatz gemäß § 3 Abs. 1 Z 4 unterliegt,
 zu erstatten oder zu vergüten.
 (2) Kein Anspruch auf Erstattung oder Vergütung der Mineralölsteuer entsteht für jene Mengen an biogenen Stoffen,
 - 1. die Mineralöl beigemischt werden, dem im Steuergebiet außerhalb des Steuerlagers biogene Stoffe beigemischt wurden, oder
-- 2. die in dem Steuerlager über einen Gehalt von 5% am Gemisch beigemischt wurden, oder
+- 2. die in dem Steuerlager im Falle des Abs. 1 Z 1 über einen Gehalt von 5% am Gemisch und im Falle des Abs. 1 Z 2 über einen Gehalt von 2% am Gemisch beigemischt wurden, oder
 - 3. die Mineralöl beigemischt wurden, für das im Steuergebiet keine Mineralölsteuer entrichtet wird.
-(3) Enthalten Mineralöle, die in das Steuergebiet eingebracht werden, biogene Stoffe, so ist auf Antrag des Empfängers für diese Stoffe bis zu einem nachgewiesenen Gehalt von höchstens 5% von der darauf entfallenden Mineralölsteuer ein Betrag gemäß Abs. 1 je Liter zu erstatten oder zu vergüten. Abs. 2 Z 3 gilt sinngemäß.
+(3) Enthalten Mineralöle, die in das Steuergebiet eingebracht werden, biogene Stoffe, so ist auf Antrag des Empfängers für diese Stoffe bis zu einem nachgewiesenen Gehalt von höchstens 5% am Gemisch im Falle des Abs. 1 Z 1 und von höchstens 2% am Gemisch im Falle des Abs. 1 Z 2 von der darauf entfallenden Mineralölsteuer ein Betrag gemäß Abs. 1 je Liter zu erstatten oder zu vergüten. Abs. 2 Z 3 gilt sinngemäß. In den Fällen des § 31 Abs. 3 ist Empfänger der Inhaber der Bewilligung nach § 32.
 (4) Der Antrag ist bei dem Hauptzollamt, in dessen Bereich sich das Steuerlager oder der Geschäfts- oder Wohnsitz des Empfängers befindet, schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Vornahme der Mischung oder des Empfanges folgenden Kalenderjahres zu stellen.
 
 ## § 7
@@ -320,16 +320,16 @@ durch eine Verwendung nach dieser Abgabe und in jenen Fällen, in denen der Kraf
 - 6. in den Fällen des § 21 Abs. 8 der Zollschuldner.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12055276","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 23","id":"NOR12057891","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Anmeldung, Selbstberechnung und Fälligkeit**
 § 23. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, jene Mineralölmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, schriftlich anzumelden. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. In einem Steuerlager verbrauchtes Mineralöl, auf das sich die Aufzeichnungspflicht (§ 52 Abs. 1 Z 1 lit. c) nicht erstreckt, sowie Mengen, die bis zum Tag der Aufzeichnung (§ 61) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
 (2) Der Inhaber eines Kraftstoff- oder Heizstoffbetriebes, der den Betrieb nach § 19 Abs. 3 ordnungsgemäß angezeigt hat, hat bis zum
-25. eines jeden Kalendermonats bei dem im § 19 Abs. 2 genannten Zollamt jene Kraftstoff- und Heizstoffmengen schriftlich anzumelden, für die im vorangegangenen Monat die Steuerschuld nach § 21 Abs. 1 Z 5 entstanden ist. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Nach § 4 Abs. 1 Z 7 steuerfreie Kraftstoffe müssen nicht angemeldet werden. Betreibt der Inhaber eines Steuerlagers am Standort des Steuerlagers einen Kraftstoff- oder Heizstoffbetrieb, hat das Zollamt auf Antrag des Betriebsinhabers mit Bescheid zuzulassen, daß die Anmeldung abweichend vom ersten Satz bei dem im Abs. 1 genannten Zollamt erfolgt. Wurde ein Kraftstoff- oder Heizstoffbetrieb nicht ordnungsgemäß angezeigt, gilt Abs. 6.
-(3) Die angemeldeten Mineralöl-, Kraftstoff- und Heizstoffmengen sind nach Arten getrennt auszuweisen. Der Steuerschuldner hat in der Anmeldung jene in der Gesamtmenge enthaltenen Mengen abzuziehen, die auf Mineralöl entfallen, das unter Steueraussetzung verbracht wurde, oder die gemäß § 4 von der Mineralölsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 4 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner in der Anmeldung die Mineralölsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Steuerbeträge abziehen, die gemäß § 5 Abs. 1 Z 1 oder § 46 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 Z 1 oder § 46 Abs. 1.
+25. eines jeden Kalendermonats bei dem im § 19 Abs. 2 genannten Zollamt jene Kraftstoff- und Heizstoffmengen schriftlich anzumelden, für die im vorangegangenen Monat die Steuerschuld nach § 21 Abs. 1 Z 5 entstanden ist. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Betreibt der Inhaber eines Steuerlagers am Standort des Steuerlagers einen Kraftstoff- oder Heizstoffbetrieb, hat das Zollamt auf Antrag des Betriebsinhabers mit Bescheid zuzulassen, daß die Anmeldung abweichend vom ersten Satz bei dem im Abs. 1 genannten Zollamt erfolgt. Wurde ein Kraftstoff- oder Heizstoffbetrieb nicht ordnungsgemäß angezeigt, gilt Abs. 6.
+(3) Die angemeldeten Mineralöl-, Kraftstoff- und Heizstoffmengen sind nach Arten getrennt auszuweisen. Der Steuerschuldner hat in der Anmeldung jene in der Gesamtmenge enthaltenen Mengen abzuziehen, die auf Mineralöl entfallen, das unter Steueraussetzung verbracht wurde, oder die gemäß § 4 von der Mineralölsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 4 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner in der Anmeldung die Mineralölsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Steuerbeträge abziehen, die gemäß § 5 Abs. 1 Z 1, § 6 Abs. 1 und 3 oder § 46 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 Z 1, § 6 Abs. 1 und 3 oder § 46 Abs. 1.
 (4) Der Steuerschuldner hat für jedes Steuerlager und für jeden Kraftstoff- und Heizstoffbetrieb eine gesonderte Anmeldung einzureichen. Die Verpflichtung zur Anmeldung besteht auch dann, wenn für die anzumeldenden Mengen keine Mineralölsteuer zu entrichten ist.
 (5) Entsteht die Steuerschuld nach § 21 Abs. 1 Z 1 oder 5, ist die Mineralölsteuer bis zum Ablauf der Anmeldefrist bei dem im Abs. 1 oder Abs. 2 genannten Hauptzollamt zu entrichten. Abweichend davon ist die Mineralölsteuer, für die die Steuerschuld im Kalendermonat November entsteht, jeweils bis zum nachfolgenden 20. Dezember zu entrichten.
-(6) Mineralöl-, Kraftstoff- und Heizstoffmengen, für welche die Steuerschuld nach § 21 Abs. 1 Z 2 bis 4 und Z 6 sowie Abs. 2 und Abs. 3 entstanden ist, hat der Steuerschuldner binnen einer Woche nach deren Entstehen bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet oder in dessen Bereich der Verwender seinen Geschäfts- oder Wohnsitz hat oder in dessen Bereich die Verwendung stattgefunden hat, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Mineralölsteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten.
+(6) Mineralöl-, Kraftstoff- und Heizstoffmengen, für welche die Steuerschuld nach § 21 Abs. 1 Z 2 bis 4 und Z 6 sowie Abs. 2 und Abs. 3 entstanden ist, hat der Steuerschuldner binnen einer Woche nach deren Entstehen bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet oder in dessen Bereich der Verwender seinen Geschäfts- oder Wohnsitz hat oder in dessen Bereich die Verwendung stattgefunden hat, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Mineralölsteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten. Nach § 4 Abs. 1 Z 7 steuerfreie Kraftstoffe müssen nicht angemeldet werden, wenn die biogenen Stoffe in Anlagen hergestellt wurden, die überwiegend der Selbstversorgung landwirtschaftlicher Betriebe dienen und soweit die Kraftstoffe ausschließlich in landwirtschaftlichen Betrieben verwendet werden.
 (7) In jenen Fällen, in denen Mineralöl, Kraftstoffe oder Heizstoffe in einem Betrieb nicht nur gelegentlich zu einem bestimmten Zweck verwendet oder abgegeben werden und dadurch die Steuerschuld entsteht, kann das Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, auf Antrag des Steuerschuldners mit Bescheid zulassen, daß die Anmeldung und Entrichtung der Mineralölsteuer nicht innerhalb der Fristen des Abs. 6, sondern der Fristen der Abs. 1, 2 und 5 erfolgt, wenn durch eine derartige Fristerstreckung eine Gefährdung der Einbringlichkeit der Mineralölsteuer nicht zu befürchten ist.
 (8) Ein Bescheid nach § 201 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Steuerschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 oder Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 
@@ -696,12 +696,13 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 52 Abs. 2 Z 2 bis 4 entsprechen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12053739","since":"1995-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR12057892","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 57. (1) Der Inhaber eines Kraftstoffbetriebes hat Aufzeichnungen zu führen, aus denen hervorgehen muß,
 - 1. welche Kraftstoffe in den Betrieb aufgenommen wurden;
 - 2. welche Waren zur Verwendung als Kraftstoff oder zur Weitergabe zu diesem Zweck abgegeben wurden;
 - 3. welche Waren im Betrieb als Kraftstoff verwendet wurden.
+Werden im Kraftstoffbetrieb ausschließlich biogene Stoffe verwendet, die im Betrieb selbst oder in Anlagen erzeugt wurden, die überwiegend der Selbstversorgung landwirtschaftlicher Betriebe dienen, besteht eine Aufzeichnungspflicht nur, wenn das Zollamt aus steuerlichen Gründen eine Aufzeichnung angeordnet hat.
 (2) Aus den Aufzeichnungen müssen zu ersehen sein:
 - 1. für die in den Betrieb aufgenommenen Kraftstoffe die Art und die Menge, der Tag der Aufnahme sowie der Name oder die Firma und die Anschrift des Lieferanten;
 - 2. für die aus dem Betrieb abgegebenen Kraftstoffe die Art und die Menge sowie der Tag der Abgabe; zusätzlich müssen entweder aus den Aufzeichnungen oder den Belegen der Name (die Firma) und die Anschrift des Abnehmers zu ersehen sein, es sei denn, die Abgabe erfolgte unmittelbar in den Treibstoffbehälter eines Fahrzeuges oder in Transportbehältnisse mit einem Rauminhalt von nicht mehr als 50 Liter;
