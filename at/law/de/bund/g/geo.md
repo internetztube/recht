@@ -1703,14 +1703,14 @@ Zustellungen an Exterritoriale und Zustellungen ins Ausland sind im Rechtshilfee
 (6) Im strafgerichtlichen Verfahren gelten für die Berechtigung und die Bewilligung, in Akten Einsicht und davon Abschrift zu nehmen, die Bestimmungen der §§ 34, 45, 46, 47, 82, 123, 224 und 271 StPO., ferner § 6 Abs. 2 JGV., BGBl. Nr. 339/1928 und § 16 der VollzA., StGBl. Nr. 438/1920 (BedVerurtVollzA.). Personen, denen hienach ein unbedingtes Recht auf Akteneinsicht zusteht, kann sie vom Leiter der Geschäftsabteilung gewährt werden; in zweifelhaften Fällen ist die Entscheidung des Richters einzuholen. Über die Erteilung von Abschriften aus strafgerichtlichen Akten entscheidet ausnahmslos der Richter. Die Vorschriften der Abs. 3 und 4 gelten auch für die Akten über Strafsachen.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12004016","since":"1953-01-01"} -->
+<!-- {"label":"§ 171","id":"NOR40029800","since":"2002-04-20","amended_by":"BGBl. II Nr. 164/2002"} -->
 
-§ 171. Das Aktenlager.
+**§ 171. Das Aktenlager.**
 (1) Wenn das Verfahren in einer Sache rechtskräftig beendet oder zum Stillstand gekommen und die Sache im Register abgestrichen ist (§ 367), ist der Akt von der Geschäftsstelle durch Ausscheidung der Vorakten und durch Ausfolgung der Beilagen (§ 169 Abs. 2 und 3) zur Abgabe an das Aktenlager vorzubereiten. Solche Akten können je nach Bedarf und verfügbarem Raum noch bis zu zwei Jahren im Amtszimmer der Geschäftsabteilung verbleiben (Handlager), sind aber dann an das Aktenlager abzuliefern.
 (2) Wenn Akten des außerstreitigen Verfahrens aus mehreren Bänden bestehen, können ältere Bände, die voraussichtlich längere Zeit nicht benötigt werden, ebenfalls an das Aktenlager abgegeben werden. In das Aktenlager sind ferner die ausgeschiedenen Karten der Namenverzeichnisse, die in Karteiform geführt werden, endlich alle Register und sonstigen Geschäftsbehelfe abzugeben, sobald sie für den Geschäftsbetrieb in der Abteilung entbehrlich geworden und sofern sie nicht nach § 175 Abs. 1 sogleich auszuscheiden sind.
 (3) Das Aktenlager ist - unbeschadet der Bestimmungen des Abs. 4 - für alle Gerichtsabteilungen gemeinschaftlich. Die Akten werden im Aktenlager nach Geschäftsgattungen und Gerichtsabteilungen gesondert und nach Aktenzahlen geordnet aufbewahrt. Haben Akten nacheinander mehrere Aktenzeichen erhalten (§§ 384, 420), so ist für die Aufbewahrung das letzte Aktenzeichen entscheidend. Vr-Akten, die nach den früher bestandenen Einrichtungen eine rote Zahl erhalten haben und von den übrigen Vr-Akten abgesondert wurden, bleiben abgesondert. Die einzelnen Gestelle und Fächer sind mit Aufschriften über die darin verwahrten Akten und Geschäftsbehelfe zu versehen.
 (4) Die Akten des Handels-, Genossenschafts- und Schiffsregisters, die reinen Grundbuchsakten (§ 448 Abs. 4, § 371 Abs. 5) und die Akten der Justizverwaltung bleiben in Verwahrung der Geschäftsabteilung, soweit der Gerichtsvorsteher nicht die Abgabe an das Aktenlager verfügt. Die Akten über gelöschte Firmen (Schiffe) sind von jenen über nicht gelöschte zu sondern. Die Grundbuchsakten sind abgesondert von der Urkundensammlung jahrgangsweise nach Tagebuchzahlen geordnet aufzubewahren. Doch können die Akten über Rechtsmittel sowie über Zu- und Abschreibungen bei dem ersten die Sache betreffenden Akt aufbewahrt werden. In diesem Falle sind an den Stellen, wo die späteren Stücke einliegen sollten, Verweisungsblätter einzulegen; dies gilt auch für Grundbuchstücke, die zu anderen Akten gehören.
-(5) Akten, die geschichtliches, wissenschaftliches oder politisches Interesse bieten (§ 173 Abs. 1 Z 1), können abgesondert aufbewahrt werden (Archive). In der Reihe der übrigen Akten ist ein Zettel einzulegen, der auf den besonderen Aufbewahrungsort verweist.
+(5) Akten mit dem Vermerk nach § 382 Abs. 2 Z 6 sind abgesondert aufzubewahren (Archive). In der Reihe der übrigen Akten ist ein Zettel einzulegen, der auf den besonderen Aufbewahrungsort verweist.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12004017","since":"1953-01-01"} -->
@@ -1722,14 +1722,13 @@ Zustellungen an Exterritoriale und Zustellungen ins Ausland sind im Rechtshilfee
 (4) Zur Auffindung der Akten im Aktenlager dienen die Namenverzeichnisse und Register, die seinerzeit bei Bearbeitung der Sache geführt wurden. Die nach § 171 Abs. 5 abgesondert verwahrten Akten, ferner die Akten, die nach §§ 173 Abs. 1 Z 1, 2, 3 oder 177 Abs. 1 dauernd verwahrt werden, sind besonders zu verzeichnen (Archivalien).
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12017160","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
+<!-- {"label":"§ 173","id":"NOR40029801","since":"2002-04-20","amended_by":"BGBl. II Nr. 164/2002"} -->
 
 **9. Kapitel.**
-**Aktenvernichtung.**
-§ 173. Akten und Bücher, die dauernd aufzubewahren oder an Archive
-abzugeben sind.
-(1) Von der Ausscheidung und Vernichtung bleiben dauernd ausgeschlossen:
-- 1. Akten, die wegen ihres Inhaltes oder wegen der beteiligten Personen ein geschichtliches, wissenschaftliches oder politisches Interesse bieten (§ 382 Abs. 2 Z 6), einschließlich der Justizverwaltungsakten, die für die allgemeine oder örtliche Geschichte Bedeutung haben;
+**Aufbewahrung von Akten**
+**§ 173. Akten und Bücher, die dauernd aufzubewahren sind.**
+Es sind dauernd aufzubewahren:
+- 1. Akten, die den Vermerk gemäß § 382 Abs. 2 Z 6 aufweisen;
 - 2. Bauakten samt Plänen, Akten über die Rechtsverhältnisse an den Amtsgebäuden;
 - 3. Akten über Stiftungen und die in der Verwaltung der Gerichte stehenden Fonds;
 - 4. Grundbücher und sonstige öffentliche Bücher mit allen dazugehörigen Urkunden, die Akten über die Anlegung der öffentlichen Bücher, über Grundentlastung, Servitutenregulierungen und agrarische Operationen, die Akten, betreffend Urkundenhinterlegung, mit den hinterlegten Urkunden (Verordnung, BGBl. Nr. 326/1927), endlich die Tagebücher zu diesen Akten;
@@ -1743,7 +1742,6 @@ abzugeben sind.
 - 12. die bei den Oberlandesgerichten verwahrten Standesausweise;
 - 13. Akten der Rückstellungskommissionen und Rückgabekommissionen;
 - 14. Akten der Geschworenen- und Schwurgerichte sowie der Volksgerichte.
-(2) Die im Abs. 1 Z 1, 6, 8, 9, 10, 13 und 14 genannten Akten und Aktenteile sind nach Ablauf von 50 Jahren dem Archiv des Bundeslandes auf dessen Verlangen zu übergeben, sofern es sich schriftlich verpflichtet, diese Akten (Aktenteile) dauernd aufzubewahren. Das gleiche gilt für Grundbücher, die durch Neuanlegung außer Kraft gesetzt werden. Für die Berechnung der 50jährigen Frist gelten die Bestimmungen des § 174 Abs. 2 sinngemäß; für Grundbücher beginnt die Frist mit dem Ablauf des Jahres, in dem das neue Grundbuch eröffnet wurde. Aus der Übergabe der Akten und Bücher an die Archive dürfen dem Gerichte Kosten nicht erwachsen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12017161","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
@@ -1776,16 +1774,6 @@ abzugeben sind.
 (6) Die Tagebücher der Gefangenhausvorsteher, die Gefangenenvormerke und die Strafbücher sind durch zehn Jahre nach der letzten Eintragung, Personalakten und Standblätter über die Verwahrnisse der Gefangenen sind zehn Jahre nach der Entlassung aufzubewahren.
 (7) Das Zentralpolizeiblatt ist von den Gerichten 30 Jahre, die „Täglichen Fahndungsblätter” sind von den Gerichtshöfen I. Instanz 30 Jahre, von den Bezirksgerichten 15 Jahre aufzubewahren. Die Frist beginnt mit dem 1. Jänner des auf das Erscheinen des Fahndungsblattes folgenden Jahres.
 (8) Gesetzblätter, das Amtsblatt der österreichischen Justizverwaltung und die Fachzeitschriften sind nach Ablauf eines Jahres für die Amtsbücherei einzubinden (§ 8). Andere Druckschriften sind nach angemessener Zeit als Altpapier zu veräußern.
-
-## § 176
-<!-- {"label":"§ 176","id":"NOR12004021","since":"1953-01-01"} -->
-
-§ 176. Aktenausscheidung und -vernichtung.
-(1) Die Akten sind nach den Weisungen des Gerichtsvorstehers, womöglich fortlaufend nach Zulaß des übrigen Dienstes auszuscheiden; dies bedarf keiner Bewilligung der vorgesetzten Dienstbehörden. Der Gerichtsvorsteher hat die Einhaltung der für die Ausscheidung geltenden Vorschriften selbst zu überwachen oder durch einen Richter überwachen zu lassen. Bei der Ausscheidung sind Papier und Aktendeckel, die sich noch verwenden lassen, zurückzubehalten.
-(2) Wenn sich ein größerer Vorrat ausgeschiedener Akten angesammelt hat, ist er zu veräußern. Die Gerichte haben hierüber Anträge an den Präsidenten des Oberlandesgerichtes zu richten und nach seiner Weisung vorzugehen. Der Erlös ist in der Amtsrechnung zu buchen.
-(3) Vor der Veräußerung ist das Archiv des Bundeslandes von der Gattung der zu veräußernden Akten zu verständigen und einzuladen, die ausgeschieden Akten binnen einer Frist von drei Monaten zu besichtigen. Die Akten, welche die Archive für ihre Zwecke für geeignet halten, sind ihnen auf Ersuchen gegen Empfangsbestätigung zu übergeben. Aus der Besichtigung und Übergabe dürfen den Gerichten Kosten nicht erwachsen. Anderen Stellen, zum Beispiel Museen, heimatkundlichen Vereinen usw., dürfen Akten nur mit Genehmigung des Bundesministeriums für Justiz übergeben werden.
-(4) Wenn das Archiv die Akten innerhalb der erteilten Frist nicht besichtigt oder die erbetenen Akten nicht übernimmt, sind sie zu veräußern.
-(5) Bei der Veräußerung ist zu bedingen, daß sich der Erwerber verpflichtet, die Akten sofort unleserlich zu machen, und daß das Gericht berechtigt ist, dies durch einen Bediensteten überwachen zu lassen.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12004022","since":"1953-01-01"} -->
@@ -3266,9 +3254,9 @@ Aktenzahl ist die innerhalb jeder Geschäftsgattung jährlich mit l beginnende Z
 (3) Für die Aktenrücken und Aktendeckel ist Papier in folgenden Farben zu verwenden: für Akten des streitigen Verfahrens gelb, für Exekutionssachen blau, für Akten des außerstreitigen Verfahrens grau, für Konkurs- und Ausgleichsakten braun, für Grundbuch- und Registerakten grün, für Straf- und Dienststrafakten rot.
 
 ## § 382
-<!-- {"label":"§ 382","id":"NOR12017166","since":"1999-04-01","amended_by":"BGBl. II Nr. 69/1999"} -->
+<!-- {"label":"§ 382","id":"NOR40029802","since":"2002-04-20","amended_by":"BGBl. II Nr. 164/2002"} -->
 
-§ 382. Äußere Bezeichnung des Aktes.
+**§ 382. Äußere Bezeichnung des Aktes.**
 (1) Auf dem Aktenrücken, Aktendeckel oder Aktenumschlag sind das Gericht und das Aktenzeichen anzuführen.
 (2) Auf den Akten sind außen ersichtlich zu machen;
 - 1. bei Sachen, die mit anderen verbunden sind, dieser Umstand durch die Worte “verbunden mit ........”;
@@ -3276,8 +3264,7 @@ Aktenzahl ist die innerhalb jeder Geschäftsgattung jährlich mit l beginnende Z
 - 3. die Gebührenfreiheit aus anderen Gründen;
 - 4. ein gerichtlicher Erlag (zum Beispiel Kostenvorschuß, Sicherheitsleistung). Bei gänzlicher Ausfolgung des Erlages ist der Vermerk zu streichen, bei teilweiser richtigzustellen;
 - 5. die Berechnung der Gebühren und Kosten und die Abfertigung des Zahlungsauftrages (§§ 211 Abs. 2 und 218 Abs. 2) oder das Unterbleiben der Berechnung (§ 215 Abs. 3);
-- 6. wenn der Akt wissenschaftliches, geschichtliches oder politisches Interesse bietet, auf Anordnung des Richters der Vermerk:
-„Von Bedeutung wegen ..... Nicht vernichten!“;
+- 6. wenn der Akt wegen seines Inhaltes oder wegen der beteiligten Personen von geschichtlicher oder kultureller Bedeutung für die Erforschung und das Verständnis der Geschichte und Gegenwart in politischer, wirtschaftlicher, sozialer oder kultureller Hinsicht sowie bezüglich Gesetzgebung, Rechtsprechung, Verwaltung und den Schutz allgemeiner oder besonderer bürgerlicher Rechte ist, auf Anordnung des Richters der Vermerk “Von historischer Bedeutung, nicht vernichten!”
 - 7. die in den ADV-Handbüchern Justiz des Bundesministeriums für Justiz festgelegten Fallcodes.
 (3) Auf der Innenseite des Aktendeckels sind die im Laufe des Verfahrens entstehenden Gebühren und Kosten zu verzeichnen (§ 214).
 (4) Solange der Vermerk nach Abs. 2 Z 4 nicht gestrichen oder nach Abs. 2 Z 5 nicht angebracht ist, dürfen Akten nicht an das Aktenlager abgegeben werden.
