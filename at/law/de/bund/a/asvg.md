@@ -229,6 +229,15 @@ language_status: "official"
 **Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
 
+## § 169
+<!-- {"label":"§ 169","id":"NOR12093656","since":"1973-01-01"} -->
+
+**8. UNTERABSCHNITT.**
+**Leistungen aus dem Versicherungsfall des Todes.**
+**Bestattungskostenbeitrag**
+§ 169. (1) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) ist ein Bestattungskostenbeitrag zu gewähren. Das gleiche gilt sinngemäß für eine Totgeburt.
+(2) Der Bestattungskostenbeitrag beim Tode des Versicherten oder des sonst nach § 122 Anspruchsberechtigten gebührt auch, wenn der Tod innerhalb eines Jahres nach Erschöpfung des Anspruches auf Krankengeld oder nach dem Ende der Anstaltspflege eingetreten ist und bis zum Zeitpunkt des Todes Arbeitsunfähigkeit bestanden hat.
+
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12093661","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -351,6 +360,14 @@ language_status: "official"
 (2) Ersatzmonate nach Abs. 1 gelten höchstens in dem Ausmaß als erworben, als der Hälfte der vom Versicherten für die Zeit nach dem 31. Dezember 1970 und vor dem Stichtag (§ 223 Abs. 2) erworbenen Beitragsmonate entspricht. Vermindert sich hiedurch die Zahl dieser Ersatzmonate, so gelten die am weitesten zurückliegenden Ersatzmonate nach Abs. 1 als nicht erworben.
 (3) Bei Feststellung der Leistungszugehörigkeit (§ 245) bleiben Ersatzmonate nach Abs. 1 außer Betracht.
 
+## § 237
+<!-- {"label":"§ 237","id":"NOR12093738","since":"1973-01-01"} -->
+
+**Dritteldeckung.**
+§ 237. (1) Die Dritteldeckung ist gegeben, wenn die letzten 36 Kalendermonate vor dem Stichtag (§ 223 Abs. 2), die nicht neutrale Monate sind, zwölf Versicherungsmonate im Sinne des § 235 Abs. 2 enthalten.
+(2) Das Erfordernis der Dritteldeckung entfällt außer in dem Falle des § 235 Abs. 3 auch, wenn die Zeit vom 1. Jänner 1939 oder vom späteren Beginn des ersten Versicherungsmonates an bis zum Stichtag (§ 223 Abs. 2) nach Ausschaltung der neutralen Monate zu zwei Dritteln mit Versicherungsmonaten im Sinne des § 235 Abs. 2 gedeckt ist.
+(3) Bei der Knappschaftsrente und dem Knappschaftssold bleiben für die Feststellung der Deckung nach Abs. 1 und 2 neutrale Monate nur außer Betracht, wenn ihnen zuletzt ein Versicherungsmonat der knappschaftlichen Pensionsversicherung vorangeht.
+
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12093750","since":"1956-01-01"} -->
 
@@ -426,6 +443,20 @@ language_status: "official"
 **Geltendmachung des Ersatzanspruches.**
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
+
+## § 319b
+<!-- {"label":"§ 319b","id":"NOR12093853","since":"1973-01-01"} -->
+
+**Ersatzanspruch der Landwirtschaftskrankenkassen.**
+§ 319b. Zu den gemäß §§ 315 und 317 ermittelten Ersatzansprüchen der Landwirtschaftskrankenkassen gegenüber der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt gebührt ein Zuschlag in der 1,6fachen Höhe dieses Ersatzanspruches.
+
+## § 320a
+<!-- {"label":"§ 320a","id":"NOR12093856","since":"1973-01-01"} -->
+
+**Ersatz von Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit**
+§ 320a. (1) In den Fällen des § 90 hat der Pensionsversicherungsträger dem Krankenversicherungsträger ab Beginn der 27. Woche des Bezuges von Kranken-, Familien- beziehungsweise Taggeld den Aufwand hiefür, höchstens jedoch bis zum zwölffachen Betrag der anfallenden Pension, zu ersetzen.
+(2) Die beteiligten Versicherungsträger können zur Abgeltung der Ersatzansprüche nach Abs. 1 unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle, in denen über das Ende der 26. Woche hinaus Krankengeld oder Familien- bzw. Taggeld bezogen wurde, sowie unter Bedachtnahme auf die Höhe des durchschnittlichen Krankengeldes die Zahlung jährlicher Pauschbeträge vereinbaren.
+(3) Bei der Berechnung des Bundesbeitrages nach § 80 gilt der Ersatz nach Abs. 1 bzw. Abs. 2 als Pensionsaufwand.
 
 ## § 320b
 <!-- {"label":"§ 320b","id":"NOR12093857","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -589,6 +620,13 @@ language_status: "official"
 **Grundsätze des schiedsgerichtlichen Verfahrens.**
 § 387. (1) Die Verhandlungen vor den Schiedsgerichten sind nach den Grundsätzen der Öffentlichkeit, Mündlichkeit, Unmittelbarkeit und freien Beweiswürdigung durchzuführen.
 (2) Die Schiedsgerichte können die Aufnahme ihnen notwendig erscheinender Beweise von Amts wegen anordnen.
+
+## § 388
+<!-- {"label":"§ 388","id":"NOR12093938","since":"1973-01-01"} -->
+
+**Vorbereitendes Verfahren.**
+§ 388. (1) Der Vorsitzende hat eine Ausfertigung der Klage oder eine Abschrift des über die Klage aufgenommenen Protokolles (§ 383a Abs. 3 und 4) sowie Abschriften der Beilagen dem Beklagten mit der Aufforderung zustellen zu lassen, innerhalb einer längstens mit zwei Wochen zu bestimmenden Frist seine Einwendungen in zweifacher Ausfertigung schriftlich vorzubringen.
+(2) Eine Ausfertigung der Einwendungen hat der Vorsitzende dem Kläger zustellen zu lassen.
 
 ## § 389
 <!-- {"label":"§ 389","id":"NOR12093939","since":"1956-01-01"} -->
@@ -763,6 +801,13 @@ language_status: "official"
 (3) Arbeitstag im Sinne des Abs. 1 und 2 ist jeder Kalendertag, an dem der unständig beschäftigte Arbeiter in einem Beschäftigungsverhältnis mindestens vier Stunden tätig ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 13/1962)
 
+## § 463
+<!-- {"label":"§ 463","id":"NOR12094041","since":"1973-01-01"} -->
+
+**Weiterversicherung.**
+§ 463. (1) Das Recht auf Weiterversicherung in der Krankenversicherung ist innerhalb von sechs Wochen nach dem letzten Arbeitstag der unständigen Beschäftigung (§ 462) geltend zu machen.
+(2) Für die Erfüllung der Vorversicherungszeit von 26 Wochen beziehungsweise sechs Wochen sind je vier Arbeitstage (§ 462 Abs. 3) als eine Woche zu zählen.
+
 ## § 467
 <!-- {"label":"§ 467","id":"NOR12094045","since":"1962-01-01"} -->
 
@@ -775,6 +820,21 @@ language_status: "official"
 
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
+
+## § 471a
+<!-- {"label":"§ 471a","id":"NOR12094050","since":"1973-01-01"} -->
+
+**ABSCHNITT Ia**
+**Versicherung fallweise beschäftigter Personen**
+**Umfang der Versicherung**
+§ 471a. (1) Fallweise beschäftigte Personen sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe der Bestimmungen dieses Abschnittes versichert (vollversichert), sofern nicht die Bestimmungen über die Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft (Abschnitt I) anzuwenden sind.
+(2) Die Versicherung der fallweise beschäftigten Personen wird, soweit in diesem Abschnitt nichts anderes bestimmt wird, in der Kranken-, Unfall- und Pensionsversicherung nach den sonstigen Vorschriften über diese Versicherungen durchgeführt.
+
+## § 471b
+<!-- {"label":"§ 471b","id":"NOR12094051","since":"1973-01-01"} -->
+
+**Begriff der fallweise beschäftigten Personen**
+§ 471b. Unter fallweise beschäftigten Personen sind Personen zu verstehen, die in unregelmäßiger Folge tageweise beim selben Dienstgeber beschäftigt werden, wenn die Beschäftigung für eine kürzere Zeit als eine Woche vereinbart ist.
 
 ## § 471e
 <!-- {"label":"§ 471e","id":"NOR12094054","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
