@@ -410,7 +410,7 @@ Staatsanwälte im Bundesministerium für Justiz
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12016987","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 42","id":"NOR12017345","since":"1999-01-09","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Inkrafttreten
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -419,6 +419,7 @@ Inkrafttreten
 - 2. die §§ 13 und 21 Abs. 4 mit 1. Jänner 1995 und
 - 3. § 39 mit 1. Jänner 1996.
 (3) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+(4) § 5 Abs. 1 bis 5, § 6 Abs. 1 und 2, § 12 und § 13 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
