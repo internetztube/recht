@@ -63,28 +63,27 @@ language_status: "official"
 (BGBl. Nr. 423/1974, Art. I Z. 3)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12030303","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 8","id":"NOR12036830","since":"1993-10-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 **II. Hauptstück**
 **Von den Gerichten**
 § 8. (1) Zur Gerichtsbarkeit in Strafsachen sind berufen:
 - 1. die Bezirksgerichte,
 - 2. die Gerichtshöfe erster Instanz,
-- 3. die Geschwornengerichte,
+- 3. die Geschworenengerichte,
 - 4. die Gerichtshöfe zweiter Instanz,
 - 5. der Oberste Gerichtshof.
 (2) Die Gerichtsbarkeit eines jeden Strafgerichtes erstreckt sich auf dessen ganzen Bezirk und umfaßt alle darin befindlichen Personen, für die nicht in diesem Gesetz eine Ausnahme ausdrücklich angeordnet ist. Jedermann ist schuldig, auf die an ihn ergangene Vorladung vor dem Strafgerichte zu erscheinen, ihm Rede und Antwort zu geben und seinen Verfügungen zu gehorchen.
-(3) Soweit sich die Zuständigkeit der Strafgerichte nach den folgenden Bestimmungen nach der Höhe der angedrohten Freiheitsstrafe richtet, ist die Zulässigkeit einer Überschreitung der Obergrenze nach den §§ 39 oder 313 StGB nur zu berücksichtigen, wenn diese Obergrenze fünf Jahre beträgt. Im Falle der Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung ist in dieser Hinsicht die Beschränkung der Strafdrohung durch § 287 Abs. 1 letzter Satz StGB zu berücksichtigen. (BGBl. Nr. 423/1974, Art. I Z. 4)
+(3) Soweit sich die Zuständigkeit der Strafgerichte nach den folgenden Bestimmungen nach der Höhe der angedrohten Freiheitsstrafe richtet, ist auch die Zulässigkeit einer Überschreitung der Obergrenze nach den §§ 39 und 313 StGB zu berücksichtigen. Im Falle der Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung ist in dieser Hinsicht die Beschränkung der Strafdrohung durch § 287 Abs. 1 letzter Satz StGB zu berücksichtigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12030304","since":"1975-12-31"} -->
+<!-- {"label":"§ 9","id":"NOR12036831","since":"1993-10-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
 **I. Bezirksgerichte**
 § 9. (1) Den Bezirksgerichten obliegt:
-- 1. das Strafverfahren wegen aller Vergehen, für die keine Freiheitsstrafe angedroht ist, deren Höchstmaß sechs Monate übersteigt, und die nicht den Geschwornengerichten zur Aburteilung zugewiesen sind;
+- 1. das Strafverfahren wegen aller Vergehen, für die nur Geldstrafe oder eine Freiheitsstrafe angedroht ist, deren Höchstmaß ein Jahr nicht übersteigt, mit Ausnahme der Vergehen der Nötigung (§ 105 StGB), der gefährlichen Drohung (§ 107 StGB), der fahrlässigen Beeinträchtigung der Umwelt (§ 181 StGB) und des umweltgefährdenden Beseitigens von Abfällen und Betreibens von Anlagen (§ 181b StGB) sowie mit Ausnahme der den Geschworenengerichten zur Aburteilung zugewiesenen Vergehen.
 - 2. die Mitwirkung am Verfahren wegen Verbrechen und wegen anderer als der in der Z. 1 angeführten Vergehen gemäß der Strafprozeßordnung.
 (2) Das Verfahren führen bei den Bezirksgerichten Einzelrichter.
-(BGBl. Nr. 423/1974, Art. I Z. 5)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12030305","since":"1975-12-31"} -->
@@ -3375,9 +3374,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 423/1974, Art. I Z. 128)
 
 ## § 451
-<!-- {"label":"§ 451","id":"NOR12030784","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 451","id":"NOR12036914","since":"1993-10-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
-§ 451. (1) Es findet weder eine förmliche Voruntersuchung noch eine abgesonderte Verhandlung über die Versetzung in den Anklagestand statt. Es genügt ein allgemeiner, schriftlich oder mündlich angebrachter Antrag auf gesetzliche Bestrafung.
+§ 451. (1) Es findet weder eine förmliche Voruntersuchung noch eine abgesonderte Verhandlung über die Versetzung in den Anklagestand statt. Es genügt ein schriftlicher Antrag des Anklägers auf Bestrafung des Beschuldigten, der die im § 207 Abs. 2 Z 1 bis 4 angeführten Angaben zu enthalten hat. Im Antrag sind ferner die Beweismittel anzugeben, deren sich der Ankläger bedienen will. Der Antrag ist in so vielen Ausfertigungen zu überreichen, daß jedem der Beschuldigten eine Ausfertigung zugestellt und eine bei den Akten zurückbehalten werden kann; er ist dem Beschuldigten unverzüglich zuzustellen.
 (2) Ist der Richter der Überzeugung, daß die dem Antrag zugrunde liegende Tat vom Gesetz nicht mit Strafe bedroht ist oder daß Umstände vorliegen, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist, so hat er das Verfahren mit Beschluß einzustellen.
 (3) Wird dem Richter zugleich der Beschuldigte vorgeführt und gesteht er die ihm zur Last gelegte Tat oder erscheinen der Ankläger und der Beschuldigte zugleich vor dem Richter, und sind alle Beweismittel für die Anklage und Verteidigung zur Hand, so kann der Richter mit Zustimmung des Beschuldigten sogleich die Verhandlung vornehmen (§ 456) und das Urteil fällen.
 (4) Außer diesem Fall aber ist nach Vornahme der etwa nötig befundenen Vorerhebungen ein Tag zur Hauptverhandlung festzusetzen.
@@ -3395,16 +3394,15 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 7. § 41 Abs. 2 ist mit der Maßgabe anzuwenden, daß dem Beschuldigten nur dann ein Verteidiger beizugeben ist, wenn das im Verfahren auf Grund öffentlicher Anklage wegen außergewöhnlich schwieriger Sach- oder Rechtslage, aus besonderen, in der Person des Beschuldigten gelegenen Gründen, wegen der Anhaltung des Beschuldigten in Untersuchungshaft oder zur Ausführung angemeldeter Rechtsmittel und für das Rechtsmittelverfahren im Interesse der Rechtspflege erforderlich ist oder wenn die Anordnung der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher in Betracht kommt.
 
 ## § 454
-<!-- {"label":"§ 454","id":"NOR12030787","since":"1975-12-31"} -->
+<!-- {"label":"§ 454","id":"NOR12036916","since":"1993-10-01"} -->
 
-§ 454. Kann die Verhandlung nicht nach § 451 sogleich nach Anbringung der Anklage stattfinden, so ist der Beschuldigte, falls er nicht verhaftet ist, zur Hauptverhandlung durch einen schriftlichen Befehl vorzuladen, der die wesentlichen Tatsachen der ihm zur Last gelegten strafbaren Handlung und die Aufforderung enthalten muß, zur festgesetzten Stunde zu erscheinen und die zu seiner Verteidigung dienenden Beweismittel mitzubringen oder dem Richter so zeitig anzuzeigen, daß sie zur Hauptverhandlung noch herbeigeschafft werden können. Zugleich ist die Warnung beizufügen, daß im Falle seines Ausbleibens dennoch mit der Verhandlung und Urteilsfällung vorgegangen werden würde.
+§ 454. Kann die Verhandlung nicht nach § 451 sogleich nach Anbringung der Anklage stattfinden, so ist der Beschuldigte, falls er nicht verhaftet ist, zur Hauptverhandlung durch einen schriftlichen Befehl vorzuladen, der die Aufforderung enthalten muß, zur festgesetzten Stunde zu erscheinen und die zu seiner Verteidigung dienenden Beweismittel mitzubringen oder dem Richter so zeitig anzuzeigen, daß sie zur Hauptverhandlung noch herbeigeschafft werden können. Zugleich ist die Warnung beizufügen, daß im Falle seines Ausbleibens dennoch mit der Verhandlung und Urteilsfällung vorgegangen werden würde. Ferner ist der Beschuldigte in der Vorladung über sein Recht, sich eines Verteidigers zu bedienen (§ 39), und über die Voraussetzungen der Beigebung eines Verteidigers nach § 41 Abs. 2 zu belehren.
 
 ## § 455
-<!-- {"label":"§ 455","id":"NOR12030788","since":"1975-12-31"} -->
+<!-- {"label":"§ 455","id":"NOR12036917","since":"1993-10-01","amended_by":"BGBl. Nr. 526/1993"} -->
 
-§ 455. (1) Die Vorladung ist in der Regel so einzurichten, daß dem Beschuldigten von ihrer Zustellung nach Abrechnung der Zeit, die er benötigt, um sich an den Ort des Gerichtes zu verfügen, bis zur Hauptverhandlung ein Zeitraum von wenigstens vierundzwanzig Stunden freibleibt. In dringenden Fällen aber, bei unbedeutenden Gesetzesübertretungen und wenn sich der Beschuldigte am Orte des Gerichtes befindet, kann diese Frist auch abgekürzt werden. Nur auf Grund bescheinigter erheblicher Hindernisse kann dem Antrage des Beschuldigten auf Vertagung der Verhandlung stattgegeben werden.
-(2) Es steht dem Beschuldigten unter den in den §§ 39 und 40 erwähnten Beschränkungen, die der Beurteilung des Richters unterliegen, frei, sich eines Verteidigers zu bedienen.
-(3) Ist der Beschuldigte nicht verhaftet, so kann er sich, wenn er nicht persönlich erscheinen will, bei der Verhandlung durch einen Machthaber vertreten lassen, der sich mit einer besonderen Vollmacht auszuweisen hat; doch steht es dem Gerichte zu, in allen Fällen, wo es im Interesse der Erforschung der Wahrheit nötig befunden wird, sein persönliches Erscheinen zu veranlassen. Personen, die, ohne in der Verteidigerliste eingetragen zu sein, aus solchen Vertretungen ein Gewerbe machen, sind als Machthaber nicht zuzulassen.
+§ 455. (1) Die Vorladung zur Hauptverhandlung ist so einzurichten, daß dem Beschuldigten, sofern dieser nicht selbst einer Abkürzung der Frist zustimmt, ab der Zustellung der Vorladung eine Frist von wenigstens drei Tagen zur Vorbereitung seiner Verteidigung bleibt.
+(2) Ist der Beschuldigte nicht verhaftet, so kann er sich, wenn er nicht persönlich erscheinen will, bei der Verhandlung durch einen Machthaber vertreten lassen, der sich mit einer besonderen Vollmacht auszuweisen hat; doch steht es dem Gerichte zu, in allen Fällen, wo es im Interesse der Erforschung der Wahrheit nötig befunden wird, sein persönliches Erscheinen zu veranlassen. Personen, die, ohne in der Verteidigerliste eingetragen zu sein, aus solchen Vertretungen ein Gewerbe machen, sind als Machthaber nicht zuzulassen.
 
 ## § 456
 <!-- {"label":"§ 456","id":"NOR12030789","since":"1975-12-31"} -->
