@@ -35,7 +35,7 @@ Gemeinden, die entweder für sich allein oder im Verband mit anderen eine Wasser
 Wurde für eine Baulichkeit bereits vor dem Inkrafttreten dieses Gesetzes ein Betrag entrichtet, der als Abgabe im Sinne dieses Gesetzes anzusehen wäre, verringert sich die Abgabe um den bereits bezahlten Betrag. Ist dieser höher als die von der Gemeinde auf Grund dieses Gesetzes vorgeschriebene Abgabe, ist der Mehrbetrag zurückzuzahlen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12000521","since":"1962-03-08"} -->
+<!-- {"label":"§ 4","id":"LBG40009521","since":"1974-07-01","amended_by":"LGBl. Nr. 19/1974"} -->
 
 **IV. Ausmaß der Abgabe**
 **§ 4**
@@ -43,7 +43,9 @@ Wurde für eine Baulichkeit bereits vor dem Inkrafttreten dieses Gesetzes ein Be
 (2) Die Berechnungsfläche wird in der Weise ermittelt, daß die Hälfte der verbauten Fläche mit der um eins erhöhten Zahl der an die öffentliche Wasserleitung angeschlossenen Geschosse multipliziert wird.
 In der Berechnungsfläche sind Nebenräume, die nicht unmittelbar der Erzeugung, dem Vertrieb oder einer Dienstleistung dienen, sowie landwirtschaftliche Nebengebäude (wie Scheunen, Ställe, Kammern u. dgl.) nicht einzubeziehen.
 (3) Der Einheitssatz ist durch Gemeinderatsbeschluß festzusetzen; er darf 20 v.H. jenes Betrages, der unter Zugrundelegung der im Zeitpunkte des Gemeinderatsbeschlusses für die gesamte Wasserleitungsanlage erforderlichen Baukosten auf den laufenden Meter des Wasserleitungsnetzes (Hauptleitung ohne Anschlußleitung) durchschnittlich entfällt, nicht übersteigen. Die vom Gemeinderat der Ermittlung des Einheitssatzes zugrundegelegten Baukosten sowie die Länge des Wasserleitungsnetzes sind öffentlich kundzumachen. Bei Gemeinden, die einem Wasserleitungsverband angehören, ist neben etwaigen anderen Baukosten jener Beitrag als Baukostenbeitrag im Sinne dieses Gesetzes anzusehen, den die Gemeinde selbst an den Verband zu entrichten hat.
-(4) Unbeschadet der vorstehenden Bestimmungen über die Berechnung der Abgabe beträgt diese mindestens 5.000,- S und darf den Höchstbetrag von 12.000,- S nicht übersteigen. Bei Gebäuden mit mehr als 2 Wohnungen sowie bei zusammengehörigen Anlagen, Betrieben und Anstalten mit mehr als 2 Wohnungen in verschiedenen Gebäuden erhöht sich der Höchstbetrag um je 1.000,- S für jede weitere Wohnung. Bei Anschlußleitungen, deren Herstellungskosten die durchschnittlichen Kosten einer Anschlußleitung um mehr als 50 Prozent übersteigen, erhöht sich die Abgabe um die gesamten effektiven Mehrkosten. In Gemeinden, in denen schon vor der Errichtung eines Wasserleitungsverbandes eine öffentliche Wasserversorgungsanlage bestand, beträgt die Abgabe mindestens 3.000,- S.
+(4) Unbeschadet der vorstehenden Bestimmungen über die Berechnung der Abgabe darf diese für Wohngebäude den Höchstbetrag von 12.000,-
+S nicht übersteigen. Bei Wohngebäuden mit mehr als zwei Wohnungen sowie bei zusammengehörigen Wohnhausanlagen mit mehr als zwei Wohnungen in verschiedenen Gebäuden erhöht sich der Höchstbetrag für jede weitere Wohnung um 6.000,- S. Bei Anschlußleitungen, deren Herstellungskosten die durchschnittlichen Kosten einer Anschlußleitung um mehr als 50 Prozent übersteigen, erhöht sich die Abgabe um die gesamten Mehrkosten.
+(5) Nach jedem Um- und Zubau von Baulichkeiten ist das Ausmaß der Abgabe nach den vorstehenden Bestimmungen neu zu berechnen. Bei der danach vorzunehmenden Abgabenvorschreibung ist ein früher bezahlter Betrag (§ 3) oder der auf Grund dieses Gesetzes vorgeschriebene und bereits entrichtete Betrag in Abzug zu bringen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12000522","since":"1962-03-08"} -->
@@ -69,10 +71,10 @@ Die Gemeinde hat ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbe
 Handlungen und Unterlassungen, wodurch die Abgabe verkürzt oder der Verkürzung ausgesetzt wird, werden als Verwaltungsübertretungen von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zum Zehnfachen des Betrages bestraft, um den die Abgabe verkürzt oder der Verkürzung ausgesetzt wurde. Läßt sich das Ausmaß der Abgabenverkürzung oder Gefährdung nicht feststellen, ist die volle Abgabenschuld der Strafbemessung zugrundezulegen. Im Falle der Uneinbringlichkeit tritt an Stelle der Geldstrafe eine Arreststrafe bis zu 3 Monaten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009519","since":"1970-02-12","amended_by":"LGBl. Nr. 9/1970"} -->
+<!-- {"label":"§ 8","id":"LBG40009520","since":"1974-07-01","amended_by":"LGBl. Nr. 19/1974"} -->
 
 **§ 8**
-Das Recht der Gemeinden zur Einhebung von Gebühren für den Bezug von Wasser und für die Benützung von Wassermessern auf Grund des § 15 Abs. 3 lit. d) des Finanzausgleichsgesetzes in seiner jeweils gültigen Fassung wird durch dieses Gesetz nicht berührt.
+Das Recht der Gemeinden zur Einhebung von Gebühren für den Bezug von Wasser und für die Benützung von Wassermessern auf Grund des § 14 Abs. 3 lit. d des Finanzausgleichsgesetzes 1973, BGBl. Nr. 445/1972, wird durch dieses Gesetz nicht berührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40016113","since":"1962-03-08"} -->
