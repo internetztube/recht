@@ -12,6 +12,14 @@ language_status: "official"
 
 # Sparkassengesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12046994","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Begriff
+§ 1. (1) Sparkassen sind von Gemeinden oder von Sparkassenvereinen gegründete juristische Personen des privaten Rechts. Sie sind nach Maßgabe der ihnen vom Bundesminister für Finanzen erteilten Konzession Kreditinstitute nach dem Bankwesengesetz (BWG), BGBl. Nr. 532/1993 in der jeweils geltenden Fassung. Sparkassen sind Kaufleute im Sinne des Handelsgesetzbuchs und sind im Firmenbuch einzutragen.
+(2) Gemeinden, Sparkassenvereine sowie sonstige juristische und natürliche Personen sind grundsätzlich von einer Beteiligung am Vermögen oder Gewinn einer Sparkasse ausgeschlossen. Sie können am Gewinn oder Verlust nur über das Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) und am Vermögen nur über das Partizipationskapital teilnehmen.
+(3) Sparkassen Aktiengesellschaften sind Kreditinstitute, die durch Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse in eine Aktiengesellschaft entstanden sind. Für sie gelten die §§ 23, 24 (einschließlich der Anlage zu § 24 - Prüfungsordnung für Sparkassen), 28 und 29 mit der Maßgabe, daß sich die den Sparkassenrat betreffenden Bestimmungen auf den Aufsichtsrat beziehen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12046995","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
 
@@ -53,6 +61,14 @@ Statuten
 (6) Der Landeshauptmann hat dem Verein auf dessen Verlangen den Bestand nach dem Inhalt der vorgelegten Statuten zu bestätigen.
 (7) Die Abs. 3, 4 und 6 gelten sinngemäß auch für eine Änderung der Statuten.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12046999","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Bildung und Erneuerung
+§ 6. (1) Die Statuten haben die Höchstanzahl der Vereinsmitglieder festzusetzen; die Mindestanzahl beträgt dreißig Vereinsmitglieder. Sinkt ihre Zahl unter die Mindestanzahl, hat die nächste Vereinsversammlung (§ 10 Abs. 1) die erforderlichen Maßnahmen zur Aufnahme weiterer Mitglieder zu treffen.
+(2) Vereinsmitglieder dürfen nur eigenberechtigte natürliche Personen sein. Ausgeschlossen sind Arbeitnehmer der Sparkasse sowie Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vom Antritt eines Gewerbes ausgeschlossen sind.
+(3) Die Mitgliedschaft erlischt bei Wegfall einer dieser Voraussetzungen, ferner durch Tod, Austritt oder Ausschluß.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12047000","since":"1979-03-01"} -->
 
@@ -66,6 +82,21 @@ Statuten
 § 8. (1) Die Organe des Vereins sind die Vereinsversammlung und der Vereinsvorsteher; dieser vertritt den Verein.
 (2) Die Vereinsversammlung wird durch die Gesamtheit der Mitglieder gebildet.
 (3) Der Vereinsvorsteher und seine Stellvertreter, die den Vereinsvorsteher im Fall dessen Verhinderung in festzusetzender Reihenfolge vertreten, sind von der Vereinsversammlung aus ihrer Mitte für sechs Jahre zu wählen; die Wiederwahl ist zulässig.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12047002","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Aufgaben der Vereinsversammlung
+§ 9. (1) Die Vereinsversammlung hat die dem Landeshauptmann angezeigten Statuten unverändert festzustellen und die Gründung der Sparkasse zu beschließen. In der ersten Sitzung der Vereinsversammlung sind der Vereinsvorsteher und seine Stellvertreter zu wählen. Der Vereinsvorsteher hat als Zustellungsbevollmächtigter alle für die Gründung der Sparkasse erforderlichen Maßnahmen zu veranlassen.
+(2) Nach der Gründung der Sparkasse obliegt der Vereinsversammlung:
+- 1. die Beschlußfassung über die Änderung der Statuten;
+- 2. die Aufnahme und der Ausschluß von Vereinsmitgliedern;
+- 3. die Wahl des Vereinsvorstehers, seiner Stellvertreter und der weiteren Mitglieder des Sparkassenrats (§ 17 Abs. 7);
+- 4. die Erstellung der Satzung der Sparkasse;
+- 5. die Entgegennahme des Berichts über den vom Sparkassenrat festgestellten Jahresabschluß, des gebilligten Lageberichts der Sparkasse sowie des Berichts über die Bildung von Rücklagen gemäß § 22 Abs. 2;
+- 6. die Zustimmung zu einem Beschluß des Sparkassenrats über die Verschmelzung oder Auflösung der Sparkasse;
+- 7. die Zustimmung zu einem Beschluß des Vorstands und des Sparkassenrats über die Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs gemäß § 92 BWG in eine Sparkasse Aktiengesellschaft;
+- 8. die Beschlußfassung über die Auflösung des Vereins.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12047003","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
@@ -108,6 +139,25 @@ Satzung der Sparkasse
 - 8. die Form der Bekanntmachungen der Sparkasse.
 (3) Die Satzung kann für einzelne Arten von Bankgeschäften, insbesondere für Kreditgeschäfte, Höchstgrenzen (Einzelobligo- und Kontingentgrenzen), Laufzeiten und Sicherheiten näher bestimmen und festlegen, welche Kreditgeschäfte der Zustimmung des Sparkassenrats bedürfen.
 (4) Die Satzung und jede Änderung bedürfen der Bewilligung des Bundesministers für Finanzen. Diese ist zu erteilen, sofern die Satzung oder deren Änderung diesem Bundesgesetz sowie anderen bundesgesetzlichen Vorschriften, insbesondere dem Bankwesengesetz nicht widersprechen. Der Anmeldung zur Eintragung in das Firmenbuch ist die Bewilligung der Satzung anzuschließen. Vor der Eintragung in das Firmenbuch besteht die Sparkasse nicht. Wird vorher im Namen der Sparkasse gehandelt, so haften die Handelnden persönlich als Gesamtschuldner.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12047007","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**Organe der Sparkasse**
+§ 14. (1) Die Organe der Sparkasse sind der Vorstand und der Sparkassenrat.
+(2) Für die Tätigkeit der nicht auf Grund eines Dienstverhältnisses bei der Sparkasse beschäftigten Mitglieder der Organe ist ausschließlich der Ersatz von Auslagen und die Bezahlung von Sitzungsgeldern zulässig. Die Höhe des Sitzungsgeldes darf einen den Aufgaben der Organmitglieder und dem Geschäftsumfang der Sparkasse angemessenen Betrag nicht übersteigen. Arbeitnehmervertreter haben nur Anspruch auf Ersatz der angemessenen Barauslagen.
+(3) Der Sparkassenrat und seine Ausschüsse dürfen höchstens zu einem Drittel aus Mitgliedern der Gemeindevertretung der Haftungsgemeinde(n) oder der Gemeinde am Sitz der Sparkasse bestehen; auf dieses Drittel sind vom Betriebsrat entsendete Mitglieder, die zugleich Mitglieder der Gemeindevertretung sind, nicht anzurechnen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12047008","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Persönliche Voraussetzungen für Organmitglieder
+§ 15. (1) Einem Organ einer Sparkasse dürfen nur eigenberechtigte natürliche Personen angehören.
+(2) Für Vorstandsmitglieder von Sparkassen gelten die Bestimmungen des § 5 Abs. 1 BWG.
+(3) Von der Mitgliedschaft im Sparkassenrat sind ausgeschlossen:
+- 1. Arbeitnehmer der Sparkasse, ausgenommen die vom Zentralbetriebsrat (Betriebsrat) entsendeten Mitglieder des Sparkassenrats;
+- 2. Personen, die nach § 13 Abs. 1 bis 6 der Gewerbeordnung 1973 von der Ausübung eines Gewerbes ausgeschlossen sind.
+(4) Die Satzung kann weitere Ausschließungsgründe vorsehen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12047009","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
@@ -171,6 +221,67 @@ Innere Ordnung des Sparkassenrats
 (2) Ist eine Willenserklärung von Dritten der Sparkasse gegenüber abzugeben, genügt die Abgabe gegenüber einem Vorstandsmitglied.
 (3) In Rechtsbeziehungen zwischen den Vorstandsmitgliedern und der Sparkasse wird diese durch den Sparkassenrat vertreten.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12047013","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Geltendmachung der Haftung
+§ 20. (1) Der Landeshauptmann kann im Namen und auf Rechnung der Sparkasse Ersatzansprüche gegen Mitglieder
+- 1. des Sparkassenrats und
+- 2. des Vorstands, wenn dies der Sparkassenrat unterläßt, geltend machen; der Landeshauptmann kann sich dabei von der Finanzprokuratur vertreten lassen. Die Rechte des Masseverwalters zur Geltendmachung von Ersatzansprüchen der Gläubiger gegen Organe der Sparkasse bleiben unberührt.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12047014","since":"1994-01-01"} -->
+
+§ 21. (Anm.: Aufgehoben durch Art. V Abschn. I Z 8, BGBl. Nr. 532/1993.)
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12047015","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Jahresergebnis
+§ 22. (1) Die Sparkasse hat für jedes abgelaufene Geschäftsjahr einen Jahresabschluß (Bilanz, Gewinn- und Verlustrechnung sowie Anhang) und Lagebericht zu erstellen. Der sich nach Bildung der Haftrücklage (§ 23 Abs. 6 BWG) ergebende Gewinn zuzüglich eines Gewinnvortrags, abzüglich eines Verlustvortrags, ist nach Zuweisung der Gewinnanteile für Partizipationskapital (§ 23 Abs. 4 und 5 BWG) und Ergänzungskapital (§ 23 Abs. 7 BWG) der Sicherheitsrücklage, den nach den einkommensteuerlichen Bestimmungen zulässigen Rücklagen sowie den Rücklagen für besondere betriebliche Verwendungszwecke der Sparkasse (Sonderrücklagen) zuzuführen oder ist auf neue Rechnung vorzutragen. Das Gründungskapital der Sparkasse und die gebundene Rücklage im Sinne des § 130 Aktiengesetz 1965 sind der Sicherheitsrücklage gleichgestellt.
+(2) Neben den Rücklagen gemäß Abs. 1 kann auch eine Rücklage für Zwecke der Allgemeinheit (Widmungsrücklage) gebildet werden. Die der Widmungsrücklage zugeführten Beträge dürfen, wenn die Eigenmittel der Sparkasse dem Mindesterfordernis des § 22 Abs. 1 BWG entspricht, 5 vom Hundert des Gewinns nicht übersteigen. Dieser Hundertsatz erhöht sich um das Doppelte der Prozentpunkte, um die die Eigenmittel über der Grenze des § 22 Abs. 1 BWG liegt; er darf 30 vom Hundert des Gewinns nicht übersteigen.
+(3) Für Sparkassen, die ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb in eine Sparkassen Aktiengesellschaft eingebracht haben, bilden die Eigenmittel der Sparkassen Aktiengesellschaft und der Gewinn dieser Sparkassen die Grundlage für die Berechnung der Widmungsrücklage.
+(4) Die Beschlüsse über die Verwendung der Widmungsrücklage bedürfen der Bewilligung des Landeshauptmanns.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12047016","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Rechnungslegung
+§ 23. (1) Das Geschäftsjahr der Sparkasse ist das Kalenderjahr.
+(2) Der Vorstand hat für jedes Geschäftsjahr bis zum 31. März des Folgejahres den Jahresabschluß (Konzernabschluß) unter Verwendung eines Formblatts (Anlagen zu § 43 BWG) aufzustellen und den Lagebericht (Konzernlagebericht) zu verfassen.
+(3) Der Vorstand hat den Jahresabschluß (Konzernabschluß) samt Lagebericht (Konzernlagebericht) unverzüglich der Prüfungsstelle (§ 24 Abs. 1) zuzuleiten. Nach der Prüfung durch die Prüfungsstelle sind der Jahresabschluß (Konzernabschluß), der Lagebericht (Konzernlagebericht) und ein Vorschlag für die Gewinnverwendung dem Sparkassenrat vorzulegen; im übrigen gelten die Bestimmungen des BWG über die Rechnungslegung.
+(4) (Anm.: Aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12047017","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Sparkassen-Prüfungsverband
+§ 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit dem Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen und Sparkassen Aktiengesellschaften als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 - Prüfungsordnung) zur Vornahme der gesetzlichen Prüfungen nach Abs. 2 und jener Prüfungen zu unterhalten, deren Durchführung ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen oder ermöglicht ist. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
+(2) Prüfungen im Sinne dieses Bundesgesetzes sind:
+- 1. die Prüfung des Jahresabschlusses;
+- 2. Sonderprüfungen.
+(3) Die Mitglieder haben den gesamten Aufwand des Prüfungsverbands durch ausreichende Beiträge sowie durch Wert- und Zeitgebühren zu decken.
+(4) Die Höhe der Beiträge bestimmt sich nach der Bilanzsumme des einzelnen Mitglieds zum 31. Dezember des letzten Jahrs, für das sämtliche geprüften Bilanzen der Mitglieder vorliegen.
+(5) Die einheitlich für alle Mitglieder verrechneten Gebühren dürfen die jeweils geltende Zeitgebühr pro Tag und Arbeitskraft sowie die Wertgebühr nach dem Honorartarif der Wirtschaftstreuhänder im Sinne des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948, nicht überschreiten.
+(6) Die Organe des Prüfungsverbands sind der Vorstand, der Verwaltungsrat und die Hauptversammlung.
+(7) Der Vorstand hat unter eigener Verantwortung die Geschäfte des Prüfungsverbandes zu führen und die Prüfungsstelle zu leiten. Der Vorstand besteht aus zwei oder drei Mitgliedern, die vom Verwaltungsrat für einen Zeitraum von fünf Jahren zu bestellen sind; wiederholte Bestellungen sind zulässig. Die Mitglieder des Vorstands müssen hauptberuflich beim Prüfungsverband tätig sein und die Erfordernisse des § 2 Abs. 2 der Prüfungsordnung erfüllen.
+(8) Dem Verwaltungsrat obliegen insbesondere:
+- 1. die Bestellung und Abberufung von Vorstandsmitgliedern, die der Bewilligung des Bundesministers für Finanzen bedürfen. Eine Abberufung ist unverzüglich vorzunehmen, wenn die Anstellungserfordernisse des § 2 Abs. 2 der Prüfungsordnung nicht mehr gegeben sind. Erfolgt die Abberufung nicht innerhalb von drei Monaten nach Wegfall der Anstellungserfordernisse, so hat der Bundesminister für Finanzen die Abberufung vorzunehmen;
+- 2. die Beschlußfassung über die Geschäftsordnung einschließlich der Geschäftsverteilung des Vorstands; derartige Beschlüsse bedürfen der Zustimmung des Bundesministers für Finanzen.
+(9) Maßnahmen der Geschäftsführung können dem Verwaltungsrat nicht übertragen werden. Die Satzung kann jedoch vorsehen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Verwaltungsrats durchgeführt werden dürfen.
+(10) Dem Verwaltungsrat gehören höchstens elf auf die Dauer von drei Jahren von der Hauptversammlung gewählte Mitglieder an; Wiederwahl ist zulässig.
+(11) Der Verwaltungsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen gültigen Beschluß ist die einfache Mehrheit der abgegebenen Stimmen erforderlich. Für Beschlüsse gemäß Abs. 8 Z 1 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Stimmenthaltung gilt nicht als Stimmabgabe.
+(12) Der Hauptversammlung obliegen insbesondere:
+- 1. die Feststellung und die Änderung der Satzung des Prüfungsverbands, die der Bewilligung des Bundesministers für Finanzen bedürfen;
+- 2. die Wahl des Vorsitzenden der Hauptversammlung und seiner Stellvertreter;
+- 3. die Wahl der Mitglieder des Verwaltungsrats;
+- 4. die Festsetzung der Beiträge und der Gebührensätze gemäß Abs. 5;
+- 5. die Beschlußfassung über den jährlichen Voranschlag, den Tätigkeitsbericht und den Rechnungsabschluß des Prüfungsverbands sowie die Entlastung des Vorstands und des Verwaltungsrats.
+(13) Jede Sparkasse hat in der Hauptversammlung für je begonnene 100 Millionen Schilling Bilanzsumme (Abs. 4) eine Stimme. Die Mitglieder üben das Stimmrecht durch einen schriftlich bevollmächtigten Vertreter aus, der Organmitglied der ihn entsendenden Sparkasse sein muß.
+(14) Die ordnungsgemäß einberufene Hauptversammlung ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist und diese insgesamt mindestens über die Hälfte der gemäß Abs. 13 ermittelten Stimmen verfügen. Ist dies nicht der Fall, so beginnt die Hauptversammlung erst eine Stunde nach dem in der Einberufung festgesetzten Zeitpunkt. Sie ist dann ohne Rücksicht auf die Anzahl der Mitglieder und Stimmen beschlußfähig, sofern in der Einberufung auf diesen Umstand hingewiesen wurde. Die Hauptversammlung faßt ihre Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Für Beschlüsse gemäß Abs. 12 Z 1 und 2 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
+(15) Der Prüfungsverband unterliegt der Aufsicht des Bundesministers für Finanzen, dem auf Verlangen jederzeit alle Unterlagen vorzulegen und Auskünfte zu erteilen sind sowie in die Bücher und Schriften Einsicht zu gewähren ist.
+(16) Der Bundesminister für Finanzen hat beim Prüfungsverband einen Staatskommissär (Stellvertreter) zu bestellen, der zu allen Sitzungen des Verwaltungsrats und der Hauptversammlung zeitgerecht schriftlich zu laden ist; § 29 ist sinngemäß anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12047018","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
@@ -201,12 +312,55 @@ Abwicklung
 (7) Das nach Erfüllung oder Sicherstellung aller der Sparkasse bekannten Verbindlichkeiten verbleibende Vermögen geht bei Gemeindesparkassen in das Eigentum der Haftungsgemeinde(n), bei Vereinssparkassen in das Eigentum der Sitzgemeinde über und ist für Zwecke der Allgemeinheit zu verwenden.
 (8) Nach Beendigung der Abwicklung haben die Abwickler dem Sparkassenrat Schlußrechnung zu legen und ihre Entlastung zu beantragen. Nach ihrer Entlastung haben sie dem Landeshauptmann einen Schlußbericht zu erstatten und nach dessen Genehmigung die Löschung der Sparkasse im Firmenbuch zu veranlassen. Der Landeshauptmann hat den Schluß der Abwicklung nach Löschung der Sparkasse im Firmenbuch dem Bundesminister für Finanzen bekanntzugeben.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12047021","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Aufsichtsbehörden
+§ 28. (1) Die Sparkassenaufsicht wird in erster Instanz vom Landeshauptmann jenes Bundeslandes, in dem die Sparkasse ihren Sitz hat, und in zweiter Instanz vom Bundesminister für Finanzen ausgeübt, soweit dieser nicht nach diesem Bundesgesetz allein zuständig ist. Die Zuständigkeit des Bundesministers für Finanzen nach dem Bankwesengesetz wird hiedurch nicht berührt.
+(2) Die Aufsichtsbehörden können von den Organen der Sparkasse Auskünfte über alle Angelegenheiten der Sparkasse fordern sowie in die Bücher, Schriftstücke und Datenträger der Sparkasse Einsicht nehmen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12047023","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Firmenbucheintragungen
+§ 30. Der Vorstand hat die Änderung jeder in das Firmenbuch eingetragenen Tatsache und jede Änderung der Satzung dem Firmenbuchgericht unverzüglich bekanntzugeben; die Aufsichtsbehörden haben diesbezügliche Bescheide dem Firmenbuchgericht abschriftlich zu übermitteln. § 204 zweiter Satz des Aktiengesetzes 1965 gilt sinngemäß.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12047024","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
 
 **Zwangsstrafe**
 § 31. (1) Erfüllt eine Sparkasse eine in diesem Bundesgesetz begründete Verpflichtung innerhalb einer angemessenen Frist nicht, so ist sie mit Bescheid aufzufordern, ihrer Verpflichtung nachzukommen. Dieser Bescheid ist vom Landeshauptmann, in den dem Bundesminister für Finanzen zur Entscheidung vorbehaltenen Fällen von diesem zu erlassen.
 (2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, vorgesehenen Betrags der Betrag von 150 000 S.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12047025","since":"1994-01-01"} -->
+
+§ 32. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12047026","since":"1994-01-01"} -->
+
+§ 33. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12047027","since":"1994-01-01"} -->
+
+§ 34. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12047028","since":"1994-01-01"} -->
+
+§ 35. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12047029","since":"1994-01-01"} -->
+
+§ 36. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12047030","since":"1994-01-01"} -->
+
+§ 37. (Anm.: Aufgehoben durch Art. V Abschn. I Z 20, BGBl. Nr. 532/1993.)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12047031","since":"1979-03-01"} -->
@@ -220,11 +374,40 @@ Prüfungsverband
 (5) Die vom Österreichischen Sparkassen- und Giroverband und vom Alpenländischen Sparkassen- und Giroverband übernommenen Verpflichtungen für Arbeitnehmer sowie für Ruhe- und Versorgungsgenußempfänger des Hauptverbands der österreichischen Sparkassen, die nicht in ein Dienstverhältnis zum Prüfungsverband eintreten bzw. diesem zugerechnet werden, sind von allen Sparkassen in dem bei Inkrafttreten dieses Bundesgesetzes bestehenden Ausmaß anteilig im Verhältnis zu ihrer Bilanzsumme zum 31. Dezember 1978 als Haftungsverpflichtung zu übernehmen.
 (6) Wird der Prüfungsverband nicht rechtzeitig errichtet, hat der Bundesminister für Finanzen unverzüglich einen Regierungskommissär zu bestellen, der die Aufgaben nach § 24 Abs. 7 zu erfüllen hat.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12047032","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Kreditvereine
+§ 39. (1) Die bei Inkrafttreten dieses Bundesgesetzes bei Sparkassen gemäß § 19 lit. f des Sparkassenregulativs vom 26. September 1844, PGS Nr. 123, eingerichteten Anstalten (Kreditvereine) bleiben bestehen.
+(2) Jede Änderung der Satzung bedarf der Bewilligung des Bundesministers für Finanzen.
+(3) Bei der Einbringung des Unternehmens oder des bankgeschäftlichen Teilbetriebs einer Sparkasse gemäß § 92 BWG ist auch der gesamte Geschäftsbetrieb eines bei dieser Sparkasse bestehenden Kreditvereins in die Sparkassen Aktiengesellschaft einzubringen und bleibt bei dieser bestehen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12047033","since":"1979-03-01"} -->
 
 **Weitergeltung von Rechtsvorschriften**
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12047034","since":"1994-01-01"} -->
+
+§ 41. (Anm.: Aufgehoben durch Art. V Abschn. I Z 22, BGBl. Nr. 532/1993.)
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12047036","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+Vollziehung
+§ 43. Mit der Vollziehung des § 1 Abs. 1, des § 13 Abs. 4, des § 25 Abs. 4, des § 26 Abs. 1 und 2, des § 27 Abs. 4 und 8 sowie des § 30 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Finanzen betraut.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12047038","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+§ 45. Im § 1 Abs. 2 und § 17 Abs. 3 werden die Verweise auf „§ 12 Abs. 6 KWG“ und „§ 12 Abs. 7 KWG“ durch „§ 23 Abs. 4 und 5 BWG“ und „§ 23 Abs. 7 BWG“ ersetzt;
+im § 9 Abs. 2 Z 5 und § 17 Abs. 2 Z 7 und 8 wird jeweils der Ausdruck „Geschäftsbericht“ durch „Lagebericht“ oder „Geschäftsberichts“ durch „Lageberichts“ ersetzt;
+im § 13 Abs. 4 und § 28 Abs. 1 wird jeweils der Ausdruck „Kreditwesengesetz“ durch „Bankwesengesetz“ ersetzt;
+im § 13 Abs. 4, § 25 Abs. 4, § 26 Abs. 1 und 2 sowie § 27 Abs. 4 und 8 wird jeweils der Ausdruck „Handelsregister“ durch „Firmenbuch“ ersetzt;
+im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Worte „des gesamten Unternehmens“ oder „gesamtes Unternehmen“ durch die Worte „des Unternehmens“ oder „Unternehmens“ ersetzt;
+in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->
@@ -235,3 +418,32 @@ Prüfungsverband
 Die dem § 24 Sparkassengesetz entsprechende Satzung des Sparkassen-Prüfungsverbands ist innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes zu beschließen.
 **Zu Art. I Z 28 (§ 24 Abs. 7 und 8) und Art. II Z 3 (§ 2 Abs. 2 der Prüfungsordnung):**
 Wird der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellte Leiter der Prüfungsstelle oder sein Stellvertreter Vorstandsmitglied gemäß § 24 Abs. 6 bis 8 Sparkassengesetz, so ist die Voraussetzung der Fachprüfung für Wirtschaftsprüfer und Steuerberater (§ 2 Abs. 2 der Prüfungsordnung) nicht erforderlich; dies gilt auch für Wiederbestellungen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12047039","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+
+**Anlage zu § 24**
+**PRÜFUNGSORDNUNG FÜR SPARKASSEN**
+§ 1. (1) Die Prüfungsstelle hat die ihr übertragenen Prüfungen (§ 24 Abs. 1 Sparkassengesetz) durchzuführen. Sie kann sich hiebei auf Antrag der Sparkasse der Mitwirkung eines Wirtschaftsprüfers bedienen.
+(2) Die Prüfungsstelle hat Richtlinien für den Jahresabschluß und für den Konzernabschluß der Sparkassen sowie Dienstanweisungen für die Prüfer aufzustellen.
+(3) Die Prüfungsstelle hat die ihr satzungsmäßig übertragenen Verwaltungsaufgaben des Prüfungsverbands zu erfüllen.
+(4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten vom Verwaltungsrat und von der Hauptversammlung des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
+§ 2. (1) Der Vorstand ist für die ordnungs- und fristgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
+(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Mindestens ein Mitglied des Vorstands muß gemäß § 20 der Wirtschaftstreuhänder-Berufsordnung zum Wirtschaftsprüfer und Steuerberater bestellt sein; diese Befugnis darf nicht gemäß § 40 der Wirtschaftstreuhänder-Berufsordnung ruhen. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und Abs. 3 Sparkassengesetz anzuwenden.
+§ 3. Die Sparkasse hat die beauftragten Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften der Sparkasse Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
+§ 4. (1) Die Prüfung des Jahresabschlusses umfaßt die gesamte Geschäftsführung der Sparkasse, insbesondere den Geschäftsverlauf, die Vermögenslage, die Zahlungsbereitschaft, die Risikolage, die Rentabilität und Wirtschaftlichkeit sowie die Organisation der Sparkasse.
+(2) Die Prüfung hat auf die Einhaltung der einschlägigen Rechtsvorschriften, aufsichtsbehördlichen Anordnungen und der Satzung der Sparkasse zu achten.
+(3) Bei der Prüfung des Jahresabschlusses ist nicht nur festzustellen, ob dieser dem Gesetz und den Richtlinien der Prüfungsstelle entspricht und mit den Geschäftsbüchern und den Bestandsaufnahmen übereinstimmt, sondern darüber hinaus zu prüfen, ob die Grundsätze ordnungsmäßiger Buchführung gewahrt sind.
+(Anm.: § 5 aufgehoben durch BGBl. Nr. 532/1993)
+§ 6. Die Prüfungsstelle hat über Auftrag des Bundesministers für Finanzen oder des Landeshauptmanns sowie auf Antrag eines Organs der Sparkasse eine Sonderprüfung vorzunehmen, wenn begründeter Verdacht auf Unregelmäßigkeiten besteht oder eine wesentliche Verschlechterung der Ertrags- oder Risikolage vermutet wird.
+§ 7. (1) Der Bericht über die Prüfung des Jahresabschlusses hat eine ausführliche Darstellung über den Umfang und das Ergebnis der Prüfung zu enthalten. Dem Bericht sind insbesondere die Bilanz, die Gewinn- und Verlustrechnung sowie Erläuterungen und Aufgliederungen zu den einzelnen Positionen des Jahresabschlusses anzuschließen.
+(2) Der Bericht über eine Sonderprüfung (§ 6) hat sich nach dem Anlaß und Zweck der durchgeführten Prüfung zu richten.
+§ 8. Das Prüfungsergebnis ist mit dem Vorstand eingehend zu erörtern, wobei alle wesentlichen Prüfungsfeststellungen bekanntzugeben sind. Zur Schlußbesprechung hat der Vorstand den Vorsitzenden des Sparkassenrats und den Staatskommissär schriftlich einzuladen.
+§ 9. (1) Der Bericht über den Jahresabschluß ist von der Prüfungsstelle mit dem Bestätigungsvermerk, soweit dieser in uneingeschränkter oder eingeschränkter Form erteilt werden kann, und mit einer allfälligen Ergänzung des Bestätigungsvermerks gemäß § 274 Abs. 2 HGB abzuschließen.
+(2) Der uneingeschränkte Bestätigungsvermerk ist gemäß § 274 Abs. 1 HGB zu erteilen, wenn keine Einwendungen zu erheben sind.
+(3) Sind Einwendungen zu erheben, ist der Bestätigungsvermerk einzuschränken oder zu versagen; § 274 Abs. 3 HGB ist anzuwenden. Wurde der Bestätigungsvermerk versagt, sind der Bundesminister für Finanzen und der Landeshauptmann unverzüglich schriftlich zu benachrichtigen.
+(4) Der Bestätigungsvermerk ist in der von der Prüfungsstelle verwendeten Fassung in alle Veröffentlichungen und Vervielfältigungen des Jahresabschlusses und des Lageberichts aufzunehmen.
+§ 10. Die Prüfungsstelle hat jeden Bericht über eine Prüfung gemäß § 24 Abs. 1 Sparkassengesetz unverzüglich den Vorsitzenden des Sparkassenrats und des Vorstands, dem Staatskommissär der geprüften Sparkasse sowie den Aufsichtsbehörden in je einer Ausfertigung zu übermitteln.
+§ 11. (1) Der Vorsitzende des Vorstands hat nach dem Einlangen des Prüfungsberichts unverzüglich den Vorstand einzuberufen und diesem den Prüfungsbericht vollständig bekanntzugeben. Der Vorstand hat umgehend die Behebung der festgestellten Fehler und Mängel zu veranlassen und hierüber dem Vorsitzenden des Sparkassenrats eine ausführliche schriftliche Stellungnahme vorzulegen.
+(2) Der Vorsitzende des Sparkassenrats hat den Sparkassenrat ehestens zur Behandlung des Prüfungsberichts einzuberufen und den Mitgliedern des Sparkassenrats vorher ausreichende Möglichkeit zur Einsichtnahme in den Prüfungsbericht und in die Stellungnahme des Vorstands (Abs. 1) zu geben. Der Sparkassenrat hat eine endgültige Stellungnahme der Sparkasse zum Prüfungsbericht zu beschließen und diese spätestens drei Monate nach Einlangen des Prüfungsberichts dem Bundesminister für Finanzen, dem Landeshauptmann, dem Staatskommissär und der Prüfungsstelle zu übermitteln.
+(Anm.: § 12 aufgehoben durch BGBl. Nr. 532/1993)
