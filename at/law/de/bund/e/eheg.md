@@ -239,6 +239,15 @@ Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebung
 § 45
 Ist eine Ehe gemäß § 43 Abs. 2 aufgelöst, so regelt sich das Recht, für die Person eines Kindes aus dieser Ehe zu sorgen, sowie die Verpflichtung eines der Ehegatten, dem anderen einen Beitrag zu dem Unterhalt dieses Kindes zu leisten, in gleicher Weise, wie wenn die Ehe ohne Schuldausspruch geschieden worden wäre.
 
+## § 46
+<!-- {"label":"§ 46","id":"NOR12024785","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Zweiter Abschnitt**
+**Recht der Ehescheidung**
+**A. Allgemeine Vorschriften**
+**§ 46**
+Die Ehe wird durch gerichtliche Entscheidung geschieden. Sie ist mit der Rechtskraft der Entscheidung aufgelöst. Die Voraussetzungen, unter denen die Scheidung begehrt werden kann, ergeben sich aus den nachstehenden Vorschriften.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12024786","since":"1938-08-01"} -->
 
@@ -300,6 +309,14 @@ In den Fällen der §§ 50 bis 52 darf die Ehe nicht geschieden werden, wenn das
 (2) Dem Scheidungsbegehren ist auf Verlangen des beklagten Ehegatten auch dann nicht stattzugeben, wenn der Ehegatte, der die Scheidung begehrt, die Zerrüttung allein oder überwiegend verschuldet hat und den beklagten Ehegatten die Scheidung härter träfe als den klagenden Ehegatten die Abweisung des Scheidungsbegehrens. Bei dieser Abwägung ist auf alle Umstände des Falles, besonders auf die Dauer der ehelichen Lebensgemeinschaft, das Alter und die Gesundheit der Ehegatten, das Wohl der Kinder sowie auch auf die Dauer der Aufhebung der häuslichen Gemeinschaft, Bedacht zu nehmen.
 (3) Dem Scheidungsbegehren ist jedenfalls stattzugeben, wenn die häusliche Gemeinschaft der Ehegatten seit sechs Jahren aufgehoben ist.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR12024795","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+Einvernehmen
+§ 55a. (1) Ist die eheliche Lebensgemeinschaft der Ehegatten seit mindestens einem halben Jahr aufgehoben, gestehen beide die unheilbare Zerrüttung des ehelichen Verhältnisses zu und besteht zwischen ihnen Einvernehmen über die Scheidung, so können sie die Scheidung gemeinsam begehren.
+(2) Die Ehe darf nur geschieden werden, wenn die Ehegatten eine schriftliche Vereinbarung über die Zuteilung der aus den familienrechtlichen Beziehungen zwischen Eltern und minderjährigen Kindern erfließenden rein persönlichen Rechte und Pflichten, die Ausübung des Rechtes auf persönlichen Verkehr und die Unterhaltspflicht hinsichtlich ihrer gemeinsamen Kinder sowie ihre unterhaltsrechtlichen Beziehungen und die gesetzlichen vermögensrechtlichen Ansprüche im Verhältnis zueinander für den Fall der Scheidung dem Gericht unterbreiten oder vor Gericht schließen. Hinsichtlich des Rechtes auf persönlichen Verkehr mit gemeinsamen Kindern können die Ehegatten vereinbaren, daß sie sich die Regelung vorbehalten.
+(3) Einer Vereinbarung nach Abs. 2 bedarf es nicht, soweit über diese Gegenstände bereits eine rechtskräftige gerichtliche Entscheidung vorliegt. Daß die für eine solche Vereinbarung allenfalls erforderliche gerichtliche Genehmigung noch nicht vorliegt, ist für den Ausspruch der Scheidung nicht zu beachten.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12024796","since":"1938-08-01"} -->
 
@@ -335,6 +352,15 @@ Bei Scheidung wegen Verschuldens
 (1) Wird die Ehe wegen Verschuldens des Beklagten geschieden, so ist dies im Urteil auszusprechen.
 (2) Hat der Beklagte Widerklage erhoben und wird die Ehe wegen Verschuldens beider Ehegatten geschieden, so sind beide für schuldig zu erklären. Ist das Verschulden des einen Ehegatten erheblich schwerer als das des anderen, so ist zugleich auszusprechen, daß seine Schuld überwiegt.
 (3) Auch ohne Erhebung einer Widerklage ist auf Antrag des Beklagten die Mitschuld des Klägers auszusprechen, wenn die Ehe wegen einer Verfehlung des Beklagten geschieden wird und dieser zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens hätte klagen können. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. Abs. 2 Satz 2 und § 57 Abs. 3 gelten entsprechend.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12024801","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 61
+Bei Scheidung aus anderen Gründen
+(1) Wird die Ehe auf Klage und Widerklage geschieden und trifft nur einen Ehegatten ein Verschulden, so ist dies im Urteil auszusprechen.
+(2) Wird die Ehe lediglich auf Grund der Vorschriften der §§ 50 bis 53 geschieden und hätte der Beklagte zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens des Klägers klagen können, so ist auch ohne Erhebung einer Widerklage auf Antrag des Beklagten auszusprechen, daß den Kläger ein Verschulden trifft. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. § 57 Abs. 3 findet entsprechende Anwendung.
+(3) Wird die Ehe nach § 55 geschieden und hat der Kläger die Zerrüttung allein oder überwiegend verschuldet, so ist dies auf Antrag des Beklagten im Urteil auszusprechen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12024802","since":"1938-08-01"} -->
@@ -372,6 +398,20 @@ durch das Vormundschaftsgericht
 (2) Abs. 1 gilt entsprechend, wenn die Frau nach § 63 Abs. 2 einen früheren Ehenamen wieder angenommen hat.
 (3) Der Beschluß, der die Weiterführung des Namens untersagt, wird erst mit der Rechtskraft wirksam. Die Frau erhält damit ihren Familiennamen wieder.
 
+## § 66
+<!-- {"label":"§ 66","id":"NOR12024806","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**II. Unterhalt**
+**a) Unterhaltspflicht bei Scheidung wegen Verschuldens**
+§ 66. Der allein oder überwiegend schuldige Ehegatte hat dem anderen, soweit dessen Einkünfte aus Vermögen und die Erträgnisse einer Erwerbstätigkeit, die von ihm den Umständen nach erwartet werden kann, nicht ausreichen, den nach den Lebensverhältnissen der Ehegatten angemessenen Unterhalt zu gewähren.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12024807","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§67
+(1) Würde der allein oder überwiegend schuldige Ehegatte durch Gewährung des im §66 bestimmten Unterhalts bei Berücksichtigung seiner sonstigen Verpflichtungen den eigenen angemessenen Unterhalt gefährden, so braucht er nur so viel zu leisten, als es mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten der Billigkeit entspricht. Hat der Verpflichtete einem minderjährigen unverheirateten Kinde oder bei Wiederverheiratung dem neuen Ehegatten Unterhalt zu gewähren, so sind auch die Bedürfnisse und die wirtschaftlichen Verhältnisse dieser Personen zu berücksichtigen.
+(2) Ein Ehegatte ist unter den Voraussetzungen des Abs.1 von der Unterhaltspflicht ganz befreit, wenn der andere den Unterhalt aus dem Stamm seines Vermögens bestreiten kann.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12024808","since":"1938-08-01"} -->
 
@@ -386,6 +426,11 @@ b) Unterhaltspflicht bei Scheidung aus anderen Gründen
 (1) Ist die Ehe allein aus einem der in den §§50 bis 53 bezeichneten Gründe geschieden und enthält das Urteil einen Schuldausspruch, so finden die Vorschriften der §§66 und 67 entsprechende Anwendung.
 (2) Ist die Ehe nach §55 geschieden worden und enthält das Urteil den Ausspruch nach §61 Abs.3, so gilt für den Unterhaltsanspruch des beklagten Ehegatten auch nach der Scheidung der §94 ABGB. Der Unterhaltsanspruch umfaßt jedenfalls auch den Ersatz der Beiträge zur freiwilligen Versicherung des beklagten Ehegatten in der gesetzlichen Krankenversicherung. Bei der Bemessung des Unterhaltsanspruchs ist die Unterhaltspflicht des Verpflichteten für einen neuen Ehegatten nicht zu berücksichtigen, es sei denn, dies ist bei Abwägung aller Umstände, besonders des Lebensalters und der Gesundheit des geschiedenen und des neuen Ehegatten, der Dauer ihres gemeinsamen Haushalts mit dem Verpflichteten und des Wohles ihrer Kinder, aus Gründen der Billigkeit geboten.
 (3) Enthält das Urteil keinen Schuldausspruch, so hat der Ehegatte, der die Scheidung verlangt hat, dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach §71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht. §67 Abs.1 Satz 2 und Abs.2 findet entsprechende Anwendung.
+
+## § 69a
+<!-- {"label":"§ 69a","id":"NOR12024810","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 69a. Der auf Grund einer Vereinbarung nach § 55a Abs. 2 geschuldete Unterhalt ist einem gesetzlichen Unterhalt gleichzuhalten, soweit er den Lebensverhältnissen der Ehegatten angemessen ist.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12024811","since":"1938-08-01"} -->
@@ -470,6 +515,121 @@ Bei Wiederverheiratung des Verpflichteten finden die Vorschriften des § 1604 de
 **f) Unterhaltsverträge**
 **§ 80**
 Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidung der Ehe Vereinbarungen treffen. Ist eine Vereinbarung dieser Art vor Rechtskraft des Scheidungsurteils getroffen worden, so ist sie nicht schon deshalb nichtig, weil sie die Scheidung erleichtert oder ermöglicht hat; sie ist jedoch nichtig, wenn die Ehegatten im Zusammenhang mit der Vereinbarung einen nicht oder nicht mehr bestehenden Scheidungsgrund geltend gemacht hatten oder wenn sich anderweitig aus dem Inhalt der Vereinbarung oder aus sonstigen Umständen des Falles ergibt, daß sie den guten Sitten widerspricht.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12024822","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**III. Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse**
+**Gegenstand der Aufteilung**
+§ 81. (1) Wird die Ehe geschieden, aufgehoben oder für nichtig erklärt, so sind das eheliche Gebrauchsvermögen und die ehelichen Ersparnisse unter die Ehegatten aufzuteilen. Bei der Aufteilung sind die Schulden, die mit dem ehelichen Gebrauchsvermögen und den ehelichen Ersparnissen in einem inneren Zusammenhang stehen, in Anschlag zu bringen.
+(2) Eheliches Gebrauchsvermögen sind die beweglichen oder unbeweglichen körperlichen Sachen, die während aufrechter ehelicher Lebensgemeinschaft dem Gebrauch beider Ehegatten gedient haben; hierzu gehören auch der Hausrat und die Ehewohnung.
+(3) Eheliche Ersparnisse sind Wertanlagen, gleich welcher Art, die die Ehegatten während aufrechter ehelicher Lebensgemeinschaft angesammelt haben und die ihrer Art nach üblicherweise für eine Verwertung bestimmt sind.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12024823","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 82. (1) Der Aufteilung unterliegen nicht Sachen (§ 81), die
+- 1. ein Ehegatte in die Ehe eingebracht, von Todes wegen erworben oder ihm ein Dritter geschenkt hat,
+- 2. dem persönlichen Gebrauch eines Ehegatten allein oder der Ausübung seines Berufes dienen,
+- 3. zu einem Unternehmen gehören oder
+- 4. Anteile an einem Unternehmen sind, außer es handelt sich um bloße Wertanlagen.
+(2) Die Ehewohnung sowie Hausrat, auf dessen Weiterbenützung ein Ehegatte zur Sicherung seiner Lebensbedürfnisse angewiesen ist, sind in die Aufteilung auch dann einzubeziehen, wenn sie ein Ehegatte in die Ehe eingebracht, von Todes wegen erworben oder ihm ein Dritter geschenkt hat.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12024824","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Aufteilungsgrundsätze**
+§ 83. (1) Die Aufteilung ist nach Billigkeit vorzunehmen. Dabei ist besonders auf Gewicht und Umfang des Beitrags jedes Ehegatten zur Anschaffung des ehelichen Gebrauchsvermögens und zur Ansammlung der ehelichen Ersparnisse sowie auf das Wohl der Kinder Bedacht zu nehmen; weiter auf Schulden, die mit dem ehelichen Lebensaufwand zusammenhängen, soweit sie nicht ohnedies nach § 81 in Anschlag zu bringen sind.
+(2) Als Beitrag sind auch die Leistung des Unterhalts, die Mitwirkung im Erwerb, soweit sie nicht anders abgegolten worden ist, die Führung des gemeinsamen Haushalts, die Pflege und Erziehung gemeinsamer Kinder und jeder sonstige eheliche Beistand zu werten.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12024825","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 84. Die Aufteilung soll so vorgenommen werden, daß sich die Lebensbereiche der geschiedenen Ehegatten künftig möglichst wenig berühren.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12024826","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Gerichtliche Aufteilung**
+§ 85. Soweit sich die Ehegatten über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse nicht einigen, hat hierüber auf Antrag das Gericht zu entscheiden.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12024827","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Gerichtliche Anordnungen**
+§ 86. (1) Bei der Aufteilung ehelichen Gebrauchsvermögens kann das Gericht die Übertragung von Eigentum an beweglichen körperlichen Sachen oder eines Anwartschaftsrechts darauf und die Übertragung von Eigentum und sonstigen Rechten an unbeweglichen körperlichen Sachen von einem auf den anderen Ehegatten sowie die Begründung von dinglichen Rechten oder schuldrechtlichen Rechtsverhältnissen zugunsten des einen Ehegatten an unbeweglichen körperlichen Sachen des anderen anordnen.
+(2) Steht eheliches Gebrauchsvermögen im Eigentum eines Dritten, so darf das Gericht die Übertragung von Rechten und Pflichten, die sich auf die Sache beziehen, nur mit Zustimmung des Eigentümers anordnen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12024828","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 87. (1) Für die Ehewohnung kann das Gericht, wenn sie kraft Eigentums oder eines anderen dinglichen Rechtes eines oder beider Ehegatten benützt wird, die Übertragung des Eigentums oder des dinglichen Rechtes von einem auf den anderen Ehegatten oder die Begründung eines schuldrechtlichen Rechtsverhältnisses zugunsten eines Ehegatten anordnen.
+(2) Sonst kann das Gericht ohne Rücksicht auf eine Regelung durch Vertrag oder Satzung anordnen, daß ein Ehegatte an Stelle des anderen in das der Benützung der Ehewohnung zugrunde liegende Rechtsverhältnis eintritt oder das bisher gemeinsame Rechtsverhältnis allein fortsetzt.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12024829","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§88. (1) Wird die Ehewohnung auf Grund eines Dienstverhältnisses benützt oder das Rechtsverhältnis daran im Zusammenhang mit einem Dienstverhältnis begründet, so darf das Gericht eine Anordnung hinsichtlich der Benützung einer solchen Wohnung nur mit Zustimmung des Dienstgebers oder des für die Vergabe der Dienstwohnung zuständigen Rechtsträgers treffen, wenn
+- 1. die Zuweisung der Wohnung deswegen, weil sie überwiegend der Erfüllung der Dienstpflicht dient, wesentliche Interessen des Dienstgebers verletzen könnte oder
+- 2. die Wohnung unentgeltlich oder gegen ein bloß geringfügiges, wesentlich unter dem ortsüblichen Maß liegendes Entgelt benützt wird oder
+- 3. die Wohnung vom Dienstgeber als Teil des Entgelts für die geleisteten Dienste zur Verfügung gestellt wird.
+(2) Wird die Ehewohnung nach Abs.1 dem Ehegatten zugesprochen, der nicht der Dienstnehmer ist, so hat das Gericht ein angemessenes Benützungsentgelt festzusetzen. Das Wohnrecht dieses Ehegatten besteht nur so lange, als er sich nicht wieder verheiratet, und kann von ihm nicht auf andere Personen übergehen oder übertragen werden.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12024830","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 89. Bei der Aufteilung ehelicher Ersparnisse kann das Gericht die Übertragung von Vermögenswerten, gleich welcher Art, von einem auf den anderen Ehegatten und die Begründung eines schuldrechtlichen Benützungsrechts an einer Wohnung zugunsten eines Ehegatten anordnen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12024831","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 90. (1) Die Übertragung des Eigentums an unbeweglichen Sachen oder die Begründung von dinglichen Rechten daran darf nur angeordnet werden, wenn eine billige Regelung in anderer Weise nicht erzielt werden kann.
+(2) Für gemeinsames Wohnungseigentum der Ehegatten kann das Gericht nur die Übertragung des Anteils eines Ehegatten am Mindestanteil und gemeinsamen Wohnungseigentum auf den anderen anordnen.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12024832","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+Ausgleich von Benachteiligungen
+§ 91. (1) Hat ein Ehegatte ohne ausdrückliche oder stillschweigende Zustimmung des anderen frühestens zwei Jahre vor Einbringung der Klage auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe oder, wenn die eheliche Lebensgemeinschaft vor Einbringung der Klage aufgehoben worden ist, frühestens zwei Jahre vor dieser Aufhebung eheliches Gebrauchsvermögen oder eheliche Ersparnisse in einer Weise verringert, die der Gestaltung der Lebensverhältnisse der Ehegatten während der ehelichen Lebensgemeinschaft widerspricht, so ist der Wert des Fehlenden in die Aufteilung einzubeziehen.
+(2) Gehört eine körperliche Sache, die während aufrechter ehelicher Lebensgemeinschaft dem Gebrauch beider Ehegatten gedient hat, zu einem Unternehmen, an dem einem oder beiden Ehegatten ein Anteil zusteht, und bleibt nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe nur einem Ehegatten der Gebrauch dieser Sache erhalten, so hat das Gericht dies bei der Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse zugunsten des anderen Ehegatten angemessen zu berücksichtigen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12024833","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Schulden**
+§ 92. Bezüglich der im § 81 Abs. 1 und im § 83 Abs. 1 genannten Schulden kann das Gericht bestimmen, welcher Ehegatte im Innenverhältnis zu ihrer Zahlung verpflichtet ist.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12024834","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Durchführung der Aufteilung**
+§ 93. In seiner Entscheidung hat das Gericht auch die zu ihrer Durchführung nötigen Anordnungen zu treffen und die näheren Umstände, besonders in zeitlicher Hinsicht, für deren Erfüllung zu bestimmen. Sind mit der Durchführung der Entscheidung Aufwendungen verbunden, so hat das Gericht nach billigem Ermessen zu entscheiden, welcher Ehegatte sie zu tragen hat.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12024835","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Ausgleichszahlung**
+§ 94. (1) Soweit eine Aufteilung nach den vorstehenden Bestimmungen nicht erzielt werden kann, hat das Gericht einem Ehegatten eine billige Ausgleichszahlung an den anderen aufzuerlegen.
+(2) Das Gericht kann eine Stundung der Ausgleichszahlung oder deren Entrichtung in Teilbeträgen, tunlich gegen Sicherstellung, anordnen, wenn dies für den Ausgleichspflichtigen wirtschaftlich notwendig und dem Ausgleichsberechtigten zumutbar ist.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12024836","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Erlöschen des Aufteilungsanspruchs**
+§ 95. Der Anspruch auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse erlischt, wenn er nicht binnen einem Jahr nach Eintritt der Rechtskraft der Scheidung, Aufhebung oder Nichtigerklärung der Ehe durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht wird.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12024837","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Übergang des Aufteilungsanspruchs**
+§ 96. Der Anspruch auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse ist vererblich, unter Lebenden oder von Todes wegen übertragbar und verpfändbar, soweit er durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden ist.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12024838","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Verträge**
+§ 97. (1) Auf den Anspruch auf Aufteilung ehelichen Gebrauchsvermögens nach den §§ 81 bis 96 kann im voraus rechtswirksam nicht verzichtet werden. Verträge, die die Aufteilung ehelicher Ersparnisse im voraus regeln, bedürfen zu ihrer Rechtswirksamkeit der Form eines Notariatsaktes.
+(2) Der Abs. 1 gilt nicht für Vereinbarungen, die die Ehegatten im Zusammenhang mit dem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse schließen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
@@ -619,6 +779,14 @@ Ist eine Ehe, die mit Nachsicht vom Ehehindernis des Ehebandes geschlossen worde
 **§ 128**
 Vorschriften des österreichischen Rechts, die Gegenstände betreffen, die in diesem Gesetz geregelt sind, verlieren mit dem Inkrafttreten dieses Gesetzes ihre Wirksamkeit.
 
+## § 129
+<!-- {"label":"§ 129","id":"NOR12024870","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Vierter Abschnitt**
+**Schlußbestimmungen**
+**§ 129**
+Dieses Gesetz tritt am 1. August 1938 in Kraft. Die Vorschriften des § 112 Abs. 2 und 3, des § 117 Abs. 2, des § 120 Abs. 2 und des § 121 Abs. 3 treten mit dem auf die Verkündung folgenden Tage in Kraft.
+
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12024871","since":"1938-08-01"} -->
 
@@ -661,3 +829,16 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 **Schluß- und Übergangsbestimmungen**
 **(Anm.: aus BGBl. Nr. 403/1977, zu den §§ 23 und 29, dRGBl. I S 807/1938)**
 § 2. Ist ein Kind vor dem Inkrafttreten dieses Bundesgesetzes geboren und die Ehe, aus der es stammt, nach den §§ 23 und 29 des Ehegesetzes für nichtig erklärt oder die Unehelichkeit des Kindes festgestellt worden, so ist seine Unehelichkeit nach den bisherigen Gesetzen zu beurteilen.
+
+## Art. 23 § 3
+<!-- {"label":"Art. 23 § 3","id":"NOR12160196","since":"1978-07-01"} -->
+
+**Artikel XXIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 280/1978, zu den §§ 61, 66, 67 und 69, dRGBl. I S 807/1938)**
+§ 3. (1) Die Bestimmungen dieses Bundesgesetzes über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen gelten rückwirkend auch für die Mitwirkung eines Ehegatten, die vor dem Inkrafttreten dieses Bundesgesetzes geleistet worden ist; für den Beginn der Verjährung ist das Ende des Monats maßgebend, in dem die Leistung erbracht worden ist.
+(Anm.: Abs. 2 ÜR zum ABGB, JGS Nr. 946/1811.)
+(3) Der § 55 Ehegesetz und der Abs. 2 des § 45a ZPO in der Fassung dieses Bundesgesetzes sind in einem bei Inkrafttreten dieser Bestimmungen anhängigen Verfahren nicht anzuwenden, es sei denn, die mündliche Verhandlung, auf die das Urteil ergeht, ist noch nicht geschlossen (§ 76 Abs. 1 der Durchführungsverordnung zum Ehegesetz).
+(4) Die §§ 61 und 69 Ehegesetz in der Fassung dieses Bundesgesetzes sind nicht anzuwenden, wenn das Urteil, mit dem die Ehe geschieden wird oder worden ist, auf der bisher geltenden Fassung des § 55 Ehegesetz beruht.
+(5) Die Bestimmungen dieses Bundesgesetzes über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse sowie die §§ 66 und 67 Ehegesetz in der Fassung dieses Bundesgesetzes sind nicht anzuwenden, wenn die Rechtskraft des auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe lautenden Urteils vor dem Inkrafttreten dieser Bestimmungen eingetreten ist oder, sofern das Verfahren über die Scheidung, Aufhebung oder Nichtigerklärung der Ehe im Zeitpunkt des Inkrafttretens noch anhängig ist, die mündliche Verhandlung, auf die das Urteil ergeht, schon geschlossen ist (§ 76 Abs. 1 der Durchführungsverordnung zum Ehegesetz).
+(6) Soweit die in den Abs. 2 bis 5 bezeichneten Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind, ist das bisher geltende Recht maßgeblich.
