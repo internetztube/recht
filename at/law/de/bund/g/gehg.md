@@ -25,12 +25,12 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12116456","since":"1999-10-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
-Besoldungsrechtliche Einteilung der Beamten
+**Besoldungsrechtliche Einteilung der Beamten**
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
   - 1. a) Allgemeiner Verwaltungsdienst,
   - b) Beamte der Allgemeinen Verwaltung und Beamte in handwerklicher Verwendung,
 - 2. Richteramtsanwärter, Richter und Staatsanwälte,
-- 3. Hochschullehrer,
+- 3. Universitätslehrer,
 - 4. Lehrer,
   - 5. a) Schul- und Fachinspektoren,
   - b) Beamte des Schulaufsichtsdienstes,
@@ -1291,18 +1291,17 @@ in der Gehaltsstufe Schilling
 <!-- {"label":"§ 49a","id":"NOR40020248","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Dienstzulage (Forschungszulage)
-§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 49a. (1) Dem Universitätslehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Ansprüche nach § 49 Abs. 2 werden durch Abs. 1 nicht berührt.
 (3) Die Dienstzulage (Forschungszulage) beträgt in Prozentsätzen
 des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
 Allgemeinen Verwaltung für
-1. Universitäts(Hochschul)professoren gemäß § 154
+1. Universitätsprofessoren gemäß § 154
 Z 1 lit. a und Z 2 lit. a
-BDG 1979 sowie Universitäts(Hochschul)dozenten
+BDG 1979 sowie Universitätsdozenten
 gemäß § 154 Z 1 lit. b und Z 2 lit. b .............. 17,45%,
-2. Universitäts(Hochschul)assistenten gemäß § 154
-Z 1 lit. c und Z 2 lit. c
-BDG 1979 ........................................... 10,91%.
+2. Universitätsassistenten gemäß § 154
+Z 1 lit. c und Z 2 lit. c BDG 1979 ................. 10,91%.
 
 ## § 49b
 <!-- {"label":"§ 49b","id":"NOR12117395","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
