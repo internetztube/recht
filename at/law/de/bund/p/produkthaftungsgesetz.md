@@ -137,6 +137,14 @@ language_status: "official"
 
 § 19. Dieses Bundesgesetz ist auf Schäden durch Produkte, die vor seinem Inkrafttreten in den Verkehr gebracht worden sind, nicht anzuwenden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12036595","since":"1993-02-12","amended_by":"BGBl. Nr. 95/1993"} -->
+
+§ 19a. (1) § 1 Abs. 1 Z 2, § 2, § 9, § 13, § 15 Abs. 2 und § 17 in der Fassung des Bundesgesetzes BGBl. Nr. 95/1993 treten zu demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraums *).
+(2) Die Neufassung dieser Bestimmungen ist auf Schäden durch Produkte, die vor dem im Abs. 1 genannten Zeitpunkt in Verkehr gebracht worden sind, nicht anzuwenden.
+---------------------------------------------------------------------
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12034537","since":"1988-07-01"} -->
 
