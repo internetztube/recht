@@ -328,7 +328,8 @@ SCHLUSSBESTIMMUNGEN
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12040687","since":"1998-12-01","amended_by":"BGBl. I Nr. 18/1999"} -->
 
-§ 53. Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
+§ 53. (1) Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
+(2) Die Bestimmungen des am 19. Juni 1980 in Rom zur Unterzeichnung aufgelegten Übereinkommens über das auf vertragliche Schuldverhältnisse anzuwendende Recht sowie des am 19. Dezember unterzeichneten Ersten Protokolls betreffend die Auslegung des Übereinkommens durch den Gerichtshof der Europäischen Gemeinschaften und des am 19. Dezember 1988 unterzeichneten Zweiten Protokolls zur Übertragung bestimmter Zuständigkeiten für die Auslegung des Übereinkommens auf den Gerichtshof der Europäischen Gemeinschaften sind unmittelbar anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12031340","since":"1979-01-01"} -->
