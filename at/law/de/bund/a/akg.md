@@ -205,10 +205,10 @@ language_status: "official"
 (5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübemittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12115762","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 19","id":"NOR12116427","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
 
 **Wahlgrundsätze**
-§ 19. Die Vollversammlung der Arbeiterkammer wird von den wahlberechtigten Arbeitnehmern durch gleiche, unmittelbare und geheime Wahl nach den Grundsätzen des Verhältniswahlrechtes gewählt. Das Wahlrecht ist persönlich durch Abgabe der Stimme vor einer Wahlkommission oder auf dem Postweg auszuüben. Die Arbeiterkammer-Wahlordnung kann vorsehen, daß sich blinde, schwer sehbehinderte oder gebrechliche Wähler von einer Begleitperson, die sie sich selbst auswählen können, führen und sich bei der Wahlhandlung helfen lassen dürfen.
+§ 19. Die Vollversammlung der Arbeiterkammer wird von den wahlberechtigten Arbeitnehmern durch gleiche, unmittelbare und geheime Wahl nach den Grundsätzen des Verhältniswahlrechtes gewählt. Das Wahlrecht ist persönlich durch Abgabe der Stimme vor einer Wahlkommission oder auf dem Postweg auszuüben. Die Arbeiterkammer-Wahlordnung hat vorzusehen, daß sich körper- oder sinnesbehinderte Wähler von einer Person, die sie sich selbst auswählen können, führen und sich bei der Wahlhandlung helfen lassen dürfen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12115763","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
