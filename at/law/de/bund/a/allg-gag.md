@@ -382,9 +382,9 @@ language_status: "official"
 (3) Kommen in der Hauptsache land- oder forstwirtschaftlichen Betrieben gewidmete Grundstücke in Betracht, so sind Ausfertigungen der in Absatz 1 bezeichneten Kundmachungen und Edikte auch an die zuständige Agrarbehörde sowie an die land- und forstwirtschaftliche Hauptkörperschaft zu übersenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12023767","since":"1930-04-07"} -->
+<!-- {"label":"§ 61","id":"NOR40046944","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 61. Bei Berechnung der in diesem Gesetze vorgesehenen Fristen dürfen Ferial-, Sonn- oder Feiertage sowie diejenigen Tage, während welcher eine bei dem Grundbuchsgerichte zu überreichende Schrift sich auf der Post befand, nicht abgerechnet werden.
+§ 61. Bei Berechnung der in diesem Gesetz vorgesehenen Fristen dürfen die Tage, während welcher eine bei dem Grundbuchsgericht zu überreichende Schrift sich auf der Post befand, nicht abgerechnet werden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12023768","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -457,3 +457,11 @@ language_status: "official"
 <!-- {"label":"§ 74","id":"NOR12023780","since":"1930-04-07"} -->
 
 § 74. Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046945","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 61, BGBl. Nr. 2/1930)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.

@@ -13,11 +13,11 @@ language_status: "official"
 # Kraftloserklärungsgesetz 1951
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12025219","since":"1951-04-26"} -->
+<!-- {"label":"§ 1","id":"NOR40046959","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Zulässigkeit des Aufgebotsverfahrens.
+**Zulässigkeit des Aufgebotsverfahrens.**
 § 1. (1) Urkunden, die abhanden gekommen oder vernichtet worden sind, können nach den folgenden Bestimmungen für kraftlos erklärt werden.
-(2) Auf das Verfahren finden die allgemeinen Anordnungen über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen Anwendung, insofern nicht im folgenden etwas anderes bestimmt ist. Der Antragsteller und andere Personen können unter Eid einvernommen werden.
+(2) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, richtet sich das Verfahren nach den allgemeinen Bestimmungen des Außerstreitgesetzes, ausgenommen die Bestimmungen über das Abänderungsverfahren.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12025220","since":"1951-04-26"} -->
@@ -58,11 +58,11 @@ Zulässigkeit des Aufgebotsverfahrens.
 - 5. die Ansage, daß nach fruchtlosem Ablauf der Frist die Urkunde für kraftlos erklärt wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12025224","since":"1951-04-26"} -->
+<!-- {"label":"§ 6","id":"NOR40046960","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Zustellung und Kundmachung des Ediktes.
-§ 6. (1) Das Edikt ist den Beteiligten zuzustellen, an der Gerichtstafel anzuschlagen und in die zur Veröffentlichung der amtlichen Bekanntmachungen des Gerichtes bestimmte Zeitung einmal einzuschalten. Im übrigen finden die Vorschriften des § 117 Abs. 2 der Zivilprozeßordnung sinngemäße Anwendung.
-(2) Betrifft das Edikt eine der im § 7 Z. 1 bezeichneten Urkunden, so ist ein Auszug auch in einem durch Verordnung bestimmten Anzeiger kundzumachen und diese Kundmachung bis zur Kraftloserklärung der Urkunde oder bis zur Einstellung des Verfahrens ohne Unterbrechung fortzusetzen. Diese Vorschrift findet auf Einlagebücher, Versicherungsscheine, Depotscheine, Pfandscheine und andere Urkunden, die nicht Gegenstand des regelmäßigen Verkehrs sind, keine Anwendung. (Verordnung BGBl. Nr. 265/1922, § 1 Abs. 1.)
+**Zustellung und Kundmachung des Ediktes.**
+§ 6. (1) Das Edikt ist den Beteiligten zuzustellen und sein Inhalt in die Ediktsdatei aufzunehmen. Im Übrigen ist § 117 Abs. 2 ZPO sinngemäß anzuwenden.
+(2) Betrifft das Edikt eine der im § 7 Z 1 bezeichneten Urkunden, so ist ein Auszug auch in einem durch Verordnung bestimmten Anzeiger kundzumachen und diese Kundmachung bis zur Kraftloserklärung der Urkunde oder bis zur Einstellung des Verfahrens ohne Unterbrechung fortzusetzen. Diese Vorschrift findet auf Einlagebücher, Versicherungsscheine, Depotscheine, Pfandscheine und andere Urkunden, die nicht Gegenstand des regelmäßigen Verkehrs sind, keine Anwendung.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12025225","since":"1951-04-26"} -->
@@ -75,10 +75,9 @@ Zustellung und Kundmachung des Ediktes.
 (Verordnung Deutsches RGBl. I S. 763/1931, § 42; Verordnung Deutsches RGBl. I S. 1428/1938, § 4, und Bundesgesetz BGBl. Nr. 90/1950, Art. I.)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12025226","since":"1951-04-26"} -->
+<!-- {"label":"§ 8","id":"NOR40046961","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 8. Die Aufgebotsfrist läuft vom Tag der ersten Kundmachung in der amtlichen Zeitung und, wenn es sich um eine der im § 7 Z. 1 bezeichneten Urkunden handelt, vom Tag der ersten Kundmachung im Anzeiger. Ist bei den im § 7 Z. 2 genannten Urkunden die bedungene Lagerzeit noch nicht abgelaufen, so läuft die Aufgebotsfrist vom ersten Tag nach Ablauf der Lagerzeit.
-(Verordnung Deutsches RGBl. I S. 763/1931, § 42; Verordnung Deutsches BGBl. I S. 1428/1938 § 4, und Bundesgesetz BGBl. Nr. 90/1950, Art. I.)
+§ 8. Die Aufgebotsfrist läuft vom Tag der Aufnahme des Edikts in die Ediktsdatei und, wenn es sich um eine der im § 7 Z 1 bezeichneten Urkunden handelt, vom Tag der ersten Kundmachung im Anzeiger. Ist bei den im § 7 Z 2 genannten Urkunden die bedungene Lagerzeit noch nicht abgelaufen, so läuft die Aufgebotsfrist vom ersten Tag nach Ablauf der Lagerzeit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12025227","since":"1951-04-26"} -->
@@ -98,18 +97,18 @@ Zustellung und Kundmachung des Ediktes.
 (3) Meldet sich der Inhaber und legt er die Urkunde vor, so ist dem Antragsteller vor Einstellung des Verfahrens die Einsicht der Urkunde binnen einer angemessenen First zu gestatten. Sonst ist zu diesem Zweck auf Antrag dem Inhaber die Vorlage der Urkunde an das aufbietende Gericht oder das Gericht des Ortes, an dem die Urkunde sich befindet, aufzutragen. Legt der angebliche Inhaber die Urkunde oder einen ausreichenden Nachweis der Innehabung nicht vor, so ist seine Anmeldung nicht weiter zu berücksichtigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12025229","since":"1951-04-26"} -->
+<!-- {"label":"§ 11","id":"NOR40046962","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Zweite Anfrage.
-§ 11. (1) Nach Ablauf der Aufgebotsfrist hat das Gericht auf Anmelden des Antragstellers den Verpflichteten zu befragen, ob nicht seit Beantwortung der ersten Anfrage auf Grund der Urkunde eine Leistung bewirkt oder eine Änderung der Urkunde (Umtausch, Umschreibung) vorgenommen worden ist. Die Anfrage unterbleibt, wenn eine nach Ablauf der Aufgebotsfrist ausgestellte glaubwürdige Erklärung des Verpflichteten über den Gegenstand der Anfrage vorgelegt wird.
+**Zweite Anfrage.**
+§ 11. (1) Nach Ablauf der Aufgebotsfrist hat das Gericht auf Antrag des Antragstellers den Verpflichteten zu befragen, ob nicht seit Beantwortung der ersten Anfrage auf Grund der Urkunde eine Leistung bewirkt oder eine Änderung der Urkunde (Umtausch, Umschreibung) vorgenommen worden ist. Die Anfrage unterbleibt, wenn eine nach Ablauf der Aufgebotsfrist ausgestellte glaubwürdige Erklärung des Verpflichteten über den Gegenstand der Anfrage vorgelegt wird.
 (2) Hat der Verpflichtete die Urkunde zur Gänze eingelöst, eine Änderung daran (Umtausch, Umschreibung) vorgenommen oder neue Zins-, Renten- oder Gewinnanteilscheine ausgefolgt, so ist das Verfahren einzustellen und der Antragsteller davon in Kenntnis zu setzen. Der Verpflichtete haftet für die schuldhafte Nichtbeachtung der Zahlungssperre.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12025230","since":"1951-04-26"} -->
+<!-- {"label":"§ 12","id":"NOR40046963","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Kraftloserklärung.
-§ 12. (1) Das Gericht kann vor der Kraftloserklärung weitere Erhebungen pflegen. Wird der Anspruch auf die Urkunde mit Klage geltend gemacht, so ist die Entscheidung über die Kraftloserklärung bis zur Beendigung des Rechtsstreites aufzuschieben.
-(2) Der Beschluß, mit dem die Urkunde für kraftlos erklärt wird, hat die im § 5 Abs. 2 Z. 1 und 2 bezeichneten Angaben und die Feststellung zu enthalten, daß die Aufgebotsfrist fruchtlos abgelaufen ist.
+**Kraftloserklärung.**
+§ 12. (1) Das Gericht kann vor der Kraftloserklärung weitere Erhebungen pflegen. Wird der Anspruch auf die Urkunde mit Klage geltend gemacht, so ist das Verfahren über die Kraftloserklärung bis zur Beendigung des Rechtsstreites zu unterbrechen.
+(2) Der Beschluß, mit dem die Urkunde für kraftlos erklärt wird, hat die im § 5 Abs. 2 Z 1 und 2 bezeichneten Angaben und die Feststellung zu enthalten, daß die Aufgebotsfrist fruchtlos abgelaufen ist.
 (3) Der Beschluß ist den Beteiligten zuzustellen. Die fortlaufende Kundmachung im Anzeiger ist einzustellen.
 
 ## § 13
@@ -176,3 +175,11 @@ Kraftloserklärung.
 <!-- {"label":"§ 20","id":"NOR12025238","since":"1951-04-26"} -->
 
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerien für Justiz, für Finanzen und für Inneres betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046965","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 1, 6, 8, 11, 12 und 19, BGBl. Nr. 86/1951)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.

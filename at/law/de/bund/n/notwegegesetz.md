@@ -13,9 +13,11 @@ language_status: "official"
 # Notwegegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12021359","since":"1913-01-18","amended_by":"BGBl. Nr. 7/1913"} -->
+<!-- {"label":"§ 1","id":"NOR40046868","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 1.
+**I. Abschnitt**
+**Anspruch auf Einräumung eines Notwegs**
+**§. 1.**
 Für eine Liegenschaft, welche der für die Zwecke einer ordentlichen Bewirtschaftung oder Benützung nöthigen Wegeverbindung mit dem öffentlichen Wegenetze entbehrt, sei es, dass eine Wegeverbindung gänzlich mangelt oder dass sie unzulänglich erscheint, kann der Eigenthümer in jenen Fällen, in denen für die Befriedigung des Wegebedürfnisses nicht die Voraussetzungen der Enteignung oder unentgeltlichen Gestattung nach §. 365 des allgemeinen bürgerlichen Gesetzbuches oder nach sonstigen hiefür erlassenen Gesetzen eintreten, die gerichtliche Einräumung eines Nothweges über fremde Liegenschaften nach Maßgabe dieses Gesetzes begehren.
 Für die Anwendung dieses Gesetzes wird unter dem Ausdrucke „Wegeverbindung“ eine Weganlage (ein gebahnter Weg), wie auch eine ohne den Bestand einer Weganlage ausgeübte Weggerechtigkeit verstanden.
 
@@ -66,109 +68,84 @@ Wenn es auf die Herstellung einer Weganlage ankommt, ist der Eigenthümer der zu
 Der Anspruch auf Einräumung eines Nothweges unterliegt nicht der Verjährung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12021367","since":"1985-12-01","amended_by":"BGBl. Nr. 81/1985"} -->
+<!-- {"label":"§ 9","id":"NOR40046869","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 9.
-Die Verhandlung über den Anspruch auf Einräumung eines Nothweges findet auf Einschreiten des Eigenthümers der nothleidenden Liegenschaft statt.
-Zur Verhandlung ist das Bezirksgericht (auch das städtisch-delegirte Bezirksgericht) berufen, in dessen Sprengel sich die nothleidende Liegenschaft befindet.
-Hiebei finden, sofern in diesem Gesetze nichts anderes angeordnet ist, die Grundsätze des Verfahrens außer Streitsachen Anwendung.
-In Bezug auf die Frage, ob und inwieweit öffentliche Rücksichten der Benützung eines bestimmten Grundstückes als Nothweg entgegenstehen (§. 4, Alinea 3), ist von dem Gerichte in jedem betreffenden Falle die Erklärung der zuständigen Verwaltungsbehörde einzuholen.
+**II. Abschnitt**
+**Verfahren**
+§ 9. (1) Das Verfahren auf Einräumung eines Notwegs ist auf Antrag des Eigentümers der notleidenden Liegenschaft einzuleiten.
+(2) Für das Verfahren ist das Bezirksgericht zuständig, in dessen Sprengel sich die notleidende Liegenschaft befindet.
+(3) Sofern in diesem Bundesgesetz nichts anderes bestimmt wird, richtet sich das Verfahren nach den allgemeinen Bestimmungen des Außerstreitgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12021368","since":"1896-08-04"} -->
+<!-- {"label":"§ 10","id":"NOR40046870","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 10.
-In dem Gesuche ist der beanspruchte Nothweg mit Angabe der Art und Richtung desselben unter Anführung der Catastralnummern und Culturgattungen der betreffenden Liegenschaften und mit Beisetzung des Namens, Standes und Wohnortes der Eigenthümer derselben zu bezeichnen, und sind die Gründe des gestellten Begehrens darzulegen. Wenn die Liegenschaften einen Gegenstand des Grundbuches bilden, sind auch die Grundbuchseinlagen anzuführen.
-Das Gesuch ist in so vielen Ausfertigungen anzubringen, dass jedem Eigenthümer der zu belastenden Liegenschaften ein Exemplar zugestellt und ein Exemplar bei Gericht zurückbehalten werden kann; überdies ist ein stempelfreies Exemplar behufs Zustellung an die politische Bezirksbehörde beizubringen.
-Für mehrere benachbarte Liegenschaften, bei welchen ein gleichartiges Bedürfnis nach einem Nothwege obwaltet, kann die Einräumung des Nothweges mittels eines einzigen Gesuches begehrt werden.
+§ 10. (1) Der Antrag hat zu enthalten:
+- 1. Angaben über die Art und die Lage des beanspruchten Notwegs,
+- 2. die Einlagezahl, die Grundstücksnummer und die Benützungsart der betroffenen Liegenschaften,
+- 3. die Namen, Anschriften und Geburtsdaten der Eigentümer dieser Liegenschaften sowie
+- 4. die Gründe des Begehrens.
+(2) Für mehrere Liegenschaften, bei denen ein gleichartiger Bedarf nach einem Notweg besteht, kann dessen Einräumung in einem Antrag begehrt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12021369","since":"1896-08-04"} -->
+<!-- {"label":"§ 11","id":"NOR40046871","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 11.
-Über das Gesuch hat sich das Gericht vorerst aus den öffentlichen Büchern die Überzeugung von der Richtigkeit der im Gesuche enthaltenen Angaben hinsichtlich der Eigenthumsverhältnisse der in Betracht kommenden Liegenschaften zu verschaffen und, wenn der Einleitung des Verfahrens kein Hindernis entgegensteht, eine Tagsetzung zur Verhandlung unter Vorladung aller Parteien anzuordnen. Die Vorladung der Eigenthümer der zu belastenden Liegenschaften erfolgt mit Beobachtung der Vorschriften, welche für die Zustellung zu eigenen Handen maßgebend sind.
-Von der Anordnung der Tagsatzung ist auch die politische Bezirksbehörde wegen der etwa in Betracht kommenden öffentlichen Rücksichten (§ 4. Alinea 3) in Kenntnis zu setzen. Diese hat, wenn sie in dem betreffenden Falle nicht selbst zur Wahrung des öffentlichen Interesses berufen ist, ungesäumt der zuständigen Verwaltungsbehörde entsprechende Mittheilung zu machen.
+§ 11. (1) Das Gericht hat von Amts wegen die Anmerkung der Einleitung des Verfahrens auf Einräumung eines Notwegs im Grundbuch auf der in Anspruch genommenen und der notleidenden Liegenschaft anzuordnen; dies gilt auch für den Fall der Einbeziehung einer weiteren Liegenschaft in das Verfahren (§ 12 Abs. 2).
+(2) Das Gericht hat über den Antrag mündlich zu verhandeln. Zur Tagsatzung sind alle Parteien zu laden.
+(3) Zur Frage, ob und inwieweit der Einräumung eines Notwegs öffentliche Rücksichten entgegenstehen (§ 4 Abs. 3), hat das Gericht eine Stellungnahme der Bezirksverwaltungsbehörde, in deren Sprengel sich die notleidende Liegenschaft befindet, einzuholen und diese zur mündlichen Verhandlung zu laden. Die Bezirksverwaltungsbehörde hat, wenn sie nicht selbst zur Wahrung der öffentlichen Rücksichten berufen ist, unverzüglich die zuständige Verwaltungsbehörde zu verständigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12021370","since":"1896-08-04"} -->
+<!-- {"label":"§ 12","id":"NOR40046872","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 12.
-Das Gericht hat alle für die Frage der Nothwendigkeit des Nothweges und dessen Gestaltung, sowie für die Feststellung der Entschädigung maßgebenden Verhältnisse unter Zuziehung von zwei Sachverständigen, in der Regel an Ort und Stelle, zu erheben.
-In ganz einfachen Fällen kann von der Vornahme einer Localerhebung Umgang genommen werden.
-In die Erhebung können auch solche Liegenschaften, welche der wegebedürftige Eigenthümer in seinem Gesuche nicht in Anspruch genommen hat, einbezogen werden, wofern sich deren Benützung zur zweckmäßigsten Gestaltung des Nothweges als erforderlich darstellt. In diesem Falle müssen die Eigenthümer der betreffenden Liegenschaften gleichfalls zur Verhandlung beigezogen werden.
+§ 12. (1) Das Gericht hat alle für die Begründung des Notwegs, für dessen Gestaltung und für die Feststellung der Entschädigung maßgebenden Verhältnisse unter Beiziehung eines mit den örtlichen und wirtschaftlichen Verhältnissen vertrauten Sachverständigen zu erheben.
+(2) In das Verfahren können auch Liegenschaften, die der Antragsteller in seinem Antrag nicht in Anspruch genommen hat, einbezogen werden, sofern deren Belastung zur zweckmäßigen Gestaltung des Notwegs erforderlich ist. Den Eigentümern dieser Liegenschaften sind der Antrag und die bisherigen Verfahrensergebnisse wie eine Klage zuzustellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12021371","since":"1896-08-04"} -->
+<!-- {"label":"§ 13","id":"NOR40046873","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 13.
-Als Sachverständige sind mit den in Frage kommenden wirtschaftlichen Verhältnissen vertraute ortskundige Männer zu verwenden. Die Namen derselben sind den Parteien bei der Vorladung zur Verhandlung bekanntzugeben.
-Die Parteien können etwaige Einwendungen hinsichtlich der Eignung oder Unbefangenheit der Sachverständigen bis zum Beginne der Verhandlung vorbringen. Diese Einwendungen sind, wenn sie dem Richter begründet erscheinen, zu berücksichtigen. An Stelle eines ausgeschiedenen Sachverständigen ist ohne Aufschub ein anderer Sachverständiger beizuziehen.
+§ 13. (1) Das Gericht hat über die Einräumung des Notwegs, über dessen Gestaltung sowie über die zu leistende Entschädigung und die Leistungsfrist (§ 14) zu entscheiden. Zugleich hat das Gericht über den Ersatz der Kosten durch den Eigentümer der notleidenden Liegenschaft (§ 25) abzusprechen.
+(2) Das Gericht hat den Notweg im Beschluss genau, allenfalls auch unter Bezugnahme auf eine Situationsskizze, darzustellen.
+(3) Erstreckt sich der Notweg über mehrere Liegenschaften, die im Eigentum verschiedener Personen stehen oder zu verschiedenen Grundstückskörpern gehören, so ist die Entschädigung für jede Liegenschaft gesondert zu bestimmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12021372","since":"1896-08-04"} -->
+<!-- {"label":"§ 14","id":"NOR40046874","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 14.
-Die Sachverständigen sind vor Beginn der Erhebung in Eid zu nehmen, falls nicht auf die Beeidigung von allen Parteien verzichtet wird.
-Dieselben haben nach genauer Prüfung der Sachlage ihr Gutachten über den einzuräumenden Nothweg und über die zu leistende Entschädigung abzugeben.
-Jeder Sachverständige ist verpflichtet, die thatsächlichen Voraussetzungen und übrigen Grundlagen, auf denen sein Gutachten beruht, anzugeben.
+§ 14. Die Leistungsfrist für die Zahlung der Entschädigung beträgt vier Wochen ab Rechtskraft des Beschlusses. Sofern dies aber für den Eigentümer der notleidenden Liegenschaft eine besondere Härte nach sich zieht, kann das Gericht auf seinen Antrag die Leistungsfrist auf bis zu drei Jahre ab Rechtskraft des Beschlusses verlängern. In diesem Fall hat das Gericht eine angemessene Verzinsung der Entschädigung festzusetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12021373","since":"1896-08-04"} -->
+<!-- {"label":"§ 15","id":"NOR40046875","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 15.
-Das Gericht hat mit Rücksicht auf die Ergebnisse der Verhandlung, unbeschadet der Bestimmung des §. 9, Alinea 4, über den einzuräumenden Nothweg und über die zu leistende Entschädigung nach freier Überzeugung, ohne an Beweisregeln gebunden zu sein, zu entscheiden, jedoch die Umstände, welche für seine Überzeugung maßgebend gewesen sind, in der Begründung der Entscheidung darzulegen.
-Zugleich ist über die Tragung der Kosten des Verfahrens (§. 25) zu erkennen.
-Die Darstellung des eingeräumten Nothweges hat möglichst genau, nöthigenfalls unter Bezugnahme auf eine anzufertigende Situationsskizze, zu geschehen.
-Erstreckt sich der Nothweg über mehrere Parcellen, welche im Eigenthume verschiedener Personen stehen, beziehungsweise zu verschiedenen Grundbuchskörpern gehören, so ist die Entschädigung für jeden Eigenthümer, beziehungsweise für jede Gruppe der betreffenden, nach Grundbuchskörpern zu scheidenden Parcellen insbesondere festzustellen.
-Die Frist zur Bezahlung des Entschädigungsbetrages beträgt vier Wochen nach Eintritt der Rechtskraft der Entscheidung. Auf Ansuchen des Verpflichteten ist jedoch demselben von dem Gerichte eine weitere Frist, und zwar bis zu drei Jahren nach Eintritt der Rechtskraft der Entscheidung, gegen mittlerweilige Verzinsung des Entschädigungsbetrages festzusetzen.
-Die Entscheidung ist den Parteien mit Beobachtung der Vorschriften, welche über die Zustellung zu eigenen Handen bestehen, zuzustellen.
+§ 15. Nach Ablauf von vier Wochen nach Rechtskraft des Beschlusses über die Einräumung des Notwegs hat das Gericht von Amts wegen die Eintragung des Notwegs in das Grundbuch zu veranlassen. Die Eintragung des Notwegs ist jedoch sogleich nach Rechtskraft des Beschlusses zu veranlassen, wenn dafür keine Entschädigung bestimmt worden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12021374","since":"1985-12-01","amended_by":"BGBl. Nr. 81/1985"} -->
+<!-- {"label":"§ 16","id":"NOR40046876","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 16.
-Die Entscheidung des Gerichtes kann nur mittels des Rechtsmittels des Recurses angefochten werden.
-Die Recursfrist beträgt 14 Tage.
-Der Recurs ist in so vielen Ausfertigungen anzubringen, dass ein Exemplar bei Gericht zurückbehalten und je ein Exemplar denjenigen Gegnern des Beschwerdeführers, deren Interesse durch die Beschwerde berührt erscheint, zugestellt werden kann. Den letzteren bleibt freigestellt, ihre Äußerung über den Recurs binnen 14 Tagen zu überreichen.
-Nach Einlangen dieser Äußerungen, beziehungsweise nach fruchtlosem Ablaufe der hiefür bestimmten vierzehntägigen Frist, sind die Acten dem Gerichte zweiter Instanz von amtswegen vorzulegen.
-Die vorstehenden Bestimmungen gelten auch für die Anfechtung der Entscheidung des Gerichtes zweiter Instanz.
-(Anm.: Abs. 6 wurde aufgehoben durch VfGH, BGBl. Nr. 81/1985.) Insoweit einem gerichtlichen Erkenntnisse die Erklärung des
-zuständigen Ministeriums über jene Frage zugrundeliegt, findet ein Recurs dagegen nicht statt.
-Das Betreten des ordentlichen Rechtweges zur Geltendmachung von Ansprüchen, über welche in dem durch dieses Gesetz geregelten Verfahren zu entscheiden ist, ist unzulässig.
+§ 16. Sofern dem Gericht nicht innerhalb von vier Wochen nach Rechtskraft des Beschlusses die Berichtigung oder Hinterlegung (§ 22) der Entschädigung samt Zinsen nachgewiesen wird, hat es zugleich mit der Eintragung des Notwegs von Amts wegen die Eintragung eines Pfandrechts für die Entschädigung samt Zinsen auf der notleidenden Liegenschaft zu veranlassen. Dabei ist der einzutragende Betrag als eine aus Anlass der gerichtlichen Einräumung eines Notwegs bestimmte Entschädigung zu bezeichnen. Auch ist die Liegenschaft, auf der dieser Notweg eingeräumt wird, mit Einlagezahl und Grundstücksnummer anzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12021375","since":"1896-08-04"} -->
+<!-- {"label":"§ 17","id":"NOR40046877","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 17
-Findet laut rechtskräftiger Entscheidung die Einräumung eines Nothweges gegen Entschädigung statt, so hat das Gericht nach Ablauf von vier Wochen nach eingetretener Rechtskraft auf Grundlage der Entscheidung von amtswegen die entsprechende grundbücherliche Eintragung des Nothweges in Gemäßheit der Grundbuchsvorschriften zu veranlassen und zugleich auch die grundbücherliche Einverleibung des Pfandrechtes für den zuerkannten Entschädigungsbetrag sammt Zinsen auf die nothwegeberechtigte Liegenschaft und, wenn diese in dem Zeitpunkte der Grundbuchsamtshandlung mit anderen Liegenschaften zu einem Grundbuchskörper vereint ist, auf den ganzen Grundbuchskörper zu verfügen. Hiebei ist der zur Eintragung gelangende Betrag ausdrücklich als ein aus Anlass der gerichtlichen Einräumung eines Nothweges festgestellter Entschädigungsbetrag zu bezeichnen und ist die Liegenschaft, für welche derselbe festgestellt wurde, mit Catastralnummer und Grundbuchseinlage anzuführen.
-Ist die nothwegeberechtigte Liegenschaft in ein Grundbuch nicht aufgenommen, so ist behufs Begründung des Pfandrechtes für den Entschädigungsbetrag sammt Zinsen die pfandweise Beschreibung der Liegenschaft von amtswegen vorzunehem.
-Wird jedoch dem Gerichte innerhalb der erwähnten Frist von vier Wochen die mittlerweile bereits erfolgte Berichtigung, beziehungsweise gerichtliche Hinterlegung des Entschädigungsbetrages sammt entfallenden Zinsen (§. 22) dargethan, so entfällt die im ersten und zweiten Absatze dieses Paragraphen angeordnete Sicherstellung der Entschädigung. In solchem Falle hat der die Eintragung des Nothweges verfügende Grundbuchsbescheid eine Bezugnahme auf die dargethane Berichtigung, beziehungsweise gerichtliche Hinterlegung des Entschädigungsbetrages sammt Zinsen zu enthalten.
-Wurde mit der rechtskräftigen Entscheidung ein Nothweg eingeräumt, aber eine Entschädigung hiefür nicht zuerkannt, so ist die im ersten Absatze dieses Paragraphen angeordnete grundbücherliche Eintragung des Nothweges sogleich nach Rechtskraft der Entscheidung zu veranlassen.
+§ 17. Erlangt das Gericht während des Verfahrens Kenntnis von Änderungen der Eigentumsverhältnisse an den betroffenen Liegenschaften, so hat es die neuen Eigentümer vom Verfahren zu verständigen. Diesen sind der Antrag und die bisherigen Verfahrensergebnisse wie eine Klage zuzustellen. Die neuen Eigentümer können an Stelle ihrer Rechtsvorgänger mit Zustimmung der Parteien in das Verfahren eintreten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12021376","since":"1896-08-04"} -->
+<!-- {"label":"§ 18","id":"NOR40046878","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 18.
-Erlangt das Gericht Kenntnis von Änderungen in der Person des Eigenthümers, welche nach Einleitung des Verfahrens hinsichtlich der Einräumung des Nothweges bei den betreffenden Liegenschaften eigetreten sind, so hat dasselbe diese Änderungen behufs Eintrittes der neuen Eigenthümer in das weitere Verfahren an Stelle ihrer Rechtsvorgänger zu berücksichtigen.
-In jedem Falle ist die durch die gerichtliche Entscheidung geschaffene Rechtslage, wofern nach Einleitung des Verfahrens Eigenthumsänderungen vorfallen, auch für die Rechtsnachfolger der in der Entscheidung genannten Parteien, und zwar selbst dann verbindlich, wenn diese das Eigenthum auf Grund einer gerichtlichen Versteigerung erworben haben. Es steht hienach den im §. 17 vorgeschriebenen Amtshandlungen ein mittlerweile eingetretener Wechsel im Eigenthume der betreffenden Liegenschaften nicht im Wege. Jedoch ist derjenige, welcher eine dieser Liegenschaften vor der gerichtlichen Verständigung von der Grundbuchsamtshandlung, beziehungsweise Liegenschaftspfändung ohne Kenntnis des hinsichtlich des Nothweges eingeleiteten Verfahrens im Vertragswege erworben hat, berechtigt, von dem Vertrage zurückzutreten, worüber er sich aber binnen der Frist, welche ihm zum Recurse gegen den bezüglichen Gerichtsbescheid offensteht, der anderen Vertragspartei zu erklären hat.
+§ 18. Die durch den Beschluss des Gerichtes geschaffene Rechtslage ist auch für die Rechtsnachfolger der im Beschluss genannten Parteien verbindlich. Dies gilt auch dann, wenn die Rechtsnachfolger das Eigentum auf Grund einer gerichtlichen Versteigerung erworben haben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12021377","since":"1896-08-04"} -->
+<!-- {"label":"§ 19","id":"NOR40046879","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 19.
-Wo Verfachbücher bestehen, finden mit Rücksicht auf die zu bewirkende Verfachung der gerichtlichen Entscheidung die Bestimmungen der §§. 17 und 18 sinngemäße Anwendung.
+§ 19. Der grundbücherlichen Eintragung eines Notwegs und eines Pfandrechts für die vom Gericht bestimmte Entschädigung (§§ 15 und 16) steht ein mittlerweile eingetretener Wechsel im Eigentum der betroffenen Liegenschaften nicht entgegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12021378","since":"1896-08-04"} -->
+<!-- {"label":"§ 20","id":"NOR40046880","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 20.
-Nothwegedienstbarkeiten sind im Falle einer Zwangsveräußerung des dienstbaren Gutes als eine Last dieses Gutes aufrechtzuerhalten und an den neuen Erwerber ohne Anrechnung auf den Kaufpreis zu überweisen.
+§ 20. Notwegedienstbarkeiten sind im Fall der Zwangsversteigerung der belasteten Liegenschaft vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12021379","since":"1896-08-04"} -->
+<!-- {"label":"§ 21","id":"NOR40046881","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 21.
-Dem pfandrechtlich sichergestellten Entschädigungsbetrage gebührt der Vorrang vor allen anderen auf dem Pfandobjecte haftenden Forderungen nach den landesfürstlichen Steuern und sonstigen öffentlichen Abgaben.
+**§. 21.**
+Dem pfandrechtlich sichergestellten Entschädigungsbetrage gebührt der Vorrang vor allen anderen auf dem Pfandobjecte haftenden Forderungen nach den Steuern und sonstigen öffentlichen Abgaben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12021380","since":"1896-08-04"} -->
@@ -194,18 +171,17 @@ In gleicher Weise ist auf Ansuchen des Eigenthümers der mit der Nothwegeservitu
 Anstatt der aufgehobenen Wegeservitut ist auf Verlangen des wegebedürftigen Eigenthümers zugleich ein anderer Nothweg festzustellen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12021383","since":"1896-08-04"} -->
+<!-- {"label":"§ 25","id":"NOR40046882","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 25.
-Die Kosten des in diesem Gesetze geregelten Verfahrens sind von dem des Nothweges bedürftigen Grundeigenthümer zu bestreiten, soweit sie nicht durch ein ungerechtfertigtes Einschreiten einer Gegenpartei hervorgerufen wurden.
+**§. 25.**
+(1) Die zur zweckentsprechenden Rechtsverfolgung oder -verteidigung notwendigen Kosten des Verfahrens zur Einräumung oder Erweiterung eines Notwegs sind einschließlich der Kosten der rechtsfreundlichen Vertretung vom Eigentümer des notleidenden Grundstücks zu ersetzen.
 Die durch Intervention der Verwaltungsbehörden wegen Wahrung der öffentlichen Rücksichten (§. 4, Alinea 3) etwa erwachsenen Kosten fallen nicht dem Grundeigenthümer zur Last.
 In den im §. 24 vorgesehenen Fällen der späteren Aufhebung einer Nothwegeservitut hat das Gericht mit Rücksichtnahme auf den Vortheil, welcher jeder Partei nach dem Ergebnisse des Verfahrens erwächst, über die Tragung der Kosten durch die Parteien nach Billigkeit zu erkennen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12021384","since":"1896-08-04"} -->
+<!-- {"label":"§ 26","id":"NOR40046883","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 26
-Insoweit die in Gemäßheit dieses Gesetzes ergangenen rechtskräftigen Entscheidungen einer zwangsweisen Vollstreckung bedürfen, kann auf Grund derselben die Execution nach den Vorschriften des Verfahrens in Streitsachen geführt werden.
+§ 26. Die auf Grund dieses Bundesgesetzes ergangenen Beschlüsse sind nach den Bestimmungen der Exekutionsordnung zu vollstrecken.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12021385","since":"1896-08-04"} -->
@@ -214,14 +190,24 @@ Insoweit die in Gemäßheit dieses Gesetzes ergangenen rechtskräftigen Entschei
 Die gerichtlich erlegte Entschädigung ist von der Entrichtung der Verwahrungsgebühr befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12021386","since":"1896-08-04"} -->
+<!-- {"label":"§ 28","id":"NOR40046884","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 28.
+**III. Abschnitt**
+**Schlussbestimmungen**
+**§. 28.**
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
-Mit dem Vollzuge desselben sind Meine Minister der Justiz, des Innern und der Finanzen beauftragt.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40046885","since":"2003-12-13","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 29. (1) Die Überschrift zu § 1, die §§ 9 bis 20 samt Überschrift, die §§ 21, 25, 26 und 28 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft.
 (2) Die §§ 9 bis 20, 25 und 26 sind in der im Abs. 1 genannten Fassung auf Verfahren anzuwenden, bei denen der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht worden ist. Zu diesem Zeitpunkt bereits anhängige Verfahren sind nach den bis dahin geltenden Bestimmungen zu Ende zu führen.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046886","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 1, 9, 10, 11, 12, 13, 14, 15, 16 17, 18, 19, 20, 21, 25, 26, 28 und 29, RGBl. Nr. 140/1896)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
