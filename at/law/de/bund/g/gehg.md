@@ -1292,7 +1292,7 @@ die an allgemeinbildenden Pflichtschulen ganzjährig mit der Erteilung übungssc
 Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer ununterbrochen durch mindestens zehn Jahre in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12101781","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 59b","id":"NOR12102465","since":"1985-09-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
 § 59b. (1) Im Polytechnischen Lehrgang gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch bzw. Mathematik
@@ -2441,7 +2441,7 @@ Artikel V
 - 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161408","since":"1984-09-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161430","since":"1985-09-01"} -->
 
 Artikel VI
 (Anm.: Bis 31.12.1984 zu § 59 Abs. 14a GG 1956, ab 1.1.1985 zu
@@ -2456,23 +2456,22 @@ lit. a und Z 3 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fa
 (4) (Anm.: Zu § 41 Abs. 2 VBG)
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161343","since":"1983-09-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161431","since":"1985-09-01"} -->
 
 Artikel VII
 (Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
 Sind die Beträge, die sich gemäß Art. V Abs. 2 ... für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161339","since":"1981-07-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161416","since":"1985-09-01"} -->
 
-**Artikel VIII**
-**(Anm.: aus BGBl. Nr. 565/1981, zu § 12a, BGBl. Nr. 54/1956)**
-(1) Bei Beamten, die
-- 1. vor dem 1. Juli 1981 in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe überstellt worden sind,
-- 2. unmittelbar vor dieser Überstellung Anspruch auf ein Gehalt der Dienstklassen I, II oder III oder der Gehaltsstufe 1 oder 2 (bei Beamten der Verwendungsgruppe W 3 auch einer höheren Gehaltsstufe) der Dienstklasse IV hatten und
-- 3. im Juni 1981 auf Grund dieser Überstellung Anspruch auf eine Ergänzungszulage nach § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 hatten,
-ist ab 1. Juli 1981 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 weiterhin von dem im Juni 1981 zugrunde gelegten bisherigen Gehalt (zuzüglich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen ausgenommen die Verwendungszulage) auszugehen.
-(2) Das bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich das ab 1. Jänner 1981 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
+Artikel VIII
+(Anm.: Zu § 59b Abs.1 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956)
+(1) In der Zeit vom 1. September 1985 bis zum 31. August 1986 ist § 59b Abs. 1 Z 2 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator die Unterrichtstätigkeit der Lehrer zwar nicht für die dort vorgesehenen fünf bis elf Schülergruppen, sondern lediglich für drei Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 60 vH der dort vorgesehenen Dienstzulage.
+(2) In der Zeit vom 1. September 1985 bis zum 31. August 1988 ist § 59b Abs. 1 Z 2 lit. a des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator die Unterrichtstätigkeit der Lehrer zwar nicht für die dort vorgesehenen fünf bis elf Schülergruppen, sondern lediglich für vier Schülergruppen zu koordinieren hat. Die Dienstzulage beträgt in diesem Fall 80 vH der dort vorgesehenen Dienstzulage.
+(3) Ergeben sich bei der Anwendung der Abs. 1 oder 2 Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden, ergeben sich Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(4) In der Zeit vom 1. September 1987 bis zum 31. August 1988 ist § 59b Abs. 1 Z 2 lit. b und d des Gehaltsgesetzes 1956 auch dann anzuwenden, wenn der Fachkoordinator die Unterrichtstätigkeit der Lehrer zwar nicht in den dort vorgesehenen vier Schulstufen, sondern lediglich in drei Schulstufen zu koordinieren hat.
+(5) § 59b des Gehaltsgesetzes 1956 ist auf jene Fachkoordinatoren, die für ihre Fachkoordinatorentätigkeit eine Abgeltung nach den Verordnungen BGBl. Nr. 104/1976 oder BGBl. Nr. 484/1977 erhalten, nicht anzuwenden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161412","since":"1985-02-01"} -->
