@@ -45,7 +45,7 @@ Bezüge
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12105133","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 4","id":"NOR12105705","since":"1990-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Haushaltszulage
 § 4. (1) Die Haushaltszulage besteht aus dem Grundbetrag und den Steigerungsbeträgen.
@@ -122,18 +122,19 @@ Auszahlung
 (3) Der Beamte, dessen Übertritt in den Ruhestand durch die Bundesregierung aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103999","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 10","id":"NOR12104503","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 § 10. (1) Die Vorrückung wird gehemmt
-- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
+- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt;
+der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
-- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während eines Karenzurlaubes nach den §§ 15 bis 15b des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder nach den §§ 2 bis 5 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht ein.
+- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während eines Karenzurlaubes nach den §§ 15 bis 15b und 15d des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, oder nach den §§ 2 bis 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht ein.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12105706","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
+<!-- {"label":"§ 12","id":"NOR12105707","since":"1990-07-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -369,7 +370,7 @@ Gefahrenzulage
 (2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12096360","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+<!-- {"label":"§ 20","id":"NOR12104570","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Aufwandsentschädigung
 § 20. (1) Der Beamte hat Anspruch auf Ersatz des Mehraufwandes, der ihm in Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes notwendigerweise entstanden ist.
@@ -445,26 +446,21 @@ Besoldung der im Ausland verwendeten Beamten
 (7) Die Abs. 1 bis 6 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12104003","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 22","id":"NOR12104505","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Pensionsbeitrag
-§ 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes
-bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
-(2) Der Pensionsbeitrag beträgt 10,0 vH der Bemessungsgrundlage.
-Diese besteht aus
+§ 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
+(2) Der Pensionsbeitrag beträgt 10,0 vH der Bemessungsgrundlage. Diese besteht aus
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
 - 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
 die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamt auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 bis 3 genannten Geldleistungen entsprechen. Für Zeiträume, in denen die Wochendienstzeit des Beamten nach den §§ 50a und 50b BDG 1979 herabgesetzt ist, umfaßt die Bemessungsgrundlage die in Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 13 Abs. 10 und 11 ergibt.
-(3) Der Pensionsbeitrag ist von den Bezügen des Beamten
-einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren.
-(4) Für jene Kalendermonate der ruhegenußfähigen
-Bundesdienstzeit, in denen der Beamte wegen
-- 1. Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG oder
-- 2. Präsenz- oder Zivildienstes keinen Anspruch auf Bezüge hat, ist
-kein Pensionsbeitrag zu leisten.
-(5) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte
-nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
+(3) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren.
+(4) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte wegen
+- 1. Karenzurlaubes nach den §§ 15 bis 15 b und 15 d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder nach § 75 a BDG 1979 oder
+- 2. Präsenz- oder Zivildienstes
+keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
+(5) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12096053","since":"1970-08-08","amended_by":"BGBl. Nr. 245/1970"} -->
@@ -533,7 +529,7 @@ Vergütung für Nebentätigkeit
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12104005","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 26","id":"NOR12104558","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Abfertigung
 § 26. (1) Dem Beamten der ohne Anspruch auf einen laufenden Ruhegenuß aus dem Dienststand ausscheidet, gebührt eine Abfertigung.
@@ -733,7 +729,7 @@ Beförderung
 (3) Ist bei einer Überstellung nach § 12a Abs. 6 oder 7 die bisherige Dienstklasse des Beamten in der neuen Verwendungsgruppe nicht mehr durch Zeitvorrückung erreichbar, so gebühren dem Beamten die höchste Gehaltsstufe der Dienstklasse, die in der niedrigeren Verwendungsgruppe noch durch Zeitvorrückung erreichbar ist, und die entsprechende Dienstalterszulage.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12103728","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 38","id":"NOR12104559","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Exekutivdienstzulage
 § 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt,
@@ -2063,7 +2059,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR12104084","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"§ 82c","id":"NOR12104566","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
 Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -2741,6 +2737,25 @@ Artikel XXI
 (3) (Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. XII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
 (4) (Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes 1956, BGBl. Nr. 54) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tag seiner Kundmachung erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 (5) (Anm.: Vollziehungsklausel)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12161523","since":"1990-07-01"} -->
+
+**Artikel XXIV**
+**Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. Nr. 408/1990, zu §§ 10, 12, 22, BGBl. Nr. 54/1956)**
+(1) Die Art. I bis VIII und die Art. XI bis XXII treten mit 1. Juli 1990 in Kraft, soweit Abs. 3 nichts anderes bestimmt.
+(Anm.: Abs. 2 betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
+(3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(Anm.: Abs. 4 Inkrafttretensbestimmung)
+(5) Abs. 3 gilt nicht für die Anwendung
+- 1. des § 22 Abs. 4 des Gehaltsgesetzes 1956 auf Karenzurlaube nach § 75a BDG 1979 und
+- 2. der §§ 76 und 81 der Bundesforste-Dienstordnung 1986 auf Karenzurlaube nach § 56a der Bundesforste-Dienstordnung 1986.
+(Anm.: Abs. 6 betrifft das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86/1948, sowie die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298/1986)
+(Anm.: Abs. 7 betrifft das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955)
+(Anm.: Abs. 8 betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
+(Anm.: Abs. 9 Inkrafttretensbestimmung)
+(Anm.: Abs. 10 und 11 Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12098113","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
