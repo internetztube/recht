@@ -142,11 +142,14 @@ Dienstvertrag
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12106071","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 4a","id":"NOR12110524","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Besorgung von Aufgaben der europäischen
-Integration
-§ 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit der Besorgung der Aufgaben der europäischen Integration eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, sind Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft sowie einer Eignungsausbildung zu berücksichtigen.
+Befristung von Dienstverhältnissen in besonderen Fällen
+§ 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit
+- 1. der Besorgung der Aufgaben der europäischen Integration oder
+- 2. Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organes oder
+- 3. einer Zuweisung gemäß Art. 30 Abs. 5 B-VG nach dem 1. Mai 1995
+eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als eine Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, sind Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft sowie einer Eignungsausbildung zu berücksichtigen.
 (2) Abs. 1 gilt auch für vertragliche Dienstverhältnisse zum Bund, auf die die Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind.
 
 ## § 5
@@ -1645,7 +1648,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110116","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110547","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1670,6 +1673,9 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 1. § 26 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1994,
 - 2. § 26 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Juli 1994,
 - 3. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2 , § 26 Abs. 2 Z 5 lit. a, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 54 Abs. 1, § 61 Abs. 1 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 mit 1. Jänner 1995.
+(9) In der Fassung des Bundesgesetzes BGBl. 297/1995 treten in Kraft:
+- 1. § 8a Abs. 1 und 2, § 16 samt Überschrift, § 17 Abs. 5, § 18 Abs. 1 und 4, § 21, § 22 Abs. 1, § 24 Abs. 1, 2, 3 und 7, § 26 Abs. 1 bis 4, 6 und 7, § 28a Abs. 2, § 28b Abs. 2, § 29 Abs. 4, § 29b Abs. 6, § 29e Abs. 6 Z 2 lit. a, § 35 Abs. 3e Z 1 und 2 und Abs. 4 und 6, § 41 Abs. 3, § 46 Abs. 2 und 3, § 49 Abs. 3, § 56 Abs. 2 und 3, § 57 Abs. 1 und die §§ 72a und 72b samt Überschriften mit 1. Mai 1995,
+- 2. § 45 Abs. 2 mit 1. September 1995.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
