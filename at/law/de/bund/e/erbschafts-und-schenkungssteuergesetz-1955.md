@@ -119,27 +119,27 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 (2) Im Falle des § 3 Abs. 1 Z. 8 gilt als Geschenkgeber der zuletzt Berechtigte; in den Fällen des § 2 Abs. 2 Z. 1 und § 3 Abs. 1 Z. 7 ist der Besteuerung das Verwandtschaftsverhältnis des nach der Stiftungsurkunde entferntest Berechtigten zu dem Erblasser oder Geschenkgeber zugrunde zu legen, sofern die Stiftung wesentlich im Interesse einer Familie oder bestimmter Familien gemacht ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40013790","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40019028","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **3. Berechnung der Steuer.**
 § 8. (1) Die Steuer beträgt bei Erwerben
 | bis einschließlich | in der Steuerklasse |
-| Schilling | I | II | III | IV | V |
-| 100.000 | 2 | 4 | 6 | 8 | 14 |
-| 200.000 | 2.5 | 5 | 7.5 | 10 | 16 |
-| 400.000 | 3 | 6 | 9 | 12 | 18 |
-| 600.000 | 3.5 | 7 | 10.5 | 14 | 20 |
-| 800.000 | 4 | 8 | 12 | 16 | 22 |
-| 1,000.000 | 5 | 10 | 15 | 20 | 26 |
-| 1,500.000 | 6 | 12 | 18 | 24 | 30 |
-| 2,000.000 | 7 | 14 | 21 | 28 | 34 |
-| 3,000.000 | 8 | 16 | 24 | 32 | 38 |
-| 5,000.000 | 9 | 18 | 27 | 36 | 42 |
-| 10,000.000 | 10 | 20 | 30 | 40 | 46 |
-| 15,000.000 | 11 | 21 | 32 | 42 | 48 |
-| 20,000.000 | 12 | 22 | 34 | 44 | 51 |
-| 40,000.000 | 13 | 23 | 36 | 46 | 54 |
-| 60,000.000 | 14 | 24 | 38 | 48 | 57 |
+| Euro | I | II | III | IV | V |
+| 7 300 | 2 | 4 | 6 | 8 | 14 |
+| 14 600 | 2.5 | 5 | 7.5 | 10 | 16 |
+| 29 200 | 3 | 6 | 9 | 12 | 18 |
+| 43 800 | 3.5 | 7 | 10.5 | 14 | 20 |
+| 58 400 | 4 | 8 | 12 | 16 | 22 |
+| 73 000 | 5 | 10 | 15 | 20 | 26 |
+| 109 500 | 6 | 12 | 18 | 24 | 30 |
+| 146 000 | 7 | 14 | 21 | 28 | 34 |
+| 219 000 | 8 | 16 | 24 | 32 | 38 |
+| 365 000 | 9 | 18 | 27 | 36 | 42 |
+| 730 000 | 10 | 20 | 30 | 40 | 46 |
+| 1 095 000 | 11 | 21 | 32 | 42 | 48 |
+| 1 460 000 | 12 | 22 | 34 | 44 | 51 |
+| 2 920 000 | 13 | 23 | 36 | 46 | 54 |
+| 4 380 000 | 14 | 24 | 38 | 48 | 57 |
 | und darüber | 15 | 25 | 40 | 50 | 60 |
 | v. H. des Erwerbes. |
 (2) Die Steuer nach Abs. 1 ist in der Weise zu berechnen, daß von dem Wertbetrag des Erwerbes nach Abzug der Steuer nicht weniger erübrigt wird, als von dem höchsten Wertbetrage der nächstniedrigeren Stufe des Tarifes nach Abzug der nach dieser entfallenden Steuer.
@@ -152,7 +152,7 @@ Alle übrigen Erwerber und die Zweckzuwendungen.
 - b) an andere Personen um 3,5 vH
 des Wertes der durch die Zuwendung erworbenen Grundstücke.
 (5) Die sich nach den Abs. 1, 2 und 4 oder nach den Abs. 3 und 4 ergebende Steuer darf im Falle des Abs. 4 lit. a nicht weniger als 2 vH, im Falle des Abs. 4 lit. b nicht weniger als 3,5 vH des Wertes der erworbenen Grundstücke betragen.
-(6) Wird durch die Zuwendung auch land- und forstwirtschaftliches Vermögen erworben, so ermäßigt sich die nach den Abs. 1, 2 und 4 errechnete Steuer, soweit sie auf land- und forstwirtschaftliches Vermögen entfällt, um 1500 S.
+(6) Wird durch die Zuwendung auch land- und forstwirtschaftliches Vermögen erworben, so ermäßigt sich die nach den Abs. 1, 2 und 4 errechnete Steuer, soweit sie auf land- und forstwirtschaftliches Vermögen entfällt, um 110 Euro.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12042599","since":"1955-07-15"} -->
@@ -193,39 +193,39 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) In den Fällen des Abs. 1 Z. 1 lit. a kann das Finanzamt vor Entstehung der Steuerschuld Sicherheitsleistung aus dem Nachlaß verlangen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12042603","since":"1955-07-15"} -->
+<!-- {"label":"§ 13","id":"NOR40019029","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 § 13. (1) Steuerschuldner ist der Erwerber, bei einer Schenkung auch der Geschenkgeber und bei einer Zweckzuwendung der mit der Ausführung der Zuwendung Beschwerte.
 (2) Neben den im Abs. 1 Genannten haftet der Nachlaß sowie jeder Erbe in Höhe des Wertes des aus der Erbschaft Empfangenen für die Steuer der am Erbfall Beteiligten als Gesamtschuldner.
 (3) Der Vorerbe hat die durch die Vorerbschaft veranlaßte Steuer aus den Mitteln der Vorerbschaft zu entrichten.
 (4) Haben Erben, gesetzliche Vertreter oder Bevollmächtigte der Erben, Testamentsvollstrecker, Nachlaßpfleger oder Nachlaßverwalter den Nachlaß oder Teile desselben vor der Berichtigung oder Sicherstellung der Steuer anderen Personen ausgehändigt, so haften diese Personen in Höhe des aus der Erbschaft Empfangenen persönlich für die Steuer, es sei denn, daß sie zur Zeit der Empfangnahme in gutem Glauben sind. Sie sind nicht in gutem Glauben, wenn ihnen bekannt oder infolge grober Fahrlässigkeit unbekannt ist, daß die Steuer weder entrichtet noch sichergestellt ist.
-(5) Versicherungsunternehmen, die vor Berichtigung oder Sicherstellung der Steuer die von ihnen zu leistende Versicherungssumme oder Leibrente in das Ausland zahlen oder ausländischen Berechtigten zur Verfügung stellen, haften in Höhe des herausgegebenen Betrages für die Steuer, soweit dieser 3000 S übersteigt. Das gleiche gilt für Personen, in deren Gewahrsam sich Vermögen des Erblassers befindet, soweit sie das Vermögen vorsätzlich oder fahrlässig vor Berichtigung oder Sicherstellung der Steuer in das Ausland bringen oder ausländischen Berechtigten zur Verfügung stellen.
+(5) Versicherungsunternehmen, die vor Berichtigung oder Sicherstellung der Steuer die von ihnen zu leistende Versicherungssumme oder Leibrente in das Ausland zahlen oder ausländischen Berechtigten zur Verfügung stellen, haften in Höhe des herausgegebenen Betrages für die Steuer, soweit dieser 220 Euro übersteigt. Das gleiche gilt für Personen, in deren Gewahrsam sich Vermögen des Erblassers befindet, soweit sie das Vermögen vorsätzlich oder fahrlässig vor Berichtigung oder Sicherstellung der Steuer in das Ausland bringen oder ausländischen Berechtigten zur Verfügung stellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12048441","since":"1985-12-21","amended_by":"BGBl. Nr. 557/1985"} -->
+<!-- {"label":"§ 14","id":"NOR40019031","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **5. Befreiungen und Ermäßigungen.**
 § 14. (1) Bei der Berechnung der Steuer nach § 8 Abs. 1 oder § 8 Abs. 3 bleibt bei jedem Erwerb steuerfrei:
-- 1. für Personen der Steuerklasse I oder II ein Betrag von 30.000 S,
-- 2. für Personen der Steuerklasse III oder IV ein Betrag von 6000 S,
-- 3. für Personen der Steuerklasse V ein Betrag von 1500 S.
-(2) In den Fällen, in denen sich die Besteuerung gemäß § 6 Abs. 1 Z. 2 auf das dort angeführte Vermögen beschränkt, beträgt der Steuerfreibetrag 1500 S.
-(3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
+- 1. für Personen der Steuerklasse I oder II ein Betrag von 2 200 Euro,
+- 2. für Personen der Steuerklasse III oder IV ein Betrag von 440 Euro,
+- 3. für Personen der Steuerklasse V ein Betrag von 110 Euro.
+(2) In den Fällen, in denen sich die Besteuerung gemäß § 6 Abs. 1 Z. 2 auf das dort angeführte Vermögen beschränkt, beträgt der Steuerfreibetrag 110 Euro.
+(3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 7 300 Euro steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40014664","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40019032","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
-der Steuerklasse III oder IV, soweit der Wert 20.000 S nicht übersteigt,
-  - b) andere bewegliche körperliche Gegenstände, die nicht nach Z. 2 befreit sind, beim Erwerb durch Personen der Steuerklasse I oder II, soweit der Wert 20.000 S nicht übersteigt,
-der Steuerklasse III oder IV, soweit der Wert 8000 S nicht übersteigt.
+der Steuerklasse III oder IV, soweit der Wert 1 460 Euro nicht übersteigt,
+  - b) andere bewegliche körperliche Gegenstände, die nicht nach Z. 2 befreit sind, beim Erwerb durch Personen der Steuerklasse I oder II, soweit der Wert 1 460 Euro nicht übersteigt,
+der Steuerklasse III oder IV, soweit der Wert 600 Euro nicht übersteigt.
 Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlichen Vermögen, Grundvermögen oder Betriebsvermögen gehören, für Zahlungsmittel, für Edelmetalle, Edelsteine und Perlen;
   - c) Schenkungen unter Lebenden zwischen Ehegatten unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte mit höchstens 150 m2 Wohnnutzfläche zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muß die Benützung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen;
 - 2. nicht zur Veräußerung bestimmte bewegliche körperliche Gegenstände, die geschichtlichen oder kunstgeschichtlichen oder wissenschaftlichen Wert haben und sich seit mindestens 20 Jahren im Besitze der Familie des Erblassers befinden, sofern sie Personen der Steuerklasse I, II, III anfallen und nach näherer behördlicher Anweisung den Zwecken der Forschung oder Volksbildung nutzbar gemacht werden. Werden solche Gegenstände innerhalb zehn Jahren nach dem Erbfall veräußert, so tritt die Steuerbefreiung außer Kraft;
 - 3. die Befreiung eines Steuerpflichtigen der Steuerklassen I, II von einer Schuld gegenüber dem Erblasser, soweit durch den Anfall lediglich die Beseitigung einer Überschuldung erreicht wird;
 - 4. die Befreiung von einer Schuld gegenüber dem Erblasser, sofern die Schuld durch Gewährung von Mitteln zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten begründet worden ist oder der Erblasser die Befreiung mit Rücksicht auf die Notlage des Schuldners angeordnet hat und diese auch durch die Zuwendung nicht beseitigt wird. Die Steuerbefreiung entfällt, soweit die Steuer aus der Hälfte einer neben der erlassenen Schuld dem Bedachten anfallenden Zuwendung gedeckt werden kann;
-- 5. ein Erwerb, der Eltern, Stiefeltern oder Großeltern des Erblassers anfällt, sofern der Erwerb zusammen mit dem sonstigen Vermögen des Erwerbers 40.000 S nicht übersteigt und der Erwerber infolge körperlicher oder geistiger Gebrechen und unter Berücksichtigung seiner bisherigen Lebensstellung als erwerbsunfähig anzusehen ist oder durch die Führung eines gemeinsamen Hausstandes mit erwerbsunfähigen oder in der Ausbildung zu einem Lebensberufe begriffenen Abkömmlingen an der Ausübung einer Erwerbstätigkeit gehindert ist. Übersteigt der Wert des Erwerbes zusammen mit dem sonstigen Vermögen des Erwerbers den Betrag von 40.000 S, so wird die Steuer nur insoweit erhoben, als sie aus der Hälfte des die Wertgrenze übersteigenden Betrages gedeckt werden kann;
+- 5. ein Erwerb, der Eltern, Stiefeltern oder Großeltern des Erblassers anfällt, sofern der Erwerb zusammen mit dem sonstigen Vermögen des Erwerbers 2 920 Euro nicht übersteigt und der Erwerber infolge körperlicher oder geistiger Gebrechen und unter Berücksichtigung seiner bisherigen Lebensstellung als erwerbsunfähig anzusehen ist oder durch die Führung eines gemeinsamen Hausstandes mit erwerbsunfähigen oder in der Ausbildung zu einem Lebensberufe begriffenen Abkömmlingen an der Ausübung einer Erwerbstätigkeit gehindert ist. Übersteigt der Wert des Erwerbes zusammen mit dem sonstigen Vermögen des Erwerbers den Betrag von 2 920 Euro, so wird die Steuer nur insoweit erhoben, als sie aus der Hälfte des die Wertgrenze übersteigenden Betrages gedeckt werden kann;
 - 6. (Anm. : entfällt)
 - 7. Vermögen, soweit es von Eltern, Großeltern oder weiteren Voreltern ihren Abkömmlingen unentgeltlich zugewendet wurde und an diese Personen zurückfällt;
 - 8. der Verzicht auf den Pflichtteilsanspruch;
@@ -252,9 +252,9 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12057824","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 15a","id":"NOR40019033","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§ 15a. (1) Erwerbe von Todes wegen und Schenkungen unter Lebenden von Vermögen gemäß Abs. 2, sofern der Erwerber eine natürliche Person ist und der Geschenkgeber das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Gebrechen in einem Ausmaß erwerbsunfähig ist, daß er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen, bleiben nach Maßgabe der Abs. 3 und 4 bis zu einem Wert von fünf Millionen Schilling (Freibetrag) steuerfrei.
+§ 15a. (1) Erwerbe von Todes wegen und Schenkungen unter Lebenden von Vermögen gemäß Abs. 2, sofern der Erwerber eine natürliche Person ist und der Geschenkgeber das 55. Lebensjahr vollendet hat oder wegen körperlicher oder geistiger Gebrechen in einem Ausmaß erwerbsunfähig ist, daß er nicht in der Lage ist, seinen Betrieb fortzuführen oder die mit seiner Stellung als Gesellschafter verbundenen Aufgaben oder Verpflichtungen zu erfüllen, bleiben nach Maßgabe der Abs. 3 und 4 bis zu einem Wert von 365 000 Euro (Freibetrag) steuerfrei.
 (2) Zum Vermögen zählen nur
 - 1. inländische Betriebe und inländische Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988, in der jeweils geltenden Fassung, dienen;
 - 2. Mitunternehmeranteile, das sind Anteile an inländischen Gesellschaften, bei denen die Gesellschafter als Mitunternehmer anzusehen sind, wenn der Erblasser oder Geschenkgeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist;
@@ -376,9 +376,9 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 § 27. Auf Grund der Steuererklärung ist der ihr entsprechende Betrag der Steuer vom Finanzamt vorläufig festzusetzen. Der festgesetzte Betrag wird binnen einem Monat nach der Zustellung des Steuerbescheides fällig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12042614","since":"1955-07-15"} -->
+<!-- {"label":"§ 28","id":"NOR40019034","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-§ 28. Für die Berechnung der Steuer nach § 8 und bei der Anwendung des § 14 und des § 15 Abs. 1 Z. 5 wird der Erwerb auf volle 10 S abgerundet.
+§ 28. Für die Berechnung der Steuer nach § 8 und bei der Anwendung des § 14 und des § 15 Abs. 1 Z. 5 wird der Erwerb auf volle 1 Euro abgerundet.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12054987","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -411,7 +411,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40014665","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40019035","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -422,6 +422,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 4. §§ 15 Abs. 1 Z 17, 15a, 22 Abs. 1 und 23a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 1999 entsteht.
 - 5. §§ 8 Abs. 3, Abs. 4 lit. b, Abs. 5, 19 Abs. 2 und Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2000 entsteht.
 - 6. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2000 entsteht.
+- 7. § 8 Abs. 1, § 8 Abs. 6, § 13 Abs. 5, § 14 Abs. 1 Z 1, § 14 Abs. 1 Z 2, § 14 Abs. 1 Z 3, § 14 Abs. 2, § 14 Abs. 3, § 15 Abs. 1 Z 1 lit. a, § 15 Abs. 1 Z 1 lit. b, § 15 Abs. 1 Z 5, § 15a Abs. 1 und § 28, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
