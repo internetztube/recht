@@ -1171,16 +1171,18 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12124837","since":"1993-05-14","amended_by":"BGBl. Nr. 324/1993"} -->
+<!-- {"label":"§ 82","id":"NOR12124434","since":"1993-07-31","amended_by":"BGBl. Nr. 514/1993"} -->
 
-Inkrafttreten
+**Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
 (2) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 455/1992 treten wie folgt in Kraft:
 - 1. § 2a, § 18 Abs. 12, § 22 Abs. 8 und 11, § 48, § 57 Abs. 5, § 70 Abs. 1, § 71 Abs. 1 und 2, § 74 Abs. 4 sowie die Änderung der Bezeichnung des Bundesministers und des Bundesministeriums für Unterricht, Kunst und Sport mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
 - 2. § 3 Abs. 6 und 7a, § 18 Abs. 1 und 11, § 19 Abs. 2, § 21, § 22 Abs. 2 lit. e und g bis k, § 26, § 29 Abs. 5 und 5a, § 30, § 31b Abs. 1, § 35 Abs. 1 und 2, § 42 Abs. 6, 6a, 8 und 9 sowie § 78 Abs. 1 mit 1. September 1992;
 - 3. § 59 Abs. 1 und 2, § 59a sowie § 64 Abs. 4, 5 und 7 mit 1. September 1993.
 (3) § 63a Abs. 2, 12, 14 und 17 sowie § 64 Abs. 2, 11, 13 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 324/1993 treten mit 1. September 1993 in Kraft.
-(4) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweils geltenden Fassung können vom Tag der Kundmachung eines dieses Bundesgesetz ändernden Bundesgesetzes an erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten der geänderten Bestimmungen in Kraft gesetzt werden.
+(4) § 3 Abs. 7a, § 9 Abs. 1 und 1a, § 17 Abs. 4, § 18 Abs. 12 und 13, § 19 Abs. 2, § 22 Abs. 2, § 25 Abs. 5a, § 36 Abs. 2, § 42 Abs. 8, § 49 Abs. 1 und 9, § 55 Abs. 2, § 57 Abs. 3, § 62 Abs. 1 und § 70 Abs. 1 lit. d dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993 treten mit 1. September 1993 in Kraft.
+(5) Die Überschrift des § 9, § 9 Abs. 5, § 12a, § 17 Abs. 1, § 33 Abs. 7a, § 43 Abs. 1, § 45 Abs. 7, § 47 Abs. 1, § 51 Abs. 3, § 55a, § 56 Abs. 8, § 57 Abs. 7, § 62 Abs. 3, § 70 Abs. 1 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993 treten mit 1. September 1994 in Kraft.
+(6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12124167","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
