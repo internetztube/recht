@@ -2932,7 +2932,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 ## § 223
 <!-- {"label":"§ 223","id":"NOR12115888","since":"1996-09-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
-**Eintritt des Versicherungsfalles.**
+**Eintritt des Versicherungsfalles; Stichtag**
 § 223. (1) Der Versicherungsfall gilt als eingetreten:
 - 1. bei Leistungen aus den Versicherungsfällen des Alters mit der Erreichung des Anfallsalters;
 - 2. bei Leistungen aus den Versicherungsfällen geminderter Arbeitsfähigkeit, und zwar
@@ -2940,7 +2940,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - b) im Falle der Invaliditätsrente, Berufsunfähigkeitsrente oder der Knappschaftsvollrente, die der versicherten Ehegattin nach Vollendung ihres 55. Lebensjahres und nach dem Tode ihres Gatten gewährt wird (§§ 254 Abs. 2, 271 Abs. 2 und 279 Abs. 2), mit dem Tode des Ehegatten, wenn dieser nach Erreichung des Anfallsalters der Ehegattin liegt, sonst mit der Erreichung dieses Alters;
 - 3. bei Leistungen aus dem Versicherungsfall des Todes mit dem Tod.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
-(2) Stichtag für die Feststellung, ob, in welchem Zweige der Pensionsversicherung und in welchem Ausmaße eine Leistung gebührt, ist der Eintritt des Versicherungsfalles, wenn er auf einen Monatsersten fällt, sonst der dem Eintritt des Versicherungsfalles folgende Monatserste. Wird jedoch der Antrag auf eine Leistung nach Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungfalles gestellt, so ist Stichtag für diese Feststellung der Zeitpunkt der Antragstellung, wenn er auf einen Monatsersten fällt, sonst der dem Zeitpunkt der Antragstellung folgende Monatserste.
+(2) Der Stichtag für die Feststellung, ob der Versicherungsfall eingetreten ist und auch die anderen Anspruchsvoraussetzungen erfüllt sind, sowie in welchem Zweig der Pensionsversicherung und in welchem Ausmaß eine Leistung gebührt, ist bei Anträgen auf eine Leistung nach Abs. 1 Z 1 oder 2 der Tag der Antragstellung, wenn dieser auf einen Monatsersten fällt, sonst der dem Tag der Antragstellung folgende Monatserste. Bei Anträgen auf eine Leistung nach Abs. 1 Z 3 ist der Stichtag der Todestag, wenn dieser auf einen Monatsersten fällt, sonst der dem Todestag folgende Monatserste.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
