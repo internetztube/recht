@@ -13,9 +13,9 @@ language_status: "official"
 # Reservenmeldungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054121","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12056810","since":"1999-07-01","amended_by":"BGBl. II Nr. 395/1998"} -->
 
-§1. (1) Die Kreditinstitute und Zweigniederlassungen ausländischer Kreditinstitute haben dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank ihre stillen Reserven zum Stichtag der zuletzt erstellten Bilanz in der Gliederung der Anlage (Anm.: Anlage nicht darstellbar) zu dieser Verordnung innerhalb von sechs Monaten zu melden.
+§1. (1) Die Kreditinstitute und Zweigniederlassungen ausländischer Kreditinstitute haben dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank ihre stillen Reserven zum Stichtag der zuletzt erstellten Bilanz in der Gliederung der Anlage (Anm.: Anlage nicht darstellbar) zu dieser Verordnung innerhalb von sechs Monaten zu melden. Die Meldung an die Oesterreichische Nationalbank hat mittels elektronischer Datenträger zu erfolgen.
 (2) Die Bankprüfer haben diese Meldungen stichprobenweise zu überprüfen und das Ergebnis dieser Überprüfung in der Position IV der Anlage (Anm.: Anlage nicht darstellbar) zu dieser Verordnung anzuführen.
 
 ## § 2
@@ -42,7 +42,7 @@ language_status: "official"
 (3) Die Anlage in der Fassung der Verordnung BGBl.II Nr.395/1998 tritt mit 1.Jänner 1999 in Kraft und ist auf die Meldung zu einem nach dem 31.Dezember 1998 endenden Geschäftsjahr anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12054125","since":"1995-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12056812","since":"1999-01-01","amended_by":"BGBl. II Nr. 395/1998"} -->
 
 **Anlage**
 --------
