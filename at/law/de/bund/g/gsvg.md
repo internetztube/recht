@@ -1217,12 +1217,12 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12116037","since":"1996-09-01","amended_by":"BGBl. I Nr. 139/1998"} -->
 
-**Eintritt des Versicherungsfalles**
+**Eintritt des Versicherungsfalles; Stichtag**
 § 113. (1) Der Versicherungsfall gilt als eingetreten:
 - 1. bei Leistungen aus den Versicherungsfällen des Alters mit der Erreichung des Anfallsalters;
 - 2. bei Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mit deren Eintritt, wenn aber dieser Zeitpunkt nicht feststellbar ist, mit der Antragstellung;
 - 3. bei Leistungen aus dem Versicherungsfall des Todes mit dem Tod.
-(2) Stichtag für die Feststellung, ob und in welchem Ausmaß eine Leistung gebührt, ist der Eintritt des Versicherungsfalles, wenn er auf einen Monatsersten fällt, sonst der dem Eintritt des Versicherungsfalles folgende Monatserste. Wird jedoch der Antrag auf eine Leistung gemäß Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt, so ist Stichtag für diese Feststellung der Zeitpunkt der Antragstellung, wenn er auf einen Monatsersten fällt, sonst der dem Zeitpunkt der Antragstellung folgende Monatserste.
+(2) Der Stichtag für die Feststellung, ob der Versicherungsfall eingetreten ist und auch die anderen Anspruchsvoraussetzungen erfüllt sind, sowie in welchem Ausmaß eine Leistung gebührt, ist bei Anträgen auf eine Leistung nach Abs. 1 Z 1 oder 2 der Tag der Antragstellung, wenn dieser auf einen Monatsersten fällt, sonst der dem Tag der Antragstellung folgende Monatserste. Bei Anträgen auf eine Leistung nach Abs. 1 Z 3 ist der Stichtag der Todestag, wenn dieser auf einen Monatsersten fällt, sonst der dem Todestag folgende Monatserste.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12098596","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
