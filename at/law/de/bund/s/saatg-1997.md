@@ -472,7 +472,7 @@ zu stellen.
 **6. Abschnitt**
 **Versuchssaatgut**
 **Bewilligung und Zulassung von Versuchssaatgut**
-§ 28. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bestimmte Mengen Saatgut als Versuchssaatgut zu bewilligen, soweit
+§ 28. (1) Die Saatgutanerkennungsbehörden haben bestimmte Mengen Saatgut als Versuchssaatgut zu bewilligen, soweit
 - 1. jene Mengen von Versuchssaatgut, die gemäß Abs. 2 Z 1 keiner Bewilligung bedürfen, überschritten werden und
 - 2. die Voraussetzungen gemäß Abs. 2 Z 2 für die Bewilligung erfüllt sind.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat unter Bedachtnahme auf die möglichen Auswirkungen auf die Landeskultur durch Verordnung festzusetzen:
