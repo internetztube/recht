@@ -72,7 +72,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12109370","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12110320","since":"1995-04-12","amended_by":"BGBl. Nr. 257/1995"} -->
 
 Abschnitt II
 Beschäftigungsbewilligung
@@ -114,7 +114,7 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 erfolgen soll, oder
 - 3. öffentliche oder gesamtwirtschaftliche Interessen die Beschäftigung des Ausländers erfordern, oder
 - 4. die Voraussetzungen des § 18 Abs. 3 in Verbindung mit Abs. 4 gegeben sind.
-(7) Beschäftigungsbewilligungen dürfen, soweit eine Höchstzahl für das gesamte Bundesgebiet festgesetzt ist, nur unter der zusätzlichen Voraussetzung erteilt werden, daß diese Höchstzahl nicht überschritten wird.
+(7) Unbeschadet des § 12a Abs. 2 dürfen Beschäftigungsbewilligungen nur unter der zusätzlichen Voraussetzung erteilt werden, daß die Bundeshöchstzahl nicht überschritten wird. Dies gilt nicht, wenn die Beschäftigungsbewilligung für einen Ausländer erteilt werden soll, der Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz hat.
 (8) Über Höchstzahlen gemäß § 13 hinaus kann der Bundesminister für Arbeit und Soziales bei Vorliegen außergewöhnlicher Umstände in Einzelfällen Beschäftigungsbewilligungen erteilen. Sonst dürfen über die Höchstzahlen gemäß § 13 hinaus Beschäftigungsbewilligungen nur erteilt werden, wenn der Bundesminister für Arbeit und Soziales dies durch Verordnung für einzelne Berufsgruppen oder Berufsarten oder für den Fall außergewöhnlicher Verhältnisse auf lokalen Arbeitsmärkten festlegt.
 (9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs. 1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums.
 (10) Abs. 3 Z 4 ist hinsichtlich einer Beschäftigung im Sinne des § 2 Abs. 4 als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
@@ -205,7 +205,7 @@ Widerruf
 § 10. Für die Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb dürfen Beschäftigungsbewilligungen nicht erteilt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12097741","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 11","id":"NOR12110321","since":"1995-04-12","amended_by":"BGBl. Nr. 257/1995"} -->
 
 Sicherungsbescheinigung
 § 11. (1) Beabsichtigt ein Arbeitgeber, Ausländer für eine Beschäftigung im Bundesgebiet im Ausland anzuwerben, so ist ihm auf Antrag eine Sicherungsbescheinigung auszustellen. Sie hat zu enthalten, für welche Ausländer oder welche Anzahl von Ausländern bei Vorliegen der Voraussetzungen die Erteilung von Beschäftigungsbewilligungen in Aussicht gestellt wird.
@@ -215,6 +215,7 @@ Sicherungsbescheinigung
 (3) Die Geltungsdauer der Sicherungsbescheinigung ist mit längstens zwölf Wochen zu befristen; sie ist in begründeten Fällen zu verlängern.
 (4) Wird dem Antrag nicht oder nicht zur Gänze stattgegeben, ist darüber mit Bescheid abzusprechen.
 (5) Die Sicherungsbescheinigung kann widerrufen werden, wenn sich die nach § 4 Abs. 1, 2 oder 6 oder Abs. 3 Z 4 zu würdigenden Umständen wesentlich ändern.
+(6) § 4 Abs. 7 und 8 gilt für die Ausstellung von Sicherungsbescheinigungen sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12097742","since":"1991-01-24","amended_by":"BGBl. Nr. 36/1991"} -->
@@ -228,11 +229,11 @@ Kontingente
 - c) die während der Laufzeit gemeldeten, auf Grund einer Arbeitserlaubnis eingegangenen Arbeitsverhältnisse.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12097743","since":"1993-07-30","amended_by":"BGBl. Nr. 501/1993"} -->
+<!-- {"label":"§ 12a","id":"NOR12110322","since":"1995-04-12","amended_by":"BGBl. Nr. 257/1995"} -->
 
 Bundeshöchstzahl
 § 12a. (1) Die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer darf den Anteil von 8 vH am österreichischen Arbeitskräftepotential (Gesamtzahl der unselbständig beschäftigten und arbeitslosen Inländer und Ausländer) nicht übersteigen. Diese Gesamtzahl hat der Bundesminister für Arbeit und Soziales jährlich kundzumachen.
-(2) Der Bundesminister für Arbeit und Soziales kann durch Verordnung die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer bis zum Anteil von 10 vH am österreichischen Arbeitskräftepotential erhöhen, wenn es öffentliche und gesamtwirtschaftliche Interessen oder die Lage und Entwicklung des Arbeitsmarktes erfordern.
+(2) Über die Gesamtzahl gemäß Abs. 1 hinaus dürfen Sicherungsbescheinigungen und Beschäftigungsbewilligungen bis zu einem Höchstausmaß von 9 vH am österreichischen Arbeitskräftepotential erteilt werden, wenn dies der Bundesminister für Arbeit und Soziales durch Verordnung für einzelne Personengruppen, an deren Beschäftigung öffentliche oder gesamtwirtschaftliche Interessen bestehen, festlegt. Die Verordnung kann eine bestimmte Geltungsdauer der Beschäftigungsbewilligungen, ein Höchstausmaß für alle Überziehungsfälle zusammengerechnet oder bestimmte zahlenmäßige Höchstrahmen für einzelne Gruppen vorsehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12097744","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
