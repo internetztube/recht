@@ -13,9 +13,12 @@ language_status: "official"
 # Entschädigung für die Ausübung des Amtes eines Bürgermeisters
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002303","since":"1979-03-01"} -->
+<!-- {"label":"§ 1","id":"LBG40010309","since":"1993-07-01","amended_by":"LGBl. Nr. 60/1993"} -->
 
-§ 1. Die Höhe des Mindestsatzes der Entschädigung für die Ausübung des Amtes des Bürgermeisters der Freistadt Eisenstadt wird mit dem einem Mitglied des Landtages zustehenden Bezug (§ 3 des Burgenländischen Bezügegesetzes, LGBl. Nr. 14/1973) festgesetzt.
+**§ 1**
+(1) Der Mindestsatz der Entschädigung für die Ausübung des Amtes des Bürgermeisters der Freistadt Eisenstadt wird in Höhe der einem Mitglied des Burgenländischen Landtages gebührenden jährlichen Bezüge und Sonderzahlungen festgesetzt.
+(2) Die Auszahlung der Entschädigung kann über Beschluß des Gemeinderates in 12 oder 14 Teilbeträgen erfolgen.
+(3) Bei der Berechnung des Mindestsatzes der Entschädigung sind die Beträge auf volle Schilling aufzurunden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12002304","since":"1979-03-01"} -->
