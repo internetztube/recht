@@ -28,13 +28,12 @@ language_status: "official"
 (3) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40035690","since":"2003-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40059700","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Leitung**
 § 3. (1) Die Leitung des Bundesamtes für Soziales und Behindertenwesen obliegt dem Amtsleiter/der Amtsleiterin, die Leitung der Landesstellen jeweils einem Landesstellenleiter/einer Landesstellenleiterin.
-(2) Mit der Funktion der Amtsleitung ist ein Landesstellenleiter/eine Landesstellenleiterin zu betrauen, der/die sie in Personalunion ausübt.
-(3) Die Funktion der Amtsleitung wird durch die befristete Betrauung einer Person für einen Zeitraum von fünf Jahren besetzt; neuerliche befristete Betrauungen sind zulässig.
-(4) Zwei Landesstellenleiter/Landesstellenleiterinnen sind mit der Funktion der Stellvertretung der Amtsleitung zu betrauen.
+(2) Die Funktion der Amtsleitung wird durch die befristete Betrauung einer Person für einen Zeitraum von fünf Jahren besetzt; neuerliche befristete Betrauungen sind zulässig.
+(3) Zwei Landesstellenleiter/Landesstellenleiterinnen sind mit der Funktion der Stellvertretung der Amtsleitung zu betrauen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40035691","since":"2003-01-01"} -->
@@ -86,11 +85,12 @@ language_status: "official"
 § 9. Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40035697","since":"2003-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40059701","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
 (2) Das Bundesgesetz über die Bundesämter für Soziales und Behindertenwesen (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) wird mit In-Kraft-Treten dieses Bundesgesetzes aufgehoben. Die Bundesämter für Soziales und Behindertenwesen Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien Niederösterreich Burgenland werden mit diesem Zeitpunkt aufgelöst.
+(3) § 3 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 3 Abs. 2 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
