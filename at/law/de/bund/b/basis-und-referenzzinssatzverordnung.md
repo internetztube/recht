@@ -26,3 +26,8 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR12040685","since":"1999-01-22"} -->
 
 § 3. Für die Feststellung von Veränderungen des Basis- und des Referenzzinssatzes bleiben die zur Erleichterung der Umstellung der Marktteilnehmer auf den integrierten Euro-Geldmarkt für einen Übergangszeitraum vorgenommenen Veränderungen der in § 1 und 2 genannten Zinssätze der Europäischen Zentralbank außer Betracht.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40034344","since":"2002-08-03","amended_by":"BGBl. II Nr. 309/2002"} -->
+
+§ 4. § 1 in der Fassung der Verordnung BGBl. II Nr. 309/2002 tritt mit 1. August 2002 in Kraft. Der Basiszinssatz ändert sich nach diesem Zeitpunkt erstmals dann, wenn sich der Zinssatz für die Hauptrefinanzierungsoperation gegenüber dem Zinssatz, der sich für die unmittelbar nach der letzten Änderung des Basiszinssatzes vorgenommene Hauptrefinanzierungsoperation errechnete, um zumindest 0,5 Prozentpunkte ändert.
