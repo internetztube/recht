@@ -29,6 +29,18 @@ language_status: "official"
 - 7. Arbeitsverhältnisse, auf die das Schauspielergesetz, BGBl. Nr. 441/1922, anzuwenden ist.
 (3) Die §§ 5 und 12 sind auch auf Arbeitsverhältnisse im Sinne des Abs. 2 Z 7 anzuwenden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12097971","since":"1995-12-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+§ 2. (1) Dem Arbeitnehmer gebührt für jedes Arbeitsjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
+(2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Arbeitsjahres im Verhältnis zu der im Arbeitsjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Arbeitsjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Arbeitsjahres. Der Urlaubsanspruch wird durch Zeiten, in denen kein Anspruch auf Entgelt besteht, nicht verkürzt, sofern gesetzlich nicht ausdrücklich anderes bestimmt wird.
+(3) Alle Zeiten, die der Arbeitnehmer in unmittelbar vorangegangenen Arbeits(Lehr)verhältnissen zum selben Arbeitgeber zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
+(4) Durch Kollektivvertrag oder Betriebsvereinbarung kann anstelle des Arbeitsjahres das Kalenderjahr oder ein anderer Jahreszeitraum als Urlaubsjahr vereinbart werden. Solche Vereinbarungen können abweichend von § 12 vorsehen, daß
+- 1. Arbeitnehmer, deren Arbeitsvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat ein Zwölftel des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
+- 2. ein höheres Urlaubsausmaß erstmals in jenem Kalenderjahr (Jahreszeitraum) gebührt, in das (in den) der überwiegende Teil des Arbeitsjahres fällt;
+- 3. die Ansprüche der zu Beginn des neuen Urlaubsjahres mindestens ein Jahr beim selben Arbeitgeber beschäftigten Arbeitnehmer für den Umstellungszeitraum gesondert berechnet werden.
+Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende des folgenden Kalenderjahres oder des sonstigen vereinbarten Jahreszeitraumes. Jedenfalls muß für den Umstellungszeitraum dem Arbeitnehmer ein voller Urlaubsanspruch und ein zusätzlicher aliquoter Anspruch für den Zeitraum vom Beginn des Arbeitsjahres bis zum Beginn des neuen Urlaubsjahres zustehen. Auf den Urlaubsanspruch im Umstellungszeitraum ist ein für das Arbeitsjahr vor der Umstellung gebührender und bereits verbrauchter Urlaub anzurechnen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12097972","since":"1976-08-04"} -->
 
@@ -89,6 +101,33 @@ language_status: "official"
 - 3. das Entgelt, das der Arbeitnehmer für die Dauer des bezahlten Urlaubes erhalten hat, und der Zeitpunkt der Auszahlung;
 - 4. wenn das Urlaubsjahr nicht nach dem Arbeitsjahr berechnet wird, der Zeitpunkt, ab dem die Umstellung gilt, und die Norm, auf Grund der die Umstellung erfolgt ist, sowie das Ausmaß der dem Arbeitnehmer für den Umstellungszeitraum gebührenden Urlaubsansprüche und der Zeitraum, in dem dieser Urlaub verbraucht wurde.
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12097978","since":"1995-12-01"} -->
+
+**Urlaubsentschädigung**
+§ 9. (1) Dem Arbeitnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Arbeitsverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
+- 1. Entlassung ohne Verschulden des Arbeitnehmers;
+- 2. begründeten vorzeitigen Austritt des Arbeitnehmers;
+- 3. Kündigung seitens des Arbeitgebers, wenn die Kündigungsfrist weniger als drei Monate beträgt;
+- 4. Kündigung seitens des Arbeitgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Arbeitnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
+- 5. Zeitablauf und einvernehmliche Lösung, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist;
+- 6. Kündigung seitens des Arbeitnehmers ab dem zweiten Arbeitsjahr, wenn bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
+Ist zum Zeitpunkt der Beendigung des Arbeitsverhältnisses der Arbeitnehmer an der Dienstleistung verhindert, ohne daß der Anspruch auf das Entgelt zur Gänze fortbesteht, so ist bei Berechnung der Urlaubsentschädigung das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt bei Fortfall der Dienstverhinderung zugestanden wäre.
+(2) Endet des Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß EKUG oder MSchG nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubs durch
+- 1. Entlassung ohne Verschulden des Arbeitnehmers,
+- 2. begründeten vorzeitigen Austritt des Arbeitnehmers,
+- 3. Kündigung seitens des Arbeitgebers oder
+- 4. einvernehmliche Auflösung, so ist der Berechnung der Entschädigung im Sinne des Abs. 1 jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, vom Arbeitnehmer überwiegend zu leisten war.
+(3) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Arbeitsverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Arbeitnehmers endet.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12097979","since":"1995-12-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Urlaubsabfindung**
+§ 10. (1) Dem Arbeitnehmer gebührt eine Abfindung, wenn das Arbeitsverhältnis vor Verbrauch des Urlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht. Die Abfindung beträgt für jede Woche seit Beginn des Urlaubsjahres, in dem ein Urlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Urlaubsentgeltes. Bei Berechnung der Urlaubsabfindung ist § 9 Abs. 1 letzter Satz sinngemäß anzuwenden.
+(2) Die Abfindung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
+(3) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Arbeitsverhältnis durch Tod des Arbeitnehmers endet.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12097980","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
