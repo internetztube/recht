@@ -81,7 +81,7 @@ language_status: "official"
 (5) In der gemäß Abs. 2 oder 3 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12106999","since":"1993-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12110284","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Das Pflegegeld gebührt bei Zutreffen der Anspruchsvoraussetzungen ab Vollendung des dritten Lebensjahres, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde.
@@ -90,19 +90,17 @@ Stufe 1:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 50 Stunden monatlich beträgt;
 Stufe 2:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 75 Stunden monatlich beträgt;
-(3) Vorbehaltlich des Abs. 4 gebührt Pflegegeld in Höhe der
 Stufe 3:
-Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 120 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 120 Stunden monatlich beträgt;
 Stufe 4:
-Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt;
 Stufe 5:
-Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn ein außergewöhnlicher Pflegeaufwand erforderlich ist;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn ein außergewöhnlicher Pflegeaufwand erforderlich ist;
 Stufe 6:
-Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn dauernde Beaufsichtigung oder ein gleichzuachtender Pflegeaufwand erforderlich ist;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn dauernde Beaufsichtigung oder ein gleichzuachtender Pflegeaufwand erforderlich ist;
 Stufe 7:
-Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn praktische Bewegungsunfähigkeit oder ein gleichzuachtender Zustand vorliegt.
-(4) Ab 1. Juli 1993 besteht ein Rechtsanspruch auf das Pflegegeld in Höhe der Stufen 1 und 2, ab dem 1. Jänner 1997 auch auf das Pflegegeld in Höhe der Stufen 3 bis 7; in der Zeit ab 1. Juli 1993 bis zum 31. Dezember 1996 ist bei Vorliegen der Voraussetzungen der Differenzbetrag zwischen der Stufe 2 und einer höheren Stufe vom zuständigen Sozialversicherungsträger oder vom Bund (Entscheidungsträger gemäß § 22) als Träger von Privatrechten zu gewähren. Ein Rechtsanspruch auf diesen Differenzbetrag besteht nicht. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf den Differenzbetrag zwischen der Stufe 2 und einer höheren Stufe des Pflegegeldes mit der Maßgabe anzuwenden, daß keine Bescheide, sondern lediglich Mitteilungen zu ergehen haben und der Rechtsweg ausgeschlossen ist.
-(5) Der Bundesminister für Arbeit und Soziales ist ermächtigt, nach Anhörung des Bundesbehindertenbeirates (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) nähere Bestimmungen für die Beurteilung des Pflegebedarfes durch Verordnung festzulegen. Die Verordnung kann insbesondere festlegen:
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn praktische Bewegungsunfähigkeit oder ein gleichzuachtender Zustand vorliegt.
+(3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, nach Anhörung des Bundesbehindertenbeirates (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) nähere Bestimmungen für die Beurteilung des Pflegebedarfes durch Verordnung festzulegen. Die Verordnung kann insbesondere festlegen:
 - 1. eine Definition der Begriffe „Betreuung“ und „Hilfe“,
 - 2. Richtwerte für den zeitlichen Betreuungsaufwand, wobei verbindliche Mindestwerte zumindest für die tägliche Körperpflege, die Zubereitung und das Einnehmen von Mahlzeiten sowie für die Verrichtung der Notdurft festzulegen sind,
 - 3. verbindliche Pauschalwerte für den Zeitaufwand der Hilfsverrichtungen, wobei der gesamte Zeitaufwand für alle Hilfsverrichtungen mit höchstens 50 Stunden pro Monat festgelegt werden darf und
@@ -156,13 +154,13 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (3) Zu Unrecht empfangene Vorschüsse sind dem Entscheidungsträger nach § 11 zu ersetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12107004","since":"1993-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12110285","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 **Beginn, Änderung und Ende des Anspruches**
 § 9. (1) Das Pflegegeld gebührt mit Beginn des Monates, in dem die Voraussetzungen für die Zuerkennung erfüllt sind, frühestens aber mit Beginn des Monates, in dem der Antrag gestellt oder in dem das amtswegige Verfahren zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger eingeleitet wurde. Das Pflegegeld gebührt, wenn die Leistungszuständigkeit des Landes entfällt, weil der Bund gemäß § 3 für die Leistung des Pflegegeldes zuständig wird, bei Zutreffen der Voraussetzungen mit Beginn des auf den Zeitpunkt des Entfalles der Leistungszuständigkeit des Landes folgenden Monates; das Verfahren zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 ist in diesem Fall von Amts wegen einzuleiten.
 (2) Wenn eine Voraussetzung für die Gewährung von Pflegegeld wegfällt, ist das Pflegegeld zu entziehen; wenn eine für die Höhe des Pflegegeldes wesentliche Veränderung eintritt, ist das Pflegegeld neu zu bemessen.
 (3) Die Entziehung oder Neubemessung des Pflegegeldes wird mit dem auf die wesentliche Veränderung folgenden Monat wirksam. Von diesem Grundsatz gelten folgende Ausnahmen:
-- 1. die Entziehung oder Herabsetzung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Ablauf des Monates wirksam, der auf die Zustellung des Bescheides bzw. der Mitteilung folgt, mit dem/der die Entziehung oder Herabsetzung ausgesprochen wurde;
+- 1. die Entziehung oder Herabsetzung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Ablauf des Monates wirksam, der auf die Zustellung des Bescheides folgt, mit dem die Entziehung oder Herabsetzung ausgesprochen wurde;
 - 2. die Erhöhung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Beginn des Monates wirksam, in dem die wesentliche Veränderung geltend gemacht oder von Amts wegen ärztlich festgestellt wurde;
 - 3. die Neubemessung des Pflegegeldes, die sich auf Grund von gesetzlichen Änderungen oder der alljährlichen Anpassung der nach § 7 auf das Pflegegeld anzurechnenden Leistungen ergibt, wird mit Beginn des Monates wirksam, in dem diese Änderung eingetreten ist.
 
@@ -173,16 +171,16 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 § 10. Anspruchsberechtigte, Anspruchswerber, gesetzliche Vertreter und Sachwalter, zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme von Pflegegeld gehört, sind verpflichtet, jede ihnen bekannte Veränderung in den Voraussetzungen für den Pflegegeldbezug, die den Verlust, eine Minderung, das Ruhen des Anspruches oder eine Anrechnung auf das Pflegegeld begründet, binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12107006","since":"1993-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12110286","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 **Ersatz zu Unrecht empfangener Pflegegelder**
-§ 11. (1) Wurden Pflegegelder bis zur Höhe der Stufe 2 zu Unrecht empfangen, so sind sie dem Entscheidungsträger zu ersetzen, wenn der Zahlungsempfänger den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung wesentlicher Tatsachen oder Verletzung der Anzeigepflicht (§ 10) herbeigeführt hat oder wenn der Zahlungsempfänger erkennen mußte, daß das Pflegegeld nicht oder nicht in dieser Höhe gebührte.
+§ 11. (1) Wurden Pflegegelder zu Unrecht empfangen, so sind sie dem Entscheidungsträger zu ersetzen, wenn der Zahlungsempfänger den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung wesentlicher Tatsachen oder Verletzung der Anzeigepflicht (§ 10) herbeigeführt hat oder wenn der Zahlungsempfänger erkennen mußte, daß das Pflegegeld nicht oder nicht in dieser Höhe gebührte.
 (2) Die Ersatzpflicht (Abs. 1) ist eingeschränkt auf Pflegegelder, die für einen Zeitraum von höchstens drei Jahren vor dem Ersten des Monates, in dem der Entscheidungsträger vom Ersatzgrund Kenntnis erlangt hat, geleistet wurden, es sei denn, die Leistungen wurden durch eine Handlung im Sinne des § 69 Abs. 1 Z 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, herbeigeführt. Auf das Aufrechnungs- und Rückforderungsrecht ist § 107 Abs. 2 ASVG anzuwenden.
-(3) Kann ein Ersatz nicht durch Berücksichtigung der Ersatzpflicht bei der Gewährung von Pflegegeld in einem über die Stufe 2 hinausgehenden Ausmaß bewirkt werden, so ist der Ersatz durch Aufrechnung mit Ansprüchen auf Pflegegeld (§ 4 Abs. 2), jedoch nur bis zu deren Hälfte, vorzunehmen.
-(4) Kann ein Ersatz auch nach Abs. 3 nicht erfolgen, so ist das zu Unrecht empfangene Pflegegeld zurückzufordern.
+(3) Sind Pflegegelder gemäß Abs. 1 und 2 zu ersetzen, so ist der Ersatz durch Aufrechnung zu bewirken.
+(4) Kann keine Aufrechnung stattfinden, so sind zu Unrecht empfangene Pflegegelder zurückzufordern.
 (5) Ist die sofortige Hereinbringung durch Aufrechnung oder Rückzahlung auf Grund der wirtschaftlichen Verhältnisse des Ersatzpflichtigen oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung vom Entscheidungsträger gestundet werden. Stundungszinsen sind nicht vorzuschreiben.
 (6) Wenn die Verpflichtung zum Ersatz zu Unrecht empfangener Pflegegelder eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum zu Unrecht empfangenen Betrag stehen würden, kann der Entscheidungsträger von der Hereinbringung absehen.
-(7) Vor Leistung eines Pflegegeldes in Höhe der Stufen 3 bis 7 ist zu vereinbaren, daß dieses unter sinngemäßer Anwendung der Abs. 1 bis 6 rückzuerstatten ist.
+(7) (Anm.: aufgehoben durch BGBl. Nr. 131/1995)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12107007","since":"1993-07-01"} -->
@@ -315,11 +313,11 @@ Für Personen nach
 § 24. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, vor den Sozialversicherungsträgern die Bestimmungen der §§ 354, 357 bis 361, 363 bis 367 ASVG und vor den übrigen Entscheidungsträgern die Vorschriften des AVG mit Ausnahme des § 68 Abs. 2 AVG Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12107020","since":"1993-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR12110288","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 **Antragstellung**
 § 25. (1) Die Leistungen nach diesem Bundesgesetz sind, ausgenommen bei Einleitung eines amtswegigen Verfahrens zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger oder im Falle der Einleitung eines amtswegigen Verfahrens gemäß § 9 Abs. 1 letzter Satz, durch Antrag beim zuständigen Entscheidungsträger geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich richtig eingebracht.
-(2) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung bzw. Zustellung der letzten Mitteilung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
+(2) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12107021","since":"1993-07-01"} -->
@@ -373,12 +371,28 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12107028","since":"1993-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR12110289","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
-(2) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten sowie die Krankenfürsorgeanstalten sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfaßt auch die Übermittlung von Daten im Sinne des Abs. 1.
-(3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz dem Bundesrechenamt.
+(2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Hauptverband der österreichischen Sozialversicherungsträger auf Verlangen folgende Daten im Sinne des Datenschutzgesetzes zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
+- 1. Versicherungsnummer der Bezieher von Pflegegeld und Ordnungsbegriff des Entscheidungsträgers
+- 2. Geschlecht der Bezieher von Pflegegeld
+- 3. Postleitzahl und Bundesland des Wohnsitzes der Pflegegeldbezieher
+- 4. Art der Grundleistung, zu der das Pflegegeld gewährt wird
+- 5. Stufe des Pflegegeldes
+- 6. Art der Behinderung
+- 7. Art und Höhe der anrechenbaren Geldleistung gemäß § 7
+- 8. Ruhen des Pflegegeldes und Ruhensgrund gemäß § 12
+- 9. Übergang, Übergangsgrund und Höhe der übergehenden Leistung gemäß § 13
+- 10. Höhe des Betrages, mit dem das Pflegegeld gemäß § 20 durch Sachleistungen ersetzt wurde
+- 11. Höhe und Grund der Ausgleichszahlungen gemäß § 44
+- 12. Höhe der Leistungen bei Auslandsaufenthalt gemäß § 46 bzw. § 500 ASVG und Aufenthaltsstaat
+- 13. Auszahlungsbetrag der Pflegegelder
+- 14. Datum und Art der Anträge
+- 15. Datum und Art der Erledigungen.
+(3) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten sowie die Krankenfürsorgeanstalten sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfaßt auch die Übermittlung von Daten im Sinne des Abs. 1.
+(4) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz dem Bundesrechenamt. Dies gilt jedoch nicht, wenn das Pflegegeld zu Leistungen nach dem Landeslehrer-Dienstrechtsgesetz oder dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz bezogen wird.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12107355","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
@@ -437,10 +451,10 @@ Für Personen nach
 § 42. § 13 Abs. 2 ist nicht anwendbar, wenn zum 30. Juni 1993 der Anspruch auf die bisherige pflegebezogene Leistung auf einen Kostenträger übergegangen ist; in diesen Fällen bezieht sich dieser Anspruchsübergang ab 1. Juli 1993 auf das Pflegegeld.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12107038","since":"1993-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR12110290","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
 
 § 43. (1) Die am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren betreffend bisherige pflegebezogene Leistungen sind nach den bisherigen Verfahrensvorschriften zu Ende zu führen, wenn das Datum der ersten erstinstanzlichen Entscheidung einer Verwaltungsbehörde vor dem 1. Juli 1993 liegt. Wird die erste derartige Entscheidung nach dem 30. Juni 1993 gefällt, gelten die Verfahrensvorschriften dieses Bundesgesetzes.
-(2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren. Die Leistung eines Pflegegeldes einer höheren Stufe richtet sich nach § 4 Abs. 4.
+(2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12107356","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
@@ -473,6 +487,14 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 **Artikel I**
 **(Verfassungsbestimmung)**
 Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im Artikel II des Bundespflegegeldgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 etwas anderes vorsieht. Die Angelegenheiten des Artikels II können im Sinne des Artikels 102 Abs. 2 B-VG unmittelbar von Bundesbehörden versehen werden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 131/1995, zu § 4, BGBl. Nr. 110/1993)**
+(1) Allen Verfahren in bezug auf Pflegegeld in Höhe der Stufen 3 bis 7 sind für die Zeit bis zum 30. Juni 1995 die bis zu diesem Zeitpunkt geltenden Bestimmungen des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, zugrunde zu legen. Der Rechtsweg ist in bezug auf Pflegegeld in Höhe der Stufen 3 bis 7 für die Zeit vor dem 1. Juli 1995 ausgeschlossen.
+(2) Wurde in der Zeit vom 1. Juli 1994 bis 30. Juni 1995 mittels Mitteilung ein Pflegegeld in Höhe der Stufen 3 bis 6 gewährt, ist § 25 Abs. 2 des Bundespflegegeldgesetzes nicht anzuwenden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12107058","since":"1993-07-01"} -->
