@@ -12,6 +12,33 @@ language_status: "official"
 
 # Verteilungsgesetz Rumänien
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40026549","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+**I. Anspruch**
+§ 1. (1) Die laut Artikel 1 des Vertrages zwischen der Republik Österreich und der Rumänischen Volksrepublik zur Regelung offener finanzieller Fragen, BGBl. Nr 70/1965 (Vertrag), von der Volksrepublik Rumänien an die Republik Österreich zu zahlende Pauschalsumme von US-Dollar 1,355.000˙- ist für die nach den Bestimmungen dieses Bundesgesetzes zu gewährende Entschädigung bestimmt, die nach Maßgabe der gemäß Artikel 7 des Vertrages zugeflossenen Mittel zu leisten ist.
+(2) Aus den gemäß Artikel 7 des Vertrages im Jahre 1965 zufließenden Mitteln ist der reine Schillinggegenwert für US-Dollar 78.880˙- der Caisse Commune des Porteurs des Dettes Publiques Autrichienne et Hongroise, Paris (Caisse Commune), zur Verfügung zu stellen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40026550","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 2. (1) Die Entschädigung im Sinne des § 1 wird österreichischen physischen und juristischen Personen gewährt:
+- a) für Verluste an Vermögenschaften, Rechten und Interessen in Rumänien, die bis zum 3. Juli 1963 von rumänischen Maßnahmen der Nationalisierung oder der staatlichen Verwaltung oder von anderen gesetzlichen oder behördlichen Maßnahmen in Verbindung mit den strukturellen Wandlungen der rumänischen Volkswirtschaft betroffen worden sind;
+- b) für die nicht durch die Caisse Commune bedienten Forderungen aus den am 1. Jänner 1962 und am 3. Juli 1963 im Eigentum österreichischer physischer und juristischer Personen gestandenen, außerhalb des rumänischen Staatsgebietes zahlbaren Wertpapieren der äußeren öffentlichen Schuld Rumäniens und den von rumänischen öffentlichen Körperschaften ausgegebenen Teilschuldverschreibungen (§ 16), wenn die Wertpapiere vorgelegt werden und soweit hinsichtlich der Rechte aus den Teilschuldverschreibungen nicht offenbar mit dem Ablauf des 12. September 1944 Verjährung nach damaligen rumänischen Recht eingetreten ist.
+(2) Der Anspruch auf Entschädigung gilt am 3. Juli 1963 als entstanden. Er ist vererblich. Eine Pfändung oder eine Verfügung über den Anspruch unter Lebenden, mit Ausnahme des Widerrufes der Anmeldung, ist vor Inkrafttreten des vorläufigen Verteilungsplanes ohne rechtliche Wirkung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40026551","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 3. (1) Entschädigung wird nicht gewährt:
+- a) für Vermögenschaften, Rechte und Interessen österreichischer physischer oder juristischer Personen, wenn die Vermögenswerte durch Maßnahmen der Alliierten Kontrollkommission in Rumänien erfaßt worden sind, durch die das Eigentum endgültig betroffen wurde;
+- b) für land- und forstwirtschaftliches Vermögen und Grundvermögen auf dem Lande, es sei denn, daß im Einzelfall ein Anspruch im Zuge der Vermögensverhandlungen seitens der Volksrepublik Rumänien anerkannt worden ist.
+(2) Keine Vermögenschaften, Rechte und Interessen im Sinne des § 2 Abs. 1 sind
+- a) Ansprüche öffentlich-rechtlicher Natur;
+- b) Ansprüche aus Obligationen der nicht unter § 2 Abs. 1 lit. b fallenden Anleihen;
+- c) Fahrnisse, die weder zu einem verstaatlichten Betriebsvermögen noch als Zubehör zum Grundvermögen gehören;
+- d) zivilrechtliche Ansprüche gegen rumänische Personen, wie insbesondere Ansprüche aus Guthaben bei rumänischen Geldinstituten oder aus Privatversicherungsverträgen, sofern die zivilrechtlichen Ansprüche nicht zu einem zu entschädigenden Vermögen gehören.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40026553","since":"1965-05-01"} -->
 
@@ -103,6 +130,12 @@ der 18. Juli 1945.
 - c) einem seit dem 28. Jänner 1952 geltenden Leu ein Betrag von 2˙16 Schilling.
 (3) Sind Bewertungsunterlagen nur in den seit dem 28. Jänner 1952 geltenden Lei feststellbar oder ist ein in solchen Lei ausgedrückter Betrag von der Volksrepublik Rumänien anerkannt worden, so ist der daraus umgerechnete Schillingbetrag voll zu berücksichtigen, auch wenn der Zeitpunkt der Maßnahme vor dem 28. Jänner 1952 liegt.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40026568","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 16. (1) Zur Ermittlung der Höhe des Verlustes der Forderungen aus außerhalb des rumänischen Staatsgebietes zahlbaren Wertpapieren der äußeren öffentlichen Schuld Rumäniens einschließlich der von rumänischen öffentlichen Körperschaften ausgegebenen Teilschuldverschreibungen ist die in der Anlage zu diesem Bundesgesetz unter Punkt 1 bis 16 festgesetzte Umrechnung in Schilling maßgebend. 7. v. H. des in Schilling ausgedrückten Betrages sind der festgestellte Verlust, dem die Entschädigung gleichzusetzen ist.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. Nr. 78/1966)
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40026569","since":"1965-05-01"} -->
 
@@ -134,10 +167,31 @@ der 18. Juli 1945.
 (2) Die dem Anmelder zugestellten Entscheidungen der Bundesverteilungskommission gemäß Abs. 1 sind gegenüber jedem Anmelder wirksam.
 (3) Der für den einzelnen Entschädigungswerber festgestellte Verlust ist in den Verteilungsplan aufzunehmen
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40026573","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 21. (1) Sobald die Entscheidung gemäß § 20 Abs. 1 bei allen als fristgerecht zu behandelnden Anmeldungen vorliegt, ist vom Verteilungssenat der vorläufige Verteilungsplan zu erstellen.
+(2) Für den vorläufigen Verteilungsplan hat der Verteilungssenat von einer angenommenen Entschädigungssumme von S 32,000.000˙- auszugehen.
+(3) Nach Ausscheidung der gemäß § 16 festgestellten Verluste und der darauf entfallenden Entschädigungsbeträge ist zur Ermittlung der vorläufigen Verteilungsquote die verbleibende angenommene Entschädigungssumme durch die Summe der sonstigen festgestellten Verluste bis auf vier Dezimalstellen zu teilen.
+(4) Der vom Verteilungssenat erstellte vorläufige Verteilungsplan ist von der Bundesverteilungskommission als Verordnung im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Verordnung tritt am Tage der Kundmachung in Kraft. Die Verordnung hat die maßgebenden Summen und die Verteilungsquote anzuführen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40026574","since":"1965-05-01"} -->
 
 § 22. Auf Grund des vorläufigen Verteilungsplanes hat der Feststellungssenat, der über den festgestellten Verlust entschieden hat, gemäß der vorläufigen Verteilungsquote die vorläufige Entschädigung für den festgestellten Verlust festzusetzen, jedoch nicht auf Leistung zu erkennen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40026575","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 23. Nach Maßgabe der zugeflossenen Mittel hat die Finanzlandesdirektion 70 v. H. der vorläufigen, bei Anrechnung gemäß § 26 oder Abzug gemäß § 28 Abs. 4 verbleibenden, laut § 22 festgesetzten Entschädigung in zwei jährlichen Teilbeträgen flüssigzumachen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40026576","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+§ 24. (1) Sobald die von der Volksrepublik Rumänien zufließenden Mittel der Republik Österreich zur Gänze zur Verfügung stehen, hat der Verteilungssenat der Bundesverteilungskommission den endgültigen Verteilungsplan zu erstellen.
+(2) Für den endgültigen Verteilungsplan ist von dem der Republik Österreich zugekommenen reinen Schillinggegenwert von US-Dollar 1,276.120˙- auszugehen.
+(3) Nach Ausscheidung der gemäß § 16 festgestellten Verluste und der darauf entfallenden Entschädigungsbeträge ist zur Ermittlung der endgültigen Verteilungsquote der verbleibende Schillinggegenwert durch die Summe der sonstigen festgestellten Verluste bis auf vier Dezimalstellen zu teilen.
+(4) Der vom Verteilungssenat erstellte endgültige Verteilungsplan ist von der Bundesverteilungskommission als Verordnung im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Verordnung tritt am Tage der Kundmachung in Kraft. Die Verordnung hat die maßgebenden Summen und die endgültige Verteilungsquote anzuführen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40026578","since":"1965-05-01"} -->
@@ -180,3 +234,142 @@ nicht zur Leistung kommen, werden vorläufig nicht verteilt.
 § 30. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, das Bundesministerium für Finanzen betraut.
 (2) Mit der Vollziehung des § 17 ist das Bundesministerium für Finanzen und, soweit er sich auf Richter bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
 (3) Mit der Vollziehung des § 28 ist das Bundesministerium für Finanzen, soweit es sich um die Befreiung von Verwaltungsabgaben handelt, das Bundeskanzleramt, und soweit es sich um die Befreiung von Gerichtsgebühren handelt das Bundesministerium für Justiz betraut.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40026586","since":"1965-05-01","amended_by":"BGBl. Nr. 78/1966"} -->
+
+**Anlage zu § 16 des Verteilungsgesetzes Rumänien**
+**1. 4½%ige äußere amortisable Goldanleihe von 1913**
+Gold-Lei 250,000.000∙- = Frs 250,000.000∙- = Mark 202,500.000∙- = £ 9,900.000:-:-
+| in Stücken zu | Gold-Lei | 500∙-, | 1.000∙-, | 2.500∙- = |
+| Frs | 500∙-, | 1.000∙-, | 2.500∙- = |
+| Mark | 405∙-, | 810∙-, | 2.025∙- = |
+| £ | 19:16:-, | 39:12:-, | 99:-:- |
+| Gold-Lei | 500∙- = |
+| Frs | 500∙- = |
+| Mark | 405∙- = |
+| £ | 19:16:- |
+| = S | 3.037∙- |
+**2. 4%ige amortisable Konsolidationsrente von 1922**
+£ 35,000.000:-:- = $ 175,000.000∙-
+| in Stücken zu | £ | 10:-:-, | 20:-:-, | 50:-:-, | 100:-:-, | 500:-:-, |
+| 1.000:-:-, |
+| $ | 50∙-, | 500∙-, | 1.000∙-, |
+| £ | 10:-:-= |
+| $ | 50∙- |
+| = S | 1.300∙- |
+**3. 4%ige amortisable Konsolidationsrente von 1922**
+£ 2,500.000:-:-
+| in Stücken zu | £ | 20:-:-, | 50:-:-, | 100:-:-, | 500:-:-, | 1.000:-:- |
+| £ | 20:-:- |
+| = S | 1.456∙- |
+**4. 6%ige äußere amortisable Konsolidationsrente von 1925**
+Lire 41,145.300∙-
+| in Stücken zu | Lire | 100∙-, | 500∙-, | 1.000∙-, | 5.000∙-, | 10.000∙- |
+| 50.000∙- | 100.000∙- |
+| Lire | 100∙- |
+| = S | 83∙- |
+**5. Erdölrente vom Jahre 1926**
+£ 10,000.000:-:-
+| in Stücken zu | £ | 50:-:-, | 100:-:-, |
+| £ | 50:-:- |
+| = S | 3.640∙- |
+**6. 5%ige Rente zur Ablösung der Privateisenbahnen von 1926**
+(5 Tranchen)
+- a) 5%ige amortisable Anleihe für den Rückkauf der Privateisenbahnen in Siebenbürgen von 1926 £ 680.315:-:-
+- b) 5%ige amortisable Rente für den Rückkauf der der Gesellschaft „MARAMURESEANA“ gehörenden Privateisenbahn von 1926 £ 8.630:-:-
+- c) 5%ige amortisable Anleihe vom Jahre 1926 für den Rückkauf der Szamosthaler Eisenbahn £ 142.740:-:-
+- d) 5%ige amortisable Rente vom Jahre 1926 zur Einlösung der auf rumänischen Territorium befindlichen Eisenbahnlinien (252 km) der seinerzeitigen Vereinigten Arader und Csanader Eisenbahn AG.
+£ 111.890:-:-
+- e) 5%ige amortisable Rente vom Jahre 1926 zur Einlösung der auf rumänischen Gebiet befindlichen Eisenbahnlinien der Lemberg-Czernowitz-Jassy-Eisenbahngesellschaft
+£ 229.525:-:-
+| in Stücken zu | £ | 5:-:-, | 10:-:-, | 20:-:-, | 50:-:-, | 100:-:- |
+| £ | 5:-:- |
+| = S | 364∙- |
+**7. 4%ige unifizierte Anleihe laut Pariser Accord vom Jahre 1928**
+Gold-Frs 433,000.000∙-
+| in Stücken zu | Gold-Frs | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- |
+| Gold-Frs | 500∙- |
+| = S | 3.037∙- |
+**8. 5%ige unifizierte Anleihe laut Pariser Accord vom Jahre 1928**
+Gold-Frs 87,000.000∙-
+| in Stücken zu | Gold-Frs | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- |
+| Gold-Frs | 500∙- |
+| = S | 3.037∙- |
+**9. 4%ige unifizierte Anleihe laut Berliner Accord vom Jahre 1928**
+Gold-Lei 425,000.000∙- = Mark 344,250.000∙-
+| in Stücken zu | Gold-Lei | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- |
+| Mark | 405∙-, | 810∙-, | 2.025∙-, | 4.050∙- |
+| Gold-Lei | 500∙- = |
+| Mark | 405∙- |
+| = S | 3.037∙- |
+**10. Deutschland Tranche der 4%igen Rente vom Jahre 1889 laut Berliner Accord vom Jahre 1928**
+Gold-Lei 21,000.000∙- = Mark 17,010.000∙-
+| in Stücken zu | Gold-Lei | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- = |
+| Mark | 405∙-, | 810∙-, | 2.025∙-, | 4.050∙- |
+| Gold-Lei | 500∙- = |
+| Mark | 405∙- |
+| = S | 3.037∙- |
+**11. Deutschland Tranche der 5%igen Rente vom Jahre 1903 laut Berliner Accord vom Jahre 1928**
+Gold-Lei 57,000.000.- = Mark 46,170.000.-
+| in Stücken zu | Gold-Lei | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- = |
+| Mark | 405∙-, | 810∙-, | 2.025∙-, | 4.050∙- |
+| Gold-Lei | 500∙- = |
+| Mark | 405∙- |
+| = S | 3.037∙- |
+**12. Deutschland Tranche der 4½%igen Anleihe vom Jahre 1913 laut Berliner Accord vom Jahre 1928**
+Gold-Lei 133,500.000∙- = Mark 108,135.000∙-
+| in Stücken zu | Gold-Lei | 500∙-, | 1.000∙-, | 2.500∙-, | 5.000∙- = |
+| Mark | 405∙-, | 810∙-, | 2.025∙-, | 4.050∙- |
+| Gold-Lei | 500∙- = |
+| Mark | 405∙- |
+| = S | 3.037∙- |
+**13. 7%ige äußere garantierte amortisable Goldanleihe von 1929 des Königlich rumänischen Monopol-Instituts (Stabilisierungsanleihe)**
+(in drei Tranchen)
+**a) Amerikanische Tranche: $ 69,000.000∙-**
+| in Stücken zu | $ | 100∙-, | 500∙-, | 1.000∙- |
+| $ | 100∙- |
+| = S | 2.600∙- |
+**b) Französische Tranche: FFr. 561,638.000∙-**
+| in Stücken zu | FFr. | 2.552∙90 |
+| = S | 2.553∙- |
+**c) Englische Tranche: £ 2,000.000:-:-**
+| in Stücken zu | £ | 100:-:-, | 500:-:-, | 1.000:-:- |
+| £ | 100:-:- |
+| = S | 7.280∙- |
+**14. 7½%ige 40jährige staatlich garantierte Anleihe der Autonomen Monopolkassa des Königreiches Rumänien vom Jahre 1931**
+| FFr. | 1.325,000.000∙- = | £ 10,635.885:8:4 = | $ 51,754.500∙- = |
+| Mark | 217,644.500∙- = | holl. fl. | 129,134.500∙- = |
+| sfrs | 268,882.250∙- = | schwed. Kronen | 193,622.250∙- = |
+| Belgas | 372,120.000∙- = | Schilling | 368,880.000∙- = |
+| Kč | 1.751,822.250∙- = | Gold-Lei | 8.678,564.500∙- |
+| in Stücken zu | FFr. | 1.000∙- = |
+| £ | 8:0:6 = |
+| $ | 39∙06 = |
+| Mark | 164.26 = |
+| holl. fl. | 97∙46 = |
+| sfrs | 202∙93 = |
+| schwed. Kr. | 146∙13 = |
+| Belgas | 281∙60 = |
+| ö. S | 278∙40 = |
+| Kč | 1.322∙13 = |
+| Gold-Lei | 6.549∙86 |
+| = S | 1.000∙- |
+**15. 4½%ige Konsolidationsrente vom Jahre 1934**
+(Funding – Obligationen)
+FFr. 134,351.100∙- = Lei 880,000.000∙-
+| in Stücken zu | FFr. | 100∙-, | 200∙-, | 1.000∙-, | 1.200∙-, | 8.000∙- = |
+| Lei | 655∙-, | 1.310∙-, | 6.550∙-, | 7.860∙-, | 52.400∙- |
+| FFr. | 100∙- = |
+| Lei | 655∙- |
+| = S | 100∙- |
+**16. 4½%ige Konsolidationsrente der Autonomen Monopolkassa vom Jahre 1934 (Funding – Obligationen)**
+FFr. 64,277.465∙- = Lei 421,015.000∙- = £ 803.460:-:-
+| in Stücken zu | FFr. | 250∙-, | 500∙-, | 1.000∙- = |
+| Lei | 1.637∙50, | 3.275∙-, | 6.550∙- = |
+| £ | 3:2:6, | 6:5:-, | 12:10:- |
+| FFr. | 250∙- = |
+| Lei | 1∙637∙50 = |
+| £ | 3:2:6 |
+| = S | 250∙- |
+(Anm.: Punkt 17 aufgehoben durch BGBl. Nr. 78/1966)
