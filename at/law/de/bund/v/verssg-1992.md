@@ -17,8 +17,8 @@ language_status: "official"
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380/1992, und in den Z 2 bis 8 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. Nr. 836/1995, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 1998 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380, in der Fassung der Bundesgesetze BGBl. Nr. 836/1995, BGBl. Nr. 790/1996 und in den Z 2 bis 6 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. I Nr. 176/1998, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2001 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 1999 in Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
@@ -140,11 +140,11 @@ Versorgungssicherungsausschüsse
 - 1. der Bundesminister für wirtschaftliche Angelegenheiten eines Bundes-Versorgungssicherungsausschusses und
 - 2. der jeweilige Landeshauptmann eines Landes-Versorgungssicherungsausschusses zu bedienen.
 (2) Dem Bundes-Versorgungssicherungsausschuß haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundeskanzlers, je zwei Vertreter des Bundesministers für wirtschaftliche Angelegenheiten und des Bundesministers für Gesundheit und Konsumentenschutz sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Arbeit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft und für Wissenschaft, Verkehr und Kunst,
+- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für wirtschaftliche Angelegenheiten sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Arbeit, Gesundheit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft und für Wissenschaft und Verkehr,
 - 2. je vier Vertreter der Wirtschaftskammer Österreich und der Bundesarbeitskammer,
 - 3. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes,
 - 4. je ein Vertreter jedes Bundeslandes.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vertreter des Bundeskanzlers und dessen Ersatzmitglied ist durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für wirtschaftliche Angelegenheiten zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuß erwachsenden Barauslagen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für wirtschaftliche Angelegenheiten zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuß erwachsenden Barauslagen.
 (4) Außer den in Abs. 2 genannten Mitgliedern können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des Bundes-Versorgungssicherungsausschusses teilnehmen.
 
 ## Art. 2 § 15
@@ -209,7 +209,7 @@ Geltungsdauer und Vollziehung
 <!-- {"label":"Art. 2 § 22","id":"NOR12090261","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Gesundheit und Konsumentenschutz und der Bundesminister für Wissenschaft, Verkehr und Kunst;
+- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit, Gesundheit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft und der Bundesminister für Wissenschaft und Verkehr;
 - 2. hinsichtlich des § 16 Abs. 1 Z 1 nach Maßgabe ihrer Zuständigkeit der Bundesminister für Landesverteidigung und der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 13 zweiter Satz und 19 der Bundesminister für Inneres;
 - 4. hinsichtlich des § 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
