@@ -62,14 +62,3 @@ Anlage B
 zu § 5 Abs. 3
 Betriebsabrechnungsbogen
 (Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12148755","since":"1992-01-01"} -->
-
-Anlage C/Seite 1
-----------------
-zu § 5 Abs. 3
-Anlage C
-----------------
-Seite 2
-(Anm.: aufgehoben durch BGBl. Nr. 549/1991)
