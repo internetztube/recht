@@ -679,7 +679,7 @@ des Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12110977","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 28","id":"NOR12111039","since":"1997-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 ABSCHNITT II
 ALLGEMEINER VERWALTUNGSDIENST
@@ -696,18 +696,18 @@ Schilling
 2 21 549 17 137 15 226 14 824 14 486 14 132 13 773
 3 21 549 17 631 15 632 15 131 14 761 14 351 13 941
 4 22 332 18 125 16 038 15 438 15 034 14 571 14 109
-5 22 924 18 618 16 443 15 745 15 308 14 791 14 276
-6 23 571 19 111 16 849 16 052 15 583 15 010 14 444
-7 25 485 19 605 17 255 16 358 15 879 15 229 14 612
-8 26 805 21 053 17 781 16 666 16 175 15 447 14 779
-9 27 792 21 779 18 308 16 973 16 471 15 667 14 947
-10 31 327 23 266 18 833 17 300 16 767 15 898 15 115
-11 32 735 25 400 19 360 17 627 17 063 16 128 15 283
-12 35 382 26 655 19 887 17 954 17 359 16 357 15 463
-13 36 800 27 802 20 507 18 280 17 656 16 589 15 642
-14 38 912 30 066 21 126 18 607 18 006 16 819 15 822
+5 23 111 18 618 16 443 15 745 15 308 14 791 14 276
+6 24 239 19 111 16 849 16 052 15 583 15 010 14 444
+7 26 137 19 605 17 255 16 358 15 879 15 229 14 612
+8 28 040 21 053 17 781 16 666 16 175 15 447 14 779
+9 29 942 22 503 18 308 16 973 16 471 15 667 14 947
+10 31 839 23 951 18 833 17 300 16 767 15 898 15 115
+11 33 738 25 400 19 360 17 627 17 063 16 128 15 283
+12 35 639 26 848 19 887 17 954 17 359 16 357 15 463
+13 37 540 28 457 20 507 18 280 17 656 16 589 15 642
+14 39 440 30 066 21 126 18 607 18 006 16 819 15 822
 15 41 340 31 072 21 893 18 934 18 357 17 049 16 002
-16 42 767 32 078 22 659 19 654 19 137 17 290 16 182
+16 43 242 32 078 22 659 19 654 19 137 17 290 16 182
 17 45 140 33 086 23 462 20 375 19 916 17 531 16 363
 18 47 050 34 092 24 265 21 096 20 695 17 773 16 543
 19 49 687 36 297 25 067 21 383 20 985 18 014 16 722
@@ -722,7 +722,7 @@ Schilling
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12111533","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30","id":"NOR12111534","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Funktionszulage
 § 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 137 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
@@ -886,7 +886,7 @@ angehört hat,
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12111538","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 36","id":"NOR12111539","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Ergänzungszulage
 § 36. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die vom Beamten nicht zu vertreten sind, gebührt ihm bei Anwendung des § 35 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -1121,7 +1121,7 @@ Dienstalterszulage
 (2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12111541","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 44","id":"NOR12111542","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage
 § 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 46,09% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -1219,7 +1219,7 @@ Schilling
 (8) § 12 ist auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden; diese Bestimmungen sind jedoch bei Ordentlichen Universitäts(Hochschul)professoren, die aus einem anderen Dienstverhältnis als Bundesbeamter zum Ordentlichen Universitäts(Hochschul)professor überstellt wurden, hinsichtlich der Festsetzung der besoldungsrechtlichen Stellung im früheren Dienstverhältnis anzuwenden.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12111543","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 49a","id":"NOR12111544","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage (Forschungszulage)
 § 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
@@ -2069,7 +2069,7 @@ Betrauung mit Aufgaben der Schulaufsicht
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12110982","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 72","id":"NOR12111041","since":"1997-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 ABSCHNITT VII
 EXEKUTIVDIENST
@@ -2112,7 +2112,7 @@ Schilling
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12111550","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 74","id":"NOR12111551","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Funktionszulage
 § 74. (1) Dem Beamten der Verwendungsgruppe E 1 oder E 2a gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 143 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt:
@@ -2195,7 +2195,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (7) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12111553","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 77","id":"NOR12111554","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Ergänzungszulage
 § 77. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die der Beamte des Exekutivdienstes nicht zu vertreten hat, gebührt ihm bei Anwendung des § 76 Abs. 1 bis 4 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2347,7 +2347,7 @@ Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach d
 (2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Exekutivdienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12110986","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 85","id":"NOR12111043","since":"1997-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 ABSCHNITT VIII
 MILITÄRISCHER DIENST
@@ -2364,23 +2364,23 @@ Schilling
 ---------------------------------------------------------------------
 1 21 549 - - 14 941
 2 21 549 - - 15 216
-3 21 549 18 419 16 913 15 489
-4 22 332 18 819 16 913 15 764
-5 22 924 18 957 17 263 16 037
-6 23 571 19 447 17 613 16 311
-7 25 485 19 999 17 963 16 607
-8 26 805 21 251 18 489 16 905
-9 27 792 22 153 19 016 17 200
-10 31 327 23 186 19 541 17 496
-11 32 735 25 418 20 068 17 792
-12 35 382 26 996 20 595 18 088
-13 36 800 28 067 21 215 18 384
-14 38 912 28 813 21 834 18 736
-15 41 340 29 654 22 601 19 085
-16 42 767 30 682 23 367 19 865
-17 45 140 31 780 24 169 20 645
-18 47 050 32 777 24 974 21 428
-19 49 687 34 969 25 782 21 717
+3 21 549 19 219 16 913 15 489
+4 22 332 19 219 16 913 15 764
+5 23 111 19 657 17 263 16 037
+6 24 239 20 097 17 613 16 311
+7 26 137 21 099 17 963 16 607
+8 28 040 22 101 18 489 16 905
+9 29 942 23 103 19 016 17 200
+10 31 839 24 686 19 541 17 496
+11 33 738 26 268 20 068 17 792
+12 35 639 26 996 20 595 18 088
+13 37 540 28 067 21 215 18 384
+14 39 440 29 504 21 834 18 736
+15 41 340 30 349 22 601 19 085
+16 43 242 31 282 23 367 19 865
+17 45 140 32 280 24 169 20 645
+18 47 050 33 277 24 974 21 428
+19 49 687 35 669 25 782 21 717
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2437,7 +2437,7 @@ des Unterschiedsbetrages zwischen dem ruhegenußfähigen Monatsbezug für die Vo
 In diesem Fall ist das Fixgehalt jener Funktionsgruppe der Pensionsbemessung zugrunde zu legen, in der die Berufsmilitärperson zuletzt ein Fixgehalt bezogen hat.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12110987","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 89","id":"NOR12111044","since":"1997-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 UNTERABSCHNITT B
 Militärpersonen auf Zeit
@@ -2452,16 +2452,16 @@ Schilling
 ---------------------------------------------------------------------
 1 21 549 - - 14 941 13 606
 2 21 549 - - 15 216 13 781
-3 21 549 18 419 16 913 15 489 13 957
-4 22 332 18 819 16 913 15 764 14 134
-5 22 924 18 957 17 263 16 037 14 310
-6 23 571 19 447 17 613 16 311 14 486
-7 25 485 19 999 17 963 16 607 14 662
-8 26 805 21 251 18 489 16 905 14 839
-9 27 792 22 153 19 016 17 200 15 015
-10 31 327 23 186 19 541 17 496 15 191
-11 32 735 25 418 20 068 17 792 15 367
-12 35 382 26 996 20 595 18 088 15 544
+3 21 549 19 219 16 913 15 489 13 957
+4 22 332 19 219 16 913 15 764 14 134
+5 23 111 19 657 17 263 16 037 14 310
+6 24 239 20 097 17 613 16 311 14 486
+7 26 137 21 099 17 963 16 607 14 662
+8 28 040 22 101 18 489 16 905 14 839
+9 29 942 23 103 19 016 17 200 15 015
+10 31 839 24 686 19 541 17 496 15 191
+11 33 738 26 268 20 068 17 792 15 367
+12 35 639 26 996 20 595 18 088 15 544
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2481,7 +2481,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12111556","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 91","id":"NOR12111557","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 UNTERABSCHNITT C
 Gemeinsame Bestimmungen
@@ -2587,7 +2587,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 Dies gilt auch dann, wenn die Abberufung vor der Überleitung in den Militärischen Dienst erfolgt ist. In den Zeitraum von vier Jahren sind Zeiten einer Verwendung als Zugskommandant bis zum Höchstausmaß von einem Jahr einzurechnen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12111560","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 94","id":"NOR12111561","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Ergänzungszulage
 § 94. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die von der Militärperson nicht zu vertreten sind, gebührt ihr bei Anwendung des § 93 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2833,7 +2833,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12113914","since":"1996-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 105","id":"NOR12113915","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstzulage, Dienstabgeltung
 § 105. (1) Dem Beamten des Post- und Fernmeldewesens im PTA-Bereich, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion des PTA-Bereiches betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -3228,7 +3228,7 @@ gestellt werden.
 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR12111224","since":"1996-06-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 113a","id":"NOR12111225","since":"1997-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Nebengebühren
 § 113a. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe'' und „Gehobener sozialer Betreuungsdienst'', BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
@@ -3537,7 +3537,7 @@ VI bis IX 2 068
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 131 Anspruch auf die Heeresdienstzulage hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12111230","since":"1996-12-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 121","id":"NOR12111231","since":"1997-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Verwendungszulage
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
