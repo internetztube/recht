@@ -20,11 +20,11 @@ language_status: "official"
 § 1. Die Bestimmungen dieses Bundesgesetzes sind auf Unternehmungen der Vertragsversicherung anzuwenden, die im Inland zum Geschäftsbetrieb zugelassen sind, auf ausländische nur hinsichtlich ihres inländischen Geschäftsbetriebes.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12068717","since":"1955-10-01"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40216987","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 **ARTIKEL II.**
 **Inländischer Versicherungsbestand.**
-§ 2. (1) Versicherungsverträge, die zum inländischen Versicherungsbestand einer Versicherungsunternehmung gehören, sind bei inländischen Versicherungsunternehmungen an deren Sitz, bei ausländischen am Ort ihrer inländischen Niederlassung zu erfüllen. Der Erfüllungsort ist auch Gerichtsstand. Auch für die Zeit vom 13. März 1938 bis zum 27. April 1945 gilt als Inland das Bundesgebiet.
+§ 2. (1) Versicherungsverträge, die zum inländischen Versicherungsbestand einer Versicherungsunternehmung gehören, sind bei inländischen Versicherungsunternehmungen an deren Sitz, bei ausländischen am Ort ihrer inländischen Niederlassung zu erfüllen. Auch für die Zeit vom 13. März 1938 bis zum 27. April 1945 gilt als Inland das Bundesgebiet.
 (2) Bei Versicherungsverträgen, die in der Zeit vom 13. März 1938 bis 27. April 1945 abgeschlossen worden sind und nicht zum inländischen Versicherungsbestand einer Versicherungsunternehmung gehören, gilt die Vereinbarung eines inländischen Erfüllungsortes oder Gerichtsstandes als nicht erfolgt.
 (3) Die Erfüllung von Versicherungsverträgen, auf die österreichisches Recht Anwendung findet, ohne daß sie zum inländischen Versicherungsbestand gehören, kann höchstens in dem Ausmaß begehrt werden, das sich aus den Bestimmungen des Artikels III ergibt.
 
