@@ -339,3 +339,36 @@ language_status: "official"
 <!-- {"label":"§ 54","id":"NOR12031340","since":"1979-01-01"} -->
 
 § 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR40053303","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 26, BGBl. Nr. 304/1978)**
+§ 2. (1) Artikel I Z 21, Artikel II und Artikel III treten mit 1. Juli 2004 in Kraft.
+(2) Artikel I Z 21 und Artikel II sind anzuwenden, wenn die Sache nach dem 30. Juni 2004 anhängig wurde. Sonst sind in diesen Fällen die bisher geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 4 § 4
+<!-- {"label":"Art. 4 § 4","id":"NOR40052808","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 26, BGBl. Nr. 304/1978)**
+§ 4. Vor dem In-Kraft-Treten dieses Bundesgesetzes bestehende Abstammungsverhältnisse bleiben durch das bloße In-Kraft-Treten dieses Bundesgesetzes unberührt.
+
+## Art. 4 § 5
+<!-- {"label":"Art. 4 § 5","id":"NOR40052809","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 26, BGBl. Nr. 304/1978)**
+§ 5. (1) Auf abstammungsrechtliche Fristen, die am Tag des In-Kraft-Tretens dieses Bundesgesetzes noch nicht abgelaufen waren, sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(2) Fristen zur Geltendmachung von abstammungsrechtlichen Ansprüchen, die vor dem In-Kraft-Treten dieses Bundesgesetzes nicht bestanden haben, beginnen frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes zu laufen.
+
+## Art. 4 § 6
+<!-- {"label":"Art. 4 § 6","id":"NOR40052810","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 26, BGBl. Nr. 304/1978)**
+§ 6. (1) Die Wirkungen eines Widerspruchs gegen ein Anerkenntnis sind nach den bisherigen Bestimmungen zu beurteilen, wenn der Widerspruch vor dem In-Kraft-Treten dieses Bundesgesetzes bei Gericht eingelangt ist; ist der Widerspruch nach dem In-Kraft-Treten bei Gericht eingelangt, sind die Bestimmungen in der Fassung dieses Bundesgesetzes anzuwenden.
+(2) Die Wirksamkeit eines Anerkenntnisses nach § 163e ABGB ist nach den Bestimmungen in der Fassung dieses Bundesgesetzes zu beurteilen, wenn die Urkunde über die Bezeichnung des Anerkennenden als Vater dem Standesbeamten zum Zeitpunkt des In-Kraft-Tretens noch nicht zugekommen ist.
+
+## Art. 4 § 7
+<!-- {"label":"Art. 4 § 7","id":"NOR40052811","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 58/2004, zu § 26, BGBl. Nr. 304/1978)**
+§ 7. In gerichtlichen Abstammungsverfahren, die zum Ablauf des 31. Dezember 2004 noch anhängig sind, sind die bisher geltenden Bestimmungen weiter anzuwenden. Gleiches gilt für die Wirkung der Entscheidung in diesen Verfahren.
