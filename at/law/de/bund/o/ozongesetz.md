@@ -191,10 +191,11 @@ jeweils mit der Maßgabe, daß sie entsprechend einer Verordnung nach Abs. 4b ge
 - 2. mit einer Geldstrafe bis zu 30 000 S zu bestrafen, wer einem sonstigen Bescheid oder einer sonstigen Verordnung gemäß § 15 Abs. 3 zuwiderhandelt.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12135812","since":"1992-05-01"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40022794","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten**
-§ 17. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
+§ 17. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
+(2) § 16 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12135813","since":"1992-05-01"} -->
