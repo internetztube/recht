@@ -25,6 +25,14 @@ language_status: "official"
 (2) Die durch § 1 erfaßten Personen können dem Bund gegenüber eine Erklärung abgeben, über welche Pensionskasse ihre Pensionskassenvorsorge finanziert werden soll; ab der Verpflichtung zur Beitragszahlung sind sie Anwartschaftsberechtigte, bei Eintritt des Leistungsfalles sind sie oder ihre Hinterbliebenen Leistungsberechtigte im Sinne des PKG.
 (3) Die Finanzierung der Pensionskassenvorsorge erfolgt durch Zahlung von laufenden Beiträgen oder eines Überweisungsbetrages nach § 48 des PKG in der Fassung des BGBl. I Nr. 64/1997 an die Pensionskasse. Die sich daraus ergebenden Pensionsleistungen werden durch die Pensionskasse erbracht. Der Leistungsprüfung und Leistungsberechnung ist der jeweils gültige Geschäftsplan der Pensionskasse und der nach Abs. 1 abgeschlossene Pensionskassenvertrag zugrunde zu legen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40001610","since":"1997-08-01","amended_by":"BGBl. I Nr. 3/2000"} -->
+
+**Abschnitt 2**
+**Beitragsrecht**
+§ 4. (1) Auf Grund der Erklärung der Anwartschaftsberechtigten nach § 3 Abs. 2 hat der Bund monatlich im Vorhinein Beiträge an die Pensionskasse im Ausmaß von 10% der gemäß § 15 Bundesbezügegesetz bestimmten Bezüge und Sonderzahlungen des Anwartschaftsberechtigten zu leisten.
+(2) Die Beitragszahlung endet jedenfalls, wenn eine Leistung im Sinne des Abschnittes 4 dieses Bundesgesetzes in Anspruch genommen wird.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12089048","since":"1997-08-01"} -->
 
