@@ -13,10 +13,10 @@ language_status: "official"
 # Einsatzzulagengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017090","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40031501","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Anspruch auf Einsatzzulage
-§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 1990 (WG), BGBl. Nr. 305, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
+**Anspruch auf Einsatzzulage**
+§ 1. (1) Eine Einsatzzulage gebührt Personen, die in einem Dienstverhältnis zum Bundesministerium für Landesverteidigung stehen, sofern sie einer Organisationseinheit des Bundesheeres zugeordnet sind und im Rahmen eines Einsatzes nach § 2 Abs. 1 lit. a bis c des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder der unmittelbaren Vorbereitung eines Einsatzes verwendet werden.
 (2) Die Einsatzzulage tritt während des Einsatzes oder der unmittelbaren Vorbereitung eines Einsatzes an die Stelle
 - 1. der Nebengebühren nach den §§ 16, 17 bis 18, 19a, 19b und 20 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
 - 2. der Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133, und
@@ -25,19 +25,20 @@ Anspruch auf Einsatzzulage
 (4) Bei Bediensteten, die der Anwendung des Nebengebührenzulagengesetzes, BGBl. Nr. 485/ 1971, unterliegen, sind auf 75 vH der Einsatzzulage die für die nebengebührenzulagenrechtliche Behandlung der anspruchsbegründenden Nebengebühren maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40017092","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40031502","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Höhe der Einsatzzulage
+**Höhe der Einsatzzulage**
 § 2. (1) Die Einsatzzulage beträgt für einen Beamten
-- 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG das 3fache,
-- 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b und c WG das 2fache, des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+- 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG 2001 das 3fache,
+- 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b und c WG 2001 das 2fache,
+des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 (2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, dass an die Stelle des Monatsbezuges das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 tritt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40017095","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40031503","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Gefahrenzuschlag
-§ 2a. (1) Ein Gefahrenzuschlag gebührt im Falle eines Einsatzes nach § 2 Abs. 1 lit. b und c WG, wenn auf Grund der für den jeweiligen Einsatzzweck typischen Umstände eine außergewöhnliche Gefährdung für Leib und Leben der im Einsatz verwendeten Personen zu erwarten ist.
+**Gefahrenzuschlag**
+§ 2a. (1) Ein Gefahrenzuschlag gebührt im Falle eines Einsatzes nach § 2 Abs. 1 lit. b und c WG 2001, wenn auf Grund der für den jeweiligen Einsatzzweck typischen Umstände eine außergewöhnliche Gefährdung für Leib und Leben der im Einsatz verwendeten Personen zu erwarten ist.
 (2) Der Gefahrenzuschlag beträgt 40% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung.
 
 ## § 3
