@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12117195","since":"1999-05-27","amended_by":"BGBl. II Nr. 165/1999"} -->
+<!-- {"label":"Anl. 1","id":"NOR40003882","since":"2000-02-09","amended_by":"BGBl. II Nr. 41/2000"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -123,6 +123,8 @@ Vorbereiten der Formen bzw. des Gußbettes und das Räumen desselben; Raffiniere
 Übernahme und Vorbereiten der Stranggußprodukte von der Gießerei, Einsatz in Erwärmungseinrichtungen, Aufheizen auf Verarbeitungstemperatur für die nachgeschalteten Verformungseinrichtungen, Betrieb von Walzstraßen und Strangpreßanlagen, Anlieferung an die Adjustagen und Betrieb von Adjustageeinrichtungen wie Scherenstraßen, Besäumeeinrichtungen, Richtmaschinen, Reck- und Ziehanlagen, Schneideeinrichtungen.
   - d) Schleiferei/Preßblechfertigung
 Das Schleifen von Preßblechen (Fertigschliff) in kontinuierlicher Fertigung, sofern für die Einhaltung engster Dickentoleranzen und Planparallelitäten die Beibehaltung einer für die gesamte Einheit konstanten Betriebstemperatur erforderlich ist.
+  - e) Herstellung von atomisierten (verdüsten) Metallpulvern mittels Versprühen von flüssigem Metall mit komprimierten Gasen
+Betrieb der Öfen und Vorbereitung der technologischen Produktionseinrichtungen; Transport des flüssigen Metalls vom Schmelzofen zum Verdüsungsraum; Austausch und innerbetrieblicher Transport der Auffangbehälter.
 - 4. Gießereien
   - a) Eisen- und Stahlgießereien
 Elektro-, Schmelz- und Warmhalteanlagen wie Lichtbogenöfen und Induktionsofenanlagen in Gießereien, die automatische Form- oder Gießanlagen betreiben oder Großgußstücke, deren Auskühlzeit mehr als acht Stunden beträgt, herstellen Beschicken und Anheizen von Schmelzöfen und Schmelzen, Anwärmen der Formen und der Kokillen an Sonn- und Feiertagen ab 18 Uhr, Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern, Beaufsichtigen und Warmhalten der Öfen;
@@ -262,7 +264,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
   - e) Abfüllen von Liefergrünsirup und Melasse.
 - 10. Milch und Milchprodukte
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby'' zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby” zusätzlich noch die Abfüllung;
   - b) Milchprodukte
 Belieferung bei Messe-, Sport-, Fest- und marktähnlichen Veranstaltungen sowie an Bäder und Eissalons. Weiters an Sonn- und Feiertagen vor Werktagen ab 18 Uhr Beginn der notwendigen Vorarbeiten und anschließend die Belieferung des Groß- und Kleinhandels sowie sonstiger Großverbraucher mit Milch und Milchprodukten; bei mehreren aneinanderschließenden Sonn- und Feiertagen am letzten Ruhetag auch Abfüllen der Trinkmilch und flüssiger Milchprodukte;
   - c) Butter
