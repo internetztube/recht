@@ -2058,7 +2058,7 @@ in der Gehaltsstufe 16 ............................. 46,7 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40035491","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 173","id":"NOR40038983","since":"2003-02-15","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2138,6 +2138,7 @@ mit 1. Jänner 2002.
 - 2. § 9a Abs. 8, § 13 Abs. 2, § 37 Abs. 3, § 72 Abs. 5 Z 1, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Jänner 2002,
 - 3. § 74 Abs. 4, § 75d samt Überschrift und die §§ 166d und 166e mit 1. September 2002.
 (31) § 76d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Jänner 2003 in Kraft.
+(32) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
