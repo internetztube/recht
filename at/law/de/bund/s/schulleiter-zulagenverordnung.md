@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104764","since":"1990-09-01","amended_by":"BGBl. Nr. 772/1990"} -->
+<!-- {"label":"§ 2","id":"NOR12109601","since":"1994-09-01","amended_by":"BGBl. Nr. 746/1994"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -160,7 +160,7 @@ für Steiermark ! I ! I ! I 1) ! II ! - 1)
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Landes ! ! ! ! !
-Tirol ! I ! I ! II 1)! IV ! - 1)
+Tirol ! I ! I ! V ! IV ! III
 ---------------------------------------------------------------------
 Pädagogisches ! ! ! ! !
 Institut des Bundes ! ! ! ! !
@@ -206,7 +206,7 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 (3) Die Dienstzulage für die Leiter der im § 2 Abs. 5 genannten Schulen wird um 15 vH erhöht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12103032","since":"1987-07-17","amended_by":"BGBl. Nr. 305/1987"} -->
+<!-- {"label":"§ 4","id":"NOR12109602","since":"1994-09-01","amended_by":"BGBl. Nr. 746/1994"} -->
 
 § 4. Für die Einreihung der Schulen in die Dienstzulagengruppen gelten folgende weitere Bestimmungen:
 - 1. Sind einer mittleren oder höheren Schule eine oder mehrere Volks-, Haupt- oder Sonderschulklassen, Klassen des Polytechnischen Lehrganges, Berufsschulklassen, Kindergarten- oder Sonderkindergartenabteilungen oder Hort- oder Sonderhortabteilungen eingegliedert, so ist jede solche Klasse oder Abteilung als eine halbe Klasse der mittleren beziehungsweise höheren Schule zu zählen, wobei ein Bruchteil auf die nächstfolgende ganze Zahl zu erhöhen ist.
@@ -218,6 +218,7 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 - 7. Ist einer Schule ein Tagesschulheim unter der Leitung des Direktors angegliedert, so ist jede Gruppe des Tagesschulheimes als eine halbe Klasse zu zählen, wobei ein Bruchteil auf die nächstfolgende ganze Zahl zu erhöhen ist.
 - 8. An Berufsschulen, berufsbildenden mittleren und höheren Schulen sind auch die für den praktischen Unterricht in Verwendung stehenden organisationsmäßig vorgesehenen Werkstätten, Laboratorien und gleichgearteten Einrichtungen als Klassen zu zählen.
 - 9. An lehrgangsmäßigen und saisonmäßigen Berufsschulen entspricht jede Klasse eines solchen Lehrganges einer Klasse, die an einer ganzjährigen Berufsschule während des ganzen Schuljahres geführt wird.
+- 10. An ganztägigen Schulformen ist neben der Klassenanzahl die Anzahl der Gruppen des Betreuungsteiles zu berücksichtigen, wobei jede Gruppe des Betreuungsteiles als eine halbe Klasse gilt. Ein Bruchteil ist dabei auf die nächstfolgende ganze Zahl zu erhöhen. Ist die Anzahl der Gruppen des Betreuungsteiles innerhalb einer Woche nicht an jedem Tag gleich groß, ist von der durchschnittlichen Anzahl der Gruppen des Betreuungsteiles in der Woche auszugehen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12098108","since":"1976-09-01","amended_by":"BGBl. Nr. 503/1977"} -->
