@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12052256","since":"1993-03-01","amended_by":"BGBl. Nr. 109/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12053587","since":"1994-01-01","amended_by":"BGBl. Nr. 212/1994"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -547,14 +547,14 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 (3) Enthält eine Schrift (Urkunde) mehrere Gegenstände, von denen jeder einer festen Gebühr unterliegt oder die teils festen und teils Hundertsatzgebühren unterliegen, so sind, unbeschadet der Bestimmungen der Abs. 1 und 2, alle Gebühren nebeneinander zu entrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12050911","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
+<!-- {"label":"§ 20","id":"NOR12052964","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 20. Der Gebührenpflicht unterliegen nicht
 - 1. die am Schluß einer Urkunde über ein durch einen Bevollmächtigten eingegangenes Geschäft beigesetzte Genehmigung (Ratifikation) des Machtgebers;
 - 2. die den Vollmachten beigefügten Erklärungen betreffend Stellvertretung und deren Annahme;
 - 3. die Bestätigung des Handzeichens eines Schreibunfähigen durch den Namensfertiger und durch den (die) Zeugen;
-- 4. die von dem abgetretenen Schuldner an Kreditunternehmen abgegebene Bestätigung, daß ihm die Abtretung der Forderung und der neue Gläubiger mitgeteilt wurden, sowie die Anerkennung der Richtigkeit (Liquidität) von seiten des Schuldners gegenüber einer Bank;
-- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Banken, der Oesterreichischen Nationalbank, den Versicherungsunternehmen, den Pensionskassen im Sinne des Pensionskassengesetzes und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
+- 4. die von dem abgetretenen Schuldner an Kreditunternehmen abgegebene Bestätigung, daß ihm die Abtretung der Forderung und der neue Gläubiger mitgeteilt wurden, sowie die Anerkennung der Richtigkeit (Liquidität) von seiten des Schuldners gegenüber einem Kreditinstitut;
+- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Kreditinstituten, der Oesterreichischen Nationalbank, den Versicherungsunternehmen, den Pensionskassen im Sinne des Pensionskassengesetzes und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
 - 6. Rechtsgeschäfte, über die eine Urkunde im Ausland errichtet wurde, solange keine andere Voraussetzung für das Entstehen der Gebührenschuld gegeben ist als die Verwendung der Urkunde (beglaubigten Abschrift) bei einem Gericht (Schiedsgericht), das nur auf Grund einer Vereinbarung eines inländischen Gerichtsstandes zuständig ist.
 
 ## § 21
@@ -640,7 +640,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12051969","since":"1993-12-31","amended_by":"BGBl. Nr. 965/1993"} -->
+<!-- {"label":"§ 33","id":"NOR12051970","since":"1994-01-01","amended_by":"BGBl. Nr. 965/1993"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
