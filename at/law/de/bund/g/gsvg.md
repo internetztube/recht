@@ -1032,13 +1032,14 @@ gewährt werden.
 (5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12113565","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 79","id":"NOR40022472","since":"2001-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Leistungen**
 § 79. (1) Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
 - 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 88 und 89);
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 90 bis 93), erforderlichenfalls medizinische Hauskrankenpflege (§ 99) oder Anstaltspflege (§§ 95, 96, 97 und 98);
-- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 102 bis 102d);
+- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 102 und 102a);
+- 3a. Teilzeitbeihilfe (§§ 102b und 102c);
 - 4. Zahnbehandlung und Zahnersatz (§ 94).
 Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und der Mutterschaft sind auch die notwendigen Reise(Fahrt)- und Transportkosten (§ 103) zu gewähren.
 (2) Bei Bestand einer Zusatzversicherung (§ 9) sind Leistungen nach Maßgabe der Bestimmungen der §§ 105 bis 108 zu gewähren.
@@ -1065,14 +1066,14 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12098559","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
+<!-- {"label":"§ 82","id":"NOR40022473","since":"2001-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Anspruchsberechtigung**
 § 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
-(2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft, wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
+(2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft und bei Bezug von Teilzeitbeihilfe wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
 (3) Die Anspruchsberechtigung auf Leistungen für mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) steht, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den Versicherten (§ 2, § 3 Abs. 1 und 2 und § 8) zu.
 (4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit im Abs. 5 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
-(5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+(5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft und bei Bezug von Teilzeitbeihilfe bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40017994","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -1383,14 +1384,14 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12113570","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 102","id":"NOR40022482","since":"2001-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 102. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 (2) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern sind als Pflichtleistungen in sinngemäßer Anwendung des § 91 zu gewähren.
 (3) Heilmittel und Heilbehelfe sind in sinngemäßer Anwendung der Bestimmungen der §§ 92 und 93 zu gewähren.
 (4) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) für längstens zehn Tage in sinngemäßer Anwendung der Bestimmungen der §§ 95 bis 98 zu gewähren.
-(5) Betriebshilfe bzw. Wochengeld (§ 102a) und Teilzeitbeihilfe (§ 102b) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
+(5) Betriebshilfe bzw. Wochengeld (§ 102a) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 102a
 <!-- {"label":"§ 102a","id":"NOR40017998","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -1413,21 +1414,21 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
 ## § 102b
-<!-- {"label":"§ 102b","id":"NOR12113572","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 102b","id":"NOR40022483","since":"2001-07-01"} -->
 
 **Teilzeitbeihilfe**
-§ 102b. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt Teilzeitbeihilfe, solange die Mutter mit ihrem neugeborenen Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt bzw. solange sich das Kind in einer Krankenanstalt in Pflege befindet.
+§ 102b. (1) Anspruch auf Teilzeitbeihilfe hat die Mutter oder der Vater, die (der) auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert ist, wenn sie (er) mit dem Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt oder es sich in einer Krankenanstalt in Pflege befindet. Der Vater hat nur dann Anspruch auf Teilzeitbeihilfe, wenn die Mutter, die Anspruch auf Karenzgeld oder Teilzeitbeihilfe nach dem KGG, auf Karenzurlaubsgeld nach dem KUG, auf gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach § 99 Abs. 1 BSVG hat, keine dieser Leistungen zur Gänze oder für einen bestimmten Zeitraum bezieht oder wenn die Mutter einen Anspruch auf solche Leistungen nicht hat. Nimmt der Vater die Teilzeitbeihilfe in Anspruch, so ist dem Versicherungsträger nachzuweisen, dass die Mutter eine in diesem Absatz genannte Leistung nicht bezieht.
 (2) Für den Anspruch nach Abs. 1 steht der Geburt eines Kindes die Annahme eines Wahlkindes oder die Übernahme in unentgeltliche Pflege gleich, sofern die Übernahme in Pflege in der Absicht erfolgt, das Kind als Wahlkind anzunehmen.
-(3) Teilzeitbeihilfe nach Abs. 1 gebührt im Anschluß an die Leistung nach § 102a, frühestens jedoch ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
-(4) Die Teilzeitbeihilfe nach Abs. 1 beträgt 92 S täglich. Mit 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2000, ist der Betrag von 92 S mit dem jeweiligen Anpassungsfaktor (§ 51) zu vervielfachen.
+(3) Teilzeitbeihilfe gebührt auf Antrag im Anschluss an die Leistung nach § 102a, bei Fehlen einer solchen ab dem Tag der Geburt, in den Fällen des Abs. 2 jedoch frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
+(4) Die Teilzeitbeihilfe beträgt 94 S täglich. Mit 1. Jänner eines jeden Jahres ist dieser Betrag mit dem jeweiligen Anpassungsfaktor (§ 51) zu vervielfachen.
 
 ## § 102c
-<!-- {"label":"§ 102c","id":"NOR12113573","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 102c","id":"NOR40022484","since":"2001-07-01"} -->
 
 **Ruhen des Leistungsanspruches auf Teilzeitbeihilfe**
 § 102c. Der Anspruch auf Teilzeitbeihilfe ruht neben den im § 58 genannten Fällen auch während
 - 1. eines Dienstverhältnisses, aus dem ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, jeweils in Betracht kommende Entgelt übersteigt,
-- 2. des Bezuges von Karenzgeld oder Teilzeitbeihilfe nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997,
+- 2. des Bezuges von Teilzeitbeihilfe nach dem BSVG, von Karenzgeld oder Teilzeitbeihilfe nach dem KGG, von Karenzurlaubsgeld nach dem KUG und von gleichartigen Leistungen auf Grund landesgesetzlicher Vorschriften,
 - 3. des Bezuges von Kranken- oder Wochengeld,
 - 4. des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
 - 5. der Unterbringung in einer Heil- oder Pflegeanstalt,
