@@ -1213,7 +1213,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR40011998","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 91a","id":"NOR40015880","since":"2001-01-10"} -->
 
 **Behandlungsbeitrag-Ambulanz**
 § 91a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
@@ -1230,6 +1230,7 @@ ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechende
 - 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
 Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
 (3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
+(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40011999","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -4069,6 +4070,28 @@ der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage geb
 § 287. (1) Die §§ 22 Abs. 3, 27b, 27c samt Überschrift, 29 Abs. 1a und 2, 33 Abs. 9, 36 Abs. 1 sowie 144 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (2) Die §§ 198 Abs. 1 und 284 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten rückwirkend mit 1. Juli 2000 in Kraft.
 (3) § 33 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auch auf Personen anzuwenden, die bereits am 31. Dezember 2000 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. Dezember 2001 beim zuständigen Pensionsversicherungsträger beantragen. Diesfalls wird der Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab 1. Jänner 2001 aus Mitteln des Bundes getragen; die zu viel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
+
+## § 288
+<!-- {"label":"§ 288","id":"NOR40015887","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 5/2001**
+§ 288. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2001 die §§ 98 Abs. 1 in der Fassung der Z 1b und 182a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 1a. mit 1. Jänner 2002 die §§ 98 Abs. 1 in der Fassung der Z 1c und 98a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 2. rückwirkend mit 1. Oktober 2000 § 269 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001.
+(2) Die §§ 27b und 269 Abs. 3 treten mit Ablauf des 31. Dezember 2000 außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2004 treten § 182a und die in § 269 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2004 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 182a – wieder in Kraft.
+(4) Der Behandlungsbeitrag-Ambulanz nach § 91a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 86 Abs. 1 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
+(5) Am 31. Dezember 2000 geltende, nach § 149 ASVG vertraglich festgelegte Verpflegskosten pro Tag für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
+
+## § 289
+<!-- {"label":"§ 289","id":"NOR40015889","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+**Zusätzliche Ausgleichszulage 2001**
+§ 289. Personen, die im Februar 2001 Anspruch haben auf
+- 1. eine Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. aa oder
+- 2. eine Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
+gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt 500 S für Personen nach Z 1 und 350 S für Personen nach Z 2. Bei der Ermittlung des Nettoeinkommens (§ 149 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
