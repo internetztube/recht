@@ -130,11 +130,11 @@ Ihm gehören an:
 § 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40014255","since":"2000-12-30","amended_by":"BGBl. I Nr. 129/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40014256","since":"2001-01-01","amended_by":"BGBl. I Nr. 129/2000"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
-(2) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+(2) § 2 Abs. 4 gilt in den Jahren 2001 und 2002 mit der Maßgabe, dass der Prozentsatz der für internationale politische Bildungsarbeit zusätzlich gebührenden Förderungsmittel nicht 40 vH, sondern 34 vH beträgt.
 (3) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
 (4) Der Titel, § 2 Abs. 2 letzter Satz, § 3 Abs. 2 dritter Satz, § 7 Abs. 1 bis 4, § 9 Abs. 1 bis 7 und die Paragraphenbezeichnung des neuen § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
 (5) § 2 Abs. 2 letzter Satz und § 3 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
