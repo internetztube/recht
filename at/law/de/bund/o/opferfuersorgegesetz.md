@@ -18,6 +18,13 @@ language_status: "official"
 **Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung.**
 § 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12092772","since":"1979-03-01","amended_by":"BGBl. Nr. 62/1979"} -->
+
+**Begünstigungen bei der Vergabe von Geschäftsstellen der Klassenlotterie, Lottokollekturen und Tabakverschleißgeschäften**
+§ 7. (1) Von den jeweils zu vergebenden Geschäftsstellen der Klassenlotterie und Lottokollekturen ist ein Viertel an Bewerber mit einer Amtsbescheinigung zu vergeben, soweit zu berücksichtigende Anbote von geeigneten Bewerbern aus diesem Personenkreis vorliegen.
+(2) Inhaber einer Amtsbescheinigung oder eines Opferausweises und Empfänger einer Witwenrente oder Witwenbeihilfe nach diesem Bundesgesetz sind nach § 25 des Tabakmonopolgesetzes 1968, BGBl. Nr. 38, bei der Vergabe von Tabakverschleißgeschäften bevorzugt zu berücksichtigen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12092774","since":"1971-01-01","amended_by":"BGBl. Nr. 352/1970"} -->
 
