@@ -46,6 +46,12 @@ language_status: "official"
 (3) Er hat im Rahmen dieser Befugnis jedermann Grundbuchseinsicht zu gewähren. § 5 Abs. 2, 3, 4 erster Satz und 5 Grundbuchsumstellungsgesetz ist sinngemäß anzuwenden.
 (4) Der Notar hat für Amtshandlungen nach Abs. 3 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12035624","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 2b. (1) Ein Notar, der nach § 35 FBG Einsicht in das Firmenbuch gewährt, ist hiebei als Gerichtskommissär tätig.
+(2) Der Notar hat für Amtshandlungen nach Abs. 1 Anspruch auf Gebühren, deren Höhe sich nach den für gleichartige Amtshandlungen der Gerichte festgesetzten Gerichtsgebühren richtet.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12028601","since":"1970-12-01"} -->
 
