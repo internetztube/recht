@@ -183,7 +183,7 @@ Schlußbestimmungen
 § 16. (Entfällt; Abschnitt A Art. III der Kundmachung)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12011687","since":"1986-02-21"} -->
+<!-- {"label":"§ 17","id":"NOR12014335","since":"1993-01-01","amended_by":"BGBl. Nr. 25/1993"} -->
 
 § 17. (1) (Entfällt; Abschnitt A Art. III der Kundmachung)
 (2) Mit Ablauf des 31. Dezember 1973 treten alle die Zahl, den allgemeinen Wirkungsbereich und die Einrichtung der Bundesministerien regelnden bundesgesetzlichen und als Bundesgesetze geltenden Rechtsvorschriften sowie die in Durchführung dazu erlassenen Bestimmungen außer Kraft; insbesondere verlieren die nachstehenden Rechtsvorschriften, soweit sie noch in Kraft stehen, ihre Wirksamkeit:
@@ -239,7 +239,8 @@ Schlußbestimmungen
 - 50. §§ 1 bis 5, § 6 Abs. 1 erster Satz sowie Abs. 2 und 3, §§ 7 bis 15 und §§ 18 bis 28 des Bundesgesetzes vom 25. Mai 1966, BGBl. Nr. 70, über die Errichtung eines Bundesministeriums für Bauten und Technik und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
 - 51. §§ 1, 2 und 3, § 4 Z 1 und Z 2 lit. a, b und d, §§ 5, 6 und 7 sowie § 8 Abs. 1 lit. a des Bundesgesetzes vom 9. Juli 1970, BGBl. Nr. 205, über die Errichtung eines Bundesministeriums für Wissenschaft und Forschung und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien sowie § 11 dieses Bundesgesetzes, soweit er sich auf die genannten Paragraphen bezieht.
 - 52. Artikel 1 §§ 1 bis 3 des Bundesgesetzes vom 21. Jänner 1972, BGBl. Nr. 25, über die Errichtung eines Bundesministeriums für Gesundheit und Umweltschutz.
-(3) Das Bundesgesetz, BGBl. Nr. 610/1977, über den Wirtschaftskörper „Österreichische Bundesforste'', die §§ 15 und 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, und § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, werden nicht berührt.
+(3) Das Bundesgesetz über den Wirtschaftskörper ,Österreichische Bundesforste, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 367/1981, und § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 418/1992, werden nicht berührt.
+(4) § 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, gilt mit der Maßgabe, daß auf dem Gebiet des Fernmeldewesens die Erteilung der Betriebsgenehmigungen, die Überwachung der Zulassungen und der verbindlichen Spezifikationen, die Zuteilung der Frequenzen und die Überwachung der Nutzungsbedingungen von einer von der Generaldirektion für die Post- und Telegraphenverwaltung unabhängigen Sektion des Bundesministeriums für öffentliche Wirtschaft und Verkehr wahrgenommen wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
