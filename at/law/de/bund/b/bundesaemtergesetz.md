@@ -1,0 +1,257 @@
+---
+title: "Bundesämtergesetz"
+short: "Bundesämtergesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 83/2004"
+source_id: "20003462"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesämtergesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40053913","since":"2005-01-01"} -->
+
+**I. TEIL**
+**Geltungsbereich und allgemeine Bestimmungen**
+**Bundesämter für Landwirtschaft**
+§ 1. Bundesämter für Landwirtschaft im Sinne dieses Bundesgesetzes sind
+- 1. die höhere Bundeslehranstalt und das Bundesamt für Wein- und Obstbau (§ 13) und
+- 2. das Bundesamt für Weinbau (§ 14).
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40053914","since":"2005-01-01"} -->
+
+**Landwirtschaftliche Bundesanstalten**
+§ 2. (1) Landwirtschaftliche Bundesanstalten im Sinne dieses Bundesgesetzes sind:
+- 1. die Bundesanstalt für Agrarwirtschaft (§ 16);
+- 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein (§ 17);
+- 3. die Bundesanstalt für alpenländische Milchwirtschaft (§ 18);
+- 4. die Bundesanstalt für Bergbauernfragen (§ 19);
+- 5. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 20);
+- 6. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn (§ 21).
+(2) Für die in Abs. 1 Z 2, 5 und 6 und § 1 Z 1 genannten Bundesanstalten gilt dieses Bundesgesetz nur insoweit, als bundesrechtliche Regelungen in Angelegenheiten des Schulwesens nicht entgegenstehen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40053915","since":"2005-01-01"} -->
+
+**Rechtsstellung der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
+§ 3. (1) Die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten unterstehen dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+(2) Die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten erbringen ihre Leistungen an Dritte, sofern gesetzlich nicht anderes bestimmt ist, für den Bund als Träger von Privatrechten.
+(3) Die Bundesämter für Landwirtschaft sind darüber hinaus, sofern ihnen durch andere Gesetze hoheitliche Aufgaben zugewiesen werden, Behörden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40053916","since":"2005-01-01"} -->
+
+**Aufgaben der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
+§ 4. (1) Die Aufgaben im fachlichen Wirkungsbereich der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten werden im II. und III. Teil umschrieben. Die allgemeinen Aufgaben sind insbesondere folgende:
+- 1. die wissenschaftliche Ermittlung, Erarbeitung, Sammlung, Dokumentation und Evidenthaltung von Erkenntnissen und Daten unter Anwendung moderner Informationstechnologie;
+- 2. die Entwicklung, Prüfung und Verbesserung von Methoden, Verfahren, Untersuchungseinrichtungen, Maschinen, Geräten und Materialien;
+- 3. Informationstätigkeit, insbesondere die Schaffung von Informationsmitteln, Fachstatistiken, Planungsunterlagen und die Veröffentlichung von Arbeitsergebnissen, anderen Beiträgen und Bildmaterial;
+- 4. die Weitergabe von Kenntnissen, insbesondere im Rahmen von Kursen, Seminaren, sonstigen eigenen und fremden Veranstaltungen und der Beratung;
+- 5. Mitarbeit in Fachbeiräten und ähnlichen Einrichtungen;
+- 6. die Pflege von Inlands- und Auslandskontakten zur fachlichen Zusammenarbeit und durch fachlichen Erfahrungs- und Schriftenaustausch.
+(2) Zeugnisse der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten im Rahmen ihres Wirkungsbereiches sind öffentliche Urkunden. Kursteilnehmern ist eine Bestätigung über die Art des besuchten Kurses und über einen allfälligen Kurserfolg auszustellen.
+(3) Sofern es die Erfüllung der fachlichen Aufgaben für den Wirkungsbereich des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zulässt, können die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten auch anderen Organen von Gebietskörperschaften sowie sonstigen juristischen und natürlichen Personen im Rahmen ihres Aufgabenbereiches Leistungen unter Bedachtnahme auf § 11 erbringen. Leistungen für Gebietskörperschaften und sonstige Leistungen, die im öffentlichen Interesse gelegen sind, sind vorrangig zu behandeln.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40053917","since":"2005-01-01"} -->
+
+**Organisation der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
+§ 5. (1) Die Bundesämter für Landwirtschaft gliedern sich in die Direktion, die Institute und in die erforderliche Anzahl von Abteilungen, die in Referate untergliedert werden können, wenn die selbständige Bearbeitung von Teilgebieten eines Fachgebietes zweckmäßig ist.
+(2) Die landwirtschaftlichen Bundesanstalten gliedern sich in die Direktion und in die erforderliche Anzahl von Abteilungen, die in Referate untergliedert werden können, wenn die selbständige Bearbeitung von Teilgebieten eines Fachgebietes zweckmäßig ist.
+(3) Der Direktion beider Einrichtungen obliegt die Unterstützung des Leiters, insbesondere in administrativen Angelegenheiten. Den Instituten obliegt die Wahrnehmung fachlicher Aufgabenbereiche und der ihnen in der Geschäftseinteilung zugewiesenen administrativen Aufgaben. Den Abteilungen obliegt die Bearbeitung von Fachgebieten.
+(4) Sofern es zur Erfüllung der Aufgaben einer landwirtschaftlichen Bundesanstalt zweckmäßig ist, können mehrere Abteilungen eines fachlichen Aufgabenbereiches zu einem Institut zusammengefasst werden.
+(5) Sofern es zur Erfüllung der Aufgaben eines Bundesamtes für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt erforderlich ist, können Versuchsstationen, Versuchsbetriebe und sonstige Einrichtungen geschaffen werden.
+(6) Organisationseinheiten können sich auch außerhalb des Sitzes eines Bundesamtes für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt befinden.
+(7) Die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten sind mit wissenschaftlichem, technischem, Verwaltungs- und Hilfspersonal auszustatten.
+(8) Die wissenschaftliche und administrative Leitung eines Bundesamtes für Landwirtschaft obliegt dessen Direktor. Die wissenschaftliche und administrative Leitung einer landwirtschaftlichen Bundesanstalt obliegt deren Leiter. Bei der Direktion der Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein und der Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg ist zur Unterstützung des Leiters ein Leiter für Forschung und Innovation einzusetzen.
+(9) Für die Bestellung der Direktoren der Bundesämter für Landwirtschaft und der Leiter der landwirtschaftlichen Bundesanstalten gilt das Ausschreibungsgesetz, BGBl. Nr. 85/1989, in der jeweils geltenden Fassung. Deren ständige Stellvertreter, die Leiter der Institute der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten und die Leiter für Forschung und Innovation sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellen. Die Leiter der Abteilungen und Referate werden vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt nach Genehmigung durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bestellt.
+(10) Zur Vertretung des Bundes gegenüber Dritten sind der Direktor, der Leiter, dessen Stellvertreter sowie die gemäß den Bestimmungen der Geschäftsordnung ausdrücklich hiezu vom Direktor oder vom Leiter bevollmächtigten Bediensteten der Bundesämter für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt befugt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40053918","since":"2005-01-01"} -->
+
+**Geschäfts- und Personaleinteilung**
+§ 6. (1) In der Geschäfts- und Personaleinteilung sind die Organisationseinheiten anzuführen sowie deren Aufgaben und die Zuteilung der Bediensteten zu den Organisationseinheiten festzulegen.
+(2) Die Geschäfts- und Personaleinteilung wird vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt erlassen. Die Zahl der Institute und Abteilungen und ihre Wirkungsbereiche legt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fest.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40053919","since":"2005-01-01"} -->
+
+**Geschäftsordnung**
+§ 7. (1) Die Geschäftsordnung hat insbesondere die Grundsätze für die Leitung der Bundesämter für Landwirtschaft oder der landwirtschaftlichen Bundesanstalten und der einzelnen Organisationseinheiten, die Vertretung einschließlich der Zeichnungsberechtigung, die Erstellung und Genehmigung von Arbeitsprogrammen und die Vorlage von Tätigkeitsberichten, die Dienst- und Fachaufsicht sowie die Art der Besorgung bestimmter Aufgaben zu regeln.
+(2) Die Geschäftsordnung ist vom Direktor eines Bundesamtes für Landwirtschaft oder vom Leiter einer landwirtschaftlichen Bundesanstalt zu erlassen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40053920","since":"2005-01-01"} -->
+
+**Zusammenführung von Dienststellen**
+§ 8. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung ganz oder teilweise die Auflösung oder Zusammenlegung von Bundesämtern für Landwirtschaft oder landwirtschaftlichen Bundesanstalten anordnen, wenn dies aus Gründen der Effizienzsteigerung, Erhöhung der Flexibilität oder Erzielung von Einsparungen geboten ist. Dies ist insbesondere dann der Fall, wenn die Erfüllung einer Aufgabe durch den Bund nicht mehr im öffentlichen Interesse liegt oder die Zusammenführung zweier oder mehrerer Dienststellen zu einer einzigen eine bessere und wirtschaftlichere Aufgabenerfüllung ermöglicht. In dieser Verordnung sind auch der Sitz und der Name einer zusammengelegten Organisationseinheit festzulegen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40053921","since":"2005-01-01"} -->
+
+**Forschungs- und Ausbildungstätigkeit der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten**
+§ 9. (1) Bei der Auswahl der Aufgabenstellung im Bereich Forschung, Entwicklung und Ausbildung haben die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten auf die Erfordernisse der Landwirtschaft, der Wasserwirtschaft, des Schutzes vor Naturgefahren, der Entwicklung des ländlichen Raumes, des Naturschutzes, der Nachhaltigkeit und des Ernährungswesens besonders Bedacht zu nehmen.
+(2) Die Forschungsaktivitäten der Bundesämter für Landwirtschaft und der landwirtschaftlichen Bundesanstalten sind vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu koordinieren. Die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten haben jährlich einen Bericht über ihre Forschungstätigkeiten an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erstatten.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40053922","since":"2005-01-01"} -->
+
+**Veröffentlichung der Forschungsergebnisse**
+§ 10. (1) Das Recht, die Forschungsergebnisse von Sachbearbeitern eines Bundesamtes für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt erstmalig zu veröffentlichen, steht ausschließlich dem Bund zu. In der Veröffentlichung ist der Sachbearbeiter als Verfasser derselben zu bezeichnen.
+(2) Der Sachbearbeiter darf jedoch, wenn eine Veröffentlichung durch den Bund nicht beabsichtigt ist, das Ergebnis seiner Arbeiten mit Zustimmung des Bundes selbst veröffentlichen. Bei der Veröffentlichung ist darauf hinzuweisen, dass die den Ergebnissen zugrunde liegenden Arbeiten an dem Bundesamt für Landwirtschaft oder an der landwirtschaftlichen Bundesanstalt geleistet wurden. Der Sachbearbeiter hat je ein Exemplar der Veröffentlichung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesamt für Landwirtschaft oder der landwirtschaftlichen Bundesanstalt unentgeltlich zu überlassen.
+(3) Unbeschadet Abs. 1 und 2 ist eine Veröffentlichung in elektronischen Medien zulässig.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40053923","since":"2005-01-01"} -->
+
+**Tarife**
+§ 11. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Höhe der Entgelte für Leistungen, die ein Bundesamt für Landwirtschaft oder eine landwirtschaftliche Bundesanstalt an Dritte für den Bund als Träger von Privatrechten erbringt, im Einvernehmen mit dem Bundesminister für Finanzen in einem Tarif nach Maßgabe der haushaltsrechtlichen Bestimmungen festzusetzen. Bei der Festsetzung dieser Entgelte ist auf den Aufwand, der durch die Leistung des Bundesamtes für Landwirtschaft oder der landwirtschaftlichen Bundesanstalt entsteht, Bedacht zu nehmen. Die Entgelte sind Einnahmen des Bundes.
+(2) Im Tarif kann vorgesehen werden, dass das Entgelt ermäßigt oder zur Gänze nachgesehen werden kann, wenn die Leistung eines Bundesamtes für Landwirtschaft oder einer landwirtschaftlichen Bundesanstalt unter Bedachtnahme auf die Eigenart dieser Leistung und der damit verbundenen Aufgabenerfüllung des leistenden Bundesorgans überwiegend im öffentlichen Interesse liegt.
+(3) Auf die Erlassung und Änderung des Tarifes ist im „Amtsblatt zur Wiener Zeitung“ hinzuweisen. Ausfertigungen des Tarifes sind vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und von der betreffenden Einrichtung auf Verlangen gegen Kostenersatz abzugeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40053924","since":"2005-01-01"} -->
+
+**II. Teil**
+**Aufgaben der Bundesämter für Landwirtschaft**
+**Wirkungsbereich und Sitz der Bundesämter für Landwirtschaft**
+§ 12. Der Wirkungsbereich der Bundesämter für Landwirtschaft umfasst hoheitliche Aufgaben und Aufgaben des landwirtschaftlichen Forschungs-, Versuchs- und Prüfungswesens. Die hoheitlichen Aufgaben und die örtliche Zuständigkeit zu deren Erfüllung werden durch andere Bundesgesetze festgelegt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40053925","since":"2005-01-01"} -->
+
+**Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau**
+§ 13. (1) Der Sitz des Bundesamtes ist Klosterneuburg.
+(2) Der Wirkungsbereich umfasst die Gebiete Weinbau und Obstbau.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Ausstellung von Bescheiden zur Zulassung von Rebsorten, Führung des amtlichen Rebsortenverzeichnisses, Überwachung der Erhaltungszüchtung von Rebsorten, Schulung von Aufsichtsorganen (Rebenverkehrsgesetz 1996); Überwachung von Großversuchen (Weingesetz 1999), Probenherstellung und Grundanalytik der Weine für die EU-Weindatenbank;
+- 2. Forschung auf den Gebieten Weinbau einschließlich Rebenzüchtung, Obstbau einschließlich Obstlagerung, Technologie der Primär- und Sekundärerzeugnisse (Kellerwirtschaft und Obstverarbeitung), Chemie und Mikrobiologie der Früchte und deren Verarbeitungsprodukte wie Weine, Säfte, Destillate und Fruchtprodukte sowie Ökologie dieser Produktionssparten sowie betriebswirtschaftliche Bewertung und Vermarktung von Produkten des Gesamtgebietes;
+- 3. Entwicklung und Prüfung von neuen Methoden und Verfahrenstechniken von Maschinen, Geräten und Stoffen zur Produktion und Be- und Verarbeitung von Erzeugnissen sowie Verleihung von Prüfzeichen hierüber; Bearbeitung von speziellen Fragen der Pflanzenvermehrung, -ernährung, -gesundheit, des Pflanzenschutzes und der Pflanzen- und Früchtehaltbarkeit;
+Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsorten;
+- 4. Untersuchung und Qualitätsprüfung von Pflanzgut, Trauben- und Obsterzeugnissen; Untersuchung, Prüfung und Begutachtung von Pflanzen, Pflanzgut und Vermehrungsmaterial;
+- 5. Untersuchung und Begutachtung von Trauben, Most und Wein sowie Sekundärprodukten, von Fruchtsäften, Fruchtprodukten und Spirituosen aus Obst sowie von Weinbehandlungsmitteln; amtliche Weinkostkommissionen und Begutachtung von amtlichen Weinaufsichtsproben, amtliche Sachverständigentätigkeit sowie Prüfung von Weinbehandlungsverfahren;
+- 6. Aus- und Weiterbildung sowie Prüfung und Evaluierung von Kostern für die amtlichen Kostkommissionen, Expertentätigkeit in nationalen und internationalen Organisationen;
+- 7. Herausgabe einer wissenschaftlichen Fachzeitschrift.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40053926","since":"2005-01-01"} -->
+
+**Bundesamt für Weinbau**
+§ 14. (1) Der Sitz des Bundesamtes ist Eisenstadt.
+(2) Der Wirkungsbereich umfasst unter besonderer Berücksichtigung der regionalen und landeskulturellen Verhältnisse der weinbautreibenden Bundesländer die Gebiete Weinbau und Weinuntersuchung.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung über Weinbau und Wein unter besonderer Berücksichtigung von Prädikatswein;
+- 2. Forschung über sowie Untersuchung, Prüfung und Begutachtung von Trauben, Most und Wein sowie deren Sekundärprodukten und Fruchtsäften, von Export- und Importproben, von Wein anlässlich der Erteilung der staatlichen Prüfnummer und von Weinbehandlungsmitteln;
+- 3. amtliche Weinkostkommission und Begutachtung von amtlichen Weinaufsichtsproben, amtliche Sachverständigentätigkeit für Wein sowie Prüfung von Weinbehandlungsverfahren; Weinprüfstatistik.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40053927","since":"2005-01-01"} -->
+
+**III. Teil**
+**Aufgaben der landwirtschaftlichen Bundesanstalten**
+**Wirkungsbereich und Sitz der landwirtschaftlichen Bundesanstalten**
+§ 15. Der Wirkungsbereich der landwirtschaftlichen Bundesanstalten umfasst Aufgaben des landwirtschaftlichen Forschungs-, Versuchs- und Prüfungswesens.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40053928","since":"2005-01-01"} -->
+
+**Bundesanstalt für Agrarwirtschaft**
+§ 16. (1) Der Sitz der Bundesanstalt ist Wien.
+(2) Ihr Wirkungsbereich umfasst das Gebiet Agrarwirtschaft unter mikro- und makroökonomischen Gesichtspunkten.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung auf dem Gebiet der Agrarwirtschaft Österreichs hinsichtlich Betriebswirtschaft, Markt- und Ernährungswirtschaft, Agrarpolitik, Agrarsoziologie, Regionalforschung und Regionalpolitik, Natur- und Umweltschutz, Agrarstatistik sowie internationaler Wirtschaftsintegration und Weltagrarwirtschaft;
+- 2. Analysen (Quantifizierungen und Bewertungen) agrarpolitischer Maßnahmen sowie der volkswirtschaftlichen Stellung des Agrarsektors; Beobachtung des nationalen und internationalen Agrarmarktes und Erstellung von Prognosen über dessen Entwicklung; Analyse der regionalen Agrarstrukturentwicklung sowie der Effizienz der Agrar- und Regionalförderung;
+- 3. Führung eines betriebswirtschaftlichen Kompetenzzentrums Österreichs einschließlich Erstellung von Unterlagen für die betriebswirtschaftliche Beratung und Planung; Erstellung von agrar- und regionalökonomischen Modellen;
+- 4. Mitwirkung bei der Erstellung des Grünen Berichtes.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40053929","since":"2005-01-01"} -->
+
+**Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein**
+§ 17. (1) Der Sitz der Bundesanstalt ist Raumberg-Gumpenstein, Marktgemeinde Irdning.
+(2) Ihr Wirkungsbereich umfasst die Forschung und Lehre in den Fachbereichen Pflanzenbau und Nutztierwissenschaften, biologische Landwirtschaft, Ökologie, Biodiversität, Kulturlandschaft, Boden- und Vegetationskunde, Nutztierhaltung, Tiergesundheit, Tierschutz, Mechanisierung und Arbeits- und Betriebswirtschaft in der Landwirtschaft.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung auf den Gebieten des Pflanzenbaues und der Nutztierwissenschaften mit besonderer Berücksichtigung der Grünlandwirtschaft einschließlich der Almwirtschaft sowie des Ackerbaues in Bergregionen mit besonderer Betonung des Ackerfutterbaues, der Futterernte und Futterkonservierung, der Fütterung und Haltung von Nutztieren; Ökologie mit besonderer Berücksichtigung der Bewirtschaftung in ihren Auswirkungen auf die Böden, das Wasser, die Luft, die Pflanzenbestände, die Biodiversität und die Tiergesundheit; landwirtschaftliches Bauwesen, Tierschutz, artgemäße Tierhaltung, Beurteilung von Haltungssystemen, Emissionen und Immissionen aus der Nutztierhaltung sowie Verfahrens- und Arbeitstechnik einschließlich der Betriebswirtschaft in der Landwirtschaft; Monitoring in Erhebungsnetzen hinsichtlich Biodiversität, Ertrags- und Qualitätsveränderungen, Erfassung von Nutzungsverhältnissen hinsichtlich der Entwicklung der Kulturlandschaft und des ländlichen Raumes;
+- 2. Forschung auf dem Gebiet der biologischen Landwirtschaft;
+- 3. Prüfung von Grundfutter und anderen Futtermitteln, der Werteigenschaften der Böden, der Wirtschaftsdünger, der pflanzlichen und tierischen Erzeugnisse im Labor, in Gefäß-, Feld- und Tierversuchen, die im Zusammenhang mit anderen an dieser Bundesanstalt durchgeführten Versuchen und Untersuchungen stehen;
+- 4. Sammlung, Bearbeitung, Erhaltung und Entwicklung des für die Kulturlandschaft wichtigen pflanzlichen und tierischen Genmaterials, Erhaltung der biologischen Vielfalt bei autochthonen Nutztierrassen;
+- 5. Verknüpfung von Forschungsergebnissen durch Methoden der Geoinformationsverarbeitung zur flächenhaften Darstellung von agrarischen Sachverhalten und Umweltprozessen;
+- 6. Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für die Landwirtschaft.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40053930","since":"2005-01-01"} -->
+
+**Bundesanstalt für alpenländische Milchwirtschaft**
+§ 18. (1) Der Sitz der Bundesanstalt ist Rotholz, Gemeinde Strass im Zillertal.
+(2) Ihr Wirkungsbereich umfasst die Gebiete Gewinnung, Be- und Verarbeitung sowie Vermarktung von Milch und Erzeugnissen aus Milch im alpenländischen Raum.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung, Entwicklung und Beratung auf den Sektoren Milch und Erzeugnisse aus Milch, Milchhygiene, Qualitätssicherung und -management sowie Entwicklung von Verfahren zur Herstellung von Erzeugnissen aus Milch unter besonderer Berücksichtigung der Produktionsbedingungen und der traditionellen Milcherzeugnisse in den alpenländischen Gebieten;
+- 2. Untersuchung von Milch und Erzeugnissen aus Milch, Untersuchung und Prüfung von Molkereihilfsstoffen, Milchzusatzstoffen und von anderen Erzeugnissen, die unter Verwendung von Milchinhaltsstoffen hergestellt werden, sowie von Geräten zur Gewinnung, Lagerung und Sammlung von Milch, ferner von Molkereimaschinen und Molkereigeräten; Verleihung von Prüfzeichen für derartige Geräte und Maschinen;
+- 3. Be- und Verarbeitung zugekaufter Milch für Forschungs-, Versuchs- und Ausbildungszwecke und für Aufgaben im Rahmen der ländlichen Entwicklung sowie die Vermarktung der daraus erzeugten Produkte;
+- 4. Entwicklung, Herstellung und Abgabe von Reinkulturen für die Milchwirtschaft sowie von Materialien im Rahmen des Qualitätsmanagements;
+- 5. Bereitstellung von Fachkompetenz und Infrastruktur für die Aus- und Weiterbildung im milchwirtschaftlichen Bereich sowie Organisation und Durchführung von Aus- und Weiterbildungsveranstaltungen für die Milchwirtschaft.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40053931","since":"2005-01-01"} -->
+
+**Bundesanstalt für Bergbauernfragen**
+§ 19. (1) Der Sitz der Bundesanstalt ist Wien.
+(2) Ihr Wirkungsbereich umfasst das Gebiet Probleme des Bergraumes und anderer Gebiete mit ungünstiger Struktur und der in diesen Räumen lebenden Bevölkerung.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung in Angelegenheiten des Bergraumes und anderer Gebiete mit ungünstiger Struktur;
+- 2. Analysen der natürlichen, gesellschaftlichen, ökonomischen und politischen Ursachen der Probleme des Bergraumes und anderer Gebiete mit ungünstiger Struktur;
+- 3. Analyse und Bewertung von Maßnahmen und Instrumenten zur Lösung der Probleme des Bergraumes und anderer Gebiete mit ungünstiger Struktur; Erarbeitung von produktionstechnischen, sozialen, betrieblichen und agrarpolitischen Alternativen; wissenschaftliche Begleitung in der Durchführung modellhafter Alternativen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40053932","since":"2005-01-01"} -->
+
+**Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg**
+§ 20. (1) Der Sitz der Bundesanstalt ist Wieselburg.
+(2) Ihr Wirkungsbereich umfasst das Gebiet Landtechnik, das sind alle maschinen-, verfahrens-, energie- und arbeitstechnischen Angelegenheiten in der Landwirtschaft und die nachwachsenden Rohstoffe für den Nichtnahrungsmittelbereich.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung und Entwicklung auf dem Gebiet Landtechnik und der nachwachsenden Rohstoffe;
+- 2. Untersuchung von Verfahren der landwirtschaftlichen Arbeitswirtschaft einschließlich der Hauswirtschaft sowie der ergonomischen Arbeitsplatzgestaltung;
+- 3. Prüfung landwirtschaftlicher Fahrzeuge, Maschinen, Geräte, technischer Einrichtungen und Verfahren hinsichtlich technischer und leistungsmäßiger Eigenschaften für die Land-, Forst- und Ernährungswirtschaft, auf Betriebs- und Arbeitssicherheit, ergonomisch richtige Gestaltung, Wirtschaftlichkeit und Umweltfreundlichkeit; Verleihung von Prüfzeichen hierüber;
+- 4. Untersuchung und Prüfung von Produkten aus nachwachsenden Rohstoffen für den Nichtnahrungsmittelbereich.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40053933","since":"2005-01-01"} -->
+
+**Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn**
+§ 21. (1) Der Sitz der Bundesanstalt ist Wien.
+(2) Ihr Wirkungsbereich umfasst die Gebiete Gartenbau und Gartengestaltung.
+(3) Zum Wirkungsbereich gehören insbesondere:
+- 1. Forschung auf allen Gebieten des Gartenbaus (Zierpflanzenbau, Gehölzkunde und Baumschulwesen sowie Gemüsebau) einschließlich der Pflanzenzüchtung und der Verwertung gärtnerischer Produkte;
+- 2. Untersuchung, Prüfung und Begutachtung von Pflanzen, Pflanzgut und Vermehrungsmaterial, von Sorten (einschließlich der Unterscheidbarkeit) und Ernteerzeugnissen gärtnerischer Pflanzen; Bearbeitung von speziellen Fragen des gärtnerischen Pflanzenschutzes und der technischen Einrichtungen im Gartenbau;
+- 3. Entwicklung und Prüfung von neuen Kulturmethoden und von Verfahrenstechniken bei der Produktion und Vermarktung gärtnerischer Produkte;
+- 4. Sammlung, Bearbeitung, Erhaltung und Entwicklung des für die gärtnerische Pflanzenzüchtung wichtigen Genmaterials; Förderung der Ex-situ, In-situ und On-farm Erhaltung und nachhaltigen Nutzung von pflanzengenetischen Ressourcen;
+- 5. Forschung und Planung auf dem Gebiet der Garten- und Landschaftsgestaltung;
+- 6. Entwicklung und Prüfung von bautechnischen Verfahren und Materialien im Garten- und Landschaftsbau.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40053934","since":"2005-01-01"} -->
+
+**IV. TEIL**
+**Schlussbestimmungen**
+**In-Kraft-Treten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
+§ 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2004 tritt das Bundesgesetz über die Bundesämter für Land- und Forstwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2002, außer Kraft.
+(3) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Geschäfts- und Personaleinteilungen, Geschäftsordnungen und Tarife bleiben bis zu deren Neuerlassung weiter in Geltung.
+(4) An jeder Börse im Sinne des Reichsgesetzes, RGBl. Nr. 10/1903, an der gemäß ihrem Statut Düngemittel, Bodenhilfsstoffe, Kultursubstrate, Pflanzenhilfsmittel und sonstige landwirtschaftliche Betriebsmittel, landwirtschaftliche Produkte, Be- und Verarbeitungsprodukte aus solchen Produkten sowie Hilfs- und Schutzmittel zur Herstellung, Verpackung oder Lagerung solcher Produkte gehandelt und die damit in Verbindung stehenden Geschäfte und Hilfsgeschäfte, insbesondere Versicherungs-, Fracht-, Vermittlungs- und Einlagerungsgeschäfte getätigt werden, ist ein Schiedsgericht nach Maßgabe der Art. XIII a bis XXVII EGZPO einzurichten.
+(5) Die Schiedsgerichtsordnung bedarf der Genehmigung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Justiz.
+(6) Die Funktion des Schiedsrichters ist ein unbesoldetes Ehrenamt und persönlich auszuüben. Die Funktionsperiode der Schiedsrichter dauert vier Jahre; die mehrmalige Ausübung der Funktion ist zulässig. Die Schiedsrichter sind durch das auf Grund des Statuts hiezu berufene Organ der Börse zu bestellen. Die Gesamtheit der Schiedsrichter bildet das Schiedsrichterkollegium. Bei der Bestellung des Schiedsrichterkollegiums ist auf eine fachliche Ausgewogenheit zwischen Sachverständigen aus den landwirtschaftlichen und wirtschaftlichen Bereichen Bedacht zu nehmen. Nähere Bestimmungen über die Bildung und Zusammensetzung der Schiedsgerichte, insbesondere durch Wahl der Schiedsrichter durch die Parteien, sind in der Schiedsgerichtsordnung festzulegen.
+(7) An der Börse erfolgen durch das auf Grund der Statuten hiezu berufene Organ Notierungen (unverbindliche Empfehlungen für Großhandelsabgabepreise) auf Grund von
+- 1. Preiserfahrungen aus Geschäftsabschlüssen seit der letzten Notierung an dieser Börse („Notierung”) oder
+- 2. Preiseinschätzungen für seit der letzten Notierung an dieser Börse nicht gehandelte Verkehrsgegenstände („nominelle Notierung”).
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40053935","since":"2005-01-01"} -->
+
+**Vollziehung**
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, hinsichtlich des § 8 und des § 11 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und des § 22 Abs. 5 mit dem Bundesminister für Justiz.
