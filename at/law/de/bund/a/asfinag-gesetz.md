@@ -175,3 +175,8 @@ Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 5 000 Millione
 <!-- {"label":"Art. 6 § 3","id":"NOR12149221","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
 
 § 3. (Anm.: Art. VI) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.
+
+## Art. 7 § 4
+<!-- {"label":"Art. 7 § 4","id":"NOR12149228","since":"1989-03-24","amended_by":"BGBl. Nr. 136/1989"} -->
+
+§ 4. (Anm.: Art. VII) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.''
