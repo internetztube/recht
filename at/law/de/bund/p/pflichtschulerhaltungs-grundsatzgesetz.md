@@ -22,6 +22,11 @@ language_status: "official"
 
 § 3. Öffentliche Hauptschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden hauptschulfähigen Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule besuchen können.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12118170","since":"1963-04-26"} -->
+
+§ 5a. In Ländern, in denen eine Pflicht zum Besuche einer hauswirtschaftlichen Berufsschule besteht, haben öffentliche hauswirtschaftliche Berufsschulen unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl an Orten zu bestehen, daß alle Mädchen, die zum Besuche einer hauswirtschaftlichen Berufsschule verpflichtet sind, eine solche bei einem ihnen zumutbaren Schulweg besuchen können.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12118177","since":"1963-04-26","amended_by":"BGBl. Nr. 87/1963"} -->
 
