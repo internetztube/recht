@@ -213,14 +213,6 @@ Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben be
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
-## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12072422","since":"1979-07-01"} -->
-
-Anlage 10
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Präzisionsschleifer (Anm.: Aufgehoben durch V BGBl. Nr. 291/1979)
-
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR12072423","since":"1979-07-01"} -->
 
