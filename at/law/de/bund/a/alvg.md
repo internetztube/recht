@@ -158,7 +158,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12114837","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40013492","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -170,7 +170,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist;
 - e) wer eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird.
 - f) wer in einer Schule oder einem geregelten Lehrgang – so als ordentlicher Hörer einer Hochschule, als Schüler einer Fachschule oder einer mittleren Lehranstalt – ausgebildet wird oder, ohne daß ein Dienstverhältnis vorliegt, sich einer praktischen Ausbildung unterzieht;
-- g) wer an mehr als 16 Tagen im Kalendermonat vorübergehend erwerbstätig ist oder aus vorübergehender Erwerbstätigkeit im Kalendermonat ein Nettoeinkommen (§ 21a Abs. 2) erzielt, welches den Höchstbetrag (das ist der mit der Anzahl der Tage im Kalendermonat vervielfachte tägliche Grundbetrag des Arbeitslosengeldes in der höchsten Lohnklasse zuzüglich der Hälfte des der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrages, bei Anspruch auf Familienzuschläge überdies zuzüglich den mit der Anzahl der Tage im Kalendermonat vervielfachten, ohne Anrechnung gemäß § 20 Abs. 5 erster und zweiter Satz gebührenden Familienzuschlägen) übersteigt, für diesen Kalendermonat;
+- g) wer an mehr als 16 Tagen im Kalendermonat vorübergehend erwerbstätig ist oder aus vorübergehender Erwerbstätigkeit im Kalendermonat ein Nettoeinkommen (§ 21a Abs. 2) erzielt, welches den Höchstbetrag (das ist der mit der Anzahl der Tage im Kalendermonat vervielfachte höchstmögliche tägliche Grundbetrag zuzüglich der Hälfte des der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrages, bei Anspruch auf Familienzuschläge überdies zuzüglich den mit der Anzahl der Tage im Kalendermonat vervielfachten Familienzuschlägen) übersteigt, für diesen Kalendermonat;
 - h) ein Lehrbeauftragter in den Semester- und Sommerferien;
 - i) wer beim selben Dienstgeber eine Beschäftigung aufnimmt, deren Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht übersteigt, es sei denn, daß zwischen der vorhergehenden Beschäftigung und der neuen geringfügigen Beschäftigung ein Zeitraum von mindestens einem Monat gelegen ist.
 (4) Die regionale Geschäftsstelle kann von den Bestimmungen des Abs. 3 lit. f unter folgenden Voraussetzungen Ausnahmen zulassen:
@@ -1164,7 +1164,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40011824","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40013507","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1225,6 +1225,9 @@ Strafbestimmungen
 (58) Die §§ 16 Abs. 1, 18 Abs. 4, 34 und 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft.
 (59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
 (60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
+(61) Die §§ 15 Abs. 3 Z 4, 16 Abs. 5, 20 Abs. 4 und 5, 36 Abs. 1, 3 und 5 sowie 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(62) Die §§ 11, 12 Abs. 4, 14 Abs. 1 und 2, 19 Abs. 1 und 2, 20 Abs. 1, 21 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und gelten für neue Ansprüche auf Arbeitslosengeld oder Weiterbildungsgeld und Zuerkennungen von Notstandshilfe, die nach Ablauf des 31. Dezember 2000 anfallen.
+(63) Die §§ 71, 72 und 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Dezember 2000 ereignen.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40011825","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
@@ -1242,7 +1245,7 @@ Strafbestimmungen
 (10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR12117220","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40013508","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1253,6 +1256,8 @@ Strafbestimmungen
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
 (4) § 66 in der am 31. Dezember 1994 geltenden Fassung ist auf die ehemaligen Zollausschlußgebiete Jungholz und Mittelberg bis zur Herstellung der Währungsunion weiter anzuwenden.
 (5) Ansprüche auf Grund des § 36a Abs. 3 in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 87/1999 können geltend gemacht werden, wenn dies vor dem 23. April 1999 beantragt und noch nicht rechtskräftig entschieden worden ist.
+(6) Für die Festsetzung der Lohnklasse gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 vor Ablauf des 31. Dezember 2000 angewendete Bemessungsgrundlagen bleiben für die Festsetzung des Grundbetrages gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 bis zur Erfüllung einer neuen Anwartschaft gewahrt.
+(7) Im Jahr 2001 sind die Beträge gemäß § 20 Abs. 4 sowie gemäß § 21 Abs. 3, 4 und 5 kaufmännisch nicht auf einen Cent, sondern auf volle zehn Groschen zu runden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
