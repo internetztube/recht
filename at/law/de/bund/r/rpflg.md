@@ -21,11 +21,11 @@ language_status: "official"
 § 1. Rechtspfleger sind Gerichtsbeamte, denen als Organen des Bundes auf Grund der Bestimmungen dieses Bundesgesetzes die Besorgung von Geschäften der Gerichtsbarkeit übertragen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12035619","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 2","id":"NOR12037301","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
 **Arbeitsgebiete**
 § 2. Ein Gerichtsbeamter kann für eines oder mehrere der folgenden Arbeitsgebiete zum Rechtspfleger bestellt werden:
-- 1. Zivilprozeß- und Exekutionssachen;
+- 1. Zivilprozeß-, Exekutions- und Insolvenzsachen;
 - 2. Verlassenschafts- und Pflegschaftssachen sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
 - 3. Grundbuchs- und Schiffsregistersachen;
 - 4. Sachen des Firmenbuchs.
@@ -173,14 +173,24 @@ language_status: "official"
 - 5. die Beschlüsse nach § 21 Abs. 2 GGG sowie die Berichtigung solcher Beschlüsse (§ 6a Abs. 2 zweiter Satz GEG 1962).
 (3) Dem Richter bleibt die Exekution auf Grund eines ausländischen Exekutionstitels vorbehalten.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12037302","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+
+**Wirkungskreis in Insolvenzsachen**
+§ 17a. (1) Der Wirkungskreis in Insolvenzsachen umfaßt die Geschäfte in Konkurssachen vor dem Bezirksgericht.
+(2) Dem Richter bleiben vorbehalten:
+- 1. Konkursverfahren, in denen die Passiven den Betrag von 1 Million Schilling voraussichtlich übersteigen,
+- 2. Beschlüsse nach dem § 213 Abs. 2 bis 4 KO,
+- 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12033911","since":"1986-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12037303","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
 **Wirkungskreis in Verlassenschaftssachen**
 § 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfaßt die Geschäfte der Verlassenschaftsabhandlung.
 (2) Dem Richter bleiben vorbehalten:
 - 1. die Erledigung von Verlassenschaftssachen, wenn
-  - a) die Aktiven des Nachlasses voraussichtlich den Betrag von 500 000 S übersteigen,
+  - a) die Aktiven des Nachlasses voraussichtlich den Betrag von 1 Million Schilling übersteigen,
   - b) es sich um den Nachlaß eines protokollierten Einzelkaufmannes oder eines Geschäftsführers einer offenen Handelsgesellschaft oder einer Kommanditgesellschaft handelt,
   - c) bei der Abhandlung besondere Erbteilungsvorschriften hinsichtlich bäuerlicher Liegenschaften anzuwenden sind,
   - d) der Erblasser nicht österreichischer Staatsbürger war oder seinen gewöhnlichen Aufenthalt im Ausland hatte,
@@ -294,10 +304,10 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (4) Rechtspflegeranwärter für das Arbeitsgebiet Zivilprozeß- und Exekutionssachen sind - außer für vorbereitende Erledigungen auf ihrem künftigen Arbeitsgebiet - drei Monate hindurch mindestens während der halben Wochendienstzeit im Gerichtsvollzieherdienst zu verwenden. Diese Ausbildung ist jedoch nicht erforderlich, wenn der Rechtspflegeranwärter innerhalb der letzten drei Jahre vor der Zulassung sechs Monate hindurch ausschließlich im Gerichtsvollzieherdienst tätig gewesen ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12033921","since":"1986-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR12037304","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
 **Dienstabwesenheit**
-§ 28. Die Zeit, während der der Rechtspflegeranwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer der Ausbildungszeit nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet. Erreicht die nicht zu berücksichtigende Zeit der Dienstabwesenheit eineinhalb Jahre, kann die Ausbildung nicht fortgesetzt werden, es sei denn, daß der Rechtspflegeranwärter die Prüfung über das Arbeitsgebiet bereits bestanden hat. Der Abbruch einer Ausbildung steht jedoch einer neuerlichen Zulassung zur Rechtspflegerausbildung nicht entgegen.
+§ 28. Die Zeit, während der der Rechtspflegeranwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer der Ausbildungszeit nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet. Erreicht die nicht zu berücksichtigende Zeit der Dienstabwesenheit zweieinhalb Jahre, kann die Ausbildung nicht fortgesetzt werden, es sei denn, daß der Rechtspflegeranwärter die Prüfung über das Arbeitsgebiet bereits bestanden hat. Der Abbruch einer Ausbildung steht jedoch einer neuerlichen Zulassung zur Rechtspflegerausbildung nicht entgegen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12033922","since":"1986-01-01"} -->
@@ -430,12 +440,11 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (3) Das Bundesgesetz vom 4. Juli 1962, BGBl. Nr. 180, betreffend die Besorgung gerichtlicher Geschäfte durch Rechtspfleger (Rechtspflegergesetz), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 136/1983, wird aufgehoben.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12035623","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 46","id":"NOR12037305","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
 **Übergangsvorschriften**
 § 46. (1) Der im § 23 vorgesehenen Gerichtskanzleiprüfung ist die Erste Kanzleiprüfung, der Prüfung für den Fachdienst bei Gericht die Grundbuchsführerprüfung gleichzuhalten.
-(Anm.: Abs. 2 und 3 gegenstandslos)
-(4) Auf Rechtspfleger, die nach den bisherigen Vorschriften für die im § 2 Z 2 bis 4 genannten Arbeitsgebiete bestellt worden sind oder bestellt werden, ist der § 16 Abs. 1 Z 1 lit. a) nicht anzuwenden; sie können jedoch eine Erweiterung ihres jeweiligen Wirkungskreises auf die Mahnsachen beantragen. Für die Ausbildung in Mahnsachen sind die Bestimmungen des III. Abschnittes mit folgenden Abweichungen anzuwenden:
+(2) Auf Rechtspfleger, die nach den bisherigen Vorschriften für die im § 2 Z 2 bis 4 genannten Arbeitsgebiete bestellt worden sind oder bestellt werden, ist der § 16 Abs. 1 Z 1 lit. a) nicht anzuwenden; sie können jedoch eine Erweiterung ihres jeweiligen Wirkungskreises auf die Mahnsachen beantragen. Für die Ausbildung in Mahnsachen sind die Bestimmungen des III. Abschnittes mit folgenden Abweichungen anzuwenden:
 - 1. Die Teilnahme am Grundlehrgang und die Ablegung der Prüfung über die Stoffgebiete des Grundlehrganges sind nicht erforderlich;
 - 2. die Dauer der Ausbildung beträgt drei Monate;
 - 3. der Prüfungsurlaub beträgt einen Arbeitstag;
