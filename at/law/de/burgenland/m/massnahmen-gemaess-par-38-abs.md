@@ -13,10 +13,11 @@ language_status: "official"
 # Maßnahmen gemäß § 38 Abs. 1 Strahlenschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010337","since":"1986-06-05","amended_by":"LGBl. Nr. 43/1986"} -->
+<!-- {"label":"§ 1","id":"LBG40010338","since":"1986-08-13","amended_by":"LGBl. Nr. 61/1986"} -->
 
 **§ 1**
-Der Verkauf von Obst, Gemüse, Pilzen und Erzeugnisse aus diesen Lebensmitteln ist verboten, soweit für diese Waren die Grenzwerte 2 nci Jod 131 pro Kilogramm und 3 nci Caesium 137 pro Kilogramm überschritten werden.
+(1) Der Verkauf von Obst, Gemüse, Pilzen und Erzeugnisse aus diesen Lebensmitteln ist verboten, soweit für diese Waren die Grenzwerte 2 nci Jod 131 pro Kilogramm und 3 nci Caesium 137 pro Kilogramm überschritten werden.
+(2) Der Verkauf von Obst, soweit für diese Waren der Grenzwert 3 nci Caesium 137 pro Kilogramm überschritten wird, an Betriebe zur Weiterverarbeitung ist gestattet, soferne für die in den Verkehr gebrachten Verarbeitungsprodukte (“Erzeugnisse aus Obst”) der Grenzwert 3 nci Caesium 137 pro Kilogramm nicht überschritten wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12002972","since":"1986-05-23"} -->
