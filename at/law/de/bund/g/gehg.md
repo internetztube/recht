@@ -513,13 +513,15 @@ Jubiläumszuwendung
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren
 - 1. durch Tod aus dem Dienststand ausscheidet oder
-- 2. aus einem anderen Grund aus dem Dienststand ausscheidet und spätestens am Tag des Ausscheidens das 60. Lebensjahr vollendet.
+- 2. aus einem anderen Grund aus dem Dienststand ausscheidet und spätestens am Tag des Ausscheidens seinen 738. Lebensmonat vollendet oder
+- 3. gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c Abs. 1 oder 4 BDG 1979, oder gemäß § 87 Abs. 1 in Verbindung mit § 166c oder § 166d des Richterdienstgesetzes, BGBl. Nr. 305/1961, in den Ruhestand versetzt wird.
 In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist gemeinsam mit dem Monatsbezug oder Ruhebezug für den Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums oder
 - 2. des Ausscheidens aus dem Dienststand gemäß Abs. 3
 als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden des Beamten aus dem Dienstverhältnis fällig.
+(6) Für Beamte, die in den in der Tabelle des § 236c Abs. 1 BDG 1979 angeführten Zeiträumen geboren sind, tritt an die Stelle des im Abs. 3 Z 2 festgesetzten 738. Lebensmonats der jeweils in der rechten Spalte der in § 236c Abs. 1 BDG 1979 enthaltenen Tabelle angeführte Lebensmonat.
 
 ## § 20d
 <!-- {"label":"§ 20d","id":"NOR40010668","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2572,19 +2574,26 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 
 Besondere Bestimmungen für Beamte des Exekutivdienstes mit
 langer Exekutivdienstzeit
-§ 83a. (1) Für Beamte des Exekutivdienstes, die wegen dauernder Dienstunfähigkeit in den Ruhestand versetzt worden sind, beträgt das Ausmaß der Kürzung der Ruhegenußbemessungsgrundlage für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monats liegt, in dem der Beamte sein 60. Lebensjahr vollenden wird, höchstens jedoch für 36 Monate,
+§ 83a. (1) Für Beamte des Exekutivdienstes, die wegen dauernder Dienstunfähigkeit in den Ruhestand versetzt worden sind, beträgt das Ausmaß der Kürzung der Ruhegenussbemessungsgrundlage für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Tages liegt, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, höchstens jedoch für 36 Monate,
 - 1. für die Zeit bis zum Ablauf des 31. Dezember 2002 abweichend von § 4 Abs. 3 des Pensionsgesetzes 1965,
 - 2. für die Zeit ab 1. Jänner 2003 abweichend von § 5 Abs. 2 des Pensionsgesetzes 1965
-0,1167 Prozentpunkte, wenn der Beamte eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 180 Monaten aufweist. Dieser Wert verringert sich für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,0025 Prozentpunkte, darf jedoch 0,0667 nicht unterschreiten.
-(1a) Abs. 1 ist auf die Bemessungsgrundlage der Ruhegenußzulage nach § 12 des Pensionsgesetzes 1965 mit den Maßgaben anzuwenden, daß
-- 1. die Kürzung der Bemessungsgrundlage bei einer tatsächlich im Exekutivdienst zurückgelegten Dienstzeit von mindestens 180 Monaten für höchstens 36 Monate 0,1458 Prozentpunkte beträgt und
-- 2. sich dieser Wert für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,00312 Prozentpunkte vermindert, jedoch 0,0833 nicht unterschreiten darf.
-(2) Weist der Beamte des Exekutivdienstes, der eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 15 Jahren aufweist und dessen Versetzung in den Ruhestand nach der Vollendung des 57. Lebensjahres, aber vor der Vollendung des 60. Lebensjahres wirksam wird, zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine für die Bemessung der Jubiläumszuwendung maßgebende Dienstzeit von mindestens 35, aber weniger als 40 Jahren auf, so kann ihm gemäß § 20c, aber abweichend vom § 20c Abs. 3, eine Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges im Zeitpunkt des Ausscheidens aus dem Dienststand gewährt werden. Das Ausmaß erhöht sich
-- 1. auf 250 vH, wenn die Versetzung in den Ruhestand nach der Vollendung des 58. Lebensjahres,
-- 2. auf 300 vH, wenn die Versetzung in den Ruhestand nach der Vollendung des 59. Lebensjahres
-wirksam wird.
+0,175 Prozentpunkte, wenn der Beamte eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 180 Monaten aufweist. Dieser Wert verringert sich für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,00375 Prozentpunkte, darf jedoch 0,1 nicht unterschreiten.
+(1a) Abs. 1 ist auf die Bemessungsgrundlage der Ruhegenusszulage nach § 12 des Pensionsgesetzes 1965 mit den Maßgaben anzuwenden, dass
+- 1. die Kürzung der Bemessungsgrundlage bei einer tatsächlich im Exekutivdienst zurückgelegten Dienstzeit von mindestens 180 Monaten für höchstens 36 Monate 0,21875 Prozentpunkte beträgt und
+- 2. sich dieser Wert für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,0047 Prozentpunkte vermindert, jedoch 0,125 nicht unterschreiten darf.
+(2) Weist der Beamte des Exekutivdienstes, der eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 15 Jahren aufweist und dessen Versetzung in den Ruhestand innerhalb eines Zeitraums von 36 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine für die Bemessung der Jubiläumszuwendung maßgebende Dienstzeit von mindestens 35, aber weniger als 40 Jahren auf, so kann ihm gemäß § 20c, aber abweichend vom § 20c Abs. 3, eine Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges im Zeitpunkt des Ausscheidens aus dem Dienststand gewährt werden. Dieses Ausmaß erhöht sich
+- 1. auf 250 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von 24 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, und
+- 2. auf 300 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von zwölf Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte.
 (3) Zur tatsächlich im Exekutivdienst zurückgelegten Dienstzeit im Sinne der Abs. 1 und 2 zählt jeder Monat, für den dem Beamten eine Vergütung für besondere Gefährdung nach § 74a oder § 82 oder nach einer gleichartigen Bestimmung dieses Bundesgesetzes oder eine gleichartige Vergütung im vertraglichen Dienstverhältnis gebührte, deren Höhe ohne Berücksichtigung der Erhöhung der Vergütung für außerhalb des Dienstplanes erbrachte Dienstleistungen mindestens 7,31% des jeweiligen Gehaltes der Gehaltsstufe 2 der Dienstklasse V betragen hat. Hat das öffentlich-rechtliche Dienstverhältnis des Beamten vor dem 1. Dezember 1972 begonnen und hat der Beamte in mindestens 31 Monaten im Zeitraum vom 1. Dezember 1972 bis zum 30. November 1977 eine derartige Vergütung bezogen, so gilt die Zeit vom Beginn des öffentlich-rechtlichen Dienstverhältnisses als Wachebeamter bis zum 30. November 1972, ausgenommen die Zeit der Grundausbildung, als tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 und 2. Andernfalls wird unwiderlegbar das Gegenteil vermutet.
-(4) Die für Feststellungen und Verfügungen in Angelegenheiten der Geldbezüge jeweils zuständige Dienstbehörde erster Instanz hat anläßlich jeder Ruhestandsversetzung wegen dauernder Dienstunfähigkeit von Beamten des Exekutivdienstes, die das 60. Lebensjahr noch nicht vollendet haben, die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 bis 3 mit Bescheid festzustellen.
+(4) Die für Feststellungen und Verfügungen in Angelegenheiten der Geldbezüge jeweils zuständige Dienstbehörde erster Instanz hat anläßlich jeder Ruhestandsversetzung wegen dauernder Dienstunfähigkeit von Beamten des Exekutivdienstes die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 bis 3 mit Bescheid festzustellen.
+(5) Bei der Bemessung von Ruhegenüssen, die erstmals in den Jahren 2000 bis 2004 anfallen, treten an die Stelle der in den Abs. 1 und 1a und in Spalte A angeführten Zahlenwerte die in der Tabelle für das jeweilige Jahr angeführten Zahlenwerte:
+A 2000 2001 2002 2003 2004
+0,175 0,1167 0,1284 0,14 0,1517 0,1633
+0,00375 0,0025 0,00275 0,003 0,00325 0,0035
+0,1 0,0667 0,0734 0,08 0,0867 0,0933
+0,21875 0,1458 0,1604 0,175 0,1896 0,2042
+0,0047 0,0031 0,0034 0,0038 0,0041 0,0044
+0,125 0,0833 0,0916 0,1 0,1083 0,1167
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12109250","since":"1995-01-01"} -->
