@@ -35,19 +35,21 @@ beschäftigt werden, ist dieses Bundesgesetz nicht anzuwenden. Als Ferialangeste
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12108719","since":"1994-01-01"} -->
 
-Aufnahme
+**Aufnahme**
 § 3. (1) Als Bedienstete der Österreichischen Bundesforste, im folgenden kurz Bedienstete genannt, dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
-- 1. die österreichische Staatsbürgerschaft;
+  - 1. a) bei Verwendungen gemäß § 10a die österreichische Staatsbürgerschaft,
+  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern),
 - 2. das vollendete 18. Lebensjahr;
 - 3. die volle Handlungsfähigkeit; Minderjährige können jedoch mit Zustimmung ihres gesetzlichen Vertreters aufgenommen werden;
 - 4. die allgemeine Eignung für den Dienst, für den sie aufgenommen werden, und die Erfüllung der besonderen Erfordernisse, die für die Aufnahme in der Anlage A bestimmt sind;
 - 5. einwandfreies Vorleben.
+(1a) Das Erfordernis der allgemeinen Eignung für den Dienst gemäß Abs. 1 Z 4 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
 - 1. von der Voraussetzung des Abs. 1 Z 1 von der Generaldirektion im Einvernehmen mit dem Bundeskanzler,
 - 2. von der Voraussetzung des Abs. 1 Z 2 von der Generaldirektion,
 - 3. von den übrigen Voraussetzungen des Abs. 1 von der Bundesregierung
-in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972, Art. I Z 1)
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Dienstzeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 40, 42, 43, 52 und 53 in Anschlag zu bringen. (BGBl. Nr. 384/1977, Art. I Z 1)
+in besonders begründeten Ausnahmefällen abgesehen werden.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Dienstzeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 40, 43, 47, 52 und 53 in Anschlag zu bringen.
 (4) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer von drei Monaten eingegangen werden.
 (5) Abweichend vom Abs. 1 Z 2 gilt für Bedienstete der Verwendungsgruppe D ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
@@ -112,6 +114,15 @@ in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972,
 
 **Art der dienstlichen Verwendung**
 § 10. Der Bedienstete kann im allgemeinen nur zu solchen Verrichtungen herangezogen werden, die in der Natur des Dienstes, für den er aufgenommen wurde, liegen oder unter Berücksichtigung der besonderen Umstände mit diesem Dienst vereinbar sind. Der Bedienstete kann jedoch, wenn es das Dienstinteresse erfordert, auch außerhalb seines, jedoch im Rahmen eines der Dienstordnung unterliegenden Dienstzweiges, verwendet werden. Die Dauer dieser Verwendung darf 90 Tage in einem Kalenderjahr nicht übersteigen. (BGBl. Nr. 594/1980, Art. I Z 3)
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12108720","since":"1994-01-01"} -->
+
+**Verwendungsbeschränkungen**
+§ 10a. Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann, sind ausschließlich Bediensteten mit österreichischer Staatsbürgerschaft zuzuweisen. Solche Verwendungen sind insbesondere jene, die
+- 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
+- 2. die Wahrnehmung allgemeiner Belange des Staates
+beinhalten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12102080","since":"1986-06-12"} -->
@@ -180,8 +191,8 @@ darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit di
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12108346","since":"1994-01-01"} -->
 
-Meldepflicht
-§ 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zu melden.
+**Meldepflicht**
+§ 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und einer Bescheinigung des Pensionsversicherungsträgers über die vorläufige Krankenversicherung nach § 10 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu melden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12102089","since":"1986-06-12"} -->
@@ -554,10 +565,8 @@ Dienstbefreiung aus Anlaß eines Kurgebrauches
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12108353","since":"1994-01-01"} -->
 
-Anspruch auf Erholungsurlaub
-§ 42. (1) Der Bedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
-(2) Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
-(BGBl. Nr. 384/1977, Art. I Z 3)
+**Anspruch auf Erholungsurlaub**
+§ 42. Der Bedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12104692","since":"1990-07-01"} -->
@@ -616,9 +625,9 @@ Anspruch auf Erholungsurlaub
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12108354","since":"1994-01-01"} -->
 
-Verbrauch des Erholungsurlaubes
-§ 47. Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Bediensteten angemessen Rücksicht zu nehmen ist. Der Bedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
-(BGBl. Nr. 384/1977, Art. I Z 3)
+**Verbrauch des Erholungsurlaubes**
+§ 47. (1) Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Bediensteten angemessen Rücksicht zu nehmen ist. Der Bedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
+(2) In den ersten sechs Monaten des Dienstverhältnisses darf der Verbrauch des Erholungsurlaubes ein Zwölftel des jährlichen Ausmaßes für jeden begonnenen Monat des Dienstverhältnisses nicht übersteigen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12102118","since":"1986-06-12"} -->
@@ -630,12 +639,11 @@ Verbrauch des Erholungsurlaubes
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12108355","since":"1994-01-01"} -->
 
-Erkrankung während des Erholungsurlaubes
+**Erkrankung während des Erholungsurlaubes**
 § 49. (1) Erkrankt ein Bediensteter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werk(Arbeits)tage fallende Tage der Erkrankung, an denen der Bedienstete durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat. Ist das Urlaubsausmaß des Bediensteten in Stunden ausgedrückt (§ 46), so sind so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Bedienstete während der Tage seiner Erkrankung nach dem Dienstplan Dienst zu leisten hätte.
-(2) Der Bedienstete hat der Dienststelle, mit der die Vereinbarung über den Erholungsurlaub getroffen wurde (§ 47), nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Bediensteten zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Bedienstete ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Bedienstete während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgt und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Bedienstete diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+(2) Der Bedienstete hat der Dienststelle, mit der die Vereinbarung über den Erholungsurlaub getroffen wurde, nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Bediensteten zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Bedienstete ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Bedienstete während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgt und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Bedienstete diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 (3) Erkrankt ein Bediensteter, der während eines Erholungsurlaubes eine dem Erholungszweck des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (4) Die Abs. 1 bis 3 gelten auch für den Bediensteten, der infolge eines Unfalles dienstunfähig war.
-(BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12104653","since":"1990-07-01"} -->
@@ -646,9 +654,8 @@ Erkrankung während des Erholungsurlaubes
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12108356","since":"1994-01-01"} -->
 
-Unterbrechung des Erholungsurlaubes und Verhinderung des
-Urlaubsantrittes
-§ 51. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes (§ 47) schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
+**Unterbrechung des Erholungsurlaubes und Verhinderung des Urlaubsantrittes**
+§ 51. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
 (2) Konnte ein Bediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Bedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 57 Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Bediensteten nicht zumutbar ist.
 
 ## § 52
@@ -853,14 +860,23 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12108357","since":"1994-01-01"} -->
 
-Kündigungsfristen
-§ 65. (1) Die Kündigungsfrist beträgt, sofern nicht § 63 anzuwenden ist, für beide Teile im ersten Jahr des Dienstverhältnisses drei Monate und steigt mit jedem folgenden Dienstjahr um eine Woche. Nach vollendetem zehnten Dienstjahr erhöht sich die Kündigungsfrist mit jedem folgenden Dienstjahr um einen Monat bis zum Höchstausmaß von zwölf Monaten. Die Kündigungsfrist hat mit Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 40 Abs. 11 sinngemäß anzuwenden. (BGBl. Nr. 169/1972, Art. I Z 16)
-(2) Der Bedienstete hat das Recht, in allen Fällen der Kündigung - mit Ausnahme des im § 64 Abs. 2 Z 8 angeführten Grundes - während der Kündigungsfrist ohne Schmälerung des Monatsbezuges die Freigabe von wöchentlich zwei, im ganzen jedoch höchstens 21 Werktagen zwecks Aufsuchens eines neuen Arbeitsplatzes zu begehren. Es steht dem Bediensteten frei, die freizugebenden Tage einzeln oder bis zum Ausmaß von sechs Werktagen innerhalb eines Monats in unmittelbarer Aufeinanderfolge zu wählen.
+**Kündigungsfristen**
+§ 65. Die Kündigungsfrist beträgt, sofern nicht § 63 anzuwenden ist, für beide Teile im ersten Jahr des Dienstverhältnisses drei Monate und steigt mit jedem folgenden Dienstjahr um eine Woche. Nach vollendetem zehnten Dienstjahr erhöht sich die Kündigungsfrist mit jedem folgenden Dienstjahr um einen Monat bis zum Höchstausmaß von zwölf Monaten. Die Kündigungsfrist hat mit Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 40 Abs. 11 sinngemäß anzuwenden.
+
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR12108358","since":"1994-01-01"} -->
+
+**Sonderurlaub während der Kündigungsfrist**
+§ 65a. (1) Während der Kündigungsfrist ist dem Bediensteten auf sein Ansuchen ein Sonderurlaub im Ausmaß von wöchentlich mindestens acht Arbeitsstunden zu gewähren. Bei Kündigung durch den Bediensteten beträgt dieses Ausmaß mindestens vier Stunden.
+(2) Ansprüche nach Abs. 1 bestehen nicht
+- 1. bei Kündigung durch den Bediensteten wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung oder
+- 2. bei Kündigung durch den Dienstgeber, wenn der Bedienstete einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt worden ist (§ 10 Abs. 7 ASVG).
+(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12108721","since":"1994-01-01"} -->
 
-Vorzeitige Auflösung des Dienstverhältnisses
+**Vorzeitige Auflösung des Dienstverhältnisses**
 § 66. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 6 Abs. 4), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist, von jedem Teil aus wichtigen Gründen gelöst werden.
 (2) Ein wichtiger Grund, der die Generaldirektion zur vorzeitigen Auflösung des Dienstverhältnisses (Entlassung) berechtigt, liegt insbesondere vor,
 - 1. wenn sich nachträglich herausstellt, daß der Bedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die seine Aufnahme nach den Bestimmungen dieses Bundesgesetzes oder nach anderen gesetzlichen Vorschriften ausgeschlossen hätten;
@@ -872,20 +888,26 @@ Vorzeitige Auflösung des Dienstverhältnisses
 - 7. wenn der Bedienstete eine im § 49 Abs. 2 angeführte Bescheinigung sich arglistig beschafft oder mißbräuchlich verwendet.
 (BGBl. Nr. 384/1977, Art. I Z 4)
 (3) Die Entlassung wird von der Generaldirektion durch ein vom Generaldirektor oder dessen Stellvertreter gefertigtes Schreiben unter Angabe der Gründe verfügt.
-(4) Ist ein strafgerichtliches Urteil gegen einen Bediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Bediensteten aus dem Dienstvertrag als erloschen. Das gleiche gilt für den Fall des Verlustes der Staatsbürgerschaft, wenn nicht vor dem Verlust die Nachsicht nach § 3 Abs. 2 erteilt wurde.
+(4) Ist ein strafgerichtliches Urteil gegen einen Bediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Bediensteten aus dem Dienstvertrag als erloschen.
+(4a) Das gleiche gilt
+- 1. bei Bediensteten in einer gemäß § 10a Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
+- 2. bei anderen Bediensteten
+  - a) für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn weder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes gegeben ist noch die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist,
+  - b) für den Fall des Verlustes der Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes oder die österreichische Staatsbürgerschaft gegeben ist oder die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist.
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12108722","since":"1994-01-01"} -->
 
-Abfertigung
+**Abfertigung**
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
 (2) Der Anspruch auf Abfertigung besteht nicht,
 - 1. wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde (§ 6 Abs. 4) und durch Zeitablauf geendet hat;
 - 2. wenn das Dienstverhältnis von der Generaldirektion nach § 64 Abs. 2 Z 1, 3 oder 6 oder nach § 64 Abs. 3 Z 3 gekündigt wurde;
 - 3. wenn das Dienstverhältnis vom Dienstnehmer gekündigt wurde;
 - 4. wenn den Dienstnehmer ein Verschulden an der Entlassung trifft (§ 66 Abs. 2);
-- 5. wenn das Dienstverhältnis aus einem im § 66 Abs. 4 angeführten Grund endet;
+- 5. wenn das Dienstverhältnis aus einem im § 66 Abs. 4 oder 4a angeführten
+Grund endet;
 - 6. wenn der Bedienstete ohne wichtigen Grund vorzeitig austritt (§ 66 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 62 Abs. 1 Z 3, 4 oder 7 endet;
@@ -924,8 +946,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 15 Jahren das Sechsfache,
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
-des dem Bediensteten für den letzten Monat des Dienstverhältnisses
-gebührenden Monatsbezuges.
+des dem Bediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsbezuges das vorangegangene Beschäftigungsausmaß des Bediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsbezuges vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
@@ -981,10 +1002,10 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12108723","since":"1994-01-01"} -->
 
-Anwartschaft
+**Anwartschaft**
 § 72. (1) Der Bedienstete erwirbt mit dem Tag des Dienstantrittes, frühestens jedoch mit dem Tag der Vollendung des 18. Lebensjahres, für sich und seine Angehörigen Anwartschaft auf Leistungen nach diesem Abschnitt, es sei denn, daß er vorher auf diese Leistungen verzichtet.
 (2) Die Anwartschaft erlischt durch
-- 1. Verlust der österreichischen Staatsbürgerschaft;
+- 1. Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit im Sinne des § 20 Abs. 1 Z 5 BDG 1979, BGBl. Nr. 333,
 - 2. Verzicht; dieser bedarf der Schriftform; als Verzicht gilt auch die Annahme einer Abfertigung gemäß § 67; der Verzicht ist unwiderruflich;
 - 3. Kündigung;
 - 4. Entlassung;
