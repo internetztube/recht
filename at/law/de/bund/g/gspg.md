@@ -35,17 +35,17 @@ language_status: "official"
 § 3. Das Recht zur Durchführung von Glücksspielen ist, soweit in diesem Bundesgesetz nicht anderes bestimmt wird, dem Bund vorbehalten (Glücksspielmonopol).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055569","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40018933","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Ausnahmen aus dem Glücksspielmonopol
-§ 4. (1) Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden, unterliegen nicht dem Glücksspielmonopol, wenn kein Bankhalter mitwirkt oder der Einsatz 5 S nicht übersteigt.
+**Ausnahmen aus dem Glücksspielmonopol**
+§4. (1) Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden, unterliegen nicht dem Glücksspielmonopol, wenn kein Bankhalter mitwirkt oder der Einsatz 0,50Euro nicht übersteigt.
 (2) Ausspielungen mittels eines Glücksspielautomaten unterliegen nicht dem Glücksspielmonopol,
 wenn
-- 1. die vermögensrechtliche Leistung des Spielers den Betrag oder den Gegenwert von 5 S nicht übersteigt und
-- 2. der Gewinn den Betrag oder den Gegenwert von 200 S nicht übersteigt.
-(3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 10 S nicht übersteigt und es sich um die Schaustellergeschäfte des „Fadenziehens'', „Stoppelziehens'', „Glücksrades'', „Blinkers'', „Fische- oder Entenangelns'', „Plattenangelns'', „Fische- oder Entenangelns mit Magneten'', „Plattenangelns mit Magneten'', „Zahlenkesselspiels'', „Zetteltopfspiels'' sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
+- 1. die vermögensrechtliche Leistung des Spielers den Betrag oder den Gegenwert von 0,50Euro nicht übersteigt und
+- 2. der Gewinn den Betrag oder den Gegenwert von 20Euro nicht übersteigt.
+(3) Warenausspielungen mittels eines Glücksspielapparates unterliegen nicht dem Glücksspielmonopol, wenn die vermögensrechtliche Leistung den Betrag oder den Gegenwert von 1Euro nicht übersteigt und es sich um die Schaustellergeschäfte des „Fadenziehens”, „Stoppelziehens”, „Glücksrades”, „Blinkers”, „Fische- oder Entenangelns”, „Plattenangelns”, „Fische- oder Entenangelns mit Magneten”, „Plattenangelns mit Magneten”, „Zahlenkesselspiels”, „Zetteltopfspiels” sowie um diesen ähnliche Spiele handelt. Eine Warenausspielung liegt nicht vor, wenn die Einlösung des Gewinns in Geld möglich ist.
 (4) Lebensversicherungsverträge, nach denen die in Ab- und Erlebensfall zu leistende Versicherungssumme für den Fall der Auslosung vorzeitig zu zahlen ist, unterliegen nicht dem Glücksspielmonopol.
-(5) Glückshäfen, Juxausspielungen und Tombolaspiele unterliegen nicht dem Glücksspielmonopol, solange das zusammengerechnete Spielkapital solcher Ausspielungen desselben Veranstalters 50 000 S im Kalenderjahr nicht übersteigt und wenn mit der Ausspielung nicht persönliche Interessen der Veranstalter oder Erwerbszwecke verfolgt werden.
+(5) Glückshäfen, Juxausspielungen und Tombolaspiele unterliegen nicht dem Glücksspielmonopol, solange das zusammengerechnete Spielkapital solcher Ausspielungen desselben Veranstalters 4000Euro im Kalenderjahr nicht übersteigt und wenn mit der Ausspielung nicht persönliche Interessen der Veranstalter oder Erwerbszwecke verfolgt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12050463","since":"1990-01-01"} -->
@@ -110,7 +110,7 @@ wenn
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055882","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 14","id":"NOR40018934","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Übertragung von Ausspielungen**
 **Konzession**
@@ -118,7 +118,7 @@ wenn
 (2) Die Konzession nach Abs. 1 darf nur einem Konzessionswerber erteilt werden, der
 - 1. eine Kapitalgesellschaft mit dem Sitz im Inland ist,
 - 2. keine Eigentümer (Gesellschafter) hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
-- 3. einen Aufsichtsrat und ein eingezahltes Stamm- bzw. Grundkapital von zumindest 1 500 Millionen Schilling hat, wobei die rechtmäßige Mittelherkunft in geeigneter Art und Weise nachzuweisen ist,
+- 3. einen Aufsichtsrat und ein eingezahltes Stamm- bzw. Grundkapital von zumindest 109 Millionen Euro hat, wobei die rechtmäßige Mittelherkunft in geeigneter Art und Weise nachzuweisen ist,
 - 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
 - 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er für den Bund den besten Abgabenertrag (Konzessionsabgabe und Wettgebühren) erzielt sowie
 - 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
@@ -197,20 +197,20 @@ wenn
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12055884","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40018937","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Konzessionsabgabe
+**Konzessionsabgabe**
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
 (2) Die Konzessionsabgabe ist eine ausschließliche Bundesabgabe.
 (3) Die Bemessungsgrundlage der Konzessionsabgabe bildet für die in Z 1 bis 5 und 7 genannten Ausspielungen die Summe der Wetteinsätze der Glücksspiele während eines Kalenderjahres, für die in Z 6 genannten Ausspielungen die Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne). Die Konzessionsabgabe beträgt:
 1. für Lotto, Toto und Zusatzspiele nach § 8
-für die ersten 1 200 Millionen Schilling ....... 18,5 vH,
-für die nächsten 200 Millionen Schilling ....... 19,5 vH,
-für die nächsten 200 Millionen Schilling ....... 20,5 vH,
-für die nächsten 200 Millionen Schilling ....... 21,5 vH,
-für die nächsten 200 Millionen Schilling ....... 22,5 vH,
-für die nächsten 200 Millionen Schilling ....... 24 vH,
-für die nächsten 200 Millionen Schilling ....... 26 vH,
+für die ersten 87 Millionen Euro .............. 18,5 vH,
+für die nächsten 14,5 Millionen Euro ........... 19,5 vH,
+für die nächsten 14,5 Millionen Euro ........... 20,5 vH,
+für die nächsten 14,5 Millionen Euro ........... 21,5 vH,
+für die nächsten 14,5 Millionen Euro ........... 22,5 vH,
+für die nächsten 14,5 Millionen Euro ........... 24 vH,
+für die nächsten 14,5 Millionen Euro ........... 26 vH,
 für alle weiteren Beträge ...................... 27,5 vH;
 2. für Sofortlotterien ............................ 17,5 vH;
 3. für die Klassenlotterie ........................ 2 vH;
@@ -222,7 +222,7 @@ für alle weiteren Beträge ...................... 27,5 vH;
 (5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Wetteinsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 (6) Der Konzessionär trägt die Wettgebühren nach dem Gebührengesetz, BGBl. Nr. 267/1957, in der jeweils geltenden Fassung für die durchgeführten Glücksspiele.
 (7) Der Bund sorgt für die generelle mediale Unterstützung, ausgenommen die Werbung im engeren Sinne wie insbesondere Inserate und Werbesendungen, der vom Konzessionär betriebenen Spiele. Zu diesem Zweck kann der Konzessionär von der von ihm gemäß Abs. 3 abzuführenden Konzessionsabgabe die von ihm geleisteten Beträge für die generelle mediale Unterstützung im folgenden Ausmaß von der von ihm für ein Kalenderjahr zu leistenden Konzessionsabgabe abziehen:
-von den ersten 1 850 Millionen Schilling
+von den ersten 134,5 Millionen Euro
 an Konzessionsabgabe ......................... 15 vH,
 von allen weiteren Beträgen an
 Konzessionsabgabe ............................ 4 vH.
@@ -245,30 +245,30 @@ Konzessionsabgabe ............................ 4 vH.
 (5) Der Konzessionär hat den öffentlichen Notar nach §16 Abs.8 und 9 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12057326","since":"2000-01-01","amended_by":"BGBl. I Nr. 158/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40018940","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Sportförderung
-§ 20. (1) Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986 jährlich einen Grundbetrag in Höhe von 440 Millionen Schilling zur Verfügung.
+§ 20. (1) Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986 jährlich einen Grundbetrag in Höhe von 31 976 000 Euro zur Verfügung.
 (2) Ab dem 1. Jänner 2000 verändert sich der Grundbetrag jährlich in jenem Maße, in dem sich die vom Österreichischen Statistischen Zentralamt im Jänner 1999 verlautbarte Indexzahl der Verbraucherpreise zu jener des Monats Jänner in den Folgejahren verändert.
 (3) Die Mittel nach Abs. 1 und 2 erhöhen sich um jenen Betrag, um den der dem Toto nach dem Verhältnis der Wetteinsätze des Totos zu den gesamten Wetteinsätzen der vom Konzessionär nach den §§ 6 bis 8 durchgeführten Ausspielungen zuzurechnende Anteil am jährlichen Abgabenertrag des Bundes die Mittel nach Abs. 1 und 2 übersteigt.
-(4) Abweichend von den Regelungen der Abs. 1 bis 3 stellt der Bund für die Jahre 2000 bis 2002 für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986, jährlich einen Betrag in der Höhe von 3,5 vH der Umsatzerlöse (§ 232 Abs. 1 HGB) der Österreichischen Lotterien aus den Ausspielungen gemäß den §§ 6 bis 12b zur Verfügung. Dieser Betrag darf in den Jahren 2000 bis 2002 jeweils 440 Millionen Schilling nicht unterschreiten und im Jahre 2000 460 Millionen Schilling, im Jahre 2001 480 Millionen Schilling und im Jahre 2002 500 Millionen Schilling nicht überschreiten. Als Umsatzerlöse sind jeweils die in der Bilanz des Vorjahres der Österreichischen Lotterien ausgewiesenen Umsätze heranzuziehen. Bis zum Vorliegen der jeweiligen Vorjahresbilanz wird der Betrag des Vorjahres (das sind für das Jahr 2000 440 Millionen Schilling) monatlich in gleichbleibenden Raten an die Subventionsempfänger akontiert. Danach erhöht/verringert sich die monatliche Zuteilung umgehend um den neu errechneten Betrag.
+(4) Abweichend von den Regelungen der Abs. 1 bis 3 stellt der Bund für die Jahre 2000 bis 2002 für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der Fassung des Art. II des Bundesgesetzes BGBl. Nr. 292/1986, jährlich einen Betrag in der Höhe von 3,5 vH der Umsatzerlöse (§ 232 Abs. 1 HGB) der Österreichischen Lotterien aus den Ausspielungen gemäß den §§ 6 bis 12b zur Verfügung. Dieser Betrag darf in den Jahren 2000 bis 2002 jeweils 440 Millionen Schilling nicht unterschreiten und im Jahre 2000 460 Millionen Schilling, im Jahre 2001 480 Millionen Schilling und im Jahre 2002 36 336 400 Euro nicht überschreiten. Als Umsatzerlöse sind jeweils die in der Bilanz des Vorjahres der Österreichischen Lotterien ausgewiesenen Umsätze heranzuziehen. Bis zum Vorliegen der jeweiligen Vorjahresbilanz wird der Betrag des Vorjahres (das sind für das Jahr 2000 440 Millionen Schilling) monatlich in gleichbleibenden Raten an die Subventionsempfänger akontiert. Danach erhöht/verringert sich die monatliche Zuteilung umgehend um den neu errechneten Betrag.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12055886","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 21","id":"NOR40018941","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Spielbanken
-Konzession
-§ 21. (1) Der Bundesminister für Finanzen kann das Recht zum Betrieb einer Spielbank durch Erteilung einer Konzession übertragen.
-(2) Eine Konzession nach Abs. 1 darf nur einem Konzessionswerber erteilt werden, der
+**Spielbanken**
+**Konzession**
+§21. (1) Der Bundesminister für Finanzen kann das Recht zum Betrieb einer Spielbank durch Erteilung einer Konzession übertragen.
+(2) Eine Konzession nach Abs.1 darf nur einem Konzessionswerber erteilt werden, der
 - 1. eine Aktiengesellschaft mit dem Sitz im Inland ist,
 - 2. keine Aktionäre hat, die über einen beherrschenden Einfluß verfügen und durch deren Einfluß eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
-- 3. über ein eingezahltes Grundkapital von mindestens 300 Millionen Schilling verfügt, wobei die rechtmäßige Mittelherkunft in geeigneter Weise nachzuweisen ist,
-- 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, vorliegt und
+- 3. über ein eingezahltes Grundkapital von mindestens 22 MillionenEuro verfügt, wobei die rechtmäßige Mittelherkunft in geeigneter Weise nachzuweisen ist,
+- 4. Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach §13 der Gewerbeordnung1973, BGBl. Nr.50/1974, vorliegt und
 - 5. auf Grund der Umstände (insbesondere Erfahrungen, Kenntnisse und Eigenmittel) erwarten läßt, daß er unter Beachtung der Vorschriften dieses Bundesgesetzes über den Schutz der Spielteilnehmer für die Gebietskörperschaften den besten Spielbankabgabenertrag erzielt sowie
 - 6. bei dem die Struktur des allfälligen Konzerns, dem der oder die Eigentümer, die eine qualifizierte Beteiligung an dem Unternehmen halten, angehören, eine wirksame Aufsicht über den Konzessionär nicht behindert.
 (3) Vor der Entscheidung über den Antrag ist dem Bundesland und der Gemeinde, in deren Bereich eine Spielbank errichtet werden soll, Gelegenheit zur Stellungnahme zu geben.
-(4) Insgesamt dürfen höchstens zwölf Konzessionen im Sinne des Abs. 1 erteilt werden. Für das Gebiet einer Gemeinde darf nur eine Konzession erteilt werden.
-(5) Treten mehrere Konzessionswerber, die die Voraussetzungen des Abs. 2 Z 1 bis 4 erfüllen, gleichzeitig auf, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 5 zu entscheiden.
+(4) Insgesamt dürfen höchstens zwölf Konzessionen im Sinne des Abs.1 erteilt werden. Für das Gebiet einer Gemeinde darf nur eine Konzession erteilt werden.
+(5) Treten mehrere Konzessionswerber, die die Voraussetzungen des Abs.2 Z1 bis 4 erfüllen, gleichzeitig auf, so hat der Bundesminister für Finanzen auf Grund des Abs.2 Z5 zu entscheiden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12051258","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
@@ -332,7 +332,7 @@ Spielbankbesucher
 (4) Die Aufteilung der Cagnotte (Abs.3) unter die Arbeitnehmer des Konzessionärs ist durch Kollektivvertrag und durch eine Betriebsvereinbarung zu regeln. Dem Konzessionär steht kein wie immer gearteter Anspruch auf diese Zuwendungen zu. Von der Verteilung der Cagnotte sind Vorstandsmitglieder, leitende Angestellte mit Sonderverträgen sowie Arbeitnehmer von Nebenbetrieben ausgenommen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40068714","since":"1999-01-01","amended_by":"BGBl. I Nr. 105/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40068715","since":"2002-01-01","amended_by":"BGBl. I Nr. 105/2005"} -->
 
 Spielbankabgabe
 § 28. (1) Der Konzessionär hat eine Spielbankabgabe zu entrichten.
@@ -417,12 +417,12 @@ für alle weiteren Beträge .......... 80 vH.
 § 35. Juxausspielungen sind Ausspielungen, bei denen auf jeden Spielanteil (Loszettel) ein Treffer entfällt und die Spieler durch Ziehung die auf ihre Spielanteile entfallenden Treffer ermitteln.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12051261","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 36","id":"NOR40018946","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Übertragung des Rechts zur Durchführung sonstiger Ausspielungen
-§ 36. (1) Der Bund kann die Ausübung des ihm zustehenden Rechtes zur Durchführung von sonstigen Nummernlotterien (§ 32), Tombolaspielen (§ 33), Glückshäfen (§ 34) und Juxausspielungen (§ 35) durch Bewilligung an andere Personen übertragen.
-(2) Eine Bewilligung nach Abs. 1 ist nur zulässig:
-- 1. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit einem Spielkapital bis einschließlich 200 000 S an juristische Personen, die ihren Sitz im Inland haben, wenn mit der Veranstaltung nicht Erwerbszwecke verfolgt werden;
+§36. (1) Der Bund kann die Ausübung des ihm zustehenden Rechtes zur Durchführung von sonstigen Nummernlotterien (§32), Tombolaspielen (§33), Glückshäfen (§34) und Juxausspielungen (§35) durch Bewilligung an andere Personen übertragen.
+(2) Eine Bewilligung nach Abs.1 ist nur zulässig:
+- 1. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit einem Spielkapital bis einschließlich 15000Euro an juristische Personen, die ihren Sitz im Inland haben, wenn mit der Veranstaltung nicht Erwerbszwecke verfolgt werden;
 - 2. zur Durchführung von Tombolaspielen, Glückshäfen und Juxausspielungen mit höherem Spielkapital sowie von sonstigen Nummernlotterien nur an juristische Personen, die ihren Sitz im Inland haben und auf Grund ihrer im Interesse des allgemeinen Wohls gelegenen Tätigkeit eine Förderung verdienen, wenn durch die Veranstaltung die Erreichung bestimmter Einzelzwecke mildtätiger, kirchlicher oder gemeinnütziger Art im Inland angestrebt wird.
 
 ## § 37
@@ -532,10 +532,10 @@ Spielgeheimnis
 - 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12052651","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 52","id":"NOR40018948","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Straf- und Verfahrensbestimmungen
-§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen,
+§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen,
 - 1. wer Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet;
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfaßten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überläßt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
@@ -546,10 +546,10 @@ Straf- und Verfahrensbestimmungen
 (2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR12055571","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 52a","id":"NOR40018950","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-Erhöhte Beugestrafe
-§ 52a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1991 vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S.
+**Erhöhte Beugestrafe**
+§52a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im §5 Abs.3 VVG1991 vorgesehenen Betrages von 10000S der Betrag von 22000 Euro.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12055572","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
@@ -579,14 +579,14 @@ Erhöhte Beugestrafe
 (3) Geld, das sich in beschlagnahmten Gegenständen befindet, ist dem Veranstalter auf die Geldstrafe anzurechnen, ansonsten auszufolgen. Meldet sich der Veranstalter innerhalb eines Zeitraumes von drei Jahren nach Bestrafung oder nach selbständiger Einziehung nicht bei der Behörde, so geht das Geld in das Eigentum des Bundes über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12055575","since":"1997-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 56","id":"NOR40018952","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Teilnahme an ausländischen Glücksspielen
 § 56. (1) Verboten ist:
 - 1. Das Entgegennehmen von Einsätzen für ausländische Glücksspiele im Inland;
 - 2. die Zurverfügungstellung oder die Ermöglichung der Zurverfügungstellung von Möglichkeiten zur Teilnahme an ausländischen Glücksspielen aus dem Inland.
-(2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 300 000 S, ansonsten mit einer Geldstrafe bis zu 40 000 S geahndet.
-(3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 100 000 S, ansonsten mit einer Geldstrafe bis zu 20 000 S geahndet.
+(2) Der Verstoß gegen die in Abs. 1 enthaltenen Verbote wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 22 000 Euro, ansonsten mit einer Geldstrafe bis zu 3 000 Euro geahndet.
+(3) Verboten ist auch die Teilnahme an ausländischen Glücksspielen, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR12055576","since":"1999-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
