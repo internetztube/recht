@@ -20,17 +20,6 @@ Begriffsbestimmungen
 - 1. Staatsgrenze: die Staatsgrenze zwischen der Republik Österreich (Land Steiermark hinsichtlich der §§ 2 bis 6, Land Kärnten hinsichtlich des § 7) und der Sozialistischen Föderativen Republik Jugoslawien;
 - 2. Anlagen: die Anlagen zum Vertrag zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien vom 29. Oktober 1975 über Änderungen und Ergänzungen des Vertrages zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die gemeinsame Staatsgrenze vom 8. April 1965.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12008827","since":"1976-11-01"} -->
-
-Änderungen des Verlaufes der Staatsgrenze im Bereich der regulierten
-Kutschenitza (Teil des Grenzabschnittes II und Grenzabschnitt III)
-§ 2. Der Verlauf der Staatsgrenze wird im Grenzabschnitt II vom Grenzpunkt Nr. 50 200 zwischen den Grenzzeichen Nr. II/502 Ö und Nr. II/502 SFRJ bis zum Ende dieses Grenzabschnittes durch die Anlagen
-1 (Grenzbeschreibung),
-2 und 3 (Koordinatenverzeichnisse) und
-4 (Grenzplan im Maßstab 1 : 1000)
-bestimmt.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12008828","since":"1976-11-01"} -->
 
