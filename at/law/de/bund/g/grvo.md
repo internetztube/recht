@@ -1,0 +1,48 @@
+---
+title: "Gebarungsrichtlinienverordnung"
+short: "GRVO"
+type: "verordnungen"
+first_published: "BGBl. Nr. 523/1979"
+source_id: "10011511"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gebarungsrichtlinienverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12148743","since":"1980-01-01"} -->
+
+§ 1. (1) Die Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung hat unter eigener Verantwortung der Organe (Vorstand, Geschäftsführer) auf der Grundlage der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes und der nach diesem Bundesgesetz erlassenen Verordnungen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu entsprechen.
+(2) Bei der Gestaltung oder bei der Abänderung der Genossenschaftsverträge (Gesellschaftsverträge, Satzungen) gemeinnütziger Bauvereinigungen ist darauf Bedacht zu nehmen, daß die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Geschäftsgebarung und Verwaltung gewährleistet erscheinen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12148745","since":"1980-01-01"} -->
+
+§ 3. (1) Bei der Beurteilung, ob die mit der Geschäftsführung einer Bauvereinigung zu betrauenden Personen Gewähr für eine ordnungsmäßige Geschäftsführung bieten, ist vor allem davon auszugehen, ob die fachliche Eignung auf Grund ihrer Ausbildung oder ihrer bisherigen beruflichen Tätigkeit anzunehmen ist. Die fachliche Eignung erscheint jedenfalls als gegeben, wenn eine abgeschlossene, einschlägige Fachausbildung, die auch die Vermittlung kaufmännischer Kenntnisse umfaßt, oder eine langjährige einschlägige berufliche Tätigkeit nachgewiesen ist. Dabei sind insbesondere die erworbenen Fähigkeiten und gewonnenen Erfahrungen zu beachten.
+(2) Der Revisionsverband hat durch geeignete Maßnahmen sicherzustellen, daß insbesondere die mit der Geschäftsführung betrauten Personen zur Gewährleistung einer ordnungsmäßigen Geschäftsführung laufend weitergebildet werden. Als solche Maßnahmen kommen vor allem Lehrveranstaltungen, wie Kurse, Seminare oder Vorträge, die Auflage von Lehrbehelfen oder die Ermöglichung praxisbezogener Schulungen in Betracht.
+(3) Die geschäftliche Zuverlässigkeit von Mitgliedern des Vorstandes und Aufsichtsrates, von Geschäftsführern, Prokuristen oder Handlungsbevollmächtigten ist jedenfalls nicht anzunehmen, wenn eine solche Person
+- 1. wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung,
+- 2. wegen einer aus Gewinnsucht begangenen oder gegen die öffentliche Sittlichkeit verstoßenden sonstigen strafbaren Handlung,
+- 3. wegen einer nach den §§ 159 Abs. 1 oder 160 des Strafgesetzbuches, BGBl. Nr. 60/1974, mit Strafe bedrohten strafbaren Handlung oder
+- 4. wegen eines Finanzvergehens
+von einem Gericht rechtskräftig verurteilt worden ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12148746","since":"1980-01-01"} -->
+
+§ 4. Der Sachaufwand einer Bauvereinigung ist auf die notwendigen Erfordernisse zu beschränken. Bei Anschaffungen größeren Umfanges, die über den gewöhnlichen Geschäftsbetrieb hinausgehen, und bei Vornahme baulicher Maßnahmen mit erheblichem finanziellem Aufwand, sind mehrere Anbote einzuholen. Die Anschaffung und Verwendung von Kraftfahrzeugen für Zwecke der Bauvereinigung muß in einem angemessenen Verhältnis zur finanziellen Leistungskraft und zum Geschäftsumfang der Bauvereinigung stehen. Über die Verwendung von Kraftfahrzeugen sind genaue Aufzeichnungen zu führen und es dürfen nur die dafür nachgewiesenen Kosten den Verwaltungskosten zugerechnet werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12148748","since":"1980-01-01"} -->
+
+§ 6. (1) Rabatte und Provisionen, die im Zuge des Abschlusses von Rechtsgeschäften von gemeinnützigen Bauvereinigungen erzielt werden, sind als kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
+(2) Skonti, die von gemeinnützigen Bauvereinigungen bei der Bezahlung von Betriebskostenrechnungen, von Rechnungen für die ordnungsmäßige Erhaltung und für nützliche Verbesserung geringeren Umfanges erzielt werden, sind als kostenmindernd zu berücksichtigen und dürfen nicht als Ertrag vereinnahmt werden.
+(3) Als Skonti gelten Preisnachlässe für fristgerechte Bezahlung von Rechnungen im branchenüblichen Ausmaß.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12148749","since":"1980-01-01"} -->
+
+§ 7. Der Ausfall an Miete oder Nutzungsentgelt bei Räumlichkeiten, für die gemäß § 39 Abs. 8 WGG ein Entgelt nach den gemäß § 40 Abs. 1 Z 1 und 2 WGG aufrechterhaltenen Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen und der Verordnung zur Durchführung dieses Gesetzes zu entrichten ist, darf dem nachfolgenden Mieter oder sonstigen Nutzungsberechtigten im Ausmaß des tatsächlichen Ausfalls, höchstens jedoch für einen Zeitraum von sechs Monaten, unter Abzug der für die Zeit des Leerstehens auf diese Räumlichkeiten entfallenden Verwaltungskosten angerechnet werden. Dies gilt nicht für Räumlichkeiten, in deren Entgelt eine Ausfallskomponente enthalten ist.
