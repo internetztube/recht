@@ -90,11 +90,6 @@ language_status: "official"
 (BGBl. Nr. 170/1983, Art. I Z 6)
 (3) Abs. 1 gilt auch für Personen, die vor dem 1. September 1983 im Gebiet der Republik aufgefunden worden sind, Abs. 2 auch für Personen, die vor diesem Tag geboren worden sind, wenn ihr ehelicher Vater oder ihre uneheliche Mutter im Gebiet der Republik geboren worden ist. (BGBl. Nr. 170/1983, Art. I Z 6)
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12061357","since":"1985-07-31"} -->
-
-§9. (Entfällt samt Überschrift; BGBl. Nr.170/1983, Art.I Z7)
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12061358","since":"1985-07-31"} -->
 
@@ -315,11 +310,6 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 § 30. (1) Strebt ein Staatsbürger eine fremde Staatsangehörigkeit an und ist ihm die Beibehaltung der Staatsbürgerschaft nicht bewilligt worden, so hat ihm die Behörde auf seinen Antrag zu bestätigen, daß er im Falle des Erwerbes der fremden Staatsangehörigkeit aus dem österreichischen Staatsverband ausscheidet. In dieser Bestätigung sind auf seinen Antrag gegebenenfalls auch die minderjährigen Kinder anzuführen, auf die sich der Verlust der Staatsbürgerschaft nach § 29 erstreckt. (BGBl. Nr. 170/1983, Art. I Z 23)
 (2) Für einen nicht eigenberechtigten Staatsbürger darf die Bestätigung nach Abs. 1 nur ausgestellt oder er in dieser nur angeführt werden, wenn die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, und gegebenenfalls die Genehmigung des Gerichtes (§ 27 Abs. 2 und § 29 Abs. 2) bereits vorliegen. (BGBl. Nr. 202/1985, Art. I Z 17)
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR12061379","since":"1985-07-31"} -->
-
-§31. (Entfällt samt Überschrift; BGBl. Nr.170/1983, Art.I Z24)
-
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12061380","since":"1985-07-31"} -->
 
@@ -385,11 +375,6 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 **BEHÖRDEN UND VERFAHREN**
 §39. (1) Zur Erlassung von Bescheiden in Angelegenheiten der Staatsbürgerschaft ist unbeschadet des §41 die Landesregierung zuständig. (BGBl. Nr.202/1985, Art.I Z19)
 (2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren ordentlichen Wohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§49 Abs.2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft. (BGBl. Nr.170/1983, Art.I Z30; BGBl. Nr.202/1985, Art.I Z20)
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR12061388","since":"1985-07-31"} -->
-
-§40. (Entfällt; BGBl. Nr.394/1973, Art.I Z11)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12061389","since":"1985-07-31"} -->
@@ -512,28 +497,6 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
 
-## § 57
-<!-- {"label":"§ 57","id":"NOR12061405","since":"1985-07-31"} -->
-
-**ABSCHNITT VI**
-**SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
-§§ 57, 58, 58a und 58b. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12061406","since":"1985-07-31"} -->
-
-§§ 57, 58, 58a und 58b. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
-
-## § 58a
-<!-- {"label":"§ 58a","id":"NOR12061407","since":"1985-07-31"} -->
-
-§§ 57, 58, 58a und 58b. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
-
-## § 58b
-<!-- {"label":"§ 58b","id":"NOR12061408","since":"1985-07-31"} -->
-
-§§ 57, 58, 58a und 58b. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
-
 ## § 58c
 <!-- {"label":"§ 58c","id":"NOR12061409","since":"1985-07-31"} -->
 
@@ -544,16 +507,6 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 - 4. zum zeitlich unbeschränkten Aufenthalt im Bundesgebiet berechtigt ist, seinen ordentlichen Wohnsitz im Gebiet der Republik begründet und dies der zuständigen Behörde (§ 39) anzeigt.
 (2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde (§ 39) mit schriftlichem Bescheid festzustellen, daß der Fremde mit dem Tag des Einlangens der Anzeige bei der Behörde (Abs. 1 Z 4) die Staatsbürgerschaft erworben hat. (BGBl. Nr. 202/1985, Art. I Z 29)
 (BGBl. Nr. 394/1973, Art. I Z 16)
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR12061410","since":"1985-07-31"} -->
-
-§§ 59 und 60. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR12061411","since":"1985-07-31"} -->
-
-§§ 59 und 60. (Entfallen; BGBl. Nr. 170/1983, Art. I Z 43)
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12061412","since":"1985-07-31"} -->
@@ -579,11 +532,6 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 **Strafbestimmung**
 §64. Wer einer Aufforderung nach §45 oder einer Verfügung nach §63 Abs.2 keine Folge leistet oder der ihm nach §56 obliegenden Verpflichtung nicht nachkommt, begeht eine Verwaltungsübertretung. Dies gilt nicht für Organe der inländischen Gebietskörperschaften.
 (BGBl. Nr.703/1974, Art.I Z8)
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR12061416","since":"1985-07-31"} -->
-
-§65. (Entfällt samt Überschrift; Abschnitt A Art.III der Kundmachung)
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12061417","since":"1985-07-31"} -->
