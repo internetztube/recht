@@ -1877,7 +1877,7 @@ Karenzurlaub
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12115526","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 173","id":"NOR12114742","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1930,6 +1930,9 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 - 2. die §§ 75 bis 75b samt Überschriften, § 75c, § 76 Abs. 2, § 76b, § 76c Abs. 3 bis 5, § 76d Abs. 3 Z 1 und § 166b samt Überschrift sowie die Aufhebung des § 76a Abs. 5 mit 1. Juli 1997.
 (18) § 37 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (19) § 65a und § 66 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit 1. Jänner 1998 in Kraft.
+(20) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
+- 1. § 62a Abs. 1 lit. a und Abs. 3 mit 1. Juli 1998,
+- 2. § 89a samt Überschrift mit 1. September 1998.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
