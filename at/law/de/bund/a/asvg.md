@@ -23,7 +23,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Allgemeine Sozialversicherung im Inland beschäftigter Personen einschließlich der den Dienstnehmern nach Maßgabe dieses Bundesgesetzes gleichgestellten selbständig Erwerbstätigen und die Krankenversicherung der Rentner aus der Allgemeinen Sozialversicherung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12093435","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12113220","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Umfang der Allgemeinen Sozialversicherung.**
 § 2. (1) Die Allgemeine Sozialversicherung umfaßt die Krankenversicherung, die Unfallversicherung und die Pensionsversicherung mit Ausnahme der im Abs. 2 bezeichneten Sonderversicherungen. Die Pensionsversicherung gliedert sich in folgende Zweige: Pensionsversicherung der Arbeiter, Pensionsversicherung der Angestellten, knappschaftliche Pensionsversicherung.
@@ -38,7 +38,7 @@ language_status: "official"
 - 8. Kranken-, Unfall- und Pensionsversicherung der in beruflicher Ausbildung stehenden Beschädigten nach dem Heeresversorgungsgesetz,
 - 9. Krankenversicherung der Empfänger der Sonderunterstützung nach dem Mutterschutzgesetz 1979,
 - 10. Krankenversicherung der Bezieher von Sonderunterstützung nach dem Bundesgesetz über die Gewährung einer Sonderunterstützung an Personen, die in bestimmten, von Betriebseinschränkung oder Betriebsstillegung betroffenen Betrieben beschäftigt waren (Sonderunterstützungsgesetz),
-- 11. Krankenversicherung der Bezieher von Überbrückungshilfe, Karenzurlaubshilfe oder erweiterter Überbrückungshilfe nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete,
+- 11. Krankenversicherung der Bezieher von Überbrückungshilfe, Karenzhilfe oder erweiterter Überbrückungshilfe nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete,
 - 12. Kranken-, Unfall- und Pensionsversicherung der Beihilfenempfänger nach dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994,
 (Anm.: Z 13 und 14 aufgehoben durch BGBl. Nr. 684/1978)
 - 15. Pensionsversicherung für das Notariat.
@@ -108,7 +108,7 @@ verpflichten, ohne Dienstnehmer im Sinne des Abs. 2 zu sein, und aus dieser Tät
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12113208","since":"1997-04-23","amended_by":"BGBl. I Nr. 39/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12113221","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -136,7 +136,7 @@ verpflichten, ohne Dienstnehmer im Sinne des Abs. 2 zu sein, und aus dieser Tät
 - a) wenn sie für eine kürzere Zeit als für eine Woche vereinbart ist und dem Dienstnehmer für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 173 S (Anm. 1) gebührt,
 - b) wenn sie für mindestens eine Woche oder auf unbestimmte Zeit vereinbart ist und dem Dienstnehmer ohne Rücksicht auf die Zahl der Arbeitstage als wöchentliches Entgelt höchstens 520 S (Anm. 2) oder als monatliches Entgelt höchstens 2 261 S (Anm. 3) gebührt,
 - c) wenn das Entgelt nicht nach zeitlichen Abschnitten, sondern nach einem anderen Maßstab (Akkordlohn, Stücklohn, Leistungen Dritter) vereinbart ist und dem Dienstnehmer in einem Kalendermonat ein Entgelt von höchstens 2 261 S (Anm. 3) gebührt.
-Eine Beschäftigung, die in den in Betracht kommenden Zeitabschnitten ein die obigen Ansätze nicht übersteigendes Entgelt ergibt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit), gilt nicht als geringfügig; ferner gilt eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, nicht als geringfügig, außer für die Dauer der Beschäftigungsverbote gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, und eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d des Mutterschutzgesetzes und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzurlaubsgeld gemäß den §§ 26 und 26a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609. Als geringfügig gilt ferner nicht eine auf unbestimmte Zeit vereinbarte Beschäftigung, wenn das daraus gebührende Entgelt nur deshalb nicht mehr als 2 261 S (Anm. 3) in einem Monat oder 520 S (Anm. 2) in einer Woche beträgt, weil die Beschäftigung im Laufe des betreffenden Monats oder der betreffenden Woche begonnen hat, geendet hat oder unterbrochen wurde. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+Eine Beschäftigung, die in den in Betracht kommenden Zeitabschnitten ein die obigen Ansätze nicht übersteigendes Entgelt ergibt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit), gilt nicht als geringfügig; ferner gilt eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, nicht als geringfügig, außer für die Dauer der Beschäftigungsverbote gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, und eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d des Mutterschutzgesetzes und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzgeld nach dem Karenzgeldgesetz (KGG), BGBl. I Nr. 47/1997. Als geringfügig gilt ferner nicht eine auf unbestimmte Zeit vereinbarte Beschäftigung, wenn das daraus gebührende Entgelt nur deshalb nicht mehr als 2 261 S (Anm. 3) in einem Monat oder 520 S (Anm. 2) in einer Woche beträgt, weil die Beschäftigung im Laufe des betreffenden Monats oder der betreffenden Woche begonnen hat, geendet hat oder unterbrochen wurde. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (_______________
 Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 287 S
 Anm. 2: für 1997: 859 S
@@ -975,7 +975,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12113532","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 51","id":"NOR12113452","since":"1997-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1035,7 +1035,7 @@ der allgemeinen Beitragsgrundlage.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12093503","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 53","id":"NOR12113120","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Sondervorschriften über die Aufteilung des allgemeinen Beitrages.**
 § 53. (1) Der den Versicherten belastende Teil der allgemeinen Beiträge darf zusammen mit dem den Versicherten belastenden Teil des Beitrages zur Arbeitslosenversicherung 20 v. H. seiner Geldbezüge nicht übersteigen. Den Unterschiedsbetrag hat der Dienstgeber zu tragen.
@@ -2020,7 +2020,7 @@ gewährt werden.
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12093599","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 120","id":"NOR12115868","since":"1997-07-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 120. (1) Der Versicherungsfall gilt als eingetreten:
@@ -2058,7 +2058,7 @@ die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, 
 Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12093601","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 122","id":"NOR12113222","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
 § 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
@@ -2074,9 +2074,9 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 - 2. an Personen, die innerhalb der letzten zwölf Monate vor dem Ausscheiden aus der durch eine Beschäftigung (ein Lehr- oder Ausbildungsverhältnis) begründeten Pflichtversicherung mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen versichert waren und sogleich nach dem Ausscheiden aus der Pflichtversicherung erwerbslos geworden sind, wenn der Versicherungsfall während der Erwerbslosigkeit und binnen drei Wochen nach dem Ausscheiden aus der Pflichtversicherung eintritt. War der Versicherte im Zeitpunkt des Ausscheidens aus der Pflichtversicherung infolge Krankheit arbeitsunfähig oder bestand zu diesem Zeitpunkt Anspruch auf Wochengeld, so beginnt die Frist von drei Wochen erst ab dem Erlöschen des Anspruches auf Krankengeld (Anstaltspflege) bzw. Wochengeld zu laufen. Die Frist von drei Wochen verlängert sich
   - a) um die Dauer eines auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes – ausgenommen um Zeiten einer Pflichtversicherung gemäß § 8 Abs. 1 Z 1 lit. e und Z 5 – bzw. eines auf Grund der Bestimmungen des Zivildienstgesetzes zu leistenden ordentlichen oder außerordentlichen Zivildienstes bzw. eines Auslandsdienstes gemäß § 12b des Zivildienstgesetzes;
   - b) um jenen Zeitraum, um den die Dauer des Anspruchsverlustes auf Arbeitslosengeld oder Notstandshilfe gemäß den §§ 10, 11 bzw. 25 Abs. 2 AlVG über die Frist von drei Wochen hinausgeht;
-- 3. an Personen, die gemäß § 12 Abs. 3 lit. g AlVG nicht als arbeitslos gelten bzw. die gemäß § 26 Abs. 3 lit. e AlVG keinen Anspruch auf Karenzurlaubsgeld haben;
-- 4. an Personen, denen das Karenzurlaubsgeld gemäß § 31 Abs. 1 AlVG gewährt wird, bis zur Vollendung des zweiten Lebensjahres des Kindes.
-(3) Über die Bestimmungen des Abs. 2 hinaus sind die Leistungen aus dem Versicherungsfall der Mutterschaft auch zu gewähren, wenn der Versicherungsfall nach dem Ende der Pflichtversicherung eintritt und der Beginn der 32. Woche vor dem Eintritt des Versicherungsfalles in den Zeitraum des Bestandes der beendeten Pflichtversicherung, die mindestens 13 Wochen bzw. drei Kalendermonate ununterbrochen gedauert haben muß, fällt; fallen in diesen Zeitraum auch Zeiten der Arbeitsunfähigkeit infolge Krankheit oder Zeiten eines Leistungsbezuges aus dem Versicherungsfall der Mutterschaft, so gelten solche Zeiten bei der Anwendung dieser Bestimmung als Zeiten der Pflichtversicherung. Dies gilt jedoch nicht, wenn die Pflichtversicherung auf Grund einer einvernehmlichen Lösung des Dienstverhältnisses, einer Kündigung durch die Dienstnehmerin, eines unberechtigten vorzeitigen Austrittes oder einer verschuldeten Entlassung der Dienstnehmerin geendet hat oder wenn die Dienstnehmerin aus einem dieser Gründe unmittelbar im Anschluß an einen Zeitraum des Bezuges eines Karenzurlaubsgeldes nach den Bestimmungen des Arbeitslosenversicherungsgesetzes 1977 ihre vorherige Beschäftigung nicht wieder aufgenommen hat. Die Voraussetzung von mindestens 13 Wochen bzw. drei Kalendermonaten entfällt, wenn die Versicherte in den letzten 36 Monaten vor dem Ausscheiden aus der Pflichtversicherung mindestens zwölf Monate in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert war. Tritt in der Zeit zwischen dem Ende der Pflichtversicherung und dem Eintritt des Versicherungsfalles oder danach während der Zeit, für die Anspruch auf Leistungen aus dem Versicherungsfall der Mutterschaft besteht, der Versicherungsfall der Krankheit ein, gebühren die Leistungen aus diesem Versicherungsfall.
+- 3. an Personen, die gemäß § 12 Abs. 3 lit. g AlVG nicht als arbeitslos gelten bzw. die gemäß § 2 Abs. 2 Z 6 KGG keinen Anspruch auf Karenzgeld haben;
+- 4. an Personen, denen das Karenzgeld gemäß § 11 Abs. 1 KGG gewährt wird, bis zur Vollendung des zweiten Lebensjahres des Kindes.
+(3) Über die Bestimmungen des Abs. 2 hinaus sind die Leistungen aus dem Versicherungsfall der Mutterschaft auch zu gewähren, wenn der Versicherungsfall nach dem Ende der Pflichtversicherung eintritt und der Beginn der 32. Woche vor dem Eintritt des Versicherungsfalles in den Zeitraum des Bestandes der beendeten Pflichtversicherung, die mindestens 13 Wochen bzw. drei Kalendermonate ununterbrochen gedauert haben muß, fällt; fallen in diesen Zeitraum auch Zeiten der Arbeitsunfähigkeit infolge Krankheit oder Zeiten eines Leistungsbezuges aus dem Versicherungsfall der Mutterschaft, so gelten solche Zeiten bei der Anwendung dieser Bestimmung als Zeiten der Pflichtversicherung. Dies gilt jedoch nicht, wenn die Pflichtversicherung auf Grund einer einvernehmlichen Lösung des Dienstverhältnisses, einer Kündigung durch die Dienstnehmerin, eines unberechtigten vorzeitigen Austrittes oder einer verschuldeten Entlassung der Dienstnehmerin geendet hat oder wenn die Dienstnehmerin aus einem dieser Gründe unmittelbar im Anschluß an einen Zeitraum des Bezuges eines Karenzgeldes nach dem KGG ihre vorherige Beschäftigung nicht wieder aufgenommen hat. Die Voraussetzung von mindestens 13 Wochen bzw. drei Kalendermonaten entfällt, wenn die Versicherte in den letzten 36 Monaten vor dem Ausscheiden aus der Pflichtversicherung mindestens zwölf Monate in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert war. Tritt in der Zeit zwischen dem Ende der Pflichtversicherung und dem Eintritt des Versicherungsfalles oder danach während der Zeit, für die Anspruch auf Leistungen aus dem Versicherungsfall der Mutterschaft besteht, der Versicherungsfall der Krankheit ein, gebühren die Leistungen aus diesem Versicherungsfall.
 (4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 2 707 S (Anm. 1) monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 2 707 S (Anm. 1) monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 2 707 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 (_________________
@@ -2632,7 +2632,7 @@ für 2001: 203 S)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12093649","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 162","id":"NOR12115880","since":"1997-07-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
@@ -2653,12 +2653,12 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12093653","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 166","id":"NOR12113223","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Ruhen des Wochengeldes.**
 § 166. (1) Der Anspruch auf Wochengeld ruht,
 (Anm.: Z 1 aufgehoben durch BGBl. Nr. 676/1991)
-- 2. solange die Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Fortbezug von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Wochengeld zur Hälfte. § 143 Abs. 1 Z 3 letzter Satz und Abs. 5 gelten entsprechend.
+- 2. solange die Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Fortbezug von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Wochengeld zur Hälfte. Urlaubsentschädigungen, Urlaubsabfindungen und Kündigungsentschädigungen gemäß § 11 Abs. 2 gelten nicht als weitergeleistete Bezüge. § 143 Abs. 1 Z 3 letzter Satz und Abs. 5 gelten entsprechend.
 - 3. solange die Versicherte während des Anspruches auf Wochengeld eine Erwerbstätigkeit ausübt, in der Höhe des aus dieser Erwerbstätigkeit erzielten Einkommens.
 (2) Zeiten, für die der Anspruch auf Wochengeld gemäß Abs. 1 Z. 2 zur Gänze ruht, werden auf die Höchstdauer des Anspruches auf Wochengeld nicht angerechnet.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 676/1991)
@@ -2741,7 +2741,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12093663","since":"1996-08-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40083008","since":"1997-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -3436,7 +3436,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR12093725","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 227a","id":"NOR12113225","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
@@ -3450,11 +3450,11 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
 (4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
 (5) Für den Elternteil,
-- 1. der im maßgeblichen Zeitraum Karenzurlaubsgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
+- 1. der im maßgeblichen Zeitraum Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzurlaubsgeldbezug vor oder bezogen beide Elternteile Karenzurlaubsgeld (Karenzurlaubsgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
 (7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
 (8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage für den Kalendertag gilt der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
 
@@ -3657,7 +3657,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR12093739","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 238","id":"NOR12113226","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Bemessungsgrundlage**
 § 238. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 242 bzw. § 244a) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß den §§ 261b oder 284b liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
@@ -3665,7 +3665,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
   - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - b) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
   - c) Beitragsmonate nach dem Bauern-Sozialversicherungsgesetz, die vor dem 1. Jänner 1972 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
-- 2. Beitragsmonate der freiwilligen Versicherung, die auch Zeiten enthalten, während welcher Krankengeld, Arbeitslosengeld, Notstandshilfe oder Karenzurlaubsgeld aus gesetzlicher Versicherung bezogen wurde, wenn es für den Versicherten günstiger ist; dies gilt entsprechend auch für Beitragsmonate der Pflichtversicherung, welche Zeiten enthalten, während welcher berufliche Maßnahmen der Rehabilitation (§§ 198 bzw. 303 dieses Bundesgesetzes sowie § 161 des Gewerblichen Sozialversicherungsgesetzes und § 153 des Bauern-Sozialversicherungsgesetzes) gewährt wurden bzw. Zeiten einer Beschäftigung enthalten, zu deren Ausübung ihn diese Maßnahmen befähigt haben;
+- 2. Beitragsmonate der freiwilligen Versicherung, die auch Zeiten enthalten, während welcher Krankengeld, Arbeitslosengeld, Notstandshilfe oder Karenzgeld aus gesetzlicher Versicherung bezogen wurde, wenn es für den Versicherten günstiger ist; dies gilt entsprechend auch für Beitragsmonate der Pflichtversicherung, welche Zeiten enthalten, während welcher berufliche Maßnahmen der Rehabilitation (§§ 198 bzw. 303 dieses Bundesgesetzes sowie § 161 des Gewerblichen Sozialversicherungsgesetzes und § 153 des Bauern-Sozialversicherungsgesetzes) gewährt wurden bzw. Zeiten einer Beschäftigung enthalten, zu deren Ausübung ihn diese Maßnahmen befähigt haben;
 - 3. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, während welcher der Versicherte eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice bezogen hat;
 - 4. Beitragsmonate der Pflichtversicherung, die Zeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz bzw. 226 Abs. 2 lit. c zweiter Halbsatz enthalten;
 - 5. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
@@ -4861,7 +4861,7 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 § 310. Mit der Leistung des Überweisungsbetrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes erlöschen unbeschadet § 100 Abs. 1 lit. c dieses Bundesgesetzes alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die der Überweisungsbetrag geleistet wurde.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR12093842","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 311","id":"NOR12113102","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **2. UNTERABSCHNITT.**
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis.**
@@ -5071,12 +5071,11 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung aus der Sozialversicherung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 
 ## § 331
-<!-- {"label":"§ 331","id":"NOR12093869","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 331","id":"NOR12113227","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **ABSCHNITT III.**
 **Bevorschussung von Pensionen aus der Pensionsversicherung und des Übergangsgeldes aus den Mitteln der Arbeitslosenversicherung**
-§ 331. (1) Hinsichtlich der Bevorschussung der Renten aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an das Arbeitsamt und der Anrechnung auf die nachzuzahlenden Rentenbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
-(2) Beantragt ein Arbeitsloser die Zuerkennung einer Leistung aus einem der Versicherungsfälle des Alters, mit Ausnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit, oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz, so erhält er auf Antrag, sofern mit der Zuerkennung der Leistung gerechnet werden kann, vom leistungszuständigen Pensionsversicherungsträger aus dessen Mitteln bis zur Entscheidung einen Vorschuß in der durchschnittlichen Höhe der beantragten Leistung. Sofern bekannt ist, daß die zu erwartende Leistung höher oder niedriger sein wird, ist der Vorschuß entsprechend zu erhöhen oder zu vermindern.
+§ 331. Hinsichtlich der Bevorschussung der Renten aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an die regionale Geschäftsstelle des Arbeitsmarktservice und der Anrechnung auf die nachzuzahlenden Rentenbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
 
 ## § 332
 <!-- {"label":"§ 332","id":"NOR12093870","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -6272,7 +6271,7 @@ Die Aufteilung hat sich an der Inanspruchnahme der Leistungen gemäß § 148 Z 3
 (10) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, daß die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor dem Überweisungstermin gemäß Abs. 4 bereits eingetroffen sind.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR12094017","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 447g","id":"NOR12115945","since":"1997-07-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Ausgleichsfonds der Pensionsversicherungsträger**
 § 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
@@ -7434,10 +7433,9 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 (10) Der Bundesbeitrag gemäß § 80 Abs. 2 lit. b gebührt letztmalig als Zuschuß zu den vor dem 1. Jänner 1993 aufgewendeten Mitteln für den Umbau von Gebäuden, der gemäß § 447 in Verbindung mit § 31 Abs. 6 lit. a in der am 31. Dezember 1993 in Geltung gestandenen Fassung deshalb nicht genehmigungspflichtig ist, weil damit keine Änderung des Verwendungszwecks verbunden ist.
 
 ## § 554
-<!-- {"label":"§ 554","id":"NOR12094172","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 554","id":"NOR12113229","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-§ 554. (1) Die §§ 2 Abs. 2 Z 12, 8 Abs. 1 Z 3 lit. c, 25 Abs. 2, 33, 41 Abs. 2, 69 Abs. 5, 82 Abs. 3, 176 Abs. 1 Z 8, 198 Abs. 4, 199 Abs. 3, 200, 201 Abs. 4, 238 Abs. 2 Z 3, 242 Abs. 1 Z 2, 253a Abs. 1 Z 6, 276a Abs. 1 Z 6, 306 Abs. 4, 307a Abs. 2 und 3, 307c Z 1, 321 Abs. 1, 361 Abs. 4, 411 und 460b in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
-(2) § 331 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt zu dem Zeitpunkt in Kraft, zu dem der Bundesminister für Arbeit und Soziales durch Verordnung gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, feststellt, daß die erforderlichen Voraussetzungen erfüllt sind.
+§ 554. Die §§ 2 Abs. 2 Z 12, 8 Abs. 1 Z 3 lit. c, 25 Abs. 2, 33, 41 Abs. 2, 69 Abs. 5, 82 Abs. 3, 176 Abs. 1 Z 8, 198 Abs. 4, 199 Abs. 3, 200, 201 Abs. 4, 238 Abs. 2 Z 3, 242 Abs. 1 Z 2, 253a Abs. 1 Z 6, 276a Abs. 1 Z 6, 306 Abs. 4, 307a Abs. 2 und 3, 307c Z 1, 321 Abs. 1, 361 Abs. 4, 411 und 460b in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
 ## § 555
 <!-- {"label":"§ 555","id":"NOR12094173","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
