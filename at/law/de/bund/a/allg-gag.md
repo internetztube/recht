@@ -37,9 +37,9 @@ language_status: "official"
 § 4. Eine Grundbuchseinlage hat nur einen Grundbuchskörper zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40277818","since":"1930-04-07"} -->
+<!-- {"label":"§ 5","id":"NOR12023711","since":"1969-01-01","amended_by":"BGBl. Nr. 306/1968"} -->
 
-§ 5. (1) Ein Grundbuchskörper kann aus einem oder mehreren Grundstücken bestehen. Grundstücke im Sinne dieses Gesetzes sind die im Grundkataster mit besonderen Nummern bezeichneten Teile der Erdoberfläche.
+§ 5. (1) Ein Grundbuchskörper kann aus einem oder mehreren Grundstücken bestehen. Grundstücke im Sinne dieses Bundesgesetzes sind jene Teile einer Katastralgemeinde, die im Zeitpunkt des Inkrafttretens des Vermessungsgesetzes als solche im Grundsteuerkataster mit einer eigenen Nummer bezeichnet sind oder später durch Grundbuchsbeschluß neu gebildet werden.
 (2) Mehrere Grundstücke können zu einem Grundbuchskörper nur dann vereinigt werden, wenn zwischen ihnen weder in den Eigentumsverhältnissen noch in der Belastung eine Verschiedenheit besteht oder wenn gleichzeitig mit der Vereinigung die Beseitigung der entgegenstehenden Hindernisse bewirkt wird.
 (3) Mit Zustimmung des Eigentümers können aber ein unbelastetes Grundstück mit einem belasteten sowie ein weniger belastetes mit einem mehr belasteten Grundstück zu einem Grundbuchskörper vereinigt werden, wenn die auf dem ersteren haftenden Lasten auch auf dem zweiten, und zwar in derselben Reihenfolge, haften.
 (4) Die einzelnen Teile eines materiell geteilten Hauses können bis zu ihrer Vereinigung (Gesetz vom 30. März 1879, R. G. Bl. Nr. 50) als abgesonderte Grundbuchskörper behandelt werden.
