@@ -26,6 +26,35 @@ language_status: "official"
 (3) Die Bestimmungen dieses Bundesgesetzes gelten ferner für Arbeitnehmer (Lehrlinge) im Sinne des Abs. 1, die bei Arbeiten beschäftigt werden, die von öffentlich-rechtlichen Körperschaften sowie den von diesen verwalteten Anstalten, Stiftungen und Fonds in Betrieben, Unternehmungen oder in Eigenregie durchgeführt werden, soweit diese Arbeiten ihrer Art nach unter die Bestimmungen des § 2 fallen.
 (4) Die Bestimmungen dieses Bundesgesetzes gelten auch für Arbeitnehmer, die von einem Arbeitgeber, dessen Betriebssitz sich im Bundesgebiet befindet, ins Ausland entsendet werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40040255","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+§ 2. (1) Für den Sachbereich der Urlaubsregelung sind Betriebe (Unternehmungen) im Sinne des § 1:
+- a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung;
+- b) Steinmetzmeisterbetriebe, Betriebe der Inhaber von Konzessionen des Steinmetzgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Kunststeinerzeugerbetriebe, Terrazzomacherbetriebe;
+- c) Dachdeckerbetriebe, Pflastererbetriebe;
+- d) Hafnerbetriebe (ausgenommen die reinen Erzeugungsbetriebe), Platten- und Fliesenlegerbetriebe;
+- e) Brunnenmeisterbetriebe, Betriebe der Inhaber von Konzessionen für das Brunnenmachergewerbe nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Tiefbohrbetriebe, Gerüstverleiherbetriebe, Betriebe der Verleiher von Baumaschinen mit Bedienungspersonal, Wärme-, Kälte-, Schall- und Branddämmungsbetriebe, Asphaltiererbetriebe, Schwarzdeckerbetriebe, Betriebe der Abdichter gegen Feuchtigkeit und Druckwasser, Stuckateur- und Trockenausbauerbetriebe, Gipserbetriebe, Steinholzlegerbetriebe, Estrichherstellerbetriebe;
+- f) Zimmererbetriebe und Betriebe der Inhaber von Konzessionen des Zimmermannsgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Parkettlegerbetriebe;
+- g) Spezialbetriebe, die Tätigkeiten verrichten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a bis f fallen;
+- h) Arbeitskräfteüberlassungsbetriebe bezüglich jener Arbeitnehmer, die zur Überlassung für Tätigkeiten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a bis g fallen, aufgenommen werden oder tatsächlich überwiegend zu solchen Tätigkeiten überlassen werden.
+(2) Für den Sachbereich der Abfertigungsregelung sind Betriebe (Unternehmungen) im Sinne des § 1:
+- a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung;
+- b) Steinmetzmeisterbetriebe, Betriebe der Inhaber von Konzessionen des Steinmetzgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Kunststeinerzeugerbetriebe, Terrazzomacherbetriebe;
+- c) Dachdeckerbetriebe, Pflastererbetriebe;
+- d) Hafnerbetriebe (ausgenommen die reinen Erzeugungsbetriebe), Platten- und Fliesenlegerbetriebe;
+- e) Brunnenmeisterbetriebe, Betriebe der Inhaber von Konzessionen für das Brunnenmachergewerbe nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Tiefbohrbetriebe, Gerüstverleiherbetriebe, Betriebe der Verleiher von Baumaschinen mit Bedienungspersonal, Wärme-, Kälte-, Schall- und Branddämmungsbetriebe, Asphaltiererbetriebe, Schwarzdeckerbetriebe, Betriebe der Abdichter gegen Feuchtigkeit und Druckwasser, Stuckateur- und Trockenausbauerbetriebe, Gipserbetriebe, Steinholzlegerbetriebe, Estrichherstellerbetriebe;
+- f) Zimmererbetriebe und Betriebe der Inhaber von Konzessionen des Zimmermannsgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, soweit sie nicht fabriksmäßig betrieben werden;
+Parkettlegerbetriebe;
+- g) Spezialbetriebe, die Tätigkeiten verrichten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a bis f fallen;
+- h) Arbeitskräfteüberlassungsbetriebe bezüglich jener Arbeitnehmer, die zur Überlassung für Tätigkeiten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a bis g fallen, aufgenommen werden oder tatsächlich überwiegend zu solchen Tätigkeiten überlassen werden.
+(2a) Für den Sachbereich der Winterfeiertagsregelung sind Betriebe (Unternehmungen) im Sinne des § 1:
+- a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung (ausgenommen Betriebe der Maler und Anstreicher);
+- b) Spezialbetriebe, die Tätigkeiten verrichten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a fallen;
+- c) Arbeitskräfteüberlassungsbetriebe bezüglich jener Arbeitnehmer, die zur Überlassung für Tätigkeiten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach lit. a oder b fallen, aufgenommen werden oder tatsächlich überwiegend zu solchen Tätigkeiten überlassen werden.
+(3) Betriebe (Unternehmungen) nach Abs. 1, 2 und 2a sind auch solche, die in Form eines Industriebetriebes betrieben werden.
+(4) In den Geltungsbereich dieses Bundesgesetzes sind auf gemeinsamen Antrag der gesetzlichen Interessenvertretung der Arbeitgeber und des Österreichischen Gewerkschaftsbundes, Gewerkschaft Bau-Holz, durch Verordnung des Bundesministers für Arbeit und Soziales andere Betriebsarten einzubeziehen, wenn in diesen die für die Urlaubshaltung, die Entstehung des Abfertigungsanspruchs und die Beschäftigung an Winterfeiertagen maßgebenden Beschäftigungsbedingungen in ähnlicher Weise gestaltet sind wie in den in Abs. 1, 2 und 2a aufgezählten Betriebsarten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40040256","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
@@ -50,6 +79,22 @@ language_status: "official"
 - g) Zeiten einer Bildungsfreistellung gemäß §§ 118 und 130 Abs. 3 des Arbeitsverfassungsgesetzes;
 - h) Zeiten von Truppenübungen gemäß § 28 Abs. 2 des Wehrgesetzes 1990, BGBl. Nr. 305, in der Dauer von höchstens 60 Tagen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40040259","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+Anwartschaftswoche
+§ 6. (1) Als Anwartschaftswoche gilt eine Kalenderwoche, in die Beschäftigungszeiten nach § 5 fallen, sofern diese nicht weniger als 30 Stunden betragen.
+(2) Für Arbeitnehmer, deren regelmäßige wöchentliche Arbeitszeit auf Grund einer Vereinbarung abweichend von der für die Arbeitnehmer des Betriebes sonst geltenden regelmäßigen wöchentlichen Arbeitszeit weniger als 30 Stunden beträgt, gilt eine Kalenderwoche auch dann als Anwartschaftswoche, wenn in sie Beschäftigungszeiten nach § 5 fallen, die insgesamt nicht kürzer sind als das vereinbarte Ausmaß der wöchentlichen Arbeitszeit.
+(3) Die Voraussetzung des Abs. 1 gilt auch in jenen Fällen als erfüllt, in denen auf Grund anderer Verteilung der Normalarbeitszeit in einzelnen Kalenderwochen weniger als 30 Stunden oder wegen Zeitausgleichs gar nicht gearbeitet wird.
+(4) Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a, die im Kalenderjahr mehr als 47 Anwartschaftswochen (§ 6) erworben haben, gilt:
+- 1. Die 52. Kalenderwoche ist keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung, sofern im folgenden nicht anderes bestimmt ist.
+- 2. Fallen in die 52. Kalenderwoche Beschäftigungszeiten nach § 5 lit. b oder h, so ist die letzte vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+(5) Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a, die in zwei aufeinander folgenden Kalenderjahren mehr als 47 Anwartschaftswochen (§ 6) erworben haben, gilt:
+- 1. Die 52. Kalenderwoche im zweiten Kalenderjahr ist keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung, sofern im folgenden nicht anderes bestimmt ist.
+- 2. Fallen in die 52. Kalenderwoche im zweiten Kalenderjahr Beschäftigungszeiten nach § 5 lit. b oder h, so ist die letzte vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+- 3. Wird das Arbeitsverhältnis vor der 52. Kalenderwoche im zweiten Kalenderjahr beendet, so ist die letzte der Beendigung des Arbeitsverhältnisses vorangehende Beschäftigungswoche (§ 6 in Verbindung mit § 5 lit. a und lit. c bis g) keine Anwartschaftswoche für den Sachbereich der Urlaubsregelung.
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40040261","since":"1976-12-27","amended_by":"BGBl. Nr. 393/1976"} -->
 
@@ -57,6 +102,19 @@ language_status: "official"
 § 7a. (1) Erkrankt (verunglückt) ein Arbeitnehmer während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so werden auf Werktage fallende Tage der Erkrankung, an denen der Arbeitnehmer durch die Erkrankung arbeitsunfähig war, auf das Urlaubsausmaß nicht angerechnet, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
 (2) Übt ein Arbeitnehmer während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40040262","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+Urlaubsentgelt
+§ 8. (1) Dem Arbeitnehmer gebührt bei Antritt des Urlaubes ein Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuß), das den in der Anwartschaftsperiode erworbenen Anwartschaften (§ 4 Abs. 2) und der Dauer des Urlaubes entspricht. Dies gilt sinngemäß bei Antritt eines Urlaubs nach § 4 Abs. 1a. Fällt in die Anwartschaftsperiode eine kollektivvertragliche Lohnerhöhung, so sind für die Berechnung aller Anwartschaften dieser Anwartschaftsperiode jene Zuschlagswerte heranzuziehen, die sich auf Grund der Lohnerhöhung ergeben. Der Anspruch auf das Urlaubsentgelt richtet sich gegen die Urlaubs- und Abfertigungskasse.
+(2) Der Arbeitgeber hat bei der für den Sitz des Betriebes zuständigen Landesstelle der Urlaubs- und Abfertigungskasse zu einem für die Auszahlung an den Arbeitnehmer zeitgerechten Termin, frühestens jedoch einen Monat vor dem vereinbarten Urlaubsantritt um Überweisung des entsprechenden Urlaubsentgeltes einzureichen. Er hat sich hiebei vorerst auf Grund der vorhandenen Unterlagen zu überzeugen, daß der Arbeitnehmer im Zeitpunkt des Urlaubsantrittes bereits den Urlaubsanspruch erworben hat.
+(3) Die Urlaubs- und Abfertigungskasse hat das auf Grund der Einreichung des Arbeitgebers diesem zu überweisende Urlaubsentgelt nach den erworbenen Anwartschaften zu berechnen und auf das vom Arbeitgeber für die überwiesenen Urlaubsentgelte einzurichtende besondere Konto zu überweisen.
+(4) Muss der Arbeitgeber auf Grund des vereinbarten Urlaubsantrittes bereits vor Vollendung der den Urlaubsanspruch begründenden Anwartschaftswochen um Überweisung des Urlaubsentgelts einreichen, so hat die Urlaubs- und Abfertigungskasse die noch nicht gemeldeten Anwartschaftswochen nach dem Durchschnitt der bisher in der laufenden Anwartschaftsperiode erworbenen Anwartschaften zu berechnen. Allfällige Unterschiede zwischen dieser Berechnung und den tatsächlich erworbenen Anwartschaften sind bei der nächsten Berechnung eines Urlaubsentgelts oder bei einer Abfindung auszugleichen.
+(5) Die Auszahlung des jeweils gebührenden Urlaubsentgeltes hat der Arbeitgeber am letzten Arbeitstag vor dem Urlaubsantritt unter Berücksichtigung gesetzlicher oder kollektivvertraglicher Bestimmungen über die Lohnzahlung vorzunehmen. Hiebei ist dem Arbeitnehmer auch der von der Urlaubs- und Abfertigungskasse vorgesehene Abrechnungsnachweis auszufolgen. Der Arbeitnehmer hat den Erhalt des Urlaubsentgeltes dem Arbeitgeber zu bestätigen.
+(6) Wird das Urlaubsentgelt dem Arbeitnehmer während des Arbeitsverhältnisses nicht oder bei Urlaubshaltung nicht zur Gänze innerhalb von drei Monaten nach Überweisung durch die Urlaubs- und Abfertigungskasse (Abs. 3) ausbezahlt und der Urlaubs- und Abfertigungskasse nicht rücküberwiesen, so hat der Arbeitgeber ab diesem Zeitpunkt für das nicht verbrauchte Urlaubsentgelt der Urlaubs- und Abfertigungskasse Zinsen in der Höhe von 10 vH p. a. zu entrichten. Die Urlaubs- und Abfertigungskasse kann aus rücksichtswürdigen Gründen die Zinsen herabsetzen oder erlassen.
+(7) Verbraucht der Arbeitnehmer während des Arbeitsverhältnisses den Urlaub nicht oder nur zu einem Teil, hat der Arbeitgeber ein bereits überwiesenes Urlaubsentgelt im Ausmaß des nicht verbrauchten Urlaubes der Urlaubs- und Abfertigungskasse binnen zwei Wochen nach Beendigung des Arbeitsverhältnisses zurückzuzahlen.
+(8) Die Urlaubs- und Abfertigungskasse kann das Urlaubsentgelt dem Arbeitnehmer direkt auszahlen, wenn der Arbeitgeber die in Abs. 5 und 7 vorgesehenen Bestimmungen nicht erfüllt hat, mit der Entrichtung fälliger Zuschläge für mehr als zwei Zuschlagszeiträume im Rückstand ist oder kein besonderes Konto für Urlaubsentgelte (Abs. 3) eingerichtet hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40040263","since":"1987-10-01"} -->
@@ -99,6 +157,31 @@ language_status: "official"
 
 **Unabdingbarkeit**
 § 13. Die dem Arbeitnehmer durch dieses Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und - soweit dieses Bundesgesetz nichts anderes bestimmt - durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40040269","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+ABSCHNITT III
+ABFERTIGUNGSBESTIMMUNGEN
+§ 13a. (1) Arbeitnehmer haben bei Auflösung des Arbeitsverhältnisses und Erfüllung der Voraussetzungen gemäß §§ 13b und 13c Anspruch auf Abfertigung:
+- 1. Männer nach Vollendung des 65. Lebensjahres, Frauen nach Vollendung des 60. Lebensjahres;
+- 2. bei Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung;
+- 3. bei Inanspruchnahme des Sonderruhegeldes gemäß Art X des Nachtschicht-Schwerarbeitsgesetzes, BGBl. Nr. 354/1981, in der jeweils geltenden Fassung;
+- 4. bei Inanspruchnahme der Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, in der jeweils geltenden Fassung;
+- 5. bei Inanspruchnahme einer Invaliditätspension (§ 254 ASVG);
+- 5a. (Anm.: aufgehoben durch BGBl. I Nr. 44/2000)
+- 6. wenn der Arbeitnehmer nach Beendigung des letzten Arbeitsverhältnisses mindestens zwölf Monate in keinem Arbeitsverhältnis mehr steht, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind;
+- 7. bei Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung;
+- 8. bei Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung.
+(1a) Dem Arbeitnehmer gebührt bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c eine Abfertigung auch dann, wenn das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird. In diesem Fall entsteht der Anspruch auf Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
+(2) Arbeitnehmerinnen haben bei Erfüllung der Voraussetzungen gemäß § 13b und Vorliegen von mindestens 260 Beschäftigungswochen Anspruch auf die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d), höchstens jedoch auf drei Monatsentgelte, wenn sie
+- 1. nach der Geburt eines lebenden Kindes innerhalb der Schutzfrist (§ 5 Abs. 1 des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, in der jeweils geltenden Fassung) oder
+- 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 6 Z 1 MSchG) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG) innerhalb von acht Wochen
+ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchnahme eines Karenzurlaubes nach dem MSchG ist der Austritt spätestens drei Monate vor Ende des Karenzurlaubes zu erklären.
+(3) Abs. 2 gilt auch für männliche Arbeitnehmer, sofern sie einen Karenzurlaub nach dem Eltern-Karenzurlaubsgesetz (EKUG), BGBl. Nr. 651/1989, in der jeweils geltenden Fassung oder gleichartigen österreichischen Rechtsvorschriften in Anspruch nehmen und ihren vorzeitigen Austritt aus dem Arbeitsverhältnis spätestens drei Monate vor Ende des Karenzurlaubes erklären.
+(4) Ein Abfertigungsanspruch gebührt nicht, wenn der männliche Arbeitnehmer seinen Austritt im Sinne des Abs. 3 erklärt, nachdem der gemeinsame Haushalt mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes beendet wurde.
+(4a) Ein Abfertigungsanspruch gemäß Abs. 2 oder 3 gebührt auch, wenn das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch Kündigung seitens des Arbeitnehmers beendet wird.
+(5) Bei Auflösung des Arbeitsverhältnisses durch den Tod des Arbeitnehmers und Vorliegen der Voraussetzungen gemäß §§ 13b und 13c gebührt den gesetzlichen Erben, zu deren Erhaltung der Arbeitnehmer gesetzlich verpflichtet war, die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d).
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40040270","since":"1992-01-01","amended_by":"BGBl. Nr. 682/1991"} -->
@@ -152,6 +235,23 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (3) Die Stundenzahl für die Berechnung des Monatsentgelts ergibt sich aus der kollektivvertraglichen oder mangels einer solchen aus der gesetzlichen Normalarbeitszeit. Bei einer vertraglich vereinbarten kürzeren Arbeitszeit ist diese oder die tatsächlich längere Arbeitszeit bis zum Höchstausmaß der Normalarbeitszeit für die Berechnung heranzuziehen, wenn diese Arbeitszeit für den gesamten Zeitraum, der der Berechnung des Abfertigungsanspruches zugrunde liegt, maßgebend war. Fallen in diesen Zeitraum sowohl Beschäftigungszeiten mit kollektivvertraglicher oder gesetzlicher Normalarbeitszeit als auch Beschäftigungszeiten mit vertraglich vereinbarter kürzerer Arbeitszeit oder tatsächlich längerer Arbeitszeit, so ist als Stundenzahl für die Berechnung des Monatsentgelts die durchschnittliche sich aus dem Verhältnis der jeweiligen Beschäftigungszeiten zur Summe der Beschäftigungszeiten ergebende Stundenzahl heranzuziehen.
 (3a) Wird das Arbeitsverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder § 8 EKUG durch Kündigung durch den Arbeitgeber, unverschuldete Entlassung oder begründeten Austritt beendet, so ist diese Teilzeitbeschäftigung bei der Berechnung des Monatsentgelts mit jener Stundenanzahl zu berücksichtigen, wie sie dem Arbeitsverhältnis vor der Teilzeitbeschäftigung zugrunde lag.
 (4) Für die Berechnung des Monatsentgelts sind ferner die anteiligen gesetzlichen oder kollektivvertraglichen Sonderzahlungen heranzuziehen. Die kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer können Art und Ausmaß der Berücksichtigung von Sonderzahlungen bei der Berechnung des Entgelts regeln.
+
+## § 13e
+<!-- {"label":"§ 13e","id":"NOR40040273","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+§ 13e. (1) Wird ein Anspruch auf Abfertigung durch Auszahlung abgegolten, so sind für den Erwerb eines neuen Anspruches die Anspruchsvoraussetzungen des § 13b neuerlich zu erfüllen. Beschäftigungszeiten, die einem abgegoltenen Abfertigungsanspruch zugrunde liegen, dürfen einem neuen Anspruch nicht mehr zugerechnet werden.
+(2) Übersteigen bei Abgeltung eines Abfertigungsanspruches die erworbenen anrechenbaren Beschäftigungszeiten die Zahl der für diesen Abfertigungsanspruch erforderlichen Beschäftigungswochen (§ 13d Abs. 1), so sind diese Beschäftigungszeiten bei der Bemessung eines neuen Anspruchs zu berücksichtigen, sofern sich dieser auf Grund von mindestens 260 neuerlichen Beschäftigungswochen ergibt.
+(3) Hat der Arbeitnehmer bei Auflösung des Arbeitsverhältnisses bei Insolvenz des Arbeitgebers noch keinen Abfertigungsanspruch erworben, so sind die in diesem Arbeitsverhältnis verbrachten Beschäftigungszeiten sowohl für die Bemessung eines neuen Abfertigungsanspruches als auch für die Erfüllung der Voraussetzungen des § 13b zu berücksichtigen.
+
+## § 13f
+<!-- {"label":"§ 13f","id":"NOR40040274","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+§ 13f. Der Anspruch auf Abfertigung richtet sich gegen die Urlaubs- und Abfertigungskasse. Der Antrag auf Auszahlung der Abfertigung ist vom Arbeitnehmer oder den Erben an die zuständige Landesstelle (§ 14 Abs. 3) zu richten. Eine über drei Monatsentgelte hinausgehende Abfertigungsleistung kann in monatlich im voraus zahlbaren Teilbeträgen in der Höhe von mindestens einem Monatsentgelt abgestattet werden.
+
+## § 13g
+<!-- {"label":"§ 13g","id":"NOR40040275","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+§ 13g. Der Abfertigungsanspruch verfällt innerhalb von drei Jahren nach Fälligkeit, es sei denn, der Arbeitnehmer nimmt innerhalb dieser Frist neuerlich eine Beschäftigung in einem diesem Bundesgesetz unterliegenden Arbeitsverhältnis auf. Mit dem Verfall des Abfertigungsanspruches können Beschäftigungszeiten, die für die Entstehung des verfallenen Anspruches erforderlich waren, für einen neuerlichen Anspruch nicht mehr herangezogen werden. § 13e Abs. 2 gilt sinngemäß.
 
 ## § 13h
 <!-- {"label":"§ 13h","id":"NOR40040276","since":"1987-10-01"} -->
@@ -342,6 +442,15 @@ Urlaubs- und Abfertigungskarte
 **Rechts- und Verwaltungshilfe**
 § 30. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung und die Interessenvertretungen der Arbeitgeber und Arbeitnehmer sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Urlaubs- und Abfertigungskasse im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften ist die Urlaubs- und Abfertigungskasse verpflichtet.
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40040299","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+Zusammenarbeit
+§ 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Bauarbeiter-Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten zu übermitteln: Namen von Beschäftigten, Geburtsdaten, Sozialversicherungsnummern, Meldungen als Arbeiter oder als Angestellte, bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Dienstgeberbezeichnungen und deren Wirtschaftsklassenzuordnungen.
+(2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse ist berechtigt, auf automationsunterstütztem Weg Einsicht in das
+automationsunterstützt geführte Firmenbuch, in das
+automationsunterstützt geführte Grundbuch und in das zentrale Gewerberegister zu nehmen, soweit dies zur Erfüllung der ihr übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und zur Einbringung von Zuschlägen, erforderlich ist. Die Berechtigung zur Einsichtnahme in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsichtnahme in das Firmenbuch umfasst auch die bundesweite Suche nach in Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40040301","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
