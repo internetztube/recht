@@ -77,11 +77,16 @@ Unberührt bleiben nachfolgende, die schiedsgerichtliche Entscheidung von Rechts
 6. Die gesetzlichen Vorschriften, durch welche Körperschaften, Anstalten und Vereine das Recht erhalten haben, zur Entscheidung gewisser Streitigkeiten Schiedsgerichte zu bestellen.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12020085","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 13","id":"NOR12040414","since":"1998-04-03","amended_by":"BGBl. I Nr. 11/1998"} -->
 
-**Artikel XIII.**
-Unberührt bleiben die Vorschriften über die Börsenschiedsgerichte, welche im §. 2, Z 7, und in §. 6 Absatz 1 bis 3 des Börsengesetzes vom 1. April 1875, R. G. Bl. Nr. 67, enthalten sind.
-Der letzte Absatz des §. 6 des genannten Gesetzes tritt außer Wirksamkeit. Ferner verlieren die Börsenschiedsgerichte die ihnen durch staatlich genehmigte Statuten eingeräumte Befugnis, die Execution ihrer Schiedssprüche zu bewilligen.
+**Art. XIII.**
+(1) Das Börsestatut ist die Schiedsgerichtsordnung für eine Börse und ist als Verordnung für eine Wertpapierbörse durch das Bundesministerium für Finanzen, für eine allgemeine Warenbörse durch das Bundesministerium für wirtschaftliche Angelegenheiten und für eine landwirtschaftliche Börse durch das Bundesministerium für Land- und Forstwirtschaft, jeweils im Einvernehmen mit dem Bundesministerium für Justiz, zu erlassen.
+(2) In das Börsestatut sind nach Maßgabe der Art. XIIIa bis XXVII Regelungen über
+- 1. die Zusammensetzung des Schiedsgerichtes,
+- 2. den Wirkungskreis des Schiedsgerichtes und
+- 3. das Verfahren vor dem Schiedsgericht aufzunehmen.
+(3) Das die jeweilige Börse leitende und verwaltende Börseunternehmen hat für die Einrichtung eines Schiedsgerichtes zu sorgen und den Aufwand für dieses Gericht zu tragen. Das Börsestatut hat von den Prozeßparteien zu entrichtende Gebühren vorzusehen, die dem Börseunternehmen diesen Aufwand ausgleichen sollen. Das die Wiener Börse leitende und verwaltende Börseunternehmen hat für die Einrichtung eines sowohl für die Wertpapier- als auch für die allgemeine Warenbörse zuständigen Schiedsgerichtes zu sorgen und dessen Aufwand zu tragen. Das im Zeitpunkt der Auflösung der Wiener Börsekammer im Rahmen der Wiener Börsekammer eingerichtete Schiedsgericht gilt als dieses Schiedsgericht. Die im Zeitpunkt der Auflösung der Wiener Börsekammer in Kraft befindliche Schiedsgerichtsordnung, Statut für die Wiener Börse, II. Teil, gilt als erste Verordnung (Börsestatut) gemäß dem Abs. 1.
+(4) Die nach diesem Bundesgesetz den Börseunternehmen zukommenden Aufgaben sind für eine landwirtschaftliche Börse von der zuständigen Börseleitung wahrzunehmen. Die am 31. Dezember 1997 geltenden Schiedsgerichtsordnungen für die Schiedsgerichte landwirtschaftlicher Börsen gelten als Verordnungen gemäß Abs. 1 weiter.
 
 ## Art. 13a
 <!-- {"label":"Art. 13a","id":"NOR12038557","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
@@ -112,10 +117,10 @@ Die Zuständigkeit des Schiedsgerichtes erstreckt sich auch auf die Streitigkeit
 Das Börsenstatut kann festsetzen, daß die Vorschriften der vorhergehenden Absätze auf Ausländer auch dann Anwendung finden, wenn sie nicht protokollierte Kaufleute und nicht Mitglieder oder Besucher einer Börse sind.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12020089","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 15","id":"NOR12040415","since":"1998-04-03","amended_by":"BGBl. I Nr. 11/1998"} -->
 
 **Artikel XV.**
-Zur giltigen Zusammensetzung jedes Börsenschiedsgerichtes ist es erforderlich, dass demselben ein Secretär zugezogen wird. Dieses Amt ist von Beamten der Börsenkammer zu versehen, die zur Ausübung des Richteramtes befähigt, von der Börsenkammer angestellt und von dem Finanzministerium im Einvernehmen mit dem Justizministerium bestätigt sind.
+(1) Zur gültigen Zusammensetzung jedes Börsenschiedsgerichtes ist es erforderlich, daß demselben ein Sekretär zugezogen wird. Dieser Sekretär muß die Notariats-, die Rechtsanwalts- oder die Richteramtsprüfung erfolgreich abgelegt haben und seine Bestellung muß vom Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Justiz, dem Bundesministerium für Land- und Forstwirtschaft und dem Bundesministerium für wirtschaftliche Angelegenheiten genehmigt worden sein. Dem Sekretär ist vom Börseunternehmen eine Vergütung zu leisten, die in einem angemessenen Verhältnis zu seiner Tätigkeit steht. Die Höhe der Vergütung bedarf der Genehmigung des Bundesministeriums für Finanzen im Einvernehmen mit dem Bundesministerium für Justiz, dem Bundesministerium für Land- und Forstwirtschaft und dem Bundesministerium für wirtschaftliche Angelegenheiten.
 Der Secretär des Börsenschiedsgerichtes nimmt die Klagen entgegen, gibt den Parteien die nöthige Anleitung, überwacht das Zustellungswesen, besorgt die nothwendigen schriftlichen Aufzeichnungen während der Verhandlung, nimmt an den Beschlussfassungen des Schiedsgerichtes mit berathender Stimme theil und fertigt die Erkenntnisse des Schiedsgerichtes aus.
 
 ## Art. 16
