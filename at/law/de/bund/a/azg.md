@@ -52,6 +52,13 @@ Arbeitsbedarfes
 (4) Wurde die Wochenarbeitszeit auf Grund einer Bewilligung des Arbeitsinspektorates gemäß § 5 Abs. 2 verlängert, so sind die nach Abs. 1 in Betracht kommenden Überstunden nur insoweit zulässig, als die Tagesarbeitszeit dreizehn, für Arbeitnehmerinnen zehn Stunden, und die Wochenarbeitszeit sechzig Stunden nicht überschreitet.
 (5) Das Arbeitsinspektorat kann bei Nachweis eines dringenden Bedürfnisses auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer eine über das Ausmaß der Abs. 1 bis 3 hinausgehende Arbeitszeitverlängerung bewilligen. Eine Tagesarbeitszeit über zehn Stunden kann das Arbeitsinspektorat jedoch nur zulassen, wenn dies im öffentlichen Interesse erforderlich ist.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12095925","since":"1972-01-01","amended_by":"BGBl. Nr. 238/1971"} -->
+
+Überstundenvergütung
+§ 10. (1) Für Überstunden gebührt ein Zuschlag von 50 vH.
+(2) Der Berechnung des Zuschlages gemäß Abs. 1 ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten dreizehn Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095933","since":"1970-01-05"} -->
 
@@ -84,6 +91,13 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 
 Ausnahmen im öffentlichen Interesse
 § 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 14 bis 16, 18 und 19 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12095948","since":"1972-01-01","amended_by":"BGBl. Nr. 238/1971"} -->
+
+Weitergelten von Regelungen
+§ 29. (1) Soweit Kollektivverträge, Arbeitsordnungen oder Betriebsvereinbarungen für die Arbeitnehmer günstigere Bestimmungen vorsehen oder in Betrieben günstigere Regelungen bestehen, als sich nach den Bestimmungen dieses Bundesgesetzes ergibt, werden diese durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
+(2) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende kollektivvertragliche Vereinbarungen in Angelegenheiten, in denen nach den Bestimmungen der §§ 3 Abs. 3 und 4, § 4 Abs. 7 und 9, § 5 Abs. 1 und 3, § 7 Abs. 2 und 3, § 10 Abs. 2, § 12 Abs. 1, § 14 Abs. 2, § 15 Abs. 3, § 16 Abs. 3 und 4, § 18 Abs. 2 bis 4 und § 19 Abs. 2 dieses Bundesgesetzes abweichende Regelungen durch Kollektivvertrag zugelassen sind, gelten als solche Regelungen, insoweit sie den vorgenannten Bestimmungen entsprechen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12095949","since":"1970-01-05"} -->
