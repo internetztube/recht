@@ -408,7 +408,7 @@ Anm. 3: für 2002: 1 860,34 €)
 (2) Die in der Pensionsversicherung Pflichtversicherten haben, sofern sich aus den Abs. 3 und 4 nichts anderes ergibt, für die Dauer der Versicherung als Beitrag 14,5% der Beitragsgrundlage zu leisten.
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 ergebenden Beitrages zu leisten.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden.
-(5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf volle Schilling zu runden.
+(5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf Cent zu runden.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40006036","since":"1992-01-01"} -->
@@ -1003,7 +1003,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 gewährt werden.
 (3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
-(5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+(5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40022596","since":"2001-07-01","amended_by":"BGBl. I Nr. 101/2001"} -->
@@ -1088,7 +1088,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
-(2) Bei Sachleistungen, mit Ausnahme der Anstaltspflege, hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20% von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Für ärztliche Hilfe und chirurgisch konservierende Zahnbehandlung durch niedergelassene Ärzte, Dentisten und Gruppenpraxen beträgt der Kostenanteil (Behandlungsbeitrag) einheitlich 90 S pro Behandlungsfall. Als Behandlungsfall gilt die einmalige bzw. kausal zusammenhängende mehrmalige Leistungsinanspruchnahme auf Basis eines durch den Krankenversicherungsträger ausgefolgten und an den Arzt übergebenen Kranken- bzw. Zahnbehandlungsscheines. An die Stelle des Betrages von 90 S tritt ab 1. Jänner jeden Jahres, erstmals ab 1. Jänner 1999, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf volle Schilling. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, den Behandlungsbeitrag mit einem über die jeweils geltende Höhe hinausgehenden Betrag festsetzen. Für die Anstaltspflege hat der Versicherte statt eines Kostenanteiles den Kostenbeitrag gemäß § 447f Abs. 7 ASVG zu entrichten. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen und des unentbehrlichen Zahnersatzes an Stelle des 20%igen Kostenanteiles höhere Zuzahlungen durch den Versicherten vorsehen. Bei Kostenerstattung werden dem Versicherten 80 v. H. der Kosten erstattet, die ihm auf Grund der mit den Vertragspartnern vereinbarten Tarife erwachsen sind. Kostenzuschüsse werden, sofern dieses Bundesgesetz nichts anderes bestimmt, bei Fehlen vertraglicher Regelungen über die Vergütung der Leistungen der Vertragspartner gewährt; sie dürfen den Betrag nicht übersteigen, der nach den zuletzt in Geltung gestandenen vertraglichen Bestimmungen über die Vergütung der Leistungen der Vertragspartner zu zahlen gewesen wäre. Diese Kostenzuschüsse können durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz erhöht werden; sie dürfen jedoch 80 v. H. der dem Versicherten tatsächlich erwachsenden Kosten nicht übersteigen. An die Stelle des Versicherten tritt der Ehegatte des Versicherten, an den die Pension gemäß § 71 Abs. 4 auszuzahlen ist, sofern dies von einem der Ehegatten beantragt wird.
+(2) Bei Sachleistungen, mit Ausnahme der Anstaltspflege, hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20% von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Für ärztliche Hilfe und chirurgisch konservierende Zahnbehandlung durch niedergelassene Ärzte, Dentisten und Gruppenpraxen beträgt der Kostenanteil (Behandlungsbeitrag) einheitlich 6,81 € pro Behandlungsfall. Als Behandlungsfall gilt die einmalige bzw. kausal zusammenhängende mehrmalige Leistungsinanspruchnahme auf Basis eines durch den Krankenversicherungsträger ausgefolgten und an den Arzt übergebenen Kranken- bzw. Zahnbehandlungsscheines. An die Stelle des im zweiten Satz (Anm.: richtig: dritten Satz) genannten Betrages tritt ab 1. Jänner jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf Cent. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, den Behandlungsbeitrag mit einem über die jeweils geltende Höhe hinausgehenden Betrag festsetzen. Für die Anstaltspflege hat der Versicherte statt eines Kostenanteiles den Kostenbeitrag gemäß § 447f Abs. 7 ASVG zu entrichten. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen und des unentbehrlichen Zahnersatzes an Stelle des 20%igen Kostenanteiles höhere Zuzahlungen durch den Versicherten vorsehen. Bei Kostenerstattung werden dem Versicherten 80 v. H. der Kosten erstattet, die ihm auf Grund der mit den Vertragspartnern vereinbarten Tarife erwachsen sind. Kostenzuschüsse werden, sofern dieses Bundesgesetz nichts anderes bestimmt, bei Fehlen vertraglicher Regelungen über die Vergütung der Leistungen der Vertragspartner gewährt; sie dürfen den Betrag nicht übersteigen, der nach den zuletzt in Geltung gestandenen vertraglichen Bestimmungen über die Vergütung der Leistungen der Vertragspartner zu zahlen gewesen wäre. Diese Kostenzuschüsse können durch die Satzung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz erhöht werden; sie dürfen jedoch 80 v. H. der dem Versicherten tatsächlich erwachsenden Kosten nicht übersteigen. An die Stelle des Versicherten tritt der Ehegatte des Versicherten, an den die Pension gemäß § 71 Abs. 4 auszuzahlen ist, sofern dies von einem der Ehegatten beantragt wird.
 (3) Der Versicherte hat keinen Kostenanteil zu bezahlen
 - a) bei Leistungen gemäß den §§ 81, 82, 82a, 97 und 101 sowie bei Leistungen gemäß § 96a mit Ausnahme der Zuzahlung gemäß § 96a Abs. 7;
 - b) bei anzeigepflichtigen übertragbaren Krankheiten;
@@ -1098,7 +1098,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - g) bei der Gewährung von Leistungen der Anstaltspflege, mit Ausnahme ambulanter Leistungen, bei Arbeitsunfällen und Berufskrankheiten;
 - h) bei der Gewährung von ambulanten Leistungen aus dem Versicherungsfall der Krankheit nach § 76 Abs. 2.
 (4) Der Versicherungsträger kann von der Einhebung des Kostenanteiles absehen
-- a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 15 S nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
+- a) bei allen Leistungen, wenn der vorzuschreibende Kostenanteil 1,09 € nicht übersteigt und die Einhebung mit Kosten verbunden wäre, die in keinem angemessenen Verhältnis zur Höhe des Kostenanteiles stehen;
 - b) bei Sachleistungen, wenn die an die Vertragspartner zu leistende Vergütung durch vertragliche Regelungen in Pauschbeträgen unabhängig von der dem einzelnen Anspruchsberechtigten erbrachten Leistung festgesetzt ist;
 - c) bei Sachleistungen, wenn durch die abgeschlossenen vertraglichen Regelungen die Vergütung rückwirkend erhöht wird, für den auf die Erhöhung entfallenden Kostenanteil.
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 113/1986)
@@ -1251,8 +1251,8 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 
 **Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
 § 93. (1) War die Anstaltspflege notwendig, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 92 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
-(2) Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis der Versicherten festzusetzen.
-(3) § 447f Abs. 7 ASVG ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuß zu berechnen und vom Träger der Sozialversicherung einzubehalten ist.
+(2) Der Pflegekostenzuschuss ist für Versicherte, die in einer Krankenanstalt nach § 149 Abs. 3 erster Satz ASVG, mit der kein Vertrag besteht, aufgenommen wurden, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG im Namen der Sozialversicherung in der Höhe zu leisten, die sich aus der Anwendung des § 149 Abs. 3 vorletzter Satz ASVG ergibt. In allen übrigen Fällen ist der Pflegekostenzuschuss in der Satzung des Versicherungsträgers in dem Ausmaß festzusetzen, der dem Durchschnitt der vom Fonds pro Verpflegstag aufzuwendenden Mittel entspricht.
+(3) § 447f Abs. 7 ASVG ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuss nach Abs. 2 zweiter Satz zu berechnen und vom Träger der Sozialversicherung einzubehalten ist, soweit jedoch Abs. 2 erster Satz anzuwenden ist, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG einzubehalten ist; die tastsächlich einbehaltenen Kostenbeiträge sind dem Pauschalbeitrag nach § 149 Abs. 3 ASVG gegen zu verrechnen.
 
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40006120","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
@@ -1822,37 +1822,28 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 **Gleitpension**
 § 122b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
   - 1. a) die Voraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind oder
-  - b) die Wartezeit (§ 111) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
+  - b) die Wartezeit (§ 111) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen – wobei die im § 111 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung nach dem ASVG gelten – und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
 - 2. die letzten 24 Kalendermonate vor dem Stichtag Beitragsmonate der Pflichtversicherung oder Ersatzmonate auf Grund von Arbeitslosengeldbezug gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes oder Ersatzmonate gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes sind;
 - 3. der Antrag auf Gleitpension vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 121 Abs. 1) gestellt wird und gleichzeitig
   - a) im Falle einer im letzten Jahr vor dem Stichtag ausgeübten unselbständigen Erwerbstätigkeit erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
   - b) nachgewiesen wird, daß Teilzeit im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor dem Stichtag – von höchstens 70% der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Gleitpension ohne Verpflichtung zur Mehrarbeit über diese Höchstgrenzen hinaus vereinbart worden ist bzw. in Anspruch genommen wird.
 (2) Die Gleitpension gebührt bis zum Zeitpunkt der Erreichung des Regelpensionsalters (§ 121 Abs. 1) als Teilpension, deren Höhe wie folgt ermittelt wird:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der nach § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt, gebührt die Teilpension
+- 2. Wenn das Gesamteinkommen 907,45 € nicht übersteigt, gebührt die Teilpension
   - a) in den Fällen des Abs. 1 Z 1 lit. a im Ausmaß von 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b im Ausmaß von 60%
 der nach § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension; andernfalls ist die nach § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S (Anm. 1) bis 16 000 S (Anm. 2) sind 30%,
-  - b) über 16 000 S (Anm. 2) bis 20 000 S (Anm. 3) sind 40%,
-  - c) über 20 000 S (Anm. 3) bis 24 000 S (Anm. 4) sind 50% und
-  - d) über 24 000 S (Anm. 4) sind 60%
+  - a) über 907,45 € bis 1 209,94 € sind 30%,
+  - b) über 1 209,94 € bis 1 512,43 € sind 40%,
+  - c) über 1 512,43 € bis 1 814,91 € sind 50% und
+  - d) über 1 814,91 € sind 60%
 dieser Gesamteinkommensteile anzurechnen. Der Anrechnungsbetrag darf jedoch das Ausmaß des Erwerbseinkommens nicht überschreiten.
 - 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 50% und
   - a) in den Fällen des Abs. 1 Z 1 lit. a von höchstens 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60%
 der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension.
-An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
-Anm. 2: für 1999: 16 240 S
-für 2000: 16 337 S
-Anm. 3: für 1999: 20 300 S
-für 2000: 20 422 S
-Anm. 4: für 1999: 24 360 S
-für 2000: 24 506 S)
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
 (3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 46;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
@@ -1884,22 +1875,25 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 
 (5) Bezieht eine Person, die Anspruch auf Erwerbsunfähigkeitspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 56), das den Betrag gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes übersteigt, so wandelt sich der Anspruch auf die gemäß § 130 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (6) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 130 ermittelten Pension ohne den besonderen Steigerungsbetrag (§ 132) und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension, wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension, wenn das Gesamteinkommen 897,58 € (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S (Anm. 1) bis 18 000 S (Anm. 2) sind 30%,
-  - b) über 18 000 S (Anm. 2) bis 24 000 S (Anm. 3) sind 40% und
-  - c) über 24 000 S (Anm. 3) sind 50%
+  - a) über 897,58 € (Anm. 1) bis 1 346,41 € (Anm. 2) sind 30%,
+  - b) über 1 346,41 € (Anm. 2) bis 1 795,16 € (Anm. 3) sind 40% und
+  - c) über 1 795,16 € (Anm. 3) sind 50%
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pension noch das Erwerbseinkommen übersteigen.
-An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
 (7) Der Prozentsatz der Teilpension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 46;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
-Anm. 2: für 2001: 18 527 S
-Anm. 3: für 2001: 24 702 S)
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 907,45 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 911,99 €
+Anm. 2: für 2002: 1 361,22 €
+für 2003: 1 368,03 €
+Anm. 3:für 2002: 1 814,91 €
+für 2003: 1 823,98 €)
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40034977","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2002"} -->
