@@ -811,7 +811,7 @@ B. Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. d
 Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 3 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzurlaubsgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzurlaubsgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzurlaubsgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12112158","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12112159","since":"1996-08-01","amended_by":"BGBl. Nr. 417/1996"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 3 lit. g, 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), des Anspruches auf Karenzurlaubsgeld (§ 26 Abs. 4) sowie für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -831,11 +831,11 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) Über Sonderausgaben, allfällige steuerfreie Bezüge und Beträge gemäß Abs. 3 Z 2 ist eine Erklärung abzugeben.
 
 ## Art. 2 § 36b
-<!-- {"label":"Art. 2 § 36b","id":"NOR12110585","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 36b","id":"NOR12112132","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 Umsatz
 § 36b. (1) Der Umsatz im Sinne dieses Bundesgesetzes wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr vor dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird, festgestellt. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
-(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen. Ist für das letzte Kalenderjahr noch kein Bescheid ergangen, so ist der zuletzt ergangene heranzuziehen.
+(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen. Ist für das letzte Kalenderjahr noch kein Bescheid ergangen, so ist der zuletzt ergangene heranzuziehen.
 
 ## Art. 2 § 36c
 <!-- {"label":"Art. 2 § 36c","id":"NOR12110586","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
