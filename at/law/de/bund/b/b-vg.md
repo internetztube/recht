@@ -238,10 +238,10 @@ Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vo
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12002702","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 28","id":"NOR12005211","since":"1955-12-31","amended_by":"BGBl. Nr. 281/1955"} -->
 
 Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu zwei ordentlichen Tagungen ein, und zwar zu einer Frühjahrstagung und zu einer Herbsttagung. Die Frühjahrstagung, deren Dauer mindestens zwei Monate beträgt, soll nicht länger als bis zum 15. Juni währen, die Herbsttagung, deren Dauer mindestens vier Monate beträgt, nicht vor dem 15. Oktober beginnen.
-(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat binnen zwei Wochen zu einer außerordentlichen Tagung einzuberufen.
+(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat binnen zwei Wochen zu einer außerordentlichen Tagung einzuberufen. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
 (3) Der Bundespräsident erklärt die Tagungen des Nationalrates auf Grund Beschlusses des Nationalrates für beendet.
 (4) Bei Eröffnung einer neuen Tagung des Nationalrates innerhalb der gleichen Gesetzgebungsperiode werden die Arbeiten nach dem Stand fortgesetzt, in dem sie sich bei der Beendigung der letzten Tagung befunden haben. Bei Beendigung einer Tagung können einzelne Ausschüsse vom Nationalrat beauftragt werden, ihre Arbeiten fortzusetzen.
 (5) Innerhalb einer Tagung beruft und schließt die einzelnen Sitzungen des Nationalrates sein Präsident. Dieser ist verpflichtet, innerhalb einer Tagung eine Sitzung spätestens binnen fünf Tagen einzuberufen, wenn dies wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung verlangt.
@@ -1113,7 +1113,7 @@ Artikel 87, Absätze 1 und 2, und Artikel 88, Absatz 2, Anwendung; die näheren 
 Artikel 148. Die nähere Organisation und das Verfahren des Verfassungsgerichtshofes werden durch Bundesgesetz geregelt.
 
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR12003366","since":"1946-01-11","amended_by":"BGBl. Nr. 6/1946"} -->
+<!-- {"label":"Art. 149","id":"NOR12017371","since":"1955-12-31","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Siebentes Hauptstück.
 Schlußbestimmungen.
