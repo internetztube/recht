@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40031028","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40031029","since":"2001-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -138,7 +138,8 @@ zurückgelegt worden ist;
   - c) der nach dem Ärztegesetz 1998, BGBl. I Nr. 169, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren,
-  - f) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen Universität oder Hochschule, der Akademie der bildenden Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
+  - f) einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974,
+  - g) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen öffentlichen Universität oder inländischen öffentlichen Universität der Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des BDG 1979 oder in einer Verordnung zum BDG 1979 für die Verwendung des Beamten
   - a) in einer der Verwendungsgruppen A 1, M BO 1, M ZO 1 oder PT 1 oder in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist oder
   - b) in einer der Verwendungsgruppen A 2, B, L 2b, E 1, W 1,
@@ -179,7 +180,7 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
 (5) Aus berücksichtigungswürdigen Gründen kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 gewähren.
-(6) Die im Abs. 2 Z 1 und 4 lit. d bis f angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
+(6) Die im Abs. 2 Z 1 und 4 lit. d bis g angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe gemäß § 12a für die Vorrückung anrechenbar wären, wenn sie
 - 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Verwendungsgruppen L 2a begonnen hat, vor der Erfüllung des Ernennungserfordernisses der erfolgreichen Absolvierung einer Akademie oder einer den Akademien verwandten Lehranstalt oder eines Ernennungserfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
