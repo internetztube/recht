@@ -121,14 +121,14 @@ Die in lit. b, c und d angeführten Mitglieder des Kuratoriums sind von der Dele
 § 10. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12120764","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12125731","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 ABSCHNITT III
 Forschungsförderungsfonds für die gewerbliche Wirtschaft
 § 11. (1) Dem Forschungsförderungsfonds für die gewerbliche Wirtschaft (in diesem Abschnitt im folgenden "Fonds" genannt) obliegen nachstehende Aufgaben:
 - a) Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses; die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch Gewährung von Förderungsbeiträgen oder Darlehen für bestimmte, genau umschriebene Forschungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingung für ein bestimmtes Forschungsvorhaben sind, zu erfolgen;
 - b) widmungsgemäße Verwaltung der dem Fonds zufließenden Mittel (§ 3);
-- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen;
+- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für Wissenschaft, Forschung und Kunst und dem Bundesminister für wirtschaftliche Angelegenheiten bis 31. März eines jeden Jahres vorzulegen;
 - d) Unterrichtung der Öffentlichkeit über die Bedeutung der Forschung im Bereiche der gewerblichen Wirtschaft und ihrer Förderung.
 (2) Der Fonds kann die Gewährung von Förderungsbeiträgen oder Darlehen von Bedingungen abhängig machen. Bei Forschungsvorhaben von unmittelbarem wirtschaftlichem Nutzen für den Förderungswerber hat dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten.
 
@@ -174,7 +174,7 @@ Forschungsförderungsfonds für die gewerbliche Wirtschaft
 § 16. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12120770","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+<!-- {"label":"§ 17","id":"NOR12125732","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
 ABSCHNITT IV
 Forschungsförderungsrat
@@ -185,7 +185,7 @@ Forschungsförderungsrat
 (3) Der Forschungsförderungsrat ist bei Anwesenheit von mehr als der Hälfte der Mitglieder beschlußfähig. Er faßt seine Beschlüsse mit einfacher Mehrheit der anwesenden Mitglieder, doch kann gegen die Mehrheit der anwesenden Mitglieder einer Kurie kein Beschluß zustande kommen.
 (4) Dem Forschungsförderungsrat obliegt:
 - a) die Behandlung gemeinsamer Angelegenheiten der beiden Fonds, insbesondere auch die Behandlung von Fragen der Verwertung von Forschungsergebnissen bei beiden Fonds,
-- b) die Erstattung von Vorschlägen und Berichten in Forschungsförderungsfragen, insbesondere hinsichtlich der Festlegung von Förderungsschwerpunkten, an den Bundesminister für Wissenschaft und Forschung und den Österreichischen Rat für Wissenschaft und Forschung auf deren Ersuchen oder aus eigenem,
+- b) die Erstattung von Vorschlägen und Berichten in Forschungsförderungsfragen, insbesondere hinsichtlich der Festlegung von Förderungsschwerpunkten, an den Bundesminister für Wissenschaft, Forschung und Kunst, den Bundesminister für wirtschaftliche Angelegenheiten und den Österreichischen Rat für Wissenschaft und Forschung auf deren Ersuchen oder aus eigenem,
 - c) die Entscheidung, welcher der beiden Fonds für die Behandlung einer bestimmten Forschungsangelegenheit zuständig ist, sofern es zwischen den beiden Fonds zu keiner gütlichen Einigung kommt.
 (5) Die Bürogeschäfte des Forschungsförderungsrates werden jeweils vom Sekretariat des den Vorsitz ausübenden Fonds geführt.
 
@@ -241,16 +241,16 @@ Gemeinsame Bestimmungen
 (BGBl. Nr. 341/1981, Art.II Z 1 und 16)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12120778","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+<!-- {"label":"§ 25","id":"NOR12125733","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
-§ 25. (1) Der Fonds zur Förderung der wissenschaftlichen Forschung und der Forschungsförderungsfonds für die gewerbliche Wirtschaft werden bei ihrer Geschäftsführung und Gebarung vom Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfaßt die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe der Fonds, die nicht ihrer Genehmigung bedürfen, aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe der Fonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
+§ 25. (1) Bei ihrer Geschäftsführung und Gebarung werden der Fonds zur Förderung der wissenschaftlichen Forschung vom Bundesminister für Wissenschaft, Forschung und Kunst, der Forschungsförderungsfonds für die gewerbliche Wirtschaft vom Bundesminister für wirtschaftliche Angelegenheiten beaufsichtigt. Die Aufsicht umfaßt die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe der Fonds, die nicht ihrer Genehmigung bedürfen, aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe der Fonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
 (2) In folgenden Angelegenheiten bedürfen die Beschlüsse der Organe der Fonds der Genehmigung der Aufsichtsbehörde:
 - a) Rechnungsabschluß (§ 6 Abs. 3 lit. c und § 13 Abs. 2 lit. c),
 - b) Abschluß von Rechtsgeschäften, die eine dauernde oder mehrjährige Belastung des Fonds zum Gegenstand haben, sofern diese Verpflichtungen nicht aus Rückflüssen von Darlehensgewährungen oder aus dem sonstigen Vermögen des Fonds bedeckbar sind.
 - c) Geschäftsordnung (§ 6 Abs. 3 lit. a und § 13 Abs. 2 lit. a).
 Die Genehmigung ist zu erteilen, wenn der Beschluß den gesetzlichen Vorschriften entspricht.
 (3) Der Jahresvoranschlag und die Protokolle über die Sitzungen der Organe der Fonds sind der Aufsichtsbehörde unverzüglich zur Kenntnis zu bringen. Der Aufsichtsbehörde sind auf ihren Wunsch die Akten über die von ihr bezeichneten Gegenstände vorzulegen und die von ihr gewünschten Auskünfte zu erteilen.
-(4) Der Forschungsförderungsrat wird vom Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Abs. 1 und 3 sind entsprechend anzuwenden.
+(4) Der Forschungsförderungsrat wird vom Bundesminister für Wissenschaft, Forschung und Kunst und vom Bundesminister für wirtschaftliche Angelegenheiten beaufsichtigt. Die Abs. 1 und 3 sind entsprechend anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12120779","since":"1982-09-04"} -->
@@ -277,10 +277,11 @@ Straf- und Schlußbestimmungen
 § 27b. § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12120782","since":"1982-09-04"} -->
+<!-- {"label":"§ 28","id":"NOR12125735","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
 
-§ 28. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- a) hinsichtlich der §§ 1 und 24 die Bundesregierung;
-- b) hinsichtlich des § 26 der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, der Bundeskanzler;
-- c) hinsichtlich des § 27 der Bundesminister für Justiz;
-- d) hinsichtlich der übrigen Bestimmungen der Bundesminister für Wissenschaft und Forschung.
+§ 28. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 1 und 24 die Bundesregierung;
+- 2. hinsichtlich des § 25 Abs. 4 für den Fonds zur Förderung der wissenschaftlichen Forschung der Bundesminister für Wissenschaft, Forschung und Kunst, für den Forschungsförderungsfonds für die gewerbliche Wirtschaft der Bundesminister für wirtschaftliche Angelegenheiten;
+- 3. hinsichtlich des § 26 der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, der Bundeskanzler;
+- 4. hinsichtlich des § 27 der Bundesminister für Justiz;
+- 5. hinsichtlich der übrigen Bestimmung der Bundesminister für Wissenschaft, Forschung und Kunst und, soweit es sich dabei um Angelegenheiten des Forschungsförderungsfonds für die gewerbliche Wirtschaft handelt, der Bundesminister für wirtschaftliche Angelegenheiten.
