@@ -306,14 +306,10 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 (5) Die Geschäftsordnung für den Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung zu erlassen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12120730","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
+<!-- {"label":"§ 30a","id":"NOR12127124","since":"1997-02-01"} -->
 
-§ 30a. (1) Die Bundesanstalten für audiovisuelle Medien (audiovisuelle Datenträger) sind Einrichtungen des Bundes zur Sammlung, Bewahrung und Erschließung von Ton- und Bildträgern. Sie unterstehen dem Bundesminister für Wissenschaft und Forschung.
-§ 28 bis 30 und § 31a gelten sinngemäß.
-(2) Es bestehen folgende Bundesanstalten für audiovisuelle Medien:
-- a) das Österreichische Bundesinstitut für den wissenschaftlichen Film, ÖWF,
-- b) die Österreichische Phonothek.
-(3) Die von den einzelnen Bundesanstalten für AV-Medien zu besorgenden Aufgaben sind durch Verordnung festzulegen.
+§ 30a. (1) Die Österreichische Phonothek als Bundesanstalt für audiovisuelle Medien (audiovisuelle Datenträger) ist eine Einrichtung des Bundes zur Sammlung, Bewahrung und Erschließung von Ton- und Bildträgern. Sie untersteht dem Bundesminister für Unterricht und kulturelle Angelegenheiten. §§ 28 bis 30 und § 31a gelten sinngemäß.
+(2) Die von der Österreichischen Phonothek zu besorgenden Aufgaben sind durch Verordnung festzulegen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12120731","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
@@ -398,6 +394,11 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 - 6. für die Förderung des wissenschaftlichen Nachwuchses,
 - 7. für die Unterstützung wissenschaftlicher Zeitschriften und anderer Veröffentlichungen,
 - 8. für den Betrieb wissenschaftlicher Hilfsdienste.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12127125","since":"1997-02-01","amended_by":"BGBl. I Nr. 49/1997"} -->
+
+§ 37. Das vom Österreichischen Bundesinstitut für den wissenschaftlichen Film in der Teilrechtsfähigkeit erworbene Vermögen wird der Universitätsbibliothek Wien übertragen. Die Universitätsbibliothek Wien haftet jedoch nur bis zur Höhe des übernommenen Vermögens anteilsmäßig für noch offene, in Geld zu entrichtende Verbindlichkeiten des aufgelösten Instituts.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
