@@ -66,6 +66,13 @@ language_status: "official"
 (2) Im Todesfall geht der Anspruch auf die Erben über.
 (3) Der Anspruch auf Abfindung richtet sich gegen die Urlaubs- und Abfertigungskasse.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40040266","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Verfall von Urlaubsentgelt und Abfindung**
+§ 11. (1) Der Anspruch auf Urlaubsentgelt verfällt, wenn der Urlaub nach den Vorschriften des § 7 Abs. 2 und 6 nicht zeitgerecht verbraucht wurde.
+(2) Der Anspruch auf Abfindung verfällt, wenn er nicht innerhalb von drei Jahren nach Beendigung des letzten Arbeitsverhältnisses, auf das dieses Bundesgesetz Anwendung findet, bei der Urlaubs- und Abfertigungskasse geltend gemacht wird. Bei rechtzeitiger Geltendmachung des Anspruches auf Abfindung verjährt der Anspruch auf die Leistung nach einem Zeitraum von dreißig Jahren.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40040267","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -130,6 +137,18 @@ Zweck und Wirkungsbereich; Mitglieder der Verwaltungsorgane
 (4) Die Urlaubs- und Abfertigungskasse wird gemeinsam von Vertretern der Arbeitgeber und Arbeitnehmer verwaltet, die von den zuständigen gesetzlichen Interessenvertretungen in die Verwaltungsorgane (§ 15) entsendet und, soweit es erforderlich ist, abberufen werden. Entsendet können nur österreichische Staatsangehörige werden, die das 24. Lebensjahr vollendet haben, eigenberechtigt sind und nicht nach dem Geschwornen- und Schöffenlistengesetz, BGBl. Nr. 135/1946, in der jeweils geltenden Fassung, wegen einer strafgerichtlichen Verurteilung zum Amte eines Geschwornen oder Schöffen unfähig sind. Treten Hinderungsgründe erst nach der Entsendung ein, so hat die entsprechende Körperschaft diesen Vertreter abzuberufen.
 (5) Die Mitglieder der Verwaltungsorgane üben ihre Tätigkeit ehrenamtlich aus. Sie haben jedoch Anspruch auf Ersatz der ihnen bei der Ausübung ihrer Tätigkeit erwachsenen Barauslagen. Dem Obmann (Stellvertreter) und den Mitgliedern des Vorstandes, dem Vorsitzenden (Stellvertreter) und den Mitgliedern des Kontrollausschusses, ferner den Vorsitzenden (Stellvertreter) und den Mitgliedern des für den Sachbereich der Abfertigungsregelung errichteten Vorstandes und Kontrollausschusses sowie den Obmännern (Stellvertretern) der Beiräte kann eine ihrer Funktion und dem Umfang ihrer Aufgaben angemessene Funktionsgebühr zuerkannt werden, deren Höhe vom Ausschuß festgesetzt wird. Mitglieder dieser Verwaltungskörper, die mehrere Funktionen ausüben, haben nur Anspruch auf eine Funktionsgebühr.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40040281","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+Zusammensetzung der Verwaltungsorgane
+§ 15. (1) Die Verwaltungsorgane der Urlaubs- und Abfertigungskasse sind, jeweils getrennt für die Sachbereiche der Urlaubsregelung und der Abfertigungsregelung, ein Ausschuß, ein Vorstand und ein Kontrollausschuß. Nicht allein einen Sachbereich betreffende Angelegenheiten, insbesondere Angelegenheiten des beiden Sachbereichen zur Verfügung stehenden Anlagevermögens und Personalangelegenheiten, sind von den Verwaltungsorganen des Sachbereiches der Urlaubsregelung zu behandeln. Für den Bereich einer jeden Landesstelle besteht jeweils ein Beirat.
+(2) Jeder Ausschuß besteht aus zwölf Vertretern der Arbeitgeber (Gruppe der Arbeitgeber), die von der Bundeskammer der gewerblichen Wirtschaft, und aus zwölf Vertretern der Arbeitnehmer (Gruppe der Arbeitnehmer), die vom Österreichischen Arbeiterkammertag entsendet werden. Jeder Ausschuß wählt aus seiner Mitte mit einfacher Mehrheit der abgegebenen Stimmen einen Vorsitzenden, der gleichzeitig Obmann des Vorstandes für den Sachbereich ist, und aus der Gruppe, der der Vorsitzende nicht angehört, dessen Stellvertreter, der gleichzeitig Stellvertreter des Obmannes des Vorstandes ist. Der Vorsitzende des Ausschusses für den Sachbereich der Abfertigungsregelung ist aus jener Gruppe zu wählen, der der Vorsitzende des Ausschusses für den Sachbereich der Urlaubsregelung nicht angehört.
+(3) Jeder Vorstand besteht außer dem Obmann und dessen Stellvertreter aus je zwei weiteren Vertretern der Arbeitgeber und der Arbeitnehmer, die jeweils von der Gruppe der Arbeitgeber bzw. von der Gruppe der Arbeitnehmer des Ausschusses aus ihrer Mitte entsendet werden.
+(4) Jeder Kontrollausschuß besteht aus zwei Vertretern der Arbeitgeber, die von der Bundeskammer der gewerblichen Wirtschaft, und aus zwei Vertretern der Arbeitnehmer, die vom Österreichischen Arbeiterkammertag entsendet werden. Der Kontrollausschuß wählt aus seiner Mitte mit einfacher Mehrheit der abgegebenen Stimmen den Vorsitzenden und aus der Gruppe, der der Vorsitzende nicht angehört, dessen Stellvertreter. Der Vorsitzende ist aus jener Gruppe zu wählen, der der Obmann des Vorstandes nicht angehört. Die Mitglieder des Kontrollausschusses dürfen mit Ausnahme des Kontrollausschusses des anderen Sachbereiches keinem anderen Verwaltungsorgan der Urlaubs- und Abfertigungskasse angehören.
+(5) Der Beirat einer Landesstelle der Urlaubs- und Abfertigungskasse besteht aus zwei Vertretern der Arbeitgeber, die von der örtlich zuständigen Wirtschaftskammer, und aus zwei Vertretern der Arbeitnehmer, die von der örtlich zuständigen Kammer für Arbeiter und Angestellte entsendet werden. Der Beirat wählt aus seiner Mitte mit einfacher Mehrheit der angegebenen Stimmen einen Obmann und aus der Gruppe, der der Obmann nicht angehört, dessen Stellvertreter. Die Mitglieder des Beirates dürfen nicht dem Vorstand angehören.
+(6) Die Mitglieder der Verwaltungsorgane werden für eine Amtsdauer von fünf Jahren entsendet. Das Amt von Mitgliedern, die innerhalb der allgemeinen fünfjährigen Amtsdauer entsendet werden, endet mit deren Ablauf. Die Mitglieder des Vorstandes haben über die allgemeine Amtsdauer hinaus ihre Aufgaben bis zur Konstituierung des neuen Vorstandes durchzuführen.
+(7) Die Verwaltungsorgane fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen. Der Vorsitzende gibt seine Stimme zuletzt ab. Bei Stimmengleichheit ist jene Meinung angenommen, für die der Vorsitzende gestimmt hat. Die Geschäftsordnung (§ 18) hat festzulegen, in welchen Angelegenheiten des Ausschusses bei der Beschlußfassung die Anwesenheit von mindestens zwei Dritteln der Mitglieder des Ausschusses und eine Mehrheit von zwei Dritteln der Stimmberechtigten erforderlich ist.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40040282","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
@@ -162,6 +181,13 @@ Aufgaben der Verwaltungsorgane
 (2) Die Rechnungsabschlüsse über die Gebarung des abgelaufenen Geschäftsjahres sind von den Ausschüssen jährlich zu beschließen. Das Geschäftsjahr ist das Kalenderjahr.
 (3) Die Jahresvoranschläge und die Rechnungsabschlüsse sind dem Bundesminister für Arbeit und Soziales vorzulegen.
 (4) Die zur Anlage verfügbaren Vermögensbestände der Urlaubs- und Abfertigungskasse sind in einer den Vorschriften über die Anlegung von Mündelgeld entsprechenden Art und Weise fruchtbringend anzulegen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40040286","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Gebarungsüberschuß**
+§ 20. (1) Ergibt sich in einem Geschäftsjahr für den Sachbereich der Urlaubsregelung ein Gebarungsüberschuß, so kann der Ausschuß beschließen, aus diesem Überschuß Maßnahmen zur Verbesserung der Arbeitssicherheit und des Gesundheitsschutzes der Arbeitnehmer oder soziale Einrichtungen oder Einrichtungen, die der Aus- und Weiterbildung der diesem Bundesgesetz unterliegenden Personen dienen, zu fördern.
+(2) Der Beschluß nach Abs. 1 hat auf Grund von Vorschlägen der Gruppen der Arbeitnehmer und Arbeitgeber im Ausschuß zu erfolgen, wobei das Vorschlagsrecht jeder Gruppe für die Hälfte des Gebarungsüberschusses zusteht. Die Gruppen können die Verwendungsmöglichkeiten des Abs. 1 im Rahmen des ihnen zustehenden Anteiles am Gebarungsüberschuß auch wahlweise oder gemeinsam in Anspruch nehmen. Über die Vorschläge der Gruppen ist ein gemeinsamer Beschluß zu fassen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40040289","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
@@ -238,6 +264,16 @@ Urlaubs- und Abfertigungskarte
 § 33. (1) Die Urlaubs- und Abfertigungskasse unterliegt der Aufsicht des Bundesministers für soziale Verwaltung. Mit der Ausübung dieser Aufsicht können bestimmte Bedienstete des Bundesministeriums betraut werden. Diesen können Aufwandsentschädigungen gewährt werden, deren angemessene Höhe das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen hat.
 (2) Die Aufsicht erstreckt sich auf die Einhaltung der gesetzlichen Bestimmungen und der Geschäftsordnung, ferner auf die Gebarung und wichtige Fragen der Geschäftsführung. Die mit der Aufsicht betrauten Bediensteten sind berechtigt, an den Sitzungen der Verwaltungsorgane mit beratender Stimme teilzunehmen. Sie können in alle für die Gebarung maßgebenden Unterlagen Einsicht nehmen.
 (3) Zur Deckung der durch die Aufsicht nach Abs. 1 erwachsenden Kosten hat die Urlaubs- und Abfertigungskasse durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung nach Anhörung der Urlaubs- und Abfertigungskasse zu bestimmen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40040305","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**ABSCHNITT VII**
+**ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
+**Anrechnung von Beschäftigungszeiten**
+§ 34. (1) Bei Ermittlung der für die Urlaubsdauer gemäß § 4 maßgebenden Beschäftigungszeiten sind alle Beschäftigungszeiten nach dem Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, einschließlich solcher Zeiten, die gemäß § 4 Abs. 3 des Bauarbeiter-Urlaubsgesetzes 1957 bereits angerechnet wurden, zu berücksichtigen.
+(2) Für Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 keine Anwendung fand, zählen als Beschäftigungszeiten im Sinne des § 4 alle Beschäftigungszeiten, die sie in gleichartigen Betrieben (Unternehmungen) seit dem 26. Mai 1946 verbracht hatten. Die gleiche Regelung gilt auch für Arbeitnehmer in Betrieben (Unternehmungen), die auf Grund einer Verordnung gemäß § 2 Abs. 3 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
+(3) Für Arbeitnehmer, auf die dieses Bundesgesetz nur infolge ihrer Tätigkeit in Mischbetrieben gemäß § 3 Anwendung findet, zählen als Beschäftigungszeiten im Sinne des § 4 jene Zeiten, die sie ununterbrochen in diesem Betrieb verbracht hatten. Unterbrechungen des Arbeitsverhältnisses, die kürzer als 60 Tage sind, bleiben hiebei außer Betracht. Die gleiche Regelung findet auch Anwendung auf Arbeitnehmer, die auf Grund einer Verordnung gemäß § 3 Abs. 5 erstmalig in den Geltungsbereich dieses Bundesgesetzes einbezogen werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40040307","since":"1973-01-01"} -->
