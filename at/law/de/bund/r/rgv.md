@@ -934,10 +934,10 @@ Seehöhe Zuschlag
 (2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12114047","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 68","id":"NOR12114738","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-**PTA-Bereich und Fernmeldehoheitsverwaltung**
-§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen.
+**PTA-Bereich und Post- und Fernmeldehoheitsverwaltung**
+§68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Post- und Fernmeldehoheitsverwaltung an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Für die Anwendung der Bestimmungen des §2 Abs.4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
