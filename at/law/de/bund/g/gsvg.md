@@ -117,6 +117,38 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Arten der Aufbringung der Mittel**
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12098492","since":"1996-01-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Beitragsgrundlage**
+§ 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 und gemäß § 3 Abs. 3 sind, soweit im folgenden nichts anderes bestimmt wird, die durchschnittlichen Einkünfte aus einer die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit in dem dem Kalenderjahr, in das der Beitragsmonat (Abs. 10) fällt, drittvorangegangenen Kalenderjahr heranzuziehen, die auf die Zeiten der Pflichtversicherung in diesem Kalenderjahr entfallen; hiebei sind die für die Bemessung der Einkommensteuer herangezogenen Einkünfte des Pflichtversicherten zugrunde zu legen und, falls die Zeiten der Pflichtversicherung in der Krankenversicherung und in der Pensionsversicherung voneinander abweichen, die Zeiten der Pflichtversicherung in der Pensionsversicherung maßgebend. War der Versicherte in dem dem Beitragsmonat drittvorangegangenen Kalenderjahr von der Pflichtversicherung in der Pensionsversicherung ausgenommen oder befreit, dann ist bei der Berücksichtigung der Einkünfte aus der Erwerbstätigkeit so vorzugehen, als ob die Ausnahme bzw. Befreiung von der Pflichtversicherung nicht bestanden hätte. Bei den gemäß § 2 Abs. 1 Z 3 Pflichtversicherten sowie den Pflichtversicherten, die zu Geschäftsführern einer der Kammer der Wirtschaftstreuhänder angehörenden Gesellschaft mit beschränkter Haftung bestellt sind, gelten als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit die Einkünfte als Geschäftsführer und die Einkünfte als Gesellschafter der Gesellschaft mit beschränkter Haftung.
+(2) Beitragsgrundlage ist der gemäß Abs. 1 ermittelte Betrag,
+- 1. zuzüglich der auf eine Investitionsrücklage und auf einen Investitionsfreibetrag entfallenden Beträge,
+- 2. zuzüglich der vom jeweiligen Versicherungsträger in dem dem Beitragsmonat drittvorangegangenen Kalenderjahr vorgeschriebenen Beiträge zur Kranken- und Pensionsversicherung nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz,
+- 3. vermindert um die auf einen Sanierungsgewinn und auf Veräußerungsgewinne nach den Vorschriften des Einkommensteuergesetzes entfallenden Beträge,
+vervielfacht mit dem Produkt aus der Aufwertungszahl (§ 47) des Kalenderjahres, in das der Beitragsmonat (Abs. 10) fällt, und aus den Aufwertungszahlen der beiden vorangegangenen Kalenderjahre, gerundet auf volle Schilling. Eine Minderung der Beitragsgrundlage nach Z 3 tritt nur dann ein, wenn dies der Versicherte beantragt, bezüglich der Berücksichtigung von Veräußerungsgewinnen überdies nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten zugeführt worden ist. Ein solcher Antrag ist binnen einem Jahr ab dem Zeitpunkt des Eintrittes der Fälligkeit der Beiträge für den ersten Kalendermonat jenes Zeitraumes, für den eine Verminderung um den Veräußerungsgewinn bzw. Sanierungsgewinn begehrt wird, zu stellen. Ist die Investitionsrücklage bzw. der Investitionsfreibetrag gewinnerhöhend aufgelöst worden, so sind die darauf entfallenden Beträge, soweit sie schon einmal bei Ermittlung einer Beitragsgrundlage nach diesem Bundesgesetz bis zum Betrag der Höchstbeitragsgrundlage gemäß Abs. 6 berücksichtigt worden sind, bei Ermittlung der Beitragsgrundlage über Antrag außer Ansatz zu lassen. Der Antrag ist binnen einem Jahr ab dem Zeitpunkt des Eintrittes der Fälligkeit der Beiträge für den ersten Kalendermonat jenes Zeitraumes, für den eine Verminderung um die Investitionsrücklage bzw. den Investitionsfreibetrag begehrt wird, zu stellen.
+(3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 643/1989)
+(5) Die Beitragsgrundlage gemäß Abs. 2 beträgt mindestens 11 459 S (Anm. 1) monatlich (Mindestbeitragsgrundlage). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. In den Jahren 1996, 1997, 1998 und 1999 ist der gemäß dem zweiten Satz zum 1. Jänner des jeweiligen Jahres festgestellte Betrag zusätzlich um 500 S zu erhöhen.
+(______________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 12 452 S
+gemäß BGBl. Nr. 732/1996 für 1997: 13 438 S)
+(6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage ist der gemäß § 48 jeweils festgesetzte Betrag.
+(7) Versicherte, deren Beitragsgrundlage mit einem Betrag festzusetzen ist, auf Grund dessen sie zufolge von Gesamtverträgen die ärztliche Hilfe als Sachleistung erhalten, sind berechtigt, über Antrag gegen Entrichtung eines erhöhten Beitrages ärztliche Hilfe und Heilmittel als Geldleistung gemäß § 85 Abs. 2 lit. c in Anspruch zu nehmen. Für Beginn und Ende dieser Berechtigung gilt § 9 Abs. 2 und 3 entsprechend mit der Maßgabe, daß eine Erklärung im Sinne des § 9 Abs. 3 Z 1 vom Versicherten frühestens zum Ende des auf den Beginn der Berechtigung folgenden Kalenderjahres und im übrigen jeweils zum Ende des Kalenderjahres wirksam abgegeben werden kann. Die Beitragserhöhung beträgt 700 S monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1993, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
+(8) Die Bestimmungen des Abs. 7 gelten für pflichtversicherte Pensionisten (§ 3 Abs. 1) mit der Maßgabe, daß von jener Beitragsgrundlage auszugehen ist, die sich unter Berücksichtigung der Pension ergäbe.
+(9) Beitragsgrundlage für die gemäß § 3 Abs. 2 und 5 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
+(10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12098493","since":"1996-01-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Beitragsgrundlage bei Beginn der Versicherung**
+§ 25a. (1) Soweit bei Beginn der Versicherung und in den folgenden zwei Kalenderjahren eine Beitragsgrundlage gemäß § 25 nicht festgestellt werden kann, gilt als vorläufige monatliche Beitragsgrundlage die Mindestbeitragsgrundlage gemäß § 25 Abs. 5, sofern sich aus § 26 Abs. 3 bis 5 und § 35a nicht anderes ergibt.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 297/1995)
+(3) An die Stelle der vorläufigen Beitragsgrundlage nach Abs. 1 tritt die endgültige Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen. Für die Ermittlung dieser Beitragsgrundlage sind, abweichend von den Bestimmungen des § 25 Abs. 1, die durchschnittlichen Einkünfte aus einer die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit in dem Kalenderjahr, in das der Beitragsmonat (§ 25 Abs. 10) fällt, heranzuziehen, die auf die Zeiten der Pflichtversicherung in diesem Kalenderjahr entfallen.
+(4) Für die Feststellung der Beitragsgrundlage nach Abs. 3 sind im übrigen die Bestimmungen des § 25 Abs. 1, 3, 5, 6, 7 und 10 entsprechend anzuwenden, die Bestimmung des § 25 Abs. 2 jedoch mit der Maßgabe, daß eine Vervielfachung mit dem Produkt der Aufwertungszahlen zu unterbleiben hat.
+(5) Die nach den Abs. 1 bis 4 ermittelte Beitragsgrundlage ist in Anwendung der Bestimmungen dieses Bundesgesetzes der Beitragsgrundlage gemäß § 25 gleichzuhalten.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12098494","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
@@ -473,6 +505,16 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (2) Die Aufrechnung gemäß Abs. 1 Z. 1, 2 und 4 ist in der Pensionsversicherung nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung aus der Pensionsversicherung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1, 2 und 4 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 591/1983)
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12098549","since":"1996-01-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Auszahlung der Leistungen**
+§ 72. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
+(2) Die Pensionen und das Übergangsgeld werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Der Versicherungsträger kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
+(3) Alle Pensionszahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(4) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können Pensionen zurückgehalten werden.
+(5) Die Pensionen und das Übergangsgeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12098552","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
