@@ -259,16 +259,16 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (9) Bei der Bemessung der Bezüge gemäß Abs. 5 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 (9a) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst gestellt wurde, entfallen für die Dauer der Außerdienststellung. Abs. 4 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzurlaubes die Außerdienststellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des Abs. 8 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
 (9b) Unbeschadet des Abs. 9a kann ein Universitäts(Hochschul)professor oder ein Universitäts(Hochschul)dozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
-(10) Der Monatsbezug des Beamten,
+(10) Bei einem Beamten,
 - 1. dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist oder
 - 2. der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
-gebührt in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Diese Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 2 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
+entfällt jener Teil des Monatsbezuges, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Beamte in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet. Der übrige Teil des Monatsbezuges gebührt in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Der Entfall und die Verminderung werden abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 2 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
 (10a) Der Monatsbezug eines Lehrers, dessen Lehrverpflichtung nach
 - 1. § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, oder
 - 2. § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder
 - 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
 aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht. Die Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 bis 3 gilt.
-(11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 2, 10 und 10a unberührt. Die Dienstzulage nach § 49 entfällt jedoch zur Gänze für die Dauer der Dienstfreistellung unter anteiliger Kürzung der Bezüge gemäß § 78a Abs. 1 BDG 1979 und der Herabsetzung der Wochendienstzeit.
+(11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 2, 10 und 10a unberührt.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12110157","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -3141,13 +3141,13 @@ vorgesehene Wertsicherung.
 ## § 112d
 <!-- {"label":"§ 112d","id":"NOR12114599","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-§ 112d. Solange es militärische Rücksichten erfordern, ist bei vom Bund gemieteten Wohnungen abweichend vom § 24a Abs. 2 Z 1 und Abs. 4 als Bemessungsgrundlage für die Grundvergütung der gemittelte Wert jener Hauptmietzinse heranzuziehen, die der Bund jeweils bei Neuvermietung von im Eigentum des Bundes stehenden Wohnungen erster und zweiter Qualität üblicherweise erhalten würde.
+§ 112d. Solange es militärische Rücksichten erfordern, ist bei vom Bund gemieteten Wohnungen abweichend vom § 24a Abs. 2 Z 1 und Abs. 5 als Bemessungsgrundlage für die Grundvergütung der gemittelte Wert jener Hauptmietzinse heranzuziehen, die der Bund jeweils bei Neuvermietung von im Eigentum des Bundes stehenden Wohnungen erster und zweiter Qualität üblicherweise erhalten würde.
 
 ## § 112e
 <!-- {"label":"§ 112e","id":"NOR12114601","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 112e. (1) Für eine im Ausland gelegene Dienstwohnung oder sonstige Räumlichkeit, die einem bei einer österreichischen Dienststelle im Ausland verwendeten Beamten überlassen oder zugewiesen worden ist, sind die Grundvergütung, die Anteile an den Betriebskosten und an den öffentlichen Abgaben sowie an den Nebenkosten nach Maßgabe der folgenden Absätze festzusetzen.
-(2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 4 jener Betrag, der sich aus
+(2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 5 jener Betrag, der sich aus
 - 1. dem Wert, den der Bund jeweils bei Neuvermietung einer Wohnung erster Qualität mit einer bestimmten Wohnnutzfläche im Inland üblicherweise erhalten würde, und
 - 2. nach einer Bemessung dieses Wertes unter sinngemäßer Anwendung des § 21 Abs. 2
 ergibt.
@@ -3158,7 +3158,7 @@ ergibt.
 - 4. Hilfspersonal mit 40 m2
 bestimmt.
 (4) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten, den öffentlichen Abgaben sowie an den Nebenkosten sind gemäß § 24b Abs. 5 und nach einer Bemessung nach Abs. 2 Z 2 in monatlichen Pauschalbeträgen festzusetzen.
-(5) Das Benützungsentgelt gemäß § 24a Abs. 5 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
+(5) Das Benützungsentgelt gemäß § 24a Abs. 7 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
 
 ## § 112f
 <!-- {"label":"§ 112f","id":"NOR12117424","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -3184,11 +3184,11 @@ die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folge
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031187","since":"1998-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-§ 113. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+Vorrückungsstichtag
+§ 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
-- 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
-- 2. der Beamte nicht innerhalb von drei Jahren nach Beendigung dieses Bundesdienstverhältnisses ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingegangen ist oder
-- 3. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
+- 1. dem Beamten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst in der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
+- 2. der Beamte beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 (3) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
 (4) Diese Maßnahme wird wirksam:
 - 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
