@@ -36,15 +36,15 @@ language_status: "official"
 (3) In den Dienststellen und Außenstellen ist dem Bewährungshelfer Gelegenheit zu geben, mit dem Rechtsbrecher, zu dessen Betreuung er bestellt worden ist (dem Schützling), und mit anderen Personen, bei denen dies für die Bewährungshilfe zweckmäßig ist, zu Aussprachen zusammenzutreffen. Außerdem ist dem Bewährungshelfer in diesen Stellen die Abwicklung des mit seinen Aufgaben zusammenhängenden Schriftverkehrs zu ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12028129","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 4","id":"NOR12036599","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 **Dienststellenleiter**
 § 4. (1) Das Bundesministerium für Justiz hat für jede Dienststelle für Bewährungshilfe einen hauptamtlich tätigen Bewährungshelfer als Leiter zu bestellen.
-(2) Als Dienststellenleiter darf nur bestellt werden, wer seit fünf Jahren, wenn er aber aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Dienststellenleiters geeignet erscheint, doch mindestens seit drei Jahren als Bewährungshelfer hauptamtlich tätig ist und das im § 2 Abs. 1 bezeichnete Ernennungserfordernis erfüllt. Der Leiter einer Dienststelle am Sitze des Landesgerichtes in einem Bundesland, in dem mehrere Dienststellen für Bewährungshilfe eingerichtet sind, und der Leiter der Dienststelle in Wien sowie die ständigen Vertreter dieser Leiter müssen Beamte der Verwendungsgruppe A oder Vertragsbedienstete des Bundes der Entlohnungsgruppe a sein. Beim ständigen Vertreter des Dienststellenleiters kann von diesem Erfordernis abgesehen werden, wenn ein geeigneter Beamter oder Vertragsbediensteter dieser Verwendungs- oder Entlohnungsgruppe nicht zur Verfügung steht.
+(2) Als Dienststellenleiter darf nur bestellt werden, wer seit fünf Jahren, wenn er aber aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Dienststellenleiters geeignet erscheint, doch mindestens seit drei Jahren als Bewährungshelfer hauptamtlich tätig ist und das im § 2 Abs. 1 bezeichnete Ernennungserfordernis erfüllt. Der Leiter einer Dienststelle am Sitze des Landesgerichtes der Landeshauptstadt in einem Bundesland, in dem mehrere Dienststellen für Bewährungshilfe eingerichtet sind, und der Leiter der Dienststelle in Wien sowie die ständigen Vertreter dieser Leiter müssen Beamte der Verwendungsgruppe A oder Vertragsbedienstete des Bundes der Entlohnungsgruppe a sein. Beim ständigen Vertreter des Dienststellenleiters kann von diesem Erfordernis abgesehen werden, wenn ein geeigneter Beamter oder Vertragsbediensteter dieser Verwendungs- oder Entlohnungsgruppe nicht zur Verfügung steht.
 (3) Ist ein Dienststellenleiter verhindert, so hat das Bundesministerium für Justiz einen hauptamtlich tätigen Bewährungshelfer mit der Führung der Geschäfte des Dienststellenleiters zu betrauen; das kann auch im vorhinein erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12028130","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 5","id":"NOR12036600","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 **Aufgaben des Dienststellenleiters**
 § 5. (1) Der Dienststellenleiter hat die Dienststelle zu führen. Außer den in anderen Bestimmungen dieses Bundesgesetzes bezeichneten Aufgaben obliegen ihm die folgenden:
@@ -55,7 +55,7 @@ language_status: "official"
 - 5. Er hat für sich und für jeden einzelnen hauptamtlich tätigen Bewährungshelfer bestimmte Stunden – und zwar jeweils mindestens vier in jeder Woche – für die Vorsprache nicht geladener Parteien festzusetzen und durch Anschlag in den Amtsräumen kundzumachen.
 - 6. Er hat im Fall einer voraussichtlich sechs Wochen nicht übersteigenden vorübergehenden Verhinderung eines Bewährungshelfers einem oder mehreren anderen Bewährungshelfern die stellvertretende Besorgung der Aufgaben des verhinderten Bewährungshelfers zu übertragen.
 - 7. Er hat, soweit dies mit der Erfüllung der übrigen ihm übertragenen Aufgaben vereinbar ist, auch die Tätigkeit eines Bewährungshelfers auszuüben und die Kanzleigeschäfte der Dienststelle zu besorgen.
-(2) Sind in einem Bundesland mehrere Dienststellen für Bewährungshilfe eingerichtet, so obliegen dem Leiter der Dienststelle am Sitze des Landesgerichtes hinsichtlich der übrigen Dienststellen in diesem Bundesland noch folgende Aufgaben:
+(2) Sind in einem Bundesland mehrere Dienststellen für Bewährungshilfe eingerichtet, so obliegen dem Leiter der Dienststelle am Sitze des Landesgerichtes der Landeshauptstadt hinsichtlich der übrigen Dienststellen in diesem Bundesland noch folgende Aufgaben:
 - 1. Er hat die Tätigkeit der Dienststellenleiter zu unterstützen und zu überwachen und sie in der Durchführung der Bewährungshilfe im Bereich der Dienststelle anzuleiten.
 - 2. Er hat über die Dienststellenleiter die unmittelbare Dienstaufsicht auszuüben.
 - 3. Er kann in Angelegenheiten, die über den örtlichen Wirkungsbereich der Dienststelle hinausgehen, die in Abs. 1 Z. 3 vorgesehenen Aufgaben des Dienststellenleiters an sich ziehen.
