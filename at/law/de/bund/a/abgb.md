@@ -412,6 +412,11 @@ Endigung der Vormundschaft:
 a) durch den Tod;
 § 249. Eine Vormundschaft endiget sich gänzlich durch den Tod des Minderjährigen. Stirbt aber der Vormund, oder wird er entlassen; so muß nach der Vorschrift des Gesetzes (§ 198 und 199) ein anderer bestellet werden.
 
+## § 255
+<!-- {"label":"§ 255","id":"NOR12017982","since":"1967-04-01"} -->
+
+§ 255. Gefährdet eine Vormundschaft über ein nicht eigenes Kind des Vormundes dessen Ehe oder dessen Familienleben, so hat ihn das Gericht auf Antrag des anderen Ehegatten zu entlassen, wenn dem nicht ein wichtiges Anliegen des Mündels entgegensteht.
+
 ## § 256
 <!-- {"label":"§ 256","id":"NOR12019254","since":"1812-01-01"} -->
 
