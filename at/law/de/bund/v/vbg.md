@@ -69,7 +69,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12108362","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 2c","id":"NOR12110101","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -223,7 +223,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12108364","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12110102","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -277,7 +277,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12108365","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12110103","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -401,7 +401,7 @@ Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
 § 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12108366","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12110104","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Nebengebühren und Zulagen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Haushaltszulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
@@ -467,7 +467,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019813","since":"1994-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019814","since":"1995-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -981,7 +981,7 @@ aufweisen.
 (5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12108376","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 41","id":"NOR12110108","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1079,7 +1079,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 - 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12108377","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 44","id":"NOR12110109","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1107,7 +1107,7 @@ l 2b 1 8 904
 l 3 8 388
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12108378","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 44a","id":"NOR12110110","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1139,7 +1139,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 780,00S jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR12108379","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 44b","id":"NOR12110111","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 7 292 S, wenn sie in einer Schülergruppe oder Klasse,
@@ -1153,7 +1153,7 @@ leistungsdifferenzierten Unterricht erteilen.
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR12108380","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 44c","id":"NOR12110112","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 in der Entlohnungsgruppe l 1 ........................... 43 665 S,
@@ -1294,7 +1294,7 @@ Anwendung von Bestimmungen des BDG 1979
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12108382","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 54","id":"NOR12110113","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Monatsentgelt
 § 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1406,7 +1406,7 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12108384","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 61","id":"NOR12110114","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -1443,16 +1443,16 @@ Schilling
 (3) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt bis zur Vollendung des 18. Lebensjahres 95% des Monatsentgelts der Entlohnungsstufe 1 der betreffenden Entlohnungsgruppe.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12105573","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 62","id":"NOR12109160","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-Pflegedienst-Chargenzulage
-§ 62. Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Pflegedienst-Chargenzulage im Ausmaß der um 5% erhöhten Pflegedienst-Chargenzulage, auf die die vergleichbaren Beamten des Krankenpflegedienstes nach § 84b des Gehaltsgesetzes 1956 Anspruch haben.
+**Pflegedienst-Chargenzulage**
+§ 62. Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Pflegedienst-Chargenzulage im Ausmaß der um 5% erhöhten Pflegedienst-Chargenzulage, auf die die vergleichbaren Beamten des Krankenpflegedienstes nach § 111 des Gehaltsgesetzes 1956 Anspruch haben.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12106076","since":"1991-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 63","id":"NOR12109161","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Vergütung für Vertragsbedienstete des Krankenpflegedienstes
-§ 63. (1) Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Vergütung. Der Anspruch auf diese Vergütung richtet sich mit der Maßgabe nach § 84c Abs. 1 des Gehaltsgesetzes 1956, daß an die Stelle der Gehaltsstufen Entlohnungsstufen treten.
+§ 63. (1) Den Vertragsbediensteten des Entlohnungsschemas K gebührt eine Vergütung. Der Anspruch auf diese Vergütung richtet sich mit der Maßgabe nach § 112 Abs. 1 des Gehaltsgesetzes 1956, daß an die Stelle der Gehaltsstufen Entlohnungsstufen treten.
 (2) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Vertragsbedienstete aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Vertragsbedienstete den Dienst wieder antritt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (3) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung nach Abs. 1.
 
@@ -1486,12 +1486,12 @@ ABSCHNITT VII
 (5) und (6) (Anm.: Gegenstandslos)
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12105371","since":"1991-01-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 68","id":"NOR12109164","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§ 68. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+§ 68. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 131 des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 131 des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12106646","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 68a","id":"NOR12113063","since":"1995-01-01"} -->
 
 Vergütung im militärluftfahrttechnischen Dienst
 § 68a. (1) Vertragsbediensteten der Entlohnungsschemata I und II gebührt eine monatliche Vergütung, wenn sie
@@ -1529,7 +1529,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12108385","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 70","id":"NOR12110115","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 § 70. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1994 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1994 um 2,55% erhöht.
 (2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
@@ -1709,7 +1709,7 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 (2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161450","since":"1986-08-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161592","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Artikel VI
 (Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
