@@ -327,7 +327,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (4) Eine Konzession gemäß § 1 Abs. 1 Z 20 darf an einen Konzessionswerber dann nicht erteilt werden, wenn dieser auch über eine andere Konzession nach § 1 Abs. 1 verfügt. Dies gilt dann nicht, wenn der Konzessionswerber bereits über eine Konzession nach § 1 Abs. 1 Z 1 und 3 verfügt oder gleichzeitig mit der Konzession gemäß § 1 Abs. 1 Z 20 eine Konzession gemäß § 1 Abs. 1 Z 1 und 3 erhält.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40020540","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40041814","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 **Konzessionsrücknahme**
 § 6. (1) Die FMA kann die Konzession zurücknehmen, wenn:
@@ -336,24 +336,36 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (2) Die FMA hat die Konzession zurückzunehmen, wenn
 - 1. sie durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder sonstwie erschlichen worden ist;
 - 2. das Kreditinstitut seine Verpflichtungen gegenüber seinen Gläubigern nicht erfüllt;
-- 3. die Voraussetzungen des § 70 Abs. 4 Z 3 vorliegen.
+- 3. die Voraussetzungen des § 70 Abs. 4 Z 3 vorliegen;
+- 4. über das Vermögen des Kreditinstituts das Konkursverfahren eröffnet wird;
+- 5. das Kreditinstitut den organschaftlichen Beschluss auf Auflösung gefasst hat und sämtliche Bankgeschäfte abgewickelt sind.
 (3) Unbeschadet der Abs. 1 und 2 hat die FMA die Konzession der Zweigstelle eines ausländischen Kreditinstitutes zurückzunehmen, wenn der Hauptniederlassung die Konzession entzogen wurde.
 (4) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt wie ein Auflösungsbeschluß des Kreditinstitutes, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Geschäfte nach § 1 Abs. 1 als Unternehmensgegenstand aufgegeben werden und die Firma nicht entsprechend dem § 94 geändert wird. Die FMA hat eine Ausfertigung dieses Bescheides dem Firmenbuchgericht und bei Zweigstellen ausländischer Kreditinstitute deren zuständiger Behörde zuzustellen; die Konzessionsrücknahme ist in das Firmenbuch einzutragen.
 (5) Das Gericht hat auf Antrag der FMA Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist die FMA der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat sie bei dem für den Sitz des Kreditinstitutes zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40020541","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40041815","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 **Erlöschen der Konzession**
 § 7. (1) Die Konzession erlischt:
 - 1. Durch Zeitablauf;
 - 2. bei Eintritt einer auflösenden Bedingung (§ 4 Abs. 2);
 - 3. mit ihrer Zurücklegung;
-- 4. mit der Beendigung der Abwicklung des Kreditinstitutes;
-- 5. mit der Eröffnung des Konkursverfahrens über das Vermögen des Kreditinstitutes;
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 36/2003)
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 36/2003)
 - 6. mit der Eintragung der Verschmelzung oder Spaltung von Kreditinstituten in das Firmenbuch des übertragenden Kreditinstitutes oder der übertragenden Kreditinstitute sowie mit der Eintragung der Gesamtrechtsnachfolge auf Grund einer Einbringung gemäß § 92 in das Firmenbuch hinsichtlich des doppelten oder mehrfachen Konzessionsbestandes bei einem Institut.
 (2) Das Erlöschen der Konzession ist von der FMA durch Bescheid festzustellen. § 6 Abs. 4 und 5 sind anzuwenden.
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor sämtliche Bankgeschäfte abgewickelt worden sind.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40041816","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 7a. (1) Die FMA ist spätestens drei Wochen vor einer organschaftlichen Versammlung eines Kreditinstituts, in der über die Auflösung des Kreditinstitutes abgestimmt wird, über diesen Versammlungsgegenstand schriftlich zu informieren; eine dem Kreditinstitut zugestellte Stellungnahme der FMA ist bei sonstiger Nichtigkeit des Auflösungsbeschlusses im Sinne des § 199 Abs. 1 Z 3 Aktiengesetz 1965 in der organschaftlichen Versammlung vor Beschlussfassung zu verlesen. Nichtigkeit eines Auflösungsbeschlusses im Sinne des § 199 Abs. 1 Z 3 Aktiengesetz 1965 ist auch gegeben, wenn die FMA nicht im Sinne des ersten Satzes informiert wurde. Eine solche Nichtigkeit des Auflösungsbeschlusses heilt, abgesehen von den in § 200 Abs. 2 Aktiengesetz 1965 genannten Fällen, durch eine nachträgliche schriftliche Zustimmungserklärung der FMA. Der Anmeldung der Auflösung zum Firmenbuch nach § 204 Aktiengesetz 1965 ist eine Bestätigung der FMA über die Einhaltung der in diesem Absatz aufgestellten Informationspflichten anzuschließen. Zur Erhebung der Nichtigkeitsklage ist auch die FMA innerhalb einer Frist von drei Jahren ab Eintragung des Aufhebungsbeschlusses im Firmenbuch berechtigt. Die Bestimmungen dieses Absatzes sind sinngemäß auf Kreditinstitute anzuwenden, die nicht in der Rechtsform einer Aktiengesellschaft geführt werden.
+(2) Die FMA hat einen ihr gemäß § 73 Abs. 1 Z 1 angezeigten Beschluss auf Auflösung unverzüglich der zuständigen Aufsichtsbehörde des Aufnahmemitgliedstaates mitzuteilen, in dem das Kreditinstitut eine Zweigstelle betreibt, und sie von den konkreten Wirkungen dieses Auflösungsbeschlusses in Kenntnis zu setzen.
+(3) Die Abwickler haben die Auflösung im Amtsblatt der Europäischen Gemeinschaften und in mindestens zwei überregionalen Zeitungen in jedem Aufnahmemitgliedstaat bekannt zu machen. Diese Bekanntmachung hat insbesondere die Namen der Abwickler und die Angabe, dass auf die Auflösung österreichisches Recht anzuwenden ist, zu enthalten.
+(4) Die Abwickler haben bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, von der Auflösung unverzüglich einzeln zu verständigen. Für diese Verständigung ist ein Formblatt zu verwenden, das in sämtlichen Amtssprachen der Mitgliedstaaten mit den Worten „Aufforderung zur Anmeldung einer Forderung. Fristen beachten!“ überschrieben ist. In der Verständigung ist anzugeben, an wen die Forderungsanmeldung zu richten ist; es sind die Bestimmungen des § 213 Aktiengesetz 1965, sofern das Kreditinstitut eine Aktiengesellschaft ist, sonst die jeweilige analoge Bestimmung in den entsprechenden anderen Gesellschaftsrechtsgesetzen, abzudrucken.
+(5) Jeder Gläubiger, der seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz in einem anderen Mitgliedstaat als Österreich hat, kann seine Forderung in der Amtssprache dieses Staates anmelden und erläutern. In diesem Fall muss die Anmeldung die Überschrift „Anmeldung einer Forderung“ oder „Erläuterung einer Forderung“ in deutscher Sprache tragen. Die Abwickler können vom Gläubiger eine Übersetzung der Anmeldung oder der Erläuterung in Deutsch verlangen.
+(6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40020543","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -2198,7 +2210,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40043673","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 70","id":"NOR40043674","since":"2004-05-05","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2263,11 +2275,11 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40041829","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 73","id":"NOR40041830","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen:
-- 1. Jede Satzungsänderung;
+- 1. Jede Satzungsänderung und den Beschluss auf Auflösung;
 - 2. jede Änderung der Voraussetzungen gemäß § 5 Abs. 1 Z 6, 7, 10 und 13 bei bestehenden Geschäftsleitern;
 - 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6 bis 11 und 13;
 - 4. die Eröffnung, Verlegung, Schließung oder vorübergehende Einstellung des Geschäftsbetriebes der Hauptniederlassung oder von Zweigstellen;
@@ -2471,10 +2483,101 @@ sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert bel
 § 80. (1) Die FMA hat dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank Beobachtungen grundsätzlicher Art oder besonderer Bedeutung auf dem Gebiete des Bankwesens mitzuteilen. Darüber hinaus hat sie der Oesterreichischen Nationalbank jene Bescheide zu übermitteln, deren Kenntnis zur Erfüllung der gesetzlichen Aufgaben der Oesterreichischen Nationalbank erforderlich ist.
 (2) Vor der Erlassung von Verordnungen der FMA und des Bundesministers für Finanzen auf Grund dieses Bundesgesetzes ist die Oesterreichische Nationalbank anzuhören.
 
-## § 82
-<!-- {"label":"§ 82","id":"NOR40020682","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+## § 81
+<!-- {"label":"§ 81","id":"NOR40041831","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
 
-**XVII. Insolvenzbestimmungen**
+**XVII. Geschäftsaufsicht und Insolvenzbestimmungen**
+§ 81. (1) Für in Österreich eröffnete Geschäftsaufsichtsverfahren, die Voraussetzungen für deren Eröffnung und ihre Wirkungen gilt, soweit in den folgenden Absätzen und in §§ 81a bis 81m nichts anderes bestimmt ist, im gesamten EWR österreichisches Recht. Die Wirkungen erstrecken sich auch auf im gesamten EWR gelegenes Vermögen des Kreditinstituts, insbesondere auf dessen Zweigstellen.
+(2) Das Geschäftsaufsichtsverfahren gemäß § 82 Abs. 2 ist eine Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG. Der Aufsichtsperson gemäß § 82 Abs. 3 ist vom Gericht ein Bestellungsdekret auszustellen.
+(3) Eine nach dem Recht eines anderen Mitgliedstaats als Österreich ergangene Entscheidung zur Durchführung einer Maßnahme zur Sanierung eines Kreditinstituts, das in diesem Mitgliedstaat gemäß den Art. 4 ff der Richtlinie 2000/12/EG zugelassen wurde, ist in Österreich ohne weitere Formalität wirksam, sobald die Entscheidung in dem Mitgliedstaat, in dem das Verfahren eröffnet wurde, wirksam wird. Entsprechendes gilt für Maßnahmen auf Grund eines Geschäftsaufsichtsverfahrens gemäß § 82 Abs. 2 im EWR außerhalb Österreichs.
+(4) Die durch das Bestellungsdekret der zuständigen Behörde des Herkunftmitgliedstaates in Ur- oder beglaubigter Abschrift ausgewiesenen Verwalter im Sinne des Art. 2 der Richtlinie 2001/24/EG und deren Vertreter sowie die Aufsichtsperson gemäß § 82 Abs. 3 dürfen in den jeweiligen Aufnahmemitgliedstaaten ohne weitere Formalität alle Befugnisse ausüben, die ihnen in Durchführung einer Sanierungsmaßnahme gemäß Abs. 3 im Hoheitsgebiet des Herkunftmitgliedstaats zustehen. Sofern bei einem in Österreich tätigen Verwalter der Text im Bestellungsdekret nicht Deutsch oder Englisch ist, ist diesem eine Übersetzung in Deutsch beizuschließen. Bei der Ausübung ihrer Befugnisse hat die Aufsichtsperson gemäß § 82 Abs. 3 das Recht der Mitgliedstaaten, in deren Hoheitsgebiet sie tätig werden will, insbesondere hinsichtlich der Art und Weise der Verwertung von Vermögenswerten und der Unterrichtung der Arbeitnehmer zu beachten. Diese Befugnisse schließen nicht die Anwendung von Zwangsmitteln oder das Recht, über Rechtsstreitigkeiten oder andere Auseinandersetzungen zu befinden, ein. Die Verwalter haben bei der Ausübung ihrer Befugnisse in Österreich österreichisches Recht zu beachten; die Sanierungsmaßnahmen der zuständigen Behörden des Herkunftmitgliedstaates stellen Exekutionstitel im Sinne der Exekutionsordnung dar. Soweit Sanierungsmaßnahmen der zuständigen Behörde des Herkunftmitgliedstaates Belange von Arbeitnehmern betreffen und nach österreichischem Recht die Arbeitnehmer von einer derartigen Maßnahme einer österreichischen Behörde zu unterrichten wären, hat der Verwalter die Arbeitnehmer genauso so zu unterrichten.
+(5) Auf Antrag des Verwalters oder jeder Behörde oder jedes Gerichts des Herkunftmitgliedstaats ist die Eröffnung einer Sanierungsmaßnahme in das Grundbuch und das Firmenbuch einzutragen. Die Kosten der Eintragung gelten als Kosten und Auslagen der Maßnahme.
+(6) Bei in Österreich eröffneten Geschäftsaufsichtsverfahren gegen inländische Zweigstellen eines ausländischen Kreditinstitutes erstrecken sich die Wirkungen gemäß Abs. 1 auf im Ausland gelegenes Vermögen unbeschadet § 83 Abs. 5 nicht.
+
+## § 81a
+<!-- {"label":"§ 81a","id":"NOR40041832","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81a. Für die Wirkungen einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG auf einen Arbeitsvertrag und auf das Arbeitsverhältnis gilt ausschließlich das Recht des Mitgliedstaats, das auf den Arbeitsvertrag anzuwenden ist (Arbeitsvertrag).
+
+## § 81b
+<!-- {"label":"§ 81b","id":"NOR40041833","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81b. (1) Das dingliche Recht eines Gläubigers oder eines Dritten an körperlichen oder unkörperlichen, beweglichen oder unbeweglichen Gegenständen des Kreditinstituts sowohl an bestimmten Gegenständen als auch an einer Mehrheit von nicht bestimmten Gegenständen mit wechselnder Zusammensetzung , die sich zum Zeitpunkt der Eröffnung der Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG im Gebiet eines anderen Mitgliedstaats befinden, wird von der Eröffnung einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG nicht berührt (Dingliche Rechte Dritter).
+(2) Rechte im Sinne von Abs. 1 sind insbesondere
+- 1. das Recht, den Gegenstand zu verwerten oder verwerten zu lassen und aus dem Erlös oder den Nutzungen dieses Gegenstands befriedigt zu werden, insbesondere auf Grund eines Pfandrechts oder einer Hypothek;
+- 2. das ausschließliche Recht, eine Forderung einzuziehen, insbesondere auf Grund eines Pfandrechts an einer Forderung oder auf Grund einer Sicherheitsabtretung dieser Forderung;
+- 3. das Recht, die Herausgabe des Gegenstands von jedermann zu verlangen, der diesen gegen den Willen des Berechtigten besitzt oder nutzt;
+- 4. das dingliche Recht, die Früchte eines Gegenstands zu ziehen.
+(3) Das in einem öffentlichen Register eingetragene und gegen jedermann wirksame Recht, ein dingliches Recht im Sinne von Abs. 1 zu erlangen, ist einem dinglichen Recht gleichgestellt.
+(4) Abs. 1 steht der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach Art. 10 Abs. 2 lit. l der Richtlinie 2001/24/EG nicht entgegen.
+
+## § 81c
+<!-- {"label":"§ 81c","id":"NOR40041834","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81c. (1) Die Befugnis eines Gläubigers, mit seiner Forderung gegen eine Forderung des Kreditinstitutes aufzurechnen, wird von der Eröffnung einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG nicht berührt, wenn diese Aufrechnung nach dem für die Forderung des Kreditinstitutes maßgeblichen Recht zulässig ist (Aufrechnung).
+(2) Abs. 1 steht der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach Art. 10 Abs. 2 lit. l der Richtlinie 2001/24/EG nicht entgegen.
+
+## § 81d
+<!-- {"label":"§ 81d","id":"NOR40041835","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81d. (1) Die Eröffnung einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG gegen ein Kreditinstitut lässt die Rechte des Verkäufers einer Sache aus einem Eigentumsvorbehalt unberührt, wenn sich diese Sache zum Zeitpunkt der Eröffnung der Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG im Gebiet eines anderen Mitgliedstaats als dem der Eröffnung der Sanierungsmaßnahme befindet (Eigentumsvorbehalt).
+(2) Die Eröffnung einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG gegen ein Kreditinstitut rechtfertigt nach Lieferung einer von ihm verkauften Sache nicht die Auflösung oder Beendigung des Kaufvertrags und steht dem Eigentumserwerb des Käufers nicht entgegen, wenn sich diese Sache zum Zeitpunkt der Eröffnung der Sanierungsmaßnahme im Gebiet eines anderen Mitgliedstaats als dem der Eröffnung der Sanierungsmaßnahme befindet.
+(3) Abs. 1 und 2 stehen der Geltendmachung der Nichtigkeit, Anfechtbarkeit oder relativen Unwirksamkeit einer Rechtshandlung nach Art. 10 Abs. 2 lit. l der Richtlinie 2001/24/EG nicht entgegen.
+
+## § 81e
+<!-- {"label":"§ 81e","id":"NOR40041836","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81e. Für die Wirkungen der Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG auf einen Vertrag, der zum Erwerb oder zur Nutzung eines unbeweglichen Gegenstands berechtigt, ist ausschließlich das Recht des Mitgliedstaats maßgebend, in dessen Gebiet dieser Gegenstand gelegen ist. Nach diesem Recht bestimmt sich auch, ob der Gegenstand ein beweglicher oder ein unbeweglicher Gegenstand ist (Vertrag über einen unbeweglichen Gegenstand).
+
+## § 81f
+<!-- {"label":"§ 81f","id":"NOR40041837","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81f. Unbeschadet des § 81k (Lex rei sitae) gilt für Transaktionen im Rahmen eines geregelten Marktes ausschließlich das Recht, das auf derartige Transaktionen anwendbar ist (geregelte Märkte).
+
+## § 81g
+<!-- {"label":"§ 81g","id":"NOR40041838","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81g. Für die Wirkungen der Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG auf Rechte des Schuldners an einem unbeweglichen Gegenstand, einem Schiff oder einem Luftfahrzeug, die der Eintragung in ein öffentliches Register unterliegen, ist das Recht des Mitgliedstaats maßgebend, unter dessen Aufsicht das Register geführt wird (Wirkungen auf eintragungspflichtige Rechte).
+
+## § 81h
+<!-- {"label":"§ 81h","id":"NOR40041839","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81h. Sieht eine von einem Gericht angeordnete Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG Regeln für die Nichtigkeit, Anfechtbarkeit oder relative Unwirksamkeit von Rechtshandlungen vor, die die Gesamtheit der Gläubiger benachteiligen und vor Eröffnung der Maßnahme vorgenommen wurden, so gilt § 81 Abs. 1 und 3 nicht, wenn die Person, die durch eine die Gesamtheit der Gläubiger benachteiligende Handlung begünstigt wurde, nachweist, dass
+- 1. für diese Handlung das Recht eines anderen Mitgliedstaats als des Herkunftmitgliedstaats gilt und
+- 2. in diesem Fall diese Handlung in keiner Weise nach diesem Recht angreifbar ist (Benachteiligende Handlungen).
+
+## § 81i
+<!-- {"label":"§ 81i","id":"NOR40041840","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81i. Verfügt das Kreditinistitut durch eine nach Eröffnung der Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG vorgenommene Rechtshandlung gegen Entgelt über
+- 1. einen unbeweglichen Gegenstand oder
+- 2. ein Schiff oder ein Luftfahrzeug, das der Eintragung in ein öffentliches Register unterliegt, oder
+- 3. Instrumente oder Rechte an Instrumenten, deren Existenz oder Übertragung ihre Eintragung in ein in einem Mitgliedstaat geführtes Register oder Konto oder bei einer zentralen Verwahrstelle eines Mitgliedstaats voraussetzt,
+so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Mitgliedstaats, in dessen Gebiet dieser unbewegliche Gegenstand gelegen ist oder unter dessen Aufsicht das Register, das Konto oder die Verwahrstelle steht (Schutz des Dritterwerbers).
+
+## § 81j
+<!-- {"label":"§ 81j","id":"NOR40041841","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81j. Für die Wirkungen einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG auf einen anhängigen Rechtsstreit über einen Vermögensgegenstand gilt ausschließlich das Recht des Mitgliedstaats, in dem der Rechtsstreit anhängig ist (Wirkungen auf anhängige Rechtsstreitigkeiten).
+
+## § 81k
+<!-- {"label":"§ 81k","id":"NOR40041842","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81k. Für die Ausübung von Eigentumsrechten oder anderen Rechten an Instrumenten, deren Existenz oder Übertragung ihre Eintragung in ein in einem Mitgliedstaat geführtes Register oder Konto oder bei einer zentralen Verwahrstelle eines Mitgliedstaats voraussetzt, gilt das Recht des Mitgliedstaats, in dem sich das Register, das Konto bzw. die zentrale Verwahrstelle befindet, in dem bzw. bei der die betreffenden Rechte eingetragen wurden (Lex rei sitae).
+
+## § 81l
+<!-- {"label":"§ 81l","id":"NOR40041843","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81l. Für Aufrechnungs- und Schuldumwandlungsvereinbarungen („netting agreements“) gilt ausschließlich das Recht, das auf derartige Vereinbarungen anwendbar ist (Aufrechnungs- und Schuldumwandlungsvereinbarungen).
+
+## § 81m
+<!-- {"label":"§ 81m","id":"NOR40041844","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
+§ 81m. Unbeschadet § 81k ist für Pensionsgeschäfte („repurchase agreements“) ausschließlich das Recht maßgebend, das auf derartige Vereinbarungen anwendbar ist [Pensionsgeschäfte („repurchase agreements“)].
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40041845","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
+
 § 82. (1) Über das Vermögen eines Kreditinstitutes kann ein Ausgleichsverfahren nicht eröffnet werden. Im Konkurs eines Kreditinstitutes findet ein Zwangsausgleich nicht statt.
 (2) In Geschäftsaufsichts- und Konkursverfahren von Kreditinstituten steht der FMA Parteistellung zu.
 (3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA, während aufrechter Geschäftsaufsicht nur von der Aufsichtsperson gestellt werden. Ansonsten ist § 70 KO anzuwenden.
@@ -2483,11 +2586,17 @@ sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert bel
 (6) Das Gericht hat die FMA und die Oesterreichische Nationalbank von der Anordnung der Geschäftsaufsicht durch Übersendung eines Edikts unverzüglich zu verständigen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40020683","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 83","id":"NOR40041846","since":"2004-05-05","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 § 83. (1) Kreditinstitute, die überschuldet oder zahlungsunfähig sind, können, wenn die Überschuldung oder Zahlungsunfähigkeit voraussichtlich wieder behoben werden kann, bei dem für die Konkurseröffnung zuständigen Gericht die Anordnung der Geschäftsaufsicht beantragen. Diesen Antrag kann auch die FMA stellen.
 (2) Das Kreditinstitut hat mit dem Antrag ein geordnetes Verzeichnis seiner Forderungen und Verbindlichkeiten sowie die Jahresabschlüsse samt Anhängen und die Lageberichte der letzten drei Jahre vorzulegen.
 (3) Das Gericht kann zur Vorbereitung seiner Entscheidung Auskunftspersonen und Sachverständige einvernehmen und andere Erhebungen pflegen.
+(4) Das Gericht setzt im Wege der FMA die für die Durchführung einer Sanierungsmaßnahme im Sinne des Art. 2 der Richtlinie 2001/24/EG zuständigen Behörden allfälliger Aufnahmemitgliedstaaten von seiner Entscheidung auf Anordnung der Geschäftsaufsicht sowie den konkreten Wirkungen der Geschäftsaufsicht unverzüglich in Kenntnis.
+(5) Ebenso setzt das Gericht im Wege der FMA, wenn es über eine inländische Zweigstelle eines ausländischen Kreditinstitutes die Geschäftsaufsicht verhängt hat, die zuständigen Behörden allfälliger anderer Mitgliedstaaten, in denen solche Zweigstellen Bankgeschäfte betreiben, die in der jährlich im Amtsblatt der Europäischen Gemeinschaften veröffentlichten Liste gemäß Art. 11 der Richtlinie 2000/12/EG aufgeführt sind, von seiner Entscheidung auf Anordnung der Geschäftsaufsicht sowie den konkreten Wirkungen der Geschäftsaufsicht unverzüglich in Kenntnis. Um Doppelentscheidungen zu vermeiden, sind vor Entscheidung die zuständigen Behörden in den anderen Mitgliedstaaten von der beabsichtigten Entscheidung zu unterrichten und ist nach Möglichkeit das Vorgehen abzustimmen.
+(6) Hält die FMA bei Kreditinstituten, die gemäß § 9 im Wege einer Zweigstelle in Österreich tätig werden, die Durchführung einer oder mehrerer Sanierungsmaßnahmen im Sinne des Art. 2 der Richtlinie 2001/24/EG für notwendig, so setzt sie die zuständigen Behörden des Herkunftmitgliedstaats davon in Kenntnis.
+(7) Kann die Durchführung der Geschäftsaufsicht die Rechte von Dritten in einem Aufnahmemitgliedstaat oder in einem Mitgliedstaat gemäß Abs. 5 beeinträchtigen, so veröffentlicht das Gericht unverzüglich im Amtsblatt der Europäischen Gemeinschaften und in zwei überregionalen Zeitungen jedes dieser Mitgliedstaaten die Entscheidung auf Anordnung des Geschäftsaufsichtsverfahrens, um das rechtzeitige Einlegen eines Rechtsbehelfes zu ermöglichen. Die genannte Entscheidung ist für Zwecke der Veröffentlichung unverzüglich und auf dem geeignetsten Wege an das Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften und an die zwei überregionalen Zeitungen jedes der betroffenen Mitgliedstaaten zu senden.
+(8) Zusätzlich zur zu veröffentlichenden Entscheidung sind durch das Gericht in der Amtssprache oder den Amtssprachen der betroffenen Mitgliedstaaten insbesondere Gegenstand und Rechtsgrundlage der Entscheidung, die Rechtsmittelfristen, vor allem eine leicht verständliche Angabe des Zeitpunkts, zu dem diese Fristen enden, und die genaue Anschrift des Gerichts, bei dem das Rechtsmittel einzubringen, und des Gerichts, von dem über das Rechtsmittel zu entscheiden ist, anzugeben.
+(9) Allfällige Rechtsmittel gegen die Anordnung der Geschäftsaufsicht haben keine aufschiebende Wirkung.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12052453","since":"1994-01-01"} -->
