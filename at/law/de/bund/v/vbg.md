@@ -148,6 +148,13 @@ Allgemeine Dienstpflichten und Pflichtenangelobung
 Versetzung
 § 6. Der Vertragsbedienstete kann von Amts wegen an einen anderen Dienstort versetzt werden. Hiebei ist unter Wahrung der dienstlichen Interessen und mit Berücksichtigung der persönlichen Verhältnisse des Bediensteten eine angemessene Übersiedlungsfrist zu gewähren.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12105363","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
+
+Entsendung zu Ausbildungszwecken
+§ 6a. (1) Der Dienstgeber kann den Vertragsbediensteten mit seiner Zustimmung zu Ausbildungszwecken zu einer Einrichtung entsenden, die im Rahmen der europäischen Integration oder der OECD tätig ist. Auf diese dem Vertragsbediensteten außerhalb seines Pflichtenkreises zugewiesene Tätigkeit ist § 39a Abs. 2 bis 4 BDG 1979 anzuwenden.
+(2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12092800","since":"1948-07-01"} -->
 
@@ -660,10 +667,10 @@ Pflegeurlaub
 ## § 29d
 <!-- {"label":"§ 29d","id":"NOR12105367","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
-Pflegeurlaub
-§ 29d. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
-(2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
-(3) § 27c Abs. 1 und 2 sowie § 27d sind für den Pflegeurlaub sinngemäß anzuwenden.
+Pflegefreistellung
+§ 29d. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung. Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
+(2) Die Pflegefreistellung kann tageweise oder halbtageweise in Anspruch genommen werden. Verrichtet der Vertragsbedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen. Diese Pflegefreistellung darf im Kalenderjahr das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit nicht übersteigen. Sie vermindert sich entsprechend, wenn der Vertragsbedienstete teilbeschäftigt ist.
+(3) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -761,19 +768,21 @@ Abfertigung
 - 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 Z 3,4 oder 7 endet.
-(3) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten, wenn er
-- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt oder
+(3) Abweichend vom Abs. 2 gebührt dem Vertragsbediensteten eine Abfertigung, wenn er
+- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung oder
 - 2. innerhalb von sechs Monaten nach der
   - a) Geburt eines eigenen Kindes oder
-  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das erste Lebensjahr noch nicht vollendet hat, oder
-  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das das erste Lebensjahr noch nicht vollendet hat und das im Zeitpunkt des Ausscheidens noch lebt, das Dienstverhältnis kündigt oder
-- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt oder
-- 4. während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG das Dienstverhältnis kündigt.
+  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
+- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder
+- 4. während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
+das Dienstverhältnis kündigt.
 (3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
-- 1. bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
-- 2. wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
-durch den Vertragsbediensteten gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
+- 1. mindestens zehn Jahre ununterbrochen gedauert hat und
+  - a) bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
+  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung durch den Vertragsbediensteten gekündigt wird oder
+- 2. wegen Inanspruchnahme einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung durch den Vertragsbediensteten gekündigt wird.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -782,6 +791,8 @@ durch den Vertragsbediensteten gekündigt wird und das Dienstverhältnis mindest
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
 - 2. wenn das Dienstverhältnis
@@ -1022,7 +1033,12 @@ Ansprüche bei Dienstverhinderung
 <!-- {"label":"§ 47","id":"NOR12105369","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Ferien und Urlaub
-§ 47. Auf Ferien und Urlaub der Vertragslehrer sind an Stelle der §§ 27 bis 28c die Bestimmungen des § 219 BDG 1979 sinngemäß anzuwenden.
+§ 47. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
+(2) § 29d ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+- 1. Die Pflegefreistellung ist in vollen Unterrichtsstunden zu verbrauchen.
+- 2. Die Höchstdauer der Pflegefreistellung ist dadurch begrenzt, daß durch ihren Verbrauch je Kalenderjahr nicht mehr als 20 Wochenstunden im Sinne des § 2 Abs. 1 erster Satz BLVG an Dienstleistung entfallen dürfen. Diese Zahl vermindert sich entsprechend, wenn der Vertragslehrer nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Lehrverpflichtung aus den im § 61 Abs. 1 des Gehaltsgesetzes 1956 angeführten Gründen überschritten wird.
+- 3. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach Z 2 anzurechnen.
+- 4. Bei der Anwendung des § 29d Abs. 3 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr. § 29d Abs. 3 Satz 2 ist nicht anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12094516","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
