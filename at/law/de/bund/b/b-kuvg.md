@@ -2313,6 +2313,13 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2a) Die landesgesetzlichen Ausführungsbestimmungen zu § 68 Abs. 1 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind innerhalb von sechs Monaten nach dessen Inkrafttreten mit 1. Jänner 2001 (§ 184 Abs. 3) zu erlassen.
 (3) Die §§ 79 und 81 in der am 30. September 2000 geltenden Fassung sind für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
 
+## § 197
+<!-- {"label":"§ 197","id":"NOR40016208","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Schlussbestimmungen zu Art. 69 des Budgetbegleitgesetzes 2001, BGBl. I Nr. 142/2000**
+§ 197. (1) Die §§ 17, 20b samt Überschrift, 24a, 24b Abs. 1, 24c samt Überschrift und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(2) § 195 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt rückwirkend mit 1. Juli 2000 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
