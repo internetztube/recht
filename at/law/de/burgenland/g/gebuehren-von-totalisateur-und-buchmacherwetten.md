@@ -113,11 +113,10 @@ Zunächst ist die Gesamtsumme der in dem betreffenden Kalenderjahre auf Grund vo
 Jede Übertretung der in den §§ 3 bis 9 enthaltenen Vorschriften oder der zur Durchführung dieser Vorschriften erlassenen Anordnungen und behördlichen Aufträge kann von der Finanzbehörde mit Ordnungsstrafen bis 5000 K geahndet werden. Für jeden Wiederholungsfall und bei fortgesetzter Außerachtlassung, für jede fruchtlose Mahnung kann eine weitere Ordnungsstrafe bis zum genannten Höchstbetrage verhängt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40010421","since":"1919-09-01"} -->
+<!-- {"label":"§ 12","id":"LBG40013178","since":"1994-01-01","amended_by":"LGBl. Nr. 13/1993"} -->
 
 **§ 12**
-(1) Diejenigen Personen, die in Deutschösterreich einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben, ist es verboten, außerhalb Deutschösterreichs Wetten aus Anlaß einer in Deutschösterreich stattfindenden sportlichen Veranstaltung abzuschließen.
-(2) Die Übertretung dieses Verbotes ist als schwere Gefällsübertretung nach den Bestimmungen des Gefällsstrafgesetzes mit einer Geldstrafe von 1000 K bis 20.000 K, im Wiederholungsfalle bis 40.000 K oder mit Arrest von acht Tagen bis zu drei Monaten, im Wiederholungsfalle bis zu sechs Monaten, zu ahnden. Mit der Freiheitsstrafe kann Geldstrafe bis zum halben Betrag des genannten Höchstausmaßes verbunden werden.
+(Anm.: entfallen mit LGBl. Nr. 13/1993)
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40005337","since":"1919-09-01"} -->
