@@ -94,6 +94,55 @@ Leichenöffnung (Obduktion).
 (2) Den Beitragsbezirk und den Krankenanstaltensprengel bilden die zu ihrem Gebiet gehörenden Gemeinden.
 (3) Die Landesgesetzgebung kann auch bestimmen, daß das Landesgebiet Beitragsbezirk und Krankenanstaltensprengel für alle öffentlichen Krankenanstalten ist.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12130391","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+**II. ABSCHNITT.**
+**Besondere Bestimmungen für Abteilungen für Psychiatrie in öffentlichen Krankenanstalten und für öffentliche**
+**Sonderkrankenanstalten für Psychiatrie**
+§ 37. (1) Abteilungen und Sonderkrankenanstalten für Psychiatrie sind zur Aufnahme psychisch Kranker bestimmt.
+(2) Zweck der Aufnahme ist
+- 1. die Feststellung des Gesundheitszustandes durch Untersuchung,
+- 2. die Behandlung zur Heilung, Besserung oder Rehabilitation,
+- 3. die Behandlung zur Hintanhaltung einer Verschlechterung oder
+- 4. die erforderliche Betreuung und besondere Pflege, sofern diese nur in der Krankenanstalt gewährleistet werden können;
+in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr von ernstlichen und erheblichen Gefahren für das Leben oder die Gesundheit des Kranken oder anderer Personen, wenn diese Gefahren im Zusammenhang mit der psychischen Krankheit stehen.
+(3) In den Fällen des Abs. 2 Z 3 und 4 können auch unheilbar psychisch Kranke in Abteilungen und in Sonderkrankenanstalten für Psychiatrie aufgenommen werden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12130392","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38. Abteilungen und Sonderkrankenanstalten für Psychiatrie sind grundsätzlich offen zu führen.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12130393","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38a. (1) In Abteilungen und Sonderkrankenanstalten für Psychiatrie dürfen geschlossene Bereiche geführt werden. Diese müssen von den übrigen Bereichen unterscheidbar sein.
+(2) Die Errichtung eines geschlossenen Bereiches gilt als wesentliche Veränderung im Sinne des § 4 Abs. 1.
+(3) Geschlossene Bereiche dienen ausschließlich der Anhaltung von psychisch Kranken, auf die das Unterbringungsgesetz, BGBl. Nr. 155/1990, Anwendung findet.
+
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR12130394","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38b. Auch außerhalb geschlossener Bereiche kann in Abteilungen und Sonderkrankenanstalten für Psychiatrie durch geeignete organisatorische Maßnahmen vorgesorgt werden, daß psychisch Kranke Beschränkungen ihrer Bewegungsfreiheit nach dem Unterbringungsgesetz unterworfen werden können. Hiebei ist sicherzustellen, daß andere psychisch Kranke in ihrer Bewegungsfreiheit nicht beeinträchtigt werden.
+
+## § 38c
+<!-- {"label":"§ 38c","id":"NOR12130395","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38c. (1) Die Anstaltsordnung hat insbesondere die organisatorischen Besonderheiten der Betreuung psychisch Kranker zu berücksichtigen.
+(2) Die Anstaltsordnung hat sicherzustellen, daß Patientenanwälte und Gerichte die ihnen gesetzlich übertragenen Aufgaben in der Krankenanstalt wahrnehmen können. Für die Durchführung mündlicher Verhandlungen und für die Tätigkeit der Patientenanwälte sind geeignete Räumlichkeiten zur Verfügung zu stellen.
+
+## § 38e
+<!-- {"label":"§ 38e","id":"NOR12130397","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38e. (1) Neben Abteilungen (§ 7 Abs. 4) haben auch Sonderkrankenanstalten für Psychiatrie, in denen ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der ärztlichen Leitung eines Facharztes für Psychiatrie und Neurologie oder für Neurologie und Psychiatrie zu stehen.
+(2) Die Landesgesetzgebung kann vom Erfordernis des Abs. 1 bei Sonderkrankenanstalten für Psychiatrie absehen, wenn diese in Abteilungen untergliedert sind und jene Abteilung, in der ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der Leitung eines Facharztes für Psychiatrie und Neurologie oder für Neurologie und Psychiatrie steht.
+
+## § 38f
+<!-- {"label":"§ 38f","id":"NOR12130398","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+§ 38f. Die §§ 22 und 24 finden insoweit Anwendung, als sich nicht aus dem Unterbringungsgesetz anderes ergibt.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12130399","since":"1957-01-08"} -->
 
@@ -113,6 +162,12 @@ Leichenöffnung (Obduktion).
 - c) Die §§ 16, 23 Abs. 1, 24 Abs. 2, 26, 27, 32 und 35 Abs. 3; die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
 - d) Der § 20 mit der Maßgabe, daß Krankenanstalten, deren Betrieb die Erzielung eines Gewinnes bezweckt, die Arzneimittel aus einer inländischen öffentlichen Apotheke zu beziehen haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12130401","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+
+**II. ABSCHNITT.**
+§ 41. Für die Führung von Abteilungen für Psychiatrie in privaten Krankenanstalten und in privaten Sonderkrankenanstalten für Psychiatrie gelten die §§ 37 bis 40.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130407","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
@@ -180,6 +235,15 @@ zum Zwecke der Transplantation
 - 6. das Gesetz vom 15. Juli 1920, StGBl. Nr. 327, über die Errichtung, die Erhaltung und den Betrieb öffentlicher Heil- und Pflegeanstalten (Krankenanstaltengesetz), in der Fassung des Bundesgesetzes vom 3. Februar 1923, BGBl. Nr. 72;
 - 7. das Bundesgesetz vom 18. Juli 1924, BGBl. Nr. 255, betreffend die Verwaltung der Wiener Fondskrankenanstalten (Fondskrankenanstaltengesetz);
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40011648","since":"1990-03-22"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 157/1990, zu den §§ 37, 38, 38a, 38b, 38c, 38e, 38f und 41, BGBl. Nr. 1/1957)**
+(1) Die Länder haben die Ausführungsgesetze zu Art. I Abschnitt 1 innerhalb eines Jahres zu erlassen.
+(2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich Art. I Z 1 bis 4 der Bundeskanzler betraut.
+(3) Art. I Abschnitt 2 tritt mit 1. Jänner 1991 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40011631","since":"1989-01-01"} -->
