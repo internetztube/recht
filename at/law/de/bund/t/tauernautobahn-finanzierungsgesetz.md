@@ -12,11 +12,27 @@ language_status: "official"
 
 # Tauernautobahn-Finanzierungsgesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12147608","since":"1973-03-07","amended_by":"BGBl. Nr. 114/1973"} -->
+
+§ 2. (1) Der Bund hat für die Benützung der Tauernautobahn-Scheitelstrecke im Bereich zwischen der Anschlußstelle Flachau und der Anschlußstelle Rennweg ein Entgelt einzuheben.
+(2) Die Höhe dieses Entgeltes ist vom Bundesministerium für Bauten und Technik im Einvernehmen mit dem Bundesministerium für Finanzen nach Fahrzeuggattung und Entfernung festzusetzen. Bei der Festsetzung der Höhe des Entgeltes ist auch auf die Kosten der Herstellung, Erhaltung und Finanzierung der Tauernautobahn-Scheitelstrecke und auf die Tarifgestaltung vergleichbarer Straßen Bedacht zu nehmen. Die Höhe des Entgeltes kann auch von anderen Merkmalen als Fahrzeuggattung und Entfernung, wie Häufigkeit der Benützung abhängig gemacht werden, soweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.
+(3) Einsatzfahrzeuge und Fahrzeuge des Straßendienstes im Sinne der straßenpolizeilichen Vorschriften sowie Fahrzeuge des Bundesheeres oder der Heeresverwaltung, die bei einem Einsatz gemäß § 2 des Wehrgesetzes, BGBl. Nr. 181/1955, zur Vorbereitung dieses Einsatzes oder zu Übungszwecken verwendet werden, sind von der Entgeltleistung ausgenommen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12147609","since":"1969-04-12"} -->
 
 § 3. (1) Der Bund hat die Einhebung des Benützungsentgeltes gemäß § 2 Abs. 1 der Aktiengesellschaft zu übertragen.
 (2) Der Bund hat die Entgelte nach § 2 Abs. 1 sowie aus Nebenbetrieben der Tauernautobahn-Scheitelstrecke gezogene Entgelte der Aktiengesellschaft soweit zu überlassen, als dies zur Abdeckung der Kosten für die Grundeinlösungen, Herstellung, Erhaltung und Finanzierung der Tauernautobahn-Scheitelstrecke, der Kosten der Einhebung des Benützungsentgeltes sowie der angemessenen Verwaltungskosten der Aktiengesellschaft notwendig ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12147610","since":"1973-03-07","amended_by":"BGBl. Nr. 114/1973"} -->
+
+§ 4. Die Übertragungen und Überlassungen gemäß § 1 Abs. 1 und § 3 haben zur Voraussetzung, daß
+- a) die Höhe des Grundkapitals der Aktiengesellschaft mit mindestens 500 Millionen Schilling bestimmt ist
+- b) von diesem Grundkapital der Bund 60 vom Hundert und die Bundesländer Salzburg und Kärnten je 20 vom Hundert übernehmen,
+- c) die Bundesländer Kärnten und Salzburg sich gegenüber der Aktiengesellschaft verpflichten, dieser in den Jahren 1977 bis 1986 jährlich je 16 Millionen Schilling und in den Jahren 1987 bis 1991 jährlich je 10 Millionen Schilling als nicht rückzahlbare Zuschüsse zu leisten,
+- d) die Satzung der Aktiengesellschaft deren Organe verpflichtet, Anweisungen des Bundesministeriums für Bauten und Technik gemäß § 1 Abs. 3 zu befolgen und Auskünfte zu erteilen, sowie Finanzierungsmaßnahmen nur mit Zustimmung des Bundesministeriums für Finanzen als Vertreter des Haftungsträgers Bund gemäß § 5 vorzubereiten und abzuschließen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12147612","since":"1969-04-12"} -->
