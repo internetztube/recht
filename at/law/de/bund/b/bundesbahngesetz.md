@@ -203,12 +203,12 @@ sind mit Inkrafttreten dieses Gesetzes der Gesellschaft Österreichische Bundesb
 § 18. Alle dem bisherigen Wirtschaftskörper „Österreichische Bundesbahnen'' eingeräumten Abgabenbefreiungen gelten in gleicher Weise für die Gesellschaft „Österreichische Bundesbahnen''. Die Gesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des bisherigen Wirtschaftskörpers „Österreichische Bundesbahnen'' ein.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12087688","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 19","id":"NOR12090274","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1998"} -->
 
 10. Hauptstück
 Sonderbestimmungen
 § 19. (1) Auf das Unternehmen Österreichische Bundesbahnen finden auch Anwendung:
-- 1. die dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen, ausgenommen die Begünstigungen nach dem Gebührengesetz 1957
+- 1. die dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgabenrechtlichen Begünstigungen
 - 2. die Bestimmungen der §§ 14 Abs. 2, 26 Abs. 2 und 29 Abs. 1 zweiter Satz des Eisenbahngesetzes 1957
 - 3. (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 (2) Es gelten nicht die haushaltsrechtlichen Vorschriften des Bundes.
