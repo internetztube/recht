@@ -50,14 +50,14 @@ befinden.
 § 4. Eine Konzession gemäß § 3 ist nicht erforderlich, wenn die durch die Rohrleitung beförderten Güter von einem eigenen im Inland gelegenen Betrieb zu einem anderen im Inland gelegenen Betrieb zum Verbrauch oder zur Verwendung, Lagerung, Verarbeitung, Veredelung oder Reinigung geleitet werden oder nach Erzeugung, Verarbeitung, Lagerung, Veredelung oder Reinigung zu einem anderen im Inland gelegenen Betrieb rück- oder weitergeleitet werden und die einzelne Rohrleitung nicht mehr als 50 km über das Werksgelände des Betriebes hinausgeht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40269222","since":"1976-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12070985","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
 
 **Konzessionen**
 § 5. (1) Die Behörde hat Konzessionen gemäß § 3 zu erteilen, wenn
 - 1. der Konzessionswerber – sofern er eine natürliche Person ist –
   - a) vollgeschäftsfähig ist und das 24. Lebensjahr zurückgelegt hat,
   - b) zuverlässig ist,
-  - c) die österreichische Staatsbürgerschaft besitzt,
+  - c) die österreichische Staatsbürgerschaft oder die einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum besitzt und als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat,
 - 2. der Konzessionswerber – sofern er keine natürliche Person ist – seinen Sitz im Inland hat,
 - 3. erwartet werden kann, daß der Konzessionswerber wirtschaftlich in der Lage ist, die erforderlichen Anlagen zu errichten, zu betreiben und instandzuhalten,
 - 4. das Vorhaben vom technischen Standpunkt grundsätzlich geeignet ist und eine sichere Betriebsführung erwarten läßt,
@@ -82,6 +82,17 @@ befinden.
 (5) Kommt über die vom Interessenten für diese erweiterte Nutzung zu erbringende Gegenleistung keine Einigung zustande, so entscheidet hierüber das Gericht im Verfahren außer Streitsachen. Der Bemessung sind die verhältnismäßig anteiligen Kosten für die Errichtung und den Betrieb der Rohrleitung zugrunde zu legen, wobei davon auszugehen ist, daß dem Konzessionswerber und den Interessenten die der Art nach gleichen Vorteile und Lasten zu angemessenen Anteilen zukommen sollen. Bei dieser Bemessung ist von betriebswirtschaftlichen Grundsätzen auszugehen.
 (6) Die Voraussetzungen für die Konzessionserteilung gelten sinngemäß für die erweiterte Nutzung.
 (7) Über sonstige Streitigkeiten aus der erweiterten Nutzung ist im streitigen Verfahren zu entscheiden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12070987","since":"1994-01-01"} -->
+
+§ 6a. Ein im Abkommen über den Europäischen Wirtschaftsraum, Anhang IV, Anlage 2, Rubrik Österreich, in der für Österreich jeweils geltenden Fassung, angeführtes Rohrleitungsunternehmen ist verpflichtet, den durch Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr festzulegenden Bestimmungen zur Umsetzung der Richtlinie des Rates vom 31. Mai 1991 über den Transit von Erdgas über große Netze (91/296/EWG), ABl. Nr. L 147 vom 12. Juni 1991, S 37, nach Maßgabe der im Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum normierten Anpassungen, zu entsprechen. Die Verordnung hat insbesondere zu enthalten:
+- 1. Die Verpflichtung, dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ und dem Bundesminister für öffentliche Wirtschaft und Verkehr jeden Antrag auf Erdgastransit mitzuteilen;
+- 2. die Verpflichtung zur Aufnahme von Verhandlungen über die Bedingungen des beantragten Erdgastransits;
+- 3. Regelungen über die Ausgestaltung der Bedingungen für den beantragten Erdgastransit;
+- 4. die Verpflichtung, das nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständige Organ und den Bundesminister für öffentliche Wirtschaft und Verkehr über den Abschluß eines Erdgastransitvertrages zu unterrichten;
+- 5. die Verpflichtung, dem nach dem Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ und dem Bundesminister für öffentliche Wirtschaft und Verkehr die Gründe mitzuteilen, sofern die Verhandlungen über den Abschluß eines Erdgastransitvertrages innerhalb von 12 Monaten nach Mitteilung des Antrages gemäß Z 1 nicht zum Abschluß dieses Vertrages geführt haben;
+- 6. die Verpflichtung, an den von dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ eingeleiteten Schlichtungsverfahren mitzuwirken und insbesondere den bei den Verhandlungen über den Abschluß eines Erdgastransitvertrages eingenommenen Standpunkt vor der von dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ eingesetzten Schlichtungsstelle zu vertreten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12070988","since":"1976-01-01"} -->
@@ -407,7 +418,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 § 40. Verordnungen gemäß § 16 gelten auch für schon genehmigte Rohrleitungsanlagen, Regelungen gemäß § 16 Z. 1 bis 3 jedoch nur dann, wenn die hiedurch erforderlichen Änderungen der Rohrleitungsanlage ohne wesentliche Beeinträchtigung der erworbenen Rechte durchführbar sind, es sei denn, daß diese Regelungen zur Abwehr von Gefahren für das Leben oder die Gesundheit von Menschen erforderlich sind, oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Die Behörde hat im Einzelfall auf Antrag des Konzessionsinhabers durch Bescheid festzustellen, ob und inwieweit Regelungen gemäß § 16 Z. 1 bis 3 auf schon bestehende Betriebe anzuwenden sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40269224","since":"1976-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR12071022","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
 
 **Strafbestimmungen**
 § 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 10.000 S bis 100.000 S, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe von einer Woche bis zu drei Monaten zu bestrafen:
@@ -420,6 +431,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 - 4. wer trotz der Verpflichtung des § 15 ohne die Genehmigung der Bestellung eines Betriebsleiters eine Tätigkeit gemäß § 1 Abs. 1 ausübt,
 - 5. wer der Entscheidung der Behörde gemäß § 6 Abs. 4 nicht Folge leistet,
 - 6. wer keine Beschreibung des Vorhabens im Sinne des § 6 Abs. 3 veröffentlicht,
+- 6a. wer den Verpflichtungen gemäß § 6a und der auf Grund dieser Bestimmung erlassenen Verordnung nicht Folge leistet,
 - 7. wer in den Fällen unmittelbar drohender Gefahr nicht die Behörde im Sinne des § 24 Abs. 1 verständigt,
 - 8. wer der im § 26 aufgestellten Verpflichtung zur Bestellung eines Geschäftsführers nicht nachkommt und keine Genehmigung der Behörde einholt,
 - 9. wer ein Vorhaben ausführt, das die Sicherheit einer Rohrleitungsanlage beeinträchtigt, ohne die gemäß § 30 erforderliche Bewilligung der Behörde einzuholen,
@@ -432,10 +444,10 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (5) Diese Bestimmungen finden auf ein strafbares Verhalten nur insofern Anwendung, als dieses nicht in die gerichtliche Zuständigkeit fällt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40269225","since":"1976-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR12071023","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
 
 **Strafe der Entziehung der Konzession**
-§ 42. Mit der Entziehung der Konzession ist zu bestrafen, wer ungeachtet vorangegangener wiederholter Bestrafungen nach ausdrücklicher Androhung des Konzessionsentzuges eine neuerliche Verwaltungsübertretung gemäß den Bestimmungen des § 41 Abs. 1 Z. 2 und Abs. 2 Z. 3, 4, 5, 7, 9, 10 und 12 begeht.
+§ 42. Mit der Entziehung der Konzession ist zu bestrafen, wer ungeachtet vorangegangener wiederholter Bestrafungen nach ausdrücklicher Androhung des Konzessionsentzuges eine neuerliche Verwaltungsübertretung gemäß den Bestimmungen des § 41 Abs. 1 Z 2 und Abs. 2 Z 3, 4, 5, 6a, 7, 9, 10 und 12 begeht.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12071024","since":"1976-01-01"} -->
