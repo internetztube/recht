@@ -155,6 +155,8 @@ Ruhegenußberechnungsgrundlage
 - 1. Die Summe der Bemessungsgrundlagen für den Pensionsbeitrag (§ 10 Abs. 3 bzw. § 7 Abs. 3) jedes Spieljahres, ist im Verhältnis 6:7 zu vermindern.
 - 2. Das Ergebnis dieser Berechnung ist durch die Zahl der im betreffenden Spieljahr für die Bemessung des Ruhegenusses anrechenbaren Monate zu dividieren.
 - 3. Der Quotient ist die Beitragsgrundlage.
+(3) Die Beitragsgrundlage für die Zeit einer gänzlichen Freistellung gegen Entfall des Arbeitsentgelts im Rahmen einer Familienhospizkarenz im Sinne des § 29 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, beträgt für jeden vollen Kalendermonat der Freistellung 1 350 Euro und für jeden restlichen Tag der Freistellung den verhältnismäßigen Teil hievon. Die Beitragsgrundlage für die restlichen Tage ist zur Beitragsgrundlage nach Abs. 1 Z 1 zu addieren. Die Beitragsgrundlage für Kalendermonate, in denen die Normalarbeitszeit gemäß § 29 AlVG herabgesetzt ist, beträgt mindestens 1 350 Euro, wenn die Herabsetzung mehr als die Hälfte der Tage eines Kalendermonats umfasst.
+(4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40069218","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
