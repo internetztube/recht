@@ -23,9 +23,9 @@ language_status: "official"
 § 2. Als amtlicher Vordruck (Lg.Nr. 108a) gilt die im Anhang zu dieser Verordnung kundgemachte Abgabenerklärung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40046403","since":"2003-11-19"} -->
+<!-- {"label":"§ 3","id":"NOR40062299","since":"2005-02-24","amended_by":"BGBl. II Nr. 46/2005"} -->
 
-§ 3. (1) Der Rechtsträger hat einmal jährlich auf Grund der vorgelegten Abgabenerklärungen (§ 2) bis Ende Februar des Folgejahres den Antrag auf Prämienerstattung an die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland zu stellen. Eine einmalige Korrekturmeldung hat bis zum 30. Juni des Folgejahres zu erfolgen.
+§ 3. (1) Der Rechtsträger hat einmal jährlich auf Grund der vorgelegten Abgabenerklärungen (§ 2) bis spätestens Ende Februar des Folgejahres den Antrag auf Prämienerstattung an das Finanzamt Wien 1/23 zu stellen. Eine einmalige Korrekturmeldung hat bis zum 30. Juni des Folgejahres zu erfolgen und ist nur für jene Abgabenerklärungen zulässig, die bereits im Prämienerstattungsantrag berücksichtigt wurden.
 (2) Bei Erwerb von Anteilen an einen Pensionsinvestmentfonds hat das depotführende Kreditinstitut die Aufgaben des Rechtsträgers wahrzunehmen.
 
 ## § 4
@@ -34,9 +34,9 @@ language_status: "official"
 § 4. Beitragsnachzahlungen für Vorjahre sind nicht zulässig. Beitragszahlungen für das Folgejahr sind zulässig, wenn die Zahlungen nach dem 15. Dezember des laufenden Kalenderjahres erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40046405","since":"2003-11-19"} -->
+<!-- {"label":"§ 5","id":"NOR40062300","since":"2005-02-24","amended_by":"BGBl. II Nr. 46/2005"} -->
 
-§ 5. Der Rechtsträger hat im Zuge der Antragstellung auf Prämienerstattung im Wege von FinanzOnline folgende Daten auf Grund der Abgabenerklärung der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland zu übermitteln:
+§ 5. Der Rechtsträger hat im Zuge der Antragstellung auf Prämienerstattung im Wege von FinanzOnline folgende Daten auf Grund der Abgabenerklärung dem Finanzamt Wien 1/23 zu übermitteln:
 - - Bezeichnung des Rechtsträgers
 - - Vertragsnummer
 - - Name des Abgabepflichtigen
@@ -52,9 +52,9 @@ language_status: "official"
 § 6. Bemessungsgrundlage für die Prämienerstattung ist der eingezahlte Betrag, höchstens jedoch der in der Abgabenerklärung beantragte Betrag. Eine Indexanpassung ist jedoch zulässig. Bei Überschreiten der Bemessungsgrundlage von 1.000 Euro hat die Erstattung der Prämie nur bis zu einer Bemessungsgrundlage von 1.000 Euro zu erfolgen. Werden von einem Antragsteller mehrere Abgabenerklärungen abgegeben, erfolgt die Prämienerstattung vorrangig für die früher abgegebene Abgabenerklärung (Datum der Unterschrift). Bei mehreren Abgabenerklärungen mit demselben Datum der Unterschrift ist eine Aliquotierung nach Maßgabe der Bemessungsgrundlagen vorzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40046407","since":"2003-11-19"} -->
+<!-- {"label":"§ 7","id":"NOR40062301","since":"2005-02-24","amended_by":"BGBl. II Nr. 46/2005"} -->
 
-§ 7. Werden beantragte Prämienerstattungen durch die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland gekürzt, hat eine Rückmeldung der Finanzlandesdirektion an den Rechtsträger zu erfolgen.
+§ 7. Werden beantragte Prämienerstattungen durch das Finanzamt Wien 1/23 gekürzt, hat eine Rückmeldung des Finanzamtes an den Rechtsträger zu erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40046408","since":"2003-11-19"} -->
