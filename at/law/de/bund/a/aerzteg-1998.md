@@ -649,10 +649,10 @@ in Abschrift zur Kenntnis zu bringen.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40022861","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40029490","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
-§ 49. (1) Der Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Veranstaltungen der Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsveranstaltungen fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften das Wohl der Kranken und den Schutz der Gesunden zu wahren.
+§ 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften das Wohl der Kranken und den Schutz der Gesunden zu wahren.
 (2) Der Arzt hat seinen Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit anderen Ärzten auszuüben. Zur Mithilfe kann er sich jedoch Hilfspersonen bedienen, wenn diese nach seinen genauen Anordnungen und unter seiner ständigen Aufsicht handeln.
 (3) Der Arzt kann im Einzelfall an Angehörige anderer Gesundheitsberufe oder in Ausbildung zu einem Gesundheitsberuf stehende Personen ärztliche Tätigkeiten übertragen, sofern diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufes umfasst sind. Er trägt die Verantwortung für die Anordnung. Die ärztliche Aufsicht entfällt, sofern die Regelungen der entsprechenden Gesundheitsberufe bei der Durchführung übertragener ärztlicher Tätigkeiten keine ärztliche Aufsicht vorsehen.
 (4) Die in Ausbildung stehenden Studenten der Medizin sind zur unselbständigen Ausübung der im Abs. 5 genannten Tätigkeiten unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Eine Vertretung dieser Ärzte durch Turnusärzte ist zulässig, wenn der Leiter der Abteilung, in deren Bereich die Ausbildung von Turnusärzten erfolgt, schriftlich bestätigt, daß diese Turnusärzte über die hiefür erforderlichen medizinischen Kenntnisse und Erfahrungen verfügen.
@@ -2325,7 +2325,7 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 § 213. Die Bestimmungen des dritten Hauptstückes dieses Bundesgesetzes sind ab dem Inkrafttreten dieses Bundesgesetzes auch auf die zu diesem Zeitpunkt bereits anhängigen Disziplinarverfahren anzuwenden.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40022976","since":"2002-01-01","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 214","id":"NOR40029493","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 214. (1) Soweit sich Bestimmungen dieses Bundesgesetzes auf Zahnärzte im Sinne der §§ 18 Abs. 3 oder 19 beziehen, treten diese mit 1. Jänner 1999 in Kraft.
 (2) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
@@ -2339,6 +2339,7 @@ sind ungeachtet des Mangels des Erfordernisses gemäß § 18 Abs. 3 oder 4 Z 1 n
 (10) Im § 146 Abs. 2 wird die Wortfolge “Geldstrafe von mehr als 500 000 S” durch die Wortfolge “Geldstrafe von mehr als 36 340 Euro” ersetzt.
 (11) Im § 199 Abs. 3 wird die Wortfolge “Geldstrafe bis zu 30 000 S” durch die Wortfolge “Geldstrafe bis zu 2 180 Euro” ersetzt.
 (12) Die Abs. 7 bis 12 sowie weiters § 91 Abs. 5 erster Satz, § 95 Abs. 1, § 109 Abs. 5 erster Satz, § 133 Abs. 1 erster Satz, § 139 Abs. 1 Z 2, § 187 Abs. 3 zweiter Satz, § 192 Abs. 1 letzter Satz, § 197 Abs. 2 und § 199 Abs. 1, 2 und 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2001 (2. Ärztegesetz-Novelle), treten mit 1. Jänner 2002 in Kraft.
+(12) §§ 9, 10, 11, 12, 12a, 13, 13a, 15 Abs. 4, 22 Abs. 3, 24, 25, 28, 32, 33, 35, 35a, 39 Abs. 2 und 3, 118 Abs. 3 Z 8 und § 210 Abs. 6 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen. § 49 Abs. 1 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12142853","since":"1998-11-11"} -->
