@@ -92,12 +92,6 @@ language_status: "official"
 **Materialkostenersatz**
 §8. Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß §4 Abs.1 Z1 lit.a bis d erforderlichen Materialien hat der Landeshauptmann durch Verordnung eine angemessene Vergütung (Materialkostenersatz) in Form eines monatlichen Zuschlages zu dem Entgelt gemäß §7 Abs.5 lit.a und b festzusetzen, den der Hauseigentümer an den Hausbesorger monatlich im nachhinein zu leisten hat. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12096145","since":"1985-01-01"} -->
-
-Betriebskosten
-§ 9. (Anm.: aufgehoben durch BGBl. Nr. 55/1985).
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12096146","since":"1970-07-01"} -->
 
