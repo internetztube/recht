@@ -1,0 +1,50 @@
+---
+title: "Arbeitsmarktservicegesetz"
+short: "AMSG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 313/1994"
+source_id: "10008905"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeitsmarktservicegesetz
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12108609","since":"1994-04-29"} -->
+
+2. ABSCHNITT
+Landesdirektorium
+Zusammensetzung und Mitgliedschaft
+§ 13. (1) Das Landesdirektorium besteht aus dem Landesgeschäftsführer als Vorsitzendem, seinem Stellvertreter und vier weiteren Mitgliedern. Je eines dieser weiteren Mitglieder wird vom Bundesminister für Arbeit und Soziales auf Vorschlag der Kammer der gewerblichen Wirtschaft des jeweiligen Bundeslandes, der Vereinigung Österreichischer Industrieller, der Kammer für Arbeiter und Angestellte des jeweiligen Bundeslandes und des Österreichischen Gewerkschaftsbundes bestellt. Für jedes weitere Mitglied ist ein Stellvertreter zu bestellen, der das Mitglied zu vertreten hat, wenn es an der Ausübung seiner Funktion verhindert ist.
+(2) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(3) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(4) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(5) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(6) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12108618","since":"1994-04-29"} -->
+
+2. ABSCHNITT
+Regionalbeirat
+Zusammensetzung und Mitgliedschaft
+§ 20. (1) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(2) Der Beirat besteht aus dem Leiter der regionalen Geschäftsstelle als Vorsitzendem und vier weiteren Mitgliedern. Diese weiteren Mitglieder bestellt das Landesdirektorium auf Vorschlag der Kammer der gewerblichen Wirtschaft des jeweiligen Bundeslandes, der Vereinigung österreichischer Industrieller, der Kammer für Arbeiter und Angestellte des jeweiligen Bundeslandes und des österreichischen Gewerkschaftsbundes. Für jedes Mitglied ist ein Stellvertreter zu bestellen, der das Mitglied zu vertreten hat, wenn es an der Ausübung seiner Funktion verhindert ist.
+(3) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(4) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(5) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+(6) (Anm.: tritt mit 1. 7. 1994 in Kraft)
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12108676","since":"1994-04-29"} -->
+
+4. HAUPTSTÜCK
+Erstmalige Maßnahmen
+§ 75. (1) Der Bundesminister für Arbeit und Soziales hat eine erste Geschäftsordnung (§ 28) und eine erste Finanzordnung (§ 47 Abs. 2) zu erlassen. Vor der Erlassung der Geschäftsordnung und der Finanzordnung sind die vorschlagsberechtigten Interessenvertretungen (§ 5 Abs. 1) der Arbeitgeber und der Arbeitnehmer anzuhören.
+(2) Der Bundesminister für Arbeit und Soziales erläßt die erste Geschäftseinteilung zur Aufteilung der Geschäftsbereiche auf die beiden Vorstandsmitglieder und die Geschäftseinteilung der Bundesgeschäftsstelle. Vor der Erlassung sind die vorschlagsberechtigten Interessenvertretungen (§ 5 Abs. 1) der Arbeitgeber und der Arbeitnehmer anzuhören und ist das Einvernehmen mit den zuständigen Organen der Personalvertretung gemäß dem Bundes-Personalvertretungsgesetz herzustellen. Für die Landesgeschäftsstellen und die regionalen Geschäftsstellen gelten die Geschäftseinteilungen der Landesarbeitsämter und Arbeitsämter sinngemäß weiter.
+(3) Dem Bundesminister für Arbeit und Soziales obliegt die Bestellung des ersten Vorstandes auf der Grundlage einer Ausschreibung.
+(4) Der Bundesminister für Arbeit und Soziales bestellt den Vorsitzenden des Verwaltungsrates sowie dessen ersten und zweiten Stellvertreter für zwei Jahre. Der Vorsitzende des Verwaltungsrates ist aus dem Kreis der nicht auf Vorschlag bestellten Mitglieder und je ein Stellvertreter aus dem Kreis der auf Vorschlag der Arbeitgeber- bzw. Arbeitnehmerseite bestellten Mitglieder zu bestellen. Die Stellvertreter haben den Vorsitzenden bei dessen Verhinderung zu vertreten. Die Reihenfolge der Vertretung hat der Bundesminister für Arbeit und Soziales bei der Bestellung festzulegen.
+(5) Der Bundesminister für Arbeit und Soziales bestellt die Landesgeschäftsführer und ihre Stellvertreter auf der Grundlage einer Ausschreibung.
