@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12114836","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163657","since":"1999-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -334,7 +334,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12114844","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40002743","since":"1999-01-01","amended_by":"BGBl. II Nr. 417/1998"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen eine Herabsetzung der Arbeitszeit im Sinne des § 27 Abs. 1 oder der Bezug von Karenz(urlaubs)geld bei Teilzeitbeschäftigung oder eine Beschäftigung neben einer Gleitpension (§ 253c ASVG) vorliegt, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
@@ -342,13 +342,13 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 | Lohnklasse | bei einem Arbeitsverdienst | Grundbetrag täglich |
 | Schilling |
 | 1 | wöchentlich bis 630 |
-| monatlich bis 2.730 | 56,20 |
+| monatlich bis 2.730 | 58,50 |
 | 2 | wöchentlich über 630 bis 690 |
-| monatlich über 2.730 bis 2.990 | 56,20 |
+| monatlich über 2.730 bis 2.990 | 58,50 |
 | 3 | wöchentlich über 690 bis 750 |
-| monatlich über 2.990 bis 3.250 | 56,20 |
+| monatlich über 2.990 bis 3.250 | 58,50 |
 | 4 | wöchentlich über 750 bis 810 |
-| monatlich über 3.250 bis 3.510 | 56,20 |
+| monatlich über 3.250 bis 3.510 | 58,50 |
 | 5 | wöchentlich über 810 bis 870 |
 | monatlich über 3.510 bis 3.770 | 58,50 |
 | 6 | wöchentlich über 870 bis 930 |
@@ -611,8 +611,16 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 | monatlich über 37 249 bis 37 514 | 460,70 |
 | 135 | wöchentlich über 8 670 bis 8 732 |
 | monatlich über 37 514 bis 37 779 | 462,50 |
-| 136 | wöchentlich über 8 732 |
-| monatlich über 37 779 | 465,40 |
+| 136 | wöchentlich über 8 732 bis 8 794 |
+| monatlich über 37 779 bis 38 044 | 465,40 |
+| 137 | wöchentlich über 8 794 bis 8 856 |
+| monatlich über 38 044 bis 38 309 | 466,80 |
+| 138 | wöchentlich über 8 856 bis 8 918 |
+| monatlich über 38 309 bis 38 574 | 468,00 |
+| 139 | wöchentlich über 8 918 bis 8 980 |
+| monatlich über 38 574 bis 38 839 | 469,30 |
+| 140 | wöchentlich über 8 980 |
+| monatlich über 38 839 | 470,60 |
 (4) Der Bundesminister für Arbeit und Soziales hat die Lohnklassentabelle wie folgt zu ändern bzw. zu ergänzen:
 - 1. Bei Erhöhung der für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 2 Abs. 1 AMPFG) ist die Lohnklassentabelle mit folgenden Wirksamkeitsbeginn zu ergänzen:
   - a) wenn der Beitragszeitraum Kalendermonate umfaßt, drei Jahre nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage;
@@ -811,7 +819,7 @@ Fortbezug der Notstandshilfe
 § 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
 
 ## Art. 2 § 39
-<!-- {"label":"Art. 2 § 39","id":"NOR12113796","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 2 § 39","id":"NOR12117762","since":"1999-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 Abschnitt 4
 Sondernotstandshilfe für Mütter oder Väter
