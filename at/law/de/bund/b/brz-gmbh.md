@@ -165,10 +165,10 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 (2) Die Gründererklärung ist vom Bundesminister für Finanzen abzugeben. Die Gesellschaft ist von den ersten Geschäftsführern rückwirkend auf den Stichtag des Inkrafttretens dieses Gesetzes zur Eintragung im Firmenbuch anzumelden.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR12016047","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 11","id":"NOR40018122","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Aufsichtsrat**
-§ 11. Die Gesellschaft hat einen Aufsichtsrat, der aus sechs Mitgliedern besteht. Vier Mitglieder werden vom Bundesminister für Finanzen aus dem Ressortbereich des Bundesministeriums für Finanzen bestellt, zwei Mitglieder entsendet die betriebliche Arbeitnehmervertretung der Gesellschaft.
+§ 11. Die Gesellschaft hat einen Aufsichtsrat, der aus sechs Mitgliedern besteht. Vier Mitglieder werden vom Bundesminister für Finanzen bestellt, zwei Mitglieder entsendet die betriebliche Arbeitnehmervertretung der Gesellschaft.
 
 ## Art. 1 § 12
 <!-- {"label":"Art. 1 § 12","id":"NOR12016048","since":"1997-01-01"} -->
