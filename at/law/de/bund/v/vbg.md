@@ -43,6 +43,19 @@ Nebenbeschäftigung
 Haushaltszulage
 § 16. Die Vertragsbediensteten beziehen Haushaltszulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
 
+## § 44b
+<!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
+
+Auszahlung der Jahresentlohnung und der Dienstzulagen
+§ 44b. (1) Die Jahresentlohnung ist in gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen. Wird die Zeit der Hauptferien von der Dauer des Dienstverhältnisses nicht erfaßt, so gebührt dem Vertragslehrer an Stelle dieses Monatsentgeltes ein Monatsentgelt, das sich ergeben hätte, wenn für jeden Monat der Unterrichtserteilung ein Zehntel der Jahresentlohnung ausgezahlt worden wäre.
+(2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12094497","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
+
+Vergütung für Mehrdienstleistung
+§ 45. Die Vorschriften des § 61 des Gehaltsgesetzes 1956 gelten sinngemäß für Vertragslehrer des Entlohnungsschemas I L.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12092803","since":"1948-07-01"} -->
 
@@ -64,6 +77,11 @@ ABSCHNITT III
 (3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12094498","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
+
+§ 54. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 282/1960)
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12092806","since":"1948-07-01"} -->
