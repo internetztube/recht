@@ -380,7 +380,7 @@ Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 5,9 vH der Beitragsgrundlage zu leisten.
-(2) Die in der Pensionsversicherung Pflichtversicherten haben, sofern sich aus Abs. 3 und 4 nichts anderes ergibt, für die Dauer der Versicherung als Beitrag 14% der Beitragsgrundlage zu leisten.
+(2) Die in der Pensionsversicherung Pflichtversicherten haben, sofern sich aus den Abs. 3 und 4 nichts anderes ergibt, für die Dauer der Versicherung als Beitrag 14,5% der Beitragsgrundlage zu leisten.
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 ergebenden Beitrages zu leisten.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden.
 (5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf volle Schilling zu runden.
@@ -395,8 +395,15 @@ Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40022584","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
-**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
-§ 24b. Der Versicherungsträger hat die in einem Vorschreibungszeitraum bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des zweiten auf das Ende des Vorschreibungszeitraumes folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+**Zusatzbeitrag für Angehörige**
+§ 24b. (1) Für Angehörige (§ 78) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
+- 1. für Personen nach § 78 Abs. 2 Z 2 bis 6 und Abs. 4;
+- 2. wenn und solange sich der (die) Angehörige, mit Ausnahme solcher nach § 78 Abs. 7 Z 2, der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 78 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+(4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -552,7 +559,7 @@ außer Betracht zu lassen.
 <!-- {"label":"§ 33c","id":"NOR40022587","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
+§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der Bauern den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
@@ -1241,9 +1248,9 @@ Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem 
 <!-- {"label":"§ 93","id":"NOR40022605","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
-§ 93. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 92 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
+§ 93. (1) War die Anstaltspflege notwendig, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 92 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
 (2) Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis der Versicherten festzusetzen.
-(3) § 447f Abs. 6 ASVG ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuß zu berechnen und vom Träger der Sozialversicherung einzubehalten ist.
+(3) § 447f Abs. 7 ASVG ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuß zu berechnen und vom Träger der Sozialversicherung einzubehalten ist.
 
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40006120","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
@@ -3533,9 +3540,10 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 - 4. Art und Rechtsgrundlage der Änderung des Einheitswertes, Stichtag der Rechtswirksamkeit sowie Ausfertigungsdatum des Bescheides,
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
 - 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
-Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln.
+Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
+(2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
-(4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+(4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 217a
 <!-- {"label":"§ 217a","id":"NOR40006327","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
@@ -4413,6 +4421,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 - 1. mit Ablauf des 30. September 2000 die §§ 49, 98 Abs. 7, 120 Abs. 7 Z 3 und 121 Abs. 2;
 - 2. mit Ablauf des 31. Dezember 2000 § 31 Abs. 1.
 (2a) § 98 Abs. 7 in der am 30. September 2000 geltenden Fassung ist für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
+(2b) Zeiten vor dem 1. Jänner 2001, in denen bei einem früheren Wirksamkeitsbeginn des § 2 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 eine Pflichtversicherung bestanden hätte, sind auch bei der Erfüllung der Voraussetzungen des § 107 Abs. 1 Z 1 aus diesem Grunde keine Ersatzzeiten.
 (3) § 107 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 107 Abs. 9 und 10 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
 (4) Die §§ 122 Abs. 1, 122a Abs. 1, 122b Abs. 1 und 136 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte das 60. Lebensjahr vollendet
@@ -4465,8 +4474,21 @@ der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage geb
 (2) Die §§ 20 Abs. 2 Z 1 und 2, 20a, 23 Abs. 1 Z 3, Abs. 1a, 4, 4a, 4b, 6 Z 2 und 10 lit. a sowie § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (3) § 274 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt rückwirkend mit 1. Juli 2000 in Kraft.
 (4) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auch auf Personen anzuwenden, die bereits am 31. Dezember 2000 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. Dezember 2001 beim zuständigen Pensionsversicherungsträger beantragen. Diesfalls wird der Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab 1. Jänner 2001 aus Mitteln des Bundes getragen; die zu viel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
-(5) Personen, die von der Krankenversicherung nach § 262 Abs. 3 bisher ausgenommen sind, bleiben nur dann ausgenommen, wenn auf sie eine der Voraussetzungen des § 24c zutrifft.
-(6) Abweichend von der Bestimmung des § 24 Abs. 2 Z 2 ist für Beitragsgrundlagen gemäß § 23 Abs. 1 Z 2 und Z 3 für das Jahr 2001 ein Beitragssatz von 14,5% heranzuziehen.
+(5) Personen, die von der Krankenversicherung nach § 262 Abs. 3 bisher ausgenommen sind, bleiben nur dann ausgenommen, wenn auf sie eine der Voraussetzungen des § 24b zutrifft.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 101/2001)
+
+## § 277a
+<!-- {"label":"§ 277a","id":"NOR40022710","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 5/2001**
+§ 277a. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2001 die §§ 92 Abs. 1, 93 Abs. 1 und 170a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 1a. mit 1. Jänner 2002 § 93 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 2. rückwirkend mit 1. Oktober 2000 § 258 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001.
+(2) Die §§ 24b und 258 Abs. 3 treten mit Ablauf des 31. Dezember 2000 außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2004 treten § 170a und die in § 258 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2004 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 170a – wieder in Kraft.
+(4) Der Behandlungsbeitrag-Ambulanz nach § 85a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 80 Abs. 2 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
+(5) Am 31. Dezember 2000 geltende, nach § 149 ASVG vertraglich festgelegte Verpflegskosten pro Tag für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
