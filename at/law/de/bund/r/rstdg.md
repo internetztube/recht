@@ -653,7 +653,7 @@ Präsident des Obersten Gerichtshofes Gehalt
 <!-- {"label":"§ 65a","id":"NOR12104867","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Der Gehalt des Richteramtsanwärters beträgt 17 132 S.
+§ 65a. Der Gehalt des Richteramtsanwärters beträgt 17 482 S.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12104868","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
@@ -661,33 +661,33 @@ Gehalt des Richteramtsanwärters
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Gehaltsgruppe
-in der -------------------------------------------------------
+in der -----------------------------------------------------
 Gehalts- I II III
-stufe -------------------------------------------------------
+stufe -----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 18 486 - -
-2 20 700 - -
-3 22 917 - -
-4 25 134 - -
-5 27 350 - -
-6 29 566 - -
-7 31 785 - -
-8 33 999 34 183 -
-9 36 216 36 402 39 136
-10 38 431 38 617 41 353
-11 40 649 40 834 45 786
-12 42 865 43 051 52 436
-13 45 080 47 482 54 651
-14 47 297 51 914 56 868
-15 49 511 56 345 59 083
-16 51 729 58 563 61 301
+--------------------------------------------------------------------
+1 18 836 - -
+2 21 050 - -
+3 23 267 - -
+4 25 484 - -
+5 27 700 - -
+6 29 916 - -
+7 32 135 - -
+8 34 349 34 533 -
+9 36 566 36 752 39 486
+10 38 781 38 967 41 703
+11 40 999 41 184 46 136
+12 43 215 43 401 52 786
+13 45 430 47 832 55 001
+14 47 647 52 264 57 218
+15 49 861 56 695 59 433
+16 52 079 58 913 61 651
 Ein festes Gehalt gebührt dem
-- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 67 152 S,
-- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 67 152 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 74 693 S.
+- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 67 502 S,
+- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 67 502 S und
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 75 043 S.
 (3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 (5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
