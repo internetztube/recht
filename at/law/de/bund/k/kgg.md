@@ -35,10 +35,10 @@ language_status: "official"
   - a) infolge der Entbindung auf Grund des Dienst-(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist oder
   - b) während der Schutzfrist gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, kein Anspruch auf Wochengeld besteht, weil die diesbezüglichen krankenversicherungsrechtlichen Vorschriften einen solchen Anspruch nicht vorsehen;
 - 3. Wochengeld aus der Krankenversicherung nach diesem Bundesgesetz oder dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, bezieht;
-- 4. binnen zwölf Wochen nach dem Ende des Bezuges von Karenzgeld einen Anspruch auf Wochengeld erwirbt;
+- 4. binnen zwölf Wochen nach dem Ende des Bezuges von Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz einen Anspruch auf Wochengeld erwirbt;
 - 5. ein weiteres Kind während des Bezuges von Karenzgeld oder binnen zwölf Wochen nach dem Ende eines Bezuges von Karenzgeld an Kindes Statt angenommen oder in Pflege genommen hat.
 (2) Vom Anspruch auf Karenzgeld ausgeschlossen ist, wer
-- 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung und der pauschalierte Ersatz für Materialkosten unberücksichtigt bleiben;
+- 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung und der pauschalierte Ersatz für Materialkosten unberücksichtigt bleiben;
 - 2. selbständig erwerbstätig ist bzw. selbständig arbeitet, wenn
   - a) der Einheitswert ihres land(forst)wirtschaftlichen Betriebes 54 000 S übersteigt oder
   - b) das Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, die Geringfügigkeitsgrenzen übersteigt oder
@@ -47,11 +47,10 @@ language_status: "official"
 - 4. ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist, wenn das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die Geringfügigkeitsgrenzen überstiege;
 - 5. als geschäftsführender Gesellschafter tätig ist, wenn
   - a) das aus dieser Tätigkeit erzielte Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, oder
-  - b) 11,1 vH des aus dieser Tätigkeit erzielten, auf Grund ihrer Anteile aliquotierten Umsatzes der Gesellschaft gemäß § 41 die Geringfügigkeitsgrenzen übersteigt;
-- 6. einen Karenzgeldbezug nicht länger als 30 Tage unterbricht und
-  - a) aus einer oder mehreren vorübergehenden unselbständigen Beschäftigungen innerhalb eines Kalendermonats einen Bruttolohn erzielt oder
-  - b) aus selbständiger Erwerbstätigkeit (Arbeit), die an einem oder mehreren Tagen im Monat ausgeübt wird, ein Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, erzielt oder 11,1 vH des erzielten Umsatzes gemäß § 41 einen Betrag ergeben,
-der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, für diesen Kalendermonat.
+  - b) 11,1 vH des aus dieser Tätigkeit erzielten, auf Grund ihrer Anteile aliquotierten Umsatzes der Gesellschaft gemäß § 41 die Geringfügigkeitsgrenzen übersteigt.
+(3) Das aus vorübergehender Erwerbstätigkeit erzielte Nettoeinkommen in einem Kalendermonat ist auf das Karenzgeld in diesem Kalendermonat anzurechnen.
+(4) Als Nettoeinkommen im Sinne des Abs. 3 gilt das auf der Lohnbestätigung bzw. auf der Honorarnote ausgewiesene Einkommen abzüglich der abgeführten Steuern und Sozialversicherungsbeiträge.
+(5) Bei der Anwendung des Abs. 3 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, daß das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 50 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12115816","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
@@ -124,9 +123,9 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, f
 <!-- {"label":"§ 8","id":"NOR12115473","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
 **Zuschläge**
-§ 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag.
-(2) Zuschläge gebühren für Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder, wenn sie kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 lit. c ASVG übersteigt.
-(3) Zuschläge gebühren überdies für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 lit. c ASVG übersteigt, wenn Zuschläge für Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren und diese minderjährig sind oder für sie eine Familienbeihilfe wegen Behinderung gebührt.
+§ 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag; Abs. 7 und 8 sind bei Mehrlingsgeburten nicht anzuwenden.
+(2) Zuschläge gebühren für Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder, wenn sie kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt.
+(3) Zuschläge gebühren überdies für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, wenn Zuschläge für Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren und diese minderjährig sind oder für sie eine Familienbeihilfe wegen Behinderung gebührt.
 (4) Zuschläge gebühren nur für Angehörige, deren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich liegt, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
 (5) Für eine Person ist ein Zuschlag nur einmal zu gewähren. Beziehen beide Elternteile Karenzgeld bei Teilzeitbeschäftigung und tragen beide zum Unterhalt dieser Person wesentlich bei, so gebührt der Zuschlag jenem Elternteil, in dessen Haushalt diese Person wohnt bzw. jenem Elternteil, der sie überwiegend betreut.
 (6) Der Zuschlag beträgt 21,40 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
@@ -374,10 +373,9 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
 (5) Das Einkommen ist wie folgt nachzuweisen:
 - 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides über das zuletzt veranlagte Kalenderjahr; liegt noch kein rechtskräftiger Einkommensteuerbescheid vor, so ist das Einkommen auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen;
-- 2. bei dienstnehmerähnlich und auf Grund freier Dienstverträge beschäftigten Personen (§ 109a EStG 1988) durch Vorlage der nach § 109a Abs. 5 Z 1 EStG 1988 vom zum Steuerabzug Verpflichteten ausgestellten Mitteilung;
-- 3. bei Einkünften aus nicht selbständiger Arbeit durch die Vorlage einer aktuellen Lohnbestätigung;
-- 4. bei Einkünften aus Land- und Forstwirtschaft, die nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt werden, durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
-- 5. bei steuerfreien Bezügen durch eine Bestätigung der bezugsliquidierenden Stelle.
+- 2. bei Einkünften aus nicht selbständiger Arbeit durch die Vorlage einer aktuellen Lohnbestätigung;
+- 3. bei Einkünften aus Land- und Forstwirtschaft, die nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt werden, durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
+- 4. bei steuerfreien Bezügen durch eine Bestätigung der bezugsliquidierenden Stelle.
 (6) Über Sonderausgaben, allfällige steuerfreie Bezüge und Beträge gemäß Abs. 3 Z 2 ist eine Erklärung abzugeben.
 (7) Bei der Berechnung des Einkommens für den Anspruch auf Zuschuß zur Teilzeitbeihilfe gemäß BHG ist bei der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb § 140 Abs. 5 und 6 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, entsprechend anzuwenden.
 
@@ -422,7 +420,11 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 
 **Höhe des Krankenversicherungsbeitrages**
 § 45. (1) Die Höhe des Krankenversicherungsbeitrages ist nach den §§ 51 Abs. 1 Z 1 lit. e und 51b Abs. 1 erster Satz ASVG zu ermitteln.
-(2) Beitragsgrundlage ist der doppelte Betrag des bezogenen Karenzgeldes oder der bezogenen Teilzeitbeihilfe.
+(2) Beitragsgrundlage ist der doppelte Betrag des bezogenen Karenzgeldes oder der bezogenen Teilzeitbeihilfe, im Falle des § 43 Abs. 2 des zuletzt bezogenen Karenzgeldes oder der zuletzt bezogenen Teilzeitbeihilfe.
+(3) Zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 4 des Allgemeinen Sozialversicherungsgesetzes erhält der jeweils zuständige Träger der Krankenversicherung für jeweils ein Kalenderjahr bis spätestens Ende Februar des darauffolgenden Jahres einen Betrag, der unter Heranziehung folgender Kriterien zu berechnen ist:
+- 1. Zahl der Tage gemäß § 122 Abs. 2 Z 4 ASVG auf Grundlage der Bescheide nach § 2 Abs. 3,
+- 2. tägliche Beitragsgrundlage gemäß § 44 Abs. 6 lit. b ASVG und
+- 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. e ASVG.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12113769","since":"1997-07-01"} -->
