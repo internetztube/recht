@@ -653,7 +653,7 @@ Präsident des Obersten Gerichtshofes Gehalt
 <!-- {"label":"§ 65a","id":"NOR12103837","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Der Gehalt des Richteramtsanwärters beträgt 16 649 S.
+§ 65a. Der Gehalt des Richteramtsanwärters beträgt 17 132 S.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12104313","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
