@@ -475,6 +475,12 @@ Die Bundesregierung kann die Bemessung durch Verordnung näher regeln.
 (6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundesministers für Finanzen ausgezahlt werden:
 - 1. sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung,
 - 2. die Auslandsverwendungszulage und die Kaufkraft-Ausgleichszulage bis zu drei Monate im voraus. Ein solcher Vorgriff ist längstens binnen einem Jahr durch Abzug von den gebührenden Bezügen hereinzubringen.
+(6a) Dem Beamten gebührt auf Antrag ein Folgekostenzuschuß, wenn ihm nach der Verwendung im Ausland
+- 1. dort noch besondere Kosten im Sinne des Abs. 1 Z 3 entstanden sind, die der Beamte nicht selbst zu vertreten hat,
+- 2. im Inland besondere Kosten
+  - a) durch die Vorbereitung seiner Kinder auf die Eingliederung in das österreichische Schulsystem oder,
+  - b) wenn diese Eingliederung nicht zumutbar ist, durch die Fortsetzung der fremdsprachigen Schulausbildung seiner Kinder
+entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung liegt und die der Beamte nicht selbst zu vertreten hat.
 (7) Die Abs. 1 bis 6 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
@@ -2619,12 +2625,43 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12106054","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
-§ 93. (Anm.: Gegenstandslos)
+Lehrer
+§ 93. (1) Einem als Klassenlehrer an Volksschulen verwendeten Lehrer der Verwendungsgruppe L 2a 1 oder einer niedrigeren Verwendungsgruppe gebührt für die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 990 S je Monatswochenstunde.
+(2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 1 angeführten Lehrer eine Vergütung in der Höhe von 25% des in Abs. 1 angeführten Betrages.
+(3) Durch die Dienstzulage nach Abs. 1 und die Vergütung nach Abs. 2 werden die Unterrichtsstunden in der verbindlichen Übung „Lebende Fremdsprache'' zur Gänze abgegolten. Sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen noch als Mehrdienstleistung zu vergüten.
+(4) Einem als Klassenlehrer an Volksschulen verwendeten Lehrer der Verwendungsgruppe L 2a 2, auf den § 64a Abs. 1 anzuwenden ist, gebührt in den Gehaltsstufen 1 bis 16 und im dritten und vierten Jahr der Gehaltsstufe 17 für die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 450 S je Monatswochenstunde.
+(5) In den Gehaltsstufen 1 bis 6 beträgt die Dienstzulage der im Abs. 4 angeführten Lehrer abweichend von Abs. 4:
+---------------------------------------------------------------------
+Gehaltsstufe Schilling
+---------------------------------------------------------------------
+1 549
+2 554
+3 548
+4 549
+5 702
+6 670
+(6) Überschreitet die dauernde Unterrichtserteilung des in Abs. 4 angeführten Lehrers 24 Wochenstunden, so ist die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' als letzte zu zählen. Die Stunden der Unterrichtserteilung in diesem Gegenstand sind, soweit mit ihnen die Lehrverpflichtung von 24 Wochenstunden überschritten wird, nicht durch eine Dienstzulage nach den Abs. 4 oder 5, sondern durch Vergütung für Mehrdienstleistung nach § 61 abzugelten.
+(7) Bei der Zählung nach Abs. 6 sind auf die Lehrverpflichtung von 24 Wochenstunden Stunden der dauernden Unterrichtserteilung (ausgenommen Stunden der dauernden Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'') nicht anzurechnen, für die auch dann eine Vergütung für Mehrdienstleistung nach § 61 gebührt, wenn der Lehrer, die Gesamtlehrverpflichtung von 24 Stunden nicht überschreitet oder überschreiten würde.
+(8) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 4 angeführten Lehrer unter den Voraussetzungen des § 61 Abs. 5 eine Vergütung in der Höhe von 25% des in Abs. 4 oder 5 angeführten Betrages. Treffen jedoch auf diese Unterrichtsstunde auch die Voraussetzungen des Abs. 6 (allenfalls in Verbindung mit Abs. 7) zu, so gebührt anstelle dieser Vergütung eine Vergütung für Mehrdienstleistung nach § 61 Abs. 5.
+(9) Die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf folgende Dienstzulagen und Vergütungen anzuwenden:
+- 1. auf die Dienstzulage nach Abs. 1,
+- 2. auf die Vergütung nach Abs. 2,
+- 3. auf die Dienstzulage nach den Abs. 4 und 5,
+- 4. auf die Vergütung nach Abs. 8,
+- 5. auf die gemäß Art. XII der 41. Gehaltsgesetz Novelle, BGBl. Nr. 656/1983, bezogenen Dienstzulagen und Vergütungen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12106055","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
 
-§ 94. (Anm.: Gegenstandslos)
+§ 94. (1) Wird ein Lehrer der Verwendungsgruppe L 2a 2, auf den § 64a anzuwenden ist, außerhalb einer Volksschule auf einem für Lehrer der Verwendungsgruppe L 2a 2 vorgesehenen Arbeitsplatz verwendet, und hätte er im Falle einer Einstufung in die Verwendungsgruppe L 2a 1 Anspruch auf eine Dienstzulage
+- 1. gemäß § 59 Abs. 5 Z 1 oder
+- 2. gemäß § 60 Abs. 1 Z 1,
+so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszulage.
+(2) Im Fall des Abs. 1 Z 1 gebührt die Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das dem Lehrer in der Verwendungsgruppe L 2a 2 gebührt, und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das ihm im Fall einer Überstellung in die Verwendungsgruppe L 2a 2 ohne Anwendung des § 64a gebührt hätte.
+(3) Im Fall des Abs. 1 Z 2 gebührt die Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen dem Gehalt, das dem Lehrer in der Verwendungsgruppe L 2a 2 gebührt, und dem Betrag, der sich zusammensetzt aus
+- 1. dem Gehalt, das ihm gebühren würde, wenn er in der Verwendungsgruppe L 2a 1 geblieben wäre, und
+- 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 gebührt hätte.
+(4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Verwendungsgruppe L 2a 1 gemäß § 59 Abs. 5 Z 1 oder gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12105726","since":"1991-10-01"} -->
