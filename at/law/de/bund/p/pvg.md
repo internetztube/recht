@@ -654,11 +654,11 @@ Vergütung
 - h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12109143","since":"1994-10-01","amended_by":"BGBl. Nr. 523/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40031487","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 ABSCHNITT VI
 Schlußbestimmungen
-§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 50 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
+§ 43. Auf Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 44 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 1994 (HDG 1994), BGBl. Nr. 522, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuß dafür bestimmt wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40010271","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -667,7 +667,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40019967","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 45","id":"NOR40031488","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -698,6 +698,10 @@ Schlußbestimmungen
 - 2. die Aufhebung des § 46 samt Überschrift und der Entfall des § 11 Abs. 1 Z 1a mit Ablauf der gesetzlichen Tätigkeitsdauer der im Zeitpunkt der Kundmachung dieses Gesetzes bestehenden Organe der Personalvertretung.
 (19) § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1, 5 und 6, § 41b, § 41c und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
 (21) § 13 Abs. 1 Z 5 und § 36a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten mit 30. September 2001 in Kraft.
+(22) § 11 Abs. 1 Z 4 und § 13 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. September 2004 in Kraft. Bis 31. Dezember 2004 hat die Aufgaben der Personalvertretung gegenüber den Präsidenten der Oberlandesgerichte, soweit diese als nachgeordnete Dienstbehörden für die Bediensteten des Planstellenbereiches Justizanstalten tätig werden, wahrzunehmen:
+- 1. für die Bediensteten des Sozialen Dienstes und der Wiener Jugendgerichtshilfe der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss,
+- 2. hinsichtlich der nicht von lit. a erfassten Bediensteten der Justizanstalten der nach § 13 Abs. 1 Z 2 lit. c in der bisherigen Fassung eingerichtete Zentralausschuss.
+Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachausschuss hat gegenüber dem Bundesministerium für Justiz ab 1. Jänner 2002 nur mehr die Personalvertretungsaufgaben für die Beamten der Bewährungshilfe wahrzunehmen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161231","since":"1971-08-06"} -->
