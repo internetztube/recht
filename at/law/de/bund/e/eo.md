@@ -4171,22 +4171,28 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 ## § 403
 <!-- {"label":"§ 403","id":"NOR40058041","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Dritter Teil
-In-Kraft-Treten, Schluss- und Übergangsbestimmungen
-Inkrafttreten
-§ 403. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
-(2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
+**Dritter Teil**
+**In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
+**Strafbestimmung**
+§ 403. Wer gegen § 73a verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 1 500 Euro zu bestrafen. Neben der Verhängung einer Geldstrafe kann auch über den Entzug der Abfrageberechtigung erkannt werden, wenn dies erforderlich erscheint, um den Betroffenen von weiteren gleichartigen Verwaltungsübertretungen abzuhalten.
 
 ## § 404
 <!-- {"label":"§ 404","id":"NOR40058042","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 404. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+**Inkrafttreten**
+§ 404. (1) Die §§ 290 Abs. 1 Z 3 und 290a Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+(2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 
 ## § 405
 <!-- {"label":"§ 405","id":"NOR40058043","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
-§ 405. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
+§ 405. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+
+## § 406
+<!-- {"label":"§ 406","id":"NOR40058044","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+**In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003**
+§ 406. (1) Die EO-Novelle 2003 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Jänner 2004 in Kraft. Sie ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag oder der Antrag auf neuerlichen Vollzug nach dem 31. Dezember 2003 bei Gericht eingebracht wird.
 (2) §§ 8a, 54 und 63 EO in der Fassung der EO-Novelle 2003 ist auf Exekutionsanträge, die nach dem auf die Bekanntmachung dieses Bundesgesetzes folgenden Tag bei Gericht eingebracht werden, anzuwenden.
 (3) §§ 23 und 23a EO in der Fassung der EO-Novelle 2003 und die Aufhebung der §§ 292f und 292g treten mit 1. Jänner 2004 in Kraft; die Auktionshalle beim Bezirksgericht Innere Stadt Wien wird bereits mit 1. August 2003 geschlossen.
 (4) § 26a EO in der Fassung der EO-Novelle 2003 ist anzuwenden, wenn die Vollzugshandlung nach dem 31. Dezember 2003 stattfindet.

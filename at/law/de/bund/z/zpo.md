@@ -216,7 +216,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40057872","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
+§ 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, in Rechtsstreitigkeiten nach § 502 Abs. 5 Z 3 und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
 (2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
 (3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 4 000 Euro auf einen solchen über 4 000 Euro erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 4 000 Euro übersteigt.
 (4) Die Vertretungsbefugnis der Finanzprocuratur bleibt auch in den Fällen, in welchen die Vertretung der Parteien durch Rechtsanwalt geboten ist, unberührt.
@@ -762,7 +762,8 @@ Zustellungsbevollmächtigter
 <!-- {"label":"§ 106","id":"NOR40057880","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Zustellung von Klagen
-§ 106. Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
+§ 106. (1) Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
+(2) Erfolgt die Zustellung im Ausland durch Behörden des Zustellstaates, so genügt die Einhaltung jener Vorschriften, die das Recht dieses Staates für die Zustellung entsprechender Schriftstücke vorsieht. Das gilt nicht, wenn die Anwendung dieser Vorschriften mit Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, unvereinbar wäre.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40007669","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
@@ -1544,10 +1545,11 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 ## § 219
 <!-- {"label":"§ 219","id":"NOR40057881","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§. 219.
-(1) Die Parteien können von sämmtlichen ihre Rechtssache betreffenden, bei Gericht befindlichen Acten (Processacten), mit Ausnahme der Entwürfe zu Urtheilen und Beschlüssen, der Protokolle über Berathungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disciplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften und Auszüge ertheilen lassen. Zum Zwecke der Vorbereitung ihrer Vorträge ist ihnen insbesondere auch in die Protokolle und Acten eines vorbereitenden Verfahrens Einsicht zu gewähren.
-(2) Mit Zustimmung beider Parteien können auch dritte Personen von den Processacten Einsicht nehmen und Abschriften erheben. Fehlt eine solche Zustimmung, so kann einem Dritten, insoweit er ein rechtliches Interesse glaubhaft macht, eine solche Einsicht- und Abschriftnahme gestattet werden.
+**§. 219.**
+(1) Die Parteien können in sämtliche ihre Rechtssache betreffenden, bei Gericht befindlichen Akten (Prozessakten), mit Ausnahme der Entwürfe zu Urteilen und Beschlüssen, der Protokolle über Beratungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disziplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften (Kopien) und Auszüge (Ausdrucke) erteilen lassen.
+(2) Mit Zustimmung beider Parteien können auch dritte Personen in gleicher Weise Einsicht nehmen und auf ihre Kosten Abschriften (Kopien) und Auszüge (Ausdrucke) erhalten, soweit dem nicht überwiegende berechtigte Interessen eines anderen oder überwiegende öffentliche Interessen im Sinne des § 26 Abs. 2 erster Satz DSG 2000 entgegenstehen. Fehlt eine solche Zustimmung, so steht einem Dritten die Einsicht und Abschriftnahme überdies nur insoweit zu, als er ein rechtliches Interesse glaubhaft macht.
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
+(4) Zum Zweck der nicht personenbezogenen Auswertung für die Statistik, für wissenschaftliche Arbeiten oder für vergleichbare, im öffentlichen Interesse liegende Untersuchungen können das Bundesministerium für Justiz und die Vorsteher der Gerichte auf Ersuchen des Leiters einer anerkannten wissenschaftlichen Einrichtung die Einsicht in Akten, die Herstellung von Abschriften (Ablichtungen) und die Übermittlung von Daten aus solchen bewilligen. Die so erlangten Daten dürfen nicht für andere Zwecke verwendet werden.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40030196","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -1789,8 +1791,7 @@ Mahnverfahren
 - 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt.
 - 2. An die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse.
 - 3. Ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen.
-- 4. Die §§ 26, 27 und 28 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, sind nicht anzuwenden.
-- 5. Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung des Mahnverfahrens; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+(Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 128/2004)
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR40030237","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -2860,8 +2861,8 @@ Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der mündlichen Streitver
 ## § 398
 <!-- {"label":"§ 398","id":"NOR40057885","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 398. (1) Solange der Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils stellt, sind die Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170) sinngemäß anzuwenden.
-(2) Durch einen anderen als den im Abs. 1 genannten Antrag kann das Verfahren erst drei Monate nach Eintritt der Säumnis fortgesetzt werden.
+§ 398. (1) Stellt der Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils, weil trotz Säumnis einer Partei auf neues tatsächliches Vorbringen Bedacht genommen werden soll, so ist dieses der säumigen Partei zur Kenntnis zu bringen. Durch die Übermittlung tritt der Rechtsstreit in die Lage zurück, in welcher er sich vor dem Eintritt der Säumnis befunden hat. Eine weitere Säumnis des Gegners steht sodann der Berücksichtigung des neuen Vorbringens bei der Fällung des Versäumungsurteils nicht mehr entgegen.
+(2) Stellt der Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils, erstattet er aber auch kein neues tatsächliches Vorbringen, so sind die Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170) sinngemäß anzuwenden.
 
 ## § 399
 <!-- {"label":"§ 399","id":"NOR40030258","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -3171,8 +3172,7 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 ## § 442
 <!-- {"label":"§ 442","id":"NOR40057886","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 442. (1) Bleibt eine der Parteien von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
-(2) Stellt der nicht durch einen Rechtsanwalt vertretene Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils, weil trotz Säumnis einer Partei auf neues tatsächliches Vorbringen der erschienenen Partei Bedacht genommen werden soll, das mit dem Inhalt der von ihr etwa überreichten vorbereitenden Schriftsätze oder mit ihren früheren Erklärungen und tatsächlichen Angaben im Widerspruch steht und dem Gegner auch nicht vor der Tagsatzung durch vorbereitenden Schriftsatz bekannt gegeben wurde, so ist dieses neue Vorbringen zu Protokoll zu nehmen und die säumige Partei unter Mitteilung einer Abschrift dieses Protokolles neuerlich zur Streitverhandlung zu laden. Die weitere Säumnis des Gegners steht sodann der Berücksichtigung des zu Protokoll festgestellten Vorbringens bei der Fällung des Versäumungsurteils nicht mehr entgegen.
+§ 442. Bleibt eine der Parteien von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 
 ## § 442a
 <!-- {"label":"§ 442a","id":"NOR40030267","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -3249,9 +3249,8 @@ Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses
 ## § 460
 <!-- {"label":"§ 460","id":"NOR40057887","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Besondere Bestimmungen für das
-Verfahren in Ehesachen
-§ 460. In Ehesachen (§ 49 Abs. 2 Z 2b JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2c JN) gelten folgende besondere Bestimmungen:
+**Besondere Bestimmungen für das Verfahren in Ehesachen**
+§ 460. In Ehesachen (§ 49 Abs. 2 Z 2a JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2b JN) gelten folgende besondere Bestimmungen:
 - 1. Das Gericht soll die Parteien zum persönlichen Erscheinen auffordern, wenn nicht wichtige Gründe dagegen sprechen. Das Erscheinen der Parteien ist erforderlichenfalls nach § 87 GOG durchzusetzen.
 - 2. Zur vorbereitenden Tagsatzung ist die Partei, nicht aber eine informierte Person nach § 258 Abs. 2 stellig zu machen.
 - 3. Die Verhandlung ist nicht öffentlich.
@@ -3486,7 +3485,7 @@ Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Beruf
 ## § 483a
 <!-- {"label":"§ 483a","id":"NOR40057888","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 483a. (1) In Ehesachen (§ 49 Abs. 2 Z 2b JN) gilt § 483 Abs. 3 letzter Satz mit der Maßgabe sinngemäß, daß der Kläger die Klage auch nach dem Schluß der mündlichen Verhandlung bis zur Rechtskraft des Urteils mit Zustimmung des Beklagten zurücknehmen kann.
+§ 483a. (1) In Ehesachen (§ 49 Abs. 2 Z 2a JN) gilt § 483 Abs. 3 letzter Satz mit der Maßgabe sinngemäß, daß der Kläger die Klage auch nach dem Schluß der mündlichen Verhandlung bis zur Rechtskraft des Urteils mit Zustimmung des Beklagten zurücknehmen kann.
 (2) Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe sind die §§ 482 sowie 483 Abs. 1, 2 und 4 nicht anzuwenden.
 
 ## § 484
@@ -3636,11 +3635,11 @@ zutrifft;
 § 502. (1) Gegen das Urteil des Berufungsgerichts ist die Revision nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Die Revision ist jedoch jedenfalls unzulässig, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, (Entscheidungsgegenstand) an Geld oder Geldeswert insgesamt 4 000 Euro nicht übersteigt.
 (3) Weiters ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand an Geld oder Geldeswert zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat.
-(4) In den im § 49 Abs. 2 Z 1a und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
+(4) In den im § 49 Abs. 2 Z 1 und 2 JN bezeichneten familienrechtlichen Streitigkeiten ist die Revision - außer im Fall des § 508 Abs. 3 - jedenfalls unzulässig, wenn der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt und das Berufungsgericht die ordentliche Revision nach § 500 Abs. 2 Z 3 für nicht zulässig erklärt hat; die Abs. 2 und 3 sind nicht anzuwenden.
 (5) Die Abs. 2 und 3 gelten nicht
-- 1. für die im § 49 Abs. 2 Z 1, 2a, 2b und 2c JN bezeichneten familienrechtlichen Streitigkeiten;
+- 1. für die im § 49 Abs. 2 Z 2a und 2b JN bezeichneten familienrechtlichen Streitigkeiten;
 - 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
-- 3. für die unter § 55 Abs. 4 JN fallenden Streitigkeiten;
+- 3. für Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen Anspruch gegen eine Partei klagsweise geltend macht.
 - 4. für Streitigkeiten in Arbeits- und Sozialrechtssachen.
 
 ## § 503
@@ -3719,7 +3718,7 @@ Erhebung der Revision.
 ## § 508
 <!-- {"label":"§ 508","id":"NOR40057890","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
+§ 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1 und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
 (2) Der Antrag nach Abs. 1 verbunden mit der ordentlichen Revision ist beim Prozeßgericht erster Instanz binnen vier Wochen einzubringen; die Frist beginnt mit der Zustellung des Berufungserkenntnisses zu laufen; sie kann nicht verlängert werden. Die §§ 464 Abs. 3 und 507 Abs. 6 sind sinngemäß anzuwenden.
 (3) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für stichhältig, so hat es seinen Ausspruch mit Beschluß abzuändern und auszusprechen, daß die ordentliche Revision doch nach § 502 Abs. 1 zulässig ist; dieser Beschluß ist kurz zu begründen (§ 500 Abs. 3 letzter Satz).
 (4) Erachtet das Berufungsgericht den Antrag nach Abs. 1 für nicht stichhältig, so hat es diesen samt der ordentlichen Revision mit Beschluß zurückzuweisen; hiebei kann sich das Berufungsgericht mit einem Hinweis auf die Begründung seines aufrechterhaltenen Ausspruchs begnügen, wonach die ordentliche Revision nicht zulässig ist. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
@@ -3796,7 +3795,7 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 - 4. wenn ein Antrag auf Bewilligung der Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Tagsatzung oder wegen Verstreichens der Frist zur Erhebung eines Rechtsmittels abgewiesen wurde;
 - 5. wenn über Prozeßkosten entschieden worden ist;
 - 6. wenn über die Aufhebung der Bestätigung der Vollstreckbarkeit entschieden worden ist (§ 7 Abs. 3 EO).
-(2) (Anm.: Aufgehoben durch Art. IV Z 107 lit. b BGBl. Nr. 135/1983)
+(2) Abs. 1 gilt nicht für die im § 502 Abs. 5 Z 3 bezeichneten Streitigkeiten.
 
 ## § 518
 <!-- {"label":"§ 518","id":"NOR40022202","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -4491,6 +4490,27 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (5) Art. II Z 51 und 52 (§§ 357, 359 ZPO) ist anzuwenden, wenn der Auftrag zur Gutachtenserstattung nach dem 31. Dezember 2002 erteilt worden ist.
 (6) Art. II Z 75 (§ 502 ZPO) und Art. III Z 5 und Z 6 (§§ 44 Abs. 1, 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung zweiter Instanz nach dem 31. Dezember 2002 liegt.
 (Anm.: Abs. 7 bis 10 betreffen andere Rechtsvorschriften)
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR40057970","since":"2005-01-01"} -->
+
+**Artikel XV**
+**Umsetzung von Gemeinschaftsrecht**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 64, 64a, 64b, 68, 70 und 71, RGBl. Nr. 113/1895)**
+Durch Art. II Z 3 bis 7 (§§ 64, 64a, 64b, 68, 70 und 71 ZPO) und Art. VII (Übermittlung von Anträgen auf Verfahrenshilfe im Anwendungsbereich der Richtlinie 2003/8/EG zur Verbesserung des Zugangs zum Recht bei Streitsachen mit grenzüberschreitendem Bezug durch Festlegung gemeinsamer Mindestvorschriften für die Prozesskostenhilfe in derartigen Streitsachen (Prozesskostenhilferichtlinie 2003/8/EG – PKH-RL)) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen über die Verfahrenshilfe in der Zivilprozessordnung (§§ 63ff ZPO) wird die Richtlinie des Rates 2003/8/EG zur Verbesserung des Zugangs zum Recht bei Streitsachen mit grenzüberschreitendem Bezug durch Festlegung gemeinsamer Mindestvorschriften für die Prozesskostenhilfe in derartigen Streitsachen umgesetzt. Durch Art. V Z 6 im Verein mit den geltenden Bestimmungen über den Datenschutz im Datenschutzgesetz 2000 wird die Richtlinie des Rates 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr umgesetzt.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40057971","since":"2005-01-01"} -->
+
+**Artikel XVI**
+**In-Kraft-Treten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 27, 64, 64a, 64b, 68, 70, 71, 72, 224, 502 und 517, RGBl. Nr. 113/1895)**
+(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
+(2) §§ 55 und 101 JN sowie §§ 27, 502 und 517 ZPO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist.
+(3) Art. II Z 3 bis 8 und 11 (§§ 64, 64a, 64b, 68, 70, 71, 72 und 224 ZPO) sowie Art. VI Z 3 (§ 45 RAO) treten mit 1. Dezember 2004 in Kraft. Der Inhalt der gewährten Begünstigungen richtet sich –
+mit Ausnahme des § 64 Abs. 1 Z 5 ZPO – ab diesem Zeitpunkt auch dann nach den Bestimmungen in der Fassung dieses Bundesgesetzes, wenn die Verfahrenshilfe schon vor dem In-Kraft-Treten bewilligt wurde. Die in § 64 Abs. 1 Z 5 ZPO genannte Begünstigung muss in einem solchen Fall ergänzend beantragt werden. § 72 ZPO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Datum der Entscheidung nach dem 30. November 2004 liegt.
+(Anm.: Abs. 4 und 5 betrifft andere Rechtsvorschrift)
+(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160147","since":"1983-05-01"} -->

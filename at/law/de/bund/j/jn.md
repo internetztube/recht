@@ -63,7 +63,7 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 
 § 7a. (1) In Rechtsstreitigkeiten über vermögensrechtliche Ansprüche, die vor die Gerichtshöfe erster Instanz gehören, entscheidet ein Mitglied des Gerichtes als Einzelrichter nach den Vorschriften für das Verfahren vor den Gerichtshöfen erster Instanz.
 (2) Übersteigt jedoch der Wert des Streitgegenstandes an Geld oder Geldeswert (§§ 54 bis 60) den Betrag von 50 000 Euro, so entscheidet der Senat, wenn dies eine der Parteien beantragt; diesen Antrag hat der Kläger in der Klage, der Beklagte in der Klagebeantwortung zu stellen; wird der Streitwert erst nachträglich über diesen Betrag erweitert, so kann der Antrag nicht mehr gestellt werden. Wird nachträglich der Streitwert vor dem Schluß der mündlichen Streitverhandlung auf oder unter diesen Betrag eingeschränkt oder der Antrag auf Senatsbesetzung mit Zustimmung des Gegners bis zu diesem Zeitpunkt zurückgezogen, so tritt an die Stelle des Senats der Vorsitzende oder das sonst in der Geschäftsverteilung bestimmte Mitglied dieses Senats.
-(3) Über die Führung des Firmenbuchs und gesellschaftsrechtliche Angelegenheiten, in Kraftloserklärungssachen, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
+(3) In Angelegenheiten der außerstreitigen Gerichtsbarkeit, über Anträge auf Erlassung von Zahlungsaufträgen im Mandatsverfahren und im Verfahren in Wechselstreitigkeiten, ferner über die Bestätigung der Vollstreckbarkeit und ihre Aufhebung sowie über Anträge auf Exekutionsbewilligung entscheidet beim Gerichtshof in erster Instanz jedenfalls der Einzelrichter.
 (4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
 
 ## § 8
@@ -387,8 +387,8 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40057866","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§. 43.
-(1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen (§ 243 Abs. 4 ZPO) oder ein bedingter Zahlungsbefehl (§ 448 ZPO) erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn
+**§. 43.**
+(1) Hält sich das angerufene Gericht aus anderen als den im §. 42 angeführten Gründen für unzuständig (§. 41, Absatz 2), so ist die Klage von amtswegen zurückzuweisen. Sobald jedoch über die Klage die Tagsatzung zur mündlichen Verhandlung bestimmt, die Beantwortung der Klage aufgetragen oder ein bedingter Zahlungsbefehl erlassen worden ist, kann sich das Gericht nur dann für unzuständig erklären, wenn
 - 1. der Beklagte rechtzeitig die Einrede des Fehlens der sachlichen oder örtlichen Zuständigkeit erhebt;
 - 2. der Umstand noch nicht geheilt ist (§ 104), daß entweder die inländische Gerichtsbarkeit fehlt oder das Gericht nach den Bestimmungen des gegenwärtigen Gesetzes selbst durch ausdrückliche Vereinbarung der Parteien für die betreffende Rechtssache nicht sachlich oder örtlich zuständig gemacht werden kann.
 (2) Dieser Ausspruch erfolgt mittels Beschluss.
@@ -428,28 +428,26 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40057867","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Zweiter Theil.
-Von der Gerichtsbarkeit in Streitsachen.
+**Zweiter Theil.**
+**Von der Gerichtsbarkeit in Streitsachen.**
 **Erster Abschnitt.**
-Bezirksgerichte.
-§. 49.
-(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
+**Bezirksgerichte.**
+**§. 49.**
+(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 10000Euro nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
 (2) Ohne Rücksicht auf den Wert des Streitgegenstandes gehören vor die Bezirksgerichte:
-- 1. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind;
-- 1a. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber diesem und der Mutter des Kindes gesetzlich obliegenden Pflichten;
-- 2. sonstige Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
-- 2a. Streitigkeiten über die eheliche Abstammung;
-- 2b. Streitigkeiten über die Scheidung, die Aufhebung oder die Nichtigerklärung einer Ehe oder über das Bestehen oder Nichtbestehen einer Ehe zwischen den Parteien;
-- 2c. die anderen aus dem gegenseitigen Verhältnis der Ehegatten oder aus dem Verhältnis zwischen Eltern und Kindern entspringenden Streitigkeiten.
+- 1. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber der Mutter des Kindes gesetzlich obliegenden Pflichten;
+- 2. Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt, mit Ausnahme der Angelegenheiten des gesetzlichen Unterhalts zwischen in gerader Linie verwandten Personen;
+- 2a. Streitigkeiten über die Scheidung, die Aufhebung oder die Nichtigerklärung einer Ehe oder über das Bestehen oder Nichtbestehen einer Ehe zwischen den Parteien;
+- 2b. die anderen aus dem gegenseitigen Verhältnis der Ehegatten entspringenden Streitigkeiten;
 - 3. Streitigkeiten über die Bestimmung oder Berichtungen von Grenzen unbeweglicher Güter, sowie Streitigkeiten über die Dienstbarkeit der Wohnung und über Ausgedinge;
 - 4. Streitigkeiten wegen Besitzstörung, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten thatsächlichen Besitzstandes gerichtet ist;
-- 5. alle Streitigkeiten aus Bestandverträgen über die im § 560 ZPO bezeichneten Sachen und mit ihnen in Bestand genommene bewegliche Sachen sowie aus genossenschaftlichen Nutzungsverträgen (§ 1 Abs. 1 Mietrechtsgesetz) und aus dem im § 1103 ABGB bezeichneten Vertrag über solche Sachen einschließlich der Streitigkeiten über die Eingehung, das Bestehen und die Auflösung solcher Verträge, die Nachwirkungen hieraus und wegen Zurückhaltung der vom Mieter oder Pächter eingebrachten oder der sonstigen dem Verpächter zur Sicherstellung des Pachtzinses haftenden Fahrnisse, schließlich Streitigkeiten zwischen wem immer über verbotene Ablösen (§ 27 Mietrechtsgesetz);
-- 6. (Anm.: Aufgehoben durch § 99 Z 2 lit. a, BGBl. Nr. 104/1985)
+- 5. alle Streitigkeiten aus Bestandverträgen über die im §560 ZPO bezeichneten Sachen und mit ihnen in Bestand genommene bewegliche Sachen sowie aus genossenschaftlichen Nutzungsverträgen (§1 Abs.1 Mietrechtsgesetz) und aus dem im §1103 ABGB bezeichneten Vertrag über solche Sachen einschließlich der Streitigkeiten über die Eingehung, das Bestehen und die Auflösung solcher Verträge, die Nachwirkungen hieraus und wegen Zurückhaltung der vom Mieter oder Pächter eingebrachten oder der sonstigen dem Verpächter zur Sicherstellung des Pachtzinses haftenden Fahrnisse, schließlich Streitigkeiten zwischen wem immer über verbotene Ablösen (§27 Mietrechtsgesetz);
+- 6. (Anm.: Aufgehoben durch §99 Z2 lit.a, BGBl. Nr.104/1985)
 - 7. Streitigkeiten zwischen Reedern, Schiffern, Flößern, Fuhrleuten oder Wirten und ihren Auftraggebern, Reisenden und Gästen über die aus diesen Verhältnissen entspringenden Verpflichtungen;
 - 8. Streitigkeiten wegen Viehmängel.
-(3) Die im Abs. 2 Z 1 bis 2c begründete Zuständigkeit besteht auch in Fällen, in denen der Rechtsstreit vom Rechtsnachfolger einer Partei oder von einer Person geführt wird, die kraft Gesetzes anstelle der ursprünglichen Person hiezu befugt ist.
-(4) Zum Wirkungskreise der Bezirksgerichte gehören auch die Verfügungen über gerichtliche Aufkündigungen von Bestandverträgen über die in Z 5 bezeichneten Gegenstände, die Erlassung von Aufträgen zur Übernahme solcher Bestandgegenstände und die Aufnahme der Seeverklarung.
-(5) (Anm.: idF des Art. IV Z 3 BGBl. Nr. 280/1978 aufgehoben durch Art. I, Z 1, lit. e, BGBl. Nr. 70/1985.)
+(3) Die im Abs.2 Z1 bis 2b begründete Zuständigkeit besteht auch in Fällen, in denen der Rechtsstreit vom Rechtsnachfolger einer Partei oder von einer Person geführt wird, die kraft Gesetzes anstelle der ursprünglichen Person hiezu befugt ist.
+(4) Zum Wirkungskreise der Bezirksgerichte gehören auch die Verfügungen über gerichtliche Aufkündigungen von Bestandverträgen über die in Z5 bezeichneten Gegenstände, die Erlassung von Aufträgen zur Übernahme solcher Bestandgegenstände und die Aufnahme der Seeverklarung.
+(5) (Anm.: idF des Art.IV Z3 BGBl. Nr.280/1978 aufgehoben durch Art.I, Z1, lit.e, BGBl. Nr.70/1985.)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020829","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -502,8 +500,7 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 - 2. sie von mehreren Parteien oder gegen mehrere Parteien erhoben werden, die Streitgenossen nach § 11 Z 1 ZPO sind.
 (2) Wird der gleiche Anspruch durch oder gegen mehrere Personen geltend gemacht, denen der Anspruch solidarisch zusteht oder für den sie solidarisch haften, so richtet sich der Wert nach der Höhe des einfachen Anspruchs.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist der Gesamtbetrag der noch unberichtigten Kapitalsforderung maßgebend.
-(4) In Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen, in Geld bestehenden Anspruch gegen eine Partei klagsweise geltend macht, gilt, wenn der begehrte Geldbetrag niedriger ist, der Betrag von 4 500 Euro als Streitwert.
-(5) Die Abs. 1 bis 4 sind auch für die Besetzung des Gerichts (§ 7a), die Zulässigkeit von Rechtsmitteln und die Berufungsgründe (§ 501 ZPO) maßgebend.
+(4) Die Abs. 1 bis 3 sind auch für die Besetzung des Gerichts (§ 7a), die Zulässigkeit von Rechtsmitteln und die Berufungsgründe (§ 501 ZPO) maßgebend.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40021754","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -641,7 +638,7 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR40057869","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§ 49 Abs. 2 Z 2 und 2 c sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
+§ 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (Abs. 2 Z 2 und 2b sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40046890","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
@@ -846,6 +843,12 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 
 **Klagen aus dem Eheverhältnis.**
 §100. Das im §76 Abs.1 bezeichnete Gericht ist auch für andere Klagen wegen nicht rein vermögensrechtlicher Streitigkeiten aus dem Eheverhältnis zuständig.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR40057870","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+**Klagen aus CMR**
+§ 101. Für Rechtstreitigkeiten aus einer Beförderung, die dem Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im Internationalen Straßengüterverkehr (CMR) unterliegt, ist auch das Gericht zuständig, in dessen Sprengel der Ort der Übernahme des Gutes oder der für die Ablieferung des Gutes vorgesehene Ort liegt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12020891","since":"1898-01-01"} -->
@@ -1094,6 +1097,17 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 
 **Mehrheit von Bezirksgerichten an einem Orte.**
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40057871","since":"2005-01-01"} -->
+
+**Artikel XVI**
+**In-Kraft-Treten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu den §§ 55 und 101, RGBl. Nr. 111/1895)**
+(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
+(2) §§ 55 und 101 JN sowie §§ 27, 502 und 517 ZPO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 bei Gericht eingelangt ist.
+(Anm.: Abs. 3 bis Abs. 5 betreffen andere Rechtsvorschriften)
+(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160152","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
