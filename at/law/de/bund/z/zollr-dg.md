@@ -35,14 +35,14 @@ language_status: "official"
 (4) Soweit die Anwendung von Bestimmungen des Zollrechts von Wertgrenzen abhängig ist, ist als Wert der Rechnungspreis unter Abzug von Rabatten und Skonti, in Ermangelung eines solchen Preises der Zollwert maßgebend.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12057413","since":"1999-01-01","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 2a","id":"NOR40018967","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 § 2a. (1) Für sonstige Eingangsabgaben gelten diejenigen zollrechtlichen Vorschriften nicht, denen zufolge eine Zollschuld
 - a) im Anwendungsgebiet entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld in einem anderen Mitgliedstaat befindet, oder
 - b) in einem anderen Mitgliedstaat entsteht oder erhoben wird, obwohl sich die Ware bei Entstehen der Zollschuld im Anwendungsgebiet befindet.
 (2) In Fällen des Abs. 1 Buchstabe b sind die übrigen zollrechtlichen Vorschriften für die sonstigen Eingangsabgaben mit der Maßgabe anzuwenden, daß eine in einem anderen Mitgliedstaat entstandene Zollschuld im selben Zeitpunkt als im Anwendungsgebiet entstanden gilt.
 (3) Bestimmungen über die Amtshilfe werden durch die vorstehenden Absätze nicht berührt.
-(4) In den Fällen des Abs. 1 kann der nach Art. 2 Abs. 3 des Beschlusses des Rates vom 31. Oktober 1994 über das System der Eigenmittel der Europäischen Gemeinschaften an Erhebungskosten von den Mitgliedstaaten einzubehaltende Betrag von 10% der Eigenmittel auf die am Zollverfahren beteiligten Mitgliedstaaten aufgeteilt werden. Bei den dazu mit anderen Mitgliedstaaten zu treffenden Verwaltungsabsprachen ist für das Ausmaß der Aufteilung auf den im Anwendungsgebiet entstehenden Verwaltungsaufwand Bedacht zu nehmen.
+(4) In den Fällen des Abs. 1 kann der nach Artikel 2 Abs. 3 des Beschlusses des Rates vom 29. September 2000 über das System der Eigenmittel der Europäischen Gemeinschaften, ABl. EG Nr. L 253 vom 7. Oktober 2000, S 42, an Erhebungskosten von den Mitgliedstaaten einzubehaltende Betrag von 25% der Eigenmittel auf die am Zollverfahren beteiligten Mitgliedstaaten aufgeteilt werden. Bei den dazu mit anderen Mitgliedstaaten zu treffenden Verwaltungsabsprachen ist für das Ausmaß der Aufteilung auf den im Anwendungsgebiet entstehenden Verwaltungsaufwand Bedacht zu nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12053807","since":"1995-01-01"} -->
@@ -53,26 +53,26 @@ language_status: "official"
 (3) Im Gebiet der im Abs. 1 genannten Ortsgemeinden bleiben die bisherigen staatsvertraglichen Regelungen über den Zollausschluß und die Anwendung des in der Bundesrepublik Deutschland geltenden Zollrechts insoweit unberührt, als sie nicht durch den Beitritt überholt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12056523","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40018968","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Begriffsbestimmungen
 § 4. (1) Die im Artikel 4 ZK enthaltenen Begriffsbestimmungen gelten auch in den nicht unmittelbar den Zollkodex betreffenden Bestimmungen des Zollrechts.
 (2) Im übrigen bedeutet im Zollrecht
-- 1. „Abfertigung'' die Gesamtheit der Amtshandlungen bei der Überführung von Waren in ein Zollverfahren oder bei der Erfüllung der Förmlichkeiten für die Wiederausfuhr von Waren im normalen Verfahren nach den Artikeln 62 bis 75 ZK oder in einem nach Artikel 76 Abs. 1 Buchstabe a oder b ZK vereinfachten Verfahren;
-- 2. „Bemessungsgrundlage'' alle für die Ermittlung eines Einfuhr- oder Ausfuhrabgabenbetrages erforderlichen Grundlagen, wie Menge, Beschaffenheit, Zollsatz, Ursprung oder Zollwert;
-- 3. „Besitz'' jegliche Form der Innehabung einer Ware;
-- 4. „Binnengrenze'' die Bundesgrenze gegen über Mitgliedstaaten, im Fall der im § 3 Abs. 1 genannten Ortsgemeinden jedoch die Grenze des Gebietes dieser Ortsgemeinden gegenüber dem Anwendungsgebiet;
-- 5. „Bürgschaft'' eine Garantie im Sinn des § 880a ABGB;
-- 6. „Drittstaat'' einen Staat, der nicht Mitgliedstaat ist;
-- 7. „Mitgliedstaat'' einen Staat, der der Europäischen Union angehört;
-- 8. „normaler Wohnsitz'' oder „gewöhnlicher Wohnsitz'' jenen Wohnsitz (§ 26 der Bundesabgabenordnung) einer natürlichen Person, an dem diese wegen persönlicher und beruflicher Bindungen oder - im Falle einer Person ohne berufliche Bindungen - wegen persönlicher Bindungen, die enge Beziehungen zwischen der Person und dem Wohnort erkennen lassen, gewöhnlich, das heißt während mindestens 185 Tagen im Kalenderjahr, wohnt. Jedoch gilt als gewöhnlicher Wohnsitz einer Person, deren berufliche Bindungen an einem anderen Ort als dem ihrer persönlichen Bindungen liegen und die daher veranlaßt ist, sich abwechselnd an verschiedenen Orten innerhalb und außerhalb des Zollgebiets der Gemeinschaft aufzuhalten, der Ort ihrer persönlichen Bindungen, sofern sie regelmäßig dorthin zurückkehrt. Die letztere Voraussetzung entfällt, wenn sich die Person im Zollgebiet der Gemeinschaft zur Ausführung eines Auftrags von bestimmter Dauer aufhält. Der Universitäts- und Schulbesuch hat keine Verlegung des gewöhnlichen Wohnsitzes zur Folge;
-- 9. „Voraussetzungen'' je nach dem Zusammenhang auch eine Bedingung oder eine Auflage;
-- 10. „Ware'' jede bewegliche körperliche Sache, einschließlich des elektrischen Stroms;
-- 11. „Zollgrenze'' die Bundesgrenze gegenüber Drittstaaten;
-- 12. „Zollorgane'' die Organe der Zollverwaltung, soweit sie in Vollziehung des Zollrechts oder in Ausübung der Dienstaufsicht oder Fachaufsicht bei der Vollziehung des Zollrechts tätig werden;
-- 13. „Zollstelle'' ein Hauptzollamt, ein Zollamt, eine Zweigstelle eines Zollamtes oder einen Zollposten;
-- 14. „Zollzuwiderhandlung'' jedes Handeln entgegen dem Zollrecht sowie jedes Unterlassen eines zollrechtlich gebotenen Handelns und den Versuch einer solchen Handlung oder Unterlassung.
-(3) Den Zollorganen sind Organe der Zollverwaltungen anderer Mitgliedstaaten gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, daß das ausländische Zollorgan in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
+- 1. „Abfertigung” die Gesamtheit der Amtshandlungen bei der Überführung von Waren in ein Zollverfahren oder bei der Erfüllung der Förmlichkeiten für die Wiederausfuhr von Waren im normalen Verfahren nach den Artikeln 62 bis 75 ZK oder in einem nach Artikel 76 Abs. 1 Buchstabe a oder b ZK vereinfachten Verfahren;
+- 2. „Bemessungsgrundlage” alle für die Ermittlung eines Einfuhr- oder Ausfuhrabgabenbetrages erforderlichen Grundlagen, wie Menge, Beschaffenheit, Zollsatz, Ursprung oder Zollwert;
+- 3. „Besitz” jegliche Form der Innehabung einer Ware;
+- 4. „Binnengrenze” die Bundesgrenze gegen über Mitgliedstaaten, im Fall der im § 3 Abs. 1 genannten Ortsgemeinden jedoch die Grenze des Gebietes dieser Ortsgemeinden gegenüber dem Anwendungsgebiet;
+- 5. „Bürgschaft” eine Garantie im Sinn des § 880a ABGB;
+- 6. „Drittstaat” einen Staat, der nicht Mitgliedstaat ist;
+- 7. „Mitgliedstaat” einen Staat, der der Europäischen Union angehört;
+- 8. „normaler Wohnsitz” oder „gewöhnlicher Wohnsitz” jenen Wohnsitz (§ 26 der Bundesabgabenordnung) einer natürlichen Person, an dem diese wegen persönlicher und beruflicher Bindungen oder - im Falle einer Person ohne berufliche Bindungen - wegen persönlicher Bindungen, die enge Beziehungen zwischen der Person und dem Wohnort erkennen lassen, gewöhnlich, das heißt während mindestens 185 Tagen im Kalenderjahr, wohnt. Jedoch gilt als gewöhnlicher Wohnsitz einer Person, deren berufliche Bindungen an einem anderen Ort als dem ihrer persönlichen Bindungen liegen und die daher veranlaßt ist, sich abwechselnd an verschiedenen Orten innerhalb und außerhalb des Zollgebiets der Gemeinschaft aufzuhalten, der Ort ihrer persönlichen Bindungen, sofern sie regelmäßig dorthin zurückkehrt. Die letztere Voraussetzung entfällt, wenn sich die Person im Zollgebiet der Gemeinschaft zur Ausführung eines Auftrags von bestimmter Dauer aufhält. Der Universitäts- und Schulbesuch hat keine Verlegung des gewöhnlichen Wohnsitzes zur Folge;
+- 9. „Voraussetzungen” je nach dem Zusammenhang auch eine Bedingung oder eine Auflage;
+- 10. „Ware” jede bewegliche körperliche Sache, einschließlich des elektrischen Stroms;
+- 11. „Zollgrenze” die Bundesgrenze gegenüber Drittstaaten;
+- 12. „Zollorgane” die Organe der Zollverwaltung, soweit sie in Vollziehung des Zollrechts oder in Ausübung der Dienstaufsicht oder Fachaufsicht bei der Vollziehung des Zollrechts tätig werden;
+- 13. „Zollstelle” ein Hauptzollamt, ein Zollamt, eine Zweigstelle eines Zollamtes oder einen Zollposten;
+- 14. „Zollzuwiderhandlung” jedes Handeln entgegen dem Zollrecht sowie jedes Unterlassen eines zollrechtlich gebotenen Handelns und den Versuch einer solchen Handlung oder Unterlassung.
+(3) Den Zollorganen sind Organe ausländischer Zollverwaltungen gleichgestellt, wenn sie im Rahmen gemeinschaftlicher Austausch- oder Ausbildungsprogramme Dienststellen der österreichischen Zollverwaltung zugeteilt sind. Eine solche Zuteilung ist nur zulässig, wenn gewährleistet ist, daß das ausländische Zollorgan in der Lage ist, alle Rechte und Pflichten eines österreichischen Zollorganes wahrzunehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12053809","since":"1995-01-01"} -->
@@ -431,12 +431,6 @@ Zu Art. 4 Nr. 19 ZK
 (2) Im Sinn von Artikel 5 Abs. 5 ZK hat der direkte Vertreter durch eine schriftliche Vollmacht und der indirekte Vertreter durch einen schriftlichen Auftrag seine Vertretungsmacht nachzuweisen, wenn sie nicht amtsbekannt ist oder für den betreffenden Vertreter eine abweichende gesetzliche Regelung gilt. Für die indirekte Vertretung zur Abgabe einer Anmeldung genügt die Glaubhaftmachung der Vertretungsmacht durch Vorlage der auf den Vertretenen lautenden Frachtpapiere und sonstigen die Waren betreffenden Papiere.
 (3) Personen, die im Rahmen eines Unternehmens zur Besorgung von Geschäften eingesetzt sind, mit denen gewöhnlich auch Abfertigungen verbunden sind, gelten ohne Vorliegen einer schriftlichen Vollmacht als zur Vertretung des Unternehmens bei der Abfertigung bevollmächtigt und befugt; das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wußte oder vernünftigerweise wissen mußte.
 
-## § 38a
-<!-- {"label":"§ 38a","id":"NOR12054546","since":"1995-08-01"} -->
-
-Zu Art. 8 und 9 ZK
-§ 38a. Die Rücknahme begünstigender Entscheidungen gemäß Artikel 8 ZK und der Widerruf oder die Änderung solcher Entscheidungen gemäß Artikel 9 ZK ist nur innerhalb eines Jahres ab Kenntnisnahme der Zollbehörden von der Verwirklichung des Tatbestandes zulässig, es sei denn, die Entscheidung ist durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Tat herbeigeführt oder sonstwie erschlichen worden.
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12054547","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
 
@@ -484,21 +478,14 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 
 § 46. Der Bundesminister für Finanzen hat mit Verordnung die Vorschriften für die Verwaltung von Zollkontingenten und Zollplafonds im Sinn des Artikels 20 Abs. 5 ZK sowie für die Verwaltung der Einfuhrüberwachung bestimmter Waren, die einer zolltariflichen Überwachungsmaßnahme unterliegen, festzulegen. Dabei sind die Vorgangsweise in anderen Mitgliedstaaten und die Grundsätze der Zweckmäßigkeit und Sparsamkeit sowie die Erfordernisse der Datenverarbeitung zu beachten. In der Verordnung können besondere Anzeigepflichten, die vor der Anmeldung zu erfüllen sind, festgelegt werden.
 
-## § 47
-<!-- {"label":"§ 47","id":"NOR12056532","since":"1998-01-01"} -->
-
-Zu Art. 21 ZK
-§ 47. (1) Für die Bewilligung einer zolltariflichen Abgabenbegünstigung ist das Hauptzollamt jener Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
-(2) Der Bundesminister für Finanzen kann jedoch durch Verordnung vorsehen, daß die Bewilligung mit der Annahme der Anmeldung erteilt wird, wenn das Vorliegen der Voraussetzungen für diese Begünstigung durch eine Bescheinigung einer fachlich oder rechtlich hiefür in Betracht kommenden Behörde oder sonstigen Einrichtung einer Körperschaft öffentlichen Rechts nachgewiesen wird; fällt diese Behörde in den Aufgabenbereich eines anderen Bundesministers, so hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit diesem Bundesminister zu erlassen. Der Bundesminister für Finanzen kann weiters durch Verordnung vorsehen, daß die Bewilligung gleichzeitig mit der Annahme der Anmeldung erteilt wird, wenn für die Bewilligung nach Abs. 1 keine besonderen Ermittlungen erforderlich sind und die Waren der Lizenzpflicht nach dem agrarischen Marktordnungsrecht unterliegen.
-
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12054550","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 48","id":"NOR40018974","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-Zu Art. 27 ZK
-§ 48. (1) Soweit für die Anwendung der Präferenzregeln die buchmäßige Trennung vorzunehmen ist oder die Ausstellung von Präferenznachweisen zugelassenen Personen (ermächtigten Ausführern) überlassen werden kann, ist für die Erteilung der diesbezüglichen Bewilligung das Hauptzollamt jener Finanzlandesdirektion zuständig, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
+**Zu Art. 27 ZK**
+§ 48. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 61/2001)
 (2) Wer Papiere im Sinn des Artikels 216 ZK ausfertigt und dadurch bewirkt, daß eine Zollschuld entsteht, hat dies der Zollstelle mit der Ausfuhranmeldung der betreffenden Waren, bei späterer Ausfertigung unverzüglich anzuzeigen.
 (3) Präferenznachweise und Anträge auf deren Erteilung sind von den Stempelgebühren befreit.
-(4) Österreichische Präferenznachweise, für die bestimmte Vordrucke erforderlich sind, sind nur auf Vordrucken gültig, welche von der Österreichischen Staatsdruckerei hergestellt worden sind. Der Bundesminister für Finanzen kann jedoch auch anderen Druckereien, welche die entsprechenden Vorschriften der Zollpräferenzmaßnahmen erfüllen, eine Bewilligung zur Herstellung der Vordrucke erteilen.
+(4) Österreichische Präferenznachweise, für die bestimmte Vordrucke erforderlich sind, sind nur auf Vordrucken gültig, welche von Druckereien auf Grund einer Bewilligung des Bundesministers für Finanzen hergestellt werden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053853","since":"1995-01-01"} -->
@@ -535,24 +522,24 @@ Zu Art. 57 ZK
 § 53. Handelt es sich bei Waren im Sinn des Artikels 57 ZK um herrenloses Gut, so sind die Waren nach den Vorschriften des § 51 Abs. 2 zu verwerten. Der § 18 des Finanzstrafgesetzes ist in diesen Fällen nicht anzuwenden. Die Veräußerung anderer Waren im Sinn des Artikels 57 ZK ist nur zulässig, wenn dies in anderen bundesgesetzlichen Vorschriften eingeräumt ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12056536","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 54","id":"NOR40018975","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 60 ZK
-§ 54. (1) Die Zuständigkeit der Zollstellen bestimmt sich in sachlicher Hinsicht nach dem Abgabenverwaltungsorganisationsgesetz, in örtlicher Hinsicht nach diesem Bundesgesetz und, sofern keine andere Regelung getroffen ist, nach § 69 BAO.
+§ 54. (1) Für Bewilligungen und Zulassungen, sofern sie nicht durch Annahme der Anmeldung erteilt werden oder als erteilt gelten, ist das Hauptzollamt zuständig, in dessen Bereich der Antragsteller einen Wohnsitz oder seinen Sitz hat.
 (2) Soweit sich die örtliche Zuständigkeit nach dem Wohnsitz oder Sitz richtet, ist mangels eines solchen Wohnsitzes oder Sitzes im Anwendungsgebiet das Hauptzollamt Innsbruck zuständig. In den Fällen des § 87 Abs. 3 ist jedoch das als erstes befaßte Hauptzollamt zuständig.
 (3) Wird der Antrag auf Erteilung eines Präferenznachweises erst nach Ausfuhr der Ware, auf die sich dieser Nachweis bezieht, gestellt, so kann das mit der Sache befaßte Zollamt den Antrag an ein anderes dem Wohnsitz (Sitz) des Ausführers oder der Betriebsstätte, aus der die ausgeführte Ware stammt, nähergelegenes sachlich zuständiges Zollamt weiterleiten, sofern dies zur Vereinfachung oder Beschleunigung des Verfahrens zweckdienlich ist und nicht überwiegende Interessen des Antragstellers entgegenstehen. Der Antragsteller ist von der Weiterleitung zu verständigen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12056537","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 54a","id":"NOR40018976","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 61 ZK
 § 54a. (1) Soweit der Inhalt der schriftlich oder mit Mitteln der Datenverarbeitung abgegebenen Anmeldung nicht bereits durch die Durchführungsbestimmungen zum Zollkodex festgelegt ist, hat der Bundesminister für Finanzen diese Festlegung mit Verordnung zu treffen; dabei hat er auch die für eine automationsunterstützte Bearbeitung notwendigen Codes zu bestimmen.
 (2) Zur Bezeichnung von am Zollverfahren beteiligten Personen (Anmelder, Versender, Empfänger, Aussteller von Unterlagen ua.) können Zollbeteiligten-Identifikationsnummern festgelegt werden. Das Hauptzollamt Innsbruck hat über die festgelegten Zollbeteiligten-Identifikationsnummern eine Datenbank zu führen.
 (3) Jedermann, der ein zollrechtliches Interesse glaubhaft macht, eine Zollbeteiligten-Identifikationsnummer im Zollverfahren zu benötigen, kann beim Hauptzollamt Innsbruck beantragen, daß eine solche für ihn oder für eine andere am Zollverfahren beteiligte Person festgelegte Nummer bekanntgegeben wird. Der Antrag hat Name/Firma und Anschrift der Person zu enthalten, deren Nummer bekanntgegeben werden soll. Über die Zollbeteiligten-Identifikationsnummer ist dem Antragsteller eine Bestätigung zu erteilen.
-(4) Die Verordnung nach Abs. 1 ist in der Form kundzumachen, daß die Verordnung in die durch die Durchführungsbestimmungen zum Zollkodex festgelegten Texte eingearbeitet, druckmäßig aber von diesen unterschieden wird und der gemeinsame Text beim Bundesministerium für Finanzen, bei den Finanzlandesdirektionen, bei den Zollämtern sowie bei den Kammerdirektionen der Wirtschaftskammern zur Einsichtnahme aufgelegt wird. Außerdem hat eine Kundmachung über elektronische Medien zu erfolgen, sobald die technischen Voraussetzungen hiefür gegeben sind.
+(4) Die Verordnung nach Abs. 1 ist in der Form kundzumachen, dass die Verordnung in die durch die Durchführungsbestimmungen zum Zollkodex festgelegten Texte eingearbeitet, druckmäßig aber von diesen unterschieden wird und der gemeinsame Text beim Bundesministerium für Finanzen, bei den Finanzlandesdirektionen, bei den Zollämtern sowie bei den Kammerdirektionen der Wirtschaftskammern zur Einsichtnahme aufgelegt wird. Außerdem hat eine Kundmachung über elektronische Medien zu erfolgen. Verordnungen, mit denen die genannte Verordnung geändert wird, sind in der Form kundzumachen, dass die Stammfassung mit dem geänderten Wortlaut aufgelegt bzw. über elektronische Medien kundgemacht wird.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40018977","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40018978","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 § 55. (1) Der Bundesminister für Finanzen hat unter Anordnung von dem Stand der Datentechnik entsprechenden Maßnahmen zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage von Informatikverfahren (Artikel 4a ZK-DVO) durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
 - 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern),
@@ -585,16 +572,13 @@ Zu Art. 66 ZK
 § 58. Wenn Waren dem Anmelder aus den in Artikel 75 ZK angeführten Gründen nicht überlassen werden können, gilt § 51 sinngemäß, sofern keine andere zollrechtliche Verfügung über die Waren zulässig ist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12056573","since":"1999-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 59","id":"NOR40018979","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 76 ZK
-§ 59. (1) Für die Erteilung der Bewilligung im Sinn des Art. 76 Abs. 1 ZK ist das Zollamt zuständig, bei dem die Waren in das betreffende Zollverfahren übergeführt werden.
-(2) Das Hauptzollamt kann jedoch zur Vereinfachung des Verfahrens auf Antrag bewilligen, daß für alle in einem Kalendermonat in ein Zollverfahren übergeführten Sendungen nachträglich gesammelt eine ergänzende globale Anmeldung (Sammelanmeldung) abgegeben wird.
-(3) Elektrische Energie und Wasser sind, sofern nicht im Hinblick auf den Entfall der Erhebung von Abgaben und der anderweitigen Erfüllung sonstiger Verpflichtungen Ausnahmen zugelassen werden, mit Sammelanmeldung anzumelden.
-(4) Zuständig ist in den Fällen des Abs. 2 jeweils das Hauptzollamt, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
-(5) Sammelanmeldungen nach Abs. 2 sind bis zum 12. Tag des folgenden Kalendermonats beim Hauptzollamt abzugeben, das die Bewilligung erteilt hat. Die Abgabe der Sammelanmeldung kann in einem nach § 55 zugelassenen Informatikverfahren erfolgen. In der Sammelanmeldung hat der Inhaber der Bewilligung die Einfuhr- oder Ausfuhrabgaben selbst zu berechnen und den berechneten Betrag innerhalb der nach § 77 bestimmten Frist zu entrichten. Ebenso hat er solche Abgaben, die im Rahmen eines ihm bewilligten vereinfachten Verfahrens zu vergüten sind, selbst zu berechnen. Der Sammelanmeldung sind alle für die Überführung der Waren in das betreffende Zollverfahren notwendigen Unterlagen anzuschließen, soweit sie nicht schon vorher einer Zollstelle vorgelegt worden sind; in der Bewilligung kann aber auf die Vorlage einzelner Urkunden verzichtet und dem Inhaber der Bewilligung aufgetragen werden, auf diesen Urkunden die notwendigen Eintragungen selbst vorzunehmen und die Urkunden bei sich aufzubewahren oder einer anderen Behörde zu übermitteln.
-(6) In einer Bewilligung, die zur Verpflichtung zur Selbstberechnung führt, kann zur Vereinfachung des Verfahrens auf Antrag zugelassen werden, daß auch Abgaben, die im Zusammenhang mit diesem Zollverfahren anfallen und keine Eingangs- oder Ausgangsabgaben sind, im Weg der Selbstberechnung erhoben werden.
-(7) In den Fällen der Selbstberechnung nach Abs. 5 oder 6 ist ein Bescheid nach § 201 der Bundesabgabenordnung nicht zu erlassen, wenn der Inhaber der Bewilligung von sich aus die Unrichtigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung spätestens anläßlich der darauffolgenden Sammelanmeldung berücksichtigt.
+§ 59. (1) In Bewilligungen für vereinfachte Anmeldeverfahren oder Anschreibeverfahren kann zugelassen werden, dass die ergänzenden Anmeldungen als globale Anmeldung für alle in einem Kalendermonat in ein Zollverfahren übergeführte Waren gesammelt abgegeben werden (Sammelanmeldung).
+(2) Sammelanmeldungen sind bis zum 12. Tag des folgenden Kalendermonats dem Hauptzollamt abzugeben, das die Bewilligung erteilt hat. Die Abgabe der Sammelanmeldung kann in einem nach § 55 zugelassenen Informatikverfahren erfolgen. In der Sammelanmeldung hat der Inhaber der Bewilligung die Einfuhr- oder Ausfuhrabgaben selbst zu berechnen und den berechneten Betrag innerhalb der nach § 77 bestimmten Frist zu entrichten. Ebenso hat er solche Abgaben, die im Rahmen eines ihm bewilligten vereinfachten Verfahrens zu vergüten sind, selbst zu berechnen.
+(3) In einer Bewilligung, die zur Verpflichtung zur Selbstberechnung führt, kann zur Vereinfachung des Verfahrens auf Antrag zugelassen werden, dass auch Abgaben und sonstige Geldleistungen, die im Zusammenhang mit diesem Zollverfahren anfallen und keine Eingangs- oder Ausgangsabgaben sind, im Weg der Selbstberechnung erhoben werden.
+(4) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Inhaber der Bewilligung zur Sammelanmeldung von sich aus die Unrichtigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung spätestens anlässlich der darauffolgenden Sammelanmeldung berücksichtigt.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12053864","since":"1995-01-01"} -->
@@ -609,10 +593,10 @@ Zu Art. 76 ZK
 § 61. Der Übertragung von Rechten und Pflichten nach Artikel 90 ZK ist zuzustimmen, wenn der Übernehmer dieselben Voraussetzungen erfüllt wie der Inhaber des Zollverfahrens mit wirtschaftlicher Bedeutung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12056540","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 62","id":"NOR40018980","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 91, 97 und 163 ZK
-§ 62. (1) Das im Artikel 91 Abs. 2 Buchstabe e ZK genannte Übereinkommen gilt nicht im Anwendungsgebiet; Versandscheine auf dem dort genannten Vordruck 302 sind jedoch zulässig, wenn der Versender oder der Empfänger eine in einem anderen Mitgliedstaat eingerichtete Stelle ausländischer Streitkräfte ist.
+§ 62. (1) (Anm.: aufgehoben durch BGBl. I Nr. 61/2001)
 (2) Vereinfachungen im Sinn des Artikels 97 Abs. 2 Buchstabe a ZK können vom Bundesminister für Finanzen insoweit getroffen werden, als der Bundesminister für Finanzen gemäß Artikel 66 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zum Abschluß von Staatsverträgen bevollmächtigt ist. Wenn eine solche Vereinbarung nur für bestimmte Hauptverpflichtete gilt, hat eine entsprechende Entscheidung zu ergehen.
 (3) Im Sinn des Artikels 97 Abs. 2 Buchstabe b ZK
 - 1. genügt für das Versandverfahren von einer österreichischen Zollstelle in den inländischen Betrieb einer Person, die befugt ist, Waren durch Anschreibung in ein Zollverfahren zu überführen, die Abgabe einer Ausfertigung eines Begleitpapiers, in dem die Menge und Art der Waren angeführt und auf das vereinfachte Verfahren hingewiesen ist; der Inhaber der Bewilligung des vereinfachten Verfahrens gilt als Hauptverpflichteter;
@@ -623,12 +607,10 @@ Zu Art. 91, 97 und 163 ZK
 - 6. kann der Bundesminister für Finanzen das vereinfachte gemeinschaftliche Versandverfahren für den Eisenbahn- oder Großbehälterverkehr auf nicht erfaßte Fälle des Eisenbahnverkehrs ausdehnen, wenn die vollständige Überprüfbarkeit durch Maßnahmen des Eisenbahnunternehmens gewährleistet ist.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12056541","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 63","id":"NOR40018981","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Zu Art. 100 ZK
-§ 63. (1) Für die Bewilligung eines Zollagers ist zuständig
-- a) bei Zollagern des Typs A, B oder C das Hauptzollamt der Finanzlandesdirektion, in deren Bereich das Zollager gelegen ist,
-- b) bei Zollagern des Typs D und E sowie bei Zollagern des Typs A, B oder C mit Lagerstätten, die nicht nur im Bereich einer Finanzlandesdirektion gelegen sind, das Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat.
+§ 63. (1) Für die Bewilligung eines Zolllagers des Typs A, B oder C mit Lagerstätten nur im Bereich einer Finanzlandesdirektion oder eines Verwahrungslagers ist das Hauptzollamt zuständig, in dessen Bereich das Lager gelegen ist.
 (2) Das Zollager ist so zu betreiben, daß es vom Lagerhalter außerhalb der Betriebszeiten unter Verschluß gehalten wird; die Zollstelle ist befugt, zusätzlich Zollverschlüsse anzubringen.
 (3) Abweichend vom Abs. 2 ist der Betrieb eines Zollagers ohne Verschluß zu bewilligen, wenn es sich um Zollager des Typs D oder E handelt oder
 - 1. wegen der Art der Waren oder der Form der Lagerung kein Bedarf für einen Verschluß besteht, oder
@@ -641,12 +623,6 @@ Zu Art. 100 ZK
 **Zu Art. 103 ZK**
 § 64. Der Übertragung der Rechte und Pflichten des Lagerhalters auf eine andere Person ist zuzustimmen, wenn diese andere Person dieselben Voraussetzungen erfüllt wie der Lagerhalter.
 
-## § 65
-<!-- {"label":"§ 65","id":"NOR12053869","since":"1995-01-01"} -->
-
-Zu Art. 116, 132, 138 und 147 ZK
-§ 65. Für die Bewilligung einer aktiven Veredelung im Sinn des Artikels 116 ZK, einer Umwandlung im Sinn des Artikels 132 ZK, einer vorübergehenden Verwendung im Sinn des Artikels 138 ZK oder einer passiven Veredelung im Sinn des Artikels 147 ZK ist im vereinfachten Verfahren die als erste befaßte Zollstelle zuständig, im übrigen das Hauptzollamt der Finanzlandesdirektion, in deren Bereich der Antragsteller seinen Wohnsitz oder Sitz hat.
-
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40018982","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
 
@@ -658,11 +634,11 @@ Zu Art. 167 bis 181 ZK
 (5) Waren, deren Lagerung eine besondere Beaufsichtigung oder deren Behandlung eine besondere Fachkunde erfordert, bei denen die Gefahr einer Selbstentzündung oder Explosion besteht oder die durch Verbreitung starker Gerüche oder auf andere Weise für Menschen, für die übrigen Waren oder für die Umwelt schädigend sein können, sowie Gifte dürfen nur dann in eine Freizone oder in ein Freilager verbracht werden, wenn darin die dazu erforderlichen besonderen Einrichtungen für die Aufnahme solcher Waren vorhanden sind.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12053871","since":"1995-01-01"} -->
+<!-- {"label":"§ 67","id":"NOR40018983","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-Zu Art. 182 ZK
+**Zu Art. 182 ZK**
 § 67. (1) Ist für die Wiederausfuhr eine Zollanmeldung erforderlich (Art. 841 ZK-DVO), gelten die bei der Ausfuhr anwendbaren Bestimmungen über die Anmeldung sinngemäß.
-(2) Die Aufgabe von Nichtgemeinschaftswaren zugunsten der Staatskasse, das ist im Anwendungsgebiet die Republik Österreich, im Sinn des Artikels 182 Abs. 1 dritter Gedankenstrich ZK bedarf der Annahme durch die Zollstelle; dadurch erwirbt der Bund originär Eigentum an den Waren. Die Annahme ist nur zulässig, wenn die Verwertung der Waren nach § 51 Abs. 3 möglich erscheint.
+(2) Die Aufgabe von Nichtgemeinschaftswaren zugunsten der Staatskasse, das ist im Anwendungsgebiet die Republik Österreich, im Sinn des Artikels 182 Abs. 1 dritter Gedankenstrich ZK bedarf der Annahme durch die Zollstelle; dadurch erwirbt der Bund originär Eigentum an den Waren. Die Annahme ist nur zulässig, wenn die Verwertung der Waren oder die Zuführung zu karitativen Zwecken nach § 51 Abs. 2 möglich erscheint.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12056542","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -723,10 +699,10 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 § 73. Einfuhr- und Ausfuhrabgaben werden mit Beginn des Tages, an dem sie nach dem Zollrecht spätestens zu entrichten sind, im Sinn der abgabenrechtlichen Vorschriften fällig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12056546","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 74","id":"NOR40018985","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 § 74. (1) Die Mitteilung nach Artikel 221 Abs. 1 ZK gilt als Abgabenbescheid.
-(2) Die Verjährungsfrist beträgt bei Eingangs- und Ausgangsabgaben drei Jahre ab dem Zeitpunkt des Entstehens der Abgabenschuld. Bei hinterzogenen Eingangs- und Ausgangsabgaben beträgt diese Frist zehn Jahre, bei Einfuhr- und Ausfuhrabgaben jedoch nur dann, wenn die Zollbehörden den gesetzlich geschuldeten Abgabenbetrag infolge eines ausschließlich vor einem Gericht oder einem Spruchsenat zu verfolgenden Finanzvergehens nicht oder nicht genau ermitteln konnten. Die Verjährungsfrist bei anderen Geldleistungen bestimmt sich nach den allgemeinen abgabenrechtlichen Vorschriften.
+(2) Die Verjährungsfrist bei hinterzogenen Eingangs- oder Ausgangsabgaben beträgt zehn Jahre, wenn im Zusammenhang mit diesen Abgabenansprüchen ein ausschließlich vor einem Gericht oder einem Spruchsenat zu verfolgendes Finanzvergehen begangen wurde.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12053879","since":"1995-01-01"} -->
@@ -755,12 +731,12 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 (6) Wird ein Antrag auf Abrechnungsbescheid gemäß Abs. 5 nicht gestellt, so gilt die Rückstandsaufgliederung sowohl der Höhe als auch der Zusammensetzung nach als unbestritten (Rückstands-Saldoanerkenntnis).
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12056548","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 78","id":"NOR40018987","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-Zu Art. 229 ZK
+**Zu Art. 229 ZK**
 § 78. (1) Werden andere Zahlungserleichterungen gewährt, so sind Kreditzinsen zu erheben.
-(2) Als Jahreszinssatz ist der für Ausgleichszinsen nach Artikel 589 Abs. 4 Buchstabe a erster Unterabsatz ZK-DVO für Österreich festgesetzte Zinssatz heranzuziehen.
-(3) Zur Berechnung der Kreditzinsen ist Art. 589 Abs. 4 Buchstabe b ZK-DVO sinngemäß anzuwenden, wobei der Tag des Überführens in das Verfahren dem Beginn der Zahlungserleichterung und das Entstehen der Zollschuld dem Ende der Zahlungserleichterung entspricht.
+(2) Als Jahreszinssatz ist der für Ausgleichszinsen nach Artikel 519 Abs. 2 ZK-DVO festgesetzte Zinssatz heranzuziehen. Dabei findet für jedes Kalenderhalbjahr derjenige Zinssatz Anwendung, der für den zweitletzten Monat des vorangegangenen Kalenderhalbjahres für Österreich veröffentlicht wurde.
+(3) Zur Berechnung der Kreditzinsen ist Artikel 519 Abs. 3 ZK-DVO sinngemäß anzuwenden, wobei der Tag des Überführens in das Verfahren dem Beginn der Zahlungserleichterung und das Entstehen der Zollschuld dem Ende der Zahlungserleichterung entspricht.
 (4) Für jeden Kalendermonat, für den nach Abs. 3 Kreditzinsen zu berechnen sind, sind als Bemessungsgrundlage ein Zwölftel des am Beginn dieses Kalendermonats nach Abs. 2 geltenden Jahreszinssatzes und der am Beginn dieses Kalendermonats noch nicht entrichtete Zollschuldbetrag heranzuziehen.
 
 ## § 79
@@ -987,7 +963,7 @@ Ausnahmeregelung bei Freigrenzen für Reisende
 § 97a. Der Bundesminister für Finanzen wird ermächtigt, den Reisefreibetrag für Waren, die von Reisenden eingeführt werden, die in das Anwendungsgebiet über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten und den EFTA-Staaten einreisen, mit Verordnung bis auf 75 Euro herabzusetzen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12056563","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 98","id":"NOR40018993","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Abschnitt F
 Kosten und sonstige Nebenansprüche
@@ -995,7 +971,7 @@ Allgemeine Bestimmungen
 § 98. (1) An Nebenansprüchen sind im Verfahren der Zollbehörden zu erheben
 - 1. Kosten, und zwar:
   - a) Kommissionsgebühren nach Maßgabe der §§ 99 bis 102,
-  - b) Verwaltungsabgaben nach Maßgabe der §§ 103 bis 105,
+  - b) Verwaltungsabgaben nach Maßgabe der §§ 104 und 105,
   - c) Barauslagenersätze nach Maßgabe der §§ 106 und 107;
 - 2. Kreditzinsen und Säumniszinsen nach Maßgabe des Abschnitts D und Ausgleichszinsen nach Maßgabe der Zollkodex-Durchführungsverordnung;
 - 3. Abgabenerhöhungen nach Maßgabe des § 108;
@@ -1006,35 +982,30 @@ Allgemeine Bestimmungen
 (5) Zinsen auf Ausgleichszinsen, Aussetzungszinsen, Kreditzinsen oder Säumniszinsen sind nicht zu erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12056564","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 99","id":"NOR40018994","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Kommissionsgebühren
 § 99. (1) Den Kommissionsgebühren (§ 98 Abs. 1 Z 1 Buchstabe a) unterliegt
 - 1. die zollamtliche Prüfung (Art. 4 Nr. 14 ZK) von Anmeldungen oder Waren, wenn sie auf Antrag außerhalb der Öffnungszeiten der Zollstelle (§ 10) oder außerhalb des Amtsplatzes (§ 11) vorgenommen wird;
 - 2. die ständige Überwachung einer Betriebsstätte nach § 28 Z 3;
 - 3. die Überwachung einer Vernichtung oder Zerstörung im Sinn des Art. 182 ZK.
-(2) Von den Kommissionsgebühren sind nachstehende Amtshandlungen ausgenommen:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 13/1998)
-- 2. Amtshandlungen im Sinn des § 10 Abs. 2;
-- 3. Amtshandlungen im Rahmen eines zugelassenen Nebenweges;
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 13/1998)
-- 5. Teile von Amtshandlungen, deren Dauer zehn Minuten nicht überschreitet.
+(2) Von den Kommissionsgebühren sind Amtshandlungen im Sinn des § 10 Abs. 2 und Amtshandlungen im Rahmen eines zugelassenen Nebenweges ausgenommen.
 (3) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs noch weitere außerhalb der Öffnungszeiten durchzuführende Amtshandlungen von der Kostenpflicht ausnehmen.
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12053904","since":"1995-01-01"} -->
+<!-- {"label":"§ 100","id":"NOR40018995","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Kostenschuldner
-§ 100. (1) Abweichend von § 98 Abs. 3 hat ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, vor Beendigung einer kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes Kommissionsgebühren, die nicht durch eine Sicherheit abgedeckt sind, in Stempelmarken zu entrichten.
+§ 100. (1) Ein Kostenschuldner, dem kein Zahlungsaufschub zusteht, hat vor Beginn der kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes für die voraussichtlich entstehenden Kommissionsgebühren Sicherheit zu leisten. Die Zollbehörden können im Einzelfall von der Leistung einer Sicherheit absehen, wenn eine derartige Sicherheitsleistung für den Kostenschuldner mit unverhältnismäßigen Schwierigkeiten verbunden wäre und keine Umstände bekannt sind, die auf Zahlungsschwierigkeiten oder sonstige Gefährdungen der Einbringlichkeit hinweisen.
 (2) Der Personalkostenbeitrag ist vom Inhaber der Bewilligung monatlich jeweils bis zum 15. Tag des Monats zu entrichten.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12053905","since":"1995-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR40018999","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 Höhe der Kommissionsgebühren
 § 101. (1) Die Kommissionsgebühren umfassen die Personalkosten und die Reisekosten.
-(2) Die Höhe der Personalkosten ist vom Bundesminister für Finanzen durch Verordnung mit einem Durchschnittssatz für eine Stunde festzusetzen. Der Durchschnittssatz entspricht für Bedienstete der Verwendungsgruppen A und B (Entlohnungsgruppen a und b) dem auf eine Stunde entfallenden Teil des einem verheirateten Beamten der allgemeinen Verwaltung gebührenden Bruttogehaltes, einschließlich allfälliger Teuerungszulagen, der Gehaltsstufe 2 der Dienstklasse V zuzüglich der Sonderzahlungen, der Verwaltungsdienstzulage und der Wohnungsbeihilfe sowie der einem Alleinverdiener mit zwei Kindern gebührenden Haushaltszulage und Familienbeihilfe; für sonstige Bedienstete beträgt der Durchschnittssatz vier Fünftel des Satzes für Bedienstete der Verwendungsgruppen A und B. Für Amtshandlungen außerhalb des Amtsplatzes kann zur Abdeckung des erhöhten Aufwandes ein erhöhter Personalkostensatz bestimmt werden, der jedoch das Doppelte der vorstehend genannten Sätze nicht überschreiten darf. Die Sätze sind auf volle Schillingbeträge abzurunden. Für die Vorschreibung der Personalkosten ist jede angefangene Stunde als volle Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage der Personalkosten einzubeziehen.
+(2) Die Höhe der Personalkosten bemisst sich nach den Werten, die der Bundesminister für Finanzen mit den auf Grund des § 14 Abs. 5 des Bundeshaushaltsgesetzes erlassenen Richtlinien als durchschnittliche Personalkosten einschließlich des Zuschlages für Beamte für das zweitletzte Jahr vor der kostenpflichtigen Amtshandlung festlegt. Für Bedienstete der Verwendungsgruppen A 1 und A 2 oder gleichwertiger Verwendungsgruppen ist der in den Richtlinien enthaltene Wert für die Verwendungsgruppe A 2 heranzuziehen, für sonstige Bedienstete ist der Wert für die Verwendungsgruppe A 3 heranzuziehen. Für Amtshandlungen außerhalb der Nachtzeit ist der einfache Satz dieser Personalkosten, für Amtshandlungen in der Nachtzeit oder an Sonn- und Feiertagen ist der doppelte Satz dieser Personalkosten vorzuschreiben. Als Nachtzeit gilt die Zeit von 22 Uhr bis 6 Uhr. Für die Vorschreibung der Personalkosten ist jede angefangene halbe Stunde als halbe Stunde zu rechnen. Für Amtshandlungen außerhalb des Amtsplatzes ist die für die Zurücklegung des Weges von der Zollstelle bis zum Ort der Amtshandlung und zurück erforderliche Zeit in die Bemessungsgrundlage einzubeziehen.
 (3) Die Reisekosten sind vom Kostenpflichtigen in der in den entsprechenden Bestimmungen festgelegten, nicht pauschalierten Höhe zu entrichten, auch wenn für die kostenpflichtigen Amtshandlungen Zollorgane herangezogen werden, die pauschalmäßig entschädigt werden. Wenn der Kostenpflichtige die Beförderung der Zollorgane in angemessener Weise unentgeltlich besorgt, vermindern sich die Reisekosten um die sonst notwendigen Fahrtkosten.
 (4) Zur Vereinfachung der Bemessung der Personalkosten kann der Bundesminister für Finanzen für die gesamte Amtshandlung oder für Teile derselben (Zurücklegung des Weges, Prüfung der Unterlagen und Beschau der Waren, Bemessung der Abgaben) Durchschnittszeiten in Teilen einer Stunde bestimmen. Diese Durchschnittszeiten treten für die Bemessung der Personalkosten oder Kommissionsgebühren an die Stelle der tatsächlichen Dauer der Amtshandlung oder des entsprechenden Teiles derselben.
 
@@ -1045,12 +1016,6 @@ Personalkostenbeitrag
 § 102. (1) Wenn einem Kostenpflichtigen für länger als drei Monate ständig kostenpflichtige Amtshandlungen derselben Art bewilligt sind, ist ihm auf Antrag zu bewilligen, die Personalkosten in Form eines monatlichen Personalkostenbeitrages zu entrichten.
 (2) Der Personalkostenbeitrag beträgt das Einhundertsechzigfache der auf eine Stunde entfallenden Personalkosten. Wird die regelmäßige Wochendienstzeit der Beamten geändert, so hat der Bundesminister für Finanzen mit Verordnung den Multiplikator des ersten Satzes auf das Vierfache der neuen regelmäßigen Wochendienstzeit zu ändern.
 (3) Wenn ein für in kostenpflichtigen Amtshandlungen eingesetztes Zollorgan durch diese nicht voll ausgelastet wird und daher auch für andere Tätigkeiten der Zollstelle zur Verfügung steht, ist der Personalkostenbeitrag angemessen, höchstens jedoch auf zwei Drittel herabzusetzen. Enden die kostenpflichtigen Amtshandlungen im Laufe eines Monats, so bleibt dies auf den für diesen Monat zu entrichtenden Personalkostenbeitrag ohne Einfluß.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR12053907","since":"1995-01-01"} -->
-
-Verwaltungsabgaben
-§ 103. Verwaltungsabgaben sind als Beitrag zur Abgeltung der Kosten für die Ausübung der Zollaufsicht bei privaten Zollagern in Höhe der nach § 101 Abs. 2 zweiter Satz für Bedienstete der Verwendungsgruppen A und B für eine Stunde bestimmten Personalkostensätze je Kalendermonat und Bewilligung zu entrichten. Abweichend von § 98 Abs. 3 sind diese Verwaltungsabgaben vom Inhaber der Bewilligung monatlich jeweils bis zum 15. Tag des Monats zu entrichten.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12053908","since":"1995-01-01"} -->
@@ -1063,9 +1028,9 @@ Verwaltungsabgaben
 - 4. wenn die Kosten den voraussichtlichen Erlös aus der Verwertung der Waren erreichen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12056565","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 105","id":"NOR40019001","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-§ 105. Verwaltungsabgaben in Höhe des Dreifachen der nach § 101 Abs. 2 zweiter Satz für Bedienstete der Verwendungsgruppe A und B bestimmten Personalkostenersätze sind zur Abgeltung des Verwaltungsaufwandes und zum Ausgleich der dem Betroffenen aus der ordnungsgemäßen Durchführung des Verfahrens sonst erwachsenden Kosten zu entrichten, wenn eine Gestellungspflicht verletzt worden ist.
+§ 105. Verwaltungsabgaben in Höhe des Dreifachen der nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostenersätze sind zur Abgeltung des Verwaltungsaufwandes und zum Ausgleich der dem Betroffenen aus der ordnungsgemäßen Durchführung des Verfahrens sonst erwachsenden Kosten zu entrichten, wenn eine Gestellungspflicht verletzt worden ist.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12056566","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -1076,9 +1041,9 @@ Barauslagenersätze
 (3) Barauslagen sind zu ersetzen, welche der Behörde entstehen, jedoch nach Art. 69 Abs. 1 ZK oder Art. 241 Abs. 2 ZK-DVO vom Anmelder oder nach Art. 53 ZK, Art. 56 ZK oder Art. 187 ZK-DVO von den dort genannten Personen zu tragen sind. Die Kosten sind mit der Mitteilung nach Art. 221 ZK der für die betreffenden Waren entstandenen Zollschuld, sonst mit gesondertem Bescheid festzusetzen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12056567","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 107","id":"NOR40019002","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
-§ 107. Der aus der Erteilung von Auskünften nach § 7 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 zweiter Satz für Bedienstete der Verwendungsgruppen A und B bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
+§ 107. Der aus der Erteilung von Auskünften nach § 7 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12056568","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
@@ -1312,10 +1277,10 @@ ____________________________________
 § 133. Beruht eine Leistung, die nach dem Beitritt erbracht wird, auf einem Vertrag, der vor dem genannten Zeitpunkt geschlossen worden ist, so kann, falls nach der geänderten Rechtslage ein anderer Abgabensatz anzuwenden ist als zum Zeitpunkt des Vertragsabschlusses, eine Vertragspartei von der anderen einen anderen angemessenen Ausgleich der daraus sich ergebenden Mehr- oder Minderbelastung verlangen, es sei denn, die Parteien haben ausdrücklich oder schlüssig anderes vereinbart. Ist die Höhe der Mehr- oder Minderbelastung strittig, so ist § 273 ZPO (richterliche Ermessensentscheidung) entsprechend anzuwenden.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12057317","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 134","id":"NOR40019006","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
 
 § 134. (1) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich des § 9 Abs. 1 und des § 47 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister,
+- 1. hinsichtlich des § 9 Abs. 1 der Bundesminister für Finanzen im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister,
 - 2. hinsichtlich des § 15a Abs. 8, des § 27 Abs. 5, des § 31 Abs. 3, des § 32 Abs. 2 und des § 35 Abs. 2, 3 und 4, soweit jeweils das Einschreiten von Sicherheitsbehörden oder Sicherheitsorganen des Bundes vorgesehen ist, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
 - 3. hinsichtlich des § 13 Abs. 1 der Bundesminister für Finanzen und, soweit dort vorgesehen, der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr,
 - 3a. hinsichtlich des § 15a Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Inneres,
