@@ -139,7 +139,7 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundespensionsamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12015880","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12016265","since":"1997-01-11","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 **Inkrafttreten**
-§ 15. Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft. § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. Jänner 1997 in Kraft.
+§ 15. Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft. § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. April 1997 in Kraft.
