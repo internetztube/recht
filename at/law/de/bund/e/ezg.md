@@ -77,10 +77,11 @@ Beginn und Enden des Anspruches
 § 8. Dieses Bundesgesetz gilt auch für zeitverpflichtete Soldaten und Personen, die nach § 12 des Wehrgesetzes 1978 in der Fassung der Kundmachung BGBl. Nr. 150/1978, in einer Offiziersfunktion verwendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12063839","since":"1992-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12064899","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Inkrafttreten
-§ 9. Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
+(2) § 1 Abs. 1 und 2 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 und die Aufhebung des § 8 durch das Bundesgesetz BGBl. Nr. 550/1994 treten mit 1. Jänner 1995 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12063840","since":"1992-07-01"} -->
