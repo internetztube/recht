@@ -271,6 +271,11 @@ Straf- und Schlußbestimmungen
 
 § 27a. Die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 102/1993 laufende Funktionsperiode des Präsidiums des Forschungsförderungsfonds für die gewerbliche Wirtschaft (§ 12 lit. b) endet am 31. Jänner 1995.
 
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12125734","since":"1994-12-31"} -->
+
+§ 27b. § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12120782","since":"1982-09-04"} -->
 
