@@ -51,7 +51,7 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 6. die Routenwahl und das Lesen von Straßenkarten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12157989","since":"1997-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR12158902","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Bei der praktischen Fahrprüfung ist festzustellen, ob der Kandidat imstande ist,
@@ -61,18 +61,19 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 4. sich den Verkehrsvorschriften der Straßenverkehrsordnung entsprechend zu verhalten.
 (2) Fahrübungen gemäß § 11 Abs. 4 Z 2 FSG können auch auf einem geeigneten Übungsplatz durchgeführt werden. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen oder auf Autobahnen, vorzunehmen. Bei der Prüfungsfahrt muß zumindest ein Fahrprüfer in dem Kraftwagen Platz nehmen. Wird die Prüfungsfahrt mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muß die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen.
 (3) Der Fahrprüfer hat dem Kandidaten während der Prüfungsfahrt die zu fahrende Strecke jeweils rechtzeitig anzugeben. Er hat sein Augenmerk besonders darauf zu richten, ob der Kandidat die Betätigungsvorrichtungen richtig handhabt und eine entsprechende Bereitschaft zur Verkehrsanpassung und ausreichendes Verständnis für Partner im Verkehr zeigt sowie Verständnis für die verschiedenen Verkehrslagen besitzt. Hierbei ist insbesondere festzustellen, ob der Kandidat die im § 4 angeführten Vorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag. Die Weisungen des Fahrprüfers sind so deutlich zu erteilen, daß Mißverständnisse oder Verwechslungen nicht zu erwarten sind. Er darf nur Weisungen erteilen, durch deren Befolgung bei richtigem Verhalten des Kandidaten und anderer Straßenbenützer voraussichtlich eine Gefährdung der Verkehrssicherheit nicht eintreten kann. Die Befolgung eines Auftrages zu einem verbotenen Verhalten darf nicht zu Ungunsten des Kandidaten gewertet werden.
-(4) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen und die richtigen Verhaltensketten zu hinterfragen. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen.
-(5) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten; im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls gemäß der Anlage auszuhändigen.
+(4) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 5 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Ein zusätzlicher Punkteabzug ist unzulässig. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen.
+(5) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung „bestanden“ oder „nicht bestanden“. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
 (6) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
 - 1. wenn der Kandidat durch seine Verhaltensweise (Verletzung von grundlegenden Verkehrsregeln) andere Verkehrsteilnehmer auf schwere Weise gefährdet hat oder eine solche Situation nur durch das Eingreifen des neben dem Kandidaten Sitzenden verhindert werden konnte;
 - 2. wenn sich die Gefährdung konkret ausgewirkt hat (Zusammenstoß);
 - 3. wenn berechtigte Zweifel an der gesundheitlichen Eignung bestehen;
-- 4. wenn der Kandidat es verlangt.
+- 4. wenn der Kandidat es verlangt;
+- 5. zusätzlich bei Prüfungen für die Klasse A: wenn der Kandidat im Langsamfahrbereich stürzt oder so schwere Fahrfehler begeht, daß seine persönliche Sicherheit beim Fahren im Verkehr gefährdet erscheinen muß.
 (7) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse, Fahrzeugdefekt u. dgl., fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen und die Ergebnisse der abgebrochenen Prüfung in den anderen Punkten angerechnet zu bekommen.
 (8) An der Prüfungsfahrt hat eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilzunehmen. Bei Kandidaten, die gemäß §§ 122 bis 122b KFG 1967 oder § 19 FSG ausgebildet wurden, haben der Ausbildner oder ein Begleiter teilzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12157990","since":"1997-11-01"} -->
+<!-- {"label":"§ 7","id":"NOR12040337","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
@@ -85,12 +86,12 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 1.2. direkter Zugang: Krafträder ohne Beiwagen mit
 - a) einer Motorleistung von mindestens 35 kW,
 - b) einem mit dem Fuß schaltbaren Getriebe und
-- c) einem Hubraum von mindestens 525 ccm;
+- c) einem Hubraum von mindestens 485 ccm;
 1.3. bei Motorrädern mit Beiwagen muß der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die Kupplung und die auf das Hinterrad wirkende Bremse betätigen kann.
 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h;
 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
 - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
-- b) einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 500 kg, der nicht vom Berechtigungsumfang des Prüfungsfahrzeuges der Klasse B umfaßt ist.
+- b) einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 000 kg und einer Beladung von 90 vH der höchsten zulässigen Gesamtmasse. Der Anhänger darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfaßt sein.
 - 3. Klasse C: Fahrzeuge der Klasse C mit
   - a) einer zulässigen Gesamtmasse von mindestens 10 000 kg,
   - b) einer Länge von mindestens 7 m,
@@ -101,19 +102,19 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
   - g) einer Bauartgeschwindigkeit von mindestens 80 km/h;
 3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 4 m, die
 - a) eine zulässige Gesamtmasse von mindestens 18 000 kg haben,
-- b) eine Länge von mindestens 12 m aufweisen und
+- b) eine Gesamtlänge von mindestens 12 m aufweisen und
 - c) deren Bauartgeschwindigkeit mindestens 80 km/h beträgt;
 3.2. Unterklasse C1: Fahrzeuge der Unterklasse C1 mit
 - a) einer zulässigen Gesamtmasse von mindestens 4 000 kg,
-- b) einer Länge von mindestens 5 m,
+- b) einer Gesamtlänge von mindestens 5 m,
 - c) einer Breite von mindestens 2,3 m und
 - d) einer Bauartgeschwindigkeit von mindestens 80 km/h;
 3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 2 000 kg und
-- a) einer Länge von mindestens 8 m sowie
+- a) einer Gesamtlänge von mindestens 8 m sowie
 - b) einer Bauartgeschwindigkeit von mindestens 80 km/h.
 - 4. Klasse D: Fahrzeuge der Klasse D mit einer Länge von mindestens 9 m und einer Bauartgeschwindigkeit von mindestens 80 km/h;
 4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 250 kg und einer Bauartgeschwindigkeit von mindestens 80 km/h.
-(2) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit zugelassenem Anhängewagen abzunehmen, dessen Eigenmasse mindestens 1 000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
+(2) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit Anhänger abzunehmen, dessen Gesamtmasse mindestens 1 000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
 (3) Die praktische Prüfung für die Klasse G ist auf dem Fahrzeug dieser Klasse, das der Kandidat nach Erwerb der Lenkberechtigung voraussichtlich häufig lenken wird, oder auf einem gleichartigen Fahrzeug abzunehmen.
 
 ## § 8
@@ -129,7 +130,7 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 2. eine Lenkberechtigung für die Klassen C, C+E, D oder D+E durchgehend über einen Zeitraum von mehr als 15 Jahren besessen haben und praktische Fahrprüfungen für die Fahrzeugklassen C, C+E, D oder D+E über mehr als einen Bestellungszeitraum abgenommen haben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12157992","since":"1997-11-01"} -->
+<!-- {"label":"§ 9","id":"NOR12158905","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Voraussetzungen für die Bestellung zum Fahrprüfer**
 § 9. (1) Zum Fahrprüfer darf nur bestellt werden,
@@ -138,7 +139,7 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt, sowie seit mindestens drei Jahren zusätzlich die Lenkberechtigung für die Klasse, für die er die Fahrprüfung abnehmen will,
 - 4. während mindestens drei Jahren nachweislich ein Kraftfahrzeug gelenkt hat,
 - 5. innerhalb der letzten drei Jahre vor der Bestellung nicht wegen eines schweren Verkehrsdeliktes gemäß § 7 FSG bestraft wurde und
-- 6. dessen besondere Eignung gemäß § 10 vom Landeshauptmann in geeigneter Weise festgestellt wurde.
+- 6. dessen besondere Eignung gemäß § 10 vom Landeshauptmann in geeigneter Weise festgestellt wurde. Beim Nachweis einer mindestens zehnjährigen fachlichen Tätigkeit als Fahrlehrer kann der Landeshauptmann vom Erfordernis der Z 2 Nachsicht erteilen, wenn auf Grund der übrigen Berufslaufbahn anzunehmen ist, daß eine besondere Eignung für eine korrekte Beurteilung des sicheren Lenkens vorliegt.
 (2) Die Voraussetzungen für die Bestellung zum Fahrprüfer liegen jedenfalls bei jenen Personen vor, die
 - 1. bei Inkrafttreten dieser Verordnung bereits gemäß § 126 KFG 1967 zum Sachverständigen bestellt waren oder
 - 2. seit mindestens fünf Jahren Besitzer einer Fahrschullehrerberechtigung sind und während dieses Zeitraums zumindest als Fahrlehrer tätig gewesen sind oder
@@ -181,36 +182,40 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn seine Prüfungsprotokolle mangelhaft begründet sind, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12157997","since":"1997-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR12158907","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **3. Abschnitt**
 **Zulassung zur Fahrprüfung und Gebühren**
 **Zulassung zur praktischen Fahrprüfung**
-§ 14. (1) Bei Antritt zur Fahrprüfung hat ein Kandidat nachzuweisen:
-- 1. seine Identität durch einen amtlichen Lichtbildausweis und
-- 2. daß er die Prüfungsgebühr gemäß § 15 Abs. 1 bei der Anmeldung zur Prüfung beim Landeshauptmann entrichtet hat.
+§ 14. (1) Zur Fahrprüfung wird nur ein Kandidat zugelassen, der folgende Nachweise erbringt:
+- 1. anläßlich der Anmeldung zur praktischen Fahrpüfung (Anm.: richtig: Fahrprüfung) die Entrichtung der Prüfungsgebühr gemäß § 15 Abs. 1 bei der Behörde oder bei der vom Landeshauptmann dafür bestellten Stelle;
+- 2. für die praktische Fahrprüfung den Nachweis der Identität gegenüber dem Fahrprüfer
 (2) Zur praktischen Fahrprüfung für die Klassen B+E, C+E, D+E oder für die Unterklasse C1+E ist nur zuzulassen, wer die praktische Fahrprüfung für die Klasse oder Unterklasse des Zugfahrzeuges bestanden hat.
-(3) Sagt der Prüfungswerber sein Antreten zur Fahrprüfung nicht spätestens 24 Stunden vor dem angesetzten Prüfungstermin ab, so werden 50 vH der eingezahlten Prüfungsgebühr einbehalten, die restlichen 50 vH werden auf die Prüfungsgebühr für eine spätere Prüfung angerechnet.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 111/1998)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12157998","since":"1997-11-01"} -->
+<!-- {"label":"§ 15","id":"NOR12158909","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
 1. für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse ................................. 450 S 2. für die praktische Fahrprüfung für die Klassen C (C1), D,
 C+E, C1+E und D+E je Klasse oder Unterklasse ........... 700 S
-(2) Für die Gutachtertätigkeit gebührt dem Fahrprüfer eine Vergütung für die Zeitversäumnis, die Mühewaltung und den Aufwand. Die Vergütung für Mühewaltung beträgt bei
-- 1. Fahrprüfern, die dem Personalstand einer Gebietskörperschaft angehören, nicht im Ruhestand sind und die Fahrprüfungen während ihrer regelmäßigen Wochendienstzeit abnehmen, 25 vH der in Abs. 1 genannten Beträge. Der Gesamtbetrag für ihre Gutachtertätigkeit darf jährlich 80 000 S nicht überschreiten;
-- 2. Fahrprüfern, die nicht dem Personalstand einer Gebietskörperschaft angehören oder zwar diesem angehören, aber die Fahrprüfungen in ihrer Freizeit abnehmen, 90 vH der im Abs. 1 genannten Beträge. Ihnen gebührt hingegen keine Vergütung für Zeitversäumnis. Die restlichen 10 vH gebühren der Behörde, die das Verfahren in erster Instanz durchführt.
-(3) Die Vergütung gemäß Abs. 2 ist vom Landeshauptmann zu leisten; im Fall des Abs. 2 Z 1 sind überdies 65 vH der in Abs. 1 Z 1 genannten Beträge an die Gebietskörperschaft zu leisten, der der Fahrprüfer angehört.
+(2) Sagt der Prüfungswerber sein Antreten zur Fahrprüfung nicht spätestens 48 Stunden, wobei Sonn- und Feiertage nicht mitgerechnet werden, vor dem angesetzten Prüfungstermin bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so werden 50 vH der eingezahlten Prüfungsgebühr einbehalten, die restlichen 50 vH werden auf die Prüfungsgebühr für eine spätere Prüfung angerechnet. Ebenso werden 50 vH der eingezahlten Prüfungsgebühr auf die Prüfungsgebühr für eine spätere Prüfung angerechnet, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 7 genannten Gründen erfolgt ist.
+(3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
+- 1. Für die Gutachtertätigkeit:
+  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 80.000 S nicht überschreiten darf;
+  - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 90 vH der in Abs. 1 genannten Beträge;
+- 2. für den Zeitaufwand einem Fahrprüfer gemäß Z 1 lit. b 25 vH der gemäß Abs. 2 verfallenen Prüfungsgebühr;
+- 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 genannten Beträge.
+(4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12157999","since":"1997-11-01"} -->
+<!-- {"label":"§ 16","id":"NOR12158911","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **4. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
 **Mündliche theoretische Fahrprüfung**
-§ 16. (1) Bis zum Inkrafttreten der §§ 1 bis 3 ist die theoretische Fahrprüfung mündlich abzunehmen. Bis drei Monate nach Inkrafttreten der §§ 1 bis 3 können Bewerber um eine Lenkberechtigung, die ihre Ausbildung vor deren Inkrafttreten begonnen haben, auf Antrag die theoretische Fahrprüfung mündlich ablegen.
+§ 16. (1) Personen, die vor dem 25. Mai 1998 bereits einmal die theoretische Prüfung mündlich abgelegt haben, können diese auf Antrag wieder mündlich ablegen.
 (2) Für die mündliche theoretische Fahrprüfung gelten folgende Vorschriften:
 - 1. Für die mündliche Prüfung gemäß § 126 KFG 1967 bestellte rechtskundige und technische Sachverständige dürfen diese auch für Führerscheinklassen, für die sie selbst nicht die Lenkberechtigung besitzen, abnehmen.
 - 2. Mündliche Prüfungen dürfen ohne Anwesenheit des jeweils anderen Prüfers abgenommen werden, auf Verlangen des Kandidaten kann jedoch eine Vertrauensperson des Kandidaten der Prüfung beiwohnen.
@@ -221,19 +226,20 @@ C+E, C1+E und D+E je Klasse oder Unterklasse ........... 700 S
 - 7. Die Vergütung gemäß § 129 Abs. 1 lit. a KFG 1967 für die Sachverständigen gebührt nur für die mündliche theoretische Fahrprüfung; für die praktische Fahrprüfung ist die Vergütung gemäß § 15 zu leisten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12158000","since":"1997-11-01"} -->
+<!-- {"label":"§ 17","id":"NOR12158914","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Prüfungsfahrzeuge**
 § 17. (1) Bis zum 1. März 1998 dürfen als Prüfungsfahrzeuge für die Klasse C Fahrzeuge der Klasse C verwendet werden, deren zulässige Gesamtmasse weniger als 10 000 kg, aber mehr als 7 500 kg beträgt.
-(2) Bis zum 1. Juli 1998 dürfen als Prüfungsfahrzeuge für die Klasse D auch Schulfahrzeuge für die Klasse D verwendet werden, die eine Länge von mindestens 8 m aufweisen.
+(2) Bis zum 1. Juli 1998 dürfen als Prüfungsfahrzeuge für die Klasse D auch Fahrzeuge der Klasse D verwendet werden, die eine Länge von mindestens 8 m aufweisen. Bis zum 1. Juli 1999 ist für Prüfungsfahrzeuge für die Klasse D § 63a Abs. 1 KDV, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 78/1998 nicht anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12158001","since":"1997-11-01"} -->
+<!-- {"label":"§ 18","id":"NOR12158916","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
-(2) Das Inkrafttreten der §§ 1 bis 3 dieser Verordnung wird durch Verordnung des Bundesministers für Wissenschaft und Verkehr festgelegt.
+(2) §§ 1 bis 3 dieser Verordnung treten am 25. Mai 1998 in Kraft.
 (3) Mit dem Inkrafttreten dieser Verordnung treten die §§ 36, 37, 37a, 37b, 38 und 66 Abs. 1 Z 7 und 8 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
+(4) § 16 dieser Verordnung tritt mit Ablauf des 31. Juli 1998 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158002","since":"1997-11-01"} -->
