@@ -167,7 +167,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Akademien geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Akademie kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Akademie in Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40010297","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40035076","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -179,7 +179,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 - 2. die Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
 (4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 bis zu 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
 (5) Lehrpflichtermäßigungen nach Abs. 2 Z 1 sind nur im Gesamtausmaß von höchstens zwei Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 sind nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
-(6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
+(6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
 (7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
 - 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
 - 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
@@ -307,7 +307,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40019890","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40035091","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -355,6 +355,10 @@ mit 1. September 1996.
 (18) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
 - 1. § 11 Abs. 5 Z 1 mit 1. April 2000,
 - 2. § 9 Abs. 3b und § 13 Abs. 1 mit 1. September 2001.
+(19) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten in Kraft:
+- 1. § 2 Abs. 3, 4, 9 und 10 Z 2, § 3 Abs. 6, 7, 8, 8a, 9, 9a und 10, § 6, § 9 Abs. 3, § 10 Abs. 10 und § 13 Abs. 1 mit 1. September 2002,
+- 2. § 8 Abs. 7 mit 1. Jänner 2003.
+§ 6, § 9 Abs. 3 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit Ablauf des 31. August 2004 außer Kraft. Mit 1. September 2004 treten § 6, § 9 Abs. 3 und § 10 Abs. 10 in der bis zum Ablauf des 31. August 2002 geltenden Fassung wieder in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
