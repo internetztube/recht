@@ -269,12 +269,12 @@ Das Verlangen, die Dienststellenversammlung einzuberufen (§ 6 Abs. 2 des Bundes
 (4) Jedem Bediensteten der Dienststelle ist auf sein Verlangen Einsicht in das Protokoll zu gewähren.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12001376","since":"1969-12-13"} -->
+<!-- {"label":"§ 30","id":"LBG40010267","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **Abschnitt IV**
 **Geschäftsführung der Wahlausschüsse**
 **§ 30**
-Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Abschnitte I und VI mit der Maßgabe sinngemäße Anwendung, daß der Zentralwahlausschuß im Wahlprüfungsverfahren (§ 20 Abs. 9 des Bundes-Personalvertretungsgesetzes) und im Verfahren gemäß § 21 Abs. 6 und § 26 Abs. 4 des Bundes-Personalvertretungsgesetzes aus seiner Mitte einen Berichterstatter bestimmen kann, dem die Vorbereitung der Beschlußfassung, insbesondere die Ausarbeitung des Bescheidentwurfes, und die Antragstellung im Ausschuß obliegt.
+Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Abschnitte I und VI mit der Maßgabe sinngemäße Anwendung, daß der Zentralwahlausschuß im Wahlprüfungsverfahren (§ 20 Abs. 13 des Bundes-Personalvertretungsgesetzes) und im Verfahren gemäß § 21 Abs. 6 und § 26 Abs. 4 des Bundes-Personalvertretungsgesetzes aus seiner Mitte einen Berichterstatter bestimmen kann, dem die Vorbereitung der Beschlußfassung, insbesondere die Ausarbeitung des Bescheidentwurfes, und die Antragstellung im Ausschuß obliegt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12001377","since":"1969-12-13"} -->
@@ -286,27 +286,19 @@ Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Absch
 (2) Die Personalvertreter haben Anfragen der Bediensteten zu beantworten oder ihrem Personalvertretungsausschuß weiterzugeben. Über Wünsche, Beschwerden, Anzeigen und Anregungen der Bediensteten haben die Personalvertreter jedenfalls dem Ausschuß, dem sie angehören, zu berichten, sofern dies vom Bediensteten verlangt wird.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG12006059","since":"1969-12-13"} -->
-
-**§ 32**
-Der Personalvertretungsausschuß kann die Erfüllung einzelner, von ihm genau zu umschreibenden Aufgaben einem seiner Mitglieder übertragen. Das so betraute Mitglied hat den Ausschuß über seine Tätigkeit laufend zu unterrichten.
-
-## § 33
-<!-- {"label":"§ 33","id":"LBG40010270","since":"1969-12-13"} -->
+<!-- {"label":"§ 32","id":"LBG40010269","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **Abschnitt VI**
 **Wechsel der Ausschußfunktionäre**
-**§ 33**
+**§ 32**
 (1) Die Wahl der Ausschußfunktionäre (Obmann, Stellvertreter des Obmannes und Schriftführer) erfolgt für die Tätigkeitsdauer des Personalvertretungsausschusses.
 (2) Wird ein Ausschußfunktionär durch Beschluß des Personalvertretungsausschusses seiner Funktion enthoben, so ist gleichzeitig ein neuer Funktionär zu wählen.
 (3) Im Falle des Verzichtes auf die Funktion im Ausschuß sowie in den Fällen des Ruhens (§ 21 Abs. 1 und 2 des Bundes-Personalvertretungsgesetzes) und des Erlöschens (§ 21 Abs. 3 des Bundes-Personalvertretungsgesetzes) der Mitgliedschaft des Funktionärs zum Ausschuß hat der Personalvertretungsausschuß unverzüglich durch Wahl für einen Nachfolger in der Funktion zu sorgen.
 
-## § 34
-<!-- {"label":"§ 34","id":"LBG40010272","since":"1969-12-13"} -->
+## § 33
+<!-- {"label":"§ 33","id":"LBG40010271","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
-Abschnitt VII
-Abschnitt VII
-Wahrung der Zuständigkeit und Vertändigung
-des Zentralwahlausschusses
-§ 33. (1) Fällt eine beim Dienststellenausschuß (Vertrauenspersonen) anhängig gemachte Angelegenheit nicht in den Wirkungsbereich der Dienststelle, bei der der Dienststellenausschuß (Vertrauenspersonen) errichtet ist, so hat der Dienststellenausschuß die Angelegenheit unter Übermittlung sämtlicher Unterlagen dem zuständigen Personalvertretungsausschuß mitzuteilen.
-(2) Der die Geschäfte weiterführende Personalvertretungsausschuß (§ 23 Abs. 3 des Bundes-Personalvertretungsgesetzes) hat seinen Rücktritt (§ 23 Abs. 2 lit d. des Bundes-Personalvertregungsgesetzes) oder seine Enthebung (§ 23 Abs. 2 lit. e des Bundes-Personalvertretungsgesetzes) unverzüglich dem zuständigen Zentralwahlausschuß mitzuteilen.
+**Abschnitt VII**
+**Wahrung der Zuständigkeit**
+**§ 33**
+Fällt eine beim Dienststellenausschuß (Vertrauenspersonen) anhängig gemachte Angelegenheit nicht in den Wirkungsbereich der Dienststelle, bei der der Dienststellenausschuß (Vertrauenspersonen) errichtet ist, so hat der Dienststellenausschuß die Angelegenheit unter Übermittlung sämtlicher Unterlagen dem zuständigen Personalvertretungsausschuß mitzuteilen.

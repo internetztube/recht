@@ -13,30 +13,31 @@ language_status: "official"
 # Burgenländische Landeslehrer-Personalvertretungs-Wahlordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12001196","since":"1967-09-30"} -->
+<!-- {"label":"§ 1","id":"LBG40010273","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **Abschnitt I**
 **Errichtung von Dienststellenausschüssen**
-**Dienststellenwahlausschuß**
 **§ 1**
-Der Dienststellenwahlausschuß (§ 16 des Bundes-Personalvertretungsgesetzes) besteht in Dienststellen mit 20 bis 300 Bediensteten aus drei Mitgliedern, 301 bis 1000 Bediensteten aus fünf Mitgliedern, mehr als 1000 Bediensteten aus sieben Mitgliedern.
+**Dienststellenwahlausschuß**
+Der Dienststellenwahlausschuß (§ 16 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Dienststellenausschuß 20 bis 300 Bedienstete vertritt, aus drei Mitgliedern. Vertritt der Dienststellenausschuß 301 bis 1000 Bedienstete, so besteht der Dienststellenwahlausschuß aus fünf Mitgliedern, vertritt er mehr als 1000 Bedienstete, so besteht der Dienststellenwahlausschuß aus sieben Mitgliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12001197","since":"1967-09-30"} -->
+<!-- {"label":"§ 2","id":"LBG40010274","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 2**
 (1) Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuß vertretenen Wählergruppen wie folgt zu berücksichtigen:
-- a) Die Anzahl der auf die Wählergruppen entfallenden Sitze im Dienststellenwahlausschuß ist mittels der Ermittlungszahl festzustellen. Die Ermittlungszahl wird gefunden, indem die Gesamtzahl der Mitglieder des Dienststellenausschusses durch die Gesamtzahl der Mitglieder des Dienststellenwahlausschusses geteilt wird. Die Ermittlungszahl ist nötigenfalls auf zwei Dezimalstellen zu berechnen.
+- a) Die Anzahl der auf die Wählergruppen entfallenden Sitze im Dienststellenwahlausschuß ist mittels der Ermittlungszahl festzustellen. Die Ermittlungszahl wird gefunden, indem die Gesamtzahl der Mitglieder des Dienststellenausschusses durch die Gesamtzahl der Mitglieder des Dienststellenwahlausschusses geteilt wird. Die Ermittlungszahl ist auf Dezimalstellen zu berechnen.
 - b) Jede Wählergruppe erhält so viele Sitze im Dienststellenwahlausschuß zugesprochen, als die Ermittlungszahl in der Zahl der Dienststellenausschußmitglieder der einzelnen Wählergruppe enthalten ist.
 - c) Werden auf diese Weise nicht alle Sitze des Dienststellenwahlausschusses besetzt, so ist festzustellen, welche Restquotienten bei der Teilung der Mandatszahlen der einzelnen Wählergruppen durch die Ermittlungszahl verbleiben. Die restlichen Sitze im Dienststellenwahlausschuß fallen jenen Wählergruppen zu, die die größten Restquotienten aufweisen.
 - d) Haben auch nach dieser Berechnung mehrere Wählergruppen den gleichen Anspruch auf einen Sitz im Dienststellenwahlausschuß, so fällt der Sitz jeder Wählergruppe zu, der anläßlich der Wahl des Dienststellenausschusses die größere Anzahl von Reststimmen verbleiben. Haben nach dieser Berechnung mehrere Wählergruppen den gleichen Anspruch auf einen Sitz im Dienststellenwahlausschuß, so entscheidet unter diesen das Los.
 (2) Die Wählergruppen haben die von ihnen namhaft zu machenden Mitglieder und Ersatzmitglieder des Dienststellenwahlausschusses dem Vorsitzenden des Dienststellenausschusses und den anderen im Dienststellenausschuß vertretenen Wählergruppen unter Beifügung der Geburtsdaten mitzuteilen.
+(3) Der Dienststellenausschuß hat seinen Beschluß über die Bestellung eines Bediensteten zum Mitglied (Ersatzmitglied) des Dienststellenwahlausschusses diesem Bediensteten schriftlich zuzustellen. Die Namen der Mitglieder des Wahlausschusses sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuß kundzumachen, dem die Bestellung des Wahlausschusses obliegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12001198","since":"1967-09-30"} -->
+<!-- {"label":"§ 3","id":"LBG40010275","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 3**
-Auf die Geschäftsführung des Dienststellenwahlausschusses finden die Bestimmungen über die Geschäftsführung des Dienststellenausschusses mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses spätestens zwei Arbeitstage nach der Bestellung aller Mitglieder des Dienststellenwahlausschusses einzuberufen ist.
+Auf die Geschäftsführung des Dienststellenwahlausschusses finden die Bestimmungen über die Geschäftsführung des Dienststellenausschusses mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses spätestens zwei Wochen nach der Bestellung aller Mitglieder des Wahlausschusses einzuberufen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12001199","since":"1967-09-30"} -->
@@ -66,23 +67,22 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Die vom Vorsitzenden des Dienststellenwahlausschusses zu unterfertigende Wahlkundmachung ist an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle anzuschlagen, so daß alle Wahlberechtigten leicht vor ihrem Inhalt Kenntnis nehmen können. In größeren Dienststellen ist sie an mehreren Stellen anzuschlagen. Die Kundmachung ist bis zur Beendigung der Wahlhandlung zu belassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12001200","since":"1967-09-30"} -->
+<!-- {"label":"§ 6","id":"LBG40010277","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
-**Verzeichnis der Bediensteten**
 **§ 6**
-(1) Der Dienststellenleiter ist verpflichtet, dem Dienststellenwahlausschuß das zur Durchführung der Wahl erforderliche Verzeichnis der Bediensteten der Dienststelle spätestens fünf Wochen vor dem (ersten) Wahltage zur Verfügung zu stellen. In das Verzeichnis sind alle Bediensteten aufzunehmen, die am Tage der Wahlausschreibung der Dienststelle angehören und zwar auch dann, wenn sie einer anderen Dienststelle dienstzugeteilt sind. Bedienstete, die von einer anderen Dienststelle dienstzugeteilt sind, sind in das Verzeichnis nicht aufzunehmen.
-(2) Das Verzeichnis hat die Familien- und Vornamen, die Geburtsdaten, die Staatsbürgerschaft und die Amtstitel der Bediensteten sowie den Tag des Beginnes ihres Dienstverhältnisses vom Land zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gem. § 15 des Bundes-Personalvertretungsgesetzes von Bedeutung sind.
+**Verzeichnis der Bediensteten**
+(1) Der Dienststellenleiter ist verpflichtet, dem Dienststellenwahlausschuß das zur Durchführung der Wahl erforderliche Verzeichnis der Bediensteten der Dienststelle spätestens fünf Wochen vor dem (ersten) Wahltage zur Verfügung zu stellen. In das Verzeichnis sind alle Bediensteten aufzunehmen, die am Tage der Wahlausschreibung der Dienststelle angehören und zwar auch dann, wenn sie einer anderen Dienststelle dienstzugeteilt sind. In das Verzeichnis sind weiters solche Bedienstete aufzunehmen, die am Tage der Wahlausschreibung zwar der Dienststelle nicht angehören, wohl aber berechtigt sind, bei dieser Dienststelle ihr Wahlrecht zum Zentralausschuß auszuüben (§ 34 Abs. 5). Bedienstete, die von einer anderen Dienststelle dienstzugeteilt sind, sind in das Verzeichnis nicht aufzunehmen.
+(2) Das Verzeichnis hat die Familien- und Vornamen, die Geburtsdaten, die Staatsbürgerschaft und die Amtstitel der Bediensteten sowie den Tag des Beginnes ihres Dienstverhältnisses vom Land zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gem. § 15 des Bundes-Personalvertretungsgesetzes von Bedeutung sind. Insbesondere ist anzumerken, welche Bediensteten im Sinne der §§ 13 Abs. 5 und 15 Abs. 4 des Bundes-Personalvertretungsgesetzes bei dieser Dienststelle nur zum Dienststellenausschuß oder nur zum Zentralausschuß wahlberechtigt sind.
 (3) Werden für eine Dienststelle gemäß § 4 des Bundes-Personalvertretungsgesetzes mehrere Personalvertretungen gebildet, so sind vom Dienststellenleiter gesonderte, den für die Zwecke der Personalvertretung getrennten Dienststellenteilen entsprechende Verzeichnisse zu erstellen. Wird für zwei oder mehrere Dienststellen (Dienststellenteile) gemäß § 4 des Bundes-Personalvertretungsgesetzes eine gemeinsame Personalvertretung gebildet, so hat der gemäß § 4 Abs. 3 des Bundes-Personalvertretungsgesetzes bestimmte Leiter der zusammengefaßten Dienststellen (Dienststellenteile) ein Verzeichnis sämtlicher Bediensteter, die den zusammengefaßten Dienststellen (Dienststellenteilen) angehören, zur Verfügung zu stellen. Die Leiter der einzelnen Dienststellen (Dienststellenteile) haben in diesem Falle dem Leiter der zusammengefaßten Dienststellen (Dienststellenteile) die erforderlichen Unterlagen zu liefern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12001201","since":"1967-09-30"} -->
+<!-- {"label":"§ 7","id":"LBG40010278","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
-**Wählerliste**
 **§ 7**
+**Wählerliste**
 (1) Der Dienststellenwahlausschuß hat an Hand der Verzeichnisse (§ 6) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die
-- a) am Tage der Wahlausschreibung noch nicht das 18. Lebensjahr vollendet haben;
-- b) am Tage der Wahlausschreibung noch nicht einen Monat Landeslehrer des Dienststandes sind;
-- c) gemäß § 15 Abs. 3 des Bundes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
+- a) am Tage der Wahlausschreibung noch nicht einen Monat Landeslehrer des Dienststandes sind;
+- b) gemäß § 15 Abs. 3 des Bundes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
 ## § 8
@@ -105,7 +105,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12001204","since":"1967-09-30"} -->
+<!-- {"label":"§ 10","id":"LBG40010279","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 10**
 (1) Der Dienststellenwahlausschuß hat die innerhalb der Einreichungsfrist (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) überreichten Wahlvorschläge zu prüfen und festgestellte Mängel umgehend dem Vertreter des Wahlvorschlages mit der Aufforderung mitzuteilen, diese innerhalb von drei Arbeitstagen zu beheben. Wahlwerber, deren Unterschrift im Wahlvorschlag fehlt oder denen die Wählbarkeit (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) fehlt, sind vom Dienststellenwahlausschuß aus dem Wahlvorschlag zu streichen.
@@ -116,7 +116,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 - c) nicht mindestens einen wählbaren Wahlwerber (§ 15 Abs. 5 und 6 des Bundes-Personalvertretungsgesetzes) enthält.
 (4) Die Wählergruppe (§ 20 Abs. 5 des Bundes-Personalvertretungsgesetzes) ist berechtigt, innerhalb der Einreichungsfrist Änderungen am Wahlvorschlag vorzunehmen oder den Wahlvorschlag zurückzuziehen, jedoch muß eine solche Änderung oder Zurückziehung von sämtlichen Bediensteten unterschrieben sein, die den seinerzeitigen Wahlvorschlag unterfertigt haben.
 (5) Eine Zurückziehung einzelner Unterschriften auf dem Wahlvorschlag nach dessen Einlangen beim Dienststellenwahlausschuß ist vom Dienststellenwahlausschuß nicht zur Kenntnis zu nehmen, es sei denn, daß dem Dienststellenwahlausschuß glaubhaft gemacht wird, daß ein Unterzeichner des Wahlvorschlages durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Leistung der Unterschrift bestimmt worden ist und die Zurückziehung der Unterschrift spätestens am zehnten Tage vor dem (ersten) Wahltage erfolgt ist.
-(6) Die Entscheidung des Dienststellenwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 20 Abs. 9 des Bundes-Personalvertretungsgesetzes) bekämpft werden.
+(6) Die Entscheidung des Dienststellenwahlausschusses über die Zulassung des Wahlvorschlages kann nur im Zuge der Wahlanfechtung (§ 20 Abs. 13 des Bundes-Personalvertretungsgesetzes) bekämpft werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12001205","since":"1967-09-30"} -->
@@ -142,10 +142,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Die Wahlhandlung hat zu der gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Zeit an dem gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Orte stattzufinden. Der Wahlort muß für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12005933","since":"1967-09-30"} -->
+<!-- {"label":"§ 13","id":"LBG40010280","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 13**
-Der Dienststellenwahlausschuß hat dafür zu sorgen, daß eine, im Bedarfsfalle mehrere Wahlzellen am Wahlorte vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlorte, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 61 der Nationalrats-Wahlordnung 1962, BGBl. Nr. 246, sinngemäß.
+Der Dienststellenwahlausschuß hat dafür zu sorgen, daß eine, im Bedarfsfalle mehrere Wahlzellen am Wahlorte vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlorte, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 60 der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, sinngemäß.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG12001207","since":"1967-09-30"} -->
@@ -198,12 +198,13 @@ Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung 
 (3) Die Stimmabgabe beginnt damit, daß den Mitgliedern des Dienststellenwahlausschusses und den Wahlzeugen Gelegenheit zur Abgabe ihrer Stimmen gegeben wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12001213","since":"1967-09-30"} -->
+<!-- {"label":"§ 20","id":"LBG40010282","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 20**
 (1) Die Wahl wird, soweit im § 22 nichts anderes bestimmt ist, durch persönliche Abgabe des Stimmzettels am Wahlorte vorgenommen. Jeder Wähler hat für die Wahl des Dienststellenausschusses nur eine Stimme.
 (2) Blinde oder schwer Sehbehinderte dürfen sich von einer Geleitperson, die sie selbst auswählen können, führen und diese für sich abstimmen lassen. Von diesen Fällen abgesehen, darf die Wahlzelle stets nur von einer Person betreten werden.
 (3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfalle der Dienststellenwahlausschuß. Jede Stimmabgabe mit Hilfe einer Geleitperson ist in der Niederschrift (§ 19) festzuhalten.
+(4) Erscheint ein Bediensteter zur Wahl, der gemäß § 15 Abs. 4 des Bundes-Personalvertretungsgesetzes das Wahlrecht nicht mehr besitzt, so hat der Dienststellenwahlausschuß festzustellen, daß das Wahlrecht des Bediensteten erloschen ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG12001214","since":"1967-09-30"} -->
@@ -216,14 +217,14 @@ Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung 
 (5) Im Zweifel hat der Wähler seine Identität durch Urkunde, Zeugen oder dergleichen nachzuweisen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12005934","since":"1967-09-30"} -->
+<!-- {"label":"§ 22","id":"LBG40010283","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **Briefwahl**
 **§ 22**
 (1) Wahlberechtigte, die zur brieflichen Stimmabgabe berechtigt sind (§ 11), können ihre ausgefüllten Stimmzettel dem Dienststellenwahlausschuß durch die Post einsenden. Der Stimmzettel muß sich in dem vom Dienststellenwahlausschuß übermittelten Umschlag (Wahlkuvert) befinden, der zur Wahrung des Wahlgeheimnisses keinerlei Aufschrift oder Zeichen tragen darf, die auf die Person des Wählers schließen lassen. Dieser Umschlag ist in den vom Dienststellenwahlausschuß ebenfalls übermittelten zweiten Umschlag (Briefumschlag) zu legen und im Postwege dem Dienststellenwahlausschuß zu übermitteln.
 (2) Der verschlossene Briefumschlag ist so rechtzeitig zu übermitteln, daß er spätestens bis zum Ablauf der für die Stimmabgabe festgesetzten Zeit beim Dienststellenwahlausschuß einlangt.
 (3) Der Vorsitzende des Dienststellenwahlausschusses hat auf den einlangenden Briefumschlägen Datum und Uhrzeit des Einlangens zu vermerken. Die eingelangten Briefumschläge sind von ihm uneröffnet unter Verschluß bis zu deren Eröffnung gemäß Abs. 4 aufzubewahren.
-(4) Nach Beendigung der Stimmabgabe (§ 23 Abs. 1) hat der Vorsitzende des Dienststellenwahlausschusses vor diesem Ausschuß die übermittelten Briefumschläge zu öffnen und das uneröffnete Wahlkuvert in die Wahlurne zu legen. Die Abgabe der Stimme ist im Abstimmungsverzeichnis (§ 21 Abs. 3) mit dem Hinweis “Briefwähler” einzutragen. Der Briefumschlag ist vom Dienststellenwahlausschuß zu den Wahlakten zu nehmen. Zu spät einlangende Briefumschläge sowie Briefumschläge von Bediensteten, die ihr Wahlrecht vor dem Dienststellenwahlausschuß bereits unmittelbar ausgeübt haben (§ 21 Abs. 4) sind uneröffnet mit dem Vermerk “Zu spät eingelangt” oder “Wahlrecht unmittelbar ausgeübt” zu den Wahlakten zu legen. Der Vorgang ist in der Niederschrift (§ 19 Abs. 1) zu vermerken.
+(4) Nach Beendigung der Stimmabgabe (§ 23 Abs. 1) hat der Vorsitzende des Dienststellenwahlausschusses vor diesem Ausschuß die übermittelten Briefumschläge zu öffnen und das uneröffnete Wahlkuvert in die Wahlurne zu legen. Die Abgabe der Stimme ist im Abstimmungsverzeichnis (§ 21 Abs. 3) mit dem Hinweis “Briefwähler” einzutragen. Der Briefumschlag ist vom Dienststellenwahlausschuß zu den Wahlakten zu nehmen. Zu spät einlangende Briefumschläge, Briefumschläge von Bediensteten, die ihr Wahlrecht vor dem Dienststellenwahlausschuß bereits unmittelbar ausgeübt haben (§ 21 Abs. 4) und Briefumschläge von Bediensteten, die gemäß § 15 Abs. 4 des Bundes-Personalvertretungsgesetzes das Wahlrecht am Wahltag nicht besitzen, sind uneröffnet mit dem Vermerk “Zu spät eingelangt” oder “Wahlrecht unmittelbar ausgeübt” oder “Nicht wahlberechtigt” zu den Wahlakten zu legen; der Vorgang ist in der Niederschrift (§ 19 Abs. 1) zu vermerken.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG12001215","since":"1967-09-30"} -->
@@ -234,13 +235,13 @@ Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung 
 (2) Unmittelbar nach Beendigung der Stimmabgabe hat der Vorsitzende des Dienststellenwahlausschusses die in der Wahlurne befindlichen Umschläge zu mischen, sodann die Wahlurne zu entleeren, die Anzahl der Umschläge zu zählen und die Übereinstimmung der Anzahl der Umschläge mit der Zahl der im Abstimmungsverzeichnis vermerkten Wähler festzustellen. Sodann hat der Vorsitzende des Dienststellenwahlausschusses die Umschläge zu öffnen und gemeinsam mit den übrigen Mitgliedern des Dienststellenwahlausschusses die Gültigkeit der Stimmzettel zu prüfen sowie die Zahl der ungültigen Stimmen festzustellen. Der Vorsitzende des Dienststellenwahlausschusses hat hierauf die ungültigen Stimmzettel mit fortlaufenden Zahlen zu versehen, die gültigen Stimmzettel nach Wählergruppen zu ordnen und schließlich gemeinsam mit den übrigen Mitgliedern des Dienststellenwahlausschusses die Zahl der für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12001216","since":"1967-09-30"} -->
+<!-- {"label":"§ 24","id":"LBG40010285","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 24**
 (1) Die Anzahl der auf die einzelnen Wählergruppen entfallenden Mandate ist mittels der Wahlzahl zu ermitteln. Die Wahlzahl ist wie folgt zu berechnen:
-- a) Die Zahlen der für jede Wählergruppe abgegebenen gültigen Stimmen werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel, Sechstel usw. geschrieben. Als Wahlzahl gilt, wenn drei Mitglieder des Dienststellenausschusses zu wählen sind, die drittgrößte, bei vier Mitgliedern des Dienststellenausschusses die viertgrößte usw. der angeschriebenen Zahlen.
-- b) Jeder Wählergruppe werden so viele Mandate zugezählt, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
-- c) Haben nach dieser Berechnung mehrere Wählergruppen den gleichen Anspruch auf ein Mandat, so entscheidet die Zahl der Reststimmen; bei gleicher Stimmenzahl entscheidet das Los.
+- a) Die Zahlen der für jede Wählergruppe abgegebenen gültigen Stimmen werden, nach ihrer Größe geordnet, nebeneinander geschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel, Sechstel usw. geschrieben. Als Wahlzahl gilt, wenn drei Mitglieder des Dienststellenausschusses zu wählen sind, die drittgrößte, bei vier Mitgliedern des Dienststellenausschusses die viertgrößte usw. der angeschriebenen Zahlen. Die Wahlzahl ist in Dezimalzahlen zu errechnen.
+- b) Jeder Wählergruppe werden so viele Mandate zugeschrieben, als die Wahlzahl in der Zahl der für sie gültig abgegebenen Stimmen enthalten ist.
+- c) Haben nach dieser Berechnung mehrere Wählergruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los.
 (2) Das Wahlergebnis und die zu seiner Ermittlung führenden Feststellungen und Berechnungen sind in der Niederschrift (§ 19 Abs. 1) festzuhalten oder dieser anzuschließen.
 
 ## § 25
@@ -268,11 +269,11 @@ Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung 
 Die Gewählten sind vom Dienststellenwahlausschuß unmittelbar nach der Feststellung des Wahlergebnisses von ihrer Wahl zu verständigen. Mit der Zustellung der Verständigung gilt der Gewählte als Mitglied des Dienststellenausschusses.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12001219","since":"1967-09-30"} -->
+<!-- {"label":"§ 28","id":"LBG40010287","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
-**Wahlanfechtung**
 **§ 28**
-(1) Wird eine Wahl im Sinne des § 20 Abs. 10 des Bundes-Personalvertretungsgesetzes für ungültig erklärt, so ist sie unverzüglich neu auszuschreiben und durchzuführen.
+**Wahlanfechtung**
+(1) Wird eine Wahl im Sinne des § 20 Abs. 14 des Bundes-Personalvertretungsgesetzes für ungültig erklärt, so ist sie unverzüglich neu auszuschreiben und durchzuführen.
 (2) Wurde nicht die gesamte Wahl für ungültig erklärt, sondern nur in einem Teile dieser eine Verletzung des Wahlverfahrens festgestellt, so ist dieser Teil der Wahl unverzüglich zu wiederholen.
 
 ## § 29
@@ -290,10 +291,10 @@ Auf die Wahl der Mitglieder der Zentralausschüsse (§ 13 des Bundes-Personalver
 Der Zentralausschuß ist, soweit § 24 des Bundes-Personalvertretungsgesetzes nicht anderes bestimmt, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen des Zentralausschußbereiches zu wählen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12001222","since":"1967-09-30"} -->
+<!-- {"label":"§ 31","id":"LBG40010288","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 31**
-Der Zentralwahlausschuß (§ 18 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn zum Zentralausschuß weniger als 4000 Bedienstete wahlberechtigt sind, aus fünf Mitgliedern. Sind zum Zentralausschuß 4000 bis 8000 Bedienstete wahlberechtigt, so besteht der Zentralwahlausschuß aus sieben Mitgliedern, sind zu ihm mehr als 8000 Bedienstete wahlberechtigt, so besteht der Zentralwahlausschuß aus neun Mitgliedern.
+Der Zentralwahlausschuß (§ 18 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Zentralausschuß weniger als 4000 Bedienstete vertritt, aus fünf Mitgliedern. Vertritt der Zentralausschuß 4000 bis 8000 Bedienstete, so besteht der Zentralwahlausschuß aus sieben Mitgliedern, vertritt er mehr als 8000 Bedienstete, so besteht der Zentralwahlausschuß aus neun Mitgliedern.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12005936","since":"1967-09-30"} -->
@@ -348,11 +349,12 @@ Den Wahlakten des Zentralwahlausschusses im Sinne des § 26 Abs. 2 sind die gem�
 Auf die Wahl der Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) finden, soweit in den folgenden Vorschriften dieses Abschnittes nichts anderes bestimmt wird, die Bestimmungen des Abschnittes I sinngemäße Anwendung.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG12001229","since":"1967-09-30"} -->
+<!-- {"label":"§ 39","id":"LBG40010290","since":"1987-03-19","amended_by":"LGBl. Nr. 22/1987"} -->
 
 **§ 39**
 (1) Im Zweifel, welcher Dienststellenwahlausschuß im Sinne des § 31 Abs. 1 des Bundes-Personalvertretungsgesetzes die sich bei der Wahl der Vertrauensperson ergebenden Aufgaben wahrzunehmen hat, entscheidet der zuständige Zentralausschuß. Besteht bei der übergeordneten Dienststelle kein Dienststellenwahlausschuß, dann hat der Zentralwahlausschuß diese Aufgaben wahrzunehmen.
 (2) Jede für die Wahl von Vertrauenspersonen kandidierende Wählergruppe hat das Recht, zu den Sitzungen des zuständigen Dienststellenwahlausschusses (Zentralwahlausschusses) einen Wahlzeugen (§ 4) zu entsenden.
+(3) Ist in einer Dienststelle, bei der bisher Vertrauenspersonen gewählt wurden, nunmehr gemäß § 8 Abs. 1 des Bundes-Personalvertretungsgesetzes ein Dienststellenausschuß zu wählen, so sind die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuß bei der übergeordneten Dienststelle kein Dienststellenwahlausschuß für die betreffenden Bediensteten, so sind die Aufgaben des Dienststellenwahlausschusses vom zuständigen Zentralwahlausschuß wahrzunehmen. Die bisherigen Vertrauenspersonen haben den zuständigen Dienststellenwahlausschuß bzw. Zentralwahlausschuß vom Eintritt der Voraussetzungen des § 8 Abs. 1 des Bundes-Personalvertretungsgesetzes zeitgerecht zu verständigen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG12001230","since":"1967-09-30"} -->
