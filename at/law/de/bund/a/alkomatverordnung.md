@@ -13,12 +13,14 @@ language_status: "official"
 # Alkomatverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12154686","since":"1994-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR12158360","since":"1997-06-05","amended_by":"BGBl. II Nr. 146/1997"} -->
 
 **Geräte**
-§ 1. Für die Untersuchung der Atemluft auf Alkoholgehalt sind Alkomaten (§ 5 Abs. 3 StVO) geeignet, die nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, eichfähig sind. Derzeit besitzt diese Eichfähigkeit folgendes Gerät:
-Hersteller: Siemens AG
+§ 1. Für die Untersuchung der Atemluft auf Alkoholgehalt sind Alkomaten (§ 5 Abs. 3 StVO) geeignet, die nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, eichfähig sind. Derzeit besitzen diese Eichfähigkeit folgende Geräte:
+- 1. Hersteller: Siemens AG
 Gerätebezeichnung: Alcomat M 52052/A15
+- 2. Hersteller: Dräger AG
+Gerätebezeichnung: 7110 MKIII A
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12154687","since":"1994-10-01"} -->
