@@ -1267,7 +1267,7 @@ Ausnahme
 (7) Die in Abs. 1 und 6 bezeichneten Fahrzeuge dürfen nur dann verwendet werden, wenn sie sich in einem fahrtauglichen Zustand gemäß § 107 befinden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12158458","since":"1997-07-01"} -->
+<!-- {"label":"§ 102","id":"NOR12158943","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 2. Hauptstück
 Zulassung und amtliches Kennzeichen
@@ -1277,6 +1277,10 @@ Zulassung
 (3) Die Zulassung ist befristet zu erteilen; eine Verlängerung der Geltungsdauer der Zulassung nach Überprüfung der Fahrtauglichkeit ist zulässig.
 (4) Die Behörde kann zur Wahrung der Erfordernisse des § 107 die Zulassung bedingt, unter Auflagen und Einschränkungen, insbesondere auf bestimmte Gewässer oder Gewässerteile, auf bestimmte nautische Verhältnisse (höchstzulässige Wellenhöhe und Windstärke) sowie unter Festsetzung bestimmter Verwendungszwecke erteilen.
 (5) Durch Verordnung sind im Interesse der Raschheit, Zweckmäßigkeit und Kostenersparnis Art, Form und Inhalt des Antrages um Zulassung (Abs. 1) zu regeln.
+(6) Die erstmalige Zulassung eines Fahrzeuges darf nur erteilt werden, wenn vom Verfügungsberechtigten eine Bescheinigung des Finanzamtes vorgelegt wird, aus der hervorgeht, daß gegen die Zulassung des Fahrzeuges aus steuerlichen Gründen keine Bedenken bestehen; dies gilt nur für Fahrzeuge,
+- 1. die eine Länge von mehr als 7,5 m aufweisen und zur Personen- oder Güterbeförderung bestimmt sind (Art. 1 Abs. 8 Z 2 des Anhanges zum Umsatzsteuergesetz 1994 - UStG 1994, BGBl. Nr. 663),
+- 2. deren erste Inbetriebnahme im Zeitpunkt des Erwerbs nicht mehr als drei Monate zurückliegt oder die nicht mehr als 100 Betriebsstunden auf dem Wasser zurückgelegt haben (Art. 1 Abs. 9 Z 2 des Anhanges zum UStG 1994) und
+- 3. die aus einem anderen Mitgliedstaat der Europäischen Union erworben wurden.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12158459","since":"1997-07-01"} -->

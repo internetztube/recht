@@ -31,12 +31,12 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055708","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12056840","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 §3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im §1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im §2 lit.a angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art. (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
 - b) der Verspätungszuschlag,
-- c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungsstrafen sowie die Kosten der Ersatzvornahme,
+- c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungs- und Mutwillensstrafen sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs.1 und Monopole (§2 lit.b) regelnden oder sichernden unmittelbar wirksamen Rechtsvorschriften der Europäischen Union und Bundesgesetze.
 (4) Die von den Abgabenbehörden des Bundes zu Beiträgen zu erhebenden Nebenansprüche sind Einnahmen des Bundes.
@@ -92,9 +92,9 @@ angegebene Zeitpunkt.
 (2) Notare, Rechtsanwälte und Wirtschaftstreuhänder haften wegen Handlungen, die sie in Ausübung ihres Berufes bei der Beratung in Abgabensachen vorgenommen haben, gemäß Abs. 1 nur dann, wenn diese Handlungen eine Verletzung ihrer Berufspflichten enthalten. Ob eine solche Verletzung der Berufspflichten vorliegt, ist auf Anzeige der Abgabenbehörde im Disziplinarverfahren zu entscheiden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12043781","since":"1962-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12056841","since":"1998-01-10"} -->
 
-§10. Für Zwangs- und Ordnungsstrafen, die gegen Parteienvertreter, ausgenommen Notare, Rechtsanwälte und Wirtschaftstreuhänder, verhängt werden, haftet der Vertretene.
+§ 10. Für Zwangs- und Ordnungs- und Mutwillensstrafen, die gegen Parteienvertreter, ausgenommen Notare, Rechtsanwälte und Wirtschaftstreuhänder, verhängt werden, haftet der Vertretene.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12043782","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -251,11 +251,11 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 § 33. Von den Grundsätzen der §§ 28 bis 32 abweichende Bestimmungen der Abgabenvorschriften, insbesondere die im Bewertungsgesetz 1955, BGBl. Nr. 148, enthaltenen Anordnungen über die Zusammenfassung von Wirtschaftsgütern zu wirtschaftlichen Einheiten, bleiben unberührt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12043805","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+<!-- {"label":"§ 34","id":"NOR12056842","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-8. Gemeinnützige, mildtätige und kirchliche Zwecke.
-§34. (1) Die Begünstigungen, die bei Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke auf abgabenrechtlichem Gebiet in einzelnen Abgabenvorschriften gewährt werden, sind an die Voraussetzungen geknüpft, daß die Körperschaft, Personenvereinigung oder Vermögensmasse, der die Begünstigung zukommen soll, nach Gesetz, Satzung, Stiftungsbrief oder ihrer sonstigen Rechtsgrundlage und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar der Förderung der genannten Zwecke zumindest überwiegend im Bundesgebiet dient. Das Erfordernis der zumindest überwiegenden Förderung im Bundesgebiet entfällt für Entwicklungshilfe (§1 Abs.1 Entwicklungshilfegesetz, BGBl. Nr.474/1974).
-(2) Die in den §§35 bis 47 für Körperschaften getroffenen Anordnungen gelten auch für Personenvereinigungen, Vermögensmassen und für Betriebe gewerblicher Art von Körperschaften des öffentlichen Rechtes.
+**8. Gemeinnützige, mildtätige und kirchliche Zwecke.**
+§ 34. (1) Die Begünstigungen, die bei Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke auf abgabenrechtlichem Gebiet in einzelnen Abgabenvorschriften gewährt werden, sind an die Voraussetzungen geknüpft, daß die Körperschaft, Personenvereinigung oder Vermögensmasse, der die Begünstigung zukommen soll, nach Gesetz, Satzung, Stiftungsbrief oder ihrer sonstigen Rechtsgrundlage und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar der Förderung der genannten Zwecke dient. Auf Verlangen der Abgabenbehörde haben Körperschaften, Personenvereinigungen und Vermögensmassen, die im Inland weder ihren Sitz noch ihre Geschäftsleitung (§ 27) haben, nachzuweisen, daß sie die Voraussetzungen des ersten Satzes erfüllen.
+(2) Die in den §§ 35 bis 47 für Körperschaften getroffenen Anordnungen gelten auch für Personenvereinigungen, Vermögensmassen und für Betriebe gewerblicher Art von Körperschaften des öffentlichen Rechtes.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12043806","since":"1962-01-01"} -->
@@ -571,14 +571,14 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 (2) Die für die Abgabepflichtigen getroffenen Anordnungen gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für die kraft abgabenrechtlicher Vorschriften persönlich für eine Abgabe Haftenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12054057","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 78","id":"NOR12056844","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-§ 78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§ 77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§ 257 bis 259) oder, ohne Berufungswerber zu sein, einen Antrag auf Entscheidung der Abgabenbehörde zweiter Instanz gemäß § 276 Abs. 1 gestellt hat.
+§78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§257 bis 259) oder, ohne Berufungswerber zu sein, einen Antrag auf Entscheidung der Abgabenbehörde zweiter Instanz gemäß §276 Abs.1 gestellt hat.
 (2) Parteien des Abgabenverfahrens sind ferner,
-- a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§ 191 Abs. 1 und 2);
+- a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§191 Abs.1 und 2);
 - b) wenn nach den Abgabenvorschriften Steuermeßbeträge oder Einheitswerte zu zerlegen oder zuzuteilen sind, die Körperschaften, denen ein Zerlegungsanteil zugeteilt worden ist oder die auf eine Zuteilung Anspruch erheben;
-- c) (Anm.: aufgehoben durch BGBl. Nr. 681/1994)
-- d) im Verfahren über eine Zwangs- oder Ordnungsstrafe die Personen, gegen die eine solche Strafe verhängt wird;
+- c) (Anm.: aufgehoben durch BGBl. Nr.681/1994)
+- d) im Verfahren über eine Zwangs- Ordnungs- und Mutwillensstrafe die Personen, gegen die eine solche Strafe verhängt wird;
 - e) im Verfahren über einen Kostenersatz die Personen, denen die Verpflichtung zum Kostenersatz auferlegt wird.
 (3) Andere als die genannten Personen haben die Rechtsstellung einer Partei dann und insoweit, als sie auf Grund abgabenrechtlicher Vorschriften die Tätigkeit einer Abgabenbehörde in Anspruch nehmen oder als sich die Tätigkeit einer Abgabenbehörde auf sie bezieht.
 
@@ -809,9 +809,9 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12054059","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 111","id":"NOR12056845","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-**J. Zwangs- und Ordnungsstrafen.**
+**J. Zwangs-, Ordnungs- und Mutwillensstrafen**
 §111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
 (3) Die einzelne Zwangsstrafe darf den Betrag von 30000S nicht übersteigen.
@@ -825,6 +825,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (3) Die gleiche Ordnungsstrafe kann die Abgabenbehörde gegen Personen verhängen, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen.
 (4) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 (5) Gegen öffentliche Organe, die in Ausübung ihres Amtes als Vertreter einschreiten, und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die Disziplinarbehörde zu erstatten.
+
+## § 112a
+<!-- {"label":"§ 112a","id":"NOR12056846","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+
+§112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 5000S verhängen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12043886","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -969,9 +974,9 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 (3) Zur Führung von Büchern und Aufzeichnungen können Datenträger verwendet werden, wenn die inhaltsgleiche, vollständige und geordnete Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist; die vollständige und richtige Erfassung aller Geschäftsvorfälle soll durch entsprechende Einrichtungen gesichert werden. Wer Eintragungen in dieser Form vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12043905","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 132","id":"NOR12056847","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-§132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege und, soweit sie für die Abgabenerhebung von Bedeutung sind, auch die Geschäftspapiere und die sonstigen Unterlagen sollen durch sieben Jahre aufbewahrt werden. Die Frist läuft vom Schluß des Kalenderjahres, für das die letzte Eintragung in die Bücher (Aufzeichnungen) vorgenommen worden ist.
+§132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege sind sieben Jahre aufzubewahren; darüber hinaus sind sie noch so lange aufzubewahren, als sie für die Abgabenerhebung betreffende anhängige Verfahren von Bedeutung sind, in denen diejenigen Parteistellung haben, für die auf Grund von Abgabenvorschriften die Bücher und Aufzeichnungen zu führen waren oder für die ohne gesetzliche Verpflichtung Bücher geführt wurden. Soweit Geschäftspapiere und sonstige Unterlagen für die Abgabenerhebung von Bedeutung sind, sollen sie sieben Jahre aufbewahrt werden. Diese Fristen laufen für die Bücher und die Aufzeichnungen vom Schluß des Kalenderjahres, für das die Eintragungen in die Bücher oder Aufzeichnungen vorgenommen worden sind, und für die Belege, Geschäftspapiere und sonstigen Unterlagen vom Schluß des Kalenderjahres, auf das sie sich beziehen; bei einem vom Kalenderjahr abweichenden Wirtschaftsjahr laufen die Fristen vom Schluß des Kalenderjahres, in dem das Wirtschaftsjahr endet.
 (2) Hinsichtlich der in Abs.1 genannten Belege, Geschäftspapiere und sonstigen Unterlagen kann die Aufbewahrung auf Datenträgern geschehen, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
 (3) Wer Aufbewahrungen in Form des Abs.2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen.
 
@@ -1476,23 +1481,23 @@ C. Steuermeßbeträge.
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12054066","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 207","id":"NOR12056848","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **E. Verjährung.**
 §207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei Verbrauchsteuern drei Jahre, bei allen übrigen Abgaben und bei Beiträgen fünf Jahre. Bei hinterzogenen Abgaben und Beiträgen beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
-(3) Das Recht zur Verhängung von Zwangsstrafen und Ordnungsstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
-(4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben und Beiträgen verjährt in fünf Jahren.
+(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Bei hinterzogenen Abgaben beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag oder Abgabenerhöhungen anzufordern, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+(3) Das Recht zur Verhängung von Zwangs-, Ordnungs- und Mutwillensstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
+(4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12043982","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
+<!-- {"label":"§ 208","id":"NOR12056849","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 §208. (1) Die Verjährung beginnt
 - a) in den Fällen des §207 Abs.2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs.2 ein anderer Zeitpunkt bestimmt wird;
 - b) in den Fällen des §207 Abs.3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
 - c) in den Fällen des §207 Abs.4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
 - d) in den Fällen des §200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde.
-(2) Wird ein der Erbschafts- und Schenkungssteuer oder der Grunderwerbsteuer unterliegender Erwerbsvorgang nicht ordnungsgemäß der Abgabenbehörde angezeigt, so beginnt die Verjährung des Rechtes zur Festsetzung dieser Abgaben nicht vor Ablauf des Jahres, in dem die Abgabenbehörde von dem Erwerbsvorgang Kenntnis erlangt; dies gilt sinngemäß auch für die gemäß §18 Abs.3 Grunderwerbsteuergesetz1955, BGBl. Nr.140, zu erklärenden Umstände. Gilt bei der Umsatzsteuer oder bei der Abgabe von alkoholischen Getränken ein vom Kalenderjahr abweichendes Wirtschaftsjahr als Veranlagungszeitraum, so beginnt die Verjährung nicht vor Ablauf des Kalenderjahres, in dem der Veranlagungszeitraum endet.
+(2) Wird ein der Erbschafts- und Schenkungssteuer oder der Grunderwerbsteuer unterliegender Erwerbsvorgang nicht ordnungsgemäß der Abgabenbehörde angezeigt, so beginnt die Verjährung des Rechtes zur Festsetzung dieser Abgaben nicht vor Ablauf des Jahres, in dem die Abgabenbehörde von dem Erwerbsvorgang Kenntnis erlangt; dies gilt sinngemäß auch für die gemäß §18 Abs.3 Grunderwerbsteuergesetz1955, BGBl. Nr.140, zu erklärenden Umstände.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR12043705","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
@@ -1582,13 +1587,13 @@ erfolgte.
 Aussetzungszinsen in Höhe von einem Prozent über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs.5) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12043988","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 213","id":"NOR12056850","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-§213. (1) Bei den von derselben Abgabenbehörde wiederkehrend zu erhebenden Abgaben und den zu diesen Abgaben zu erhebenden Nebenansprüchen ist, soweit im folgenden nicht anderes bestimmt ist, für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, die Gebarung (Lastschriften, Zahlungen und alle sonstigen ohne Rücksicht aus welchem Anlaß entstandenen Gutschriften) in laufender Rechnung zusammengefaßt zu verbuchen.
-(2) Bei den anderen als den im Abs.1 genannten Abgaben ist die Gebarung für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, nach den einzelnen Abgaben getrennt oder zusammengefaßt, jedoch abgesondert von den im Abs.1 genannten Abgaben zu verbuchen.
-(3) Die Gebarung der Gewerbesteuer ist insoweit jeweils voneinander getrennt zu verbuchen, als mehrere Gewerbebetriebe unterhalten werden oder der einheitliche Steuermeßbetrag gemäß §30 Abs.1 Gewerbesteuergesetz1953, BGBl. Nr.2/1954, zu zerlegen ist. Die Gebarung der vom Grundsteuermeßbetrag oder vom Einheitswert wirtschaftlicher Einheiten oder Untereinheiten des Grundbesitzes unmittelbar abhängigen Abgaben oder Beiträge ist getrennt nach diesen wirtschaftlichen Einheiten oder Untereinheiten sowie abgesondert von der Gebarung der übrigen Abgaben zu verbuchen. Im Fall des Wechsels von unbeschränkter und beschränkter Steuerpflicht ist die Gebarung der hievon betroffenen Abgaben je nachdem, ob sie sich auf Zeiträume oder Zeitpunkte vor oder nach diesem Wechsel beziehen, getrennt voneinander zu verbuchen. Die Gebarung der Abgaben, bei denen die Entrichtung durch Hingabe von Wertpapieren zugelassen ist, ist von der Gebarung der übrigen Abgaben getrennt zu verbuchen. Die Gebarung der im Finanzstrafverfahren verhängten Geldstrafen und Wertersätze und der hiebei angefallenen sonstigen Geldansprüche ist von der Gebarung der Abgaben getrennt zu verbuchen.
-(4) Bei Vorliegen eines Gesamtschuldverhältnisses ist eine im Sinn des Abs.1 oder 2 zusammengefaßte Verbuchung der Gebarung mit der Gebarung der vom Gesamtschuldverhältnis nicht umfaßten Abgaben insoweit zulässig, als zumindest einer der Gesamtschuldner alle diese Abgaben schuldet.
-(5) In den Fällen des §19 Abs.2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
+§ 213. (1) Bei den von derselben Abgabenbehörde wiederkehrend zu erhebenden Abgaben und den zu diesen Abgaben zu erhebenden Nebenansprüchen ist, soweit im folgenden nicht anderes bestimmt ist, für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, die Gebarung (Lastschriften, Zahlungen und alle sonstigen ohne Rücksicht aus welchem Anlaß entstandenen Gutschriften) in laufender Rechnung zusammengefaßt zu verbuchen.
+(2) Bei den anderen als den im Abs. 1 genannten Abgaben ist die Gebarung für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, nach den einzelnen Abgaben getrennt oder zusammengefaßt, jedoch abgesondert von den im Abs. 1 genannten Abgaben zu verbuchen.
+(3) Die Gebarung der Gewerbesteuer ist insoweit jeweils voneinander getrennt zu verbuchen, als mehrere Gewerbebetriebe unterhalten werden oder der einheitliche Steuermeßbetrag gemäß § 30 Abs. 1 Gewerbesteuergesetz 1953, BGBl. Nr. 2/1954, zu zerlegen ist. Die Gebarung der vom Grundsteuermeßbetrag oder vom Einheitswert wirtschaftlicher Einheiten oder Untereinheiten des Grundbesitzes unmittelbar abhängigen Abgaben oder Beiträge ist getrennt nach diesen wirtschaftlichen Einheiten oder Untereinheiten sowie abgesondert von der Gebarung der übrigen Abgaben zu verbuchen. Im Fall des Wechsels von unbeschränkter und beschränkter Steuerpflicht ist die Gebarung der hievon betroffenen Abgaben je nachdem, ob sie sich auf Zeiträume oder Zeitpunkte vor oder nach diesem Wechsel beziehen, getrennt voneinander zu verbuchen. Die Gebarung der im Finanzstrafverfahren verhängten Geldstrafen und Wertersätze und der hiebei angefallenen sonstigen Geldansprüche ist von der Gebarung der Abgaben getrennt zu verbuchen.
+(4) Bei Vorliegen eines Gesamtschuldverhältnisses ist eine im Sinn des Abs. 1 oder 2 zusammengefaßte Verbuchung der Gebarung mit der Gebarung der vom Gesamtschuldverhältnis nicht umfaßten Abgaben insoweit zulässig, als zumindest einer der Gesamtschuldner alle diese Abgaben schuldet.
+(5) In den Fällen des § 19 Abs. 2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
 
 ## § 214
 <!-- {"label":"§ 214","id":"NOR12043729","since":"1989-01-01","amended_by":"BGBl. Nr. 412/1988"} -->
@@ -1654,10 +1659,10 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (2) Eine für eine Abgabe zustehende gesetzliche Zahlungsfrist gilt auch für den diese Abgabe betreffenden Säumniszuschlag.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12052928","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 221","id":"NOR12056851","since":"1998-01-10"} -->
 
 §221. (1) Die Verpflichtung zur Entrichtung eines Säumniszuschlages entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefaßt verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit Ablauf der dort genannten Frist.
-(2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 10000S nicht erreicht.
+(2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 10000S nicht erreicht. Bei vom abgabenrechtlich Haftungspflichtigen selbst zu berechnenden und zum selben Fälligkeitstag zu entrichtenden Abgaben derselben Art ist für die Anwendung des ersten Satzes die Summe der Bemessungsgrundlagen dieser Abgaben maßgebend, soweit die Gebarung dieser Abgaben nicht getrennt voneinander zu verbuchen ist.
 
 ## § 221a
 <!-- {"label":"§ 221a","id":"NOR12043711","since":"1987-07-18"} -->
@@ -2054,10 +2059,10 @@ a) Allgemeine Bestimmungen.
 §275. Wenn eine Berufung nicht den im §250 Abs.1 oder Abs.2 erster Satz umschriebenen Erfordernissen entspricht, so hat die Abgabenbehörde erster Instanz dem Berufungswerber die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, daß die Berufung nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR12050437","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 276","id":"NOR12056852","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 §276. (1) Liegt ein Anlaß zur Zurückweisung (§273) nicht vor und sind etwaige Formgebrechen und inhaltliche Mängel behoben (§§85 Abs.2 und 275), so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern oder aufheben oder die Berufung als unbegründet abweisen. Gegen einen solchen Bescheid, der wie eine Entscheidung über die Berufung wirkt, kann innerhalb eines Monats der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz gestellt werden. Zur Einbringung eines solchen Antrages ist der Berufungswerber und ferner jeder befugt, dem gegenüber die Berufungsvorentscheidung wirkt. Wird der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz durch einen anderen hiezu Befugten als den Berufungswerber gestellt, so ist der Berufungswerber hievon unverzüglich in Kenntnis zu setzen. Wird ein Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz rechtzeitig eingebracht, so gilt ungeachtet des Umstandes, daß die Wirksamkeit der Berufungsvorentscheidung dadurch nicht berührt wird, die Berufung von der Einbringung des Antrages an wiederum als unerledigt. Bei wirksamer Zurücknahme des Antrages gilt die Berufung wieder als durch die Berufungsvorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der wirksamen Zurücknahme aller dieser Anträge. Auf das Recht zur Stellung des Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz ist in der Berufungsvorentscheidung aufmerksam zu machen. §93 Abs.4 bis 6, §245 Abs.3 und 4 sowie die §§249 Abs.1 und 256 sind sinngemäß anzuwenden. Ein verspätet eingebrachter Antrag ist von der Abgabenbehörde erster Instanz durch Bescheid zurückzuweisen.
-(2) Eine zweite Berufungsvorentscheidung darf nur erlassen werden, wenn alle Parteien, die einen Antrag (Abs.1) gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist, weitere Berufungsvorentscheidungen dürfen nicht ergehen. Die Zustimmung ist schriftlich oder zur Niederschrift (§87) zu erklären.
+(2) Eine zweite Berufungsvorentscheidung darf - außer wenn sie dem Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die einen Antrag (Abs.1) gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist, weitere Berufungsvorentscheidungen dürfen nicht ergehen. Die Zustimmung ist schriftlich oder zur Niederschrift (§87) zu erklären.
 (3) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Antrages (Abs.1) von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen.
 
 ## § 277
@@ -2262,12 +2267,10 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 eingebrachter Antrag gemäß §303 Abs.1 zugrunde liegt.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR12044080","since":"1962-01-01"} -->
+<!-- {"label":"§ 305","id":"NOR12056853","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-§305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in letzter Instanz erlassen hat.
-(2) In den Fällen, in denen die Finanzlandesdirektion durch einen Berufungssenat entschieden hat (§260 Abs.2), ist auch über die Wiederaufnahme durch einen Berufungssenat zu entscheiden.
-(3) Wurde ein Wiederaufnahmsgrund anläßlich einer abgabenbehördlichen Prüfung festgestellt, so steht die Verfügung der Wiederaufnahme des Verfahrens der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat.
-(4) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
+§305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat. Ist im abgeschlossenen Verfahren die Zuständigkeit auf Grund eines Antrages gemäß §311 Abs.2 oder 3 auf die Abgabenbehörde zweiter Instanz übergegangen, so steht die Entscheidung über die Wiederaufnahme des Verfahrens der Abgabenbehörde erster Instanz zu.
+(2) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
 
 ## § 306
 <!-- {"label":"§ 306","id":"NOR12044081","since":"1962-01-01"} -->
@@ -2327,22 +2330,22 @@ Kosten.
 § 313. Die Parteien haben die ihnen im Abgabenverfahren erwachsenden Kosten selbst zu bestreiten.
 
 ## § 314
-<!-- {"label":"§ 314","id":"NOR12054076","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 314","id":"NOR12056854","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **B. Kosten im Verbrauchsteuer- und Monopolverfahren.**
-§ 314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
+§314. Im Verbrauchsteuer- und Monopolverfahren besteht Kostenpflicht
 - 1. für alle Amtshandlungen, die auf Antrag zu einer vom Antragsteller gewünschten bestimmten Zeit vorgenommen werden;
-- 2. für besondere Überwachungsmaßnahmen im Sinn des § 155;
+- 2. für besondere Überwachungsmaßnahmen im Sinn des §155;
 - 3. für die vierte und jede weitere Alkoholfeststellung innerhalb eines Kalendermonats in derselben Verschlußbrennerei, wenn sie im Interesse des Inhabers der Brennerei vorgenommen wird;
-- 4. für die Vergällung von Alkohol, soweit sie nicht für Zwecke der Monopolverwaltung vorgenommen wird;
+- 4. für die Vergällung von Alkohol;
 - 5. für Sachverständigengutachten und für chemische oder technische Untersuchungen von Waren anläßlich der Prüfung von Anträgen auf Gewährung von Begünstigungen.
-(Anm.: Z 6 aufgehoben durch BGBl. Nr. 681/1994)
+- 6. (Anm.: aufgehoben durch BGBl. Nr.681/1994)
 
 ## § 315
-<!-- {"label":"§ 315","id":"NOR12054077","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 315","id":"NOR12056855","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 § 315. (1) Soweit nach § 314 Kostenpflicht besteht oder in Verbrauchsteuervorschriften oder Monopolvorschriften die Auferlegung von Kosten vorgesehen ist, hat die Partei (§ 78) die der Abgabenbehörde erwachsenen Barauslagen zu ersetzen und für Amtshandlungen außerhalb des Amtes Kommissionsgebühren zu entrichten. Die Kommissionsgebühren sind in dem Ausmaß zu entrichten, in dem sie auf Grund der §§ 101 oder 102 des Zollrechts-Durchführungsgesetzes für Amtshandlungen außerhalb des Amtsplatzes zu leisten wären.
-(2) Für eine chemische oder technische Untersuchung (§ 314 Z 5), die von der Abgabenbehörde vorgenommen wurde, hat die Partei außer den im Abs. 1 angeführten Kosten eine Untersuchungsgebühr zu entrichten. Die Untersuchungsgebühr beträgt für jede volle Arbeitsstunde 50 S. Teile einer Arbeitsstunde, die eine halbe Stunde übersteigen, gelten als volle Arbeitsstunde.
+(2) Für eine chemische oder technische Untersuchung (§ 314 Z 5), die von der Abgabenbehörde vorgenommen wurde, hat die Partei außer den im Abs. 1 angeführten Kosten eine Untersuchungsgebühr zu entrichten. Zur Berechnung der Untersuchungsgebühr sind die nach § 101 Abs. 2 zweiter Satz des Zollrechts-Durchführungsgesetzes bestimmten Personalkostensätze heranzuziehen. Teile einer Arbeitsstunde, die eine halbe Stunde übersteigen, gelten als volle Arbeitsstunde.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## § 317
@@ -2405,17 +2408,19 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR12054964","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 323","id":"NOR12056856","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
 (3) §61 in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 tritt mit 1.September 1996 in Kraft. Verfügungen gemäß §71 Abs.1, die dem §61 in der Fassung dieses Bundesgesetzes entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung. Solange die Verständigung des Abgabepflichtigen vom Übergang der örtlichen Zuständigkeit als Folge der Änderung des §61 durch dieses Bundesgesetz nicht ergangen ist, können Anbringen auch noch bei der vor Inkrafttreten der Änderung des §61 durch dieses Bundesgesetz zuständig gewesenen Abgabenbehörde eingebracht werden.
 (4) §189 ist auf Zeitpunkte nach dem 31.Dezember 1993 nicht mehr anzuwenden.
+(5) §55 Abs.3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.9/1998 tritt mit 1.Oktober 1998 in Kraft. Verfügungen gemäß §71 Abs.1, die §55 Abs.3 und 4 in der Fassung dieses Bundesgesetzes entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung. Solange die Verständigung des Abgabepflichtigen vom Übergang der örtlichen Zuständigkeit als Folge der Änderung des §55 durch dieses Bundesgesetz nicht ergangen ist, können Anbringen auch noch bei der vor Inkrafttreten der Änderung des §55 durch dieses Bundesgesetz zuständig gewesenen Abgabenbehörde eingebracht werden.
+(6) §187 ist auf Einkünfte, die in einem nach dem 31.Dezember 1996 endenden Wirtschaftsjahr (§2 Abs.5 und 6 EStG1988) erzielt werden, nicht mehr anzuwenden. Bei Prüfung der Voraussetzungen für die Anwendung des §187 ist die Neufassung des §55 durch Bundesgesetz BGBl.I Nr.9/1998 unbeachtlich.
 
 ## § 324
-<!-- {"label":"§ 324","id":"NOR12052296","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 324","id":"NOR12056857","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
-§324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
+§324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229 und 233 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160607","since":"1989-12-30"} -->
