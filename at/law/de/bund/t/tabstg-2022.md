@@ -51,14 +51,15 @@ language_status: "official"
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40007716","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40014115","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
 - 1. für Zigaretten,
   - a) wenn die Tabaksteuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2001 entsteht, 255 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 825 S je 1 000 Stück;
   - b) wenn die Tabaksteuerschuld nach dem 31. Dezember 2000 entsteht, 263 S je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 896 S je 1 000 Stück;
-- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 450 S je 1 000 Stück;
+  - c) wenn die Tabaksteuerschuld nach dem 31. Dezember 2001 entsteht, 19,11 Euro je 1 000 Stück und 42% des Kleinverkaufspreises (§ 5), mindestens aber 65 Euro je 1 000 Stück;
+- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 32,7 Euro je 1 000 Stück;
 - 3. für Feinschnitt 47% des Kleinverkaufspreises;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
 (2) Für Zigaretten wird der stückbezogene Steueranteil je begonnene 9 cm Länge, Filter und Mundstück nicht inbegriffen, des Tabakstrangs erhoben.
@@ -206,7 +207,7 @@ Begriff
 (4) Tabakwaren, die sich im Zeitpunkt des Erlöschens des Rechtes zur Führung des Herstellungsbetriebes im Betrieb befinden, gelten als im Zeitpunkt des Erlöschens in den freien Verkehr entnommen, soweit sie nicht binnen zwei Wochen nach dem Erlöschen in ein anderes Steuerlager aufgenommen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40014120","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40014121","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Tabakwarenlager**
 § 16. (1) Tabakwarenlager im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, die der Lagerung von Tabakwaren unter Steueraussetzung dienen.
@@ -274,10 +275,10 @@ verwendet werden.
 (3) Das Zollamt kann auf Antrag Ausnahmen von der Pflicht zur Vorlage der dritten Ausfertigung des Begleitdokuments in Fällen zulassen, in denen der mit einer derartigen Vorlage verbundene Verwaltungsaufwand außer Verhältnis zu den Vorteilen der Vorlage steht und der Verzicht eine Beeinträchtigung steuerlicher Belange nicht erwarten lässt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12055380","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 22","id":"NOR40014130","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verzicht auf die Sicherheitsleistung**
-§ 22. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 1 000 S nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Tabaksteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 18 Abs. 1 Z 2.
+§ 22. Ist nach einer Bestimmung dieses Bundesgesetzes die Leistung einer Sicherheit vorgesehen, überschreitet die Höhe der Sicherheit jedoch den Betrag von 100 Euro nicht, ist die Leistung der Sicherheit nur erforderlich, wenn sonst der Eingang der Tabaksteuer gefährdet oder erschwert würde. Dies gilt jedoch nicht in den Fällen des § 18 Abs. 1 Z 2.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12055381","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
