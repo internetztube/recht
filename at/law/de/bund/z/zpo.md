@@ -213,6 +213,13 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (1) Die Parteien können, sofern in diesem Gesetze nicht etwas anderes bestimmt ist, Processhandlungen entweder in Person oder durch Bevollmächtigte vornehmen.
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12020159","since":"1988-01-01","amended_by":"BGBl. Nr. 523/1987"} -->
+
+**§. 28.**
+(1) Rechtsanwälte, Notare, zur Ausübung des Richteramts befähigte Personen und Beamte der Finanzprokuratur, die die Rechtsanwaltsprüfung abgelegt haben, bedürfen, wenn sie in einem Rechtsstreit als Partei einschreiten, weder in der ersten noch in einer höheren Instanz der Vertretung durch einen Rechtsanwalt.
+(2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12020161","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
