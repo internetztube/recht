@@ -29,21 +29,21 @@ bestimmt sind.
 (2) Ferner sind als Krankenanstalten auch Einrichtungen anzusehen, die zur ärztlichen Betreuung und besonderen Pflege von chronisch Kranken bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12130337","since":"1995-11-04","amended_by":"BGBl. Nr. 732/1995"} -->
+<!-- {"label":"§ 2","id":"NOR40010389","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 2. (1) Krankenanstalten im Sinne des § 1 sind:
 - 1. Allgemeine Krankenanstalten, das sind Krankenanstalten für Personen ohne Unterschied des Geschlechts, des Alters oder der Art der ärztlichen Betreuung (§ 1);
 - 2. Sonderkrankenanstalten, das sind Krankenanstalten für die Untersuchung und Behandlung von Personen mit bestimmten Krankheiten oder von Personen bestimmter Altersstufen oder für bestimmte Zwecke;
-- 3. Heime für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen;
+- 3. Heime für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen;
 - 4. Pflegeanstalten für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen;
 - 5. Gebäranstalten und Entbindungsheime;
 - 6. Sanatorien, das sind Krankenanstalten, die durch ihre besondere Ausstattung höheren Ansprüchen hinsichtlich Verpflegung und Unterbringung entsprechen;
 - 7. selbständige Ambulatorien (Röntgeninstitute, Zahnambulatorien und ähnliche Einrichtungen), das sind organisatorisch selbständige Einrichtungen, die der Untersuchung oder Behandlung von Personen dienen, die einer Aufnahme in Anstaltspflege nicht bedürfen. Der Verwendungszweck eines selbständigen Ambulatoriums erfährt dann keine Änderung, wenn dieses Ambulatorium über eine angemessene Zahl von Betten verfügt, die für eine kurzfristige Unterbringung zur Durchführung ambulanter diagnostischer und therapeutischer Maßnahmen unentbehrlich ist.
 (2) Als Krankenanstalten im Sinne des § 1 gelten nicht:
 - a) Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten;
-- b) Einrichtungen, die von Betrieben für den Fall der Leistung Erster Hilfe bereitgehalten werden, sowie Einrichtungen der betriebsärztlichen Betreuung gemäß § 22 des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, idF BGBl. Nr. 544/1982;
+- b) Einrichtungen, die von Betrieben für die Leistung erster Hilfe bereitgehalten werden, und arbeitsmedizinische Zentren gemäß § 80 ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, zuletzt geändert durch BGBl. I Nr. 70/1999 (ASchG);
 - c) Einrichtungen zur Anwendung von medizinischen Behandlungsarten, die sich aus einem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben, einschließlich der Anwendung von solchen Zusatztherapien, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit von Menschen auszuschließen.
-(3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
+(3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12130338","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
@@ -143,9 +143,9 @@ Qualitätssicherung
 (5) Aufgabe der Kommission ist es, Qualitätssicherungsmaßnahmen zu initiieren, zu koordinieren, zu unterstützen sowie die Umsetzung der Qualitätssicherung zu fördern und die kollegiale Führung der Krankenanstalt bzw. in Krankenanstalten ohne kollegiale Führung den jeweiligen Verantwortlichen über alle hiefür erforderlichen Maßnahmen zu beraten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12130345","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 6","id":"NOR40010390","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-**Anstaltsordnung.**
+Anstaltsordnung.
 § 6. (1) Der innere Betrieb der Krankenanstalt wird durch die Anstaltsordnung geregelt. Die Landesgesetzgebung hat nähere Vorschriften über den Inhalt der Anstaltsordnung zu erlassen, die insbesondere zu enthalten hat:
 - a) die Aufgaben und Einrichtungen der Krankenanstalt, bei allgemeinen Krankenanstalten und Sonderkrankenanstalten auch eine allfällige Gliederung in Abteilungen für Akutkranke und, neben diesen Abteilungen, auch in zusätzliche Abteilungen für Langzeitbehandlung, oder in Pflegegruppen für die Behandlung Akutkranker und für Langzeitbehandlung innerhalb von Abteilungen;
 - b) die Grundzüge ihrer Verwaltung und ihrer Betriebsform, insbesondere, ob anstatt oder neben der herkömmlichen Art der Betriebsform anstaltsbedürftige Personen nur einmalig über Tag (Tagesklinik) oder über Nacht (Nachtklinik), oder längerfristig im halbstationären Bereich, wo sie nur über Tag oder nur über Nacht verweilen, aufgenommen werden.
@@ -156,6 +156,7 @@ Qualitätssicherung
 (3) Die Anstaltsordnung darf keine Bestimmungen enthalten, die die Durchführung eines straflosen Schwangerschaftsabbruchs oder die Mitwirkung daran verbieten oder die Weigerung, einen solchen Schwangerschaftsabbruch durchzuführen oder daran mitzuwirken, mit nachteiligen Folgen verbinden.
 (4) Die Anstaltsordnung für eine Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dient, hat die Bedürfnisse der Forschung und Lehre zu berücksichtigen. Vor ihrer Genehmigung hat der Träger der Krankenanstalt den Bundesminister für Wissenschaft und Forschung zu hören.
 (5) Die Anstaltsordnungen und jede Änderung derselben bedürfen der Genehmigung durch die Landesregierung.
+(6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie d und e den Pfleglingen zugänglich zu machen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12130346","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -182,38 +183,39 @@ Qualitätssicherung
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12130349","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40010391","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 8. (1) Der ärztliche Dienst muß so eingerichtet sein, daß
 - 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
 - 2. in Zentralkrankenanstalten uneingeschränkt eine Anwesenheit von Fachärzten aller in Betracht kommenden Sonderfächer gegeben ist;
 - 3. in Schwerpunktkrankenanstalten jedenfalls in Abteilungen und Organisationseinheiten für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinder- und Jugendheilkunde, Psychiatrie und Unfallchirurgie ein Facharzt des betreffenden Sonderfaches in der Anstalt dauernd anwesend ist; im übrigen kann im Nacht- sowie vorübergehend im Wochenend- und Feiertagsdienst von einer ständigen Anwesenheit von Fachärzten der sonst in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
 - 4. in Standardkrankenanstalten im Nacht- und Wochenend- und Feiertagsdienst jederzeit eine sofortige notfallmedizinische Versorgung durch einen in der Krankenanstalt anwesenden Facharzt aus den Sonderfächern Anästhesiologie und Intensivmedizin oder Chirurgie oder Innere Medizin oder Unfallchirurgie gewährleistet ist sowie eine Rufbereitschaft von Fachärzten der jeweiligen sonst in Betracht kommenden Sonderfächer gegeben ist; im übrigen müssen auch in Standardkrankenanstalten Fachärzte der in Betracht kommenden Sonderfächer in der Anstalt dauernd anwesend sein;
-- 5. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann anstelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, daß ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheiten die erforderliche Aufsicht über das in Betracht kommende Personal nach dem Krankenpflegegesetz, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 872/1992, sowie nach dem Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992 idF BGBl. Nr. 327/1996, gewährleistet ist;
+- 5. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann an Stelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, dass ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheit die erforderlichen ärztlichen Anordnungen für das Personal nach dem Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, zuletzt geändert durch BGBl. Nr. 327/1996, sowie, neben ärztlichen Anordnungen, auch die erforderliche Aufsicht über das Personal nach dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961, zuletzt geändert durch BGBl. I Nr. 46/1999, gewährleistet ist;
 - 6. die in der Krankenanstalt tätigen Ärzte sich im erforderlichen Ausmaß fortbilden können;
 - 7. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
 (2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden.
 (3) Besondere Heilbehandlungen einschließlich operativer Eingriffe dürfen an einem Pflegling nur mit dessen Zustimmung, wenn aber der Pflegling das 18. Lebensjahr noch nicht zurückgelegt hat oder er mangels geistiger Reife oder Gesundheit die Notwendigkeit oder Zweckmäßigkeit der Behandlung nicht beurteilen kann, nur mit Zustimmung seines gesetzlichen Vertreters durchgeführt werden. Die Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung des Pfleglings oder seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
+(4) Den Mitgliedern der Ausbildungskommissionen der Ärztekammern in den Bundesländern ist zur Wahrnehmung ihrer Aufgaben der Zutritt zu Krankenanstalten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, zu gestatten, und in alle Unterlagen Einsicht zu gewähren, die die Ausbildung der Turnusärzte betreffen. Weiters sind ihnen alle erforderlichen Auskünfte zu erteilen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12130350","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 8a","id":"NOR40010392","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 8a. (1) Für jede Krankenanstalt ist ein Facharzt für Hygiene (Krankenhaushygieniker) oder ein sonst fachlich geeigneter, zur selbständigen Berufsausübung berechtigter Arzt (Hygienebeauftragter) zur Wahrung der Belange der Hygiene zu bestellen. Das zeitliche Ausmaß der Beschäftigung hat sich nach der Größe und dem Leistungsangebot der Krankenanstalt zu richten.
-(2) In bettenführenden Krankenanstalten ist zur Unterstützung des Krankenhaushygienikers oder Hygienebeauftragten mindestens eine qualifizierte Person des Krankenpflegefachdienstes als Hygienefachkraft zu bestellen. Diese hat ihre Tätigkeit in Krankenanstalten, deren Größe dies erfordert, hauptberuflich auszuüben.
+§ 8a. (1) Für jede Krankenanstalt ist ein Facharzt für Hygiene und Mikrobiologie (Krankenhaushygieniker) oder ein sonst fachlich geeigneter, zur selbständigen Berufsausübung berechtigter Arzt (Hygienebeauftragter) zur Wahrung der Belange der Hygiene zu bestellen. Das zeitliche Ausmaß der Beschäftigung hat sich nach der Größe und dem Leistungsangebot der Krankenanstalt zu richten.
+(2) In bettenführenden Krankenanstalten ist zur Unterstützung des Krankenhaushygienikers oder Hygienebeauftragten mindestens eine qualifizierte Person des gehobenen Dienstes für Gesundheits- und Krankenpflege als Hygienefachkraft zu bestellen. Diese hat ihre Tätigkeit in Krankenanstalten, deren Größe dies erfordert, hauptberuflich auszuüben.
 (3) In bettenführenden Krankenanstalten ist ein Hygieneteam zu bilden, dem der Krankenhaushygieniker bzw. der Hygienebeauftragte, die Hygienefachkraft und weitere für Belange der Hygiene bestellte Angehörige des ärztlichen und des nichtärztlichen Dienstes der Krankenanstalt angehören.
 (4) Zu den Aufgaben des Hygieneteams gehören alle Maßnahmen, die der Erkennung, Verhütung und Bekämpfung von Infektionen in Krankenanstalten und der Gesunderhaltung dienen. Zur Durchführung dieser Aufgaben hat das Hygieneteam einen Hygieneplan zu erstellen. Das Hygieneteam ist auch bei allen Planungen für Neu-, Zu- und Umbauten und bei der Anschaffung von Geräten und Gütern, durch die eine Infektionsgefahr entstehen kann, beizuziehen. Das Hygieneteam hat darüberhinaus alle für die Wahrung der Hygiene wichtigen Angelegenheiten zu beraten und Beschlüsse zu fassen. Diese sind schriftlich an den für die Umsetzung Verantwortlichen, wie ärztlicher Leiter der Krankenanstalt oder Verwalter, weiterzuleiten.
 (5) In Krankenanstalten in der Betriebsform selbständiger Ambulatorien ist für die im Abs. 4 genannten Aufgaben jedenfalls der Krankenhaushygieniker oder der Hygienebeauftragte beizuziehen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12130351","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+<!-- {"label":"§ 8b","id":"NOR40010393","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 8b. (1) Der Rechtsträger der Krankenanstalt hat eine fachlich geeignete Person zur Wahrnehmung der technischen Sicherheit und des einwandfreien Funktionierens der in der Krankenanstalt verwendeten medizinisch-technischen Geräte und technischen Einrichtungen zu bestellen (Technischer Sicherheitsbeauftragter). Die Bestellung ist der Landesregierung anzuzeigen.
 (2) Der Technische Sicherheitsbeauftragte hat die medizinischtechnischen Geräte und die technischen Einrichtungen der Krankenanstalt zum Schutz der in Behandlung stehenden Personen regelmäßig zu überprüfen bzw. für solche Überprüfungen zu sorgen. Er hat ferner für die Beseitigung von Gefahren, die sich aus festgestellten Mängeln ergeben, sowie für die Behebung der Mängel zu sorgen. Vom Ergebnis der Überprüfungen bzw. von festgestellten Mängeln und deren Behebung sind unverzüglich der ärztliche Leiter (§ 7 Abs. 1) und der Verwalter (§ 11 Abs. 1) in Kenntnis zu setzen.
-(3) Der Technische Sicherheitsbeauftragte hat bei seiner Tätigkeit mit den zur Wahrnehmung des Schutzes des Lebens oder der Gesundheit von Menschen nach den Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, und des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, bestellten Personen zusammenzuarbeiten.
+(3) Der Technische Sicherheitsbeauftragte hat bei seiner Tätigkeit mit den zur Wahrnehmung des Schutzes des Lebens oder der Gesundheit von Menschen nach den Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, zuletzt geändert durch BGBl. Nr. 657/1996, bestellten Personen und den Präventivdiensten nach dem 7. Abschnitt des ASchG, zusammenzuarbeiten.
 (4) Der Technische Sicherheitsbeauftragte hat ferner den ärztlichen Leiter und den Verwalter in allen Fragen der Betriebssicherheit und des einwandfreien Funktionierens der medizinisch-technischen Geräte und der technischen Einrichtungen zu beraten. Er ist auch bei allen Planungen für Neu-, Zu- und Umbauten der Krankenanstalt sowie bei der Anschaffung von medizinisch-technischen Geräten und technischen Einrichtungen zuzuziehen.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR12130352","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 8c","id":"NOR40010394","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 8c. (1) Die Träger von Krankenanstalten haben zur Beurteilung klinischer Prüfungen von Arzneimitteln und Medizinprodukten sowie der Anwendung neuer medizinischer Methoden in der Krankenanstalt Ethikkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, daß eine Ethikkommission auch für mehrere Krankenanstalten eingerichtet wird.
 (2) Die Beurteilung hat sich insbesondere zu beziehen auf
@@ -223,9 +225,9 @@ Qualitätssicherung
 - 4. die Vorkehrungen, die für den Eintritt eines Schadensfalls im Zusammenhang mit der klinischen Prüfung oder der Anwendung einer neuen medizinischen Methode getroffen werden.
 (3) Neue medizinische Methoden im Sinne des Abs. 1 sind Methoden, die auf Grund der Ergebnisse der Grundlagenforschung und angewandten Forschung sowie unter Berücksichtigung der ärztlichen Erfahrung die Annahme rechtfertigen, daß eine Verbesserung der medizinischen Versorgung zu erwarten ist, die jedoch in Österreich noch nicht angewendet werden und einer methodischen Überprüfung bedürfen. Vor der Anwendung einer neuen medizinischen Methode hat die Befassung der Ethikkommission durch den Leiter der Organisationseinheit, in deren Bereich die neue medizinische Methode angewendet werden soll, zu erfolgen.
 (4) Die Ethikkommission hat sich aus Frauen und Männern zusammenzusetzen und mindestens zu bestehen aus:
-- 1. einem Arzt, der im Inland zur selbständigen Berufsausübung berechtigt ist, und weder ärztlicher Leiter der Krankenanstalt noch Prüfungsleiter ist,
+- 1. einem Arzt, der im Inland zur selbständigen Berufsausübung berechtigt ist, und weder ärztlicher Leiter der Krankenanstalt noch Prüfer bzw. Klinischer Prüfer ist,
 - 2. einem Facharzt, in dessen Sonderfach die jeweilige klinische Prüfung oder neue medizinische Methode fällt,
-- 3. einem Vertreter des Krankenpflegefachdienstes,
+- 3. einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 4. einem Juristen,
 - 5. einem Pharmazeuten,
 - 6. einem Patientenvertreter (§ 11 e) und
@@ -242,15 +244,15 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 §8d. Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, regelmäßig den Personalbedarf, bezogen auf Berufsgruppen, auf Abteilungen und sonstige Organisationseinheiten, zu ermitteln. Die Personalplanung, insbesondere die Personalbedarfsermittlung, der Personaleinsatz und der Dienstpostenplan, ist hiefür fachlich geeigneten Personen zu übertragen. Über die Ergebnisse der Personalplanung ist durch die kollegiale Führung bzw. in Krankenanstalten, in denen keine kollegiale Führung besteht, durch die für den jeweiligen Bereich Verantwortlichen, jährlich der Landesregierung zu berichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12130354","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+<!-- {"label":"§ 9","id":"NOR40010395","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-Verschwiegenheitspflicht.
-§ 9. (1) Für die in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle die Krankheit betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die den Anstaltsangehörigen in Ausübung ihres Berufes bekannt geworden sind; bei Eingriffen nach § 62a auch auf die Person des Spenders und des Empfängers.
-(2) Die Verschwiegenheitspflicht besteht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
+**Verschwiegenheitspflicht.**
+§ 9. (1) Für die bei Trägern von Krankenanstalten und in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Ausbildungskommissionen (§ 8 Abs. 4) und für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle den Gesundheitszustand betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die ihnen in Ausübung ihres Berufes bekannt geworden sind, bei Eingriffen gemäß § 62a auch auf die Person des Spenders und des Empfängers.
+(2) Durchbrechungen der Verschwiegenheitspflicht bestimmen sich nach den dienst- oder berufsrechtlichen Vorschriften. Im Übrigen besteht die Verschwiegenheitspflicht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12130355","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40010396","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 Führung von Krankengeschichten und sonstigen Vormerkungen
 § 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
@@ -258,17 +260,17 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 - 2. Krankengeschichten anzulegen, in denen
   - a) die Vorgeschichte der Erkrankung (Anamnese), der Zustand des Pfleglings zur Zeit der Aufnahme (status praesens), der Krankheitsverlauf (decursus morbi), die angeordneten Maßnahmen sowie die erbrachten ärztlichen Leistungen einschließlich Medikation (insbesondere hinsichtlich Name, Dosis und Darreichungsform) und Aufklärung des Pfleglings und
   - b) sonstige angeordnete sowie erbrachte wesentliche Leistungen, insbesondere der pflegerischen, einer allfälligen psychologischen bzw. psychotherapeutischen Betreuung sowie Leistungen der medizinisch-technischen Dienste, darzustellen sind;
-- 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Form von Mikrofilmen in doppelter Ausfertigung, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch 10 Jahre vorgesehen werden;
+- 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Mikrofilmen in doppelter Ausfertigung oder auf anderen gleichwertigen Informationsträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch zehn Jahre vorgesehen werden;
 - 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
 - 5. den mit dem öffentlichen Gesundheitsdienst betrauten Behörden alle Mitteilungen zu erstatten, die zur Einhaltung zwischenstaatlicher Verpflichtungen und zur Überwachung der Einhaltung bestehender Vorschriften erforderlich sind.
 - 6. über Entnahmen nach § 62 a Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
 - 7. bei der Führung der Krankengeschichte Verfügungen des Pfleglings, durch die dieser erst für den Fall des Verlustes seiner Handlungsfähigkeit das Unterbleiben bestimmter Behandlungsmethoden wünscht, zu dokumentieren, um darauf bei allfälligen künftigen medizinischen Entscheidungen Bedacht nehmen zu können;
-- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß § 62 a Abs. 1 zu dokumentieren.
+- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß § 44 und § 62a Abs. 1 zu dokumentieren.
 (2) Die Abgabe wissenschaftlich begründeter Gutachten wird durch die Bestimmungen des Abs 1 nicht berührt.
 (3) Die Führung der Krankengeschichte obliegt hinsichtlich der Aufzeichnungen
 - 1. gemäß Abs. 1 Z 2 lit. a dem für die ärztliche Behandlung verantwortlichen Arzt und
 - 2. gemäß Abs. 1 Z 2 lit. b der jeweils für die erbrachten sonstigen Leistungen verantwortlichen Person.
-(4) Aufzeichnungen, die Geheimnisse betreffen, die Angehörigen des klinisch psychologischen, gesundheitspsychologischen und psychotherapeutischen Berufes und ihren Hilfspersonen sowie Angehörigen der gehobenen medizinisch-technischen Dienste in Ausübung ihres Berufes anvertraut oder bekannt geworden sind, dürfen im Rahmen der Krankengeschichte oder der sonstigen Vormerke im Sinne des Abs. 1 Z 1 nicht geführt werden.
+(4) Aufzeichnungen, die Geheimnisse betreffen, die Angehörigen des klinisch psychologischen, gesundheitspsychologischen und psychotherapeutischen Berufes und ihren Hilfspersonen in Ausübung ihres Berufes anvertraut oder bekannt geworden sind, dürfen im Rahmen der Krankengeschichte oder der sonstigen Vormerke im Sinne des Abs. 1 Z 1 nicht geführt werden.
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
@@ -296,10 +298,10 @@ Wirtschaftsführung und Wirtschaftsaufsicht.
 (5) Die Verträge sind innerhalb einer von der Landesgesetzgebung festzusetzenden Frist der Landesregierung vorzulegen; zur Vorlage ist jeder der Vertragspartner berechtigt. Die Genehmigung nach Abs. 4 gilt als erteilt, wenn die Landesregierung nicht innerhalb einer durch die Landesgesetzgebung festzusetzenden Frist, die zwei Monate nicht übersteigen darf, die Genehmigung schriftlich versagt.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12130358","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 11a","id":"NOR40010398","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 Pflegedienst
-§ 11a. (1) Für jede Krankenanstalt mit bettenführenden Abteilungen ist eine geeignete diplomierte Krankenpflegeperson als verantwortlicher Leiter (Oberin) des Pflegedienstes zu bestellen. Bei Verhinderung des verantwortlichen Leiters (der Oberin) muß dieser (diese) von einer geeigneten diplomierten Krankenpflegeperson vertreten werden.
+§ 11a. (1) Für jede Krankenanstalt mit bettenführenden Abteilungen ist ein geeigneter Angehöriger der gehobenen Dienste für Gesundheits- und Krankenpflege als verantwortlicher Leiter des Pflegedienstes zu bestellen. Bei Verhinderung des verantwortlichen Leiters muss dieser von einem geeigneten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege vertreten werden.
 (2) In Krankenanstalten, deren Größe dies erfordert, ist die verantwortliche Leitung des Pflegedienstes hauptberuflich auszuüben.
 
 ## § 11b
@@ -315,10 +317,10 @@ Pflegedienst
 § 11c. Die Landesgesetzgebung hat die Träger der nach Anstaltszweck und Leistungsangebot in Betracht kommenden Krankenanstalten zu verpflichten, durch geeignete Maßnahmen sicherzustellen, daß den in der Krankenanstalt beschäftigten und einer entsprechenden Belastung ausgesetzten Personen im Rahmen ihrer Dienstzeit im erforderlichen Ausmaß Gelegenheit zur Teilnahme an einer berufsbegleitenden Supervision geboten wird. Die Supervision ist durch fachlich qualifizierte Personen auszuüben.
 
 ## § 11d
-<!-- {"label":"§ 11d","id":"NOR12130361","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 11d","id":"NOR40010399","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-Fortbildung des nichtärztlichen Personals
-§ 11d. Die Träger von Krankenanstalten haben sicherzustellen, daß eine regelmäßige Fortbildung des Krankenpflegepersonals, der Angehörigen der medizinisch-technischen Dienste sowie des übrigen in Betracht kommenden nichtärztlichen Personals gewährleistet ist.
+**Fortbildung des nichtärztlichen Personals**
+§ 11d. Die Träger von Krankenanstalten haben sicherzustellen, daß eine regelmäßige Fortbildung der Angehörigen der Gesundheits- und Krankenpflegeberufe, der Angehörigen der medizinisch-technischen Dienste sowie des übrigen in Betracht kommenden nichtärztlichen Personals gewährleistet ist.
 
 ## § 11e
 <!-- {"label":"§ 11e","id":"NOR12130362","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -396,12 +398,12 @@ Angliederungsverträge.
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12130371","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+<!-- {"label":"§ 20","id":"NOR40010401","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-Arzneimittelvorrat.
+**Arzneimittelvorrat.**
 § 20. (1) In öffentlichen Krankenanstalten, in denen Anstaltsapotheken nicht bestehen, muß ein hinlänglicher Vorrat an Arzneimitteln, die nach der Eigenart der Krankenanstalt gewöhnlich erforderlich sind, angelegt sein. Für die Bezeichnung und Verwahrung sind die für die ärztlichen Hausapotheken geltenden Vorschriften sinngemäß anzuwenden. Eine Anfertigung oder sonstige Zubereitung von Arzneien ist nicht zulässig. Arzneien dürfen an die Pfleglinge nur unter der Verantwortung eines Arztes verabreicht werden.
-(2) Der Arzneimittelvorrat ist hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der einzelnen Arzneimittel vom Amtsarzt der Bezirksverwaltungsbehörde, allenfalls, soweit nicht die Gebietskörperschaften als Anstaltsträger über eigene Fachkräfte verfügen, unter Beiziehung eines Fachbeamten der Bundesanstalt für chemische und pharmazeutische Untersuchungen in Wien, mindestens einmal in zwei Jahren zu überprüfen.
-(3) Die Rechtsträger öffentlicher Krankenanstalten haben, wenn sie keine Anstaltsapotheke betreiben, die Arzneimittel aus inländischen Apotheken (§§ 1 und 35 des Apothekengesetzes, RGBl. Nr. 5/1907) zu beziehen.
+(2) Der Arzneimittelvorrat ist hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der einzelnen Arzneimittel vom Amtsarzt der Bezirksverwaltungsbehörde, allenfalls, soweit nicht die Gebietskörperschaften als Anstaltsträger über eigene Fachkräfte verfügen, unter Beiziehung eines Bediensteten des Bundesinstituts für Arzneimittel in Wien, mindestens einmal in zwei Jahren zu überprüfen.
+(3) Die Rechtsträger öffentlicher Krankenanstalten haben, wenn sie keine Anstaltsapotheke betreiben, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen.
 (4) Öffentliche Krankenanstalten, die keine Anstaltsapotheke betreiben, haben Konsiliarapotheker zu bestellen, wenn durch die beliefernde Apotheke die Erfüllung der im Abs. 5 genannten Aufgaben nicht gewährleistet ist. Zum Konsiliarapotheker darf nur ein Magister der Pharmazie bestellt werden, der die Berechtigung zur Ausübung der fachlichen Tätigkeit im Apothekenbetrieb nach erfolgter praktischer Ausbildung erlangt hat und zumindest im überwiegenden Ausmaß in einer inländischen Apotheke tätig und in der Lage ist, die im Abs. 5 genannten Aufgaben zu erfüllen. Die Bestellung bedarf der Genehmigung der Landesregierung.
 (5) Der Konsiliarapotheker hat den Arzneimittelvorrat der Krankenanstalt hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der Arzneimittel mindestens einmal vierteljährlich zu überprüfen und allfällige Mängel dem ärztlichen Leiter der Krankenanstalt zu melden; diesen hat er ferner in allen Arzneimittelangelegenheiten fachlich zu beraten und zu unterstützen.
 
@@ -442,12 +444,12 @@ Entlassung von Pfleglingen.
 (4) Wünschen der Pflegling, seine Angehörigen oder sein gesetzlicher Vertreter die vorzeitige Entlassung, so hat der behandelnde Arzt auf allfällige für die Gesundheit nachteilige Folgen aufmerksam zu machen und darüber eine Niederschrift aufzunehmen. Eine vorzeitige Entlassung ist nicht zulässig, wenn der Pflegling auf Grund besonderer Vorschriften von einer Behörde in Krankenanstaltspflege eingewiesen worden ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12130376","since":"1957-01-08"} -->
+<!-- {"label":"§ 25","id":"NOR40010402","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 Leichenöffnung (Obduktion).
 § 25. (1) Die Leichen der in öffentlichen Krankenanstalten verstorbenen Pfleglinge sind zu obduzieren, wenn die Obduktion sanitätspolizeilich oder gerichtlich angeordnet worden oder zur Wahrung anderer öffentlicher oder wissenschaftlicher Interessen, insbesondere wegen diagnostischer Unklarheit des Falles oder wegen eines vorgenommenen operativen Eingriffes, erforderlich ist.
 (2) Liegt keiner der in Abs. 1 erwähnten Fälle vor und hat der Verstorbene nicht schon bei Lebzeiten einer Obduktion zugestimmt, darf eine Obduktion nur mit Zustimmung der nächsten Angehörigen vorgenommen werden.
-(3) Über jede Obduktion ist eine Niederschrift aufzunehmen und entsprechend zu verwahren.
+(3) Über jede Obduktion ist eine Niederschrift zur Krankengeschichte aufzunehmen und gemäß § 10 Abs. 1 Z 3 zu verwahren.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12130377","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -515,12 +517,12 @@ Landesfonds
 (5) In den Fällen der Befundung oder Begutachtung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12130383","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 29","id":"NOR40010403","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
 (2) Weiters kann die Landesgesetzgebung bestimmen, daß die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
 - 1. Fälle der Unabweisbarkeit (§ 22 Abs. 4), sofern sie im Inland eingetreten sind,
-- 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1991, BGBl. Nr. 8/1992, Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1991, BGBl. Nr. 8/1992, eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
+- 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1997, BGBl. I Nr. 76/1997, zuletzt geändert durch die Kundmachung BGBl. I Nr. 41/1999, Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1997 eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
 - 3. Personen, die in Österreich in einer gesetzlichen Krankenversicherung pflichtversichert sind oder Beiträge zu einer solchen Krankenversicherung entrichten, sowie Personen, die nach den sozialversicherungsrechtlichen Bestimmungen in der Krankenversicherung als Angehörige gelten,
 - 4. Personen, die einem Träger der Sozialversicherung auf Grund von zwischenstaatlichem oder überstaatlichem Recht über soziale Sicherheit zur Gewährung von Sachleistungen nach den für ihn geltenden Rechtsvorschriften zugeordnet sind und
 - 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind und die in Österreich einen Wohnsitz haben.
@@ -619,10 +621,10 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 38d. Für die Dokumentation und Aufbewahrung der nach dem Unterbringungsgesetz zu führenden Aufzeichnungen gilt § 10 sinngemäß.
 
 ## § 38e
-<!-- {"label":"§ 38e","id":"NOR12130397","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
+<!-- {"label":"§ 38e","id":"NOR40010405","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 38e. (1) Neben Abteilungen (§ 7 Abs. 4) haben auch Sonderkrankenanstalten für Psychiatrie, in denen ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der ärztlichen Leitung eines Facharztes für Psychiatrie und Neurologie oder für Neurologie und Psychiatrie zu stehen.
-(2) Die Landesgesetzgebung kann vom Erfordernis des Abs. 1 bei Sonderkrankenanstalten für Psychiatrie absehen, wenn diese in Abteilungen untergliedert sind und jene Abteilung, in der ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der Leitung eines Facharztes für Psychiatrie und Neurologie oder für Neurologie und Psychiatrie steht.
+§38e. (1) Neben Abteilungen (§7 Abs.4) haben auch Sonderkrankenanstalten für Psychiatrie, in denen ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der ärztlichen Leitung eines Facharztes für Psychiatrie, Psychiatrie und Neurologie oder Neurologie und Psychiatrie zu stehen.
+(2) Die Landesgesetzgebung kann vom Erfordernis des Abs.1 bei Sonderkrankenanstalten für Psychiatrie absehen, wenn diese in Abteilungen untergliedert sind und jene Abteilung, in der ein geschlossener Bereich errichtet ist oder psychisch Kranke sonst Beschränkungen ihrer Bewegungsfreiheit unterworfen werden, unter der Leitung eines Facharztes für Psychiatrie, Psychiatrie und Neurologie oder Neurologie und Psychiatrie steht.
 
 ## § 38f
 <!-- {"label":"§ 38f","id":"NOR12130398","since":"1990-03-22","amended_by":"BGBl. Nr. 157/1990"} -->
@@ -640,13 +642,14 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12130400","since":"1988-06-16","amended_by":"BGBl. Nr. 282/1988"} -->
+<!-- {"label":"§ 40","id":"NOR40010406","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
 - a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
 - b) Leichenöffnungen (§ 25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
-- c) Die §§ 16, 23 Abs. 1, 24 Abs. 2, 26, 27, 32 und 35 Abs. 3; die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
-- d) Der § 20 mit der Maßgabe, daß Krankenanstalten, deren Betrieb die Erzielung eines Gewinnes bezweckt, die Arzneimittel aus einer inländischen öffentlichen Apotheke zu beziehen haben.
+- c) Die §§ 16, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 und 4, 26, 27, 32 und 35 Abs. 3.
+- d) Die §§ 27a und 28 Abs. 3 finden nur für gemeinnützige Krankenanstalten (§ 16) Anwendung.
+- e) Der § 20 mit der Maßgabe, dass Krankenanstalten, deren Betrieb die Erzielung eines Gewinns bezweckt, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
 
 ## § 41
@@ -674,9 +677,9 @@ und für Bundes-Hebammenakademien.
 (2) Die Bestimmungen des Abs. 1 sind sinngemäß auch auf die für den Unterricht an Bundes-Hebammenakademien bestimmten Krankenabteilungen öffentlicher Krankenanstalten anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12130404","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 44","id":"NOR40010407","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 44. Personen, die an Universitätskliniken oder an sonstigen Krankenanstalten, in denen klinischer Unterricht erteilt wird, oder an Bundes-Hebammenakademien behandelt werden, dürfen nur, soweit es ihrem Gesundheitszustand nicht abträglich ist und sie nicht ausdrücklich Widerspruch erhoben haben, für Unterrichtszwecke herangezogen werden.
+§ 44. Personen, die an Universitätskliniken oder an sonstigen Krankenanstalten, in denen klinischer Unterricht erteilt wird, behandelt werden, dürfen für Unterrichtszwecke herangezogen werden, soweit es ihrem Gesundheitszustand nicht abträglich ist und sie der Heranziehung zustimmen. Kommt nach dem Gesundheitszustand des Pfleglings die Einholung der Zustimmung nicht in Betracht, hat die Heranziehung zu Unterrichtszwecken zu unterbleiben, sofern ein diesbezüglicher Widerspruch des Pfleglings vorliegt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12130406","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -852,7 +855,7 @@ leisten.
 § 59f. Über den Einsatz der für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit gemäß § 59c Abs. 1 Z 2 einzubehaltenden Mittel entscheidet die Strukturkommission.
 
 ## § 59g
-<!-- {"label":"§ 59g","id":"NOR12130462","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 59g","id":"NOR40010408","since":"2000-08-09"} -->
 
 § 59g. (1) Organ des Strukturfonds ist die Strukturkommission. Die Strukturkommission ist beim Bundesministerium für Gesundheit und Konsumentenschutz einzurichten. Die Führung der Geschäfte der Strukturkommission obliegt dem Bundesministerium für Gesundheit und Konsumentenschutz.
 (2) Die Strukturkommission besteht aus 25 Mitgliedern, die nach Maßgabe der nachfolgenden Bestimmungen zu bestellen sind:
@@ -864,7 +867,7 @@ leisten.
 - 6. Für jedes der so bestellten Mitglieder der Strukturkommission kann ein ständiges, stimmberechtigtes Ersatzmitglied bestellt werden. Darüber hinaus ist im Einzelfall eine Vertretung durch Vollmacht möglich.
 (3) Mitglied der Strukturkommission kann nur sein, wer zum Nationalrat wählbar ist.
 (4) Ist die Bestellung von Mitgliedern der Strukturkommission erforderlich, so hat das Bundesministerium für Gesundheit und Konsumentenschutz die gemäß Abs. 2 in Betracht kommenden Stellen schriftlich dazu aufzufordern. Machen die zur Bestellung von Mitgliedern der Strukturkommission Berechtigten von diesem Recht keinen Gebrauch und bestellen keine Mitglieder, so bleiben die nichtbestellten Mitglieder bei der Feststellung der Beschlußfähigkeit der Strukturkommission außer Betracht.
-(5) Den Vorsitz in der Strukturkommission hat der Bundesminister für Gesundheit und Konsumentenschutz zu führen.
+(5) Den Vorsitz in der Strukturkommission hat der für das Gesundheitswesen zuständige Bundesminister oder, sofern diese Agenden durch den Bundesminister einem Staatssekretär zur selbständigen Besorgung übertragen worden sind, dieser zu führen.
 (6) Die Strukturkommission hat sich ihre Geschäftsordnung selbst zu geben.
 (7) Die Beschlüsse der Strukturkommission werden mit einfacher Mehrheit der Stimmen gefaßt.
 (8) Zur Erfüllung ihrer Aufgaben und zur Bearbeitung spezieller Themenbereiche ist bei der Strukturkommission ein Beirat einzurichten, dem neben den in der Strukturkommission vertretenen Institutionen insbesondere Vertretungen der Gesundheitsberufe und Interessensvertretungen der verschiedenen Bereiche des Gesundheitswesens anzugehören haben.
@@ -901,9 +904,9 @@ Sanitäre Aufsicht.
 § 61. Werden in einer Krankenanstalt sanitäre Vorschriften im Sinne des § 60 Abs. 1 verletzt, so hat der Landeshauptmann dem Leiter der Anstalt die eheste Beseitigung der Mißstände mit Bescheid aufzutragen. Im Wiederholungsfalle sowie dann, wenn derartige anders nicht zu behebende gesundheitliche Mißstände vorliegen, daß die Krankenanstalt den Anforderungen der öffentlichen Gesundheitspflege nicht mehr entspricht, kann der Landeshauptmann die Weiterführung des Betriebes einer Krankenanstalt untersagen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12130423","since":"1957-01-08"} -->
+<!-- {"label":"§ 62","id":"NOR40010410","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
+§ 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 30 000 S oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR12130424","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
@@ -917,9 +920,9 @@ zum Zwecke der Transplantation
 (4) Organe oder Organteile Verstorbener dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
 
 ## § 62b
-<!-- {"label":"§ 62b","id":"NOR12130425","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+<!-- {"label":"§ 62b","id":"NOR40010412","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
 
-§ 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 11 Datenschutzgesetz, BGBl. Nr. 565/1978, ausgenommen.
+§ 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 26 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, ausgenommen.
 
 ## § 62c
 <!-- {"label":"§ 62c","id":"NOR12130426","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
@@ -939,6 +942,11 @@ zum Zwecke der Transplantation
 <!-- {"label":"§ 64","id":"NOR12130431","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 64. Die Rechtsträger öffentlicher Krankenanstalten sind hinsichtlich aller im Rahmen dieses Bundesgesetzes vorkommenden Eingaben, Beilagen, schriftlichen Ausfertigungen und Rechtsurkunden von den Stempel- und Rechtsgebühren befreit. Die von den Pfleglingen zu entrichtenden Kostenbeiträge (§ 27a) sind kein Entgelt im Sinne des Umsatzsteuergesetzes 1994. Die Landesfonds sind von allen bundesgesetzlich geregelten Abgaben befreit.
+
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR40010414","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+
+§ 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12130432","since":"1957-01-08"} -->
@@ -981,13 +989,17 @@ betraut.
 Die Länder haben die Ausführungsbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 732/1995 innerhalb eines Jahres zu erlassen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40011628","since":"1993-11-27"} -->
+<!-- {"label":"Art. 3","id":"NOR40010415","since":"2000-08-09"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 801/1993, zu den §§ 1, 3a, 5a, 5b, 6a, 7, 8a, 8c, 8d, 11a – 11e, 13, 18, 22, 23, 26 und 38d, BGBl. Nr. 1/1957)**
-(1) Die Länder haben die Ausführungsgesetze zu Art. 1 innerhalb eines Jahres zu erlassen.
-(2) Hinsichtlich Art. I ist mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
-(3) Die Vollziehung des Art. II Z 43 (§ 46) obliegt dem Bundesminister für Wissenschaft und Forschung, des Art. II Z 44 (§ 50) dem Bundesminister für Justiz und des Art. II Z 45 und 46 (§ 60 und § 62d) dem Bundesminister für Gesundheit, Sport und Konsumentenschutz.
+**(Anm.: aus BGBl. I Nr. 80/2000, zu den §§ 2, 6, 8 – 8c, 9, 10, 11a, 11d, 20, 25, 29, 38e und 40, BGBl. Nr. 1/1957)**
+(1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu Art. I innerhalb von sechs Monaten zu erlassen.
+(2) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich Art. I steht dem Bundesminister für soziale Sicherheit und Generationen zu.
+(3) Mit der Vollziehung
+- 1. des Art. II Z 24 ist, soweit damit Angelegenheiten der Universitätskliniken geregelt werden, der Bundesminister für Bildung, Wissenschaft und Kultur, im Übrigen der Bundesminister für soziale Sicherheit und Generationen,
+- 2. des Art. II Z 25 ist der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen,
+- 3. im Übrigen ist hinsichtlich Art. II der Bundesminister für soziale Sicherheit und Generationen
+betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40011640","since":"1998-07-01"} -->
