@@ -2849,9 +2849,9 @@ erfüllt.
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40010817","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Anlage
-zu § 26 Abs. 2a Z 2 des Vertragsbedienstetengesetzes 1948
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 26 Abs. 2a Z 2 des Vertragsbedienstetengesetzes 1948 beträgt:
+**Anlage**
+zu §26 Abs.2a Z3 des Vertragsbedienstetengesetzes1948
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach §26 Abs.2a Z3 des Vertragsbedienstetengesetzes1948 beträgt:
 - a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
 - b) sechs Jahre für die Studienrichtungen Bauingenieurwesen, Medizin, Schiffstechnik und Technische Chemie;
 - c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
