@@ -521,7 +521,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40013517","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40022411","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Inkrafttreten**
 § 57. (1) Dieses Bundesgesetz tritt mit Ausnahme des Abschnittes 6 und des § 50 mit 1. Juli 1997 in Kraft und gilt für Ansprüche auf Karenzgeld, Teilzeitbeihilfe und Zuschüsse zu diesen Leistungen auf Grund von Geburten nach dem 30. Juni 1997.
@@ -538,6 +538,10 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (12) § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 tritt mit 1. August 1999 in Kraft.
 (13) Die §§ 4 Abs. 3 Z 3 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 (14) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft und gilt für Ansprüche auf Grund von Geburten nach dem 31. Dezember 1999.
+(15) § 40 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. Jänner 2001 in Kraft.
+(16) § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. September 2001 in Kraft.
+(17) Die §§ 2, 5, 7, 8, 9, 11, 12, 14, 15, 17, 20, 22, 23, 25, 28, 45 und 53 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+(18) Die §§ 50 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten für Leistungen, die ab 1. Jänner 2002 anfallen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12112660","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -553,3 +557,9 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 
 **Außerkrafttreten**
 § 59. § 13 tritt mit Ablauf des 31. Dezember 1999 außer Kraft; er ist jedoch auf Ansprüche auf Grund von Geburten vor dem 1. Jänner 2000 weiter anzuwenden.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40022412","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+**Anwendungsbereich**
+§ 60. Dieses Bundesgesetz gilt für Ansprüche auf Grund von Geburten vor dem 1. Jänner 2002. Für Ansprüche auf Grund von Geburten ab dem 1. Jänner 2002 gilt das Kinderbetreuungsgeldgesetz (KBGG).
