@@ -447,12 +447,12 @@ Unzulässigkeit der Rechtshilfe
 (2) Die Überstellung unterbricht den Vollzug der Untersuchungs- oder Strafhaft oder der vorbeugenden Maßnahme nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12031598","since":"1980-07-01"} -->
+<!-- {"label":"§ 55","id":"NOR12036251","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
 
 ZWEITER ABSCHNITT
 Zuständigkeit und Verfahren
 Zuständigkeit zur Erledigung eines Rechtshilfeersuchens
-§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 22 und 23 des Jugendgerichtsgesetzes 1961 sind sinngemäß anzuwenden. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Strafbezirksgericht Wien, in den Fällen, in denen die Entscheidung der Ratskammer vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
+§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 22 und 23 des Jugendgerichtsgesetzes 1961 sind sinngemäß anzuwenden. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Bezirksgericht Innere Stadt Wien, in den Fällen, in denen die Entscheidung dem Gerichtshof erster Instanz vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
 (2) Befindet sich eine zu überstellende Person in Strafhaft oder im Maßnahmenvollzug, so entscheidet über das Ersuchen um Überstellung das im § 16 des Strafvollzugsgesetzes bezeichnete Gericht durch einen Einzelrichter, ansonsten das Gericht, auf dessen Anordnung die Haft beruht. Die Entscheidung ist dem Bundesministerium für Justiz mitzuteilen. Der Bundesminister für Justiz hat die Überstellung abzulehnen, wenn einer der in den §§ 2 und 3 Abs. 1 angeführten Umstände vorliegt. Die Überstellung zu dem in Betracht kommenden Grenzübergang oder zu dem sonst vereinbarten Übergabeort hat durch Justizwachebeamte zu erfolgen.
 (3) Soll eine in einem anderen Staat in Haft befindliche Person zur Vornahme wichtiger Untersuchungshandlungen, insbesondere zum Zweck ihrer Vernehmung oder Gegenüberstellung, durch das Gebiet der Republik Österreich in einen dritten Staat überstellt werden, so sind die §§ 44, 47 und 49 sinngemäß anzuwenden.
 
@@ -686,3 +686,16 @@ Erwirkung der Überwachung
 **Vollziehungsklausel**
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, mit Ausnahme des § 6, ist der Bundesminister für Justiz, hinsichtlich der §§ 2 und 42 bis 49 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich des § 6 die Bundesregierung betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über den im Verkehr mit ausländischen Behörden einzuhaltenden Geschäftsweg, über die geschäftsordnungsmäßige Behandlung, über Form und Inhalt von Ersuchen, Mitteilungen und Unterlagen im Auslieferungs- und Rechtshilfeverkehr und in Angelegenheiten der Übernahme der Strafverfolgung, der Überwachung und der Vollstreckung, über den Anschluß von Übersetzungen sowie über die Erledigung von Ersuchen ausländischer Behörden und die Durchführung einer Auslieferung oder Ausfolgung durch Verordnung zu erlassen.
+
+## Art. 7 § 2
+<!-- {"label":"Art. 7 § 2","id":"NOR12160277","since":"1993-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 756/1992, zu § 55 Abs. 1, BGBl. Nr. 529/1979)**
+§ 2. (Anm.: Abs. 1 bis 4 betreffen andere Rechtsvorschriften)
+(5) Der Art. V ist auf Rechtshilfeersuchen nicht anzuwenden, deren Daten vor dem 1. Jänner 1993 liegen.
+
+## Art. 7 § 3
+<!-- {"label":"Art. 7 § 3","id":"NOR12160278","since":"1993-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 756/1992, zu § 55 Abs. 1, BGBl. Nr. 529/1979)**
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis III und V sowie dem § 2 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
