@@ -12,26 +12,11 @@ language_status: "official"
 
 # Maß- und Eichgesetz
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12145302","since":"1973-04-14"} -->
-
-§ 5. (Anm.: Aufgehoben durch Art. I Z 2, BG, BGBl. Nr. 174/1973)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12145303","since":"1973-04-14"} -->
-
-§ 6. (Anm.: Aufgehoben durch Art. I Z 2, BG, BGBl. Nr. 174/1973)
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12145306","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
 
 § 9. (1) Lager- und Transportbehälter müssen geeicht sein, wenn sie als Meßgeräte zur Bestimmung des Rauminhaltes im amtlichen oder im rechtsgeschäftlichen Verkehr verwendet werden.
 (2) Abs. 1 gilt nicht für Transportbehälter, in denen Flüssigkeiten aus dem Ausland eingeführt werden und ohne Umfüllung zum Verkauf gelangen.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12145307","since":"1973-04-14"} -->
-
-(Anm.: § 10 aufgehoben durch Art. I Z 7, BG, BGBl. Nr. 174/1973)
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12145310","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
@@ -71,41 +56,6 @@ language_status: "official"
 
 § 23. (1) In den Handel dürfen nur Schankgefäße gebracht werden, die den Vorschriften dieses Bundesgesetzes entsprechen.
 (2) Für die Einhaltung dieser Bestimmungen ist der Hersteller von Schankgefäßen verantwortlich; die gleiche Verantwortung übernimmt, wer im Ausland hergestellte Schankgefäße im Inland als erster vermittelt, abgibt oder erwirbt.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12145325","since":"1973-04-14"} -->
-
-§ 25. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12145326","since":"1973-04-14"} -->
-
-§ 26. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12145327","since":"1973-04-14"} -->
-
-§ 27. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12145328","since":"1973-04-14"} -->
-
-§ 28. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12145329","since":"1973-04-14"} -->
-
-§ 29. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12145330","since":"1973-04-14"} -->
-
-§ 30. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12145331","since":"1973-04-14"} -->
-
-§ 31. (Anm.: aufgehoben durch Art. I Z 17, BG, BGBl. Nr. 174/1973)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12145332","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
@@ -290,8 +240,3 @@ Abschnitt C Eichung.
 § 63. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen werden, sofern sie nicht nach anderen Vorschriften mit einer strengeren Strafe bedroht sind oder ein gerichtlich zu ahndender Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit Geld bis zu 30.000 S oder mit Arrest bis zu vier Wochen bestraft, auch wenn es beim Versuch geblieben ist. Hat der Täter vorsätzlich gehandelt oder wurde er wegen Übertretung der Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen wiederholt bestraft, so können beide Strafen nebeneinander verhängt werden.
 (2) Die den Gegenstand der strafbaren Handlung bildenden Geräte oder ihr Erlös können ohne Rücksicht darauf, wem sie gehören, für verfallen erklärt werden.
 (3) Zur Sicherung des Verfalles der hievon nach Abs.2 betroffenen Gegenstände können diese auch durch die Organe der Eichbehörde beschlagnahmt werden. Diese haben hievon ungesäumt der zur Strafverfolgung zuständigen Behörde die Anzeige zu erstatten.
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR12145365","since":"1973-04-14"} -->
-
-§ 65. (Anm.: Aufgehoben durch Art. I Z 23, BG, BGBl. Nr. 174/1973)
