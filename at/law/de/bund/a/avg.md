@@ -726,11 +726,20 @@ language_status: "official"
 § 79. Die in den §§ 76 bis 78 vorgesehenen Leistungen sind nur insoweit einzuheben, als dadurch der notwendige Unterhalt des Beteiligten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR12063080","since":"1991-02-01"} -->
+<!-- {"label":"§ 79a","id":"NOR12065014","since":"1996-01-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
-Kosten bei Beschwerden wegen Ausübung unmittelbarer
-verwaltungsbehördlicher Befehls- und Zwangsgewalt
-§ 79a. Der Partei, die in Fällen einer Beschwerde wegen der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt (§ 67c) obsiegt, steht der Ersatz der zur zweckentsprechenden Rechtsverfolgung notwendigen Kosten zu.
+**Kosten bei Beschwerden wegen Ausübung unmittelbarer**
+**verwaltungsbehördlicher Befehls- und Zwangsgewalt**
+§ 79a. (1) Die im Verfahren nach § 67c obsiegende Partei hat Anspruch auf Ersatz ihrer Aufwendungen durch die unterlegene Partei.
+(2) Wenn der angefochtene Verwaltungsakt für rechtswidrig erklärt wird, dann ist der Beschwerdeführer die obsiegende und die belangte Behörde die unterlegene Partei.
+(3) Wenn die Beschwerde zurückgewiesen oder abgewiesen wird oder vom Beschwerdeführer vor der Entscheidung durch den unabhängigen Verwaltungssenat zurückgezogen wird, dann ist die belangte Behörde die obsiegende und der Beschwerdeführer die unterlegene Partei.
+(4) Als Aufwendungen gemäß Abs. 1 gelten:
+- 1. die Stempel- und Kommissionsgebühren sowie die Barauslagen, für die der Beschwerdeführer aufzukommen hat,
+- 2. die Fahrtkosten, die mit der Wahrnehmung seiner Parteirechte in Verhandlungen vor dem unabhängigen Verwaltungssenat verbunden waren, sowie
+- 3. die durch Verordnung des Bundeskanzlers im Einvernehmen mit dem Hauptausschuß des Nationalrates festzusetzenden Pauschbeträge für den Schriftsatz- und für den Verhandlungsaufwand.
+(5) Die Höhe des Schriftsatz- und des Verhandlungsaufwandes hat den durchschnittlichen Kosten der Vertretung bzw. der Einbringung des Schriftsatzes durch einen Rechtsanwalt zu entsprechen. Für den Ersatz der den Behörden erwachsenden Kosten ist ein Pauschbetrag festzusetzen, der dem durchschnittlichen Vorlage-, Schriftsatz- und Verhandlungsaufwand der Behörden entspricht.
+(6) Aufwandersatz ist auf Antrag der Partei zu leisten. Der Antrag kann bis zum Schluß der mündlichen Verhandlung gestellt werden.
+(7) Die §§ 52 bis 54 des Verwaltungsgerichtshofgesetzes 1985 gelten auch für den Aufwandersatz nach Abs. 1.
 
 ## § 79b
 <!-- {"label":"§ 79b","id":"NOR12065015","since":"1995-07-22","amended_by":"BGBl. Nr. 471/1995"} -->
