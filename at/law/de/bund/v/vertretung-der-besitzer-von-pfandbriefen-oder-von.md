@@ -81,13 +81,14 @@ Ergeben sich aus Aeußerungen der Betheiligten Meinungsverschiedenheiten, so hat
 Der wesentliche Inhalt der abgegebenen Aeußerungen, sowie die Abstimmung sind zu Protokoll zu bringen und vom Gerichte bei allen dieselbe Curatelsache betreffenden Entscheidungen von Amtswegen zu berücksichtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40001260","since":"1878-02-04"} -->
+<!-- {"label":"§ 10","id":"NOR40219774","since":"1915-01-01","amended_by":"RGBl. Nr. 337/1914"} -->
 
 **§. 10.**
 Hierauf ist zur Wahl der Vertrauensmänner und nach dieser zur Wahl der Ersatzmänner zu schreiten. Als Vertrauensmann, sowie als Ersatzmann kann nur ein unbescholtener, in seiner Handlungsfähigkeit nicht beschränkter Mann, welcher am Orte des Curatelgerichtes oder in dessen Nähe wohnt, gewählt werden. Die Wählbarkeit ist nicht auf den Kreis der vom gemeinsamen Curator vertretenen Besitzer beschränkt. Als gewählt ist Derjenige anzusehen, welcher die absolute Mehrheit der Stimmen in sich vereinigt.
 Wird die absolute Mehrheit bei einem wiederholten Wahlgange nicht erzielt, so ist eine engere Wahl vorzunehmen.
 Die Mehrheit der Stimmen wird nach dem Nominalbetrage der den Abstimmenden gehörigen Werthpapiere berechnet.
 Der Gewählte hat noch vor Schluß der Tagfahrt zu erklären, daß er die Wahl für die Dauer der Curatel annehme, widrigens zu einer neuen Wahl geschritten wird.
+Außerdem können Beisitzer, die mit ihrem Wahlvorschlage in der Minderheit geblieben sind und die den Besitz von wenigstens einem Viertel der den bei der Tagsatzung anwesenden Besitzern gehörigen Wertpapiere bescheinigt haben, verlangen, daß neben den Gewählten auch eine von ihnen einstimmig namhaft gemachte, nach Absatz 1 geeignete Person als Vertrauensmann und eine als dessen Ersatzmann angenommen werde.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40001261","since":"1878-02-04"} -->
@@ -115,13 +116,13 @@ Der gemeinsame Curator hat bei allen wichtigen Geschäften die Ansicht der Vertr
 Die über ein solches Einschreiten erfolgte Entscheidung des Curatelgerichtes ist auch den Vertrauensmännern zuzustellen, welche dieselbe durch die gesetzlich zulässigen Rechtsmittel anfechten können.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40219775","since":"1878-02-04"} -->
+<!-- {"label":"§ 14","id":"NOR40219776","since":"1915-01-01","amended_by":"RGBl. Nr. 337/1914"} -->
 
 **§. 14.**
 Die den Vertrauensmännern eingeräumten Befugnisse und Pflichten sind im Falle einer unter ihnen bestehenden Meinungsverschiedenheit von jedem derselben selbständig auszuüben.
 Die Functionsdauer der Vertrauensmänner und der Ersatzmänner erlischt mit der Beendigung der Curatel.
 Beim Wegfall oder bei der Verhinderung eines Vertrauensmannes tritt an dessen Stelle für die Dauer des Bedarfes derjenige Ersatzmann, welcher in der nach §. 11 bestimmten Reihenfolge der nächste ist. Den Grund des Eintrittes von Ersatzmännern hat der gemeinsame Curator dem Gerichte von Fall zu Fall anzuzeigen.
-Wird vom Curator dargethan, daß es unmöglich geworden sei, die erforderliche Anzahl von Vertrauensmännern, beziehungsweise Ersatzmännern zuzuziehen, so kann das Curatelgericht über das Ansuchen um Ertheilung der Genehmigung einer Rechtshandlung entscheiden, wenn wenigstens zwei Vertrauensmänner, beziehungsweise Ersatzmänner bei dem Einschreiten des Curators mitgewirkt haben.
+Wird vom Curator dargethan, daß es unmöglich geworden sei, die erforderliche Anzahl von Vertrauensmännern, beziehungsweise Ersatzmännern zuzuziehen, so kann das Curatelgericht über das Ansuchen um Ertheilung der Genehmigung einer Rechtshandlung entscheiden, wenn wenigstens zwei und wenn nach § 10, Absatz 5, vier Vertrauensmänner bestellt sind, wenigstens drei Vertrauensmänner, beziehungsweise Ersatzmänner bei dem Einschreiten des Curators mitgewirkt haben.
 Die durch die Wahl und Thätigkeit der Vertrauensmänner und der Ersatzmänner verursachten nothwendigen Kosten sind als Curatelkosten anzusehen.
 
 ## § 15
