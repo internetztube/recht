@@ -13,32 +13,33 @@ language_status: "official"
 # Überbrückungshilfengesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12113809","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40022418","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Artikel I
 § 1. (1) Scheidet ein Bundesbediensteter des Dienststandes, der von der Arbeitslosenversicherungspflicht gemäß § 1 Abs. 2 lit. a oder b des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, ausgenommen ist, nach dem Inkrafttreten dieses Bundesgesetzes aus dem Bundesdienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe- oder Versorgungsbezug besteht, so ist ihm auf Antrag für die Zeit, während der er das Arbeitslosengeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Überbrückungshilfe zu gewähren.
-(2) Abs. 1 findet keine Anwendung auf Bundesbedienstete, die durch Austritt aus dem Dienststand ausgeschieden sind.
-(3) Dem im Abs. 1 angeführten ehemaligen Bundesbediensteten ist für die Zeit, während der er Karenzgeld erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine Karenzhilfe zu gewähren.
-(4) Dem ehemaligen Bundesbediensteten kann auf Antrag nach Ablauf des Zeitraumes, für den ihm die Überbrückungshilfe nach Abs. 1 zusteht, für die Zeit, während der er die Notstandshilfe erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine erweiterte Überbrückungshilfe gewährt werden.
+(2) Dem ehemaligen Bundesbediensteten kann auf Antrag nach Ablauf des Zeitraumes, für den ihm die Überbrückungshilfe nach Abs. 1 zusteht, für die Zeit, während der er die Notstandshilfe erhalten würde, wenn er während der Dauer des Bundesdienstverhältnisses arbeitslosenversicherungspflichtig gewesen wäre, eine erweiterte Überbrückungshilfe gewährt werden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12113810","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40022419","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 2. (1) Auf die Überbrückungshilfe und die erweiterte Überbrückungshilfe ist, soweit dieses Bundesgesetz nicht Abweichendes bestimmt, das AlVG mit Ausnahme der §§ 1 bis 6, 45, 71 Abs. 1, 74, 75, 77 und 78 anzuwenden, wobei die Überbrückungshilfe dem Arbeitslosengeld und die erweiterte Überbrückungshilfe der Notstandshilfe entspricht.
-(2) Auf die Karenzhilfe ist das Karenzgeldgesetz (KGG), BGBl. I Nr. 47/1997, anzuwenden, wobei die Karenzhilfe dem Karenzgeld entspricht.
-(3) Erfüllt der ehemalige Bundesbedienstete zufolge der zu geringen Dauer des letzten öffentlich-rechtlichen Dienstverhältnisses die Anwartschaft im Sinne des § 14 AlVG oder des § 3 KGG nicht, so ist bei der Ermittlung der Anwartschaftszeit für die Überbrückungshilfe und für die Karenzhilfe sowie bei der Ermittlung der Bezugsdauer der Überbrückungshilfe die Dauer von vorangegangenen arbeitslosenversicherungspflichtigen Beschäftigungen der öffentlich-rechtlichen Dienstzeit zuzurechnen.
-(4) Soweit den Beziehern von Arbeitslosengeld, Notstandshilfe oder Karenzgeld Zuschläge und Zuschüsse zu diesen Leistungen gewährt werden, haben auch die Bezieher entsprechender Leistungen nach diesem Bundesgesetz Anspruch auf gleichartige Zuschläge und Zuschüsse. Abschnitt 5 und § 52 Abs. 2 des Karenzgeldgesetzes gelten mit der Maßgabe, daß die Abgabe für Zuschüsse zur Karenzhilfe dem Bund zufließt.
+(2) Erfüllt der ehemalige Bundesbedienstete zufolge der zu geringen Dauer des letzten öffentlich-rechtlichen Dienstverhältnisses die Anwartschaft im Sinne des § 14 AlVG nicht, so ist bei der Ermittlung der Anwartschaftszeit für die Überbrückungshilfe und bei der Ermittlung der Bezugsdauer der Überbrückungshilfe die Dauer von vorangegangenen arbeitslosenversicherungspflichtigen Beschäftigungen der öffentlichrechtlichen Dienstzeit zuzurechnen.
+(3) Soweit den Beziehern von Arbeitslosengeld oder Notstandshilfe Zuschläge und Zuschüsse zu diesen Leistungen gewährt werden, haben auch die Bezieher entsprechender Leistungen nach diesem Bundesgesetz Anspruch auf gleichartige Zuschläge und Zuschüsse.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR40022420","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+§ 3. § 1 ist auf ehemalige Bundesbedienstete nur bis zu dem Zeitpunkt anzuwenden, in dem diese einen Anspruch auf entsprechende Leistungen nach dem AlVG erwerben.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12113812","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40022421","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-§ 4. Ehemalige Bundesbedienstete, die Überbrückungshilfe, erweiterte Überbrückungshilfe oder Karenzhilfe beziehen, sind in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, teilversichert, wobei die Bestimmungen des ASVG über die Krankenversicherung Pflichtversicherter anzuwenden sind, soweit sich nicht aus der Anwendung der §§ 41 Abs. 1 bis 3, 42 Abs. 1, 2 und 4 und 43 AlVG sowie der §§ 44 bis 46 KGG Abweichendes ergibt. Dasselbe gilt für ehemalige Bedienstete, die derartige Leistungen nach landesgesetzlichen Vorschriften erhalten, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen.
+§ 4. Ehemalige Bundesbedienstete, die Überbrückungshilfe oder erweiterte Überbrückungshilfe beziehen, sind in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, teilversichert, wobei die Bestimmungen des ASVG über die Krankenversicherung Pflichtversicherter anzuwenden sind, soweit sich nicht aus der Anwendung der §§ 41 Abs. 1 bis 3, 42 Abs. 1, 2 und 4 und 43 AlVG Abweichendes ergibt. Dasselbe gilt für ehemalige Bedienstete, die derartige Leistungen nach landesgesetzlichen Vorschriften erhalten, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12113813","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40022422","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-§ 5. (1) Für den Anspruch auf Familienbeihilfe sind die Überbrückungshilfe, die erweiterte Überbrückungshilfe und die Karenzhilfe, soweit diese Leistungen nach diesem Bundesgesetz oder nach landesgesetzlichen Vorschriften, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen, gewährt werden, dem Bezug von Arbeitslosengeld, Notstandshilfe und Karenzgeld gleichzuhalten.
-(2) (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 187/1964)
+§ 5. Für den Anspruch auf Familienbeihilfe sind die Überbrückungshilfe und die erweiterte Überbrückungshilfe, soweit diese Leistungen nach diesem Bundesgesetz oder nach landesgesetzlichen Vorschriften, die der in den §§ 1 bis 3 getroffenen Regelung entsprechen, gewährt werden, dem Bezug von Arbeitslosengeld und Notstandshilfe gleichzuhalten.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12113814","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
