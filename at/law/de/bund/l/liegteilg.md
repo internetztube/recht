@@ -81,6 +81,26 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 
 § 12. Über Anträge auf Unwirksamerklärung eines Einspruches hat das Gericht nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen durchzuführen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Antrag auf Unwirksamerklärung des Einspruches durch Beschluß zu entscheiden.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12023846","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+
+§ 14. (1) Ein Buchberechtigter kann gegen die lastenfreie Abschreibung innerhalb 30 Tagen vom Tage der Zustellung des bewilligenden Beschlusses an Einspruch erheben, wenn er behauptet, daß eine der Voraussetzungen für die Zulässigkeit der Abschreibung gemäß § 13 Abs. 5 nicht gegeben ist. Über den Einspruch hat das Gericht von Amts wegen nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen zu pflegen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Einspruch durch Beschluß zu entscheiden. Wird ihm stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen wiederherzustellen. Die Bestimmungen des § 6 Abs. 2 und der §§ 7 und 10 sind sinngemäß anzuwenden.
+(2) Wurde das Trennstück einem andern Grundbuchskörper zugeschrieben oder wurde aus ihm ein neuer Grundbuchsköper gebildet, so ist der Einspruch in der Einlage dieses Grundbuchskörpers anzumerken. Die Anmerkung hat die Wirkung, daß der Abschreibung nachfolgende Eintragungen die Wiederherstellung des früheren Grundbuchsstandes nicht hindern, wenn dem Einspruche stattgegeben wird. Sie ist nach rechtskräftiger Erledigung des Einspruches von Amts wegen zu löschen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12023820","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+
+**C. Sonderbestimmungen für die Verbücherung von Straßen-, Weg-, Eisenbahn- und Wasserbauanlagen.**
+§ 15. Die folgenden Bestimmungen sind anzuwenden:
+- 1. auf Grundstücke, die zur Herstellung, Umlegung oder Erweiterung und Erhaltung einer Straßen-, Weg- oder Eisenbahnanlage oder einer Anlage zur Leitung, Benützung, Reinhaltung oder Abwehr eines Gewässers (zum Beispiel Bewässerungs-, Entwässerungs-, Kanalisations-, Wasserleitungsanlage, Schutz- oder Regulierungsbau, Wildbachverbauung), einschließlich der hiezu erforderlichen besonderen Werkanlagen (zum Beispiel Trieb- und Stauwerke), verwendet worden sind;
+- 2. auf Teile eines bei der Herstellung einer solchen Anglage aufgelassenen Straßenkörpers, Weges oder Eisenbahngrundstückes oder eines frei gewordenen Gewässerbettes;
+- 3. auf Grundstücksreste, die durch eine solche Anglage von den Stammgrundstücken abgeschnitten worden sind.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12023821","since":"1961-07-06","amended_by":"BGBl. Nr. 166/1961"} -->
+
+§ 16. Die Vermessungsbehörde hat auf dem Anmeldungsbogen nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, daß es sich um eine Straßen-, Weg-, Eisenbahn- oder Wasserbauanlage handelt.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12023824","since":"1930-04-07"} -->
 
@@ -193,3 +213,10 @@ Für die Anfechtung sonstiger Beschlüsse über die in diesem Gesetze geregelten
 <!-- {"label":"§ 39","id":"NOR12023845","since":"1930-04-07"} -->
 
 § 39. Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160184","since":"1961-07-06"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 166/1961, zu § 13, BGBl. Nr. 3/1930)**
+Bei der Anwendung des § 13 Abs. 5 lit. c des Liegenschaftteilungsgesetzes sind lastenfreie Abschreibungen von einem belasteten Grundbuchskörper, die vor dem Wirksamwerden dieses Bundesgesetzes vorgenommen worden sind, solchen auf Grund des § 13 Abs. 5 lit. c des Liegenschaftsteilungesgesetzes in seiner nunmehrigen Fassung gleichzuhalten.
