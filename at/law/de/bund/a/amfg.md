@@ -59,6 +59,17 @@ language_status: "official"
 (3) Beihilfen gemäß Abs. 1 können für Niederlassungen als Darlehen und ausnahmsweise als Zinsenzuschuß oder Zuschuß gewährt werden. Die Höhe des Darlehens muß zu dem angestrebten arbeitsmarktpolitischen Zweck in einem angemessenen Verhältnis stehen. Das Darlehen ist mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen und, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von fünf Jahren ab dem Tage der Überweisung in gleichen Monatsraten abzustatten. Ein Zinsenzuschuß wird dann gewährt werden können, wenn die für die Durchführung der Maßnahmen erforderlichen Mittel so hoch sind, daß die Zinsenbelastung für ein hiefür aufgenommenes Darlehen über die finanzielle Leistungsfähigkeit des Betriebes hinausgeht und ohne Gewährung eines Zinsenzuschusses die Durchführung der Maßnahmen unterbleiben würde. Der Zinsenzuschuß richtet sich nach der finanziellen Leistungsfähigkeit des Betriebes und ist höchstens so zu bemessen, daß die dem Kreditnehmer verbleibende Zinsenbelastung nicht unter den üblichen Zinssatz für Kredite aus Counterpartmitteln für ähnliche Maßnahmen (BGBl. Nr. 207/1962 in der jeweiligen Fassung) sinkt. Als Zuschuß kann die Beihilfe bis zu höchstens 15 vH der tatsächlich entstandenen Kosten dann gewährt werden, wenn dadurch dem Beihilfenwerber die Niederlassung ermöglicht wird.
 (4) Beihilfen gemäß Abs. 1 können als Zuschuß zur Deckung der erhöhten Kosten des Lebensunterhaltes, die durch die Notwendigkeit, einen getrennten Haushalt zu führen, verursacht sind, längstens für die Dauer eines Jahres nach Aufnahme der getrennten Haushaltsführung gewährt werden, wenn ohne Gewährung einer Beihilfe die gemäß § 35 Abs. 1 lit. a und b angestrebten Ziele nicht erreicht würden.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12095906","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
+
+Abgabenrechtliche Vorschriften
+§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht im Verfahren gemäß §§ 9 Abs. 3, 17 und 18.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR12095907","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
+
+§ 47a. Beihilfen, die von der Arbeitsmarktverwaltung auf Grund der §§ 18a, 21, 26, 26a, 26b, 27, 28c Abs. 1 und 2, 35, 38a Abs. 1 und 2 und 39a zum Zwecke der Arbeitsmarktförderung unmittelbar an Unternehmer (§ 2 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223), die Maßnahmen nach dem Arbeitsmarktförderungsgesetz durchführen, gewährt werden, sowie Beträge, die aus Mitteln der Arbeitslosenversicherung für die berufliche Ausbildung oder Schulung von Personen im Rahmen der Arbeitsmarktförderung an Unternehmer, die Maßnahmen gemäß § 19 Abs. 1 lit. a und b durchführen, geleistet werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972 dar.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12095909","since":"1969-01-01"} -->
 
