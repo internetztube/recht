@@ -352,7 +352,7 @@ festzusetzen.
 
 § 15a. (1) Für Zeiträume, in denen
 - 1. die regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
-- 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
+- 2. der Beamte eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
 (3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 Abs. 8 anzuwenden.
@@ -4255,19 +4255,19 @@ Wachebeamte
 Gehalt
 § 138. (1) Für die Wachebeamten der Verwendungsgruppe W 3 ist die
 Dienstklasse III vorgesehen. Das Gehalt dieser Wachebeamten beträgt
---------------------------------------------------------------------
+____________________________________________________________________
 in der Gehaltsstufe Schilling
---------------------------------------------------------------------
-1 13 533
-2 13 712
-3 13 891
-4 14 070
-5 14 248
-6 14 684
-7 14 973
-8 15 264
-9 15 550
-10 15 839
+____________________________________________________________________
+1 13 833
+2 14 012
+3 14 191
+4 14 370
+5 14 548
+6 14 984
+7 15 273
+8 15 564
+9 15 850
+10 16 139
 (2) Im übrigen gilt für das Gehalt der Wachebeamten der Unterabschnitt E mit der Abweichung, daß
 - 1. die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und
 - 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
