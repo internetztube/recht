@@ -1526,6 +1526,11 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
 (3) Die §§ 5b und 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 sind auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, nicht anzuwenden.
 
+## § 191d
+<!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
+
+§ 191d. § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/1999 tritt mit 1. Jänner 2000 in Kraft.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
 
