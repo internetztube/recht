@@ -829,11 +829,11 @@ Prüfdienst
 (6) Die öffentlichen Wägeanstalten sind berechtigt, für ihre Tätigkeiten ein Entgelt zu verlangen. Dieses Entgelt kann vom Landeshauptmann unter Berücksichtigung der Kosten des Betriebes öffentlicher Wägeanstalten festgelegt werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12153072","since":"1992-04-25","amended_by":"BGBl. Nr. 213/1992"} -->
+<!-- {"label":"§ 63","id":"NOR40023539","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Vierter Teil.
 Strafbestimmungen.
-§ 63. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen werden, sofern sie nicht nach anderen Vorschriften mit einer strengeren Strafe bedroht sind oder ein gerichtlich zu ahndender Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu 150 000 S bestraft, auch wenn es beim Versuch geblieben ist.
+§ 63. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen werden, sofern sie nicht nach anderen Vorschriften mit einer strengeren Strafe bedroht sind oder ein gerichtlich zu ahndender Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu 10 900 € bestraft, auch wenn es beim Versuch geblieben ist.
 (2) Gegen Straferkenntnisse oder Einstellungsverfügungen steht der Eichbehörde die Berufung zu.
 
 ## § 64
