@@ -1189,3 +1189,10 @@ S. 489;
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160475","since":"1974-12-31"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 787/1974, zu § 212 Abs. 2, BGBl. Nr. 194/1961)**
+Die Bestimmung des Art. I ist auf Zahlungserleichterungen gemäß § 212 Abs. 1 der Bundesabgabenordnung insoweit anzuwenden, als der Zahlungsaufschub Zeiträume nach Ablauf des 31. Dezember 1974 betrifft.
