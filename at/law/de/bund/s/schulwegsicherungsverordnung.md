@@ -36,10 +36,10 @@ language_status: "official"
 (2) Der Signalstab ist bei der Zeichengebung senkrecht zur Fahrtrichtung zu halten, daß seine Scheibe für Lenker herannahender Fahrzeuge deutlich sichtbar ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12154694","since":"1994-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR12159166","since":"1998-10-21","amended_by":"BGBl. II Nr. 371/1998"} -->
 
 **Schutzausrüstung**
-§ 4. (1) Die Schutzausrüstung besteht aus einem weißen Mantel und aus einer weißen Mütze. Der Mantel kann mit roten Streifen aus rückstrahlendem Material versehen werden.
+§ 4. (1) Die Schutzausrüstung besteht aus einem hellen Mantel und aus einer hellen Mütze. Der Mantel kann mit roten Streifen aus rückstrahlendem Material versehen werden.
 (2) Sofern sich auf der Schutzausrüstung eine Aufschrift befindet, darf diese nach ihrer Größe und Beschaffenheit nicht die Erkennbarkeit der Schutzausrüstung beeinträchtigen.
 
 ## § 5
