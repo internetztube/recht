@@ -43,7 +43,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12052327","since":"1993-05-01","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12054250","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -67,7 +67,7 @@ language_status: "official"
 - 5. Invalidenkraftfahrzeuge;
 - 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 7. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
-- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden;
+- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, hinterlegt werden, ab dem der Hinterlegung folgenden Tag bis zum Tag, der der Wiederausfolgung vorangeht;
 - 9. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt im Wege des Versicherers. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; wird der Nachweis der Körperbehinderung erst nachträglich beigebracht, ist die Berechnung der motorbezogenen Versicherungssteuer auf den Zeitpunkt der Überreichung der Abgabenerklärung zu berichtigen;
   - b) Nachweis der Körperbehinderung durch
@@ -171,7 +171,7 @@ language_status: "official"
 Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052941","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12054251","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 § 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
 (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -183,6 +183,7 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
 - 5. Die §§ 4 Abs. 4 und 5 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 treten mit 1. Mai 1993 in Kraft.
 - 6. § 6 Abs. 1 Z 1 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 818/1993 ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1993 fällig werden.
 - 7. § 6 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. Nr. 13/1993 ist unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1993 fällig werden.
+- 8. § 4 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 21/1995 ist auf die motorbezogene Versicherungssteuer für Kraftfahrzeuge anzuwenden, deren Zulassungsschein und Kennzeichentafeln am 1. Jänner 1995 hinterlegt sind oder nach dem 1. Jänner 1995 hinterlegt werden.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
