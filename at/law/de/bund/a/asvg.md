@@ -107,6 +107,18 @@ language_status: "official"
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
+## § 46
+<!-- {"label":"§ 46","id":"NOR12093494","since":"1982-01-01"} -->
+
+**Allgemeine Beitragsgrundlage nach Lohnstufen.**
+§ 46. (1) Zum Zwecke einer vereinfachten Berechnung der Beiträge und Leistungen kann durch die Satzung des Trägers der Krankenversicherung bestimmt werden, daß für alle oder für bestimmte Gruppen der im § 44 Abs. 1 genannten Pflichtversicherten die allgemeine Beitragsgrundlage nicht unmittelbar nach dem Arbeitsverdienst, sondern nach Lohnstufen gemäß den folgenden Absätzen ermittelt wird.
+(2) Vom Bundesminister für soziale Verwaltung ist nach Anhörung des Hauptverbandes für den gesamten sachlichen Geltungsbereich dieses Bundesgesetzes (§ 2) ein einheitliches Lohnstufenschema zu erlassen, wobei jeweils so viele Lohnstufen vorzusehen sind, daß die für die Beitragsbemessung in Betracht kommenden Arbeitsverdienste erfaßt werden. Der auf den Kalendertag entfallende Arbeitsverdienst ist hiebei von zwanzig zu zwanzig Schilling abzustufen.
+(3) Für die Einreihung der Versicherten in die Lohnstufen ist der auf den Kalendertag entfallende Arbeitsverdienst maßgebend, wobei der Monat zu 30, die Woche zu sieben Kalendertagen anzusetzen ist. Änderungen des Arbeitsverdienstes, die während des Beitragszeitraumes eintreten, sind mit dem Tage der Änderung zu berücksichtigen.
+(4) In jeder Lohnstufe gilt als Tageswert der allgemeinen Beitragsgrundlage der Mittelwert der durch die Lohnstufe erfaßten Arbeitsverdienste im Sinne des Abs. 3. An die Stelle des Mittelwertes tritt
+- a) in der niedrigsten Lohnstufe der im Abs. 2 genannte Betrag,
+- b) in der höchsten Lohnstufe der um den im Abs. 2 genannten Betrag erhöhte Tageswert der zweithöchsten Lohnstufe.
+(5) Die allgemeine Beitragsgrundlage für den Beitragszeitraum ist so zu ermitteln, daß der nach Abs. 4 sich ergebende Tageswert der allgemeinen Beitragsgrundlage mit der Zahl der in den Beitragszeitraum fallenden Kalendertage, für die Beitragspflicht bestanden hat, vervielfacht wird.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12093495","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -198,6 +210,12 @@ language_status: "official"
 **Sonstige Bestimmungen.**
 § 79. (1) Auf die Beiträge zur freiwilligen Versicherung sind die Bestimmungen des § 69 über die Rückforderung von Beiträgen mit der Maßgabe entsprechend anzuwenden, daß die Rückforderung von Beiträgen ungeachtet einer allfälligen Leistungserbringung auch dann möglich ist, wenn eine Bescheinigung für die vorläufige Krankenversicherung gemäß § 10 Abs. 7 für den gleichen Zeitraum ausgestellt worden ist, für den Beiträge zur Selbstversicherung in der Krankenversicherung entrichtet wurden, desgleichen auch im Falle einer rückwirkenden Einbeziehung in die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz. Auf die Beiträge zur Selbstversicherung in der Krankenversicherung sind überdies die Bestimmungen der §§ 59, 62, 64 bis 66 und 68 entsprechend anzuwenden.
 (2) Die Träger der Krankenversicherung haben die bei ihnen von den Selbstversicherten nach § 19a eingezahlten Beiträge zur Pensionsversicherung in entsprechender Anwendung der Bestimmungen des § 63 an den zuständigen Träger der Pensionsversicherung abzuführen.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12093544","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
+
+**Verzugszinsen und Verwaltungskostenersätze.**
+§ 83. Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze bei zwangsweiser Eintreibung.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12093546","since":"1956-01-01"} -->
@@ -324,20 +342,17 @@ language_status: "official"
 (2) Zeiten einer Pflege nach Abs. 1 sind auf die Höchstdauer des Krankengeldanspruches (§ 139) nicht anzurechnen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
-## § 164
-<!-- {"label":"§ 164","id":"NOR12093651","since":"1977-01-01"} -->
-
-**Entbindungsbeitrag**
-§ 164. (1) Ein Entbindungsbeitrag gebührt:
-- 1. weiblichen Versicherten, die Anspruch auf Wochengeld haben, Selbstversicherten nach § 16 mit Ausnahme der im § 124 Abs. 2 bezeichneten Personen und für Angehörige im Ausmaß von 1 000 S; er kann durch die Satzung des Versicherungsträgers allgemein oder für einzelne der bezeichneten Personengruppen bis auf 2000 S erhöht werden;
-- 2. sonstigen weiblichen Versicherten einschließlich der im § 124 Abs. 2 bezeichneten Personen im Ausmaß von 2 000 S.
-(2) Bei Mehrlingsgeburten gebührt der im Abs. 1 festgesetzte Betrag für jedes geborene Kind.
-
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12093652","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
 
 **Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld**
 § 165. Treffen Ansprüche auf Wochengeld und Krankengeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldanspruches wird auf die Höchstdauer des Krankengeldanspruches nicht angerechnet.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12093654","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
+
+**Wochengeld beim Tod der Wöchnerin**
+§ 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12093656","since":"1973-01-01"} -->
@@ -347,6 +362,17 @@ language_status: "official"
 **Bestattungskostenbeitrag**
 § 169. (1) Beim Tod des Versicherten, des sonst nach § 122 Anspruchsberechtigten oder eines Angehörigen (§ 123) ist ein Bestattungskostenbeitrag zu gewähren. Das gleiche gilt sinngemäß für eine Totgeburt.
 (2) Der Bestattungskostenbeitrag beim Tode des Versicherten oder des sonst nach § 122 Anspruchsberechtigten gebührt auch, wenn der Tod innerhalb eines Jahres nach Erschöpfung des Anspruches auf Krankengeld oder nach dem Ende der Anstaltspflege eingetreten ist und bis zum Zeitpunkt des Todes Arbeitsunfähigkeit bestanden hat.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12093658","since":"1982-01-01"} -->
+
+**Höhe des Bestattungskostenbeitrages**
+§ 171. (1) Der Bestattungskostenbeitrag beträgt beim Tod des Versicherten (des sonst nach § 122 Anspruchsberechtigten) oder eines Angehörigen (§ 123) 6 000 S, im Falle einer Totgeburt 1 000 S.
+(2) Durch die Satzung kann in der Krankenversicherung der Bezieher einer Pension aus der knappschaftlichen Pensionsversicherung der Bestattungskostenbeitrag wie folgt erhöht werden:
+- 1. im Falle des Todes des versicherten Empfängers einer Knappschaftsalterspension, Knappschaftspension oder Knappschaftsvollpension bis zum Dreifachen der monatlichen Pension (Gesamtleistung) ohne Ausgleichszulage, ohne Kinder- und Hilflosenzuschuß und ohne Berücksichtigung von Kürzungs- und Ruhensbestimmungen;
+- 2. im Falle des Todes des versicherten Empfängers einer Witwen(Witwer)pension oder im Falle des Todes des Beziehers einer Waisenpension bis zum Dreifachen dieser Pension;
+- 3. im Falle des Todes des Ehegatten eines Pensionsempfängers bis zu 50 vH oder im Falle des Todes eines sonstigen Angehörigen (§ 123) des versicherten Pensionsempfängers bis zu 20 vH des Bestattungskostenbeitrages nach Z 1.
+(3) Der Bestattungskostenbeitrag darf in den Fällen des Abs. 2 Z 1 und 2 das 30-fache der jeweiligen Höchstbeitragsgrundlage in der Krankenversicherung (§ 45 Abs. 1 lit. a), im Falle des Abs. 2 Z 3 50 vH bzw. 20 vH dieses Betrages nicht übersteigen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12093661","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -434,6 +460,12 @@ language_status: "official"
 
 **Richtlinien für die Unfallheilbehandlung.**
 § 194. In den vom Hauptverband gemäß § 31 Abs. 3 Z. 4 zu erlassenden Richtlinien ist auch die Zusammenarbeit der Träger der Kranken- und der Unfallversicherung bei der Durchführung der Unfallheilbehandlung, insbesondere hinsichtlich eines zweckmäßigen Verfahrens zur rechtzeitigen Erfassung der Verletzten für die Heilbehandlung, deren Zuweisung zu der erforderlichen fachärztlichen Behandlung oder Krankenanstaltspflege zu regeln. Hiebei kann bestimmt werden, daß der in Betracht kommende Facharzt über die weitere Art der Behandlung zu entscheiden hat und bei welcher Art von Verletzungen die Unfallheilbehandlung in besonders bezeichneten Krankenanstalten stattfinden soll.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12093688","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
+
+**Besondere Unterstützung.**
+§ 196. Für die Dauer einer Unfallheilbehandlung (§ 191) oder einer Krankenbehandlung (§ 119) kann der Träger der Unfallversicherung dem Versehrten oder seinen Angehörigen in Berücksichtigung der Schwere der Verletzungsfolgen und der langen Dauer der Behandlung eine besondere Unterstützung gewähren; eine solche Unterstützung kann unter Bedachtnahme auf die Familienverhältnisse des Versehrten und die wirtschaftliche Lage desselben bzw. der unterhaltspflichtigen Angehörigen auch zu dem Zweck gewährt werden, die Kosten des Transportes des Versehrten vom Ort der Behandlung an den Ort des Wohnsitzes ganz oder teilweise zu ersetzen.
 
 ## § 201a
 <!-- {"label":"§ 201a","id":"NOR12093694","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -1760,31 +1792,32 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161064","since":"1980-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161072","since":"1982-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 530/1979, zu BGBl. Nr. 189/1955)**
-(1) Die gemäß § 20 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1980 geltenden Fassung bestehende Höherversicherung für Mitglieder der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen), soweit sie am 31. Dezember 1979 noch aufrecht ist, endet mit Ablauf dieses Tages. Der zuständige Versicherungsträger hat aus dieser Versicherung, sofern und solange die Voraussetzungen hiefür gegeben sind und nicht Abs. 6 anwendbar ist, noch die vor diesem Zeitpunkt unter Berücksichtigung der Höherversicherung bescheidmäßig zuerkannten Geldleistungen sowie nach dem Tod des Beziehers einer derartigen Geldleistung die für Hinterbliebene in Betracht kommenden Geldleistungen zu gewähren.
-(2) Für die bis 31. Dezember 1979 eingezahlten Unfall- und Pensionsversicherungsbeiträge gebührt die Vergütung im Sinne des § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nach den am 31. Dezember 1979 in Geltung gestandenen Vorschriften.
-(3) Die Bestimmung des Art. II Z. 1 ist nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1979 eingetreten ist.
-(4) Ist eine Person am 1. Jänner 1980 auf Grund der Folgen eines Unfalles, der erst gemäß § 175 Abs. 2 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 als Arbeitsunfall anerkannt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(5) Im Falle des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 175 Abs. 2 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 als Arbeitsunfall anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(6) Werden die Mitglieder einer der im § 176 Abs. 1 Z. 7 des Allgemeinen Sozialversicherungsgesetzes genannten Körperschaften (Vereinigungen) durch Verordnung gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 in die Zusatzversicherung in der Unfallversicherung einbezogen, so sind die im Zeitpunkt des Beginnes dieser Zusatzversicherung den Mitgliedern (den ehemaligen Mitgliedern) dieser Körperschaft (Vereinigung) bzw. deren Hinterbliebenen gebührenden Geldleistungen aus der Unfallversicherung auf Antrag von dem zur Gewährung dieser Leistungen bisher zuständigen Versicherungsträger neu festzustellen, wenn der Versicherungsfall in Ausübung der diesen Mitgliedern obliegenden Pflichten vor diesem Zeitpunkt eingetreten ist. Der Neufeststellung ist als Bemessungsgrundlage der 1½fache Betrag der sich gemäß § 181 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Bemessungsgrundlage zugrunde zu legen, sofern der gebührenden Geldleistung zu diesem Zeitpunkt nicht eine höhere Bemessungsgrundlage zugrunde liegt.
-(7) Eine gemäß Abs. 6 neufestgestellte Geldleistung gebührt ab dem Zeitpunkt des Beginnes der Zusatzversicherung in der Unfallversicherung (§ 22a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7), wenn der Antrag innerhalb eines Jahres nach diesem Zeitpunkt gestellt wird, ansonsten ab dem der Antragstellung folgenden Monatsersten.
-(8) Die Bestimmungen des § 227 Z. 11, des § 228 Abs. 1 Z. 1 lit. b, 4, 7 und 8 sowie des § 234 Abs. 1 Z. 9 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 1, 2 und 3 lit. b sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1979 liegt.
-(9) § 455 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 22 gilt für verbindliche Bestimmungen der Mustersatzung, die vor dem 1. Jänner 1980 in der Fachzeitschrift „Soziale Sicherheit“ verlautbart worden sind, mit der Maßgabe, daß die Wirkung der Verbindlichkeit nicht der Genehmigung des Bundesministers für soziale Verwaltung bedarf.
-(10) § 455 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 22 ist auch dann anzuwenden, wenn eine am 31. Dezember 1979 geltende verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) zu diesem Zeitpunkt übernommen war, es sei denn, daß in der nach dem 31. Dezember 1979 nächstfolgenden Hauptversammlung dieses Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung in die Satzung (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) beschlossen wird.
+**(Anm.: aus BGBl. Nr. 588/1981, zu BGBl. Nr. 189/1955)**
+(1) Die im § 4 Abs. 3 Z 10 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 genannten Personen, die vor dem 1. Jänner 1982 zur Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz angemeldet waren, gelten auch für die danach in Betracht kommenden vor dem 1. Jänner 1982 liegenden Zeiträume, frühestens ab dem Zeitpunkt der Bestellung zum Vorstandsmitglied (Geschäftsleiter), als Pflichtversicherte im Sinne des § 4 Abs. 3 Z 10 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1.
+(2) Die im § 4 Abs. 3 Z 10 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 genannten Personen, die vor dem 1. Jänner 1982 das 50. Lebensjahr vollendet haben und am 31. Dezember 1981 noch nicht zur Pflichtversicherung angemeldet waren, sind von der Pflichtversicherung in der Pensionsversicherung auf Antrag zu befreien, wenn dieser Antrag innerhalb eines Jahres bei der Pensionsversicherungsanstalt der Angestellten gestellt wird. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Pensionsversicherungsanstalt der Angestellten.
+(3) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1982 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1982 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
+(4) Die Bestimmungen der §§ 5 Abs. 1 Z 5 und 7 Z 3 lit. d des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 2 und Z 3 sind auch auf vor dem 1. Jänner 1982 gelegene Zeiträume anzuwenden, es sei denn, daß für solche Zeiträume Beiträge zur Vollversicherung bereits entrichtet wurden. Die Rechtskraft von Bescheiden über die Einbeziehung in die Vollversicherung steht dem nicht entgegen.
+(5) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Unfallversicherung einbezogen werden und die am 1. Jänner 1982 bei einem Versicherungsunternehmen vertragsmäßig unter Einschluß der Arbeitsunfälle unfallversichert sind oder für die ein solcher Vertrag abgeschlossen worden ist, können den Versicherungsvertrag bis 30. Juni 1982 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
+(6) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 5 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 vH gewinnerhöhend (verlustmindernd) aufzulösen.
+(7) Bis zur satzungsmäßigen Festsetzung des Ausmaßes des Kostenersatzes, des Kostenanteiles bzw. des Kostenzuschusses gemäß den §§ 135, 137 und 154 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 5, 7 und 9 hat die Übernahme der Kosten für Heilbehelfe und Hilfsmittel bzw. der Ersatz der Reise(Fahrt)- und Transportkosten nach den am 31. Dezember 1981 in Geltung gestandenen Bestimmungen zu erfolgen.
+(8) § 164 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1981 geltenden Fassung ist nur auf Versicherungsfälle anzuwenden, in denen die Entbindung vor dem 1. Jänner 1982 erfolgt ist.
+(9) Die Bestimmungen der §§ 170 und 171 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. II Z 13 und 14 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1981 eingetreten ist.
+(10) Leidet ein Versicherter am 1. Jänner 1982 an einer Krankheit, die erst aufgrund der Bestimmung des Art. V Z 7 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
+(11) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst aufgrund der Bestimmungen des Art. V Z 7 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1982 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1982 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161068","since":"1981-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161073","since":"1982-01-01"} -->
 
 **Artikel VII**
-**Überweisungsbeträge für geistliche Amtsträger der Evangelischen Kirche H.B. in Österreich**
-**(Anm.: aus BGBl. Nr. 585/1980, zu BGBl. Nr. 189/1955)**
-(1) Scheidet ein gemäß Art. VI Abs. 1 von der Vollversicherung ausgenommener geistlicher Amtsträger der Evangelischen Kirche H.B. in Österreich aus dem kirchlichen Dienstverhältnis aus, so hat die Evangelische Kirche H.B. in Österreich nach Maßgabe des § 314a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 18 dem Pensionsversicherungsträger, der aufgrund der vom geistlichen Amtsträger ausgeübten Tätigkeit zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten.
-(2) Die Verpflichtung nach Abs. 1 entfällt, wenn beim Ausscheiden eines geistlichen Amtsträgers durch Tod keine im Sinne der versorgungsrechtlichen Bestimmungen der Evangelischen Kirche H.B. in Österreich versorgungsberechtigten Hinterbliebenen vorhanden sind. Die Verpflichtung nach Abs. 1 gilt auch nicht für versicherungsfreie Zeiten im Sinne des § 308 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes und für Zeiten, für die ein besonderer Pensionsbeitrag nach den pensionsrechtlichen Bestimmungen eines öffentlich-rechtlichen Dienstgebers geleistet wurde.
-(3) Auf den Überweisungsbetrag nach Abs. 1 sind im übrigen die Bestimmungen des § 314a Abs. 5 bis 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 18 entsprechend anzuwenden.
+**(Anm.: aus BGBl. Nr. 588/1981, zu BGBl. Nr. 189/1955)**
+(1) Die im Art. I des Bundesgesetzes vom 8. Oktober 1980, BGBl. Nr. 450, mit dem das Bundesgesetz über Wohnungsbeihilfen geändert und für das Geschäftsjahr 1980 eine Sonderregelung getroffen wird, enthaltene Sonderregelung für das Geschäftsjahr 1980 gilt auch für das Geschäftsjahr 1982 und tritt mit 31. Dezember 1982 außer Kraft.
+(2) Das Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der Fassung der Bundesgesetze BGBl. Nr. 648/1977 (Artikel VII), 380/1978, 546/1978 (Artikel I), 109/1979 (Artikel II), 563/1980 (Abschnitt VII, Artikel II) und 286/1981 wird wie folgt geändert:
+§ 60 Abs. 2 lit. b hat zu lauten:
+- „b) durch einen Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen zum Karenzurlaubsgeld in der Höhe von 50 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld,“.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161066","since":"1980-01-01"} -->
@@ -1801,16 +1834,34 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Vorbereitung der Durchführung der Zusatzversicherung in der Unfallversicherung gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 können schon vor dem 1. Jänner 1980 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1980 in Kraft.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161053","since":"1977-01-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161069","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
 
 **Artikel IX**
-**Erhöhung der Höchstbeitragsgrundlage**
-**(Anm.: aus BGBl. Nr. 704/1976, zu BGBl. Nr. 189/1955)**
-Bei der Festsetzung des Meßbetrages ist
-- a) für 1977 der Betrag von S 460,95
-- b) für 1978 der Betrag, der sich aus der Vervielfachung des Meßbetrages für 1977 mit dem Faktor 1,05 ergibt,
-- c) für 1979 der Betrag, der sich aus der Vervielfachung des Meßbetrages für 1978 mit dem Faktor 1,035 ergibt,
-als letzter Meßbetrag im Sinne des § 108b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes anzunehmen. Die vervielfachten Beträge sind jeweils auf Groschen zu runden.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 585/1980, zu BGBl. Nr. 189/1955)**
+(1) Art. VII Abs. 2 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, hat zu lauten:
+„(2) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1982 nicht zu berücksichtigen.“
+(2) Art. VII Abs. 1 lit. b der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, hat zu lauten:
+- „b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 14 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger erfüllt sein muß.“
+(3) Abweichend von den Bestimmungen des § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes leistet der Bund in der Pensionsversicherung für das Geschäftsjahr 1981 einen Beitrag in der Höhe des Betrages, um den 100,5 v.H. der Aufwendungen die Erträge übersteigen.
+(4) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981 nicht vorzunehmen, wenn Abs. 3 bei ihnen zur Anwendung kommt.
+(5) Die Pensionsversicherungsanstalt der Angestellten hat, wenn Abs. 3 nicht anzuwenden ist, für das Geschäftsjahr 1981 die Bestimmungen des § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß an die Stelle eines Drittels ein Viertel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses tritt.
+(6) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1981 nicht zu leisten.
+(7) Abweichend von den Bestimmungen des § 447a Abs. 5 erster und zweiter Satz des Allgemeinen Sozialversicherungsgesetzes ist im Geschäftsjahr 1981 von den Jahreseinnahmen (§ 447a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) der Rücklage nur so viel zuzuführen, daß sie am Ende dieses Geschäftsjahres 1,5 v.H. der Summe der Beitragseinnahmen der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung im vorangegangenen Geschäftsjahr beträgt.
+(8) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1981 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 350 Mill. S zu überweisen. Dieser Betrag ist je zur Hälfte am 20. April und am 20. September 1981 fällig.
+(9) Die Träger der Krankenversicherung, ausgenommen die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen, haben abweichend von den Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981
+- a) 1 v.H. der Erträge an Versicherungsbeiträgen an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu überweisen,
+- b) die Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der gesonderten Rücklage zu bestreiten, soweit sie 1 v.H. der Erträge an Versicherungsbeiträgen übersteigen. Erreichen diese Aufwendungen nicht 1 v.H. an Versicherungsbeiträgen, ist der Unterschiedsbetrag dieser gesonderten Rücklage zuzuführen;
+hiebei sind die Erträge an Versicherungsbeiträgen um die gemäß § 447f Abs. 1 bis 4 des Allgemeinen Sozialversicherungsgesetzes zu leistenden Überweisungen zu vermindern. Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden. Reicht bei einem Träger der Krankenversicherung die gesonderte Rücklage zur Deckung des Restbetrages der Aufwendungen nach lit. b nicht aus, so sind ihm die übersteigenden Aufwendungen aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes) zur Verfügung zu stellen.
+(10) Abweichend von den Bestimmungen des § 472a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes beträgt in der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen für das Geschäftsjahr 1981 der vom Dienstgeber zur Bestreitung von Ausgaben der erweiterten Heilbehandlung zu entrichtende Zuschlag zu den Beiträgen 0,43 v.H. der Beitragsgrundlage.
+(11) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat abweichend von den im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes anzuwendenden Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981
+- a) 1 v.H. der Erträge an Versicherungsbeiträgen der im § 472a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
+- b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten, soweit sie 1 v.H. der Erträge an Versicherungsbeiträgen übersteigen. Erreichen diese Aufwendungen nicht 1 v.H. an Versicherungsbeiträgen, ist der Unterschiedsbetrag dieser gesonderten Rücklage zuzuführen;
+hiebei sind die Erträge an Versicherungsbeiträgen um die gemäß § 447f Abs. 6 des Allgemeinen Sozialversicherungsgesetzes zu leistenden Überweisungen zu vermindern.
+(12) Die gemäß Art. VII Abs. 6 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, am Ende des Geschäftsjahres 1980 erforderliche Höhe der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vermindert sich um jene Beträge, die aufgrund des Art. VII Abs. 8 und 11 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz in diesem Geschäftsjahr den Krankenversicherungsträgern zur Verfügung gestellt werden mußten.
+(13) Die gemäß Abs. 7 am Ende des Geschäftsjahres 1981 erforderliche Höhe der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vermindert sich
+- a) um die gemäß Abs. 12 in Abzug gebrachten Beträge und
+- b) um jene Beträge, die gemäß Abs. 9 den Krankenversicherungsträgern zur Verfügung gestellt werden mußten.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161054","since":"1977-01-01"} -->
