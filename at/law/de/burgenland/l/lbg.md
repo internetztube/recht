@@ -32,43 +32,28 @@ language_status: "official"
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40002474","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
+<!-- {"label":"§ 3","id":"LBG40003987","since":"2004-07-01","amended_by":"LGBl. Nr. 16/2004"} -->
 
 **§ 3**
 **Höhe der Bezüge**
 (1) Die Bezüge betragen für
-1. den Landeshauptmann 185%,
-2. den Landeshauptmannstellvertreter 175%,
-3. ein Mitglied der Landesregierung,
-das weder Landeshauptmann
-noch Landeshauptmannstellvertreter ist 165%,
-4. den Präsidenten des Landtages (wenn
-kein weiterer Beruf mit Erwerbsabsicht
-ausgeübt wird) 135%,
-5. einen Klubobmann im Landtag
-(wenn kein weiterer Beruf mit
-Erwerbsabsicht ausgeübt wird) 125%,
-6. den Amtsführenden Präsidenten des
-Landesschulrates 105%,
-7. den Präsidenten des Landtages (wenn
-ein weiterer Beruf mit Erwerbsabsicht
-ausgeübt wird) 95%,
-8. den 2. Präsidenten und den
-3. Präsidenten des Landtages 85%,
-9. einen Klubobmann im Landtag (wenn
-ein weiterer Beruf mit Erwerbsabsicht
-ausgeübt wird) 85%,
-10. den Direktor des Landes-Rechnungshofes 85%,
-11. den Vizepräsidenten des Landes-
-schulrates (wenn kein weiterer Beruf
-mit Erwerbsabsicht ausgeübt wird) 65%,
-12. einen Abgeordneten zum Landtag 65%,
-13. den Vizepräsidenten des Landes-
-schulrates (wenn ein weiterer Beruf
-mit Erwerbsabsicht ausgeübt wird) 35%
+| 1. | den Landeshauptmann | 185%, |
+| 2. | den Landeshauptmannstellvertreter | 175%, |
+| 3. | ein Mitglied der Landesregierung, das weder Landeshauptmann noch Landeshauptmannstellvertreter ist | 165%, |
+| 4. | den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 135%, |
+| 5. | einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 125%, |
+| 6. | den Amtsführenden Präsidenten des Landesschulrates | 105%, |
+| 7. | den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 95%, |
+| 8. | den 2. Präsidenten und den 3. Präsidenten des Landtages | 85%, |
+| 9. | einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 85%, |
+| 10. | den Direktor des Landes-Rechnungshofes | 85%, |
+| 11. | den Vizepräsidenten des Landesschulrates (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 65%, |
+| 12. | einen Abgeordneten zum Landtag | 65% |
+| 13. | den Vizepräsidenten des Landesschulrates (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 35% |
 des Ausgangsbetrages nach § 2.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
 (3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
+(4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12007105","since":"1998-07-01"} -->
@@ -87,19 +72,20 @@ des Ausgangsbetrages nach § 2.
 Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12007107","since":"1998-07-01"} -->
+<!-- {"label":"§ 6","id":"LBG40003988","since":"2004-07-01","amended_by":"LGBl. Nr. 16/2004"} -->
 
 **§ 6**
 **Bezugsfortzahlung**
-(1) Organen ohne Anspruch auf die Fortsetzung einer Erwerbstätigkeit gebührt bei Beendigung ihrer Funktionsausübung eine Fortzahlung der vollen monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
+(1) Haben Organe keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung auf Antrag eine Fortzahlung von 75 % der monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
+(1a) Bestehen Einkünfte nach § 2 Abs. 3 Z 5 bis 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003, bzw. Ansprüche auf solche Einkünfte, ist jeweils ein Zwölftel dieser Jahreseinkünfte von den monatlichen Bezugsfortzahlungsansprüchen nach Abs. 1 in Abzug zu bringen.
 (2) Der Anspruch auf Bezugsfortzahlung besteht nur solange, als nicht ein Anspruch auf Geldleistungen
 - 1. für die Ausübung einer neuerlichen Funktion nach diesem Gesetz, nach vergleichbaren bundes- oder landesrechtlichen Vorschriften oder für eine Funktion im Rahmen der Europäischen Gemeinschaften,
 - 2. für eine sonstige Erwerbstätigkeit oder
 - 3. aus einer Pension
 besteht.
 (3) Die Bezugsfortzahlung gebührt
-- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetz 1983 keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens einem Jahr;
-- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens sechs Monaten.
+- 1. Anspruchsberechtigten, die nach dem § 2 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 194/1999, keinen anderen Beruf ausüben dürfen, für die Dauer von höchstens 6 Monaten,
+- 2. sonstigen Anspruchsberechtigten für die Dauer von höchstens 3 Monaten.
 (4) Der Anspruch auf Bezugsfortzahlung besteht nicht, wenn ein Anspruch
 - 1. auf eine Geldleistung nach Abs. 2 Z 1 bis 3 deswegen nicht besteht, weil das Organ darauf verzichtet hat, oder
 - 2. ein Anspruch auf Pension deswegen nicht besteht, weil das Organ einen hierfür erforderlichen Antrag nicht gestellt hat.
