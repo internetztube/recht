@@ -72,9 +72,11 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 (2) Handelt es sich um vertrauliche Mitteilungen und hat der Mitteilende oder der Empfänger der Mitteilung an ihr ein berechtigtes Interesse, so ist der Anspruch auf Unterlassung nur zulässig, wenn die Tatsachen der Wahrheit zuwider behauptet oder verbreitet sind. Der Anspruch auf Schadenersatz kann nur geltend gemacht werden, wenn der Mitteilende die Unrichtigkeit der Tatsachen kannte oder kennen mußte.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12033581","since":"1984-11-23"} -->
+<!-- {"label":"§ 8","id":"NOR12041136","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-§ 8. (Entfällt; BGBl. Nr. 120/1980, Art. I Z 3)
+**Geographische Angaben**
+§ 8. (1) Auf den Schutz geographischer Angaben im Sinne des Abkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums (TRIPS-Abkommen), BGBl. Nr. 1/1995, Anhang 1C in der Fassung BGBl. Nr. 379/1995, sind, sofern sich ihr Schutz nicht aus sondergesetzlichen Regelungen ergibt, die §§ 1, 2, 4 und 7 unabhängig davon anzuwenden, ob die in diesen Bestimmungen genannten Handlungen zu Zwecken des Wettbewerbs getätigt wurden.
+(2) Abs. 1 ist auch auf geographische Angaben zur Kennzeichnung der Herkunft von Dienstleistungen anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12033582","since":"1984-11-23"} -->
