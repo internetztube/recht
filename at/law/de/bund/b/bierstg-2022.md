@@ -33,10 +33,10 @@ language_status: "official"
 (3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40047835","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40051958","since":"2005-01-01","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 **Steuersätze**
-§ 3. (1) Die Biersteuer beträgt je Hektoliter Bier 2,08 Euro je Grad Plato (Steuerklasse). Für Bier, für welches die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Biersteuer je Hektoliter Bier 28,70 S je Grad Plato.
+§ 3. (1) Die Biersteuer beträgt je Hektoliter Bier 2 € je Grad Plato (Steuerklasse).
 (2) Grad Plato ist der Stammwürzegehalt des Bieres in Gramm je 100 Gramm Bier, wie er sich nach der großen Ballingschen Formel aus dem im Bier vorhandenen Alkohol- und Extraktgehalt errechnet. Bruchteile eines Grades (Nachkommastellen) bleiben außer Betracht.
 (3) Abweichend von Abs. 1 ermäßigt sich der Steuersatz für Bier, das in kleinen unabhängigen Brauereien (Abs. 5) gebraut wurde, ausgenommen Lizenzbier,
 - 1. bei einer Gesamtjahreserzeugung von weniger als 12 500 hl auf 60 vH,
