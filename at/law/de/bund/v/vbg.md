@@ -1606,7 +1606,10 @@ Entlohnungsstufe Schilling
 ## § 73c
 <!-- {"label":"§ 73c","id":"NOR12107431","since":"1993-07-01"} -->
 
-§ 73c. Wenn es für den Vertragslehrer günstiger ist, sind in der Zeit vom 1. September 1992 bis zum 31. Jänner 1993 anstelle des § 41 Abs. 5 bis 12 und des § 44a Abs. 1 und 5 in der geltenden Fassung § 41 und § 44a Abs. 1 und 5 in der bis zum Ablauf des 31. August 1992 geltenden Fassung anzuwenden.
+§ 73c. Eine befristete Fortsetzung des Dienstverhältnisses mit einem Vertragslehrer, dem der Bund die Möglichkeit einräumt, im Rahmen eines Dienstverhältnisses zu einem ausländischen Rechtsträger
+- 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
+- 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer tätig zu sein,
+gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12105585","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
