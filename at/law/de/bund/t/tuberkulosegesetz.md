@@ -131,6 +131,15 @@ language_status: "official"
 (3) Das Gericht hat die Zulässigkeit der Öffnung der Pakete und der Beschlagnahme der alkoholischen Getränke auszusprechen, wenn die im Abs. 2 angeführten Voraussetzungen zutreffen.
 (4) Die auf Grund eines Beschlusses des Gerichtes gemäß Abs. 3 oder § 15 Abs. 2 beschlagnahmten Getränke sind dem Absender zurückzustellen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12131289","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
+
+**Rechtsmittel**
+§ 20. (1) Gegen die Beschlüsse, mit denen die Anhaltung oder die Öffnung der Pakete und die Beschlagnahme der alkoholischen Getränke für zulässig erklärt (§ 15 und § 19 Abs. 3) oder ein Antrag auf vorzeitige Beendigung der Anhaltung abgelehnt (§ 17 Abs. 3) werden, steht dem Kranken und, falls er nicht eigenberechtigt ist, auch seinem gesetzlichen Vertreter, und gegen die Beschlüsse, mit denen die Anhaltung oder die Öffnung der Pakete und die Beschlagnahme der alkoholischen Getränke für nicht zulässig erklärt (§ 15 und § 19 Abs. 3) oder die vorzeitige Beendigung der Anhaltung ausgesprochen (§ 17 Abs. 3) werden, der Bezirksverwaltungsbehörde binnen einer Notfrist von 14 Tagen das Recht des Rekurses zu.
+(2) Rekurse gegen die Beschlüsse, mit denen die Anhaltung oder die Öffnung der Pakete und die Beschlagnahme der alkoholischen Getränke für zulässig erklärt (§ 15 und § 19 Abs. 3) oder die vorzeitige Beendigung der Anhaltung ausgesprochen (§ 17 Abs. 3) werden, haben keine aufschiebende Wirkung.
+(3) Das Rechtsmittel der Vorstellung ist ausgeschlossen.
+(4) (Anm.: Aufgehoben durch BGBl. Nr. 654/1989.)
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12131290","since":"1973-10-01"} -->
 
