@@ -52,6 +52,13 @@ language_status: "official"
 (3) Im Zuge der Prüfung der Verläßlichkeit (§ 25 WaffG) ist von der Behörde jedenfalls eine Überprüfung der sicheren Verwahrung des aktuellen Besitzstandes anzuordnen. Die Überprüfung ist von Organen des öffentlichen Sicherheitsdienstes vorzunehmen; diese haben dem Betroffenen die Anordnung der Behörde vorzuweisen.
 (4) Die Überprüfung ist von den Organen des öffentlichen Sicherheitsdienstes an einem Werktag (Montag bis Samstag) zwischen 7 und 20 Uhr vorzunehmen. Außerhalb dieser Zeiten ist eine Überprüfung nur zulässig, wenn entweder die ausdrückliche Zustimmung des Betroffenen vorliegt oder die Überprüfung anderenfalls aus in der Person des Betroffenen gelegenen Gründen in absehbarer Zeit nicht möglich wäre. Die Überprüfung ist ohne jegliche nicht unumgänglich nötige Belästigung oder Störung des Betroffenen vorzunehmen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12066894","since":"1999-01-01"} -->
+
+**Sachgemäßer Umgang mit Waffen**
+§ 5. (1) Im Verfahren zur Ausstellung einer waffenrechtlichen Urkunde hat sich die Behörde davon zu überzeugen, ob der Antragsteller voraussichtlich mit Schußwaffen sachgemäß umgehen wird; dasselbe gilt anläßlich einer Überprüfung der Verläßlichkeit (§ 25 WaffG).
+(2) Als Beweismittel für die Befähigung zum sachgemäßen Umgang mit Waffen kommt neben dem Nachweis ständigen Gebrauches als Dienst-, Jagd- oder Sportwaffe insbesondere die Bestätigung eines Gewerbetreibenden in Betracht, der zum Handel mit nichtmilitärischen Waffen berechtigt ist, wonach der Betroffene auch im – praktischen – Umgang mit (seinen) Waffen innerhalb des letzten halben Jahres geschult wurde.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12066895","since":"1998-09-12"} -->
 
