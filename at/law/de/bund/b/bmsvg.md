@@ -507,7 +507,7 @@ Begehung mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40058985","since":"2004-12-16","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40062849","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **3. Teil**
 **In-Kraft-Treten, Übergangsrecht**
@@ -522,6 +522,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) Wird das Dienstverhältnis eines Dienstnehmers nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, nach dem 31. Dezember 2002 mit dem Ende der Gesetzgebungsperiode beendet und schließt dieser Dienstnehmer in den unmittelbar folgenden Gesetzgebungsperioden neuerlich ein solches Dienstverhältnis zum selben Mitglied des Nationalrates ab, gelten die Abfertigungsregelungen nach dem Angestelltengesetz weiter, es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (5) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
 (6) § 14 Abs. 4 Z 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
+(7) § 17 Abs. 1 Z 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40033063","since":"2002-07-01"} -->
@@ -559,6 +560,13 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 - 6. des § 27 Abs. 4 bis 6 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen,
 - 7. des § 27 Abs. 7 der Bundesminister für soziale Sicherheit und Generationen
 betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062850","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu § 17, BGBl. I Nr. 100/2002)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
