@@ -203,6 +203,16 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen.**
 § 101. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 105a
+<!-- {"label":"§ 105a","id":"NOR12093570","since":"1979-01-01"} -->
+
+**Hilflosenzuschuß.**
+§ 105a. (1) Beziehern einer Rente aus der Pensionsversicherung mit Ausnahme der Knappschaftsrente, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Rente ein Hilflosenzuschuß. Unter den gleichen Voraussetzungen gebührt den Beziehern einer Vollrente aus der Unfallversicherung ein Hilflosenzuschuß, wenn die Hilflosigkeit durch den Arbeitsunfall oder die Berufskrankheit verursacht worden ist. Zu einer Waisenrente aus der Pensionsversicherung wird Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
+(2) Der Hilflosenzuschuß gebührt für Bezieher einer Pension aus der Pensionsversicherung im halben Ausmaß der Pension, jedoch mindestens 1 231 S und höchstens 2 061 S; an die Stelle des Betrages von 1 231 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Der auf diese Weise für das Jahr 1978 ermittelte Betrag erhöht sich zum 1. Jänner 1978 um den Betrag von 200 S; der Vervielfachung ab 1. Jänner 1979 ist dieser erhöhte Betrag zugrunde zu legen. An die Stelle des Betrages von 2 061 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 108f) vervielfachte Betrag. Beziehern einer Vollrente aus der Unfallversicherung gebührt der Hilflosenzuschuß im Ausmaß der halben monatlichen Vollrente (§ 182a), höchstens jedoch im Ausmaß des doppelten jeweiligen Höchstbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung. Gebühren neben dem Hilflosenzuschuß aus der Unfallversicherung kein Hilflosenzuschuß aus der Pensionsversicherung und keine sonstigen Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (§ 292 Abs. 4 lit. d), ist der Hilflosenzuschuß mindestens im Ausmaß des jeweiligen Mindestbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung zu gewähren. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse, der Leistungszuschlag (§ 284 Abs. 6) und die Zusatzrente für Schwerversehrte (§ 205a) außer Betracht.
+(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
+(4) Treffen mehrere Rentenansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Rentenansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß (Abs. 1) erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Rentenansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe monatliche Vollrente aus der Unfallversicherung (§ 182a) höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
+(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Renten(Pensions)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -393,6 +403,13 @@ language_status: "official"
 § 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten entsprechend anzuwenden.
 
+## § 206
+<!-- {"label":"§ 206","id":"NOR12093700","since":"1979-01-01"} -->
+
+**Pflegegeld**
+§ 206. (1) Den nach § 8 Abs. 1 Z. 3 lit. h und i teilversicherten Schülern und Studenten, die infolge eines Arbeitsunfalles oder einer Berufskrankheit derart hilflos sind, daß sie ständiger Wartung und Hilfe bedürfen, gebührt ab dem Tage nach Abschluß der Heilbehandlung bis zu dem im § 204 Abs. 4 bestimmten Zeitpunkt ein Pflegegeld im Ausmaß des jeweiligen Mindestbetrages für den Hilflosenzuschuß zu Leistungen aus der Pensionsversicherung. Die Bestimmung des § 105a Abs. 3 gilt für das Pflegegeld entsprechend.
+(2) In den Monaten Mai bzw. Oktober gebührt das Pflegegeld im Ausmaß des doppelten sich nach Abs. 1 ergebenden Betrages.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12093702","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -405,6 +422,18 @@ language_status: "official"
 **Vorläufige Versehrtenrente, Gesamtvergütung.**
 § 209. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Träger der Unfallversicherung die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 183 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
+
+## § 216
+<!-- {"label":"§ 216","id":"NOR12093712","since":"1979-01-01"} -->
+
+**Witwerrente.**
+§ 216. (1) Dem Witwer einer Versicherten, deren Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, gebührt eine Witwerrente von jährlich 40 v. H. der Bemessungsgrundlage, wenn die Ehegattin seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt des Todes erwerbsunfähig und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
+(2) Witwerrente in dem in Abs. 1 bezeichneten Ausmaß gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
+- d) der Mann im Zeitpunkt des Todes der Versicherten erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
+Die Witwerrente gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
@@ -474,6 +503,18 @@ language_status: "official"
 
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR12093772","since":"1979-01-01"} -->
+
+**Witwerrente.**
+§ 259. (1) Witwerrente gebührt dem Ehegatten nach dem Tode seiner versicherten Ehegattin, wenn diese seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt ihres Todes erwerbsunfähig und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
+(2) Witwerpension gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
+- d) der Mann im Zeitpunkt des Todes der Frau erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
+Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
