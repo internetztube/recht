@@ -43,6 +43,13 @@ language_status: "official"
 (Anm.: Z 13 und 14 aufgehoben durch BGBl. Nr. 684/1978)
 - 15. Pensionsversicherung für das Notariat.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40059923","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Umfang des Leistungsrechtes der Pensionsversicherung**
+§ 2a. (1) Auf Personen, die erstmals nach dem 31. Dezember 2004 in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, ist der Vierte Teil nur so weit anzuwenden, als das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, nichts anderes bestimmt.
+(2) Auf Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach diesem oder einem anderen Bundesgesetz erworben haben, sind die Bestimmungen des Vierten und Zehnten Teiles nur so weit anzuwenden, als das APG nichts anderes bestimmt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12113162","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -244,9 +251,20 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (2) Die Pflichtversicherung der selbständig Erwerbstätigen und ihrer Familienangehörigen (§ 8 Abs. 1 Z 3 lit. a und b), der fachkundigen Laienrichter und der fachmännischen Laienrichter sowie der Schöffen und der Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen, und der Volontäre (§ 8 Abs. 1 Z. 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber (§ 8 Abs. 1 Z. 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit bzw. bei nicht fristgerecht erstatteter Meldung (§ 18 GSVG) durch die gemäß § 2 Abs. 1 Z 4 GSVG pflichtversicherten Personen nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt. Die Pflichtversicherung der im § 3 Abs. 1 Z 2 GSVG genannten Personen beginnt nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt.
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
-(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 2, Z 3 lit. h und i sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c) und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
+(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h und i sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c) und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
 (6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
+(6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
+- 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochengeld bezogen wird;
+- 2. bei den in lit. b genannten Personen mit dem Tag, ab dem die Geldleistung bezogen wird oder die Notstandshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht bezogen wird;
+- 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld bezogen wird;
+- 4. bei den in lit. d genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
+- 5. bei den in lit. e genannten Personen mit dem Tag, an dem der Zivildienst oder Auslandsdienst angetreten wird;
+- 6. bei den in lit. f genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
+- 7. bei den in lit. g genannten Personen
+  - a) mit dem der Geburt des Kindes folgenden Kalendermonat,
+  - b) mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt;
+- 8. bei den in lit. h genannten Personen mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet.
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d dieses Bundesgesetzes oder nach § 1 Abs. 1 Z 18 B-KUVG begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 11
@@ -254,7 +272,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
-(2) Wird ein gerichtlicher oder außergerichtlicher Vergleich über den dem Dienstnehmer nach Beendigung des Dienstverhältnisses gebührenden Arbeitslohn oder Gehalt abgeschlossen, so verlängert sich die Pflichtversicherung um den Zeitraum, der durch den Vergleichsbetrag (Pauschbetrag) nach Ausscheidung allfälliger, gemäß § 49 nicht zum Entgelt im Sinne dieses Bundesgesetzes gehörender Bezüge, gemessen an den vor dem Austritt aus der Beschäftigung gebührenden Bezügen, gedeckt ist. Die Pflichtversicherung besteht weiter für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) sowie für die Zeit des Bezuges einer Kündigungsentschädigung. Die zum Zeitpunkt der Beendigung des Dienstverhältnisses fällig werdende pauschalierte Kündigungsentschädigung ist auf den entsprechenden Zeitraum der Kündigungsfrist umzulegen. Gebühren sowohl eine Kündigungsentschädigung als auch eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung), so ist zur Bestimmung des maßgeblichen Zeitraumes zunächst die Kündigungsentschädigung heranzuziehen und im Anschluss daran die Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung). Wird Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz gewährt, so ist für die Versicherung die Wiener Gebietskrankenkasse zuständig. Die Versicherung beginnt mit dem achten Tag, der auf die Zahlbarstellung durch die Bauarbeiter-Urlaubs- und Abfertigungskasse folgt. Der Dienstgeberanteil (§§ 51, 51a und 51b) ist von der Bauarbeiter-Urlaubs- und Abfertigungskasse zu entrichten.
+(2) Wird ein gerichtlicher oder außergerichtlicher Vergleich über den dem Dienstnehmer nach Beendigung des Dienstverhältnisses gebührenden Arbeitslohn oder Gehalt abgeschlossen, so verlängert sich die Pflichtversicherung um den Zeitraum, der durch den Vergleichsbetrag (Pauschbetrag) nach Ausscheidung allfälliger, gemäß § 49 nicht zum Entgelt im Sinne dieses Bundesgesetzes gehörender Bezüge, gemessen an den vor dem Austritt aus der Beschäftigung gebührenden Bezügen, gedeckt ist. Die Pflichtversicherung besteht weiter für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) sowie für die Zeit des Bezuges einer Kündigungsentschädigung. Die zum Zeitpunkt der Beendigung des Dienstverhältnisses fällig werdende pauschalierte Kündigungsentschädigung ist auf den entsprechenden Zeitraum der Kündigungsfrist umzulegen. Gebühren sowohl eine Kündigungsentschädigung als auch eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung), so ist zur Bestimmung des maßgeblichen Zeitraumes zunächst die Kündigungsentschädigung heranzuziehen und im Anschluss daran die Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung). Wird Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz gewährt, so ist für die Versicherung die Wiener Gebietskrankenkasse zuständig. Die Versicherung beginnt mit dem achten Tag, der auf die Zahlbarstellung durch die Bauarbeiter-Urlaubs- und Abfertigungskasse folgt. Der Dienstgeberanteil (§§ 51 und 51b) ist von der Bauarbeiter-Urlaubs- und Abfertigungskasse zu entrichten.
 (2a) Die Pflichtversicherung besteht für die Zeit des Bezuges einer Winterfeiertagsvergütung (§ 13j des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes); sofern die Winterfeiertagsvergütung nicht gemeinsam mit dem Urlaubsentgelt ausbezahlt wird, gelten im übrigen die Bestimmungen wie für die Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 (3) Die Pflichtversicherung besteht, wenn das Beschäftigungsverhältnis nicht früher beendet wird, weiter
 - a) für die Zeit einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet,
@@ -274,7 +292,8 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (4) Die Pflichtversicherung der im § 10 Abs. 5 bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgebenden Tatbestandes. § 10 Abs. 5 letzter Satz gilt entsprechend.
 (5) Die Krankenversicherung der Pensionisten und der Übergangsgeldbezieher (§ 10 Abs. 6) endet mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld im Inland ausgezahlt wird. Die vorläufige Krankenversicherung (§ 10 Abs. 7) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
-(6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a und b bezeichneten Personen.
+(5b) Die Pensionsversicherung der im § 10 Abs. 6b bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. e jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g nach den Bestimmungen des § 227a Abs. 3 richtet.
+(6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a und b bezeichneten Personen und mit Ausnahme der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. d.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40060002","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -282,7 +301,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 **2. UNTERABSCHNITT.**
 **Versicherungszugehörigkeit der Pflichtversicherten zu den einzelnen Arten der Pensionsversicherung.**
 **a) Pensionsversicherung der Arbeiter.**
-§ 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
+§ 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40060003","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -300,10 +319,11 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 - 9. wenn sie gemäß § 4 Abs. 1 Z 10 versichert sind;
 - 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind;
 - 11. wenn sie am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigt waren und ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen oder zu einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder zu einer Rechtsnachfolgerin eines dieser Unternehmen, oder zu einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, oder zu einem Unternehmen, auf das ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind, keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet;
-- 12. wenn sie nach § 8 Abs. 1 Z 2 als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind.
+- 12. wenn sie nach § 8 Abs. 1 Z 2 lit. h als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind.
 (2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
 (4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
+(5) Zur Pensionsversicherung der Angestellten gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren oder bisher nicht in der Pensionsversicherung pflichtversichert waren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40060004","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -314,8 +334,9 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (3) Den knappschaftlichen Betrieben werden gleichgestellt:
 - 1. Nebenbetriebe, die mit einem knappschaftlichen Betrieb im Sinne des Abs. 2 räumlich und betrieblich zusammenhängen;
 - 2. gefristete (zeitweilig eingestellte) Betriebe der im Abs. 2 bezeichneten Art;
-- 3. die Versicherungsanstalt des österreichischen Bergbaues in Graz mit ihren Einrichtungen der Krankenbehandlung.
+- 3. die Versicherungsanstalt für Eisenbahnen und Bergbau mit ihren Einrichtungen der Krankenbehandlung hinsichtlich jener Versicherten, die nach § 551 Abs. 16 der knappschaftlichen Pensionsversicherung zugehören.
 (4) Zur knappschaftlichen Pensionsversicherung gehören ferner Personen, die in nichtknappschaftlichen Betrieben tätig sind, hinsichtlich einer Beschäftigung mit Arbeiten im Bereich eines knappschaftlichen oder gleichgestellten Betriebes, die dem Aufschluß, der Gewinnung oder der Förderung von Bodenschätzen, dem Schutze der Belegschaft oder der Erhaltung des Bergwerks oder gefristeter (zeitweilig eingestellter) Bergbauanlagen dienen, sofern es sich nicht um einmalige kurzfristige Arbeiten dieser Art, wie insbesondere Reparatur- oder Montagearbeiten, handelt.
+(5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40027848","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
@@ -390,11 +411,19 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 - 2. wenn Beiträge für mehr als sechs aufeinanderfolgende Monate nicht entrichtet sind, mit dem Ende des letzten durch Beitragsentrichtung erworbenen Versicherungsmonates.
 (9) Bei der Ermittlung der Versicherungsmonate nach Abs. 1 und 6 ist § 231 entsprechend anzuwenden. Soweit dabei Versicherungszeiten in der Gewerblichen Selbständigen-Pensionsversicherung zu berücksichtigen sind, gilt § 119 Gewerbliches Sozialversicherungsgesetz, soweit dabei Versicherungszeiten in der Pensionsversicherung der Bauern zu berücksichtigen sind, gilt § 105 Bauern-Sozialversicherungsgesetz.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40060005","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Nachträgliche Selbstversicherung in der Pensionsversicherung für Zeiten des Besuches einer Bildungseinrichtung**
+§ 18. (1) Personen, die eine in § 227 Abs. 1 Z 1 genannte Bildungseinrichtung besucht haben, können sich nachträglich bei einem Versicherungsträger, bei dem mindestens ein Versicherungsmonat erworben wurde, für alle oder einzelne Monate des Besuches der Bildungseinrichtung auf Antrag in der Pensionsversicherung selbstversichern.
+(2) Der Antrag auf Selbstversicherung kann bis zum Stichtag (§ 223 Abs. 2) gestellt werden. Wird die Berechtigung zur Selbstversicherung erst nach dem Stichtag in einem vor dem Stichtag eingeleiteten Verfahren festgestellt, so können die Beiträge zur Selbstversicherung auch nach dem Stichtag wirksam entrichtet werden.
+(3) Die Dauer der Selbstversicherung darf die in § 227 Abs. 1 Z 1 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
+
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40060006","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
-§ 18a. (1) Personen, die sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, widmen und deren Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 3), können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
+§ 18a. (1) Personen, die sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, widmen und deren Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 3), können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
 (2) Die Selbstversicherung ist für eine Zeit ausgeschlossen, während der
 - 1. eine Pflichtversicherung oder Weiterversicherung in einer gesetzlichen Pensionsversicherung oder ein bescheidmäßig zuerkannter Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung besteht oder
 - 2. eine Ausnahme von der Vollversicherung gemäß § 5 Abs. 1 Z 3 besteht oder auf Grund eines der dort genannten Dienstverhältnisse ein Ruhegenuß bezogen wird oder
@@ -402,7 +431,7 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 (3) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985) noch nicht erreicht hat und ständiger persönlicher Hilfe und besonderer Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und besonderer Pflege bedarf,
-- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägrig ist oder ständiger persönlicher Hilfe und besonderer Pflege bedarf.
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 40. Lebensjahres dauernd bettlägrig ist oder ständiger persönlicher Hilfe und besonderer Pflege bedarf.
 (4) Die Selbstversicherung ist in dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zulässig, in dem der (die) Versicherungsberechtigte zuletzt Versicherungszeiten erworben hat. Werden keine Versicherungszeiten in der Pensionsversicherung nach diesem Bundesgesetz nachgewiesen oder richtet sich deren Zuordnung nach der ersten nachfolgenden Versicherungszeit, so ist die Selbstversicherung in der Pensionsversicherung der Angestellten zulässig.
 (5) Die Selbstversicherung beginnt mit dem Zeitpunkt, den der (die) Versicherte wählt, frühestens mit dem Monatsersten, ab dem die erhöhte Familienbeihilfe (Abs. 1) gewährt wird, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt.
 (6) Die Selbstversicherung endet mit dem Ende des Kalendermonates,
@@ -457,7 +486,7 @@ alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nich
 **4. UNTERABSCHNITT.**
 **Formalversicherung**
 **a) in der Pflichtversicherung.**
-§ 21. (1) Hat ein Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten drei Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung.
+§ 21. (1) Hat ein Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten drei Monate ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine Formalversicherung. Dies gilt nicht für Fälle einer vermeintlichen Teilversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g.
 (2) Die Formalversicherung endet, wenn nicht eine frühere Beendigung gemäß § 11 oder § 12 eintritt, mit dem Tage der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung. Die Formalversicherung in der Pensionsversicherung endet jedoch spätestens mit dem Tag vor dem Stichtag (§ 223 Abs. 2).
 (3) Die Formalversicherung hat in allen in Betracht kommenden Versicherungen die gleichen Rechtswirkungen wie die Pflichtversicherung.
 
@@ -865,7 +894,14 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 - 7. für die gemäß § 4 Abs. 1 Z 10 pflichtversicherten Personen dem Bund;
 - 8. für die gemäß § 4 Abs. 1 Z 12 pflichtversicherten ehemaligen Militärpersonen auf Zeit dem Bundesministerium für Landesverteidigung;
 - 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes;
-- 10. für die nach § 8 Abs. 1 Z 2 pflichtversicherten Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) der jeweiligen Universität (Universität der Künste).
+- 10. für die nach § 8 Abs. 1 Z 2 lit. h pflichtversicherten Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) der jeweiligen Universität (Universität der Künste);
+- 11. für die nach § 8 Abs. 1 Z 2 lit. a pflichtversicherten Wochengeld-Anspruchsberechtigten dem Krankenversicherungsträger;
+- 12. für die nach § 8 Abs. 1 Z 2 lit. b pflichtversicherten Personen dem Arbeitsmarktservice;
+- 13. für die nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld dem Krankenversicherungsträger;
+- 14. für die nach § 8 Abs. 1 Z 2 lit. d pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
+- 15. für die nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
+- 16. für die nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
+- 17. für die nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden dem Krankenversicherungsträger.
 (2) § 35 Abs. 3 gilt entsprechend.
 (3) Die im § 4 Abs. 1 Z 6 genannten Vorstandsmitglieder (Geschäftsleiter) sowie die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
@@ -1143,13 +1179,9 @@ der allgemeinen Beitragsgrundlage.
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40060013","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Zusatzbeitrag in der Pensionsversicherung**
-§ 51a. (1) Für in der Pensionsversicherung pflichtversicherte Personen ist für den Ausgleichsfonds der Pensionsversicherungsträger ein Zusatzbeitrag in der Pensionsversicherung im Ausmaß von 4,3 vH der allgemeinen Beitragsgrundlage zu leisten. Von diesem Zusatzbeitrag entfallen
-- 1. auf den Versicherten 1,0 vH
-- 2. auf dessen Dienstgeber 3,3 vH
-der allgemeinen Beitragsgrundlage.
-(2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
+**Zusatzbeitrag in der knappschaftlichen Pensionsversicherung**
+§ 51a. (1) Für Personen, die in der knappschaftlichen Pensionsversicherung pflichtversichert sind, ist ein Zusatzbeitrag im Ausmaß von 5,5% der allgemeinen Beitragsgrundlage zu leisten. Der Zusatzbeitrag entfällt zur Gänze auf den Dienstgeber.
+(2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 51b
 <!-- {"label":"§ 51b","id":"NOR12093501","since":"1996-07-01"} -->
@@ -1195,7 +1227,12 @@ der allgemeinen Beitragsgrundlage.
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
 (2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
-(4) Für Teilversicherte nach § 8 Abs. 1 Z 2 sind die Beiträge mit dem gleichen Prozentsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 11) zu bemessen wie er im § 51 Abs. 1 Z 3 lit. a festgesetzt ist; die §§ 51 Abs. 3 Z 2 lit. a und 51a sind so anzuwenden, dass als Dienstgeber die Universität (Universität der Künste) gilt, der der (die) Versicherte angehört.
+(4) Die Beiträge für Teilversicherte nach § 8 Abs. 1 Z 2 sind mit 22,8% der Beitragsgrundlage (§ 44 Abs. 1 Z 11 bis 18) zu bemessen. Diese Beiträge sind zu tragen
+- 1. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. a, c, d sublit. aa sowie lit. e und f vom Bund;
+- 2. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. b vom Arbeitsmarktservice;
+- 2a. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. d sublit. bb aus Mitteln des Bundesministeriums für Landesverteidigung;
+- 3. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. g zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes;
+- 4. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. h wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber die Universität (Universität der Künste) gilt, der die versicherte Person angehört.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12113455","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1222,7 +1259,7 @@ der allgemeinen Beitragsgrundlage.
 und als Zusatzbeitrag 0,25%,
 - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 1%.
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
-(5) Die gemäß Abs. 3 auf die Pensionsversicherung entfallenden Beiträge sind an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu überweisen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40061145","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -1243,7 +1280,7 @@ und als Zusatzbeitrag 0,25%,
 (2) Der Hauptverband kann mit Zustimmung der zuständigen Interessenvertretungen der Dienstnehmer und Dienstgeber und der zuständigen Krankenversicherungsträger festsetzen, daß die Sonderzahlungen bei bestimmten Gruppen von Versicherten mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt werden. § 49 Abs. 4 vorletzter Satz ist entsprechend anzuwenden.
 (3) Die Bestimmungen der §§ 51 bis 53 über die Aufteilung der allgemeinen Beiträge auf den Versicherten und den Dienstgeber gelten entsprechend für die Sonderbeiträge.
 (4) § 44 Abs. 5 gilt entsprechend.
-(5) Der Zusatzbeitrag nach § 51a und § 51b, der Ergänzungsbeitrag nach § 51c und der Pauschalbeitrag nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
+(5) Der Zusatzbeitrag nach § 51b, der Ergänzungsbeitrag nach § 51c und der Pauschalbeitrag nach § 53a sind unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40023512","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
@@ -1365,12 +1402,6 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (2) Zu nicht rechtzeitig abgeführten Beiträgen und zu nicht rechtzeitig geleisteten Anzahlungen haben die Träger der Krankenversicherung von den Rückständen Verzugszinsen in der sich nach § 59 Abs. 1 jeweils ergebenden Höhe an die Träger der Unfall- und Pensionsversicherung zu entrichten.
 (3) Die Träger der Unfall- und Pensionsversicherung sind berechtigt, die ordnungsgemäße Bemessung, Einhebung, Verrechnung und Abfuhr der für sie bestimmten Beitragsteile bei den Trägern der Krankenversicherung zu überprüfen und bei diesen während der Geschäftsstunden in alle bezüglichen Bücher und sonstigen Aufzeichnungen durch Beauftragte Einsicht zu nehmen.
 (4) Der zur Entgegennahme der Beiträge berechtigte Träger der Unfall- oder Pensionsversicherung kann die Verzugszinsen herabsetzen oder nachsehen, wenn den Träger der Krankenversicherung an der verspäteten Abfuhr kein Verschulden trifft.
-
-## § 63a
-<!-- {"label":"§ 63a","id":"NOR12093516","since":"1978-01-01"} -->
-
-**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträger**
-§ 63a. Die Träger der Kranken- und Pensionsversicherung haben die in einem Kalendermonat bei ihnen eingezahlten Zusatzbeiträge in der Pensionsversicherung bis zum 20. des folgenden Kalendermonates an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 entsprechend anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40021931","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -1612,14 +1643,18 @@ An die Stelle der Beträge von 9 801,04 € und 14 773,90 € treten ab 1. Jänn
 <!-- {"label":"§ 79a","id":"NOR40060025","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **4. UNTERABSCHNITT**
-**Grundsätze der langfristigen Finanzierung der Pensionsversicherung**
-§ 79a. Die Finanzierung der Pensionsversicherung ist durch Beiträge der Versicherten und Bundesbeiträge sicherzustellen. Übersteigt die Summe der gebührenden Beiträge des Bundes gemäß § 80 Abs. 1 ein Drittel der Gesamtaufwendungen in der Pensionsversicherung nach diesem Bundesgesetz, sind Mehraufwendungen der Pensionsversicherung gleichmäßig auf Bundesbeiträge und Beiträge für Pflichtversicherte aufzuteilen.
+**Maßnahmen zur nachhaltigen Finanzierbarkeit der Pensionsversicherung**
+§ 79a. (1) Die Finanzierung der gesetzlichen Pensionsversicherung ist durch Beiträge der Versicherten, durch Beiträge des Bundes, durch Beiträge des Arbeitsmarktservice sowie durch Beiträge von Fonds sicherzustellen.
+(2) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat der Bundesregierung auf der Grundlage der Berichte und Vorschläge der Kommission zur langfristigen Pensionssicherung (§ 108e Abs. 9 Z 3 bis 5) jedes dritte Kalenderjahr, erstmals im Kalenderjahr 2007, bis längstens 30. November, einen Bericht über die langfristige Finanzierung der Pensionsversicherung vorzulegen:
+- 1. Wird im Bericht der Kommission eine Abweichung bei den Annahmen in Bezug auf die periodenbezogene Lebenserwartung und daraus resultierende Mehraufwendungen für das Pensionssystem festgestellt (§ 108e Abs. 9 Z 4), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz der Bundesregierung Vorschläge zur Sicherung der Nachhaltigkeit der Finanzierung zu erstatten. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
+- 2. Wird im Bericht der Kommission eine Abweichung bei den – den Langfristszenarien zugrunde liegenden – sonstigen demographischen und wirtschaftlichen Annahmen festgestellt (§ 108e Abs. 9 Z 5), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Maßnahmen zur Sicherung der langfristigen Finanzierung vorzuschlagen. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
+(3) Die Bundesregierung hat auf der Grundlage der Berichte nach Abs. 2 dem Nationalrat einen „Bericht über die finanzielle Lage des Pensionssystems und die zu seiner Sicherung dienenden Maßnahmen“ vorzulegen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40060027","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Beitrag des Bundes ab 1. Jänner 1998**
-§ 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2001, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
+§ 80. (1) In der Pensionsversicherung leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen und für die Leistungen nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
@@ -1938,18 +1973,12 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 **Abschnitt VIa**
 **Aufwertung und Anpassung in der Sozialversicherung**
 **1. Unterabschnitt: Grundlagen**
-§ 108. (1) Der Bundesminister für Arbeit und Soziales hat jedes Jahr für das folgende Kalenderjahr eine Aufwertungszahl (Abs. 2), eine Höchstbeitragsgrundlage (Abs. 3), Aufwertungsfaktoren (Abs. 4) und die festen Beträge nach diesem Bundesgesetz (Abs. 9), im Dezember jeden Jahres einen Beitragsbelastungsfaktor (Abs. 8) für das laufende Kalenderjahr und jedes Jahr für das vorangegangene Kalenderjahr einen endgültigen Anpassungsrichtwert (Abs. 6) zu ermitteln und kundzumachen.
-(2) Aufwertungszahl: Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Veränderungen von Beitragssätzen bleiben unberücksichtigt. Die Aufwertungszahl ist, soweit im einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
-(3) Höchstbeitragsgrundlage: Im Jahr 2004 beläuft sich die Höchstbeitragsgrundlage für den Kalendertag auf 113 €, erhöht mit der Aufwertungszahl für dieses Kalenderjahr. Für jedes Folgekalenderjahr ergibt sich die Höchstbeitragsgrundlage aus der Vervielfachung der letztgültigen Höchstbeitragsgrundlage mit der Aufwertungszahl des jeweiligen Folgekalenderjahres. Die Höchstbeitragsgrundlage ist auf den vollen Eurobetrag zu runden.
-(4) Aufwertungsfaktoren: Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf 3 Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
-(5) Anpassungsfaktor und Wertausgleich: Der Bundesminister für soziale Sicherheit und Generationen hat jedes Jahr für das folgende Kalenderjahr
-- 1. den Anpassungsfaktor (§ 108f) und
-- 2. den Wertausgleich nach § 299a durch Einmalzahlung
-bis spätestens 30. November eines jeden Jahres durch Verordnung festzusetzen. Die Verordnung ist der Bundesregierung zur Zustimmung vorzulegen. Der Anpassungsfaktor ist, soweit nichts anderes bestimmt wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
-(6) Anpassungsrichtwert: Jedes Jahr sind für das Anpassungsjahr (das ist jenes Kalenderjahr, für das der Anpassungsfaktor festzusetzen ist) und das diesem vorangehende Jahr je ein vorläufiger Anpassungsrichtwert und für das diesem zweitvorangehende Jahr der endgültige Anpassungsrichtwert zu ermitteln. Die Berechnung der vorläufigen Anpassungsrichtwerte ist, soweit die erforderlichen statistischen Werte noch nicht vorliegen, auf Schätzungen aufzubauen. Der Anpassungsrichtwert ist so zu ermitteln, daß seine Anwendung als Anpassungsfaktor bewirken würde, daß sich die durchschnittliche Höhe der Pensionen aus den Versicherungsfällen des Alters und der geminderten Arbeitsfähigkeit im Anpassungsjahr gegenüber dem Vorjahr mit dem gleichen Hundertsatz verändert wie die durchschnittliche Beitragsgrundlage. Dabei sind nur Werte aus der Pensionsversicherung nach diesem Bundesgesetz heranzuziehen. Änderungen von Beitragssätzen für Versicherte und/oder Pensionisten in diesen beiden Jahren sind zu berücksichtigen (besondere Nettoanpassung).
-(7) Wird für ein Kalenderjahr durch Bundesgesetz ein höherer Anpassungsfaktor als der nach § 108f festgesetzte Anpassungsfaktor beschlossen, so ist in diesem Bundesgesetz auch die finanzielle Bedeckung durch eine Erhöhung der Beitragssätze in der Pensionsversicherung oder eine Erhöhung der Bundesbeiträge durch Zweckwidmung von Steuer- oder Abgabenanteilen sicherzustellen. Dabei ist ein Gutachten der Kommission zur langfristigen Pensionssicherung über das notwendige Ausmaß der Erhöhung einzuholen, das insbesondere die langfristige Bedeckung der höheren Anpassung zu berücksichtigen hat.
-(8) Beitragsbelastungsfaktor: Für Kalenderjahre vor dem Jahr 1993 beträgt der Beitragsbelastungsfaktor 1,00000. Für jedes weitere Kalenderjahr ergibt sich der Beitragsbelastungsfaktor aus der Vervielfachung der Beitragsbelastungsmeßzahl (§ 108d Abs. 4) dieses Kalenderjahres mit der Pensionsbelastungsmeßzahl des Jahres 1992 (§ 108d Abs. 7), geteilt durch die Beitragsbelastungsmeßzahl des Jahres 1992 und die Pensionsbelastungsmeßzahl dieses Kalenderjahres. Der Beitragsbelastungsfaktor ist bei der Bildung der Bemessungsgrundlage aus den jeweiligen Beitragsgrundlagen heranzuziehen.
-(9) Anpassung und Aufwertung fester Beträge: Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden.
+§ 108. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr eine Aufwertungszahl (Abs. 2), eine Höchstbeitragsgrundlage (Abs. 3), Aufwertungsfaktoren (Abs. 4) und die festen Beträge nach diesem Bundesgesetz (Abs. 6) zu ermitteln und kundzumachen.
+(2) Aufwertungszahl: Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der gesetzlichen Pensionsversicherung vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Die Aufwertungszahl ist, soweit im Einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
+(3) Höchstbeitragsgrundlage: Im Jahr 2005 beläuft sich die Höchstbeitragsgrundlage für den Kalendertag auf 118 €, erhöht mit der Aufwertungszahl für dieses Kalenderjahr. Für jedes Folgekalenderjahr ergibt sich die Höchstbeitragsgrundlage aus der Vervielfachung der letztgültigen Höchstbeitragsgrundlage mit der Aufwertungszahl des jeweiligen Folgekalenderjahres. Die Höchstbeitragsgrundlage ist auf den vollen Eurobetrag zu runden.
+(4) Aufwertungsfaktoren: Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf drei Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
+(5) Anpassungsfaktor: Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr den Anpassungsfaktor (§ 108f) bis spätestens 30. November eines jeden Jahres durch Verordnung festzusetzen. Die Verordnung ist der Bundesregierung zur Zustimmung vorzulegen. Der Anpassungsfaktor ist, soweit nichts anderes bestimmt wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
+(6) Anpassung und Aufwertung fester Beträge: Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden.
 
 ## § 108a
 <!-- {"label":"§ 108a","id":"NOR40060030","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -1994,28 +2023,6 @@ gemäß BGBl. II Nr. 611/2003 für 2004: 1,022)
 | 1967 | 3,656 | 1991 | 1,041. |
 | 1968 | 3,469 |
 
-## § 108d
-<!-- {"label":"§ 108d","id":"NOR12093578","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
-
-**Anpassungsrichtwert**
-§ 108d. (1) Der Anpassungsrichtwert für ein Kalenderjahr ist durch Teilung des Nettosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 2) durch den Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung (Abs. 5), vervielfacht mit dem Anpassungsfaktor (§ 108 Abs. 5) des Kalenderjahres, für das der Anpassungsrichtwert berechnet wird, zu ermitteln. Der Anpassungsrichtwert ist auf drei Dezimalstellen zu runden.
-(2) Nettosteigerungsfaktor der durchschnittlichen Beitragsgrundlage: Der Nettosteigerungsfaktor der durchschnittlichen Beitragsgrundlage eines Kalenderjahres ist aus der Vervielfachung des Bruttosteigerungsfaktors der durchschnittlichen Beitragsgrundlage (Abs. 3) mit der Beitragsbelastungsmeßzahl (Abs. 4), geteilt durch die Beitragsbelastungsmeßzahl des Vorjahres zu ermitteln. Der Faktor ist auf vier Dezimalstellen zu runden.
-(3) Bruttosteigerungsfaktor der durchschnittlichen Beitragsgrundlage: Der Bruttosteigerungsfaktor der durchschnittlichen Beitragsgrundlage eines Kalenderjahres ist nach den Grundsätzen der Ermittlung für die Aufwertungszahl (§ 108a) mit der Maßgabe zu berechnen, daß als Ausgangsjahr das Kalenderjahr, für das dieser Faktor berechnet wird, bzw. als Vergleichsjahr das vorangegangene Kalenderjahr heranzuziehen ist. Der Faktor ist auf vier Dezimalstellen zu runden.
-(4) Beitragsbelastungsmeßzahl: Zur Ermittlung der Beitragsbelastungsmeßzahl eines Kalenderjahres ist auf der Grundlage der vom Hauptverband durchgeführten Einreihung der Versicherungstage von Pflichtversicherten des Vorjahres (§ 108a Abs. 2) jeweils eine durchschnittliche Beitragsgrundlage für Arbeiter und für Angestellte zu berechnen. § 108a Abs. 3 und 4 sind dabei anzuwenden. Unter Bedachtnahme auf den (die)
-- 1. Beitrag zur Krankenversicherung inklusive Zusatzbeitrag,
-- 2. Beitrag zur Pensionsversicherung inklusive Zusatzbeitrag,
-- 3. Beitrag zur Arbeitslosenversicherung,
-- 4. Arbeiterkammerumlage und
-- 5. Wohnbauförderungsbeitrag
-sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte durchschnittliche Beitragsgrundlagen für Arbeiter bzw. für Angestellte unter Berücksichtigung der den Dienstnehmer belastenden Beiträge zu berechnen. Dabei sind die Beitragssätze des Jahres, für das die Beitragsbelastungsmeßzahl zu ermitteln ist, heranzuziehen. Beitragssatzänderungen während des Jahres sind im Mittel aller Monate des Jahres ohne Bedachtnahme auf Sonderzahlungen zu berücksichtigen. Die Beitragsbelastungsmeßzahl ergibt sich aus der Teilung des gewogenen Mittels der durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte unter Berücksichtigung der Beitragsbelastung durch das gewogene Mittel der durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Angestellte ohne Berücksichtigung der Beitragsbelastung. Die Beitragsbelastungsmeßzahl ist auf fünf Dezimalstellen zu runden.
-(5) Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung: Der Nettosteigerungsfaktor der durchschnittlichen Pensionsleistung eines Kalenderjahres ist aus der Vervielfachung des Bruttosteigerungsfaktors der durchschnittlichen Pensionsleistung (Abs. 6) mit der Pensionsbelastungsmeßzahl (Abs. 7), geteilt durch die Pensionsbelastungsmeßzahl des Vorjahres zu ermitteln. Der Faktor ist auf vier Dezimalstellen zu runden.
-(6) Bruttosteigerungsfaktor der durchschnittlichen Pensionsleistung: Der Bruttosteigerungsfaktor der durchschnittlichen Pensionsleistung eines Kalenderjahres ist durch Teilung der durchschnittlichen Pensionsleistung dieses Kalenderjahres durch die durchschnittliche Pensionsleistung des vorangegangenen Kalenderjahres zu ermitteln. Die durchschnittliche Pensionsleistung ist gemäß Abs. 8, 9, 10 und 11 zu errechnen. Dabei sind nur Pensionen aus den Versicherungsfällen des Alters und der geminderten Arbeitsfähigkeit in der Pensionsversicherung nach diesem Bundesgesetz heranzuziehen. Der Faktor ist auf vier Dezimalstellen zu runden.
-(7) Pensionsbelastungsmeßzahl: Die Pensionsbelastungsmeßzahl eines Kalenderjahres ist der Betrag, der sich aus der Verminderung der Zahl 100 um den Beitragssatz des Einbehalts von jeder Pension in der Krankenversicherung der Pensionisten, geteilt durch 100, ergibt. Beitragssatzänderungen beim Einbehalt während des Jahres sind im Mittel aller Monate des Jahres ohne Bedachtnahme auf Sonderzahlungen zu berücksichtigen.
-(8) Zur Ermittlung der durchschnittlichen Pensionsleistung eines Jahres ist die Gliederung des Pensionsstandes für Pensionen ohne Zulagen und Zuschüsse nach der Höhe des Monatsbetrages auf Grund der Weisungen für die statistischen Nachweisungen heranzuziehen.
-(9) Zur Feststellung der durchschnittlichen Pensionsleistung ist die Zahl der in jede Monatsbetragsstufe eingereihten Pensionen mit dem Mittelwert dieser Monatsbetragsstufe zu vervielfachen. Dabei ist als unterste Monatsbetragsstufe jene anzunehmen, in die der Grenzbetrag gemäß Abs. 11 fällt. Berücksichtigt wird für die unterste Monatsbetragsstufe der Bereich zwischen dem Grenzwert und der nächsthöheren Monatsbetragsstufengrenze. Die Zahl der in die unterste Monatsbetragsstufe eingereihten Pensionen ist entsprechend der Verkürzung des Monatsbetragsstufenbereiches zu vermindern und die so verminderte Zahl mit dem Mittelwert aus dem Grenzbetrag und der nächsthöheren Monatsbetragsstufengrenze, gerundet auf Cent, zu vervielfachen.
-(10) Die durchschnittliche Pensionsleistung ist der Betrag, der sich aus der Summe der nach Abs. 9 errechneten Beträge für alle Monatsbetragsstufen, geteilt durch die Summe der in diese Monatsbetragsstufen eingereihten Pensionen ergibt. Die durchschnittliche Pensionsleistung ist auf Cent zu runden.
-(11) Der Grenzbetrag beträgt 4 245 S für das Kalenderjahr 1991. Für jedes weitere Kalenderjahr ist der Grenzbetrag mit dem Produkt der Bruttosteigerungsfaktoren der durchschnittlichen Beitragsgrundlage (Abs. 3) für das Kalenderjahr 1992 bis zum Kalenderjahr, für das der Grenzbetrag gilt, zu vervielfachen und auf Cent zu runden.
-
 ## § 108e
 <!-- {"label":"§ 108e","id":"NOR40060031","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
@@ -2035,7 +2042,8 @@ sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Anges
 - 11. ein Vertreter/eine Vertreterin der Länder, der/die von der Verbindungsstelle der Bundesländer zu entsenden ist;
 - 12. ein Jugendvertreter/eine Jugendvertreterin, der/die vom Bundesminister für soziale Sicherheit und Generationen zu entsenden ist;
 - 13. drei SeniorenvertreterInnen, die vom Österreichischen Seniorenrat zu entsenden sind;
-- 14. ein Behindertenvertreter/eine Behindertenvertreterin, der/die vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Bundesbehindertenbeirates zu entsenden ist.
+- 14. ein Behindertenvertreter/eine Behindertenvertreterin, der/die vom Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Bundesbehindertenbeirates zu entsenden ist;
+- 15. ein Vertreter/eine Vertreterin der Statistik Austria.
 Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
 (3) Den Vorsitz in der Kommission führt ein Experte/eine Expertin auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts – tunlich mit akademischer Lehrbefugnis –, der/die vom Bundesminister für soziale Sicherheit und Generationen zu bestellen ist. Ebenso ist für den Vorsitzenden (die Vorsitzende) gleichzeitig ein(e) Stellvertreter(in) aus dem Kreis der Mitglieder der Kommission zu bestellen.
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat den (die) Vorsitzende(n) und die Mitglieder der Kommission bei Antritt ihres Amtes zur Amtsverschwiegenheit und zur gewissenhaften und unparteiischen Amtsausübung zu verpflichten.
@@ -2044,20 +2052,21 @@ Für jedes Mitglied ist gleichzeitig ein(e) Stellvertreter(in) zu entsenden.
 (7) Die Bürogeschäfte der Kommission sind vom Bundesministerium für soziale Sicherheit und Generationen zu führen.
 (8) Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten unter Anwendung der Richtlinien nach § 31 Abs. 5 Z 31. Den mit der Führung der Bürogeschäfte beauftragten Bediensteten können Entschädigungen gewährt werden, deren Höhe der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen hat. Die Kosten der Tätigkeit der Kommission trägt der Bund.
 (9) Die Kommission hat folgende Aufgaben:
-- 1. Berechnung des Anpassungsfaktors nach § 108f Abs. 2 für das folgende Kalenderjahr bis zum 31. Oktober eines jeden Jahres, erstmals für das Jahr 2001;
-- 2. Erstattung eines Gutachtens über die Ermittlung des Anpassungsfaktors und über die voraussichtliche Gebarung der Träger der gesetzlichen Pensionsversicherung für die folgenden fünf Jahre bis zum 31. Oktober eines jeden Jahres;
-- 3. Erstattung eines Berichtes über die längerfristige Entwicklung der gesetzlichen Pensionsversicherung bis zum 31. Oktober jedes dritten Jahres, erstmals im Jahr 2002.
+- 1. Berechnung des Richtwertes nach § 108f Abs. 2 für das folgende Kalenderjahr bis zum 31. Oktober eines jeden Jahres, erstmals für das Jahr 2006;
+- 2. Erstattung eines Gutachtens über die voraussichtliche Gebarung der gesetzlichen Pensionsversicherung für die folgenden fünf Jahre, längstens bis zum 31. Oktober eines jeden Jahres;
+- 3. Erstattung eines Berichtes über die langfristige Entwicklung und Finanzierbarkeit der gesetzlichen Pensionsversicherung bis zum Jahr 2050, längstens bis zum 30. September eines jeden dritten Jahres, erstmals im Jahr 2007;
+- 4. Ermittlung einer allfälligen Abweichung der für den Bericht nach Z 3 angenommenen durchschnittlichen periodenbezogenen Lebenserwartung zum Alter 65 für den gesamten Zeitraum bis zum Jahr 2050 von der in der Anlage 12 zu diesem Bundesgesetz festgehaltenen Referenzlebenserwartung desselben Zeitraumes; wird für den Zeitraum, ab dem die erste Abweichung festgestellt wird, bis zum Jahr 2050 eine Abweichung von durchschnittlich mehr als 3% festgestellt, so hat die Kommission den sich daraus bis zum Jahr 2050 ergebenden Mehraufwand im Bericht nach Z 3 festzuhalten; ferner hat die Kommission im Bericht Vorschläge darüber zu erstatten, wie dieser Mehraufwand durch nachhaltige Reformmaßnahmen gleichmäßig auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ aufgeteilt werden kann (Nachhaltigkeitsfaktoren), und zwar unter Bedachtnahme auf deren unterschiedliche zeitliche Wirkungsweise;
+- 5. Ermittlung von allfälligen Abweichungen der für den Bericht nach Z 3 aufgestellten sonstigen demographischen und wirtschaftlichen Annahmen von jenen Annahmen, die in der Anlage 13 zu diesem Bundesgesetz festgehalten sind, insbesondere in Bezug auf die Faktoren Erwerbsbeteiligung und Produktivität. Ergibt sich durch die festgestellten Abweichungen ein finanzieller Mehrbedarf, so hat die Kommission Vorschläge zur Sicherstellung der Finanzierbarkeit der gesetzlichen Pensionsversicherung zu erstatten, wobei Z 4 letzter Halbsatz anzuwenden ist.
 (10) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung und der Hauptverband sind verpflichtet, der Kommission und dem Büro der Kommission auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Kommission erforderlich sind.
+(11) Bei der Festsetzung der demographischen und wirtschaftlichen Annahmen für die Erstattung des Gutachtens nach Abs. 9 Z 2 und des Berichtes nach Abs. 9 Z 3 ist vorrangig auf Prognosen von Statistik Austria und der Wirtschaftsforschungsinstitute zurückzugreifen.
 
 ## § 108f
 <!-- {"label":"§ 108f","id":"NOR40060032","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Festsetzung des Anpassungsfaktors**
-§ 108f. (1) Der Bundesminister für soziale Sicherheit und Generationen hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf das Gutachten nach § 108e Abs. 9 Z 2 festzusetzen.
-(2) Der Anpassungsfaktor ist unter Bedachtnahme auf den Anpassungsrichtwert für das Anpassungsjahr (§ 108 Abs. 6) so festzusetzen, dass die Anpassungsfaktormesszahl (Abs. 4) für das Anpassungsjahr gleich ist wie die Anpassungsrichtwertmesszahl (Abs. 5) für das Anpassungsjahr. Der Anpassungsfaktor darf die Zahl 1 nicht unterschreiten.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2000)
-(4) Für das Kalenderjahr 1992 beträgt die Anpassungsfaktormeßzahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsfaktormeßzahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsfaktormeßzahl ergibt sich aus der Vervielfachung der letzten Anpassungsfaktormeßzahl mit dem Anpassungsfaktor. Werden in einem Jahr die Pensionen nicht ausschließlich mit dem Anpassungsfaktor erhöht, so ist für die Vervielfachung der Anpassungsfaktormesszahl jener Faktor heranzuziehen, der der durchschnittlichen Pensionsanpassung in diesem Jahr entspricht. Die Anpassungsfaktormeßzahl ist auf zwei Dezimalstellen zu runden.
-(5) Für das Kalenderjahr 1992 beträgt die Anpassungsrichtwertmesszahl 100,00. Für jedes weitere Kalenderjahr ist die Anpassungsrichtwertmesszahl in der Verordnung nach § 108 Abs. 5 festzusetzen. Die Anpassungsrichtwertmesszahl ergibt sich aus der Vervielfachung der Anpassungsrichtwertmesszahl für das Jahr 1992 mit dem Produkt der Anpassungsrichtwerte für das Kalenderjahr 1993 und die folgenden Jahre bis einschließlich des Anpassungsjahres. Wurde in einem Kalenderjahr nach § 108 Abs. 7 der Anpassungsfaktor durch ein Bundesgesetz beschlossen, so ist bei der Berechnung der Anpassungsrichtwertmesszahl das Produkt der Anpassungsrichtwerte zusätzlich mit dem Faktor zu vervielfachen, der sich durch Teilung der Anpassungsfaktormesszahl für dieses Jahr durch die für dieses Jahr zu Grunde gelegte Anpassungsrichtwertmesszahl ergibt. Die Anpassungsrichtwertmesszahl ist auf zwei Dezimalstellen zu runden.
+§ 108f. (1) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat für jedes Kalenderjahr den Anpassungsfaktor unter Bedachtnahme auf den Richtwert nach § 108e Abs. 9 Z 1 festzusetzen.
+(2) Der Richtwert ist so festzusetzen, dass die Erhöhung der Pensionen auf Grund der Anpassung mit dem Richtwert der Erhöhung der Verbraucherpreise nach Abs. 3 entspricht. Er ist auf drei Dezimalstellen zu runden.
+(3) Die Erhöhung der Verbraucherpreise ist auf Grund der durchschnittlichen Erhöhung in zwölf Kalendermonaten bis zum Juli des Jahres, das dem Anpassungsjahr vorangeht, zu ermitteln, wobei der Verbraucherpreisindex 2000 oder ein an seine Stelle tretender Index heranzuziehen ist. Dazu ist das arithmetische Mittel der für den Berechnungszeitraum von der Statistik Austria veröffentlichten Jahresinflationsraten zu bilden.
 
 ## § 108g
 <!-- {"label":"§ 108g","id":"NOR40034216","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
@@ -3471,7 +3480,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - a) wenn die Anmeldung zur Pflichtversicherung binnen sechs Monaten nach Beginn der Beschäftigung beziehungsweise des Lehr- oder Ausbildungsverhältnisses erstattet worden ist, vom Tage des Beginnes der Beschäftigung beziehungsweise des Lehr- oder Ausbildungsverhältnisses an,
   - b) sonst von dem Tag an, an dem die Anmeldung beim Versicherungsträger eingelangt oder die Pflichtversicherung ohne vorhergehende Anmeldung bescheidmäßig festgestellt worden ist; die vor diesem Tag in einer die Pflichtversicherung begründenden Beschäftigung bzw. in einem Lehr- oder Ausbildungsverhältnis zurückgelegten Zeiten gelten als Beitragszeiten nur, soweit die Beiträge für diese Zeiten wirksam (§ 230) entrichtet worden sind und für diese Zeiten das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen noch nicht verjährt war (§ 68);
 - 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer selbständigen Erwerbstätigkeit (§ 4 Abs. 3 in der am 31. Dezember 1999 geltenden Fassung), sofern die Beiträge innerhalb von fünf Jahren nach Fälligkeit wirksam (§ 230) entrichtet worden sind;
-- 3. Zeiten einer freiwilligen Versicherung, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Beitragszeitraumes, für den sie gelten sollen, wirksam (§ 230) entrichtet worden sind;
+- 3. Zeiten einer freiwilligen Versicherung, wenn die Beiträge innerhalb von zwölf Monaten nach Ablauf des Beitragszeitraumes, für den sie gelten sollen, oder auf Grund einer nachträglichen Selbstversicherung nach § 18 wirksam (§ 230) entrichtet worden sind;
 - 4. Zeiten einer pensionsversicherungsfreien Beschäftigung, für die ein Überweisungsbetrag an einen Versicherungsträger geleistet worden ist;
 - 5. Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten in dem Überweisungsbetrag bzw. bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren, sowie Zeiten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 311 geleistet worden ist;
 - 6. Zeiten, für die ein Überweisungsbetrag nach § 314 bzw. nach § 314a in der vor dem 1. August 1996 geltenden Fassung geleistet worden ist;
@@ -3542,8 +3551,8 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 ## § 227a
 <!-- {"label":"§ 227a","id":"NOR40060045","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
-§ 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
+**Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
+§ 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
 (2) Als Kind im Sinne des Abs. 1 gelten:
 - 1. die ehelichen und die legitimierten Kinder des (der) Versicherten;
 - 2. die unehelichen Kinder einer weiblichen Versicherten;
@@ -3551,7 +3560,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 4. die Stiefkinder;
 - 5. die Wahlkinder;
 - 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
-(3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
+(3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist (60-Kalendermonate-Frist), so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist (60-Kalendermonate-Frist), sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
 (4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
 (5) Für den Elternteil,
 - 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
@@ -3662,21 +3671,21 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 § 231. Zur Feststellung der Leistungen aus der Pensionsversicherung und der Überweisungsbeträge nach den §§ 308 und 311 sind Versicherungszeiten in Versicherungsmonate zusammenzufassen, wobei in folgender Weise vorzugehen ist:
 - 1. Für alle Versicherungszeiten mit Ausnahme von Ersatzzeiten gemäß den §§ 227 Abs. 1 Z 1 und 228 Abs. 1 Z 3, für die kein Beitrag gemäß § 227 Abs. 3 und 4 entrichtet wurde, sowie mit Ausnahme von Zeiten der Kindererziehung gemäß den §§ 227a und 228a:
   - a) Jeder Kalendermonat, in dem mindestens Versicherungszeiten in der Dauer von 15 Tagen oder zwei ganze Beitragswochen, für die der Beitrag nach Beitragsklassen berechnet worden ist, oder eine solche Beitragswoche und acht Tage an sonstigen Versicherungszeiten liegen, ist ein Versicherungsmonat.
-  - b) Liegen in einem Kalendermonat nicht Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vor, so sind diese Versicherungszeiten solchen in den nachfolgenden Kalendermonaten desselben Kalenderjahres, die nicht schon nach lit. a Versicherungsmonate sind, so lange zuzuschlagen, bis in einem Kalendermonat Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vorliegen; dieser Kalendermonat ist sodann ein Versicherungsmonat. Der letzte im Kalenderjahr liegende Kalendermonat, in dem – auch nach dem Zuzählen von Versicherungszeiten aus vorangegangenen Kalendermonaten – Zeiten vorliegen, die das Mindestausmaß nach lit. a nicht erreichen, gilt jedenfalls als Versicherungsmonat.
+  - b) Liegen in einem Kalendermonat nicht Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vor, so sind diese Versicherungszeiten solchen in den nachfolgenden Kalendermonaten desselben Kalenderjahres, die nicht schon nach lit. a Versicherungsmonate sind, so lange zuzuschlagen, bis in einem Kalendermonat Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vorliegen; dieser Kalendermonat ist sodann ein Versicherungsmonat. Der letzte im Kalenderjahr liegende Kalendermonat, in dem auch nach dem Zuzählen von Versicherungszeiten aus vorangegangenen Kalendermonaten Zeiten vorliegen, die das Mindestausmaß nach lit. a nicht erreichen, gilt jedenfalls als Versicherungsmonat.
 Bei Anwendung der lit. a und b sind Versicherungszeiten, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragszeit der Pflichtversicherung,
-Ersatzzeit,
+Beitragszeit der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+Ersatzzeit und Zeit der Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8,
 Beitragszeit der freiwilligen Versicherung.
 Bei Versicherungszeiten gleicher Art gilt nachstehende Reihenfolge:
   - – knappschaftliche Pensionsversicherung;
   - – Pensionsversicherung der Angestellten;
 innerhalb der Pensionsversicherung der Angestellten:
 Pensionsversicherungsanstalt,
-Versicherungsanstalt der österreichischen Eisenbahnen;
+Versicherungsanstalt für Eisenbahnen und Bergbau;
   - – Pensionsversicherung der Arbeiter;
 innerhalb der Pensionsversicherung der Arbeiter:
 Pensionsversicherungsanstalt,
-Versicherungsanstalt der österreichischen Eisenbahnen.
+Versicherungsanstalt für Eisenbahnen und Bergbau.
 Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberührt.
 - 2. Für Versicherungszeiten gemäß den §§ 227 Abs. 1 Z 1 und 228 Abs. 1 Z 3, für die kein Beitrag gemäß § 227 Abs. 3 und 4 entrichtet wurde: Ein Kalendermonat gilt nur dann als Versicherungsmonat, wenn kein sonstiger leistungswirksamer Versicherungsmonat nach Z 1 vorliegt.
 - 3. Für Versicherungszeiten gemäß den §§ 227a und 228a (Zeiten der Kindererziehung): Der erste volle Kalendermonat nach der Erfüllung der Voraussetzungen gemäß den §§ 227a oder 228a und die folgenden Kalendermonate sind Versicherungsmonate. Letzter Versicherungsmonat ist der Kalendermonat, in dem die Voraussetzungen gemäß den §§ 227a oder 228a wegfallen.
@@ -3688,28 +3697,28 @@ Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberüh
 <!-- {"label":"§ 232","id":"NOR40060052","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Versicherungsmonate, Arten.**
-§ 232. (1) Der einzelne Versicherungsmonat gemäß § 231 Z 1 gilt als Beitragsmonat der Pflichtversicherung, als Beitragsmonat der freiwilligen Versicherung oder als Ersatzmonat, je nachdem Beitragszeiten der Pflichtversicherung, Beitragszeiten der freiwilligen Versicherung oder Ersatzzeiten in dem betreffenden Monat das zeitliche Übergewicht haben. Hat keine der in dem Versicherungsmonat liegenden Arten von Versicherungszeiten das zeitliche Übergewicht, so bestimmt sich die Art des Versicherungsmonates nach der im § 231 Z 1 drittletzter und vorletzter Satz angegebenen Reihenfolge. Ein Versicherungsmonat gemäß § 231 Z 2 und 3 gilt als Ersatzmonat.
+§ 232. (1) Der einzelne Versicherungsmonat nach § 231 Z 1 gilt als Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit, als Beitragsmonat der freiwilligen Versicherung, als Ersatzmonat oder als Monat einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8, je nachdem, ob Beitragszeiten der Pflichtversicherung auf Grund einer Erwerbstätigkeit, Beitragszeiten der freiwilligen Versicherung, Ersatzzeiten oder Zeiten der Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8 in dem betreffenden Monat das zeitliche Übergewicht haben. Hat keine der in dem Versicherungsmonat liegenden Arten von Versicherungszeiten das zeitliche Übergewicht, so bestimmt sich die Art des Versicherungsmonates nach der im § 231 Z 1 drittletzter und vorletzter Satz angegebenen Reihenfolge. Ein Versicherungsmonat gemäß § 231 Z 2 und 3 gilt als Ersatzmonat.
 (2) Abs. 1 erster Satz ist entsprechend bei der Feststellung anzuwenden, welchem Zweige der Pensionsversicherung ein Versicherungsmonat zugehört. Haben die Versicherungszeiten keines beteiligten Zweiges der Pensionsversicherung das zeitliche Übergewicht, so bestimmt sich die Zugehörigkeit des Versicherungsmonates zu einem Zweige der Pensionsversicherung nach folgender Reihenfolge: knappschaftliche Pensionsversicherung, Pensionsversicherung der Angestellten, Pensionsversicherung der Arbeiter.
 (3) Abs. 1 erster Satz ist auch entsprechend anzuwenden, wenn festzustellen ist, bei welchem der mehreren Träger der Pensionsversicherung der Arbeiter oder der Angestellten ein Versicherungsmonat erworben ist. Hiebei gelten als erworben
 - a) Beitragszeiten vor dem 1. Jänner 1948 bei dem Träger der Pensionsversicherung der Arbeiter oder der Angestellten, der für die damals ausgeübte Beschäftigung nach den Vorschriften dieses Bundesgesetzes zuständig gewesen wäre,
 - b) Ersatzzeiten nach § 229 Abs. 1 Z. 1 bei dem Träger der Pensionsversicherung der Arbeiter oder der Angestellten, der für die während der Ersatzzeit ausgeübte Beschäftigung nach den Vorschriften dieses Bundesgesetzes zuständig gewesen wäre,
 - c) Ersatzzeiten nach § 228 Abs. 1 Z. 1 bei dem Träger der Pensionsversicherung der Arbeiter oder der Angestellten, bei dem die letzte vorangegangene beziehungsweise die erste nachfolgende Versicherungszeit erworben worden ist,
 - d) Ersatzzeiten nach § 228 Abs. 1 Z. 3 bei dem Träger der Pensionsversicherung der Arbeiter oder der Angestellten, bei dem die erste nachfolgende Beitragszeit erworben worden ist oder als erworben gilt.
-Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter oder der Angestellten erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt, Versicherungsanstalt der österreichischen Eisenbahnen.
+Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter oder der Angestellten erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt, Versicherungsanstalt für Eisenbahnen und Bergbau.
 
 ## § 233
 <!-- {"label":"§ 233","id":"NOR40060053","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 233. (1) Für die Bildung der Bemessungsgrundlagen (§§ 238 und 239), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 240), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 242), die Feststellung der Leistungszugehörigkeit (§ 245) und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragsmonat der Pflichtversicherung,
-leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a,
+Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+leistungswirksamer Ersatzmonat – mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a – sowie Monat der Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8,
 Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 227a und 228a,
 leistungsunwirksamer Ersatzmonat.
 (2) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragsmonat der Pflichtversicherung,
-Ersatzmonat nach den §§ 227a und 228a, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
+Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+Ersatzmonat nach den §§ 227a und 228a, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist, sowie Monat der Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a,
 Beitragsmonat der freiwilligen Versicherung,
 sonstiger Ersatzmonat nach den §§ 227a und 228a,
@@ -3845,7 +3854,7 @@ Die Tagesbeitragsgrundlage ist mit der Zahl der innerhalb des entsprechenden Kal
 (6) Der Summe der Jahresbeitragsgrundlagen in einem Kalenderjahr gemäß Abs. 3 und 4 sind Sonderzahlungen nach den jeweils in Geltung gestandenen Vorschriften und bis zu dem sich aus § 54 Abs. 1 ergebenden Höchstbetrag zuzuschlagen, soweit für sie Sonderbeiträge fällig geworden sind. Liegen in einem Kalenderjahr auch Beitragsgrundlagen der Pflichtversicherung gemäß § 127c des Gewerblichen Sozialversicherungsgesetzes und (oder) gemäß § 118c des Bauern-Sozialversicherungsgesetzes vor, sind diese ebenfalls zuzuschlagen. Hiebei sind Beitragsgrundlagen gemäß § 118c des Bauern-Sozialversicherungsgesetzes für Zeiten vor dem 1. Jänner 1971 mit dem Faktor zu vervielfachen, der sich aus der Teilung des für das Jahr 1970 geltenden Aufwertungsfaktors (§ 45 des Bauern-Sozialversicherungsgesetzes) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor ergibt. Der Faktor ist auf drei Dezimalstellen zu runden.
 (7) Aus der Summe der Beitragsgrundlagen gemäß Abs. 6 ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird. Die monatliche Gesamtbeitragsgrundlage darf den 35fachen Betrag der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung nicht übersteigen.
 (8) Soweit Beitragsgrundlagen der freiwilligen Versicherung zu berücksichtigen sind, ist unter entsprechender Anwendung der Abs. 2 bis 7 für jedes der in Betracht kommenden Beitrags- bzw. Kalenderjahre eine monatliche Gesamtbeitragsgrundlage der freiwilligen Versicherung zu ermitteln.
-(9) Monatliche Gesamtbeitragsgrundlagen (Abs. 7 bzw. Abs. 8) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt nach § 261b in Geltung stehenden Aufwertungsfaktor (§ 108 Abs. 4) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 108 Abs. 8) zu vervielfachen.
+(9) Monatliche Gesamtbeitragsgrundlagen (Abs. 7 bzw. Abs. 8) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt nach § 261b in Geltung stehenden Aufwertungsfaktor (§ 108 Abs. 4) aufzuwerten.
 (10) Das Beitragsjahr umfaßt den Beitragszeitraum (§ 44 Abs. 2), in den der 1. Jänner eines Jahres fällt, und die folgenden vollen Beitragszeiträume dieses Jahres.
 (11) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
@@ -4249,7 +4258,7 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Berufsunfähigkeit (§ 273) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 236) und
-- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (2) Anspruch auf die Berufsunfähigkeitspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
 (3) § 254 Abs. 3 bis 8 und § 256 sind entsprechend anzuwenden.
 
@@ -4578,15 +4587,6 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
 
-## § 299a
-<!-- {"label":"§ 299a","id":"NOR40216122","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
-
-**Wertausgleich**
-§ 299a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach Abs. 2 nicht erreicht.
-(2) Die Erhöhung der Verbraucherpreise ist auf Grund der durchschnittlichen Erhöhung in zwölf Kalendermonaten bis zum Juli des Jahres, das dem Anpassungsjahr vorangeht, zu ermitteln, wobei der Verbraucherpreisindex 1996 oder ein an seine Stelle tretender Index heranzuziehen ist.
-(3) Der Wertausgleich ist eine Einmalzahlung zur Pension aus der Pensionsversicherung, die nach sozialen Gesichtspunkten in unterschiedlicher Höhe festgesetzt werden kann. Die Gesamtaufwendungen für den Wertausgleich dürfen höchstens die Differenz zwischen den Kosten der Pensionserhöhung mit dem Anpassungsfaktor und den angenommenen Kosten der Pensionserhöhung entsprechend der Erhöhung der Verbraucherpreise (Abs. 2) betragen. Die Höhe des Wertausgleiches und der oder die Auszahlungstermine sind durch den Bundesminister für soziale Sicherheit und Generationen durch Verordnung (§ 108 Abs. 5) festzulegen.
-(4) Der Aufwand für den Wertausgleich ist vom Bund zu tragen.
-
 ## § 300
 <!-- {"label":"§ 300","id":"NOR12093825","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -4644,7 +4644,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 
 **Übergangsgeld**
 § 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht. Werden in den Fällen des § 361 Abs. 1 letzter Satz medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
-(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Die Berechnungsgrundlage darf die Bemessungsgrundlage (§§ 238 Abs. 1 bzw. 241) nicht übersteigen. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 9 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 6 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld nach Abs. 2 gebührt mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage; ist das sonst gebührende Krankengeld höher, gebührt das Übergangsgeld mindestens im Ausmaß dieses Betrages.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 kann der Pensionsversicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 123) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
@@ -5662,7 +5662,8 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 5. wenn er einen Beitragszuschlag gemäß § 113 vorschreibt,
 - 6. wenn er einen gemäß § 98 Abs. 2 gestellten Antrag auf Zustimmung zur Übertragung eines Leistungsanspruches ganz oder teilweise ablehnt,
 - 7. wenn der Versicherte oder der Dienstgeber die Bescheiderteilung zur Feststellung der sich für ihn aus diesem Gesetz ergebenden Rechte und Pflichten verlangt,
-- 8. wenn er entgegen einer bereits bestehenden Pflichtversicherung gemäß § 2 Abs. 1 Z 4 GSVG auf Grund ein und derselben Tätigkeit die Versicherungspflicht gemäß § 4 Abs. 4 als gegeben erachtet.
+- 8. wenn er entgegen einer bereits bestehenden Pflichtversicherung gemäß § 2 Abs. 1 Z 4 GSVG auf Grund ein und derselben Tätigkeit die Versicherungspflicht gemäß § 4 Abs. 4 als gegeben erachtet,
+- 9. wenn er eine Teilgutschrift nach § 14 APG überträgt.
 (2) In den Fällen des Abs. 1 Z. 7 ist über den Antrag des Versicherten (des Dienstgebers) ohne unnötigen Aufschub, spätestens aber sechs Monate nach Einlangen des Antrages, der Bescheid zu erlassen. Wird der Partei innerhalb dieser Frist der Bescheid nicht zugestellt, so geht auf ihr schriftliches Verlangen die Zuständigkeit zur Entscheidung an den Landeshauptmann über. Ein solches Verlangen ist unmittelbar beim Landeshauptmann einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden des Versicherungsträgers zurückzuführen ist.
 
 ## § 411
@@ -6428,46 +6429,6 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Be
 (14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz für die Jahre 2002 bis 2004 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe der vorschussweisen Zahlungen durch die Sozialversicherungsträger sowie deren Fälligkeitstermine sind zwischen dem Hauptverband und dem Fonds vertraglich zu vereinbaren.
 (15) Der Verwaltungsrat hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 im Jahr 1999 von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss des Verwaltungsrates die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr, erstmals für das Jahr 2002, bis zum 31. Juli des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
 
-## § 447g
-<!-- {"label":"§ 447g","id":"NOR40150966","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
-
-**Ausgleichsfonds der Pensionsversicherungsträger**
-§ 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
-(2) Die Mittel des Ausgleichsfonds werden aufgebracht durch:
-- a) die Erträge aus Zusatzbeiträgen (§ 51a) und aus dem auf die Pensionsversicherung entfallenden Pauschalbeitrag (§ 53a);
-(Anm.: lit. b aufgehoben durch BGBl. Nr. 411/1996)
-- c) die Überweisungen gemäß Abs. 3 und 4;
-- d) sonstige Einnahmen.
-(3) An den Ausgleichsfonds gemäß Abs. 1 sind zu überweisen:
-- 1. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung von Ersatzzeiten erwachsen,
-  - a) für Zeiten des Bezuges einer Geldleistung aus der Arbeitslosenversicherung wegen Arbeitslosigkeit bzw. des Ruhens des Anspruches auf Arbeitslosengeld gemäß § 16 Abs. 1 lit. l des Arbeitslosenversicherungsgesetzes 1977, für Zeiten des Bezuges von Weiterbildungsgeld nach dem Arbeitslosenversicherungsgesetz 1977 nach Vollendung des 45. Lebensjahres und für Zeiten des Bezuges von Sonderunterstützung bzw. des Ruhens des Anspruches auf Sonderunterstützung gemäß § 2 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, aus Mitteln der Arbeitslosenversicherung ein Betrag in der Höhe von 22,8 vH der Aufwendungen für Arbeitslosengeld, Notstandshilfe, Weiterbildungsgeld und Sonderunterstützung nach dem Sonderunterstützungsgesetz, ausgenommen der Aufwand für die Kranken- und Unfallversicherung der Bezieher dieser Geldleistungen;
-  - b) für Zeiten des Ausschlusses vom Bezug der Notstandshilfe nach § 34 AlVG für jeden Tag einer Ersatzzeit ein Betrag in der Höhe von 22,8% des durchschnittlichen Tagsatzes der Notstandshilfe des Vorjahres, aus Mitteln der Arbeitslosenversicherung;
-  - c) für Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes nach § 35 AMSG ein Betrag in der Höhe von 22,8% der Aufwendungen für diese Beihilfe, ausgenommen der Aufwand für die Kranken- und Unfallversicherung der BezieherInnen dieser Beihilfe, aus Mitteln der Arbeitslosenversicherung;
-  - d) für Zeiten nach § 227a dieses Bundesgesetzes, nach § 116a GSVG und nach § 107a BSVG ein Betrag in der Höhe von 22,8% des Betrages nach § 293 Abs. 1 lit. a sublit. bb für jeden Ersatzmonat der Kindererziehung, in dem Anspruch auf Kinderbetreuungsgeld nach dem KBGG oder auf Karenzgeld oder Teilzeitbeihilfe nach dem KGG besteht, aus Mitteln des Ausgleichsfonds für Familienbeihilfen;
-  - e) für Zeiten des Wehrdienstes als Zeitsoldat der Abgeltungsbetrag nach § 49 Abs. 5 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31;
-  - f) für Zeiten der Leistung des Ausbildungsdienstes gemäß § 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes, § 116 Abs. 1 Z 3 des Gewerblichen Sozialversicherungsgesetzes und § 107 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes ein Betrag in der Höhe von 22,8% der Beitragsgrundlage von 454,13 € (Anm. 1) für jeden Monat dieser Wehrdienstleistung der in Betracht kommenden Personen aus Mitteln des Bundesministeriums für Landesverteidigung; an die Stelle des Betrages von 454,13 € (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108 Abs. 1) vervielfachte Betrag;
-- 2. zur Abgeltung bzw. teilweisen Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern auf Grund der Gewährung von vorzeitigen Alterspensionen (Knappschaftsalterspensionen) bei Arbeitslosigkeit erwachsen, die im § 6 Abs. 3 AMPFG genannten Beträge.
-(4) Zur Abgeltung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung der Ersatzzeiten gemäß § 227 Abs. 1 Z 11, § 228 Abs. 1 Z 1 lit. b sowie § 228 Abs. 1 Z 7 und 8 erwachsen, ist an den Ausgleichsfonds nach Abs. 1 aus Mitteln der Kriegsopferversorgung sowie aus Mitteln der Opferfürsorge jeweils ein jährlicher Pauschbetrag zu überweisen. Ausmaß und Fälligkeit dieser Pauschbeträge werden durch ein besonderes Bundesgesetz bestimmt.
-(5) Der Hauptverband hat für jedes Geschäftsjahr von den Erträgen an Zusatzbeiträgen (Abs. 2 lit. a) zunächst insgesamt 5 vH an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und an die Sozialversicherungsanstalt der Bauern, beide Anstalten als Träger der Pensionsversicherung, zu überweisen. Die verbleibenden Mittel gemäß Abs. 2 abzüglich der Ersätze gemäß § 70 dieses Bundesgesetzes, gemäß § 127b des Gewerblichen Sozialversicherungsgesetzes und gemäß § 118b des Bauern-Sozialversicherungsgesetzes sowie sonstiger Ausgaben sind an die Träger der Pensionsversicherung nach diesem Bundesgesetz zu überweisen. Die Überweisung an die Pensionsversicherungsträger ist nach den sich gemäß Abs. 7 ergebenden Aufteilungsschlüsseln vorzunehmen.
-(6) Der Hauptverband hat am 1., 13. und 23. eines jeden Kalendermonates die Zahlungen nach Abs. 5 nach den Aufteilungsschlüsseln des in Betracht kommenden Geschäftsjahres zu bevorschussen. Für diese Vorschußzahlungen hat der Hauptverband alle beim Ausgleichsfonds jeweils eingelangten Beträge heranzuziehen und an die im Abs. 1 genannten Träger der Pensionsversicherung zu überweisen.
-(7) Die Aufteilungsschlüssel gemäß Abs. 5 für ein Geschäftsjahr sind – getrennt für die Träger der Pensionsversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz und dem Bauern-Sozialversicherungsgesetz – unter Zugrundelegung des Verhältnisses, in welchem der nicht gedeckte Aufwand des zweitvorangegangenen Geschäftsjahres aller Pensionsversicherungsträger nach diesem Bundesgesetz bzw. der Pensionsversicherungsträger der Selbständigen auf die einzelnen Träger entfällt, festzusetzen. Die Aufteilungsschlüssel sind auf zwei Dezimalstellen zu runden. Die vorläufigen Aufteilungsschlüssel des Geschäftsjahres 2001 gelten für dieses Geschäftsjahr als endgültig.
-(8) Nicht gedeckter Aufwand gemäß Abs. 7 ist der Betrag, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß § 80 Abs. 1 dieses Bundesgesetzes, gemäß § 34 Abs. 1 und 2 des Gewerblichen Sozialversicherungsgesetzes und gemäß § 31 Abs. 2 und 3 des Bauern-Sozialversicherungsgesetzes, die Ersätze für Ausgleichszulagen und die Überweisung gemäß Abs. 5 außer Betracht zu lassen. Der nicht gedeckte Aufwand eines Geschäftsjahres ist von jedem Pensionsversicherungsträger nach Abs. 1 bis zum 30. April des folgenden Jahres dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
-(9) Der Hauptverband hat aus den Mitteln des Ausgleichsfonds jährlich einen Betrag in der Höhe des Aufwandes für Arbeitslosengeld, einschließlich allfälliger Familienzuschläge sowie der Beiträge zur Kranken- und Pensionsversicherung, für Bezieher von Arbeitslosengeld, die die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen (§ 23 Abs. 3 AlVG) an die Gebarung Arbeitsmarktpolitik zu überweisen.
-(10) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jedes fünfte Kalenderjahr, beginnend mit dem Kalenderjahr 2005, jeweils bis zum 31. Oktober, der Bundesregierung einen Bericht über
-- 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Ersatzzeiten zur Sichtbarmachung der Aufwendungen, die den Pensionsversicherungsträgern aus der Anrechnung dieser Versicherungszeiten erwachsen, sowie
-- 2. die sich im abgelaufenen Kalenderjahr für die Träger der Pensionsversicherung aus der Wanderversicherung gemäß den §§ 251a dieses Bundesgesetzes, 129 GSVG und 120 BSVG ergebenden Änderungen der Leistungszuständigkeit
-vorzulegen.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 629,12 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 641,70 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 661,59 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 683,42 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 697,77 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 719,40 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 744,58 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 791,49 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 849,27 €)
-
 ## § 448
 <!-- {"label":"§ 448","id":"NOR40080761","since":"2005-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
@@ -6644,7 +6605,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Mittel für Pensionen nach den Dienstordnungen**
 § 460b. (1) Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
 - 1. von den Bezügen bis zur Höchstbeitragsgrundlage (§ 45)
-  - a) für Bedienstete, die zuletzt nach dem 31. Dezember 1995 in den Dienst eingetreten sind 1,3%,
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 142/2004)
   - b) für Bedienstete, die zuletzt vor dem 1. Jänner 1996 in den Dienst eingetreten sind und – unter Bedachtnahme auf das Bundesverfassungsgesetz über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992 – das für den Anspruch auf Alterspension nach § 253 Abs. 1 maßgebende Lebensalter nach dem 31. Dezember 2024 erreichen werden 1,3%,
   - c) für alle übrigen Bediensteten 2,3%;
 - 2. von den den Höchstbetrag nach Z 1 übersteigenden Bezügen bis zum Zweifachen dieses Höchstbetrages 10,55%,
@@ -6655,7 +6616,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 <!-- {"label":"§ 460c","id":"NOR40060068","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Sicherungsbeitrag für Pensionen nach den Dienstordnungen**
-§ 460c. Bezieher von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen einen Beitrag in der Höhe von 3,3% zu leisten.
+§ 460c. Bezieher von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen einen Beitrag in der Höhe von 3,3% zu leisten. Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leisten.
 
 ## § 460d
 <!-- {"label":"§ 460d","id":"NOR40027966","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
@@ -8928,6 +8889,106 @@ Dabei sind jeweils außer Acht zu lassen:
 - 1. mit 1. Juli 2004 die §§ 7 Z 3 lit. b, 14 Abs. 1 Z 11, 26 Abs. 1 Z 4 lit. f, 472 Abs. 1 Z 1 bis 3, 472 Abs. 2 Z 4 lit. b, 472a Abs. 2 vorletzter Satz in der Fassung der Z 11 und 472b Z 1 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2004;
 - 2. mit 1. Jänner 2005 die §§ 26 Abs. 1 Z 4 lit. d bis l, 28 Z 3 lit. a, 71 Abs. 1 erster Satz, 472 Abs. 2 Z 4 lit. a, 472 Abs. 3, 472a Abs. 2 in der Fassung der Z 12, 472a Abs. 5 sowie 474 Abs. 2 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2004.
 
+## § 616
+<!-- {"label":"§ 616","id":"NOR40060073","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Schlussbestimmungen zu Art. 1 des Sozialrechts-Änderungsgesetzes 2004, BGBl. I Nr. 105**
+§ 616. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2004 die §§ 264 Abs. 1 Z 1, 447g Abs. 10, 459c, 607 Abs. 9a sowie 609 Abs. 7 Z 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004;
+- 2. mit 1. Jänner 2005 die §§ 74 Abs. 1 und 460 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004;
+- 3. rückwirkend mit 1. Jänner 2004 die §§ 31 Abs. 3 Z 12 lit. b und Abs. 5 Z 13, 343 Abs. 5 sowie 350 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004;
+- 4. rückwirkend mit 31. Dezember 2003 § 609 Abs. 9, 14 und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004.
+(2) Folgende Krankenversicherungsträger erhalten aus dem Ausgleichsfonds der Krankenversicherungsträger nach § 447a Zahlungen in folgender Höhe:
+- 1. Wiener Gebietskrankenkasse 32 237 374,74 €
+- 2. Niederösterreichische Gebietskrankenkasse 50 524 734,29 €
+- 3. Burgenländische Gebietskrankenkasse 3 383 505,28 €
+- 4. Oberösterreichische Gebietskrankenkasse 59 129 455,25 €
+- 5. Steiermärkische Gebietskrankenkasse 16 542 755,44 €
+- 6. Kärntner Gebietskrankenkasse 7 644 563,10 €
+- 7. Salzburger Gebietskrankenkasse 25 224 285,24 €
+- 8. Tiroler Gebietskrankenkasse 10 047 516,09 €
+- 9. Vorarlberger Gebietskrankenkasse 14 413 390,76 €
+- 10. Versicherungsanstalt des österreichischen Bergbaues 6 450 096,98 €
+- 11. Versicherungsanstalt der österreichischen Eisenbahnen 25 574 348,91 €
+- 12. Versicherungsanstalt öffentlich Bediensteter 49 615 110,88 €
+- 13. Sozialversicherungsanstalt der gewerblichen Wirtschaft 85 238 286,00 €
+- 14. Sozialversicherungsanstalt der Bauern 6 331 384,38 €
+Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. Die Verzinsung ist nach dem jeweils von der Europäischen Zentralbank für die Einlagenfazilität erstellten Zinssatz, erhöht um 0,8 Prozentpunkte, zu berechnen.
+(3) Die Zahlungen nach Abs. 2 haben aus den folgenden Mitteln, die dem Ausgleichsfonds zufließen, nach der Maßgabe des Einlangens zu erfolgen:
+- 1. auf Grund des § 1 des Gesundheits- und Sozialbereich-Beihilfengesetzes, BGBl. Nr. 746/1996, in den Jahren 2004 bis 2007 jeweils in der Höhe von 69 Mio. € und 2008 in der Höhe von 21 343 741,58 €;
+- 2. auf Grund der Rückzahlungen der Darlehen folgender Krankenversicherungsträger in den Jahren 2005 bis 2007:
+  - a. Wiener Gebietskrankenkasse 58 605 171,00 €
+  - b. Burgenländische Gebietskrankenkasse 5 242 898,00 €
+  - c. Steiermärkische Gebietskrankenkasse 23 469 518,00 €
+  - d. Kärntner Gebietskrankenkasse 22 426 428,00 €
+  - e. Tiroler Gebietskrankenkasse 16 854 133,00 €
+  - f. Sozialversicherungsanstalt der Bauern 45 401 852,00 €
+(4) Den folgenden Krankenversicherungsträgern sind im Jahr 2004 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1 zu überweisen:
+- 1. Niederösterreichische Gebietskrankenkasse 9 203 662,00 €
+- 2. Oberösterreichische Gebietskrankenkasse 11 742 606,00 €
+- 3. Salzburger Gebietskrankenkasse 5 395 255,00 €
+- 4. Vorarlberger Gebietskrankenkasse 4 574 348,00 €
+- 5. Versicherungsanstalt des österreichischen Bergbaues 1 586 841,00 €
+- 6. Versicherungsanstalt der österreichischen Eisenbahnen 5 395 255,00 €
+- 7. Versicherungsanstalt öffentlich Bediensteter 8 251 558,00 €
+- 8. Sozialversicherungsanstalt der gewerblichen Wirtschaft 22 850 475,00 €
+(5) Den folgenden Krankenversicherungsträgern sind im Jahr 2005 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1 und 2 zu überweisen:
+- 1. Niederösterreichische Gebietskrankenkasse 13 834 390,00 €
+- 2. Oberösterreichische Gebietskrankenkasse 17 650 765,00 €
+- 3. Salzburger Gebietskrankenkasse 8 109 807,00 €
+- 4. Vorarlberger Gebietskrankenkasse 825 978,00 €
+- 5. Versicherungsanstalt für Eisenbahnen und Bergbau 10 495 042,00 €
+- 6. Versicherungsanstalt öffentlich Bediensteter 12 403 249,00 €
+- 7. Sozialversicherungsanstalt der gewerblichen Wirtschaft 34 347 436,00 €
+(6) Den folgenden Krankenversicherungsträgern sind im Jahr 2006 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1 vorrangig vor den anderen in Abs. 2 genannten Krankenversicherungsträgern zu überweisen:
+- 1. Niederösterreichische Gebietskrankenkasse 5 961 948,00 €
+- 2. Oberösterreichische Gebietskrankenkasse 7 606 629,00 €
+- 3. Salzburger Gebietskrankenkasse 3 494 938,00 €
+- 4. Versicherungsanstalt für Eisenbahnen und Bergbau 4 522 862,00 €
+- 5. Versicherungsanstalt öffentlich Bediensteter 5 345 193,00 €
+- 6. Sozialversicherungsanstalt der gewerblichen Wirtschaft 14 802 089,00 €
+(7) Den folgenden Krankenversicherungsträgern sind im Jahr 2006 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1, diese im Anschluss an die Überweisungen nach Abs. 6, und Z 2 zu überweisen:
+- 1. Wiener Gebietskrankenkasse 10 306 954,00 €
+- 2. Niederösterreichische Gebietskrankenkasse 6 881 902,00 €
+- 3. Burgenländische Gebietskrankenkasse 1 081 778,00 €
+- 4. Oberösterreichische Gebietskrankenkasse 7 075 240,00 €
+- 5. Steiermärkische Gebietskrankenkasse 5 289 059,00 €
+- 6. Kärntner Gebietskrankenkasse 2 444 121,00 €
+- 7. Salzburger Gebietskrankenkasse 2 629 472,00 €
+- 8. Tiroler Gebietskrankenkasse 3 212 401,00 €
+- 9. Versicherungsanstalt für Eisenbahnen und Bergbau 3 205 023,00 €
+- 10. Versicherungsanstalt öffentlich Bediensteter 7 550 235,00 €
+- 11. Sozialversicherungsanstalt der gewerblichen Wirtschaft 4 232 551,00 €
+- 12. Sozialversicherungsanstalt der Bauern 2 024 272,00 €
+(8) Den folgenden Krankenversicherungsträgern sind im Jahr 2007 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1 und 2 zu überweisen:
+- 1. Wiener Gebietskrankenkasse 17 997 349,00 €
+- 2. Niederösterreichische Gebietskrankenkasse 12 016 741,00 €
+- 3. Burgenländische Gebietskrankenkasse 1 888 932,00 €
+- 4. Oberösterreichische Gebietskrankenkasse 12 354 335,00 €
+- 5. Steiermärkische Gebietskrankenkasse 9 235 419,00 €
+- 6. Kärntner Gebietskrankenkasse 4 267 770,00 €
+- 7. Salzburger Gebietskrankenkasse 4 591 417,00 €
+- 8. Tiroler Gebietskrankenkasse 5 609 290,00 €
+- 9. Versicherungsanstalt für Eisenbahnen und Bergbau 5 596 407,00 €
+- 10. Versicherungsanstalt öffentlich Bediensteter 13 183 740,00 €
+- 11. Sozialversicherungsanstalt der gewerblichen Wirtschaft 7 390 613,00 €
+- 12. Sozialversicherungsanstalt der Bauern 3 534 654,00 €
+(9) Den folgenden Krankenversicherungsträgern sind im Jahr 2008 die nachstehenden Teilbeträge der Zahlungen nach Abs. 2 aus den Mitteln nach Abs. 3 Z 1 zu überweisen:
+- 1. Wiener Gebietskrankenkasse 3 933 071,74 €
+- 2. Niederösterreichische Gebietskrankenkasse 2 626 091,29 €
+- 3. Burgenländische Gebietskrankenkasse 412 795,28 €
+- 4. Oberösterreichische Gebietskrankenkasse 2 699 880,25 €
+- 5. Steiermärkische Gebietskrankenkasse 2 018 277,44 €
+- 6. Kärntner Gebietskrankenkasse 932 672,10 €
+- 7. Salzburger Gebietskrankenkasse 1 003 396,24 €
+- 8. Tiroler Gebietskrankenkasse 1 225 825,09 €
+- 9. Versicherungsanstalt für Eisenbahnen und Bergbau 1 223 015,89 €
+- 10. Versicherungsanstalt öffentlich Bediensteter 2 881 135,88 €
+- 11. Sozialversicherungsanstalt der gewerblichen Wirtschaft 1 615 122,00 €
+- 12. Sozialversicherungsanstalt der Bauern 772 458,38 €
+(10) Die vollständige Leistung der Zahlung nach Abs. 2 an die Vorarlberger Gebietskrankenkasse hat bis 30. April 2005 zu erfolgen, wobei die Aufrechnung mit Beitragsforderungen nach § 447a Abs. 3 für das Jahr 2004 im Ausmaß von 5 886 427 € und 2005 im Ausmaß von 3 126 638 € zulässig ist. Im Übrigen ist jede Art der Aufrechnung im Zusammenhang mit den Zahlungen nach Abs. 2, insbesondere auch mit den Teilzahlungen nach Abs. 4 bis 9, ausgeschlossen.
+(11) Die Überweisungen nach den Abs. 4 bis 9 an die Krankenversicherungsträger haben jeweils gleichzeitig und der Höhe nach im Verhältnis der Teilbeträge zueinander zu erfolgen.
+
 ## § 617
 <!-- {"label":"§ 617","id":"NOR40071046","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
@@ -9479,3 +9540,71 @@ Die Dienstverhältnisse nachstehender Personen sind öffentlich-rechtlichen Dien
 - 13. Angestellte des Dorotheums, die nach dem 9. April 1945 in ein Dienstverhältnis der im § 5 Abs. 1 Z. 4 bezeichneten Art aufgenommen worden sind;
 - 14. Im Dienste der Oesterreichischen Nationalbank Beschäftigte, die auf Grund der Pensionsordnung der Oesterreichischen Nationalbank Anwartschaft auf Ruhe- und Hinterbliebenenversorgung (Renten) haben;
 - 15. Dienstnehmer der Zentralsparkasse der Gemeinde Wien und der Salzburger Sparkasse, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind, zusteht.
+
+## Anl. 12
+<!-- {"label":"Anl. 12","id":"NOR40060075","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Anlage 12**
+| Referenzlebenserwartung | Gesamtbevölkerung | Anteil der über 65-Jäh-rigen |
+| Männer | Frauen | gesamt | Männer | Frauen | gesamt |
+| 2005 | 16,7 | 20,3 | 18,5 | 3.959.154 | 4.185.392 | 8.144.546 | 246 |
+| 2006 | 16,8 | 20,4 | 18,6 | 3.975.502 | 4.195.649 | 8.171.151 | 253 |
+| 2007 | 16,9 | 20,5 | 18,7 | 3.991.083 | 4.205.496 | 8.196.579 | 256 |
+| 2008 | 17,0 | 20,6 | 18,8 | 4.005.939 | 4.214.963 | 8.220.902 | 260 |
+| 2009 | 17,1 | 20,7 | 18,9 | 4.020.125 | 4.224.076 | 8.244.201 | 263 |
+| 2010 | 17,2 | 20,8 | 19,0 | 4.033.676 | 4.232.904 | 8.266.580 | 262 |
+| 2011 | 17,3 | 20,9 | 19,1 | 4.046.615 | 4.241.466 | 8.288.081 | 264 |
+| 2012 | 17,4 | 21,0 | 19,2 | 4.058.330 | 4.249.252 | 8.307.582 | 269 |
+| 2013 | 17,5 | 21,1 | 19,3 | 4.068.871 | 4.256.325 | 8.325.196 | 274 |
+| 2014 | 17,6 | 21,2 | 19,4 | 4.078.256 | 4.262.692 | 8.340.948 | 279 |
+| 2015 | 17,7 | 21,3 | 19,5 | 4.086.497 | 4.268.393 | 8.354.890 | 283 |
+| 2016 | 17,8 | 21,4 | 19,6 | 4.093.635 | 4.273.491 | 8.367.126 | 286 |
+| 2017 | 17,9 | 21,5 | 19,7 | 4.099.954 | 4.278.281 | 8.378.235 | 290 |
+| 2018 | 18,0 | 21,6 | 19,8 | 4.105.487 | 4.282.747 | 8.388.234 | 295 |
+| 2019 | 18,1 | 21,7 | 19,9 | 4.110.201 | 4.286.882 | 8.397.083 | 299 |
+| 2020 | 18,2 | 21,8 | 20,0 | 4.114.095 | 4.290.639 | 8.404.734 | 305 |
+| 2021 | 18,3 | 21,9 | 20,1 | 4.117.116 | 4.293.957 | 8.411.073 | 312 |
+| 2022 | 18,4 | 22,0 | 20,2 | 4.119.526 | 4.297.016 | 8.416.542 | 320 |
+| 2023 | 18,5 | 22,1 | 20,3 | 4.121.308 | 4.299.702 | 8.421.010 | 327 |
+| 2024 | 18,6 | 22,2 | 20,4 | 4.122.435 | 4.301.969 | 8.424.404 | 336 |
+| 2025 | 18,7 | 22,3 | 20,5 | 4.122.888 | 4.303.744 | 8.426.632 | 346 |
+| 2026 | 18,8 | 22,4 | 20,6 | 4.122.655 | 4.304.987 | 8.427.642 | 356 |
+| 2027 | 18,9 | 22,5 | 20,7 | 4.121.745 | 4.305.635 | 8.427.380 | 367 |
+| 2028 | 19,0 | 22,6 | 20,8 | 4.120.165 | 4.305.635 | 8.425.800 | 378 |
+| 2029 | 19,1 | 22,7 | 20,9 | 4.117.932 | 4.304.975 | 8.422.907 | 390 |
+| 2030 | 19,2 | 22,8 | 21,0 | 4.115.054 | 4.303.658 | 8.418.712 | 401 |
+| 2031 | 19,3 | 22,9 | 21,1 | 4.111.560 | 4.301.668 | 8.413.228 | 412 |
+| 2032 | 19,4 | 23,0 | 21,2 | 4.107.579 | 4.299.125 | 8.406.704 | 423 |
+| 2033 | 19,5 | 23,1 | 21,3 | 4.103.132 | 4.296.031 | 8.399.163 | 433 |
+| 2034 | 19,6 | 23,2 | 21,4 | 4.098.247 | 4.292.429 | 8.390.676 | 443 |
+| 2035 | 19,7 | 23,3 | 21,5 | 4.092.977 | 4.288.352 | 8.381.329 | 451 |
+| 2036 | 19,8 | 23,4 | 21,6 | 4.087.307 | 4.283.821 | 8.371.128 | 458 |
+| 2037 | 19,9 | 23,5 | 21,7 | 4.081.300 | 4.278.871 | 8.360.171 | 464 |
+| 2038 | 20,0 | 23,6 | 21,8 | 4.074.935 | 4.273.513 | 8.348.448 | 469 |
+| 2039 | 20,1 | 23,7 | 21,9 | 4.068.226 | 4.267.787 | 8.336.013 | 473 |
+| 2040 | 20,2 | 23,8 | 22,0 | 4.061.176 | 4.261.709 | 8.322.885 | 477 |
+| 2041 | 20,3 | 23,9 | 22,1 | 4.053.772 | 4.255.253 | 8.309.025 | 479 |
+| 2042 | 20,4 | 24,0 | 22,2 | 4.046.053 | 4.248.403 | 8.294.456 | 482 |
+| 2043 | 20,5 | 24,1 | 22,3 | 4.037.999 | 4.241.142 | 8.279.141 | 484 |
+| 2044 | 20,6 | 24,2 | 22,4 | 4.029.662 | 4.233.449 | 8.263.111 | 487 |
+| 2045 | 20,7 | 24,3 | 22,5 | 4.021.040 | 4.225.293 | 8.246.333 | 490 |
+| 2046 | 20,8 | 24,3 | 22,6 | 4.012.153 | 4.216.670 | 8.228.823 | 494 |
+| 2047 | 20,9 | 24,4 | 22,7 | 4.003.068 | 4.207.612 | 8.210.680 | 498 |
+| 2048 | 21,0 | 24,5 | 22,7 | 3.993.783 | 4.198.141 | 8.191.924 | 501 |
+| 2049 | 21,1 | 24,6 | 22,8 | 3.984.363 | 4.188.252 | 8.172.615 | 505 |
+| 2050 | 21,1 | 24,7 | 22,9 | 3.974.827 | 4.177.976 | 8.152.803 | 507 |
+| Bevölkerung |
+| Bevölkerung zum Jahresendstand |
+/Dokumente/Bundesnormen/NOR40060075/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40060075/hauptdokument.img2is.png
+
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR40060076","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Anlage 13**
+**Parameter für Langfristszenarien 2004**
+/Dokumente/Bundesnormen/NOR40060076/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40060076/hauptdokument.img2is.png
+**Parameter für Langfristszenarien 2004: Erwerbsquoten**
+/Dokumente/Bundesnormen/NOR40060076/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40060076/hauptdokument.img4is.png
