@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010401","since":"1999-01-29","amended_by":"LGBl. Nr. 3/1999"} -->
+<!-- {"label":"§ 1","id":"LBG40010402","since":"1999-10-16","amended_by":"LGBl. Nr. 58/1999"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -53,8 +53,7 @@ Donnerskirchen (Bahn-km. 19,462), 70 Meter.
 - 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
 - 7. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 8. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
-- 9. Neufeld:
-Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 58/1999)
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 11. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 57/1995)
 C. Im Bezirk Mattersburg
