@@ -58,12 +58,6 @@ Wenn der Gesellschaftsvertrag bestimmt, daß die Zustimmung der Gesellschaft zur
 § 81.
 Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft ist verboten und wirkungslos. Zulässig ist der Erwerb im Exekutionswege zur Hereinbringung eigener Forderungen der Gesellschaft.
 
-## § 85
-<!-- {"label":"§ 85","id":"NOR12023083","since":"1983-01-01"} -->
-
-§ 85.
-(Anm.: Aufgehoben durch Art. II Z 6, BGBl. Nr. 371/1982.)
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12023094","since":"1906-06-15"} -->
 
