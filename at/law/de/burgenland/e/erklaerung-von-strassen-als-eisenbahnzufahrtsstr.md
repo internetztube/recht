@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010388","since":"1960-08-12","amended_by":"LGBl. Nr. 12/1960"} -->
+<!-- {"label":"§ 1","id":"LBG40010389","since":"1964-09-03","amended_by":"LGBl. Nr. 27/1964"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -63,8 +63,8 @@ Donnerskirchen (Bahn-km. 19,462), 70 Meter.
 Von dem zum See führenden Gemeindeweg bei Bahn-km. 23,270 bis zum Magazinsplatz des Bahnhofes Purbach (Bahn-km. 23,055), 226 Meter.
 - 6. Breitenbrunn:
 Von der Eisenstädter Bundesstraße in Breitenbrunn bis zum Magazinsplatz des Bahnhofes Breitenbrunn (Bahn-km. 28,423), 1176 Meter.
-- 7. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
-- 8. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 7. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 8. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 9. Neufeld:
 Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
 - 10. Müllendorf:
@@ -94,14 +94,14 @@ Oberpullendorf, 200 Meter.
 Von der Steinberg-Mannersdorfer Gemeindestraße bis zum Gütermagazin des Bahnhofes Oberloisdorf, 350 Meter.
 - 9. Rattersdorf-Liebing:
 Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des Bahnhofes Rattersdorf-Liebing, 90. Meter.
-- 10. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
-- 11. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
-- 12. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
-- 13. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 11. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 12. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 13. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 E. Im Bezirk Oberwart.
 Bahnhöfe
 - 1. Rechnitz
-Von der Rechnitzer Landesstraße bei km. 16,3 bis zum Bahnhofvorplatz, 60 Meter.
+Von der Rechnitzer Landesstraße bei km. 16,3 bis zum Bahnhofvorplatz, 60 Meter, um 75 m vom Bahnhofsvorplatz bis zum Güterschuppen am Bahnhofsgelände Rechnitz verlängert. Die Länge der Eisenbahnzufahrtsstraße Rechnitz beträgt 135 m.
 - 2. Schachendorf
 Von der Steinamangerer Bundesstraße bei km. 16,1 bis zum Bahnhofvorplatz, 23 Meter
 - 3. Burg:
@@ -110,8 +110,7 @@ Von der Abzweigung des Schandorfer Gemeindeweges bis 8 Meter östlich des Aufnah
 Von der Niveaukreuzung bei km. 27,1 bis zum Magazinsplatz des Bahnhofes Hannersdorf, 116 Meter.
 - 5. Großpetersdorf:
 Von der Güssinger Bundesstraße bei km. 0,6 bis zum Bahnhofvorplatz, 108 Meter.
-- 6. Oberwart:
-Von der Steinamangerstraße bsi km. 16,3 bis zum Bahnhofvorplatz, 180 Meter.
+- 6. (aufgelassen gem. der Verordnung LGBl. Nr. 27/1964).
 - 7. Pinkafeld:
 Von der Neustifter Bezirksstraße II. Ordnung bei km. 50,15 bis zum Aufnahmsgebäude des Bahnhofes Pinkafeld, 63 m.
 - 8. Oberschützen:
