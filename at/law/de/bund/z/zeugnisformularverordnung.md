@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, (Anm.: Anlage nicht darstellbar) hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12127147","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12127148","since":"1997-09-01","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -167,33 +167,19 @@ der Lehrer- und Erzieherbildung mit vier oder mehr „Nicht
 genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33
 Abs. 2 lit. f des Schulunterrichtsgesetzes):
 „Er/Sie hat infolge des Abschlusses in ..............
-Pflichtgegenständen mit „Nicht genügend“ gemäß § 33
-Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört,
-Schüler/Schülerin dieser Schule zu sein.“ “
+Pflichtgegenständen mit „Nicht genügend“ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit wurde:
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit.“;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
 „Er/Sie ist gemäß § 25 in Verbindung mit § 27 Abs. 2 letzter
 Satz des Schulunterrichtsgesetzes zum Aufsteigen in die/den
 . . . Klasse/Jahrgang (. . . Schulstufe) berechtigt.“ ;
-18. im Falle einer Verbesserung der Beurteilung in
-Pflichtgegenständen der 8. Schulstufe gemäß § 31a des
-Schulunterrichtsgesetzes (in das Jahreszeugnis des
-Polytechnischen Lehrganges):
-„Er/Sie hat durch den Besuch des Polytechnischen Lehrganges
-die Beurteilung für die 4. Klasse/8. Schulstufe der
-allgemeinbildenden höheren Schule/Hauptschule
-(. . . Leistungsgruppe in Deutsch, . . . Leistungsgruppe in
-Lebender Fremdsprache, . . . Leistungsgruppe in
-Mathematik)/Volksschule/Sonderschule (mit Bezeichnung der Art)
-wie folgt verbessert:
-Deutsch: . . . . ., . . . Leistungsgruppe,
-Mathematik: . . . . ., . . . Leistungsgruppe,
-Englisch: . . . . ., . . . Leistungsgruppe.“ ;
-wenn der Schüler durch diese Verbesserung die 8. Schulstufe gemäß § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit ausgezeichnetem Erfolg abgeschlossen hat, zusätzlich:
-„Er/Sie hat damit gemäß § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes diese Klasse/Schulstufe mit ausgezeichnetem Erfolg abgeschlossen.“;
-wenn der Schüler durch diese Verbesserung die 8. Schulstufe gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat, zusätzlich: „Er/Sie hat damit gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die Klasse/Schulstufe mit gutem Erfolg abgeschlossen.“;
-- 19. wenn der Schüler einer Allgemeinen Sonderschule gemäß § 31d des Schulunterrichtsgesetzes in den Unterrichtsgegenständen Deutsch und (oder) Mathematik am Unterricht in der nächstniedrigeren oder nächsthöheren Schulstufe teilgenommen hat:
+18. (Anm.: aufgehoben durch BGBl. II Nr. 130/1997)
+19. wenn der Schüler einer Allgemeinen Sonderschule gemäß § 31d
+des Schulunterrichtsgesetzes in den Unterrichtsgegenständen
+Deutsch und (oder) Mathematik am Unterricht in der
+nächstniedrigeren oder nächsthöheren Schulstufe teilgenommen
+hat:
 „Er/Sie hat gemäß § 31d des Schulunterrichtsgesetzes im/in
 den Pflichtgegenstand/Pflichtgegenständen
 . . . . . . . . . . . . . . . . . . . . am Unterricht der
@@ -354,7 +340,7 @@ Inkrafttreten
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12124824","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"Anl. 2","id":"NOR12127152","since":"1997-09-01","amended_by":"BGBl. II Nr. 130/1997"} -->
 
 Anlage 2
 ------------
