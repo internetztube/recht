@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Für Anbringen im Sinn des § 86a Abs. 1 erster Satz BAO, die in Abgaben-, Monopol- oder Finanzstrafangelegenheiten an das Bundesministerium für Finanzen, an eine Finanzlandesdirektion, an ein Finanzamt oder an ein Zollamt gerichtet werden, wird die Einreichung unter Verwendung eines Telekopierers (Telefaxgerätes) zugelassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12051082","since":"1991-09-12"} -->
+<!-- {"label":"§ 2","id":"NOR40036302","since":"2002-11-01","amended_by":"BGBl. II Nr. 395/2002"} -->
 
-§ 2. § 1 gilt nicht für Abgabenerklärungen, für Anzeigen gemäß § 31 Gebührengesetz 1957, für Anträge auf Rückzahlung, Umbuchung oder Überrechnung sowie für Anmeldungen im Sinn des Zollgesetzes 1988.
+§ 2. § 1 gilt nicht für Abgabenerklärungen, für Anzeigen gemäß § 31 Gebührengesetz 1957, für Anträge auf Rückzahlung, Umbuchung oder Überrechnung sowie für Zollanmeldungen im Sinne des Zollkodex.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051083","since":"1991-09-12"} -->
@@ -28,6 +28,7 @@ language_status: "official"
 § 3. Wird ein Anbringen gemäß § 1 unter Verwendung eines Telekopierers eingereicht, so ist der Einschreiter verpflichtet, das Original des Anbringens vor Einreichung zu unterschreiben und durch sieben Jahre zu Beweiszwecken aufzubewahren. Diese Frist läuft vom Schluß des Kalenderjahres, in dem das betreffende Anbringen unter Verwendung eines Telekopierers eingereicht worden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051084","since":"1991-09-12"} -->
+<!-- {"label":"§ 4","id":"NOR40036303","since":"2002-11-01","amended_by":"BGBl. II Nr. 395/2002"} -->
 
-§ 4. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen vom 29. Jänner 1990 über die Zulassung von Telekopierern zur Einreichung von Anbringen an das Bundesministerium für Finanzen und an die Finanzlandesdirektionen, BGBl. Nr. 102/1990, außer Kraft.
+§ 4. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen vom 29. Jänner 1990 über die Zulassung von Telekopierern zur Einreichung von Anbringen an das Bundesministerium für Finanzen und an die Finanzlandesdirektionen, BGBl. Nr. 102/1990, außer Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 395/2002 tritt am 1. Jänner 2003 in Kraft.
