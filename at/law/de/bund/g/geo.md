@@ -437,6 +437,14 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (2) Auf einem Gerichtstage können sämtliche gerichtlichen Geschäfte vorgenommen werden. Mündliche Streitverhandlungen und Hauptverhandlungen in Strafsachen dürfen auf Gerichtstagen nur abgehalten werden, wenn es nach dem Wohnorte der zu ladenden Personen zweckmäßig ist und wenn hiedurch die sonstigen Geschäfte des Gerichtstages nicht beeinträchtigt werden. Hauptverhandlungen in Strafsachen wegen Übertretungen, die vom öffentlichen Ankläger zu verfolgen sind, dürfen nur abgehalten werden, wenn die Beiziehung eines staatsanwaltschaftlichen Funktionärs nicht unverhältnismäßige Kosten verursacht. Die Ladung für den Gerichtstag besitzt die gleiche Rechtswirkung wie die Ladung vor das Gericht selbst (§ 29 Abs. 4 GOG.).
 (3) Den Parteien steht es frei, auf dem Gerichtstag Eingaben zu überreichen und, soweit mündliches Anbringen überhaupt zulässig ist, solches zu Protokoll zu geben. Auf den Eingaben ist der Tag der Übernahme zu vermerken, verschlossene Eingaben sind zu diesem Zwecke zu öffnen. Geld und Wertgegenstände dürfen am Gerichtstage nur übernommen werden, wenn sich ausnahmsweise die Übernahme durch den Richter (§ 289 Z 4) nicht umgehen läßt, oder sofern es sich nur um Beträge zur Anschaffung von Gerichtskostenmarken handelt.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12003916","since":"1953-01-01"} -->
+
+**§ 71. Behandlung der Gerichtstagsakten.**
+(1) Die Akten, in denen Ladungen für den Gerichtstag ergangen sind, oder die sonst beim Gerichtstage benötigt werden sind vor der Abreise zum Gerichtstag in ein Verzeichnis einzutragen und samt diesem Verzeichnisse mitzunehmen. Am Gerichtstag überreichte Eingaben sind bei der Übernahme, Protokolle bei ihrer Errichtung in das Verzeichnis einzutragen, wenn sie eine im Verzeichnisse noch nicht eingetragene Sache betreffen.
+(2) Die während des Gerichtstages aufgenommenen Protokolle, die Grundbuchsstücke sind, und alle während des Gerichtstages übernommenen Eingaben sind unverzüglich nach der Rückkehr zum Gerichte der Einlaufstelle zu übergeben. Die übrigen Geschäftsstücke sind unmittelbar der zur weiteren Bearbeitung berufenen Abteilung zu übergeben. Das in Abs. 1 genannte Verzeichnis ist, nachdem der Bedienstete der Einlaufstelle die Übernahme der Grundbuchsstücke und Eingaben durch Beisetzung des Eingangsvermerkes bestätigt hat, dem Gerichtsvorsteher vorzulegen und bei den Justizverwaltungsakten aufzubewahren.
+(3) Um am Gerichtstage Beglaubigungen in der sonst üblichen Form durchführen zu können, ist der besondere Abschnitt des G-Registers (§ 426 Abs. 2) zum Gerichtstage mitzunehmen. Muß am Gerichtstage ein Geschäftsstück ausgefertigt werden, das mangels der Register nicht mit der sonst vorgeschriebenen Geschäftszahl versehen werden kann, so ist am Geschäftsstück der Ort, wo das Gericht amtshandelt, anzuführen.
+
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12003917","since":"1953-01-01"} -->
 
@@ -459,6 +467,37 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 § 86. Auswahl der vom Gericht mit bestimmten Aufgaben zu betrauenden Personen, insbesondere der Kuratoren.
 (1) Insoweit das Gericht bei der Bestellung von Gerichtskommissären Sachverständigen, Zwangs-, Masse- und Ausgleichsverwaltern, Kuratoren, Verteidigern (§ 42 StPO.) usw. unter mehreren Personen zu wählen hat, muß jede willkürliche oder unsachliche Bevorzugung einzelner Personen und der Anschein einer solchen Bevorzugung vermieden werden.
 (2) Bei Bestellung von Kuratoren in Streit- und Exekutionssachen sowie im außerstreitigen Verfahren hat, soweit Rechtsanwälte und Notare hiezu herangezogen werden, ein angemessener Wechsel stattzufinden; zu diesem Zwecke ist bei jedem Gericht ein alphabetisches Verzeichnis der im Gerichtssprengel ansässigen Rechtsanwälte und Notare zu führen und jede Kuratorbestellung durch Tagesangabe und Aktenzeichen ersichtlich zu machen. Wo es der Oberlandesgerichtspräsident anordnet, sind Listen anzulegen, denen die zu bestellende Person jeweils nach der Reihe der Eintragungen zu entnehmen ist. Doch ist das Gericht an die Liste und an die Reihenfolge in der Liste nicht gebunden, wenn im einzelnen Falle sachliche oder persönliche Gründe ein Abgehen erheischen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12003932","since":"1953-01-01"} -->
+
+**12. Kapitel.**
+Ausweise, wiederkehrende Berichte, statistischer Dienst.
+§ 87. Herstellung der Geschäftsausweise.
+(1) Die Leiter der Geschäftsabteilungen haben jährlich bis längstens 15. Jänner auf Grund der von ihnen geführten Register und sonstigen Behelfe alle zur Zusammenstellung der Geschäftsausweise erforderlichen Angaben unter Haftung für ihre Richtigkeit und Vollständigkeit dem Vorsteher der Geschäftsstelle mitzuteilen. Dabei sind nicht nur die Eintragungen in den Registern des Ausweisjahres, sondern auch die Eintragungen in den Registern früherer Jahre unter Benützung der auf der ersten Seite der Register enthaltenen Aufzählung der überjährigen Rechtsachen (§ 368) zu beachten.
+(2) Der Vorsteher der Geschäftsstelle hat die mitgeteilten Angaben zu prüfen, die Geschäftsausweise zu verfassen, zu unterfertigen und dem Gerichtsvorsteher zur Prüfung und Weiterleitung vorzulegen.
+(3) Die Geschäftsausweise dürfen nur auf den amtlichen Formblättern ausgefertigt werden. Die Urschrift ist zurückzubehalten.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12003933","since":"1953-01-01"} -->
+
+§ 88. Geschäftsausweise der Bezirksgerichte.
+(1) Die Bezirksgerichte haben jährlich bis 31. Jänner dem übergeordneten Gerichtshofe I. Instanz einen Ausweis über ihre Tätigkeit in bürgerlichen Rechtsachen und Justizverwaltungssachen nach GeoForm. Nr. 14 und einen Ausweis über ihre Tätigkeit in Strafsachen nach GeoForm. Nr. 15 in einfacher Ausfertigung vorzulegen. Ein Vorlagebericht ist nicht zu erstatten, es sei denn, daß besondere Wahrnehmungen über den Gang der Rechtspflege mitzuteilen sind.
+(2) Der Präsident des Gerichtshofes I. Instanz hat die Ausweise zu prüfen, nötigenfalls richtigstellen zu lassen und aus ihnen Gesamtübersichten über die Tätigkeit der Bezirksgerichte in Zivil- und Justizverwaltungssachen sowie in Strafsachen zusammenstellen zu lassen, aus denen die Ausweisziffern der einzelnen Bezirksgerichte und deren Gesamtsummen zu ersehen sind. Zum Vergleiche sind die Gesamtsummen des Vorjahres mit roter Tinte beizusetzen. Sodann sind die Ausweise der Bezirksgerichte bis 15. März an das Österreichische statistische Zentralamt zu übersenden.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12003934","since":"1953-01-01"} -->
+
+§ 89. Geschäftsausweise der Gerichtshöfe I. Instanz.
+(1) Die Gerichtshöfe I. Instanz haben jährlich bis 15. März Ausweise über ihre Tätigkeit in bürgerlichen Rechtsachen und Justizverwaltungssachen nach GeoForm. Nr. 16 und 17, ferner Ausweise über ihre Tätigkeit in Strafsachen nach GeoForm. Nr. 18 und 19 in einfacher Ausfertigung sowie je zwei Ausfertigungen der aus den bezirksgerichtlichen Ausweisen GeoForm. Nr. 14 und 15 zusammengestellten Gesamtübersichten dem Oberlandesgerichte vorzulegen. Einen Vorlagebericht hat der Präsident des Gerichtshofes I. Instanz nur zu erstatten, wenn besondere Wahrnehmungen über den Gang der Rechtspflege mitzuteilen sind oder wenn auf Grund der Ausweise Verfügungen getroffen wurden oder beim Oberlandesgerichte beantragt werden.
+(2) Der Oberlandesgerichtspräsident hat die Ausweise der Gerichtshöfe I. Instanz zu prüfen, nötigenfalls richtigstellen zu lassen und aus ihnen Gesamtübersichten über die Tätigkeit der Gerichtshöfe I. Instanz in Zivil- und Justizverwaltungssachen sowie in Strafsachen zusammenzustellen, woraus die Ausweisziffern jedes Gerichtshofes und deren Gesamtsumme zu ersehen sind. In den Übersichten sind zum Vergleiche die Gesamtsummen des Vorjahres mit roter Tinte beizusetzen, sodann sind die von den Gerichtshöfen vorgelegten Ausweise nach GeoForm. Nr. 16, 17, 18 und 19 bis 15. April dem Österreichischen statistischen Zentralamt zu übersenden.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12003935","since":"1953-01-01"} -->
+
+§ 90. Geschäftsausweise der Oberlandesgerichte.
+(1) Die Oberlandesgerichte haben jährlich bis 15. April einen Ausweis über ihre Tätigkeit in Zivil- und Justizverwaltungssachen nach GeoForm. Nr. 17 und 20, ferner einen Ausweis über ihre Tätigkeit in Strafsachen nach GeoForm. Nr. 21 in einfacher Ausfertigung, je eine Ausfertigung der von den Gerichtshöfen I. Instanz vorgelegten Übersichten über die Tätigkeit der Bezirksgerichte (§ 89 Abs. 1), endlich je eine Ausfertigung der von ihnen selbst hergestellten Gesamtübersichten über die Tätigkeit der Gerichtshöfe I. Instanz (§ 89 Abs. 2) dem Bundesministerium für Justiz vorzulegen. Hiezu hat der Präsident des Oberlandesgerichtes den Beschluß des Gerichtshofes über den nach § 82 GOG. zu erstattenden Bericht und über die allenfalls vom Oberlandesgericht aus Anlaß der Vorlage der Geschäftsausweise zu treffenden Verfügungen einzuholen. Dieser Beschluß ist in einem nach § 36 GOG. zusammengesetzten Senate zu fassen.
+(2) Je eine Ausfertigung seiner eigenen Ausweise hat das Oberlandesgericht dem Österreichischen statistischen Zentralamt bis 15. April zu übersenden.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12003937","since":"1953-01-01"} -->
@@ -1138,6 +1177,16 @@ Alle Ausfertigungen sind in der Geschäftsabteilung vor ihrer Unterfertigung dur
 (1) Wenn der Richter eine Zustellung durch öffentliche Bekanntmachung anordnet (§ 115 ZPO.), gilt als Zustellausweis das an der Gerichtstafel angeschlagene und nach Ablauf von dreißig Tagen oder der allenfalls vom Richter bestimmten längeren Frist wieder abgenommene Schriftstück, auf dem nach § 43 Abs. 2 der Tag des Anschlages und der Abnahme bestätigt ist. Meldet sich vor oder nach Ablauf der Frist die Person, für die das Schriftstück bestimmt ist, so ist es ihr gegen Empfangsbestätigung auszufolgen.
 (2) Wird der Anschlag beschädigt oder abgerissen, so gilt als Zustellausweis die nach § 43 Abs. 2 im Akte vorgenommene Beurkundung über den Tag, an dem das Stück angeschlagen wurde.
 
+## § 162
+<!-- {"label":"§ 162","id":"NOR12004007","since":"1953-01-01"} -->
+
+§ 162. Zustellung von Gebührenstücken an die Finanzbehörden.
+(1) Für die Zustellung von Verständigungen der Finanzbehörden durch die Gerichte von steuer- und gebührenpflichtigen Tatbeständen (Gebührenstücken) an die zuständigen Finanzämter werden Zustellisten nach GeoForm. Nr. 43 je nach Bedarf in Buchform oder losen Blättern verwendet. Es sind zwei Listen zu führen, von denen sich die eine bei der Gebührenbehörde zur Übernahme und Überprüfung, die zweite bei Gericht befindet und die anläßlich der Überbringung ausgetauscht werden.
+(2) Geschäftsstücke, die an die Finanzämter zuzustellen sind, ohne daß es sich um Gebührenstücke handelt, werden in die Zustelliste für Gebührenstücke nicht eingetragen.
+(3) Die Zustelliste für Gebührenstücke wird in der Vollzugsabteilung für das ganze Gericht gemeinsam geführt, Spalte 1 enthält die jährlich mit 1 beginnende fortlaufende Zahl, Spalte 2 das Aktenzeichen des mitgeteilten Aktes oder Geschäftstückes, Spalte 3 den Namen der gebührenpflichtigen Partei und die Bezeichnung des Gegenstandes. Die Geschäftsabteilung hat die Abschriften, Anzeigen und Akten der Zustellabteilung ohne Anordnung durch den Richter zu übergeben. Die Übersendung ist in den Akten zu vermerken.
+(4) Die Gebührenstücke sind der Finanzbehörde in regelmäßigen Zeitabständen, bei besonderer Dringlichkeit von Fall zu Fall, unter Anschluß der Zustelliste zu übermitteln. Die Gebührenbehörde trägt in Spalte 4 die Geschäftszahl, unter der das Gebührenstück bei ihr geführt wird, ein, bestätigt in Spalte 5 die Übernahme und stellt die Liste anläßlich dar nächsten Übermittlung von Gebührenstücken durch das Gericht durch Austausch mit der zweiten Zustelliste (Abs. 1) zurück.
+(5) Die Zustellisten sind, wenn sie nicht in der Form gebundener Bücher geführt werden, in festen Umschlägen jahrgangsweise zu sammeln und den Finanzbehörden auf Verlangen zu übersenden oder zur Einsicht bei Gericht zur Verfügung zu stellen.
+
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12004008","since":"1953-01-01"} -->
 
@@ -1276,6 +1325,16 @@ abzugeben sind.
 (7) Das Zentralpolizeiblatt ist von den Gerichten 30 Jahre, die “Täglichen Fahndungsblätter” sind von den Gerichtshöfen I. Instanz 30 Jahre, von den Bezirksgerichten 15 Jahre aufzubewahren. Die Frist beginnt mit dem 1. Jänner des auf das Erscheinen des Fahndungsblattes folgenden Jahres.
 (8) Gesetzblätter, das Amtsblatt der österreichischen Justizverwaltung und die Fachzeitschriften sind nach Ablauf eines Jahres für die Amtsbücherei einzubinden (§ 8). Andere Druckschriften sind nach angemessener Zeit als Altpapier zu veräußern.
 
+## § 176
+<!-- {"label":"§ 176","id":"NOR12004021","since":"1953-01-01"} -->
+
+§ 176. Aktenausscheidung und -vernichtung.
+(1) Die Akten sind nach den Weisungen des Gerichtsvorstehers, womöglich fortlaufend nach Zulaß des übrigen Dienstes auszuscheiden; dies bedarf keiner Bewilligung der vorgesetzten Dienstbehörden. Der Gerichtsvorsteher hat die Einhaltung der für die Ausscheidung geltenden Vorschriften selbst zu überwachen oder durch einen Richter überwachen zu lassen. Bei der Ausscheidung sind Papier und Aktendeckel, die sich noch verwenden lassen, zurückzubehalten.
+(2) Wenn sich ein größerer Vorrat ausgeschiedener Akten angesammelt hat, ist er zu veräußern. Die Gerichte haben hierüber Anträge an den Präsidenten des Oberlandesgerichtes zu richten und nach seiner Weisung vorzugehen. Der Erlös ist in der Amtsrechnung zu buchen.
+(3) Vor der Veräußerung ist das Archiv des Bundeslandes von der Gattung der zu veräußernden Akten zu verständigen und einzuladen, die ausgeschieden Akten binnen einer Frist von drei Monaten zu besichtigen. Die Akten, welche die Archive für ihre Zwecke für geeignet halten, sind ihnen auf Ersuchen gegen Empfangsbestätigung zu übergeben. Aus der Besichtigung und Übergabe dürfen den Gerichten Kosten nicht erwachsen. Anderen Stellen, zum Beispiel Museen, heimatkundlichen Vereinen usw., dürfen Akten nur mit Genehmigung des Bundesministeriums für Justiz übergeben werden.
+(4) Wenn das Archiv die Akten innerhalb der erteilten Frist nicht besichtigt oder die erbetenen Akten nicht übernimmt, sind sie zu veräußern.
+(5) Bei der Veräußerung ist zu bedingen, daß sich der Erwerber verpflichtet, die Akten sofort unleserlich zu machen, und daß das Gericht berechtigt ist, dies durch einen Bediensteten überwachen zu lassen.
+
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12004022","since":"1953-01-01"} -->
 
@@ -1328,6 +1387,15 @@ abzugeben sind.
 (2) Telegramme und Eilsendungen werden dem Gerichte stets von der Post zugestellt.
 (3) Langen bei Gericht Wertbriefe und Pakete mit Wertangabe ein, die in die Verwahrungsabteilung beim Oberlandesgericht gehören (§ 287), so ist nach § 295 vorzugehen; mit Postanweisungen (Zahlungsanweisungen), womit Beträge einlangen, die nach § 287 bei der Verwahrungsabteilung zu erlegen sind, ist nach § 293 zu verfahren.
 
+## § 197
+<!-- {"label":"§ 197","id":"NOR12004042","since":"1953-01-01"} -->
+
+§ 197. Befugnis zur Abholung und Empfangnahme; das Postabholbuch.
+(1) Zur Abholung haben sich die Gerichte der von der Postverwaltung aufgelegten Postabholbücher (§ 143 PostO.) zu bedienen. Im Abholbuch ist der Umfang der Abholbefugnis vom Gerichtsvorsteher durch entsprechende Ausfüllung des Vordruckes unter Beidrückung des Gerichtssiegels zu beurkunden. Die Abholbefugnis ist auf die Übernahme von gewöhnlichen und eingeschriebenen Briefen und von Paketen ohne Wertangabe, hinsichtlich der übrigen Sendungen aber auf die Übernahme der Bezugscheine zu beschränken.
+(2) Die Bezugscheine mit der Empfangsbestätigung zu versehen, ist bei eingeschriebenen Briefen und den Paketen ohne Wertangabe der Abholer, bei Postzustellung der Bedienstete der Einlaufstelle berufen. Bei anderen Sendungen ist - soweit die Sendung überhaupt an das Gericht und nicht an die Verwahrungsabteilung abzugeben ist - zur Ausstellung der Empfangsbestätigung, wenn die Sendung zu Handen des Gerichtsvorstehers gestellt ist, dieser, sonst in der Regel der Rechnungsführer, berufen; das trifft auch bei telegraphischen Postanweisungen zu. Der Unterfertigung auf dem Bezugschein ist stets das Gerichtssiegel beizudrücken.
+(3) Die Bediensteten, die berechtigt sind, die Bezugscheine namens des Gerichtes zu unterfertigen, und deren Stellvertreter sind dem Postamte schriftlich bekanntzugeben. Der Zuschrift ist das Gerichtssiegel beizudrücken und die Unterschrift der zur Abgabe der Empfangsbestätigung berufenen Personen beizufügen. Wer das Abholbuch vorweist und den mit der Empfangsbestätigung versehenen Bezugschein abgibt, gilt der Post gegenüber als ermächtigt, die dem Bezugschein entsprechende Sendung oder Zahlung entgegenzunehmen.
+(4) Postabholbücher, die nicht mehr benützt werden, sind zu vernichten.
+
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12004043","since":"1953-01-01"} -->
 
@@ -1355,6 +1423,14 @@ abzugeben sind.
 (1) Die Vorsteher mehrerer Gerichte, die sich in demselben Gebäude befinden, sollen einverständlich die Einrichtung treffen, daß der Posteinlauf ihrer Gerichte gemeinsam abgeholt wird und daß Postsendungen ihrer Gerichte gemeinsam zur Post gebracht und aufgegeben werden. Kommt ein Einverständnis nicht zustande, so kann diese Einrichtung auf Antrag eines der Gerichtsvorsteher vom Präsidenten des Oberlandesgerichtes angeordnet werden.
 (2) Auch für den Gerichtshof I. Instanz und die Staatsanwaltschaft soll die Post gemeinsam aufgegeben und abgeholt werden.
 
+## § 201
+<!-- {"label":"§ 201","id":"NOR12004046","since":"1953-01-01"} -->
+
+§ 201. Allgemeines über Postbeförderungsgebühren.
+(1) Hinsichtlich der Postbeförderungsgebühren ergeben sich aus den bestehenden Vorschriften (insbesondere Portofreiheitsaufhebungsgesetz 1947, BGBl. Nr. 98, und Verordnungen BGBl. Nr. 111/1947 und 112/1947) für die Gerichte die im folgenden zusammengefaßten Regeln. Sie gelten für die ordentlichen Gerichte, auch die Gefängnisverwaltungen, für die Schiedsgerichte der Sozialversicherung, die Grundverkehrs- und Mietkommissionen, die Arbeitsgerichte, die Einigungsämter und sonstige Stellen, sofern deren Kanzleigeschäfte von den Gerichten besorgt werden.
+(2) Als Dienststellen im Sinne des § 202 Abs. 2 und § 205 Abs. 2 sind alle Dienststellen des Bundes, der Länder, der Bezirke und der Gemeinden, auch die von ihnen errichteten Jugendämter, ferner die im jeweiligen Bundesfinanzgesetz als Monopole und Bundesbetriebe bezeichneten Verwaltungszweige anzusehen, jedoch nicht die erwerbswirtschaftlichen Unternehmungen der Länder, Bezirke und Gemeinden, ebenso nicht die Rechtsanwalts- und Notariatskammern. Hingegen sind die öffentlichen Notare in ihrer Eigenschaft als Gerichtskommissäre den Dienststellen des Bundes gleichgestellt.
+(3) Unter “Briefsendungen” werden im folgenden Briefe, auch Rückscheinbriefe, Postkarten, Geschäftspapiere, Drucksachen und Warenproben des inländischen Verkehres verstanden, wobei zwischen nicht eingeschriebenen (gewöhnlichen) Briefsendungen und eingeschriebenen Briefsendungen unterschieden wird.
+
 ## § 203
 <!-- {"label":"§ 203","id":"NOR12004048","since":"1953-01-01"} -->
 
@@ -1381,6 +1457,21 @@ B. Postsendungen an Gerichte.
 - a) die von Dienstellen (§ 201 Abs. 2) mit monatlicher Gebührenstundung aufgegebenen Briefsendungen;
 - b) Antwortschreiben auf amtliche Sendungen, die ausschließlich oder überwiegend das von der empfangenden Justizbehörde vertretene Interesse betreffen und nicht von Dienststellen (§ 201 Abs. 2) aufgegeben werden.
 (3) Im Falle des Abs. 2 lit. b hat die Justizbehörde dieser Sendung einen Briefumschlag beizulegen, der auf der Aufschriftseite die amtliche Benennung der Justizbehörde, die Geschäftszahl und den Vermerk “Postgebühr beim Empfänger einheben” trägt. Ausgenommen sind gewöhnliche Briefsendungen und Postkarten, für die Eilzustellung oder Rohrpostbeförderung verlangt wird. Diese müssen vollständig freigemacht werden.
+
+## § 207
+<!-- {"label":"§ 207","id":"NOR12004052","since":"1953-01-01"} -->
+
+§ 207. Nachträgliche Einhebung der Postgebühr bei den Parteien.
+(1) Hat der Absender eine Postgebühr ganz oder teilweise zu Unrecht auf das Gericht überwälzt, so wird der Briefumschlag (die Postkarte) von der Einlaufstelle (§ 107 Abs. 2) oder, allenfalls nach Weisung des Richters, von der Geschäftsabteilung dem Abgabepostamt unter Bekanntgabe des Absenders zurückgestellt. In diesem Falle wird die Zahl dieser Sendungen und die Summe der darauf lastenden Nachgebührenbeträge in die hiefür bestimmten Spalten der “Nachweisung gestundeter Nachgebühren” eingetragen und vom abholenden Bediensteten in der Nachweisung durch seine Unterschrift bestätigt. Die Post zieht den Nachgebührenbetrag beim Absender ein.
+(2) Nach Abs. 1 ist auch vorzugehen, wenn eine Dienststelle (§ 201 Abs. 2) eine Sendung an das Gericht statt mit dem Vermerk “Postgebühr bar bezahlt” mit dem Vermerk “Postgebühr beim Empfänger einheben” versehen hat.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR12004053","since":"1953-01-01"} -->
+
+§ 208. Einbringung der Postgebühren in bürgerlichen Rechtsachen.
+(1) In bürgerlichen Rechtsachen sind Postgebühren, soweit sie nicht vom Empfänger zu tragen sind (§ 202 Abs. 1), von der zahlungspflichtigen Partei einzubringen (§ 1 Z 6 lit. e GEG. 1948).
+(2) Die Zustellabteilung hat die Postgebühren für Sendungen, die bei der Aufgabe freizumachen sind (§ 204), auf einem besonderen Blatt unter Anführung der Geschäftszahl und des bezahlten Betrages zu vermerken und hievon die Kostenbeamten zu den einzelnen Akten zu verständigen.
+(3) Der Kostenbeamte hat die Höhe der unter die monatliche Gebührenstundung fallender Postgebühren (§ 203) aus dem Akt festzustellen; hiebei kann im allgemeinen angenommen werden, daß der Gerichtsbrief das normale Gewicht nicht überschreitet.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR12004054","since":"1953-01-01"} -->
@@ -1451,6 +1542,35 @@ solche Zahlungsaufforderung soll vor allem dann ergehen, wenn mit der Entrichtun
 (3) Die Einbringungsstelle ist dem Scheckverkehr des Postsparkassenamtes angeschlossen. Sie besitzt ein eigenes, von der Verwahrungsabteilung getrenntes Konto. Von ihrem Konto wird am 10., 20. und Letzten jedes Monates das Kontoguthaben in auf ganze Hunderter abgerundeten Beträgen vom Postsparkassenamte selbsttätig auf das Postschecksubkonto des zuständigen Oberlandesgerichtspräsidiums übertragen. Fallt einer dieser Tage auf einen Sonntag oder gesetzlichen Feiertag, so wird die Abbuchung am folgenden Werktag durchgeführt. Die abgebuchten Beträge sind als Überweisung an das Präsidium des Oberlandesgerichtes zu verrechnen.
 (4) Über das Postscheckkonto dürfen außer dem Leiter der Einbringungsstelle und seinem Stellvertreter nur jene Beamten verfügen, die vom Präsidenten des Oberlandesgerichtes als zeichnungsberechtigt erklärt werden; von der Zeichnungsberechtigung sind jene Beamten ausgeschlossen, die mit der Ausgabenverrechnung betraut und. Zu einer Verfügung über das Konto ist die gemeinsame Unterschrift von zwei Zeichnungsberechtigten erforderlich. Die verfügungsberechtigten Personen haben bei allen Unterschriften im Scheckverkehr das Siegel der Einbringungsstelle beizusetzen; auf die Siegel der Einbringungsstelle sind die Bestimmungen des § 68 Abs. 1 und 3 sinngemäß anzuwenden. Im übrigen gelten für den Postscheckverkehr der Einbringungsstelle die Bestimmungen des 5. Kapitels sinngemäß.
 
+## § 221
+<!-- {"label":"§ 221","id":"NOR12004066","since":"1953-01-01"} -->
+
+§ 221. Kostenvorschreibungsbuch.
+(1) Das Kostenvorschreibungsbuch wird nach GeoForm. Nr. 53 geführt.
+Es gliedert sich in drei Abteilungen:
+- a) für Gebühren und Kosten in Zivilrechtrechtsachen;
+- b) für Gebühren, Kosten, Verfallsbeträge und Haftungsbeträge im Strafverfahren und für Geldstrafen;
+- c) für Beträge, die zugunsten einer dritten Person oder Stelle einzuheben sind.
+(2) Die Eintragung geschieht unter fortlaufender Nummer, in jeder Abteilung jährlich mit 1 beginnend. In Spalte 2 sind sämtliche Zahlungspflichtige einzutragen; auf eine Solidarhaftung ist in Spalte 5 hinzuweisen. Dort sind auch die Kosten der Einbringung zu verzeichnen. In Spalte 3 sind das Gericht, die Geschäftszahl des Gerichtsaktes und das Datum des Zahlungsauftrages einzutragen.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR12004067","since":"1953-01-01"} -->
+
+§ 222. Tagesnachweisung, Verrechnung der eingezahlten Beträge.
+(1) Für die bei der Einbringungsstelle eingehenden Beträge ist für jeden Tag eine Tagesnachweisung nach GeoForm. Nr. 54 zu führen.
+(2) Geht ein im Kostenvorschreibungsbuch eingetragener Betrag bei der Einbringungsstelle ein, so trägt der Rechnungsführer (§ 223) die eingegangenen Beträge in die Spalten 1 bis 4 der Tagesnachweisung ein. Der mit der Führung des Kostenvorschreibungsbuches betraute Beamte bucht auf Grund der Tagesnachweisung die eingegangenen Beträge, soweit sie nicht Mehrzahlungen betreffen, entsprechend ihrer Zugehörigkeit zu einer der drei Abteilungen des Kostenvorschreibungsbuches in der Spalte jenes Monates, in welchem der Betrag eingeht, streicht, wenn der Gesamtbetrag eingegangen ist, die Post des Kostenvorschreibungsbuches ab (§ 367), setzt den gebuchten Betrag in die entsprechenden Spalten 5 bis 8 der Tagesnachweisung ein und stellt diese dem Rechnungsführer zur Eintragung in der Amtsrechnung zurück.
+(3) Wurde ein Betrag eingezahlt, der im Kostenvorschreibungsbuch nicht eingetragen ist oder wurde eine Mehrzahlung oder Doppelzahlung geleistet, so sind solche Beträge in Spalte 9 der Tagesnachweisung einzusetzen.
+(4) Ist hinsichtlich eines Betrages eine dritte Person oder Stelle empfangsberechtigt (§ 1 Z 7 GEG. 1948), so überweist der Rechnungsführer den eingezahlten Betrag, mit Ausnahme der Kosten der Einbringung und allfälliger Mehrzahlungen, an den Empfangsberechtigten (§ 216 Abs. 3). In diesem Falle ist die zurückbehaltene Ausfertigung des Zahlungsauftrages (§ 220 Abs. 3) der Tagesnachweisung anzuschließen und dient als Ausgabebeleg.
+
+## § 223
+<!-- {"label":"§ 223","id":"NOR12004068","since":"1953-01-01"} -->
+
+§ 223. Amtsrechnung und Geldbuch der Einbringungsstelle.
+(1) Über die Ein- und Ausgänge bei der Einbringungsstelle ist eine Amtsrechnung nach GeoForm. Nr. 59 und ein Geldbuch nach GeoForm. Nr. 55 von dem hiemit betrauten Beamten der Einbringungsstelle (Rechnungsführer) zu führen. Spalte 5 der Amtsrechnung enthält die Tagessummen der Spalten 5 bis 7, Spalte 8 die Tagessummen der Spalten 8 und 9 der Tagesnachweisung (§ 222). Die in Spalte 8 angeführten Beträge sind im Geldbuch nach den Posten der Tagesnachweisung getrennt einzutragen. In Spalte 6 der Amtsrechnung sind Rückzahlungen einzutragen, die infolge Berichtigung des Zahlungsauftrages (§ 230), Nachlaß von Gebühren und Kosten (§ 231) oder Anordnung des Kostenbeamten (§ 232) vorzunehmen sind. In Spalte 9 der Amtsrechnung sind Zahlungen an empfangsberechtigte Dritte und Rückzahlungen von zuviel oder irrig eingezahlten Beträgen zu buchen. Wenn es der Umfang der Auszahlungen erforderlich macht, können Ausgabenverzeichnisse geführt werden. In diesem Falle ist lediglich die Tagessumme dieser Verzeichnisse in den Spalten 6 und 9 der Amtsrechnung täglich einzutragen.
+(2) Erfolgt eine Mehr- oder Doppelzahlung, wurde ein Betrag irrtümlich eingezahlt oder ist ein Betrag auf ein anderes Konto der Justizverwaltung zu überweisen, so sind solche Beträge vom Rechnungsführer in ein Verzeichnis aufzunehmen und mindestens einmal im Monat dem Präsidenten des Oberlandesgerichtes oder dem von diesem damit betrauten Richter zur Entscheidung über die Rückzahlung vorzulegen.
+(3) Wurde jedoch ein Betrag eingezahlt, für den der Zahlungsgrund nicht feststeht, so hat der Rechnungsführer die erforderlichen Erhebungen zu pflegen. Sind solche Beträge zurückzuzahlen, so ist nach Abs. 2 vorzugehen.
+(4) Im übrigen sind für die Führung der Amtsrechnung und des Geldbuches die Bestimmungen des 4. Kapitels sinngemäß anzuwenden.
+
 ## § 225
 <!-- {"label":"§ 225","id":"NOR12004070","since":"1953-01-01"} -->
 
@@ -1482,11 +1602,28 @@ Die Einbringungsstelle hat den Antrag auf Einstellung (Einschränkung) der Exeku
 - f) auf Grund einer Löschungsverfügung des Kostenbeamten (§ 232).
 (2) Löschungen sind in Spalte 19 des Kostenvorschreibungsbuches einzutragen. Bei gänzlicher Löschung ist die betreffende Post abzustreichen.
 
+## § 228
+<!-- {"label":"§ 228","id":"NOR12004073","since":"1953-01-01"} -->
+
+§ 228. Rückständige Posten im Kostenvorschreibungsbuch.
+Alle am Ende des Jahres noch offenen Posten sind in Spalte 20 des Kostenvorschreibungsbuches einzutragen. Diese Rückstände sind im Kostenvorschreibungsbuch des neuen Jahres vor den neu einzutragenden Posten unter der Überschrift “Rückständige Posten” in der Reihenfolge der Jahrgänge und Postzahlen der früheren Kostenvorschreibungsbücher vollinhaltlich zu übertragen. Weitere Eintragungen bei den übertragenen Posten werden im neuen Kostenvorschreibungsbuch vorgenommen.
+
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12004074","since":"1953-01-01"} -->
 
 § 229. Akten der Einbringungsstelle.
 Alle Stücke, welche die gleiche Post des Kostenvorschreibungsbuches betreffen, sind unter dem Gattungszeichen KVB und der Bezeichnung des jeweiligen Abschnittes des Kostenvorschreibungsbuches zu einem Akt zu vereinigen. Das Aktenzeichen wird gebildet durch Hinzufügen der Postnummer des Kostenvorschreibungsbuches und der beiden letzten Ziffern des Jahres, zum Beispiel KVB-Ziv-10/1950. Den Parteien ist Einsicht in die Akten der Einbringungsstelle nicht gestattet.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR12004075","since":"1953-01-01"} -->
+
+§ 230. Berichtigung des Zahlungsauftrages.
+(1) Der Antrag des Zahlungspflichtigen auf Berichtigung des Zahlungsauftrages (§ 7 GEG 1948) ist bei der Einbringungsstelle einzubringen. Diese vermerkt auf dem Berichtigungsantrag unter Anführung des Aktenzeichens (§ 229) den im Kostenvorschreibungsbuch eingetragenen Betrag, die hierauf bereits geleisteten Zahlungen und das Datum der Zustellung des Zahlungsauftrages und übersendet den Berichtigungsantrag dem Gericht, von dem der Zahlungsauftrag stammt.
+(2) Hat der Kostenbeamte auf Grund des Berichtigungsantrages die Einbringung aufgeschoben (§ 7 Abs. 2 GEG. 1948), so hat er hievon die Einbringungsstelle sofort zu verständigen; sie hat diesen Umstand in Spalte 5 des Kostenvorschreibungsbuches zu vermerken und die Aufschiebung einer etwa bereits eingeleiteten Exekution zu veranlassen.
+(3) In der Entscheidung über den Berichtigungsantrag ist auch die allfällige Rückzahlung bereits eingezahlter Beträge (Abs. 1) anzuordnen. Die Entscheidung ist von der zuständigen Stelle (§ 7 Abs. 3 GEG. 1948) dem Zahlungspflichtigen, der Einbringungsstelle und dem Gericht zuzustellen.
+(4) Auf Grund der Entscheidung hat die Einbringungsstelle die erforderlichen Verfügungen zu treffen. Hat eine Zahlung zu entfallen oder wurde der Betrag herabgesetzt, so hat die Einbringungsstelle die betreffende Post im Kostenvorschreibungsbuch ganz oder teilweise zu löschen (§ 227 Abs. 1 lit. c). Eine bereits eingeleitete Exekution ist einzustellen oder einzuschränken (§ 226). Auf Grund der in der Entscheidung enthaltenen Anordnung (Abs. 3) sind bereits eingezahlte Beträge ganz oder teilweise zurückzuzahlen.
+(5) Ist auf Grund der Berichtigung ein höherer Betrag, als ursprünglich berechnet wurde, einzuheben, so hat der Kostenbeamte des Gerichtes für den Unterschiedsbetrag einen neuen Zahlungsauftrag auszufertigen.
+(6) Diese Bestimmungen sind bei Berichtigung durch den Revisor oder durch das Bundesministerium für Justiz sinngemäß anzuwenden.
 
 ## § 231
 <!-- {"label":"§ 231","id":"NOR12004076","since":"1953-01-01"} -->
@@ -1541,11 +1678,53 @@ Sonderbestimmungen für die Einbringung von Gebühren und Kosten des Strafverfah
 (3) Sind die Kosten des Strafverfahrens nicht als uneinbringlich erkannt worden, so hat der Richter die Höhe des Pauschalkostenbeitrages (§ 236) und die sonstigen Kosten zu bestimmen, deren Bemessung ihm obliegt.
 (4) Im übrigen gelten für die Einbringung der Gebühren und Kosten die Bestimmungen des 1. und 2. Kapitels mit folgender Ausnahme: Wurde im Verfahren vor dem Volksgericht der Vermögensverfall ausgesprochen (Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947 BGBl. Nr. 213, in der Fassung der II. Strafgesetznovelle 1947 BGBl. Nr. 243 und der Strafgesetznovelle 1950 BGBl. Nr. 89), so sind die bis zum Zeitpunkt der Urteilsfällung entstandenen Kosten des Strafverfahrens vom Volksgericht der Einbringungsstelle mit dem ausgefertigten Zahlungsauftrag bekanntzugeben und von dieser im Kostenvorschreibungsbuch einzutragen. Der Ausspruch über den Vermögensverfall ist im Zahlungsauftrag zu vermerken. Ausfertigungen des Zahlungsauftrages werden von der Einbringungsstelle an den Zahlungspflichtigen und an die Verwertungsstelle (Bundesministerium für Finanzen) zugestellt. Diese Zustellung gilt als Anmeldung der Forderung bei der Verwertungsstelle (§ 21 des oben genannten Verfassungsgesetzes). Können die Kosten auf diese Weise nicht hereingebracht werden oder handelt es sich um Kosten des Strafverfahrens im engeren Sinne oder des Strafvollzuges, die erst nach Urteilsfällung entstanden sind, so sind solche Kosten aus dem etwa später erworbenen Vermögen des Zahlungspflichtigen nach den Bestimmungen des 1. und 2. Kapitels einzubringen.
 
+## § 239
+<!-- {"label":"§ 239","id":"NOR12004084","since":"1953-01-01"} -->
+
+§ 239. Ersatz der durch die Beschlagnahme von Sachen verursachten
+Kosten.
+Im Strafverfahren sind die durch die Beschlagnahme von Sachen, insbesondere von Tieren, verursachten Kosten (§ 381 Abs. 1 Z 6 StPO.) von der zum Kostenersatz verpflichteten Partei nur dann besonders zu vergüten, wenn sie im einzelnen Fall den Betrag von 10 S übersteigen.
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR12004085","since":"1953-01-01"} -->
+
+§ 240. Ersätze für die Kosten der Verwahrungs- und Untersuchungshaft, einer von einem Gerichte verhängten Freiheitsstrafe oder Haft und für die Kosten der Unterbringung in einem Arbeitshaus.
+(1) Für die Kosten der Verwahrungs- und Untersuchungshaft (§ 381 Abs. 1 Z 7 und § 387 StPO.) sowie für die Kosten der Vollstreckung einer Freiheitsstrafe (§ 381 Abs. 1 Z 8 und § 388 StPO.) werden von Zeit zu Zeit vom Bundesministerium für Justiz Vergütungssätze festgesetzt und im Amtsblatt der österreichischen Justizverwaltung verlautbart. Diese Sätze gelten ohne Rücksicht darauf, ob die Haft im Gefangenhaus eines Gerichtes oder einer anderen Behörde, in einer Strafanstalt oder in einer Anstalt, die keine Bundesanstalt ist (§ 48 JGG.), vollzogen wird; wenn eine Haft auf Ersuchen einer anderen Behörde in einem gerichtlichen Gefangenhaus vollzogen wird, ist nach § 244 vorzugehen.
+(2) Die Vergütungssätze sind ohne Rücksicht auf die Art der Kost, die der Gefangene erhält (gewöhnliche Kost, Krankenkost, Kostzulagen) und ohne Rücksicht auf den Umstand, daß sich ein Gefangener die Kost selbst beschafft hat, anzuwenden. Für Krankheits- und Entbindungskosten ist kein besonderer Ersatz zu leisten.
+(3) Der Vergütungssatz für die Kosten der Verwahrungs- und Untersuchungshaft ist auch anzuwenden:
+- a) auf eine vorläufige Verwahrung durch die Sicherheitsbehörde wegen Verdachtes einer nach der Strafprozeßordnung zu verfolgenden strafbaren Handlung, soweit die Verwahrung nicht auf die Strafe angerechnet wird;
+- b) auf eine Arreststrafe (Haft), die als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung, betreffend die Behandlung der Winkelschreiber, RGBl. Nr. 114/1857, in der Fassung des Artikels IX des Bundesgesetzes BGBl. Nr. 26/1948, verhängt worden ist;
+- c) auf die Unterbringung in einem Arbeitshaus und auf die vorläufige Verwahrung des Unterzubringenden sofern die zum Unterhalt des Verurteilten verpflichteten Angehörigen zum Ersatz der Kosten herangezogen werden.
+(4) Der Vergütungssatz für die Kosten der Vollstreckung von Freiheitsstrafen ist auch anzuwenden:
+- a) auf die vorläufige Verwahrung durch die Sicherheitsbehörden, die gerichtliche Verwahrung und die Untersuchungshaft, soweit sie auf die Strafe angerechnet werden;
+- b) auf eine vorläufige Verwahrung nach § 9 oder § 18 des Gesetzes über die bedingte Verurteilung 1949 BGBl. Nr. 277;
+- c) auf eine Unterbringung in einem Arbeitshaus und auf eine vorläufige Verwahrung des Unterzubringenden, sofern der Verurteilte zum Ersatz der Kosten herangezogen wird.
+(5) Bei Bestimmung der Ersatzbeträge sind Zeiträume, die weniger als sechs Stunden betragen, unberücksichtigt zu lassen, größere Bruchteile eines Tages aber als ganze Tage zu rechnen. Geht eine nicht auf die Strafe angerechnete Verwahrungs- oder Untersuchungshaft unmittelbar in die Strafhaft über, so ist der Ersatzbetrag für den Tag, an dem die Strafhaft beginnt, nach dem für die Kosten der Vollstreckung von Freiheitsstrafen aufgestellten Satz zu bemessen.
+(6) Für die Berechnung der Ersatzbeträge sind, soweit nicht ausdrücklich etwas anderes bestimmt ist, ausschließlich die im Zeitpunkt ihrer gerichtlichen Bestimmung in Geltung stehenden Vergütungssätze maßgebend.
+(7) Die mit der Beförderung des Verurteilten in das Arbeitshaus verbundenen Kosten werden von Fall zu Fall festgestellt.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR12004087","since":"1953-01-01"} -->
+
+§ 242. Vorläufige Bestimmung der Kosten des Vollzuges von
+Freiheitsstrafen.
+(1) Besteht die Gefahr, daß die Einbringung der Kosten des Vollzuges von Freiheitsstrafen gefährdet würde, so können auch bereits vor Ablauf der im § 241 Abs. 2 angeführten Fristen sofort nach rechtskräftiger Beendigung des Strafverfahrens diese Kosten vorläufig bestimmt werden. Zu diesem Zwecke hat der Kostenbeamte unter Zugrundelegung der Dauer der Freiheitsstrafe, im Falle des § 12 Abs. 1 JGG. des Mindestmaßes der Freiheitsstrafe, und des Vergütungssatzes (§ 240) die voraussichtlich entstehenden Kosten vorläufig zu bestimmen. Der Zahlungsauftrag ist in diesem Falle als “vorläufiger Zahlungsauftrag” zu bezeichnen.
+(2) Auf das weitere Verfahren finden die Bestimmungen des 2. Kapitels Anwendung. Geht der Betrag ein, so hat die Einbringungsstelle hievon das Gericht zu verständigen.
+(3) Die Kosten sind in dem im § 241 Abs. 2 angegebenen Zeitpunkt endgültig zu bemessen; hiebei ist auf den “Vorläufigen Zahlungsauftrag” Bedacht zu nehmen. Im Zahlungsauftrag ist das ursprüngliche Aktenzeichen der Einbringungsstelle (§ 229) anzuführen.
+(4) Die Einbringungsstelle hat eine Eintragung im Kostenvorschreibungsbuch nur dann vorzunehmen, wenn auf Grund der endgültigen Bemessung eine Einhebung stattzufinden hat, wenn also der endgültig bemessene Betrag höher ist als der ursprünglich bemessene. In diesem Falle finden in Ansehung des Unterschiedes die Bestimmungen des 2. Kapitels über die Einbringung Anwendung.
+(5) Ist der endgültig bemessene Betrag gleich dem vorläufig bemessenen, so ist dem Zahlungspflichtigen ein vom Kostenbeamten ausgestellter Bescheid über die Verrechnung durch die Einbringungsstelle zuzustellen; § 7 Abs. 1 GEG. 1948 findet sinngemäß Anwendung. Das gleiche gilt, wenn der endgültig bemessene Betrag geringer ist als der vorläufig bemessene; in diesem Falle sind zuviel bezahlte Beträge auf Anweisung des Kostenbeamten zurückzuzahlen, allfällig notwendig gewordene Löschungen im Kostenvorschreibungsbuch durchzuführen.
+
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12004088","since":"1953-01-01"} -->
 
 **§ 243. Kosten der Vollziehung der von einem Gerichte verhängten Ordnungs-, Mutwillens- und Zwangsstrafen.**
 Die Kosten der Vollstreckung einer Arreststrafe (Haft), die von einem Gericht als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung, betreffend die Behandlung der Winkelschreiberei, RGBl. Nr. 114/1857, in der Fassung des Artikels IX des Bundesgesetzes BGBl. Nr. 26/1948, verhängt werden, sind von dem Gerichte, zu dem das Gefangenhaus gehört, nach dem für die Verwahrung- und Untersuchungshaft festgesetzten Vergütungssatz (§ 240 Abs. 3 lit. b) zu bestimmen. Für die Einbringung gelten die Bestimmungen des 2. Kapitels, sofern nicht die Kosten der Haft von einer Partei vorgeschossen wurden.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR12004089","since":"1953-01-01"} -->
+
+§ 244. Kosten der Anhaltung in einem gerichtlichen Gefangenhaus auf Ersuchen anderer Behörden als der Gerichte.
+Wird eine von einer anderen Behörde verhängte Arreststrafe oder Haft in einem gerichtlichen Gefangenhaus vollzogen, so hat das Gericht den Ersatzbetrag für die Kosten des Vollzuges nach dem für die Verwahrungs- und Untersuchungshaft festgesetzten Vergütungssatz zu berechnen (§ 240 Abs. 1) und dessen Einbringung im Sinne des 2. Kapitels zu veranlassen. Hievon ist abzusehen, wenn die Behörde dem Gerichte mitteilt, daß nach ihrem Dafürhalten der Bestrafte nicht in der Lage ist, die Kosten zu ersetzen oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Ersatz der Kosten im Sinne des § 391 StPO. für uneinbringlich erklärt. Ein Ersatz dieser Kosten durch die Behörde findet nicht statt.
 
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12004091","since":"1953-01-01"} -->
@@ -1557,6 +1736,25 @@ Amts- und Parteiengelder, Amtswirtschaft.
 (2) Die Auslagen der Gerichte sind in der Regel aus den ihnen zufließenden Einnahmen zu bestreiten; der Oberlandesgerichtspräsident bestimmt jedoch Höchstbeträge an Ausgabemitteln, die von den Gerichten nicht überschritten werden dürfen (§ 248).
 (3) Für die Gefangenhäuser bei den Gerichtshöfen werden diese Höchstbeträge vom Bundesministerium für Justiz bestimmt.
 (4) Wenn ein Gerichtshof und ein ihm unterstelltes Bezirksgericht in demselben Gebäude untergebracht sind, kann der Oberlandesgerichtspräsident verfügen, daß die für das Bezirksgericht erforderlichen Auslagen aus den Ausgabemitteln des Gerichtshofes zu bestreiten sind. In diesem Falle entfällt die Bestimmung der Ausgabemittel für das Bezirksgericht und eine Rechnungsführung des Bezirksgerichtes.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR12004092","since":"1953-01-01"} -->
+
+§ 247. Ausgaberecht.
+(1) Welche Ausgaben der Gerichtsvorsteher bewilligen darf und welche Ausgaben dem Oberlandesgerichtspräsidenten zur Bewilligung vorbehalten sind, ergibt sich aus dem vom Bundesministerium für Justiz erlassenen “Verrechnungsschema für die Gerichte und Buchhaltungen.
+(2) Der Oberlandesgerichtspräsident kann die Bewilligung von Ausgaben, die in den Wirkungskreis des Gerichtsvorstehers fallen, dauernd oder im einzelnen Falle sich selbst vorbehalten; er kann auch das ihm zustehende Recht zur Bewilligung von Ausgaben an den Gerichtsvorsteher übertragen.
+(3) Die Personalausgaben für den Sprengel des Oberlandesgerichtes Wien - soweit es sich um solche für die Bediensteten der Vollzugsanstalten handelt, für das ganze Bundesgebiet - werden durch das Zentralbesoldungsamt angewiesen.
+
+## § 248
+<!-- {"label":"§ 248","id":"NOR12004093","since":"1953-01-01"} -->
+
+§ 248. Ausgabemittel.
+(1) An Ausgabemitteln werden jedem Gericht in regelmäßigen Zeiträumen, die vom Oberlandesgerichtspräsidenten bestimmt werden, auf Grund einer “Bedarfsnachweisung” des Gerichtes bestimmte Beträge festgesetzt. Die Bedarfsnachweisung ist ohne Rücksicht auf die vorhandenen Zahlungsmittel aufzustellen. Sie hat eine Aufgliederung der voraussichtlichen Ausgaben nach dem Verrechnungsschema (§ 247 Abs. 1) zu enthalten. Zahlungsmittel werden vom Oberlandesgericht nur dann zugewiesen, wenn die Ausgaben nicht durch die Einnahmen des Gerichtes gedeckt werden können. In diesem Falle sind die benötigten Zahlungsmittel gesondert anzusprechen.
+(2) Der vom Oberlandesgerichtspräsidenten bewilligte Höchstbetrag (§ 246) darf ohne seine Genehmigung nicht überschritten werden, auch dann nicht, wenn Zahlungsmittel hiefür zur Verfügung stehen. Werden die für einen bestimmten Zeitraum (Abs. 1) vom Oberlandesgerichtspräsidenten festgesetzten Ausgabemittel nicht erschöpft, so darf der Restbetrag in einem späteren Zeitraum nicht ausgenützt werden.
+(3) Die Übertragung von Ausgabemitteln zwischen den einzelnen Verrechnungsposten, für die bestimmte Beträge zugewiesen sind, ist im allgemeinen zulässig. Dieses Übertragungsrecht kann durch Erlaß des Oberlandesgerichtspräsidenten beschränkt werden.
+(4) Zahlungsmittel werden in der Regel durch Gutschrift auf das Postsparkassenkonto des Gerichtes zugewiesen. Die Gebarung bei den Gerichten ist tunlichst bargeldlos zu führen.
+(5) Zur Verhinderung einer Überschreitung der Ausgabemittel haben die Gerichte ein “Verzeichnis der Haushaltsausgaben” zu führen. In diesem sind die vom Oberlandesgericht bestimmten Ausgabemittel und sämtliche Ausgaben, ohne Rücksicht auf die Einnahmen, getrennt nach den einzelnen Posten des Verrechnungsschemas (§ 247 Abs. 1), vor ihrer Auszahlung einzutragen.
+(6) Diese Eintragung ist von dem mit der Führung des Verzeichnisses betrauten Bediensteten auf der Zahlungsanweisung (§ 261) durch Angabe der laufenden Nummer des Ausgabenverzeichnisses und durch Anführung der Verrechnungspost des Verrechnungsschemas zu vermerken. Ohne diesen Vermerk darf aus Amtsgeldern nichts ausgezahlt werden.
 
 ## § 249
 <!-- {"label":"§ 249","id":"NOR12004094","since":"1953-01-01"} -->
@@ -1578,6 +1776,12 @@ Amts- und Parteiengelder, Amtswirtschaft.
 (2) Bis zum Betrage von 200 S können Auslagen, deren Bewilligung dem Oberlandesgerichtspräsidenten zukommt, bei Gefahr im Verzuge, und Reisegebührenvorschüsse im Falle ihrer Dringlichkeit, ohne Anrechnung auf die zugewiesenen Ausgabemittel vom Gerichte bezahlt werden.
 (3) Die bei Gewährung von Rechtshilfe für ein inländisches Gericht aus den Amtsgeldern zu bestreitenden Kosten hat das ersuchte Gericht zu tragen; sie sind dem ersuchenden Gerichte bekanntzugeben und von diesem einzubringen (§ 210); eine wechselseitige Vergütung derartiger Kosten, insbesondere auch von Kosten des Strafverfahrens und Strafvollzuges, findet zwischen inländischen Gerichten, ferner zwischen inländischen Gerichten einerseits, Strafanstalten, Bundesanstalten für Erziehungsbedürftige und Arbeitshäusern anderseits nicht statt.
 (4) Die bei Gewährung von Rechtshilfe für ein ausländisches Gericht entstehenden Kosten sind aus den Amtsgeldern des ersuchten Gerichtes zu bestreiten. Solche Beträge sind, soweit nicht abweichende Bestimmungen bestehen, dem ausländischen Gerichte mitzuteilen, wobei um deren Ersatz zu ersuchen ist.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR12004096","since":"1953-01-01"} -->
+
+§ 251. Gebarung bei den Gerichtshofgefängnissen und bei den bezirksgerichtlichen Gefängnissen an den Gerichtshoforten.
+Der Sachaufwand für die Gefängnisse bei den Gerichtshöfen wird, soweit er nicht unmittelbar vom Bundesministerium für Justiz getragen wird, aus den Ausgabemitteln des Gefangenhauses (§ 246 Abs. 3) bezahlt. Reichen die vorhandenen Zahlungsmittel zur Bestreitung der Auslagen im Rahmen der zugewiesenen Ausgabemittel nicht aus, so ergänzt sie das Bundesministerium für Justiz nach Bekanntgabe des voraussichtlichen Geldbedarfes durch die Gerichtshofpräsidenten durch Zuweisung der erforderlichen Zahlungsmittel. Aus den den Gerichtshöfen für den Gefangenhausbetrieb zugewiesenen Ausgabemitteln sind auch die gesamten Auslagen für die Gefangenen der Bezirksgerichte an den Gerichtshoforten und überdies die Kosten der Einrichtung der im Gerichtshofsprengel befindlichen Gefängnisse der ländlichen Bezirksgerichte zu bestreiten. Die mit dem Betrieb dieser Gefangenhäuser im Zusammenhang stehenden Einnahmen und Ausgaben sind nicht in der Amtsrechnung (§ 254), sondern nach den besonderen Bestimmungen bei den Gerichtshofgefängnissen zu verrechnen.
 
 ## § 252
 <!-- {"label":"§ 252","id":"NOR12004097","since":"1953-01-01"} -->
@@ -1615,6 +1819,15 @@ Beträge, deren Zahlungsgrund nicht feststeht, ferner Beträge, für die dritte 
 (6) Zwischen Gebarungen, die in barem, und Gebarungen, die auf dem Scheckkonto vollzogen werden, ist in der Amtsrechnung nicht zu unterscheiden; Ausgaben, die über das Scheckkonto erfolgen, sind in der Amtsrechnung mit dem Tage der Ausstellung des Schecks (der Überweisung) einzutragen. Überschüssige Barbeträge sind vom Rechnungsführer ohne neue Verbuchung auf das Postscheckkonto des Gerichtes einzuzahlen; dies ist im Kontoauszug ersichtlich zu machen. Postscheckguthaben, die den Bestand an Parteiengeldern und den voraussichtlichen Bedarf an Amtsgeldern für die beiden folgenden Monate übersteigen, sind bis zum 10. jedes Monats auf das Postscheckssubkonto des Oberlandesgerichtspräsidiums zu überweisen.
 (7) Der Rechnungsführer hat neben der Amtsrechnung eine Aufschreibung über die täglichen Einnahmen und Ausgaben in der Form eines mit Seitenzahlen versehenen Buches zu führen, aus der der Kassenbestand, insbesondere der Bestand an Bargeld, jederzeit festgestellt werden kann.
 
+## § 255
+<!-- {"label":"§ 255","id":"NOR12004100","since":"1953-01-01"} -->
+
+§ 255. Geldbuch.
+(1) Neben der Amtsrechnung führt der Rechnungsführer für Parteiengelder das Geldbuch nach GeoForm. Nr. 61.
+(2) Die einlangenden Beträge sind unter fortlaufenden, jährlich mit 1 beginnenden Postzahlen einzutragen. In den Spalten 4 und 9 ist die fortlaufende Nummer anzuführen unter welcher der Betrag in der Amtsrechnung gebucht ist.
+(3) Auszahlungen sind in den Spalten 7 bis 10 des Geldbuches unter derselben Postzahl wie der Empfang einzutragen. Wenn ein Betrag in Teilen an mehrere Personen zu überweisen ist, ist unter gegenseitiger Verweisung eine neue Geldbuchpost zu eröffnen. Nach gänzlicher Auszahlung einer Geldbuchpost ist die Post abzustreichen (§ 367). Nach Auszahlung nur eines Teilbetrages ist die Betragsangabe schräg durchzustreichen und durch Angabe des verbleibenden Betrages zu ersetzen.
+(4) Für die Vornahme von Ausbesserungen gilt § 254 Abs. 5 letzter Satz.
+
 ## § 256
 <!-- {"label":"§ 256","id":"NOR12004101","since":"1953-01-01"} -->
 
@@ -1637,6 +1850,13 @@ Beträge, deren Zahlungsgrund nicht feststeht, ferner Beträge, für die dritte 
 (3) Wenn eine Partei die Ausfolgung eines auf diese Weise eingezogenen Geldbetrages verlangt, hat das Gericht, wenn der Anspruch begründet und nicht verjährt ist, das Oberlandesgerichtspräsidium um Flüssigmachung des Betrages zu ersuchen.
 (4) Zu Beginn des neuen Jahres hat der Rechnungsführer alle seit mehr als zwölf Monaten offenen Geldbuchposten in das Geldbuch des nächsten Jahres vor den neu einzutragenden Posten vollinhaltlich zu übertragen.
 (5) Für den besonderen Abschnitt des Geldbuches (§ 256) gelten die Bestimmungen des Abs. 1 sinngemäß.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR12004103","since":"1953-01-01"} -->
+
+§ 258. Buchungsausweis.
+(1) Die Gerichte haben zur Amtsrechnung einen Buchungsausweis nach GeoForm. Nr. 63 in zweifacher Ausfertigung zu führen. Das Formblatt wird in Großformat für umfangreiche Amtsrechnungen und in Kleinformat hergestellt. Der Buchungsausweis ist monatlich abzuschließen und der Buchhaltung des Oberlandesgerichtes zugleich mit der Amtsrechnung vorzulegen (§ 266); die Durchschrift ist zurückzubehalten.
+(2) In dem Buchungsausweis sind die Einnahmen und Ausgaben der Amtsrechnung, mit Ausnahme der Parteiengelder, nach dem Verrechnungsschema (§ 247 Abs. 1) zu zergliedern. In Spalte 7 der Amtsrechnung ist auf die bezügliche Verrechnungspost des Buchungsausweises zu verweisen. Ist eine Einnahme- oder Ausgabepost im Vordruck des Buchungsausweises nicht vorgesehen, so geschieht die Eintragung in einer der nicht überschriebenen Spalten.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR12004104","since":"1953-01-01"} -->
@@ -1741,6 +1961,13 @@ Für einzelne Belege gilt folgendes:
 (6) Die Bestimmungen der §§ 254 Abs. 5 letzter Satz, 265 Abs. 2 und 3 gelten sinngemäß.
 (7) Gerichtskostenmarken, die bei der Übersendung oder bei Gericht unbrauchbar geworden sind, können bei der Einbringungsstelle unter Angabe des Grundes umgetauscht werden.
 
+## § 269
+<!-- {"label":"§ 269","id":"NOR12004114","since":"1953-01-01"} -->
+
+§ 269. Verwaltung der nach § 7 StPO. zu verwendenden Beträge.
+(1) Beträge, die an den Gerichtsvorsteher zur Verwendung zu dem im § 7 StPO. angegebenen Zwecke abgeführt worden sind (§ 234 Z 6), sind von ihm oder von dem Richter (Bediensteten), den er dazu bestellt hat, zu verwahren und zu verrechnen. Die Rechnung hat außer den Betragsspalten je eine Spalte für den Tag des Einlangens sowie für den Tag und die Art der Verwendung zu enthalten. Als Ausgabebeleg genügt die in die Rechnung selbst zu setzende Unterschrift des Empfängers, andere Rechnungsbelege sind bei der Rechnung aufzubewahren.
+(2) Über die Verwendung entscheidet bei den Bezirksgerichten der Gerichtsvorsteher, bei Gerichtshöfen der Präsident nach Anhörung des Leiters der Gefangenhausverwaltung oder, wo eine solche nicht bestellt ist, den mit der Aufsicht über das Gefangenhaus betrauten Richters; Bezirksgerichte, bei denen solche Strafgelder keine ihrer Zweckbestimmung entsprechende Verwendung finden, haben sie an den mit Strafsachen befaßten übergeordneten Gerichtshof I. Instanz abzuführen. Der Präsident des Gerichtshofes I. Instanz kann die zur Verfügung stehenden Beträge einem Sträflingsfürsorgeverein oder dem Unterstützungsfonds des Gefangenhauses zuwenden.
+
 ## § 270
 <!-- {"label":"§ 270","id":"NOR12004115","since":"1953-01-01"} -->
 
@@ -1752,6 +1979,33 @@ Für einzelne Belege gilt folgendes:
 (5) Der Rechnungsführer hat die Gesamtscheck(überweisungs)verzeichnisse, die Zahlungs- und Gutschriftsanweisung und die sonstigen Vordrucke des Postsparkassenamtes so zu verwahren, daß Mißbräuche ausgeschlossen sind.
 (6) Das Abhandenkommen eines Scheck- oder Überweisungsheftes oder einzelner Scheck- oder Überweisungsblätter ist sofort dem Postsparkassenamte, das Abhandenkommen eines Bestätigungsheftes des Rechnungsführers oder einzelner Blätter daraus dem Präsidenten des Oberlandesgerichtes anzuzeigen.
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR12004116","since":"1953-01-01"} -->
+
+§ 271. Materialverrechnung.
+(1) Jedes Gericht hat folgende Materialverrechnungen zu führen:
+- a) über den Bestand an Einrichtungs- und Gebrauchsgegenständen, deren Einzelwert 10 S übersteigt, mit Ausnahme der Einrichtungsgegenstände des Gefangenhauses;
+- b) über Kanzlei- und Reinigungsmaterial;
+- c) über Papier und Formblätter;
+- d) über Brennstoffe.
+Außer dem Verzeichnis über den Gesamtbestand an Einrichtungsgegenständen (lit. a) ist für jeden Raum ein eigenes Einrichtungsverzeichnis zu führen, das in dem betreffenden Raum anzuschlagen ist.
+(2) Die Materialien werden, gesondert nach Einrichtungs- und Gebrauchsgegenständen einerseits und Verbrauchsgegenständen anderseits, verrechnet. Innerhalb dieser Abteilungen ist die Eröffnung weiterer Unterabteilungen zulässig.
+(3) Als Eingänge werden gebucht:
+- a) der Rest aus einer früheren Materialabrechnung beziehungsweise Bestandsaufnahme;
+- b) die Neulieferung, und zwar sogleich bei der Lieferung, auch wenn sie zum sofortigen Verbrauch bestimmt sind. Als Beleg hiefür dienen:
+zu a) die frühere Materialabrechnung beziehungsweise
+Bestandsaufnahme;
+zu b) der Lieferschein oder eine Abschrift der Rechnung.
+(4) Als Ausgänge werden gebucht:
+- a) im Verzeichnis der Einrichtungsgegenstände jede Ausgabe oder Ausscheidung;
+- b) in den Verrechnungen der übrigen Gegenstände am Ende jeder Woche oder jedes Monats die Summe der verbrauchten oder ausgegebenen Materialien auf Grund der hiefür vorhandenen Belege.
+Als Belege dienen:
+zu a) die Empfangsbestätigung der belieferten Stelle oder die Ausscheidungsgenehmigung;
+zu b) die Empfangsbestätigung des Empfängers oder die Abschreibungsverfügung des Gerichtsvorstehers, wenn anläßlich des Abschlusses sich ein Abgang am vorhandenen Material ergibt.
+(5) Von den Materialverrechnungen werden abgeschlossen:
+- a) das Verzeichnis über die Einrichtungsgegenstände nur bei Übersiedlung des Gerichtes, bei einem Wechsel in der Person des Gerichtsvorstehers oder des Leiters der Geschäftsstelle oder bei besonderen Vorfällen, zum Beispiel bei einem Einbruch im Gerichtsgebäude;
+- b) alle übrigen Verzeichnisse anläßlich der Vornahme größerer Bestellungen, bei Überprüfungen, beim Wechsel der verwaltenden Person und am Jahresschluß.
+
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12004117","since":"1953-01-01"} -->
 
@@ -1759,6 +2013,45 @@ Für einzelne Belege gilt folgendes:
 (1) Der Bestand der Amtsbücherei ist nach Sachgruppen zu ordnen, etwa in Gesetz- und Verordnungsblätter, Gesetzesausgaben, Werke des Fachschrifttums, Entscheidungssammlungen, Zeitschriften, ausländisches Recht u. a. Hiebei sind die einzelnen Abteilungen bei Bedarf nach Rechtsgebieten weiter zu gliedern. Größere Büchereien sind nach wissenschaftlichen Grundsätzen einzurichten. Über jede Bücherei ist ein Bücherverzeichnis zu führen.
 (2) Die Aufsicht über die Bücherei ist, wenn sie nicht vom Gerichtsvorsteher selbst geführt wird, einem Richter zu übertragen.
 (3) Die Bücherei ist sorgfältig in Ordnung zu halten, die Bücherverzeichnisse sind fortlaufend zu ergänzen; über die Entlehnungen sind geeignete Vormerke zu führen.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR12004119","since":"1953-01-01"} -->
+
+§ 274. Besondere Vorschriften für den Scheckverkehr.
+(1) Für den Scheckverkehr der Gerichte gelten die von dem Postsparkassenamt für den allgegemeinen Verkehr festgesetzten Geschäftsbestimmungen, soweit nicht in den folgenden Absätzen Abweichendes verfügt ist.
+(2) Die zu den Scheckkonten der Gerichte auflaufenden Gebühren (Buchungsgebühr usw.) sowie die Kosten der von den Gerichten bezogenen Drucksorten werden nicht den Konten der Gerichte, sondern einem besonderen Konto der Hoheitsverwaltung angelastet.
+(3) Kassenschecks dürfen nur von den Gerichten in Wien und am Sitze von Außenzahlstellen des Österreichischen Postparkassenamtes (Fernscheckverkehr), und zwar nur in dringenden Ausnahmefällen mit Zustimmung des Gerichtsvorstehers oder des Richters ausgestellt werden; der Empfang eines Kassenschecks ist von der Partei auf dem Beleg für die Amtsrechnung zu bestätigen.
+(4) Sind für einen Empfänger mehrere Beträge bestimmt, so sind sie bei der Überweisung tunlichst zu vereinigen.
+(5) Wenn gleichzeitig fünf oder mehr Zahlungen zu leisten sind, die alle auf gleiche Art (alle durch Zahlungsanweisung oder alle durch Gutschrift auf andere- Scheckkonten) zu vollziehen sind, ist dies in der Regel durch Gesamtscheck oder Gesamtüberweisung zu bewirken. Dem Gesamtscheck (der Gesamtüberweisung) ist ein “Verzeichnis” und für jede Barzahlung eine “Zahlungsanweisung”, für jede Gutschrift eine “Gutschriftsanweisung” beizugeben. Dabei gilt für die Gerichte folgendes:
+- a) In den Verzeichnissen zu Zahlungsanweisungen ist der Zahlungsempfänger nur mit dem Familiennamen, sein Wohnort nur mit dem Bestimmungspostamt anzugeben;
+- b) in den Verzeichnissen zu Gutschriftsanweisungen ist außer dem Betrag und dem Familiennamen des Empfängers nur dessen Kontonummer anzuführen;
+- c) der Schillingbetrag ist hiebei derart zwischen Doppelquerstriche (=) zu setzen daß die Anfügung einer weiteren Betragsziffer oder eines Zahlwortes nicht möglich ist, ohne daß die Änderung sofort
+auffällt, zum Beispiel S = 123 = g 05 (auf Zahlungsanweisungen
+ist beizufügen = Hundertzwanzigdrei S =).
+(6) Hat der Zahlungsempfänger beim Postsparkassenamt ein Scheckkonto, so ist die Zahlung durch Überweisung auf dieses Konto zu bewirken, wenn nicht aus besonderen Gründen eine Barzahlung stattfinden muß. Zum Zwecke der Überweisung auf das Scheckkonto ist entweder die Kontonummer des Empfängers auf allen drei Teilen des Überweisungsvordruckes anzuführen oder es ist der Überweisung ein Erlagschein anzuschließen (Erlagscheinüberweisung). Zu diesem Zwecke sind die Empfänger zu veranlassen, dem Gericht Erlagscheine zu übergeben. Sind gleichzeitig mehrere Überweisungen unter Verwendung von Erlagscheinen zu bewirken, so sind sie in einer Erlagscheinüberweisung zusammenzufassen. In diesem Falle sind die einzelnen beigegebenen Erlagscheine unter Anführung von Kontonummer und Betrag auf der Rückseite der eigentlichen Überweisung aufzuzählen und die Beträge zusammenzurechnen. Von der Zusammenstellung auf der Rückseite der Erlagscheinüberweisung sind zwei Durchschriften anzufertigen; die eine ist als Beleg zum Scheckheft, die zweite zu den Rechnungsbelegen zu nehmen.
+(7) Bei Einzelschecks oder Einzelüberweisungen sind auf dem Abschnitt für den Empfänger durch Anführung von Geschäftszahlen oder entsprechenden Schlagwörtern die erforderlichen Angaben zu machen, um den Empfänger über Grund und Zweck der Überweisung zu unterrichten. Bei Gesamtschecks oder Gesamtüberweisungen (Abs. 5) sind diese Angaben auf die Abschnitte für Empfänger der Gutschrift- und Zahlungsanweisungen zu setzen. Bei Erlagscheinüberweisungen (Abs. 6) sind diese Angaben auf den Erlagscheinen anzubringen.
+(8) Bei den Postscheckkonten der Gerichte, die eine der Nummern 1.000 - 1.999 tragen, werden Stammeinlagen auf dem Konto nicht ausgewiesen; das Gericht kann daher über ein solches Konto restlos verfügen und hat eine Stammeinlage nicht zu verrechnen.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR12004120","since":"1953-01-01"} -->
+
+§ 275. Vormerkung über die Verwendung der Scheck(Überweisungs)blätter.
+(1) Der mit der Ausstellung der Schecks (Überweisungen) betraute Beamte hat auf den im Scheck(Überweisungs)heft zurückbleibenden Vormerkblättern den Tag der Anweisung, den Namen der Empfänger, die angewiesenen Beträge und die Postzahlen, unter denen sie in der Amtsrechnung eingetragen sind, vorzumerken. Wenn mit einem Einzelscheck (einer Einzelüberweisung) eine größere Anzahl von Beträgen an denselben Empfänger überwiesen wird, ist dem Scheck(Überweisungs)heft eine Zusammenstellung anzuschließen, die den Namen des Empfängers, die einzelnen Beträge und die Postzahlen der Amtsrechnung enthält, und in den Vormerkblättern auf diese Zusammenstellung zu verweisen. Eine Abschrift der Zusammenstellung ist den Rechnungsbelegen beizuschließen.
+(2) Von den Gesamtscheck(überweisungs)verzeichnissen (§ 274 Abs. 5) und von dem Verzeichnis mehrerer Erlagscheine auf der Rückseite von Erlagscheinüberweisungen (§ 274 Abs. 6) sind Durchschriften oder Abschriften herzustellen und beim Scheck(Überweisungs)heft zurückzubehalten. Auf diesen Durchschriften oder Abschriften sind die Postzahlen der Amtsrechnung ersichtlich zu machen.
+(3) Schecks (Überweisungen), die der Gerichtsvorsteher nicht selbst ausgestellt hat, sind nach ihrer Ausstellung, aber vor der Abtrennung aus dem Scheck(Überweisungs)heft dem Gerichtsvorsteher oder einem von ihm hiezu dauernd bestellten Richter oder Beamten zur Prüfung vorzulegen. Der prüfende Richter (Beamte) hat die Übereinstimmung der Vormerkungen mit dem Scheck (der Überweisung) hinsichtlich des Empfängers und der Höhe des Betrages festzustellen und durch sein Namenszeichen im Vormerkblatte zu bestätigen. Vor Beisetzung des Namenszeichens darf kein Scheck oder Überweisungsblatt aus dem Heft abgetrennt werden.
+(4) Wenn ein Gesamtscheck (eine Gesamtüberweisung) (§ 274 Abs. 5) ausgestellt wird, hat sich die Prüfung im Sinne des Abs. 3 auf die Übereinstimmung der dem Scheck (der Überweisung) beizugebenden Zahlungs- oder Gutschriftsanweisungen mit der beim Scheck(Überweisungs)heft zurückbleibenden Abschrift des Verzeichnisses zu erstrecken. Nach der Prüfung ist auch diese Abschrift mit dem Namenszeichen zu versehen. Im Falle einer Erlagscheinüberweisung (§ 254 Abs. 6) hat sich die Prüfung auch auf die Zusammenstellung und die zugehörigen Erlagscheine zu erstrecken.
+(5) Der Gerichtsvorsteher (der von ihm bestellte Richter oder Beamte), dem ein Scheck (eine Überweisung) zur Prüfung (Abs. 3) vorgelegt wird, hat sich durch Einsicht in das Vormerkblatt zu überzeugen, daß auch alle vorangehenden Schecks (Überweisungen) überprüft worden sind; er hat stichprobenweise zu prüfen, ob die Anweisungen des Schecks (der Überweisung) den hiezu ergangenen Aufträgen entsprechen. Zu diesem Zweck sind ihm mit den Schecks (Überweisungen) stets die bezüglichen Aufträge vorzulegen.
+(6) Der prüfende Richter oder Beamte hat die geprüften Schecks (Überweisungen) sowie die Zahlungs- und Gutschriftsanweisungen mit den in zweifacher Ausfertigung hergestellten Gesamtscheck(Überweisungs)verzeichnissen selbst in einem Umschlag zu verschließen und weiterzuleiten; an den Aussteller dürfen die Schecks (Überweisungen) sowie die Zahlungs- und Gutschriftanweisungen nicht mehr ausgehändigt werden.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR12004121","since":"1953-01-01"} -->
+
+§ 276. Behandlung der Kontoauszüge und ihrer Beilagen.
+(1) Die vom Postsparkassenamt einlangenden Kontoauszüge sind sogleich auf ihre Richtigkeit zu prüfen. Für diese Prüfung sind bezüglich des früheren Guthabens der letzte anerkannte Kontoauszug, bezüglich der Gutschriften die dem Kontoauszug beiliegenden Erlagscheine und Abschnitte der Schecks (Überweisungen), der Post-, Zahlungs-, und Gutschriftsanweisungen, endlich bezüglich der Auszahlungen die beiliegenden Lastschriftzettel, allenfalls Empfangscheine sowie die Vormerkungen im Scheck(Überweisungs)heft oder die beim Scheck(Überweisungs)heft zurückbehaltenen Verzeichnisabschriften (§ 275 Abs. 2) maßgebend.
+(2) Den im Kontoauszug enthaltenen Gut- und Lastschriften sind die Postnummern, unter denen die Eintragungen in der Amtsrechnung vorgenommen wurden, beizusetzen. Bei Lastschriften auf Grund von Gesamtschecks (Gesamtüberweisungen, sind die Postnummern im Gesamtscheck(überweisungs)verzeichnis (§ 274 Abs. 5), bei Zusammenfassung mehrerer Überweisungen unter Verwendung von Erlagscheinen im Verzeichnis der Erlagscheinüberweisungen (§ 275 Abs. 2) einzutragen.
+(3) Die in Abs. 1 und 2 angeführten Beilagen der Kontoauszüge einschließlich des Gesamtscheck(überweisungs)verzeichnisses sind den Rechnungsbelegen beizuheften. Die Kontoauszüge sind gesammelt der Amtsrechnung anzuschließen (§ 262 Abs. 2).
+(4) Die Mitteilungen, welche die Parteien auf die Erlagscheine, auf die Empfängerabschnitte der Schecks (Überweisungen) oder auf die Abschnitte der Post-, Zahlungs- und Gutschriftsanweisungen gesetzt haben, sind vom Rechnungsführer in seinen Bericht über den Erlag (§ 261 Abs. 1) aufzunehmen, nötigenfalls sind diese Mitteilungen dem Richter in Urschrift vorzulegen.
+(5) Die Vormerkblätter mit den Abschriften der Gesamtscheck(überweisungs)verzeichnisse (§ 275 Abs. 2), den Durchschriften der Verzeichnisse der Erlagscheinüberweisungen (§ 274 Abs. 6) und mit den Zusammenstellungen nach § 275 Abs. 1 sind vom Rechnungsführer durch zehn Jahre versperrt aufzubewahren.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12004122","since":"1953-01-01"} -->
@@ -1769,6 +2062,25 @@ Für einzelne Belege gilt folgendes:
 (1) Der Gerichtsvorsteher hat sich einmal monatlich zu einem vorher nicht bestimmten Zeitpunkt von der laufenden und richtigen Führung der Amtsrechnung, des Geldbuches und der Kostenmarkenrechnung sowie von der Richtigkeit der Gebarung zu überzeugen.
 (2) Außerdem hat er oder ein von ihm fallweise bestimmter Richter oder Beamter mindestens einmal im Jahr, bei den Gerichtshöfen und bei den Bezirksgerichten mit mehr als fünf Gerichtsabteilungen mindestens zweimal im Jahr zu vorher nicht bestimmten Zeitpunkten die Amtsrechnung, das Geldbuch und die Kostenmarkenrechnung unter Herstellung eines Abschlusses genau zu prüfen und die Bestände vollständig zu erheben.
 (3) Jährlich einmal hat der Revisor (§ 280) eine Prüfung zu einem vorher nicht bestimmten Zeitpunkt vorzunehmen.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12004123","since":"1953-01-01"} -->
+
+§ 278. Monatliche Prüfung.
+(1) Zunächst ist der Kassenbestand (Istbestand) derartig festzustellen, daß der Rechnungsführer vor dem Prüfer das vorhandene Bargeld abzählt; zu dem ermittelten Barbetrag ist vom Prüfer das Guthaben aus dem letzten Kontoauszug des Postsparkassenamtes hinzuzurechnen; von der Summe sind die aus der Amtsrechnung festzustellenden Beträge abzuziehen, die zur Zahlung aus dem Konto angewiesen, aber noch nicht vom Konto abgebucht sind.
+(2) Hierauf ist in der Amtsrechnung ein Prüfungsabschluß derart vorzunehmen, daß dem bei der letzten Prüfung festgestellten Bestand die Summe der seither eingetragenen Einnahmen zugezählt und hievon die Summe der seither eingetragenen Ausgaben abgezogen wird. Der Unterschied beider Summen ergibt den Betrag, der vorhanden sein soll (Sollbestand). Dieser Betrag muß dem nach Abs. 1 ermittelten Kassenbestand übereinstimmen. Der ermittelte Istbestand und Sollbestand sind in der Anmerkungsspalte der Amtsrechnung zu vermerken.
+(3) Dann sind die Posten des Geldbuches und des Buchungsausweises seit der letzten Prüfung durchzusehen. Hiebei ist zu prüfen, ob die Eintragungen über Parteiengelder im Geldbuch mit jenen in der Amtsrechnung übereinstimmen und ob die Eintragungen im Buchungsausweis jenen der Amtsrechnung, insbesondere den Hinweisen in Spalte 7, entsprechen. Bei den Einnahmen ist zu prüfen, ob sie laut Kontoauszug des Postsparkassenamtes und laut Amtsbestätigung (§ 259) richtig sind. Die durch das Postsparkassenamt bewirkten Ausgaben sind in gleicher Weise an Hand der Kontoauszüge, die Barauszahlungen an Hand der Empfangsbestätigungen zu prüfen. Bei Barerlägen auf das Postsparkassenkonto (§ 254 Abs. 6) ist festzustellen, ob der Betrag bereits in einem Kontoauszug des Postsparkassenamtes als Empfang ausgewiesen ist. Wenn der entsprechende Kontoauszug noch nicht vorliegt, ist diese Feststellung bei der nächsten Prüfung vorzunehmen.
+(4) Nunmehr ist stichprobenweise zu prüfen, ob die Eintragungen mit den allenfalls von der Buchhaltung des Oberlandesgerichtes beizuschaffenden Rechnungsbelegen übereinstimmen. In einzelnen Fällen sind die Posten mit den Gerichtsakten zu vergleichen.
+(5) Bei Überprüfung der Kostenmarkenrechnung ist der Bestand an vorhandenen Gerichtskostenmarken und Bargeld festzustellen (Istbestand). Sodann ist der Sollbestand zu ermitteln; hiezu ist von der Summe des Geldwertes der Gerichtskostenmarken die Summe der Verkaufserlöse abzuziehen, dies ergibt den verbleibenden Kostenmarkensollbestand; dann ist von der Summe der Verkaufserlöse die Summe der an den Rechnungsführer abgeführten Beträge abzuziehen; dies ergibt den Sollbestand an Bargeld. Hierauf ist an Hand der Eintragungen zu prüfen, ob die Einnahmen und Ausgaben durch die Belege gedeckt sind. Weiters ist die ordnungsgemäße und rechtzeitige Abfuhr der Kostenmarkenerlöse an den Rechnungsführer (§ 268 Abs. 3) zu prüfen. Schließlich hat sich der Prüfer von der ordnungsgemäßen Aufbewahrung der Gerichtskostenmarken zu überzeugen. Die richtige Errechnung der Verkaufsvergütung des privaten Kostenmarkenverkäufers ist an Hand der Amtsrechnung (§ 267 Abs. 4) zu prüfen.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR12004124","since":"1953-01-01"} -->
+
+§ 279. Jahres(Halbjahrs)prüfung.
+(1) Zunächst ist durch Prüfung der ziffernmäßigen Gebarung ein Abschluß herzustellen und sodann in gleicher Weise wie bei der monatlichen Nachschau (§ 278) eine stichprobenweise Prüfung vorzunehmen. Bei mindestens zehn aufeinanderfolgenden Posten der Amtsrechnung ist an der Hand der Rechnungsbelege oder der zugrunde liegenden Akten eine genaue, ins einzelne gehende Prüfung vorzunehmen. Dies ist bei den geprüften Posten durch Angabe des Tages der Prüfung und Beisetzung des Namenszeichens des Prüfers ersichtlich zu machen. Zur Herstellung eines Abschlusses sind sämtliche Einnahmen- und Ausgaben an Amts- und Parteiengeldern zusammenzurechnen und einander gegenüberzustellen. Das Ergebnis muß gleich sein dem Endguthaben im letzten Kontoauszug, vermehrt um die vorhandenen Barbeträge, abzüglich der Ausgaben, für die ein Kontoauszug noch nicht eingelangt ist.
+(2) Im Abschnitt des Geldbuches für die in § 257 Abs. 1 genannten Gegenstände ist die Buchung stichprobenweise so weit zu prüfen, daß ein verläßlicher Überblick über die Gesamtgebarung gewonnen werden kann; ferner ist festzustellen, ob die noch nicht verausgabten Gegenstände vorhanden und ordnungsgemäß verwahrt sind.
+(3) Über das Ergebnis der Prüfung ist ein Protokoll aufzunehmen.
+Dieses hat zu enthalten: die anwesenden Personen, die Dauer der Prüfung, den Zeitraum, auf den sich die Prüfung erstreckt, die Höhe des Kassenbestandes (Istbestand und Sollbestand), eine kurze Darstellung des Umfanges der Prüfung und die hiebei gemachten Bemerkungen. Dieses Protokoll ist vom Gerichtsvorsteher (dem Richter oder Beamten, der die Prüfung vorgenommen hat), vom Rechnungsführer und vom Kostenmarkenverwalter zu unterschreiben, dem Präsidenten des Oberlandesgerichtes unter Anschluß des Geldbuchabschlusses (§ 277 Abs. 2) zu übersenden und nach seinem Rücklangen bei den Justizverwaltungsakten zu verwahren. Der Oberlandesgerichtspräsident kann anordnen, daß die Einsendung des Protokolls bei einzelnen Gerichten durch bestimmte Zeit zu unterbleiben hat. Eine Abschrift des Protokolls ist vom Rechnungsführer zu verwahren. Anläßlich der nächsten Jahres(Halbjahrs)prüfung hat sich der Prüfer zu überzeugen, ob die Prüfungsbemerkungen einer Erledigung zugeführt wurden.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR12004125","since":"1953-01-01"} -->
@@ -2294,6 +2606,16 @@ Der Abschluß ist von den Beamten zu unterschreiben.
 (11) Die Bestimmungen des § 332 Abs. 8 sind sinngemäß anzuwenden.
 (12) Die Massen werden mit einem Massezeichen versehen, das sich aus dem Gattungszeichen HMB., der fortlaufenden Nummer des Hinterlegungsmassebuches, dem Jahr und der abgekürzten Bezeichnung des Gerichtes zusammensetzt, zum Beispiel HMB. 380/50, BG, Tulln.
 
+## § 335
+<!-- {"label":"§ 335","id":"NOR12004180","since":"1953-01-01"} -->
+
+§ 335. Hinterlegungsgeldbuch.
+(1) Geldbeträge, deren Zweck nicht sofort feststellbar ist oder die für die Dauer eines voraussichtlich kürzeren Verfahrens zu verwahren sind und zu keiner Masse gehören, zum Beispiel Sicherheitsleistungen, Kostenvorschüsse, gepfändete Geldbeträge, Verkaufserlöse, sind in das nach GeoForm. Nr. 74 zu führende Hinterlegungsgeldbuch einzutragen.
+(2) Die Eintragungen erfolgen unter fortlaufenden, jährlich mit “1” beginnenden Postzahlen. Auszahlungen sind auf Grund des Ausfolgeauftrages (§ 315) in der entsprechenden Monatsspalte unter derselben Postzahl wie die Empfänge einzutragen. Wenn ein Betrag in Teilen an mehrere Personen zu überweisen ist, so ist unter gegenseitiger Verweisung eine neue Post zu eröffnen. Nach gänzlicher Auszahlung einer Post ist dies abzustreichen (§ 367). Nach Auszahlung nur eines Teilbetrages ist die Betragsangabe schräg durchzustreichen und durch Angabe des verbleibenden Betrages zu ersetzen. Die Durchführung der Ausfolgung ist in Spalte 9 unter Anführung der Postzahl des Ausgabetagebuches ersichtlich zu machen.
+(3) Für die Vornahme von Ausbesserungen gilt § 332 Abs. 10 sinngemäß.
+(4) Das Hinterlegungsgeldbuch ist monatlich abzuschließen. Die Bestimmungen des § 334 Abs. 9 lit. a und Abs. 10 sowie des § 332 Abs. 7 und 8 sind sinngemäß anzuwenden.
+(5) Zu Beginn des neuen Jahres sind alle offenen Posten in das Hinterlegungsgeldbuch des nächsten Jahres vor den neu einzutragenden Posten vollinhaltlich zu übertragen. Ausgenommen sind alle seit mehr als zwei Jahren offenen Posten; diese sind in das Hinterlegungsmassebuch umzubuchen. Diese Umbuchung ist über das Einnahmetagebuch und Ausgabetagebuch durchzuführen und dem Verwahrschaftsgericht bekanntzugeben.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12004181","since":"1953-01-01"} -->
 
@@ -2352,6 +2674,56 @@ Im Fristenvormerk, der für mehrere Jahre anzulegen ist, sind alle einzuhaltende
 § 343. Überwachung.
 (1) Der Leiter der Verwahrungsabteilung oder der von ihm damit betraute Beamte hat die Tätigkeit der Verwahrungsbeamten ständig zu überwachen und sich von der richtigen Verwahrung der erlegten Wertstücke und der Vollständigkeit der Massen von Zeit zu Zeit zu überzeugen. Er hat auch die Vollständigkeit des Hinterlegungsmassebuches an Hand des Namenverzeichnisses zu überprüfen.
 (2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwaltungsabteilung und die bei ihr erliegenden Massen; ebenso hat der Revisor beim Oberlandesgericht (§ 280) eine solche Prüfung mindestens zweimal im Jahr vorzunehmen.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR12004189","since":"1953-01-01"} -->
+
+**7. Kapitel.**
+Heimfall unbehobener gerichtlicher Verwahrnisse.
+**Allgemeine Bestimmungen.**
+§ 344. (1) Verwahrnisse werden zugunsten des Bundesschatzes als heimfällig erklärt, wenn sie innerhalb von 30 Jahren nicht ausgefolgt werden. Die Frist beginnt für Verwahrnisse, die nach den bestehenden Vorschriften aus einem bestimmten Rechtsgrund, wie Sicherheitsleistungen, pflegschaftsbehördliche Obsorge, verwahrt bleiben müssen, mit dem Wegfall des Verwahrungsgrundes, sonst mit dem Tage des Erlages.
+(2) Die Bestimmungen über die Behandlung der Gegenstände, die mit strafbaren Handlungen zusammenhängen (§ 609), und über den Verfall der Haftkautionen (§§ 193, 401, 401a, 419 StPO.), bleiben unberührt. Wenn aber die nach der Strafprozeßordnung hinsichtlich dieser Beträge oder Gegenstände vorgesehenen Verfügungen unterbleiben und die Gegenstände oder ihr Erlös in gerichtlicher Verwahrung belassen werden, finden auch auf solche Erläge beim Zutreffen der sonstigen Voraussetzungen die Vorschriften über den Heimfall Anwendung.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12004190","since":"1953-01-01"} -->
+
+§ 345. (1) Die Verwahrungsabteilungen und das Postsparkassenamt haben von fünf zu fünf Jahren Verzeichnisse sämtlicher seit 30 Jahren - vom Erlagstag an gerechnet - bei ihnen erliegenden Verwahrnisse den zuständigen Gerichten behufs allfälliger Einleitung des Heimfallsverfahrens zu übersenden oder eine Fehlanzeige zu erstatten. Kommt dieses Verzeichnis oder die Fehlanzeige dem Gericht nicht bis längstens Ende September des betreffenden Jahres zu, so hat es die säumigen Stellen zur Berichterstattung aufzufordern. Die Fristen sind in Vormerkung zu halten.
+(2) In den Verzeichnissen, die nach den zur Verfügung über die Verwahrnisse berechtigten Gerichten getrennt anzulegen sind, sind die Bezeichnung der Masse, das Aktenzeichen der Verwahrungsabteilung und des Verwahrschaftsgerichtes, der Erlagstag, der Erleger und der Gegenstand des Erlages sowie nach Tunlichkeit dessen Wert anzugeben.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR12004191","since":"1953-01-01"} -->
+
+**Heimfallsverfahren.**
+§ 346. (1) Der Heimfall wird vom Verwahrschaftsgericht im Verfahren außer Streitsachen ausgesprochen. Das Verfahren ist von Amts wegen einzuleiten, wenn das Gericht zur Kenntnis von heimfallsreifen Verwahrnissen gelangt. Bei Gerichtshöfen entscheidet ein damit betrautes Mitglied des Gerichtes als Einzelrichter.
+(2) Das Verwahrschaftsgericht hat die Berechtigten durch ein an der Gerichts- und Gemeindetafel anzuschlagendes, bei Verwahrnissen im Werte über 400 S auch durch ein in die für amtliche Verlautbarungen dieses Gerichtes bestimmte Zeitung aufzunehmendes Edikt, aufzufordern, ihre Ansprüche auf Ausfolgung binnen sechs Monaten bei Gericht geltend zu machen. In einem Edikt können mehrere Massen zusammengefaßt werden. Sind Personen, von denen oder für die der Erlag gemacht wurde, bekannt, so ist ihnen die Ediktaufforderung zuzustellen. Die Kosten der Einschaltung sind von den Parteien und dem Bundesschatz nach Verhältnis der ihnen zukommenden Anteile an den Verwahrnissen zu tragen. Die von den Parteien zu ersetzenden Einschaltungskosten werden vom Bund vorschußweise entrichtet und sind durch Abzug von dem den Parteien zukommenden Anteil der Verwahrnisse oder nach den Bestimmungen des GEG. 1948 und der §§ 209 ff. einzubringen.
+(3) Sollen Verwahrnisse der Partei ausgefolgt werden, so ist vor der Entscheidung des Gerichtes der Finanzprokuratur Gelegenheit zur Äußerung zu geben.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12004192","since":"1953-01-01"} -->
+
+§ 347. (1) Der Beschluß, womit der Heimfall ausgesprochen wird, ist der Verwahrungsabteilung (dem Postsparkassenamt), der örtlich zuständigen Finanzlandesdirektion, den Personen, die einen Anspruch auf das Verwahrnis erhoben haben und, wo die Verwahrnisse zum Teil dem Bund, zum Teil einer Partei zugesprochen wurden, auch der Finanzprokuratur zuzustellen, sofern sie nicht darauf verzichtet hat. Eine weitere Ausfertigung ist zu den Akten des Verwahrschaftsgerichtes zu nehmen.
+(2) Gegen diesen Beschluß stehen den Beteiligten die nach dem Verfahren außer Streitsachen zulässigen Rechtsmittel zu.
+(3) Die heimfällig erklärten Verwahrnisse sind nach Rechtskraft des Beschlusses von der Verwahrungsabteilung (dem Postsparkassenamt) der zuständigen Finanzlandesdirektion zu übersenden (überweisen).
+
+## § 348
+<!-- {"label":"§ 348","id":"NOR12004193","since":"1953-01-01"} -->
+
+**8. Kapitel.**
+Geringwertige gerichtliche Verwahrnisse.
+§ 348. Allgemeine Bestimmungen.
+(1) Bei den Verwahrungsabteilungen erliegende Geldbeträge, die während des letzten Jahres 20 S nicht überstiegen haben, sind am Schlusse des Jahres vom Verwahrschaftsgericht zum Bundesschatz einzuziehen. Bei Sicherstellungen sowie Erlägen nach § 1425 ABGB. beginnt diese Frist erst mit Wegfall des Verwahrungsgrundes. § 344 Abs. 2 ist anzuwenden.
+(2) Die Verwahrungsabteilungen haben alljährlich Verzeichnisse dieser geringwertigen Gelderläge anzulegen und dem Verwahrschaftsgericht zu übersenden. In diesen Verzeichnissen sind die Bezeichnung der Masse, das Aktenzeichen der Verwahrungsabteilung und des Verwahrschaftsgerichtes, der Erlagstag und die Höhe des Betrages anzugeben.
+(3) Gehört der Betrag zu einer Masse, in der noch andere Verwahrnisse erliegen, so finden die Bestimmungen der Abs. 1 und 2 keine Anwendung.
+
+## § 349
+<!-- {"label":"§ 349","id":"NOR12004194","since":"1953-01-01"} -->
+
+§ 349. Verfahren.
+(1) Über die Einziehung entscheidet das Verwahrschaftsgericht im Verfahren außer Streitsachen, und zwar auch beim Gerichtshof durch Einzelrichter. Über alle in das Verzeichnis aufgenommenen Erläge ist vom Gericht tunlichst gemeinsam Beschluß zu fassen. Er hat ohne Beteiligung der Parteien auf Grund der Aktenlage zu ergeben. Der Zustellung einer schriftlichen Ausfertigung an die Berechtigten bedarf es nicht. Eine Aufforderung der Parteien zur Behebung findet vor der Einziehung nicht statt, doch sollen die Beteiligten nach Möglichkeit bei sich ergebender Gelegenheit auf die bevorstehende Einziehung aufmerksam gemacht werden. Ist eine größere Anzahl geringwertiger Erläge einzuziehen, so kann hievon auch durch einen Anschlag an der Gerichtstafel und an der Gemeindetafel aufmerksam gemacht werden.
+(2) Einem begründet erkannten Antrag auf Ausfolgung ist bis zum Ausspruch über die Einziehung stattzugeben.
+(3) Der Einziehungsbeschluß ist der Verwahrungsabteilung und der örtlich zuständigen Finanzlandesdirektion zuzustellen.
+(4) Die eingezogenen Beträge sind von der Verwahrungsabteilung der zuständigen Finanzlandesdirektion zu überweisen.
+(5) Dem Berechtigten steht binnen zehn Jahren nach der Einziehung ein Anspruch auf Auszahlung des Geldbetrages gegen den Bundesschatz zu. Der Anspruchswerber hat den Bund im Wege der Finanzlandesdirektion zunächst zur freiwilligen Anerkennung des erhobenen Anspruches aufzufordern. Kommt dem Anspruchswerber die Erklärung über sein Begehren nicht binnen drei Monaten zu oder wird der Ersatz ganz oder teilweise verweigert, so kann er den Anspruch durch Klage gegen den Bund geltend machen.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR12004195","since":"1953-01-01"} -->
@@ -2742,6 +3114,31 @@ Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht
 (1) Exekutionsanträge, die nicht beim Exekutionsgericht eingebracht werden, sind als Fortsetzung der Rechtsache zu behandeln, die zum Exekutionstitel geführt hat, oder wenn das nicht möglich ist, ins Nc-Register (Anm.: jetzt: ADV-N-Register) einzutragen.
 (2) Anträge auf zwangsweise Räumung von unbeweglichen und diesen gleichzuhaltenden Sachen und der Vollzug solcher Exekutionen sind, falls der Titel vom Exekutionsgericht stammt, aktenmäßig als Fortsetzung des Verfahrens, in dem der Exekutionstitel entstanden ist, zu behandeln.
 (3) Ersuchen eines Exekutionsgerichtes um die Vornahme einzelner Exekutionshandlungen gehören ins Hc-Register (Anm.: jetzt: ADV-N-Register).
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12004240","since":"1953-01-01"} -->
+
+§ 395. Abschnitte des E-Registers.
+(1) Wo es zweckmäßig erscheint, ist für Zwangsverwaltungen und Zwangsversteigerungen unbeweglicher Sachen im E-Register ein eigener Abschnitt vorzubehalten. In diesen Abschnitt sind auch die in Spalte 10 durch ein Zw hervorgehobenen Zwangsverwertungsverfahren (§ 396 Z 6) zu übertragen; dabei ist die frühere Eintragung in der ersten Spalte des Registers mit Farbstift schräg durchzustreichen. Es kann jedoch auch für die Exekutionen in Rechte der in den §§ 334 ff. EO. bezeichneten Art ein weiterer eigener Abschnitt im E-Register vorbehalten werden, in den sogleich alle derartigen Exekutionen einzutragen sind.
+(2) In den Fällen des Abs. 1 ist nach § 393 Abs. 4 vorzugehen.
+
+## § 396
+<!-- {"label":"§ 396","id":"NOR12004241","since":"1953-01-01"} -->
+
+§ 396. Eintragungen im E-Register.
+- 1. In Spalte 3 und 4 ist auch der zu vollstreckende (zu sichernde) Anspruch anzugeben.
+- 2. In den Spalten 5 bis 11 ist der Tag des Bewilligungsbeschlusses anzugeben. Wird ein beim Exekutionsgericht gestellter Exekutionsantrag in I. Instanz abgelehnt, so ist nach § 386 Z 5 vorzugehen. Werden mehrere Exekutionsmittel beantragt, so ist jede in Betracht kommende Spalte auszufüllen. Dabei sind fortlaufende Buchstaben zu gebrauchen, auf die in Spalte 14 und in der Bemerkungsspalte Bezug zu nehmen ist.
+- 3. Wird Exekution zur Sicherstellung bewilligt (oder abgelehnt), so ist der Tagsangabe in den Spalten 5 bis 10 (dem waagrechten Strich) mit Farbstift ein “Si” voranzusetzen, das abgestrichen wird, wenn die Exekution in eine solche zur Hereinbringung übergeht. Wird die sicherungsweise Exekution in eine solche zur Hereinbringung umgewandelt, so ist sie nicht neu einzutragen.
+- 4. In Spalte 7 sind unter Voranstellung der Buchstaben Sch, VT, MV die Tage der Schätzungsvornahme, des Versteigerungstermines und des Meistbotverteilungsbeschlusses anzugeben.
+- 5. In Spalte 8 ist der Vollzug einer Pfändung durch die Buchstaben Pf, bei Nachpfändungen (§ 257 EO.) durch das Aktenzeichen des Pfändungsprotokolles ersichtlich zu machen.
+- 6. Wird die Zwangsverwaltung oder Verpachtung eines Rechtes bewilligt (§§ 334 ff. EO.), so sind außer dem Tage des Beschlusses in Spalte 10 die Buchstaben Zw einzutragen.
+- 7. In Spalte 12 ist der Tag einzutragen, an dem der Vollzugsauftrag mangels rechtzeitiger Anmeldung (§ 552) zurückgelegt wird.
+- 8. In Spalte 13 ist der Tag einzutragen, an dem ein Fahrnisverkaufsverfahren nach §§ 200 Z 3, 282 EO. eingestellt wird.
+- 9. Spalte 14 ist auszufüllen, wenn eine der in Spalte 5 bis 11 eingetragenen Exekutionsarten ganz eingestellt wird. Eine teilweise Einstellung (Einschränkung) der Exekution ist nicht einzutragen. Wird ein Zwangsversteigerungsverfahren nach § 200 Z 3 EO. eingestellt, so ist der Tag der Einstellung in Spalte 14 einzutragen und in der Bemerkungsspalte zu vermerken “§ 200 Z 3”.
+- 10. In der Bemerkungsspalte ist folgendes einzutragen:
+  - a) Werden einzelne Exekutionshandlungen oder wird der gesamte Exekutionsvollzug einem anderen Gericht übertragen (§§ 21, 22 EO.), so ist dies in gekürzter Form anzumerken.
+  - b) Wenn eine Pfändung nicht vorgenommen wird, weil gezahlt oder nichts pfändbares vorgefunden wird oder der Verpflichtete nicht auffindbar ist, ist in der Bemerkungsspalte Zl oder 0 (eine Null) oder n. a. einzusetzen. Ferner ist hier die Anordnung eines Verkaufstermines durch V und die Tagsangabe sowie die Aufschiebung oder Unterbrechung der Exekution durch Anführung der Gesetzesstelle (zum Beispiel § 42 Z 2 EO.) zu vermerken.
+  - c) Über die Anmerkung des Beitrittes siehe § 402.
 
 ## § 397
 <!-- {"label":"§ 397","id":"NOR12004242","since":"1953-01-01"} -->
@@ -3330,6 +3727,14 @@ Strafsachen.
 (3) Das Hv-Register ist in den Geschäftsabteilungen der Vorsitzenden und der Einzelrichter im vereinfachten Verfahren nach GeoForm. Nr. 118 zu führen. In das Hv-Register des Vorsitzenden sind die Strafsachen einzutragen, in denen eine Anklageschrift oder ein Anklagebeschluß nach § 48 Z 2 oder § 114 Abs. 4 StPO. vorliegt, in das Hv-Register des Einzelrichters die Strafsachen, in denen ein Strafantrag im vereinfachten Verfahren eingebracht worden ist, und zwar in beiden Fällen auch dann, wenn der Präsident des Gerichtshofes angeordnet hat, daß die Hauptverhandlung im Sprengel eines außerhalb des Gerichtshofsitzes gelegenen Bezirksgerichtes abgehalten wird, und ein Richter des Bezirksgerichtes die Hauptverhandlung als Vorsitzender oder als Einzelrichter durchzuführen hat, in das Hv-Register des Vorsitzenden ferner die Strafsachen, in welchen der Ankläger den Antrag eingebracht hat, den Verfall von Gegenständen in einem selbständigen Verfahren auf Grund mündlicher Verhandlung auszusprechen. In Spalte 1 des Hv-Registers des Vorsitzenden sind Geschwornengerichtsfälle durch ein farbiges Schw zu kennzeichnen.
 (4) Außerdem wird für Rechtshilfesachen ein Hs-, für sonstige Angelegenheiten ein Ns-Register geführt.
 
+## § 483
+<!-- {"label":"§ 483","id":"NOR12004328","since":"1953-01-01"} -->
+
+§ 483. Aktenzeichen bei den Gerichtshöfen I. Instanz.
+(1) Für die Bildung des Aktenzeichens ist bei den in das Vr-Register eingetragenen Strafsachen ausschließlich die Zahl des Vr-Registers maßgebend. Bei Abgabe der Akten aus einer Gerichtsabteilung an eine andere wird die Zahl der Gerichtsabteilung im Aktenzeichen gewechselt. Die Postzahl, unter der eine Sache ins Ur- oder ins Hv-Register eingetragen ist, ist zur Erleichterung der Auffindung des Aktes auf dem Umschlag oder Deckel des Aktes anzuführen.
+(2) Wird eine Vr-Sache von einer Gerichtsabteilung an eine andere abgegeben oder wird eine Vr-Sache mit einer anderen vereinigt, so hat die Geschäftsabteilung, in der die Sache bisher geführt wurde, hievon sofort die Einlaufstelle mit einem Dienstzettel zu benachrichtigen, der alle an einem Tag eingetretenen Änderungen enthält und in der ersten Amtsstunde des folgenden Werktages in der Einlaufstelle eingelangt sein muß. Diese hat in Spalte 4 des Vr-Registers die neue Gerichtsabteilung, bei Vereinigung in der Bemerkungsspalte, das Aktenzeichen der führenden Sache anzumerken.
+(3) Ebenso ist der Einlaufstelle zur Neueintragung mitzuteilen, wenn eine Sache wegen Fortsetzung in einem späteren als dem Anfallsjahre (§ 485 Abs. 2), wegen Wiederaufnahme (§ 499) u. dgl. neu einzutragen ist.
+
 ## § 484
 <!-- {"label":"§ 484","id":"NOR12004329","since":"1953-01-01"} -->
 
@@ -3357,6 +3762,16 @@ J einzutragen.
 - 5. die Abbrechung eines noch nicht rechtskräftig erledigten Verfahrens nach §§ 412, 422, 452 Z 2 StPO.;
 - 6. die Ausscheidung eines Teiles des Verfahrens, jedoch nur, wenn für die ausgeschiedene Sache ein eigener Akt angelegt wird (§ 498), wenn sie daher im Register neu eingetragen wird, zum Beispiel “b ausgeschieden, siehe 3 U 312/50”. Wenn die ausgeschiedene Sache sogleich an ein anderes Gericht abgetreten oder eingestellt oder abgebrochen wird, ist als Teilerledigung nicht die Ausscheidung, sondern nur diese Abtretung oder Einstellung oder Abbrechung einzutragen, zum Beispiel “zu b § 452 Z 2 StPO.”.
 (2) Wird eine Sache, die wegen Erledigung nach Abs. 1 Z 5 im Register abgestrichen ist, noch im Laufe des Anfallsjahres fortgesetzt, so ist der Abstrich und die Eintragung, betreffend die Erledigung anderer Art, zu tilgen (§ 367 Abs. 5). Das Abstreichen aus diesem Grunde kann auch bis zum Ende des Jahres hinausgeschoben werden. Wird eine solche Sache in einem späteren Jahre fortgesetzt, so ist sie, und zwar beim Gerichtshof auch im Vr-Register, neu einzutragen.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR12004331","since":"1953-01-01"} -->
+
+§ 486. Besondere Bestimmungen für das Z-Register.
+(1) Strafsachen, deren Führung dem Bezirksgerichte von der Ratskammer übertragen wurde, sind in der Bemerkungsspalte durch den Vermerk “§ 12” kenntlich zu machen.
+(2) Im Z-Register sind die Erledigungen in der Bemerkungsspalte einzutragen. Als Erledigung kommt außer den Fällen des § 485 in Betracht:
+- a) wenn die Sache aus dem Z-Register in das U-Register übertragen wird, wenn der Staatsanwalt bekanntgibt, daß er beim Gerichtshof eine Anklageschrift oder einen Strafantrag im vereinfachten Verfahren eingebracht oder den Antrag auf Einleitung der Voruntersuchung gestellt hat und die Führung der Voruntersuchung nicht gleichzeitig dem Bezirksgerichte übertragen wird;
+- b) überdies in den mit “§ 12” kenntlich gemachten Fällen, wenn die Ratskammer die dem Bezirksgerichte übertragene Voruntersuchung wieder an sich zieht oder wenn der Akt nach Einbringung der Anklageschrift oder des Strafantrages im vereinfachten Verfahren dem Gerichtshofe übermittelt wird.
+(3) Die Z-Sachen sind abzustreichen, sobald sie nach der Eintragung in der Bemerkungsspalte als erledigt anzusehen sind. Wird eine Sache, die im Z-Register bereits abgestrichen ist, dem Bezirksgerichte von der Ratskammer übertragen (§ 12 StPO.), so ist, falls es noch im Anfallsjahre geschieht, der Abstrich im Register zu tilgen (§ 367 Abs. 5), andernfalls ist die Sache in das Register neu einzutragen.
 
 ## § 487
 <!-- {"label":"§ 487","id":"NOR12004332","since":"1953-01-01"} -->
@@ -3935,6 +4350,14 @@ Abt. 10, am...............19....
 (6) In dem Verfahren über Klagen zur Geltendmachung wechselmäßiger Ansprüche oder von Rückgriffsansprüchen aus einem Scheck ist im Abdruck der Stampiglie für das Versäumungsurteil oder im Vordruck des ZPForm. Nr. 85 die Leistungsfrist in drei Tage die Frist zur Berufung in der Rechtsmittelbelehrung (ZPForm. Nr. 85 und 85 a) in acht Tage richtigzustellen.
 (7) Will der Kläger das Urteil in einem Staate vollstrecken lassen, der eine den gekürzten Ausfertigungen im Sinne des § 417 Abs. 4 ZPO. und des § 79 Abs. 5 GOG. entsprechende Einrichtung nicht kennt, so kann er eine Ausfertigung des Versäumungsurteiles mit Gründen begehren. Das Gericht hat in diesem Falle die für den Kläger bestimmte Ausfertigung unter verwendung oder nach dem Muster des ZPForm. Nr. 85 b herzustellen.
 
+## § 543
+<!-- {"label":"§ 543","id":"NOR12004388","since":"1953-01-01"} -->
+
+§ 543. Urteilsvermerk in Bagatellsachen.
+(1) Wenn in Bagatellsachen beide Parteien bei der Verkündung des Urteils anwesend waren und keine Urteilsausfertigung verlangt haben, kann die Urschrift des Urteils durch einen Urteilsvermerk ersetzt werden (§ 452 ZPO.). Er ist im Anschluß an das Verhandlungsprotokoll herzustellen; er hat den Urteilsspruch sowie in Schlagworten die wesentlichen Entscheidungsgründe zu enthalten und muß insbesondere die Tatsachen, worauf sich der Anspruch oder das festgestellte Rechtsverhältnis gründet sowie die einen Gegenanspruch begründenden Einwendungen erkennen lassen.
+(2) Der Urteilsvermerk trägt eine besondere Ordnungsnummer und ist bloß vom Richter zu unterschreiben.
+(3) Wenn nachträglich eine Urteilsausfertigung begehrt wird, ist sie von der Geschäftsstelle auf Grund des Vermerkes herzustellen. Die Ausfertigung hat in diesem Falle nur die im § 417 Abs. 1 Z 1 bis 3 ZPO. bezeichneten Angaben und statt der Begründung die Feststellung zu enthalten, daß die Ausfertigung dem nach § 452 ZPO. verfaßten Urteilsvermerk entspricht.
+
 ## § 545
 <!-- {"label":"§ 545","id":"NOR12004390","since":"1953-01-01"} -->
 
@@ -3979,6 +4402,40 @@ Durchführungsvorschriften zur Exekutionsordnung.
 (3) Ist das Exekutionsgericht einstweilen noch nicht bekannt, so sind die in Abs. 2 genannten Geschäftsstücke dem betreibenden Gläubiger zu übergeben.
 (4) Ist das Gericht, von dem der Titel stammt, ganz oder teilweise auch zum Vollzuge der Exekution berufen, so ist der Exekutionsantrag in der Regel (§ 18 Z 3) vom Exekutionsrichter zu erledigen. Hiezu ist ihm der Akt, in dem der Exekutionstitel erwachsen ist, vorzulegen. Erforderlichenfalls kann der Gerichtsvorsteher verfügen, daß der Richter, der mit dem Vorakte befaßt war, die Vollstreckbarkeit des Exekutionstitels zu bestätigen oder die Exekution zu bewilligen hat.
 
+## § 550
+<!-- {"label":"§ 550","id":"NOR12004395","since":"1953-01-01"} -->
+
+§ 550. Zustellung der Exekutionsbewilligung.
+(1) Die Exekutionsbewilligungen einschließlich der Zahlungs- und Leistungsverbote (§§ 294, 325, 331 EO.) sind den Parteien und sonstigen Beteiligten (Drittschuldnern) grundsätzlich durch das Exekutionsgericht zuzustellen. Die hiezu erforderlichen Ausfertigungen hat das Bewilligungsgericht herzustellen. Wenn einzelne Ausfertigungen fehlen, können sie durch amtliche Abschriften ersetzt werden, die das Exekutionsgericht herstellt.
+(2) Der Oberlandesgerichtspräsident kann anordnen, daß einzelne Gerichte bei Bewilligung der Exekution auf bewegliche Sachen auch den für die Zustellung der Exekutionsbewilligung an den betreibenden Gläubiger erforderlichen Rückscheinumschlag herstellen, wenn ein bestimmtes Gericht Exekutionsgericht ist. In diesem Falle hat das Exekutionsgericht den anderen Gerichten einen entsprechenden Vorrat seiner Briefumschläge zur Verfügung zu stellen.
+
+## § 553
+<!-- {"label":"§ 553","id":"NOR12004398","since":"1953-01-01"} -->
+
+§ 553. Die Ausführung von Vollzugsaufträgen.
+(1) Die Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) haben die ihnen zugeteilten Aufträge ohne Verzug und womöglich nach der Reihenfolge ihrer Zuteilung zu vollziehen, soweit sich nicht aus den Bestimmungen der §§ 42 Abs. 2, 72 Abs. 1 der Reisegebührenvorschrift und der Zehr- und Ganggelderverordnung Ausnahmen ergeben.
+(2) Der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) darf, soweit es sich nicht um eine zwangsweise Räumung handelt (§ 569 Abs. 1), den Verpflichteten weder von der bevorstehenden Amtshandlung benachrichtigen noch in anderer Art veranlassen, daß er von ihr Kenntnis erhält. Vor Beginn der Amtshandlung hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) den Verpflichteten oder, wenn er ihn nicht antrifft, dessen Angehörige oder Bedienstete zur freiwilligen Leistung aufzufordern. Er hat dem Verpflichteten, wenn dieser seine Verbindlichkeit erfüllt, die Urkunden, Geldsummen oder sonstigen Sachen einzuhändigen, die ihm vom betreibenden Gläubiger zu diesem Zwecke übergeben wurden (§ 25 EO.).
+(3) Wenn der Vollzug anders nicht oder nicht mit Erfolg stattfinden könnte, hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) beim Gerichtsvorsteher (seinem Stellvertreter) die Erlaubnis zur Vornahme der Amtshandlung an einem Sonn- oder Feiertag oder zur Nachtzeit einzuholen. Gleiches gilt, wenn der betreibende Gläubiger die Vornahme an einem Sonn- oder Feiertag oder zur Nachtzeit beantragt hat. Der Beschluß, womit die Erlaubnis erteilt wird, ist in Urschrift auf den Vollzugsauftrag zu setzen und dem Verpflichteten auf Verlangen bei der Amtshandlung vorzuweisen (§ 30 EO.).
+(4) Wenn dem Vollstrecker eine Zahlung geleistet wird, ist sie nach Vorschrift des § 75 im Quittungsheft nach GeoForm. Nr. 6 zu beurkunden und der zahlenden Partei zu bestätigen. Die Berechtigung der Vollstrecker, die mittels der Exekution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen (§ 25 Abs. 2 EO.), besteht nur bei der Vornahme von Vollzugshandlungen. Bei der Versteigerung beweglicher körperlicher Sachen genügt die Beurkundung im Protokoll durch den Vollstrecker. Außerhalb von Amtshandlungen ist die Empfangnahme von Parteigeldern und sonstigen Leistungen durch die Vollstrecker unstatthaft.
+(5) Der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) hat die mit seiner Amtshandlung in Zusammenhang stehenden Anträge und Erklärungen der Parteien entgegenzunehmen und erforderlichenfalls zu beurkunden.
+Nach Beendigung der Amtshandlung hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) über den Vollzug oder über die Gründe, warum der Vollzug unterblieben ist (zum Beispiel § 46 EO.), sowie über vorgekommene Zwischenfälle ohne Aufschub schriftlich kurz zu berichten. Wurde über die Amtshandlung ein Protokoll aufgenommen, so wird der Bericht durch die Vorlage des Protokolls ersetzt. Hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) einen Betrag oder einen Gegenstand übernommen (hereingebracht), so ist im Bericht (im Protokoll) deren Verwendung darzustellen und hiebei das in Benützung genommene Blatt des Quittungsheftes anzuführen.
+(6) Der Leiter der Vollzugsabteilung hat den Bericht (das Protokoll) zu prüfen, die Sache im Vollzugsbuche nach Ausfüllung der Spalte 6 abzustreichen und den Akt zur Erledigung vorzulegen.
+
+## § 554
+<!-- {"label":"§ 554","id":"NOR12004399","since":"1953-01-01"} -->
+
+§ 554. Exekution in öffentlichen Gebäuden, gegen Verkehrsanstalten und gegen Exterritoriale.
+(1) Soll eine Vollstreckungshandlung in einem öffentlichen Gebäude stattfinden, so hat der Vollstrecker vor dem Vollzug dem Amtsvorstand oder dessen Stellvertreter hievon Mitteilung zu machen.
+(2) Bei einer Exekution im das Eigentum einer ordentlichen Verkehrsanstalt hat das Exekutionsgericht die Aufsichtsbehörde zu ersuchen, daß sie zur Vollstreckungshandlung einen Vertreter entsendet, der die im Interesse des öffentlichen Verkehrs für notwendig befundenen Einschränkungen der Vollstreckungshandlung zu bezeichnen hat (§ 28 EO.).
+(3) Für Vollzugshandlungen gegen exterritoriale Personen und in der Wohnung exterritorialer Personen gelten die Bestimmungen des Rechtshilfeerlasses.
+
+## § 555
+<!-- {"label":"§ 555","id":"NOR12004400","since":"1953-01-01"} -->
+
+§ 555. Tod des Verpflichteten.
+(1) Ist der Verpflichtete schon vor Bewilligung der Exekution gestorben, so hat der Vollstrecker den Vollzugsauftrag mit Bericht zurückzulegen.
+(2) Ist der Verpflichtete nach Bewilligung der Exekution gestorben, so darf die Exekution -vorbehaltlich der Bestimmung des § 34 Abs. 2 EO. - nur vollzogen oder fortgesetzt werden, wenn dem Gericht oder dem Vollstrecker der Nachweis erbracht wird, daß zum Nachlasse des Verpflichteten eine Erbserklärung abgegeben und zu Gericht angenommen wurde oder daß zur Vertretung des Nachlasses ein Kurator bestellt worden ist.
+
 ## § 556
 <!-- {"label":"§ 556","id":"NOR12004401","since":"1953-01-01"} -->
 
@@ -3988,6 +4445,49 @@ Durchführungsvorschriften zur Exekutionsordnung.
 (3) Während eines Exekutionsverfahrens zu Gericht erlegte Barbeträge, die fruchtbringend anzulegen sind (§ 7 EO.), dürfen mangels anderweitigen Antrages der Bezugsberechtigten nur bei dem Österreichischen Postsparkassenamt oder bei einer regulativmäßigen Sparkasse erlegt werden.
 (4) Die etwaigen Kosten des Einlegens, Kündigens und Behebens sind aus dem erlegten Betrage zu bestreiten.
 (5) Ist ein Betrag so gering, daß nach der wahrscheinlichen Dauer des Erlages kein oder nur ein unbedeutender Zinsenüberschuß erzielt würde, so ist von der fruchtbringenden Anlegung abzusehen.
+
+## § 557
+<!-- {"label":"§ 557","id":"NOR12004402","since":"1953-01-01"} -->
+
+§ 557. Verständigung im Zwangsverwaltungs-, Zwangsversteigerungs- und Zwangsverpachtungsverfahren.
+(1) Die zur Eintreibung von Steuern und sonstigen öffentlichen Abgaben berufenen und von der Einleitung und den weiteren Vorkommnissen des Zwangsverwaltungsverfahrens (§§ 99, 123, 130, 334 EO.), des Zwangsversteigerungsverfahrens (§§ 172 Abs. 1 Z 1, 205 Abs. 1, 209 Abs. 2, 209 Abs. 3 EO.) und des Zwangsverpachtungsverfahrens (§ 340 EO.) zu verständigenden öffentlichen Stellen werden durch Erlaß des Bundesministeriums für Justiz bekanntgegeben, der im Amtsblatt der österreichischen Justizverwaltung zu veröffentlichen ist.
+(2) Die Aufforderung an dritte Personen, ihnen obliegende Leistungen statt an den Verpflichteten an den Zwangsverwalter zu entrichten (§ 110 EO.), kann durch den Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) mündlich oder schriftlich ergehen. Die mündliche Aufforderung ist in einem Protokoll, wenn möglich, in dem über die Einführung des Zwangsverwalters (§ 99 Abs. 2 EO.) aufzunehmenden Protokolle zu beurkunden. Das Protokoll ist von allen Personen zu unterfertigen, an welche die Aufforderung gerichtet wurde. Die schriftliche Aufforderung ist mit Zustellausweis zuzustellen.
+
+## § 558
+<!-- {"label":"§ 558","id":"NOR12004403","since":"1953-01-01"} -->
+
+§ 558. Verzeichnis der Zwangsverwalter.
+(1) Jeder Gerichtshof I. Instanz hat ein Verzeichnis von Personen zu führen, die zum Amt eines Zwangsverwalters von Liegenschaften tauglich und zur Übernahme dieses Amtes bereit sind (§ 106 Abs. 1 und 2 EO.). Das Verzeichnis soll für die verschiedenen Arten von Liegenschaften, die im Gerichtshofsprengel vorkommen (kleine und mittlere landwirtschaftliche Besitzungen, größere land- und forstwirtschaftliche Güter, Häuser, Liegenschaften mit industriellen und montanistischen Anlagen), eine solche Zahl von Personen enthalten, daß in jedem Bezirksgerichtssprengel geeignete Verwalter zur Verfügung stehen. Das Verzeichnis ist unter Bedachtnahme auf Todesfälle, Änderungen des Wohnortes usw. fortlaufend richtigzustellen und nach Bedarf, allenfalls auf Antrag der Bezirksgerichte, zu ergänzen; das Verzeichnis, seine Berichtigungen und Ergänzungen sind allen Bezirksgerichten des Sprengels mitzuteilen.
+(2) Der Oberlandesgerichtspräsident kann verfügen, daß das Verzeichnis der Zwangsverwalter neu angelegt wird. In diesem Fall und bei den fortlaufenden Ergänzungen ist folgender Vorgang zu beachten:
+- a) Für Gemeinden ohne eigenes Statut haben die Bezirksgerichte wegen Benennung von Verwaltern für kleine und mittlere landwirtschaftliche Besitzungen und für Häuser die Gemeindevorsteher (Anm.: jetzt: Bürgermeister, Art. 117 Abs. 1 lit. c B-VG) ihres Sprengels aufzufordern, innerhalb eines Monates Personen vorzuschlagen, die zum Amt eines Verwalters geeignet und bereit sind, es zu übernehmen. In der Aufforderung ist anzugeben, wie viele Verwalter und für welche Arten von Liegenschaften und Unternehmungen Verwalter vorzuschlagen sind. Die Bezirksgerichte haben die Vorschläge zu prüfen, ungeeignet scheinende Personen zu bezeichnen und die Vorschläge der Bezirksverwaltungsbehörde zur Einholung des Gutachtens der fachlichen Körperschaften sowie zur Abgabe ihres eigenen Gutachtens mit dem Ersuchen zu übersenden, die Akten nach dem Abschluß ihres Verfahrens dem Gerichtshof I. Instanz einzusenden. Zugleich haben die Bezirksgerichte in einem Bericht an den Gerichtshof I. Instanz sich über die Tauglichkeit der vorgeschlagenen Personen auszusprechen. Der Gerichtshof hat auf Grund dieser Berichte und der von den Bezirksverwaltungsbehörden vorzulegenden Akten über die Aufnahme in das Verzeichnis zu entscheiden;
+- b) in Wien und in Städten mit eigenem Statut hat der Gerichtshof I. Instanz wegen Nennung von Verwaltern für Liegenschaften und Häuser den Gemeindevorsteher (Anm.: jetzt: Bürgermeister, Art. 117 Abs. 1 lit. c B-VG) um die Erstattung von Vorschlägen zu ersuchen. Es ist ihm dabei freizustellen, die Äußerung der Körperschaften und Vereine einzuholen, die sich die Wahrung der Interessen des städtischen Grundbesitzes zur Aufgabe gestellt haben, und diese Äußerungen seinen Vorschlägen anzuschließen. Vor der Entscheidung über die Vorschläge hat der Gerichtshof eine Äußerung des Amtes der Landesregierung einzuholen;
+- c) wegen Benennung von Verwaltern für größere land- und forstwirtschaftliche Güter und für Liegenschaften mit industriellen (montanistischen) Anlagen hat sich der Gerichtshof
+I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierbergamt (Anm.: jetzt: Berghauptmannschaft) zu wenden und über die Aufnahme in die Verwalterliste auf Grund der einlangenden Vorschläge und der ihnen angeschlossenen Äußerungen der Behörden, Körperschaften und Vereine zu entscheiden.
+(3) Eine Benachrichtigung der einzelnen Personen von der Aufnahme in das Verzeichnis oder von der Ausscheidung aus dem Verzeichnisse findet nicht statt.
+
+## § 559
+<!-- {"label":"§ 559","id":"NOR12004404","since":"1953-01-01"} -->
+
+§ 559. Kuratoren im Zwangsversteigerungsverfahren.
+(1) Im Zwangsversteigerungsverfahren ist ein Kurator zu bestellen, sobald die Besorgnis besteht, daß an einen Beteiligten nicht mehr rechtzeitig zugestellt werden kann. Ist in einem Verfahren bereits für eine Person ein Kurator bestellt worden, so ist, wenn es nicht die Verschiedenartigkeit der Interessen verbietet, derselbe Kurator auch für alle übrigen Beteiligten zu bestellen, an die in diesem Verfahren Zustellungen vergeblich versucht wurden oder nicht mehr rechtzeitig vorgenommen werden könnten.
+(2) Der Beschluß, womit ein bereits bestellter Kurator auch zum Kurator für weitere Personen bestellt wird, ist, so wie der erste Bestellungsbeschluß, auch dem betreibenden Gläubiger und dem Verpflichteten zuzustellen. Dem Kurator sind mit dem Bestellungsbeschluß die als unbestellbar zurückgelangten Schriftstücke zu übersenden. Daß dies geschehen, ist auf den zurückzubehaltenden Briefumschlägen zu vermerken.
+
+## § 560
+<!-- {"label":"§ 560","id":"NOR12004405","since":"1953-01-01"} -->
+
+§ 560. Grundbuchsauszüge im Versteigerungsverfahren.
+(1) Wenn eine Liegenschaft versteigert werden soll, die als Nebeneinlage haftet, hat der betreibende Gläubiger als urkundliche Bescheinigung (§ 133 Abs. 1 EO.) Grundbuchsauszüge (§ 133 Abs. 2 EO.) sowohl über die zu versteigernde Liegenschaft als auch über die Liegenschaft, die als Haupteinlage haftet, beizubringen. Bei der Haupteinlage genügt die Vorlage eines die simultan haftende Forderung betreffenden besonderen Grundbuchsauszuges (§ 585).
+(2) Ist das Exekutionsgericht zugleich Grundbuchsbuchsgericht, so hat der Grundbuchsführer (Anm.: jetzt: Fachdienst im Grundbuch) jedesmal, wenn ihm der Akt zur Eintragung einer auf das Versteigerungsverfahren bezüglichen Anmerkung zukommt, den im Akt erliegenden Grundbuchsauszug auf den letzten Stand zu ergänzen.
+(3) So oft für eine Verfügung des Exekutionsrichters die Kenntnis des Grundbuchsstandes von Wichtigkeit ist, hat er dafür zu sorgen, daß der ihm vorliegende Grundbuchsauszug bis in die letzte Zeit ergänzt wird. Zu diesem Zwecke ist, wenn das Grundbuch bei demselben Gericht geführt wird, der Grundbuchsauszug dem Grundbuchsführer (Anm.: jetzt: Fachdienst im Grundbuch) in kurzem Wege zur Ergänzung mitzuteilen. Wird das Grundbuch an einem anderen Orte geführt, so ist das Grundbuchsgericht unter Bekanntgabe des Tages der Ausstellung oder der letzten Ergänzung des vorliegenden Grundbuchsauszuges zu ersuchen, die seither eingetretenen Änderungen im Grundbuchsstande bekanntzugeben. In beiden Fällen sind dem Exekutionsgericht aus den Grundbuchsakten auch Wohnort und Wohnung der neu eingetragenen Personen und ihrer Vertreter mitzuteilen.
+(4) Wenn eine unverbücherte Liegenschaft (oder ein Bauwerk im Sinne des § 435 ABGB.) zwangsweise versteigert (verkauft) werden soll, ist die Bestimmung des Abs. 3 bezüglich der hinterlegten Urkunden (§ 465) entsprechend anzuwenden.
+
+## § 561
+<!-- {"label":"§ 561","id":"NOR12004406","since":"1953-01-01"} -->
+
+§ 561. Schätzung und pfandweise Beschreibung von Liegenschaften.
+(1) Der Vollstrecker (Anm.: jetzt: Das Vollstreckungsorgan) dem die Schätzung einer zu versteigernden Liegenschaft (§ 140 EO.) oder die pfandweise Beschreibung einer nicht verbücherten Liegenschaft (§§ 90 ff., 134 EO.) aufgetragen wurde, hat Ort und Zeit der Amtshandlung festzusetzen, die Ladung der Parteien (der Sachverständigen) zur Amtshandlung durch die Geschäftsabteilung des Exekutionsrichters zu veranlassen und zur Schätzung die im Abs. 2 EO. genannten Behelfe beizuschaffen. Die Ladung ist womöglich mit der Zustellung der Exekutionsbewilligung zu verbinden.
+(2) Handelt es sich um eine landwirtschaftliche Liegenschaft, so hat der mit der Schätzung betraute Vollstrecker (Anm.: jetzt: Das Vollstreckungsorgan) das nach dem Wohnsitz (Sitz) des Verpflichteten zuständige Finanzamt zu ersuchen, bekanntzugeben, ob gegen den Verpflichteten eine Finanzvollstreckung (§ 567) anhängig ist, und die betreffenden Pfändungsprotokolle dem Gericht zur Einsicht zu übersenden. Das Ersuchen an das Finanzamt ist tunlichst mit der Beschaffung der Kataster- und Steuerangaben (EForm. Nr. 205) zu verbinden. Er hat weiters durch Einsichtnahme in das Pfändungsregister festzustellen, ob gegen den Verpflichteten eine Verwaltungsvollstreckung (§ 568) läuft, und die Verwaltungsbehörde um die Übersendung des betreffenden Pfändungsprotokolles zu ersuchen. Bei der Schätzung hat der Vollstrecker (Anm.: jetzt: Das Vollstreckungsorgan) sodann auf Grund der eingelangten Pfändungsprotokolle festzustellen, ob etwa Gegenstände, die als Zubehör in Betracht kommen, vom Finanzamt oder von der Verwaltungsbehörde gepfändet sind; er hat darüber im Schätzungsprotokoll zu berichten. Trifft dies zu, so hat das Gericht die Behörde, die die Gegenstände gepfändet hat, unter Anführung der für die Zubehöreigenschaft sprechenden Gründe zu ersuchen, binnen acht Tagen die Einstellung des verwaltungs- oder finanzbehördlichen Vollstreckungsverfahrens oder die gegen die Zubehöreigenschaft sprechenden Gründe bekanntzugeben. Langt binnen der gestellten Frist keine Äußerung ein oder hält das Gericht trotz der ihm bekanntgegebenen Gegengründe die gepfändeten Gegenstände für Zubehör, so stellt es dies mit Beschluß fest. Der Beschluß ist der Behörde, die die Gegenstände gepfändet hat, mit dem Ersuchen zuzustellen, das finanz- oder verwaltungsbehördliche Vollstreckungsverfahren hinsichtlich des Zubehörs einzustellen und hievon das Exekutionsgericht zu verständigen.
+(3) Wenn einem Versteigerungsverfahren das Ergebnis einer früheren Schätzung zugrunde gelegt wird, ist die im § 142 Abs. 2 EO. vorgesehene Anmerkung auf dem bei der früheren Beschreibung des Zubehörs aufgenommenen Protokoll von der Geschäftsabteilung des Exekutionsrichters vorzunehmen. Das gleiche gilt für Anmerkungen, die nach §§ 94, 102 Abs. 2 und 138 Abs. 2 EO. auf dem Protokoll über eine vorausgegangene pfandweise Beschreibung einer nicht verbücherten Liegenschaft vorzunehmen sind. Der Richter hat sich von der richtigen Ausführung dieser Anmerkungen zu überzeugen.
 
 ## § 562
 <!-- {"label":"§ 562","id":"NOR12004407","since":"1953-01-01"} -->
@@ -4025,6 +4525,13 @@ Durchführungsvorschriften zur Exekutionsordnung.
 (3) Die Bekanntmachung des vom Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) anberaumten Versteigerungstermines durch Edikt liegt der Vollzugsabteilung (Geschäftsabteilung des Exekutionsrichters) ob. In den für die Verlautbarung bestimmten Ausfertigungen des Ediktes darf der Name des Verpflichteten nur angegeben werden, wenn nach den Umständen des Falles anzunehmen ist, daß durch diese Anführung für den Erfolg der Versteigerung eine günstige Wirkung erzielt wird.
 (4) Nach § 272 Abs. 2 EO. ist allen den Verkauf betreibenden Gläubigern und dem Verpflichteten ein Edikt zuzustellen, soweit ihnen der Versteigerungstermin nicht schon bei der Pfändungsvornahme bekanntgegeben wurde. Ein Edikt erhält auch der Verwahrer und die Person, in deren Gewahrsame sich die zu verkaufenden Sachen allenfalls befinden. Das Edikt ist an der Gerichtstafel anzuschlagen und, wenn die Fahrnisse nicht von geringerem Werte sind, in der für amtliche Kundmachungen bestimmten Leitung - und nach dem Ermessen des Gerichtes auch noch in anderen Zeitungen - einzuschalten. Die ortsübliche Verlautbarung des Edikts (§ 71 EO.) ist zumeist nur in kleineren Orten wertvoll.
 (5) Gegenstände, die zum Zwecke der öffentlichen Versteigerung an einen anderen Ort übersendet werden sollen, sind vom Exekutionsgericht, allenfalls mit Hilfe eines Spediteurs, an das mit dem Exekutionsvollzuge betraute Bezirksgericht des Versteigerungsortes mit dem Ersuchen um Vornahme der Versteigerung zu übersenden; der ersuchte Richter hat den Vollzugsauftrag zu erteilen, die nötigen Weisungen zu erlassen und nach Prüfung des Vollzugsberichtes die Übersendung des erzielten Erlöses an das Exekutionsgericht anzuordnen.
+
+## § 566
+<!-- {"label":"§ 566","id":"NOR12004411","since":"1953-01-01"} -->
+
+§ 566. Verkauf aus freier Hand.
+(1) Der freihändige Verkauf von Wertpapier die bei einer Verwahrungsabteilung erliegen, ist dieser aufzutragen. Andere Wertpapiere sind womöglich börsenmäßig zu verkaufen; wenn dies nicht möglich sein sollte, ist der Verkauf durch das Österreichische Postsparkassenamt oder durch eine Bank zu bewirken. Das Exekutionsgericht kann auch ein anderes Gericht um den Verkauf ersuchen. Das ersuchte Gericht ist gegebenenfalls zu ermächtigen, die im § 268 Abs. 6 EO. vorgesehenen urkundlichen Erklärungen abzugeben oder durch einen Vollstrecker abgeben zu lassen.
+(2) Beim freihändigen Verkauf anderer Sachen hat der Vollstrecker seinem Bericht, wenn der Verkauf zum Börsen- oder Marktpreis bewilligt wurde, einen amtlichen Nachweis über diesen Preis und die allenfalls bezahlte Maklergebühr anzuschließen. Sollen die zu verkaufenden Gegenstände an einen anderen Ort übersendet oder ohne Übersendung an einem anderen Orte verkauft werden (§ 268 Abs. 3 und 4 EO.), so ist § 565 Abs. 5 entsprechend anzuwenden.
 
 ## § 567
 <!-- {"label":"§ 567","id":"NOR12004412","since":"1953-01-01"} -->
@@ -4094,6 +4601,15 @@ Durchführungsvorschriften zur Strafprozeßordnung.
 (1) Die Notwendigkeit der Vernehmung von Zeugen und Sachverständigen ist stets schon vor ihrer Ladung strenge zu prüfen. Namentlich dürfen Organe des öffentlichen Sicherheitsdienstes nicht ohne zwingenden Grund ihrem Dienste durch Ladungen vor Gericht entzogen werden; der Umstand allein, daß eine Strafanzeige von einem solchen Organ verfaßt worden ist, darf daher in der Regel nicht zum Anlaß genommen werden, dieses Organ als Zeugen vorzuladen.
 (2) In Ladungen von Zeugen und Sachverständigen, die im Zuge von Vorerhebungen vernommen werden sollen, ist von der Anführung des Namens des Verdächtigten zur tunlichsten Schonung seiner Ehre abzusehen, wenn gegen ihn nur entfernte Verdachtsmomente vorliegen und die Anführung des Namens nicht notwendig ist, um den Zeugen oder Sachverständigen über den Anlaß seiner Vernehmung zu unterrichten.
 
+## § 592
+<!-- {"label":"§ 592","id":"NOR12004437","since":"1953-01-01"} -->
+
+§ 592. Von einem Richter des Bezirksgerichtes als Vorsitzenden oder als Einzelrichter im vereinfachten Verfahren durchzuführende
+Hauptverhandlungen (§ 221a, § 488 Z 3 StPO.).
+(1) Hat der Präsident des Gerichtshofes I. Instanz angeordnet, daß die Hauptverhandlung vor dem Schöffengericht oder im vereinfachten Verfahren bei einem Bezirksgerichte stattzufinden hat, und hat ein Richter dieses Bezirksgerichtes die Hauptverhandlung als Vorsitzender (§ 221 a StPO.) oder als Einzelrichter (§ 488 Z 3 StPO.) durchzuführen, so ist der Akt an dieses Bezirksgericht zu senden.
+(2) Der zum Vorsitzenden des Schöffengerichtes oder zum Einzelrichter im vereinfachten Verfahren bestellte Richter des Bezirksgerichtes hat nach Abfassung der Urschrift der in der Hauptverhandlung getroffenen Entscheidungen und, wenn den Parteien Ausfertigungen hievon zuzustellen sind, nach Zustellung dieser Ausfertigungen und Einlangen der Zustellausweise den Akt an den Gerichtshof I. Instanz zurückzuleiten. Die Abfertigung der vorgeschriebenen Benachrichtigungen von dem Ergebnisse des Strafverfahrens sowie der Strafkarten obliegt dem Gerichtshofe, an den auch alle später beim Bezirksgericht einlangenden, die Strafsache betreffenden Schriftstücke zu leiten sind.
+(3) Ist die Strafe sofort nach Verkündung des Urteils anzutreten, so obliegt auch die Erlassung der Strafvollzugsanordnung dem Richter des Bezirksgerichtes, der die Hauptverhandlung als Vorsitzender oder als Einzelrichter im vereinfachten Verfahren durchgeführt hat.
+
 ## § 593
 <!-- {"label":"§ 593","id":"NOR12004438","since":"1953-01-01"} -->
 
@@ -4124,6 +4640,73 @@ Wird über einen Beschuldigten die Untersuchungshaft bloß aus dem in § 175 Abs
 (1) Die Gerichtshofgefängnisse und Strafanstalten, in denen Freiheitsstrafen an Personen unter 18 Jahren und Kerkerstrafen zu vollstrecken sind, werden durch den Vollstreckungsplan bestimmt.
 (2) Freiheitsstrafen sind außer im Falle einer Strafortsänderung in dem Gefangenhause des Gerichtes anzutreten, das in I. Instanz erkannt hat. Doch kann einem auf freiem Fuße befindlichen Verurteilten gestattet werden, die Freiheitsstrafe, die nach dem Vollstreckungsplane nicht bei dem erkennenden Gerichte zu vollstrecken ist, unmittelbar bei der Strafvollzugsanstalt anzutreten, in der er die Strafe zu verbüßen hat.
 
+## § 597
+<!-- {"label":"§ 597","id":"NOR12004442","since":"1953-01-01"} -->
+
+§ 597. Strafortsänderung.
+(1) Freiheitsstrafen, die nach dem Vollstreckungsplan in keiner anderen Anstalt zu vollziehen sind, sind in der Regel in dem Gefangenhause des Gerichtes zu vollstrecken, das das Erkenntnis in I. Instanz gefällt hat. Strafortsänderungen (§§ 406, 482 StPO.) setzen keinen Parteiantrag voraus. Einer Vernehmung des Verurteilten vor der Entscheidung bedarf es nicht, wenn ihm die Änderung des Strafortes wegen der großen Entfernung seines Aufenthaltsortes vom Sitze des erkennenden Gerichtes und wegen seiner Mittellosigkeit offenbar zum Vorteil gereicht oder wenn er sie selbst beantragt hat.
+(2) Anträge des Verurteilten auf Strafortsänderung sind stets so rasch zu erledigen, daß eine Umgehung der Bestimmungen der §§ 397 und 401 StPO. hintangehalten wird.
+(3) Steht die Entscheidung über die Strafortsänderung dem Bundesministerium für Justiz zu, so ist sie durch das erkennende Gericht einzuholen. Dem Bundesministerium für Justiz ist in diesem Falle der Akt unmittelbar vorzulegen. Ordnet das Bundesministerium für Justiz an, daß die Strafe bei einem anderen Gerichte zu vollziehen ist, so übersendet es den Akt dem zum Strafvollzuge bestimmten Gericht unmittelbar mit dem Auftrage, die Strafe zu vollziehen und das erkennende Gericht von der Anordnung der Strafortsänderung in Kenntnis zu setzen.
+(4) Ordnet das Bundesministerium für Justiz allgemein an, daß Strafen, die bei einem bestimmten Gericht zu vollziehen wären, bei einem anderen Gericht zu vollziehen sind (§ 406 letzter Satz StPO.), so hat der Vorsteher des erkennenden Gerichtes die Akten dem zum Strafvollzug bestimmten Gericht mit dem Ersuchen zu übersenden, die Strafe zu vollziehen.
+
+## § 598
+<!-- {"label":"§ 598","id":"NOR12004443","since":"1953-01-01"} -->
+
+§ 598. Strafvollzugsanordnung.
+(1) In den zum Vollzuge gerichtlicher Strafen bestimmten Anstalten und in den Gerichtsgefängnissen darf niemand ohne schriftliche Anordnung des Gerichtes (Strafvollzugsanordnung oder Auftrag nach § 599 Abs. 2) in Strafhaft übernommen werden.
+(2) Die Strafvollzugsanordnung ist von dem Gerichte zu erlassen, das in I. Instanz erkannt hat, im Falle einer Strafortsänderung nach §§ 406 oder 482 StPO. aber sowie bei Strafen, die auf Ersuchen anderer Gerichte oder Behörden in dem Gefangenhaus eines Gerichtes zu vollziehen sind, von dem Gericht, in dessen Gefangenhause der Verurteilte die Strafe zu verbüßen hat.
+(3) Die Strafvollzugsanordnung erläßt der Vorsteher des Gerichtes; dieser kann jedoch die Vorsitzenden und die Einzelrichter damit betrauen.
+(4) Wird bei einem Gerichtshof I. Instanz die Anordnung zum Vollzuge einer Strafe erlassen, die nicht in seinem Gefangenhause zu vollstrecken ist, so ist in der Strafvollzugsanordnung die Strafvollzugsanstalt anzugeben, wo die Strafe zu verbüßen ist. Das gleiche gilt für Bezirksgerichte bei der Anordnung des Vollzuges von Freiheitsstrafen, die Jugendliche außerhalb des Gefangenhauses des erkennenden Gerichtes zu verbüßen haben. Bei Gerichtshöfen ist die Strafvollzugsanordnung in diesem Falle auch vom Staatsanwalt zu unterzeichnen. Sind das Gericht und der Staatsanwalt in der Frage, wo die Strafe zu vollziehen ist, verschiedener Meinung oder hält das Gericht oder der Staatsanwalt ein Abgehen von dem Vollstreckungsplan für angezeigt, so hat der Staatsanwalt die Entscheidung des Bundesministeriums für Justiz unmittelbar einzuholen. Bis zum Einlangen dieser Entscheidung ist die Strafe im Gefangenhause des Gerichtshofes zu vollziehen.
+(5) Die Strafvollzugsanordnung ist dem Leiter des Gerichtsgefängnisses oder der sonstigen Vollzugsanstalt, die den Verurteilten in Strafhaft zu übernehmen hat, in Urschrift zu übergeben oder zu übersenden. Ihre Abfertigung ist im Akte zu vermerken; dabei sind die der Strafvollzugsanordnung angeschlossenen Beilagen und die Zahl der beigelegten Abschriften der Strafvollzugsanordnung anzuführen.
+(6) Ergeben sich bei Strafantritt Zweifel, ob die sich meldende Person dieselbe ist, die verurteilt wurde, so hat die Vollzugsstelle die Weisung des Richters einzuholen, der die Strafvollzugsanordnung erlassen hat.
+
+## § 599
+<!-- {"label":"§ 599","id":"NOR12004444","since":"1953-01-01"} -->
+
+§ 599. Zeitpunkt der Erlassung der Strafvollzugsanordnung.
+(1) Die Strafvollzugsanordnung ist sofort nach Eintritt der Vollstreckbarkeit einer Strafe zu erlassen. Im Falle eines Strafaufschubes (§ 401 StPO.) ist in der Strafvollzugsanordnung der Tag anzuführen, an dem der Aufschub endet. Hat der Verurteilte die Strafe schon vor Abfertigung der Strafvollzugsanordnung angetreten, so sind darin Tag und Stunde des Strafantrittes anzuführen. Tritt der Verurteilte die Strafe an, bevor das Urteil rechtskräftig geworden ist (§§ 278, 294, 466 StPO.), so ist die Strafvollzugsanordnung an einer auffallenden Stelle mit dem Vermerke zu versehen, daß das Urteil noch nicht rechtskräftig und in welcher Beziehung es angefochten ist. In diesem Falle ist das Ergebnis des Rechtsmittelverfahrens vom Gericht der Vollzugsstelle, an die die Strafvollzugsanordnung ergangen ist, schriftlich bekanntzugeben. Diese hat in der Strafvollzugsanordnung mit roter Tinte den Vermerk, daß das Urteil noch nicht rechtskräftig ist, durchzustreichen und im Falle einer Änderung des Urteils I. Instanz die Angaben über den Urteilsinhalt zu berichtigen.
+(2) Tritt ein Verurteilter die Freiheitsstrafe unmittelbar nach Verkündung des Urteils an und kann eine den §§ 598 und 600 entsprechende Strafvollzugsanordnung der Leitung des Gefangenhauses nicht sofort übergeben werden, so hat der Vorsitzende (der Einzelrichter) der Leitung des Gefangenhauses die Übernahme des Verurteilten in die Strafhaft mit Dienstzettel aufzutragen und mitzuteilen, daß eine alle vorgeschriebenen Angaben enthaltende Strafvollzugsanordnung nachfolgen werde.
+
+## § 600
+<!-- {"label":"§ 600","id":"NOR12004445","since":"1953-01-01"} -->
+
+§ 600. Beilagen der Strafvollzugsanordnung. Auskunftstabelle.
+(1) Bei Strafen, die nicht im Gefangenhause des die Strafvollzugsanordnung erlassenden Gerichtes zu vollziehen sind, hat dieses der Strafvollzugsanordnung eine Ausfertigung des Urteils beizulegen. Ist im Zuge des Strafverfahrens der Geisteszustand des Verurteilten untersucht worden, so ist eine Abschrift des Befundes und Gutachtens der Strafvollzugsanordnung anzuschließen oder der Strafakt der Strafvollzugsanstalt zur Einsicht zu übersenden.
+(2) In den Fällen, wo der Leiter des Gerichtshofgefängnisses oder der Strafanstalt den Strafantritt und den voraussichtlichen Zeitpunkt der Entlassung des Verurteilten der Bezirksverwaltungsbehörde oder Bundespolizeibehörde (§ 15 Strafregisterverordnung 1933, BGBl. Nr. 258) oder einer sonstigen Behörde (zum Beispiel nach § 407 StPO.) anzuzeigen hat, hat das Gericht der Strafvollzugsanordnung die zur Benachrichtigung dieser Behörden notwendigen Abschriften anzuschließen.
+(3) In gerichtlicher Verwahrung befindliche Ausweispapiere des Verurteilten, die ihm nach Verbüßung der Strafe auszufolgen oder die der Bezirksverwaltungsbehörde (Bundespolizeibehörde) mit der vom Leiter des Gerichtshofgefängnisses oder der Strafanstalt zu erstattenden Anzeige vom Strafantritt oder vom Zeitpunkte der voraussichtlichen Entlassung des Verurteilten zu übermitteln sind (§ 18 Strafregisterverordnung 1933, BGBl. Nr. 258), sind der Vollzugsstelle zugleich mit der Strafvollzugsanordnung zu übergeben.
+(4) In den Strafvollzugsanordnungen der Gerichtshöfe sind die Vorstrafen des Verurteilten anzuführen. Dieses Verzeichnis der Vorstrafen vertritt die im § 405 StPO. vorgeschriebene Auskunftstabelle.
+
+## § 601
+<!-- {"label":"§ 601","id":"NOR12004446","since":"1953-01-01"} -->
+
+§ 601. Anordnung der Vollziehung der Unterbringung in einem Arbeitshaus (Vollzugsanordnung).
+Für die Anordnung der Vollziehung der Unterbringung in einem Arbeitshaus gelten die Bestimmungen der §§ 16 und 17 der Verordnung BGBl. Nr. 232/1933.
+
+## § 602
+<!-- {"label":"§ 602","id":"NOR12004447","since":"1953-01-01"} -->
+
+§ 602. Aufforderung und Vorführung zum Strafantritt.
+(1) Hat der auf freiem Fuße befindliche Verurteilte die Strafe nicht sofort nach Verkündung des Urteils oder Ablauf des Strafaufschubes angetreten, so ist er von dem Gerichte, das die Strafvollzugsanordnung zu erlassen hat, nach Eintritt der Vollstreckbarkeit der Strafe oder nach Ablauf des Strafaufschubes zum Strafantritte mit der Androhung zwangsweiser Vorführung aufzufordern. Hat der Verurteilte die Strafe nicht bei dem erkennenden Gerichte anzutreten, so ist ihm in der Aufforderung die Strafvollzugsanstalt zu bezeichnen, bei der er sich zum Strafantritte zu melden hat.
+(2) Meldet sich der Verurteilte nicht rechtzeitig bei der Vollzugsstelle zum Strafantritt, so hat das Gericht die Vorführung des Verurteilten zu veranlassen. Zu diesem Zwecke hat die Vollzugsstelle das Gericht vom Nichteintritt erforderlichenfalls schriftlich zu benachrichtigen.
+(3) Ist ein Verurteilter zur Vollstreckung einer an Stelle einer uneinbringlichen Geldstrafe zu vollziehenden Ersatzfreiheitsstrafe vorzuführen, so ist in dem Ersuchen um Vorführung auch die Geldstrafe und der hievon etwa schon abgezahlte Betrag anzugeben und zu bemerken, daß von der Vorführung abzusehen ist, wenn der Verurteilte die ausständige Geldstrafe erlegt oder durch eine öffentliche Urkunde nachweist, daß er sie bezahlt hat.
+(4) Bei Strafen, die auf Ersuchen anderer Behörden im Gefangenhause eines Bezirksgerichtes zu vollziehen sind, hat sich das ersuchte Gericht darauf zu beschränken, die Strafvollzugsanordnung zu erlassen und, falls der Verurteilte die Strafe nicht binnen der ihm gesetzten Frist antritt, die ersuchende Behörde davon zu benachrichtigen. Die Aufforderung oder Vorführung des Verurteilten zum Strafantritt ist Sache der ersuchenden Behörde.
+
+## § 603
+<!-- {"label":"§ 603","id":"NOR12004448","since":"1953-01-01"} -->
+
+§ 603. Einlieferung des Verurteilten in die zuständige
+Strafvollzugsanstalt.
+(1) Hat der Verurteilte die Strafe, die er nach der Strafvollzugsanordnung in einer anderen Strafvollzugsanstalt zu verbüßen hat, bei Erlassung der Strafvollzugsanordnung bereits bei dem erkennenden Gericht angetreten, so hat das Gericht, bei Gerichten mit eigener Gefangenhausverwaltung aber deren Leiter, die Überstellung des Verurteilten ohne Verzug zu veranlassen; hat der Verurteilte die Strafe vor Rechtskraft des Urteils angetreten, so ist mit der Überstellung zuzuwarten, bis das Urteil rechtskräftig geworden ist. Von der Überstellung an die zuständige Strafvollzugsanstalt ist deren Leitung durch Übermittlung der Urschrift der Strafvollzugsanordnung in Kenntnis zu setzen.
+(2) Hat der auf freiem Fuß befindliche Verurteilte die Strafe nicht in dem Gefangenhause des erkennenden Gerichtes anzutreten, so hat das erkennende Gericht seinem Gefangenhaus eine Abschrift seiner an die berufene Strafvollzugsanstalt gerichteten Strafvollzugsanordnung zu übergeben. Meldet sich der Verurteilte entgegen der ihm erteilten Weisung beim erkennenden Gerichte zum Strafantritt, so ist er in Strafhaft zu übernehmen, aber an die zuständige Anstalt zu überstellen. Meldet sich der Verurteilte bei der Leitung der Anstalt, bei der er die Strafe antreten soll, so hat das erkennende Gericht, sobald es vom Strafantritt in Kenntnis gesetzt worden ist (§ 605), die Leitung seines Gefangenhauses hievon zu benachrichtigen.
+(3) Weibliche Strafgefangene dürfen in eine Strafanstalt nur überstellt werden, wenn sie nach dem Ergebnisse der ärztlichen Untersuchung weder schwanger sind noch an einer übertragbaren Geschlechtskrankheit leiden. Das ärztliche Zeugnis ist der Strafanstalt bei der Überstellung der Gefangenen zu übersenden.
+
+## § 604
+<!-- {"label":"§ 604","id":"NOR12004449","since":"1953-01-01"} -->
+
+§ 604. Einleitung der angeordneten Vollziehung der Unterbringung in
+einem Arbeitshaus.
+Für die Einleitung der angeordneten Vollziehung der Unterbringung in einem Arbeitshaus gelten die Bestimmungen des § 18 der Verordnung BGBl. Nr. 232/1933.
+
 ## § 605
 <!-- {"label":"§ 605","id":"NOR12004450","since":"1953-01-01"} -->
 
@@ -4146,6 +4729,33 @@ Wird über einen Beschuldigten die Untersuchungshaft bloß aus dem in § 175 Abs
 (6) Wird einem Gericht eine Person eingeliefert, die von einem anderen Gerichte steckbrieflich verfolgt wird oder die von einem anderen Gericht in einem Fahndungsblatte zur Ausforschung beschrieben und von einer Sicherheitsbehörde oder einem Sicherheitsorgan aus eigener Macht verhaftet worden ist, so hat das Gericht vor Anordnung der Überstellung mit dem Gerichte, das den Steckbrief erlassen hat oder dem nach der Ausschreibung die Ausforschung anzuzeigen ist, fernmündlich oder telegraphisch das Einvernehmen zu pflegen.
 (7) Wenn eine in einem Gerichtsgefängnis oder in einer Strafanstalt angehaltene Person an eine auswärtige Behörde ausgeliefert werden soll, liegt es dem Gerichtshofe I. Instanz ob, den Vollzug der Auslieferung einzuleiten und zu überwachen. Der Auszuliefernde ist tunlichst ohne Zwischenaufenthalt an die Grenze zu bringen; sein Eintreffen ist der ausländischen Behörde rechtzeitig vorher bekanntzugeben.
 (8) Die für die Strafanstalten geltenden Bestimmungen der Abs. 1 bis 7 finden dem Sinne nach auch auf die Arbeitshäuser und die Überstellung von Personen Anwendung, die in einem Arbeitshaus unterzubringen oder dort untergebracht sind.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR12004452","since":"1953-01-01"} -->
+
+§ 607. Offener Befehl.
+(1) Wenn bei der Überstellung eines Gefangenen den damit betrauten Organen ein Anspruch auf Reisegebühren erwächst oder Reise- oder Verpflegskosten des Gefangenen zu bestreiten sind, hat das Gericht, bei der Überstellung eines Strafgefangenen aus einem Gerichtsgefängnis mit eigener Gefangenhausverwaltung oder aus einer Strafanstalt aber der Leiter des Gefangenhauses oder der Strafanstalt, einen offenen Befehl in zweifacher, im Falle des Abs. 8 in dreifacher Ausfertigung auszustellen und dem Eskorteführer bei der Übergabe des Gefangenen einen angemessenen Vorschuß auszubezahlen. Der Eskorteführer hat auf den Ausfertigungen des offenen Befehles den Empfang des Vorschusses zu bestätigen. Eine Ausfertigung hat sodann die auszahlende Stelle als Rechnungsbeleg zurückzubehalten, die andere oder die beiden anderen dem Eskorteführer zu übergeben. Ist eine Überstellung von der Gendarmerie durchzuführen, so dient die für den Eskorteführer bestimmte Ausfertigung des offenen Befehles auch zur Aufforderung an den Gendarmerieposten, die Überstellung zu bewirken; in diesem Falle ist sie dem Eskorteführer vom Gendarmeriepostenkommandanten zu übergeben.
+(2) Der offene Befehl hat den Namen der zu überstellenden Person, die Zeit ihrer Übergabe und die Bezeichnung der Stelle, wohin der Gefangene zu überstellen und wo der Vorschuß abzurechnen ist, zu enthalten. Auch sind die Beförderungsmittel, mit denen die Überstellung durchzuführen ist, und deren sich die Eskorte bei der Rückreise zu bedienen hat (Schnellzugsbenützung), genau anzugeben. Bei der Überstellung von Verwahrungs- und Untersuchungshäftlingen von einem Bezirksgericht an das Gefangenhaus des Gerichtshofes I. Instanz ist auf dem offenen Befehl auf besondere Verhältnisse (zum Beispiel besondere Fluchtgefahr, Verabredungsgefahr mit ......... u. dgl.) schriftlich mit roter Tinte hinzuweisen. Überdies ist auch der Eskorteführer auf solche Umstände aufmerksam zu machen und aufzufordern, sie bei der Einlieferung zu melden.
+(3) Sollte es ausnahmsweise nötig sein, dem Eskorteführer zur Bestreitung oder Ergänzung der Verpflegung des Gefangenen einen Geldbetrag mitzugeben (§ 606 Abs. 3), so ist der Höchstbetrag, dessen Verwendung noch zulässig sein soll, im offenen Befehl anzugeben.
+(4) Werden dem Eskorteführer mit dem offenen Befehl auch noch andere Begleitpapiere oder Gegenstände übergeben, so sind sie im offenen Befehl anzuführen; der Eskorteführer hat ihre Übernahme zu bestätigen. Die mitgegebenen Gegenstände dürfen die Bewegungsfreiheit des Eskorteführers nicht behindern.
+(5) Bei jedem Eskortewechsel ist die Übergabe und Übernahme des restlichen Vorschusses auf der zur Verrechnung des Vorschusses bestimmten Ausfertigung des offenen Befehles von beiden Eskorteführern zu bestätigen.
+(6) Die Bestimmungen der Abs. 1 bis 5 finden auf Arbeitshäuser und auf die in einem Arbeitshaus unterzubringenden oder dort untergebrachten Personen dem Sinne nach Anwendung.
+(7) Ist der Gefangene an ein inländisches Gericht, an eine inländische Strafanstalt oder ein inländisches Arbeitshaus zu überstellen, so hat der Eskorteführer, wenn die Überstellung nicht von Justizwachebeamten durchgeführt wird, den Vorschuß bei dieser Stelle zu verrechnen. Die Abrechnung ist auf der dem Eskorteführer übergebenen Ausfertigung des offenen Befehles zu pflegen, auf der der Zeitpunkt der Übernahme des Gefangenen durch die übernehmende Stelle zu bestätigen ist und der die Rechnungsbelege anzuschließen sind (§ 263 Z 3).
+(8) Ist der Gefangene an eine andere inländische Behörde oder Anstalt oder an eine ausländische Behörde zu überstellen oder wird die Überstellung von Justizwachebeamten durchgeführt, so ist der Vorschuß bei der Stelle zu verrechnen, die den offenen Befehl ausgestellt hat. In diesem Falle sind dem Eskorteführer zwei Ausfertigungen des offenen Befehles zu übergeben. Eine Ausfertigung hat er der Stelle auszuhändigen, an die er den Gefangenen abzuliefern hat. Auf der anderen Ausfertigung hat er sich von dieser Stelle den Tag und die Stunde der Übernahme bestätigen zu lassen; diese Ausfertigung ist zur Rechnungslegung zu benützen.
+
+## § 608
+<!-- {"label":"§ 608","id":"NOR12004453","since":"1953-01-01"} -->
+
+§ 608. Tilgung der Verurteilung.
+(1) Ein Antrag auf Tilgung einer oder mehrerer Verurteilungen, der bei einem anderen Gericht eingebracht wird als dem Gerichtshof, der zur Entscheidung zuständig ist, ist diesem Gerichtshof unter Anschluß der eigenen Akten über die Verurteilungen abzutreten, auf die sich der Antrag bezieht.
+(2) Anträge auf Tilgung der Verurteilung sind bei dem Gerichtshofe I. Instanz in einen Umschlagbogen nach StPOForm. Nr. 278 zu legen und mit diesem der Staatsanwaltschaft zur Antragstellung zu übermitteln. Die zweite Seite des Umschlagbogens ist für die Verfügungen der Staatsanwaltschaft bestimmt. Die dritte Seite trägt den Vordruck für die Urschrift des Beschlusses, womit die Verurteilung für getilgt erklärt wird.
+(3) Nach Rechtskraft des Beschlusses, womit eine Verurteilung für getilgt erklärt wird, ist auf der Urschrift des Erkenntnisses, womit die Verurteilung ausgesprochen worden ist, der Vermerk anzubringen:
+“Getilgt mit Beschluß des ......gerichtes ............. vom ........
+GZ. Ns ......”
+(4) Dieser Vermerk ist vom Vorsitzenden des Senates, der mit Tilgungen befaßt ist, zu unterschreiben.
+(5) Gesuche um Tilgung von Verurteilungen im Gnadenwege sind von dem nach § 8 des Tilgungsgesetzes 1951 oder § 42 Abs. 5 des Jugendgerichtsgesetzes 1949 für die Tilgung durch Gerichtsbeschluß zuständigen Gericht nach § 411 StPO. zu behandeln. Wäre hiernach das Gnadengesuch nicht hinsichtlich aller Verurteilungen von demselben Gerichte zu behandeln, so geht unter Gerichten verschiedener Ordnung jenes höherer Ordnung, unter Gerichten gleicher Ordnung jenes, dessen Entscheidung später rechtskräftig wurde, stets jedoch das nach § 8 des Tilgungsgesetzes 1951 für die Tilgung durch Gerichtsbeschluß zuständige Gericht vor.
+(6) Langt ein Gnadengesuch um Tilgung bei einem Gericht ein, dessen Zuständigkeit weder nach Abs. 5 noch durch einen auf Grund des 2. Absatzes des § 411 StPO. erlassenen besonderen Auftrages des Bundesministeriums für Justiz begründet ist, so hat es das Gnadengesuch unter Anschluß der eigenen Akten über Verurteilungen, auf die sich die Gnadenbitte erstreckt, dem für die Behandlung des Gnadengesuches zuständigen Gerichte zu übersenden.
+(7) Die Bestimmungen der Abs. 2 bis 4 sind bei Tilgung von Verurteilungen im Gnadenwege sinngemäß anzuwenden.
 
 ## § 609
 <!-- {"label":"§ 609","id":"NOR12004454","since":"1953-01-01"} -->
@@ -4242,6 +4852,189 @@ b) Sondervorschriften für Gerichte mit Verwahrungsstellen. § 614. Errichtung d
 § 620. (1) Der Gerichtsvorsteher hat sich von Zeit zu Zeit von der vorschriftsmäßigen Aufbewahrung der Beweisgegenstände und von der Rechtzeitigkeit der Verfügung über sie (§§ 610, 613 und 618) zu überzeugen.
 (2) Wo eine Verwahrungsstelle besteht, hat der Gerichtsvorsteher unbeschadet der Bestimmungen des § 369 ihre Gebarung wenigstens einmal im Jahre eingehend zu untersuchen oder durch einen Richter untersuchen zu lassen. Das Kassabuch ist monatlich abzuschließen und dem Vorsteher der Geschäftsstelle zur Prüfung des Kassastandes vorzulegen.
 (3) Im Dezember jedes Jahres hat der Leiter der Verwahrungsstelle den Gerichtsabteilungen ein Verzeichnis aller Gegenstände vorzulegen, die schon vor dem laufenden Kalenderjahr erlegt wurden, deren dauernde Verwahrung aber noch nicht verfügt worden ist. Die Leiter der Gerichtsabteilungen haben an der Hand dieses Verzeichnisses zu prüfen, ob eine Verfügung im Sinne des § 613 zu treffen ist.
+
+## § 621
+<!-- {"label":"§ 621","id":"NOR12004466","since":"1953-01-01"} -->
+
+C. Gefängniswesen.
+§ 621. Vorsteher des Gefangenhauses.
+(1) Vorsteher des Gefangenhauses ist bei Gerichtshofgefängnissen der Präsident des Gerichtshofes, bei bezirksgerichtlichen Gefangenhäusern der Gerichtsvorsteher. Die von Bezirksgerichten an Gerichtshoforten verhängte Haft wird im Gefangenhaus des Gerichtshofes vollstreckt soweit diese Bezirksgerichte nicht über ein eigenes Gefangenhaus verfügen.
+(2) In allen Angelegenheiten, die die Verwaltung und Beaufsichtigung des Gerichtsgefängnisses betreffen, untersteht der Präsident des Gerichtshofes I. Instanz unmittelbar dem Bundesministerium für Justiz, der Bezirksgerichtsvorsteher dem Präsidenten des Gerichtshofes I. Instanz, der dem Bezirksgericht im allgemeinen Strafverfahren übergeordnet ist.
+(3) Der Vorsteher des Gefangenhauses hat darüber zu wachen, daß im Gefangenhause Ordnung und Reinlichkeit herrschen und die Vorschriften über den Vollzug der Verwahrungs- und Untersuchungshaft und der Freiheitsstrafen über die Bewachung, Behandlung, Beschäftigung und Verpflegung der Gefangenen genau eingehalten werden; er hat dafür zu sorgen, daß das Gefangenhaus stets mit allem zum ordnungsmäßigen Betriebe Notwendigen versehen ist.
+(4) Der Vorsteher des Gefangenhauses hat sich von dem gesamten Gefangenhausbetrieb durch eigene Wahrnehmung Kenntnis zu verschaffen. Er hat zu diesem Zwecke im Gefangenhaus nicht nur die im § 189 StPO. vorgeschriebenen Besuche zu machen, sondern auch sonst wiederholt unvermutet - und zwar auch zur Nachtzeit -Nachschau zu halten. Nimmt er bei einer Nachschau oder bei einer anderen Gelegenheit Mißstände oder Gebrechen wahr, so hat er sie sofort abzustellen oder bei der übergeordneten Behörde entsprechende Anträge zu stellen.
+(5) Der Präsident des Gerichtshofes I. Instanz kann mit der Aufsicht über das Gefangenhaus auch einen Richter des Gerichtshofes betrauen. Dieser hat den Präsidenten von seinen Wahrnehmungen und Verfügungen fortlaufend zu unterrichten. Die Betrauung eines Richters mit der Beaufsichtigung des Gefangenhauses enthebt den Präsidenten nicht der Pflicht, von Zeit zu Zeit im Gefangenhause persönlich Nachschau zu halten.
+(6) Der Zeitpunkt und das Ergebnis jeder vom Gerichtsvorsteher oder von dem mit der Aufsicht über das Gefangenhaus betrauten Richter vorgenommenen Nachschau und die zur Abstellung von Mißständen getroffenen Maßnahmen sind in einem jahrgangweise fortlaufend zu führenden Tagebuch des Gefangenhausvorstehers zu vermerken. Darin sind auch die bei diesen Personen von Gefangenen vorgebrachten Bitten und Beschwerden und die darüber getroffenen Verfügungen einzutragen. Der Vorsteher des Gefangenhauses hat die ordnungsmäßige Führung des Tagebuches monatlich zu prüfen.
+
+## § 622
+<!-- {"label":"§ 622","id":"NOR12004467","since":"1953-01-01"} -->
+
+§ 622. Leiter des Gefangenhauses.
+(1) Leiter des Gefangenhauses ist:
+- a) in den Gerichtshofgefängnissen der mit der Leitung betraute Beamte des Verwaltungsdienstes. Die bezirksgerichtlichen Gefangenhäuser an Gerichtshoforten können dem Leiter des Gerichtshofgefängnisses unterstellt werden;
+- b) in den Gefangenhäusern der übrigen Bezirksgerichte der mit der Aufsicht über das Gefangenhaus betraute Beamte des einfachen Vollstreckungsdienstes.
+(2) Der Leiter des Gefangenhauses hat für die Aufrechterhaltung der Ordnung und Reinlichkeit im Gefangenhaus und für die Einhaltung aller den Gefangenhausbetrieb betreffenden Vorschriften sowie der vom Vorsteher des Gefangenhauses erteilten Weisungen zu sorgen. Er hat sich von den persönlichen Verhältnissen, dem Vorleben und dem Charakter der Gefangenen, namentlich der Strafgefangenen, die eine längere Strafe zu verbüßen haben, durch persönlichen Verkehr mit den Gefangenen, durch Besprechung mit dem Richter, der mit der Strafsache befaßt ist oder war, und durch Einsicht in die Akten über das abgeschlossene Strafverfahren eine möglichst genaue Kenntnis zu verschaffen. Durch wiederholte Nachschau in allen zum Gefangenhause gehörigen Räumlichkeiten und Betrieben hat er sich von deren ordnungsmäßigem Zustand zu überzeugen. Entdeckte Übelstände hat er sofort abzustellen, jeder Störung der Ruhe und Ordnung entgegenzutreten und, wenn es einer Maßregel bedarf, die zu treffen er nicht berechtigt ist, dem Vorsteher des Gefangenhauses Anzeige zu erstatten.
+(3) Die zur klaglosen Besorgung des Dienstes im Gefangenhause notwendigen allgemeinen Anordnungen sind im Rahmen der bestehenden Vorschriften in den Gerichtshofgefängnissen von deren Leiter mit Genehmigung des Vorstehers, in den übrigen Gefangenhäusern aber vom Vorsteher zu erlassen.
+
+## § 623
+<!-- {"label":"§ 623","id":"NOR12004468","since":"1953-01-01"} -->
+
+§ 623. Hausordnung und andere Dienstvorschriften für die Gefangenhäuser.
+(1) Der Betrieb in den gerichtlichen Gefangenhäusern richtet sich nach der vom Bundesministerium für Justiz erlassenen Hausordnung, den Dienstvorschriften und den besonderen Bestimmungen für die Jugendgruppen in Gerichtshofgefängnissen sowie für die Behandlung jugendlicher Gefangener außerhalb der Jugendgruppen.
+(2) Je ein Stück der Hausordnung muß beim Vorsteher und beim Leiter des Gefangenhauses aufliegen; Auszüge daraus, soweit sie die Gefangenen betreffen, sind in jedem einzelnen Haftraum anzuschlagen.
+(3) Bei ländlichen Bezirksgerichten hat der Leiter des Gefangenhauses für die sichere Verwahrung der Gefangenen, insbesondere dafür zu sorgen, daß nicht bloß die eigentlichen Gefängnisräume, sondern auch die Gänge, Arbeitsstätten und Bewegungshöfe stets abgeschlossen und die Schlüssel gehörig verwahrt werden. Wird er durch andere Dienstverrichtungen, Krankheit oder andere Umstände, wenn auch nur für kurze Zeit gehindert, die Verwahrung selbst zu besorgen, so darf er die Schlüssel nur der vom Gerichtsvorsteher dazu bestimmten Person übergeben. Den Eintritt in die zur Verwahrung der Gefangenen bestimmten Räume darf er ohne Bewilligung des Gerichtsvorstehers nur Personen gestatten, die im Gefangenhause kraft ihres Dienstes zu tun haben.
+(4) Für die Gerichtshofgefängnisse und die bezirksgerichtlichen Gefangenhäuser an Gerichtshoforten sind dem vorangehenden Absatze entsprechende Anordnungen, Vorschriften zur Sicherung gegen Feuersgefahr u. dgl. den in Abs. 1 genannten Vorschriften zu entnehmen oder nach § 622 Abs. 3 zu erlassen.
+
+## § 624
+<!-- {"label":"§ 624","id":"NOR12004469","since":"1953-01-01"} -->
+
+§ 624. Behandlung der Gefangenen.
+(1) Die Gefangenen sind mit Ruhe, Ernst und Festigkeit, aber gerecht und menschlich zu behandeln; sie sind mit “Sie” anzureden. Jede durch die Umstände nicht gebotene Härte und Schroffheit ist zu vermeiden. Untersuchungsgefangene sind mit möglichster Schonung der Person und Ehre zu behandeln. Jede im Gesetz nicht begründete Verschärfung oder Milderung der Strafe ist zu unterlassen. Eigenmächtiges Handanlegen an einen Gefangenen ist untersagt, ausgenommen den Fall, daß der Bedienstete angegriffen oder durch Widerspenstigkeit in seinen Dienstverrichtungen gehindert wird oder daß es sich um die Verhinderung eines Fluchtversuches handelt.
+(2) Bei den Unterredungen mit den Gefangenen haben sich die Bediensteten auf das Notwendigste zu beschränken; Vertraulichkeiten, Scherze, Erzählungen von Neuigkeiten und Äußerungen über die Strafprozesse der Verhafteten sind unbedingt zu vermeiden.
+(3) Die Bediensteten dürfen sich mit den Gefangenen und deren Angehörigen in keinen geschäftlichen Verkehr einlassen, ihnen weder etwas verkaufen, leihen, schenken oder zutragen, noch von ihnen etwas kaufen, eintauschen, ausleihen, annehmen oder zur Bestellung übernehmen. Auch mit entlassenen Gefangenen ist ein solcher Verkehr verboten. Die Bediensteten haben dafür zu sorgen, daß auch die Mitglieder ihrer Familie sich jeder Verbindung dieser Art mit den Gefangenen und deren Angehörigen enthalten.
+(4) Es ist den Bediensteten untersagt, ohne Zustimmung des Bundesministeriums für Justiz Gefangene zu ihrer persönlichen Bedienung zu verwenden.
+
+## § 625
+<!-- {"label":"§ 625","id":"NOR12004470","since":"1953-01-01"} -->
+
+§ 625. Vormerk über gerichtliche Untersuchungs- und Strafgefangene.
+(1) Der Leiter des Gefangenhauses hat einen Gefangenenvormerk nach GeoForm. Nr. 133 in Form eines gebundenen Buches zu führen. Darin sind unter jährlich mit 1 beginnenden fortlaufenden Zahlen alle in gerichtliche Verwahrung genommenen Personen bei ihrer Aufnahme in das Gefangenhaus einzutragen. In einem besonderen Abschnitt des Vormerkes sind die auf Ersuchen anderer Behörden in das Gefangenhaus aufgenommenen Personen einzutragen.
+(2) Je nach der Art der Haft - Verwahrungs(Untersuchungs)haft oder Strafhaft - sind die jeweils hiefür vorgesehenen Spalten auszufüllen. Ändert sich die Art der Haft, so ist der Gefangene nicht unter einer neuen Postzahl einzutragen, sondern es sind nur die Eintragungen in den entsprechenden Spalten zu ergänzen. Personen, die auf Grund des § 9 Abs. 3 des Arbeitshausgesetzes in vorläufige Verwahrung genommen werden, sind als Untersuchungsgefangene einzutragen; in der Bemerkungsspalte ist der Grund der Anhaltung durch das Wort “Arbh.”
+ersichtlich zu machen.
+(3) Wenn ein Gefangener wegen Verabredungsgefahr von anderen Gefangenen abgesondert zu verwahren ist, ist in der Spalte 2 auf die Postzahlen hinzuweisen, unter denen diese Personen eingetragen sind. Eigenschaften und Verhältnisse, die für die Behandlung und Überwachung eines Gefangenen von Bedeutung sind, und Ordnungsstrafen, die über ihn verhängt wurden, sind in der Bemerkungsspalte anzuführen.
+(4) Wird ein Gefangener auf freien Fuß gesetzt oder an eine andere Behörde oder Anstalt überstellt, so ist die Postzahl, unter der er im Vormerke eingetragen ist, abzustreichen. Strafunterbrechungen (§ 401a StPO.) sind in der Bemerkungsspalte anzuführen, geben aber zur Abstreichung keinen Anlaß.
+
+## § 626
+<!-- {"label":"§ 626","id":"NOR12004471","since":"1953-01-01"} -->
+
+§ 626. Sonstige Geschäftsbehelfe und Akten im Gefangenhaus.
+(1) Zu dem Gefangenenvormerk (§ 625) sind nach Bedarf ein alphabetisches Namenverzeichnis nach GeoForm. Nr. 134 oder in Form einer Kartei sowie ein Vormerk zur Sicherstellung der zeitgerechten Entlassung der Strafgefangenen (Zeitweiser) zu führen.
+(2) Alle einen Gefangenen betreffenden Aktenstücke sind, soweit sie nicht anders zu verwahren sind, vom Leiter des Gefangenhauses unter der Postzahl des Gefangenenvormerkes zu sammeln (Personalakt des Gefangenen).
+(3) Der Leiter des Gefangenhauses hat durch eine Übersichtstafel mit umsteckbaren Namenszetteln (Zellenspiegel) oder sonst auf geeignete Weise eine ständige Übersicht darüber zu führen, welche Räume belegt oder frei sind und wo die einzelnen Gefangenen untergebracht sind.
+
+## § 627
+<!-- {"label":"§ 627","id":"NOR12004472","since":"1953-01-01"} -->
+
+§ 627. Tagesberichte.
+(1) Der Leiter des Gefangenhauses hat dem Vorsteher des Gefangenhauses täglich über alle wichtigen Vorfälle, die sich im Gefangenhaus ereignet haben, mündlich Bericht zu erstatten und einen schriftlichen Bericht bei Gerichtshöfen über den Gefangenenstand nach StPOForm. Nr. 17, bei ländlichen Bezirksgerichten über den Verpflegsstand und die Selbstverpfleger nach StPOForm. Nr. 16 vorzulegen.
+(2) In den Berichten nach StPOForm. Nr. 16 sind die Gefangenen auszuweisen, die am Vortage in Verpflegung des Gefangenhauses standen. Darunter sind in Klammern die Zahlen der Gefangenen anzugeben, die sich selbst verpflegt haben. Weiters sind die Namen der Gefangenen anzugeben, die im Laufe des Vortages zugewachsen oder abgegangen sind, wobei die Stunde des Zuwachses oder Abganges beizufügen ist. Der Bericht ist täglich mit einem Querstrich abzuschließen, vom Gerichtsvorsteher zu fertigen und dem Leiter des Gefangenhauses zurückzustellen.
+
+## § 628
+<!-- {"label":"§ 628","id":"NOR12004473","since":"1953-01-01"} -->
+
+§ 628. Einlieferung von Gefangenen.
+(1) Der Leiter des Gefangenhauses hat jede Person, die wegen Verdachtes einer gerichtlich strafbaren Handlung in das Gefangenhaus eingeliefert wird, zu übernehmen, bis zur Entscheidung des Gerichtes abgesondert (§ 184 StPO.) zu verwahren und den zur Führung der Strafsache berufenen Richter unverzüglich durch einen Übernahmsbericht von der Einlieferung in Kenntnis zu setzen.
+(2) Wird in das Gefangenhaus eine Person zur Verbüßung einer Strafe eingeliefert und liegt dem Leiter des Gefangenhauses noch kein richterlicher Auftrag zur Übernahme des Eingelieferten in die Strafhaft vor, so hat er sofort die Weisung des Gerichtsvorstehers (des Richters §§ 598 Abs. 3, 501 Abs. 3) einzuholen und bis zu dessen Entscheidung für die abgesonderte Verwahrung des Eingelieferten zu sorgen.
+(3) Die Bestimmungen des Abs. 2 gelten auch für Personen, die auf Grund des § 9 Abs. 3 des Arbeitshausgesetzes in vorläufige Verwahrung genommen werden.
+(4) Werden Personen von anderen Behörden weder wegen Verdachtes einer gerichtlich strafbaren Handlung noch zur Verbüßung einer Strafe eingeliefert, so hat der Leiter des Gefangenhauses die Weisung des Vorstehers einzuholen.
+
+## § 629
+<!-- {"label":"§ 629","id":"NOR12004474","since":"1953-01-01"} -->
+
+§ 629. Vorkehrungen bei der Aufnahme von Gefangenen.
+(1) Jeder in das Gefangenhaus Aufgenommene ist sofort nach den dafür bestehenden Vorschriften zu untersuchen. Werden hiebei am Körper oder an der Kleidung des Gefangenen Unreinlichkeiten oder Ungeziefer wahrgenommen, so ist vor seiner Abführung in das für ihn bestimmte Gefängnis sein Körper zu reinigen; einem solchen Gefangenen sind stets seine Kleider und seine Wäsche abzunehmen und Hauskleider und Hauswäsche zu übergeben.
+(2) Besteht bei einem in das Gefangenhaus Aufgenommenen der Verdacht einer Krankheit, so ist seine eheste Untersuchung durch den Gefangenhausarzt zu veranlassen.
+(3) Frauen, bei denen Schwangerschaft in Frage kommen kann, sind bei der Aufnahme hienach zu befragen. Wird Schwangerschaft behauptet oder liegt die Annahme der Schwangerschaft nahe, so ist der Vorsteher des Gefangenhauses davon in Kenntnis zu setzen.
+(4) Personen, die die Haft eines Gefangenen freiwillig teilen wollen, sind zurückzuweisen; nur Säuglinge, die von ihrer in das Gefangenhaus aufzunehmenden Mutter nicht getrennt werden können, dürfen mit ihr übernommen werden.
+(5) Hat der Leiter des Gefangenhauses eine darin aufgenommene Person nicht selbst übernommen, so hat er sie längstens binnen 24 Stunden nach der Einlieferung aufzusuchen oder sich vorführen zu lassen und ihre Nämlichkeit zu prüfen.
+
+## § 630
+<!-- {"label":"§ 630","id":"NOR12004475","since":"1953-01-01"} -->
+
+§ 630. Anweisung der Hafträume.
+(1) Bei der Bestimmung des Haftraumes, in dem ein Gefangener unterzubringen ist, hat der Leiter des Gefangenhauses nach den bestehenden Vorschriften sowie nach den vom Gerichtsvorsteher oder von dem mit der Strafsache befaßten Richter allenfalls getroffenen Anordnungen vorzugehen.
+(2) Personen, die an derselben strafbaren Handlung beteiligt sind, müssen während der Untersuchungshaft gesondert verwahrt werden. Das gleiche gilt für alle Gefangenen, bei denen die Besorgnis besteht, daß sie sich über ein Strafverfahren, einen Fluchtversuch oder die Verübung einer strafbaren Handlung verabreden könnten.
+(3) Der Haftraum, in dem ein Untersuchungsgefangener verwahrt wird, ist im Übernahmsbericht anzuführen. Jede Versetzung eines Untersuchungsgefangenen in einen anderen Haftraum ist dem mit der Strafsache befaßten Richter anzuzeigen.
+
+## § 632
+<!-- {"label":"§ 632","id":"NOR12004477","since":"1953-01-01"} -->
+
+§ 632. Verwahrung der Gefangenenverwahrnisse.
+(1) Die Verwahrnisse der Gefangenen sind bei den ländlichen Bezirksgerichten vom Leiter des Gefangenhauses zu verwahren; der Gerichtsvorsteher kann auch einen anderen Bediensteten mit der Verwahrung betrauen. Die Verwahrung bei den übrigen Gefangenhäusern obliegt dem nach der Dienstvorschrift zuständigen Bediensteten; bei der Verwahrung von Geld- oder Wertgegenständen bei diesen Gefangenhäusern sind die Vorschriften über das Haushalts-, Kassen- und Rechnungswesen der Justizanstalten zu beachten.
+(2) Die Verwahrung ist tunlichst auf solche Gegenstände zu beschränken, die vom Gefangenen bei seiner Entlassung benötigt werden. Andere Gegenstände sind so rasch wie möglich den vom Gefangenen bezeichneten Personen auszufolgen. Bei Gegenständen, die dem Verderben unterliegen, ist der Gefangene zu einer bestimmten Verfügung mit dem Beisatz aufzufordern, daß die Gegenstände, wenn er keine durchführbaren Vorschläge machen sollte, veräußert werden würden.
+(3) Bei den Gerichtshofgefängnissen und bei den bezirksgerichtlichen Gefängnissen an Gerichtshoforten ist das Bargeld der Gefangenen von dem damit betrauten Beamten des Gerichtshofgefängnisses zu verwahren. Bei den Gefängnissen der ländlichen Bezirksgerichte sind Geldbeträge, die eine vom Gerichtsvorsteher zu bestimmende Höhe übersteigen und nicht voraussichtlich in ganz kurzer Zeit ausgefolgt werden, dem Rechnungsführer (zum Erlag auf das Scheckkonto des Gerichtes) zu übergeben.
+(4) Gegenstände, deren Wert besondere Vorsicht nötig macht, können vom Leiter des Gefangenhauses dem Rechnungsführer zur Verwahrung (§§ 256, 270) übergeben oder auf Kosten und Gefahr des Gefangenen bei einem Unternehmen, das sich mit der Verwahrung fremder Wertgegenstände befaßt und volle Sicherheit bietet, hinterlegt werden.
+
+## § 633
+<!-- {"label":"§ 633","id":"NOR12004478","since":"1953-01-01"} -->
+
+§ 633. Ausfolgung der Gefangenenverwahrnisse.
+(1) Die Verwahrnisse sind dem Gefangenen bei seiner Entlassung gegen Bestätigung des Empfanges auf dem Standblatte auszufolgen. Eines Ausfolgeauftrages des Gerichtes bedarf es nur, wenn das Gericht angeordnet hat, daß einzelne Gegenstände ohne besondere Bewilligung des Gerichtes nicht ausgefolgt werden dürfen.
+(2) Wird ein Gefangener an eine andere Haftanstalt, ein Arbeitshaus oder eine andere Behörde überstellt, so sind seine Verwahrnisse mit ihm zu übergeben. Sie sind in diesem Falle in ein doppelt auszufertigendes Verzeichnis einzutragen; eine Ausfertigung ist mit den Verwahrnissen zu übergeben, die andere, auf der die Übernahme der Gegenstände zu bestätigen ist, ist dem Standblatte beizuschließen.
+(3) Werden einzelne Gegenstände ausgefolgt, so ist ihre Anführung auf dem Standblatte abzustreichen. Nach Ausfolgung aller auf einem Standblatte angeführten Gegenstände ist die Standblattnummer mit Farbstift durchzustreichen und das Standblatt in die Sammlung erledigter Standblätter einzureihen.
+
+## § 634
+<!-- {"label":"§ 634","id":"NOR12004479","since":"1953-01-01"} -->
+
+§ 634. Tageszeit, in der Freiheitsstrafen anzutreten sind.
+Personen, die sich auf freiem Fuß befinden, haben Freiheitsstrafen während der Amtsstunden des Gerichtes anzutreten. Strafen und Strafreste, deren Dauer 12 Stunden nicht übersteigt, sind in der Zeit zwischen dem Beginn und dem Schluß der Amtsstunden zu verbüßen; reicht diese Zeit nicht aus, so sind sie in der Zeit zwischen 6 und 8 Uhr so anzutreten, daß sie spätestens um 18 Uhr vollständig verbüßt sind. Wenn der Verurteilte zum Strafantritt vorgeführt wird oder sonst berücksichtigungswürdige Umstände vorliegen, können Freiheitsstrafen auch an Sonn- und Feiertagen und an Werktagen außerhalb der Amtsstunden angetreten werden.
+
+## § 635
+<!-- {"label":"§ 635","id":"NOR12004480","since":"1953-01-01"} -->
+
+§ 635. Entlassung der Gefangenen.
+(1) Untersuchungsgefangene sowie Personen, die nach § 9 Abs. 3 des Arbeitshausgesetzes in Verwahrung genommen worden sind, dürfen nur auf Grund eines schriftlichen Auftrages des Gerichtes entlassen werden. Dieser Auftrag hat zu enthalten: Aktenzeichen, Datum der Ausstellung Vor- und Zuname des Häftlings, den Auftrag, den Häftling auf freien Fuß zu stellen, erforderlichenfalls den Auftrag, dem Häftling die Verwahrnisse auszufolgen (§ 633 Abs. 1), und die eigenhändige Unterschrift des Richters.
+(2) Strafgefangene sind vom Leiter des Gefangenhauses mit dem Ablauf der Strafzeit zu entlassen, ohne daß es hiezu eines Auftrages des Gerichtes bedarf. Der Leiter des Gefangenhauses ist dafür verantwortlich, daß kein Strafgefangener im Gefangenhause länger zurückbehalten wird, als es dem Straferkenntnisse entspricht. Ergeben sich Zweifel bei der Berechnung der Strafzeit, so ist die Entscheidung des Vorstehers des Gefangenhauses einzuholen.
+(3) Vor Ablauf der Strafzeit darf ein Strafgefangener vom Leiter des Gefangenhauses nur auf Grund eines ihm bekanntgegebenen Gnadenaktes oder einer Entscheidung des Gerichtes oder der Strafvollzugsbehörde (§ 16 des Gesetzes über die bedingte Verurteilung 1949, BGBl. Nr. 277) entlassen werden.
+(4) Endet die Strafzeit in der Zeit zwischen 18 und 8 Uhr, so ist der Gefangene, wenn er eine Freiheitsstrafe von mehr als zwei Wochen zu verbüßen hat, um 18 Uhr zu entlassen; wäre der Gefangene um 18 Uhr oder später zu entlassen, so ist ihm auf seinen Wunsch zu gestatten, bis zum nächsten Morgen im Gefangenhause zu bleiben. Gefangene, die eine Freiheitsstrafe von mehr als zwei Wochen verbüßen, können an dem Tage, an dem die Strafzeit abläuft, wegen der Verkehrsverhältnisse oder aus anderen wichtigen Gründen vorzeitig entlassen oder der Behörde überstellt werden, die sie nach der Verbüßung der Strafe zu übernehmen hat. In größeren Gefangenhäusern können ferner alle Gefangenen, deren mehr als zweiwöchige Strafe an demselben Tage endet, gleichzeitig um 8 Uhr früh entlassen werden.
+(5) Die Vorsteher und Leiter der Gefangenhäuser haben Gefangene bei ihren Bemühungen, nach der Entlassung einen redlichen Erwerb zu finden, nach Kräften zu unterstützen und sich zu diesem Zweck mit den öffentlichen und privaten Fürsorge- und Arbeitsvermittlungsstellen in Verbindung zu setzen. Vertretern solcher Stellen ist in Fürsorgeangelegenheiten der Verkehr mit den Gefangenen zu gestatten, soweit nicht Gründe der Sicherheit oder Ordnung entgegenstehen,
+
+## § 636
+<!-- {"label":"§ 636","id":"NOR12004481","since":"1953-01-01"} -->
+
+§ 636. Obsorge für die Reinlichkeit und Ausbruchssicherheit.
+(1) In den Gefangenhäusern hat strengste Reinlichkeit und Ordnung zu herrschen. Belegte Gefängnisräume sind täglich zu reinigen und zu lüften, Fußböden und Gerätschaften so oft, als es nötig ist, zu waschen, Lagerungsgegenstände und Kleider nach Bedarf zu lüften und auszuklopfen.
+(2) Jeder belegte Gefängnisraum ist vom Leiter des Gefangenhauses oder den damit betrauten Bediensteten täglich zu untersuchen, ob sich nicht darin Spuren befinden, die auf die Vorbereitung von Ausbrüchen oder die Herstellung unerlaubter Verbindungen mir anderen Gefängnisräumen oder mit der Außenwelt hindeuten, und ob nicht darin Gegenstände vorhanden sind, deren Besitz dem Gefangenen nicht erlaubt ist. Zu diesem Zweck ist auch in den Gängen und Höfen, von Zeit zu Zeit auch bei Nacht, Nachschau zu halten.
+(3) Ist ein Gefangener als gewalttätig oder besonders verwegen bekannt, so soll der Nachschau im Gefängnisraum und der Vorführung stets ein zweiter Aufsichts- oder Wachebeamter zugezogen werden.
+
+## § 637
+<!-- {"label":"§ 637","id":"NOR12004482","since":"1953-01-01"} -->
+
+§ 637. Beschäftigung der Gefangenen.
+(1) Vorsteher und Leiter des Gefangenhauses haben die Pflicht, dafür zu sorgen, daß die Gefangenen unter 18 Jahren, ferner die Untersuchungsgefangenen, die darum ansuchen, endlich alle Strafgefangenen, soweit es möglich ist, in angemessener Weise beschäftigt werden. Dabei ist auf die Vorschrift des § 244 StG. (§ 50 JGG.) Bedacht zu nehmen.
+(2) Soweit nicht für einzelne Gerichte besondere Anordnungen ergangen sind, können Gefangene zur Bedienung von Vervielfältigungsgeräten und zur Besorgung von Schreibarbeiten für die Gefangenhausverwaltung und das Gericht verwendet werden; doch dürfen ihnen Geschäftsstücke, deren Geheimhaltung im Interesse des Verfahrens, der Parteien, eines Mitgefangenen oder des Anstaltsbetriebes geboten ist, nicht ausgefolgt werden. Auch bei solcher Beschäftigung müssen die Gefangenen in gehörig abgesperrten Räumen untergebracht sein. Diese Räume dürfen nur Personen zugänglich sein, die mit der Aufsicht über die Gefangenen oder deren Arbeiten beschäftigt sind.
+(3) Über die von den Gefangenen geleisteten Arbeiten sind Arbeitslisten zu führen, in denen einerseits die an die Gefangenen auszuzahlenden Arbeitsprämien, anderseits die Beträge zu verrechnen sind, die Arbeitsunternehmer, denen Gefangene als Arbeitskräfte gegen Stücklohn oder Taglohn beigestellt werden, an den Bund zu bezahlen haben.
+
+## § 638
+<!-- {"label":"§ 638","id":"NOR12004483","since":"1953-01-01"} -->
+
+§ 638. Verpflegung.
+Für die Verpflegung der Gefangenen gelten die dafür erlassenen besonderen Vorschriften. Werden Zulagen zur gewöhnlichen Kost gewährt, so ist ihre Verabfolgung schriftlich anzuordnen; ebenso hat der Gefangenhausarzt schriftlich anzuordnen, wenn statt der gewöhnlichen Kost oder neben dieser Kost eine andere Kost oder Kostzulagen verabreicht werden sollen.
+
+## § 639
+<!-- {"label":"§ 639","id":"NOR12004484","since":"1953-01-01"} -->
+
+§ 639. Erkrankungen.
+(1) Wenn ein Gefangener erkrankt oder wenn eine in Haft befindliche Frau der Entbindung nahe kommt, ist der Gefangenhausarzt zu benachrichtigen und dem Gerichtsvorsteher die Meldung zu erstatten.
+(2) Wenn die Erkrankung eines Gefangenen zur Abwendung ernster Lebensgefahr von ihm oder anderen Personen eine Behandlung notwendig macht, die im Gefangenhaus oder in der Krankenabteilung eines anderen nahegelegenen Gefangenhauses nicht möglich ist, kann er an eine öffentliche Krankenanstalt abgegeben werden. Dabei sind die gebotenen Vorschriften zu beachten, um die Absonderung des Gefangenen von anderen Pfleglingen und die baldmöglichste Rücküberstellung zu sichern.
+(3) Gefangene, die von ansteckenden Krankheiten befallen sind, dürfen an Arbeitshäuser, Irren oder sonstige Pflegeanstalten nicht oder nur bei gleichzeitiger Anzeige und Anwendung entsprechender Vorsichten abgegeben werden.
+
+## § 640
+<!-- {"label":"§ 640","id":"NOR12004485","since":"1953-01-01"} -->
+
+§ 640. Zutritt zu dem Gefangenhaus.
+(1) Personen, die nicht kraft ihres Dienstes im Gefangenhaus zu tun haben, ist der Eintritt nur mit Bewilligung des Gerichtsvorstehers gestattet. Solche Personen sind beim Betreten der Gefängnisräume gehörig zu überwachen, damit sie sich nicht in ein unerlaubtes Einverständnis mit Gefangenen einlassen können.
+(2) Dem Arzte, der zur Behandlung der Gefangenen angestellt ist (Gefangenenhausarzt), und dem Seelsorger, dem die Seelsorge im Gefangenhause übertragen ist (Gefangenhausseelsorger), ist der Eintritt in die Gefängnisräume ohne Beisein eines Aufsichtsorganes zu gestatten, so oft es der Dienst erfordert. Ein Aufsichtsorgan hat den Dienstverrichtungen des Gefangenhausarztes oder Gefangenhausseelsorgers nur dann beizuwohnen, wenn es von diesen gewünscht wird.
+(3) Wünscht ein Untersuchungsgefangener den Besuch eines anderen Arztes oder eines anderen Geistlichen, so ist die Entscheidung des mit der Strafsache befaßten Richters einzuholen. Dem Besuche eines solchen Arztes oder Geistlichen hat stets eine Gerichtsperson beizuwohnen. Nur die Ablegung der Beichte hat ohne Beisein einer Gerichtsperson stattzufinden; doch sind auch in diesem Falle die nötigen Vorsichten gegen ein Entweichen zu treffen.
+(4) Für die Besuche der Gefangenen durch ihre Verteidiger und andere Personen gelten die Vorschriften der Hausordnung (§ 623 Abs. 1). Soweit die Verhältnisse eines Gerichtes eine besondere Regelung der Besuchszeit nötig machen, hat der Gerichtsvorsteher besondere Tage und Stunden mit der Wirkung festzusetzen, daß zu anderer Zeit der Zutritt nur in berücksichtigungswerten Fällen außerordentlicher Dringlichkeit gestattet werden darf.
+(5) Hegt der Leiter des Gefangenhauses gegen die Zulassung eines Besuches zu einem Strafgefangenen Bedenken, so hat er die Entscheidung des Gerichtsvorstehers einzuholen.
+(6) Unterredungen der Besucher mit Strafgefangenen haben in der Regel in der Kanzlei des Leiters oder in einem dazu bestimmten Raume des Gefangenhauses, Unterredungen mit Untersuchungsgefangenen aber in der Kanzlei des mit der Strafsache befaßten Richters stattzufinden, wenn dieser nichts anderes anordnet. Die Räume, wo sich die Gefangenen mit ihren Verteidigern ohne Beisein einer Gerichtsperson besprechen können (§ 45 Abs. 2 StPO.), bestimmt der Gerichtsvorsteher.
+(7) Sucht ein Gefangener um die Bewilligung einer Unterredung mit einem nahen Angehörigen an, dessen lebensgefährlicher Zustand sein Erscheinen bei Gericht unmöglich macht, so kann der Gerichtsvorsteher, bei Untersuchungsgefangenen im Einvernehmen mit dem Untersuchungsrichter (Vorsitzenden der Hauptverhandlung), in besonders wichtigen Fällen ausnahmeweise eine Unterredung in der Wohnung dieses Angehörigen gestatten, in die der Gefangene mit Anwendung der nötigen Vorsicht zu führen ist.
+(8) In Privatangelegenheiten dürfen Untersuchungsgefangene nur mit Erlaubnis des Untersuchungsrichters (Vorsitzenden der Hauptverhandlung), Strafgefangene in Gerichtshofgefängnissen und in Gefängnissen der Bezirksgerichte an Gerichtshoforten mit Zustimmung des Leiters des Gefangenhauses, in Gefängnissen ländlicher Bezirksgerichte mit Zustimmung des Gerichtsvorstehers, zu Gericht oder einer anderen Behörde vorgeführt werden. Können Gefangene nicht zu Gericht vorgeführt werden, so können sie Parteivorbringen irgendwelcher Art nicht mündlich zu gerichtlichem Protokoll, sie müssen vielmehr solches Vorbringens schriftlich oder durch einen Bevollmächtigten anbringen. Keinesfalls können sie begehren, daß sich ein Richter oder sonstiger Bediensteter des Gerichtes zur Entgegennahme ihres Vorbringens in das Gefangenhaus begibt. Eingaben von Gefangenen, bei denen die Einhaltung von Fristen in Betracht kommt, sind unverzüglich weiterzuleiten.
+
+## § 641
+<!-- {"label":"§ 641","id":"NOR12004486","since":"1953-01-01"} -->
+
+§ 641. Vorkehrungen bei versuchter oder vollführter Entweichung.
+(1) Die Entweichung eines Gefangenen oder der Versuch einer solchen ist sofort dem Gerichtsvorsteher zu melden. Hat ein Gefangener die Flucht ergriffen, so sind alle zu seiner Wiedereinbringung notwendigen Maßnahmen (§§ 414 bis 417 StPO.) zu ergreifen. Bei Fluchtversuchen sind die entsprechenden Sicherungsmittel anzuwenden und die notwendigen Vorsichtsmaßregeln gegen weitere Fluchtversuche zu ergreifen.
+(2) Der Gerichtsvorsteher hat jeden Fall einer gelungenen oder versuchten Entweichung zu untersuchen und festzustellen, welche Umstände den Fluchtversuch oder die Entweichung begünstigt haben, wem dabei ein Verschulden zur Last fällt und welche Maßnahmen zur Abstellung etwa wahrgenommener Gebrechen notwendig sind.
+(3) Fluchtfälle und Fluchtversuche, die die öffentliche Sicherheit in hohem Grade zu gefährden geeignet sind, außergewöhnliches Aufsehen erregt haben oder mit besonderer Kühnheit oder Schlauheit durchgeführt oder vorbereitet wurden, sind vom Gerichtsvorsteher sofort dem Bundesministerium für Justiz unmittelbar anzuzeigen. Die Vorsteher der Bezirksgerichte haben außerdem über jeden Fall einer versuchten oder gelungenen Flucht und über das Ergebnis der hierüber gepflogenen Erhebungen dem Präsidenten des Gerichtshofes I. Instanz (§ 621 Abs. 2) zu berichten.
+
+## § 643
+<!-- {"label":"§ 643","id":"NOR12004488","since":"1953-01-01"} -->
+
+§ 643. Materialrechnung, Vormerk der Einrichtungsgegenstände.
+(1) Bei Gerichtshofgefängnissen ist über deren Bestände an Einrichtungs-, Gebrauchs- und Verbrauchsgegenständen eine Materialrechnung zu führen. Die besonderen Vorschriften über die abgesondert zu führende Verrechnung der Materialien für die Verpflegung der Gefangenen und über die Aufschreibung und Verrechnung der Bestände der Arbeitsbetriebe an Einrichtung, Rohstoffen und Erzeugnissen bleiben unberührt.
+(2) Außerdem hat jeder Leiter eines Gerichtshofgefängnisses über die Einrichtungsgegenstände, die in diesem Gefängnis in Benützung stehen, und jeder Leiter eines bezirksgerichtlichen Gefängnisses über die Einrichtungsgegenstände, die in seinem Gefängnis vorhanden sind, einen Vormerk zu führen, aus dem der Bestand an Einrichtungsgegenständen, jeder Zuwachs und jeder Abfall ersichtlich ist. In den Vormerken der Bezirksgerichte sind beim Zuwachs und Abfall die in Betracht kommenden Erlässe des Gerichtshofpräsidenten I. Instanz anzuführen. Die Vormerke der Bezirksgerichte sind mit Ende jedes Jahres abzuschließen und vom Gerichtsvorsteher dem Präsidenten des Gerichtshofes I. Instanz vorzulegen, der sie nach Prüfung zur Fortsetzung zurückzustellen hat.
 
 ## § 644
 <!-- {"label":"§ 644","id":"NOR12004489","since":"1953-01-01"} -->
