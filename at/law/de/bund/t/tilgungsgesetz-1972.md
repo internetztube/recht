@@ -49,13 +49,14 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (4) Andere Strafen als Freiheits- oder Geldstrafen und vorbeugende Maßnahmen haben unbeschadet der Z 3 des Abs. 1 auf das Ausmaß der Tilgungsfristen keinen Einfluß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12029051","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 4","id":"NOR12039008","since":"1998-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Tilgungsfrist bei mehreren Verurteilungen
-§ 4. (1) Wird jemand rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein. Die Tilgung der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches tritt jedoch unabhängig davon ein, ob andere Verurteilungen vorliegen; ebensowenig hindert eine solche Anordnung die Tilgung anderer Verurteilungen.
+§ 4. (1) Wird jemand rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein.
 (2) Die Tilgungsfrist ist im Falle des Abs. 1 unter Zugrundelegung der Summe der in allen noch nicht getilgten Verurteilungen verhängten Strafen nach § 3 zu bestimmen, sie muß aber mindestens die nach § 3 bestimmte Einzelfrist, die am spätesten enden würde, um so viele Jahre übersteigen, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
-(3) Verurteilungen, bei denen die verhängte Freiheits- oder Ersatzfreiheitsstrafe oder deren Summe einen Monat nicht übersteigt, bewirken keine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig werden ihre Tilgungsfristen durch andere Verurteilungen verlängert. Das Entsprechende gilt für die Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches.
-(4) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozeßordnung 1960, BGBl. Nr. 98, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
+(3) Verurteilungen, bei denen die verhängte Freiheits- oder Ersatzfreiheitsstrafe oder deren Summe einen Monat nicht übersteigt, bewirken keine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig werden ihre Tilgungsfristen durch andere Verurteilungen verlängert. Die Tilgung aller Verurteilungen tritt jedoch auch in diesem Fall nur gemeinsam ein (Abs. 1).
+(4) Die Tilgung der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches tritt unabhängig davon ein, ob andere Verurteilungen vorliegen. Eine solche Anordnung hindert weder die Tilgung anderer Verurteilungen, noch bewirkt sie eine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig wird die Tilgungsfrist einer solchen Anordnung durch andere Verurteilungen verlängert.
+(5) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozeßordnung 1960, BGBl. Nr. 98, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12029052","since":"1974-01-01"} -->
@@ -64,11 +65,12 @@ Untilgbare Verurteilungen
 § 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12036526","since":"1993-07-01","amended_by":"BGBl. Nr. 29/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12039009","since":"1998-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Beschränkung der Auskunft
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
 - 1. den Gerichten, Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen zum Zwecke eines gerichtlichen Straf- oder Unterbringungsverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
+- 1a. den Finanzstrafbehörden zum Zwecke eines verwaltungsbehördlichen Finanzstrafverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
 - 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
 - 3. den Behörden nach § 28a Abs. 5 des Waffengesetzes 1986 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit und
 - 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen.
@@ -83,10 +85,12 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Jugendstraftaten handelt, achtzehn Monate nicht übersteigt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12029054","since":"1974-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12039010","since":"1998-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Ausländische Verurteilungen
-§ 7. Ausländische Verurteilungen stehen tilgungsrechtlich inländischen Verurteilungen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind. Sie gelten aber auch dann als getilgt, wenn sie nach dem Recht des Staates, in dem sie erfolgt sind, getilgt sind, sobald dies durch eine öffentliche Urkunde bescheinigt wird.
+§ 7. (1) Ausländische Verurteilungen stehen tilgungsrechtlich inländischen Verurteilungen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
+(2) Die Tilgungsfrist ausländischer Verurteilungen beginnt mit dem Tag, der sich ergibt, wenn man dem Tag ihrer Rechtskraft die Dauer der mit ihr ausgesprochenen Freiheits- oder Ersatzfreiheitsstrafe oder der Summe dieser Strafen hinzurechnet. Ist keine Freiheits- oder Ersatzfreiheitsstrafe verhängt worden, so beginnt die Tilgungsfrist mit Rechtskraft der Verurteilung.
+(3) Ausländische Verurteilungen gelten aber auch dann als getilgt, wenn sie nach dem Recht des Staates, in dem sie erfolgt sind, getilgt sind, sobald dies durch eine öffentliche Urkunde bescheinigt wird.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12029055","since":"1974-01-01"} -->
