@@ -721,6 +721,16 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturwissenschaftlichen, fachtheoretischen, praktischen, betriebswirtschaftlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
 (4) Für die Aufnahme in die einjährige Haushaltungsschule ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12118472","since":"1993-09-01"} -->
+
+**Sonderformen der Fachschule für wirtschaftliche Berufe sowie Lehrgänge und Kurse**
+§ 62a. (1) Als Sonderformen der Fachschule für wirtschaftliche Berufe können geführt werden:
+- a) Lehrgänge und Kurse zur Aus- und Weiterbildung mit einer Dauer bis zu einem Jahr;
+- b) Speziallehrgänge können für Personen, die eine mittlere oder höhere Schule erfolgreich abgeschlossen oder die Lehrabschlußprüfung erfolgreich abgelegt haben, zur Vermittlung einer Spezialausbildung oder Ergänzung ihrer Fachausbildung mit einer Dauer bis zu einem Jahr geführt werden. Die Speziallehrgänge können auch als Schulen für Berufstätige eingerichtet werden, welche in Semester zu gliedern sind.
+Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
+(2) Für die Lehrpläne sind die Bestimmungen des § 62 Abs. 3 nach den Erfordernissen der betreffenden Ausbildung sinngemäß anzuwenden.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12118473","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
 
@@ -980,6 +990,17 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Die Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
 (4) Die Bildungsanstalten für Kindergartenpädagogik sind höhere Schulen.
 
+## § 96
+<!-- {"label":"§ 96","id":"NOR12118507","since":"1993-09-01"} -->
+
+**Lehrplan der Bildungsanstalten für Kindergartenpädagogik**
+§ 96. (1) Im Lehrplan (§ 6) der Bildungsanstalten für Kindergartenpädagogik sind vorzusehen:
+- a) als Pflichtgegenstände: Religion, Deutsch, eine lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Politische Bildung, Mathematik, Physik, Chemie, Biologie und Umweltkunde;
+- b) als Pflichtgegenstände: die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, praktischen und musisch-kreativen sowie rechtskundlichen Unterrichtsgegenstände, ferner Pflichtpraktika;
+- c) als verbindliche Übungen: ergänzende Unterrichtsveranstaltungen im Hinblick auf die künftige Berufstätigkeit.
+(1a) Für die Lehrpläne der Kollegs (§ 95 Abs. 3a) gelten die Bestimmungen des Abs. 1 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
+(2) Für die Lehrpläne der Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) sind die Bestimmungen des Abs. 1 mit der Maßgabe anzuwenden, daß die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die Vorbildung möglichen Einschränkungen vorzunehmen sind.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12118508","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
@@ -1036,6 +1057,17 @@ Aufbau der Bildungsanstalten für Sozialpädagogik
 (4) Bildungsanstalten für Sozialpädagogik, welche außer den im § 102 angeführten Aufgaben auch Aufgaben einer Tatsachenforschung auf dem Gebiete der Erziehung in Schülerheimen, Horten und Tagesheimstätten sowie in der außerschulischen Jugendarbeit übernehmen sowie Lehrgänge zur Fortbildung von Erziehern durchführen, sind als „Institut für Sozialpädagogik'' zu bezeichnen.
 (5) Die Bildungsanstalten für Sozialpädagogik sind höhere Schulen.
 
+## § 104
+<!-- {"label":"§ 104","id":"NOR12118515","since":"1993-09-01"} -->
+
+**Lehrplan der Bildungsanstalten für Sozialpädagogik**
+§ 104. (1) Im Lehrplan (§ 6) der Bildungsanstalten für Sozialpädagogik sind vorzusehen:
+- a) als Pflichtgegenstände: Religion, Deutsch, eine lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Politische Bildung, Mathematik, Physik, Chemie, Biologie und Umweltkunde;
+- b) als Pflichtgegenstände: die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, praktischen und musisch-kreativen sowie rechtskundlichen Unterrichtsgegenstände, ferner Pflichtpraktika;
+- c) als verbindliche Übungen: ergänzende Unterrichtsveranstaltungen im Hinblick auf die künftige Berufstätigkeit.
+(2) Für die Lehrpläne der Kollegs (§ 103 Abs. 3) gelten die Bestimmungen des Abs. 1 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
+(3) Für die Lehrpläne der Lehrgänge (§ 103 Abs. 3) sind die Bestimmungen des Abs. 1 mit der Maßgabe anzuwenden, daß die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die Vorbildung möglichen Einschränkungen vorzunehmen sind.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12118516","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
 
@@ -1067,6 +1099,13 @@ Reife- und Befähigungsprüfung
 **Klassenschülerzahl**
 §108. Die Klassenschülerzahl an einer Bildungsanstalt für Sozialpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR12118520","since":"1993-09-01"} -->
+
+**§ 109. Bundes-Bildungsanstalten für Sozialpädagogik.**
+(1) Die öffentlichen Bildungsanstalten für Sozialpädagogik sind als „Bundes-Bildungsanstalten für Sozialpädagogik“ zu bezeichnen. Zur näheren Kennzeichnung kann neben der genannten Bezeichnung die Dauer des Lehrganges angeführt werden.
+(2) Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 103 Abs. 4 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12118521","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
 
@@ -1090,6 +1129,18 @@ Reife- und Befähigungsprüfung
 (5) An den Berufspädagogischen Akademien können Lehrgänge und Kurse zur Vorbereitung auf Erweiterungsprüfungen für allgemeinbildende und fachliche Unterrichtsgegenstände an berufsbildenden Schulen sowie für Textverarbeitung (Computerunterstützte Textverarbeitung, Stenotypie, Phonotypie) mit einer Dauer bis zu einem Jahr geführt werden. Auf diese Lehrgänge und Kurse sind die Bestimmungen der §§ 112 bis 114 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
 (6) An den Berufspädagogischen Akademien sind Studienbibliotheken einzurichten, die der Lehrerausbildung und Lehrerfortbildung zu dienen haben.
 (7) An den einzelnen Berufspädagogischen Akademien ist ein Ständiger Ausschuß einzurichten, dem der Direktor der Berufspädagogischen Akademie, die Abteilungsvorstände, je ein von den Lehrern jeder Abteilung zu wählender Lehrervertreter sowie je ein von der Studentenvertretung jeder Abteilung zu entsendender Studentenvertreter angehört. An privaten Berufspädagogischen Akademien gehört dem Ständigen Ausschuß auch ein Vertreter des Schulerhalters an.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12118523","since":"1993-09-01"} -->
+
+**§ 112. Lehrplan der Berufspädagogischen Akademien**
+(1) Im Lehrplan (§ 6) der Berufspädagogischen Akademien sind als Pflichtgegenstände vorzusehen:
+- a) Humanwissenschaften (insbesondere Religionspädagogik, Erziehungswissenschaft, Unterrichtswissenschaft, Pädagogische Psychologie, Pädagogische Soziologie, Betriebssoziologie, Schulrecht, Biologische Grundlagen der Erziehung, Gesundheitslehre, Schul- und Arbeitshygiene);
+- b) Didaktik und Schulpraktische Ausbildung;
+- c) Fachwissenschaften und Fachdidaktik eines oder mehrerer Gegenstände entsprechend dem Ausbildungsziel der einzelnen Abteilungen der Berufspädagogischen Akademie (§ 111 Abs. 4);
+- d) ergänzende Studienveranstaltungen, die im Hinblick auf die künftige Berufstätigkeit erforderlich sind.
+(2) Für Lehrer, die in einem Dienstverhältnis stehen oder standen, können in den Lehrplänen verkürzte Studiengänge vorgesehen werden, wenn von diesen Personen im Hinblick auf die in der praktischen Unterrichtsarbeit gewonnenen Erfahrungen und die Absolvierung von einschlägigen Lehrveranstaltungen, die an Pädagogischen Instituten einzurichten sind, die Erreichung des Bildungszieles der betreffenden Lehramtsausbildung erwartet werden kann.
+(3) In den Lehrplänen ist entsprechend den Bildungszielen und Bildungsinhalten der einzelnen Unterrichtsgegenstände festzulegen, ob der Unterricht als Vorlesung, Seminar oder Übung zu erfolgen hat.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12118524","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -1244,6 +1295,18 @@ Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Son
 (2) An den Pädagogischen Instituten können Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen, die zur Erfüllung besonderer Unterrichtszwecke dienen, abgehalten werden. Solche Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen können auch außerhalb des Standortes des Pädagogischen Institutes und auch während der nach Maßgabe des Schulzeitgesetzes vorlesungsfreien Zeit veranstaltet werden.
 (3) Die Pädagogischen Institute sind Akademien (§ 3 Abs. 2 lit. b sublit. dd).
 
+## § 126
+<!-- {"label":"§ 126","id":"NOR12118537","since":"1993-09-01"} -->
+
+**Aufbau der Pädagogischen Institute**
+§ 126. (1) Die Pädagogischen Institute sind in folgende Abteilungen zu gliedern:
+- a) Abteilung für Lehrer an allgemeinbildenden Pflichtschulen,
+- b) Abteilung für Lehrer an Berufsschulen,
+- c) Abteilung für Lehrer an allgemeinbildenden höheren Schulen (die auch der Fortbildung der Lehrer an Bildungsanstalten für Kindergartenpädagogik und Bildungsanstalten für Sozialpädagogik dient),
+- d) Abteilung für Lehrer an berufsbildenden Schulen (ausgenommen die Berufsschullehrer).
+Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bundesland diese Abteilungen an einem anderen öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen Institut bestehen.
+(2) Die Bildungsaufgaben der Pädagogischen Institute sind durch Vorlesungen, Seminare und Übungen zu erfüllen, die auch abteilungsübergreifend geführt werden können, sofern dies vom Inhalt der Veranstaltung zweckmäßig ist; sie können auch im Zusammenwirken mit Pädagogischen Akademien und Berufspädagogischen Akademien, mit Universitäten und Hochschulen sowie mit Einrichtungen der Erwachsenenbildung durchgeführt werden.
+
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
 
@@ -1387,6 +1450,13 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 § 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Unterricht und Kunst, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen und der Verordnungen auf Grund der §§ 41 Abs. 2, 69 Abs. 2, 83 Abs. 2, 98 Abs. 3, 106 Abs. 4, 114 Abs. 3, 122 Abs. 2 und 131d Abs. 4 sowie hinsichtlich des Zusammenwirkens mit den Universitäten und Hochschulen gemäß § 126 Abs. 2 im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, betraut.
 (2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Unterricht und Kunst betraut.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161644","since":"1993-09-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 467/1990, zu BGBl. Nr. 242/1962)**
+Die erfolgreiche Ablegung der Lehramtsprüfung an einer Religionspädagogischen Akademie mit Öffentlichkeitsrecht nach dem Besuch eines Vorbereitungslehrganges oder einer Studienberechtigungsprüfung sowie an einer seinerzeitigen Religionspädagogischen Lehranstalt mit Öffentlichkeitsrecht, deren Lehrplan mit dem Lehrplan einer Religionspädagogischen Akademie gleich war, berechtigt zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen Akademie und – sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden – einer Berufspädagogischen Akademie. Welche Studienrichtungen von Hochschulen einschlägig und in welchen Fällen für den Hochschulbesuch Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161643","since":"1990-09-01"} -->
 
@@ -1419,8 +1489,12 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
 <!-- {"label":"Art. 6","id":"NOR12161640","since":"1993-09-01"} -->
 
 **Artikel VI**
-**(Anm.: aus BGBl. Nr. 365/1982, zu BGBl. Nr. 242/1962)**
-Für die verbindliche Übung Religion auf der Vorschulstufe sind die den Pflichtgegenstand Religion in der Volksschule betreffenden Bestimmungen des Religionsunterrichtsgesetzes, BGBl. Nr. 190§1949 (Anm.: richtig: BGBl. Nr. 190/1949), anzuwenden.
+**(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
+(1) Am Bundesrealgymnasium in Reutte/Tirol darf in der Oberstufe eine Sonderform mit zusätzlicher Ausbildung in Metallurgie geführt werden.
+(2) Auf die Sonderform gemäß Abs. 1 finden die Bestimmungen des II. Hauptstückes Abschnitt II des Schulorganisationsgesetzes mit der Maßgabe sinngemäß Anwendung, daß
+- a) als zusätzliche Aufgabe eine Ausbildung in Metallurgie tritt,
+- b) der Lehrplan auf diese zusätzliche Aufgabe Bedacht zu nehmen hat und
+- c) der Ausbildungsgang um eine Schulstufe gegenüber der Normalform verlängert ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161642","since":"1983-09-01"} -->
