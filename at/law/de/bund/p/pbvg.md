@@ -285,11 +285,11 @@ beschäftigt sind.
 (5) Kommt ein Wahlausschuß den in Abs. 1 und 2 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er vom für die Bestellung zuständigen Personalvertretungsorgan enthoben werden. In diesem Fall ist gleichzeitig ein neuer Wahlausschuß zu bestellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12111793","since":"1996-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR12114165","since":"1997-07-11","amended_by":"BGBl. I Nr. 66/1997"} -->
 
 **Durchführung der Wahl**
 § 29. (1) Der Wahlausschuß hat die Wahlhandlung zu leiten und das Wahlergebnis festzustellen.
-(2) Jeder Wahlberechtigte hat eine Stimme. Die Wahl des Vertrauenspersonenausschusses, des Personalausschusses und des Zentralausschusses hat mittels eines vom Wahlausschuß aufzulegenden einheitlichen Stimmzettels zu erfolgen. Das Wahlrecht ist unbeschadet der Bestimmungen des Abs. 3 persönlich auszuüben.
+(2) Jeder Wahlberechtigte hat eine Stimme für die Wahl aller Personalvertretungsorgane. Die Wahl aller Personalvertretungsorgane hat mittels eines einzigen vom Zentralwahlausschuß aufzulegenden einheitlichen Stimmzettels zu erfolgen. Das Wahlrecht ist unbeschadet der Bestimmungen des Abs. 3 persönlich auszuüben.
 (3) Wahlberechtigte, die wegen Urlaubs, Karenzurlaubs, Leistung des Präsenzdienstes (Zivildienstes) oder Krankheit am Wahltag (an den Wahltagen) an der Leistung der Dienste oder infolge Ausübung ihres Berufes oder aus anderen wichtigen, ihre Person betreffenden Gründen an der persönlichen Stimmabgabe verhindert sind, haben das Recht auf briefliche Stimmabgabe; diese hat im Postweg zu erfolgen.
 
 ## § 30
@@ -376,11 +376,12 @@ beschäftigt sind.
 (3) Die Mitgliedschaft zu einem Personalvertretungsorgan ist vom Gericht auf Grund einer Klage abzuerkennen, wenn das Mitglied die Wählbarkeit nicht oder nicht mehr besitzt. Ist der Verlust der Wählbarkeit in der Eigenschaft als leitender Angestellter begründet, ist die Mitgliedschaft nur dann abzuerkennen, wenn diese im Einzelfall mit der Position des Arbeitnehmers unvereinbar ist. Zur Klage sind das Personalvertretungsorgan, jedes Mitglied dieses Personalvertretungsorgans und der Betriebsinhaber berechtigt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12111804","since":"1996-07-01"} -->
+<!-- {"label":"§ 40","id":"NOR12114166","since":"1997-07-11","amended_by":"BGBl. I Nr. 66/1997"} -->
 
 **Ersatzmitglieder**
 § 40. (1) Im Falle des Erlöschens der Mitgliedschaft oder der Verhinderung eines Mitglieds eines Personalvertretungsorgans tritt ein Ersatzmitglied an dessen Stelle. Dies gilt nicht bei Erlöschen der Mitgliedschaft aller Mitglieder des Personalvertretungsorgans gemäß § 39 Abs. 2.
 (2) Ersatzmitglieder sind die auf einem Wahlvorschlag den gewählten Mitgliedern des Personalvertretungsorgans folgenden Wahlwerber. Die Reihenfolge des Nachrückens der Ersatzmitglieder wird durch die Reihung auf dem Wahlvorschlag bestimmt. Verzichtet ein Ersatzmitglied auf das Nachrücken, so verbleibt es weiterhin als Ersatzmitglied auf dem Wahlvorschlag in der ursprünglichen Reihung.
+(3) Nach Erschöpfung eines Wahlvorschlages wird das Mandat einer von der betreffenden wahlwerbenden Gruppe zu bestimmenden Person, die für das jeweilige Personalvertretungsorgan passiv wahlberechtigt sein muß, zugeteilt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12111805","since":"1996-07-01"} -->
@@ -741,12 +742,12 @@ gelegen ist.
 § 71. Die §§ 120 bis 122 ArbVG gelten für Arbeitnehmer in einem vertraglichen Dienstverhältnis mit der Maßgabe, daß anstelle der Organe nach ArbVG die Organe nach diesem Bundesgesetz treten. Gesetzliche Vorschriften, Kollektivverträge, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Schutz vor Kündigung oder Entlassung günstiger regeln, bleiben insoweit unberührt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12111836","since":"1996-07-01"} -->
+<!-- {"label":"§ 72","id":"NOR12114167","since":"1997-07-11","amended_by":"BGBl. I Nr. 66/1997"} -->
 
 **4. HAUPTSTÜCK**
 **BEFUGNISSE DER ARBEITNEHMERSCHAFT UND ORGANZUSTÄNDIGKEIT**
 **Befugnisse der Arbeitnehmerschaft**
-§ 72. (1) Das 3. Hauptstück des II. Teiles des Arbeitsverfassungsgesetzes findet mit Ausnahme der §§ 113 und 114 Anwendung.
+§ 72. (1) Das 3. Hauptstück des II. Teiles mit Ausnahme der §§ 113 und 114, die Abschnitte 2 und 3 des 1. Hauptstückes des III. Teiles sowie § 159 ArbVG finden Anwendung.
 (2) Zur Durchführung der Aufgaben nach § 89 Z 3 ArbVG hat der Betriebsinhaber das Personalvertretungsorgan insbesondere bei geplanten Baumaßnahmen und bei geplanten Anschaffungen von nicht unerheblicher Bedeutung beizuziehen.
 (3) Das Personalvertretungsorgan ist, soweit sich dies nicht bereits aus anderen Vorschriften ergibt, zur Mitwirkung in folgenden Angelegenheiten berufen:
 - 1. bei der Gewährung von Vorschüssen und Aushilfen, bei anderen Maßnahmen der sozialen Betreuung der Arbeitnehmer;
