@@ -85,6 +85,14 @@ Dienstvertrag
 (3) Das Dienstverhältnis gilt nur dann als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Arbeit oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monates eingegangen werden.
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12099606","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
+
+Allgemeine Dienstpflichten und Pflichtenangelobung
+§ 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, ist sinngemäß anzuwenden.
+(2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
+(3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12092799","since":"1948-07-01"} -->
 
@@ -133,6 +141,19 @@ Entlohnungsgruppe e = Hilfsdienst.
 <!-- {"label":"§ 12","id":"NOR12094482","since":"1956-01-03","amended_by":"BGBl. Nr. 174/1959"} -->
 
 § 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12099607","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
+
+Entlohnungsgruppe des Entlohnungsschemas II
+§ 13. Die in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333, geregelten Ernennungserfordernisse für die Beamten in handwerklicher Verwendung gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II.
+Hiebei entsprechen
+der Verwendungsgruppe P 1 die Entlohnungsgruppe p 1,
+der Verwendungsgruppe P 2 die Entlohnungsgruppe p 2,
+der Verwendungsgruppe P 3 die Entlohnungsgruppe p 3,
+der Verwendungsgruppe P 4 die Entlohnungsgruppe p 4,
+der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
+§ 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098120","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
@@ -397,6 +418,17 @@ Sonderurlaub
 (2) Für die Zeit des Sonderurlaubes behält der Vertragsbedienstete den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und darf die dem Anlaß angemessene Dauer nicht übersteigen.
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 29b
+<!-- {"label":"§ 29b","id":"NOR12099608","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
+
+Karenzurlaub
+§ 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
+(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
+(4) Für die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als drei Monate dauern soll, ausgenommen er soll im Anschluß an einen Karenzurlaub gemäß § 15 Abs. 1 des Mutterschutzgesetzes 1979 gewährt werden, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
+(5) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(6) Soweit dieses Bundesgesetz nichts anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR12098097","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
