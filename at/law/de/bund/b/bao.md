@@ -372,9 +372,9 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR12054960","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 48b","id":"NOR12055218","since":"1996-08-21","amended_by":"BGBl. Nr. 411/1996"} -->
 
-§48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter §4 Abs.3 Z12 oder Abs.4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
+§48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter §4 Abs.4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften vorliegt.
 
 ## § 49
