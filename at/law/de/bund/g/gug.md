@@ -145,7 +145,7 @@ language_status: "official"
 (2) In Tirol sind die gesonderten Abteilungen des Hauptbuchs (§ 69 AllgGAG) dadurch zu bilden, daß den Einlagen der geschlossenen Höfe die Einlagezahlen von 90000 aufwärts, den anderen Einlagen die Einlagezahlen bis 90000 vorbehalten werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12032144","since":"1981-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12035034","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
 **3. Abschnitt**
 **UMSTELLUNGSVERFAHREN**
@@ -153,7 +153,7 @@ language_status: "official"
 § 19. (1) Bei der Umstellung sind die im bestehenden Hauptbuch enthaltenen Eintragungen in dem Umfang und in der Fassung in der Grundstücksdatenbank zu speichern, die den Bestimmungen über die Führung des Hauptbuchs im automationsunterstützten Grundbuch entsprechen. Wohnungseigentum ist stets auf dem Mindestanteil einzutragen, mit dem es verbunden ist.
 (2) Die folgenden Eintragungen sind jedoch nicht zu speichern:
 - 1. Eintragungen, von denen mit großer Wahrscheinlichkeit angenommen werden kann, daß sie gemäß § 131 Abs. 2 GBG 1955 gegenstandslos sind;
-- 2. vor dem 1. Mai 1945 eingetragene Pfandrechte zur Sicherung von Forderungen, die 10 000 S nicht übersteigen.
+- 2. vor dem 1. Mai 1945 eingetragene Pfandrechte zur Sicherung von Forderungen, die 15 000 S nicht übersteigen.
 (3) In Tirol sind die in der Höfeabteilung enthaltenen Einlagen mit einer um 90 000 erhöhten Einlagezahl zu bezeichnen.
 
 ## § 20
