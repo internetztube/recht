@@ -698,6 +698,14 @@ Erwirkung der Überwachung
 § 78. (1) Mit der Vollziehung dieses Bundesgesetzes, mit Ausnahme des § 6, ist der Bundesminister für Justiz, hinsichtlich der §§ 2 und 42 bis 49 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich des § 6 die Bundesregierung betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über den im Verkehr mit ausländischen Behörden einzuhaltenden Geschäftsweg, über die geschäftsordnungsmäßige Behandlung, über Form und Inhalt von Ersuchen, Mitteilungen und Unterlagen im Auslieferungs- und Rechtshilfeverkehr und in Angelegenheiten der Übernahme der Strafverfolgung, der Überwachung und der Vollstreckung, über den Anschluß von Übersetzungen sowie über die Erledigung von Ersuchen ausländischer Behörden und die Durchführung einer Auslieferung oder Ausfolgung durch Verordnung zu erlassen.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40050431","since":"2004-03-02"} -->
+
+**Artikel VII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 9, 24, 26, 28, 29, 31, 32, 33, 34, 35, 37, 39, 40, 60, 70 und 76, BGBl. Nr. 529/1979)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
 ## Art. 7 § 2
 <!-- {"label":"Art. 7 § 2","id":"NOR12160277","since":"1993-01-01"} -->
 
