@@ -222,7 +222,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 56. Szenario-Matrix-Methode: die Ermittlung der Optionsrisiken mit Hilfe einer Neubewertung von Optionsrisiken anhand unterschiedlicher Szenarien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057969","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40014702","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -239,7 +239,7 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 2. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend das Garantiegeschäft oder das Kapitalfinanzierungsgeschäft betreiben;
 - 3. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben, auf Grund ihrer Satzung ausschließlich oder überwiegend mittel- oder langfristige Darlehen oder Kredite für Investitionszwecke gewähren und keine Kontokorrentkredite vergeben;
 - 4. Kreditinstitute, die zum Betrieb des Investmentgeschäfts oder des Beteiligungsfondsgeschäftes berechtigt sind;
-- 5. bereits bestehende Kreditinstitute, deren Jahresbilanzsumme eine Milliarde Schilling nicht übersteigt, die keine Konzession für das Spareinlagengeschäft haben und deren Geschäftsgegenstand ausschließlich die Vergabe mittel- und langfristiger Kredite für Investitionszwecke ist und für die die Mittel überwiegend durch Ausgabe von Schuldverschreibungen aufgebracht werden;
+- 5. bereits bestehende Kreditinstitute, deren Jahresbilanzsumme 73 Millionen Euro nicht übersteigt, die keine Konzession für das Spareinlagengeschäft haben und deren Geschäftsgegenstand ausschließlich die Vergabe mittel- und langfristiger Kredite für Investitionszwecke ist und für die die Mittel überwiegend durch Ausgabe von Schuldverschreibungen aufgebracht werden;
 - 6. Kreditinstitute, die keine Konzession für das Spareinlagengeschäft (§ 1 Abs. 1 Z 1) haben und auf Grund ihrer Satzung ausschließlich oder überwiegend Schuldverschreibungen ausgeben, deren Erlös Kreditinstituten des selben Sektors zur Verfügung gestellt wird, sofern diese Kreditinstitute als Gesamtschuldner haften;
 - 7. Kreditinstitute, die auf Grund ihrer Satzung überwiegend das Factoringgeschäft betreiben;
 - 8. Kreditinstitute, die ausschließlich die Ausgabe und Verwaltung von Kreditkarten betreiben, einschließlich der damit unmittelbar verbundenen Kreditgewährungen und Garantieübernahmen;
@@ -539,7 +539,7 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40008218","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40014703","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
@@ -555,7 +555,7 @@ Ungeachtet des Eigenmittelerfordernisses gemäß Z 1 bis 4 haben Kreditinstitute
 - 3. für besondere außerbilanzmäßige Finanzgeschäfte gemäß Anlage 2 sind die potentiellen Kosten von Ersatzkontrakten bei Nichterfüllung durch den Vertragspartner (potentieller Eindeckungsaufwand zuzüglich eines allgemeinen Zuschlages) gemäß Abs. 5 und 6 zu ermitteln; für einzelne Geschäfte gebildete Rückstellungen können von diesem Wert abgezogen werden; diese Kosten werden mit dem zugehörigen Gewicht für den Vertragspartner gemäß Abs. 3 multipliziert, wobei das höchste Gewicht 50 vH beträgt.
 (3) Alle Aktivposten sind mit einem Gewicht von 100 vH zu versehen, sofern sie nicht gemäß den Z 1 bis 8 gesondert zu gewichten sind:
 - 1. Gewicht Null:
-  - a) Kassenbestand in Schilling und in Valuten in frei konvertierbarer Fremdwährung, gemünzte Edelmetalle, soweit sie inländische oder ausländische gesetzliche Zahlungsmittel sind;
+  - a) Kassenbestand in Euro und in Valuten in frei konvertierbarer Fremdwährung, gemünzte Edelmetalle, soweit sie inländische oder ausländische gesetzliche Zahlungsmittel sind;
   - b) Forderungen an den Bund, die Länder, die Gemeinden und an Zentralregierungen sowie Zentralbanken der Zone A;
 hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die Europäische Kommission zu unterrichten;
   - c) Forderungen an die Europäischen Gemeinschaften;
@@ -1399,11 +1399,11 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann der Bundesminister für Finanzen eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12056766","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 27","id":"NOR40014733","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Großveranlagungen**
 § 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen. Ergänzend haben Kreditinstitute, die § 22b Abs. 2 nicht anwenden, das potentielle Veranlagungsrisiko aus Übernahmegarantien für Wertpapiere besonders zu berücksichtigen.
-(2) Eine Großveranlagung liegt vor, wenn die gemäß den Z 1 bis 4 berechneten Posten bei einem Kunden oder bei einer Gruppe verbundener Kunden 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der anrechenbaren konsolidierten Eigenmittel der Kreditinstitutsgruppe erreichen und mindestens sieben Millionen Schilling betragen. Bei der Berechnung der Großveranlagung sind anzusetzen:
+(2) Eine Großveranlagung liegt vor, wenn die gemäß den Z 1 bis 4 berechneten Posten bei einem Kunden oder bei einer Gruppe verbundener Kunden 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der anrechenbaren konsolidierten Eigenmittel der Kreditinstitutsgruppe erreichen und mindestens 500 000 Euro betragen. Bei der Berechnung der Großveranlagung sind anzusetzen:
 - 1. Die im § 22 Abs. 3 genannten Aktivposten mit ihren Buchwerten nach Abzug von Wertberichtigungen;
 - 2. die außerbilanzmäßigen Geschäfte gemäß Anlage 1 zu § 22 mit 100 vH gewichtet;
 - 3. die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 zu § 22, berechnet nach einer der Methoden des § 22 Abs. 6, ohne Berücksichtigung der Vertragspartnergewichtung;
@@ -1465,7 +1465,7 @@ und die durchgerechneten Anschaffungskosten der Beteiligung 5 vH des offen ausge
 - 2. die Großveranlagung durch von diesem Dritten ausgegebene Wertpapiere besichert ist, die an einem anerkannten Wertpapiermarkt regelmäßig tatsächlich gehandelt werden; der Marktwert dieser Wertpapiere muß den Wert der Großveranlagung bei Aktien um 150 vH, bei anderen Wertpapieren um 100 vH, bei Schuldverschreibungen von Kreditinstituten der Zone A und Regionalregierungen, die nicht unter Abs. 3 Z 1 lit. a fallen, um 50 vH übersteigen, sofern nicht Abs. 3 Z 1 lit. c anwendbar ist. Die Wertpapiere dürfen nicht Bestandteil der Eigenmittel des kreditgewährenden Instituts oder der Kreditinstitutsgruppe sein.
 (6) Jede gemäß Abs. 2 ermittelte Großveranlagung bedarf unbeschadet der Wirksamkeit des Rechtsgeschäftes der ausdrücklichen vorherigen Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans des Kreditinstitutes. Vorratsbeschlüsse sind hierbei unzulässig. Dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ist über jede Großveranlagung mindestens einmal jährlich zu berichten.
 (7) Eine einzelne Großveranlagung darf unbeschadet der Wirksamkeit des Rechtsgeschäftes 25 vH der anrechenbaren Eigenmittel des Kreditinstitutes und der anrechenbaren konsolidierten Eigenmittel der Kreditinstitutsgruppe nicht überschreiten. Für Großveranlagungen bei dem Mutterunternehmen oder einem Tochterunternehmen oder einem Tochterunternehmen des Mutterunternehmens des Kreditinstitutes verringert sich dieser Hundertsatz auf 20 vH. Die Gesamtheit aller Großveranlagungen darf 800 vH der anrechenbaren Eigenmittel des Kreditinstitutes und der anrechenbaren Eigenmittel der Kreditinstitutsgruppe nicht überschreiten.
-(8) Überschreitet die gemäß Abs. 2 ermittelte Großveranlagung 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes oder beträgt sie mindestens 10 Millionen Schilling, so haben sich die Geschäftsleiter des Kreditinstitutes vor Einräumung einer solchen Veranlagung an einen Kunden oder eine Gruppe verbundener Kunden die wirtschaftlichen Verhältnisse der Verpflichteten und Haftenden offenlegen zu lassen und sich für die Dauer der Einräumung über die wirtschaftliche Entwicklung der Verpflichteten und Haftenden sowie über die Werthaltigkeit und Durchsetzbarkeit von Sicherheiten ausreichend zu informieren sowie die laufende Vorlage von Jahresabschlüssen zu verlangen. Bei Nichtvorlage von Jahresabschlüssen haben sich die Geschäftsleiter des Kreditinstitutes anderwärtig ausreichend über die Verpflichteten und Haftenden zu informieren. Der erste und zweite Satz gelten nicht für
+(8) Überschreitet die gemäß Abs. 2 ermittelte Großveranlagung 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes oder beträgt sie mindestens 750 000 Euro, so haben sich die Geschäftsleiter des Kreditinstitutes vor Einräumung einer solchen Veranlagung an einen Kunden oder eine Gruppe verbundener Kunden die wirtschaftlichen Verhältnisse der Verpflichteten und Haftenden offenlegen zu lassen und sich für die Dauer der Einräumung über die wirtschaftliche Entwicklung der Verpflichteten und Haftenden sowie über die Werthaltigkeit und Durchsetzbarkeit von Sicherheiten ausreichend zu informieren sowie die laufende Vorlage von Jahresabschlüssen zu verlangen. Bei Nichtvorlage von Jahresabschlüssen haben sich die Geschäftsleiter des Kreditinstitutes anderwärtig ausreichend über die Verpflichteten und Haftenden zu informieren. Der erste und zweite Satz gelten nicht für
 - 1. Großveranlagungen gemäß Abs. 3 Z 1 lit. a,
 - 2. Guthaben bei Kreditinstituten,
 - 3. Treuhand- und durchlaufende Kredite, soweit das Kreditinstitut nur das Gestionsrisiko trägt, sowie
@@ -1476,7 +1476,7 @@ und die durchgerechneten Anschaffungskosten der Beteiligung 5 vH des offen ausge
 - 2. die Gewichtung der Aktivposten, der außerbilanzmäßigen Geschäfte und der besonderen außerbilanzmäßigen Finanzgeschäfte gemäß Abs. 3, soweit es sich um Klarstellungen handelt oder die Gewichtung dadurch verringert wird.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12055457","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40014734","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Organgeschäfte**
 § 28. (1) Ein Kreditinstitut darf mit
@@ -1489,7 +1489,7 @@ und die durchgerechneten Anschaffungskosten der Beteiligung 5 vH des offen ausge
 Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschlusses aller Geschäftsleiter und mit Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans abschließen. Bei Beschlußfassungen über Organgeschäfte hat der Betroffene kein Stimmrecht. Die Beschlüsse haben bei Krediten auch die Verzinsung und die Rückzahlung zu regeln. Bei Arbeitnehmern des Kreditinstitutes, deren Ehegatten und minderjährigen Kindern ist eine Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans nur für Kredite und Vorschüsse erforderlich; Z 6 ist anzuwenden.
 (2) Nicht unter die Vorschrift des Abs. 1 fallen
 - 1. Kredite und Vorschüsse, deren Gesamtausmaß ein Viertel des Jahresbezuges nicht übersteigt;
-- 2. andere Rechtsgeschäfte, bei denen das angemessene Entgelt ein Viertel des Jahresbezuges nicht übersteigt oder weniger als 60 000 S beträgt;
+- 2. andere Rechtsgeschäfte, bei denen das angemessene Entgelt ein Viertel des Jahresbezuges nicht übersteigt oder weniger als 5 000 Euro beträgt;
 - 3. Dauerschuldverhältnisse, bei denen das angemessene Entgelt jährlich kapitalisiert ein Viertel des Jahresbezuges nicht übersteigt;
 - 4. Bankgeschäfte des täglichen Lebens zu marktüblichen Bedingungen.
 (3) Ist ein Geschäftsleiter, ein wirtschaftlicher Eigentümer (§ 24 BAO) oder ein Mitglied eines geschäftsführenden Organes des Kreditinstitutes oder einer der in Abs. 1 Z 5 genannten Angehörigen dieser Personen gleichzeitig Geschäftsleiter, wirtschaftlicher Eigentümer oder Mitglied eines geschäftsführenden Organes eines Unternehmens, so dürfen Rechtsgeschäfte mit diesem Unternehmen nur auf Grund der Zustimmung des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes des Kreditinstitutes geschlossen werden. Abs. 2 ist anzuwenden.
@@ -1554,26 +1554,26 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 10. Positionen, die in die Konsolidierung eines Kurs-, Liquiditäts-, Zinsänderungs- oder Wertpapierrisikos einfließen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40008236","since":"2000-11-01","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40014737","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **VII. Spareinlagen**
 **Sparurkunden**
 § 31. (1) Spareinlagen sind Geldeinlagen bei Kreditinstituten, die nicht dem Zahlungsverkehr, sondern der Anlage dienen und als solche nur gegen die Ausfolgung von besonderen Urkunden (Sparurkunden) entgegengenommen werden dürfen. Sparurkunden können auf eine bestimmte Bezeichnung, insbesondere auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, die Verwendung anderer Namen als des gemäß § 40 Abs. 1 identifizierten Kunden ist jedenfalls unzulässig.
 (2) Sparurkunden dürfen ausschließlich von den zum Spareinlagengeschäft berechtigten Kreditinstituten ausgegeben werden. Nur für diese Urkunden ist es erlaubt, die Bezeichnung „Sparbuch”, „Sparbrief” oder eine Wortverbindung, die den Bestandteil „spar” enthält, zu führen. Die Bezeichnung „Sparkassenbuch” bleibt ausschließlich den von den dem Fachverband der Sparkassen als ordentliche Mitglieder angehörenden Kreditinstituten ausgegebenen Sparurkunden vorbehalten. Die Ausgabe von Sparurkunden unter einer Bezeichnung, welche die Bestandteile „spar” oder „Sparkasse” in Verbindung mit dem Wort „Post” enthält, bleibt ausschließlich der Österreichischen Postsparkasse vorbehalten.
-(3) Bei Spareinlagen, deren Guthabenstand weniger als 200 000 S oder Schilling-Gegenwert beträgt, und die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, muss der Vorbehalt gemacht werden, dass Verfügungen über die Spareinlage nur gegen Angabe eines von ihm bestimmten Losungswortes vorgenommen werden dürfen. Dieser Vorbehalt ist in der Sparurkunde und in den Aufzeichnungen des Kreditinstitutes zu vermerken. Wurde der Vorbehalt durch Angabe eines Losungswortes gemacht, so hat der Vorleger der Sparurkunde bei Verfügungen das Losungswort anzugeben oder, wenn er hiezu nicht imstande ist, sein Verfügungsrecht über die Spareinlage nachzuweisen. § 40 Abs. 1 Z 4 bleibt unberührt. Über eine Spareinlage, die von Todes wegen erworben worden ist, kann ohne Angabe des Losungswortes verfügt werden; dasselbe gilt für den Fall der Vorlage der Sparurkunde im Zuge einer gerichtlichen oder verwaltungsbehördlichen Zwangsvollstreckung.
+(3) Bei Spareinlagen, deren Guthabenstand weniger als 15 000 Euro oder Euro-Gegenwert beträgt, und die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, muss der Vorbehalt gemacht werden, dass Verfügungen über die Spareinlage nur gegen Angabe eines von ihm bestimmten Losungswortes vorgenommen werden dürfen. Dieser Vorbehalt ist in der Sparurkunde und in den Aufzeichnungen des Kreditinstitutes zu vermerken. Wurde der Vorbehalt durch Angabe eines Losungswortes gemacht, so hat der Vorleger der Sparurkunde bei Verfügungen das Losungswort anzugeben oder, wenn er hiezu nicht imstande ist, sein Verfügungsrecht über die Spareinlage nachzuweisen. § 40 Abs. 1 Z 4 bleibt unberührt. Über eine Spareinlage, die von Todes wegen erworben worden ist, kann ohne Angabe des Losungswortes verfügt werden; dasselbe gilt für den Fall der Vorlage der Sparurkunde im Zuge einer gerichtlichen oder verwaltungsbehördlichen Zwangsvollstreckung.
 (4) Ein Kreditinstitut, dem der Verlust einer Sparurkunde unter Angabe des Namens, der Anschrift und des Geburtsdatums des Verlustträgers gemeldet worden ist, hat den behaupteten Verlust in den Aufzeichnungen zu der betreffenden Spareinlage zu vermerken und darf innerhalb von vier Wochen nach einer solchen Meldung keine Auszahlung aus der Spareinlage leisten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40008238","since":"2000-11-01","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 32","id":"NOR40014741","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Einzahlungen, Auszahlungen und Verzinsung**
 § 32. (1) Jede Einzahlung auf eine Spareinlage und jede aus einer Spareinlage geleistete Auszahlung sind auf der Sparurkunde zu vermerken.
 (2) Auszahlungen aus einer Spareinlage dürfen nur gegen Vorlage der Sparurkunde geleistet werden. Einzahlungen auf eine Spareinlage dürfen auch dann entgegengenommen werden, wenn die Sparurkunde nicht gleichzeitig vorgelegt wird. Die Einzahlung ist bei der nächsten Vorlage der Sparurkunde in dieser zu vermerken.
 (3) Über Spareinlagen darf durch Überweisung - ausgenommen in Fällen, in denen der aus der Spareinlage Berechtigte verstorben, minderjährig oder sonst pflegebefohlen ist und das Abhandlungs-, Vormundschafts- oder Pflegschaftsgericht dies anordnet - oder durch Scheck nicht verfügt werden. Dagegen ist eine Überweisung auf eine Spareinlage zulässig.
 (4) Unbeschadet eines Verfügungsvorbehalts gemäß § 31 Abs. 3 und unbeschadet § 40 Abs. 1 Z 4 ist das Kreditinstitut zur Auszahlung gegen Vorlage der Sparurkunde und nach Maßgabe der folgenden Z 1 bis 3 berechtigt:
-- 1. Bei Spareinlagen, deren Guthabenstand weniger als 200 000 S oder Schilling-Gegenwert beträgt, und die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, darf gegen Nennung des Losungswortes ausbezahlt werden;
-- 2. bei Spareinlagen, deren Guthabenstand mindestens 200 000 S oder Schilling-Gegenwert beträgt, oder die auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, darf nur an den gemäß § 40 Abs. 1 identifizierten Kunden ausbezahlt werden;
-- 3. bei Spareinlagen, die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, und deren Guthabenstand seit der letzten Vorlage der Sparurkunde 200 000 S oder Schilling-Gegenwert ausschließlich auf Grund von Zinsgutschriften erreicht oder überschritten hat, darf bei der ersten auf die Erreichung oder Überschreitung folgenden Vorlage der Sparurkunde gegen Nennung des Losungswortes ausbezahlt werden; ein Erreichen oder Überschreiten der Grenze ausschließlich auf Grund von Zinsgutschriften liegt in diesem Sinne dann vor, wenn seit der letzten Vorlage der Sparurkunde keine Überweisungsgutschriften erfolgt sind, die insgesamt ein Erreichen oder Überschreiten der genannten Grenze bewirken.
+- 1. Bei Spareinlagen, deren Guthabenstand weniger als 15 000 Euro oder Euro-Gegenwert beträgt, und die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, darf gegen Nennung des Losungswortes ausbezahlt werden;
+- 2. bei Spareinlagen, deren Guthabenstand mindestens 15 000 Euro oder Euro-Gegenwert beträgt, oder die auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, darf nur an den gemäß § 40 Abs. 1 identifizierten Kunden ausbezahlt werden;
+- 3. bei Spareinlagen, die nicht auf den Namen des gemäß § 40 Abs. 1 identifizierten Kunden lauten, und deren Guthabenstand seit der letzten Vorlage der Sparurkunde 15 000 Euro oder Euro-Gegenwert ausschließlich auf Grund von Zinsgutschriften erreicht oder überschritten hat, darf bei der ersten auf die Erreichung oder Überschreitung folgenden Vorlage der Sparurkunde gegen Nennung des Losungswortes ausbezahlt werden; ein Erreichen oder Überschreiten der Grenze ausschließlich auf Grund von Zinsgutschriften liegt in diesem Sinne dann vor, wenn seit der letzten Vorlage der Sparurkunde keine Überweisungsgutschriften erfolgt sind, die insgesamt ein Erreichen oder Überschreiten der genannten Grenze bewirken.
 Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine Meldung über den Verlust der Sparurkunde, ein behördliches Verbot oder eine behördliche Sperre die Auszahlung hemmt.
 (5) Spareinlagen sind - sofern nicht innerhalb eines Kalenderjahres eine volle Auszahlung der Spareinlage stattfindet - mit dem Ende des Kalenderjahres abzuschließen (Abschlußtermin). Auf Sparbriefe ist dies nicht anzuwenden.
 (6) Der für eine Spareinlage geltende Jahreszinssatz und die Entgelte, die allenfalls für Dienstleistungen im Zusammenhang mit Spareinlagen verlangt werden, sind in der Sparurkunde an auffallender Stelle ersichtlich zu machen. Jede Änderung des Jahreszinssatzes ist unter Angabe des Tages, von dem an sie in Kraft tritt, bei der nächsten Vorlage der Sparurkunde in dieser zu vermerken. Der geänderte Jahreszinssatz gilt vom Tage des Inkrafttretens an, ohne daß es einer Kündigung durch das Kreditinstitut bedarf.
@@ -1643,7 +1643,7 @@ Hiebei ist:
 (4) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben und bei länger als drei Monate andauernder Kontoüberziehung auf den Aushang des geltenden fiktiven Jahreszinssatzes für Überziehungen gemäß § 35 Abs. 1 Z 1 lit. d hinzuweisen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12057710","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40014742","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Preisaushang und Werbung**
 § 35. (1) Kreditinstitute haben im Kassensaal auszuhängen:
@@ -1651,7 +1651,7 @@ Hiebei ist:
   - a) die Verzinsung von Spareinlagen,
   - b) die Entgelte, die allenfalls für Dienstleistungen im Zusammenhang mit Spareinlagen und für sonstige Dienstleistungen im Privatkundenbereich verlangt werden,
   - c) den effektiven Jahreszinssatz von Verbraucherkrediten, allenfalls an Hand repräsentativer Beispiele, und
-  - d) den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 unter der Annahme der Inanspruchnahme eines verfügbaren Kreditbetrages in Höhe von 50 000 S im Ausmaß von 50 vH und von 100 vH, allenfalls an Hand repräsentativer Beispiele, im Fall
+  - d) den fiktiven Jahreszinssatz gemäß § 33 Abs. 5 unter der Annahme der Inanspruchnahme eines verfügbaren Kreditbetrages in Höhe von 5 000 Euro im Ausmaß von 50 vH und von 100 vH, allenfalls an Hand repräsentativer Beispiele, im Fall
     - aa) des Zahlungsverzuges gemäß § 33 Abs. 2 Z 3 und
     - bb) der Überziehung von Verbrauchergirokonten
 sowie
@@ -1661,12 +1661,12 @@ sowie
 (2) Jede Werbung über die Bereitschaft zur Kreditgewährung hat - sofern sie Zahlenangaben über den Zinssatz oder die Kreditkosten enthält - den effektiven bzw. den fiktiven Jahreszinssatz, allenfalls an Hand repräsentativer Beispiele, anzugeben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40013349","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 36","id":"NOR40014743","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Geschäftsbeziehungen zu Jugendlichen**
 § 36. Kreditinstitute haben in ihren Geschäftsbeziehungen zu Jugendlichen (Personen, die das 18. Lebensjahr noch nicht beendet haben) folgende Sorgfaltspflichten zu beachten:
 - 1. Liegt bei Jugendlichen eine ausdrückliche Zustimmung des gesetzlichen Vertreters nicht vor, ist die Ausgabe von Karten für den Bargeldbezug sowie die Ausgabe von Scheckkarten nicht vor Vollendung des 18. Lebensjahres, bei Vorliegen von regelmäßigen Einkünften nicht vor Vollendung des 17. Lebensjahres des Jugendlichen zulässig;
-- 2. der Geldbezug von Jugendlichen durch Geldausgabeautomaten ist auf wöchentlich 5 000 S zu begrenzen;
+- 2. der Geldbezug von Jugendlichen durch Geldausgabeautomaten ist auf wöchentlich 400 Euro zu begrenzen;
 - 3. Z 1 und 2 gelten nicht für Karten, die lediglich zur Abhebung beim ausgebenden Kreditinstitut dienen, sofern dieses die Möglichkeit hat, im Einzelfall über die Berechtigung zur Abhebung zu entscheiden, wenn dadurch eine Kontoüberziehung erfolgen würde;
 - 4. vor der Ausgabe von Scheckformularen an Jugendliche hat das Kreditinstitut die Ordnungsgemäßheit der bisherigen Kontogestion, insbesondere den gegenwärtigen Kontostand, zu prüfen.
 
@@ -1714,15 +1714,15 @@ sowie
 - 3. die Überprüfung der Ermittlung der Risikopositionen des Wertpapier-Handelsbuches durch den Bankprüfer und durch Prüfer gemäß § 70 Abs. 1 Z 3 jederzeit möglich ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40008240","since":"2000-11-01","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 40","id":"NOR40014744","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Geldwäscherei**
 § 40. (1) Die Kredit- und Finanzinstitute haben die Identität eines Kunden festzuhalten:
 - 1. bei Anknüpfung einer dauernden Geschäftsbeziehung;
 Spareinlagengeschäfte nach § 31 Abs. 1 dieses Bundesgesetzes und Geschäfte nach § 12 Depotgesetz gelten stets als dauernde Geschäftsbeziehung;
-- 2. bei allen nicht in den Rahmen einer dauernden Geschäftsbeziehung fallenden Transaktionen, deren Betrag sich auf mindestens 200 000 S oder Schilling-Gegenwert beläuft, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Identität dann festzuhalten, sobald der Betrag bekannt ist und festgestellt wird, daß er mindestens 200 000 S oder Schilling-Gegenwert beträgt;
+- 2. bei allen nicht in den Rahmen einer dauernden Geschäftsbeziehung fallenden Transaktionen, deren Betrag sich auf mindestens 15 000 Euro oder Euro-Gegenwert beläuft, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung offenkundig gegeben ist, getätigt wird; ist der Betrag zu Beginn der Transaktion nicht bekannt, so ist die Identität dann festzuhalten, sobald der Betrag bekannt ist und festgestellt wird, daß er mindestens 15 000 Euro oder Euro-Gegenwert beträgt;
 - 3. wenn der begründete Verdacht besteht, daß der Kunde objektiv an Transaktionen mitwirkt, die der Geldwäscherei (§ 165 - unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren - und § 278a Abs. 2 StGB) dienen;
-- 4. nach dem 31. Oktober 2000 bei jeder Einzahlung auf Spareinlagen und nach dem 30. Juni 2002 auch bei jeder Auszahlung von Spareinlagen, wenn der ein- oder auszuzahlende Betrag mindestens 200 000 S oder Schilling-Gegenwert beträgt.
+- 4. nach dem 31. Oktober 2000 bei jeder Einzahlung auf Spareinlagen und nach dem 30. Juni 2002 auch bei jeder Auszahlung von Spareinlagen, wenn der ein- oder auszuzahlende Betrag mindestens 15 000 Euro oder Euro-Gegenwert beträgt.
 (2) Die Kredit- und Finanzinstitute haben den Kunden aufzufordern, bekanntzugeben, ob er die Geschäftsbeziehung (Abs. 1 Z 1) oder die Transaktion (Abs. 1 Z 2) auf eigene oder fremde Rechnung betreiben will; dieser hat der Aufforderung zu entsprechen. Gibt der Kunde bekannt, daß er die Geschäftsbeziehung (Abs. 1 Z 1) oder die Transaktion (Abs. 1 Z 2) auf fremde Rechnung betreiben will, so hat er dem Kredit- oder Finanzinstitut auch die Identität des Treugebers nachzuweisen.
 (3) Die Kredit- und Finanzinstitute haben aufzubewahren:
 - 1. Unterlagen, die einer Identifizierung nach Abs. 1 und Abs. 2 dienen, bis mindestens fünf Jahre nach Beendigung der Geschäftsbeziehung mit diesem Kunden;
@@ -1760,7 +1760,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 - 4. Fehlverhalten der Stelle und ihrer Mitarbeiter bei Wahrnehmung ihrer Beratungstätigkeit gegenüber Kredit- und Finanzinstituten führt nur bei grobem Verschulden zu Schadenersatzleistung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40008243","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 42","id":"NOR40014747","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **XI. Interne Revision**
 § 42. (1) Kreditinstitute haben eine interne Revision einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient. Die interne Revision muß unter Bedachtnahme auf den Geschäftsumfang so ausgestattet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -1779,7 +1779,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
   - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 3;
   - d) die Ermittlung der sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4.
 (5) Die interne Revision hat einen jährlichen Revisionsplan aufzustellen und die Prüfungen danach durchzuführen. Sie hat weiters anlaßbezogen ungeplante Prüfungen vorzunehmen.
-(6) Bei Kreditinstituten, deren Bilanzsumme 1,5 Milliarden Schilling und deren Mitarbeiterstand im Jahresdurchschnitt 30 vollbeschäftigte Mitarbeiter übersteigt, ist eine eigene Organisationseinrichtung mit den Aufgaben der internen Revision zu betrauen.
+(6) Bei Kreditinstituten, deren Bilanzsumme 110 Millionen Euro und deren Mitarbeiterstand im Jahresdurchschnitt 30 vollbeschäftigte Mitarbeiter übersteigt, ist eine eigene Organisationseinrichtung mit den Aufgaben der internen Revision zu betrauen.
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
@@ -1935,14 +1935,14 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) Die Differenz zwischen dem Buchwert der Vermögenswerte, der Verbindlichkeiten und der Termingeschäfte und dem Betrag, der sich aus der Umrechnung gemäß den Absätzen 1 und 2 ergibt, ist in der Gewinn- und Verlustrechnung zu erfassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12057160","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40014748","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Konzernabschluß**
 § 59. (1) Das übergeordnete Kreditinstitut hat für die Kreditinstitutsgruppe einen Konzernabschluß und einen Konzernlagebericht zu erstellen. Für den Umfang der Konsolidierung sind § 30 und die Abs. 2 bis 5 maßgeblich.
 (2) Ein nachgeordnetes Kreditinstitut muß in die Konsolidierung nicht einbezogen werden, wenn der vorübergehende Besitz von Aktien oder Anteilen dieses Unternehmens auf eine finanzielle Stützungsaktion zur Sanierung oder Rettung des gesamten Unternehmens zurückzuführen ist. Wird ein solches Kreditinstitut nicht in den Konzernabschluß einbezogen, so ist dessen Jahresabschluß dem Konzernabschluß beizufügen. In den Anhang sind zusätzliche Angaben über die Art und die Bedingungen der finanziellen Stützung aufzunehmen.
 (3) Auf nachgeordnete Institute, die keine Kreditinstitute sind, ist § 249 Abs. 2 und 3 HGB anwendbar.
 (4) Eine Beteiligung muß in die Kreditinstitutsgruppe nicht einbezogen werden, wenn sich die Einbeziehung ausschließlich durch Anwendung des § 30 Abs. 1 Z 7 ergeben würde.
-(5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Grund- oder Stammkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, anderes verlangt.
+(5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Grund- oder Stammkapitals oder den Nennbetrag von 1,4 Millionen Euro erreichen, anderes verlangt.
 (6) Dem Leasing dienendes Anlagevermögen von Leasingunternehmen ist in der Konzernbilanz den einzelnen Forderungskategorien mit dem Barwert der diskontierten Leasingforderungen zuzuordnen.
 (7) Bei Einbeziehung von auf Kostendeckungsbasis geführten Unternehmen mit bankbezogenen Hilfsdiensten nach § 2 Z 27 in die Konsolidierung dürfen sich daraus ergebende Erträge mit den anteiligen Aufwendungen saldiert werden, wenn die Erträge aus Umsätzen mit Unternehmen, die nicht in die Vollkonsolidierung einzubeziehen sind, stammen und der Ersatz der Aufwendungen durch diese Unternehmen vertraglich festgelegt ist.
 
@@ -1966,7 +1966,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (2) Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12057713","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 62","id":"NOR40020625","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 62. Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Prüfung nicht wahrscheinlich erscheinen lassen.
 Ausschließungsgründe liegen insbesondere vor, wenn:
@@ -1987,7 +1987,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 15. der Bankprüfer seine Tätigkeit nicht mit der erforderlichen beruflichen Sorgfalt ausübt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40008246","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 63","id":"NOR40020649","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (2) Die Bestimmungen der §§ 268 bis 270 HGB über die Prüfung des Jahresabschlusses (Konzernabschluß) sind für Kreditinstitute mit der Maßgabe anzuwenden, daß an die Stelle des Abschlußprüfers der Bankprüfer tritt. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluß haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
@@ -2208,11 +2208,11 @@ der Bundesminister für Finanzen hat den Rat und die Europäische Kommission reg
 (5) Der Bundesminister für Finanzen hat die Gliederung der Monatsausweise und Quartalsberichte durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen. Er ist ermächtigt, durch Verordnung auf die Übermittlung nach Abs. 1 und 2 zu verzichten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12057716","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 75","id":"NOR40014750","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Großkreditmeldung**
 § 75. (1) Jedes Kredit- und Finanzinstitut sowie jedes Unternehmen der Vertragsversicherung hat der Oesterreichischen Nationalbank zu melden:
-- 1. Namen und Anschrift der Kreditnehmer, denen sie im Sinne des § 1 Abs. 1 Z 3, 4, 8 und 16 und Abs. 2 Z 1 Kredite, Kreditrahmen oder Promessen von insgesamt mindestens fünf Millionen Schilling oder Schillinggegenwert eingeräumt haben; als Kredite im Sinne dieser Bestimmung gelten auch titrierte Forderungen und die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 zu § 22; nicht jedoch die in § 22 Abs. 5 Z 6 lit. a genannten Geschäfte;
+- 1. Namen und Anschrift der Kreditnehmer, denen sie im Sinne des § 1 Abs. 1 Z 3, 4, 8 und 16 und Abs. 2 Z 1 Kredite, Kreditrahmen oder Promessen von insgesamt mindestens 350 000 Euro oder Euro-Gegenwert eingeräumt haben; als Kredite im Sinne dieser Bestimmung gelten auch titrierte Forderungen und die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 zu § 22; nicht jedoch die in § 22 Abs. 5 Z 6 lit. a genannten Geschäfte;
 - 2. die Höhe der eingeräumten Kredite, Kreditrahmen oder Promessen, ausgenommen die besonderen außerbilanzmäßigen Finanzgeschäfte;
 - 3. die Gruppe verbundener Kunden gemäß § 27 Abs. 4 und 4a, der Kreditnehmer im Sinne von Z 1 angehören; hierbei können Gruppen gemäß § 27 Abs. 4 Z 1, bei denen das kreditgewährende Kreditinstitut die Konzernmutter ist, sowie Tatbestände gemäß § 27 Abs. 4 Z 2 außer Betracht bleiben.
 (2) Ausgenommen von der Meldepflicht gemäß Abs. 1 sind Kredite, Kreditrahmen und Promessen an den Bund und die Länder.
@@ -2233,10 +2233,10 @@ hat die Oesterreichische Nationalbank diesen die gemeldeten Kredite, Kreditrahme
 Die Weiterleitung dieser Auskünfte kann auch über das Europäische Währungsinstitut oder die Europäische Zentralbank erfolgen. Der Bundesminister für Finanzen kann die Oesterreichische Nationalbank mit der Erteilung solcher Auskünfte beauftragen. Der Bundesminister für Finanzen ist ermächtigt, über diesen Informationsaustausch Abkommen im Sinne von § 77a zu schließen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12054285","since":"1995-01-01","amended_by":"BGBl. Nr. 22/1995"} -->
+<!-- {"label":"§ 76","id":"NOR40014753","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Staatskommissär**
-§ 76. (1) Sofern gesetzlich nichts anderes bestimmt ist, hat der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bei Kreditinstituten, deren Bilanzsumme 5 Milliarden Schilling übersteigt, einen Staatskommissär und dessen Stellvertreter zu bestellen. Sie sind in dieser Funktion den Weisungen des Bundesministers für Finanzen unterworfen.
+§ 76. (1) Sofern gesetzlich nichts anderes bestimmt ist, hat der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bei Kreditinstituten, deren Bilanzsumme 375 Millionen Euro übersteigt, einen Staatskommissär und dessen Stellvertreter zu bestellen. Sie sind in dieser Funktion den Weisungen des Bundesministers für Finanzen unterworfen.
 (2) Zum Staatskommissär und zu dessen Stellvertreter dürfen nur eigenberechtigte natürliche Personen mit Hauptwohnsitz im Inland bestellt werden, die
 - 1. Beamte des Aktivstandes oder Vertragsbedienstete einer österreichischen Gebietskörperschaft sind,
 - 2. weder einem Organ des Kreditinstitutes angehören noch in einem Abhängigkeitsverhältnis zu diesem stehen und
@@ -2432,11 +2432,11 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 § 91. Für die öffentlichen Bekanntmachungen gelten die Vorschriften der Konkursordnung.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12057718","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 92","id":"NOR40014754","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **XVIII. Strukturbestimmungen**
 **Einbringung in Aktiengesellschaften**
-§ 92. (1) Kreditinstitute in der Rechtsform von Personengesellschaften des Handelsrechtes, deren Bilanzsumme zehn Milliarden Schilling übersteigt, haben ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb nach den Grundsätzen des Umgründungssteuergesetzes in eine Aktiengesellschaft einzubringen. Andere haben ein Wahlrecht.
+§ 92. (1) Kreditinstitute in der Rechtsform von Personengesellschaften des Handelsrechtes, deren Bilanzsumme 730 Millionen Euro übersteigt, haben ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb nach den Grundsätzen des Umgründungssteuergesetzes in eine Aktiengesellschaft einzubringen. Andere haben ein Wahlrecht.
 (2) Sparkassen, Landes-Hypothekenbanken, die Pfandbriefstelle der österreichischen Landes-Hypothekenbanken und Genossenschaften können ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb nur nach den Grundsätzen des Umgründungssteuergesetzes unter Beachtung der nachfolgenden Bestimmungen in eine Aktiengesellschaft einbringen.
 (3) Die Einbringung nach diesen Bestimmungen ist nur zulässig
 - 1. in eine zu errichtende Aktiengesellschaft als deren alleiniger Aktionär;
@@ -2569,10 +2569,10 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (4) Der Betrieb des Einlagengeschäftes ist verboten, wenn der überwiegende Teil der Einleger einen Rechtsanspruch darauf hat, daß ihm aus diesen Einlagen Darlehen gewährt oder Gegenstände auf Kredit verschafft werden (Zwecksparunternehmen); das gilt nicht für Bausparkassen hinsichtlich des von ihnen betriebenen Bauspargeschäftes.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12052467","since":"1994-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR40014760","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **XXII. Verfahrens- und Strafbestimmungen**
-§ 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
+§ 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 20 000 Euro. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40008266","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
@@ -2587,9 +2587,9 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12057722","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 98","id":"NOR40014761","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
-§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
+§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. die schriftliche Anzeige nach § 10 Abs. 5 über Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 an den Bundesminister für Finanzen unterläßt;
 - 2. die Anzeige der Tätigkeiten nach Z 1 bis 14 des Anhangs zur Richtlinie 89/646/EWG gemäß § 10 Abs. 6 an den Bundesminister für Finanzen unterläßt;
@@ -2601,7 +2601,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 8. die in § 74 vorgesehenen Meldungen dem Bundesminister für Finanzen oder der Oesterreichischen Nationalbank nicht innerhalb der vorgesehenen Fristen oder wiederholt unrichtig oder unvollständig vorlegt;
 - 9. seiner Großkreditmeldepflicht gemäß § 75 nicht nachkommt,
 - 10. unzulässige Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem betreibt (§ 93 Abs. 11),
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
 - 2. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
@@ -2615,11 +2615,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterläßt;
 - 11. die Bereitschaft zur Kreditgewährung im Sinne des § 35 Abs. 2 ohne Angabe des effektiven bzw. des fiktiven Jahreszinssatzes bewirbt;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 30 000 S zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 500 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 2 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 35 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12057723","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 99","id":"NOR40014762","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, dem Bundesminister für Finanzen die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -2629,7 +2629,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 5. beabsichtigt, seine qualifizierte Beteiligung an einem Kreditinstitut aufzugeben oder die in § 20 Abs. 2 genannten Grenzen für Beteiligungen an einem Kreditinstitut zu unterschreiten und es unterläßt, dies dem Bundesminister für Finanzen zuvor schriftlich gemäß § 20 Abs. 4 anzuzeigen;
 - 6. als Verantwortlicher (§ 9 VStG) eines nachgeordneten Instituts oder einer übergeordneten Finanz-Holdinggesellschaft dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 7 erteilt;
 - 6a. als Verantwortlicher (§ 9 VStG) eines gemischten Unternehmens oder dessen Tochterunternehmens dem Kreditinstitut nicht alle Auskünfte gemäß § 70a Abs. 1 erteilt;
-- 7. ohne hiezu berechtigt zu sein die Bezeichnung „Sparbuch“, „Sparbrief“ oder „Sparkassenbuch“ entgegen § 31 Abs. 2 führt;
+- 7. ohne hiezu berechtigt zu sein die Bezeichnung „Sparbuch”, „Sparbrief” oder „Sparkassenbuch” entgegen § 31 Abs. 2 führt;
 - 8. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes die Pflichten der §§ 40 und 41 Abs. 1 bis 4 verletzt;
 - 9. als Treuhänder nicht seiner Offenlegungsverpflichtung gemäß § 40 Abs. 2 oder § 103 Z 24 nachkommt;
 - 10. als Bankprüfer entgegen § 63 Abs. 3 von ihm festgestellte Tatsachen, auf Grund deren er die Funktionsfähigkeit des Kreditinstitutes und die Erfüllbarkeit seiner Verpflichtungen für nicht mehr gewährleistet oder für die Bankaufsicht maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen für verletzt erachtet, nicht unverzüglich, bei kurzfristigen behebbaren, geringfügigen Mängeln erst dann, wenn die Bank die Mängel nicht binnen einer von ihm bestimmten Frist von längstens drei Monaten behoben hat, mit Erläuterungen dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank schriftlich anzeigt oder es nicht anzeigt, wenn die Geschäftsleiter eine von ihm geforderte Auskunft nicht innerhalb der von ihm gesetzten Frist erteilen;
@@ -2637,10 +2637,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 12. als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes oder eines Unternehmens der Vertragsversicherung der Großkreditmeldepflicht gemäß § 75 nicht entspricht;
 - 13. es als Verantwortlicher (§ 9 VStG) einer Sicherungseinrichtung unterläßt, dem Bundesminister für Finanzen den Jahresabschluß der Sicherungseinrichtung gemäß § 93a Abs. 8 innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres vorzulegen;
 - 14. es als Verantwortlicher (§ 9 VStG) einer Sicherungseinrichtung unterläßt, dem Bundesminister für Finanzen das Ausscheiden eines Institutes aus der Sicherungseinrichtung gemäß § 93a Abs. 8 zu melden;
-- 15. ohne hiezu berechtigt zu sein die Bezeichnung „Geldinstitut“, „Kreditinstitut“, „Finanzinstitut“, „Finanz-Holdinggesellschaft, Wertpapierfirma“, „Kreditunternehmung“, „Kreditunternehmen“, „Bank“, „Bankier“, „Sparkasse“, „Bausparkasse“, „Volksbank“, „Landes-Hypothekenbank“, „Raiffeisen“ oder eine Bezeichnung in der eines dieser Wörter enthalten ist, entgegen § 94 führt;
+- 15. ohne hiezu berechtigt zu sein die Bezeichnung „Geldinstitut”, „Kreditinstitut”, „Finanzinstitut”, „Finanz-Holdinggesellschaft, Wertpapierfirma”, „Kreditunternehmung”, „Kreditunternehmen”, „Bank”, „Bankier”, „Sparkasse”, „Bausparkasse”, „Volksbank”, „Landes-Hypothekenbank”, „Raiffeisen” oder eine Bezeichnung in der eines dieser Wörter enthalten ist, entgegen § 94 führt;
 - 16. als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes oder als Prüfungsorgan nach § 230a ABGB die Bestimmungen über den Deckungsstock gemäß § 230a ABGB (§§ 66 bis 68) verletzt;
 - 17. entgegen unmittelbar anzuwendenden EU-Rechtsvorschriften Verfügungen über Konten durchführt, ohne daß die Handlung eine Verwaltungsübertretung nach dem Devisengesetz darstellt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 300 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR12055494","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
