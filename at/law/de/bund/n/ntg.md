@@ -144,6 +144,12 @@ language_status: "official"
 § 17. (1) Ist die Partei mit den vom Notar beanspruchten Gebühren nicht einverstanden, so kann sie oder der Notar auch die gütliche Vermittlung der Notariatskammer in Anspruch nehmen.
 (2) Die Notariatskammer hat auf Ersuchen des Gerichtes eine Stellungnahme über die Richtigkeit und Angemessenheit der beanspruchten Gebühren zu erstatten.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40023533","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+
+**Bemessungsgrundlagenstufen, Allgemeines**
+§ 17a. Soweit in diesem Abschnitt innerhalb eines betragsmäßig umgrenzten Bemessungsgrundlagenrahmens eine Steigerung der Entlohnung in Abhängigkeit von einem angefangenen weiteren Eurobetrag angeordnet wird, tritt eine weitere Steigerung dann nicht mehr ein, wenn die sich rechnerisch ergebende letzte Steigerungsstufe dieses Rahmens weniger als 50 vH des Steigerungsbetrags ausmacht. In diesem Fall erhöht sich die letzte Bemessungsgrundlagenstufe um den jeweiligen Restbetrag.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40022020","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -343,11 +349,22 @@ ab 1.5.2023: 10,20 Euro)
 <!-- {"label":"§ 23","id":"NOR40023534","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 23. (1) Für Proteste über Wechsel, Schecks und andere Urkunden beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 2 000 S 58 S,
-- 2. über 2 000 S bis einschließlich 50 000 S für je angefangene weitere 1 000 S um 29 S mehr,
-- 3. über 50 000 S bis einschließlich 100 000 S für je angefangene weitere 1 000 S um 16 S mehr,
-- 4. über 100 000 S für je angefangene weitere 1 000 S um 11 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 500 000 S entspräche.
+- 1. bis einschließlich 150 Euro 4,20 Euro (Anm. 1),
+- 2. über 150 Euro bis einschließlich 3 440 Euro für je angefangene weitere 70 Euro um 2,10 Euro (Anm. 2) mehr,
+- 3. über 3 440 Euro bis einschließlich 3 630 Euro um 2,10 Euro (Anm. 2) mehr,
+- 4. über 3 630 Euro bis einschließlich 7 060 Euro für je angefangene weitere 70 Euro um 1,20 Euro (Anm. 3) mehr,
+- 5. über 7 060 Euro bis einschließlich 7 270 Euro um 1,20 Euro (Anm. 3) mehr,
+- 6. über 7 270 Euro für je angefangene weitere 70 Euro um 0,80 Euro (Anm. 4) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 36 340 Euro entspräche.
 (2) Für jede weitere Vorlegung des Wechsels, des Schecks oder der anderen Urkunde und für die Nachfrage bei der Meldebehörde ist die Zeitgebühr, jedoch für die halbe Stunde nie mehr als die Wertgebühr zu entrichten.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 5,10 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 6,70 Euro
+Anm. 2: ab 1.8.2010: 2,60 Euro
+ab 1.5.2023: 3,40 Euro
+Anm. 3: ab 1.8.2010: 1,50 Euro
+ab 1.5.2023: 2 Euro
+Anm. 4: ab 1.8.2010: 1 Euro
+ab 1.5.2023: 1,30 Euro)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40022034","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -501,3 +518,13 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 
 **Vollziehung**
 § 37. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40024209","since":"2002-01-01"} -->
+
+**Artikel IV**
+**In-Kraft-Treten, Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 132/2001, zu den §§ 17a und 23, BGBl. Nr. 576/1973)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 4 betreffen andere Rechtsvorschriften)
+- 5. Der Art. III (Notariatstarifgesetz) ist auf Leistungen der Notare anzuwenden, die nach dem 31. Dezember 2001 bewirkt werden.
