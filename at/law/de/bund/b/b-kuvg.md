@@ -963,7 +963,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
 (2) (Grundsatzbestimmung) Die Verträge mit anderen als in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen von der Versicherungsanstalt beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
-(3) Für Verträge gemäß Abs. 2 ist § 149 Abs. 3 und 4 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
+(3) Für Verträge gemäß Abs. 2 ist § 149 Abs. 3, 4 und 6 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12095546","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1494,7 +1494,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 <!-- {"label":"§ 118a","id":"NOR40016213","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
-§ 118a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+§ 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12095606","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
