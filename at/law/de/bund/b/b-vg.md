@@ -312,10 +312,10 @@ Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vo
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12008097","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 28","id":"NOR12010214","since":"1982-10-01","amended_by":"BGBl. Nr. 354/1982"} -->
 
 Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu einer ordentlichen Tagung ein, die nicht vor dem 15. September beginnen und nicht länger als bis zum 15. Juli des folgenden Jahres währen soll.
-(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat zu einer außerordentlichen Tagung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen zwei Wochen nach Eintreffen des Verlangens beim Bundespräsidenten zusammentritt. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
+(2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat zu einer außerordentlichen Tagung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen zwei Wochen nach Eintreffen des Verlangens beim Bundespräsidenten zusammentritt; die Einberufung bedarf keiner Gegenzeichnung. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
 (3) Der Bundespräsident erklärt die Tagungen des Nationalrates auf Grund Beschlusses des Nationalrates für beendet.
 (4) Bei Eröffnung einer neuen Tagung des Nationalrates innerhalb der gleichen Gesetzgebungsperiode werden die Arbeiten nach dem Stand fortgesetzt, in dem sie sich bei der Beendigung der letzten Tagung befunden haben. Bei Beendigung einer Tagung können einzelne Ausschüsse vom Nationalrat beauftragt werden, ihre Arbeiten fortzusetzen.
 (5) Innerhalb einer Tagung beruft der Präsident des Nationalrates die einzelnen Sitzungen ein. Wenn innerhalb einer Tagung wenigstens ein Viertel der Mitglieder des Nationalrates oder die Bundesregierung es verlangt, ist der Präsident verpflichtet, eine Sitzung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen fünf Tagen nach Eintreffen des Verlangens beim Präsidenten zusammentritt.
@@ -544,13 +544,13 @@ Artikel 59. (1) Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat ange
 (2) Öffentliche Bedienstete, einschließlich der Angehörigen des Bundesheeres, bedürfen zur Ausübung eines Mandates im Nationalrat oder im Bundesrat keines Urlaubes. Bewerben sie sich um Mandate im Nationalrat, ist ihnen die dazu erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"NOR12002734","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 60","id":"NOR12010215","since":"1982-10-01","amended_by":"BGBl. Nr. 354/1982"} -->
 
-**Drittes Hauptstück.**
+Drittes Hauptstück.
 Vollziehung des Bundes.
 A. Verwaltung.
-**1. Bundespräsident.**
-Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk in unmittelbarer und geheimer Wahl gewählt. Stimmberechtigt ist jeder zum Nationalrat Wahlberechtigte. Für die Wahl des Bundespräsidenten besteht Wahlpflicht. Die näheren Bestimmungen über das Wahlverfahren und die Wahlpflicht werden durch Bundesgesetz getroffen, in dem insbesondere auch die Gründe festzusetzen sind, aus denen eine Nichtteilnahme an der Wahl als entschuldigt gilt.
+1. Bundespräsident.
+Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Stimmberechtigt ist jeder zum Nationalrat Wahlberechtigte. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
 (2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden; es kann jedoch jede der zwei Wählergruppen, die diese beiden Wahlwerber aufgestellt haben, für den zweiten Wahlgang an Stelle des von ihr aufgestellten Wahlwerbers eine andere Person namhaft machen.
 (3) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat hat und vor dem 1. Jänner des Jahres der Wahl das 35. Lebensjahr überschritten hat. Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
 (4) Das Ergebnis der Wahl des Bundespräsidenten ist vom Bundeskanzler amtlich kundzumachen.
