@@ -309,23 +309,12 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (3) Die Entscheidung, welche durch ein Rechtsmittel nicht angefochten werden kann, ist den Parteien durch das als zuständig bestimmte Gericht mitzutheilen.
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR12020826","since":"1983-05-01"} -->
-
-§. 48.
-(Anm.: Aufgehoben durch Art. II Z 17, BGBl. Nr. 135/1983)
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020829","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 **Gerichtshöfe erster Instanz.**
 **§. 50.**
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR12020832","since":"1983-05-01"} -->
-
-§ 53. (Anm.: Aufgehoben durch Art. II Z 23, BGBl. Nr. 135/1983.)
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12020833","since":"1898-01-01"} -->
@@ -610,11 +599,6 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 (3) Ausländische Anstalten, Vermögensmassen, Gesellschaften, Genossenschaften und andere Personenvereine können überdies auch bei dem inländischen Gerichte geklagt werden, in dessen Sprengel sich ihre ständige Vertretung für das Inland oder ein mit der Besorgung der Geschäfte solcher Anstalten und Gesellschaften betrautes Organ befindet.
 (4) Für Streitigkeiten, welche sich auf Seeschiffe und Seefahrten beziehen, gilt der im Inlande gelegene Heimatshafen des betreffenden Seeschiffes als der Ort, an welchem sich das Vermögen befindet.
 
-## § 101
-<!-- {"label":"§ 101","id":"NOR12020890","since":"1983-05-01"} -->
-
-§ 101. (Anm.: Aufgehoben durch Art. II Z 47, BGBl. Nr. 135/1983)
-
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12020891","since":"1898-01-01"} -->
 
@@ -670,11 +654,6 @@ Vormundschaft und Sachverwalterschaft (Kuratel)
 § 109. (1) Zur Bestellung des Vormundes oder des Sachverwalters (Kurators) und zur Besorgung der sonstigen Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern sowie über die Vormundschaft und die Sachverwalterschaft (Kuratel) dem Gericht obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
 (2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
-## § 109a
-<!-- {"label":"§ 109a","id":"NOR12020901","since":"1983-05-01"} -->
-
-§ 109a. (Anm.: Aufgehoben durch Art. II Z 52, BGBl. Nr. 135/1983)
-
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -723,11 +702,6 @@ Annahme an Kindesstatt.
 - 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Vormundschafts- oder Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
 (3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
 
-## § 113c
-<!-- {"label":"§ 113c","id":"NOR12020908","since":"1983-05-01"} -->
-
-§ 113c. (Anm.: Aufgehoben durch Art. II Z 55, BGBl. Nr. 135/1983)
-
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12020909","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
 
@@ -735,11 +709,6 @@ Anerkennung der Vaterschaft; vermögensrechtliche
 Ansprüche des unehelichen Kindes
 § 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Vormundschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
 (2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
-
-## § 114b
-<!-- {"label":"§ 114b","id":"NOR12020911","since":"1983-05-01"} -->
-
-§ 114b. (Anm.: Aufgehoben durch Art. II Z 57, BGBl. Nr 135/1983)
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->

@@ -323,12 +323,6 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (1) Werden einer Partei dadurch, daß ihr Gegner schuldhaft tatsächliche Anführungen oder Beweisanbietungen verspätet vorbringt, oder lediglich durch Zwischenfälle, die infolge eines Verschuldens des Gegners oder eines ihm widerfahrenen Zufalles im Laufe des Verfahrens eintreten, Kosten verursacht, so kann ihr das Gericht auf Antrag oder von Amts wegen den Ersatz dieser Kosten unabhängig vom Ausgange des Rechtsstreites zusprechen. Ist im Zeitpunkt dieser Entscheidung nicht oder nur mit unverhältnismäßigen Schwierigkeiten festzustellen, welche Kosten durch die Verspätung beziehungsweise den Zwischenfall verursacht worden oder wie hoch sie sind, so ist der Ersatzbetrag in sinngemäßer Anwendung des § 273 zu bestimmen.
 (2) Die Partei, welcher der Ersatz solcher Kosten bereits während des Rechtsstreites zugesprochen wurde, ist zu deren Wiedererstattung auch dann nicht verpflichtet, wenn sie in der Hauptsache zum Ersatze der Gerichtskosten verurtheilt wird.
 
-## § 49
-<!-- {"label":"§ 49","id":"NOR12020181","since":"1983-05-01"} -->
-
-§. 49.
-(Anm.: Aufgehoben durch Art. IV Z 8, BGBl. Nr. 135/1983)
-
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12020183","since":"1898-01-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -742,12 +736,6 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (1) Der Beginn und Lauf von gesetzlichen und richterlichen Fristen wird durch Sonn- und Feiertage nicht behindert.
 (2) Fällt das Ende einer Frist auf einen Sonntag oder Feiertag, so ist der nächste Werktag als letzter Tag der Frist anzusehen.
 
-## § 127
-<!-- {"label":"§ 127","id":"NOR12020260","since":"1983-05-01"} -->
-
-§. 127.
-(Anm.: Aufgehoben durch Art. IV Z 23, BGBl. Nr. 135/1983)
-
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12020261","since":"1898-01-01"} -->
 
@@ -921,12 +909,6 @@ Die Versäumung einer Processhandlung hat, unbeschadet der in diesem Gesetze fü
 **§. 150.**
 (1) Durch die Bewilligung der Wiedereinsetzung tritt der Rechtsstreit in die Lage zurück, in welcher er sich vor dem Eintritte der Versäumung befunden hat. Ein infolge der Versäumung bereits erlassenes Urtheil ist bei Bewilligung der Wiedereinsetzung aufzuheben.
 (2) Wurde eine Tagsatzung versäumt, so kann schon bei der zur Verhandlung über den Wiedereinsetzungsantrag anberaumten Tagsatzung das Verfahren über den Antrag auf Bewilligung der Wiedereinsetzung mit der Verhandlung, zu deren Vornahme die versäumte Tagsatzung bestimmt war, verbunden oder doch im Falle der Bewilligung des Wiedereinsetzungsantrages sogleich diese Verhandlung vorgenommen werden.
-
-## § 151
-<!-- {"label":"§ 151","id":"NOR12020284","since":"1983-05-01"} -->
-
-§. 151.
-(Anm.: Aufgehoben durch Art. IV Z 25, BGBl. Nr. 135/1983)
 
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12020285","since":"1898-01-01"} -->
@@ -1643,78 +1625,6 @@ Beantwortung der Klage.
 Einleitung der Streitverhandlung.
 § 244. Nach rechtzeitig überreichter Klagebeantwortung hat der Vorsitzende des Senates, dem die Rechtssache zugewiesen ist, die Tagsatzung zur mündlichen Streitverhandlung anzuberaumen.
 
-## § 245
-<!-- {"label":"§ 245","id":"NOR12020380","since":"1983-05-01"} -->
-
-§. 245.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 246
-<!-- {"label":"§ 246","id":"NOR12020381","since":"1983-05-01"} -->
-
-§. 246.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 247
-<!-- {"label":"§ 247","id":"NOR12020382","since":"1983-05-01"} -->
-
-§. 247.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 248
-<!-- {"label":"§ 248","id":"NOR12020383","since":"1983-05-01"} -->
-
-§. 248.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 249
-<!-- {"label":"§ 249","id":"NOR12020384","since":"1983-05-01"} -->
-
-§. 249.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 250
-<!-- {"label":"§ 250","id":"NOR12020385","since":"1983-05-01"} -->
-
-§. 250.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 251
-<!-- {"label":"§ 251","id":"NOR12020386","since":"1983-05-01"} -->
-
-§. 251.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 252
-<!-- {"label":"§ 252","id":"NOR12020387","since":"1983-05-01"} -->
-
-§. 252.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 253
-<!-- {"label":"§ 253","id":"NOR12020388","since":"1983-05-01"} -->
-
-§. 253.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 254
-<!-- {"label":"§ 254","id":"NOR12020389","since":"1983-05-01"} -->
-
-§. 254.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 255
-<!-- {"label":"§ 255","id":"NOR12020390","since":"1983-05-01"} -->
-
-§. 255.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
-## § 256
-<!-- {"label":"§ 256","id":"NOR12020391","since":"1983-05-01"} -->
-
-§. 256.
-(Anm: Aufgehoben durch Art. IV Z 44, BGBl. Nr. 135/1983)
-
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12020392","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -1748,24 +1658,6 @@ Mündliche Streitverhandlung.
 (4) Wenn eine der obgedachten Einreden oder Anträge durch eine abgesonderte Entscheidung abgewiesen wird, ohne dass sogleich zur Verhandlung der Hauptsache übergegangen würde, kann jede Partei nach Rechtskraft des Beschlusses die Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung in der Hauptsache beantragen.
 (5) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn der Senat die Frage der Zulässigkeit des Rechtsweges, der Streitanhängigkeit oder Rechtskraft einer über den Klagsanspruch ergangenen Entscheidung von amtswegen aufwirft und zum Gegenstande der mündlichen Verhandlung macht.
 (6) Wenn der Beklagte die Unzuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Über den Antrag kann auch bei der ersten Tagsatzung entschieden werden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Eine neuerliche erste Tagsatzung findet nicht statt, die Beantwortung der Klageschrift ist durch schriftlichen Beschluß aufzutragen. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede der Unzuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt, und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
-
-## § 262
-<!-- {"label":"§ 262","id":"NOR12020397","since":"1983-05-01"} -->
-
-§. 262.
-(Anm.: Aufgehoben durch Art. IV Z 50, BGBl. Nr. 135/1983)
-
-## § 263
-<!-- {"label":"§ 263","id":"NOR12020398","since":"1983-05-01"} -->
-
-§. 263.
-(Anm.: Aufgehoben durch Art. IV Z 50, BGBl. Nr. 135/1983)
-
-## § 264
-<!-- {"label":"§ 264","id":"NOR12020399","since":"1983-05-01"} -->
-
-§. 264.
-(Anm.: Aufgehoben durch Art. IV Z 50, BGBl. Nr. 135/1983)
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
@@ -2598,12 +2490,6 @@ Das Gericht hat unter sorgfältiger Würdigung aller Umstände zu beurtheilen, o
 (2) Hiebei kann das Gericht aus der unbeeideten Aussage einzelne Behauptungen hervorheben, welche die Partei nunmehr unter Eid zu wiederholen hat; desgleichen kann das Gericht bei Anordnung der eidlichen Vernehmung die Fassung bestimmen, in welcher die eidliche Aussage über einzelne Umstände zu erfolgen habe. Gegen diese Beschlüsse ist ein abgesondertes Rechtsmittel nicht zulässig.
 (3) Die Partei ist vor ihrer eidlichen Abhörung an die Pflicht zur Angabe der Wahrheit, an die Heiligkeit und Bedeutung des Eides, sowie an die strafrechtlichen Folgen eines falschen Eides zu erinnern. Die erfolgte Eideserinnerung ist im Protokolle festzustellen.
 
-## § 378
-<!-- {"label":"§ 378","id":"NOR12020514","since":"1983-05-01"} -->
-
-§. 378.
-(Anm.: Aufgehoben durch Art. IV Z 65, BGBl. Nr. 135/1983)
-
 ## § 379
 <!-- {"label":"§ 379","id":"NOR12020515","since":"1898-01-01"} -->
 
@@ -3060,12 +2946,6 @@ Die Protokollirung des thatsächlichen und Beweisvorbringens der Parteien hat, f
 (1) Wenn sich bei einer Tagsatzung die Nothwendigkeit ergibt, einen Beweisbeschluss im Sinne des §. 277, Absatz 3, zu erlassen und die Verhandlung nicht schon bei derselben Tagsatzung für geschlossen erklärt wird, kann von der Protokollirung des auf den Sachverhalt sich beziehenden Parteienvorbringens abgesehen und dessen Darstellung der Ausfertigung des Beweisbeschlusses vorbehalten werden.
 (2) Den Parteien sind Ausfertigungen des Beweisbeschlusses zuzustellen. Gegen etwa darin enthaltene unrichtige Angaben über das thatsächliche und Beweisvorbringen der Parteien kann bei der nächsten mündlichen Streitverhandlung Widerspruch erhoben werden. Der Widerspruch ist im Verhandlungsprotokolle oder mittels kurzer Niederschriften zu beurkunden. (§. 212, Absatz 2 und 3.)
 
-## § 445
-<!-- {"label":"§ 445","id":"NOR12020584","since":"1983-05-01"} -->
-
-§. 445.
-(Anm: Aufgehoben durch Art. IV Z 73, BGBl. Nr. 135/1983)
-
 ## § 446
 <!-- {"label":"§ 446","id":"NOR12020585","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -3463,12 +3343,6 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 **§. 515.**
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
-## § 516
-<!-- {"label":"§ 516","id":"NOR12020660","since":"1983-05-01"} -->
-
-§. 516.
-(Anm.: Aufgehoben durch Art. IV Z 106, BGBl. Nr. 135/1983)
-
 ## § 522
 <!-- {"label":"§ 522","id":"NOR12020667","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -3760,18 +3634,6 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 §. 564.
 (1) Der über die Aufkündigung vom Gerichte an den Gegner der aufkündigenden Partei gemäß §. 562 erlassene Auftrag ist dem Gegner unter Mittheilung eines Exemplares des Schriftsatzes oder einer Protokollsabschrift nach den für die Zustellung von Klagen maßgebenden Vorschriften unverzüglich zuzustellen.
 (2) Erfolgt dennoch die Zustellung in den Fällen des §. 560 Z 1 und 2 erst nach Ablauf der daselbst bestimmten Kündigungsfristen, so ist die Aufkündigung dennoch wirksam, wenn gegen den gerichtlichen Auftrag binnen der dazu anberaumten Frist Einwendungen nicht angebracht werden.
-
-## § 565
-<!-- {"label":"§ 565","id":"NOR12020711","since":"1983-05-01"} -->
-
-§. 565.
-(Anm.: Aufgehoben durch Art. IV Z 123, BGBl. Nr. 135/1983)
-
-## § 566
-<!-- {"label":"§ 566","id":"NOR12020712","since":"1983-05-01"} -->
-
-§. 566.
-(Anm.: Aufgehoben durch Art. IV Z 123, BGBl. Nr. 135/1983)
 
 ## § 567
 <!-- {"label":"§ 567","id":"NOR12020713","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
