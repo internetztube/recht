@@ -2602,11 +2602,6 @@ ABSCHNITT XI
 § 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 478 S.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
-## § 85c
-<!-- {"label":"§ 85c","id":"NOR12094483","since":"1959-01-01"} -->
-
-§ 85c. (Anm.: Gegenstandslos)
-
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR12108277","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
@@ -2615,96 +2610,6 @@ ABSCHNITT XI
 - 1. die Höhe der Truppendienstzulage 513 S beträgt und
 - 2. sich die Truppendienstzulage für Beamte, auf welche die im § 77 Abs. 2 genannten Voraussetzungen zutreffen, um das Fünffache des im § 77 Abs. 1 genannten Betrages erhöht.
 (3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
-
-## § 85e
-<!-- {"label":"§ 85e","id":"NOR12105545","since":"1991-01-01"} -->
-
-Beamte in Unteroffiziersfunktion in einer Verwendung des
-Krankenpflegedienstes
-§ 85e. (1) Einem Beamten, der
-- 1. nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
-- 2. außerdem die Erfordernisse des § 231a Abs. 1 Z 1 und 2 BDG 1979 erfüllt,
-gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine ruhegenußfähige Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 231a Abs. 1 Z 1 BDG 1979 auch dann als erfüllt, wenn der Beamte eine Sanitätsausbildung aufweist, die vom Bundesminister für Gesundheit, Sport und Konsumentenschutz als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
-(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
-- 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
-- 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
-  - a) im Krankenpflegefachdienst,
-  - b) als Pflegehelfer oder
-  - c) als Sanitäts-, Stations- oder Prosekturgehilfe.
-(4) Ist das jeweilige Gehalt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Beamten niedriger als das Gehalt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Beamten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Verwendungsgruppe der Beamten des Krankenpflegedienstes zukommen würde, so gebührt dem Beamten eine Ergänzungszulage auf dieses Gehalt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen).
-(5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
-- 1. beim jeweiligen Gehalt des im Abs. 1 angeführten Beamten:
-Dienstalterszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage, Verwendungszulage und allfällige Teuerungszulagen,
-- 2. beim Gehalt eines Beamten der Besoldungsgruppe der Beamten des Krankenpflegedienstes: Dienstalterszulage, Pflegedienst-Chargenzulage und allfällige Teuerungszulagen.
-(6) Dem im Abs. 1 angeführten Beamten gebührt ferner die Vergütung nach § 84c. In den Gehaltsstufen 1 bis 7 der Dienstklasse III gebührt ihm die Vergütung in der im § 84c Abs. 1 Z 1 angeführten Hohe, in einer höheren Einstufung gebührt ihm die Vergütung in der im § 84c Abs. 1 Z 2 angeführten Höhe.
-(7) Ist das jeweilige Gehalt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Beamten höher als das Gehalt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Beamten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Verwendungsgruppe der Beamten des Krankenpflegedienstes zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
-
-## § 85f
-<!-- {"label":"§ 85f","id":"NOR12108278","since":"1994-01-01"} -->
-
-Vergütung im militärluftfahrttechnischen Dienst
-§ 85f. (1) Beamten der Allgemeinen Verwaltung, Beamten in handwerklicher Verwendung und Berufsoffizieren gebührt eine monatliche Vergütung, wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
-- 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
-(2) Diese Vergütung beträgt für
----------------------------------------------------------------------
-für
-Berufsoffiziere
-und Beamte, die
-nach § 11 des
-Wehrgesetzes für
-1990 zur sonstige
-die Ausübung einer Beamte
-Verwendung Unteroffiziers-
-funktion
-herangezogen
-werden
---------------------------------------------
-Schilling
----------------------------------------------------------------------
-1. im luftfahrt-
-technischen
-Assistenzdienst --------------------------------------------
-a) ohne einschlägige
-Berufsausbildung 103 103
-b) mit einschlägiger
-Berufsausbildung
-in praktischer
-und theoretischer
-Ausbildung zum
-Wart 205 205
----------------------------------------------------------------------
-2. als Wart mit
-Grundbefähigung 718 1 743
----------------------------------------------------------------------
-3. als Wart I. Klasse
-mit Grundbefähigung 1 948 2 974
----------------------------------------------------------------------
-4. als Prüf- und
-Werkmeister mit
-Grundbefähigung 3 077 4 102
----------------------------------------------------------------------
-5. im leitenden
-militärluftfahrt-
-technischen Dienst
-der
-Verwendungsgruppen
-H 2 und B 2 359 3 846
----------------------------------------------------------------------
-6. im leitenden
-militärluftfahrt-
-technischen Dienst
-der
-Verwendungsgruppen
-H 1 und A 1 743 3 230
-(3) Auf die Vergütung sind die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
-(4) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
-(5) Die Vergütung gebührt dem Beamten
-- 1. bei Herabsetzung der Wochendienstzeit auf die Hälfte nach den §§ 50a oder 50b BDG 1979,
-- 2. bei Teilzeitbeschäftigung nach § 15c MSchG oder
-- 3. bei Teilzeitbeschäftigung nach § 8 EKUG
-in dem Ausmaß, das der Arbeitszeit entspricht.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12108279","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -2812,44 +2717,6 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 
 § 89. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR12109142","since":"1994-07-16","amended_by":"BGBl. Nr. 523/1994"} -->
-
-§ 90. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
-(2) Es treten in Kraft:
-- 1. § 58 Abs. 5 Z 4 und 5, § 59 Abs. 7 bis 13, § 59c Abs. 3 Z 1, § 61 Abs. 4 und § 94a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
-- 2. § 60 Abs. 3 in der Fassung des Art. 1 Z 35 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
-- 3. § 4 Abs. 7a, § 16 samt Überschrift, § 17 Abs. 5, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1, 2 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f samt Überschrift, § 86 Abs. 2 und 3 und § 93 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
-- 4. § 60 Abs. 3 in der Fassung des Art. 1 Z 36 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993.
-(3) § 4 Abs. 9, § 12 Abs. 3, § 15 Abs. 2 und 2a, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 24 Abs. 2, § 55 Abs. 2, § 65 Abs. 2, § 71 Abs. 2, § 71a Abs. 1 und § 73b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
-(4) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Jänner 1994 in Kraft.
-(5) Es treten in Kraft:
-- 1. § 42 Abs. 1 in der Fassung des Art. II Z 7 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 Z 2 in der Fassung des Art. II Z 9 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 5 in der Fassung des Art. II Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Jänner 1993,
-- 2. § 12 Abs. 2 und 6, § 13 Abs. 10, § 30a Abs. 6, § 44 Abs. 3 und § 45 samt Überschrift, § 82c Abs. 1, 2, 4 und 10, § 91 Abs. 2 und § 92 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993,
-- 3. § 42 Abs. 1 in der Fassung des Art. II Z 8 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 in der Fassung des Art. II Z 10 des Bundesgesetzes BGBl. Nr. 518/1993 und § 44 Abs. 5 in der Fassung des Art. II Z 13 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
-(6) Die Aufhebung der §§ 85, 85a und 87, der Überschrift vor § 92a und des § 94a durch das Bundesgesetz BGBl. Nr. 518/1993 wird mit Ablauf des 30. Juni 1993 wirksam.
-(7) § 59a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 519/1993 tritt mit 1. September 1993 in Kraft. § 93 tritt (mit Ausnahme der verbleibenden Überschrift) mit Ablauf des 31. August 1993 außer Kraft.
-(8) Es treten in Kraft:
-- 1. § 30b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. September 1992,
-- 2. § 12 Abs. 2 Z 8, § 12 Abs. 2a bis 2e, 7 und 8, § 24b Abs. 2 und 4, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1 und 3 bis 5, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 1, 4 und 6, § 59 Abs. 2, 8 und 9, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f Abs. 2, § 86 Abs. 2 und 3 und die Anlage zu § 12 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994,
-- 3. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich nicht auf ganztägige Schulformen bezieht, mit 1. Jänner 1994,
-- 4. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich auf ganztägige Schulformen bezieht, und § 61 Abs. 1 und 6a bis 7 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 jeweils
-  - a) hinsichtlich der ersten und fünften Schulstufe sowie des Polytechnischen Lehrganges mit 1. September 1994,
-  - b) hinsichtlich der zweiten und sechsten Schulstufe mit 1. September 1995,
-  - c) hinsichtlich der dritten und siebenten Schulstufe mit 1. September 1996 und
-  - d) hinsichtlich der vierten und achten Schulstufe mit 1. September 1997.
-(9) § 75 Abs. 4, § 78 Abs. 5 und § 85d Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 523/1994, treten mit 1. Oktober 1994 in Kraft.
-(10) (Abs. 10 wurde nicht vergeben)
-(11) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 in Kraft:
-- 1. § 44 Abs. 5 Z 1 mit 1. Juli 1994,
-- 2. § 42 Abs. 2 Z 1 mit 1. Jänner 1995.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR12107467","since":"1993-07-01"} -->
-
-§ 91. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die in den §§ 90, 92 und 93 Abs. 9 Z 5 enthaltenen Zitierungen.
-
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12107468","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
@@ -2887,13 +2754,6 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Verwendungsgruppe L 2a 1 gemäß § 59 Abs. 5 Z 1 oder gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 
-## § 95
-<!-- {"label":"§ 95","id":"NOR12105726","since":"1991-10-01"} -->
-
-Artikel II
-Beamte der Post- und Telegraphenverwaltung
-§ 95. Wird ein Beamter gemäß § 240a BDG 1979 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e ergibt. § 12b Abs. 3 letzter Satz ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12104088","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
@@ -2927,6 +2787,39 @@ gestellt werden.
 - 1. der Abs. 9 und 9a für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003,
 - 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12109245","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
+
+Inkrafttreten
+§ 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
+(2) Es treten in Kraft:
+- 1. § 58 Abs. 5 Z 4 und 5, § 59 Abs. 7 bis 13, § 59c Abs. 3 Z 1, § 61 Abs. 4 und § 94a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
+- 2. § 60 Abs. 3 in der Fassung des Art. 1 Z 35 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
+- 3. § 4 Abs. 7a, § 16 samt Überschrift, § 17 Abs. 5, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1, 2 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f samt Überschrift, § 86 Abs. 2 und 3 und § 93 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
+- 4. § 60 Abs. 3 in der Fassung des Art. 1 Z 36 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993.
+(3) § 4 Abs. 9, § 12 Abs. 3, § 15 Abs. 2 und 2a, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 24 Abs. 2, § 55 Abs. 2, § 65 Abs. 2, § 71 Abs. 2, § 71a Abs. 1 und § 73b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
+(4) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Jänner 1994 in Kraft.
+(5) Es treten in Kraft:
+- 1. § 42 Abs. 1 in der Fassung des Art. II Z 7 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 Z 2 in der Fassung des Art. II Z 9 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 5 in der Fassung des Art. II Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Jänner 1993,
+- 2. § 12 Abs. 2 und 6, § 13 Abs. 10, § 30a Abs. 6, § 44 Abs. 3 und § 45 samt Überschrift, § 82c Abs. 1, 2, 4 und 10, § 91 Abs. 2 und § 92 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993,
+- 3. § 42 Abs. 1 in der Fassung des Art. II Z 8 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 in der Fassung des Art. II Z 10 des Bundesgesetzes BGBl. Nr. 518/1993 und § 44 Abs. 5 in der Fassung des Art. II Z 13 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
+(6) Die Aufhebung der §§ 85, 85a und 87, der Überschrift vor § 92a und des § 94a durch das Bundesgesetz BGBl. Nr. 518/1993 wird mit Ablauf des 30. Juni 1993 wirksam.
+(7) § 59a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 519/1993 tritt mit 1. September 1993 in Kraft. § 93 tritt (mit Ausnahme der verbleibenden Überschrift) mit Ablauf des 31. August 1993 außer Kraft.
+(8) Es treten in Kraft:
+- 1. § 30b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. September 1992,
+- 2. § 12 Abs. 2 Z 8, § 12 Abs. 2a bis 2e, 7 und 8, § 24b Abs. 2 und 4, § 28 Abs. 3, § 30 Abs. 1, § 30b Abs. 2, § 30c Abs. 2, § 38 Abs. 1 und 3 bis 5, § 38a Abs. 1, § 39 Abs. 3, § 42 Abs. 1, § 43 Abs. 1, § 48 Abs. 3, § 50 Abs. 3, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 1, 4 und 6, § 59 Abs. 2, 8 und 9, § 59a Abs. 1, 2, 2a, 3 und 5a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 73 Abs. 1, § 73a, § 73b Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 74b Abs. 1, § 76 Abs. 1, § 76a Abs. 1, § 77 Abs. 1, § 78 Abs. 1, § 79a, § 79b, § 82a Abs. 2, 3 und 5, § 82c Abs. 1 und 5, § 84 Abs. 1, § 84b Abs. 2, § 84c Abs. 1, § 85b Abs. 1, § 85d Abs. 1 und 2, § 85f Abs. 2, § 86 Abs. 2 und 3 und die Anlage zu § 12 Abs. 2a Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994,
+- 3. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich nicht auf ganztägige Schulformen bezieht, mit 1. Jänner 1994,
+- 4. § 57 Abs. 6a in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994, soweit er sich auf ganztägige Schulformen bezieht, und § 61 Abs. 1 und 6a bis 7 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 jeweils
+  - a) hinsichtlich der ersten und fünften Schulstufe sowie des Polytechnischen Lehrganges mit 1. September 1994,
+  - b) hinsichtlich der zweiten und sechsten Schulstufe mit 1. September 1995,
+  - c) hinsichtlich der dritten und siebenten Schulstufe mit 1. September 1996 und
+  - d) hinsichtlich der vierten und achten Schulstufe mit 1. September 1997.
+(9) § 75 Abs. 4, § 78 Abs. 5 und § 85d Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 523/1994, treten mit 1. Oktober 1994 in Kraft.
+(10) § 2 Z 1, 6 und 7, § 3 Abs. 2, § 10 Abs. 1 Z 1, § 12 Abs. 2 Z 5, 6 und 8 und Abs. 8 und 10, § 12a Abs. 2 Z 1, § 12b Abs. 3 und 4, § 15 Abs. 3 Z 1, die §§ 28 bis 40b samt Überschriften, § 61 Abs. 4, die §§ 72 bis 160 samt Überschriften und § 162 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 treten mit 1. Jänner 1995 in Kraft.
+(11) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 in Kraft:
+- 1. § 44 Abs. 5 Z 1 mit 1. Juli 1994,
+- 2. § 42 Abs. 2 Z 1 mit 1. Jänner 1995.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161429","since":"1986-04-01"} -->
