@@ -27,12 +27,11 @@ Artikel II
 - 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12149193","since":"1982-11-01"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40013697","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Artikel II
-Errichtung einer Autobahnen- und
-Schnellstraßen-Finanzierungs-Aktiengesellschaft
-§ 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft'' mit dem Sitz in Wien und einem Grundkapital von mindestens 100 Millionen Schilling, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
+**Artikel II**
+**Errichtung einer Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft**
+§ 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft“ mit dem Sitz in Wien und einem Grundkapital von mindestens 7 Millionen Euro, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
 
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR12158032","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
@@ -70,6 +69,11 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist zur Erfüllung ihrer Aufgaben unter anderem berechtigt, Kreditoperationen im In- und Ausland durchzuführen. Soweit dadurch Haftungen des Bundes begründet werden, dürfen diese Kreditoperationen nur mit Zustimmung des Bundesministers für Finanzen vorgenommen werden.
 (3) Daneben können auch allenfalls erforderliche Umschuldungen und Prolongationen von Kreditoperationen vorgenommen werden.
 (4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und die im § 2 Abs. 3 genannten Gesellschaften haben bei der Führung ihrer Geschäfte die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
+
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR40013698","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 6. Auf Aufträge der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft an die Länder, mit denen diese mit der Erfüllung der mit der Einräumung des Fruchtgenussrechtes gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113 in der jeweils geltenden Fassung, verbundenen Aufgaben betraut werden, ist das Bundesvergabegesetz 1997 nicht anzuwenden.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR12149199","since":"1987-01-01"} -->
@@ -226,16 +230,72 @@ Mauteinhebung an sonstigen Bundesstraßen
 § 4. (Anm.: Art. VIII) Der Bundesminister für wirtschaftliche Angelegenheiten ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, einem Dritten die Errichtung und Erhaltung einzelner Bundesstraßenstrecken gemäß § 1 zu übertragen. Hiefür kann dem Dritten ein von diesem zu erhebendes Benützungsentgelt überlassen werden, soweit dies zur Abdeckung der von diesem getragenen Ausgaben der Errichtung und Erhaltung dieser Bundesstraßenstrecken, einschließlich einer angemessenen Verzinsung, sowie eines angemessenen Zuschlages für Wagnis und Gewinn erforderlich ist.
 
 ## Art. 9 § 1
-<!-- {"label":"Art. 9 § 1","id":"NOR12157549","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 9 § 1","id":"NOR40013702","since":"2000-12-30"} -->
 
 Artikel IX
+Herstellung, Erweiterung und Erhaltung von Bundesstraßen
+§ 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, zur Gewährleistung einer einheitlichen Besorgung der Aufgaben hinsichtlich des hochrangigen Bundesstraßennetzes mit der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG) Verträge über die Herstellung, Erweiterung und Erhaltung folgender Bundesstraßen im Umfang ihrer Beschreibung in den Verzeichnissen des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung abzuschließen, sofern diese Bundesstraßen nicht nach den Bestimmungen des Bundesstraßenfinanzierungsgesetzes 1996, BGBl. Nr. 201, in der jeweils geltenden Fassung für die Bemautung vorgesehen sind:
+- a) A 5 Nord Autobahn,
+- b) B 61 Günser Straße,
+- c) B 108 Felbertauern Straße,
+- d) B 161 Paß Thurn Straße,
+- e) B 178 Loferer Straße,
+- f) B 179 Fernpass Straße,
+- g) B 180 Reschen Straße,
+- h) B 191 Liechtensteiner Straße,
+- i) B 302 Wiener Nordrand Straße,
+- j) B 303 Weinviertler Straße,
+- k) B 304 Stockerauer Straße,
+- l) B 305 Wiener Nordostrand Straße,
+- m) B 307 Parndorfer Straße,
+- n) B 308 Klingenbacher Straße,
+- o) B 309 Steyrer Straße,
+- p) B 310 Mühlviertler Straße,
+- q) B 311 Pinzgauer Straße,
+- r) B 317 Friesacher Straße,
+- s) B 319 Fürstenfelder Straße,
+- t) B 320 Ennstal Straße.
+
+## Art. 9 § 2
+<!-- {"label":"Art. 9 § 2","id":"NOR40013703","since":"2000-12-30"} -->
+
+§ 2. Der Vertrag hat
+- a) vorzusehen, dass die ASFINAG die Verpflichtung des Bundes gemäß §§ 7 und 7a des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung zu übernehmen hat und den Bund diesbezüglich schad- und klaglos zu halten hat,
+- b) dem Bundesminister für Verkehr, Innovation und Technologie das Recht einzuräumen, der ASFINAG Zielvorgaben zu setzen und eine Kontrolle hinsichtlich der Maßnahmen der Gesellschaft einschließlich der Planungsmaßnahmen durchzuführen, wobei insbesondere vorzusorgen ist, dass dem Bundesminister für Verkehr, Innovation und Technologie die Erlassung der für die technische Durchführung anzuwendenden Vorschriften vorbehalten bleibt und ihm zur Abstimmung rechtzeitig im vorhinein Finanzpläne zur Ermittlung des Finanzbedarfs gemäß § 3 vorgelegt werden,
+- c) die ASFINAG zu verpflichten, die Bundesländer nach den Erfordernissen einer wirtschaftlichen, zweckmäßigen und sparsamen Gebarung mit der Erfüllung von im Vertrag übertragenen Aufgaben zu betrauen, und
+- d) die ASFINAG zu verpflichten, die im Vertrag übertragenen Aufgaben von jenen gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung mit der Einräumung des Fruchtgenussrechtes verbundenen Aufgaben gesondert zu verrechnen.
+
+## Art. 9 § 3
+<!-- {"label":"Art. 9 § 3","id":"NOR40013704","since":"2000-12-30"} -->
+
+§ 3. Der Bund hat die Tätigkeiten der ASFINAG im Zusammenhang mit der Erfüllung der im Vertrag übertragenen Aufgaben abzugelten.
+
+## Art. 9 § 4
+<!-- {"label":"Art. 9 § 4","id":"NOR40013705","since":"2000-12-30"} -->
+
+§ 4. Auf Aufträge gemäß §§ 1 und 2 lit. c ist das Bundesvergabegesetz 1997 nicht anzuwenden.
+
+## Art. 9 § 5
+<!-- {"label":"Art. 9 § 5","id":"NOR40013706","since":"2000-12-30"} -->
+
+§ 5. Die ASFINAG und die gemäß § 2 lit. c betrauten Bundesländer müssen die zur Durchführung ihrer Aufgaben nach der Gewerbeordnung 1994, BGBl. Nr. 194/1994, und dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, jeweils in der geltenden Fassung, erforderlichen Befähigungen, Berechtigungen und Nachweise bis zum Ablauf der Frist gemäß § 12 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung nicht erbringen.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40013708","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Artikel X**
+**Übertragung von Liegenschaften an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft**
+Der Bundesminister für Finanzen wird ermächtigt, das Eigentum an Liegenschaften, an denen ein Fruchtgenussrecht gemäß § 2 des ASFINAG-Ermächtigungsgesetzes 1997, BGBl. I Nr. 113, in der jeweils geltenden Fassung besteht, entgeltlich der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft unter Anrechnung des von ihr geleisteten Fruchtgenussentgeltes vertraglich zu übertragen, sofern es sich nicht um unmittelbar dem Verkehr dienende Flächen handelt. Diese Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Grundlage der Verbücherung sind vom Bundesminister für Finanzen auszustellende Amtsbestätigungen über die übertragenen Eigentumsrechte. Diese Amtsbestätigungen sind öffentliche Urkunden im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39/1955, in der jeweils geltenden Fassung, auf Grund welcher die Einverleibung ob der darin bezeichneten Objekte ohne Vorlage weiterer Urkunden stattfinden kann.
+
+## Art. 11 § 1
+<!-- {"label":"Art. 11 § 1","id":"NOR40013700","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+Artikel XI
 Inkrafttreten
 Vollziehung
 § 1. Dieses Bundesgesetz tritt mit 1. November 1982 in Kraft. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 
-## Art. 9 § 2
-<!-- {"label":"Art. 9 § 2","id":"NOR12157550","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+## Art. 11 § 2
+<!-- {"label":"Art. 11 § 2","id":"NOR40013701","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 2. (Anm.: Art. IX) Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
-hinsichtlich des Art. V § 1 der Bundesminister für Finanzen,
-hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, im übrigen der Bundesminister für Finanzen.
+§ 2. Mit der Vollziehung sind betraut: Hinsichtlich des Art. II §§ 14, 15 und 16 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. II §§ 2 Abs. 2, 9 und 10 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen des Art. II der Bundesminister für Finanzen, hinsichtlich des Art. IV der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. V § 1 der Bundesminister für Finanzen, hinsichtlich des Art. V § 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. VIII der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des Art. IX §§ 1 bis 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. IX § 4 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des Art. IX § 5 der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Art. X der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, im übrigen der Bundesminister für Finanzen.

@@ -19,10 +19,13 @@ language_status: "official"
 § 1. Der Kommunalsteuer unterliegen die Arbeitslöhne, die jeweils in einem Kalendermonat an die Dienstnehmer einer im Inland (Bundesgebiet) gelegenen Betriebsstätte des Unternehmens gewährt worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052698","since":"1993-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40013803","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Dienstnehmer
-§ 2. Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+§ 2. Dienstnehmer sind:
+- a) Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+- b) Personen, die von einem Arbeitskräfteüberlassungsunternehmen einem Unternehmen zur Arbeitsleistung überlassen werden, insoweit beim Unternehmer, dem sie überlassen werden.
+- c) Personen, die seitens einer Körperschaft des öffentlichen Rechts zur Dienstleistung zugewiesen werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12056470","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
@@ -40,10 +43,10 @@ Unternehmen, Unternehmer
 (2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052701","since":"1993-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40013804","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Bemessungsgrundlage
-§ 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+§ 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988. Bemessungsgrundlage ist im Falle des § 2 lit. b 70% des Gestellungsentgeltes und im Falle des § 2 lit. c der Ersatz der Aktivbezüge.
 (2) Zur Bemessungsgrundlage gehören nicht:
 - a) Ruhe- und Versorgungsbezüge;
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge;
@@ -53,10 +56,10 @@ Bemessungsgrundlage
 (3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12052702","since":"1993-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40013805","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Steuerschuldner
-§ 6. Steuerschuldner ist der Unternehmer. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
+§ 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12056472","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
@@ -93,11 +96,11 @@ Zerlegung und Zuteilung der Bemessungsgrundlage
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12053981","since":"1994-08-27","amended_by":"BGBl. Nr. 680/1994"} -->
+<!-- {"label":"§ 11","id":"NOR40013806","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
 Steuererklärung
-§ 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonats, in dem Lohnzahlungen gewährt worden sind. Lohnzahlungen, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für den vorangegangenen Kalendermonat gewahrt werden, sind dem vorangegangenen Kalendermonat zuzurechnen.
+§ 11. (1) Die Steuerschuld entsteht mit Ablauf des Kalendermonates, in dem Lohnzahlungen gewährt, Gestellungsentgelte gezahlt (§ 2 lit. b) oder Aktivbezüge ersetzt (§ 2 lit. c) worden sind. Lohnzahlungen, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für den vorangegangenen Kalendermonat gewahrt werden, sind dem vorangegangenen Kalendermonat zuzurechnen.
 (2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten.
 (3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
 (4) Für jedes abgelaufene Kalenderjahr ist bis 31. März des darauffolgenden Kalenderjahres der Gemeinde eine nach Kalendermonaten aufgegliederte Steuererklärung über die Berechnungsgrundlagen abzugeben; im Falle der Aufgabe einer Betriebsstätte ist die Steuererklärung binnen einem Monat ab Aufgabe abzugeben.
@@ -131,12 +134,13 @@ Strafbestimmungen
 (3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12056476","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
+<!-- {"label":"§ 16","id":"NOR40013807","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
 (2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben.
 (3) § 7 Abs. 2 und § 8 Z 1, jeweils in der Fassung BGBl. I Nr. 10/1998, sind erstmals für den Monat Jänner 1998 anzuwenden.
+(4) § 2, § 5 Abs. 1 letzter Satz, § 6 erster Satz und § 11 Abs. 1 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind erstmals für den Monat Jänner 2001 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
