@@ -977,6 +977,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50r. (1) § 39j Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2002 tritt mit 1. Jänner 2002 in Kraft.
 (2) § 8 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2002 tritt mit 1. Jänner 2003 in Kraft.
 
+## § 50s
+<!-- {"label":"§ 50s","id":"NOR40032735","since":"2002-07-17","amended_by":"BGBl. I Nr. 105/2002"} -->
+
+§ 50s. (1) § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2002 tritt mit 1. Jänner 2003 in Kraft.
+(2) Abschnitt IIc in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2002 tritt mit 1. Juli 2002 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
