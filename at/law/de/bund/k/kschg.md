@@ -229,36 +229,6 @@ Klageberechtigung
 (3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
 (4) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR12031515","since":"1979-10-01"} -->
-
-**Änderungen des ABGB**
-(Anm.: § 33 Änderung des ABGB, JGS Nr. 946/1811)
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12031516","since":"1979-10-01"} -->
-
-**Änderungen des Handelsgesetzbuchs**
-(Anm.: § 34 Änderung des Handelsgesetzbuches, RGBl. S 219/1897)
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12031544","since":"1979-10-01"} -->
-
-**Änderungen des Wuchergesetzes**
-(Anm.: § 35 Änderung des Wuchergesetzes, BGBl. Nr. 271/1949)
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12031517","since":"1979-10-01"} -->
-
-**Änderungen der Zivilprozeßordnung**
-(Anm.: § 36 Änderung der Zivilprozeßordnung, RGBl. Nr. 113/1895)
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12031518","since":"1979-10-01"} -->
-
-**Änderungen der Exekutionsordnung**
-(Anm.: § 37 Änderung der Exekutionsordnung, RGBl. Nr. 79/1896)
-
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12031519","since":"1979-10-01"} -->
 
