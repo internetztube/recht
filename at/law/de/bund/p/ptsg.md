@@ -207,7 +207,7 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40010672","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 24","id":"NOR40020556","since":"2001-08-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -215,4 +215,4 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 - 1. § 17 Abs. 1 mit 1. Mai 1996,
 - 2. § 17 Abs. 3, 9 und 10, § 21 und § 23a samt Überschrift mit 1. Jänner 1999.
 (3) § 17a Abs. 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 18. August 1999 in Kraft.
-(4) § 17 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 tritt mit 1. Oktober 2000 in Kraft.
+(4) § 17 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 tritt mit 1. Oktober 2000 in Kraft.
