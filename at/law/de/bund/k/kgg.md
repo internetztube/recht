@@ -76,7 +76,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (7) Die in den Abs. 4 bis 6 genannten Zeiten dürfen jeweils nur einmal auf die Anwartschaft angerechnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115817","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40013514","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verlängerung der Rahmenfrist**
 § 4. (1) Die Rahmenfrist (§ 3 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Inland
@@ -96,7 +96,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (3) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Inland
 - 1. Krankengeld oder Wochengeld bezogen oder sich in Anstaltspflege befunden hat;
 - 2. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 AlVG gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
-- 3. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war.
+- 3. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4, 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit, Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit dies in zwischenstaatlichen Abkommen oder in internationalen Verträgen festgelegt ist.
 (5) Die Rahmenfrist verlängert sich weiters um Zeiträume, für die die Antragstellerin (der Antragsteller) einen Sicherungsbeitrag gemäß § 5d AMPFG entrichtet hat.
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
@@ -130,17 +130,17 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (2) Mit Wirkung ab 1. Jänner eines jeden Jahres ist das Karenzgeld mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12117734","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40013515","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zuschläge**
-§ 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag; Abs. 7 und 8 sind bei Mehrlingsgeburten nicht anzuwenden.
+§ 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag.
 (2) Zuschläge gebühren für Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder, wenn sie kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt.
 (3) Zuschläge gebühren überdies für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, wenn Zuschläge für Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren und diese minderjährig sind oder für sie eine Familienbeihilfe wegen Behinderung gebührt.
 (4) Zuschläge gebühren nur für Angehörige, deren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich liegt, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
 (5) Für eine Person ist ein Zuschlag nur einmal zu gewähren. Beziehen beide Elternteile Karenzgeld und tragen beide zum Unterhalt dieser Person wesentlich bei, so gebührt der Zuschlag jenem Elternteil, der die Familienbeihilfe bezieht.
-(6) Der Zuschlag beträgt 21,40 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
-(7) Wenn der Ehegatte bzw. Lebensgefährte als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 S oder als selbständig Erwerbstätiger ein Nettoeinkommen von mehr als 168 000 S im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 S im Monat erzielt, ist der Teil des Nettoeinkommens, der diesen Betrag übersteigt, auf die gebührenden Zuschläge im Folgemonat anzurechnen. Unter Nettoeinkommen ist das nach Abzug der Steuern und sozialen Abgaben sowie des zur Erwerbung dieses Einkommens notwendigen Aufwandes verbleibende Einkommen zu verstehen.
-(8) Schwankt das Einkommen des Ehegatten bzw. Lebensgefährten (zB Akkordverdienst; regelmäßige, aber ungleiche Überstundenleistungen), so ist der Anrechnung für die folgenden 52 Wochen jeweils das durchschnittliche Erwerbseinkommen der letzten drei vollen Monate zugrunde zu legen. Zwischenzeitliche Erhöhungen oder Verminderungen des schwankenden Einkommens bewirken keine Änderung der Anrechnung. Fällt das schwankende Einkommen zur Gänze weg, so sind die Zuschläge neu zu bemessen. Die Zuschläge sind auf Antrag des Leistungsbeziehers auch dann neu zu bemessen, wenn die Methoden der Entgeltfindung geändert werden, zB bei Übergang von Akkord- zu Prämienentlohnung, oder wenn durch Neubewertung der Entgeltfindung der mittlere Verdienst im Beurteilungszeitraum nach unten absinkt.
+(6) Der Zuschlag beträgt täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf volle zehn Groschen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000).
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000).
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12113732","since":"1997-07-01"} -->
@@ -174,7 +174,7 @@ ASVG;
 (4) Wird der Antrag erst später gestellt, so gebührt das Karenzgeld rückwirkend bis zum Höchstausmaß von drei Monaten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117737","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40013516","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Dauer des Anspruches**
 § 11. (1) Das Karenzgeld wird, soweit im folgenden nicht anderes bestimmt ist, im Höchstausmaß von 549 Tagen gewährt.
@@ -182,7 +182,7 @@ ASVG;
 - 1. der zweite Elternteil mindestens drei Monate lang Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
 - 2. der zweite Elternteil durch Unterbringung in Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
 - 3. der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
-(3) Vom Höchstausmaß nach den Abs. 1 und 2 sind die Tage vom Tag der Geburt des Kindes bis zum Tag vor Beginn des Anspruches gemäß § 10 Abs. 1 Z 1 bis 3 oder Abs. 2 Z 1 bis 3 und Abs. 4 abzuziehen. Dadurch ergibt sich die höchstmögliche Bezugsdauer für einen bestimmten Elternteil und für beide Elternteile (Karenzgeldkonto).
+(3) Vom Höchstausmaß nach den Abs. 1 und 2 sind die Tage vom Tag der Geburt des Kindes bis zum Tag vor Beginn des Anspruches gemäß § 10 Abs. 1 Z 1 bis 3 oder Abs. 2 Z 1 bis 3 und Abs. 4 abzuziehen. Wird ein Kind im zweiten Lebensjahr an Kindes Statt angenommen oder in Pflege genommen, sind 365 Tage abzuziehen. Dadurch ergibt sich die höchstmögliche Bezugsdauer für einen bestimmten Elternteil und für beide Elternteile (Karenzgeldkonto).
 (4) Von der höchstmöglichen Bezugsdauer gemäß Abs. 3 können bis zu 183 Tage für den Verbrauch nach Vollendung des 18. Lebensmonates des Kindes aufgespart und unter der Voraussetzung eines Karenzurlaubes oder eines Anspruches auf Leistungen nach dem AlVG im Zeitraum bis zum Ablauf des siebenten Lebensjahres des Kindes und darüber hinaus bis drei Monate nach Schuleintritt des Kindes in Anspruch genommen werden. Bezieht ein Elternteil zumindest zeitweise Karenzgeld bei Teilzeitbeschäftigung oder wird ein Kind nach Ablauf des achtzehnten Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, so gilt dies für den Verbrauch nach Vollendung des zweiten Lebensjahres des Kindes. Wird ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, endet der Anspruch auf Karenzgeld sechs Monate nach der Adoption oder Übernahme in unentgeltliche Pflege.
 (5) Das Karenzgeld kann jeweils nur in Blöcken von mindestens drei Monaten, nach Vollendung des 18. Lebensmonates des Kindes von mindestens einem Monat, beansprucht werden. Die Anspruchsberechtigung für die Dauer der Verhinderung des anderen Elternteils gemäß § 6 und der Verbrauch eines kürzeren Restanspruches werden dadurch nicht berührt.
 (6) Für jeden Tag des vollen Karenzgeldbezuges durch einen Elternteil ist vom Karenzgeldkonto (Abs. 3) ein voller Tag, für jeden Tag des Karenzgeldbezuges bei Teilzeitbeschäftigung durch einen Elternteil ein halber Tag abzubuchen. Bei gleichzeitiger Inanspruchnahme des Karenzgeldes ist jeweils für jeden Elternteil der entsprechende Anteil an Tagen abzubuchen. Für jeden Tag des Ruhens des Karenzgeldes gemäß § 9 ist bei vollem Karenzgeldbezug ein voller und bei Karenzgeldbezug bei Teilzeitbeschäftigung ein halber Tag abzubuchen; dies gilt jedoch nicht, wenn ein Elternteil wegen der Verhinderung des anderen Elternteils Karenzgeld bezieht.
@@ -363,7 +363,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (8) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Karenzgeld oder Teilzeitbeihilfe oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab der Kenntnis des maßgeblichen Sachverhaltes durch den Krankenversicherungsträger, zurückliegen. Ebenso tritt ein Bescheid über eine Rückforderung von Karenzgeld oder Teilzeitbeihilfe nach Ablauf von fünf Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12115821","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 40","id":"NOR40022405","since":"2001-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Einkommen**
 § 40. (1) Bei der Feststellung des Einkommens nach diesem Bundesgesetz ist nach den folgenden Absätzen vorzugehen.
