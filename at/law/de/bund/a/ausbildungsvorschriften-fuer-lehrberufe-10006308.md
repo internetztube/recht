@@ -36,6 +36,13 @@ language_status: "official"
 
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12161862","since":"1980-01-01"} -->
+
+Artikel XV
+(Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 492/1973)
+Die Bestimmungen der Artikel I bis XIV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 15/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
+
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12161839","since":"1979-07-01"} -->
 
@@ -308,6 +315,120 @@ Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben be
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR12072650","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
+
+Anlage 11
+-------------
+Ausbildungsvorschriften
+für den Lehrberuf Schuhmacher
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Maschinen und Arbeitsbehelfe
+--------------------------------------------------------------------
+Kenntnis der Roh-, Werk- und Hilfsstoffe, ihrer Eigenschaften und
+Verwendungsmöglichkeiten sowie ihrer Be- und
+Verarbeitungsmöglichkeiten
+--------------------------------------------------------------------
+- ! - ! Kenntnis des Aus-
+! ! wählens und Zurich-
+! ! tens der Leisten
+----------------------!----------------------!----------------------
+- ! - ! Auswählen des zu ver-
+! ! arbeitenden Materials
+----------------------!----------------------!----------------------
+Einfaches Zuschneiden ! Zuschneiden ! Zuschneiden
+----------------------!---------------------------------------------
+- ! Vorbereiten der Bodenteile
+----------------------!---------------------------------------------
+Schärfen ! Schärfen und Vorrich-! Steppen
+! ten für Steppen !
+----------------------!----------------------!----------------------
+- ! - ! Buggen
+----------------------!----------------------!----------------------
+- ! - ! Zusammenstellen von
+! ! Oberteilen
+----------------------!---------------------------------------------
+- ! Zwicken der Schäfte
+----------------------!---------------------------------------------
+- ! Verbinden des Oberteiles mit der Brandsohle
+----------------------!---------------------------------------------
+- ! Streichen und ! -
+! Ausballen !
+----------------------!----------------------!----------------------
+Aufrauhen ! - ! -
+----------------------!---------------------------------------------
+- ! Befestigen der Bodenteile
+----------------------!---------------------------------------------
+Einfaches Schleifen ! Schleifen ! Schleifen
+----------------------!----------------------!----------------------
+- ! Einfaches Fräsen ! Fräsen
+----------------------!----------------------!----------------------
+- ! Ausputzen ! Ausputzen und
+! ! Finishen
+----------------------!---------------------------------------------
+- ! Kenntnis des Baues und der Formgebung des
+! Absatzes
+----------------------!---------------------------------------------
+- ! Ausschneiden der Bodenteile
+----------------------!---------------------------------------------
+Längen und Weiten ! - ! -
+----------------------!----------------------!----------------------
+Kenntnis der Längen- ! - ! -
+und Weitenmaße ! !
+----------------------!----------------------!----------------------
+Kenntnis des An- ! - ! -
+fertigens von Drähten ! !
+und von einfachen ! !
+Handnäharbeiten ! !
+----------------------!----------------------!----------------------
+- ! - ! Grundkenntnisse des
+! ! Maßnehmens und
+! ! Anprobierens
+----------------------!----------------------!----------------------
+Grundkenntnisse des ! - ! Grundkenntnisse des
+Klebens ! ! Schweißens
+----------------------!----------------------!----------------------
+Kenntnis der Pflege ! - ! -
+von Leder und ! !
+Werkstoffen ! !
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+**Verhältniszahlen**
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 - 3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4 - 5 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+6 - 9 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+von der 10. bis 59.
+fachlich einschlägig ausgebildeten Person auf je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 60.
+fachlich einschlägig ausgebildeten Person auf je 10 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens 2 Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 3 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR12072411","since":"1979-07-01"} -->
 
@@ -411,5 +532,173 @@ Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, 
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 16 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR12072651","since":"1980-01-01"} -->
+
+Anlage 14
+-------------
+Ausbildungsvorschriften
+für den Lehrberuf Zentralheizungsbauer
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Maschinen und Arbeitsbehelfe sowie Meß- und Prüfgeräte
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
+Verwendungs- und Bearbeitungsmöglichkeiten
+--------------------------------------------------------------------
+Messen ! Messen ! -
+----------------------!----------------------!----------------------
+Anreißen ! - ! -
+----------------------!----------------------!----------------------
+Sägen ! Sägen ! -
+----------------------!----------------------!----------------------
+Feilen ! - ! -
+----------------------!----------------------!----------------------
+Schneiden ! - ! -
+----------------------!----------------------!----------------------
+Biegen und Richten ! - ! -
+----------------------!----------------------!----------------------
+Bohren und Senken ! Bohren ! -
+----------------------!----------------------!----------------------
+Scharfschleifen ! Schleifen ! -
+----------------------!----------------------!----------------------
+Gewindeschneiden ! Gewindeschneiden ! -
+von Hand ! !
+----------------------!----------------------!----------------------
+Weichlöten ! Weich- und Hartlöten ! -
+----------------------!----------------------!----------------------
+- ! Gasschmelzschweißen ! Gasschmelzschweißen
+! ! auch in Zwangslage
+----------------------!----------------------!----------------------
+- ! Elektroschweißen ! Elektroschweißen
+----------------------!----------------------!----------------------
+- ! - ! Brennschneiden
+----------------------!---------------------------------------------
+- ! Kleben und Schweißen von Kunststoffrohren
+----------------------!---------------------------------------------
+Kaltbiegen und ! Warmbiegen und ! -
+-richten von Rohren ! -richten von Rohren !
+----------------------!----------------------!----------------------
+Herstellen von ! Herstellen von ! -
+Rohrverbindungen ! Rohrverbindungen, !
+! Abzweigungen und !
+! Formstücken !
+----------------------!----------------------!----------------------
+Dichten von ! - ! -
+Rohrverbindungen ! !
+----------------------!---------------------------------------------
+- ! Herstellen von Rohrverbindungen einschließ-
+! lich Montage von entsprechenden Absperr- und
+! Fördereinrichtungen
+----------------------!---------------------------------------------
+- ! Zusammenbau von Rohrsystemen mit Warmwasser-
+! bereitungsgeräten und Verbrauchern, mit
+! Heizkesseln und Heizkörpern, und Einbau der
+! erforderlichen Regelorgane,
+! Sicherheitseinrichtungen und Ausrüstungen
+----------------------!---------------------------------------------
+Herstellen von ! - ! -
+Rohrschutz und ! !
+Rohrisolierung ! !
+---------------------------------------------!----------------------
+Durchführen von Dichtheits- und Druckproben ! -
+---------------------------------------------!----------------------
+- ! - ! Durchführen von
+! ! Funktionsproben
+----------------------!----------------------!----------------------
+- ! Einstellen von ! Einregulieren von
+! Armaturen und Geräten! Anlagen
+----------------------!---------------------------------------------
+- ! Warten von Geräten und Anlagen
+----------------------!---------------------------------------------
+- ! Feststellen von ! Beurteilen und
+! Fehlern ! Beheben von Fehlern
+----------------------!---------------------------------------------
+- ! Lesen von Leitungs- und Montageplänen
+----------------------!---------------------------------------------
+! Anfertigen von Leitungs- und Montageskizzen
+----------------------!---------------------------------------------
+- ! - ! Abfassen technischer
+! ! Berichte
+----------------------!---------------------------------------------
+- ! Kenntnis der Heizungssysteme und deren
+! Funktion
+----------------------!---------------------------------------------
+- ! Kenntnis des Aufbaues! -
+! und der Wirkungsweise!
+! von Armaturen !
+----------------------!----------------------!----------------------
+- ! - ! Kenntnis über
+! ! Vorfertigung
+----------------------!----------------------!----------------------
+- ! - ! Kenntnis der
+! ! feuertechnischen
+! ! Überprüfung von
+! ! Heizungsanlagen
+----------------------!----------------------!----------------------
+- ! - ! Kenntnis über
+! ! Wasseraufbereitung
+----------------------!----------------------!----------------------
+- ! - ! Kenntnis der
+! ! Schutzmaßnahmen gegen
+! ! innere und äußere
+! ! Zerstörung an
+! ! Leitungen und Geräten
+----------------------!----------------------!----------------------
+- ! - ! Grundkenntnisse der
+! ! Wärme- und
+! ! Schalldämmung
+----------------------!---------------------------------------------
+- ! Grundkenntnisse der einschlägigen Meß-,
+! Regel- und Steuergeräte und deren
+! Wirkungsweise
+----------------------!---------------------------------------------
+- ! Grundkenntnisse der einschlägigen
+! technischen Vorschriften und
+! Sicherheitsbestimmungen
+----------------------!---------------------------------------------
+- ! Grundkenntnisse der Gefahren des
+! elektrischen Stromes
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+von der 6. bis 50.
+fachlich einschlägig ausgebildeten Person auf jede fachlich
+einschlägig ausgebildete Person 1 weiterer Lehrling
+von der 51. bis 102.
+fachlich einschlägig ausgebildeten Person auf je 3 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 103.
+fachlich einschlägig ausgebildeten Person auf je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens 2 Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.

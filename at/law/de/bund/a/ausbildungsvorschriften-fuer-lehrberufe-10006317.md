@@ -12,11 +12,39 @@ language_status: "official"
 
 # Ausbildungsvorschriften für Lehrberufe
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12072654","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
+
+§ 1. Für die nachstehend genannten Lehrberufe werden die in den jeweils angeführten Anlagen enthaltenen Ausbildungsvorschriften festgelegt:
+- 1. Für den Lehrberuf Binder in der Anlage 1 (Anm.: durch V BGBl. II Nr. 275/2005 per 30. Juni 2005 aufgehoben);
+- 2. für den Lehrberuf Bootbauer in der Anlage 2 (Anm.: durch V BGBl. II Nr. 154/1998 per 30. Juni 1998 aufgehoben);
+- 3. für den Lehrberuf Bürsten- und Pinselmacher in der Anlage 3 (Anm.: durch V, BGBl. II Nr. 187/2007 per 31. Dezember 2007 aufgehoben);
+- 4. für den Lehrberuf Drechsler in der Anlage 4 (Anm.: durch V BGBl. II Nr. 279/2005 per 30. Juni 2005 aufgehoben);
+- 5. für den Lehrberuf Fernmeldemonteur in der Anlage 5 (Anm.: durch V BGBl. Nr. 431/1986 per 31. Dezember 1989 aufgehoben);
+- 6. (Anm.: Anlage 6 zum Lehrberuf Holzbildhauer aufgehoben durch V BGBl. Nr. 291/1979)
+- 7. für den Lehrberuf Hüttenwerkschlosser in der Anlage 7; (Anm.: durch V BGBl. II Nr. 122/2015 per 31. Mai 2015 aufgehoben);
+- 8. für den Lehrberuf Korb- und Möbelflechter in der Anlage 8 (Anm.: durch V, BGBl. II Nr. 187/2007 per 31. Dezember 2007 aufgehoben);
+- 9. für den Lehrberuf Kunststeinerzeuger in der Anlage 9 (Anm.: durch V BGBl. II Nr. 265/1997 per 30. Juni 1998 aufgehoben);
+- 10. für den Lehrberuf Kupferschmied in der Anlage 10;
+- 11. für den Lehrberuf Kürschner in der Anlage 11 (Anm.: durch V, BGBl. II Nr. 191/2010, per 31. Juli 2013 aufgehoben);
+- 12. (Anm.: Anlage 12 zum Lehrberuf Mühlenbauer aufgehoben durch V BGBl. Nr. 291/1979)
+- 13. für den Lehrberuf Nachrichtenelektroniker in der Anlage 13; (Anm.: durch V BGBl. II Nr. 268/1997 per 30. Juni 1998 aufgehoben);
+- 14. (Anm.: Anlage 14 zum Lehrberuf Steinbildhauer aufgehoben durch V BGBl. Nr. 291/1979)
+- 15. für den Lehrberuf Terrazzomacher in der Anlage 15 (Anm.: durch V BGBl. II Nr. 265/1997 per 30. Juni 1998 aufgehoben);
+- 16. für den Lehrberuf Vergolder und Staffierer in der Anlage 16 (Anm.: durch V BGBl. Nr. 31/1996 per 30. Juni 1996 aufgehoben).
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12069570","since":"1974-04-01"} -->
 
 § 2. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung treten die mit der Verordnung BGBl. Nr. 116/1972 erlassenen Ausbildungsvorschriften für den Lehrberuf Fernmeldemonteur (Anlage 5 dieser Verordnung) mit der Maßgabe außer Kraft, daß sie bis zum 31. März 1976 auf Personen weiterhin anzuwenden sind, deren Ausbildung im Lehrberuf Fernmeldemonteur vor dem 1. September 1973 begonnen hat.
 (2) Diese Verordnung tritt mit 1. April 1974 in Kraft.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12161864","since":"1980-01-01"} -->
+
+**Artikel XV**
+**(Anm.: aus BGBl. Nr. 15/1980, zu BGBl. Nr. 171/1974)**
+Die Bestimmungen der Artikel I bis XIV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 15/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR12161840","since":"1979-07-01"} -->
@@ -314,6 +342,184 @@ Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit ni
 Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
 Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
 Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12072655","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
+
+Anlage 7
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Hüttenwerkschlosser
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge,
+Maschinen und Einrichtungen
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften und
+Verwendungsmöglichkeiten
+--------------------------------------------------------------------
+Messen und Anreißen ! -
+---------------------------------------------!----------------------
+Feilen ! Feilen ! -
+----------------------!----------------------!----------------------
+Meißeln ! - ! -
+----------------------!----------------------!----------------------
+Sägen ! Sägen ! -
+----------------------!----------------------!----------------------
+Bohren ! Bohren ! -
+----------------------!----------------------!----------------------
+Reiben ! Reiben ! -
+----------------------!----------------------!----------------------
+Nieten ! - ! -
+----------------------!----------------------!----------------------
+Gewindeschneiden ! Gewindeschneiden ! -
+von Hand ! !
+----------------------!----------------------!----------------------
+Richten ! Richten ! -
+----------------------!----------------------!----------------------
+Biegen ! Biegen ! -
+---------------------------------------------!----------------------
+Schneiden mit Schere ! -
+---------------------------------------------!----------------------
+Scharfschleifen ! Schleifen ! -
+----------------------!----------------------!----------------------
+Einfaches Schmieden ! - ! -
+----------------------!----------------------!----------------------
+Einfaches Härten ! - ! -
+----------------------!----------------------!----------------------
+Weichlöten ! Hartlöten ! -
+----------------------!----------------------!----------------------
+- ! Einfaches Gasschmelz-! Gasschmelzschweißen
+! schweißen !
+----------------------!----------------------!----------------------
+- ! Einfaches ! Elektroschweißen
+! Elektroschweißen !
+----------------------!----------------------!----------------------
+- ! Einfaches ! -
+! Brennschneiden !
+----------------------!----------------------!----------------------
+- ! Einfaches Längs- und ! -
+! Plandrehen !
+----------------------!---------------------------------------------
+- ! Im Stahlwerk:
+! -------------
+! Kenntnis der Pflege des Herdes, der
+! Zustellung, des Einsetzens und der
+! Schmelzführung
+----------------------!---------------------------------------------
+- ! Kenntnis der Temperaturführung
+----------------------!---------------------------------------------
+- ! Erkennen und Messen der Temperatur
+----------------------!---------------------------------------------
+- ! Kenntnis der Schlackenführung bei
+! verschiedenen Schmelzverfahren
+----------------------!---------------------------------------------
+- ! Frischen, Legieren und Desoxydieren
+----------------------!---------------------------------------------
+- ! Abstechen und Vergießen
+----------------------!---------------------------------------------
+- ! Kokillenpflege, Einguß, Gespannguß,
+! Strangguß
+----------------------!---------------------------------------------
+- ! Blockkontrolle
+----------------------!---------------------------------------------
+- ! Warten der Gießpfannen
+----------------------!---------------------------------------------
+- ! Im Walzwerk:
+! ------------
+! Einsatz des Walzgutes, Ofenführung
+----------------------!---------------------------------------------
+- ! Einbauen der Walzen und Einrichten der
+! Walzgerüste
+----------------------!---------------------------------------------
+- ! Walzen ! Walzen
+----------------------!---------------------------------------------
+- ! Erkennen, Vermeiden und Beseitigen von
+! Walzfehlern
+----------------------!---------------------------------------------
+- ! Warmbehandlung des Walzgutes
+----------------------!---------------------------------------------
+- ! Bedienen von Rollgängen, Hebetischen und
+! Schleppern
+----------------------!---------------------------------------------
+- ! Arbeiten an Zurichtmaschinen
+----------------------!---------------------------------------------
+- ! Kontrolle und Fertigstellung des Walzgutes
+----------------------!---------------------------------------------
+- ! Durchführen einschlägiger Werkstoffprüfungen
+----------------------!---------------------------------------------
+- ! Kenntnis der Anlagen und Einrichtungen zur
+! Erzeugung von Roheisen und des Gießens von
+! Roheisenmasseln
+----------------------!---------------------------------------------
+- ! Kenntnis einschlägiger metallurgischer
+! Vorgänge
+----------------------!---------------------------------------------
+- ! Kenntnis der Roheisensorten und der
+! Gütekontrolle
+----------------------!---------------------------------------------
+- ! Kenntnis der Fehler im Roheisen und der
+! Schlacke, deren Ursache und Vermeidung
+----------------------!---------------------------------------------
+- ! Kenntnis der Stahlsorten und ihrer
+! Eigenschaften nach der Art ihrer
+! Erschmelzung
+----------------------!---------------------------------------------
+- ! Kenntnis der Schrottsorten, Metalle und
+! deren Legierungen, der Zuschläge und
+! Hilfsstoffe
+----------------------!---------------------------------------------
+- ! Kenntnis saurer und basischer Zustellung
+----------------------!---------------------------------------------
+- ! Kenntnis des Ofenbetriebes der Walzwerke
+----------------------!---------------------------------------------
+- ! Kenntnis der Walzgutvorbereitung, der
+! Warmverarbeitung, der Temperaturmessung
+----------------------!---------------------------------------------
+Lesen von einfachen ! Lesen von ! -
+Werkzeichungen ! Werkzeichungen !
+----------------------!----------------------!----------------------
+- ! Anfertigen einfacher ! -
+! Skizzen !
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+**Verhältniszahlen**
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+von der 6. bis 50.
+fachlich einschlägig ausgebildeten Person für jede fachlich
+einschlägig ausgebildete Person 1 weiterer Lehrling
+von der 51. bis 102.
+fachlich einschlägig ausgebildeten Person für je 3 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 103.
+fachlich einschlägig ausgebildeten Person für je 5 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
