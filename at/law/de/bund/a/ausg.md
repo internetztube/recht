@@ -41,7 +41,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061687","since":"2003-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40061688","since":"2003-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -289,15 +289,15 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40031492","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40048700","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Abschnitt VII
-Aufnahme in den Bundesdienst
-Unterabschnitt A
-Allgemeine Bestimmungen
-Bekanntmachung und Ausschreibungspflicht
-§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundesministerium für öffentliche Leistung und Sport bekanntzugeben.
-(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
+**Abschnitt VII**
+**Aufnahme in den Bundesdienst**
+**Unterabschnitt A**
+**Allgemeine Bestimmungen**
+**Bekanntmachung und Ausschreibungspflicht**
+§20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundeskanzleramt bekanntzugeben.
+(2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs.1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12105043","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -326,12 +326,12 @@ Bekanntmachung und Ausschreibungspflicht
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40031493","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40048701","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Verlautbarung
-§ 23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
+**Verlautbarung**
+§23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundesministerium für öffentliche Leistung und Sport mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
+(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12106608","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -526,10 +526,10 @@ Eignungsprüfung
 (3) Die Bewerber und Bewerberinnen haben für die Teilnahme an der Eignungsprüfung keinen Kostenersatz zu leisten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40031494","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40048706","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Erstellung der Tests
-§ 41. (1) Die Tests sind vom Bundesministerium für öffentliche Leistung und Sport auszuarbeiten. Das Bundesministerium für öffentliche Leistung und Sport hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
+**Erstellung der Tests**
+§ 41. (1) Die Tests sind vom Bundeskanzleramt auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
 (2) Die Anforderungen sind so zu gestalten, daß sie
 - 1. auf die Vorbildung Bedacht nehmen, die für die betreffende Besoldungs-, Verwendungs- oder Entlohnungsgruppe oder sonstige vergleichbare Einstufungskategorie erforderlich ist, und
 - 2. durch spezielle Fragenprogramme für einzelne Verwendungen ergänzt werden können.
@@ -537,12 +537,12 @@ Erstellung der Tests
 (4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen Daten dürfen automationsunterstützt verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40031495","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 42","id":"NOR40048707","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Auswertung der Tests
+**Auswertung der Tests**
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
-(2) Das Bundesministerium für öffentliche Leistung und Sport hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
-(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundesministerium für öffentliche Leistung und Sport anzubieten.
+(2) Das Bundeskanzleramt hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
+(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundeskanzleramt anzubieten.
 (4) Den zuständigen Organen der Personalvertretung ist Gelegenheit zu geben, eines ihrer Mitglieder zur Beobachtung der Auswertung jener Tests zu entsenden, die eine in ihren Vertretungsbereich fallende Verwendung betreffen.
 
 ## § 43
@@ -552,10 +552,10 @@ Auswertung der Tests
 § 43. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung der Bundesregierung festzusetzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40031496","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 44","id":"NOR40048708","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Ergebnis der Eignungsprüfung
-§ 44. (1) Vor dem Test ist vom Bundesministerium für öffentliche Leistung und Sport eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
+**Ergebnis der Eignungsprüfung**
+§ 44. (1) Vor dem Test ist vom Bundeskanzleramt eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
 (2) Jedem Bewerber und jeder Bewerberin sind nach der Eignungsprüfung umgehend mitzuteilen:
 - 1. die von ihm oder ihr tatsächlich erreichte Punktezahl,
 - 2. die bei dieser Eignungsprüfung erreichbare Höchstpunktezahl und
@@ -610,9 +610,9 @@ Ergebnis der Eignungsprüfung
 - 2. alle Kommissionsmitglieder dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens ihre schriftliche Zustimmung erteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40031497","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 49","id":"NOR40048709","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Aufnahmegespräch
+**Aufnahmegespräch**
 § 49. (1) Im Falle des § 48 Abs. 2 Z 1 sind
 - 1. die Bewerber und Bewerberinnen, deren Aufnahme beabsichtigt ist, und
 - 2. alle Bewerber und Bewerberinnen, die bei der Eignungsprüfung mindestens eine gleich hohe Punktezahl wie einer der in Z 1 angeführten Bewerber oder Bewerberinnen erreicht haben,
@@ -625,7 +625,7 @@ zu einer Sitzung der Aufnahmekommission einzuladen.
 - 2. von der das Aufnahmeverfahren durchführenden Dienststelle statt dessen im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis dazu bestimmt wird.
 Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens anzuhören.
 (4) Der Inhalt und die Auswertung der Aufnahmegespräche sind vertraulich zu behandeln. Über sie ist gegen alle Personen Stillschweigen zu bewahren, denen gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht.
-(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundesministerium für öffentliche Leistung und Sport anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
+(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundeskanzleramt anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40031498","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
