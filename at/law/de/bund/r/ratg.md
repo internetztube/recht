@@ -73,69 +73,45 @@ language_status: "official"
 <!-- {"label":"§ 10","id":"NOR40058254","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
-1. in Streitigkeiten über Besitzstörungsklagen . mit 580 Euro;
-2. in Streitigkeiten aus dem Bestandvertrag und
-in Streitigkeiten über Räumungsklagen
-a) bei Geschäftsräumlichkeiten, bei Wohnungen,
-deren Nutzfläche 90 m2 übersteigt, und bei
-sonstigen Gegenständen mit dem sich aus den
-letzten 12 Monaten vor Einbringung der
-Aufkündigung oder der Klage ergebenden
-Jahresmietzins, mindestens aber, sowie in
-den Fällen, in denen diese
-Bemessungsgrundlage in der Aufkündigung oder
-Klage nicht ziffernmäßig geltend gemacht
-wird, ....................................... mit 1 740 Euro,
-b) bei Wohnungen, deren Nutzfläche 60 m2
-übersteigt und die nicht unter lit. a
-fallen, ..................................... mit 870 Euro,
-c) bei kleineren Wohnungen ..................... mit 440 Euro;
-3. im Verfahren außer Streitsachen wegen
-Erhöhung des Mietzinses mit dem doppelten
-Jahresbetrag der beantragten Zinserhöhung;
-richtet sich der Antrag gegen mehrere Mieter, so
-sind die auf sämtliche Mieter, die sich nicht
-vor Anrufung des Gerichtes mit der begehrten
-Mietzinserhöhung einverstanden erklärt haben,
-entfallenden Beträge zusammenzurechnen;
-4. a) in Ehesachen ............................. mit 4 360 Euro,
-b) in Streitigkeiten über die eheliche
-Abstammung und in Streitigkeiten über die
-Vaterschaft zu einem unehelichen Kind .... mit 1 740 Euro;
-der Streitwert der mit Streitigkeiten nach lit. a
-und b verbundenen vermögensrechtlichen Ansprüche
-ist hinzuzurechnen;
-5. in Sachen des Handels- und des
-Genossenschaftsregisters, falls aus dem Antrag
-kein anderer Wert hervorgeht, mit dem
-Geschäftskapital, mindestens aber mit folgenden
-Beträgen:
-a) bei Einzelfirmen ............................ mit 2 180 Euro,
-b) bei Aktiengesellschaften .................... mit 70 000 Euro,
-c) bei Gesellschaften mit beschränkter Haftung . mit 35 000 Euro,
-d) bei anderen Gesellschaften und bei
-Genossenschaften ............................ mit 14 530 Euro;
-6. in Streitigkeiten über Klagen nach § 1330
-ABGB, soweit der Gegenstand nicht aus einem
-Geldbetrag besteht,
-a) wenn die Behauptung in einem Medium (§ 1
-Z 1 Mediengesetz) verbreitet wurde,
-höchstens ................................ mit 19 620 Euro,
-b) ansonsten höchstens ...................... mit 8 720 Euro;
-6a. in Arbeitsrechtssachen nach § 54 Abs. 1 ASGG
-höchstens .................................. mit 21 800 Euro;
-7. in Strafsachen über eine Privatanklage
-a) wegen Vergehen, die in die Zuständigkeit der
-Bezirksgerichte fallen ...................... mit 4 360 Euro,
-b) wegen sonstiger Vergehen .................... mit 8 720 Euro;
-8. in strafgerichtlichen Verfahren über Anträge
-nach dem Mediengesetz (Tarifpost 4
-Abschnitt I Z 2) ............................ mit 8 720 Euro;
-9. in Strafsachen für die Vertretung von
-Privatbeteiligten:
-a) wegen Vergehen, die in die Zuständigkeit der
-Bezirksgerichte fallen ...................... mit 2 180 Euro,
-b) wegen anderer Vergehen und wegen Verbrechen . mit 4 360 Euro.
+- 1. in Streitigkeiten über Besitzstörungsklagen mit 580 Euro;
+- 2. in Streitigkeiten aus dem Bestandvertrag und in Streitigkeiten über Räumungsklagen
+- a) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei sonstigen Gegenständen mit dem sich aus den letzten 12 Monaten vor Einbringung der Aufkündigung oder der Klage ergebenden Jahresmietzins, mindestens aber, sowie in den Fällen, in denen diese Bemessungsgrundlage in der Aufkündigung oder Klage nicht ziffernmäßig geltend gemacht wird, mit 2 000 Euro,
+- b) bei Wohnungen, deren Nutzfläche 60 m2 übersteigt und die nicht unter lit. a fallen, mit 1 500 Euro,
+- c) bei kleineren Wohnungen mit 1 000 Euro;
+- 3. in Verfahren außer Streitsachen nach § 37 Abs. 1 MRG, § 52 Abs. 1 WEG 2002, § 22 Abs. 1 WGG, § 25 HeizKG und dem Kleingartengesetz
+  - a) bei objektbezogenen Ansprüchen
+- aa) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei Garagen mit mehr als zwei Parkplätzen, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 000 Euro,
+- ansonsten höchstens mit 6 000 Euro,
+- bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro,
+- ansonsten höchstens mit 4 500 Euro,
+- cc) bei anderen Objekten, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 000 Euro,
+- ansonsten höchstens mit 3 000 Euro,
+  - b) bei liegenschaftsbezogenen Ansprüchen
+    - aa) bei Liegenschaften mit mehr als fünfzig Mietgegenständen beziehungsweise wohnungseigentumstauglichen Objekten (§ 2 Abs. 2 WEG 2002),
+- wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 4 000 Euro,
+- ansonsten höchstens mit 12 000 Euro,
+- bb) bei anderen Liegenschaften, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 500 Euro,
+- ansonsten höchstens mit 7 500 Euro,
+- 4. a) in Ehesachen mit 4 360 Euro,
+- b) in Streitigkeiten über die eheliche Abstammung und in Streitigkeiten über die Vaterschaft zu einem unehelichen Kind mit 1 740 Euro;
+der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensrechtlichen Ansprüche ist hinzuzurechnen;
+- 5. in Sachen des Handels- und des Genossenschaftsregisters, falls aus dem Antrag kein anderer Wert hervorgeht, mit dem Geschäftskapital, mindestens aber mit folgenden Beträgen:
+- a) bei Einzelfirmen mit 2 180 Euro,
+- b) bei Aktiengesellschaften mit 70 000 Euro,
+- c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
+- d) bei anderen Gesellschaften und bei Genossenschaften mit 14 530 Euro;
+- 6. in Streitigkeiten über Klagen nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
+- a) wenn die Behauptung in einem Medium (§ 1 Z 1 Mediengesetz) verbreitet wurde, höchstens mit 19 620 Euro,
+- b) ansonsten höchstens mit 8 720 Euro;
+- 6a. in Arbeitsrechtssachen nach § 54 Abs. 1 ASGG höchstens mit 21 800 Euro;
+- 6b. in Streitigkeiten nach § 502 Abs. 5 Z 3 ZPO mindestens mit 4.500 Euro;
+- 7. in Strafsachen über eine Privatanklage
+- a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 4 360 Euro,
+- b) wegen sonstiger Vergehen mit 8 720 Euro;
+- 8. in strafgerichtlichen Verfahren über Anträge nach dem Mediengesetz (Tarifpost 4 Abschnitt I Z 2) mit 8 720 Euro;
+- 9. in Strafsachen für die Vertretung von Privatbeteiligten:
+- a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 2 180 Euro,
+- b) wegen anderer Vergehen und wegen Verbrechen mit 4 360 Euro.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40047118","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
@@ -313,6 +289,17 @@ Schluß- und Übergangsbestimmungen
 § 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
 (Anm.: Abs. 2 und 3 betreffen andere Rechtsvorschriften)
 (4) §§ 3, 4, 5 Abs. 1, 7, 8, 10 Z 2 und 3, 11, 12, 16, 22 und 23 sowie Tarifpost 1, Tarifpost 2 und Tarifpost 3 einschließlich der Anmerkungen zu Tarifpost 3 des Rechtsanwaltstarifgesetzes in der Fassung dieses Bundesgesetzes sind nur dann anzuwenden, wenn die Sache nach dem 31. Dezember 2004 anhängig geworden ist. Auf alle vorher anhängig gewordenen Verfahren sind diese Bestimmungen in ihrer bisher in Geltung gestandenen Fassung weiter anzuwenden.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40058258","since":"2005-01-01"} -->
+
+**Artikel XVI**
+**In-Kraft-Treten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 128/2004, zu § 23, BGBl. Nr. 189/1969)**
+(1) Dieses Bundesgesetz tritt, sofern nicht anderes angeordnet ist, mit 1. Jänner 2005 in Kraft.
+(Anm.: Abs. 2 bis 4 betrifft andere Rechtsvorschriften)
+(5) Art. XII Z 2 (§ 23 Abs. 6 RATG) und Art. XIV (§ 44 DSt) treten mit 1. Dezember 2004 in Kraft. § 44 DSt in der Fassung dieses Bundesgesetzes gilt für alle Zustellungen, die nach dem In-Kraft-Treten bewirkt werden.
+(6) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022114","since":"2002-01-01"} -->
