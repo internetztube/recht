@@ -1,0 +1,165 @@
+---
+title: "Kraftloserklärungsgesetz 1951"
+short: "Kraftloserklärungsgesetz 1951"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 112/2003"
+source_id: "10001907"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Kraftloserklärungsgesetz 1951
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12025219","since":"1951-04-26"} -->
+
+Zulässigkeit des Aufgebotsverfahrens.
+§ 1. (1) Urkunden, die abhanden gekommen oder vernichtet worden sind, können nach den folgenden Bestimmungen für kraftlos erklärt werden.
+(2) Auf das Verfahren finden die allgemeinen Anordnungen über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen Anwendung, insofern nicht im folgenden etwas anderes bestimmt ist. Der Antragsteller und andere Personen können unter Eid einvernommen werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12025220","since":"1951-04-26"} -->
+
+§ 2. (1) Bestehende Vorschriften, die die Kraftloserklärung gewisser Urkunden zulassen oder ausschließen, bleiben in Geltung.
+(2) Insbesondere können folgende Urkunden nicht für kraftlos erklärt werden:
+- 1. Staats- und Banknoten;
+- 2. Einlagescheine der Zahlenlotterie sowie Lose der Klassenlotterie und der zu wohltätigen Zwecken veranstalteten Lotterien;
+- 3. die Erneuerungsscheine (Talons) der Wertpapiere (§ 16);
+- 4. Karten und Marken des täglichen Verkehrs wie Eintritts- und Fahrkarten, Speisemarken und ähnliches.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12025221","since":"1951-04-26"} -->
+
+**Antrag auf Einleitung des Verfahrens.**
+§ 3. (1) Zu dem Antrag auf Einleitung des Aufgebotsverfahrens ist berechtigt, wer ein Recht aus oder auf Grund der Urkunde geltend machen kann oder wer sonst ein rechtliches Interesse an der Kraftloserklärung der Urkunde hat.
+(2) Der Antragsteller hat:
+- 1. eine Abschrift der Urkunde vorzulegen oder deren wesentlichen Inhalt und alles anzugeben, was zur Erkennbarkeit der Urkunde erforderlich ist;
+- 2. den Verlust der Urkunde sowie die Tatsachen glaubhaft zu machen, von denen seine Berechtigung zur Antragstellung abhängt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12025222","since":"1951-04-26"} -->
+
+**Erste Anfrage.**
+§ 4. (1) Erachtet das Gericht nach sorgfältiger Prüfung der über Erwerb, Besitz und Verlust der Urkunde vorgebrachten Angaben und Beweise die Bescheinigung für erbracht und den Antrag für zulässig, so hat es den Verpflichteten und nach Erfordernis auch andere Beteiligte zu befragen, ob eine Urkunde unter den angegebenen Merkmalen besteht sowie ob und welche Hindernisse der Einleitung des Aufgebotsverfahrens entgegenstehen. Der Verpflichtete kann die Organe bezeichnen, die zur Beantwortung der Anfragen und zur Abgabe der Erklärungen berufen sind.
+(2) Die Anfrage an den Verpflichteten unterbleibt, wenn er selbst den Antrag stellt, wenn eine glaubwürdige Erklärung des Verpflichteten aus letzter Zeit über den Gegenstand der Anfrage vorgelegt wird, wenn bereits eine Verlustanzeige bekanntgemacht ist (§ 14), schließlich wenn infolge Kriegs, Unterbrechung des Verkehrs oder infolge anderer ungewöhnlicher Ereignisse der Anfrage oder der Beantwortung ein vorläufig nicht zu beseitigendes Hindernis im Weg steht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12025223","since":"1951-04-26"} -->
+
+**Aufgebotsedikt.**
+§ 5. (1) Die Einleitung des Aufgebotsverfahrens ist durch Edikt öffentlich kundzumachen.
+(2) Das Edikt hat zu enthalten:
+- 1. die Bezeichnung des Antragstellers und seines Vertreters nach Namen, Beruf, Wohnort (Adresse);
+- 2. eine genaue Beschreibung oder Bezeichnung der Urkunde;
+- 3. die Bestimmung der Aufgebotsfrist;
+- 4. die Aufforderung, die Urkunde bei Gericht vorzuweisen oder Einwendungen gegen den Antrag zu erheben;
+- 5. die Ansage, daß nach fruchtlosem Ablauf der Frist die Urkunde für kraftlos erklärt wird.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12025224","since":"1951-04-26"} -->
+
+Zustellung und Kundmachung des Ediktes.
+§ 6. (1) Das Edikt ist den Beteiligten zuzustellen, an der Gerichtstafel anzuschlagen und in die zur Veröffentlichung der amtlichen Bekanntmachungen des Gerichtes bestimmte Zeitung einmal einzuschalten. Im übrigen finden die Vorschriften des § 117 Abs. 2 der Zivilprozeßordnung sinngemäße Anwendung.
+(2) Betrifft das Edikt eine der im § 7 Z. 1 bezeichneten Urkunden, so ist ein Auszug auch in einem durch Verordnung bestimmten Anzeiger kundzumachen und diese Kundmachung bis zur Kraftloserklärung der Urkunde oder bis zur Einstellung des Verfahrens ohne Unterbrechung fortzusetzen. Diese Vorschrift findet auf Einlagebücher, Versicherungsscheine, Depotscheine, Pfandscheine und andere Urkunden, die nicht Gegenstand des regelmäßigen Verkehrs sind, keine Anwendung. (Verordnung BGBl. Nr. 265/1922, § 1 Abs. 1.)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12025225","since":"1951-04-26"} -->
+
+**Aufgebotsfrist.**
+§ 7. Die Aufgebotsfrist beträgt:
+- 1. für Urkunden, die auf den Inhaber lauten oder durch Indossament übertragbar und mit einem Blankoindossament versehen sind oder denen auf den Inhaber lautende Zins-, Renten- oder Gewinnanteilscheine beigegeben sind, sowie für solche auf den Inhaber lautende Scheine selbst ein Jahr;
+- 2. für Lagerscheine, die durch Indossament übertragen werden können, zwei Monate;
+- 3. für alle anderen Urkunden sechs Monate.
+(Verordnung Deutsches RGBl. I S. 763/1931, § 42; Verordnung Deutsches RGBl. I S. 1428/1938, § 4, und Bundesgesetz BGBl. Nr. 90/1950, Art. I.)
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12025226","since":"1951-04-26"} -->
+
+§ 8. Die Aufgebotsfrist läuft vom Tag der ersten Kundmachung in der amtlichen Zeitung und, wenn es sich um eine der im § 7 Z. 1 bezeichneten Urkunden handelt, vom Tag der ersten Kundmachung im Anzeiger. Ist bei den im § 7 Z. 2 genannten Urkunden die bedungene Lagerzeit noch nicht abgelaufen, so läuft die Aufgebotsfrist vom ersten Tag nach Ablauf der Lagerzeit.
+(Verordnung Deutsches RGBl. I S. 763/1931, § 42; Verordnung Deutsches BGBl. I S. 1428/1938 § 4, und Bundesgesetz BGBl. Nr. 90/1950, Art. I.)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12025227","since":"1951-04-26"} -->
+
+**Wirkung der Einleitung des Verfahrens; Zahlungssperre.**
+§ 9. (1) Durch die Einleitung des Verfahrens wird die Verjährung gegenüber dem Antragsteller mit dem Tag unterbrochen, an dem der Antrag beim zuständigen Gericht gestellt wurde.
+(2) Der Verpflichtete und seine Erfüllungsgehilfen (Filialen, Zahlstellen) dürfen nach Ablauf des Tages, an dem ihnen das Edikt zugestellt oder durch den Anzeiger bekanntgeworden ist oder bei Anwendung der gehörigen Sorgfalt bekanntwerden konnte, weder auf Grund der Urkunde, der Zins-, Renten- oder Gewinnanteilscheine leisten noch eine Änderung daran, einen Umtausch in andere Urkunden derselben Gattung oder eine Umschreibung vornehmen noch neue Zins-, Renten- oder Gewinnanteilscheine oder einen Erneuerungsschein ausfolgen (Zahlungssperre). Dieses Verbot dauert so lange, bis das Verfahren eingestellt oder die Urkunde für kraftlos erklärt ist. Das Verbot bezieht sich nicht auf den Umtausch und die Umschreibung der nicht verlosbaren staatlichen Wertpapiere, die auf den Inhaber lauten. Auf Grund eines Lagerscheins, der durch Indossament übertragen werden kann, kann der Berechtigte nach Einleitung des Aufgebotsverfahrens vom Lagerhalter Leistung nach Maßgabe des Lagerscheins verlangen, wenn er bis zur Kraftloserklärung Sicherheit bestellt.
+(3) Der Verpflichtete und seine Erfüllungsgehilfen sind berechtigt, eine vorgelegte, von der Zahlungssperre betroffene Urkunde gegen Empfangsbestätigung zurückzubehalten. Sie haben von der Vorlegung einer solchen Urkunde, auch wenn sie nicht zurückbehalten wird, das aufbietende Gericht unter Angabe der Person und der Adresse des Vorweisenden, soweit sie ihnen bekannt sind, in Kenntnis zu setzen. Das Gericht hat den Antragsteller zu benachrichtigen.
+(Verordnung Deutsches RGBl. I S. 763/1931, § 42, und Bundesgesetz BGBl. Nr. 90/1950, Art. I.)
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12025228","since":"1951-04-26"} -->
+
+**Einstellung des Verfahrens.**
+§ 10. (1) Das Verfahren und die weitere Kundmachung sind unter Benachrichtigung der Beteiligten einzustellen, wenn der Antragsteller dies begehrt oder die Einschaltungsgebühr nicht in angemessener Frist erlegt, wenn ein Dritter die Urkunde dem Gericht vorlegt oder auf andere Weise deren Innehabung nachweist oder wenn die Angaben des Antragstellers (§ 3 Abs. 2) sich nachträglich als unrichtig erweisen.
+(2) Anmeldungen Dritter sind zu prüfen, wenngleich sie nach Ablauf der Aufgebotsfrist, jedoch vor Fassung des Beschlusses über die Kraftloserklärung bei Gericht einlangen. Der Antragsteller ist von jeder Anmeldung zu benachrichtigen. Wegen Versäumung der Anmeldungsfrist findet eine Wiedereinsetzung in den vorigen Stand nicht statt.
+(3) Meldet sich der Inhaber und legt er die Urkunde vor, so ist dem Antragsteller vor Einstellung des Verfahrens die Einsicht der Urkunde binnen einer angemessenen First zu gestatten. Sonst ist zu diesem Zweck auf Antrag dem Inhaber die Vorlage der Urkunde an das aufbietende Gericht oder das Gericht des Ortes, an dem die Urkunde sich befindet, aufzutragen. Legt der angebliche Inhaber die Urkunde oder einen ausreichenden Nachweis der Innehabung nicht vor, so ist seine Anmeldung nicht weiter zu berücksichtigen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12025229","since":"1951-04-26"} -->
+
+Zweite Anfrage.
+§ 11. (1) Nach Ablauf der Aufgebotsfrist hat das Gericht auf Anmelden des Antragstellers den Verpflichteten zu befragen, ob nicht seit Beantwortung der ersten Anfrage auf Grund der Urkunde eine Leistung bewirkt oder eine Änderung der Urkunde (Umtausch, Umschreibung) vorgenommen worden ist. Die Anfrage unterbleibt, wenn eine nach Ablauf der Aufgebotsfrist ausgestellte glaubwürdige Erklärung des Verpflichteten über den Gegenstand der Anfrage vorgelegt wird.
+(2) Hat der Verpflichtete die Urkunde zur Gänze eingelöst, eine Änderung daran (Umtausch, Umschreibung) vorgenommen oder neue Zins-, Renten- oder Gewinnanteilscheine ausgefolgt, so ist das Verfahren einzustellen und der Antragsteller davon in Kenntnis zu setzen. Der Verpflichtete haftet für die schuldhafte Nichtbeachtung der Zahlungssperre.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12025230","since":"1951-04-26"} -->
+
+Kraftloserklärung.
+§ 12. (1) Das Gericht kann vor der Kraftloserklärung weitere Erhebungen pflegen. Wird der Anspruch auf die Urkunde mit Klage geltend gemacht, so ist die Entscheidung über die Kraftloserklärung bis zur Beendigung des Rechtsstreites aufzuschieben.
+(2) Der Beschluß, mit dem die Urkunde für kraftlos erklärt wird, hat die im § 5 Abs. 2 Z. 1 und 2 bezeichneten Angaben und die Feststellung zu enthalten, daß die Aufgebotsfrist fruchtlos abgelaufen ist.
+(3) Der Beschluß ist den Beteiligten zuzustellen. Die fortlaufende Kundmachung im Anzeiger ist einzustellen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12025231","since":"1951-04-26"} -->
+
+**Wirkung der Kraftloserklärung.**
+§ 13. Der Beschluß, mit dem die Urkunde für kraftlos erklärt wird, tritt, insolange nicht eine neue Urkunde ausgefertigt ist, an die Stelle der für kraftlos erklärten Urkunde. Wer die Kraftloserklärung erlangt hat, kann unter Vorweisung des Beschlusses die ihm zustehenden Rechte aus der Urkunde oder auf Grund der Urkunde dem Verpflichteten gegenüber geltend machen oder die Ausfertigung einer neuen Urkunde gegen Ausfolgung des Beschlusses und Ersatz der Kosten verlangen. Der Verpflichtete wird durch die Leistung an diese Person insoweit befreit, als er durch die Leistung an den Inhaber der kraftlos erklärten Urkunde befreit worden wäre.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12025232","since":"1951-04-26"} -->
+
+**Verlustanzeige.**
+§ 14. (1) Wenn eine auf den Inhaber lautende Urkunde, die für kraftlos erklärt werden kann, abhanden gekommen ist, kann der Verlustträger bei der Sicherheitsbehörde seines Aufenthalts- oder des Verlustortes beantragen, daß der Verlust auf seine Kosten im Anzeiger bekanntgemacht werde. Diese Bestimmung findet auf Zins-, Renten- und Gewinnanteilscheine sowie auf Einlagebücher, Versicherungsscheine, Depotscheine, Pfandscheine und andere Urkunden, die nicht Gegenstand des regelmäßigen Verkehrs sind, keine Anwendung. (Verordnung BGBl. Nr. 265/1922, § 1 Abs. 1.)
+(2) Dem Antrag muß entsprochen werden, wenn der Ansuchende den Bestimmungen des § 3 Genüge getan hat und die Kosten der Bekanntmachung erlegt. Der Verpflichtete ist von der Anordnung der Bekanntmachung zu benachrichtigen. Sie ist bis zur Kundmachung des Aufgebots, längstens aber bis zum Ablauf des zweiten, auf den Beginn der Bekanntmachung folgenden Kalendermonats ohne Unterbrechung fortzusetzen. Sie ist früher einzustellen, wenn der Antragsteller dies begehrt oder wenn die Urkunde der Behörde, die die Bekanntmachung angeordnet hat, vorgelegt wird.
+(3) Gegen den Verpflichteten hat diese Bekanntmachung, sobald sie ihm durch behördliche Mitteilung oder durch den Anzeiger bekannt wird oder bei Anwendung der gehörigen Sorgfalt bekannt werden konnte, die gleiche Wirkung wie die Zahlungssperre (§ 9 Abs. 2).
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12025233","since":"1951-04-26"} -->
+
+**Zahlungspflicht ohne Kraftloserklärung.**
+§ 15. Sind Zins-, Renten- oder Gewinnanteilscheine abhanden gekommen oder vernichtet worden, so kann der Verlustträger innerhalb eines Jahres nach Ablauf der Verjährungsfrist vom Verpflichteten Zahlung verlangen, wenn er ihm vor Ablauf der Verjährungsfrist den Verlust unter Vorweisung der Haupturkunde angezeigt hat und wenn in dieser Frist weder der Schein vorgelegt noch der Anspruch gerichtlich geltend gemacht worden ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12025234","since":"1951-04-26"} -->
+
+**Besondere Bestimmungen für Erneuerungsscheine.**
+§ 16. (1) Erneuerungsscheine (Talons) sind unwirksam, solange das Verfahren zur Kraftloserklärung der Haupturkunde anhängig (§ 9 Abs. 2) oder der Verlust der Haupturkunde bekanntgemacht ist oder wenn deren Inhaber unter Vorlage der Haupturkunde beim Verpflichteten Einspruch dagegen erhoben hat, daß auf Grund des Erneuerungsscheins neue Scheine ausgefolgt werden. Wenn Einspruch erhoben worden ist, dürfen weitere Zins-, Renten- oder Gewinnanteilscheine und ein weiterer Erneuerungsschein nur dem ausgefolgt werden, der die Haupturkunde vorlegt. Der Einspruch ist vom Verpflichteten auf der Haupturkunde anzumerken.
+(2) Durch die Kraftloserklärung der Haupturkunde wird auch der Erneuerungsschein kraftlos.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12025235","since":"1951-04-26"} -->
+
+**Unberührt bleibende Vorschriften.**
+§ 17. (1) Unberührt bleiben die Bestimmungen über die Kraftloserklärung von Wechseln, Schecks und anderen Urkunden, deren Kraftloserklärung zufolge gesetzlicher Vorschrift sich nach Artikel 90 des Wechselgesetzes und Artikel 4 der Verordnung über die Einführung des Wechselrechts im Lande Österreich vom 21. April 1938, Deutsches RGBl. I S. 421, zu richten hat; insoweit in jenen Bestimmungen eine Vorschrift fehlt, sind die Bestimmungen dieses Bundesgesetzes anzuwenden. Die Kundmachung im Anzeiger und die Zahlungssperre im Sinne des § 9 Abs. 2 finden jedoch nicht statt. (Verordnung Deutsches RGBl. I S. 421/1938, Art. 4, 7.)
+(2) Unberührt bleiben ferner die Vorschriften der §§ 18 und 24 der Ersten Durchführungsverordnung zum Erlaß zur Regelung des Postsparkassenwesens im Deutschen Reich vom 11. November 1938, Deutsches RGBl. I S. 1645 (Postsparkassenordnung), in der Fassung der Zweiten und Dritten Durchführungsverordnungen vom 8. August 1940, Deutsches RGBl. I S. 1094, und vom 2. Jänner 1942, Deutsches RGBl. I S. 16, über die Nichtigerklärung verlorener oder vernichteter Postsparbücher oder deren Ausweiskarten der Deutschen Reichspost und der Nameneinlagebücher der Österreichischen Postsparkasse sowie des § 12 der Verordnung vom 21. März 1927, BGBl. Nr. 86, über die Ausgabe von Prämieneinlagebüchern der Österreichischen Postsparkasse, in der Fassung der Verordnung vom 20. Jänner 1929, BGBl. Nr. 46, und des § 10 der Ministerialverordnung vom 24. April 1885, RGBl. Nr. 49, über verlorene Pfandscheine der Pfandleiher. (Verordnung Deutsches RGBl. I S. 1645/1938, in der Fassung der Verordnung Deutsches RGBl. I S. 1090/1940 und der Verordnung Deutsches RGBl. I S. 16/1942, §§ 18, 24 und 25 Z 1 und 3; Verordnung BGBl. Nr. 86/1927, in der Fassung der Verordnung BGBl. Nr. 46/1929, § 12; Gesetz StGBl. Nr. 90/1945, in der Fassung der Kundmachung StGBl. Nr. 126/1945, des Gesetzes StGBl Nr. 236/1945, des Gesetzes BGBl. Nr. 23/1946, des Bundesgesetzes BGBl. Nr. 64/1946 und des Bundesverfassungsgesetzes BGBl. Nr. 142/1946, § 33.)
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12025236","since":"1951-04-26"} -->
+
+**Wirksamkeitsbeginn.**
+§ 18. (1) Dieses Gesetz ist in seinem ursprünglichen Wortlaut am 1. Oktober 1915 in Wirksamkeit getreten.
+(2) Mit diesem Tag haben, soweit dieses Bundesgesetz nichts anderes bestimmt, die bis dahin geltenden Vorschriften ihre Wirksamkeit verloren, insoweit sie Gegenstände behandelten, die in diesem Bundesgesetz geregelt sind. Angelegenheiten, in denen an diesem Tag das Gericht die Einleitung des Aufgebotsverfahrens bereits beschlossen hatte, waren nach den bis dahin geltenden Vorschriften weiterzubehandeln. Auf Antrag konnten aber die seit dem 1. August 1914 erlassenen Aufgebotsedikte gemäß § 6 Abs. 2 nachträglich im Anzeiger kundgemacht werden. Diese Kundmachung hatte die im § 9 Abs. 2 ursprünglicher Fassung angegebene Wirkung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12025237","since":"1951-04-26"} -->
+
+§ 19. (1) Die Bestimmungen des Bundesgesetzes vom 29. März 1950, BGBl. Nr. 90, betreffend die Änderung des Verfahrens zur Kraftloserklärung von Urkunden (Kraftloserklärungsnovelle 1950), sind am 18. Mai 1950 in Kraft getreten.
+(2) Angelegenheiten, in denen das Gericht bei Inkrafttreten der Kraftloserklärungsnovelle 1950 die Einleitung des Aufgebotsverfahrens bereits beschlossen hat, sind nach den bisher geltenden Vorschriften weiterzubehandeln. Auf Antrag ist aber die Aufgebotsfrist gemäß § 7 Z. 1 neu zu bestimmen. Sie darf nicht zu Ende gehen, bevor sechs Monate seit dem Tag der Kundmachung des geänderten Aufgebotsediktes in der amtlichen Zeitung verstrichen sind. Die Zahlungssperre erfaßt vom Inkrafttreten der Kraftloserklärungsnovelle 1950 an auch bereits aufgebotene, aber noch nicht eingelöste Zins-, Renten- und Gewinnanteilscheine. (Bundesgesetz BGBl. Nr. 90/1950, Art. III.)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12025238","since":"1951-04-26"} -->
+
+§ 20. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerien für Justiz, für Finanzen und für Inneres betraut.
