@@ -220,11 +220,15 @@ c) Bestandverträge.
 (2) Jede Veräußerung der Bestandsache im Konkurse hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12023266","since":"1983-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12037410","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **d) Arbeitsverträge**
-§25. (1) Ist der Gemeinschuldner Arbeitgeber und ist das Arbeitsverhältnis bereits angetreten worden, so kann es innerhalb eines Monats vom Tag der Konkurseröffnung vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Konkurseröffnung als wichtiger Grund gilt, vom Masseverwalter unter Einhaltung der gesetzlichen, kollektivvertraglichen oder der zulässigerweise vereinbarten kürzeren Kündigungsfrist unter Bedachtnahme auf die gesetzlichen Kündigungsbeschränkungen gelöst werden.
-(2) Bestimmungen besonderer Gesetze über den Einfluß der Konkurseröffnung auf das Arbeitsverhältnis bleiben unberührt.
+§25. (1) Ist der Gemeinschuldner Arbeitgeber und ist das Arbeitsverhältnis bereits angetreten worden, so kann es
+- 1. innerhalb von zwei Monaten nach Konkurseröffnung bei Anordnung oder Bewilligung der Schließung des Unternehmens oder
+- 2. innerhalb des dritten Monats nach Konkurseröffnung
+vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Konkurseröffnung als wichtiger Grund gilt, und vom Masseverwalter unter Einhaltung der gesetzlichen, kollektivvertraglichen oder der zulässigerweise vereinbarten kürzeren Kündigungsfrist unter Bedachtnahme auf die gesetzlichen Kündigungsbeschränkungen gelöst werden. Die Ansprüche aus der Beendigung des Arbeitsverhältnisses sind Konkursforderungen.
+(2) Wird das Arbeitsverhältnis vom Masseverwalter nach Abs.1 gelöst, so kann der Arbeitnehmer den Ersatz des verursachten Schadens als Konkursforderung verlangen.
+(3) Bestimmungen besonderer Gesetze über den Einfluß der Konkurseröffnung auf das Arbeitsverhältnis bleiben unberührt.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12160179","since":"1934-09-01","amended_by":"BGBl. Nr. 178/1934"} -->
@@ -415,25 +419,19 @@ Geltendmachung des Anfechtungsrechtes.
 Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Gemeinschuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Konkurseröffnung am Ablieferungsorte angekommen und in die Gewahrsame des Gemeinschuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12023287","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 46","id":"NOR12037411","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 **Masseforderungen**
 §46. (1) Masseforderungen sind:
 - 1. die Kosten des Konkursverfahrens;
 - 2. alle Auslagen, die mit der Erhaltung, Verwaltung und Bewirtschaftung der Masse verbunden sind, einschließlich der Forderungen von Fonds und anderen gemeinsamen Einrichtungen der Arbeitnehmer und der Arbeitgeber, sofern deren Leistungen Arbeitnehmern als Entgelt oder gleich diesem zugute kommen, sowie der die Masse treffenden Steuern, Gebühren, Zölle, Beiträge zur Sozialversicherung und anderen öffentlichen Abgaben, wenn und soweit der die Abgabepflicht auslösende Sachverhalt während des Konkursverfahrens verwirklicht wird. Hiezu gehören auch die nach persönlichen Verhältnissen des Gemeinschuldners bemessenen öffentlichen Abgaben; soweit jedoch diese Abgaben nach den verwaltungsbehördlichen Feststellungen auf ein anderes als das für die Konkursmasse nach der Konkurseröffnung erzielte Einkommen entfallen, ist dieser Teil auszuscheiden. Inwieweit im Konkurs eines Unternehmers die im ersten Satz bezeichneten Forderungen von Fonds und von anderen gemeinsamen Einrichtungen sowie die auf Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) entfallenden öffentlichen Abgaben Masseforderungen sind, richtet sich nach der Einordnung der Arbeitnehmerforderung;
-- 3. Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) für die Zeit nach der Konkurseröffnung,
-  - a) wenn das Beschäftigungsverhältnis vor der Konkurseröffnung eingegangen worden war und weder innerhalb eines Monats nach der Konkurseröffnung wegen dieser (insbesondere nach §25) durch den Arbeitnehmer (die arbeitnehmerähnliche Person) oder durch den Masseverwalter gelöst wird noch bereits vor der Konkurseröffnung gelöst worden war, gleichviel, wann das Beschäftigungsverhältnis beendet ist;
-  - b) wenn das Beschäftigungsverhältnis während des Konkursverfahrens durch den Masseverwalter neu eingegangen wird;
+- 3. Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) auf laufendes Entgelt (einschließlich Sonderzahlungen) für die Zeit nach der Konkurseröffnung;
 - 4. unbeschadet der Z3 und des §21 Abs.4 Ansprüche auf Erfüllung zweiseitiger Verträge, in die der Masseverwalter eingetreten ist;
 - 5. unbeschadet der Z3 alle Ansprüche aus Rechtshandlungen des Masseverwalters;
 - 6. die Ansprüche aus einer grundlosen Bereicherung der Masse;
 - 7. die Kosten einer einfachen Bestattung des Gemeinschuldners;
 - 8. die Kosten der bevorrechteten Gläubigerschutzverbände, soweit sie für die Vorbereitung eines Zwangsausgleichs sowie für die Ermittlung und Sicherung des Vermögens zum Vorteil aller Gläubiger zweckmäßig aufgewendet wurden.
-(2) Wird der Konkurs als Anschlußkonkurs eröffnet, so sind Masseforderungen:
-- 1. die im Abs.1 Z1, 2 und 4 bis 8 sowie die im §23 Abs.1 Z1, 2, 4 und 5 AO bezeichneten Forderungen und - unbeschadet der Z2 - Forderungen aus Rechtshandlungen des Schuldners oder des für ihn handelnden Ausgleichsverwalters, die ihnen nach der Ausgleichsordnung zur Fortführung des Unternehmens gestattet sind;
-- 2. Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) für die Dauer des Ausgleichsverfahrens und für die Zeit nach der Konkurseröffnung,
-  - a) wenn das Beschäftigungsverhältnis vor der Eröffnung des Ausgleichsverfahrens eingegangen worden war und weder nach der Eröffnung des Ausgleichsverfahrens wegen dieser (nach §20 b oder §20 c AO) durch den Schuldner oder den für ihn handelnden Ausgleichsverwalter noch bereits vor der Eröffnung des Ausgleichsverfahrens gelöst worden war, gleichviel, wann das Beschäftigungsverhältnis beendet ist;
-  - b) wenn das Beschäftigungsverhältnis während des Ausgleichsverfahrens durch den Schuldner oder den für ihn handelnden Ausgleichsverwalter neu eingegangen worden war oder wenn es während des Konkursverfahrens durch den Masseverwalter neu eingegangen wird.
+(2) Wird der Konkurs als Anschlußkonkurs eröffnet, so sind Masseforderungen die in Abs.1 sowie die in §23 Abs.1 AO bezeichneten Forderungen und Forderungen aus Rechtshandlungen des Schuldners oder des für ihn handelnden Ausgleichsverwalters, die ihnen nach der Ausgleichsordnung zur Fortführung des Unternehmens gestattet sind.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12023288","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -1278,13 +1276,13 @@ Antrag und Einleitung des Verfahrens.
 (3) Im Konkurse einer Erwerbs- und Wirtschaftsgenossenschaft findet ein Zwangsausgleich nicht statt.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12023383","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 141","id":"NOR12037412","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 Unzulässigkeit des Ausgleichsverfahrens
 §141. Der Antrag ist unzulässig:
 - 1. solange der Gemeinschuldner flüchtig ist oder wenn er nach Eintritt der Zahlungsunfähigkeit wegen betrügerischer Krida rechtskräftig verurteilt worden ist;
 - 2. solange der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) nicht vorgelegt und nicht vor dem Konkursgericht unterfertigt hat;
-- 3. wenn der Inhalt des Ausgleichsvorschlags gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder wenn den Konkursgläubigern nicht angeboten wird, innerhalb eines Jahres vom Tag der Annahme des Ausgleichsvorschlags mindestens 20 vom Hundert ihrer Forderungen zu bezahlen;
+- 3. wenn der Inhalt des Ausgleichsvorschlags gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder wenn den Konkursgläubigern nicht angeboten wird, innerhalb von zwei Jahren vom Tag der Annahme des Ausgleichsvorschlags mindestens 20 vom Hundert ihrer Forderungen zu bezahlen;
 - 4. wenn der Gemeinschuldner den Zwangsausgleich mißbräuchlich vorschlägt, insbesondere, wenn der Antrag offenbar Verschleppungszwecken dient;
 - 5. wenn die Erfüllung des Ausgleichs voraussichtlich nicht möglich sein wird.
 
@@ -1337,11 +1335,11 @@ Ausgleichstagsatzung.
 Vor Beginn der Abstimmung hat der Masseverwalter über die wirtschaftliche Lage und die bisherige Geschäftsführung des Gemeinschuldners sowie über die Ursachen seines Vermögensverfalles und über die voraussichtlichen Ergebnisse einer Durchführung des Konkursverfahrens zu berichten.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12023389","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 147","id":"NOR12037414","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 Erfordernisse für die Annahme des Antrages.
 §147.
-(1) Zur Annahme des Ausgleichsantrages ist erforderlich, daß die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger dem Antrage zustimmt und daß die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme aller zur Abstimmung berechtigenden Forderungen beträgt.
+(1) Zur Annahme des Ausgleichsantrags ist erforderlich, daß die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger dem Antrag zustimmt und daß die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger beträgt.
 (2) Wird nur eine der Mehrheiten erreicht, so kann der Gemeinschuldner bis zum Schlusse der Tagsatzung begehren, daß bei einer neuerlichen Tagsatzung abermals abgestimmt wird. Diese Tagsatzung ist vom Konkursgericht sofort festzusetzen und mündlich bekanntzugeben. Die bei der ersten Tagsatzung nicht anwesenden Gläubiger sind zu laden.
 (3) Die Gläubiger sind an ihre Erklärungen bei der ersten Tagsatzung nicht gebunden.
 
@@ -1366,12 +1364,12 @@ Rechte der Aussonderungsberechtigten und Absonderungsgläubiger.
 (2) Für die Ansprüche des Masseverwalters gilt §125.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12023393","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 150","id":"NOR12037415","since":"1994-03-01","amended_by":"BGBl. Nr. 153/1994"} -->
 
 Rechte der Masse- und Konkursgläubiger.
 §150.
 (1) Massegläubiger müssen voll befriedigt werden. Ihre Forderungen sind, soweit sie festgestellt sind, zu bezahlen, andernfalls sicherzustellen.
-(2) Konkursgläubiger müssen, unbeschadet der sinngemäßen Anwendung des §56, im Ausgleich gleich behandelt werden. Eine ungleiche Behandlung ist nur zulässig, wenn die Mehrheit der zurückgesetzten, bei der Tagsatzung erschienenen stimmberechtigten Gläubiger zustimmt und die Gesamtsumme der Forderungen der stimmberechtigten zustimmenden Gläubiger mindestens drei Vierteile der Forderungen der zurückgesetzten Gläubiger beträgt.
+(2) Konkursgläubiger müssen, unbeschadet der sinngemäßen Anwendung des §56, im Ausgleich gleich behandelt werden. Eine ungleiche Behandlung ist nur zulässig, wenn die Mehrheit der zurückgesetzten, bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger zustimmt und die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden zurückgesetzten Konkursgläubiger beträgt.
 (3) Beträge, die auf bestrittene Forderungen entfallen, sind in demselben Ausmaße und unter den gleichen Bedingungen, die für die Bezahlung unbestrittener Forderungen im Ausgleiche festgesetzt worden sind, sicherzustellen, wenn die Frist zur Anbringung der Klage noch offen ist oder wenn die Klage bis zur Ausgleichstagsatzung angebracht worden ist.
 (4) Eine Sicherstellung in diesem Umfange hat auch stattzufinden, wenn die Forderung nur vom Gemeinschuldner bestritten worden ist. Der sichergestellte Betrag wird frei, wenn der Gläubiger nicht innerhalb der vom Konkursgericht bestimmten Frist wegen der bestrittenen Forderung die Klage angebracht oder das bereits anhängige Verfahren wieder aufgenommen hat.
 (5) Eine Vereinbarung des Gemeinschuldners oder anderer Personen mit einem Gläubiger, wodurch diesem vor Abschluß des Zwangsausgleiches oder in der Zeit zwischen dem Abschluß und der Rechtskraft des Bestätigungsbeschlusses besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren zurückgefordert werden. Als ein besonderer Vorteil ist es nicht anzusehen, wenn einem Gläubiger für die Abtretung seiner Forderung ein Entgelt gewährt wird, das der wirtschaftlichen Lage des Gemeinschuldners unmittelbar vor der Konkurseröffnung oder, wenn die Forderung früher abgetreten worden ist, dessen wirtschaftlicher Lage zur Zeit der Abtretung entsprochen hat.
