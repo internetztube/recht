@@ -23,10 +23,15 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet mit Ausnahme der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043727","since":"2003-08-21"} -->
+<!-- {"label":"§ 2","id":"NOR40054350","since":"2004-07-31","amended_by":"BGBl. I Nr. 91/2004"} -->
 
 **Steuergegenstand**
-§ 2. (1) Kohle im Sinne dieses Bundesgesetzes sind Waren der Positionen 2701 (Steinkohle; Steinkohlenbriketts und ähnlich aus Steinkohle gewonnene feste Brennstoffe), 2702 (Braunkohle, auch agglomeriert, ausgenommen Gagat) und 2704 (Koks und Schwelkoks, aus Steinkohle, Braunkohle oder Torf, auch agglomeriert; Retortenkohle) der Kombinierten Nomenklatur.
+§ 2. (1) Kohle im Sinne dieses Bundesgesetzes sind Waren der Positionen
+- - 2701 (Steinkohle; Steinkohlenbriketts und ähnlich aus Steinkohle gewonnene feste Brennstoffe),
+- - 2702 (Braunkohle, auch agglomeriert, ausgenommen Gagat)
+- - 2704 (Koks und Schwelkoks, aus Steinkohle, Braunkohle oder Torf, auch agglomeriert; Retortenkohle)
+- - 2713 (Petrolkoks, Bitumen aus Erdöl und andere Rückstände aus Erdöl oder Öl aus bituminösen Mineralien) und
+- - 2714 (Naturbitumen und Naturasphalt; bituminöse oder ölhaltige Schiefer und Sande; Asphaltite und Asphaltgestein) der Kombinierten Nomenklatur.
 (2) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S 1) in der jeweils geltenden Fassung.
 
 ## § 3
