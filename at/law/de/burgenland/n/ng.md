@@ -36,33 +36,33 @@ language_status: "official"
 - b) als Träger von Privatrechten den Schutz und die Pflege der Natur und die hiefür notwendige Forschung im Rahmen ihrer Möglichkeit zu fördern sowie das Bewußtsein in der Bevölkerung entsprechend den Zielen dieses Gesetzes zu entwickeln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40014598","since":"1991-03-01"} -->
+<!-- {"label":"§ 3","id":"LBG12006140","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 3**
 **Ausnahmen vom Geltungsbereich**
 Diesem Gesetz unterliegen nicht
 - a) Maßnahmen zur Abwehr einer unmittelbar drohenden Gefahr für das Leben oder die Gesundheit von Menschen oder zur Abwehr von Katastrophen sowie zur unmittelbaren Beseitigung von Katastrophenfolgen;
-- b) Maßnahmen im Rahmen von Einsätzen der Organe des öffentlichen Sicherheitsdienstes und von Rettungsorganisationen einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze sowie Such- und Rettungsmaßnahmen im Sinne des § 135 Luftfahrtgesetz, BGBl. Nr. 253/1957 in der Fassung BGBl. Nr. 238/1975;
-- c) Maßnahmen im Zuge eines Einsatzes des Bundesheeres in den Fällen des § 2 Abs. 1 lit. a bis c des Wehrgesetzes, BGBl. Nr. 305/1990, einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze.
-- d) Notstandspolizeiliche Maßnahmen gemäß der §§ 31 Abs. 3 sowie 138 Wasserrechtsgesetz 1959 in der Fassung BGBl. Nr. 252/1990 sowie verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet (BGBl. Nr. 225/1959).
+- b) Maßnahmen im Rahmen von Einsätzen der Organe des öffentlichen Sicherheitsdienstes und von Rettungsorganisationen einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze sowie Such- und Rettungsmaßnahmen im Sinne des § 135 Luftfahrtgesetz, BGBl. Nr. 253/1957 zuletzt geändert durch das Bundesgesetz BGBl. Nr. 656/1994;
+- c) Maßnahmen im Zuge eines Einsatzes des Bundesheeres in den Fällen des § 2 Abs. 1 lit. a bis c des Wehrgesetzes 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 43/1995, einschließlich der Maßnahmen zur Vorbereitung solcher Einsätze.
+- d) Notstandspolizeiliche Maßnahmen gemäß der §§ 31 Abs. 3 sowie 138 Wasserrechtsgesetz 1959, BGBl. Nr. 215, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 185/1993, sowie verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet (BGBl. Nr. 225/1959).
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40014599","since":"1991-03-01"} -->
+<!-- {"label":"§ 4","id":"LBG12006141","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **II. Abschnitt**
 **Allgemeiner Natur- und Landschaftsschutz**
 **§ 4**
 **Naturraumerhebung und Schutzziele**
-(1) Zur Erfassung sämtlicher Landesteile, die für den Natur- und Landschaftsschutz von besonderem Interesse sind, hat die Landesregierung eine Naturraumerhebung durchzuführen. Diese hat den jeweiligen natürlichen Zustand eines bestimmten Landschaftsteiles, die entsprechend diesem Gesetz vorgesehenen Ziele des Naturschutzes und der Landschaftspflegt sowie die zur Erreichung der Ziele erforderlichen, auf Grund wissenschaftlicher Forschungen und Untersuchungen begründeten Maßnahmen zu enthalten. Flächen im Sinne der §§ 7, 21, 23, 24 und 27 Abs. 1 lit. b sowie Naturhöhlen (§ 35) sind gesondert auszuweisen.
+(1) Zur Erfassung sämtlicher Landesteile, die für den Natur- und Landschaftsschutz von besonderem Interesse sind, hat die Landesregierung eine Naturraumerhebung durchzuführen. Diese hat den jeweiligen natürlichen Zustand eines bestimmten Landschaftsteiles, die entsprechend diesem Gesetz vorgesehenen Ziele des Naturschutzes und der Landschaftspflegt sowie die zur Erreichung der Ziele erforderlichen, auf Grund wissenschaftlicher Forschungen und Untersuchungen begründeten Maßnahmen zu enthalten. Flächen im Sinne der §§ 7, 21, 22a, 22b, 23, 24 und 27 Abs. 1 lit. b sowie Naturhöhlen (§ 35) sind gesondert auszuweisen.
 (2) Mit der Naturraumerhebung kann die Landesregierung im Wege von Vereinbarungen oder Förderungen auch sonstige natürliche oder juristische Personen betrauen.
 (3) Unbeschadet der in diesem Gesetz festgelegten hoheitlichen Maßnahmen kann die Landesregierung zur Erreichung der in diesem Gesetz angestrebten Schutzziele Vereinbarungen abschließen und Förderungen gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40014600","since":"1991-03-01"} -->
+<!-- {"label":"§ 5","id":"LBG12006142","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 5**
 **Bewilligungspflichtige Vorhaben zum Schutze der freien Natur und Landschaft**
-Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmungsplan der Gemeinde nicht als Wohn-, Dorf-, Geschäfts- und Industriegebiete, gemischte Baugebiete oder als Verkehrsflächen (§§ 14 Abs. 3 lit. a bis e, 15 Burgenländisches Raumplanungsgesetz 1969 in der jeweils geltenden Fassung) ausgewiesen sind, einer Bewilligung:
+Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmungsplan der Gemeinde nicht als Wohn-, Dorf-, Geschäfts-, Industrie- und Betriebsgebiete, gemischte Baugebiete oder als Verkehrsflächen (§§ 14 Abs. 3 lit. a bis f, 15 Burgenländisches Raumplanungsgesetz, LGBl. Nr. 18/1969) ausgewiesen sind, einer Bewilligung:
 - a) die Errichtung und Erweiterung von
   - 1. Gebäuden und anderen hochbaulichen Anlagen mit Ausnahme von Folienhäusern (Folientunnels) im Rahmen eines landwirtschaftlichen Betriebes, Baustelleneinrichtungen für eine bestimmte Zeit, Anlagen im Rahmen einer Veranstaltung für längstens 2 Wochen, Einrichtungen zur Wartung oder Kontrolle behördlich genehmigter Anlagen, Hochständen und Ansitzen, die üblicherweise zur rechtmäßigen Ausübung der Jagd erforderlich sind, künstlerisch wertvollen Skulpturen, historischen Denkmalen und Kapellen;
   - 2. Einfriedungen aller Art, soferne diese nicht dem Schutze land- und forstwirtschaftlicher Kulturen im Rahmen eines land- und forstwirtschaftlichen Betriebes oder zur Einfriedung von Hausgärten dienen;
@@ -74,20 +74,21 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 - g) die Anlage von Flug-, Modellflug-, Golf- und Minigolfplätzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40014601","since":"1991-03-01"} -->
+<!-- {"label":"§ 6","id":"LBG12006143","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 6**
 **Voraussetzung für Bewilligungen**
 (1) Bewilligungen im Sinne des § 5 sind zu erteilen, wenn durch das Vorhaben oder die Maßnahme einschließlich des Verwendungszweckes nicht
 - a) das Landschaftsbild nachteilig beeinflußt wird,
-- b) das Gefüge des Haushaltes der Natur im betroffenen Lebensraum nachteilig beeinträchtigt wird oder dies zu erwarten ist oder
+- b) das Gefüge des Haushaltes der Natur im betroffenen Lebensraum
+nachteilig beeinträchtigt wird oder dies zu erwarten ist oder
 - c) der Charakter des betroffenen Landschaftsraumes nachteilig beeinträchtigt wird.
 (2) Eine nachteilige Beeinträchtigung des Gefüges des Haushaltes der Natur liegt vor, wenn durch eine Maßnahme oder ein Vorhaben
 - a) ein wesentlicher Bestand seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten vernichtet wird oder
 - b) der Lebensraum seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten wesentlich beeinträchtigt oder vernichtet wird oder
 - c) sonst eine wesentliche Störung für das Beziehungs- und Wirkungsgefüge der heimischen Tier- und Pflanzenwelt untereinander und zu ihrer Umwelt in der Biosphäre oder in Teilen davon zu erwarten ist.
 (3) Eine nachteilige Beeinträchtigung des Charakters des betroffenen Landschaftsraumes ist jedenfalls gegeben, wenn durch eine Maßnahme oder ein Vorhaben
-- a) eine Zersiedelung eingeleitet oder fortgesetzt wird,
+- a) eine Bebauung außerhalb der geschlossenen Ortschaft vorgenommen werden soll, für die keine Notwendigkeit nach den Voraussetzungen des § 20 Abs. 4 und 5 des Bgld. Raumplanungsgesetzes, LGBl. Nr. 18/1969, nachgewiesen werden kann (Zersiedelung),
 - b) eine Verarmung eines durch eine Vielfalt an Elementen gekennzeichneten Landschaftsraumes eintreten wird,
 - c) der Eindruck der Naturbelassenheit eines Landschaftsraumes wesentlich gestört wird,
 - d) natürliche Oberflächenformen wie Flußterrassen, Flußablagerungen, naturnahe Fluß- oder Bachläufe, Hügel, Hohlwege und dgl. oder landschaftstypische oder historisch gewachsene bauliche Strukturen und Anlagen wesentlich gestört werden oder
@@ -97,23 +98,22 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 (6) In jenen Fällen, in denen eine Bewilligung unter Heranziehung des Abs. 5 erteilt wird, ist bei Vorliegen der Voraussetzungen durch Auflagen zu bewirken, daß die nachteiligen Wirkungen eines Vorhabens möglichst gering gehalten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40014602","since":"1991-03-01"} -->
+<!-- {"label":"§ 7","id":"LBG12006144","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 7**
 **Schutz von Feuchtgebieten**
-(1) Unbeschadet der Sonderbestimmungen für den Neusiedler See (§ 13) ist auf Moor- und Sumpfflächen, in Schilf- und Röhrichtbeständen sowie in Auwäldern die Vornahme von Anschüttungen, Entwässerungen, Grabungen und sonstigen Maßnahmen, die geeignet sind, einen Lebensraum für Tiere und Pflanzen in diesem Bereich nachhaltig zu gefährden, verboten. Dies gilt auch für die nähere Umgebung, soferne die geplanten Maßnahmen geeignet sind, den Schutz der Feuchtgebiete zu gefährden.
-(2) Unter das Verbot des Abs. 1 fallen nur jene Moor- und Sumpfflächen, die von der Landesregierung im Moor- und Sumpfflächenkataster nach Maßgabe der Abs. 3 und 5 gesondert ausgewiesen sind. Der Moor- und Sumpfflächenkataster ist beim Amt der Landesregierung sowie bei den Bezirksverwaltungsbehörden zur öffentlichen Einsicht aufzulegen. In diesem Kataster sind die Erklärungen zum geschützten Feuchtgebiet uner möglichst genauer Beschreibung derselben sowie Widerrufe und Änderungen einzutragen.
-(3) Die Landesregierung hat den Eigentümer und den sonst über die Fläche Verfügungsberechtigten von der Einleitung des Verfahrens mit Bescheid unverzüglich zu verständigen. Diese haben sich vom Zeitpunkt der Verständigung bis zur rechtskräftigen Erklärung jedes Eingriffes in das Feuchtgebiet oder in die zu schützende Umgebung, der die Eigenschaft des Feuchtgebietes beeinträchtigen könnte, zu enthalten. Die vorstehenden Bestimmungen gelten auch für den Rechtsnachfolger.
-(4) Das Verbot nach Abs. 3 tritt außer Wirksamkeit, wenn binnen sechs Monaten vom Zeitpunkt der Verständigung kein Bescheid über die Erklärung zum geschützten Feuchtgebiet erlassen wurde.
-(5) Die Rechtsfolgen der Erklärung zum geschützten Feuchtgebiet treten gegenüber dem Eigentümer sowie dem sonst über das geschützte Feuchtgebiet Verfügungsberechtigten mit der Rechtskraft der Erklärung, gegenüber dritten Personen mit der Eintragung im Moor- und Sumpfflächenkataster (Abs. 2) ein und erlöschen mit dem Widerruf der Erklärung. Für den Widerruf gilt die Bestimmung des § 34 lit. a sinngemäß.
-(6) Ausgenommen von der Regelung des Abs. 1 sind Maßnahmen im Zusammenhang mit der notwendigen Instandhaltung und Wartung bestehender, behördlich genehmigter Anlagen.
+(1) Gemäß der Richtlinie 79/409/EWG des Rates vom 2. April 1979 über die Erhaltung der wildlebenden Vogelarten und des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung, BGBl. Nr. 225/1983, in der Fassung des Protokolles BGBl. Nr. 283/1993, hat die Landesregierung für die Umsetzung des Feuchtgebietsschutzes zu sorgen. Sie hat insbesondere in den international als bedeutend eingestuften Feuchtgebieten für die Einrichtung eines Management-Planungssystems Sorge zu tragen.
+(2) Unbeschadet der Sonderbestimmungen für den Neusiedler See (§ 13) ist auf Moor- und Sumpfflächen, in Schilf- und Röhrichtbeständen sowie in Auwäldern die Vornahme von Anschüttungen, Entwässerungen, Grabungen und sonstigen Maßnahmen, die geeignet sind, einen Lebensraum für Tiere und Pflanzen in diesem Bereich nachhaltig zu gefährden, verboten. Dies gilt auch für die nähere Umgebung, soferne die geplanten Maßnahmen geeignet sind, den Schutz der Feuchtgebiete zu gefährden.
+(3) Unter das Verbot des Abs. 2 fallen nur jene Moor- und Feuchtwiesenflächen, die von der Landesregierung mit Bescheid zu geschützten Feuchtgebieten erklärt worden sind. Für die Erklärung zum geschützten Feuchtgebiet finden die Bestimmungen der §§ 28, 29 und 34 lit. a sinngemäß Anwendung.
+(4) Ausgenommen von der Regelung des Abs. 2 sind Maßnahmen im Zusammenhang mit der notwendigen Instandhaltung und Wartung bestehender, behördlich genehmigter Anlagen, die notwendige Instandhaltung und Pflege von Uferbereichen sowie Maßnahmen auf Flächen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in einem rechtswirksamen Flächenwidmungsplan einer Gemeinde als Bauland (§ 14 Burgenländisches Raumplanungsgesetz) ausgewiesen sind.
+(5) Der Landesregierung ist die geplante Maßnahme zeitgerecht anzuzeigen. Soferne nicht § 50 Abs. 4 Anwendung findet, hat diese innerhalb einer Frist von 6 Wochen bescheidmäßig festzustellen, ob die Maßnahme im Sinne des Abs. 2 verboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40014603","since":"1991-03-01"} -->
+<!-- {"label":"§ 8","id":"LBG12006145","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 8**
 **Sonderbestimmungen in Feuchtgebieten**
-(1) Ausnahmen von den Verboten der §§ 7 Abs. 1, 13 Abs. 1 lit. a und 13 Abs. 2 sowie von der zeitlichen Beschränkung des § 13 Abs. 1 lit. b dürfen von der Landesregierung im Einzelfall bewilligt werden, wenn
+(1) Ausnahmen von den Verboten der §§ 7 Abs. 2, 13 Abs. 1 lit. a und 13 Abs. 2 sowie von der zeitlichen Beschränkung des § 13 Abs. 1 lit. b dürfen von der Landesregierung im Einzelfall bewilligt werden, wenn
 - a) durch das Vorhaben in diesem Bereich der Lebensraum für Tiere und Pflanzen nicht nachhaltig gefährdet oder beeinträchtigt wird oder
 - b) das öffentliche Interesse an der beantragten Maßnahme unter dem Gesichtspunkt des Gemeinwohles höher zu bewerten ist als das öffentliche Interesse an der Bewahrung der Feuchtgebiete vor störenden Eingriffen und der Nachweis erbracht wird, daß das öffentliche Interesse unter Berücksichtigung der Gründe für die beantragte Maßnahme nur bei Erteilung der Bewilligung gewahrt werden kann; auf Verbotszonen gemäß § 13 Abs. 1 lit. a findet diese Bestimmung keine Anwendung;
 - c) wissenschaftliche Zwecke oder Lehrzwecke dies erforderlich machen.
@@ -151,15 +151,15 @@ Jede Verunstaltung der Landschaft außerhalb des Ortsgebietes bzw. der Ortschaft
 die Errichtung, Aufstellung oder Anbringung von Werbeanlagen, Anlagen zur Anbringung von Werbematerial sowie die sonstige Anbringung von Werbung, einschließlich jeder politischen Werbung, insbesondere Werbungen und Dankadressen im Zusammenhang mit der Ausübung der demokratischen Rechte der Bürger, wie z. B. für Wahlen des Bundespräsidenten, für Wahlen zu den allgemeinen Vertretungskörpern und den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen oder für Volksabstimmungen. Unter Werbung sind alle Ankündigungen mit dem Ziel, das Interesse von Personen auf Waren, Veranstaltungen, Leistungen oder Einrichtungen des privaten oder öffentlichen Lebens zu lenken, zu verstehen; ausgenommen von diesem Verbot sind amtliche Bekanntmachungen, Bezeichnungen, Hinweise, Ankündigungen über Veranstaltungen von besonderem kulturellem Wert, die im Landesinteresse stehen, bis längstens zwei Wochen nach Beendigung der Veranstaltung; politische Werbung sowie Dankadressen jeweils im Zeitraum von zehn Wochen vor bis zwei Wochen nach dem Wahltag oder dem Tag der Volksabstimmung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40014605","since":"1991-03-01"} -->
+<!-- {"label":"§ 12","id":"LBG12006146","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 12**
 **Campieren und Abstellen von Wohnwagen und Wohnmobilen**
 (1) In der freien Landschaft (§ 11) ist es verboten, außerhalb von behördlich bewilligten Camping- oder Mobilheimplätzen zu campieren oder Wohnwagen bzw. Wohnmobile abzustellen.
-(2) Das Verbot des Abs. 1 gilt nicht für das kurzzeitige Abstellen von Wohnwagen oder Wohnmobilen auf Flächen, die dem ruhenden Verkehr dienen sowie für Baustelleneinrichtungen und Zeltlager im Sinne des § 18 des Camping- und Mobilheimplatzgesetzes, LGBl. Nr. 44/1982 in der jeweils geltenden Fassung.
+(2) Das Verbot des Abs. 1 gilt nicht für das kurzzeitige Abstellen von Wohnwagen oder Wohnmobilen auf Flächen, die dem ruhenden Verkehr dienen sowie für Baustelleneinrichtungen und Zeltlager im Sinne des § 18 des Camping- und Mobilheimplatzgesetzes, LGBl. Nr. 44/1982.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40014606","since":"1991-03-01"} -->
+<!-- {"label":"§ 13","id":"LBG12006147","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **IV. Abschnitt**
 **Schutz von Pflanzen und Tieren**
@@ -168,7 +168,7 @@ die Errichtung, Aufstellung oder Anbringung von Werbeanlagen, Anlagen zur Anbrin
 (1) Zum Schutze der natürlichen Lebensräume der heimischen Tierwelt am Neusiedler See kann die Landesregierung mit Verordnung den Schilfgürtel in Zonen einteilen, in denen
 - a) zum Schutze des unmittelbaren Lebensraumes seltener Tierarten jede Beeinträchtigung verboten ist (Verbotszone);
 - b) der landwirtschaftliche oder gewerbliche Schilfschnitt in der Zeit vom 15. Juli bis 15. März, das Abbrennen von Teilen der Zone unter Wahrung von Naturschutzinteressen in der Zeit vom 1. Dezember bis 1. März auf Grund der Tatsache, daß während dieses Zeitraumes eine Gefährdung der Brutbestände ausgeschlossen werden kann, erlaubt ist (Schilfnutzungszone);
-- c) Anlagen, für die die Voraussetzungen des § 20 Abs. 4 und 5 Raumplanungsgesetz 1969 in der jeweils geltenden Fassung zutreffen, errichtet werden können (Planungszone).
+- c) Anlagen, für die die Voraussetzungen des § 20 Abs. 4 und 5 Burgenländisches Raumplanungsgesetz zutreffen, errichtet werden können (Planungszone).
 (2) Mit Wasserfahrzeugen dürfen nur die Hafenbereiche und die offenen Wasserflächen einschließlich der für Wasserfahrzeuge bestimmten Wasserstraßen im Schilfbereich befahren werden. Das Befahren anderer Gebiete, insbesondere der Schilfbereiche, ist verboten. Aufenthalte dürfen den Interessen des Natur- und Landschaftsschutzes am Neusiedler See nicht widersprechen; insbesondere ist außer in den Hafenbereichen das Verankern und Verwenden von Booten aller Art ausschließlich zu Wohn- und Verkaufszwecken verboten.
 (3) Vom Verbot des Abs. 2 sind ausgenommen:
 - 1. Fahrzeuge der mit behördlichen Angelegenheiten der Schiffahrt, der Gewässeraufsicht, der Fischereiaufsicht und des Naturschutzes, der mit Angelegenheiten der öffentlichen Wasserbauverwaltung, der Vermessung, der Grenzmarkierung, der Hydrographie, der Meteorologie und Geodynamik befaßten Organe sowie Fahrzeuge der Biologischen Station Neusiedler See;
@@ -177,7 +177,7 @@ die Errichtung, Aufstellung oder Anbringung von Werbeanlagen, Anlagen zur Anbrin
 (4) Auf Grund anderer Rechtsbestimmungen erlassene Beschränkungen bleiben davon unberührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40014607","since":"1991-03-01"} -->
+<!-- {"label":"§ 14","id":"LBG12006148","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 14**
 **Allgemeine Schutzbestimmungen**
@@ -191,14 +191,21 @@ die Errichtung, Aufstellung oder Anbringung von Werbeanlagen, Anlagen zur Anbrin
 - e) das Sammeln von Pilzen
 - f) das Beseitigen von Obstbäumen, insbesondere alten bodenständigen Sortengutes, im Rahmen eines der Erhaltung dienenden Förderungsprogrammes
 verboten ist.
-(4) Das Abbrennen von Stroh auf Stoppelfeldern ist verboten. In einer Verordnung hat die Landesregierung Ausnahmen im Sinne des § 19 Abs. 3 vorzusehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40014608","since":"1991-03-01"} -->
+<!-- {"label":"§ 15","id":"LBG12006149","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 15**
+**Rote Liste**
+(1) Zur Vorbereitung von Maßnahmen des Arten- und Lebensraumschutzes hat die Landesregierung in geeigneten Zeitabständen, mindestens jedoch alle fünf Jahre, den wissenschaftlichen Stand der Erkenntnisse über die vom Aussterben bedrohten und gefährdeten heimischen Pflanzen- und Tierarten bekanntzugeben (Rote Liste Burgenland).
+(2) Die Rote Liste gliedert sich in die Gefährdungskategorien 0 (ausgestorben, ausgerottet oder verschollen, sporadisches Wiederauftreten möglich), 1 (vom Aussterben bedroht), 2 (stark gefährdet), 3 (gefährdet) und 4 (potentiell gefährdet).
+
+## § 15a
+<!-- {"label":"§ 15a","id":"LBG12006167","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 15a**
 **Besonderer Pflanzenartenschutz**
-(1) Jene Arten wildwachsenden Pflanzen, deren Bestand gefährdet oder aus Gründen der Erhaltung eines ausgeglichenen Naturhaushaltes zu sichern ist, sind von der Landesrgierung durch Verordnungen zu schützen.
+(1) Die Landesregierung hat die wildwachsenden Pflanzen der in der Roten Liste (§ 15) sowie die in den Anhängen II, IV und V der Richtlinie 92/43/EWG im Burgenland vorkommenden und nicht in der Roten Liste angeführten Pflanzenarten durch Verordnung zu schützen.
 (2) Geschützte Pflanzen dürfen weder ausgegraben, von ihrem Standort entfernt, beschädigt oder vernichtet, noch in frischem oder getrocknetem Zustand erworben, verwahrt, weitergegeben, befördert oder feilgeboten werden. Auch darf nicht die Bereitschaft zum Verkauf oder Erwerb solcher Pflanzen öffentlich angekündigt werden. Der Schutz bezieht sich auf sämtliche unter- und oberirdischen Pflanzenteile. Für oberirdische Teile kann in der Verordnung nach Abs. 1 festgelegt werden, von welchen Arten, in welchen Mengen und unter welchen Bedingungen und Auflagen diese von ihrem Standort entfernt und weitergegeben werden dürfen.
 (3) In einer Verordnung nach Abs. 1 können festgelegt werden:
 - a) die geschützten Pflanzenarten;
@@ -206,22 +213,71 @@ verboten ist.
 - c) Maßnahmen, die zum Schutze des Nachwuchses oder der Nachzucht der geschützten Pflanzen zu setzen sind;
 - d) Maßnahmen, die zum Schutze des Lebensraumes der geschützten Pflanzen zu treffen sind.
 (4) Maßnahmen im Sinne des Abs. 3 lit. c und d können von der Landesregierung im Einzelfall durch Bescheid verfügt werden, wenn es zum Schutze von Pflanzenarten im Sinne des Abs. 1 erforderlich ist.
+(5) Wer Pflanzen der geschützten Arten (Entwicklungsformen oder Teile) besitzt oder innehat, hat deren Herkunft der Behörde auf Verlangen nachzuweisen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40014609","since":"1991-03-01"} -->
+<!-- {"label":"§ 16","id":"LBG12006168","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 16**
 **Besonderer Tierartenschutz**
-(1) Jene Arten freilebender Tiere, deren Bestand gefährdet oder aus Gründen der Erhaltung eines ausgeglichenen Naturhaushaltes zu sichern ist, sind von der Landesregierung durch Verordnung zu schützen.
+(1) Die Landesregierung hat jedenfalls die in der Roten Liste (§ 15) sowie in den Anhängen I der Richtlinie 79/409/EWG, und den Anhängen II, IV und V der Richtlinie 92/43/EWG im Burgenland vorkommenden und nicht in der Roten Liste angeführten, wildlebenden, nicht als Wild geltenden oder dem Fischereirecht unterliegenden Tierarten durch Verordnung zu schützen.
 (2) Geschützte Tiere dürfen in allen ihren Entwicklungsformen weder verfolgt, beunruhigt, gefangen, befördert, gehalten, verletzt, getötet, verwahrt, entnommen, noch geschädigt werden. Das Feilbieten sowie der Erwerb und die Weitergabe solcher Tiere oder von Teilen solcher Tiere ist ohne Rücksicht auf Zustand, Alter oder Entwicklungsform verboten. Auch darf nicht die Bereitschaft zum Verkauf oder Erwerb solcher Tiere öffentlich angekündigt werden.
-(3) Das Entfernen, Beschädigen oder Zerstören von Brutstätten und dgl. Sowie das Zerstören oder Veränderung des Lebensraumes (z.B. Nistplatzes, Einstandes) geschützter Tiere ist verboten.
-(4) In einer Verordnung nach Abs. 1 können festgelegt werden:
+(3) In einer Verordnung nach Abs. 1 sind jene Tierarten anzuführen,
+- a) zu deren Schutz das Entfernen, Beeinträchtigen oder Zerstören von Nestern und ihren Standorten, von Fortpflanzungs-, Rast- und Winterquartieren (Horst- und Höhlenbäume, Brutfelsen und -wände, Schilfkolonien, Erdbauten, regelmäßig bewohnte Gebäudeteile und dgl.) verboten ist;
+- b) für die der Schutz auf die unmittelbare Umgebung (100 m) ausgedehnt wird.
+(4) Wer Tiere der geschützten Arten (auch in Teilen oder Entwicklungsformen) besitzt oder innehat, hat deren Herkunft der Behörde auf Verlangen nachzuweisen. Tot oder pflegebedürftig aufgefundene geschützte Tiere sind Eigentum des Landes und sind unverzüglich der Behörde oder einer von dieser namhaft gemachten wissenschaftlichen Institution zu übergeben.
+(5) Die Bestimmungen des Abs. 4 finden auf tote Tiere der geschützten Art keine Anwendung, wenn diese vor dem 1. März 1991 erworben worden sind. Der Nachweis ist vom Besitzer zu erbringen.”
+(6) In einer Verordnung nach Abs. 1 können festgelegt werden:
 - a) die geschützten Tierarten;
-- b) der Zeitraum, für welchen die Tierarten unter Schutz gestellt werden;
+- b) der Zeitraum, für welchen die Tierarten unter Schutz gestellt
+werden;
 - c) jene Maßnahmen und Fangmethoden, die zum Zwecke des Schutzes des Bestandes von Tieren verboten sind;
 - d) Maßnahmen, die zum Schutze des Nachwuchses oder der Nachzucht der geschützten Tiere zu setzen sind und
 - e) Maßnahmen, die zum Schutze des Lebensraumes der geschützten Tiere zu treffen sind.
-(5) Maßnahmen im Sinne des Abs. 4 lit. d und e können von der Landesregierung im Einzelfall durch Bescheid verfügt werden, wenn es zum Schutze von Tierarten im Sinne des Abs. 1 erforderlich ist.
+(7) Maßnahmen im Sinne des Abs. 6 lit. d und e können von der Landesregierung im Einzelfall durch Bescheid verfügt werden, wenn es zum Schutze von Tierarten im Sinne des Abs. 1 erforderlich ist.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"LBG12007439","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 16a**
+**Artenschutz nach den Richtlinien 92/43/EWG und 79/409/EWG**
+(1) Die Landesregierung hat nach Maßgabe der finanziellen Mittel eine ausreichende Vielfalt und eine ausreichende Flächengröße der Lebensräume der in den Richtlinien 79/409/EWG und 92/43/EWG genannten Arten sowie einen günstigen Erhaltungszustand zu sichern oder wiederherzustellen. Dazu gehören insbesondere folgende Maßnahmen:
+- a) die Einrichtung von geschützten Gebieten (V. Abschnitt, §§ 7,
+27 Abs. 1 lit. b, 22 a und 22 b) oder der Abschluß von Vereinbarungen sowie die Gewährung von Förderungen (§ 75);
+- b) die Pflege und schutzorientierte Gestaltung der Lebensräume innerhalb und außerhalb der besonders geschützten Gebiete;
+- c) die Wiederherstellung zerstörter Lebensräume;
+- d) die Neuschaffung von Lebensräumen;
+- e) die Aufrechterhaltung, Wiederherstellung und Verbesserung jener
+ökologischen Prozesse, die die natürliche Entwicklung von Lebensräumen bedingen.
+(2) Die Landesregierung hat den Erhaltungszustand der in den Richtlinien (Abs. 1) genannten Arten zu überwachen und zu dokumentieren.
+(3) Die Landesregierung hat durch Verordnung Untersuchungs-, Kontroll- oder Erhaltungsmaßnahmen festzulegen, um sicherzustellen, daß der unbeabsichtigte Fang oder das unbeabsichtigte Töten keine nachteiligen Auswirkungen auf die geschützten Arten haben.
+(4) Die Begriffsbestimmungen des Art. 1 der Richtlinie 92/43/EWG finden auf die Bestimmungen der §§ 16 a und 16 c Anwendung.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"LBG12007440","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 16b**
+**Besonderer Schutz der Zugvögel**
+Die Landesregierung hat unter Berücksichtigung der jeweiligen Schutzerfordernisse für die regelmäßig auftretenden Zugvogelarten nach Maßgabe der finanziellen Mittel besondere Schutzmaßnahmen hinsichtlich ihrer Fortpflanzungs-, Mauser- und Überwinterungsgebiete sowie der Rastplätze in ihren Wanderungsgebieten und deren unmittelbarer Umgebung zu treffen. Zu diesem Zweck ist dem Schutz von Feuchtgebieten, vor allem von international bedeutsamen Feuchtgebieten, besondere Bedeutung beizumessen.
+
+## § 16c
+<!-- {"label":"§ 16c","id":"LBG12007441","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 16c**
+**Arten- und Lebensraumschutzprogramme**
+(1) Zur Vorbereitung, Durchführung und Überwachung von Maßnahmen zur Erhaltung und Pflege geschützter wildlebender Pflanzen- und Tierarten und gefährdeter Lebensräume sind von der Landesregierung nach Maßgabe der finanziellen Mittel Arten- und Lebensraumschutzprogramme zu erstellen. Bei der Auswahl der Schutzobjekte ist von den Arten der Roten Liste bzw. von den natürlichen Lebensräumen und den Feuchtgebieten (§ 7) auszugehen.
+(2) Die Artenschutzprogramme haben insbesondere zu enthalten:
+- a) die Erfassung, Darstellung und fortlaufende Dokumentation bedrohter Arten von landesweiter Bedeutung, insbesondere hinsichtlich ihrer aktuellen Verbreitung, der Bestandssituation, allenfalls erkennbarer Bestandstrends, sowie der von ihnen bewohnten Lebensräume und der vorherrschenden Lebensbedingungen;
+- b) die Feststellung und Bewertung der wesentlichen Gefährdungsursachen, die nachhaltigen Einfluß auf die Entwicklung der Populationen nehmen;
+- c) Vorschläge für Schutz- und Entwicklungsmaßnahmen, für populationslenkende und -verbessernde Maßnahmen sowie zur Flächensicherung und zum Grunderwerb bestehender oder neuzuschaffender Lebensräume gefährdeter Arten einschließlich von Pufferzonen;
+- d) Richtlinien und Hinweise zur Durchführung von Pflege- und Gestaltungsmaßnahmen zum Schutze der Lebensräume der Arten und von Maßnahmen der Überwachung ihrer Populationen sowie
+- e) einen Zeit- und Finanzierungsplan.
+(3) Die Landesregierung hat zur Erhaltung der geschützten Arten und ihrer Lebensräume sowie zur Erhaltung der geschützten natürlichen Lebensräume nach Maßgabe der finanziellen Mittel folgende Maßnahmen durchzuführen:
+- a) die Durchführung umfassender Programme zur Förderung einzelner Arten oder Artengruppen sowie der natürlichen Lebensräume;
+- b) den Abschluß von vertraglichen Vereinbarungen zur Förderung von Artenschutzprojekten (förderungswürdige Projekte);
+- c) die Durchführung bzw. Förderung von Vorhaben zur Bestandsüberwachung und Kontrolle für gefährdete Arten (Monitoring-Projekte) sowie
+- d) sonstige Maßnahmen des Arten- und Lebensraumschutzes.
+(4) Die Mittel für Maßnahmen nach Abs. 3 sind aus dem Landschaftspflegefonds (§ 75) bereitzustellen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12003952","since":"1991-03-01"} -->
@@ -237,26 +293,27 @@ verboten ist.
 - b) bei Bestandaufstockungen zusätzlich eine weitgehende Übereinstimmung mit dem noch vorhandenen Wildbestand (ökologische, ethologische und taxonomische Eigenschaften) erreicht wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014610","since":"1991-03-01"} -->
+<!-- {"label":"§ 18","id":"LBG12006150","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 18**
 **Sonderbestimmungen zum Pflanzen- und Tierartenschutz**
-(1) Die §§ 14 Abs. 1 und 2, 15 und 16 und die auf Grund dieser Bestimmungen erlassenen Verordnungen finden auf Maßnahmen, die mit der Herstellung oder dem Betrieb einer behörlich genehmigten Anlage notwendigerweise verbunden sind, keine Anwendung..
+(1) Die §§ 14 Abs. 1 und 2, 15 a, 16 und 16 a Abs. 1 und die auf Grund dieser Bestimmungen erlassenen Verordnungen finden auf Maßnahmen, die mit der Herstellung, dem Betrieb, der Instandsetzung oder der Wartung einer behördlich genehmigten Anlage notwendigerweise verbunden sind, keine Anwendung, soweit hiebei geschützte Pflanzen oder geschützte Tiere nicht absichtlich beeinträchtigt werden und die nachteilige Wirkung möglichst gering gehalten wird.
 (2) In einer Verordnung gemäß § 14 Abs. 3 hat die Landesregierung Ausnahmen von den Verboten, die der Herstellung oder dem Betrieb einer behördlich genehmigten Anlage wirtschaftlich unzumutbar entgegenstehen, vorzusehen.
-(3) Die Landesregierung kann von den Bestimmungen der §§ 14 bis 16 und den auf Grund dieser Bestimmungen erlassenen Verordnungen im Einzelfall Ausnahmebewilligungen erteilen:
-- a) für wissenschaftliche Zwecke oder Lehrzwecke oder
-- b) aus anderen öffentlichen Interessen (§ 6 Abs. 5), wenn der Nachweis erbracht wird, daß das öffentliche Interesse unter Berücksichtigung der Gründe für die beantragte Maßnahme nur bei Erteilung der Bewilligung gewahrt werden kann.
-(4) § 6 Abs. 6 gilt in jenen Fällen, in denen Bewilligungen im Sinne des Abs. 3 lit. b erteilt werden, sinngemäß.
+(3) Die Landesregierung kann von den Bestimmungen der §§ 14 bis 16 a und den auf Grund dieser Bestimmungen erlassenen Verordnungen im Einzelfall unter der Voraussetzung, daß der Erhaltungszustand der Populationen der betroffenen Art in ihrem natürlichen Verbreitungsgebiet trotz der Ausnahmeregelung günstig bleibt, Ausnahmebewilligungen erteilen:
+- a) zur notwendigen Pflege verletzter Tiere oder
+- b) für wissenschaftliche Zwecke oder Lehrzwecke oder
+- c) aus anderen öffentlichen Interessen (Art. 16 der Richtlinie 92/43/EWG, Art. 9 der Richtlinie 79/409/EWG), wenn der Nachweis erbracht wird, daß das öffentliche Interesse unter Berücksichtigung der Gründe für die beantragte Maßnahme nur bei Erteilung der Bewilligung gewahrt werden kann.
+(4) § 6 Abs. 6 gilt in jenen Fällen, in denen Bewilligungen im Sinne des Abs. 3 lit. c erteilt werden, sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40014611","since":"1991-03-01"} -->
+<!-- {"label":"§ 19","id":"LBG12006151","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 19**
 **Sonderbestimmungen für die Land- und Forstwirtschaft**
-(1) Unbeschadet besonderer Regelungen nach den Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheiden bleiben Maßnahmen im Zusammenhang mit einer zeitgemäßen und nachhaltigen land- und forstwirtschaftlichen Nutzung von Grundstücken im Rahmen eines land- und forstwirtschaftlichen Betriebes mit Ausnahme der Regelung des § 14 Abs. 3 und 4 von den Bestimmungen der §§ 14 bis 16 und den auf Grund dieser Bestimmungen erlassenen Verordnungen grundsätzlich unberührt. Dies gilt auch hinsichtlich der Verwendung und Nutzung aller in der Land- und Forstwirtschaft verwendeten Pflanzen auf Agrar- und Forstflächen.
+(1) Unbeschadet besonderer Regelungen nach den Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheide bleiben Maßnahmen im Zusammenhang mit einer zeitgemäßen und nachhaltigen land- und forstwirtschaftlichen Nutzung von Grundstücken im Rahmen eines land- und forstwirtschaftlichen Betriebes durch die Bestimmungen der §§ 14, 15 a, 16 und 16 a und die auf Grund dieser Bestimmungen erlassenen Verordnungen mit Ausnahme der Regelung des § 14 Abs. 3 grundsätzlich unberührt, soweit hiebei geschützte Pflanzen und geschützte Tiere nicht absichtlich beeinträchtigt werden.
 (2) Als zeitgemäß und nachhaltig gilt eine land- und forstwirtschaftliche Nutzung, wenn die Tätigkeiten in einem land- und forstwirtschaftlichen Betrieb der Hervorbringung oder Gewinnung pflanzlicher Produkte dienen und nach Verfahren organisiert sind, wie sie in einer bestimmten Gegend und zu einer bestimmten Zeit oder auf Grund überlieferter Erfahrungen üblich sind und die auf naturräumliche Voraussetzungen abgestimmte Nutzung in einem funktionierenden System dauerhaft Leistungen gewährleistet, ohne daß die Produktionsgrundlagen erschöpft werden.
-(3) In Verordnungen nach § 14 Abs. 3 und 4 hat die Landesregierung Ausnahmen von den Verboten, die einer zeitgemäßen und nachhaltigen Nutzung von Grundstücken im Rahmen eines land- und forstwirtschaftlichen Betriebes oder der Bodenreform wirtschaftlich unzumutbar entgegenstehen, vorzusehen.
-(4) Im Verfahren nach dem Flurverfassungs-Landesgesetz, LGBl. Nr. 40/1970 in der jeweils geltenden Fassung, darf der Plan der gemeinsamen Anlagen und Maßnahmen nur erlassen werden, wenn die Voraussetzungen für eine Bewilligung dieser Anlagen und Maßnahmen nach den Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen gegeben sind.
+(3) In Verordnungen nach § 14 Abs. 3 hat die Landesregierung Ausnahmen von den Verboten, die einer zeitgemäßen und nachhaltigen Nutzung von Grundstücken im Rahmen eines land- und forstwirtschaftlichen Betriebes oder der Bodenreform wirtschaftlich unzumutbar entgegenstehen, vorzusehen.
+(4) Im Verfahren nach dem Flurverfassungs-Landesgesetz, LGBl. Nr. 40/1970, darf der Plan der gemeinsamen Anlagen und Maßnahmen nur erlassen werden, wenn die Voraussetzungen für eine Bewilligung dieser Anlagen und Maßnahmen nach den Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen gegeben sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12003953","since":"1991-03-01"} -->
@@ -284,22 +341,100 @@ verboten ist.
 können durch Verordnung der Landesregierung zu Naturschutzgebieten erklärt werden. In Naturschutzgebieten sind von der Landesregierung langfristige ökologische Forschungen und Untersuchungen durchzuführen.
 (2) Soweit die Umgebung von Gebieten im Sinne des Abs. 1 für deren Erscheinungsbild und deren Erhaltung oder für die Sicherung des Schutzzweckes wesentliche Bedeutung hat, kann sie in das Schutzgebiet einbezogen werden. Dies gilt auch für räumlich getrennte Gebiete, die als Lebensraum für seltene Pflanzen und Tiere ökologisch zuordbar sind.
 
-## § 22
-<!-- {"label":"§ 22","id":"LBG40014612","since":"1991-03-01"} -->
+## § 21a
+<!-- {"label":"§ 21a","id":"LBG12007442","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
-**§ 22**
+**§ 21a**
 **Schutzbestimmungen**
 (1) In Verordnungen nach § 21 Abs. 1 sind Art und Umfang der Schutzbestimmungen, welche für das jeweilige Naturschutzgebiet gelten, festzulegen.
 (2) Die Schutzbestimmungen sind so zu gestalten, daß jene Umstände, welche für die Erklärung zum Naturschutzgebiet Anlaß geben (§ 21), möglichst umfassend gesichert werden. Hiebei kann die Landesregierung, wenn es zur Erreichung des Schutzzweckes erforderlich ist, jeden menschlichen Eingriff in das Schutzgebiet, einschließlich des Betretens, untersagen. Das Betreten des Schutzgebietes kann auch auf bestimmte Wege beschränkt werden (Wegegebot). Für die zeitgemäße, nachhaltige land- und forstwirtschaftliche Nutzung, die rechtmäßige Ausübung der Jagd und der Fischerei, die notwendige Instandhaltung und Wartung behördlich genehmigter Anlagen sowie für Maßnahmen zur Erhaltung oder Verbesserung des Schutzzweckes sind insoweit Ausnahmebestimmungen vorzusehen, als damit keine nachhaltige Beeinträchtigung des Schutzzweckes verbunden ist.
 (3) Eingriffe in ein Naturschutzgebiet dürfen nur dann bewilligt werden, wenn der Eingriff für wissenschaftliche Zwecke oder zum Zwecke der Ausbildung an wissenschaftlichen Institutionen erforderlich ist.
 
+## § 22
+<!-- {"label":"§ 22","id":"LBG12007443","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22**
+**Gebietsschutz nach den Richtlinien 92/43/EWG und 79/409/EWG**
+(1) Die folgenden Bestimmungen haben zum Ziel, durch Sicherung der biologischen Vielfalt im Burgenland zur Erhaltung der natürlichen Lebensräume und wildlebenden Pflanzen- und Tierarten von gemeinschaftlichem Interesse beizutragen.
+(2) Die getroffenen Maßnahmen zielen darauf ab, nach Maßgabe der finanziellen Mittel einen günstigen Erhaltungszustand der natürlichen Lebensräume und wildlebenden Pflanzen- und Tierarten von gemeinschaftlichem Interesse zu bewahren oder wiederherzustellen.
+(3) Der in Abs. 1 angeführte Zweck soll insbesondere erreicht werden:
+- a) durch Ausweisung von geschützten Lebensräumen (§ 22 a) oder von Europaschutzgebieten (§ 22 b) zur Wiederherstellung oder Wahrung eines günstigen Erhaltungszustandes der natürlichen Lebensräume und der Arten von gemeinschaftlichem Interesse. Europaschutzgebiete sollen in das europäisch ökologische Netz “Natura 2000” eingegliedert werden;
+- b) durch ein allgemeines Schutzsystem für bestimmte Pflanzen- und Tierarten;
+- c) durch Förderung von Landschaftselementen (Uferbereiche, Feldraine etc.);
+- d) durch die Weiterentwicklung der wissenschaftlichen und technischen Erkenntnisse und durch die Förderung der erforderlichen Forschung und wissenschaftlichen Arbeit.
+(4) Die Begriffsbestimmungen des Art. 1 der Richtlinie 92/43/EWG finden auf die Bestimmungen der §§ 22 bis 22 e Anwendung.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"LBG12007444","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22a**
+**Geschützte Lebensräume**
+(1) Die Landesregierung hat die im Anhang I der Richtlinie 92/43/EWG angeführten und im Burgenland gefährdeten, natürlichen Lebensraumtypen nach Maßgabe der finanziellen Mittel zu schützen und einen günstigen Erhaltungszustand zu wahren oder wiederherzustellen.
+(2) Die in Abs. 1 genannten Lebensraumtypen umfassen: Salzwiesen, Salzseen, Salzlacken und ihre Uferzonen (prioritäre Bedeutung), periodisch trockenfallende Fluß-, Altwasser- und Teichufer, Gewässer mit submersen Armleuchteralgenbeständen, natürliche eutrophe Seen und kleine Stillgewässer mit ihren Wasserpflanzen, Fließgewässer der Submontanstufe und der Ebene mit Unterwasservegetation, offene Sandbiotope (Dünen) im pannonischen Tiefland (prioritäre Bedeutung), offene, lückige Vegetation, auf Felskuppen, Felsschutt und Felsbändern, Trespen-Schwingel-Kalktrockenrasen, pannonische Kalktrockenrasen und Trockenrasen auf Silikatuntergrund, geschlossene Borstgrasrasen (prioritäre Bedeutung), Pfeifengraswiesen, feuchte Hochstaudenfluren, magere Flachland-Mähwiesen, kalkreiche Sümpfe mit Schneidried-Röhrichten und Davall-Seggenrieden (prioritäre Bedeutung), kalkreiche Niedermoore (prioritäre Bedeutung), trockene bis frische Kalkfelsen und Kalksteilwände sowie Silikatfelsen mit ihrer Felsspaltenvegetation, nicht touristisch erschlossene Höhlen, Hainsimsen-Buchenwälder, Waldmeister-Buchenwälder, pannonische Eichen-Hainbuchenwälder (prioritäre Bedeutung), Schlucht- und Hangmischwälder (prioritäre Bedeutung), Moorwälder (prioritäre Bedeutung), Restbestände von Erlen-Eschenwäldern an Fließgewässern (prioritäre Bedeutung), Eichen-Ulmen-Eschen-Auwälder.
+(3) Die Landesregierung hat
+- a) Lebensraumtypen des Abs. 1 mit Bescheid zu geschützten Lebensräumen zu erklären. Für die Erklärung zum geschützten
+Lebensraum finden die Bestimmungen der §§ 28, 29 und 34 lit. a sinngemäß Anwendung oder
+- b) den Schutz durch Vereinbarungen oder Förderungen (§ 75) zu gewährleisten.
+(4) Die Landesregierung hat den Erhaltungszustand der natürlichen Lebensräume zu überwachen und zu dokumentieren. Natürliche Lebensräume, die nach der Richtlinie 92/43/EWG von prioritärer Bedeutung sind, sind besonders zu berücksichtigen.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"LBG12007445","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22b**
+**Europaschutzgebiete**
+(1) Gebiete von gemeinschaftlicher Bedeutung, die zur Bewahrung, Entwicklung oder Wiederherstellung eines günstigen Erhaltungszustandes
+- a) der in ihnen vorkommenden natürlichen Lebensraumtypen des Anhanges I oder der Pflanzen- und Tierarten des Anhanges II der Richtlinie 92/43/EWG oder
+- b) der in ihnen vorkommenden Vogelarten des Anhanges I der Richtlinie 79/409/EWG
+geeignet sind, können unter Berücksichtigung der Kriterien des Anhanges III der Richtlinie 92/43/EWG durch Verordnung der Landesregierung zu Europaschutzgebieten erklärt werden. Europaschutzgebiete sollen von gemeinschaftlichem Interesse und Bestandteile des europäischen ökologischen Netzes “Natura 2000” sein.
+(2) Soweit die Umgebung von Gebieten im Sinne des Abs. 1 für deren Erscheinungsbild und deren Erhaltung oder für die Sicherung des Schutzzweckes wesentliche Bedeutung hat, kann sie in das Schutzgebiet einbezogen werden. Dies gilt auch für räumlich getrennte Gebiete, die als Lebensraum für nach Abs. 1 zu schützende Pflanzen und Tiere ökologisch zuordenbar sind.
+(3) Zu Europaschutzgebieten können auch bereits bestehende Naturschutzgebiete, Landschaftsschutzgebiete und geschützte Landschaftsteile erklärt werden, soferne sie die Voraussetzungen des Abs. 1 erfüllen.
+
+## § 22c
+<!-- {"label":"§ 22c","id":"LBG12007446","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22c**
+**Schutzbestimmungen**
+(1) Verordnungen nach § 22 b haben den jeweiligen Schutzgegenstand und Schutzzweck sowie die zur Erreichung des Zweckes notwendigen Gebote und Verbote zu enthalten.
+(2) Maßnahmen, die zu einer Zerstörung oder sonstigen wesentlichen oder nachhaltigen Beeinträchtigung des Schutzgebietes oder seiner Bestandteile führen können, sind jedenfalls zu verbieten.
+(3) Für jedes Gebiet ist ein Entwicklungs- und Pflegeplan zu erstellen.
+
+## § 22d
+<!-- {"label":"§ 22d","id":"LBG12007447","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22d**
+**Ausnahmen**
+(1) Die Landesregierung kann im Einzelfall Ausnahmen von den gemäß § 22 b und § 22 c erlassenen Verboten bewilligen, wenn der Eingriff in ein Europaschutzgebiet das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen nicht wesentlich oder nachhaltig beeinträchtigt.
+(2) Sind die Voraussetzungen des Abs. 1 nicht erfüllt, dürfen Ausnahmen nur zugelassen werden, wenn das öffentliche Interesse an den beantragten Maßnahmen unter dem Gesichtspunkt des Gemeinwohles höher zu bewerten ist als das öffentliche Interesse an der Bewahrung der Natur vor störenden Eingriffen (§ 6 Abs. 5).
+(3) Abweichend von Abs. 1 und 2 dürfen, soweit Beeinträchtigungen prioritärer natürlicher Lebensraumtypen oder prioritärer Arten zu erwarten sind, Ausnahmen nur zugelassen werden, wenn es zum Schutz der menschlichen Gesundheit, aus Gründen der öffentlichen Sicherheit und Ordnung oder aus Gründen des Natur- und Umweltschutzes erforderlich ist. Aus sonstigen überwiegenden Gründen des Gemeinwohles dürfen Ausnahmen nur zugelassen werden, wenn zuvor eine Stellungnahme der Kommission der Europäischen Gemeinschaft eingeholt worden ist. Diese ist bei der Entscheidung zu berücksichtigen.
+(4) Im Falle einer Bewilligung ist der Verursacher verpflichtet, innerhalb einer im Bewilligungsbescheid zu bestimmenden Frist Ausgleichsmaßnahmen zu treffen, um die beeinträchtigten Schutzfunktionen des Gebietes möglichst zu erhalten oder wiederherzustellen.
+(5) Eingriffe außerhalb eines Europaschutzgebietes, die geeignet sind, den Schutzzweck oder die Erhaltungsziele zu gefährden, sind der Landesregierung zeitgerecht zur Kenntnis zu bringen. Diese hat entweder innerhalb einer Frist von sechs Monaten denjenigen, der den Eingriff beabsichtigt, zu verständigen, daß das Ergebnis des Ermittlungsverfahrens keine wesentliche oder nachhaltige Gefährdung des Schutzzweckes oder der Erhaltungsziele ergeben hat, oder eine Entscheidung gemäß Abs. 6 zu treffen.
+(6) Die Landesregierung kann den Eingriff gemäß Abs. 5 untersagen, wenn der Eingriff außerhalb eines Europaschutzgebietes das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen wesentlich oder nachhaltig beeinträchtigt oder eine Ausnahme gemäß den Abs. 2 bis 4 erteilen.
+(7) Auf Maßnahmen, die mit dem Schutz, der Pflege und der Entwicklung des Europaschutzgebietes im Sinne des Entwicklungs- und Pflegeplanes des § 22 c Abs. 3 unmittelbar in Verbindung stehen oder hierfür erforderlich sind, finden Einschränkungen der Verordnungen gemäß § 22 b keine Anwendung.
+
+## § 22e
+<!-- {"label":"§ 22e","id":"LBG12007448","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 22e**
+**Prüfung auf Verträglichkeit**
+Sämtliche Planungen inner- und außerhalb eines Europaschutzgebietes, durch die Grund und Boden in Anspruch genommen oder die räumliche Entwicklung eines Gebietes beeinflußt wird und die sich auf Europaschutzgebiete auswirken können, bedürfen des Einvernehmens mit der Naturschutzbehörde.
+
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40014613","since":"1991-03-01"} -->
+<!-- {"label":"§ 23","id":"LBG12006152","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 23**
 **Landschaftsschutzgebiete**
-(1) Gebiete, die sich durch besondere landschaftliche Schönheit oder Eigenart auszeichnen, die für die Erholung der Bevölkerung oder für den Tourismus besondere Bedeutung haben oder die historisch bedeutsame Landschaftsteile umfassen, können von der Landesregierung durch Verordnung zu Landschaftsschutzgebieten erklärt werden.
-(2) In einer Verordnung nach Abs. 1 ist festzulegen, welche Vorhaben im jeweiligen Landschaftsschutzgebiet einer Bewilligung bedürfen oder anzeigepflichtig sind. Hiebei sind solche Maßnahmen als bewilligungspflichtig festzulegen, die geeignet sind, die besondere landschaftliche Eigenart, den Landschaftscharakter oder die Schönheit, den Erholungswert oder die historische Bedeutung des Gebietes zu beeinträchtigen. Bewilligungen sind von der Landesregierung zu erteilen, wenn eine Beeinträchtigung der mit der Unterschutzstellung verfolgten Ziele nicht zu erwarten ist. § 6 Abs. 1 lit. b und c findet ebenfalls Anwendnung, § 6 Abs. 1 lit. b und c findet ebenfalls Anwendung, § 6 Abs. 5 und 6 gilt sinngemäß. Einer Anzeigepflicht können solche Maßnahmen unterworfen werden, die geiegnet sind, den Zielen der Unterschutzstellung entgegenzuzstehen und für die nach den Bestimmungen dieses Gesetzes Vereinbarungen und Förderungen gewährt werden können (§§ 4 Abs. 3, 75 Abs. 4).
+(1) Gebiete, die sich durch besondere landschaftliche Vielfalt, Eigenart und Schönheit auszeichnen, die für die Erholung der Bevölkerung oder für den Tourismus besondere Bedeutung haben oder die historisch oder archäologisch bedeutsame Landschaftsteile umfassen, können von der Landesregierung durch Verordnung zu Landschaftsschutzgebieten erklärt werden.
+(2) In einer Verordnung nach Abs. 1 sind die Schutzgebietsgrenzen und insbesondere der Schutzgegenstand, der Schutzzweck (Naturhaushalt, Landschaftsbild, Landschaftscharakter und dgl.), bewilligungspflichtige Vorhaben, Verbote sowie Ausnahmeregelungen festzulegen.
+(3) Naturhaushalt ist das Beziehungs- und Wirkungsgefüge zwischen den unbelebten (Licht, Luft, Klima, Relief, Gestein, Boden, Wasser) und belebten (Pflanzen, Tiere, Menschen) Faktoren.
+(4) Landschaftsbild ist die mental verarbeitete Summe aller sinnlichen Empfindungen der realen Landschaftsgestalt von jedem möglichen Blickpunkt zu Land, zu Wasser und aus der Luft.
+(5) Der Landschaftscharakter ist durch wesentliche Struktur- und Gestaltungselemente der Landschaft im Hinblick auf ihre Bedeutung als Gestaltungsfaktoren der Raumbildung, des Landschaftsbildes, des Naturhaushaltes sowie der nachhaltigen Raumnutzung bestimmt.
+(6) Unbeschadet sonstiger Bestimmungen dieses Gesetzes sind in Landschaftsschutzgebieten solche Vorhaben als bewilligungspflichtige festzulegen, die geeignet sind, den jeweils in den Verordnungen bestimmten Schutzgegenstand sowie den Schutzzweck nachteilig zu beeinträchtigen.
+(7) Bewilligungen in Landschaftsschutzgebieten sind von der Landesregierung zu erteilen, wenn
+- a) die in diesem Gesetz für Bewilligungen festgelegten Voraussetzungen gegeben sind und
+- b) der jeweils in der Verordnung festgelegte Schutzgegenstand oder Schutzzweck nicht nachteilig beeinträchtigt wird oder dies nicht zu erwarten ist.
+§ 6 Abs. 5 und 6 findet sinngemäß Anwendung.
+(8) Als Verbote im Sinne des Abs. 2 sind solche Vorhaben festzulegen, die den Schutzgegenstand, den Schutzzweck oder den Naturhaushalt nachteilig beeinträchtigen.
+(9) Für jedes Landschaftsschutzgebiet ist ein Entwicklungs-, Sanierungs- und Pflegekonzept mit einer Zonierung unterschiedlich wertvoller oder durch unterschiedliche Nutzungsansprüche gekennzeichneter Landschaftsteile anzustreben. Eine solche Zonierung soll insbesondere in Landschaftsschutzgebieten oder Teilen derselben, die zum Naturpark (§ 25) erklärt worden sind, durchgeführt werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12003955","since":"1991-03-01"} -->
@@ -317,14 +452,14 @@ können durch Verordnung der Landesregierung zu Naturschutzgebieten erklärt wer
 Landschaftsschutzgebiete oder Teile derselben sowie geschützte Landschaftsteile, die sich in hervorragendem Maße für die Erholung und Vermittlung von Wissen über die Natur oder die historische Bedeutung eines Gebietes eignen und in denen die Voraussetzungen für eine fachliche Information und Betreuung gegeben sind, können durch Verordnung der Landesregierung die Bezeichnung Naturpark erhalten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40014614","since":"1991-03-01"} -->
+<!-- {"label":"§ 26","id":"LBG12006153","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 26**
 **Verfahren und Rechtswirkung**
 (1) Die Landesregierung hat vor der Erlassung von Verordnungen nach §§ 13 Abs. 1, 21, 23, 24, 25 und 38 ein Anhörungsverfahren durchzuführen, in dem den berührten Gemeinden, vor Erlassung von Verordnungen nach den §§ 13 Abs. 1 lit. a, 21, 24 und 38 auch den Grundeigentümern, Gelegenheit zur Abgabe einer Stellungnahme zu geben ist.
 (2) Vor der Erlassung von Verordnungen und nach Durchführung des Verfahrens nach Abs. 1 ist der Entwurf solcher Verordnungen samt einem Übersichtsplan (EDV-Ausfertigung) in den berührten Gemeinden durch vier Wochen zur allgemeinen Einsicht aufzulegen. Die Auflage des Entwurfes ist in den berührten Gemeinden ortsüblich sowie im Landesamtsblatt für das Burgenland zu verlautbaren.
 (3) Vom Zeitpunkt der öffentlichen Kundmachung der Auflage der beabsichtigten Schutzmaßnahmen bis zur Erlassung der Verordnung haben sich die jeweiligen Eigentümer und Verfügungsberechtigten der betroffenen Liegenschaften sowie sonstige Berechtigte jeder Handlung, die die Schutzmaßnahmen beeinträchtigen könnte, zu enthalten. Das Verbot gilt bis zur Erlassung der jeweiligen Verordnung, längstens jedoch sechs Monate vom Zeitpunkt der Auflage der Schutzmaßnahmen.
-(4) Vor Erlassung von Verordnungen nach den §§ 13 Abs. 1 lit. b und c, 14 Abs. 3 und 4, 42 Abs. 3 ist jedenfalls der Burgenländischen Landwirtschaftskammer, der Kammer der gewerblichen Wirtschaft für das Burgenland sowie der Kammer für Arbeiter und Angestellte für das Burgenland Gelegenheit zur Abgabe einer Stellungnahme zu geben.
+(4) Vor Erlassung von Verordnungen nach den §§ 13 Abs. 1 lit. b und c, 14 Abs. 3, 42 Abs. 3 ist jedenfalls der Burgenländischen Landwirtschaftskammer, der Wirtschaftskammer Burgenland sowie der Kammer für Arbeiter und Angestellte für das Burgenland Gelegenheit zur Abgabe einer Stellungnahme zu geben.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG12003957","since":"1991-03-01"} -->
@@ -548,15 +683,15 @@ schwer und nachhaltig beeinträchtigt, ohne daß eine Beseitigung oder Beendigun
 - b) eine Interessenabwägung erfolgt ist und dabei festgestellt wurde, daß das öffentliche Interesse am unbeeinträchtigten Lebensraum höher zu bewerten ist als das Interesse an der ordnungsgemäßen Bewirtschaftung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40014615","since":"1991-03-01"} -->
+<!-- {"label":"§ 48","id":"LBG12006154","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **XI. Abschnitt**
 **Entschädigung, Einlösung und Sicherheitsleistung**
 **§ 48**
 **Entschädigung und Einlösung**
 (1) Wenn keine Vereinbarung mit dem Grundeigentümer getroffen werden kann (§ 4 Abs. 3), ist in nachstehenden Fällen bei einer erheblichen Minderung des Ertrages oder einer nachhaltigen Erschwernis der Wirtschaftsführung oder bei Unzulässigkeit oder wesentlichen Einschränkungen der Bewirtschaftungs- oder Nutzungsmöglichkeiten dem Eigentümer von der Landesregierung auf Antrag eine Entschädigung der hiedurch entstehenden vermögensrechtlichen Nachteile zu leisten:
-- a) bei Erklärung oder im Verfahren zur Erklärung von Gebieten zu geschützten Feuchtgebieten (§ 7 Abs. 3 und 5), zu einer Verbotszone (§ 13 Abs. 1 lit. a), zu Naturschutzgebieten (§§ 21, 55 Abs. 1), von Kleinbiotopen zu Naturdenkmalen (§§ 27 Abs. 1 lit. b, 28 Abs. 1), von Naturhöhlen zu besonders geschützten Naturhöhlen (§§ 38, 55 Abs. 1);
-- b) durch Maßnahmen zum besonderen Pflanzen- und Tierartenschutz (§§ 15 a Abs. 4, 16 Abs. 5);
+- a) bei Erklärung oder im Verfahren zur Erklärung von Gebieten zu geschützten Feuchtgebieten (§ 7 Abs. 3), zu einer Verbotszone (§ 13 Abs. 1 lit. a), zu Naturschutzgebieten (§§ 21, 55 Abs. 1), von Lebensraumtypen zu geschützten Lebensräumen (§ 22 a Abs. 3 lit. a), von Gebieten zu Europaschutzgebieten (§ 22 b), von Kleinbiotopen zu Naturdenkmalen (§§ 27 Abs. 1 lit. b, 28 Abs. 1), von Naturhöhlen zu besonders geschützten Naturhöhlen (§§ 38, 55 Abs. 1);
+- b) durch Maßnahmen zum besonderen Pflanzen- und Tierartenschutz (§§ 15 a Abs. 4, 16 Abs. 7);
 - c) durch Anordnungen zur Pflege geschützter oder beeinträchtigter Gebiete (§§ 46 Abs. 3, 47 Abs. 3 bis 5).
 Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, die sich aus der naturschutzbehördlichen Maßnahme ergeben, zu berücksichtigen.
 (2) Verliert ein Grundstück oder eine Anlage durch Auswirkungen einer Verordnung oder eines Bescheides in den in Abs. 1 lit. a bis c genannten Fällen seine dauernde Nutzbarkeit und ist Abs. 1 nicht anwendbar, so sind sie, wenn eine Vereinbarung nach Abs. 9 nicht zustande kommt, auf Antrag des Grundeigentümers durch Einlösung in das Eigentum des Landes zu übernehmen.
@@ -564,7 +699,7 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (4) Zur Sicherung des Bestandes eines Feuchtgebietes, eines Naturschutzgebietes oder eines Kleinbiotopes als Naturdenkmal oder einer besonders geschützten Naturhöhle kann die Landesregierung erforderlichenfalls die in Betracht kommenden Grundstücke zu Gunsten des Landes einlösen. die Landesregierung hat, wenn eine gütliche Einigung nicht zustande kommt, über die Notwendigkeit der Einlösung und über die Höhe des Einlösungsbetrages mit Bescheid zu entscheiden.
 (5) Bei Einlösung von Grundstücken oder Anlagen richtet sich die Höhe des Einlösungsbetrages nach dem Verkehrswert des Grundstückes oder der Anlage vor Inkrafttreten der Verordnung oder Rechtskraft des Bescheides. Werterhöhende Investitionen, die nachher vorgenommen werden, sind nicht zu berücksichtigen.
 (6) Der Berechtigte kann innerhalb von drei Monaten nach Rechtskraft eines gemäß Abs. 3 oder 4 erlassenen Bescheides bei dem Bezirksgericht, in dessen Sprengel das Grundstück oder die Anlage gelegen ist, die Festsetzung der Höhe der Entschädigung oder das Einlösungsbetrages beantragen. Mit dem Einlangen des Antrages bei Gericht tritt der Bescheid der Landesregierung hinsichtlich der Festsetzung der Entschädigung oder des Einlösungsbetrages außer Kraft. Der Antrag kann nur mit Zustimmung der Landesregierung zurückgezogen werden. In diesem Falle gilt die im Bescheid bestimmte Entschädigung oder der Einlösungsbetrag als vereinbart. Die Stellung eines neuerlichen Antrages an das Gericht ist unzulässig.
-(7) Für das Verfahren findet, soweit in diesem Gesetz nichts anderes bestimmt ist, § 17 Abs. 8 bis 11 Raumplanungsgesetz 1969 in der jeweils geltenden Fassung sinngemäß Anwendung.
+(7) Für das Verfahren findet, soweit in diesem Gesetz nichts anderes bestimmt ist, § 17 Abs. 8 bis 11 Burgenländisches Raumplanungsgesetz sinngemäß Anwendung.
 (8) Soweit keine anderen Mittel herangezogen werden können, sind Entschädigungen oder Einlösungsbeträge aus Mitteln des Landes nach Maßgabe des jeweiligen Voranschlages zu leisten.
 (9) Eine gütliche Einigung kann vom Berechtigten oder vom Grundstückseigentümer spätestens innerhalb von sechs Monaten nach dem Inkrafttreten der Verordnung oder nach Eintritt der Rechtskraft des Bescheides bei der Landesregierung begehrt werden. Kommt eine solche innerhalb von sechs Monaten nicht zustande, ist die Einlösung des Grundstückes oder der Anlage bei Vorliegen der Voraussetzungen innerhalb weiterer sechs Monate vorzunehmen.
 
@@ -577,7 +712,7 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (2) Bar erlegte Sicherheitsleistungen sind zur Deckung der Kosten einer allfälligen Ersatzvornahme im Verwaltungsvollstreckungsverfahren zu verwenden. Fällt der Zweck der Sicherstellung weg, ist die Sicherheitsleistung samt aufgelaufener Zinserträge zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40014711","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
+<!-- {"label":"§ 50","id":"LBG12006155","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **XII. Abschnitt**
 **Verfahren**
@@ -586,10 +721,9 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (1) Die Erteilung von Bewilligungen nach diesem Gesetz ist schriftlich zu beantragen.
 (2) In einem Antrag sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben. Das Eigentum am betroffenen Grundstück ist glaubhaft zu machen. Ist der Antragsteller nicht Grundeigentümer, ist die Zustimmung des Eigentümers zur beantragten Maßnahme schriftlich nachzuweisen, es sei denn, daß auf Grund anderer gesetzlicher Regelungen für die beantragte Maßnahme eine Enteignung oder eine Einräumung von Zwangsrechten möglich ist.
 (3) Dem Antrag sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, insbesondere Pläne, Beschreibungen, Skizzen und dgl. in zweifacher Ausfertigung anzuschließen.
-(4) Die Behörde kann die Vorlage von Unterlagen verlangen, die zur Beurteilung der voraussichtlichen Auswirkungen eines Vorhabens auf die Natur (§ 1) sowie zur Bewertung des öffentlichen Interesses an der beantragten Maßnahme (§§ 6 Abs. 5, 8 Abs. 1 lit. b, 18 Abs. 3 lit. b) erforderlich sind. Aufgabe der Beurteilung der Auswirkungen auf die Natur ist es insbesondere, auf fachlicher Grundlage die Auswirkungen auf Tiere und Pflanzen, auf Biotope und Ökosysteme sowie auf die Landschaft zu identifizieren, zu beschreiben und zu bewerten.
-(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, vorzugehen.
-(6) Widerspricht die bentragte Bewilligung dem Landesraumordnungsplan (§ 2a Raumplanungsgesetz 1969 in der jeweils geltenden Fassung) ist das Ansuchen ohne Durchführung eines Verfahrens abzuweisen.
-(7) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
+(4) Die Behörde kann die Vorlage von Unterlagen verlangen, die zur Beurteilung der voraussichtlichen Auswirkungen eines Vorhabens auf die Natur (§ 1) sowie zur Bewertung des öffentlichen Interesses an der beantragten Maßnahme (§§ 6 Abs. 5, 8 Abs. 1 lit. b, 18 Abs. 3 lit. c) erforderlich sind. Aufgabe der Beurteilung der Auswirkungen auf die Natur ist es insbesondere, auf fachlicher Grundlage die Auswirkungen auf Tiere und Pflanzen, auf Biotope und Ökosysteme sowie auf die Landschaft zu identifizieren, zu beschreiben und zu bewerten.
+(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995, vorzugehen.
+(6) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG40014715","since":"1995-09-05","amended_by":"LGBl. Nr. 54/1995"} -->
@@ -602,11 +736,11 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40014712","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
+<!-- {"label":"§ 52","id":"LBG12006156","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 52**
 **Parteien**
-In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutze der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51). Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
+In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995). Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG12003979","since":"1991-03-01"} -->
@@ -628,25 +762,25 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Berufung kommt keine aufschiebende Wirkung zu.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40014713","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
+<!-- {"label":"§ 55","id":"LBG12006157","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 55**
 **Gefahr im Verzug und Wiederherstellung**
-(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, Unterlassung von schädigenden Eingriffen gegenüber dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
+(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995, Unterlassung von schädigenden Eingriffen gegenüber dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
 (2) Wurden Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung, abweichend von der Bewilligung oder entgegen einer Verfügung nach Abs. 1 ausgeführt oder ist eine Bewilligung nach § 53 Abs. 1 lit. c erloschen, ist die Wiederherstellung des rechtmäßigen Zustandes von der Behörde binnen angemessener festzusetzender Frist aufzutragen. ist die Wiederherstellung des rechtmäßigen Zustandes nicht möglich oder zweckmäßig oder würde dies den Zielsetzungen dieses Gesetzes widersprechen, können entsprechende Maßnahmen zur Herbeiführung eines den Interessen des Schutzes und der Pflege der Natur und Landschaft möglichst weitgehend Rechnung tragenden Zustandes vorgeschrieben werden.
-(3) Die Wiederherstellung oder sonstige nach Abs. 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen abweichend von einer Bewilligung ausgeführt werden, dem Antragsteller oder dessen Rechtsnachfolger; im übrigen demjenigen, der die Maßnahmen veranlaßt oder gesetzt hat.
+(3) Die Wiederherstellung oder sonstige nach Abs. 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen abweichend von einer Bewilligung ausgeführt werden, dem Antragsteller oder dessen Rechtsnachfolger; im übrigen demjenigen, der die Maßnahmen veranlaßt oder gesetzt hat. Der Grundeigentümer hat die Durchführung der Maßnahmen zu dulden.
 (4) In Widerspruch zu § 11 errichtete, aufgestellte oder angebrachte Gegenstände, sind von der Gemeinde sofort zu entfernen. Die Gemeinde hat den Eigentümer des entfernten Gegenstandes oder den sonst darüber Verfügungsberechtigten unverzüglich mit Bescheid aufzufordern, diesen zu übernehmen, soferne es sich nicht um Plakate und ähnliche Gegenstände mit geringem Sachwert handelt.
 (5) Die Kosten der Entfernung und Aufbewahrung eines Gegenstandes im Sinne des Abs. 4 sind vom Eigentümer oder Verfügungsberechtigten der Gemeinde zu ersetzen. Eine Nichtübernahme eines entfernten Gegenstandes durch den Eigentümer oder Verfügungsberechtigten binnen drei Monaten nach Aufforderung bewirkt dessen Verfall zugunsten der Gemeinde. Für Schäden, die bei der Entfernung an diesen Gegenständen unvermeidbar eintreten, besteht kein Anspruch auf Entschädigung.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40014619","since":"1991-03-01"} -->
+<!-- {"label":"§ 56","id":"LBG12006158","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **XIII. Abschnitt**
 **Organisation**
 **§ 56**
 **Behörden**
 (1) Soweit im vorliegenden Gesetz oder in den auf Grund dieses Gesetzes erlassenen Verordnungen nicht anderes bestimmt ist, ist die Bezirksverwaltungsbehörde in erster Instanz für die Besorgung der Angelegenheiten dieses Gesetzes zuständig. Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
-(2) In besonders geschützten Gebieten (§ 7 Abs. 2, V. Abschnitt, § 27 Abs. 1 lit. b, IX. Abschnitt) ist jedenfalls die Zuständigkeit der Landesregierung gegeben.
+(2) In besonders geschützten Gebieten (§ 7 Abs. 3, V. Abschnitt, § 27 Abs. 1 lit. b, IX. Abschnitt) ist jedenfalls die Zuständigkeit der Landesregierung gegeben.
 (3) Bedarf ein Projekt nach diesem Gesetz sowohl einer Bewilligung durch die Bezirksverwaltungsbehörde als auch der Landesregierung, ist die Landesregierung zur Entscheidung nach diesem Gesetz über das gesamte Projekt zuständig.
 
 ## § 57
@@ -685,11 +819,11 @@ Das Nähere über die Geschäftsordnung des Naturschutzbeirates, insbesondere ü
 (2) Als Konsulenten dürfen nur Naturschutzorgane (§ 61) bestellt werden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40014620","since":"1991-03-01"} -->
+<!-- {"label":"§ 61","id":"LBG12006159","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 61**
 **Naturschutzorgane**
-(1) Zur Mitwirkung an der Vollziehung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sind Naturschutzorgane zu bestellen. Diese gelten als öffentliche Wachen (§ 74 Z 4 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974 in der Fassung BGBl. Nr. 605/1987), wenn sie in Ausübung ihres Dienstes handeln und das vorgeschriebene Dienstabzeichen tragen.
+(1) Zur Mitwirkung an der Vollziehung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sind Naturschutzorgane zu bestellen. Diese gelten als öffentliche Wachen (§ 74 Z 4 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 622/1994), wenn sie in Ausübung ihres Dienstes handeln und das vorgeschriebene Dienstabzeichen tragen.
 (2) Die Landesregierung hat Sorge zu tragen, daß zur Erfüllung der Aufgaben nach Abs. 1 eine entsprechende Anzahl von Naturschutzorganen, im Bereich einer jeden Bezirkshauptmannschaft zumindest ein Naturschutzorgan, hauptamtlich zur Verfügung steht.
 
 ## § 62
@@ -705,7 +839,7 @@ Die Voraussetzungen zur Bestellung als Naturschutzorgan sind:
 die einschlägigen Bestimmungen des Naturschutzes, der Jagd und Fischerei und des Forstwesens sowie über Pflanzen und Tiere nach Maßgabe naturschutzrechtlicher Bestimmungen unter Einbeziehung gesamtökologischer Zusammenhänge.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40014621","since":"1991-03-01"} -->
+<!-- {"label":"§ 63","id":"LBG12006160","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 63**
 **Prüfung**
@@ -714,7 +848,7 @@ die einschlägigen Bestimmungen des Naturschutzes, der Jagd und Fischerei und de
 - a) Dem Abteilungsvorstand der mit Naturschutz betrauten Abteilung des Amtes der Landesregierung als Vorsitzenden;
 - b) einem vom Vorsitzenden namhaft gemachten rechtskundigen Beamten aus der mit Angelegenheiten des Naturschutzes befaßten Abteilung beim Amt der Landesregierung als Stellvertreter;
 - c) zwei Sachverständigen der mit fachlichen Angelegenheiten des Naturschutzes beim Amte der Landesregierung betrauten Abteilung;
-- d) je einem Vertreter des Österreichischen Naturschutzbundes, Landesgruppe Burgenland sowie einem Vertreter aus dem Kreis der Naturschutzorgane gemäß § 66.
+- d) je einem Vertreter des Österreichischen Naturschutzbundes, Landesgruppe Burgenland sowie einem Vertreter aus dem Kreis der Naturschutzorgane gemäß § 61.
 (3) Der Vorsitzende (Stellvertreter) hat gegebenenfalls die Mitglieder zur Prüfung einzuberufen. Die Entscheidungen der Prüfungskommission werden mit einfacher Mehrheit getroffen, bei Stimmengleichheit entscheidet der Vorsitzende.
 (4) Mit dem Nachweis über die Ablegung der Prüfung entsteht kein Anspruch auf Bestellung als Naturschutzorgan.
 
@@ -784,41 +918,41 @@ Alle mit Agenden des Naturschutzes befaßten Personen (§§ 4 Abs. 1, 56, 60, 61
 (3) Jedermann ist verpflichtet, den im Abs. 1 genannten Organen auf deren Verlangen Auskünfte im Rahmen amtlicher Erhebungen in Vollziehung dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen zu erteilen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40014656","since":"1991-03-01"} -->
+<!-- {"label":"§ 72","id":"LBG12006161","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 72**
 **Beratung und Information**
 (1) Alle mit Agenden des Naturschutzes befaßten Personen (§§ 4 Abs. 1, 56, 60, 61, 69) sind im Rahmen ihres Wirkungsbereiches verpflichtet, in geeigneter Weise über rechtliche und fachliche Angelegenheiten des Naturschutzes zu informieren und zu beraten.
-(2) Jedermann ist berechtigt, sofern nicht Rechtsvorschriften dagegen stehen, ein Gutachten über die Beurteilung der Auswirkungen auf die Natur im Sinne des § 50 Abs. 4 gegen Ersatz der Entstehungskosten zu erwerben. Ebenso ist jedermann Auskunft über die Bewertung des öffentlichen Interesses an einer Maßnahme unter dem Gesichtspunkt des Gemeinwohles zu geben, soferne diese die Grundlage für eine Bewilligung nach den §§ 6 Abs. 5, 8 Abs. 1 lit. b und 18 Abs. 3 lit. b ist.
+(2) Jedermann ist berechtigt, sofern nicht Rechtsvorschriften dagegen stehen, ein Gutachten über die Beurteilung der Auswirkungen auf die Natur im Sinne des § 50 Abs. 4 gegen Ersatz der Entstehungskosten zu erwerben. Ebenso ist jedermann Auskunft über die Bewertung des öffentlichen Interesses an einer Maßnahme unter dem Gesichtspunkt des Gemeinwohles zu geben, soferne diese die Grundlage für eine Bewilligung nach den §§ 6 Abs. 5, 8 Abs. 1 lit. b und 18 Abs. 3 lit. c ist.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40014657","since":"1991-03-01"} -->
+<!-- {"label":"§ 73","id":"LBG12006162","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 73**
 **Kennzeichnung**
-(1) Die Landesregierung kann entsprechende Hinweistafeln für die Kennzeichnung von Feuchtgebieten, Verbotszonen am Neusiedler See, Naturschutzgebieten, Landschaftsschutzgebieten, geschützten Landschaftsteilen, Naturparks, Naturdenkmalen, besonders geschützten Naturhöhlen und Nationalparks an geeigneten Stellen, insbesondere an öffentlichen Zugängen, errichten.
+(1) Die Landesregierung kann entsprechende Hinweistafeln für die Kennzeichnung von Feuchtgebieten, Verbotszonen am Neusiedler See, Naturschutzgebieten, Landschaftsschutzgebieten, geschützten Landschaftsteilen, Naturparks, Naturdenkmalen, besonders geschützten Naturhöhlen, Nationalparks sowie geschützten Gebieten gemäß den §§ 22 a und 22 b an geeigneten Stellen, insbesondere an öffentlichen Zugängen, errichten.
 (2) Die Hinweistafeln im Sinne des Abs. 1 können die Bezeichnung des geschützten Objektes und eine Darstellung des Burgenländischen Landeswappens enthalten. Weiters können auf diesen Tafeln auch nähere Hinweise auf die Schutzbestimmungen gegeben werden. Nähere Bestimmungen über das Aussehen von Hinweistafeln kann die Landesregierung durch Verordnung verfügen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40014658","since":"1991-03-01"} -->
+<!-- {"label":"§ 74","id":"LBG12006163","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 74**
 **Verbot der Verwendung von Bezeichnungen**
-Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet, Landschaftsschutzgebiet, Geschützter Landschaftsteil, Nationalpark, Naturpark, Naturdenkmal, Geschützte Naturhöhle für Gebiete oder Naturgebilde, die nicht auf Grund dieses Gesetzes zu solchen erklärt wurden, ist verboten.
+Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet, geschützte Lebensräume, Europaschutzgebiete, Landschaftsschutzgebiet, Geschützter Landschaftsteil, Nationalpark, Naturpark, Naturdenkmal, Geschützte Naturhöhle für Gebiete oder Naturgebilde, die nicht auf Grund dieses Gesetzes zu solchen erklärt wurden, ist verboten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40014659","since":"1991-03-01"} -->
+<!-- {"label":"§ 75","id":"LBG12006164","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 75**
 **Landschaftspflegefonds**
-(1) Zur Förderung von Maßnahmen zur Erreichung der Ziele dieses Gesetzes wird ein Landschaftspflegefonds eingerichtet.
+(1) Zur Förderung von Maßnahmen zur Erreichung der Ziele dieses Gesetzes sowie zur Förderung von Maßnahmen im Bereich des Umweltschutzes wird ein Landschaftspflegefonds eingerichtet.
 (2) Dem Fonds sind zuzuleiten:
 - a) Mittel des Landes,
 - b) allfällige Zuschüsse anderer Gebietskörperschaften,
 - c) Rückflüsse von allfälligen Darlehen des Fonds,
 - d) eine allfällige zweckgewidmete Landesabgabe,
 - e) sonstige Zuwendungen.
-(3) Die Mittel des Fonds sind durch ein von der Landesregierung zu bestellendes Kuratorium zu verwalten. Über Stand und Gebarung des Fonds ist der Landesregierung und dem Landtag jährlich zu berichten. Das Kuratorium setzt sich aus dem für Naturschutz zuständigen Mitglied der Landesregierung als Vorsitzenden, einem weiteren Mitglied der Landesregierung, je einem Vertreter der Landwirtschaftskammer, der Kammer der gewerblichen Wirtschaft für das Burgenland sowie der Kammer für Arbeiter und Angestellte für das Burgenland zusammen. Dem Kuratorium können Experten und weitere an der Landschaftspflege interessierte Personen, Organisationen und Institutionen beratend beigezogen werden. Die Geschäfte des Fonds sind in der für Naturschutz zuständigen Abteilung des Amtes der Landesregierung zu besorgen. Das Kuratorium hat in der konstituierenden Sitzung einstimmig eine Geschäftsordnung zu beschließen, in der insbesondere auf Maßnahmen bei Gefahr im Verzug Bedacht zu nehmen ist.
+(3) Die Mittel des Fonds sind durch ein von der Landesregierung zu bestellendes Kuratorium zu verwalten. Über Stand und Gebarung des Fonds ist der Landesregierung und dem Landtag jährlich zu berichten. Das Kuratorium setzt sich aus dem für Naturschutz zuständigen Mitglied der Landesregierung als Vorsitzenden, aus den für Finanzen, Raumplanung und Agrarwesen zuständigen Mitgliedern der Landesregierung, je einem Vertreter der Landwirtschaftskammer, der Wirtschaftskammer Burgenland sowie der Kammer für Arbeiter und Angestellte für das Burgenland zusammen. Dem Kuratorium können Experten und weitere an der Erreichung der Ziele dieses Gesetzes interessierte Personen, Organisationen und Institutionen beratend beigezogen werden. Die Mitglieder des Kuratoriums sind für die Dauer einer Gesetzgebungsperiode des Landtages zu bestellen. Sie bleiben jedoch jeweils bis zur Neubestellung der Mitglieder im Amt. Durch Ausscheiden freigewordene Stellen sind neu zu besetzen. Die Geschäfte des Fonds sind in der für Naturschutz zuständigen Abteilung des Amtes der Landesregierung zu besorgen. Das Nähere, insbesondere betreffend die Einberufung und die Beschlußfassung sowie die Vorgangsweise für Maßnahmen bei Gefahr im Verzug ist jeweils durch eine einstimmig zu beschließende Geschäftsordnung des Kuratoriums zu regeln.
 (4) Die Gewährung von Förderungen ist an Bedingungen und Auflagen zu knüpfen, die zur Gewährleistung der widmungsgemäßen Verwendung der Förderung notwendig sind und sicherstellen, daß Geldmittel nur in dem zur Erreichung des angestrebten Erfolges notwendigen Umfang eingesetzt werden.
 (5) Der Förderungswerber (Förderungsempfänger) ist zu verpflichten, Organen des Landes die Überprüfung der Notwendigkeit und Verwendung der Förderungen durch Einsicht in die diesbezüglichen Unterlagen sowie durch örtliche Erhebungen zu gestatten, ihnen die erforderlichen Auskünfte zu erteilen und über die Durchführung der Maßnahmen innerhalb einer festzusetzenden Frist zu berichten. Der Förderungswerber ist überdies zu verpflichten, alle Ereignisse, welche die Durchführung der geförderten Maßnahmen verzögern oder unmöglich machen oder dessen Abänderung erfordern, unverzüglich dem Kuratorium anzuzeigen.
 (6) Vor Gewährung einer Förderung ist vorbehaltlich gesetzlicher Rückforderungsansprüche auszubedingen, daß der gewährte Förderungsbetrag rückzuerstatten ist, wenn
@@ -830,6 +964,41 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (7) Über die näheren Bedingungen der Möglichkeit der Gewährung von Förderungen sind vom Kuratorium Richtlinien zu erlassen.
 (8) Dem Landschaftspflegefonds können durch Gesetz weitere, die Erhaltung, Verbesserung oder Wiederherstellung der Lebensbedingungen für Menschen, Tiere und Pflanzen betreffende über dieses Gesetz hinausgehende Maßnahmen zur Förderung zugewiesen werden.
 
+## § 75a
+<!-- {"label":"§ 75a","id":"LBG12007449","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 75a**
+**Landschaftsschutzabgabe**
+(1) Zur Förderung von Maßnahmen zur Erreichung der Ziele im Sinne der Abs. 3 und 4 ist eine Landschaftsschutzabgabe zu erheben.
+(2) Die Landschaftsschutzabgabe fällt zu 50 v.H. dem Land Burgenland und zu 50 v.H. der jeweiligen Gemeinde, in deren Gebiet der Bodenabbau erfolgt, zu.
+(3) Die Landschaftsschutzabgabe ist eine Abgabe im Sinne des § 75 Abs. 2 lit. d und ist für Angelegenheiten des Natur- und Landschaftsschutzes sowie der Landschafts- und Ortsbildpflege, zur Verbesserung der ökologischen Infrastruktur, die Umweltbildung und Umwelterziehung sowie sonstige Maßnahmen im Bereich des Umweltschutzes zu verwenden.
+(4) Die der Gemeinde zufallenden Mittel sind für Angelegenheiten des Natur- und Landschaftsschutzes sowie der Landschafts- und Ortsbildpflege, zur Verbesserung der ökologischen Infrastruktur, für naturnahe Erholungsformen in der Gemeinde, die Umweltbildung oder die Umwelterziehung zu verwenden.
+
+## § 75b
+<!-- {"label":"§ 75b","id":"LBG12007450","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 75b**
+**Abgabenschuldner, Ausmaß**
+(1) Zur Entrichtung der Landschaftsschutzabgabe nach Maßgabe des Abs. 2 ist der Betreiber einer Kies-, Sand-, Schotter-, Stein- oder Lehmabbauanlage verpflichtet, der nach Inkrafttreten dieses Gesetzes solche Bodenbestandteile abbaut.
+(2) Die Landschaftsschutzabgabe beträgt S 3,-- pro Tonne des abgebauten Materials.
+(3) Die Landesregierung kann den in Abs. 2 genannten Abgabensatz jeweils bis April eines Jahres durch Verordnung neu festsetzen, wenn sich der im Burgenland allgemein verwendete Baukostenindex seit der letzten Festsetzung um mindestens 10 v.H. geändert hat. Bei der Festsetzung der neuen Abgabensätze ist jeweils von den im Abs. 2 genannten Beträgen auszugehen; diese sind um jenen Hundertsatz zu ändern, um den sich der genannte Baukostenindex seit dem 1. Jänner 1995 geändert hat.
+
+## § 75c
+<!-- {"label":"§ 75c","id":"LBG12007451","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 75c**
+**Anzeigepflicht, Fälligkeit der Abgabe**
+(1) Die Abgabepflichtigen haben den Beginn und das Ende des Bodenabbaues binnen einer Woche der Gemeinde, in der das Grundstück gelegen ist, und der Landesregierung anzuzeigen.
+(2) Die Abgabepflichtigen haben die in einem Kalendermonat entstandene und von ihnen selbst auf Grund geeigneter Unterlagen ermittelte Abgabenschuld jeweils bis zum 15. des übernächsten Monats bei der Gemeinde anzumelden und die Abgabe bis zum selben Termin an die Gemeinde zu entrichten.
+
+## § 75d
+<!-- {"label":"§ 75d","id":"LBG12007452","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 75d**
+**Einhebung**
+(1) Die Vorschreibung, Einhebung und zwangsweise Einbringung der Landschaftsschutzabgabe obliegt den Gemeinden als Angelegenheit des übertragenen Wirkungsbereiches.
+(2) Die Gemeinden sind verpflichtet, die eingehobenen Abgaben mit dem Amt der Burgenländischen Landesregierung halbjährlich abzurechnen.
+
 ## § 76
 <!-- {"label":"§ 76","id":"LBG12003994","since":"1991-03-01"} -->
 
@@ -840,6 +1009,22 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (1) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Gesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (2) Die Forst-, Jagd-, Fischerei- und Feldschutzorgane sowie die Organe der Gewässeraufsicht haben Übertretungen der Bestimmungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen, die sie im Rahmen ihres Wirkungsbereiches wahrnehmen, der zuständigen Behörde anzuzeigen und die nach diesem Gesetz zuständigen Behörden und Organe über deren Ersuchen im Rahmen ihres gesetzmäßigen Wirkungsbereiches zu unterstützen.
 
+## § 76a
+<!-- {"label":"§ 76a","id":"LBG12007453","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 76a**
+**Berichtspflicht**
+(1) Die Landesregierung hat alle sechs Jahre einen Bericht über die Durchführung der im Rahmen der Richtlinie 92/43/EWG durchgeführten Maßnahmen zu erstellen. Dieser Bericht hat insbesondere Informationen über die in § 16 a Abs. 1 und 2 genannten Maßnahmen sowie die Bewertung der Auswirkungen dieser Maßnahmen auf den Erhaltungszustand der Lebensraumtypen des Anhanges I und der Arten des Anhanges II sowie die wichtigsten Ergebnisse der Überwachung gemäß § 16 c zu enthalten. Dieser Bericht, dessen Form mit dem vom Ausschuß (Art. 20 der Richtlinie 92/43/EWG) aufgestellten Modell übereinzustimmen hat, ist der Kommission der Europäischen Gemeinschaften zu übermitteln und der Öffentlichkeit zugänglich zu machen.
+(2) Die Landesregierung hat der Kommission der Europäischen Gemeinschaften alle drei Jahre einen Bericht über die Anwendung der auf Grund der Richtlinie 79/409/EWG erlassenen Vorschriften sowie jährlich einen Bericht über Ausnahmebewilligungen gemäß § 18 Abs. 3 lit. c (Art. 9 der Richtlinie 79/409/EWG) zu übermitteln.
+(3) Die Landesregierung hat der Kommission der Europäischen Gemeinschaften alle zwei Jahre einen mit dem vom Ausschuß (Abs. 1) festgelegten Modell übereinstimmenden Bericht über die nach § 18 Abs. 3 lit. c (Art. 16 der Richtlinie 92/43/EWG) erteilten Ausnahmebewilligungen vorzulegen.
+(4) In den Berichten über Ausnahmebewilligungen (Abs. 2 und 3) ist folgendes anzugeben:
+- a) die Arten, für die die Ausnahmeregelung gilt, und der Grund der Ausnahme, einschließlich der Art der Risiken sowie gegebenenfalls der verworfenen Alternativlösungen und die verwendeten wissenschaftlichen Daten;
+- b) die für Fang oder Tötung von Tieren zugelassenen Mittel, Einrichtungen oder Methoden und die Gründe für ihren Gebrauch;
+- c) die zeitlichen und örtlichen Umstände der Ausnahmegenehmigungen;
+- d) die Behörde, die befugt ist, zu erklären, daß die erforderlichen
+Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und die beschließen kann, welche Mittel, Einrichtungen oder Methoden innerhalb welcher Grenzen und von welchen Stellen verwendet werden dürfen sowie welche Personen mit der Durchführung betraut werden;
+- e) die angewandten Kontrollmaßnahmen und die erzielten Ergebnisse.
+
 ## § 77
 <!-- {"label":"§ 77","id":"LBG12003995","since":"1991-03-01"} -->
 
@@ -848,17 +1033,17 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und des Vorschlagsrechtes (§ 60 Abs. 1) sowie die Aufgaben nach § 55 Abs. 4 und § 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40014660","since":"1991-03-01"} -->
+<!-- {"label":"§ 78","id":"LBG12006165","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 78**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu S 50.000,-, im Falle wiederholter und schwerwiegender Übertretungen mit einer Geldstrafe bis zu S 100.000,-, zu bestrafen, wer
-- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden der §§ 5, 7 2, 9, 11, 12 Abs. 1, 13 Abs. 2, 14 Abs. 1, 2 und 4, 15 Abs. 2, 16 Abs. 2 und 3, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
-- b) den auf Grund der §§ 13 Abs. 1, 14 Abs. 3 und 4, 15 Abs. 1, 16 Abs. 1, 21, 22, 23, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden oder
-- c) den auf Grund der §§ 15 Abs. 4 und 16 Abs. 5 erlassenen Bescheiden zuwiderhandelt oder wer
-- d) in einem Landschaftsschutzgebiet entgegen den Bestimmungen des Naturschutzgesetzes 1961 in der geltenden Fassung und den auf Grund des Gesetzes erlassenen Verordnungen ein Gebäude (§ 2 Abs. 2 der Bgld. Bauordnung) errichtet hat und dieses nach Inkrafttreten dieses Gesetzes benützt oder zur Benützung zur Verfügung stellt.
+- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden der §§ 5, 7 Abs. 2, 9, 11, 12 Abs. 1, 13 Abs. 2, 14 Abs. 1 und 2, 15 a Abs. 2 und 5, 16 Abs. 2, 3, 4 und 5, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 22 a Abs. 3 lit. a, 22 d Abs. 4, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
+- b) den auf Grund der §§ 13 Abs. 1, 14 Abs. 3, 15 a Abs. 1, 16 Abs. 1, 16 a Abs. 3, 21, 21 a, 22 b Abs. 1, 22 c Abs. 1, 23 Abs. 1 und 2, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden oder
+- c) den auf Grund der §§ 15 a Abs. 4 und 16 Abs. 7 erlassenen Bescheiden zuwiderhandelt oder wer
+- d) in einem Landschaftsschutzgebiet entgegen den Bestimmungen des Naturschutzgesetzes 1961 und den auf Grund des Gesetzes erlassenen Verordnungen ein Gebäude (§ 2 Abs. 2 der Bgld. Bauordnung) errichtet hat und dieses nach Inkrafttreten dieses Gesetzes benützt oder zur Benützung zur Verfügung stellt.
 (2) Der Versuch ist strafbar.
-(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung BGBl. Nr. 605/1987, der Gefahr einer Verfolgung auszusetzen.
+(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 622/1944, der Gefahr einer Verfolgung auszusetzen.
 (4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung.
 (5) Mit einem Straferkenntnis kann auf den Verfall der zur Begehung der Übertretung bestimmten Werkzeuge, Geräte oder Waffen sowie der entgegen den Vorschriften dieses Gesetzes gewonnenen Gegenstände und Tiere erkannt werden. Als verfallen erklärte lebende Tiere sind sogleich in geeigneter Weise in Freiheit zu setzen oder, wenn sie hiedurch dem Zugrundegehen preisgegeben wären, Tiergärten, Tierschutzvereinen oder tierfreundlichen Personen zu übergeben. Ist dies unmöglich, sind sie schmerzlos zu töten.
 (6) In einem Straferkenntnis kann neben einer Geldstrafe auch der Entzug von Bewilligungen nach diesem Gesetz ausgesprochen werden, wenn diese die Begehung der Verwaltungsübertretung erleichtert haben oder künftiger Mißbrauch der Bewilligung zu erwarten ist.
@@ -869,6 +1054,13 @@ Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und des 
 **§ 79**
 **Mitwirkung der Naturschutzbehörde**
 Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften die in diesem Gesetz geregelten Interessen des Natur- und Landschaftsschutzes berührt, ist der Naturschutzbehörde vor der Entscheidung Gelegenheit zur Stellungnahme zu geben.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"LBG12007454","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
+
+**§ 79a**
+**Verweis auf landesgesetzliche Vorschriften**
+Soweit in diesem Gesetz auf landesgesetzliche Vorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
 <!-- {"label":"§ 80","id":"LBG12003997","since":"1991-03-01"} -->
@@ -882,23 +1074,23 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem der Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40020828","since":"1991-03-01"} -->
+<!-- {"label":"§ 81","id":"LBG12006166","since":"1996-07-03","amended_by":"LGBl. Nr. 66/1996"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
 (1) Naturgebilde, welche zum Zeitpunkt des Inkrafttretens dieses Gesetzes auf Grund der Bestimmungen des Naturschutzgesetzes 1961 zu Naturdenkmalen erklärt sind, gelten als Naturdenkmale im Sinne des Gesetzes. Dies gilt auch für Naturhöhlen nach den Bestimmungen des Naturhöhlengesetzes, BGBl. Nr. 169/1928.
-(2) Verordnungen der Landesregierung auf Grund der §§ 9, 15, 19, 19a, 19b und 24 Abs. 3 des Naturschutzgesetzes 1961 in der geltenden Fassung gelten bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes, mit denen diese Verordnungen aufgehoben werden, mit den sich aus Abs. 3 bis 6 ergebenen Änderungen als landesgesetzliche Regelung weiter.
-(3) Die Bestimmungen des § 29a Abs. 1 und 2 Naturschutzgesetz 1961 in der geltenden Fassung treten außer Kraft und werden durch § 55 Abs. 2 und 3 dieses Gesetzes ersetzt. Regelungen gemäß § 29a Abs. 3 des Naturschutzgesetzes 1961 in der geltenden Fassung treten nach Maßgabe des Abs. 9 außer Kraft; bisherige Bestimmungen über Bewilligungen und Ausnahmebewilligungen werden durch solche dieses Gesetzes ersetzt.
+(2) Verordnungen der Landesregierung auf Grund der §§ 9, 15, 19, 19a, 19b und 24 Abs. 3 des Naturschutzgesetzes 1961 gelten bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes, mit denen diese Verordnungen aufgehoben werden, mit den sich aus Abs. 3 bis 6 ergebenen Änderungen als landesgesetzliche Regelung weiter, soferne in diesem Gesetz nicht gesonderte Reglungen getroffen worden sind oder diese Verordnungen nicht den Bestimmungen dieses Gesetzes widersprechen.
+(3) Die Bestimmungen des § 29a Abs. 1 und 2 Naturschutzgesetz 1961 treten außer Kraft und werden durch § 55 Abs. 2 und 3 dieses Gesetzes ersetzt. Regelungen gemäß § 29a Abs. 3 des Naturschutzgesetzes 1961 in der geltenden Fassung treten nach Maßgabe des Abs. 9 außer Kraft; bisherige Bestimmungen über Bewilligungen und Ausnahmebewilligungen werden durch solche dieses Gesetzes ersetzt.
 (4) Die Voll- oder Teilnaturschutzgebiete erhalten die Bezeichnung Naturschutzgebiete. In diesen sind Bewilligungen und Ausnahmebewilligungen nur nach Maßgabe des § 22 Abs. 3, in geschützten Landschaftsteilen nach Maßgabe des § 24 Abs. 2 zu erteilen. In geschützten Landschaftsteilen gelten bisherige Verbote als bewilligungspflichtige Maßnahmen (§ 24 Abs. 2).
-(5) In Landschaftsschutzgebieten sind Bewilligungen grundsätzlich nach Maßgabe des § 23 Abs. 2 zu erteilen. Bisherige Verbote gelten als bewilligungspflichtige Maßnahmen (§ 23 Abs. 2). § 5 findet jedenfalls Anwendung, ebenso § 9 für sämtliche Bauvorhaben aller Art; die in den Verordnungen geregelten Zuständigkeiten bleiben mit der Einschränkung, daß Vorhaben in Wohn-, Dorf-, Geschäfts- und gemischten Baugebieten (§ 14 Abs. 3 lit. a, b, c, e Raumplanungsgesetz 1969 in der geltenden Fassung) keiner naturschutzbehördlichen Bewilligung bedürfen, unberührt.
-(6) In Teilnatur- und Landschaftsschutzgebieten gelten Verbote mit Ausnahme von Sinschränkungen der Jagd als bewilligungspflichtige Maßnahmen. Neben den Voraussetzungen für Bewilligungen in Landschaftsschutzgebieten (Abs. 5) dürfen Bewilligungen nur erteilt werden, wenn in dem von besonderen Naturschutzinteressen berührten Gebiet des Teilnatur- und Landschaftsschutzgebietes eine nachhaltige Beeinträchtigung des Schutzzweckes ausgeschlossen werden kann.
-(7) § 51 findet auch auf rechtskräftige Bescheide nach dem Naturschutzgesetz 1961, LGBl. Nr. 28/1961, in der geltenden Fassung und den auf Grund des Gesetzes erlassenen Verordnungen Anwendung.
+(5) In Landschaftsschutzgebieten (§ 23) sind auf Flächen, auf denen gemäß § 5 eine Bewilligung erforderlich ist, und auf Verkehrsflächen gemäß § 15 Burgenländisches Raumplanungsgesetz Bewilligungen grundsätzlich nach Maßgabe des § 23 Abs. 7 zu erteilen.
+(6) In Teilnatur- und Landschaftsschutzgebieten dürfen neben den Voraussetzungen für Bewilligungen in Landschaftsschutzgebieten (Abs. 5) Bewilligungen nur erteilt werden, wenn in dem von besonderen Naturschutzinteressen berührten Gebiet des Teilnatur- und Landschaftsschutzgebietes eine nachhaltige Beeinträchtigung des Schutzzweckes ausgeschlossen werden kann. § 6 Abs. 5 und 6 findet sinngemäß Anwendung.
+(7) § 51 findet auch auf rechtskräftige Bescheide nach dem Naturschutzgesetz 1961, LGBl. Nr. 28/1961, und den auf Grund des Gesetzes erlassenen Verordnungen Anwendung.
 (8) Zuwiderhandlungen gegen Verordnungen, die in Abs. 2 als landesgesetzliche Regelung weitergelten, sind nach § 78 zu bestrafen.
-(9) Auf Veränderungen, Anlagen oder Bauten im Sinne des § 29a Abs. 1 Naturschutzgesetz 1961 in der geltenden Fassung finden die Bestimmungen dieses Gesetzes keine Anwendung, wenn die Fristen nach § 29a Abs. 3 leg.cit. noch vor Inkrafttreten dieses Gesetzes verstrichen sind. Der Nachweis darüber ist vom Grundeigentümer bzw. Verfügungsberechtigten zu erbringen.
-(10) Die auf Grund des Naturschutzgesetzes 1961 in der geltenden Fassung und der betreffenden Verordnung bestellten und beeideten Naturschutzorgane sowie die bisher mit Agenden des Naturschutzes beauftragten Personen (§§ 24, 25 Abs. 4, 26 Abs. 2) gelten als solche im Sinne des Gesetzes soferne die in diesem Gesetz geforderten Voraussetzungen für eine Bestellung gegeben sind (§§ 60, 62 und 69).
-(11) Bei Sand- und Schottergruben liegt, wenn der Abbau auf die Dauer eines konkreten Bedarfes, der im Zusammenhang mit den Bedürfnissen der unmittelbaren Region steht, längstens aber auf drei Jahre befristet ist, ein Widerspruch nach § 20 Raumplanungsgesetz 1969 in der geltenden Fassung bei Fehlen einer Widmung für die Zwecke nicht vor, wenn die betroffenen Grundstücke im Flächenwidmungsplan nicht als Grünfläche-Erholung festgelegt sind. Sonstige naturschutzrechtliche Bewilligungen können in begründeten Fällen unter der Bedingung erteilt werden, daß die für eine Bewilligung erforderliche Widmung gemäß § 20 Abs. 1 Raumplanungsgesetz 1969 in der jeweils geltenden Fassung innerhalb von 2 Jahren im Flächenwidmungsplan der Gemeinde ausgewiesen wird. Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde und ein Gutachten der Landesregierung, daß gegen eine Umwidmung keine fachlichen Bedenken geltend gemacht werden und eine Bewilligung nach anderen landesgesetzlichen Vorschriften nicht erforderlich ist.
+(9) Auf Veränderungen, Anlagen oder Bauten im Sinne des § 29a Abs. 1 Naturschutzgesetz 1961 finden die Bestimmungen dieses Gesetzes keine Anwendung, wenn die Fristen nach § 29a Abs. 3 leg.cit. noch vor Inkrafttreten dieses Gesetzes verstrichen sind. Der Nachweis darüber ist vom Grundeigentümer bzw. Verfügungsberechtigten zu erbringen.
+(10) Die auf Grund des Naturschutzgesetzes 1961 und der betreffenden Verordnung bestellten und beeideten Naturschutzorgane sowie die bisher mit Agenden des Naturschutzes beauftragten Personen (§§ 24, 25 Abs. 4, 26 Abs. 2) gelten als solche im Sinne des Gesetzes soferne die in diesem Gesetz geforderten Voraussetzungen für eine Bestellung gegeben sind (§§ 60, 62 und 69).
+(11) Bei Sand- und Schottergruben liegt, wenn der Abbau auf die Dauer eines konkreten Bedarfes, der im Zusammenhang mit den Bedürfnissen der unmittelbaren Region steht, längstens aber auf drei Jahre befristet ist, ein Widerspruch nach § 20 Burgenländisches Raumplanungsgesetz bei Fehlen einer Widmung für die Zwecke nicht vor, wenn die betroffenen Grundstücke im Flächenwidmungsplan nicht als Grünfläche-Erholung festgelegt sind. Sonstige naturschutzrechtliche Bewilligungen können in begründeten Fällen unter der Bedingung erteilt werden, daß die für eine Bewilligung erforderliche Widmung gemäß § 20 Abs. 1 Burgenländisches Raumplanungsgesetz innerhalb von 2 Jahren im Flächenwidmungsplan der Gemeinde ausgewiesen wird. Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde und ein Gutachten der Landesregierung, daß gegen eine Umwidmung keine fachlichen Bedenken geltend gemacht werden und eine Bewilligung nach anderen landesgesetzlichen Vorschriften nicht erforderlich ist.
 (12) Kennzeichnungen von bisherigen Naturdenkmalen, Naturschutzgebieten, Landschaftsschutzgebieten, geschützten Landschaftsteilen und Naturparks gelten als Kennzeichnungen nach diesem Gesetz.
 (13) Die rechtmäßige Ausübung der Jagd, der Fischerei und die land- und forstwirtschaftliche Nutzung (§ 19) sind nur insoweit von den Schutzbestimmungen ausgenommen, als damit keine nachhaltigen Beeinträchtigungen des Schutzgebietes verbunden sind. Die Bewilligungspflicht für die Ausübung der Jagd und Fischerei sowie insbesondere für Kulturumwandlungen in einzelnen Schutzgebieten bleibt unberührt.
-(14) Durch die Übernahme von bereits vor dem Inkrafttreten dieses Gesetzes rechtswirksam festgelegten Naturschutzgebieten, geschützten Landschaftsteilen oder Naturdenkmalen sowie der damit verbundenen Maßnahmen oder vorgeschriebenen Vorkehrungen in den Geltungsbereich dieses Gesetzes leben Entschädigungsanprüche im Sinne des § 48 nicht auf. Dies gilt auch für die Erklärung von Naturschutzgebieten (§ 21) und geschützten Landschaftsteilen (§ 24) nach den Bestimmungen dieses Gesetzes, wenn diese nach dem Naturschutzgesetz 1961 in der geltenden Fassung bereits als Naturschutzgebiete oder geschützte Landschaftsteile ausgewiesen wurden oder wenn diese innerhalb solcher Gebiete ausgewiesen werden und die Verordnungen nach dem Naturschutzgesetz 1961 in der geltenden Fassung außer Wirksamkeit gesetzt werden.
-(15) Auf Vorhaben, mit deren tatsächlicher Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist und für die eine Bewilligung nach den Bestimmungen des Naturschutzgesetzes 1961 in der geltenden Fassung oder der auf Grund des Gesetzes erlassenen Verordnungen nicht zu erwirken gewesen ist, finden die Bestimmungen des § 5 keine Anwendung. Zur tatsächlichen Inangriffnahme eines Vorhabens zählt jede auf die Errichtung gerichtete bautechnische Maßnahme, nicht jedoch eine Vorbereitungshandlung. Den Nachweis, daß mit der tatsächlichen Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist, hat der Verfügungsberechtigte zu erbringen.
-(16) § 7 findet keine Anwendung, wenn es sich um Flächen handelt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in einem rechtswirksamen Flächenwidmungsplan einer Gemeinde als Bauland (§ 14 Raumplanungsgesetz 1969 in der geltenden Fassung ausgewiesen sind.
+(14) Durch die Übernahme von bereits vor dem Inkrafttreten dieses Gesetzes rechtswirksam festgelegten Naturschutzgebieten, geschützten Landschaftsteilen oder Naturdenkmalen sowie der damit verbundenen Maßnahmen oder vorgeschriebenen Vorkehrungen in den Geltungsbereich dieses Gesetzes leben Entschädigungsanprüche im Sinne des § 48 nicht auf. Dies gilt auch für die Erklärung von Naturschutzgebieten (§ 21) und geschützten Landschaftsteilen (§ 24) nach den Bestimmungen dieses Gesetzes, wenn diese nach dem Naturschutzgesetz 1961 in der geltenden Fassung bereits als Naturschutzgebiete oder geschützte Landschaftsteile ausgewiesen wurden oder wenn diese innerhalb solcher Gebiete ausgewiesen werden und die Verordnungen nach dem Naturschutzgesetz 1961 außer Wirksamkeit gesetzt werden.
+(15) Auf Vorhaben, mit deren tatsächlicher Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist und für die eine Bewilligung nach den Bestimmungen des Naturschutzgesetzes 1961 oder der auf Grund des Gesetzes erlassenen Verordnungen nicht zu erwirken gewesen ist, finden die Bestimmungen des § 5 keine Anwendung. Zur tatsächlichen Inangriffnahme eines Vorhabens zählt jede auf die Errichtung gerichtete bautechnische Maßnahme, nicht jedoch eine Vorbereitungshandlung. Den Nachweis, daß mit der tatsächlichen Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist, hat der Verfügungsberechtigte zu erbringen.
+(16) § 7 findet keine Anwendung, wenn es sich um Flächen handelt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in einem rechtswirksamen Flächenwidmungsplan einer Gemeinde als Bauland (§ 14 Burgenländisches Raumplanungsgesetz ausgewiesen sind.
