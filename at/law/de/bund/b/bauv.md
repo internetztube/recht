@@ -175,13 +175,13 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 § 12. Vor dem Beginn von Bauarbeiten an bestehenden Bauwerken sind jene Bauwerks- oder Baukonstruktionsteile, auf die sich diese Arbeiten erstrecken oder die durch diese beeinflußt werden, durch eine fachkundige Person auf ihre Standsicherheit und Tragfähigkeit zu prüfen. Sind Standsicherheit und Tragfähigkeit nicht ausreichend gewährleistet, darf erst nach Durchführung der notwendigen Sicherungen mit den Arbeiten begonnen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12108443","since":"1995-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12110847","since":"1995-10-26","amended_by":"BGBl. Nr. 706/1995"} -->
 
 Allgemeine Bestimmungen über elektrische Anlagen und Betriebsmittel
-§ 13. (1) Auf elektrische Anlagen und Betriebsmittel sind die durch die Elektrotechnikverordnung 1993, BGBl. Nr. 47/1994, verbindlich erklärten elektrotechnischen Sicherheitsvorschriften und Vorschriften über Normalisierung und Typisierung (SNT-Vorschriften) anzuwenden.
-(2) Es dürfen nur solche elektrischen Betriebsmittel verwendet werden, die den auftretenden Beanspruchungen sicher widerstehen können.
+§ 13. (1) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
+(2) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
 (3) Elektrische Anlagen für den Betrieb der Baustelle dürfen nur von fachkundigen Personen im Sinne der SNT-Vorschriften oder unter fachkundiger Aufsicht errichtet, instandgesetzt oder geändert werden. Sie sind vor ihrer Inbetriebnahme sowie nach einer größeren Instandsetzung oder wesentlichen Änderung vor der neuerlichen Inbetriebnahme einer Abnahmeprüfung (§ 151 Abs. 4) und darüber hinaus in regelmäßigen Zeitabständen einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen.
-(4) Über Prüfungen nach Abs. 3 sind Vormerke zu führen.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
 (5) Darüber hinaus sind die elektrischen Anlagen für den Betrieb der Baustelle und die Betriebsmittel durch eine fachkundige Person oder einen besonders unterwiesenen Arbeitnehmer in regelmäßigen Zeitabständen, mindestens einmal wöchentlich, auf offenkundige Mängel zu prüfen.
 
 ## § 14
