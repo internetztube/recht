@@ -1310,6 +1310,11 @@ ABSCHNITT VII
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR12105371","since":"1991-01-01","amended_by":"BGBl. Nr. 364/1991"} -->
+
+§ 68. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12105580","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
