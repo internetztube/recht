@@ -2064,6 +2064,11 @@ Ursachen der Unfähigkeit zu testiren:
 
 § 590. Im Nothfalle können die erst bestimmten Personen sich in die Wohnung des Erblassers begeben, seinen letzten Willen schriftlich oder mündlich aufnehmen, und dann das Geschäft mit Beysetzung des Tages, Jahres und Ortes zu Protokoll bringen.
 
+## § 593
+<!-- {"label":"§ 593","id":"NOR12018319","since":"1860-02-24"} -->
+
+§ 593. (Anm.: Aufgehoben durch RGBl. Nr. 9/1860.)
+
 ## § 594
 <!-- {"label":"§ 594","id":"NOR12018320","since":"1812-01-01"} -->
 
