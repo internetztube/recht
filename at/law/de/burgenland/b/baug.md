@@ -248,6 +248,21 @@ Eine Fristverlängerung kann in begründeten Fällen gewährt werden.
 **Abbruch von Gebäuden**
 Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang mit der Errichtung oder Änderung von Bauten steht, der Baubehörde unter Anschluß der erforderlichen Unterlagen und der Zustimmungserklärungen der Anrainer (§ 21 Abs. 1 Z 2) schriftlich mitzuteilen. Wird der Abbruchwerber nicht binnen vier Wochen von der Baubehörde wegen baupolizeilicher Interessen aufgefordert, um Abbruchbewilligung anzusuchen, darf der Abbruch vorgenommen werden. Für das Abbruchbewilligungsverfahren ist § 18 sinngemäß anzuwenden.
 
+## § 21
+<!-- {"label":"§ 21","id":"LBG12006747","since":"1998-02-01","amended_by":"LGBl. Nr. 74/2003"} -->
+
+**§ 21**
+**Parteien**
+(1) Parteien im Bauverfahren sind:
+- 1. der Bauwerber (Grundeigentümer oder andere Person mit Zustimmung des Grundeigentümers),
+- 2. die Eigentümer der an das Baugrundstück angrenzenden Grundstücke (Anrainer).
+(2) Ein Anrainer kann gegen die Erteilung der Baubewilligung mit der Begründung Einwendungen erheben, daß er durch das Vorhaben in seinen Rechten verletzt wird.
+(3) Ist das Recht, dessen Verletzung behauptet wird, im Privatrecht
+begründet (privatrechtliche Einwendung), so hat die Baubehörde einen gütlichen Ausgleich zu versuchen. Kommt eine Einigung zustande, ist sie in der Verhandlungsschrift festzuhalten und im Bescheid darauf hinzuweisen; kommt keine Einigung zustande, sind die streitenden Parteien hinsichtlich dieser Einwendung auf den Rechtsweg zu verweisen. Dies ist unter Anführung der Einwendung in der Verhandlungsschrift und im Bescheid ausdrücklich anzuführen.
+(4) Wird die Verletzung von Vorschriften dieses Gesetzes oder von sonstigen bau- und raumplanungsrechtlichen Vorschriften (z. B. Bauverordnung, Flächenwidmungsplan, Bebauungsplan, Bebauungsrichtlinien) behauptet, die nicht nur dem öffentlichen Interesse, sondern auch dem Interesse des Anrainers dienen (öffentlichrechtliche Einwendung), hat die Baubehörde hierüber im Bescheid zu erkennen und gegebenenfalls die Baubewilligung zu versagen oder die Einwendung als unbegründet abzuweisen und die Baubewilligung zu erteilen.
+(5) Andere Einwendungen sind als unzulässig zurückzuweisen.
+(6) Im Bauverfahren übergangene Parteien können ihre Rechte bis spätestens zwei Wochen nach Baubeginn bei der Baubehörde geltend machen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12006748","since":"1998-02-01"} -->
 
