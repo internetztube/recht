@@ -2305,6 +2305,19 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (3) In den Fällen, in denen dem Beschuldigten, dem Privatankläger, dem Privatbeteiligten (§ 48) oder dem, der eine wissentlich falsche Anzeige gemacht hat, der Ersatz der Prozeßkosten überhaupt zur Last fällt, haben diese Personen auch alle Kosten der Verteidigung und der Vertretung zu ersetzen.
 (4) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
+## § 393a
+<!-- {"label":"§ 393a","id":"NOR12030719","since":"1984-01-01","amended_by":"BGBl. Nr. 168/1983"} -->
+
+§ 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 48) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353 oder 362 erfolgten Wiederaufnahme eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 41 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
+- 1. im Verfahren vor den Geschwornengerichten 20 000 S,
+- 2. im Verfahren vor den Schöffengerichten 10 000 S,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 5 000 S.
+(2) Wird ein vor einem Geschwornen- oder Schöffengericht Angeklagter lediglich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung für schuldig erkannt, so gebührt ihm ein angemessener Teil des im Fall eines Freispruches oder einer Einstellung nach Abs. 1 zustehenden Beitrages.
+(3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist.
+(4) Der Antrag ist bei sonstigem Ausschluß binnen vierzehn Tagen nach mündlicher Verkündung oder Zustellung der das Verfahren erledigenden Entscheidung oder Verfügung zu stellen, wenn aber keine Verkündung oder Zustellung erfolgt ist, längstens binnen drei Jahren nach der Entscheidung oder Verfügung.
+(5) Gegen den Beschluß, mit dem über den Antrag entschieden worden ist, steht dem Staatsanwalt und dem Angeklagten die Beschwerde an den Gerichtshof zweiter Instanz offen. Sie ist binnen vierzehn Tagen einzubringen und hat aufschiebende Wirkung.
+(6) Weitergehende Rechte des Angeklagten nach diesem Bundesgesetz und dem Strafrechtlichen Entschädigungsgesetz bleiben unberührt.
+
 ## § 394
 <!-- {"label":"§ 394","id":"NOR12030720","since":"1975-12-31"} -->
 
@@ -2732,6 +2745,17 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 - 1. die Berufung als unzulässig zurückweisen, wenn sie zu spät angemeldet oder von einer Person ergriffen worden ist, der das Berufungsrecht überhaupt nicht oder nicht in der Richtung zusteht, in der es in Anspruch genommen wird, oder die darauf verzichtet hat; ferner, wenn der Berufungswerber bei der Anmeldung der Berufung oder in ihrer Ausführung die Punkte des Erkenntnisses, durch die er sich beschwert findet, oder die Nichtigkeitsgründe, derentwegen allein die Berufung ergriffen worden ist, nicht deutlich und bestimmt bezeichnet hat;
 - 2. beschließen, Aufklärungen über behauptete Formverletzungen einzuholen, oder seine eigene Unzuständigkeit aussprechen und die Strafsache an den zuständigen Gerichtshof abtreten;
 - 3. wenn schon vor der öffentlichen Verhandlung über die Berufung feststeht, daß das Urteil aufzuheben und die Verhandlung in erster Instanz zu wiederholen ist, der Berufung stattgeben, das Urteil, soweit es angefochten wird, aufheben und die Sache an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Gerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht zurückweisen.
+
+## § 471
+<!-- {"label":"§ 471","id":"NOR12030804","since":"1984-01-01","amended_by":"BGBl. Nr. 168/1983"} -->
+
+§ 471. (1) Wird über die Berufung nicht schon in der nichtöffentlichen Sitzung entschieden, so hat der Vorsitzende einen Gerichtstag zur öffentlichen Verhandlung über die Berufung anzuordnen und dazu den Ankläger, den Angeklagten, dessen Verteidiger und die Zeugen und Sachverständigen rechtzeitig vorzuladen, die voraussichtlich zu vernehmen sein werden.
+(2) Dem Angeklagten müssen mit Rücksicht auf seine Entfernung vom Sitze des Berufungsgerichtes wenigstens drei Tage zur Vorbereitung seiner Verteidigung freibleiben.
+(3) Ist der Angeklagte verhaftet, so hat der Gerichtshof seine Vorführung zu veranlassen, wenn dies der Angeklagte in seiner Berufung oder Gegenausführung beantragt hat oder die Vorführung sonst im Interesse der Rechtspflege geboten erscheint.
+(4) Sowohl dem Angeklagten als auch dem Privatankläger ist in der Vorladung zu bemerken, daß auch im Falle ihres Ausbleibens mit Berücksichtigung des in der Berufungsausführung und in der Gegenausführung Vorgebrachten über die Berufung dem Gesetze gemäß erkannt werden würde.
+(5) Ist die Berufung wegen der Entscheidung über die privatrechtlichen Ansprüche ergriffen, so ist auch der Privatbeteiligte mit der im vorigen Absatz angeführten Bemerkung vorzuladen, andernfalls ist er vom Gerichtstage mit der Bemerkung in Kenntnis zu setzen, daß es ihm freistehe zu erscheinen.
+(6) Hat der Privatankläger oder der Privatbeteiligte einen Vertreter namhaft gemacht, so ist die Vorladung an diesen zu richten.
+(BGBl. Nr. 229/1962, Art. I Z. 7)
 
 ## § 472
 <!-- {"label":"§ 472","id":"NOR12030805","since":"1975-12-31"} -->
