@@ -56,6 +56,21 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 2. in der Krankenversicherung überdies die im Zeitpunkt des Todes vorhandenen Angehörigen im Sinne des § 78 als gemäß Abs. 1 Z. 1 pflichtversichert.
 (6) Soweit es sich nicht um einen Pflichtversicherten im Sinne der Abs. 1 bis 5 handelt, stehen diesen in der Krankenversicherung bzw. Pensionsversicherung Pflichtversicherten Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 153 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40006011","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Pflichtversicherung in der Pensionsversicherung von Ehegatten bei gemeinsamer Betriebsführung oder hauptberuflicher Beschäftigung**
+§ 2a. (1) Wird ein land(forst)wirtschaftlicher Betrieb auf die gemeinsame Rechnung und Gefahr von Ehegatten geführt, oder ist ein Ehegatte im land(forst)wirtschaftlichen Betrieb des anderen hauptberuflich beschäftigt, so sind beide Ehegatten in der Pensionsversicherung im Sinne des § 2 pflichtversichert.
+(2) Sind beide Ehegatten als Kind bzw. Schwiegerkind im selben land(forst)wirtschaftlichen Betrieb hauptberuflich beschäftigt, so sind beide nach § 2 Abs. 1 Z 2 in der Pensionsversicherung pflichtversichert.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40006012","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Pflichtversicherung in der Krankenversicherung von Ehegatten bei gemeinsamer Betriebsführung oder hauptberuflicher Beschäftigung**
+§ 2b. (1) Wird ein land(forst)wirtschaftlicher Betrieb auf die gemeinsame Rechnung und Gefahr von Ehegatten geführt, oder ist ein Ehegatte im land(forst)wirtschaftlichen Betrieb des anderen hauptberuflich beschäftigt, so sind beide Ehegatten in der Krankenversicherung im Sinne des § 2 pflichtversichert.
+(2) Sind beide Ehegatten als Kind bzw. Schwiegerkind im selben land(forst)wirtschaftlichen Betrieb hauptberuflich beschäftigt, so sind beide nach § 2 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40006013","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
@@ -78,6 +93,18 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 § 4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
 - 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 156, wenn sie nicht gemäß § 2 Abs. 6 dieses Bundesgesetzes oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 3 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
 - 2. die im § 2 Abs. 1 Z 2 genannten Personen für die Dauer eines Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990, BGBl. Nr. 305, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund gemäß § 5 gegeben war.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40006015","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Ausnahmen von der Pflichtversicherung**
+§ 5. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
+- 1. Personen, deren land(forst)wirtschaftliche Tätigkeit lediglich in der Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung besteht, sofern sie nicht aus dem Ertrag dieser Tätigkeit überwiegend ihren Lebensunterhalt bestreiten;
+- 2. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie;
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 337/1993)
+(2) Von der Pflichtversicherung in der Krankenversicherung sind überdies die Kinder, Enkel, Wahl- und Stiefkinder, die das 15. Lebensjahr noch nicht vollendet haben, ausgenommen, sofern diese mit einem der Pflichtversicherung gemäß § 2 Abs. 1 Z 1 unterliegenden Elternteil ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen.
+(3) Von der Pflichtversicherung in der Pensionsversicherung sind überdies Personen ausgenommen, die der Pflichtversicherung in der Pensionsversicherung nach dem Notarversicherungsgesetz 1972 unterliegen, für die Dauer dieser Pflichtversicherung.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 532/1979)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40006016","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -435,6 +462,13 @@ außer Betracht zu lassen.
 § 33a. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Pensionsversicherung Pflichtversicherter auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz begründet, und macht der Versicherte glaubhaft, daß die Summe aus den Beitragsgrundlagen in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz einschließlich der Sonderzahlungen und (oder) den Beitragsgrundlagen in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 23 Abs. 9 lit. a für im Kalenderjahr liegende Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt.
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
 
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40006050","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Fälligkeit und Einzahlung der Beiträge zur Krankenversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
+§ 33b. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Krankenversicherung Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Krankenversicherung in den Pflichtversicherungen in der Krankenversicherung nach diesem und den anderen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung, wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz und anderen Bundesgesetzen vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt. Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
+(2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40006052","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
 
@@ -686,6 +720,14 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
 § 57a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR40006079","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Gemeinsame Bestimmungen für das Ruhen von Pensionsansprüchen**
+§ 58. (1) Bei der Anwendung des § 57a sind die Pensionen ohne besondere Steigerungsbeträge für die Höherversicherung (§ 132) und ohne Kinderzuschüsse (§ 135) heranzuziehen.
+(2) Bei der Anwendung des § 57a ist das Krankengeld nur mehr mit dem Betrag heranzuziehen, um den es den in der Unfallversicherung gemäß § 90a des Allgemeinen Sozialversicherungsgesetzes ruhenden Rentenanspruch übersteigt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 337/1993)
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40006080","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
@@ -930,6 +972,17 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 52 S)
 (6) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR40006105","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**2. Unterabschnitt**
+**Leistungen der Krankenversicherung im besonderen**
+**Jugendlichenuntersuchungen**
+§ 81. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen, zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+(2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
+(3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
+(4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40006106","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
 
@@ -1136,6 +1189,26 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 96b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR40006127","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Betriebshilfe (Wochengeld)**
+§ 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
+(2) Die Leistung der Betriebshilfe im Sinne des Abs. 1 kann nach Maßgabe der Verfügbarkeit entsprechend geschulter und für die Verrichtung der in Betracht kommenden land(forst)wirtschaftlichen Arbeiten geeigneter Personen erfolgen. Die Tätigkeit des Betriebshelfers ist auf die Verrichtung unaufschiebbarer Arbeitsleistungen im Betrieb beschränkt, die üblicherweise von der Wöchnerin außerhalb des Haushaltes erbracht wurden.
+(3) Wird die Leistung nach Abs. 1 nicht im Wege der Beistellung einer Arbeitskraft durch den Versicherungsträger erbracht, so gebührt anstelle dieser Leistung ein tägliches Wochengeld, solange während des im Abs. 1 genannten Zeitraumes eine geeignete betriebsfremde, soweit eine solche nicht zur Verfügung steht, eine nicht betriebsfremde Hilfe ständig zur Entlastung der Wöchnerin eingesetzt worden ist. Als ständig gilt nur eine Tätigkeit, die
+- a) an mindestens vier Tagen oder im Ausmaß von 20 Stunden in einer Woche oder
+- b) bezogen auf den Zeitraum vor bzw. nach der Entbindung (Abs. 1), jeweils im Durchschnitt an vier Tagen oder im Ausmaß von 20 Stunden in einer Woche
+von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
+(4) Die Voraussetzung des Abs. 3 entfällt, wenn infolge der örtlichen Lage des Betriebes eine Hilfe oder Nachbarschaftshilfe nicht herangezogen werden kann.
+(5) Das tägliche Wochengeld nach Abs. 3 beträgt 300 S (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. Dieser Betrag wird jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG erhöht, erstmals zum 1. Jänner 1999.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 305 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 307 S)
+(6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat auf Grund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
+(7) Auf die Leistungen nach Abs. 5 ist ein nach § 79 des Beamten-Kranken- und Unfallversicherungsgesetzes gebührendes Wochengeld anzurechnen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 139/1997)
+(9) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40006128","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1447,6 +1520,21 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 6. die Zeit zwischen dem Eintritt des Versicherungsfalles und dem Stichtag, wenn jedoch der Antrag auf eine Leistung gemäß § 104 Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt wird, zwischen dem Zeitpunkt der Antragstellung und dem Stichtag (§ 104 Abs. 2);
 - 7. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
 
+## § 114
+<!-- {"label":"§ 114","id":"NOR40006153","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Bemessungsgrundlage für Zeiten der Kindererziehung (§ 107a)**
+§ 114. (1) Bemessungsgrundlage für Zeiten der Kindererziehung ist der Richtsatz gemäß § 141 Abs. 1 lit. a bb.
+(2) Überschneiden sich Zeiten der Kindererziehung mit Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes oder einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß den §§ 113 bzw. 117 anzuwenden. Überschneiden sich Zeiten der Kindererziehung mit Monaten einer leistungsunwirksamen Ersatzzeit, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß Abs. 1 anzuwenden.
+(3) Überschneiden sich Zeiten der Kindererziehung und andere Versicherungsmonate mit Ausnahme von Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a des Allgemeinen Sozialversicherungsgesetzes, einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes und einer leistungsunwirksamen Ersatzzeit, wird für diese sich überschneidenden Zeiten die Bemessungsgrundlage gemäß den §§ 113 bzw. 117 und die Bemessungsgrundlage gemäß Abs. 1 zusammengezählt.
+(Anm.: Abs. 4 aufgehoben durch Art. 36 Z 35, BGBl. Nr. 201/1996)
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR40006155","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages**
+§ 116. Für die Berechnung des Steigerungsbetrages gemäß den §§ 130 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 113 Abs. 1, 114, 117) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Monate, die gemäß § 130 Abs. 3 Versicherungsmonaten gleichzuhalten sind, gelten auch bei Anwendung des ersten und zweiten Satzes als Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40006156","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1631,14 +1719,17 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 **Waisenpension**
 § 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
 
-## § 131
-<!-- {"label":"§ 131","id":"NOR40006179","since":"1996-09-01"} -->
+## § 130
+<!-- {"label":"§ 130","id":"NOR40006178","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-**Zurechnungszuschlag zur Erwerbsunfähigkeitspension**
-§ 131. (1) Zur Erwerbsunfähigkeitspension gebührt zum Steigerungsbetrag gemäß § 130 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 104 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
-(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 1,83 vH der Bemessungsgrundlage (§§ 113 Abs. 1 oder 117) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 130 Abs. 1 60 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen darf. § 130 Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 130 Abs. 1 die Bemessungsgrundlage (§§ 113 Abs. 1 oder 117) unterschreitet.
-(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+**Alters(Erwerbsunfähigkeits)pension, Ausmaß**
+§ 130. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 132 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 116).
+(2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren zwei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von zwei Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme der Erwerbsunfähigkeitspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 56. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 121 Abs. 1) ist die gemäß Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme zwei Steigerungspunkte. Abs. 2 dritter und vierter Satz sind anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der gemäß Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch zehn Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(5) Die Erwerbsunfähigkeitspension gebührt mindestens im Ausmaß von 1,8% der Gesamtbemessungsgrundlage für je zwölf Versicherungsmonate begrenzt mit 60% der Gesamtbemessungsgrundlage. Abs. 2 dritter und vierter Satz sind anzuwenden. Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
+(6) Der Steigerungsbetrag darf 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen.
+(7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40006180","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
