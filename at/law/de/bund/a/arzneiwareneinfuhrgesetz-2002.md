@@ -13,7 +13,7 @@ language_status: "official"
 # Arzneiwareneinfuhrgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027422","since":"2002-01-16"} -->
+<!-- {"label":"§ 1","id":"NOR40027423","since":"2002-04-20"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diesem Bundesgesetz unterliegen im Sinne der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. Nr. L 256 vom 7. September 1987, S 1)
@@ -23,11 +23,11 @@ language_status: "official"
 - 4. Netzflüssigkeiten für harte Kontaktlinsen und Pflegeprodukte für weiche Kontaktlinsen aus der Unterposition 3307 90,
 - 5. Placenten aus der Unternummer 3001 90,
 - 6. Waren der Unterpositionen 3002 10 und 3002 9010 und
-- 7. (Anm.: tritt mit dem Außer-Kraft-Treten des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, in Kraft)
+- 7. Produkte natürlicher Heilvorkommen der Unterpositionen 2201 10, ex 2201 90, ex 2501 00, ex 2530 90, ex 3003 90 und 3004 90.
 (2) Abs. 1 gilt nicht für Waren, die als Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, einzustufen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40027424","since":"2002-01-16"} -->
+<!-- {"label":"§ 2","id":"NOR40027425","since":"2002-04-20"} -->
 
 **Einfuhrbewilligung und Meldung**
 § 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesministerium für soziale Sicherheit und Generationen erfolgt ist.
@@ -56,7 +56,7 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 (9) Die Meldung gemäß Abs. 7 hat im Fall der Z 1 unter sinngemäßer Anwendung des Abs. 5 zu erfolgen. Im Fall des Abs. 7 Z 2 hat die Meldung eine Erklärung zu enthalten, dass die Tierarzneispezialität, die in das Bundesgebiet verbracht und dort in Verkehr gebracht werden soll, einer bestimmten im Bundesgebiet zugelassenen Tierarzneimittelspezialität entspricht, die Chargennummer, sowie die beabsichtigte Kennzeichnung und Gebrauchsinformation, wenn eine Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes beziehungsweise des § 7 des Tierarzneimittelkontrollgesetzes erfolgt.
 (10) Die Meldung im Sinne des Abs. 7 hat mindestens zwei Wochen vor dem Verbringen in das Bundesgebiet zu erfolgen. Das Verbringen ist vom Bundesminister für soziale Sicherheit und Generationen zu untersagen, wenn die Voraussetzungen nicht erfüllt sind. Erfolgt innerhalb von zwei Wochen nach Einlangen der Meldung im Bundesministerium für soziale Sicherheit und Generationen keine Untersagung des In-Verkehr-Bringens durch Bescheid, so gilt das Verbringen der Tierarzneispezialität in das Bundesgebiet als bewilligt.
 (11) Die Bestimmungen betreffend Wartezeiten haben sich nach den Zulassungsbestimmungen betreffend die Wartezeit der in Österreich zugelassenen Tierarzneimittelspezialität zu richten.
-(12) (Anm.: tritt mit dem Außer-Kraft-Treten des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, in Kraft)
+(12) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 7 ist - wenn diese im Inland unter Anführung medizinischer Indikationen in Verkehr gebracht werden sollen - nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt worden ist. Die Einfuhrbewilligung ist zu erteilen, wenn gegen die Gewinnung, die Lagerung, den Transport, die Indikationen, die Zusammensetzung und die therapeutischen Anwendungsformen aus gesundheitlicher Sicht keine Bedenken bestehen. Die Einfuhrbewilligung ist auf einen Zeitraum von fünf Jahren zu befristen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40027426","since":"2002-01-16"} -->
@@ -66,15 +66,15 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 (2) Anträge auf Erteilung einer Einfuhrbewilligung sind unter Verwendung der dafür amtlich aufzulegenden Formblätter einzubringen. Der Antrag und die angeschlossenen Unterlagen müssen alle für die Entscheidung erforderlichen Angaben enthalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40027427","since":"2002-01-16"} -->
+<!-- {"label":"§ 4","id":"NOR40027428","since":"2002-04-20"} -->
 
 **Zuständigkeit**
 § 4. (1) Zur Entscheidung über Anträge und zur Entgegennahme von Meldungen gemäß § 2 Abs. 1 bis 11 ist der Bundesminister für soziale Sicherheit und Generationen zuständig.
-(2) (Anm.: tritt mit dem Außer-Kraft-Treten des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, in Kraft)
+(2) Zur Entscheidung über Anträge gemäß § 2 Abs. 12 ist der Landeshauptmann zuständig, in dessen Bundesland der Antragsteller seinen Hauptwohnsitz hat.
 (3) Wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, kann der Bundesminister für soziale Sicherheit und Generationen die Landeshauptmänner auch im Hinblick auf § 2 Abs. 1 bis 5 ermächtigen, Einfuhrbewilligungen an Antragsteller zu erteilen, die ihren Sitz in dem betreffenden Bundesland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027429","since":"2002-01-16"} -->
+<!-- {"label":"§ 5","id":"NOR40027430","since":"2002-04-20"} -->
 
 **Ausnahmen**
 § 5. (1) Einfuhrbewilligungen oder Meldungen gemäß § 2 Abs. 1 bis 11 sind nicht erforderlich für
@@ -105,7 +105,10 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 - 2. das Vorliegen der Voraussetzungen der Z 1 bei der Einfuhr in das Bundesgebiet
   - a) aus einem Mitgliedstaat der Europäischen Union im Zusammenhang mit einer Überprüfung im Sinne des Abs. 6 nachgewiesen oder zumindest glaubhaft gemacht wird, beziehungsweise
   - b) aus einem Staat außerhalb der Europäischen Union den Organen des Zollamtes nachgewiesen oder zumindest glaubhaft gemacht wird.
-(6) (Anm.: tritt mit dem Außer-Kraft-Treten des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, in Kraft)
+(6) Eine Einfuhrbewilligung gemäß § 2 Abs. 12 ist nicht erforderlich für
+- 1. Ursprungsprodukte einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, die im Ursprungsland in Verkehr gebracht werden dürfen,
+- 2. Heilwässer, die von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum als natürliche Mineralwässer im Sinne der Richtlinie 80/777/EWG des Rates vom 15. Juli 1980 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Gewinnung von und den Handel mit natürlichen Mineralwässern anerkannt sind,
+- 3. die Einfuhr von Produkten im Sinne des § 1 Z 7 für den Eigenbedarf der einführenden Person.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40027431","since":"2002-01-16"} -->
