@@ -36,10 +36,10 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12128235","since":"1999-09-01","amended_by":"BGBl. II Nr. 297/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40011359","since":"2000-09-01","amended_by":"BGBl. II Nr. 284/2000"} -->
 
 **Punktewert, Inkrafttreten**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 12,95 S, das sind 0,94 Euro.
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 13,16 S, das sind 0,96 Euro.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Groschenbeträge, so sind Beträge ab 50 Groschen auf einen ganzen Schillingbetrag aufzurunden, darunterliegende Groschenbeträge sind auf einen ganzen Schillingbetrag abzurunden.
 
 ## § 6
