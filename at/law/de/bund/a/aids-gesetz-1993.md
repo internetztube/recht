@@ -58,11 +58,10 @@ vorliegen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/1997)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12143577","since":"2000-06-07","amended_by":"BGBl. I Nr. 117/1999"} -->
+<!-- {"label":"§ 6","id":"NOR12143578","since":"2003-12-08","amended_by":"BGBl. I Nr. 117/1999"} -->
 
 § 6. (1) Untersuchungen zum Nachweis einer HIV-Infektion dürfen nur nach den dem jeweiligen Stand der Wissenschaft entsprechenden Methoden und nur unter Einhaltung der hiefür maßgeblichen Kriterien zur Qualitätssicherung durchgeführt werden.
-(2) In der HIV-Diagnostik dürfen nur solche Diagnostika verwendet werden, deren Qualität vom Bundesinstitut für Arzneimittel festgestellt wurde. Ist die Qualität zur Prüfung eingereichter Diagnostika nicht gegeben, ist dies auf Antrag des Einschreiters vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festzustellen.
-(2a) Bis zum 6. Dezember 2003 ist die CE-Kennzeichnung für In-vitro-Diagnostika nach § 15 Medizinproduktegesetz, BGBl. Nr. 657/1996, zuletzt geändert durch BGBl. I Nr. 117/1999, der Prüfung im Sinne des Abs. 2 gleichzuhalten.
+(Anm.: Abs. 2 uns 2a aufgehoben durch BGBl. I Nr. 117/1999)
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung nach dem jeweiligen Stand der Wissenschaft nähere Bestimmungen über Qualitätskontrolle und -sicherung sowie die bei der Vornahme von HIV-Tests einzuhaltende Vorgangsweise einschließlich der Durchführung von Bestätigungs- und Wiederholungstests erlassen. Dabei sind insbesondere Regelungen über die Produktkontrolle und Qualitätskontrolle der Labors zu treffen.
 
 ## § 7
