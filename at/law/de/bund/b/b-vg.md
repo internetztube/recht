@@ -68,7 +68,7 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12006973","since":"1969-01-22","amended_by":"BGBl. Nr. 27/1969"} -->
+<!-- {"label":"Art. 10","id":"NOR12007814","since":"1974-05-29","amended_by":"BGBl. Nr. 287/1974"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -79,9 +79,7 @@ Abschiebung, Abschaffung, Ausweisung und Auslieferung sowie Durchlieferung;
 - 4. Bundesfinanzen, insbesondere öffentliche Abgaben, die ausschließlich oder teilweise für den Bund einzuheben sind;
 Monopolwesen;
 - 5. Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen;
-- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer verwaltungsbehördlichen Beschränkungen unterwerfen; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische, verwahrloste oder sonst gefährliche Personen, wie Zwangsarbeits- und ähnliche Anstalten; Verwaltungsgerichtsbarkeit;
-Urheberrecht; Pressewesen; Enteignung zu Zwecken der Assanierung, sonstige Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen;
-Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
+- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer verwaltungsbehördlichen Beschränkungen unterwerfen; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische, verwahrloste oder sonst gefährliche Personen, wie Zwangsarbeits- und ähnliche Anstalten; Verwaltungsgerichtsbarkeit; Urheberrecht; Pressewesen; Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen; Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
 - 7. Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei; Vereins- und Versammlungsrecht; Personenstandsangelegenheiten einschließlich des Matrikenwesens und der Namensänderung; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen;
 - 8. Angelegenheiten des Gewerbes und der Industrie; öffentliche Agentien und Privatgeschäftsvermittlungen; Bekämpfung des unlauteren Wettbewerbes; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Angelegenheiten der Patentanwälte; Ingenieur- und Ziviltechnikerwesen; Kammern für Handel, Gewerbe und Industrie; Einrichtung beruflicher Vertretungen, soweit sie sich auf das ganze Bundesgebiet erstrecken, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
 - 9. Verkehrswesen bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt; Kraftfahrwesen; Angelegenheiten der wegen ihrer Bedeutung für den Durchzugsverkehr durch Bundesgesetz als Bundesstraßen erklärten Straßenzüge außer der Straßenpolizei; Strom- und Schiffahrtspolizei; Post-, Telegraphen- und Fernsprechwesen;
@@ -101,13 +99,14 @@ Dienstrecht der Bundesangestellten;
 (2) In den nach Absatz 1, Z. 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12005930","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
+<!-- {"label":"Art. 11","id":"NOR12007816","since":"1974-05-29","amended_by":"BGBl. Nr. 287/1974"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
 - 2. berufliche Vertretungen, soweit sie nicht unter Artikel 10 fallen, jedoch mit Ausnahme jener auf land- und forstwirtschaftlichem Gebiet;
 - 3. Volkswohnungswesen;
-- 4. Straßenpolizei.
+- 4. Straßenpolizei;
+- 5. Assanierung.
 (2) Das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung werden durch Bundesgesetz geregelt, und zwar, soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens.
 (3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Abs. 1 Z. 4 (Straßenpolizei) bundesgesetzlich ermächtigt werden, kann bundesgesetzlich geregelt werden.
 (4) Die Handhabung der gemäß Absatz 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
