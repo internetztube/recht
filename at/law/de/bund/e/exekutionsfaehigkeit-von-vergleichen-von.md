@@ -86,8 +86,3 @@ Alle vor dem Vermittlungsamte aufgenommenen Protokolle, die bei demselben überr
 <!-- {"label":"§ 11","id":"NOR12019834","since":"1869-11-15"} -->
 
 § 11. Die Minister der Justiz, des Innern und der Finanzen sind mit dem Vollzuge dieses Gesetzes beauftragt.
-
-## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12019833","since":"1907-06-06"} -->
-
-§. 10. (Anm.: Aufgehoben durch Art. III Abs. 4 RGBl. Nr. 59/1907.)
