@@ -273,7 +273,7 @@ Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
 § 40. Beihilfen nach diesem Bundesgesetz, ausgenommen gemäß § 29, sind aus Bundesmitteln zu bestreiten. Der Bund tritt unmittelbar in alle im Zusammenhang mit Beihilfen an Unternehmen nach diesem Bundesgesetz, ausgenommen gemäß § 29, bestehenden Rechte und Pflichten ein.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40011339","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 45","id":"NOR40017915","since":"2001-04-18"} -->
 
 § 45. (1) Der Arbeitgeber hat die nach dem Standort des Betriebes zuständige regionale Geschäftsstelle des Arbeitsmarktservice spätestens am Tag des Ausspruches der Kündigung des Arbeitsverhältnisses eines Arbeitnehmers, der das 50. Lebensjahr vollendet hat und mindestens sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist, durch schriftliche Anzeige zu verständigen. Die Verpflichtung zur Anzeige besteht auch bei Insolvenz und ist im Falle des Konkurses vom Masseverwalter zu erfüllen, wenn die Anzeige nicht bereits vor Konkurseröffnung erstattet wurde.
 (2) Das Arbeitsmarktservice hat unverzüglich die notwendigen Beratungen und Maßnahmen durchzuführen oder zu veranlassen, die eine Beschäftigung des betroffenen Arbeitnehmers im bisherigen oder in einem anderen Betrieb ermöglichen.
@@ -369,9 +369,9 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40013486","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 53","id":"NOR40017917","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-Inkrafttreten und Vollziehung
+**Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für soziale Verwaltung betraut.
 (3) Die Vertretung des Bundes als Träger von Privatrechten gemäß §§ 19 bis 39 obliegt dem Bundesministerium für soziale Verwaltung.
@@ -382,7 +382,7 @@ Inkrafttreten und Vollziehung
 (8) §§ 15, 17, 17c, 18, 29 bis 33, 45a, 45b, 46 und 51a in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Juli 1994 in Kraft.
 (9) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/1999 tritt mit 1. Jänner 1999 in Kraft.
 (10) Die §§ 29 Abs. 1 lit. b (Anm.: richtig: Abs. 2 lit. b) und Abs. 5 sowie 45a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
-(11) § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 tritt mit 1. Oktober 2000 in Kraft und gilt für die Kündigung von Arbeitsverhältnissen durch den Arbeitgeber, die nach dem 30. September 2000, jedoch vor dem 1. Oktober 2002 ausgesprochen wird.
+(11) § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Oktober 2000 in Kraft und gilt für die Kündigung von Arbeitsverhältnissen durch den Arbeitgeber, die nach dem 30. September 2000, jedoch vor dem 1. Oktober 2002 ausgesprochen wird.
 (12) Die §§ 27a Abs. 8, 35a Abs. 4 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
