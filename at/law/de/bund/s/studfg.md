@@ -83,7 +83,7 @@ Sonstige Gleichstellungen
 In der Verordnung ist auch der Umfang der gemäß § 24 Z 3 vorzulegenden Studiennachweise unter Berücksichtigung des Organisationsstatuts festzusetzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12126248","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12127846","since":"1998-09-01","amended_by":"BGBl. I Nr. 71/1998"} -->
 
 **II. HAUPTSTÜCK**
 STUDIENBEIHILFEN
@@ -93,7 +93,10 @@ STUDIENBEIHILFEN
 - 1. sozial bedürftig ist (§§ 7 bis 12),
 - 2. noch kein Studium (§ 13) oder keine andere gleichwertige Ausbildung absolviert hat,
 - 3. einen günstigen Studienerfolg nachweist (§§ 16 bis 25),
-- 4. das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat.
+- 4. das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat. Diese Altersgrenze erhöht sich für Selbsterhalter gemäß § 27
+  - a) um ein weiteres Jahr für jedes volle Jahr, in dem sie sich länger als vier Jahre zur Gänze selbst erhalten haben, sowie
+  - b) um die Hälfte der Zeit, die Selbsterhalter Kinder bis zum Ende des zweiten Lebensjahres gepflegt und erzogen haben, sofern sie dazu gesetzlich verpflichtet waren,
+höchstens jedoch um insgesamt fünf Jahre.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12125505","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
