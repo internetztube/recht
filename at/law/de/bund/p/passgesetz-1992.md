@@ -320,10 +320,11 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40017742","since":"2001-04-28","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 25","id":"NOR40021158","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
+(1a) § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten jedoch frühestens gemeinsam mit diesem Bundesgesetz in Kraft.
 (3) Die vor dem Inkrafttreten dieses Bundesgesetzes ausgestellten gewöhnlichen Reisepässe, Dienstpässe und Diplomatenpässe gelten als nach diesem Bundesgesetz mit der Maßgabe ausgestellt, daß bei Reisepässen gemäß § 3 Abs. 1 Z 2 und 3 eine Verlängerung der Gültigkeitsdauer nicht zulässig ist.
 (4) Die Anlagen 2 und 3 des Paßgesetzes 1992, BGBl. Nr. 839, bleiben für die bis zum 31. Dezember 1995 ausgestellten Dienstpässe und Diplomatenpässe in Geltung. Die Anlagen 4 und 5 des Paßgesetzes 1992, BGBl. Nr. 839, bleiben bis zu einer Neuregelung durch Verordnung in Geltung.
