@@ -12,6 +12,12 @@ language_status: "official"
 
 # Pyhrn Autobahn-Finanzierungsgesetz
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12147818","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
+
+§ 7. (1) Die Aktiengesellschaft (§ 1) ist von den bundesgesetzlich geregelten Abgaben vom Einkommen sowie von der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital befreit.
+(Anm.: Abs. 2 aufgehoben durch Art. II Abs. 1 Z 17, BGBl. Nr. 224/1972)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12147819","since":"1971-12-31"} -->
 
