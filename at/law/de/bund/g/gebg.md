@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12053587","since":"1994-01-01","amended_by":"BGBl. Nr. 212/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12053762","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -362,8 +362,7 @@ Grunderwerbsteuergesetz oder Kapitalverkehrsteuergesetz
 Wertpapiersteuer) fallen, von jedem Bogen feste
 Gebühr ................................................ S 120-,
 Tarifpost
-12 Versicherungsscheine
-von jedem Bogen feste Gebühr .......................... S 120.-.
+12 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
 13 Vollmachten
 (1) Vollmachten von jedem Bogen feste
@@ -459,23 +458,7 @@ Bescheinigungen der Oesterreichischen Nationalbank, Befürwortungen öffentlich-
 vereinfachter Form gemäß § 7 Abs. 2 des Außenhandelsgesetzes 1984;
 - 5. Anträge auf Erteilung des Sichtvermerkes auf der Kopie einer Rechnung oder Proforma-Rechnung gemäß § 7 Abs. 3 des Außenhandelsgesetzes 1984.
 Tarifpost
-16 Anmeldungen für Zwecke der amtlichen Handelsstatistik
-(1) Anmeldungen (Anmeldescheine, Durchschriften der
-Beschaubefunde, ausländische Zollerklärungen)
-a) bei der Durchfuhr mit oder ohne Neuaufgabe im
-Zollgebiet für jede Sendung ...................... 0,50 S;
-b) im Postverkehr für jede Paketkarte ............... 0,80 S;
-c) in allen anderen Fällen der Ein- oder Ausfuhr für
-jede angefangenen 1000 kg des Rohgewichtes,
-bei unverpackten Waren einschließlich Flüssigkeiten
-in Tankwagen für jede angefangenen 1000 kg des
-Eigengewichtes ................................... 1.20 S.
-(2) Erfolgt die Gebührenbemessung nach dem Gewicht, so ist bei Sendungen, die mehrere Warengattungen
-enthalten, nicht das Gewicht der einzelnen Waren,
-sondern das Gesamtgewicht der Sendung, bei
-Sammelladungen das Gewicht der gesondert anzumeldenden
-Teilmenge der Ladung maßgebend.
-(3) Werden im Zollverfahren andere Abgaben erhoben, die nicht durch Verwendung von Stempelmarken zu entrichten sind, so ist auch die Stempelgebühr nach den für den Zoll geltenden Vorschriften - ausgenommen § 180 Zollgesetz 1955, BGBl. Nr. 129, in der jeweils geltenden Fassung - zu erheben.
+16 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
 17 Katastralumschreibungen
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
@@ -640,7 +623,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12051970","since":"1994-01-01","amended_by":"BGBl. Nr. 965/1993"} -->
+<!-- {"label":"§ 33","id":"NOR12053763","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -720,26 +703,7 @@ eingeräumt oder die entgeltliche Erwerbung von
 dem Verpflichteten bestätigt wird, von dem
 Werte des bedungenen Entgeltes ........................... 2 v.H.
 Tarifpost 10
-Dienstleistungen
-(1) 1. Entgeltliche Verträge über
-Dienstleistungen, und zwar auch dann, wenn die
-Ernennungs(Wahl)akten hinterlegt werden oder
-der Dienstgeber eine natürliche oder juristische
-Person ist, der die persönliche Gebührenfreiheit
-zusteht,
-2. Bestellungen (Dienstpostenverleihungen,
-Ernennungen) im öffentlich-rechtlichen
-Dienstverhältnisse nach dem Wert aller mit dem
-Dienstvertrage verbundenen Geld- und Sachbezüge
-a) bis zum Jahresbetrage von einschließlich 140.000 S ... S 60.-,
-b) darüber hinaus........................................ S 400.-.
-(2) Die Grundlage der Gebührenbemessung
-bildet in jedem Falle höchstens ein Jahresbetrag.
-(3) Der Gebühr unterliegen nicht
-Dienstleistungen, wenn die auf ein Jahr
-entfallende Vergütung den Betrag von 42 000 S
-nicht übersteigt.
-(4) Den Verträgen über Dienstleistungen stehen gleich Pensionszusicherungen von Privatpersonen für Dienstleistungen nach einer bestimmten Dienstzeit.
+(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 11
 Ehepakte
 (1) Ehepakte, das sind Verträge, die in Absicht
@@ -771,52 +735,9 @@ Tarifpost 14
 Erbverträge
 vom ersten Bogen feste Gebühr............................. S 400.-
 Tarifpost 15
-Erwerbs- und Wirtschaftsgenossenschaften
-(1) 1. Der Vertrag über die Errichtung einer
-Genossenschaft und über jede Erhöhung des
-Nennbetrages der Geschäftsanteile vom Werte der
-Summe (Erhöhung) aller gezeichneten Geschäftsanteile ..... 1 v.H.
-Ausgenommen hievon bleiben die durch die Verordnung
-zur Anpassung der verbrauchergenossenschaftlichen
-Einrichtungen an die kriegswirtschaftlichen
-Verhältnisse vom 18. Februar 1941 und später
-aufgelösten Erwerbs- und Wirtschaftsgenossenschaften (Konsumgenossenschaften, Konsumvereine) anläßlich ihrer Wiedererrichtung;
-- 2. die Erklärung des Beitrittes eines neuen
-Genossenschafters und die Erklärung eines Genossenschafters über die Beteiligung auf einen
-weiteren Geschäftsanteil vom Werte des Geschäftsanteiles ....................................... 1 v.H.
-mindestens jedoch 10 S.
-(2) Für die Gebührenpflicht ist der schriftlichen Erklärung (Abs. 1 Z 2) die Eintragung in das Verzeichnis der Genossenschafter gleichzuhalten.
-(3) Die unter Abs. 1 Z 1 und 2 angeführten Gebühren können über Antrag mit einem Pauschale festgesetzt
-werden.
+(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 16
-Gesellschaftsverträge
-(1) Gesellschaftsverträge, ausgenommen solche über
-Kapitalgesellschaften im Sinne des
-Kapitalverkehrsteuergesetzes, wodurch sich zwei
-oder mehrere Personen zur Verfolgung eines
-Erwerbszweckes verbinden,
-1. a) bei Widmung ihrer Tätigkeit ohne
-Vermögenseinlagen vom ersten Bogen feste
-Gebühr ......................................... S 700.-,
-b) bei Widmung von Vermögenswerten vom Werte der
-bedungenen Vermögenseinlage oder ihrer
-Erhöhung ....................................... 2 v.H.,
-mindestens jedoch 800 S.
-c) bei Überlassung eines Geschäftsanteiles von
-einem Gesellschafter an einen anderen
-Gesellschafter oder einen Dritten vom Entgelte,
-mindestens aber vom Werte des
-Gesellschaftsanteiles .......................... 2 v.H.,
-d) bei Errichtung einer inländischen Niederlassung
-durch eine ausländische Gesellschaft vom Werte
-des Anlage- und Betriebskapitals, das der
-Niederlassung gewidmet wird .................... 2 v.H.;
-2. bei Beteiligung mit einer Vermögenseinlage
-als stiller Gesellschafter vom Werte der
-Vermögenseinlage oder ihrer Erhöhung ................... 2 v.H.
-(2) Wurde über den Gesellschaftsvertrag keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Anmeldung zur Eintragung ins Firmenbuch als Urkunde über das Rechtsgeschäft anzusehen.
-(3) Werden in eine Gesellschaft unbewegliche Sachen oder Anteile an Kapitalgesellschaften eingebracht, so finden die Vorschriften des Grunderwerbsteuergesetzes und des Kapitalverkehrsteuergesetzes Anwendung.
-(4) Vereinigungen von Kreditinstituten sowie von Kreditinstituten mit Versicherungsunternehmen zur gemeinsamen Kredit- oder Darlehensgewährung oder zum gemeinsamen Forderungsankauf sind gebührenfrei.
+(Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost 17
 Glücksverträge
 (1) Glücksverträge, wodurch die Hoffnung eines
@@ -963,14 +884,8 @@ vom Gesamtwerte der von jeder Partei übernommenen Leistungen.
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1981.
 Tarifpost 21
 Zessionen
-(1) Zessionen oder Abtretungen überhaupt von Schuldforderungen
-oder anderen Rechten
-1. im allgemeinen vom Entgelt ........................ 0,8 vH;
-2. von Anteilen an einer Gesellschaft mit beschränkter
-Haftung vom Entgelt, mindestens aber vom Wert der
-Anteile ........................................... 2 vH.
-(2) Wurde über die Abtretung eines Anteiles an einer Gesellschaft mit beschränkter Haftung keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Mitteilung des Überganges des Geschäftsanteiles an das Handelsgericht, insbesondere auch die beim Handelsgericht eingereichte Liste der Gesellschafter, als Urkunde über das Rechtsgeschäft anzusehen.
-(3) Der Gebühr unterliegen nicht:
+(1) Zessionen oder Abtretungen von Schuldforderungen oder anderen Rechten vom Entgelt .................... 0,8 v.H.
+(2) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
 - 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
 - 3. Zessionen von
@@ -978,7 +893,9 @@ Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 T
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften,
 soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für
-Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles.
+Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
+- 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter
+Haftung und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
 Tarifpost 22
 Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
@@ -1030,6 +947,16 @@ Wechsel
 **(Anm.: aus BGBl. Nr. 170/1983, zu § 14 TP 2, BGBl. Nr. 267/1957)**
 A. Der Erwerb der Staatsbürgerschaft durch Erklärung nach Artikel II ist von den Stempelgebühren gemäß § 14 TP 2 Gebührengesetz 1957 befreit.
 (Anm.: B. Änderung des Gebührengesetzes, BGBl. Nr. 267/1957.)
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160699","since":"1994-08-20"} -->
+
+**Artikel IV**
+**Gebührengesetz 1957**
+**(Anm.: aus BGBl. Nr. 629/1994, zu den §§ 14 und 33, BGBl. Nr. 267/1957)**
+Das Gebührengesetz 1957, BGBl. Nr. 267/1957, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 212/1994, wird wie folgt geändert:
+(Anm.: Z 1 bis 4 betreffen die Änderungen des Gebührengesetzes)
+- 5. Die Z 1 bis 4 sind auf alle Tatbestände anzuwenden, die nach dem 31. Dezember 1994 verwirklicht werden.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160464","since":"1986-06-07"} -->
