@@ -68,7 +68,7 @@ Kommen die im Sinne der vorstehenden Bestimmungen zu Bekämpfungsmaßnahmen Verp
 (4) Ausgenommen von den Bestimmungen des Abs. 3 sind die Bundesanstalt für Pflanzenschutz und etwaige hiemit betraute Landesanstalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12000478","since":"1961-05-04"} -->
+<!-- {"label":"§ 7","id":"LBG40001743","since":"2002-01-01","amended_by":"LGBl. Nr. 53/2001"} -->
 
 **§ 7**
-Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird nach § 20 des Burgenländischen Kulturpflanzenschutzgesetzes, LGBl. Nr. 11/1949, soferne nicht die Tat nach anderen Vorschriften mit strengerer Strafe bedroht ist, mit einer Geldstrafe bis zu S 1.000,-- geahndet. Bei erschwerenden Umständen kann neben oder auch an Stelle der Geldstrafe eine Arreststrafe von einem bis zu dreißig Tagen verhängt werden.
+Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird nach § 20 des Burgenländischen Kulturpflanzenschutzgesetzes, LGBl. Nr. 11/1949, soferne nicht die Tat nach anderen Vorschriften mit strengerer Strafe bedroht ist, mit einer Geldstrafe bis zu 73 Euro geahndet. Bei erschwerenden Umständen kann neben oder auch an Stelle der Geldstrafe eine Arreststrafe von einem bis zu dreißig Tagen verhängt werden.
