@@ -445,7 +445,7 @@ wenn diese von der Schule zur Durchführung des Unterrichts erforderlich bestimm
 **Abschnitt II**
 **Kleinkindbeihilfe**
 § 32. (1) Aus Anlaß der Geburt wird eine Kleinkindbeihilfe gewährt.
-(2) Die einer Person zustehende Kleinkindbeihilfe beträgt monatlich 1 000 S. Die Auszahlung erfolgt vierteljährlich jeweils im letzten Monat des Kalendervierteljahres durch das Wohnsitzfinanzamt.
+(2) Die einer Person zustehende Kleinkindbeihilfe beträgt monatlich 73 €. Die Auszahlung erfolgt vierteljährlich jeweils im letzten Monat des Kalendervierteljahres durch das Wohnsitzfinanzamt.
 (3) Die Kleinkindbeihilfe wird für jeden Kalendermonat gewährt, in dem die Voraussetzungen vorliegen, jedoch höchstens für zwölf Monate. Für einen Kalendermonat wird die Kleinkindbeihilfe nur einer Person gewährt.
 
 ## § 33
@@ -489,7 +489,7 @@ bezieht.
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40019314","since":"2002-01-01"} -->
 
-§ 38. (1) Wer eine Kleinkindbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5 000 S zu bestrafen. Der Versuch ist strafbar.
+§ 38. (1) Wer eine Kleinkindbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 360 € zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
@@ -521,7 +521,7 @@ bezieht.
 **ABSCHNITT IIb**
 **Mutter-Kind-Paß-Bonus**
 § 38d. (1) Aus Anlaß der Vollendung des ersten Lebensjahres eines Kindes wird ein Mutter-Kind-Paß-Bonus gewährt.
-(2) Der Mutter-Kind-Paß-Bonus beträgt für jedes Kind 2 000 S. Der Mutter-Kind-Paß-Bonus wird gewährt, wenn die Mutter während der Schwangerschaft und das Kind bestimmten ärztlichen Untersuchungen nach der im § 39e Abs. 1 genannten Verordnung unterzogen wurden.
+(2) Der Mutter-Kind-Paß-Bonus beträgt für jedes Kind 145,4 €. Der Mutter-Kind-Paß-Bonus wird gewährt, wenn die Mutter während der Schwangerschaft und das Kind bestimmten ärztlichen Untersuchungen nach der im § 39e Abs. 1 genannten Verordnung unterzogen wurden.
 
 ## § 38e
 <!-- {"label":"§ 38e","id":"NOR12113198","since":"1997-01-01"} -->
@@ -558,7 +558,7 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 ## § 38i
 <!-- {"label":"§ 38i","id":"NOR40019316","since":"2002-01-01"} -->
 
-§ 38i. (1) Wer einen Mutter-Kind-Paß-Bonus vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 2 000 S zu bestrafen. Der Versuch ist strafbar.
+§ 38i. (1) Wer einen Mutter-Kind-Paß-Bonus vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 150 € zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 39
@@ -742,7 +742,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40019323","since":"2002-01-01"} -->
 
-§ 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 24 S je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
+§ 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 1,74 € je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
 (2) Die Zahl der im Abs. 1 genannten Einwohner bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
 (3) Das Bundesministerium für Familie, Jugend und Konsumentenschutz hat den Beitrag der Länder durch Verordnung festzustellen. Die Wirksamkeit einer solchen Verordnung ist im Falle einer Volkszählung mit Beginn des Kalenderjahres festzusetzen, in dem die Ergebnisse der Volkszählung vom Statistischen Zentralamt veröffentlicht werden; im Falle der Änderung von Landesgrenzen mit Beginn des der Änderung folgenden Kalenderjahres.
 
