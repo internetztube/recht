@@ -105,6 +105,13 @@ Versetzung
 Nebenbeschäftigung
 § 8. Der Vertragsbedienstete hat jede erwerbsmäßige Nebenbeschäftigung, die voraussichtlich die Dauer von vier Wochen überschreitet, seiner vorgesetzten Dienststelle zu melden.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12098320","since":"1978-07-29","amended_by":"BGBl. Nr. 346/1978"} -->
+
+Bezüge
+§ 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Omnibuslenkerzulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Haushaltszulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Verwaltungsdienstzulage, die Erzieherzulage, die Omnibuslenkerzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
+(2) Außer dem Monatsentgelt gebührt dem Vertragsbediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsentgeltes und der Haushaltszulage, die ihm für den Monat der Auszahlung zustehen. Steht ein Vertragsbediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsentgeltes und der vollen Haushaltszulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096522","since":"1973-07-07"} -->
 
@@ -479,6 +486,11 @@ ABSCHNITT III
 (3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12098321","since":"1978-07-29","amended_by":"BGBl. Nr. 346/1978"} -->
+
+52a. Vertragsbediensteten, die nach § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12161235","since":"1972-12-01","amended_by":"BGBl. Nr. 215/1972"} -->
