@@ -103,11 +103,17 @@ Eine Übertragung von Aufgaben, die zur Ausübung von Befugnissen nach diesem Bu
 - 1. dürfen im Rahmen des Wachdienstes auch solche Bereiche geschützt werden, die für die Erfüllung von Einsatzaufgaben von wesentlicher Bedeutung sind, und
 - 2. stehen die Befugnisse im Wachdienst allen eingesetzten militärischen Organen zur Erfüllung von Einsatzaufgaben zu.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40010928","since":"2001-07-01"} -->
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40033164","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **2. Abschnitt**
 **Befugnisse**
+**Beendigung von Angriffen gegen militärische Rechtsgüter**
+§ 6a. Militärische Organe im Wachdienst dürfen Angriffe gegen militärische Rechtsgüter beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40033423","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+
 **Auskunftsverlangen**
 § 7. (1) Militärische Organe im Wachdienst dürfen von jenen Personen Auskünfte einholen, von denen anzunehmen ist, sie könnten sachdienliche Hinweise für die Wahrnehmung des Wachdienstes geben. Bei der Einholung von Auskünften ist auf die Freiwilligkeit der Mitwirkung hinzuweisen. Die Ausübung unmittelbarer Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 (2) Die Befugnis nach Abs. 1 steht während eines Einsatzes mit der Maßgabe zu, dass auch Auskünfte über sachdienliche Hinweise für die Erfüllung von Einsatzaufgaben eingeholt werden dürfen.
@@ -289,11 +295,12 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 § 21. Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen von jenen Personen Auskünfte einholen, von denen anzunehmen ist, sie könnten sachdienliche Hinweise für die Wahrnehmung der nachrichtendienstlichen Aufklärung oder Abwehr geben. Bei der Einholung von Auskünften ist auf die Freiwilligkeit der Mitwirkung hinzuweisen. Sollen durch die Einholung von Auskünften Daten ermittelt werden, so ist auch auf den amtlichen Charakter hinzuweisen. Besteht wegen wiederholter Kontakte über diese Umstände kein Zweifel, so können diese Hinweise entfallen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40010943","since":"2001-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40033168","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Verarbeitung von Daten**
 § 22. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen zur Wahrnehmung der damit verbundenen Aufgaben Daten verarbeiten.
 (2) Militärische Organe und Dienststellen nach Abs. 1 dürfen von den Organen der Gebietskörperschaften und der anderen Körperschaften des öffentlichen Rechts sowie von den durch diese Körperschaften betriebenen Stiftungen, Anstalten und Fonds jene Auskünfte verlangen, die diese Organe und Dienststellen als wesentliche Voraussetzung zur Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr benötigen. Die ersuchte Stelle ist verpflichtet, Auskunft zu erteilen. Sie hat sich dabei auf Namen, Geschlecht, Wohnsitz, Geburtsort und Geburtsdatum sowie auf die von den militärischen Organen und Dienststellen zum Gegenstand der Anfrage gemachten Umstände zu beschränken. Eine Verweigerung der Auskunft unter der Berufung auf den Umstand, dass es sich um verarbeitete Daten handelt, ist nur zulässig, wenn eine Auskunftsbeschränkung ausdrücklich auch militärischen Dienststellen gegenüber gilt. Weiters ist eine Verweigerung der Auskunft insoweit zulässig, als andere öffentliche Interessen die Interessen der militärischen Landesverteidigung erheblich überwiegen oder völkerrechtliche Verpflichtungen einer Auskunftserteilung entgegenstehen. Über die Amtsverschwiegenheit hinausgehende sonstige gesetzliche Verpflichtungen zur Verschwiegenheit bleiben unberührt.
+(2a) Militärische Organe und Dienststellen nach Abs. 1 dürfen von den Betreibern öffentlicher Telekommunikationsdienste jene Auskünfte über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses verlangen, die diese Organe und Dienststellen als wesentliche Voraussetzung zur Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
 (3) Die Datenermittlung durch Beobachten (Observation) ist zulässig
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
 - 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit Angriffen gegen militärische Rechtsgüter zu rechnen ist, und
@@ -312,7 +319,19 @@ Eine solche Ermittlung darf unter den Voraussetzungen des Abs. 4 auch verdeckt e
 - 2. mit Bildaufzeichnungsgeräten, um nicht öffentliches und nicht im Wahrnehmungsbereich eines ermittelnden Organes erfolgendes Verhalten aufzuzeichnen.
 (7) Darüber hinaus ist die Datenermittlung mit Bild- und Tonaufzeichnungsgeräten unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2 bei einer Zusammenkunft mehrerer Personen zulässig, wenn anzunehmen ist, dass es bei dieser Zusammenkunft zu einem Angriff gegen militärische Rechtsgüter kommen werde. Eine derartige Maßnahme ist zuvor auf solche Weise anzukündigen, dass sie einem möglichst weiten Kreis von möglichen Betroffenen bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr der sich bei diesen Zusammenkünften tatsächlich ereignenden Angriffe verarbeitet werden.
 (8) Vor einer Datenermittlung nach den Abs. 4 bis 7 zum vorbeugenden Schutz militärischer Rechtsgüter haben militärische Organe und Dienststellen nach Abs. 1 unverzüglich den Bundesminister für Landesverteidigung zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung zu geben, sofern der Rechtsschutzbeauftragte für diese Ermittlung ein entsprechendes Verlangen gestellt hat. Wurde ein solches Verlangen vor Beginn der Ermittlung gestellt, so darf eine solche Ermittlung erst nach Vorliegen einer entsprechenden Äußerung, spätestens aber drei Tage nach Information des Rechtsschutzbeauftragten begonnen werden. Ist jedoch mit Angriffen gegen militärische Rechtsgüter mit schwerer Gefahr für die militärische Sicherheit zu rechnen und liegt Gefahr im Verzug vor, so darf die Ermittlung bereits vor Abgabe dieser Äußerung begonnen werden.
-(9) Soweit Bundesbehörden oder Behörden der mittelbaren Bundesverwaltung oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Landesverteidigung zum Zweck verdeckter Ermittlungen nach Abs. 4 Urkunden herzustellen, die über die Identität einer Person täuschen. Diese Urkunden dürfen nur im Rahmen eines Auftrages einer militärischen Dienststelle nach Abs. 1 im Rechtsverkehr verwendet werden.
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 103/2002)
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40033169","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+
+**Legende**
+§ 22a. (1) Soweit Bundesbehörden oder Behörden der mittelbaren Bundesverwaltung oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Landesverteidigung Urkunden herzustellen, die über die Identität einer Person täuschen. Diese Urkunden dürfen nur von militärischen Organen und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, verwendet werden zum Zweck
+- 1. verdeckter Ermittlungen oder
+- 2. der Vorbereitung und Unterstützung der Durchführung von Observationen und verdeckten Ermittlungen.
+(2) Die Urkunden dürfen im Rechtsverkehr nur verwendet werden, soweit es zur Erfüllung der jeweiligen Zwecke erforderlich ist. Der Bundesminister für Landesverteidigung hat den Zweck der Ausstellung sowie den Anwendungsbereich der Urkunden im Rechtsverkehr in einem entsprechenden Auftrag festzulegen. Er hat weiters
+- 1. jede Anwendung der Urkunden im Rechtsverkehr zu dokumentieren und
+- 2. die Urkunden unverzüglich einzuziehen im Falle missbräuchlicher Verwendung oder sobald sie zur Aufgabenerfüllung nicht mehr benötigt werden.
+Die militärischen Dienststellen nach Abs. 1 haben den Betroffenen vor Ausstattung mit der Legende zu belehren über den Einsatz der Urkunden sowie über die unverzügliche Entziehung im Falle missbräuchlicher Verwendung.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40010944","since":"2001-07-01"} -->
@@ -342,7 +361,7 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 (3) Im Falle einer Verlässlichkeitsprüfung nach § 23 Abs. 3 Z 1 haben sich die Ermittlungen auf die Überprüfung der Verlässlichkeitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen der Verlässlichkeitserklärung, so ist dem Betroffenen Gelegenheit zu einer Äußerung zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40010946","since":"2001-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40033173","since":"2002-10-01","amended_by":"BGBl. I Nr. 103/2002"} -->
 
 **Übermittlung**
 § 25. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen Daten übermitteln
@@ -351,6 +370,9 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 - 3. ausländischen öffentlichen Dienststellen, soweit dies
   - a) auf einer völkerrechtlichen Verpflichtung beruht oder
   - b) eine wesentliche Voraussetzung für die Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr darstellt.
+(1a) Eine Datenübermittlung an andere als militärische Dienststellen ist jedenfalls unzulässig, sofern
+- 1. für die übermittelnde Stelle Hinweise bestehen, dass hiedurch der Schutz des Redaktionsgeheimnisses nach § 31 Abs. 1 des Mediengesetzes, BGBl. Nr. 314/1981, umgangen würde, oder
+- 2. durch ein Bekanntwerden der Daten die nationale Sicherheit oder die Sicherheit von Personen gefährdet würde.
 (2) Eine Übermittlung nach Abs. 1 Z 3 darf, soweit dies zur Gewährleistung der Beachtung von Grundsätzen des Datenschutzes erforderlich ist, unter Auflagen geschehen. Eine solche Übermittlung ist jedenfalls unzulässig, sofern Grund zur Annahme besteht, dass
 - 1. hiedurch wesentliche Interessen der Republik Österreich verletzt werden oder
 - 2. überwiegende schutzwürdige Interessen des Betroffenen oder Dritter verletzt werden oder
