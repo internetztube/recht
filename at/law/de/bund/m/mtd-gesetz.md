@@ -39,7 +39,7 @@ Berufsbild
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12139590","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12139591","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufsberechtigung
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -61,20 +61,42 @@ Berufsberechtigung
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12135886","since":"1992-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12139592","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
-§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag vom Landeshauptmann des Bundeslandes, in dem die Diplomprüfung oder Ergänzungsprüfung (§ 6) abgelegt wurde, ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
+§ 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag vom Landeshauptmann des Bundeslandes, in dem die Diplomprüfung oder Ergänzungsprüfung (§ 6a) abgelegt wurde, ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12135887","since":"1992-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR12139593","since":"1996-07-01"} -->
 
-Nostrifikation ausländischer Urkunden
-§ 6. (1) Außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung, ausgenommen Sonderausbildungen (§ 32) in den gehobenen medizinisch-technischen Diensten, sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz als österreichischen Diplomen gleichwertig anzuerkennen, wenn nachgewiesen wird, daß die im Ausland absolvierte Ausbildung die für die Ausübung des entsprechenden Berufes in Österreich notwendigen Kenntnisse, Fähigkeiten und Fertigkeiten vermittelt hat. Hierüber kann erforderlichenfalls ein Sachverständigengutachten einer medizinisch-technischen Akademie für die betreffende Fachrichtung eingeholt werden.
-(2) Die Anerkennung kann an die Bedingung geknüpft werden, daß die im Ausland zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer medizinisch-technischen Akademie der entsprechenden Fachrichtung ergänzt wird und hierüber kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt werden.
-(3) Weitere im In- oder Ausland erfolgreich absolvierte theoretische und/oder praktische Ausbildungen, die durch Abs. 1 nicht erfaßt sind, können auf Antrag vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Nostrifikationsverfahren angerechnet werden, wenn die Ausbildungsinhalte und die in der Prüfung nachgewiesenen Fertigkeiten und Kenntnisse gleichwertig sind.
-(4) Wenn die Gleichwertigkeit der ausländischen Urkunden nicht nachgewiesen werden kann, jedoch glaubhaft gemacht wird, daß die im Ausland absolvierte Berufsausbildung in weiten Bereichen einer erfolgreich abgeschlossenen Ausbildung in einem der in diesem Bundesgesetz geregelten Berufe entspricht, kann der Bundesminister für Gesundheit, Sport und Konsumentenschutz statt der Gleichachtung die Zulassung zur kommissionellen Diplomprüfung gemäß § 27 Abs. 2 aussprechen. Gleichzeitig kann er unter Bedachtnahme auf die berufspraktischen Erfordernisse festlegen, welche Gegenstände die kommissionelle Diplomprüfung zu umfassen hat, wobei insbesondere auf die Überprüfung der praktischen Fähigkeiten Bedacht zu nehmen ist.
-(5) Hinsichtlich der Zulassung zur ergänzenden Ausbildung sowie des Ausschlusses von der Ausbildung gilt § 17. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse und die Voraussetzungen, unter denen eine Prüfung oder die praktische Ausbildung wiederholt werden kann, sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
-(6) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der entsprechenden beruflichen Tätigkeit entsteht erst mit Eintragung.
+Nostrifikation
+§ 6. (1) Personen, die
+- 1. einen Hauptwohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und
+- 2. an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Ausbildung in einem gehobenen medizinisch-technischen Dienst absolviert haben,
+sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung im gehobenen medizinisch-technischen Dienst, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit und Konsumentenschutz zu beantragen.
+(2) Der (Die) Antragsteller(in) hat folgende Nachweise vorzulegen:
+- 1. den Reisepaß,
+- 2. den Nachweis eines Hauptwohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
+- 3. den Nachweis, daß die im Ausland absolvierte Ausbildung in Inhalt und Umfang der entsprechenden österreichischen vergleichbar ist,
+- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, über die abgelegten Prüfungen und über allfällige wissenschaftliche Arbeiten und
+- 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
+(3) Die in Abs. 2 Z 1 bis 5 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch eine(n) gerichtlich beeidigte(n) Übersetzer(in) vorzulegen.
+(4) Der Bundesminister für Gesundheit und Konsumentenschutz hat zu prüfen, ob die vom (von der) Antragsteller(in) im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Einschlägige Berufserfahrungen sind bei der Bewertung der praktischen Ausbildung zu berücksichtigen, sofern diese die fehlenden Fachgebiete abdecken. Zur Beurteilung der Gleichwertigkeit ist erforderlichenfalls ein Sachverständigengutachten einzuholen.
+(5) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 4 hat der Bundesminister für Gesundheit und Konsumentenschutz die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
+(6) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
+- 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
+- 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Akademie für den jeweiligen gehobenen medizinisch-technischen Dienst.
+(7) Der Bundesminister für Gesundheit und Konsumentenschutz kann von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 absehen, wenn innerhalb angemessener Frist glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen. Für die Überprüfung der Gleichwertigkeit der absolvierten Ausbildung ist in diesem Fall jedenfalls ein Sachverständigengutachten einzuholen.
+(8) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
+(9) Die Entscheidung über einen Antrag gemäß Abs. 1 hat innerhalb eines Jahres ab Vorlage der erforderlichen Unterlagen zu erfolgen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12139594","since":"1996-07-01"} -->
+
+Ergänzungsausbildung und -prüfung
+§ 6a. (1) Über die Zulassung zur ergänzenden Ausbildung gemäß § 6 Abs. 6 entscheidet die Aufnahmekommission.
+(2) Hinsichtlich des Ausschlusses von der Ausbildung, der Durchführung der Prüfungen, der Zusammensetzung der Prüfungskommission, der Wertung der Prüfungsergebnisse und der Voraussetzungen, unter denen Prüfungen wiederholt werden können, gelten die Regelungen über die Ausbildung an einer medizinisch-technischen Akademie.
+(3) Die Erfüllung der auferlegten Bedingungen gemäß § 6 Abs. 6 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
+(4) Die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes in Österreich entsteht erst mit der Eintragung gemäß Abs. 3.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR12139595","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
@@ -95,26 +117,23 @@ zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der entsprechen
 (7) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung festzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12135888","since":"1992-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR12139596","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufsausübung
-§ 7. (1) Eine Berufsausübung darf nur
-- 1. im Dienstverhältnis zu einer Krankenanstalt,
-- 2. im Dienstverhältnis zu sonstigen unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
-- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten(Ärztinnen)
+§ 7. (1) Eine Berufsausübung darf
+- 1. im Dienstverhältnis zum Träger einer Krankenanstalt oder
+- 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
+- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen)
 erfolgen.
-(2) Der Diät- und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem Gast- und Schankgewerbetreibenden ausgeübt werden. Der physiotherapeutische Dienst, der Diät- und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiometrische Dienst dürfen auch im Dienstverhältnis zu sonstigen nicht unter unmittelbarer ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen, sofern dieser Tätigkeit eine mindestens dreijährige vollbeschäftigte Tätigkeit oder entsprechend längere Tätigkeit auf Teilzeit nach Abs. 1 Z 1 bis 3 vorangeht.
-(3) Freiberuflich dürfen nur
-- 1. der physiotherapeutische Dienst,
-- 2. der Diät- und ernährungsmedizinische Beratungsdienst,
-- 3. der ergotherapeutische Dienst und
-- 4. der logopädisch-phoniatrisch-audiologische Dienst ausgeübt werden. Die freiberufliche Ausübung der in Z 1, 3 und 4 genannten gehobenen medizinisch-technischen Dienste bedarf einer Bewilligung durch den auf Grund des Berufssitzes zuständigen Landeshauptmann. Diese ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre den betreffenden Beruf befugtermaßen durch drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß Abs. 1 Z 1 bis 3 ausgeübt hat.
-(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
-(5) Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 12 zurückgenommen wird.
-(6) Im Zusammenhang mit der freiberuflichen Ausübung der im Abs. 3 genannten Berufe ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
+(2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden ausgeübt werden.
+(3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
+- 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
+- 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
+sofern dieser Tätigkeit eine Bewilligung gemäß § 7a Abs. 2 zugrunde liegt.
+(4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12139597","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 7a","id":"NOR12139617","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Freiberufliche Berufsausübung
 § 7a. (1) (Anm.: tritt mit 1. 7. 1996 in Kraft)
@@ -123,11 +142,20 @@ Freiberufliche Berufsausübung
 (4) (Anm.: tritt mit 1. 7. 1996 in Kraft)
 (5) (Anm.: tritt mit 1. 7. 1996 in Kraft)
 
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+**Werbebeschränkung**
+§ 7b. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12135889","since":"1992-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR12139599","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufssitz
-§ 8. Für die freiberufliche Ausübung der im § 7 Abs. 3 genannten Dienste ist ein Berufssitz in Österreich erforderlich. Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird. Jede Änderung des Berufssitzes ist dem Landeshauptmann anzuzeigen.
+§ 8. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
+(2) Jede(r) freiberuflich tätige Angehörige eines gehobenen medizinisch-technischen Dienstes hat mindestens einen Berufssitz in Österreich zu bestimmen.
+(3) Jeder Berufssitz, dessen Änderung und Auflassung ist dem Landeshauptmann anzuzeigen.
+(4) Die freiberufliche Ausübung eines gehobenen medizinisch-technischen Dienstes ohne Berufssitz ist verboten.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12135890","since":"1992-09-01"} -->
@@ -141,7 +169,7 @@ Fortbildung bei Ausbildung im Ausland
 zu beschränken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12139600","since":"1994-01-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12139601","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 Berufsbezeichnung
 § 10. (1) Wer zur berufsmäßigen Ausübung der Fachrichtung des gehobenen jeweiligen medizinisch-technischen Dienstes berechtigt ist, hat im Zusammenhang mit der Ausübung seines Berufes die Berufsbezeichnung
@@ -158,19 +186,51 @@ zu führen.
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die (der) diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12135892","since":"1992-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12139602","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
-Berufspflichten
-§ 11. (1) Personen, die eine Tätigkeit im gehobenen medizinischtechnischen Dienst berufsmäßig ausüben, haben hiebei nach bestem Wissen und Gewissen und unter Beachtung des Fortschritts der fachlichen Erkenntnisse zu handeln. Jede eigenmächtige Heilbehandlung ist zu unterlassen.
-(2) Personen, die eine Tätigkeit im gehobenen medizinischtechnischen Dienst berufsmäßig ausüben, sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
+**Berufspflichten**
+§ 11. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Patienten und Klienten unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren.
+(2) Sie haben sich über die neuesten Entwicklungen und Erkenntnisse des jeweiligen gehobenen medizinisch-technischen Dienstes sowie der medizinischen Wissenschaft, soweit diese für den jeweiligen gehobenen medizinisch-technischen Dienst relevant ist, regelmäßig fortzubilden.
+(3) Jede eigenmächtige Heilbehandlung ist zu unterlassen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12139603","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Dokumentation
+§ 11a. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben bei Ausübung ihres Berufes die von ihnen gesetzten therapeutischen Maßnahmen zu dokumentieren.
+(2) Den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern ist auf Verlangen Einsicht in die Dokumentation zu gewähren.
+(3) Bei freiberuflicher Berufsausübung sowie nach deren Beendigung sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren. Sofern Patienten oder Klienten durch eine andere zur freiberuflichen Ausübung eines entsprechenden gehobenen medizinisch-technischen Dienstes berechtigte Person weiterbetreut werden, kann die Dokumentation mit Zustimmung des Patienten oder Klienten oder deren gesetzlichen Vertretern durch diese weitergeführt werden.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR12139604","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Auskunftspflicht
+§ 11b. (1) Angehörige von gehobenen medizinisch-technischen Diensten haben den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern alle Auskünfte über die von ihnen gesetzten therapeutischen Maßnahmen zu erteilen.
+(2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten oder Klienten behandeln oder pflegen, die für die Behandlung oder Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"NOR12139605","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Verschwiegenheitspflicht
+§ 11c. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
+(2) Die Verschwiegenheitspflicht besteht nicht, wenn
+- 1. die durch die Offenbarung des Geheimnisses betroffene Person den (die) Angehörige(n) eines gehobenen medizinisch-technischen Dienstes von der Geheimhaltung entbunden hat, oder
+- 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist, oder
+- 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12135893","since":"1992-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR12139606","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
-Zurücknahme der Berufsberechtigung
-§ 12. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zurückzunehmen, wenn hervorkommt, daß die im § 3 genannten Voraussetzungen bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 sind das Diplom, der Berufsausweis und der Berechtigungsbescheid zur freiberuflichen Tätigkeit einzuziehen.
-(3) Wenn späterhin gegen die Wiederaufnahme der Berufsausübung durch Personen, denen die Berechtigung nach Abs. 1 entzogen worden ist, keine Bedenken mehr bestehen, ist die Berechtigung durch den Landeshauptmann wieder zu erteilen und sind die im Abs. 2 genannten Dokumente wieder auszufolgen.
+Entziehung der Berufsberechtigung
+§ 12. (1) Der Landeshauptmann hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
+(2) Anläßlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
+- 1. das österreichische Diplom oder
+- 2. die Zulassung zur Berufsausübung gemäß § 6b oder
+- 3. der Nostrifikationsbescheid sowie
+- 4. der Berechtigungsbescheid zur freiberuflichen Tätigkeit und
+- 5. der Berufsausweis
+einzuziehen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
@@ -214,17 +274,50 @@ Aufnahme in eine medizinisch-technische Akademie
 (3) Die Aufnahmewerber(innen) an medizinisch-technischen Akademien für den Diätdienst und den ernährungsmedizinischen Beratungsdienst haben fundierte Kenntnisse und Fertigkeiten im Kochen durch einen an der Akademie abzulegenden Eignungstest nachzuweisen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12135898","since":"1992-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR12139608","since":"1996-07-01"} -->
 
 § 17. (1) Über die Aufnahme der angemeldeten Aufnahmewerber(innen) entscheidet eine Kommission. Diese setzt sich zusammen aus:
 - 1. einem(r) Vertreter(in) des Rechtsträgers der jeweiligen medizinisch-technischen Akademie als Vorsitzenden,
-- 2. den(der) medizinisch-technischen Leiter(in),
+- 2. dem (der) medizinisch-wissenschaftlichen Leiter(in),
 - 3. dem(der) Direktor(in),
 - 4. einem(r) Vertreter(in) der Studierenden an der jeweiligen medizinisch-technischen Akademie und
 - 5. einem(r) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstnehmer.
 (2) Wird die Akademie nicht von einer Gebietskörperschaft geführt, hat der Kommission nach Abs. 1 auch ein(e) Vertreter(in) der gesetzlichen Interessenvertretung der Dienstgeber anzugehören.
-(3) Studierende an den medizinisch-technischen Akademien, die sich während der Ausbildung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes zu Folge mangelnder körperlicher, geistiger oder gesundheitlicher Eignung oder wegen Nichterreichens des Ausbildungszieles als untauglich erweisen oder wegen solcher strafrechtlicher Verfehlungen rechtskräftig verurteilt worden sind, die eine verläßliche Berufsausübung nicht erwarten lassen, sind vom weiteren Besuch der Akademie auszuschließen. Mit einem Ausschluß ist außerdem bei groben Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder groben Verstößen gegen die Akademieordnung vorzugehen. Der Ausschluß hat durch Bescheid der gemäß § 27 Abs. 2 bestellten Kommission zu erfolgen. Gegen den Bescheid steht die Berufung an den Landeshauptmann offen.
-(4) Die gesundheitliche Eignung der Studierenden ist während der Ausbildungszeit durch jährlich durchzuführende Kontrolluntersuchungen zu überprüfen.
+(3) Der Beschluß über die Auswahl der Aufnahmewerber(innen) hat unter Berücksichtigung der Erfordernisse des jeweiligen medizinisch-technischen Berufes zu erfolgen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1996)
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12139609","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+
+Ausschluß von der Ausbildung
+§ 17a. (1) Studierende können vom weiteren Besuch der jeweiligen medizinisch-technischen Akademie ausgeschlossen werden, wenn sie sich aus folgenden Gründen während der Ausbildung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes als untauglich erweisen:
+- 1. mangelnde körperliche oder geistige Eignung oder
+- 2. mangelnde Vertrauenswürdigkeit gemäß § 3 Abs. 2 oder
+- 3. schwerwiegende Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder
+- 4. schwerwiegende Verstöße gegen die Akademieordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
+(2) Über den Ausschluß entscheidet die Aufnahmekommission.
+(3) Vor Entscheidung über den Ausschluß ist
+- 1. der (die) leitende Sanitätsbeamte(in) zu hören und
+- 2. dem (der) Betroffenen Gelegenheit zur Rechtfertigung vor der Kommission zu geben.
+(4) Gegen die Entscheidung über den Ausschluß von der Ausbildung kann Berufung an den Landeshauptmann erhoben werden.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR12139610","since":"1996-07-01"} -->
+
+**Vertretung der Studierenden**
+§ 17b. (1) Zur Mitgestaltung und Mitbestimmung am Akademieleben ist die Vertretung der Studierenden berufen.
+(2) Die Mitbestimmungsrechte der Vertretung der Studierenden umfassen insbesondere das Recht auf Mitentscheidung bei der Aufnahme (§ 17 Abs. 1) in und beim Ausschluß (§ 17a) der Studierenden aus der Akademie.
+(3) Die Mitgestaltungsrechte gegenüber der Akademieleitung und dem Lehrpersonal umfassen insbesondere
+- 1. das Recht auf Anhörung,
+- 2. das Recht auf Information und Abgabe von Vorschlägen und Stellungnahmen über alle Angelegenheiten, die die Studierenden allgemein betreffen,
+- 3. das Recht auf Mitsprache bei der Gestaltung des Unterrichts im Rahmen des Lehrplanes,
+- 4. das Recht auf Beteiligung an der Wahl der Unterrichtsmittel und
+- 5. das Recht auf Teilnahme an Konferenzen des Lehrpersonals, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung der Studierenden sowie über Angelegenheiten, die ausschließlich das Lehr- und Fachpersonal betreffen.
+(4) Alle Studierenden an der jeweiligen medizinisch-technischen Akademie sind aktiv und passiv wahlberechtigt.
+(5) Jeder Ausbildungsjahrgang hat innerhalb der ersten fünf Wochen nach Beginn des Ausbildungsjahres aus der Mitte der Studierenden eine(n) Jahrgangssprecher(in) sowie dessen (deren) Stellvertreter(in) zu wählen. Die Leitung der Wahl obliegt dem (der) Direktor(in).
+(6) Die Jahrgangssprecher(innen) sowie deren Stellvertreter(innen) haben aus ihrer Mitte eine(n) Akademiesprecher(in) sowie dessen (deren) Stellvertreter(in) zu wählen. Die Leitung der Wahl obliegt dem (der) Direktor(in).
+(7) Die Wahlen gemäß Abs. 5 und 6 haben in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu erfolgen. Gewählt ist, wer mehr als die Hälfte der abgegebenen Stimmen erhält. Erhält niemand die erforderliche Mehrheit, so findet eine Stichwahl zwischen jenen beiden Kanditaten(innen) statt, die die meisten Stimmen im ersten Wahlgang auf sich vereinigt haben. Bei Stimmengleichheit entscheidet das Los.
+(8) Die Funktionen gemäß Abs. 5 und 6 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Akademie, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12135899","since":"1992-09-01"} -->
@@ -439,15 +532,26 @@ Aufnahme in eine medizinisch-technische Akademie
 - 24. Theoretische und praktische Einführung in die Krankenpflege.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12135906","since":"1992-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR12139611","since":"1996-07-01"} -->
 
+**Verordnungsermächtigung**
 § 25. Die näheren Bestimmungen über die fachliche Eignung der erforderlichen Lehrer(Lehrerinnen) und des sonstigen Personals, über den Lehrplan, Schülerhöchstzahlen und den Betrieb der medizinischtechnischen Akademien sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12135907","since":"1992-09-01"} -->
+<!-- {"label":"§ 26","id":"NOR12139612","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
-Anrechnungen
-§ 26. Hat ein(e) Studierende(r) einer medizinisch-technischen Akademie bereits erfolgreich Prüfungen im Rahmen der Ausbildung in den Krankenpflegefachdiensten oder in einem anderen medizinischtechnischen Dienst oder im Rahmen eines Universitätsstudiums vor nicht mehr als fünf Jahren abgelegt, so sind ihm (ihr) die erwähnten Prüfungen auf die abzulegenden Prüfungen durch den (die) Direktor(in) der medizinisch-technischen Akademie insoweit anzurechnen, als sie nach entsprechendem Inhalt und Umfang gleichwertig sind. Die Anrechnung befreit von der Ablegung der Prüfungen aus den jeweiligen Fächern. Inwieweit solche Prüfungen im einzelnen gleichwertig sind, ist durch Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz festzulegen.
+**Anrechnung**
+§ 26. (1) Prüfungen oder Praktika, die in Österreich innerhalb der letzten zehn Jahre im Rahmen einer Ausbildung
+- 1. im Krankenpflegefachdienst oder
+- 2. in einem anderen gehobenen medizinisch-technischen Dienst oder
+- 3. im medizinisch-technischen Fachdienst oder
+- 4. an einer Hochschule oder einer hochschulähnlichen Einrichtung,
+- 5. an einer berufsbildenden höheren Schule oder
+- 6. in einem Handwerk oder einem gebundenen Gewerbe erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen oder Praktika insoweit durch den (die) Direktor(in) anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
+(2) Prüfungen und Praktika, die im Ausland im Rahmen einer staatlich anerkannten Ausbildung in einem gehobenen medizinisch-technischen Dienst innerhalb der letzten zehn Jahre erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika durch den (die) Direktor(in) insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
+(3) Die Anrechnung gemäß Abs. 1 und 2 befreit von der Verpflichtung zur Teilnahme am praktischen und theoretischen Unterricht und der Verpflichtung zur Ablegung der Prüfungen aus den jeweiligen Fächern.
+(4) Eine Anrechnung von Prüfungen auf die Diplomprüfung ist nicht zulässig.
+(5) Gegen die Entscheidung des (der) Direktors(in) gemäß Abs. 1 und 2 kann Berufung an den Landeshauptmann erhoben werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12135908","since":"1992-09-01"} -->
@@ -462,9 +566,9 @@ Anrechnungen
 § 28. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, erhalten ein Diplom. Dieses hat die Tätigkeit, für die es gilt, sowie die der betreffenden Person zukommende Berufsbezeichnung (§ 10) anzuführen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12135910","since":"1992-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR12139613","since":"1996-07-01"} -->
 
-§ 29. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
+§ 29. Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Richtlinien über die Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse, über die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, über die Zusammensetzung der Prüfungskommission sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome zu erlassen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12136581","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
@@ -485,9 +589,9 @@ Anrechnungen
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Lehrkurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten, zweckmäßigen Kursbetrieb erlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12136583","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 32","id":"NOR12139614","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
-Sonderausbildung
+**Sonderausbildung**
 § 32. (1) Für Personen, die gemäß § 3 zur Ausübung eines medizinisch-technischen Dienstes berechtigt sind, sind zur Erlangung zusätzlicher erforderlicher Kenntnisse, Fähigkeiten und Fertigkeiten für die Ausübung von
 - 1. Spezialaufgaben,
 - 2. Lehr- und Unterrichtstätigkeit und
@@ -496,16 +600,19 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 (2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
 (3) Nach Abschluß eines Kurses gemäß Abs. 1 ist von einer durch den Landeshauptmann zu bestellenden Kommission eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfung, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse zu erlassen.
+(5) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung festzustellen, daß
+- 1. Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der jeweils geltenden Fassung, oder
+- 2. Lehrgänge gemäß § 40a leg. cit. den gemäß § 32 Abs. 1 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer Ausbildung gewährleisten, die die jeweiligen Berufserfordernisse ausreichend berücksichtigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12135914","since":"1992-09-01"} -->
+<!-- {"label":"§ 33","id":"NOR12139615","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
 4. Abschnitt
 Strafbestimmungen
 § 33. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
 - 1. eine Tätigkeit in den gehobenen medizinisch-technischen Diensten im Bereich der Humanmedizin ausübt, ohne hiezu berechtigt zu sein oder jemanden der hiezu nicht berechtigt ist zu einer derartigen Tätigkeit heranzieht;
 - 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 10 Abs. 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
-- 3. den Bestimmungen des § 10 Abs. 2 oder § 11 zuwiderhandelt.
+- 3. den Bestimmungen des § 7b, § 8 Abs. 4, § 10 Abs. 4, § 11, § 11a, § 11b oder § 11c zuwiderhandelt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12135915","since":"1992-09-01"} -->
@@ -522,7 +629,11 @@ Strafbestimmungen
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12136584","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 36","id":"NOR12139616","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
 
+Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
 (2) § 15 Abs. 4, § 30 Abs. 2, § 31 Abs. 2, § 32 Abs. 2 und die Bezeichnung des bisherigen Textes des § 36 als Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+(3) § 3 Abs. 3 Z 3, § 6b samt Überschrift, § 7a Abs. 3, § 10 Abs. 2 sowie § 16 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 327/1996 treten rückwirkend mit 1. Jänner 1994 in Kraft.
+(4) Die Inhaltsübersicht, § 3 Abs. 1 samt Überschrift, § 3 Abs. 2, § 3 Abs. 3 Z 1 und 2, § 5, § 6 samt Überschrift, § 6a samt Überschrift, § 7 samt Überschrift, § 7a Abs. 1, 2, 4 und 5 samt Überschrift, § 7b samt Überschrift, § 8 samt Überschrift, § 10 Abs. 3 und 4, § 11 samt Überschrift, § 11a samt Überschrift, § 11b samt Überschrift, § 11c samt Überschrift, § 12 samt Überschrift, § 17 Abs. 1 Z 2, § 17 Abs. 3, § 17a samt Überschrift, § 17b samt Überschrift, die Überschrift zu § 25, § 26 samt Überschrift, § 29, § 32 Abs. 5, § 33 Z 3, die Überschrift zu § 36 sowie § 36 Abs. 3 bis 5 treten mit 1. Juli 1996 in Kraft.
+(5) § 17 Abs. 4 tritt mit 1. Juli 1996 außer Kraft.
