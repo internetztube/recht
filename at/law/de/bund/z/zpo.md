@@ -30,7 +30,7 @@ Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln 
 § 2. Ein mündiger Minderjähriger bedarf in Rechtsstreitigkeiten über Gegenstände, in denen er nach dem bürgerlichen Recht geschäftsfähig ist, nicht der Mitwirkung seines gesetzlichen Vertreters.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12020132","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 2a","id":"NOR40046898","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 2a. In Ehesachen (§ 49 Abs. 2 Z 2b JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln. Der § 35 Abs. 1 zweiter Satz EheG bleibt unberührt.
 
@@ -214,7 +214,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40030161","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40057872","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
 (2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
@@ -229,7 +229,7 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40022186","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40046899","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2b JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
@@ -759,7 +759,7 @@ Zustellungsbevollmächtigter
 § 103. Die Ersatzzustellung an eine im § 16 Abs. 2 des Zustellgesetzes genannte Person darf nicht erfolgen, wenn sie an dem Rechtsstreit als Gegner des Empfängers beteiligt ist.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12020239","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 106","id":"NOR40057880","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Zustellung von Klagen
 § 106. Klagen und Schriftstücke, die wie Klagen zuzustellen sind, können nur zu eigenen Handen des Empfängers oder seines zur Übernahme von Klagen oder anderen wie solche zuzustellenden Schriftstücken ermächtigten Vertreters oder in Rechtssachen, die sich auf den Betrieb eines Handelsgewerbes beziehen, zu Handen eines Prokuristen (Gesamtprokuristen) des Empfängers zugestellt werden.
@@ -770,7 +770,7 @@ Zustellung von Klagen
 § 112. Sind beide Parteien durch Rechtsanwälte vertreten, so hat jeder dieser Rechtsanwälte, der einen Schriftsatz einbringt, die für den Gegner bestimmte Gleichschrift dessen Rechtsanwalt durch einen Boten, die Post oder mittels Telefax oder elektronischer Post direkt zu übersenden; diese Übersendung ist auf dem dem Gericht überreichten Stück des Schriftsatzes zu vermerken. Dies gilt nicht für Schriftsätze, die dem Empfänger zu eigenen Handen zuzustellen sind oder durch deren Zustellung eine Notfrist in Lauf gesetzt wird.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12020248","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 115","id":"NOR40046900","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 Zustellung durch öffentliche Bekanntmachung.
 § 115. Durch öffentliche Bekanntmachung (§ 25 des Zustellgesetzes) ist zuzustellen, wenn das Vorliegen der dafür erforderlichen Voraussetzungen glaubhaft gemacht wird.
@@ -783,7 +783,7 @@ Zustellung durch öffentliche Bekanntmachung.
 Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur durch öffentliche Bekanntmachung geschehen könnte, hat das Gericht auf Antrag oder von amtswegen einen Curator zu bestellen (§. 9), wenn diese Personen infolge der an sie zu bewirkenden Zustellung zur Wahrung ihrer Rechte eine Processhandlung vorzunehmen hätten und insbesondere, wenn das zuzustellende Schriftstück eine Ladung derselben enthält.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12020250","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 117","id":"NOR40046901","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 §. 117.
 (1) Die Bestellung des Curators, dessen Name und Wohnort und eine kurze Angabe des Inhaltes des zuzustellenden Schriftstückes sind nebst der Bezeichnung des Processgerichtes und der Streitsache durch Edict bekannt zu machen. Das Edict hat die Bemerkung zu enthalten, dass die Person, für welche der Curator bestellt wurde, bis zu ihrem eigenen Auftreten oder der Namhaftmachung eines Bevollmächtigten auf ihre Gefahr und Kosten durch den Curator vertreten werde.
@@ -791,7 +791,7 @@ Für Personen, an welche die Zustellung wegen Unbekanntheit des Aufenthaltes nur
 (3) (Anm.: Aufgehoben durch BGBl. Nr. 135/1983)
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12020251","since":"1898-01-01"} -->
+<!-- {"label":"§ 118","id":"NOR40046902","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 §. 118.
 (1) Die Zustellung gilt mit Vornahme des Anschlages und der ihr nachfolgenden Einhändigung des zuzustellenden Schriftstückes an den Curator als vollzogen.
@@ -1306,7 +1306,7 @@ Der Senat kann anordnen, dass über mehrere in derselben Klage erhobene Ansprüc
 (2) Insbesondere kann, wenn die Einrede der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder der rechtskräftigen entschiedenen Streitsache erhoben wird, vom Senate verfügt werden, dass zunächst über diese Einreden abgesondert verhandelt werde.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12020323","since":"1898-01-01"} -->
+<!-- {"label":"§ 190","id":"NOR40046904","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 §. 190.
 (1) Wenn die Entscheidung eines Rechtsstreites ganz oder zum Theile von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses abhängt, welches Gegenstand eines anderen anhängigen Rechtsstreites ist, oder welches in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann der Senat anordnen, dass das Verfahren auf so lange Zeit unterbrochen werde, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
@@ -1535,7 +1535,7 @@ Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergl
 Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassung des Gegners zugestellten Schriftstücke Bezug nehmen. Sie kann, wenn diese Schriftstücke in Verlust gerathen sind, und sich auch kein Exemplar derselben bei Gericht befindet, verlangen, dass ihr der Gegner gestatte, auf ihre Kosten von den in seinen Händen befindlichen bezüglichen Schriftstücken Abschriften zu nehmen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12037255","since":"1993-12-30","amended_by":"BGBl. Nr. 940/1993"} -->
+<!-- {"label":"§ 219","id":"NOR40057881","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 219.
 (1) Die Parteien können von sämmtlichen ihre Rechtssache betreffenden, bei Gericht befindlichen Acten (Processacten), mit Ausnahme der Entwürfe zu Urtheilen und Beschlüssen, der Protokolle über Berathungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disciplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften und Auszüge ertheilen lassen. Zum Zwecke der Vorbereitung ihrer Vorträge ist ihnen insbesondere auch in die Protokolle und Acten eines vorbereitenden Verfahrens Einsicht zu gewähren.
@@ -1574,7 +1574,7 @@ Sonntagsruhe und verhandlungsfreie Zeit
 (2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung hat die verhandlungsfreie Zeit keinen Einfluß.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR40057882","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 224","id":"NOR40057883","since":"2005-01-01"} -->
 
 § 224. (1) Ferialsachen sind:
 - 1. Wechselstreitigkeiten;
@@ -1776,7 +1776,7 @@ Mahnverfahren
 (2) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben zu bedienen hat. Diese Formblätter sind so auszugestalten, dass sie der Kläger auch leicht und sicher verwenden kann.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR40030235","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 251","id":"NOR40057884","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 251. Für das Mahnverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
 - 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt.
@@ -2851,7 +2851,7 @@ Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der mündlichen Streitver
 (5) Der Widerspruch kann längstens bis zum Ergehen eines der im Abs. 3 genannten Beschlüsse zurückgenommen werden; auf seine Zurücknahme sind die Vorschriften über die Zurücknahme der Klage sinngemäß anzuwenden.
 
 ## § 398
-<!-- {"label":"§ 398","id":"NOR40030257","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 398","id":"NOR40057885","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 398. (1) Solange der Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils stellt, sind die Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170) sinngemäß anzuwenden.
 (2) Durch einen anderen als den im Abs. 1 genannten Antrag kann das Verfahren erst drei Monate nach Eintritt der Säumnis fortgesetzt werden.
@@ -3162,7 +3162,7 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 § 441. Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichtes nur unter den Voraussetzungen des § 240 berücksichtigt werden.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR40030266","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 442","id":"NOR40057886","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 442. (1) Bleibt eine der Parteien von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 (2) Stellt der nicht durch einen Rechtsanwalt vertretene Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils, weil trotz Säumnis einer Partei auf neues tatsächliches Vorbringen der erschienenen Partei Bedacht genommen werden soll, das mit dem Inhalt der von ihr etwa überreichten vorbereitenden Schriftsätze oder mit ihren früheren Erklärungen und tatsächlichen Angaben im Widerspruch steht und dem Gegner auch nicht vor der Tagsatzung durch vorbereitenden Schriftsatz bekannt gegeben wurde, so ist dieses neue Vorbringen zu Protokoll zu nehmen und die säumige Partei unter Mitteilung einer Abschrift dieses Protokolles neuerlich zur Streitverhandlung zu laden. Die weitere Säumnis des Gegners steht sodann der Berücksichtigung des zu Protokoll festgestellten Vorbringens bei der Fällung des Versäumungsurteils nicht mehr entgegen.
@@ -3240,7 +3240,7 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40041450","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
+<!-- {"label":"§ 460","id":"NOR40057887","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Besondere Bestimmungen für das
 Verfahren in Ehesachen
@@ -3477,7 +3477,7 @@ Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Beruf
 (4) Eine Änderung der dem angefochtenen Urtheile zugrunde liegenden Klage ist selbst mit Einwilligung des Gegners nicht zulässig.
 
 ## § 483a
-<!-- {"label":"§ 483a","id":"NOR12020626","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+<!-- {"label":"§ 483a","id":"NOR40057888","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 483a. (1) In Ehesachen (§ 49 Abs. 2 Z 2b JN) gilt § 483 Abs. 3 letzter Satz mit der Maßgabe sinngemäß, daß der Kläger die Klage auch nach dem Schluß der mündlichen Verhandlung bis zur Rechtskraft des Urteils mit Zustimmung des Beklagten zurücknehmen kann.
 (2) Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe sind die §§ 482 sowie 483 Abs. 1, 2 und 4 nicht anzuwenden.
@@ -3621,7 +3621,7 @@ zutrifft;
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40030271","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 502","id":"NOR40057889","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
@@ -3710,7 +3710,7 @@ Erhebung der Revision.
 (4) Ordentliche Revisionen, die verspätet oder aus einem anderen Grund als dem nach § 502 Abs. 1 unzulässig sind, hat das Berufungsgericht zurückzuweisen, wenn das Prozeßgericht erster Instanz dies noch nicht getan hat; dies vorbehaltlich des § 508.
 
 ## § 508
-<!-- {"label":"§ 508","id":"NOR40022200","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 508","id":"NOR40057890","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 508. (1) Wird in Streitigkeiten, in denen der Entscheidungsgegenstand zwar 4 000 Euro, nicht aber insgesamt 20 000 Euro übersteigt (§ 502 Abs. 3), oder in familienrechtlichen Streitigkeiten nach § 49 Abs. 2 Z 1a und 2 JN, in denen der Entscheidungsgegenstand insgesamt 20 000 Euro nicht übersteigt (§ 502 Abs. 4), im Berufungsurteil nach § 500 Abs. 2 Z 3 ausgesprochen, daß die ordentliche Revision nach § 502 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Berufungsgericht stellen, seinen Ausspruch dahingehend abzuändern, daß die ordentliche Revision doch für zulässig erklärt werde; in diesem Antrag sind die Gründe dafür anzuführen, warum - entgegen dem Ausspruch des Berufungsgerichts - nach § 502 Abs. 1 die ordentliche Revision für zulässig erachtet wird. Mit demselben Schriftsatz ist die ordentliche Revision auszuführen.
 (2) Der Antrag nach Abs. 1 verbunden mit der ordentlichen Revision ist beim Prozeßgericht erster Instanz binnen vier Wochen einzubringen; die Frist beginnt mit der Zustellung des Berufungserkenntnisses zu laufen; sie kann nicht verlängert werden. Die §§ 464 Abs. 3 und 507 Abs. 6 sind sinngemäß anzuwenden.
@@ -3779,7 +3779,7 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR40022201","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 517","id":"NOR40057891","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 517.
 (1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 2 000 Euro, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
@@ -3876,7 +3876,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR40022205","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 528","id":"NOR40046910","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,
@@ -4446,15 +4446,6 @@ Aufhebung des Schiedsspruches
 - 2. der Art. II Z 5 bis 7, der Art. III Z 2 und 4 sowie der Art. V, wenn die Frist zur Einbringung des Rechtsmittels nach dem 28. Feber 1986 zu laufen beginnt;
 - 3. betrifft die EO, RGBl. Nr. 79/1896;
 - 4. betrifft das ASVG, BGBl. Nr. 189/1955.
-
-## Art. 8 § 3
-<!-- {"label":"Art. 8 § 3","id":"NOR12160146","since":"1973-12-01"} -->
-
-**Artikel VIII**
-**Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 569/1973, zu den §§ 63-73, RGBl. Nr. 113/1895)**
-§ 3. (1) Die Bestimmungen der ZPO in der Fassung des Art. II dieses Bundesgesetzes über die Verfahrenshilfe gelten sinngemäß für das Verfahren außer Streitsachen.
-(Anm.: Abs. 2 betrifft nicht die ZPO)
 
 ## Art. 8 § 4
 <!-- {"label":"Art. 8 § 4","id":"NOR40141377","since":"1973-12-01"} -->
