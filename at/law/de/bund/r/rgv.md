@@ -859,9 +859,17 @@ Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12093331","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 77","id":"NOR12107158","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
 
-§77. Die Verordnung des Bundesministeriums für Justiz im Einvernehmen mit dem Bundeskanzleramt vom 30.Dezember 1947, BGBl. Nr.229, über die gerichtlichen Zehr- und Ganggelder in der geltenden Fassung, sowie die Verordnung der Bundesregierung vom 23.August 1949, BGBl. Nr.218, über Nebengebühren der im Bereich der Post- und Telegraphenverwaltung beschäftigten Vertragsbediensteten, die für einen örtlichen Verwaltungsbereich aufgenommen sind, bleiben unberührt.
+**Inkrafttreten von Änderungen dieses**
+**Bundesgesetzes**
+§77. §21 Abs.1 und §25c Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.256/1993 treten mit 1.Juli 1993 in Kraft.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+
+**Vollziehung**
+§ 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161225","since":"1971-05-01"} -->
