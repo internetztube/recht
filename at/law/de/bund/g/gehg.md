@@ -1158,9 +1158,9 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 119 1
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12116550","since":"1999-01-01"} -->
 
-Dienstalterszulage
-§ 43. (1) Dem Staatsanwalt, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 4 097 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
+Ergänzungszulage
+§ 43. (1) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 2.
+(2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12116873","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
@@ -1197,13 +1197,14 @@ beträgt für
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12116553","since":"1999-01-01"} -->
 
-Überstellung
-§ 46. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz oder Abs. 4 anderes ergibt.
+Ernennung eines Richters zum Staatsanwalt
+§ 46. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz, Abs. 6 oder 7 anderes ergibt.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12116554","since":"1999-01-01"} -->
 
-§ 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
+Überstellung
+§ 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung als Staatsanwalt nach § 42 maßgebend gewesen wäre.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12116874","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
@@ -2567,7 +2568,7 @@ Ruhegenußfähigkeit des Fixgehaltes
 des Unterschiedsbetrages zwischen dem ruhegenußfähigen Monatsbezug für die Vorfunktion gemäß den Abs. 1 und 2, auf den sie beim Ausscheiden aus dem Dienststand Anspruch hätte, einerseits und dem Fixgehalt andererseits und
 - 2. bei einer Anspruchsdauer von neun Jahren im vollen Ausmaß.
 (4) In die für das Ausmaß der Ruhegenußfähigkeit maßgebende Zeit sind alle Zeiten einzurechnen, in denen die Berufsmilitärperson im Bundesdienst in einer Verwendung gestanden ist, die der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 zugeordnet ist oder zuzuordnen wäre.
-(5) Hat die Berufsmilitärperson im letzten Monat des Dienststandes keinen Anspruch auf Fixgehalt oder auf ein Gehalt nach § 66 Abs. 2 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5, so ist das Fixgehalt dennoch anstelle aller übrigen Bezüge der Berufsmilitärperson der Pensionsbemessung zugrunde zu legen, wenn sie
+(5) Hat die Berufsmilitärperson im letzten Monat des Dienststandes keinen Anspruch auf Fixgehalt oder auf ein Gehalt nach § 66 Abs. 1 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5, so ist das Fixgehalt dennoch anstelle aller übrigen Bezüge der Berufsmilitärperson der Pensionsbemessung zugrunde zu legen, wenn sie
 - 1. gemäß Abs. 3 Z 2 die volle Ruhegenußfähigkeit des Fixgehaltes erreicht hat und
 - 2. der letzte Bezug eines Fixgehaltes - ausgehend vom letzten Tag des Dienststandes - nicht länger als drei Jahre zurückliegt.
 In diesem Fall ist das Fixgehalt jener Funktionsgruppe der Pensionsbemessung zugrunde zu legen, in der die Berufsmilitärperson zuletzt ein Fixgehalt bezogen hat.
@@ -4707,6 +4708,162 @@ Vergütung im militärluftfahrttechnischen Dienst
 - 3. einer Verwendungsgruppe der Berufsoffiziere
 angehört, so ist auf sie § 154 (allenfalls in Verbindung mit § 155) auch dann anzuwenden, wenn sie sich zum Zeitpunkt der Ernennung nicht mehr in einer dieser Einstufungen befindet
 (2) § 137 Abs. 3 und 4 ist anzuwenden.
+
+## § 156a
+<!-- {"label":"§ 156a","id":"NOR12116559","since":"1999-01-01"} -->
+
+Unterabschnitt G
+Staatsanwälte der Gehaltsgruppen I bis III
+Überleitung in die Gehaltsgruppen St 1 bis St 3
+§ 156a. (1) Ein Staatsanwalt des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der in § 42 Abs. 2 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen St 1 bis St 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Staatsanwalt eine Bedingung beifügt.
+(2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 42 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 44 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 43 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 45.
+(4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
+
+## § 156b
+<!-- {"label":"§ 156b","id":"NOR12116938","since":"1999-01-01"} -->
+
+Planstellen für Staatsanwälte der Gehaltsgruppen I bis III
+§ 156b. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
+--------------------------------------------------------------------
+Gehaltsgruppe Planstelle
+--------------------------------------------------------------------
+Staatsanwalt für den Sprengel der
+Oberstaatsanwaltschaft (Sprengelstaatsanwalt)
+I Staatsanwalt
+Leiter einer staatsanwaltschaftlichen Gruppe
+(Gruppenleiter)
+Erster Stellvertreter des Leiters einer
+Staatsanwaltschaft
+Leiter einer Staatsanwaltschaft
+--------------------------------------------------------------------
+Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft
+II Erster Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft
+Leiter einer Oberstaatsanwaltschaft
+--------------------------------------------------------------------
+III Stellvertreter des Leiters der Generalprokuratur
+Erster Stellvertreter des Leiters der
+Generalprokuratur
+(2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
+Es beträgt:
+--------------------------------------------------------------------
+in der Gehaltsgruppe
+---------------------------------------------------
+in der I II III
+Gehaltsstufe ---------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 25 486 - -
+2 28 234 - -
+3 30 986 - -
+4 33 738 - -
+5 36 489 - -
+6 39 240 - -
+7 41 995 - -
+8 43 799 46 106 -
+9 46 414 48 856 49 500
+10 49 031 51 609 52 251
+11 51 650 54 362 57 757
+12 54 265 57 113 66 012
+13 56 879 59 861 68 763
+14 59 632 65 364 71 515
+15 62 382 70 866 74 264
+16 65 136 73 620 77 017
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
+(4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetz 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(6) Dem Leiter der Oberstaatsanwaltschaft, dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft und dem Leiter der Staatsanwaltschaft gebührt zumindest das Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe des Abs. 3. Bei einer Ernennung auf eine nicht in diesem Absatz genannte Staatsanwaltsplanstelle gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
+(7) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+(8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
+
+## § 156c
+<!-- {"label":"§ 156c","id":"NOR12116939","since":"1999-01-01"} -->
+
+Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
+§ 156c. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 199 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+
+## § 156d
+<!-- {"label":"§ 156d","id":"NOR12117441","since":"1999-01-01"} -->
+
+Dienstzulage der Staatsanwälte der Gehaltsgruppen I bis III
+§ 156d. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Staatsanwälte der Gehaltsgruppen I und II, soweit
+sie nicht unter Z 2 bis 5 angeführt sind ............... 34,06
+2. a) Leiter einer Staatsanwaltschaft, der nicht unter
+Z 3 oder 4 angeführt ist,
+b) Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft ab der Gehaltsstufe 13 ....... 40,64
+3. a) Leiter einer Staatsanwaltschaft am Sitz eines
+Oberlandesgerichtes mit Ausnahme des Leiters
+der Staatsanwaltschaft Wien,
+b) Leiter der Staatsanwaltschaft Klagenfurt,
+c) Leiter der Staatsanwaltschaft Salzburg,
+d) Erste Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft .............................. 49,97
+4. a) Leiter der Staatsanwaltschaft Wien,
+b) Leiter einer Oberstaatsanwaltschaft,
+c) Stellvertreter des Leiters der Generalprokuratur .... 59,38
+5. Erste Stellvertreter des Leiters der
+Generalprokuratur ...................................... 68,71.
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58 vH des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Staatsanwälten der Gehaltsgruppe III gebührt zu ihrer Dienstzulage ein Zuschlag im Ausmaß von 10,07 vH des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
+(5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Leiter einer staatsanwaltschaftlichen Gruppe
+(Gruppenleiter) ......................................... 8,70
+2. a) Erste Stellvertreter des Leiters einer
+Staatsanwaltschaft,
+b) Erste Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft .............................. 11,35
+3. Leiter einer Staatsanwaltschaft ........................ 14,12
+4. Leiter einer Oberstaatsanwaltschaft .................... 28,24.
+
+## § 156e
+<!-- {"label":"§ 156e","id":"NOR12116940","since":"1999-01-01"} -->
+
+Leistungsstrukturzulage für bestimmte Staatsanwälte der
+Gehaltsgruppen I und II
+§ 156e. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
+1. den Staatsanwälten der Gehaltsgruppe I
+in den Gehaltsstufen 6 bis 10 ................... 1 281 S,
+in der Gehaltsstufe 11 .......................... 1 179 S,
+in der Gehaltsstufe 12 .......................... 1 076 S,
+in der Gehaltsstufe 13 .......................... 974 S,
+in der Gehaltsstufe 14 .......................... 871 S,
+in der Gehaltsstufe 15 .......................... 769 S,
+in der Gehaltsstufe 16 .......................... 666 S,
+2. den Staatsanwälten der Gehaltsgruppe II
+in den Gehaltsstufen 10 bis 13 .................. 923 S,
+in der Gehaltsstufe 14 .......................... 820 S,
+in der Gehaltsstufe 15 .......................... 718 S,
+in der Gehaltsstufe 16 .......................... 615 S.
+(2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
+
+## § 156f
+<!-- {"label":"§ 156f","id":"NOR12116564","since":"1999-01-01"} -->
+
+Aufwandsentschädigung der Staatsanwälte der
+Gehaltsgruppen I bis III
+§ 156f. Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Staatsanwälte der Gehaltsstufen 1 bis 3 .............. 1,37
+2. Staatsanwälte der Gehaltsstufen 4 bis 6 .............. 1,64
+3. alle übrigen Staatsanwälte der Gehaltsgruppen ........ 2,50.
+I bis III
+
+## § 156g
+<!-- {"label":"§ 156g","id":"NOR12116565","since":"1999-01-01"} -->
+
+Ernennung eines Richters der Gehaltsgruppen I bis III zum
+Staatsanwalt
+§ 156g. Wird ein Richter der Gehaltsgruppen I bis III zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz oder § 156b Abs. 5 oder 6 anderes ergibt.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12109243","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
