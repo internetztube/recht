@@ -66,8 +66,21 @@ language_status: "official"
 § 9. Eingaben an die Volksanwaltschaft und alle sonstigen Schriften, die zur Verwendung in einem Verfahren bei der Volksanwaltschaft ausgestellt werden, sind von den Stempelgebühren befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12010199","since":"1982-09-04"} -->
+<!-- {"label":"§ 10","id":"NOR12016856","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **III. ABSCHNITT**
-**Schlußbestimmung**
-§ 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, hinsichtlich des § 9 aber der Bundesminister für Finanzen betraut.
+**Schlußbestimmungen**
+**Verweisungen**
+§ 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12016857","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Vollziehung**
+§ 11. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 9 der Bundesminister für Finanzen, im übrigen der Bundeskanzler betraut.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12016858","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+
+**Inkrafttreten**
+§ 12. Der Titel und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
