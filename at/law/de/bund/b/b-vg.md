@@ -640,6 +640,14 @@ Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhän
 (2) In Ausübung seines richterlichen Amtes befindet sich ein Richter bei Besorgung aller ihm nach dem Gesetz und der Geschäftsverteilung zustehenden gerichtlichen Geschäfte, mit Ausschluß der Justizverwaltungssachen, die nicht nach Vorschrift des Gesetzes durch Senate oder Kommissionen zu erledigen sind.
 (3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Einteilung einem Richter zufallende Sache darf ihm durch Verfügung der Justizverwaltung nur im Fall seiner Behinderung abgenommen werden.
 
+## Art. 87a
+<!-- {"label":"Art. 87a","id":"NOR12006153","since":"1962-07-04","amended_by":"BGBl. Nr. 162/1962"} -->
+
+Art. 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezeichnender Arten von Geschäften der Gerichtsbarkeit erster Instanz in Zivilrechtssachen besonders ausgebildeten nichtrichterlichen Bundesangestellten übertragen werden.
+(2) Der nach der Geschäftsverteilung zuständige Richter kann jedoch jederzeit die Erledigung solcher Geschäfte sich vorbehalten oder an sich ziehen.
+(3) Bei der Besorgung der im Absatz 1 bezeichneten Geschäfte sind die nichtrichterlichen Bundesangestellten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Richters gebunden.
+Artikel 20 Absatz 1 dritter Satz ist anzuwenden.
+
 ## Art. 88
 <!-- {"label":"Art. 88","id":"NOR12002762","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
