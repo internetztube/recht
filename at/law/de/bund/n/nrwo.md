@@ -1094,11 +1094,11 @@ Bericht an die Bundeswahlbehörde
 § 113. Jeder Abgeordnete erhält nach seiner Wahl oder nach seiner gemäß § 111 erfolgten Berufung vom Bundeswahlleiter den Wahlschein, der ihn zum Eintritt in den Nationalrat berechtigt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12014011","since":"1993-05-01"} -->
+<!-- {"label":"§ 114","id":"NOR12015754","since":"1996-03-15","amended_by":"BGBl. Nr. 117/1996"} -->
 
 **VI. HAUPTSTÜCK**
 **Gemeinsame Durchführung der Nationalratswahl mit anderen Wahlen**
-§ 114. (1) Mit der Wahl zum Nationalrat können andere allgemeine Wahlen gemeinsam durchgeführt werden, wenn die Bundesregierung im Sinne des Art. 97 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ihre Zustimmung zur Mitwirkung der für die Nationalratswahl berufenen Wahlbehörden erteilt hat.
+§ 114. (1) Die Durchführung einer Nationalratswahl gemeinsam mit einer anderen allgemeinen Wahl ist zulässig. Für die gemeinsame Durchführung einer Nationalratswahl mit einer Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament gilt § 82 der Europawahlordnung - EuWO, BGBl. Nr. 117/1996.
 (2) Für die gemeinsame Durchführung anderer allgemeiner Wahlen mit der Nationalratswahl gelten folgende besondere Bestimmungen:
 - 1. Die Stimmzettel für die anderen allgemeinen Wahlen können mit dem Stimmzettel für die Nationalratswahl vereinigt werden, wenn die Stimmzettel zusammen das doppelte Ausmaß des Stimmzettels für die Nationalratswahl nicht überschreiten.
 - 2. Findet eine Vereinigung der Stimmzettel nicht statt, so ist jedem Wähler vom Wahlleiter ein amtlicher Stimmzettel sowohl für die Nationalratswahl als auch für die anderen allgemeinen Wahlen auszufolgen, wenn der Wähler sowohl zum Nationalrat als auch für die anderen allgemeinen Wahlen wahlberechtigt ist.
