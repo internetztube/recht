@@ -13,7 +13,7 @@ language_status: "official"
 # Zeichen, Registrierungsausschluß – UNO
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12026828","since":"1962-09-13"} -->
+<!-- {"label":"§ 1","id":"NOR40200436","since":"1981-10-29","amended_by":"BGBl. Nr. 474/1981"} -->
 
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38, werden folgende Namen und Zeichen der Vereinten Nationen und anderer internationaler Organisationen von der Registrierung nach dem Markenschutzgesetz ausgeschlossen:
 - 1. a) „Organisation der Vereinten Nationen“,
@@ -58,12 +58,7 @@ language_status: "official"
 „Fonds“,
 „FMI“,
   - d) das in der Anlage 6 abgebildete Zeichen;
-- 7. a) „Internationale Bank für Wiederaufbau und Wirtschaftsförderung“,
-„Weltbank“,
-  - b) „International Bank for Reconstruction and Development“, „Bank“,
-„IBRD“,
-  - c) „Banque Internationale pour la Reconstruction et le Developpement“,
-  - d) das in der Anlage 7 abgebildete Zeichen;
+(Anm.: Z 7 aufgehoben durch BGBl. Nr. 474/1981)
 - 8. a) „Weltpostverein“,
   - b) „Universal Postal Union“,
 „UPU“,
@@ -81,18 +76,7 @@ language_status: "official"
   - c) „Organisation Meteorologique Mondiale“,
 „OMM“,
   - d) das in der Anlage 10 abgebildete Zeichen;
-- 11. a) „Internationale Finanz-Corporation“,
-„IFC“,
-  - b) „International Finance Corporation“,
-  - c) „Societe Financiere Internationale“,
-„SFIC“,
-  - d) das in der Anlage 11 abgebildete Zeichen;
-- 12. a) „Internationale Entwicklungsorganisation“,
-  - b) „International Development Association“,
-„IDA“,
-  - c) „Association Internationale de Developpement“,
-„AID“,
-  - d) das in der Anlage 12 abgebildete Zeichen.
+(Anm.: Z 11 und 12 aufgehoben durch BGBl. Nr. 474/1981)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12026829","since":"1962-09-13"} -->
